@@ -1,0 +1,37 @@
+---
+/**
+ * Game page template (Stage 10-20 pilot: math-sprint only).
+ * NOTE: existing public URLs are /mind?game=<id>. This path form (/mind/<id>) is a NEW URL pattern being
+ * evaluated; the canonical/alias strategy for the query-string URLs is an open decision for review.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import GameIsland from '../../islands/GameIsland';
+import { GameEducationalSection } from '../../../src/components/content/GameEducationalSection';
+import { MIND_GAMES_CATALOG } from '../../../src/data/mindGamesCatalog';
+import { getGeneratedGameSeoData } from '../../../src/engine/content/contentLoader';
+import { PILOT_GAME_IDS } from '../../registry/tools';
+
+export function getStaticPaths() {
+  return PILOT_GAME_IDS.map((game) => ({ params: { game } }));
+}
+
+const { game } = Astro.params as { game: string };
+const meta = MIND_GAMES_CATALOG.find((g) => g.id === game)!;
+const generated = getGeneratedGameSeoData(game);
+const title = generated?.seo?.title ?? `${meta.title} — QuickForma Mind Suite`;
+const description = generated?.seo?.description ?? meta.description;
+const canonicalPath = `/mind/${game}`;
+// JSON-LD (WebApplication, BreadcrumbList, FAQPage) is currently emitted by the existing
+// GameEducationalSection component, which still uses the legacy /mind?game=<id> URL. Page-level JSON-LD is
+// intentionally NOT duplicated here; reconciling the URL strategy is an open decision for review.
+---
+<BaseLayout title={title} description={description} canonicalPath={canonicalPath} current="mind">
+  <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'QuickForma Mind', href: '/mind' }, { name: meta.title }]} />
+  <div class="space-y-12 py-4 max-w-5xl mx-auto">
+    <div data-game-island={game}>
+      <GameIsland client:load gameId={game} />
+    </div>
+    <GameEducationalSection gameId={game} />
+  </div>
+</BaseLayout>

@@ -1,0 +1,73 @@
+---
+// Footer with REAL anchor links (legacy Footer used onClick buttons). Classes mirror src/components/layout/Footer.tsx.
+const year = new Date().getFullYear();
+const col = (items: { href: string; label: string; cls?: string }[]) => items;
+const financial = col([
+  { href: '/tools/invoice-generator', label: 'PDF Invoice Generator' },
+  { href: '/tools/payroll-tax-estimator', label: 'Payroll Tax Estimator' },
+  { href: '/tools/freelance-hourly-rate-calculator', label: 'Freelance Rate Calculator' },
+  { href: '/tools/break-even-calculator', label: 'Break-Even Calculator' },
+  { href: '/tools/roi-calculator', label: 'ROI Calculator' },
+]);
+const developer = col([
+  { href: '/tools/qr-code-generator', label: 'QR Code Maker' },
+  { href: '/tools/password-generator', label: 'Secure Password Generator' },
+  { href: '/tools/json-formatter-validator', label: 'JSON Formatter' },
+  { href: '/tools/unit-converter', label: 'Multi-Unit Converter' },
+  { href: '/tools/image-resizer-converter', label: 'Image Resizer & WebP' },
+]);
+const ecosystem = col([
+  { href: '/students', label: 'Students Hub', cls: 'font-semibold text-indigo-600' },
+  { href: '/privacy', label: 'Privacy Policy' },
+  { href: '/terms', label: 'Terms of Service' },
+  { href: '/about', label: 'About Us' },
+  { href: '/contact', label: 'Contact Support' },
+  { href: '/encyclopedia', label: 'QuickForma Encyclopedia', cls: 'font-semibold' },
+]);
+---
+<footer class="border-t border-slate-200 bg-white text-slate-600 text-xs mt-20 no-print">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-10">
+    <div class="grid grid-cols-1 md:grid-cols-5 gap-8">
+      <div class="md:col-span-2 space-y-3">
+        <div class="flex items-center gap-2">
+          <div class="w-7 h-7 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-bold shadow-md shadow-indigo-600/20">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9z" /></svg>
+          </div>
+          <span class="font-extrabold text-slate-900 text-base">QuickForma</span>
+        </div>
+        <p class="text-slate-500 text-xs leading-relaxed max-w-sm">
+          QuickForma is a privacy-first web utility tools network. Every tool performs calculations, PDF generations, and conversions 100% inside your browser memory.
+        </p>
+        <div class="inline-flex items-center gap-1.5 text-[11px] text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200 font-medium">
+          <span>Zero Server Uploads • 100% Client-Side</span>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-slate-900 uppercase text-[11px] tracking-wider mb-3">Financial &amp; Business</h4>
+        <ul class="space-y-2 text-slate-500">
+          {financial.map((i) => <li><a href={i.href} class:list={['hover:text-indigo-600 transition-colors', i.cls]}>{i.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 uppercase text-[11px] tracking-wider mb-3">Developer &amp; Web</h4>
+        <ul class="space-y-2 text-slate-500">
+          {developer.map((i) => <li><a href={i.href} class:list={['hover:text-indigo-600 transition-colors', i.cls]}>{i.label}</a></li>)}
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-bold text-slate-900 uppercase text-[11px] tracking-wider mb-3">Ecosystem &amp; Legal</h4>
+        <ul class="space-y-2 text-slate-500">
+          {ecosystem.map((i) => <li><a href={i.href} class:list={['hover:text-indigo-600 transition-colors', i.cls]}>{i.label}</a></li>)}
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-slate-200" />
+
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-[11px]">
+      <p>© {year} QuickForma (<code>quickforma.com</code>). All utility tools process 100% in your local browser memory.</p>
+      <div class="flex items-center gap-4 text-slate-500"><span>Guaranteed Privacy</span></div>
+    </div>
+  </div>
+</footer>

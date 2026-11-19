@@ -1,0 +1,12 @@
+---
+/**
+ * Studio mount test (Stage 10-20). The EXISTING StudioPage (and sanity.config.ts) are imported unchanged
+ * and rendered client-side only. No crawler/analytics exclusions yet (deferred to the final stage).
+ * LIMITATION: deep links such as /studio/structure/... need a host rewrite to this page; not configured yet.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import StudioIsland from '../../islands/StudioIsland';
+---
+<BaseLayout title="QuickForma Publishing CMS" description="QuickForma Studio" canonicalPath="/studio" chrome={false}>
+  <StudioIsland client:only="react" />
+</BaseLayout>

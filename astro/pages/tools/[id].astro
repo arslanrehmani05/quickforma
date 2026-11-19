@@ -1,0 +1,75 @@
+---
+/**
+ * Tool page template. Generates static HTML for each tool in PILOT_TOOL_IDS (Stage 10-20).
+ *
+ *  - Page-specific title, description, canonical, Open Graph and JSON-LD are in the initial HTML.
+ *  - The calculator itself is the existing React component, rendered to HTML at build time and
+ *    hydrated on the client (`client:load`) so inputs/labels are present in the HTML too.
+ *  - SEO content sections are static HTML (no hydration).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import ToolSeoSections from '../../components/ToolSeoSections.astro';
+import { PILOT_TOOL_IDS, getRegistryEntry, getCatalogTool, hubPath, hubName } from '../../registry/tools';
+import { getToolSeoDataWithFallback } from '../../../src/engine/content/contentLoader';
+
+export function getStaticPaths() {
+  return PILOT_TOOL_IDS.map((id) => ({ params: { id } }));
+}
+
+const { id } = Astro.params as { id: string };
+const tool = getCatalogTool(id)!;
+const entry = getRegistryEntry(id)!;
+
+// Load the generated island wrapper for this slug (it statically imports the existing React component,
+// which Astro requires in order to hydrate it). See scripts/generate_astro_tool_registry.mjs.
+const islands = import.meta.glob('../../tool-islands/*.astro');
+const { default: ToolIsland } = await (islands[`../../tool-islands/${entry.id}.astro`] as () => Promise<any>)();
+
+const seo = getToolSeoDataWithFallback(id);
+const vertical = tool.verticals[0];
+const canonicalPath = `/tools/${id}`;
+const SITE = 'https://www.quickforma.com';
+
+const webApp = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: tool.name,
+  url: `${SITE}${canonicalPath}`,
+  description: tool.metaDescription,
+  applicationCategory: 'BusinessApplication',
+  operatingSystem: 'All',
+  browserRequirements: 'Requires JavaScript',
+  offers: { '@type': 'Offer', price: '0.00', priceCurrency: 'USD' },
+};
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE },
+    { '@type': 'ListItem', position: 2, name: hubName(vertical), item: `${SITE}${hubPath(vertical)}` },
+    { '@type': 'ListItem', position: 3, name: tool.name, item: `${SITE}${canonicalPath}` },
+  ],
+};
+const jsonLd: unknown[] = [webApp, breadcrumb];
+if (seo.howToUse?.steps?.length) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'HowTo',
+    name: `How to Use ${tool.name}`,
+    step: seo.howToUse.steps.map((s: any) => ({ '@type': 'HowToStep', position: s.stepNumber, name: s.title, text: s.description ?? s.instruction })),
+  });
+}
+---
+<BaseLayout title={tool.metaTitle} description={tool.metaDescription} canonicalPath={canonicalPath} jsonLd={jsonLd} current={vertical}>
+  <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: hubName(vertical), href: hubPath(vertical) }, { name: tool.name }]} />
+  {/* Transitional: the legacy tool components render their own visible title as an <h2>. The page-level
+      <h1> is provided here (visually hidden) until the heading policy is settled in the next stage. */}
+  <h1 class="sr-only">{tool.name}</h1>
+  <div class="space-y-12">
+    <div data-tool-island={id}>
+      <ToolIsland />
+    </div>
+    <ToolSeoSections seo={seo} toolId={id} toolName={tool.name} category={tool.category} />
+  </div>
+</BaseLayout>

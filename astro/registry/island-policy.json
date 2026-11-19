@@ -1,0 +1,5 @@
+{
+  "_comment": "Hydration policy per tool. default applies unless overridden. load = SSR + hydrate immediately; visible = SSR + hydrate when scrolled into view; only = no SSR, client render only.",
+  "default": "load",
+  "overrides": {}
+}

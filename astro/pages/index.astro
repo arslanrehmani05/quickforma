@@ -1,0 +1,59 @@
+---
+/**
+ * Homepage (Stage 10-20 foundation). Static HTML with real links to hubs and popular tools.
+ * Not migrated yet: interactive search/filter UI and trust-badge tooltips (Stage 20-30).
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ToolCardLink from '../components/ToolCardLink.astro';
+import { TOOLS_CATALOG, VERTICALS } from '../../src/data/toolsCatalog';
+import { hubCounts, hubPath } from '../registry/tools';
+
+const counts = hubCounts();
+const popular = TOOLS_CATALOG.filter((t) => t.popular);
+const total = TOOLS_CATALOG.length;
+const title = 'QuickForma — Instant, Private, Zero-Cost Utility Tools';
+const description =
+  '500+ free online business, financial, and developer tools. Instant invoice generator, ROI calculators, tax estimators, GPA converters, word counter, and unit converters. 100% private, client-side.';
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: 'QuickForma', url: 'https://www.quickforma.com' },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath="/" jsonLd={jsonLd} current="home">
+  <div class="space-y-12 py-4">
+    <section class="text-center space-y-4 max-w-4xl mx-auto px-4 pt-2">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold">
+        <span>Universal Tool Platform • {total} Free Utilities</span>
+      </div>
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">
+        Instant Utilities for Business, Students &amp; Developers
+      </h1>
+      <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+        Zero sign-ups, zero email paywalls, and zero server uploads. Every invoice generator, GPA calculator, code formatter, and financial estimator executes 100% locally in browser RAM.
+      </p>
+      <ul class="flex flex-wrap items-center justify-center gap-2 text-[11px] font-semibold text-emerald-700">
+        <li class="bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1">100% Private Client-Side Engine</li>
+        <li class="bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1">Zero File Server Uploads</li>
+        <li class="bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1">Sub-50ms Calculation</li>
+      </ul>
+    </section>
+
+    <section class="space-y-6 max-w-5xl mx-auto" aria-labelledby="hubs-heading">
+      <h2 id="hubs-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">Browse by Hub</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {VERTICALS.map((v) => (
+          <a href={hubPath(v.id)} class="p-6 rounded-2xl bg-white border border-slate-200/90 hover:border-indigo-600 transition-all shadow-sm hover:shadow-md space-y-2 group">
+            <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{v.name} <span class="text-xs font-mono text-slate-400">({counts[v.id]})</span></h3>
+            <p class="text-xs text-slate-600 leading-relaxed">{v.description}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section id="all-tools" class="space-y-6 max-w-5xl mx-auto" aria-labelledby="popular-heading">
+      <h2 id="popular-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">Popular Tools</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        {popular.map((tool) => <ToolCardLink tool={tool} />)}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

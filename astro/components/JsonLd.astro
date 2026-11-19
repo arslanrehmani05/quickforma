@@ -1,0 +1,5 @@
+---
+// Renders one JSON-LD block into the initial HTML.
+const { data } = Astro.props;
+---
+<script type="application/ld+json" set:html={JSON.stringify(data)} />

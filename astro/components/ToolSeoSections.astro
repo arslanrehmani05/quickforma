@@ -1,0 +1,30 @@
+---
+/**
+ * Static (server-rendered) SEO content sections for a tool page.
+ * Reuses the existing React section components UNCHANGED (rendered to HTML at build time, no hydration)
+ * except the FAQ, which uses the native <details> version so all answers are in the HTML.
+ * Not included yet (later stages): Sanity "Related Guides" (needs build-time Sanity fetch), share buttons.
+ */
+import { AtAGlance } from '../../src/components/seo/AtAGlance';
+import { ToolOverview } from '../../src/components/seo/ToolOverview';
+import { KeyFeatures } from '../../src/components/seo/KeyFeatures';
+import { HowToUse } from '../../src/components/seo/HowToUse';
+import { WorkedExample } from '../../src/components/seo/WorkedExample';
+import { HowItWorks } from '../../src/components/seo/HowItWorks';
+import { InterpretResults } from '../../src/components/seo/InterpretResults';
+import { RelatedTools } from '../../src/components/seo/RelatedTools';
+import FaqStatic from './FaqStatic.astro';
+
+const { seo, toolId, toolName, category } = Astro.props;
+---
+<article class="mt-16 pt-12 border-t border-slate-200 space-y-16 max-w-5xl mx-auto">
+  {seo.atAGlance && <AtAGlance data={seo.atAGlance} />}
+  {seo.overview && <ToolOverview data={seo.overview} />}
+  {seo.keyFeatures && <KeyFeatures data={seo.keyFeatures} />}
+  {seo.howToUse && <HowToUse data={seo.howToUse} />}
+  {seo.workedExample && <WorkedExample data={seo.workedExample} />}
+  {seo.howItWorks && <HowItWorks data={seo.howItWorks} />}
+  {seo.interpretResults && <InterpretResults data={seo.interpretResults} />}
+  <FaqStatic data={seo.faqs} toolName={toolName} />
+  <RelatedTools toolIds={seo.relatedToolIds} currentCategory={category} currentToolId={toolId} />
+</article>

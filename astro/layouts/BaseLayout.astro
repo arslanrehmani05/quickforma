@@ -1,0 +1,100 @@
+---
+/**
+ * Base layout for the Astro site. Mirrors the legacy index.html head (GA4, Clarity, fonts, manifest,
+ * icons, service worker registration) and adds page-specific SEO metadata to the INITIAL HTML:
+ * title, description, canonical, Open Graph / Twitter tags and JSON-LD.
+ *
+ * Crawler restrictions and analytics exclusions for Studio are intentionally NOT implemented here
+ * (deferred to the final stage by decision).
+ */
+import '../../src/index.css';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import JsonLd from '../components/JsonLd.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string; // e.g. "/tools/roi-calculator" ("/" for home)
+  ogType?: string;
+  jsonLd?: unknown[];
+  current?: string; // active nav key
+  chrome?: boolean; // false = no site header/footer (e.g. /studio)
+}
+
+const { title, description, canonicalPath, ogType = 'website', jsonLd = [], current = '', chrome = true } = Astro.props;
+const SITE = 'https://www.quickforma.com';
+const canonical = canonicalPath === '/' ? SITE : `${SITE}${canonicalPath}`;
+const shareImg = `${SITE}/branding/Logo%20PNG.png`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-YF1E8G3EDE"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-YF1E8G3EDE');
+    </script>
+    <!-- Microsoft Clarity -->
+    <script is:inline type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "xx23wojkqo");
+    </script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <meta name="apple-mobile-web-app-title" content="Studio" />
+    <link rel="apple-touch-icon" href="/branding/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:image" content={shareImg} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={shareImg} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    {jsonLd.map((data) => <JsonLd data={data} />)}
+  </head>
+  <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-600 selection:text-white min-h-screen">
+    {chrome ? (
+      <div class="min-h-screen flex flex-col justify-between bg-slate-50 text-slate-900 font-sans selection:bg-indigo-600 selection:text-white antialiased">
+        <SiteHeader current={current} />
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 w-full">
+          <slot />
+        </main>
+        <SiteFooter />
+      </div>
+    ) : (
+      <slot />
+    )}
+    <script is:inline>
+      if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(err => console.log('SW registration issue:', err));
+        });
+      }
+    </script>
+  </body>
+</html>

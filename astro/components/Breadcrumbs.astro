@@ -1,0 +1,17 @@
+---
+// Visible breadcrumb trail with real links; matches the BreadcrumbList JSON-LD emitted by the page.
+interface Props { items: { name: string; href?: string }[] }
+const { items } = Astro.props;
+---
+<nav aria-label="Breadcrumb" class="flex items-center flex-wrap gap-2 text-xs text-slate-500 mb-6 no-print">
+  {items.map((item, i) => (
+    <>
+      {item.href ? (
+        <a href={item.href} class="hover:text-slate-900 font-semibold transition-colors">{item.name}</a>
+      ) : (
+        <span class="text-indigo-600 font-bold" aria-current="page">{item.name}</span>
+      )}
+      {i < items.length - 1 && <span class="text-slate-400" aria-hidden="true">›</span>}
+    </>
+  ))}
+</nav>

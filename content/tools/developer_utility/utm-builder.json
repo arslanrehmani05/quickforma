@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "utm-builder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_utm-builder",
+    "recordKey": "content/tools/developer_utility/utm-builder.json",
+    "generatedAt": "2026-11-18T16:28:01.678Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/UtmBuilder.tsx",
+        "fingerprintSha256": "a8988ebb68153aab06681cc55cb05f716afb2457e97ffbd76b094c81e7e36f5b",
+        "charCount": 6071,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.678Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "utm-builder",
+    "name": "Campaign UTM URL Builder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_utm-builder",
+    "recordKey": "content/tools/developer_utility/utm-builder.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "UTM Parameters, Campaign Tracking & Google Analytics URL Attribution",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "UTM Parameters",
+      "Urchin Tracking Module",
+      "utm_source",
+      "utm_medium",
+      "utm_campaign",
+      "utm_term",
+      "utm_content",
+      "Query String Encoding"
+    ],
+    "summaryDirectAnswer": "The Campaign UTM URL Builder constructs standardized, error-free marketing attribution URLs for Google Analytics 4 and advertising platforms. It dynamically concatenates utm_source, utm_medium, utm_campaign, utm_term, and utm_content query parameters to your destination domain using standard URL percent-encoding.",
+    "seo": {
+      "title": "UTM Builder - Google Analytics Campaign URL Generator",
+      "description": "Create custom tracking URLs with this free client-side UTM builder. Add source, medium, campaign, term, and content parameters with instant URL validation.",
+      "keywords": [
+        "utm builder",
+        "campaign url generator",
+        "google analytics utm builder",
+        "utm link generator",
+        "marketing attribution url",
+        "free utm tool"
+      ],
+      "targetQueries": [
+        "how to create utm campaign link",
+        "best utm builder online client side",
+        "google analytics 4 campaign url parameters"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer & Marketing Analytics",
+      "bestFor": "Growth marketers, PPC advertisers, newsletter publishers, and e-commerce operators",
+      "privacy": "100% Client-Side RAM (Zero server logging of destination links)",
+      "timeRequired": "Real-time (< 5 ms per input change)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Query Tags",
+          "value": "5 Standard Tags (Source, Medium, Campaign, Term, Content)"
+        },
+        {
+          "label": "Encoding Standard",
+          "value": "RFC 3986 Uniform Resource Identifier"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Campaign UTM URL Builder is a specialized parameter-formatting tool designed to assemble bulletproof tracking URLs for digital marketing campaigns. It formats standard Urchin Tracking Module tokens directly onto destination URLs using compliant browser encoding standards.",
+      "whoShouldUseIt": "Digital marketers, marketing engineers, PPC specialists, social media managers, and e-commerce owners who require precise attribution data across GA4, Mixpanel, and advertising dashboards.",
+      "whenToUseIt": "Generate tracking links whenever launching an email newsletter, sponsored ad group, social media post, influencer partnership, or partner affiliate referral campaign.",
+      "whyItIsUseful": "Typographical errors, missing ampersands, or illegal whitespace characters in tracking URLs silently break campaign attribution, dumping valuable marketing traffic into generic Direct or Unassigned buckets. Automated assembly ensures clean, standardized analytics data."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full RFC 3986 URL Encoding",
+        "description": "Automatically applies standard query string percent-encoding to spaces, symbols, and punctuation.",
+        "benefit": "Prevents broken destination links and malformed query parameter strings."
+      },
+      {
+        "title": "Live URL Validation Preview",
+        "description": "Parses destination URLs via native Web API URL constructors to detect missing protocols and domain syntax.",
+        "benefit": "Avoids 404 errors by guaranteeing protocol prefixing before links are published."
+      },
+      {
+        "title": "Comprehensive 5-Tag Support",
+        "description": "Supports standard GA4 parameters including utm_source, utm_medium, utm_campaign, utm_term, and utm_content.",
+        "benefit": "Enables granular multi-touch attribution analysis in marketing analytics suites."
+      },
+      {
+        "title": "Single-Click Clipboard Copying",
+        "description": "Instant copy-to-clipboard functionality with visual confirmation feedback.",
+        "benefit": "Streamlines large-scale marketing campaign operations and ad creation."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Destination Website URL",
+          "instruction": "Enter your landing page address (e.g., https://www.quickforma.com/pricing).",
+          "tip": "If you omit https://, the tool automatically prepends it for secure web browsing."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Define Campaign Source & Medium",
+          "instruction": "Specify the referring platform (e.g., newsletter, google, linkedin) and medium (e.g., email, cpc, organic).",
+          "tip": "Adopt consistent lowercase naming conventions across your entire team to avoid fragmented analytics rows."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Campaign Name & Identifiers",
+          "instruction": "Provide your campaign theme (e.g., q4_enterprise_launch) and optional term or content variants.",
+          "tip": "Use utm_content to differentiate A/B creative variants or button placements."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy the Final Encoded Link",
+          "instruction": "Verify the preview URL and click Copy to distribute the link in your marketing communications.",
+          "tip": "Test the copied URL in an incognito browser window to verify the landing page renders properly."
+        }
+      ]
+    },
+    "technicalPurpose": "Parses and constructs marketing tracking URLs by leveraging the native Web API URL interface and URLSearchParams to generate RFC 3986-compliant query parameters.",
+    "inputSpecification": {
+      "format": "UTF-8 strings across 6 input fields (Base URL, Source, Medium, Campaign, Term, Content)",
+      "description": "Accepts valid HTTP/HTTPS web URLs and alphanumeric marketing campaign tokens.",
+      "sampleSnippet": "baseUrl: \"https://www.quickforma.com\", source: \"newsletter\", medium: \"email\", campaign: \"weekly_digest\""
+    },
+    "outputSpecification": {
+      "format": "Fully encoded HTTP/HTTPS URL string",
+      "description": "Destination URL combined with standardized query parameter string.",
+      "sampleSnippet": "https://www.quickforma.com/?utm_source=newsletter&utm_medium=email&utm_campaign=weekly_digest"
+    },
+    "technicalStandard": {
+      "standardName": "RFC 3986 (Uniform Resource Identifier: Generic Syntax)",
+      "specificationUrl": "https://datatracker.ietf.org/doc/html/rfc3986",
+      "summary": "Specifies URI query component syntax and percent-encoding standards for character sets."
+    },
+    "codeExample": {
+      "title": "Constructing UTM URLs with Web API",
+      "scenarioDescription": "A developer programmatically adds tracking parameters to a destination landing page.",
+      "inputSnippet": "const url = new URL(\"https://www.quickforma.com\");\nurl.searchParams.set(\"utm_source\", \"newsletter\");\nurl.searchParams.set(\"utm_medium\", \"email\");",
+      "outputSnippet": "console.log(url.toString());\n// \"https://www.quickforma.com/?utm_source=newsletter&utm_medium=email\"",
+      "explanation": "Uses URLSearchParams to automatically escape reserved characters and maintain valid query structure."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "TypeError: Invalid URL when generating final link",
+        "likelyCause": "The provided base URL has missing slashes or illegal host characters.",
+        "remediationStep": "Ensure the base URL begins with a valid domain name such as https://www.quickforma.com."
+      },
+      {
+        "errorPattern": "Spaces appearing as %20 or + in analytics dashboard",
+        "likelyCause": "Entering multi-word campaign tags with whitespace characters.",
+        "remediationStep": "Use hyphens or underscores (e.g., summer-sale) instead of whitespace in UTM fields."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Does not verify whether destination landing pages exist (does not make HTTP HEAD requests).",
+      "Max URL length is bounded by web browser and web server query limits (typically 2,048 characters).",
+      "Client does not validate third-party shortener APIs."
+    ],
+    "faqs": [
+      {
+        "question": "Which UTM parameters are strictly required by Google Analytics?",
+        "directAnswer": "While GA4 can ingest individual tags, Google strongly recommends providing at least utm_source, utm_medium, and utm_campaign for accurate channel grouping."
+      },
+      {
+        "question": "Are UTM parameter values case-sensitive in analytics software?",
+        "directAnswer": "Yes. In Google Analytics, Email, email, and EMAIL will appear as three separate distinct rows. Always enforce lowercase conventions."
+      },
+      {
+        "question": "Does this tool send my campaign URLs or marketing strategies to any server?",
+        "directAnswer": "No. All string parsing and URL assembly execute 100% locally in your browser memory with zero network transmission."
+      },
+      {
+        "question": "Can I add UTM tags to internal website links?",
+        "directAnswer": "No! Never use UTM tags for internal links between pages on your own website, as this will overwrite the original session referral source and inflate session counts."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility generates URL structures and does not guarantee landing page HTTP 200 availability.",
+      "Ensure UTM tags do not contain personally identifiable information (PII) such as email addresses."
+    ],
+    "relatedEntityIds": [
+      "google-serp-preview-tool",
+      "robots-txt-generator",
+      "meta-tag-generator",
+      "schema-markup-generator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

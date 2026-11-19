@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "total-compensation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_total-compensation-calculator",
+    "recordKey": "content/tools/calculator/total-compensation-calculator.json",
+    "generatedAt": "2026-11-19T03:23:59.189Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TotalCompensationCalculator.tsx",
+        "fingerprintSha256": "6249ac033670bed1694be32da4391c427d50e297d96a7c9b484a4a6df9d0e260",
+        "charCount": 4972,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T03:23:59.188Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "total-compensation-calculator",
+    "name": "Base Salary + Health + 401k + Bonus Total Value",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_total-compensation-calculator",
+    "recordKey": "content/tools/calculator/total-compensation-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Total Compensation Package Valuation, Benefits Ratio & Perks Breakdown",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Total Compensation Package",
+      "Base Annual Salary",
+      "Annual Performance Bonus",
+      "Employer Health Insurance Subsidy",
+      "401(k) Employer Matching",
+      "Annual Equity / RSU Value",
+      "Wellness and Transit Stipends",
+      "Benefits-to-Salary Ratio"
+    ],
+    "summaryDirectAnswer": "Total Compensation quantifies the complete financial value of an employee compensation package by combining cash salary with employer-paid benefits, bonuses, retirement matches, and equity: Total Comp = Base Salary + Bonus + Equity + Health Insurance Subsidy + 401(k) Match + Perks. Benefits typically add 15% to 30% on top of base salary.",
+    "seo": {
+      "title": "Total Compensation Calculator | Full Salary, Benefits & Equity Value",
+      "description": "Calculate total compensation package value combining base salary, annual bonuses, 401k matching, healthcare subsidies, equity, and employee perks.",
+      "keywords": [
+        "total compensation calculator",
+        "total rewards calculator",
+        "salary plus benefits calculator",
+        "employee total compensation",
+        "full compensation package value",
+        "benefits to salary ratio"
+      ],
+      "targetQueries": [
+        "how to calculate total compensation including health insurance and 401k",
+        "total rewards compensation package breakdown calculator",
+        "free salary bonus equity benefits total comp solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources & Total Rewards",
+      "bestFor": "Job candidates evaluating offers, HR compensation analysts, recruiters, and corporate employees",
+      "privacy": "100% Client-Side RAM (Zero compensation data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Evaluation Structure",
+          "value": "Base Salary + Cash Bonus + Equity + Full Benefits"
+        },
+        {
+          "label": "Standard Ratio",
+          "value": "Benefits Average 20% - 30% of Base Salary"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Combines base cash salary, incentive bonuses, equity grant valuations, healthcare insurance subsidies, 401(k) employer matches, and lifestyle perks into a single holistic Total Rewards financial valuation.",
+      "whoShouldUseIt": "Job seekers comparing competing corporate job offers, HR compensation managers preparing annual Total Rewards statements, and hiring managers communicating offer value.",
+      "whenToUseIt": "Deploy when reviewing job offers, conducting annual performance compensation reviews, or explaining the dollar value of company benefits during candidate recruitment.",
+      "whyItIsUseful": "Candidates frequently focus solely on base salary and undervalue generous healthcare plans, retirement matching, and equity grants that can add $20,000 to $40,000+ in annual economic value."
+    },
+    "keyFeatures": [
+      {
+        "title": "Holistic Total Rewards Aggregator",
+        "description": "Combines direct cash wages with non-cash employer subsidies, retirement contributions, and corporate wellness stipends.",
+        "benefit": "Reveals the full commercial value of employment contracts."
+      },
+      {
+        "title": "Benefits-to-Salary Ratio",
+        "description": "Calculates the exact percentage boost that fringe benefits add on top of base wage compensation.",
+        "benefit": "Allows easy comparison between high-salary/low-benefit and lower-salary/rich-benefit offers."
+      },
+      {
+        "title": "Equity Grant Amortization",
+        "description": "Incorporates annualized vesting value of Restricted Stock Units (RSUs) or stock options.",
+        "benefit": "Standardizes tech and executive equity packages for objective financial comparison."
+      },
+      {
+        "title": "Local Browser Secrecy",
+        "description": "All salary, bonus, and health benefit figures execute in memory without external data logging.",
+        "benefit": "Ensures sensitive personal compensation negotiations remain strictly private."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Base Annual Salary",
+          "instruction": "Enter your guaranteed gross annual cash salary before taxes or deductions.",
+          "tip": "Do not include expected overtime or bonuses in this field."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add Performance Bonuses and Equity",
+          "instruction": "Enter your target annual incentive bonus and the annualized vesting value of stock options or RSUs.",
+          "tip": "For a 4-year grant of $48,000 in RSUs, enter $12,000 for the annual vesting value."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Employer Healthcare & 401(k) Subsidies",
+          "instruction": "Enter the annual dollar amount your company pays toward your medical/dental premiums, plus annual 401(k) matching dollars.",
+          "tip": "A 4% match on a $100,000 salary equals $4,000 in free employer retirement contributions."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Add Perks, Stipends & Review Total Value",
+          "instruction": "Include annual commuter transit subsidies, cell phone stipends, wellness memberships, and educational reimbursements.",
+          "tip": "Review your computed Total Compensation and Benefits Ratio percentage."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides employees, job candidates, and HR total rewards directors with a standardized framework to quantify the complete economic value of employment packages and perform objective comparisons across competing offers.",
+    "calculationMethodology": "Sums Total Benefits = Health Insurance Subsidy + 401(k) Match + Perks & Stipends. Computes Total Compensation = Base Salary + Annual Bonus + Equity Annual Value + Total Benefits. Calculates Benefits Ratio % = (Total Benefits / Base Salary) * 100.",
+    "formula": {
+      "equationText": "Total Compensation = Base Salary + Bonus + Equity + Health Subsidy + 401(k) Match + Perks",
+      "latexExpression": "\\text{TC} = S_{\\text{base}} + B_{\\text{annual}} + E_{\\text{annual}} + C_{\\text{health}} + M_{401k} + P_{\\text{perks}}",
+      "variables": [
+        {
+          "symbol": "S_{base}",
+          "name": "Base Salary",
+          "description": "Guaranteed gross annual cash salary",
+          "unit": "USD"
+        },
+        {
+          "symbol": "B_{annual}",
+          "name": "Annual Bonus",
+          "description": "Target annual cash performance bonus",
+          "unit": "USD"
+        },
+        {
+          "symbol": "E_{annual}",
+          "name": "Annual Equity Value",
+          "description": "Annualized vesting value of stock options or RSUs",
+          "unit": "USD"
+        },
+        {
+          "symbol": "C_{health}",
+          "name": "Health Subsidy",
+          "description": "Employer annual contribution toward health, dental, and vision insurance",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Senior Product Manager Offer Comparison Audit",
+      "scenarioDescription": "A tech product manager evaluates a job offer featuring a $115,000 base salary, $15,000 annual target bonus, $12,000 annual RSU vesting, an $8,400 company health insurance subsidy, a 4% 401(k) match ($4,600), and $2,400 in wellness and home-office stipends.",
+      "inputs": [
+        {
+          "name": "baseSalary",
+          "label": "Base Annual Salary",
+          "sampleValue": 115000,
+          "unit": "USD"
+        },
+        {
+          "name": "annualBonus",
+          "label": "Annual Target Bonus",
+          "sampleValue": 15000,
+          "unit": "USD"
+        },
+        {
+          "name": "healthInsuranceEmployer",
+          "label": "Employer Health Subsidy",
+          "sampleValue": 8400,
+          "unit": "USD"
+        },
+        {
+          "name": "match401k",
+          "label": "401(k) Employer Match",
+          "sampleValue": 4600,
+          "unit": "USD"
+        },
+        {
+          "name": "equityValueAnnual",
+          "label": "Annual Equity Grant Value",
+          "sampleValue": 12000,
+          "unit": "USD"
+        },
+        {
+          "name": "perksAndStipends",
+          "label": "Perks & Wellness Stipends",
+          "sampleValue": 2400,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Aggregate Total Employer Fringe Benefits",
+          "calculation": "$8,400 (Health) + $4,600 (401k) + $2,400 (Perks)",
+          "result": "$15,400 Total Benefits"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Complete Total Compensation",
+          "calculation": "$115,000 (Base) + $15,000 (Bonus) + $12,000 (Equity) + $15,400 (Benefits)",
+          "result": "$157,400 Total Compensation"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Derive Benefits-to-Salary Ratio",
+          "calculation": "($15,400 Benefits / $115,000 Base Salary) * 100",
+          "result": "13.39% Benefits Ratio"
+        }
+      ],
+      "finalResult": {
+        "label": "Total Compensation Package Value",
+        "value": "$157,400 / year (Benefits add $15,400 / 13.39%)"
+      },
+      "interpretation": "While the headline base salary is $115,000, the complete employment package delivers $157,400 in annual economic value. A competing offer offering $130,000 base salary with no bonus, no equity, and minimal health coverage would deliver less total annual financial value."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Benefits and perks typically represent 20% to 35% of total compensation across medium and large US employers, according to Bureau of Labor Statistics (BLS) data.",
+      "goodVsBadBenchmarks": "A comprehensive benefits package should add at least 20% on top of base salary. Offers with benefits ratios under 10% indicate minimal employer retirement or health subsidization.",
+      "actionableGuidance": "When negotiating employment contracts, if an employer cannot increase base salary due to band caps, negotiate for higher signing bonuses, additional equity grants, or educational stipends."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes equity grants retain their initial target valuation; stock price volatility can increase or decrease actual realized RSU value.",
+      "Treats target performance bonuses as fully achieved at 100% payout.",
+      "Does not model non-monetary benefits such as flexible remote work arrangements or generous PTO policies."
+    ],
+    "faqs": [
+      {
+        "question": "Why should I look at Total Compensation instead of just Base Salary?",
+        "directAnswer": "Base salary only represents direct cash wages. A company offering $100,000 with 100% paid health insurance, a 6% 401(k) match, and $15,000 in equity ($131,000 total comp) is far more lucrative than a $110,000 salary with expensive health premiums and no retirement match."
+      },
+      {
+        "question": "Are fringe benefits taxable income on my W-2?",
+        "directAnswer": "Most standard fringe benefits (such as employer-paid health insurance premiums and pre-tax 401(k) matches) are non-taxable and do not appear as taxable income on your W-2. Cash bonuses, stock options upon exercise, and certain stipends are subject to income taxes."
+      },
+      {
+        "question": "How do 401(k) employer matches work?",
+        "directAnswer": "Employers typically match a percentage of your contributions up to a salary cap. For example, a 50% match up to 6% means if you contribute 6% of your salary, the company contributes an additional 3% in free money directly into your retirement account."
+      },
+      {
+        "question": "What is a Total Rewards Statement in HR?",
+        "directAnswer": "A Total Rewards Statement is an annual summary provided by employers showing employees the complete dollar value of their compensation, including hidden employer contributions to healthcare, payroll taxes, retirement, life insurance, and perks."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Stock options and unvested equity values are speculative and depend on company market performance and liquidity events.",
+      "Consult your plan summary description for exact health insurance deductibles and 401(k) vesting schedule rules."
+    ],
+    "relatedEntityIds": [
+      "employee-cost-to-employer-calculator",
+      "take-home-pay-paycheck-calculator",
+      "contractor-vs-employee-cost-calculator",
+      "pto-calculator"
+    ],
+    "lastUpdated": "2026-11-19"
+  }
+}

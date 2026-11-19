@@ -1,0 +1,246 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "shopify-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_shopify-fee-calculator",
+    "recordKey": "content/tools/calculator/shopify-fee-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.068Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ShopifyFeeCalculator.tsx",
+        "fingerprintSha256": "859c39e8266d84ab61edf80ececc6d0a4c0d7f61e53a7f5e39506dd5a31ce28c",
+        "charCount": 6149,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "shopify-fee-calculator",
+    "name": "Shopify Fee & Net Profit Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_shopify-fee-calculator",
+    "recordKey": "content/tools/calculator/shopify-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Shopify Store Fees, Payment Gateway Rates & Net Revenue",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Shopify Plan Subscription Fee",
+      "Shopify Payments Rate",
+      "Third-Party Payment Gateway Fee",
+      "Credit Card Processing Fee",
+      "Effective Fee Percentage",
+      "Basic Shopify Plan",
+      "Shopify Plan",
+      "Advanced Shopify Plan"
+    ],
+    "summaryDirectAnswer": "The Shopify Fee Calculator models the total monthly cost of running a Shopify store across fixed monthly subscription tiers (Basic: $39, Shopify: $105, Advanced: $399), credit card processing rates (ranging from 2.4% + $0.30 to 2.9% + $0.30 per order), and external third-party gateway penalty fees (0.6% to 2.0% if not using Shopify Payments).",
+    "seo": {
+      "title": "Shopify Fee Calculator - Calculate Monthly Plan Costs & Payment Processing Fees",
+      "description": "Free client-side Shopify fee calculator. Calculate monthly plan costs, credit card processing fees, and third-party transaction fees to find your net e-commerce revenue.",
+      "keywords": [
+        "shopify fee calculator",
+        "shopify pricing calculator",
+        "shopify transaction fees",
+        "shopify payments credit card rate",
+        "shopify plan comparison calculator"
+      ],
+      "targetQueries": [
+        "how to calculate shopify fees",
+        "shopify fees and payment processing calculator",
+        "basic vs advanced shopify fee comparison"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce Finance & Operations",
+      "bestFor": "Shopify store owners, e-commerce CFOs, dropshippers, and retail founders",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Shopify Plans",
+          "value": "Basic ($39) / Shopify ($105) / Advanced ($399)"
+        },
+        {
+          "label": "Shopify Payments Waiver",
+          "value": "0% 3rd-Party Fee When Enabled"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates total monthly platform and processing costs on Shopify, comparing plan subscription costs, per-transaction credit card fees, and third-party gateway surcharges to establish net revenue and effective fee percentages.",
+      "whoShouldUseIt": "Online merchants budgeting monthly operating overhead, store owners deciding when to upgrade from Basic to Advanced plans, and finance teams auditing transaction deductions.",
+      "whenToUseIt": "Use when projecting e-commerce profit margins, evaluating payment gateway options, or calculating the exact revenue tipping point where upgrading your Shopify plan saves money.",
+      "whyItIsUseful": "As monthly store revenue scales, the lower transaction rates on higher-tier Shopify plans easily offset their higher monthly subscription costs. This calculator identifies that exact inflection point."
+    },
+    "keyFeatures": [
+      {
+        "title": "Plan Tier Rate Modeling",
+        "description": "Pre-configures standard Shopify plan benchmarks: Basic ($39/mo, 2.9% + $0.30), Shopify ($105/mo, 2.6% + $0.30), and Advanced ($399/mo, 2.4% + $0.30)."
+      },
+      {
+        "title": "Shopify Payments Waiver Toggle",
+        "description": "Models the dramatic cost impact of using Shopify Payments (0% external fee) versus third-party processors (0.6% to 2.0% surcharge)."
+      },
+      {
+        "title": "Effective Fee Percentage Metric",
+        "description": "Computes the true blended percentage of gross revenue consumed by platform overhead and payment processing combined."
+      },
+      {
+        "title": "Complete Financial Privacy",
+        "description": "Store revenue, transaction volumes, and average order values remain entirely within the user browser without analytics tracking."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Monthly Store Revenue ($)",
+          "instruction": "Input the projected or historical gross merchandise value (GMV) generated through your store over a 30-day period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Monthly Order Count",
+          "instruction": "Enter the total number of orders processed in the month to accurately model fixed per-order fees ($0.30/order)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Shopify Plan Tier",
+          "instruction": "Choose between Basic ($39/mo), Shopify ($105/mo), or Advanced ($399/mo) to load corresponding rate structures."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Toggle Shopify Payments Usage",
+          "instruction": "Check the box if you use Shopify Payments to eliminate third-party transaction penalty fees."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables e-commerce operators to model their true platform overhead and make mathematically sound decisions about plan upgrades and payment gateway selections.",
+    "calculationMethodology": "The calculator looks up monthly plan fees and processing rates: Basic ($39/mo, 2.9% + $0.30, 2.0% 3rd party), Shopify ($105/mo, 2.6% + $0.30, 1.0% 3rd party), Advanced ($399/mo, 2.4% + $0.30, 0.6% 3rd party). Processing fee is (revenue * rate) + (orders * 0.30). Third party fee is zero if using Shopify Payments, otherwise revenue * 3rdPartyRate. Total fees are plan + processing + third party. Net revenue is revenue - totalFees.",
+    "formula": {
+      "equationText": "Processing Fee = (Revenue * CC Rate) + (Orders * Fixed Fee); Third Party Fee = (useShopifyPayments ? 0 : Revenue * 3rdPartyRate); Total = Plan Fee + Processing Fee + Third Party Fee; Net = Revenue - Total",
+      "latexExpression": "F_{\\text{proc}} = (R \\times r_{\\text{cc}}) + (N \\times f_{\\text{fix}}), \\quad F_{\\text{total}} = F_{\\text{plan}} + F_{\\text{proc}} + F_{\\text{3rd}}, \\quad R_{\\text{net}} = R - F_{\\text{total}}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Monthly Revenue",
+          "description": "Gross sales volume generated across the 30-day period",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "N",
+          "name": "Order Count",
+          "description": "Total number of transactions processed",
+          "unit": "Orders"
+        },
+        {
+          "symbol": "r_cc",
+          "name": "Credit Card Rate",
+          "description": "Percentage processing commission based on Shopify plan tier",
+          "unit": "Percentage (%)"
+        },
+        {
+          "symbol": "f_fix",
+          "name": "Fixed Fee",
+          "description": "Fixed per-transaction credit card fee ($0.30/order)",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Scaling Shopify Store Plan Upgrade Analysis",
+      "scenarioDescription": "A direct-to-consumer apparel brand generates $35,000 in monthly revenue across 500 orders (AOV: $70). The founder uses Shopify Payments and wants to evaluate total fees on the Basic Plan ($39/mo, 2.9% + $0.30) versus the mid-tier Shopify Plan ($105/mo, 2.6% + $0.30).",
+      "inputs": [
+        {
+          "name": "revenue",
+          "label": "Monthly Revenue",
+          "sampleValue": 35000,
+          "unit": "USD"
+        },
+        {
+          "name": "orders",
+          "label": "Monthly Orders",
+          "sampleValue": 500,
+          "unit": "orders"
+        },
+        {
+          "name": "plan",
+          "label": "Plan Tested",
+          "sampleValue": "Basic vs Shopify",
+          "unit": "Tier"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Basic Plan Total Fees ($39/mo + 2.9% + $0.30)",
+          "calculation": "$39 + ($35,000 * 0.029) + (500 * $0.30)",
+          "result": "$1,204.00 (3.44% effective fee)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Shopify Plan Total Fees ($105/mo + 2.6% + $0.30)",
+          "calculation": "$105 + ($35,000 * 0.026) + (500 * $0.30)",
+          "result": "$1,165.00 (3.33% effective fee)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compare Net Monthly Savings",
+          "calculation": "$1,204.00 - $1,165.00",
+          "result": "$39.00 net monthly savings"
+        }
+      ],
+      "finalResult": {
+        "label": "Optimized Plan Recommendation",
+        "value": "Shopify Plan ($105/mo saves $39/mo net with advanced reporting)"
+      },
+      "interpretation": "At $35,000/month in revenue, the 0.3% processing rate discount (2.6% vs 2.9%) saves $105 on card processing. Even after paying the $66 higher subscription fee ($105 vs $39), the merchant saves $39 net every month while gaining access to advanced professional reporting."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Effective e-commerce payment processing fees typically range between 2.5% and 3.5% of total gross revenue.",
+      "goodVsBadBenchmarks": "Paying 2.0% third-party gateway penalty fees unnecessarily destroys 200 basis points of net profit; activating Shopify Payments eliminates this penalty.",
+      "actionableGuidance": "Upgrade from Basic to the Shopify plan once monthly revenue exceeds $22,000; the 0.3% processing savings will exceed the $66 plan price difference."
+    },
+    "assumptionsAndLimitations": [
+      "Standard US card processing rates and monthly subscription fees applied.",
+      "All orders are processed through online credit card transactions.",
+      "Chargeback fees and currency conversion spreads are excluded."
+    ],
+    "faqs": [
+      {
+        "question": "What is Shopify’s third-party transaction fee?",
+        "directAnswer": "If you use a third-party payment gateway (such as an external PayPal, Authorize.Net, or Worldpay account) instead of Shopify Payments, Shopify charges an additional penalty fee of 2.0% on Basic, 1.0% on Shopify, and 0.6% on Advanced plans on top of your processor’s standard rate."
+      },
+      {
+        "question": "At what monthly revenue should I upgrade from Basic to the Shopify plan?",
+        "directAnswer": "The tipping point to upgrade from Basic ($39/mo, 2.9%) to the Shopify plan ($105/mo, 2.6%) is approximately $22,000 in monthly revenue. Above $22,000/month, the 0.3% card processing savings exceed the $66 monthly plan price difference."
+      },
+      {
+        "question": "Are transaction fees refunded if a customer returns an order?",
+        "directAnswer": "No. Like most modern payment processors, Shopify Payments does not refund the credit card processing fee (the percentage or the fixed $0.30 fee) when you issue a customer refund."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Fee schedules represent standard US baseline Shopify pricing ($39, $105, $399/mo) and credit card processing rates; international merchants and custom Shopify Plus enterprise contracts have different rates.",
+      "Does not include optional monthly Shopify App Store subscription fees, custom domain fees, or carrier calculated shipping add-ons.",
+      "Shopify periodically updates plan pricing and international card interchange surcharges; verify against your live Shopify billing admin."
+    ],
+    "relatedEntityIds": [
+      "stripe-fee-calculator",
+      "paypal-fee-calculator",
+      "etsy-fee-calculator"
+    ]
+  }
+}

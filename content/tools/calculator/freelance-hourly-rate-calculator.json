@@ -1,0 +1,316 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "freelance-hourly-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_freelance-hourly-rate-calculator",
+    "recordKey": "content/tools/calculator/freelance-hourly-rate-calculator.json",
+    "generatedAt": "2026-11-15T19:16:06.144Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FreelanceHourlyRateCalculator.tsx",
+        "fingerprintSha256": "617beede333b4ee5b4d6ec02e9ff7a60b64511d704d3cb28132dcc1dac16bcff",
+        "charCount": 8800,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/freelanceRate.ts",
+        "fingerprintSha256": "4f97f9b07ec2e31a5609ea0f1b696adda3e4935da9358b3cb21e4e47a0229ef3",
+        "charCount": 3974,
+        "role": "secondary_utility"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-17T06:14:18.712Z",
+      "reviewer": "antigravity_agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Revised 1 failing section(s)."
+    }
+  },
+  "content": {
+    "id": "freelance-hourly-rate-calculator",
+    "name": "Freelancer Hourly Rate Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_freelance-hourly-rate-calculator",
+    "recordKey": "content/tools/calculator/freelance-hourly-rate-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:wages-salary",
+    "pillar": "hr",
+    "primaryTopic": "Freelance Rate Calculation & Self-Employment Pricing",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "freelance hourly rate",
+      "billable hours",
+      "self-employment tax buffer",
+      "unbillable admin time",
+      "business overhead write-off",
+      "take-home salary conversion"
+    ],
+    "summaryDirectAnswer": "A freelancer hourly rate should cover target net personal income, business operating expenses, self-employment taxes, and unbillable business development hours across billable annual capacity.",
+    "seo": {
+      "title": "Freelance Hourly Rate Calculator - Calculate Rates Based on Salary & Expenses",
+      "description": "Calculate your minimum billable hourly and daily freelance rate. Accounts for target take-home pay, business overhead write-offs, self-employment taxes, and unbillable admin time.",
+      "keywords": [
+        "freelance hourly rate calculator",
+        "consultant day rate calculator",
+        "how to price freelance services",
+        "billable hours formula",
+        "freelance tax buffer estimator"
+      ],
+      "targetQueries": [
+        "how to calculate freelance hourly rate",
+        "freelance rate calculator based on salary",
+        "formula for consultant billable rate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR & Self-Employment Finance",
+      "bestFor": "Freelancers, independent consultants, agency contractors, and solo operators",
+      "privacy": "100% Client-Side RAM (Zero server data transmission)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Calculation Model",
+          "value": "Pre-Tax Overhead Deductibility"
+        },
+        {
+          "label": "Time Tracking",
+          "value": "Billable vs Admin Ratio"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Freelancer Hourly Rate Calculator models the exact gross revenue and billable rate you must charge to achieve your target annual take-home salary. It factors in non-billable business overhead expenses as pre-tax deductions, incorporates estimated income and self-employment taxes, and discounts your total available working hours for holidays, sick leave, and unbillable administrative tasks.",
+      "whoShouldUseIt": "Independent contractors, freelancers transitioning from salaried employment, creative professionals, technical consultants, and agency founders who need to establish defensible client pricing quotes.",
+      "whenToUseIt": "Use this calculator before issuing client proposals, negotiating contract extensions, setting annual revenue quotas, or re-evaluating rates when your business overhead expenses or tax liabilities change.",
+      "whyItIsUseful": "Most new freelancers calculate their rate by simply dividing their previous W-2 salary by 2,000 hours, resulting in severe revenue shortfalls because this ignores unbillable admin hours (invoicing, sales calls, marketing), deductible overhead (software, hardware, insurance), and the 15.3% self-employment tax burden."
+    },
+    "keyFeatures": [
+      {
+        "title": "Pre-Tax Expense Accounting",
+        "description": "Correctly models business overhead expenses as deductible pre-tax write-offs rather than inflating them with income tax requirements."
+      },
+      {
+        "title": "Admin & Non-Billable Discounting",
+        "description": "Adjusts total weekly hours by your estimated percentage of unbillable time (0–90%) to calculate genuine billable capacity."
+      },
+      {
+        "title": "Automated Daily Rate Derivation",
+        "description": "Computes your equivalent daily consulting rate based on your customized weekly schedule and target work hours."
+      },
+      {
+        "title": "Tax Buffer Protection",
+        "description": "Enforces gross-up calculations on taxable profit to guarantee your net bank deposit matches your targeted take-home pay."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Set Target Net Salary",
+          "instruction": "Enter the annual take-home amount you desire to deposit into your personal bank account after all taxes and business expenses."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Annual Business Overhead",
+          "instruction": "Add up your deductible annual operational costs, including software subscriptions, accounting fees, equipment depreciation, and health insurance."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Configure Tax Buffer & Working Hours",
+          "instruction": "Specify your estimated combined tax buffer (federal, state, and self-employment tax), planned vacation weeks off, and total working hours per week."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Estimate Unbillable Admin Percentage",
+          "instruction": "Input the percentage of working time spent on administrative tasks, proposals, and lead generation (typically 20%–35% for solo operators)."
+        },
+        {
+          "stepNumber": 5,
+          "title": "Review Required Rates & Targets",
+          "instruction": "Examine the computed minimum hourly rate, daily rate, annual gross revenue target, and total billable hours needed."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by knowledge workers to convert a personal income goal into practical hourly billing quotes, assess whether proposed contract rates cover operational overhead, and determine how many billable client hours are required each week.",
+    "calculationMethodology": "Under US self-employment accounting conventions, gross business revenue minus deductible operating expenses equals taxable net business profit. Target take-home pay represents taxable profit multiplied by (1 - effective tax rate). By reversing this relationship, the engine calculates required taxable profit as Target Salary / (1 - Tax Rate) and adds operating expenses to establish required gross revenue. Total annual hours (weeks worked * hours/week) are discounted by the unbillable percentage to establish annual billable hours. Dividing required gross revenue by billable hours yields the minimum required hourly rate.",
+    "formula": {
+      "equationText": "Required Hourly Rate = [Annual Overhead + (Target Salary / (1 - Tax Rate))] / [(52 - Vacation Weeks) * Hours Per Week * (1 - Unbillable %)]",
+      "latexExpression": "R_{hourly} = \\frac{E_{overhead} + \\frac{S_{target}}{1 - t_{tax}}}{(52 - W_{vac}) \\times H_{week} \\times (1 - u_{admin})}",
+      "variables": [
+        {
+          "symbol": "S_target",
+          "name": "Target Annual Salary",
+          "description": "Desired net take-home pay after all taxes and expenses",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "E_overhead",
+          "name": "Annual Overhead",
+          "description": "Deductible business expenses and operating costs",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "t_tax",
+          "name": "Effective Tax Rate",
+          "description": "Combined federal, self-employment, and state tax decimal",
+          "unit": "rate (0-1)"
+        },
+        {
+          "symbol": "W_vac",
+          "name": "Vacation Weeks",
+          "description": "Unpaid weeks taken off per year for holidays, rest, and sick leave",
+          "unit": "weeks"
+        },
+        {
+          "symbol": "H_week",
+          "name": "Working Hours Per Week",
+          "description": "Total planned hours devoted to the business per week",
+          "unit": "hours"
+        },
+        {
+          "symbol": "u_admin",
+          "name": "Unbillable Percentage",
+          "description": "Portion of weekly time spent on non-billable administration",
+          "unit": "rate (0-1)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Senior Software Engineer Going Independent",
+      "scenarioDescription": "A software developer leaving a corporate salary wants to earn $90,000 net take-home pay, anticipates $12,000 in annual business expenses, plans for 4 weeks of vacation/holidays, works 40 hours per week, budgets a 28% tax buffer, and spends 25% of time on admin and client acquisition.",
+      "inputs": [
+        {
+          "name": "targetSalary",
+          "label": "Target Annual Take-Home",
+          "sampleValue": 90000,
+          "unit": "USD"
+        },
+        {
+          "name": "expenses",
+          "label": "Annual Overhead Expenses",
+          "sampleValue": 12000,
+          "unit": "USD"
+        },
+        {
+          "name": "taxRate",
+          "label": "Tax Buffer",
+          "sampleValue": 28,
+          "unit": "%"
+        },
+        {
+          "name": "vacationWeeks",
+          "label": "Vacation Weeks",
+          "sampleValue": 4,
+          "unit": "weeks"
+        },
+        {
+          "name": "workHoursPerWeek",
+          "label": "Hours Per Week",
+          "sampleValue": 40,
+          "unit": "hours"
+        },
+        {
+          "name": "unbillablePercent",
+          "label": "Unbillable Admin",
+          "sampleValue": 25,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Required Taxable Profit",
+          "calculation": "$90,000 / (1 - 0.28)",
+          "result": "$125,000.00"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Gross Revenue Needed",
+          "calculation": "$12,000 (Overhead) + $125,000 (Taxable Profit)",
+          "result": "$137,000.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Total Working Weeks & Hours",
+          "calculation": "(52 - 4 weeks) * 40 hours/week",
+          "result": "1,920 total hours"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Annual Billable Hours",
+          "calculation": "1,920 total hours * (1 - 0.25)",
+          "result": "1,440 billable hours"
+        },
+        {
+          "stepIndex": 5,
+          "label": "Calculate Required Hourly Rate",
+          "calculation": "$137,000 gross revenue / 1,440 billable hours",
+          "result": "$95.14 per hour"
+        },
+        {
+          "stepIndex": 6,
+          "label": "Calculate Equivalent Daily Rate",
+          "calculation": "$95.14 / hour * 8 hours / day",
+          "result": "$761.11 per day"
+        }
+      ],
+      "finalResult": {
+        "label": "Minimum Billable Hourly Rate",
+        "value": "$95.14 / hour ($761.11 / day)"
+      },
+      "interpretation": "To put $90,000 in your pocket after paying $12,000 in business expenses and satisfying a 28% tax liability, you must bill $95.14 for every billable hour, averaging 30 billable hours each week across 48 working weeks."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Junior creative/marketing freelancers typically bill $45–$75/hr; mid-level software and UX consultants average $85–$130/hr; senior fractional executives, specialized security engineers, and enterprise consultants command $150–$300+/hr.",
+      "goodVsBadBenchmarks": "If your calculated rate is higher than client budgets, increase billable utilization (reduce admin time) or raise prices through value-based packaging. Never lower your rate below the calculated threshold without reducing personal take-home goals.",
+      "actionableGuidance": "Treat your calculated rate as an absolute price floor. For fixed-scope projects, multiply estimated billable hours by this rate and add a 15%–20% scope-creep contingency buffer before submitting proposals."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes business expenses qualify as 100% tax-deductible operating write-offs under prevailing tax law.",
+      "Effective tax buffer is an approximation; actual self-employment tax (Schedule SE) and state income tax brackets vary by jurisdiction and filing status.",
+      "Assumes continuous client demand across all calculated working weeks; extended dry spells between engagements will require higher billable rates during active projects."
+    ],
+    "faqs": [
+      {
+        "question": "Why does the calculator recommend a rate so much higher than my salaried hourly wage?",
+        "directAnswer": "Salaried employees receive employer-subsidized benefits (health insurance, 401k match, paid leave) and their employers pay half of FICA taxes (7.65%). As a freelancer, you must pay the full 15.3% self-employment tax, fund your own benefits, absorb business overhead, and cover unpaid hours spent on administration and business development."
+      },
+      {
+        "question": "What is a realistic percentage to budget for unbillable admin time?",
+        "directAnswer": "Most solo independent contractors spend 25% to 35% of their weekly time on non-billable activities, including lead generation, proposal writing, invoicing, bookkeeping, software updates, and client communications. Budgeting less than 20% unbillable time is rarely sustainable over a full calendar year."
+      },
+      {
+        "question": "How should I quote clients who request fixed project fees instead of hourly billing?",
+        "directAnswer": "Estimate the total hours required for discovery, design, execution, revisions, and project management. Multiply those hours by your calculated minimum hourly rate, and then add a 15% to 25% risk contingency buffer to account for unforeseen project complexities."
+      },
+      {
+        "question": "Does this calculator transmit my income and expense numbers to a remote server?",
+        "directAnswer": "No. QuickForma executes all calculations 100% locally in your web browser RAM using client-side JavaScript. None of your financial goals, salary targets, or expense numbers are transmitted, stored, or logged on any server."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculator is an educational estimation tool and does not provide formal tax, accounting, or financial planning advice.",
+      "Tax regulations and self-employment deductions differ by country, state, and corporate structure (LLC vs S-Corp vs Sole Proprietorship). Consult a certified public accountant (CPA) for formal tax filings."
+    ],
+    "relatedEntityIds": [
+      "break-even-calculator",
+      "salary-hourly-converter",
+      "roi-calculator",
+      "nda-template-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

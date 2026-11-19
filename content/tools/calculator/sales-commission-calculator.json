@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sales-commission-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_sales-commission-calculator",
+    "recordKey": "content/tools/calculator/sales-commission-calculator.json",
+    "generatedAt": "2026-11-19T03:23:59.206Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SalesCommissionCalculator.tsx",
+        "fingerprintSha256": "9910db5e22741b9beb055f7b5e476bc40fb2dd95da475f37cdda746f354c244e",
+        "charCount": 4614,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T03:23:59.206Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sales-commission-calculator",
+    "name": "Tiered Sales Commission & Split Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_sales-commission-calculator",
+    "recordKey": "content/tools/calculator/sales-commission-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Tiered Sales Commission, Quota Attainment Accelerators & On-Target Earnings",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Sales Commission Calculator",
+      "Quota Attainment Percentage",
+      "Tiered Commission Structure",
+      "Commission Accelerator",
+      "On-Target Earnings (OTE)",
+      "Base Salary vs Incentive Pay",
+      "Over-Quota Accelerator Rate",
+      "Sales Rep Compensation"
+    ],
+    "summaryDirectAnswer": "The Sales Commission Calculator computes total earnings under tiered accelerator structures: Commission = (Revenue up to Quota * Base Rate) + (Revenue above Quota * Accelerator Rate). Total On-Target Earnings (OTE) = Base Salary + Total Commission. Accelerators typically boost commission rates by 1.5x to 2.0x once quota is surpassed.",
+    "seo": {
+      "title": "Sales Commission Calculator | Tiered Quota & Accelerator Solver",
+      "description": "Calculate tiered sales commissions, quota attainment percentages, over-quota accelerators, base salary, and total take-home incentive pay.",
+      "keywords": [
+        "sales commission calculator",
+        "tiered commission calculator",
+        "quota attainment calculator",
+        "sales accelerator calculator",
+        "on target earnings calculator",
+        "sales compensation solver"
+      ],
+      "targetQueries": [
+        "how to calculate tiered sales commission with quota accelerator",
+        "sales commission formula over quota accelerator calculator",
+        "free B2B sales rep commission and base salary solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources & Sales Compensation",
+      "bestFor": "Sales reps, account executives, sales directors, VP of Sales, and compensation designers",
+      "privacy": "100% Client-Side RAM (Zero deal revenue or commission rates logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Commission Model",
+          "value": "Base Rate up to Quota + Accelerated Over-Quota Tier"
+        },
+        {
+          "label": "Key Outputs",
+          "value": "Quota Attainment %, Total Commission, Total Take-Home OTE"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates sales commission payouts across tiered compensation structures, applying standard base rates up to 100% quota attainment and elevated accelerator percentages on surplus revenue.",
+      "whoShouldUseIt": "Account executives calculating expected quarterly commission checks, sales managers designing compensation plans, and commercial directors evaluating sales incentive budgets.",
+      "whenToUseIt": "Deploy when closing enterprise sales deals, auditing quarterly commission payroll statements, or modeling annual sales compensation plans.",
+      "whyItIsUseful": "Incentivizes high sales performance by clearly showing the exponential compensation payoff of exceeding 100% quota via accelerated commission tiers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Tiered Accelerator Engine",
+        "description": "Applies standard commission percentages up to target quota and unlocks higher incentive rates on all revenue exceeding quota.",
+        "benefit": "Models modern enterprise B2B sales compensation plans accurately."
+      },
+      {
+        "title": "Quota Attainment Percentage",
+        "description": "Computes exact quota performance attainment to track performance against annual targets.",
+        "benefit": "Provides clear visibility into milestone achievements."
+      },
+      {
+        "title": "Total On-Target Earnings (OTE) Summary",
+        "description": "Combines guaranteed base salary with variable earned commission to calculate total gross take-home pay.",
+        "benefit": "Gives sales professionals the complete picture of their financial yield."
+      },
+      {
+        "title": "Confidential Local Processing",
+        "description": "Executes strictly in browser memory without sending confidential deal sizes or commission percentages to external clouds.",
+        "benefit": "Ensures proprietary sales compensation plans remain confidential."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Base Salary and Quota Target",
+          "instruction": "Input the guaranteed annual base salary and assigned sales revenue quota for the evaluation period.",
+          "tip": "Ensure the evaluation period (monthly, quarterly, or annual) matches between salary, quota, and revenue."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Actual Closed Sales Revenue",
+          "instruction": "Enter the total dollar value of closed-won sales contracts delivered during the performance period.",
+          "tip": "Exclude cancelled deals or customer returns from booked sales volume."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Define Base Commission Rate",
+          "instruction": "Enter the standard commission percentage earned on revenue up to 100% quota attainment (e.g., 10.0%).",
+          "tip": "Standard software and SaaS base commission rates range from 8% to 12% of booked contract value."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Specify Over-Quota Accelerator Rate",
+          "instruction": "Input the elevated commission percentage applied to all sales dollars exceeding 100% quota (e.g., 15.0%).",
+          "tip": "Review calculated Quota Attainment (%), Total Commission ($), and Total Gross Pay ($)."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables commercial sales representatives, sales operations managers, and finance teams to calculate tiered commission checks, evaluate quota attainment tiers, and model the financial impact of sales accelerators.",
+    "calculationMethodology": "Calculates Quota Attainment % = (Sales Revenue / Quota Target) * 100. Computes Base Tier Revenue = min(Sales Revenue, Quota Target). Solves Base Commission = Base Tier Revenue * (Base Rate / 100). Computes Accelerated Revenue = max(0, Sales Revenue - Quota Target). Solves Accelerated Commission = Accelerated Revenue * (Accelerator Rate / 100). Sums Total Commission = Base Commission + Accelerated Commission. Calculates Total Take-Home = Base Salary + Total Commission.",
+    "formula": {
+      "equationText": "Commission = (min(Revenue, Quota) * Base Rate) + (max(0, Revenue - Quota) * Accelerator Rate)",
+      "latexExpression": "C_{\\text{total}} = \\left(\\min(R, Q) \\times \\frac{r_{\\text{base}}}{100}\\right) + \\left(\\max(0, R - Q) \\times \\frac{r_{\\text{accel}}}{100}\\right)",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Sales Revenue",
+          "description": "Total closed-won commercial revenue delivered during the period",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Q",
+          "name": "Quota Target",
+          "description": "Assigned sales target required for 100% attainment",
+          "unit": "USD"
+        },
+        {
+          "symbol": "r_{base}",
+          "name": "Base Commission Rate",
+          "description": "Standard commission percentage earned up to 100% quota",
+          "unit": "%"
+        },
+        {
+          "symbol": "r_{accel}",
+          "name": "Accelerator Rate",
+          "description": "Elevated commission percentage earned on revenue exceeding quota",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Enterprise Account Executive Over-Quota Commission Payout",
+      "scenarioDescription": "An enterprise SaaS Account Executive with a $75,000 base salary has an annual sales quota of $250,000. Her commission plan pays 10% on sales up to quota, and accelerates to 15% on all revenue exceeding quota. She delivers $350,000 in closed-won revenue.",
+      "inputs": [
+        {
+          "name": "salesRevenue",
+          "label": "Closed Sales Revenue",
+          "sampleValue": 350000,
+          "unit": "USD"
+        },
+        {
+          "name": "quotaTarget",
+          "label": "Assigned Quota Target",
+          "sampleValue": 250000,
+          "unit": "USD"
+        },
+        {
+          "name": "baseSalary",
+          "label": "Base Annual Salary",
+          "sampleValue": 75000,
+          "unit": "USD"
+        },
+        {
+          "name": "baseRate",
+          "label": "Base Commission Rate",
+          "sampleValue": 10,
+          "unit": "%"
+        },
+        {
+          "name": "acceleratorRate",
+          "label": "Over-Quota Accelerator",
+          "sampleValue": 15,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Quota Attainment Percentage",
+          "calculation": "($350,000 Sales / $250,000 Quota) * 100",
+          "result": "140.00% Quota Attainment"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Base Tier Commission (up to Quota)",
+          "calculation": "$250,000 Quota * 10.0% Base Rate",
+          "result": "$25,000 Base Commission"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Accelerated Tier Commission (above Quota)",
+          "calculation": "($350,000 - $250,000 = $100,000) * 15.0% Accelerator",
+          "result": "$15,000 Accelerated Commission"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Sum Total Commission and Total Take-Home Pay",
+          "calculation": "$25,000 (Base) + $15,000 (Accel) = $40,000 Commission; + $75,000 Base Salary",
+          "result": "$40,000 Commission ($115,000 Total Take-Home)"
+        }
+      ],
+      "finalResult": {
+        "label": "Total Earned Compensation",
+        "value": "$115,000 Total ($40,000 Commission at 140% Quota)"
+      },
+      "interpretation": "By exceeding her quota by 40% ($100,000 in surplus sales), the rep earned $15,000 in accelerated commissions on top of her $25,000 base commission, generating $40,000 in variable incentive pay and bringing her total annual earnings to $115,000."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "In B2B tech and software, On-Target Earnings (OTE) are commonly split 50/50 between base salary and variable commission. Accelerators typically range from 1.25x to 2.0x of the base commission rate.",
+      "goodVsBadBenchmarks": "Plans without accelerators disincentivize top performers from closing additional deals once quota is hit. Uncapped accelerators with 1.5x to 2.0x rates drive peak sales motivation and maximum revenue growth.",
+      "actionableGuidance": "Design compensation plans with clear accelerator cliffs at 100% quota attainment to motivate sales reps to pull forward deals from future quarters."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a single over-quota accelerator tier; complex multi-tier plans (e.g., 100-120%, 120-150%) require compounding calculations.",
+      "Does not model clawback provisions for customer contract cancellations during standard 90-day warranty periods.",
+      "Assumes commissions are paid on gross contract value before implementation discounts."
+    ],
+    "faqs": [
+      {
+        "question": "What is a sales commission accelerator?",
+        "directAnswer": "A commission accelerator is an incentive provision that increases your commission percentage rate on all revenue generated after reaching 100% of your assigned sales quota (for example, jumping from 10% to 15% on all over-quota revenue)."
+      },
+      {
+        "question": "What does a 50/50 OTE split mean in sales compensation?",
+        "directAnswer": "A 50/50 OTE (On-Target Earnings) split means your total target compensation is evenly divided between guaranteed base salary and variable sales commission. For example, a $150,000 OTE consists of $75,000 base salary and $75,000 in commission earned at 100% quota attainment."
+      },
+      {
+        "question": "What are commission clawbacks in sales agreements?",
+        "directAnswer": "A commission clawback allows employers to recover previously paid commissions if a customer cancels their contract, defaults on payment, or churns within a specified contractual window (typically 90 to 180 days)."
+      },
+      {
+        "question": "What is the difference between revenue commission and profit commission?",
+        "directAnswer": "Revenue commission pays a percentage of top-line contract sales dollars regardless of margins. Profit commission pays a percentage of gross profit dollars (Revenue minus COGS), incentivizing sales reps to avoid steep customer discounting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Commission payouts are subject to official corporate compensation plan documents, revenue recognition rules, and quota clawback clauses.",
+      "Commission earnings are categorized as supplemental wages by the IRS and subject to specific statutory withholding rates."
+    ],
+    "relatedEntityIds": [
+      "total-compensation-calculator",
+      "take-home-pay-paycheck-calculator",
+      "annual-bonus-tax-withholding-calculator",
+      "employee-turnover-cost-calculator"
+    ],
+    "lastUpdated": "2026-11-19"
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "working-capital-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_working-capital-calculator",
+    "recordKey": "content/tools/calculator/working-capital-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.451Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WorkingCapitalCalculator.tsx",
+        "fingerprintSha256": "3969c3a31b06e42c74cecc7988f43729fae7ad72c09dcbaeff58300e640c9346",
+        "charCount": 6867,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.451Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "working-capital-calculator",
+    "name": "Working Capital & Current Ratio Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_working-capital-calculator",
+    "recordKey": "content/tools/calculator/working-capital-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Net Working Capital, Current Ratio & Short-Term Balance Sheet Liquidity",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Net Working Capital (NWC)",
+      "Current Ratio",
+      "Quick Ratio (Acid-Test)",
+      "Current Assets",
+      "Current Liabilities",
+      "Cash and Accounts Receivable",
+      "Inventory Carrying Value",
+      "Working Capital Solvency"
+    ],
+    "summaryDirectAnswer": "Net Working Capital (NWC) measures a company operational liquidity and short-term financial solvency by subtracting total current liabilities from total current assets: NWC = Current Assets - Current Liabilities. The Current Ratio measures coverage: Current Assets / Current Liabilities.",
+    "seo": {
+      "title": "Working Capital Calculator | Net Liquidity & Current Ratio",
+      "description": "Calculate net working capital, current ratio, and quick ratio (acid test) from balance sheet assets and current liabilities to assess business solvency.",
+      "keywords": [
+        "working capital calculator",
+        "net working capital",
+        "current ratio calculator",
+        "acid test ratio",
+        "liquidity solver",
+        "short term solvency"
+      ],
+      "targetQueries": [
+        "how to calculate net working capital from balance sheet",
+        "current ratio formula and quick ratio calculator",
+        "free working capital liquidity ratio calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Finance & Cash Flow Budgeting",
+      "bestFor": "CFOs, corporate treasurers, credit risk analysts, commercial lenders, and founders",
+      "privacy": "100% Client-Side RAM (Zero financial data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Liquidity Metrics",
+          "value": "Net Working Capital ($), Current Ratio (x), Quick Ratio (x)"
+        },
+        {
+          "label": "Evaluation Basis",
+          "value": "12-Month Current Assets vs Liabilities"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates net working capital dollar liquidity, the current ratio solvency multiplier, and the inventory-excluded quick ratio (acid-test) across balance sheet line items.",
+      "whoShouldUseIt": "Chief Financial Officers, corporate treasurers, credit risk analysts, commercial lenders, and founders evaluating short-term operational solvency.",
+      "whenToUseIt": "Review monthly during financial close cycles, prior to covenant compliance reporting for bank credit lines, or before executing major inventory purchase orders.",
+      "whyItIsUseful": "Guarantees the enterprise maintains sufficient cash, liquid accounts receivable, and trade inventory to pay supplier obligations and payroll without facing emergency insolvency."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net Working Capital Solver",
+        "description": "Computes unencumbered operating capital surplus by isolating short-term assets from obligations maturing within 12 months.",
+        "benefit": "Instantly quantifies the capital buffer available to absorb operational shocks."
+      },
+      {
+        "title": "Current Ratio Health Benchmarking",
+        "description": "Evaluates the ratio of total liquid resources against short-term debt, flagging undercapitalization or excessive idle cash.",
+        "benefit": "Provides commercial lenders with standard solvency verification."
+      },
+      {
+        "title": "Acid-Test Quick Ratio Analysis",
+        "description": "Strips illiquid physical inventory from current assets to verify immediate emergency solvency using cash and receivables alone.",
+        "benefit": "Exposes whether the company can meet obligations if warehouse sales freeze."
+      },
+      {
+        "title": "Complete Balance Sheet Privacy",
+        "description": "Executes locally in browser memory without storing or transmitting corporate financial accounts.",
+        "benefit": "Ensures confidential balance sheet line items remain strictly private."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Liquid Current Assets",
+          "instruction": "Enter short-term assets convertible to cash within one fiscal year: checking balances, short-term marketable securities, and accounts receivable.",
+          "tip": "Do not include illiquid long-term property, plant, or intangible patent assets."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Inventory and Other Current Assets",
+          "instruction": "Enter current warehouse inventory valuations, work-in-progress materials, prepaid expenses, and other short-term prepayments.",
+          "tip": "Use standard lower-of-cost-or-market valuation for accurate inventory balance inputs."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Current Liabilities",
+          "instruction": "Enter accounts payable due to vendors, short-term bank debt notes maturing within 12 months, and accrued employee payroll liabilities.",
+          "tip": "Include accrued income taxes and current portions of long-term equipment loans."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Assess Solvency and Coverage Ratios",
+          "instruction": "Review the calculated Net Working Capital ($), Current Ratio (x), and Quick Ratio (x) against industry liquidity targets.",
+          "tip": "Aim for a Current Ratio between 1.5x and 2.5x to balance solvency safety against capital deployment efficiency."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables treasury teams, financial controllers, and commercial lenders to quantify short-term liquidity reserves, benchmark working capital ratios against debt covenants, and verify sufficient operating cash buffers to fund ongoing commercial obligations.",
+    "calculationMethodology": "Sums cash, accounts receivable, inventory, and other short-term items to establish Total Current Assets. Sums accounts payable, short-term debt, and accrued expenses to establish Total Current Liabilities. Subtracts liabilities from assets for Net Working Capital, and divides assets by liabilities for the Current Ratio.",
+    "formula": {
+      "equationText": "Net Working Capital = Current Assets - Current Liabilities; Current Ratio = Current Assets / Current Liabilities",
+      "latexExpression": "\\text{NWC} = \\text{CA} - \\text{CL}; \\quad \\text{CR} = \\frac{\\text{CA}}{\\text{CL}}",
+      "variables": [
+        {
+          "symbol": "CA",
+          "name": "Current Assets",
+          "description": "Cash, accounts receivable, inventory, and prepaid expenses realizable within 12 months",
+          "unit": "USD"
+        },
+        {
+          "symbol": "CL",
+          "name": "Current Liabilities",
+          "description": "Accounts payable, short-term debt, and accrued obligations due within 12 months",
+          "unit": "USD"
+        },
+        {
+          "symbol": "CR",
+          "name": "Current Ratio",
+          "description": "Multiplier of current assets covering each dollar of current liabilities",
+          "unit": "Ratio (x)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "B2B Wholesale Distributor Quarterly Liquidity Audit",
+      "scenarioDescription": "A wholesale distributor holds $120,000 cash, $85,000 in customer receivables, $65,000 in warehouse stock, and $15,000 in prepaid expenses. Short-term liabilities include $75,000 accounts payable, $30,000 credit line balance, and $20,000 in accrued payroll.",
+      "inputs": [
+        {
+          "name": "cash",
+          "label": "Cash & Equivalents",
+          "sampleValue": 120000,
+          "unit": "USD"
+        },
+        {
+          "name": "accountsReceivable",
+          "label": "Accounts Receivable",
+          "sampleValue": 85000,
+          "unit": "USD"
+        },
+        {
+          "name": "inventory",
+          "label": "Inventory",
+          "sampleValue": 65000,
+          "unit": "USD"
+        },
+        {
+          "name": "otherCurrentAssets",
+          "label": "Prepaid & Other Current Assets",
+          "sampleValue": 15000,
+          "unit": "USD"
+        },
+        {
+          "name": "accountsPayable",
+          "label": "Accounts Payable",
+          "sampleValue": 75000,
+          "unit": "USD"
+        },
+        {
+          "name": "shortTermDebt",
+          "label": "Short-Term Debt",
+          "sampleValue": 30000,
+          "unit": "USD"
+        },
+        {
+          "name": "accruedLiabilities",
+          "label": "Accrued Liabilities",
+          "sampleValue": 20000,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Aggregate Total Current Assets",
+          "calculation": "$120,000 + $85,000 + $65,000 + $15,000",
+          "result": "$285,000 Current Assets"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Aggregate Total Current Liabilities",
+          "calculation": "$75,000 + $30,000 + $20,000",
+          "result": "$125,000 Current Liabilities"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Net Working Capital",
+          "calculation": "$285,000 Assets - $125,000 Liabilities",
+          "result": "$160,000 Net Working Capital"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Current Ratio & Quick Ratio",
+          "calculation": "$285,000 / $125,000 (CR) and ($120,000 + $85,000) / $125,000 (Quick)",
+          "result": "2.28x Current Ratio; 1.64x Quick Ratio"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Working Capital",
+        "value": "$160,000 (Current Ratio: 2.28x, Quick Ratio: 1.64x)"
+      },
+      "interpretation": "The distributor maintains strong short-term liquidity. With $2.28 of liquid assets for every $1.00 of current obligations, the company comfortably surpasses typical bank credit covenant minimums (typically 1.25x), and its 1.64x quick ratio guarantees solvency even if inventory cannot be sold immediately."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Current ratios typically range from 1.2x to 2.5x across manufacturing, distribution, and commercial retail businesses.",
+      "goodVsBadBenchmarks": "A current ratio below 1.0x indicates negative working capital and potential immediate default risk. A ratio above 3.0x often signals excess idle cash or poor inventory turnover.",
+      "actionableGuidance": "If the current ratio drops below 1.3x, accelerate accounts receivable collections via customer early payment discounts or restructure short-term supplier notes into longer-term credit facilities."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all accounts receivable are collectible at face value without modeling high bad-debt default write-offs.",
+      "Treats physical inventory as fully realizable within 12 months, which may fail if slow-moving SKUs experience market obsolescence.",
+      "Reflects balance sheet point-in-time values and does not capture seasonal intra-month liquidity volatility."
+    ],
+    "faqs": [
+      {
+        "question": "What is the primary difference between Current Ratio and Quick Ratio?",
+        "directAnswer": "The Current Ratio includes all current assets (including physical warehouse inventory and prepaid expenses) divided by current liabilities. The Quick Ratio (Acid-Test) excludes inventory and prepayments, measuring only instantly liquid assets (cash and receivables) against short-term obligations."
+      },
+      {
+        "question": "Can a profitable company experience negative working capital?",
+        "directAnswer": "Yes. Rapidly growing companies frequently experience cash crunches if cash is tied up in accounts receivable and warehouse inventory while supplier trade payables and payroll mature immediately, creating cash insolvency despite accounting profits."
+      },
+      {
+        "question": "What is considered an ideal Working Capital Current Ratio?",
+        "directAnswer": "A ratio between 1.5x and 2.0x is generally considered optimal for most commercial enterprises. It ensures ample safety against revenue disruptions without hoarding excessive cash that could be reinvested into business expansion."
+      },
+      {
+        "question": "How does supply chain management impact working capital?",
+        "directAnswer": "Shortening customer payment terms (reducing DSO) and optimizing supplier inventory deliveries (reducing DIO) frees up tied-up operational cash, allowing the enterprise to expand without drawing expensive bank credit lines."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculation is based on balance sheet snapshots and does not replace cash flow forecasting or working capital cycle analysis.",
+      "Ensure accounts receivable excludes uncollectible bad debt and inventory is reported net of obsolescence reserves."
+    ],
+    "relatedEntityIds": [
+      "cash-conversion-cycle-calculator",
+      "cost-of-goods-sold-calculator",
+      "cash-flow-runway-calculator",
+      "free-cash-flow-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

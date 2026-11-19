@@ -1,0 +1,208 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "url-encoder-decoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_url-encoder-decoder",
+    "recordKey": "content/tools/developer_utility/url-encoder-decoder.json",
+    "generatedAt": "2026-11-18T06:15:03.755Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/UrlEncoderDecoder.tsx",
+        "fingerprintSha256": "7d36032ba26ed0ecdd49c5af1a93c2f694df6bc661424e33f30b1385e8ae13ff",
+        "charCount": 3556,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "url-encoder-decoder",
+    "name": "URL Encoder & Decoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_url-encoder-decoder",
+    "recordKey": "content/tools/developer_utility/url-encoder-decoder.json",
+    "category": "developer",
+    "subcategory": "developer:web-standards",
+    "pillar": "developer",
+    "primaryTopic": "URL Percent-Encoding, RFC 3986 Standard & URI Component Sanitization",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "URL Percent-Encoding",
+      "RFC 3986 Specification",
+      "encodeURIComponent vs encodeURI",
+      "Reserved Characters",
+      "Query Parameter Sanitization",
+      "UTF-8 Byte Serialization",
+      "Cross-Site Scripting (XSS) Prevention",
+      "Percent Triplet (%XX)"
+    ],
+    "summaryDirectAnswer": "The URL Encoder & Decoder converts text and URL query parameters between plaintext and RFC 3986 percent-encoded format. Using browser-native `encodeURIComponent` and `decodeURIComponent`, it replaces reserved and special characters with hexadecimal percent triplets (e.g., spaces become `%20`, ampersands become `%26`, and percent signs become `%25`).",
+    "seo": {
+      "title": "URL Encoder & Decoder - Percent-Encode Strings Online",
+      "description": "Free client-side URL encoder and decoder. Convert query strings and special characters to RFC 3986 percent-encoded format instantly with zero server uploads.",
+      "keywords": [
+        "url encoder decoder",
+        "percent encoding tool",
+        "encodeuricomponent online",
+        "url decode online free",
+        "query string encoder",
+        "rfc 3986 url encoder tool"
+      ],
+      "targetQueries": [
+        "how to encode url string online",
+        "decode percent encoded url string",
+        "encodeuricomponent client side tool"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Web Standards & API Integration",
+      "bestFor": "Web developers, API engineers, technical SEOs, QA testers, and data pipeline builders",
+      "privacy": "100% Client-Side RAM (Zero server telemetry or logging)",
+      "timeRequired": "Instantaneous (< 5 ms)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard Specification",
+          "value": "IETF RFC 3986 / URI Standard"
+        },
+        {
+          "label": "Character Encoding",
+          "value": "UTF-8 Hexadecimal Percent Triplets"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Bi-directionally transforms URI query parameters and web addresses between human-readable plaintext and standard percent-encoded escape sequences.",
+      "whoShouldUseIt": "Backend and frontend developers debugging REST APIs, technical SEO specialists inspecting tracking parameter redirects, and QA engineers validating form submissions.",
+      "whenToUseIt": "Use when embedding dynamic query parameters inside URLs, passing JSON payloads via GET requests, debugging webhook URLs, or decoding obfuscated links.",
+      "whyItIsUseful": "URLs may only contain a restricted subset of US-ASCII characters. Special characters like spaces, question marks, and ampersands have syntactic meaning in URIs; failing to percent-encode them breaks query parsing and can introduce security vulnerabilities."
+    },
+    "keyFeatures": [
+      {
+        "title": "Bi-Directional Encode and Decode Modes",
+        "description": "Seamlessly toggle between encoding raw text into percent triplets or decoding percent-escaped URLs back into readable text."
+      },
+      {
+        "title": "RFC 3986 UTF-8 Multi-Byte Support",
+        "description": "Correctly encodes multi-byte international Unicode characters and emojis into multiple sequential percent triplets (e.g. `✓` becomes `%E2%9C%93`)."
+      },
+      {
+        "title": "100% Private Client-Side Memory",
+        "description": "Confidential API authorization tokens, webhook endpoints, and proprietary query parameters never leave your local browser."
+      },
+      {
+        "title": "Robust Malformed URI Error Trapping",
+        "description": "Catches malformed URI sequence exceptions cleanly without crashing the web page when invalid percent sequences are entered."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Operation Mode",
+          "instruction": "Choose \"Encode\" to convert special characters into percent triplets, or \"Decode\" to convert percent triplets back into readable text."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Target String",
+          "instruction": "Type or paste your URL, query parameter, or text into the input field."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy Processed Result",
+          "instruction": "Read the processed output string and click the copy button to transfer it to your clipboard."
+        }
+      ]
+    },
+    "technicalPurpose": "Provides standardized RFC 3986 percent-encoding and decoding for web addresses, query strings, and API payload parameters.",
+    "inputSpecification": {
+      "format": "Raw text string or percent-encoded URL string",
+      "characterEncoding": "UTF-8 string",
+      "maxPayloadSize": "Unlimited in client RAM",
+      "acceptedFormats": [
+        "Full web URLs (http/https)",
+        "Query strings (?key=value)",
+        "Arbitrary Unicode text"
+      ],
+      "sampleValidInput": "https://quickforma.com/search?query=free tools & privacy=100%"
+    },
+    "outputSpecification": {
+      "format": "RFC 3986 compliant percent-encoded or decoded string",
+      "structureDescription": "All reserved/non-ASCII characters are represented as %XX where XX is the two-digit hexadecimal byte value.",
+      "sampleOutput": "https%3A%2F%2Fquickforma.com%2Fsearch%3Fquery%3Dfree%20tools%20%26%20privacy%3D100%25",
+      "formattingNotes": "Preserves standard ASCII alphanumeric characters (A-Z, a-z, 0-9, -, _, ., ~)."
+    },
+    "technicalStandard": "IETF RFC 3986 (Uniform Resource Identifier: Generic Syntax)",
+    "codeExample": {
+      "language": "javascript",
+      "title": "JavaScript Native URL Component Encoding & Decoding",
+      "code": "// Correctly encode query parameters for safe HTTP transmission\nconst param = 'free tools & privacy=100%';\nconst encodedParam = encodeURIComponent(param);\nconsole.log(encodedParam);\n// Output: \"free%20tools%20%26%20privacy%3D100%25\"\n\n// Decode percent-encoded parameter back to plaintext\nconst decodedParam = decodeURIComponent(encodedParam);\nconsole.log(decodedParam);\n// Output: \"free tools & privacy=100%\"",
+      "inputSnippet": "encodeURIComponent('free tools & privacy=100%')",
+      "outputSnippet": "'free%20tools%20%26%20privacy%3D100%25'",
+      "explanation": "Use encodeURIComponent for individual query parameter values to ensure ampersands and equals signs do not break URL query structure."
+    },
+    "commonDiagnostics": [
+      {
+        "issue": "URIError: URI malformed",
+        "cause": "Occurs when decodeURIComponent encounters a percent sign (%) that is not followed by two valid hexadecimal digits, or represents an incomplete multi-byte UTF-8 sequence.",
+        "solution": "Verify that stray % characters are properly escaped as %25 before attempting to decode."
+      },
+      {
+        "issue": "Query parameter splitting unexpectedly",
+        "cause": "Using encodeURI() instead of encodeURIComponent(). encodeURI() intentionally does NOT escape &, =, +, or ? characters because it assumes it is formatting a full URL.",
+        "solution": "Use encodeURIComponent() when encoding query parameter keys or values."
+      },
+      {
+        "issue": "Spaces encoded as + vs %20",
+        "cause": "application/x-www-form-urlencoded form encoding uses + for spaces, whereas standard RFC 3986 URI encoding uses %20.",
+        "solution": "Replace + with %20 before running decodeURIComponent() if parsing form post bodies."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
+      "zeroDataPersistence": true,
+      "browserSandboxLevel": "W3C Secure Context Web Worker / Main Thread RAM isolation"
+    },
+    "technicalLimitations": [
+      "Applies component-level encoding; encoding an entire full URL with protocol and domain will encode the colons and slashes (e.g. https%3A%2F%2F).",
+      "Does not automatically validate domain DNS validity or URL reachability."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between encodeURI() and encodeURIComponent()?",
+        "directAnswer": "encodeURI() is meant for complete URLs and preserves protocol and domain syntax characters like http://, ?, &, and =. encodeURIComponent() encodes ALL special characters including :, /, ?, and =, which is mandatory when passing parameters inside query strings.",
+        "contextOrTip": "If you pass a URL as a parameter to another URL (e.g., `?redirect_url=https://quickforma.com`), you MUST use encodeURIComponent on the parameter."
+      },
+      {
+        "question": "Why do spaces sometimes appear as \"+\" and sometimes as \"%20\"?",
+        "directAnswer": "Percent-encoding under RFC 3986 strictly uses `%20` for spaces. The `+` symbol for spaces originated from early HTML form submissions (`application/x-www-form-urlencoded`). Modern REST APIs and URLs prefer `%20`.",
+        "contextOrTip": "If an API returns `+`, standard `decodeURIComponent` will not convert it to a space automatically unless you replace `+` with a space first."
+      },
+      {
+        "question": "Why is URL encoding important for web security?",
+        "directAnswer": "Improperly encoded query parameters can be exploited for Reflected Cross-Site Scripting (XSS) or Parameter Tampering. Encoding characters like `<`, `>`, `\"`, and `'` neutralizes malicious script injection in URL bars.",
+        "contextOrTip": "Always sanitize and encode user-generated input before reflecting it in web URLs or DOM attributes."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Standard Component Encoding: Implements W3C/ECMAScript standard encodeURIComponent/decodeURIComponent specifications. Form submissions with specific legacy application/x-www-form-urlencoded rules should be handled accordingly."
+    ],
+    "relatedEntityIds": [
+      "hash-generator",
+      "uuid-generator",
+      "base64-encoder-decoder",
+      "json-formatter-validator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

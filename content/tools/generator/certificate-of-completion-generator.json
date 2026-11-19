@@ -1,0 +1,240 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "certificate-of-completion-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_certificate-of-completion-generator",
+    "recordKey": "content/tools/generator/certificate-of-completion-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.684Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CertificateOfCompletionGenerator.tsx",
+        "fingerprintSha256": "a224a23def4ec3d16975ca9a098b272b33056093dfed0c568a3292e08d3dca62",
+        "charCount": 4232,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.684Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "certificate-of-completion-generator",
+    "name": "Project Acceptance & Sign-off Certificate",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_certificate-of-completion-generator",
+    "recordKey": "content/tools/generator/certificate-of-completion-generator.json",
+    "category": "documents",
+    "subcategory": "documents:contracts-agreements",
+    "pillar": "documents",
+    "primaryTopic": "Client Project Deliverable Acceptance & Professional Certification of Completion",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "certificate of completion",
+      "project sign-off certificate",
+      "deliverable acceptance",
+      "final project sign-off",
+      "client milestone sign-off",
+      "warranty commencement"
+    ],
+    "summaryDirectAnswer": "The Certificate of Completion & Project Sign-Off Generator produces formal certificates documenting client deliverable acceptance, successful testing completion, final payment release authorization, and warranty period commencement.",
+    "seo": {
+      "title": "Free Certificate of Completion Generator - Project Sign-off Maker",
+      "description": "Generate verified certificates of completion for training programs, technical courses, and client project deliverables acceptance. Free and printable.",
+      "keywords": [
+        "certificate of completion generator",
+        "free project sign-off template",
+        "client deliverable acceptance certificate",
+        "training completion certificate maker",
+        "formal milestone sign off pdf"
+      ],
+      "targetQueries": [
+        "create certificate of completion free",
+        "printable project sign off certificate template",
+        "client deliverable acceptance sign off document"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Project Management & Legal Documents",
+      "bestFor": "Agencies, software contractors, training instructors, and corporate project managers",
+      "privacy": "100% Client-Side RAM (Zero recipient or client acceptance data uploaded)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Formal Acceptance Certificate"
+        },
+        {
+          "label": "Legal Milestone",
+          "value": "Warranty & Final Billing Release"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Certificate of Completion & Project Sign-Off Generator creates formal documentation certifying that project deliverables, milestone specifications, or training programs have been fully inspected, approved, and formally accepted by the client or authorized evaluator.",
+      "whoShouldUseIt": "Web agencies, software development shops, engineering consultants, corporate trainers, and general contractors seeking formal milestone closure.",
+      "whenToUseIt": "Execute this certificate upon final deliverable handover, user acceptance testing (UAT) completion, or student training graduation.",
+      "whyItIsUseful": "Obtaining written project acceptance prevents lingering post-launch disputes, triggers final milestone payment disbursements, and marks the official beginning of contractual warranty and maintenance windows."
+    },
+    "keyFeatures": [
+      {
+        "title": "Formal Acceptance Declaration",
+        "description": "Contains clear legal language confirming that deliverables have been tested, inspected, and accepted without reservation."
+      },
+      {
+        "title": "Warranty Window Commencement",
+        "description": "Explicitly records the formal start date for 30, 60, or 90-day post-launch warranty support commitments."
+      },
+      {
+        "title": "Training & Educational Versatility",
+        "description": "Easily configures for professional training courses, corporate compliance certifications, or technical client deliverables."
+      },
+      {
+        "title": "Executive Verification & Signature Blocks",
+        "description": "Includes formal signature lines, issue dates, and unique certificate serial identifiers for audit tracking."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Certificate Format",
+          "instruction": "Choose between Client Project Deliverable Acceptance or Educational Training Completion."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Recipient & Issuing Authority",
+          "instruction": "Specify the client company name (or student name) and the issuing organization name."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Detail Deliverables & Acceptance Date",
+          "instruction": "Record project milestone descriptions, completion date, and warranty duration."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print or Save Official Certificate",
+          "instruction": "Print or export the certificate as an executive PDF to present to the client for final countersignature."
+        }
+      ]
+    },
+    "documentPurpose": "Produces a formal Certificate of Completion verifying that project deliverables or educational requirements have been fully fulfilled and accepted.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "recipientName",
+        "label": "Client or Recipient Name",
+        "description": "Name of the client enterprise accepting work or individual receiving certification.",
+        "required": true
+      },
+      {
+        "fieldName": "issuingAuthority",
+        "label": "Issuing Organization",
+        "description": "Company, agency, or educational institution issuing the certificate.",
+        "required": true
+      },
+      {
+        "fieldName": "projectScope",
+        "label": "Project Scope / Program Name",
+        "description": "Title of the completed deliverables or educational course program.",
+        "required": true
+      },
+      {
+        "fieldName": "completionDate",
+        "label": "Date of Acceptance / Completion",
+        "description": "Official calendar date when testing concluded and deliverables were accepted.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Framed Certificate / Formal Sign-Off"
+    ],
+    "sampleDocument": {
+      "title": "Certificate of Final Project Acceptance",
+      "scenarioDescription": "Client final sign-off and deliverable acceptance for an enterprise ecommerce replatforming project.",
+      "sampleInputFields": [
+        {
+          "label": "Client",
+          "value": "Vanguard Retail Brands Inc."
+        },
+        {
+          "label": "Provider",
+          "value": "Catalyst Digital Solutions LLC"
+        },
+        {
+          "label": "Project",
+          "value": "Omnichannel B2B Commerce Storefront Migration"
+        },
+        {
+          "label": "Acceptance Date",
+          "value": "November 18, 2026"
+        }
+      ],
+      "outputSummary": "Official Certificate of Deliverable Acceptance certifying successful user acceptance testing, release of final milestone billing ($25,000), and commencement of 90-day warranty.",
+      "keyIncludedSections": [
+        "Certificate Header",
+        "Deliverable Specification",
+        "Formal Acceptance Statement",
+        "Warranty Period Activation",
+        "Executive Authorized Signatures"
+      ]
+    },
+    "practicalTips": [
+      "Pair this certificate with your final milestone invoice to guarantee rapid accounting disbursement approval.",
+      "Specify that any bug reports received after the acceptance date will be evaluated under the warranty agreement rather than holding up project sign-off.",
+      "Archive signed certificates in project governance files to provide evidence of successful delivery during insurance or contract audits."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This Certificate of Completion template provides formal commercial deliverable acceptance documentation. Execution operates as legal confirmation that contracted deliverables satisfy specification criteria, shifting ongoing provider obligations to post-launch warranty or maintenance covenants.",
+      "jurisdictionGuidance": "Governed by general commercial contract principles and mutual written acceptance.",
+      "limitations": [
+        "Does not waive latent defects intentionally concealed from user testing",
+        "Not a substitute for official municipal building certificates of occupancy"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why is a formal Certificate of Acceptance vital for software agencies?",
+        "directAnswer": "Without a written acceptance certificate, clients may endlessly prolong user acceptance testing (UAT) and withhold final payment milestones while requesting out-of-scope revisions.",
+        "expandedAnswer": "A signed certificate establishes a definitive boundary between development and maintenance."
+      },
+      {
+        "question": "Does signing a certificate of completion waive all provider warranties?",
+        "directAnswer": "No, signing an acceptance certificate typically activates the contractual warranty period (e.g. 60 or 90 days), during which the provider remains obligated to fix functional bugs.",
+        "expandedAnswer": "It confirms the deliverables were delivered, not that they are exempt from agreed warranties."
+      },
+      {
+        "question": "Can this document serve as an educational training diploma?",
+        "directAnswer": "Yes, this generator easily configures as a Certificate of Completion for corporate employee training seminars, compliance courses, or technical workshops.",
+        "expandedAnswer": "Simply select the educational template mode in the interface."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Latent Defects: Acceptance covers inspectable deliverables; gross defects undiscoverable during reasonable testing remain subject to standard statutory warranties.",
+      "Municipal Certificates: This document is for commercial business projects, not municipal building occupancy permits."
+    ],
+    "relatedEntityIds": [
+      "statement-of-work-generator",
+      "contractor-agreement-generator",
+      "subcontractor-agreement-generator",
+      "invoice-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

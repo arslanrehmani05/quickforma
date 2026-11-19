@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bill-of-lading-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_bill-of-lading-generator",
+    "recordKey": "content/tools/generator/bill-of-lading-generator.json",
+    "generatedAt": "2026-11-18T06:15:03.707Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BillOfLadingGenerator.tsx",
+        "fingerprintSha256": "ceadae58a7f19898cd1aa719c7f1b9efc779b63f1754f194587b309302f5a9dd",
+        "charCount": 4587,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bill-of-lading-generator",
+    "name": "Bill of Lading (BOL) Shipping Manifest Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_bill-of-lading-generator",
+    "recordKey": "content/tools/generator/bill-of-lading-generator.json",
+    "category": "documents",
+    "subcategory": "documents:logistics-shipping",
+    "pillar": "documents",
+    "primaryTopic": "Bill of Lading, Freight Shipping Manifests & Carrier Liability",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Bill of Lading (BOL)",
+      "Straight Bill of Lading (Non-Negotiable)",
+      "Shipper / Consignor",
+      "Consignee (Receiver)",
+      "Carrier / Freight Hauler",
+      "Carmack Amendment (49 U.S.C. § 14706)",
+      "Freight Class & NMFC Code",
+      "Proof of Delivery (POD)"
+    ],
+    "summaryDirectAnswer": "The Bill of Lading (BOL) Generator creates standardized straight (non-negotiable) commercial freight shipping manifests. It establishes the shipper (consignor), consignee (receiver), common freight carrier, cargo piece count, weight, and delivery handling instructions required for freight dispatch.",
+    "seo": {
+      "title": "Free Bill of Lading Generator - Create Printable Freight BOL Manifests",
+      "description": "Free Bill of Lading (BOL) generator. Create standardized commercial freight manifests for LTL, FTL, and trucking shipments with clean print layout.",
+      "keywords": [
+        "bill of lading generator",
+        "free bol generator",
+        "printable freight manifest template",
+        "straight bill of lading generator",
+        "ltl shipping manifest maker",
+        "trucking bol template free"
+      ],
+      "targetQueries": [
+        "how to make a bill of lading for freight",
+        "free printable bill of lading template",
+        "generate commercial trucking bol manifest client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Logistics, Freight & Supply Chain Documentation",
+      "bestFor": "Warehouse managers, freight dispatchers, e-commerce shippers, and 3PL fulfillment operators",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Format",
+          "value": "Straight Non-Negotiable BOL"
+        },
+        {
+          "label": "Regulatory Framework",
+          "value": "Carmack Amendment / US 49 CFR"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Produces standard commercial freight bills of lading documenting cargo description, shipper origin, destination consignee, and authorized carrier acknowledgment.",
+      "whoShouldUseIt": "Shipping dock supervisors, commercial freight brokers, manufacturers dispatching palletized shipments, and e-commerce sellers shipping via LTL freight.",
+      "whenToUseIt": "Use whenever transferring custody of palletized, crated, or bulk cargo to a commercial motor freight carrier before vehicles depart the loading dock.",
+      "whyItIsUseful": "The Bill of Lading is the authoritative commercial contract between shipper and carrier. It acts as a receipt for goods, contract of carriage, and title receipt, establishing carrier liability under federal transportation law if cargo is lost or damaged."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three-Party Commercial Custody Tracking",
+        "description": "Clearly documents Shipper (origin), Carrier (transporter), and Consignee (final recipient) to establish legal custody transfer."
+      },
+      {
+        "title": "Itemized Cargo & Pallet Description",
+        "description": "Captures piece count, packaging type (pallets, cartons, crates), weight, and commodity descriptions."
+      },
+      {
+        "title": "Standard Non-Negotiable Straight BOL Covenants",
+        "description": "Contains standard commercial terms specifying delivery to the named consignee without negotiable title endorsement."
+      },
+      {
+        "title": "100% Client-Side Confidentiality",
+        "description": "Proprietary vendor names, delivery addresses, and commercial cargo weights remain strictly inside local browser memory."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Shipper Information",
+          "instruction": "Provide the business name, origin shipping facility address, and pickup contact details."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Consignee Delivery Details",
+          "instruction": "Input the receiving party name, delivery dock address, and special delivery instructions (e.g., liftgate required)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Carrier & Cargo Items",
+          "instruction": "Identify the freight trucking line (e.g., FedEx Freight, Old Dominion, R+L) and describe item count, weight, and packaging."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print Multi-Copy Manifest",
+          "instruction": "Print three copies: one for the shipper dock records, one for the driver during transit, and one for the consignee upon delivery."
+        }
+      ]
+    },
+    "documentPurpose": "Provides a legally binding receipt and commercial transport contract governing the carriage of freight goods from shipper loading dock to receiver destination.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "shipper",
+        "description": "Name and physical origin address of the company dispatching the freight.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure facility dock address and pickup appointment number are included."
+      },
+      {
+        "fieldName": "consignee",
+        "description": "Name and physical delivery address of the receiving destination party.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Include delivery contact phone number and receiving dock hours."
+      },
+      {
+        "fieldName": "carrier",
+        "description": "Motor freight company or logistics carrier transporting the goods.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Note the carrier PRO tracking number or trailer number on the printed copy."
+      },
+      {
+        "fieldName": "cargoDetails",
+        "description": "Detailed description of freight goods, packaging type, piece count, and gross weight.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "For NMFC rating, specify if goods are palletized, stackable, or fragile."
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Clean Standard Letter (8.5\" x 11\")",
+      "Triplicate Dock Shipping Manifest"
+    ],
+    "sampleDocument": {
+      "title": "Uniform Straight Bill of Lading (Non-Negotiable)",
+      "outputSummary": "Commercial shipping document detailing shipper origin, carrier name, consignee destination, cargo description (2 Pallets Copy Paper, 1,200 lbs), and freight liability terms.",
+      "metadata": {
+        "documentType": "Bill of Lading",
+        "dateGenerated": "2026-11-18",
+        "governingLaw": "US 49 U.S.C. § 14706 (Carmack Amendment)"
+      },
+      "sampleInputFields": [
+        {
+          "name": "shipper",
+          "label": "Shipper / Consignor",
+          "sampleValue": "Dunder Mifflin Paper Co. Inc."
+        },
+        {
+          "name": "consignee",
+          "label": "Consignee / Deliver To",
+          "sampleValue": "Vance Refrigeration LLC"
+        },
+        {
+          "name": "carrier",
+          "label": "Freight Carrier",
+          "sampleValue": "FedEx Freight"
+        },
+        {
+          "name": "cargoDetails",
+          "label": "Cargo Description",
+          "sampleValue": "2 Pallets Premium 24lb Copy Paper (Total 1,200 lbs, 80 Cartons)"
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "1. Receipt & Contract of Carriage",
+          "bodyText": "Received, subject to individually determined rates or contracts, the property described above in apparent good order, except as noted. Carrier agrees to carry to said destination via usual route."
+        },
+        {
+          "heading": "2. Straight Consignment & Non-Negotiability",
+          "bodyText": "This Bill of Lading is a Straight Bill of Lading and is non-negotiable. Delivery shall be made only to the designated consignee upon payment of all freight charges."
+        },
+        {
+          "heading": "3. Carrier Liability & Claim Limitations",
+          "bodyText": "Carrier liability is governed by statutory limits set forth in tariffs or the Carmack Amendment. Claims for loss or damage must be filed in writing within nine (9) months of delivery."
+        },
+        {
+          "heading": "4. Shipper & Driver Signatures",
+          "bodyText": "This is to certify that the above named materials are properly classified, packaged, marked, and labeled. Driver confirms receipt of described freight intact."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Always print in triplicate: One copy for the shipper files, one for the driver cab, and one signed upon delivery by the consignee.",
+      "Inspect before signing: The driver must physically count pallets/cartons and note any visual tears or crushed boxes before signing.",
+      "Record PRO numbers: Write the carrier tracking (PRO) number directly on the printed manifest for immediate trace capability.",
+      "Hazardous Material Warning: If shipping regulated hazardous materials, federal law mandates specific emergency response phone numbers and DOT hazmat placards."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This Bill of Lading template provides a standard straight (non-negotiable) commercial freight manifest for general merchandise. Shipments of hazardous materials (HAZMAT) require specialized DOT 49 CFR emergency documentation, and ocean freight requires maritime Hamburg/Hague-Visby clauses.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Governed by US interstate trucking regulations (Carmack Amendment) and Uniform Commercial Code (UCC) Article 7."
+    },
+    "faqs": [
+      {
+        "question": "What is the legal difference between a Straight BOL and an Order BOL?",
+        "directAnswer": "A Straight Bill of Lading is non-negotiable and consignee-specific—goods may only be delivered to the named recipient. An Order Bill of Lading is negotiable and acts as title to the goods, transferable through financial endorsement.",
+        "contextOrTip": "Over 95% of domestic trucking and LTL shipments in the United States use Straight Bills of Lading."
+      },
+      {
+        "question": "Who is legally responsible for goods damaged during transit?",
+        "directAnswer": "Under the US Carmack Amendment, the motor carrier is strictly liable for cargo loss or damage occurring in transit, unless the carrier proves the loss was caused by an Act of God, public enemy, shipper negligence (improper packaging), or inherent vice of the goods.",
+        "contextOrTip": "Always note damage explicitly on the delivery receipt before the driver leaves the receiving dock."
+      },
+      {
+        "question": "Does this generator support hazardous material (Hazmat) shipments?",
+        "directAnswer": "This generator provides general freight manifests only. Hazardous materials require specialized certification, UN identification numbers, emergency response 24/7 contacts, and formal DOT Hazmat declarations under 49 CFR Part 172.",
+        "contextOrTip": "Do not use this basic commercial template for flammable, corrosive, or toxic regulated goods."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General Merchandise Only: Not valid for regulated hazardous materials, radioactive substances, or munitions subject to federal DOT Hazmat placards.",
+      "Tariff & Carrier Specific Rules: Specific freight classification rules (NMFC), accessorial fees (liftgate, inside delivery), and liability ceilings are governed by individual carrier tariff schedules."
+    ],
+    "relatedEntityIds": [
+      "purchase-order-generator",
+      "invoice-generator",
+      "bill-of-sale-generator",
+      "volumetric-weight-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

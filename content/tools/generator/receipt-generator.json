@@ -1,0 +1,228 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "receipt-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_receipt-generator",
+    "recordKey": "content/tools/generator/receipt-generator.json",
+    "generatedAt": "2026-11-17T07:52:57.145Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ReceiptGenerator.tsx",
+        "fingerprintSha256": "bb2340cdbd92d7312f57e2faab314b9345a1df2b6b6d511cbd6e50ead9a55ade",
+        "charCount": 4464,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "receipt-generator",
+    "name": "Simple Business Payment Receipt Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_receipt-generator",
+    "recordKey": "content/tools/generator/receipt-generator.json",
+    "category": "documents",
+    "subcategory": "documents:receipts-payments",
+    "pillar": "documents",
+    "primaryTopic": "Payment Receipts & Proof of Transaction Records",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Payment Receipt",
+      "Proof of Purchase",
+      "Transaction Acknowledgment",
+      "Paid in Full",
+      "Payment Method"
+    ],
+    "summaryDirectAnswer": "The Simple Business Payment Receipt Generator creates formal, clean payment acknowledgment receipts confirming funds received for goods or professional services. It includes business details, customer name, date, payment method, and amount paid.",
+    "seo": {
+      "title": "Free Receipt Generator - Create & Print Payment Receipts Online",
+      "description": "Create professional payment receipts in seconds. Customize business details, customer names, payment methods, and dollar amounts. 100% free with print and PDF export.",
+      "keywords": [
+        "receipt generator online",
+        "free payment receipt template",
+        "create receipt for customer",
+        "print cash receipt online",
+        "proof of payment generator"
+      ],
+      "targetQueries": [
+        "how to create a simple receipt online",
+        "print payment receipt for client",
+        "free payment receipt generator no watermark"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payment Records & Receipts",
+      "bestFor": "Small businesses, landlords, contractors, tutors, and solo service providers",
+      "privacy": "100% Client-Side RAM (Zero receipt data saved)",
+      "timeRequired": "Under 20 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Proof of Payment Receipt"
+        },
+        {
+          "label": "Export Mode",
+          "value": "Print & Vector PDF"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates an official payment receipt acknowledging that a customer or client has settled a bill, specifying transaction date, payment method, and total amount paid in full.",
+      "whoShouldUseIt": "Landlords collecting rent, independent tradespeople receiving cash or card payments, and service providers issuing instant proof of transaction.",
+      "whenToUseIt": "Issue immediately upon receiving funds via cash, bank transfer, check, or digital payment to provide the payer with verifiable expense documentation.",
+      "whyItIsUseful": "Customers require formal receipts for corporate expense reimbursement and annual tax deductions. This tool provides a professional receipt in seconds without requiring an account."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Proof of Payment Generation",
+        "description": "Creates a clean, branded receipt acknowledging payment receipt in seconds with real-time text binding."
+      },
+      {
+        "title": "Payment Method Specification",
+        "description": "Documents the exact transaction mechanism used (Cash, Credit Card, Bank Transfer, Check)."
+      },
+      {
+        "title": "Print-Ready Acknowledgment",
+        "description": "Formats cleanly on letter or receipt paper with designated signature lines for accounting verification."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Business Name",
+          "instruction": "Input the issuing company or contractor business name receiving payment."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Customer Name",
+          "instruction": "Input the client or customer name who made the payment."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Amount and Payment Method",
+          "instruction": "Enter the exact dollar amount received and specify whether paid via Cash, Card, or Transfer."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print or Download",
+          "instruction": "Click Print to hand a physical copy to the customer or save as a digital PDF."
+        }
+      ]
+    },
+    "documentPurpose": "Provides written acknowledgment from a payee confirming that a specific sum of money was received from a payer on a given date for designated goods or services.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "businessName",
+        "description": "Name of company or payee receiving funds.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Include phone or email for customer record inquiries."
+      },
+      {
+        "fieldName": "customerName",
+        "description": "Name of person or entity making payment.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Use legal business name if client is expensing the purchase."
+      },
+      {
+        "fieldName": "amount",
+        "description": "Total dollar amount settled.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure amount matches bank deposit exactly."
+      },
+      {
+        "fieldName": "paymentMethod",
+        "description": "Method of payment (Cash, Card, Wire, Check).",
+        "requirementLevel": "recommended",
+        "bestPracticeTip": "Record check or transaction authorization numbers if available."
+      }
+    ],
+    "exportFormats": [
+      {
+        "format": "print",
+        "description": "Standard formatted print layout."
+      },
+      {
+        "format": "pdf",
+        "description": "PDF export via browser Print dialog."
+      }
+    ],
+    "sampleDocument": {
+      "title": "Official Payment Receipt",
+      "outputSummary": "Printable payment confirmation receipt with transaction details, amount paid, and signature line.",
+      "metadata": {
+        "receiptNumber": "REC-2026-089",
+        "date": "2026-11-15"
+      },
+      "sampleInputFields": [
+        {
+          "name": "businessName",
+          "label": "Business Name",
+          "sampleValue": "Clearview Property Management"
+        },
+        {
+          "name": "customerName",
+          "label": "Received From",
+          "sampleValue": "Marcus Sterling"
+        },
+        {
+          "name": "amount",
+          "label": "Amount Paid",
+          "sampleValue": 1450
+        },
+        {
+          "name": "paymentMethod",
+          "label": "Payment Method",
+          "sampleValue": "Bank Transfer"
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "Payment Acknowledgment",
+          "bodyText": "Received from Marcus Sterling the sum of $1,450.00 for November Residential Lease in full satisfaction."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Retain digital copies of all issued receipts for a minimum of 3 years to support tax filing audits.",
+      "Always stamp or mark receipts as \"PAID IN FULL\" to avoid duplicate payment disputes."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This receipt serves as commercial proof of transaction. For sales subject to VAT or specialized excise taxes, ensure all required tax registration numbers are included.",
+      "requiresLegalProfessionalReview": false
+    },
+    "faqs": [
+      {
+        "question": "What is the legal difference between an invoice and a receipt?",
+        "directAnswer": "An invoice is a request for payment issued before funds are transferred. A receipt is documentation issued after payment has been received, confirming the debt has been settled."
+      },
+      {
+        "question": "Does a receipt need an authorized signature to be legally valid?",
+        "directAnswer": "In most commercial contexts, a written signature is not strictly mandatory if payment details and transaction dates are unambiguous, though signing provides stronger fraud protection."
+      },
+      {
+        "question": "Can I print this receipt on thermal receipt printers?",
+        "directAnswer": "Yes, the clean responsive layout adapts automatically to narrow paper widths when printed via standard browser print dialogues."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Does not automatically generate accounting ledger entries in external ERPs (QuickBooks, Xero)."
+    ],
+    "relatedEntityIds": [
+      "invoice-generator",
+      "purchase-order-generator",
+      "sales-tax-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

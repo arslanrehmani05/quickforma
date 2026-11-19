@@ -1,0 +1,240 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "nda-template-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_nda-template-generator",
+    "recordKey": "content/tools/generator/nda-template-generator.json",
+    "generatedAt": "2026-11-15T19:16:06.151Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NdaTemplateGenerator.tsx",
+        "fingerprintSha256": "7d39db0fdfe18d79ef19292d9d1485dee17c6899fa5c54c11a510e325f3456de",
+        "charCount": 4733,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "nda-template-generator",
+    "name": "Simple NDA Agreement Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_nda-template-generator",
+    "recordKey": "content/tools/generator/nda-template-generator.json",
+    "category": "documents",
+    "subcategory": "documents:contracts-agreements",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Non-Disclosure & Confidentiality Agreements",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "non-disclosure agreement",
+      "confidentiality agreement",
+      "disclosing party",
+      "receiving party",
+      "trade secret protection",
+      "governing jurisdiction"
+    ],
+    "summaryDirectAnswer": "The Simple NDA Agreement Generator produces an instantaneous, customizable unilateral confidentiality contract that legally obligates a recipient party to protect proprietary business information, trade secrets, and software code for a designated term (default 2 years) under your selected state jurisdiction.",
+    "seo": {
+      "title": "Free Simple NDA Generator - Create & Print Confidentiality Agreements",
+      "description": "Generate, customize, and print legal non-disclosure agreements in seconds. Specify disclosing and receiving parties, governing state laws, and confidentiality terms with zero signup.",
+      "keywords": [
+        "simple nda generator",
+        "free non disclosure agreement template",
+        "print nda agreement online",
+        "confidentiality agreement generator",
+        "one way nda template"
+      ],
+      "targetQueries": [
+        "generate simple nda free",
+        "print confidentiality agreement for contractor",
+        "quick non disclosure contract generator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Legal Documents",
+      "bestFor": "Entrepreneurs, startups, freelancers, and businesses engaging contractors or partners",
+      "privacy": "100% Client-Side RAM (Zero document data saved to database)",
+      "timeRequired": "Under 30 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Agreement Type",
+          "value": "Unilateral Confidentiality"
+        },
+        {
+          "label": "Default Term",
+          "value": "2 Years Protection"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Simple NDA Agreement Generator creates a clean, legally structured Non-Disclosure Agreement (NDA) in real time. It binds the receiving party to hold confidential technical data, commercial trade secrets, codebases, and business strategies in strict confidence for two years under the governing laws of your specified state or territory.",
+      "whoShouldUseIt": "Business founders pitching contractors, software developers sharing source code repositories, product managers sharing roadmaps with beta testers, and commercial operators vetting suppliers.",
+      "whenToUseIt": "Execute this agreement prior to sharing proprietary wireframes, unreleased code, customer pricing lists, manufacturing formulas, or strategic merger discussions with any external third party.",
+      "whyItIsUseful": "Disclosing confidential business ideas or proprietary code without a signed agreement can forfeit trade secret protections and leave your company without legal recourse if the information is shared or duplicated. This generator creates a clean, printable contract in seconds without requiring expensive legal document services or account signups."
+    },
+    "keyFeatures": [
+      {
+        "title": "Real-Time Document Synthesis",
+        "description": "Instantly updates the formal contract clauses and signature lines as you type party names and dates."
+      },
+      {
+        "title": "Jurisdiction Customization",
+        "description": "Explicitly specifies the governing state or legal territory that holds jurisdiction over dispute resolution."
+      },
+      {
+        "title": "Print-Optimized Formatting",
+        "description": "Features specialized CSS print stylesheets that suppress UI controls and format a crisp, formal document on standard Letter/A4 paper."
+      },
+      {
+        "title": "Zero Data Retention",
+        "description": "The document exists entirely in your web browser memory; no party names, dates, or terms are logged or stored on remote servers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Specify the Disclosing Party",
+          "instruction": "Enter the full legal business or personal name of the party that owns and is sharing the proprietary confidential information."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify the Receiving Party",
+          "instruction": "Enter the legal entity or contractor name of the individual or company receiving and evaluating the confidential data."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Effective Date",
+          "instruction": "Set the calendar date on which the confidentiality obligations officially commence (typically the date of signing or first disclosure)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Define Governing Jurisdiction",
+          "instruction": "Input your company’s home state or legal jurisdiction (e.g. \"State of California\" or \"State of Delaware\") to designate the governing law."
+        },
+        {
+          "stepNumber": 5,
+          "title": "Print or Save as PDF",
+          "instruction": "Click the \"Print / Save NDA Document PDF\" button to print a hard copy or select \"Save as PDF\" in your browser print dialogue."
+        }
+      ]
+    },
+    "documentPurpose": "Establishes a binding confidentiality contract between a disclosing entity and a recipient, creating legal remedies against unauthorized disclosure, reproduction, or commercial exploitation of proprietary trade secrets, software, and commercial data.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "disclosingParty",
+        "label": "Disclosing Party (Owner)",
+        "description": "The formal legal name of the entity or individual disclosing the confidential proprietary material.",
+        "required": true,
+        "formatOrValidationHint": "Use full legal name, e.g. \"Apex Technologies LLC\" or \"Jane Doe\""
+      },
+      {
+        "fieldName": "receivingParty",
+        "label": "Receiving Party (Recipient)",
+        "description": "The formal legal name of the individual, contractor, or corporate entity receiving the confidential material.",
+        "required": true,
+        "formatOrValidationHint": "Use full legal name, e.g. \"John Doe Consultancy\" or \"Beta Dynamics Inc.\""
+      },
+      {
+        "fieldName": "effectiveDate",
+        "label": "Effective Date",
+        "description": "The calendar date when confidentiality obligations legally begin.",
+        "required": true,
+        "formatOrValidationHint": "YYYY-MM-DD date format"
+      },
+      {
+        "fieldName": "jurisdiction",
+        "label": "Governing State / Jurisdiction",
+        "description": "The state, country, or legal territory whose laws govern the interpretation and enforcement of the contract.",
+        "required": true,
+        "formatOrValidationHint": "e.g. \"State of California\", \"State of New York\", \"State of Texas\""
+      }
+    ],
+    "exportFormats": [
+      "Browser Print",
+      "PDF Export via Print Dialog",
+      "Direct Physical Print"
+    ],
+    "sampleDocument": {
+      "title": "Standard Commercial Non-Disclosure Agreement",
+      "scenarioDescription": "A technology startup (Apex Technologies Inc.) shares proprietary software architecture documentation with an external engineering consultant (John Doe Consultancy) for project scoping.",
+      "sampleInputFields": [
+        {
+          "label": "Disclosing Party",
+          "value": "Apex Technologies Inc."
+        },
+        {
+          "label": "Receiving Party",
+          "value": "John Doe Consultancy"
+        },
+        {
+          "label": "Effective Date",
+          "value": "2026-11-16"
+        },
+        {
+          "label": "Governing State / Jurisdiction",
+          "value": "State of California"
+        }
+      ],
+      "outputSummary": "Generates a formal 2-page legal document defining Confidential Information, establishing a 2-year non-disclosure covenant, specifying governing law under the State of California, and providing dual signature execution lines.",
+      "keyIncludedSections": [
+        "Document Heading & Preamble",
+        "Section 1: Confidential Information Definition & 2-Year Term",
+        "Section 2: Governing Law & Jurisdiction Clause",
+        "Section 3: Dual Signature & Date Execution Block"
+      ]
+    },
+    "practicalTips": [
+      "Always execute the agreement BEFORE revealing confidential codebases, client rosters, financial sheets, or trade secrets.",
+      "Ensure the legal names match official corporate registration records rather than colloquial product brands.",
+      "Have both parties sign and date two original copies so each party retains an executed contract for their legal files."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This tool provides a standard baseline confidentiality template for informational and commercial utility purposes. QuickForma is not a law firm, does not provide legal advice, and does not create an attorney-client relationship. Complex commercial transactions, patent applications, or regulated industry disclosures may require tailored legal agreements drafted by qualified legal counsel.",
+      "jurisdictionGuidance": "Non-disclosure enforceability standards and trade secret statutes (such as the Uniform Trade Secrets Act) vary across jurisdictions. Certain states restrict employee non-compete clauses often paired with confidentiality covenants.",
+      "limitations": [
+        "Template provides unilateral confidentiality protection; mutual disclosures require customized bilateral language.",
+        "Does not contain specialized provisions for healthcare data (HIPAA) or international data transfers (GDPR)."
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is this simple NDA legally enforceable?",
+        "directAnswer": "Yes. When signed by authorized representatives of both parties for lawful consideration (such as evaluating a commercial engagement), standard unilateral non-disclosure agreements are legally binding contracts in US and common-law jurisdictions, enforceable under state contract and trade secret statutes."
+      },
+      {
+        "question": "What is the duration of confidentiality under this template?",
+        "directAnswer": "This template establishes a standard 2-year confidentiality term from the effective date. In commercial practice, 2 years is widely recognized by courts as reasonable for technology, business plans, and software data without imposing undue trade restraint on the recipient."
+      },
+      {
+        "question": "Can I use this agreement for mutual two-way confidential disclosures?",
+        "directAnswer": "This generator is designed for unilateral (one-way) disclosure, where one party reveals sensitive information to another. For mutual collaborations where both parties share confidential data, a bilateral agreement where both parties are mutually designated as disclosing and receiving entities is recommended."
+      },
+      {
+        "question": "How do I download the generated NDA as a PDF file?",
+        "directAnswer": "Click the \"Print / Save NDA Document PDF\" button. In your browser’s print dialog, change the Destination printer dropdown to \"Save as PDF\", ensure margins are set to Default, and click Save to download the formatted PDF file."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "QuickForma document generators provide standard business document templates and do not replace legal advice from a licensed attorney.",
+      "Users are responsible for ensuring terms meet their specific commercial, regulatory, and jurisdictional requirements before execution."
+    ],
+    "relatedEntityIds": [
+      "freelance-hourly-rate-calculator",
+      "break-even-calculator",
+      "json-formatter-validator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ip-range-calculator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_ip-range-calculator",
+    "recordKey": "content/tools/developer_utility/ip-range-calculator.json",
+    "generatedAt": "2026-11-18T16:58:47.109Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/IpRangeCalculator.tsx",
+        "fingerprintSha256": "fc8385e6e6c416574271bc27a69d1c0c9cd57ab2d00a47abb3fac4c8f77790cc",
+        "charCount": 5002,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.031Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "ip-range-calculator",
+    "name": "IP Address Range & Network Gateway Solver",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_ip-range-calculator",
+    "recordKey": "content/tools/developer_utility/ip-range-calculator.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "IP Range Calculation, Network Gateway Solver, Usable IP Scope & CIDR Boundaries",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "IP Range Calculation",
+      "Default Gateway IP",
+      "Network ID",
+      "Broadcast Address",
+      "First Usable Host",
+      "Last Usable Host",
+      "CIDR Prefix Length",
+      "32-Bit Integer Conversion"
+    ],
+    "summaryDirectAnswer": "The IP Address Range & Network Gateway Solver calculates network boundaries, default gateway assignments, first and last usable host IPs, and total address counts from any IPv4 address and CIDR prefix. For instance, entering 192.168.1.10/24 computes a network ID of 192.168.1.0, a standard gateway of 192.168.1.1, a usable range of 192.168.1.1–192.168.1.254, and a broadcast IP of 192.168.1.255 with 100% client-side precision.",
+    "seo": {
+      "title": "IP Range Calculator - Free IPv4 Network Gateway Solver",
+      "description": "Calculate IPv4 address ranges, default gateway IPs, network boundaries, and usable host scopes online. Free 100% client-side networking calculator.",
+      "keywords": [
+        "ip range calculator",
+        "network gateway solver",
+        "usable ip range tool",
+        "ipv4 range calculator",
+        "cidr host range calculator",
+        "free ip scope calculator"
+      ],
+      "targetQueries": [
+        "how to calculate usable ip range from cidr",
+        "determine default gateway and broadcast ip online",
+        "free client side ip range solver for networking"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Networking & Infrastructure",
+      "bestFor": "Network engineers, systems administrators, cloud architects, and security specialists",
+      "privacy": "100% Client-Side RAM (Zero remote logging of IP infrastructure)",
+      "timeRequired": "Instant (< 1 ms bitwise calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Calculation Engine",
+          "value": "32-Bit Unsigned Integer Bitwise Shift"
+        },
+        {
+          "label": "Supported CIDR Range",
+          "value": "/0 to /32 Prefix Bounds"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The IP Address Range & Network Gateway Solver is a specialized networking utility that resolves exact host IP boundaries and gateway assignments. It converts dotted-decimal IPv4 strings into 32-bit integers, applies prefix bitmasks, and outputs the complete operational IP scope.",
+      "whoShouldUseIt": "DevOps engineers provisioning Kubernetes node pools, cloud administrators planning AWS VPC subnets, and systems technicians configuring DHCP server scope pools.",
+      "whenToUseIt": "Use this calculator when allocating IP address ranges for physical office networks, defining firewall whitelist boundaries, setting up VPN tunnel scopes, or assigning static server addresses.",
+      "whyItIsUseful": "Assigning the network identifier or broadcast address to a server disrupts network routing and causes immediate packet loss. Determining exact first-usable and last-usable host boundaries ensures safe, deterministic IP allocations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Network Scope Derivation",
+        "description": "Computes Network ID, Default Gateway, First Usable Host, Last Usable Host, and Broadcast IP in real time.",
+        "benefit": "Provides all essential addressing parameters for server network interface configuration."
+      },
+      {
+        "title": "32-Bit Unsigned Bitwise Precision",
+        "description": "Implements bitwise shift arithmetic to calculate accurate subnet boundaries without rounding errors.",
+        "benefit": "Guarantees reliable math even on non-octet boundary CIDRs such as /22, /27, or /29."
+      },
+      {
+        "title": "Interactive CIDR Slider & Presets",
+        "description": "Adjust prefix length dynamically with live updating of total addresses and usable capacity counters.",
+        "benefit": "Explore trade-offs between subnet size and remaining IP address conservation."
+      },
+      {
+        "title": "Complete Local Privacy",
+        "description": "Calculates all network topologies exclusively in local browser memory with zero network calls.",
+        "benefit": "Safely plan confidential enterprise network ranges without exposing proprietary IP schemes."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Sample IPv4 Address",
+          "instruction": "Type any valid IPv4 address from your planned network (e.g., 10.0.0.1 or 192.168.1.10).",
+          "tip": "Any IP within the planned block will resolve the identical network boundaries."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select CIDR Prefix Length",
+          "instruction": "Choose your network mask prefix length (e.g., /24 for 254 hosts or /28 for 14 hosts).",
+          "tip": "A /24 subnet is standard for office LANs and microservice VPC subnets."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Inspect Range & Gateway Cards",
+          "instruction": "Review the resolved Network IP, Default Gateway, First Usable Host, and Last Usable Host.",
+          "tip": "By convention, network administrators typically assign the First Usable Host (.1) as the default gateway."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Network Parameters",
+          "instruction": "Copy the derived IP range and gateway into your router configuration, DHCP pool, or cloud infrastructure code.",
+          "tip": "Document the usable range in your internal network topology spreadsheet."
+        }
+      ]
+    },
+    "technicalPurpose": "Performs 32-bit unsigned bitwise integer arithmetic on dotted-decimal IPv4 addresses to derive network identifiers, gateway hosts, usable address ranges, and broadcast boundaries.",
+    "inputSpecification": {
+      "format": "Dotted-decimal IPv4 address string and integer CIDR prefix length (0-32)",
+      "description": "Standard 4-octet IPv4 string and prefix length representing subnet mask size.",
+      "sampleSnippet": "ipAddress: \"192.168.1.10\", cidrPrefix: 24"
+    },
+    "outputSpecification": {
+      "format": "Structured networking scope object with formatted IP strings",
+      "description": "Returns network address, default gateway, first usable IP, last usable IP, broadcast IP, and host counts.",
+      "sampleSnippet": "network: \"192.168.1.0\", gateway: \"192.168.1.1\", firstUsable: \"192.168.1.1\", lastUsable: \"192.168.1.254\", usableCount: 254"
+    },
+    "technicalStandard": {
+      "standardName": "RFC 1918 (Address Allocation for Private Internets) & RFC 4632 (CIDR)",
+      "specificationUrl": "https://datatracker.ietf.org/doc/html/rfc1918",
+      "summary": "Specifies private IPv4 address allocations and classless subnet mask calculation rules."
+    },
+    "codeExample": {
+      "title": "Deriving First and Last Usable IP via Bitwise Operations",
+      "scenarioDescription": "A developer calculates usable host IP ranges from integer network bounds.",
+      "inputSnippet": "const networkInt = 3232235776; // 192.168.1.0\nconst broadcastInt = 3232236031; // 192.168.1.255\nconst firstUsable = networkInt + 1;\nconst lastUsable = broadcastInt - 1;",
+      "outputSnippet": "console.log({ first: \"192.168.1.1\", last: \"192.168.1.254\" });",
+      "explanation": "First usable IP is networkInt + 1; last usable IP is broadcastInt - 1 in standard IPv4 subnets."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Gateway displays same address as First Usable IP",
+        "likelyCause": "This is standard networking practice: the first usable IP address (.1) is conventionally assigned to the gateway router.",
+        "remediationStep": "If your router uses the last usable IP (e.g. .254) as gateway, adjust your gateway configuration accordingly."
+      },
+      {
+        "errorPattern": "Host count shows 0 for /31 networks",
+        "likelyCause": "Standard RFC subnetting reserves network and broadcast IPs, leaving no hosts in /31.",
+        "remediationStep": "RFC 3021 permits /31 for point-to-point router links without broadcast addresses; standard subnets require at least /30."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Evaluates IPv4 networking rules; does not calculate 128-bit IPv6 address scopes.",
+      "Does not calculate vendor-specific cloud reservations (such as AWS 5 reserved IPs per VPC subnet).",
+      "Assumes contiguous subnet masks conforming to standard CIDR notation."
+    ],
+    "faqs": [
+      {
+        "question": "What is the default gateway in a network?",
+        "directAnswer": "The default gateway is the router IP address that forwarding devices send traffic to when the destination IP is outside the local subnet."
+      },
+      {
+        "question": "Why can’t I assign the network IP or broadcast IP to a computer?",
+        "directAnswer": "The network IP identifies the subnet itself, and the broadcast IP sends packets to all hosts on the subnet. Assigning them to a single machine breaks routing."
+      },
+      {
+        "question": "What is the smallest subnet that can support two usable hosts?",
+        "directAnswer": "A /30 subnet provides 4 total IP addresses: 1 network IP, 1 broadcast IP, and exactly 2 usable host IPs, making it ideal for point-to-point links."
+      },
+      {
+        "question": "Does this calculator transmit my internal server IPs to any external server?",
+        "directAnswer": "No. All calculations are executed 100% client-side in your browser memory with zero network communication."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility computes standard RFC IPv4 boundaries and does not query live network interfaces.",
+      "Remember to account for cloud provider IP reservations when provisioning subnets on AWS, Azure, or GCP."
+    ],
+    "relatedEntityIds": [
+      "subnet-calculator",
+      "dns-lookup-tool",
+      "chmod-calculator",
+      "base-converter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

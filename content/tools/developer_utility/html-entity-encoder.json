@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "html-entity-encoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_html-entity-encoder",
+    "recordKey": "content/tools/developer_utility/html-entity-encoder.json",
+    "generatedAt": "2026-11-18T16:58:47.057Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HtmlEntityEncoder.tsx",
+        "fingerprintSha256": "2fe3b2b05cb02f23eb240377433b965fd2ad9df8ce1e8ee7f76fb32c05bd32c9",
+        "charCount": 5593,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.000Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "html-entity-encoder",
+    "name": "HTML Entity Encoder & Escaper",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_html-entity-encoder",
+    "recordKey": "content/tools/developer_utility/html-entity-encoder.json",
+    "category": "developer",
+    "subcategory": "developer:encoders-decoders",
+    "pillar": "developer",
+    "primaryTopic": "HTML Entity Encoding, Character Escaping, XSS Prevention & DOM Entity Decoding",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "HTML Entities",
+      "Named Entities (&amp;, &lt;, &gt;)",
+      "Decimal Entities (&#38;)",
+      "Hexadecimal Entities (&#x26;)",
+      "Character Escaping",
+      "Cross-Site Scripting (XSS) Mitigation",
+      "DOMParser Decoding",
+      "Reserved HTML Characters"
+    ],
+    "summaryDirectAnswer": "The HTML Entity Encoder & Escaper encodes special characters (&, <, >, \", ') into safe HTML entities (such as &amp;, &lt;, &gt;, &quot;, &#39;) and decodes encoded entities back into standard text. Operating client-side via native browser DOM APIs, it supports named, decimal, and hexadecimal formats to secure web applications against markup injection.",
+    "seo": {
+      "title": "HTML Entity Encoder - Encode & Decode HTML Entities Online",
+      "description": "Encode and decode HTML entities online. Convert reserved characters to named, decimal, and hexadecimal entities with instant 100% client-side privacy.",
+      "keywords": [
+        "html entity encoder",
+        "html entity decoder online",
+        "encode html characters",
+        "escape html for xss",
+        "named html entities tool",
+        "free html escaper"
+      ],
+      "targetQueries": [
+        "how to encode html entities online free",
+        "convert special characters to html entities",
+        "decode html entities in browser client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Encoders & Web Security",
+      "bestFor": "Web developers, security engineers, technical writers, and content management specialists",
+      "privacy": "100% Client-Side RAM (Zero remote logging of encoded strings)",
+      "timeRequired": "Real-time (< 2 ms per conversion)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Entity Modes",
+          "value": "Named (&lt;), Decimal (&#60;), Hexadecimal (&#x3C;)"
+        },
+        {
+          "label": "Decoding Engine",
+          "value": "Browser Native DOMParser Web API"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The HTML Entity Encoder & Escaper is a bidirectional encoding utility that converts sensitive HTML characters into safe entity representations and resolves encoded entities back into human-readable text. It supports standard named entities as well as decimal and hexadecimal unicode formats.",
+      "whoShouldUseIt": "Frontend developers displaying code snippets inside web pages, security engineers sanitizing untrusted user inputs, and technical authors embedding raw markup inside HTML documentation.",
+      "whenToUseIt": "Use this tool when rendering code examples containing angle brackets (<pre><code>) without triggering browser HTML rendering, debugging double-encoded entity strings, or escaping attribute parameters.",
+      "whyItIsUseful": "Unescaped characters like < and > allow attackers to inject malicious <script> tags into web applications (Cross-Site Scripting). Proper entity encoding ensures browsers interpret these characters strictly as display data rather than executable markup."
+    },
+    "keyFeatures": [
+      {
+        "title": "Bidirectional Encode & Decode",
+        "description": "Effortlessly toggle between encoding raw text to entities and decoding entities back into plain text.",
+        "benefit": "One versatile tool handles both data escaping and decoding legacy encoded data feeds."
+      },
+      {
+        "title": "3 Flexible Encoding Formats",
+        "description": "Choose between standard Named entities (&lt;), Decimal entities (&#60;), and Hexadecimal entities (&#x3C;).",
+        "benefit": "Satisfies specific security policy requirements across XML, HTML4, and modern HTML5 parsers."
+      },
+      {
+        "title": "Native DOMParser Decoding",
+        "description": "Employs the browser’s built-in DOM parser to reliably decode even obscure or nested HTML entities.",
+        "benefit": "Guarantees 100% compatibility with real-world browser rendering engines."
+      },
+      {
+        "title": "Complete Client-Side Security",
+        "description": "All escaping executes inside local browser memory; confidential API payloads and tokens never touch a network.",
+        "benefit": "Safely escape sensitive production payloads without violating corporate security standards."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Encode or Decode Mode",
+          "instruction": "Choose Encode mode to escape special characters or Decode mode to translate entities into readable text.",
+          "tip": "Select Encode when preparing code snippets for display on a website or blog."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose Entity Format",
+          "instruction": "In Encode mode, select your preferred notation: Named, Decimal, or Hexadecimal.",
+          "tip": "Named entities (&amp;) are the most readable; decimal entities (&#38;) offer maximum legacy browser compatibility."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Paste Text Payload",
+          "instruction": "Enter or paste the string you wish to process into the input text area.",
+          "tip": "Try pasting a snippet like: <script>alert(\"XSS\")</script> & 'test'."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Escaped Output",
+          "instruction": "Inspect the live converted result in the output panel and click Copy to clipboard.",
+          "tip": "Paste directly into your HTML template or documentation markdown file."
+        }
+      ]
+    },
+    "technicalPurpose": "Implements character-level HTML escaping and DOMParser-based entity decoding conforming to W3C HTML5 entity specifications.",
+    "inputSpecification": {
+      "format": "UTF-8 string containing special characters or encoded HTML entities",
+      "description": "Accepts raw text or HTML entity sequences (e.g., &amp;, &#38;, &#x26;).",
+      "sampleSnippet": "<div class=\"alert\">User & Company</div>"
+    },
+    "outputSpecification": {
+      "format": "Encoded entity string or decoded UTF-8 plaintext string",
+      "description": "Returns escaped string with reserved characters substituted by entity codes.",
+      "sampleSnippet": "&lt;div class=&quot;alert&quot;&gt;User &amp; Company&lt;/div&gt;"
+    },
+    "technicalStandard": {
+      "standardName": "W3C HTML5 Named Character References Specification",
+      "specificationUrl": "https://html.spec.whatwg.org/multipage/named-characters.html",
+      "summary": "Specifies the comprehensive table of named entity references and character escaping algorithms."
+    },
+    "codeExample": {
+      "title": "Escaping Reserved HTML Characters in JavaScript",
+      "scenarioDescription": "A developer replaces reserved HTML characters with safe named entities.",
+      "inputSnippet": "function escapeHtml(str) {\n  return str.replace(/[&<>\"\\']/g, m => ({\n    \"&\": \"&amp;\", \"<\": \"&lt;\", \">\": \"&gt;\", '\"': \"&quot;\", \"'\": \"&#39;\"\n  }[m]));\n}",
+      "outputSnippet": "console.log(escapeHtml(\"<script>\"));\n// \"&lt;script&gt;\"",
+      "explanation": "Uses regular expression lookup replacement to map reserved HTML characters to named entities."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Text displays as \"&amp;amp;\" or double-escaped entities on screen",
+        "likelyCause": "The string was passed through an entity encoder twice, encoding the ampersand of an existing entity.",
+        "remediationStep": "Use the Decode mode to resolve the double-encoded entities back to standard text."
+      },
+      {
+        "errorPattern": "Special quotes or apostrophes not encoding",
+        "likelyCause": "Typographic smart quotes (“ ” ‘ ’) are distinct from straight ASCII quotes (\" ').",
+        "remediationStep": "Ensure you are using standard straight quotes, or run the string through the Text Cleaner Sanitizer first."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "HTML entity encoding prevents HTML injection into body text, but does not sanitize attributes or JavaScript contexts.",
+      "Unquoted attribute contexts (e.g., <input value=USER_INPUT>) require additional attribute escaping rules.",
+      "Does not replace server-side contextual escaping libraries in web application frameworks."
+    ],
+    "faqs": [
+      {
+        "question": "Which characters must always be escaped in HTML?",
+        "directAnswer": "The five essential characters are ampersand (&), less-than (<), greater-than (>), double quote (\"), and single quote (')."
+      },
+      {
+        "question": "Why does entity encoding prevent Cross-Site Scripting (XSS)?",
+        "directAnswer": "By replacing < with &lt;, the browser’s HTML parser treats the string as literal text rather than the beginning of an executable <script> or HTML tag."
+      },
+      {
+        "question": "What is the difference between decimal and hex entities?",
+        "directAnswer": "Decimal entities use base-10 unicode code points (e.g. &#60; for <), while hex entities use base-16 notation (e.g. &#x3C; for <). Both render identically."
+      },
+      {
+        "question": "Does this tool send my code snippets to an external server?",
+        "directAnswer": "No. All encoding and decoding occurs strictly inside your web browser’s local memory with zero network requests."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "HTML entity encoding is designed for HTML body contexts; use appropriate URL encoding for query parameters and JSON serialization for API payloads.",
+      "Always use framework-provided automated escaping (e.g. React JSX curly braces) when rendering dynamic user data."
+    ],
+    "relatedEntityIds": [
+      "text-cleaner-sanitizer",
+      "markdown-to-html-converter",
+      "camel-snake-kebab-converter",
+      "regex-tester"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

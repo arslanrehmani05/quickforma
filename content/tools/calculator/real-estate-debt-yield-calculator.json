@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "real-estate-debt-yield-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_real-estate-debt-yield-calculator",
+    "recordKey": "content/tools/calculator/real-estate-debt-yield-calculator.json",
+    "generatedAt": "2026-11-19T17:26:07.549Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RealEstateDebtYieldCalculator.tsx",
+        "fingerprintSha256": "97260de8a89ae984ea3f9076a85f85648563e50100028cdd65a9048e1a1b679d",
+        "charCount": 4602,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:26:07.549Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "real-estate-debt-yield-calculator",
+    "name": "Commercial Real Estate Debt Yield Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_real-estate-debt-yield-calculator",
+    "recordKey": "content/tools/calculator/real-estate-debt-yield-calculator.json",
+    "category": "business-finance",
+    "subcategory": "business-finance:commercial-real-estate",
+    "pillar": "finance",
+    "primaryTopic": "Commercial Real Estate Debt Yield, Lender Risk Underwriting & Max Supportable Loan Sizing",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Debt Yield",
+      "Net Operating Income (NOI)",
+      "Loan-to-Cost",
+      "Commercial Underwriting",
+      "Max Supportable Loan",
+      "Lender Risk Metric",
+      "CMBS Underwriting Benchmark",
+      "Rate-Independent Risk"
+    ],
+    "summaryDirectAnswer": "The Real Estate Debt Yield Calculator calculates commercial mortgage sizing risk: Debt Yield% = (Net Operating Income / Loan Amount) * 100; Max Supportable Loan = NOI / (Lender Minimum Debt Yield% / 100); Loan Difference = Max Supportable Loan - Requested Loan. Commercial and CMBS lenders typically mandate a minimum 9.0% to 10.0% debt yield benchmark.",
+    "seo": {
+      "title": "Real Estate Debt Yield Calculator | Commercial Loan Sizing",
+      "description": "Calculate commercial real estate debt yield, maximum supportable loan principal, CMBS underwriting compliance, and lender risk benchmarks.",
+      "keywords": [
+        "debt yield calculator",
+        "commercial real estate debt yield",
+        "CMBS debt yield underwriting",
+        "NOI to loan amount ratio",
+        "max supportable commercial loan",
+        "lender risk metric debt yield",
+        "commercial mortgage sizing"
+      ],
+      "targetQueries": [
+        "how to calculate debt yield commercial real estate formula",
+        "cmbs debt yield underwriting calculator",
+        "noi to loan amount maximum supportable commercial loan"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Commercial Real Estate & CMBS Underwriting",
+      "bestFor": "Commercial mortgage bankers, CMBS originators, institutional real estate investors, and developers",
+      "privacy": "100% Client-Side RAM (Zero property financials or loan figures transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Risk Methodology",
+          "value": "Rate-independent cash-on-cash lender underwriting metric"
+        },
+        {
+          "label": "Loan Sizing Engine",
+          "value": "Solves max permissible loan based on institutional hurdle rates"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates commercial property debt yield by dividing Net Operating Income (NOI) by total loan principal, determining institutional CMBS loan compliance and maximum allowable loan sizing independent of interest rates.",
+      "whoShouldUseIt": "CMBS underwriters, commercial mortgage brokers, private equity real estate acquisition teams, and borrowers structuring commercial refinancing.",
+      "whenToUseIt": "When sizing institutional commercial loans, responding to lender sizing constraints, or evaluating commercial refinancing risk in volatile interest rate climates.",
+      "whyItIsUseful": "Unlike DSCR, which can be artificially boosted by ultra-low interest rates or 30-year amortizations, debt yield measures pure cash-on-cash return to the lender if they were to foreclose tomorrow."
+    },
+    "keyFeatures": [
+      {
+        "title": "Rate-Independent Risk Underwriting",
+        "description": "Calculates the pure cash return a lender receives regardless of interest rates or amortization.",
+        "iconName": "Shield"
+      },
+      {
+        "title": "Max Supportable Loan Solver",
+        "description": "Computes the exact dollar cap a lender will advance against property net operating income.",
+        "iconName": "DollarSign"
+      },
+      {
+        "title": "CMBS & Conduit Compliance Check",
+        "description": "Directly aligns with institutional CMBS conduit and life company underwriting hurdles.",
+        "iconName": "CheckCircle"
+      },
+      {
+        "title": "Borrowing Capacity Buffer Calculation",
+        "description": "Quantifies surplus borrowing potential or required principal paydown to meet covenants.",
+        "iconName": "BarChart2"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Net Operating Income (NOI)",
+          "instruction": "Input the property stabilized annual Net Operating Income.",
+          "tip": "CMBS underwriters typically evaluate trailing 12-month (T-12) actual financials minus capital reserves."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Proposed Loan Amount",
+          "instruction": "Enter the desired commercial mortgage borrowing principal amount.",
+          "tip": "Ensure this amount aligns with other lending constraints, such as standard 65%–75% Loan-to-Value (LTV) limits."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Lender Minimum Debt Yield",
+          "instruction": "Specify the lender required hurdle yield (typically 9.0% to 10.0%).",
+          "tip": "Class A multifamily in top markets may qualify at 8.0%–8.5%, while secondary retail may require 10.5%+."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Compliance & Sizing Buffer",
+          "instruction": "Analyze the calculated debt yield percentage and max supportable loan figure.",
+          "tip": "If debt yield is insufficient, reduce the requested loan amount or implement operational improvements to increase NOI."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The Real Estate Debt Yield Calculator is an essential underwriting tool used by institutional lenders and borrowers to evaluate commercial mortgage sizing risk. Because debt yield is unaffected by market interest rates or extended amortizations, it serves as the ultimate objective risk measure in CMBS lending.",
+    "calculationMethodology": "Debt Yield is calculated as Debt Yield (%) = (Net Operating Income / Loan Amount) * 100. The tool evaluates whether this meets or exceeds the lender minimum hurdle rate. The Maximum Supportable Loan is calculated as NOI / (Minimum Debt Yield / 100). The difference between max supportable and requested loan shows surplus borrowing capacity or equity shortfall.",
+    "formula": {
+      "equationText": "Debt Yield (%) = (Net Operating Income / Loan Amount) * 100; Max Loan = NOI / (Hurdle Rate / 100)",
+      "latexExpression": "\\text{Debt Yield} = \\frac{\\text{NOI}}{\\text{Loan Amount}} \\times 100\\%, \\quad \\text{Max Loan} = \\frac{\\text{NOI}}{r_{\\text{hurdle}}}",
+      "variables": [
+        {
+          "symbol": "NOI",
+          "name": "Net Operating Income",
+          "description": "Annual property revenue minus standard operating expenses",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Loan Amount",
+          "name": "Requested Commercial Mortgage",
+          "description": "Total debt financing requested by borrower",
+          "unit": "USD"
+        },
+        {
+          "symbol": "r_hurdle",
+          "name": "Lender Hurdle Rate",
+          "description": "Mandated rate-independent cash return required on loan principal",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "CMBS Multifamily Financing Debt Yield Underwriting",
+      "scenarioDescription": "A borrower requests a $2,500,000 commercial mortgage on an apartment complex producing $240,000 in NOI. The lender requires a minimum 9.5% debt yield.",
+      "inputs": [
+        {
+          "name": "netOperatingIncome",
+          "label": "Net Operating Income (NOI)",
+          "sampleValue": "$240,000",
+          "unit": "USD"
+        },
+        {
+          "name": "loanAmount",
+          "label": "Proposed Loan Amount",
+          "sampleValue": "$2,500,000",
+          "unit": "USD"
+        },
+        {
+          "name": "lenderMinimumDebtYieldPercent",
+          "label": "Lender Minimum Debt Yield",
+          "sampleValue": "9.50%",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Actual Property Debt Yield",
+          "calculation": "($240,000 NOI / $2,500,000 Loan Amount) * 100",
+          "result": "9.60% Debt Yield"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compare Against Lender Benchmark",
+          "calculation": "9.60% actual >= 9.50% lender requirement",
+          "result": "Approved (Passes covenant with +0.10% buffer)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Maximum Supportable Loan Principal",
+          "calculation": "$240,000 NOI / 0.095 minimum debt yield",
+          "result": "$2,526,315.79 Max Supportable Loan"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Borrowing Capacity Buffer",
+          "calculation": "$2,526,315.79 - $2,500,000 requested principal",
+          "result": "+$26,315.79 Surplus Capacity"
+        }
+      ],
+      "finalResult": {
+        "label": "Debt Yield Underwriting Assessment",
+        "value": "9.60% Debt Yield (Approved; supportable up to $2,526,315.79)"
+      },
+      "interpretation": "The property qualifies for the requested $2,500,000 financing because its 9.60% debt yield exceeds the 9.50% underwriting minimum. The lender could theoretically lend up to $2,526,315 without violating risk thresholds."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Institutional lenders typically target debt yields between 8.5% and 11.0%. Gateway market Class A multifamily properties frequently achieve 8.0% to 9.0%, while suburban office, self-storage, and retail assets generally demand 10.0% to 11.5% debt yields.",
+      "goodVsBadBenchmarks": "A debt yield above 10.0% is widely acceptable to all commercial lending institutions. A debt yield below 8.0% creates significant sizing hurdles for institutional debt, restricting the borrower to high-leverage bridge lenders or requiring substantial equity injections.",
+      "actionableGuidance": "If your requested loan yields below the lender hurdle, you must either accept a smaller loan (increasing sponsor equity) or increase property NOI by filling vacancies, reducing management fees, or executing capital improvements that drive rent growth."
+    },
+    "assumptionsAndLimitations": [
+      "Debt yield is entirely independent of interest rates, amortization schedules, and loan maturity terms.",
+      "Net Operating Income reflects stabilized, recurring property earnings before non-cash depreciation and debt service.",
+      "Represents the lender cash-on-cash return if they were to foreclose and take over the property directly."
+    ],
+    "faqs": [
+      {
+        "question": "What is Debt Yield in commercial real estate financing?",
+        "directAnswer": "Debt yield is the ratio of a commercial property Net Operating Income (NOI) to its total loan amount, expressed as a percentage. It measures the cash-on-cash return a lender receives if they foreclosed on the asset."
+      },
+      {
+        "question": "Why do commercial lenders prefer Debt Yield over DSCR and LTV?",
+        "directAnswer": "Unlike DSCR, debt yield is completely unaffected by low interest rates or 30-year amortizations that artificially inflate coverage. Unlike LTV, it relies on actual property cash flows rather than subjective appraiser valuations."
+      },
+      {
+        "question": "How do you increase a property Debt Yield?",
+        "directAnswer": "There are only two ways to increase debt yield: 1) Increase Net Operating Income by raising rents or lowering operating costs, or 2) Reduce the loan amount by contributing more equity."
+      },
+      {
+        "question": "Is a higher or lower Debt Yield better for the borrower?",
+        "directAnswer": "A higher debt yield is safer for the lender and ensures easier loan approval. However, from the borrower perspective, a very high debt yield means the lender is under-leveraging the property, requiring more cash equity."
+      },
+      {
+        "question": "What is the typical minimum debt yield required for CMBS loans?",
+        "directAnswer": "Conduit CMBS lenders typically mandate a minimum debt yield of 9.0% to 10.0%, depending on property asset class, geographic market tier, tenant lease rollover risk, and sponsor track record."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Debt yield is only one of multiple underwriting hurdles; lenders will also cross-check Loan-to-Value (LTV) and Debt Service Coverage Ratio (DSCR).",
+      "Underwriters frequently underwrite NOI lower than sponsor pro formas by applying standardized management fee floors (e.g., 3-4%) and replacement reserves.",
+      "This calculation is an analytical estimate and does not constitute a formal commercial loan approval."
+    ],
+    "relatedEntityIds": [
+      "debt-service-coverage-ratio-real-estate",
+      "sba-7a-loan-calculator",
+      "mortgage-refinance-break-even-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

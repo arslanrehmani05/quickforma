@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "unit-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_unit-converter",
+    "recordKey": "content/tools/calculator/unit-converter.json",
+    "generatedAt": "2026-11-18T06:15:03.728Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/UnitConverter.tsx",
+        "fingerprintSha256": "86f8558ba2b177efd2b5f503c1eee03c5cc92d11ecf04fa14a0bf55c48bdcf56",
+        "charCount": 4627,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "unit-converter",
+    "name": "Multi-Unit Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_unit-converter",
+    "recordKey": "content/tools/calculator/unit-converter.json",
+    "category": "converters",
+    "subcategory": "converters:measurement",
+    "pillar": "converters",
+    "primaryTopic": "Metric and Imperial Unit Conversion, Length, Weight & Temperature",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Unit of Measurement",
+      "International System of Units (SI Metric)",
+      "US Customary / Imperial Units",
+      "Conversion Factor",
+      "Kilometer to Mile",
+      "Kilogram to Pound",
+      "Celsius to Fahrenheit",
+      "NIST Measurement Standards"
+    ],
+    "summaryDirectAnswer": "The Multi-Unit Converter converts numerical quantities between metric (SI) and US customary measurement systems across length (km, miles, m, ft), weight/mass (kg, lbs), and temperature (°C, °F). For example, 100 kilometers equals approximately 62.14 miles, and 100 kilograms equals approximately 220.46 pounds.",
+    "seo": {
+      "title": "Unit Converter - Convert Length, Weight & Temperature Units",
+      "description": "Free client-side unit converter. Instant conversion between metric and imperial units for length (km, miles, m, ft), mass (kg, lbs), and temperature (C, F).",
+      "keywords": [
+        "unit converter",
+        "metric to imperial converter",
+        "km to miles converter",
+        "kg to lbs calculator",
+        "celsius to fahrenheit conversion",
+        "length and weight conversion calculator"
+      ],
+      "targetQueries": [
+        "convert 100 km to miles",
+        "how to convert kg to pounds formula",
+        "celsius to fahrenheit conversion calculator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Scientific & Operational Measurement Conversion",
+      "bestFor": "Engineers, logistics coordinators, international travelers, students, and e-commerce merchants",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Conversion Domains",
+          "value": "Length, Mass/Weight, Temperature"
+        },
+        {
+          "label": "Measurement Systems",
+          "value": "SI Metric & US Customary"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Performs bi-directional mathematical conversions between metric and US customary units across linear distance, mass/weight, and thermodynamic temperature scales.",
+      "whoShouldUseIt": "Logistics operators managing cross-border shipping, engineers translating technical drawings, and students solving scientific problems.",
+      "whenToUseIt": "Use when reconciling international cargo weights, converting vehicle speeds and distances, or translating temperature cooking/manufacturing specifications.",
+      "whyItIsUseful": "The United States, Liberia, and Myanmar utilize customary measurement systems while the rest of the globe operates on SI Metric. Accurate conversion factors prevent expensive manufacturing errors and shipping discrepancies."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Category Measurement Engine",
+        "description": "Supports core measurement domains: Length (km, miles, meters, feet), Weight (kg, lbs), and Temperature (°C, °F)."
+      },
+      {
+        "title": "Standard NIST Conversion Ratios",
+        "description": "Implements universally standardized conversion constants: 1 km = 0.621371 mi, 1 m = 3.28084 ft, 1 kg = 2.20462 lbs."
+      },
+      {
+        "title": "100% Client-Side RAM Processing",
+        "description": "All calculations execute locally in your browser memory without server requests or latency."
+      },
+      {
+        "title": "Zero Division Safeguards",
+        "description": "Handles zero and negative temperature inputs cleanly without throwing arithmetic exceptions."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Measurement Category",
+          "instruction": "Choose between Length, Weight, or Temperature using the category selector buttons."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Value to Convert",
+          "instruction": "Enter the numerical quantity you wish to translate (e.g., 100)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select From and To Units",
+          "instruction": "Choose your source unit and target unit (e.g., km to miles, or kg to lbs)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "View Converted Result",
+          "instruction": "Read the converted numerical result immediately with standardized decimal precision."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides instantaneous measurement translation across metric and imperial standards. Essential for cross-border freight compliance, engineering, and international commerce.",
+    "calculationMethodology": "The widget implements standard conversion factors: for km to miles, value × 0.621371; for miles to km, value × 1.60934; for meters to feet, value × 3.28084; for feet to meters, value × 0.3048; for kg to lbs, value × 2.20462; for lbs to kg, value × 0.453592; for Celsius to Fahrenheit, (value × 9/5) + 32; for Fahrenheit to Celsius, (value - 32) × 5/9. Implementation uses floating-point multiplication.",
+    "formula": {
+      "equationText": "Length: Miles = Km * 0.621371; Weight: Lbs = Kg * 2.20462; Temp: °F = (°C * 9/5) + 32",
+      "latexExpression": "d_{\\text{mi}} = d_{\\text{km}} \\times 0.621371, \\quad m_{\\text{lb}} = m_{\\text{kg}} \\times 2.20462, \\quad T_{\\text{F}} = \\left(T_{\\text{C}} \\times \\frac{9}{5}\\right) + 32",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": "Distance",
+          "description": "Linear length or distance measure",
+          "unit": "km / mi / m / ft"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "description": "Mass or weight measurement",
+          "unit": "kg / lb"
+        },
+        {
+          "symbol": "T",
+          "name": "Temperature",
+          "description": "Thermodynamic temperature scale",
+          "unit": "°C / °F"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Converting 100 Kilometers to Miles",
+      "scenarioDescription": "A freight logistics coordinator needs to convert a 100.0 km European highway route into US statutory miles.",
+      "inputs": [
+        {
+          "label": "Value to Convert",
+          "value": "100.0"
+        },
+        {
+          "label": "Category",
+          "value": "Length"
+        },
+        {
+          "label": "From Unit",
+          "value": "Kilometers (km)"
+        },
+        {
+          "label": "To Unit",
+          "value": "Miles (mi)"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Identify standard international length conversion factor (1 km = 0.62137119 miles)",
+          "intermediateResult": "Conversion factor = 0.621371"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Multiply source kilometers by conversion factor",
+          "intermediateResult": "100.0 × 0.621371 = 62.1371 miles"
+        }
+      ],
+      "finalResult": {
+        "label": "Converted Distance",
+        "value": "62.14 Miles"
+      },
+      "interpretation": "100.0 kilometers equals approximately 62.14 US statutory miles. In reverse, 100 miles equals 160.93 kilometers."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Exact NIST Standards",
+          "range": "1 inch = 25.4 mm (Exact Definition)",
+          "description": "By international agreement in 1959, the international yard and pound are defined exactly in metric terms."
+        },
+        {
+          "label": "Weight Ratio",
+          "range": "1 kg ≈ 2.20462 lbs",
+          "description": "1 metric kilogram is roughly 2.2 times heavier than 1 US avoirdupois pound."
+        },
+        {
+          "label": "Temperature Coincidence",
+          "range": "-40°C = -40°F",
+          "description": "Celsius and Fahrenheit scales converge at exactly -40 degrees."
+        }
+      ],
+      "actionableGuidance": "For high-precision aerospace, pharmaceutical, or CAD manufacturing, use extended precision constants (e.g., 1 lb = 0.45359237 kg exactly). For everyday commercial shipping, standard 5-decimal conversion factors provide sufficient accuracy."
+    },
+    "assumptionsAndLimitations": [
+      "Implements standard commercial floating-point constants (e.g. 0.621371 for km to miles).",
+      "The current widget implementation covers length, mass, and temperature; it does not currently cover fluid volumes (gallons/liters), surface area, or data storage units.",
+      "Avoirdupois weight: Uses standard commercial avoirdupois pounds, not troy ounces or apothecary weight."
+    ],
+    "faqs": [
+      {
+        "question": "Why is 1 pound defined as exactly 0.45359237 kilograms?",
+        "directAnswer": "In 1959, the United States, United Kingdom, Canada, Australia, New Zealand, and South Africa signed the International Yard and Pound Treaty, standardizing the pound as exactly 0.45359237 kg to eliminate discrepancies between countries.",
+        "contextOrTip": "Before 1959, the British imperial pound and US customary pound differed by approximately two parts per million."
+      },
+      {
+        "question": "How do you convert Celsius to Fahrenheit in your head?",
+        "directAnswer": "Quick mental shortcut: multiply the Celsius temperature by 2, subtract 10%, and add 32. For example, 20°C × 2 = 40; 40 - 4 = 36; 36 + 32 = 68°F (exact formula gives 68°F).",
+        "contextOrTip": "To reverse (Fahrenheit to Celsius): subtract 32, add 10%, and divide by 2."
+      },
+      {
+        "question": "What is the difference between mass and weight in unit conversion?",
+        "directAnswer": "Mass (kilograms) measures the quantity of matter in an object, which remains constant anywhere in the universe. Weight (pounds or newtons) measures the gravitational force acting on that mass. In standard Earth gravity, kilograms and pounds are used interchangeably in commerce.",
+        "contextOrTip": "On the Moon, your mass in kilograms remains unchanged, but your weight in pounds is reduced by ~83%."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Standard Precision Disclaimer: Uses standard commercial conversion constants suitable for trade, shipping, and education. Precision scientific calibrations should reference official NIST SP 811 tables."
+    ],
+    "relatedEntityIds": [
+      "volumetric-weight-calculator",
+      "aspect-ratio-calculator",
+      "currency-converter",
+      "date-difference-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

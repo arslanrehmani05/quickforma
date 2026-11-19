@@ -1,0 +1,287 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "side-hustle-tax-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_side-hustle-tax-calculator",
+    "recordKey": "content/tools/calculator/side-hustle-tax-calculator.json",
+    "generatedAt": "2026-11-19T17:26:07.579Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SideHustleTaxCalculator.tsx",
+        "fingerprintSha256": "b79f9420ededb1511c5642a6e3e56e865e49663f8c6cf18272c8ef574eae8d72",
+        "charCount": 4730,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:26:07.579Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "side-hustle-tax-calculator",
+    "name": "Schedule C 1099 Side Hustle & Self-Employment Tax Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_side-hustle-tax-calculator",
+    "recordKey": "content/tools/calculator/side-hustle-tax-calculator.json",
+    "category": "business-finance",
+    "subcategory": "business-finance:payroll-tax",
+    "pillar": "finance",
+    "primaryTopic": "Schedule C 1099 Profitability, Self-Employment Tax & Estimated Quarterly Liabilities",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Side Hustle Taxes",
+      "Self-Employment Tax",
+      "Schedule C Net Profit",
+      "1099-NEC Income",
+      "FICA Self-Employment (15.3%)",
+      "Above-the-Line SE Tax Deduction",
+      "Quarterly Estimated Taxes",
+      "Deductible Business Expenses"
+    ],
+    "summaryDirectAnswer": "The Side Hustle Tax Calculator computes comprehensive 1099 tax liability: Net Schedule C Profit = Gross 1099 - Expenses; Taxable SE Earnings = Net Profit * 0.9235; Self-Employment Tax = Taxable Earnings * 15.3%; Federal Income Tax = (Net Profit - SE Tax / 2) * Marginal Rate%; State Tax = Adjusted Net * State Rate%; Total Tax = SE Tax + Federal + State.",
+    "seo": {
+      "title": "Side Hustle Tax Calculator | 1099 Self-Employment & Quarterly Tax",
+      "description": "Calculate 1099 side hustle taxes, 15.3% self-employment FICA obligations, Schedule C deductions, and net take-home earnings on secondary income.",
+      "keywords": [
+        "side hustle tax calculator",
+        "1099 self employment tax calculator",
+        "freelance tax calculator",
+        "schedule c profit tax",
+        "quarterly estimated tax side hustle",
+        "self employment tax deduction",
+        "take home 1099 income"
+      ],
+      "targetQueries": [
+        "how to calculate taxes on 1099 side hustle income formula",
+        "schedule c self employment tax calculator freelance",
+        "quarterly estimated taxes on 1099 secondary income"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Small Business Taxes & Freelancing",
+      "bestFor": "Freelancers, gig economy workers, consultants, and W-2 employees operating secondary businesses",
+      "privacy": "100% Client-Side RAM (Zero 1099 revenue or expense data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "SE Tax Engine",
+          "value": "Statutory 15.3% FICA applied to 92.35% of net profit"
+        },
+        {
+          "label": "Above-the-Line Adjustment",
+          "value": "Automatic 50% self-employment tax deduction credit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Models the complete tax burden on secondary 1099 freelance or small business earnings, calculating Schedule C net profit, 15.3% self-employment tax, federal/state income taxes, and net take-home cash.",
+      "whoShouldUseIt": "Salaried professionals running side businesses, independent 1099 contractors, e-commerce store owners, and tax professionals estimating client quarterly vouchers.",
+      "whenToUseIt": "When establishing prices for consulting contracts, forecasting quarterly estimated taxes (Form 1040-ES), or assessing the net profit value of side business investments.",
+      "whyItIsUseful": "Unlike W-2 employment where employers pay half of FICA taxes, independent contractors pay the full 15.3% self-employment tax, pushing effective tax rates on side income well above 35% to 45%."
+    },
+    "keyFeatures": [
+      {
+        "title": "Complete Schedule C Tax Modeling",
+        "description": "Calculates the direct interaction between business expense write-offs and tax liabilities.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Statutory 92.35% SE Tax Adjustment",
+        "description": "Implements the IRS formula applying 15.3% FICA to only 92.35% of net business profit.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "50% Above-the-Line Deduction",
+        "description": "Automatically deducts half of self-employment tax prior to calculating income tax.",
+        "iconName": "Scissors"
+      },
+      {
+        "title": "Quarterly Estimated Tax Guidance",
+        "description": "Pinpoints the exact percentage of client billings to reserve for quarterly tax filings.",
+        "iconName": "Calendar"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Gross 1099 Revenue",
+          "instruction": "Input your projected or actual annual billings from secondary contracting or clients.",
+          "tip": "Include all gross payments received before platform commission or processing fees were deducted."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Deductible Business Expenses",
+          "instruction": "Enter ordinary and necessary business expenses incurred to generate that revenue.",
+          "tip": "Include software subscriptions, equipment, travel, advertising, and home office expenses."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Marginal Tax Rates",
+          "instruction": "Specify your marginal federal income tax bracket from your primary W-2 employment.",
+          "tip": "Because side hustle profits stack on top of W-2 wages, they are taxed at your highest marginal rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Set Aside Quarterly Tax Reserves",
+          "instruction": "Review total tax liability and reserve the indicated percentage for quarterly payments.",
+          "tip": "As a rule of thumb, transfer 30% to 40% of every invoice into a high-yield business tax account."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The Side Hustle Tax Calculator assists freelancers and dual-income professionals in understanding self-employment tax obligations. It provides accurate estimates of federal, state, and FICA liabilities on Schedule C profits, helping solopreneurs avoid unexpected year-end tax bills and IRS penalties.",
+    "calculationMethodology": "Net Schedule C Profit = Gross 1099 Income - Deductible Business Expenses. Taxable SE Earnings = Net Profit * 0.9235. Self-Employment Tax = Taxable SE Earnings * 15.3%. Adjusted Net for Income Tax = Net Profit - (SE Tax / 2). Federal Income Tax = Adjusted Net * (Federal Rate / 100). State Income Tax = Adjusted Net * (State Rate / 100). Total Tax Liability = SE Tax + Federal Tax + State Tax. Net Take-Home = Net Profit - Total Tax.",
+    "formula": {
+      "equationText": "Total Tax = SE Tax (15.3% on 92.35% profit) + (Net Profit - SE Tax / 2) * (Fed% + State%)",
+      "latexExpression": "\\text{Total Tax} = (0.9235 \\times \\text{Profit} \\times 0.153) + \\left(\\text{Profit} - \\frac{\\text{SE Tax}}{2}\\right) \\times (r_{\\text{fed}} + r_{\\text{state}})",
+      "variables": [
+        {
+          "symbol": "Profit",
+          "name": "Schedule C Net Profit",
+          "description": "Gross 1099 Revenue minus Deductible Expenses",
+          "unit": "USD"
+        },
+        {
+          "symbol": "r_fed",
+          "name": "Federal Marginal Rate",
+          "description": "Federal income tax bracket applied to incremental earnings",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "r_state",
+          "name": "State Tax Rate",
+          "description": "State income tax bracket applied to adjusted profit",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Digital Marketing Consultant Secondary 1099 Income Analysis",
+      "scenarioDescription": "A full-time engineer in the 22% federal bracket earns $36,000 consulting on the side, incurring $6,500 in deductible expenses in a 5.0% state tax jurisdiction.",
+      "inputs": [
+        {
+          "name": "gross1099Income",
+          "label": "Gross 1099 Billings",
+          "sampleValue": "$36,000",
+          "unit": "USD"
+        },
+        {
+          "name": "deductibleBusinessExpenses",
+          "label": "Business Expenses",
+          "sampleValue": "$6,500",
+          "unit": "USD"
+        },
+        {
+          "name": "regularW2MarginalTaxRate",
+          "label": "Federal Marginal Bracket",
+          "sampleValue": "22.0%",
+          "unit": "%"
+        },
+        {
+          "name": "stateIncomeTaxRate",
+          "label": "State Tax Rate",
+          "sampleValue": "5.0%",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determine Net Schedule C Business Profit",
+          "calculation": "$36,000 Gross Revenue - $6,500 Deductible Expenses",
+          "result": "$29,500.00 Net Business Profit"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Self-Employment (SE) Tax (15.3%)",
+          "calculation": "$29,500 * 0.9235 = $27,243.25; $27,243.25 * 0.153",
+          "result": "$4,168.22 Self-Employment Tax"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Adjusted Net Profit for Income Tax",
+          "calculation": "$29,500 Net Profit - ($4,168.22 SE Tax / 2)",
+          "result": "$27,415.89 Adjusted Net Taxable Base"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Federal and State Income Taxes",
+          "calculation": "Federal ($27,415.89 * 22% = $6,031.50) + State ($27,415.89 * 5% = $1,370.79)",
+          "result": "$7,402.29 Income Tax"
+        },
+        {
+          "stepIndex": 5,
+          "label": "Calculate Total Tax & Net Take-Home Cash",
+          "calculation": "$4,168.22 SE Tax + $7,402.29 Income Tax = $11,570.51; $29,500 - $11,570.51",
+          "result": "$17,929.49 Net Take-Home Earnings"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Side Hustle Cash Flow & Tax Burden",
+        "value": "$17,929.49 Net Take-Home (39.22% Effective Tax Rate / $11,570.51 Total Taxes)"
+      },
+      "interpretation": "The $36,000 side business yields $29,500 in net profit. Combined SE tax ($4,168.22) and income taxes ($7,402.29) total $11,570.51 (39.22% of profit), leaving $17,929.49 net cash. The entrepreneur should remit approximately $2,892.63 in quarterly estimated taxes."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Because side hustle earnings stack on top of baseline W-2 salaries, effective tax rates typically range between 35% and 45% of net profit (15.3% SE tax + 22%–24% federal + 0%–9% state).",
+      "goodVsBadBenchmarks": "A high tax burden is standard for profitable side ventures. If your net profit exceeds $40,000–$60,000 annually, operating as an S-Corporation can save thousands in SE tax by paying a reasonable salary and taking remaining profits as non-FICA distributions.",
+      "actionableGuidance": "Maximize legitimate Schedule C business deductions: mileage, home office square footage, mobile phone bills, and continuing education directly reduce net profit dollar-for-dollar, shielding earnings from both income and self-employment taxes."
+    },
+    "assumptionsAndLimitations": [
+      "Self-employment tax applies at statutory 15.3% on 92.35% of net business earnings.",
+      "Calculates 50% above-the-line deduction for self-employment tax against taxable income.",
+      "Assumes standard Schedule C sole proprietorship or single-member LLC tax reporting."
+    ],
+    "faqs": [
+      {
+        "question": "Why do I have to pay 15.3% Self-Employment tax on side hustle income?",
+        "directAnswer": "When working as a W-2 employee, you pay 7.65% FICA and your employer matches 7.65%. As an independent contractor, you are both employer and employee, making you responsible for the full 15.3% combined tax."
+      },
+      {
+        "question": "When do I have to pay estimated quarterly taxes on side hustle income?",
+        "directAnswer": "The IRS requires quarterly estimated tax payments (due April 15, June 15, September 15, and January 15) if you expect to owe at least $1,000 in federal tax for the year after subtracting withholdings."
+      },
+      {
+        "question": "Can I increase my W-2 withholding instead of making quarterly payments?",
+        "directAnswer": "Yes. An easy workaround is submitting an updated Form W-4 to your primary employer requesting extra federal tax withholding from each paycheck to cover your anticipated side business tax liabilities."
+      },
+      {
+        "question": "What expenses can I deduct against my 1099 side hustle income?",
+        "directAnswer": "You can deduct any ordinary and necessary expense directly tied to your business: software subscriptions, equipment, home office space, marketing, business meals (50%), professional insurance, and travel."
+      },
+      {
+        "question": "Does forming an LLC reduce my self-employment taxes?",
+        "directAnswer": "A default single-member LLC is taxed identically to a sole proprietorship. However, an LLC that elects S-Corporation tax status can reduce self-employment tax by splitting profit into salary and non-FICA distributions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculator assumes sole proprietorship or single-member LLC tax status and does not model S-Corporation salary distributions.",
+      "Does not calculate the Qualified Business Income (QBI) Section 199A 20% deduction, which may further reduce federal income tax for eligible trades.",
+      "Always consult a certified public accountant (CPA) or enrolled agent (EA) for personalized tax preparation."
+    ],
+    "relatedEntityIds": [
+      "annual-bonus-tax-withholding-calculator",
+      "hsa-triple-tax-advantage-calculator",
+      "sba-7a-loan-calculator",
+      "debt-snowball-avalanche-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

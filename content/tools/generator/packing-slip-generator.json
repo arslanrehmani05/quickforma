@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "packing-slip-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_packing-slip-generator",
+    "recordKey": "content/tools/generator/packing-slip-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.215Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PackingSlipGenerator.tsx",
+        "fingerprintSha256": "9e7ce364289c5c793a08793f5567bb10cd18046776a4d2f612e18751ea80bf8a",
+        "charCount": 6824,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.129Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "packing-slip-generator",
+    "name": "Warehouse Shipping Packing Slip Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_packing-slip-generator",
+    "recordKey": "content/tools/generator/packing-slip-generator.json",
+    "category": "documents",
+    "subcategory": "documents:logistics-shipping",
+    "pillar": "documents",
+    "primaryTopic": "Warehouse Fulfillment Packing Slips & Shipping Manifests",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "packing slip",
+      "shipping manifest",
+      "SKU verification",
+      "ordered vs shipped quantity",
+      "fulfillment dock",
+      "carrier tracking"
+    ],
+    "summaryDirectAnswer": "The Warehouse Shipping Packing Slip Generator creates standardized fulfillment packing slips that verify ordered versus shipped quantities, SKU identifiers, carrier tracking data, and dock delivery destinations.",
+    "seo": {
+      "title": "Free Packing Slip Generator - Create Warehouse Shipping Slips",
+      "description": "Generate clean warehouse packing slips with SKU line items, quantity checks, and shipping notes. 100% free and client-side.",
+      "keywords": [
+        "packing slip generator",
+        "free shipping manifest maker",
+        "warehouse packing slip template",
+        "print packing slip online",
+        "ecommerce shipment slip"
+      ],
+      "targetQueries": [
+        "create warehouse packing slip free",
+        "printable shipping packing list template",
+        "packing slip with ordered and shipped quantities"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Logistics & Shipping Documents",
+      "bestFor": "Ecommerce merchants, warehouse fulfillment teams, and B2B suppliers shipping physical goods",
+      "privacy": "100% Client-Side RAM (Zero customer or shipment data uploaded)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Physical Cargo Packing Slip"
+        },
+        {
+          "label": "Reconciliation",
+          "value": "Ordered vs Shipped Tracking"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Warehouse Shipping Packing Slip Generator creates a clear physical manifest inserted into outbound cargo cartons, documenting item descriptions, SKUs, and exact quantities shipped for recipient verification.",
+      "whoShouldUseIt": "Warehouse managers, ecommerce fulfillment specialists, wholesale distributors, and 3PL staff shipping commercial inventory.",
+      "whenToUseIt": "Insert this document inside the exterior shipping carton or affix it in a transparent pouch prior to carrier handover at the loading dock.",
+      "whyItIsUseful": "Packing slips eliminate customer disputes over missing items, assist receiving dock staff with barcode scanning, and document backorders without displaying wholesale pricing."
+    },
+    "keyFeatures": [
+      {
+        "title": "Ordered vs Shipped Auditing",
+        "description": "Separately tracks ordered and actually shipped units to immediately highlight backordered or split-shipment items."
+      },
+      {
+        "title": "SKU Line Item Identification",
+        "description": "Organizes warehouse inventory by exact SKU alphanumeric codes for rapid receiving dock barcode reconciliation."
+      },
+      {
+        "title": "Carrier & Tracking Integration",
+        "description": "Records motor freight, parcel carrier (FedEx, UPS, DHL), and tracking numbers directly on the manifest header."
+      },
+      {
+        "title": "Priceless Receiving Layout",
+        "description": "Omits commercial pricing to preserve privacy for dropshipped merchandise and gift fulfillment shipments."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Order & Destination Data",
+          "instruction": "Specify the customer order number, ship date, shipping carrier, tracking number, and dock destination address."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Populate SKU Inventory Items",
+          "instruction": "Enter SKU codes, product descriptions, ordered quantities, and actual shipped quantities for each carton item."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Unit Totals",
+          "instruction": "Verify total shipped units against physical pick-pack carton contents before sealing the container."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print Slip for Packaging",
+          "instruction": "Print the slip and place it on top of packed goods or enclose it in an adhesive document envelope on the carton."
+        }
+      ]
+    },
+    "documentPurpose": "Provides a physical packing slip detailing item descriptions, SKU codes, and quantities shipped inside commercial cargo cartons.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "orderNumber",
+        "label": "Order Number",
+        "description": "Customer sales order or PO reference matching the ecommerce storefront or ERP system.",
+        "required": true,
+        "formatOrValidationHint": "e.g. ORD-98421"
+      },
+      {
+        "fieldName": "shipDate",
+        "label": "Ship Date",
+        "description": "Calendar date when the shipment is packed and transferred to the logistics carrier.",
+        "required": true
+      },
+      {
+        "fieldName": "carrier",
+        "label": "Shipping Carrier & Tracking",
+        "description": "Designated logistics provider and parcel/freight tracking number.",
+        "required": true
+      },
+      {
+        "fieldName": "items",
+        "label": "SKU Line Items",
+        "description": "Breakdown of catalog items, SKUs, ordered quantities, and actual shipped quantities.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Label / Slip Manifest"
+    ],
+    "sampleDocument": {
+      "title": "Warehouse Shipping Packing Slip #ORD-98421",
+      "scenarioDescription": "Industrial enclosure and shielded cable dispatch to an automated logistics facility.",
+      "sampleInputFields": [
+        {
+          "label": "Order Number",
+          "value": "ORD-98421"
+        },
+        {
+          "label": "Carrier",
+          "value": "FedEx Ground (74892019842)"
+        },
+        {
+          "label": "Recipient",
+          "value": "Horizon Fulfillment Logistics"
+        },
+        {
+          "label": "Items Shipped",
+          "value": "50 Enclosures (50 shipped), 100 Cables (95 shipped)"
+        }
+      ],
+      "outputSummary": "Packing manifest documenting 145 total physical units dispatched with an identified 5-unit backorder on shielded cables.",
+      "keyIncludedSections": [
+        "Order Information",
+        "Shipping Carrier & Tracking",
+        "Destination Address",
+        "Itemized SKU Manifest",
+        "Receiving Signature Line"
+      ]
+    },
+    "practicalTips": [
+      "Highlight backordered items clearly so receiving dock personnel do not file missing inventory discrepancy reports.",
+      "Enclose one packing slip inside the master carton and affix a second copy to the exterior shipping pallet wrap.",
+      "Ensure SKU formatting matches warehouse ERP barcodes for immediate scanner verification upon receipt."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This warehouse packing slip generator produces physical fulfillment verification documentation for logistics operations. It does not replace a statutory commercial invoice or international customs export declaration (Form CN22/CN23).",
+      "jurisdictionGuidance": "Complies with standard domestic freight practices and UCC Article 2 receiving documentation.",
+      "limitations": [
+        "Does not include Harmonized Tariff Schedule (HTS) codes for international customs",
+        "Not a substitute for a hazardous materials bill of lading"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Does a packing slip need to show product prices?",
+        "directAnswer": "No, standard packing slips intentionally omit financial pricing and payment details to focus strictly on physical item verification and protect dropshipping margins.",
+        "expandedAnswer": "Financial transactions are documented on commercial invoices, while packing slips accompany physical freight."
+      },
+      {
+        "question": "What is the difference between a packing slip and a bill of lading?",
+        "directAnswer": "A packing slip itemizes carton contents for the customer or receiving dock, whereas a bill of lading is a formal contract between the shipper and carrier establishing freight liability and custody during transit.",
+        "expandedAnswer": "Both documents frequently accompany commercial freight shipments simultaneously."
+      },
+      {
+        "question": "How should backordered items be handled on a packing slip?",
+        "directAnswer": "Display the full ordered quantity alongside the actual shipped quantity so the recipient immediately understands that remaining units will arrive in a subsequent split delivery.",
+        "expandedAnswer": "This transparency dramatically reduces customer support ticket volume for warehouse operations."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Customs Documentation: For international export shipments, an additional commercial invoice with declared customs value is required.",
+      "Weight Certificates: Official freight charges may depend on certified scale weight rather than nominal package manifests."
+    ],
+    "relatedEntityIds": [
+      "bill-of-lading-generator",
+      "purchase-order-generator",
+      "invoice-generator",
+      "volumetric-weight-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

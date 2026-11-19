@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "mercari-seller-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_mercari-seller-fee-calculator",
+    "recordKey": "content/tools/calculator/mercari-seller-fee-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.381Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MercariSellerFeeCalculator.tsx",
+        "fingerprintSha256": "4f2f054ca3ef407c1396016aad43560bffe5f0b6279e00747a97edf88b6bb623",
+        "charCount": 3600,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.380Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "mercari-seller-fee-calculator",
+    "name": "Mercari Selling & Direct Deposit Fee Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_mercari-seller-fee-calculator",
+    "recordKey": "content/tools/calculator/mercari-seller-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Mercari Zero Selling Fee Policy, Direct Deposit Withdrawal Fees & Seller Payout Margins",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Mercari Zero Selling Fee",
+      "Direct Deposit Fee ($2.00)",
+      "Seller Shipping Label Cost",
+      "Gross Sales Proceeds",
+      "Buyer Payment Processing Fee",
+      "Item Acquisition Cost",
+      "Net Reseller Earnings",
+      "Take-Home Profit Margin"
+    ],
+    "summaryDirectAnswer": "The Mercari Seller Fee Calculator computes take-home earnings under the 2024 fee restructuring: Mercari charges $0 selling commission to merchants, but deducts seller-paid shipping labels and a $2.00 direct deposit bank transfer fee. Net Earnings = max(0, Sale Price - Shipping Paid - $2.00 Direct Deposit - Item Cost).",
+    "seo": {
+      "title": "Mercari Fee Calculator | Seller Payout & Direct Deposit Solver",
+      "description": "Calculate Mercari seller take-home earnings under the zero selling fee model, prepaid shipping label deductions, and direct deposit cash-out fees.",
+      "keywords": [
+        "mercari fee calculator",
+        "mercari seller fee calculator",
+        "mercari profit calculator",
+        "mercari zero fee calculator",
+        "mercari direct deposit fee",
+        "mercari net payout estimator"
+      ],
+      "targetQueries": [
+        "how to calculate mercari seller payout after shipping and cashout fees",
+        "mercari zero percent selling fee and direct deposit calculator",
+        "free mercari reseller profit and shipping cost estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Secondary Marketplace Fees",
+      "bestFor": "Mercari resellers, casual declutterers, thrift flippers, and electronics liquidators",
+      "privacy": "100% Client-Side RAM (Zero listing or payout data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Seller Commission Fee",
+          "value": "0% (Standard selling fee eliminated)"
+        },
+        {
+          "label": "Bank Withdrawal Fee",
+          "value": "$2.00 per direct deposit transfer"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates net seller earnings on Mercari under the updated zero selling fee policy, factoring in seller-funded shipping postage, the $2.00 ACH bank direct deposit transfer fee, and initial item acquisition cost.",
+      "whoShouldUseIt": "Mercari merchants, cross-listing resellers, casual sellers clearing home goods, and second-hand collectors evaluating net cash realization.",
+      "whenToUseIt": "When listing items with free shipping on Mercari, before cashing out seller balance to a bank account, and when comparing Mercari profitability against eBay and Poshmark.",
+      "whyItIsUseful": "While Mercari eliminated its historical 10% selling fee, sellers must account for the $2.00 direct deposit withdrawal fee and remember that buyer-facing service fees impact conversion rates."
+    },
+    "keyFeatures": [
+      {
+        "title": "Updated Zero Selling Fee Logic",
+        "description": "Reflects Mercari landmark 2024 policy eliminating traditional 10% seller listing commissions.",
+        "benefit": "Ensures sellers do not penalize their calculations with obsolete 10% fee assumptions."
+      },
+      {
+        "title": "Direct Deposit Transfer Fee Deduction",
+        "description": "Includes the mandatory $2.00 ACH bank direct deposit cash-out fee per withdrawal.",
+        "benefit": "Provides accurate take-home accounting for sellers cashing out individual transactions."
+      },
+      {
+        "title": "Seller-Paid Shipping Isolation",
+        "description": "Deducts prepaid shipping label costs when the seller offers free shipping to entice buyers.",
+        "benefit": "Highlights true net proceeds when competing with free shipping offers."
+      },
+      {
+        "title": "Margin & ROI Analytics",
+        "description": "Calculates percentage net margin and return on capital invested in resale inventory.",
+        "benefit": "Empowers resellers to allocate capital to platforms offering the highest net returns."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Listing Sale Price",
+          "instruction": "Input your item selling price on Mercari.",
+          "tip": "Keep in mind buyers pay added service fees at checkout which affects price sensitivity."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Item Acquisition Cost",
+          "instruction": "Enter the wholesale, thrift, or liquidation cost paid to acquire the item.",
+          "tip": "Enter $0.00 if clearing unwanted household items."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Provide Shipping Paid by Seller",
+          "instruction": "Enter your postage label cost if you selected \"Free Shipping / Seller Pays\" on Mercari.",
+          "tip": "If the buyer pays for shipping, enter $0.00."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Net Earnings & Margin",
+          "instruction": "Examine gross proceeds, $2.00 direct deposit fee deduction, and net cash profit.",
+          "tip": "Batch multiple sales into a single direct deposit transfer to dilute the $2.00 cash-out fee."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Mercari is a widely used mobile marketplace for pre-owned electronics, toys, apparel, and collectibles. Following Mercari major policy restructuring in early 2024—which shifted marketplace commissions from sellers to buyers and added cash-out fees—this calculator gives resellers clarity on exact net cash deposited into their bank accounts.",
+    "calculationMethodology": "Gross proceeds are computed as max(0, Sale Price - Shipping Paid by Seller). Net earnings are max(0, Gross Proceeds - Direct Deposit Fee - Item Cost). Profit margin percentage is computed as (Net Earnings / Sale Price) * 100.",
+    "formula": {
+      "equationText": "Gross Proceeds = max(0, Sale Price - Shipping Paid); Net Earnings = max(0, Gross Proceeds - Direct Deposit Fee - Item Cost); Margin % = (Net Earnings / Sale Price) * 100",
+      "latexExpression": "\\text{Net Earnings} = \\max\\left(0, (P - S_{\\text{seller}}) - F_{\\text{ach}} - C\\right), \\quad \\text{Margin} = \\frac{\\text{Net Earnings}}{P} \\times 100\\%",
+      "variables": [
+        {
+          "symbol": "P",
+          "label": "Sale Price",
+          "unit": "USD ($)",
+          "description": "Listed sales price on Mercari"
+        },
+        {
+          "symbol": "S_{\\text{seller}}",
+          "label": "Shipping Paid",
+          "unit": "USD ($)",
+          "description": "Seller-funded prepaid shipping label cost"
+        },
+        {
+          "symbol": "F_{\\text{ach}}",
+          "label": "Direct Deposit Fee",
+          "unit": "USD ($)",
+          "description": "Bank transfer withdrawal fee ($2.00)"
+        },
+        {
+          "symbol": "C",
+          "label": "Item Cost",
+          "unit": "USD ($)",
+          "description": "Wholesale acquisition cost of product"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Electronics Resale with Seller-Paid Shipping and Bank Cash-Out",
+      "scenarioDescription": "A seller sells a pre-owned video game console on Mercari for $45.00 with free customer shipping. The seller pays $4.99 for a prepaid shipping label, acquired the console for $18.00, and incurs a $2.00 direct deposit cash-out fee.",
+      "inputs": [
+        {
+          "name": "salePrice",
+          "label": "Listing Sale Price",
+          "sampleValue": 45,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "itemCost",
+          "label": "Console Acquisition Cost",
+          "sampleValue": 18,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "shippingPaidBySeller",
+          "label": "Seller Prepaid Label Cost",
+          "sampleValue": 4.99,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "directDepositFee",
+          "label": "ACH Direct Deposit Fee",
+          "sampleValue": 2,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Gross Sale Proceeds",
+          "calculation": "$45.00 sale price - $4.99 prepaid shipping label",
+          "result": "$40.01 Gross Proceeds"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Deduct Direct Deposit Cash-Out Fee",
+          "calculation": "$40.01 proceeds - $2.00 ACH cash-out fee",
+          "result": "$38.01 Net Cash Received"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Deduct Item Acquisition Cost",
+          "calculation": "$38.01 cash - $18.00 item acquisition cost",
+          "result": "$20.01 Net Profit"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Realized Net Profit Margin",
+          "calculation": "($20.01 net profit / $45.00 sale price) * 100",
+          "result": "44.5% Net Margin"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Cash Take-Home Profit",
+        "value": "$20.01 Net Profit (44.5% Margin)"
+      },
+      "interpretation": "The seller retains $20.01 in clean profit. Because Mercari does not charge a 10% commission fee, the seller keeps significantly more profit than on eBay or Poshmark, with the $2.00 direct deposit fee representing the only platform charge."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Resellers capitalizing on the zero-fee policy achieve 40% to 60% margins when shipping is buyer-paid; absorbing seller postage lowers margins to 25% to 39%; sub-$15 sales experience drag from the $2.00 cash-out fee.",
+      "goodVsBadBenchmarks": "A net margin above 35% validates the zero-commission advantage. Margins below 15% signal that withdrawal fees and postage subsidies are eroding returns.",
+      "actionableGuidance": "Do not withdraw funds after every single sale: let account balances accumulate to $100 to $500 before initiating a withdrawal so the flat $2.00 ACH fee represents less than 1% of total cash proceeds."
+    },
+    "assumptionsAndLimitations": [
+      "Models Mercari US current zero seller commission policy and $2.00 ACH direct deposit withdrawal fee.",
+      "Does not calculate optional Instant Pay debit card cash-out fees ($3.00 flat or 2% in certain promotional periods).",
+      "Excludes buyer-side service fees (typically 1% to 10%) and payment processing fees charged directly to buyers at checkout."
+    ],
+    "faqs": [
+      {
+        "question": "Does Mercari really charge 0% selling fees?",
+        "directAnswer": "Yes. In March 2024, Mercari eliminated its 10% seller commission fee. Sellers keep 100% of the item sale price minus any seller-funded shipping and the $2.00 bank direct deposit withdrawal fee."
+      },
+      {
+        "question": "How much does it cost to withdraw money from Mercari?",
+        "directAnswer": "Mercari charges a flat $2.00 fee for every standard ACH direct deposit to a checking account. Instant Pay to an eligible debit card costs $3.00 per transfer."
+      },
+      {
+        "question": "Who pays for return shipping on Mercari?",
+        "directAnswer": "Under Mercari updated return policy, buyers can return items within 72 hours of delivery for any reason. If the return is approved, Mercari provides a prepaid return shipping label."
+      },
+      {
+        "question": "Why are buyers complaining about fees on Mercari?",
+        "directAnswer": "When Mercari removed seller fees, it introduced buyer-side service fees (variable 1% to 10%) plus a payment processing fee ($0.50 + 2.9%) charged to the buyer at checkout."
+      },
+      {
+        "question": "How can sellers minimize direct deposit fees on Mercari?",
+        "directAnswer": "Instead of withdrawing funds immediately after each individual sale, allow your balance to accumulate across multiple transactions before triggering a single $2.00 withdrawal."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Cash-Out Batching: The $2.00 direct deposit fee is assessed per transfer event, not per individual item sold; grouping sales significantly reduces per-unit costs.",
+      "Buyer Fee Price Resistance: Higher buyer-side checkout fees may require sellers to price items 5% to 10% lower to achieve equivalent sales velocity.",
+      "Platform Policy Changes: Reselling platforms update cash-out thresholds and return windows frequently; verify active terms in the Mercari app."
+    ],
+    "relatedEntityIds": [
+      "poshmark-fee-calculator",
+      "ebay-final-value-fee-calculator",
+      "etsy-fee-calculator",
+      "paypal-fee-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -18,6 +18,7 @@ import { AboutUs } from './components/legal/AboutUs';
 import { ContactUs } from './components/legal/ContactUs';
 import { ToolSeoWrapper } from './components/seo/ToolSeoWrapper';
 import { TOOL_SEO_DATA_MAP } from './data/sampleToolSeoData';
+import { getToolSeoDataWithFallback } from './engine/content/contentLoader';
 
 // Tools (1 Tool = 1 Dedicated Component File)
 import { InvoiceGenerator } from './components/tools/InvoiceGenerator';
@@ -1386,7 +1387,7 @@ case 'markdown-table-generator': return <MarkdownTableGenerator />;
               {renderActiveViewComponent()}
               {/* Ensure 100% of tool pages render the Authority Page Template v2.0 */}
               <ToolSeoWrapper
-                seoData={TOOL_SEO_DATA_MAP[activeView]}
+                seoData={getToolSeoDataWithFallback(activeView)}
                 toolName={activeTool.name}
                 category={activeTool.category}
                 toolId={activeTool.id}

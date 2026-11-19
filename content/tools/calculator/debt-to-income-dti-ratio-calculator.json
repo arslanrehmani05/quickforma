@@ -1,0 +1,293 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "debt-to-income-dti-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_debt-to-income-dti-ratio-calculator",
+    "recordKey": "content/tools/calculator/debt-to-income-dti-ratio-calculator.json",
+    "generatedAt": "2026-11-19T17:26:07.564Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DebtToIncomeCalculator.tsx",
+        "fingerprintSha256": "7d88d12c4e4f7ce4bf6572bdfe5aa7af4e457e1004d8e05994d30b78d325a7e5",
+        "charCount": 5315,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:26:07.564Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "debt-to-income-dti-ratio-calculator",
+    "name": "Debt-to-Income (DTI) Ratio Underwriting Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_debt-to-income-dti-ratio-calculator",
+    "recordKey": "content/tools/calculator/debt-to-income-dti-ratio-calculator.json",
+    "category": "business-finance",
+    "subcategory": "business-finance:commercial-lending",
+    "pillar": "finance",
+    "primaryTopic": "Front-End & Back-End Debt-to-Income Ratios, Mortgage Qualification & Credit Risk",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Debt-to-Income Ratio",
+      "Front-End DTI",
+      "Back-End DTI",
+      "Gross Monthly Income",
+      "Housing Expense Ratio",
+      "Conventional Loan Benchmark",
+      "FHA Loan Threshold",
+      "Credit Underwriting"
+    ],
+    "summaryDirectAnswer": "The Debt-to-Income (DTI) Ratio Calculator computes front-end and back-end underwriting metrics: Front-End DTI% = (Housing Expenses / Gross Monthly Income) * 100; Back-End DTI% = (Total Monthly Debt / Gross Monthly Income) * 100 where Total Debt includes housing, car payments, student loans, and credit card minimums. Conventional guidelines target <= 28% front-end and <= 36% to 43% back-end.",
+    "seo": {
+      "title": "Debt-to-Income (DTI) Ratio Calculator | Mortgage Underwriting",
+      "description": "Calculate front-end and back-end Debt-to-Income (DTI) ratios, mortgage approval benchmarks, and maximum allowable debt obligations for lending.",
+      "keywords": [
+        "debt to income ratio calculator",
+        "DTI calculator mortgage",
+        "front end back end DTI",
+        "mortgage qualification DTI",
+        "conventional loan DTI limit",
+        "FHA debt to income ratio",
+        "credit underwriting DTI formula"
+      ],
+      "targetQueries": [
+        "how to calculate debt to income ratio for mortgage formula",
+        "front end and back end dti calculator",
+        "mortgage underwriting dti limit conventional fha"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Mortgage Underwriting & Personal Credit",
+      "bestFor": "Mortgage applicants, loan officers, personal financial planners, and commercial guarantors",
+      "privacy": "100% Client-Side RAM (Zero personal income or debt data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Dual Underwriting Engine",
+          "value": "Simultaneous front-end and back-end ratio computation"
+        },
+        {
+          "label": "Credit Risk Classification",
+          "value": "Automated 4-tier mortgage approval benchmark rating"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes front-end (housing-only) and back-end (total debt) Debt-to-Income ratios from gross income and monthly liabilities, classifying mortgage approval eligibility under Conventional and FHA standards.",
+      "whoShouldUseIt": "Prospective home buyers, existing borrowers refinancing mortgages, loan officers pre-qualifying applicants, and small business owners providing personal guarantees on commercial credit.",
+      "whenToUseIt": "Before applying for a mortgage or commercial personal loan guarantee, when evaluating how new debt impacts loan qualification, or when prioritizing debt payoffs to qualify.",
+      "whyItIsUseful": "DTI is the primary metric mortgage underwriters use to assess default risk. Exceeding Fannie Mae or FHA back-end ceilings (typically 43%–50%) triggers automated application rejections regardless of credit score."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dual Front-End & Back-End Ratio Analysis",
+        "description": "Separately evaluates housing-only burdens and total monthly consumer debt commitments.",
+        "iconName": "PieChart"
+      },
+      {
+        "title": "Granular Debt Itemization",
+        "description": "Itemizes auto loans, student loans, revolving credit cards, and other installment liabilities.",
+        "iconName": "List"
+      },
+      {
+        "title": "Mortgage Risk Tier Classification",
+        "description": "Categorizes applicant status from Conventional Approved (<=36%) to High Risk (>50%).",
+        "iconName": "CheckCircle"
+      },
+      {
+        "title": "Debt Paydown Simulation",
+        "description": "Allows instantaneous modeling of how eliminating specific debts drops DTI percentages.",
+        "iconName": "TrendingDown"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Gross Monthly Income",
+          "instruction": "Input total pre-tax monthly income from salary, business profits, dividends, or alimony.",
+          "tip": "Self-employed borrowers must use a 2-year average of net taxable business income from tax returns."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Housing Payment (PITI)",
+          "instruction": "Input anticipated monthly mortgage payment including principal, interest, taxes, and insurance.",
+          "tip": "Include HOA dues and private mortgage insurance (PMI) within the housing expense figure."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Itemize Recurring Debt Obligations",
+          "instruction": "Enter minimum monthly payments for auto loans, student debt, and credit cards.",
+          "tip": "Only enter contractual minimum monthly obligations, not full outstanding debt balances."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare Against 28/36 Rule",
+          "instruction": "Review your front-end and back-end percentages against conventional mortgage limits.",
+          "tip": "If back-end DTI exceeds 43%, pay down high-payment accounts to improve mortgage terms."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The Debt-to-Income (DTI) Ratio Calculator is an essential credit assessment utility for prospective borrowers and mortgage underwriters. It determines whether monthly consumer debt obligations leave sufficient disposable income to service proposed mortgage payments without triggering financial distress.",
+    "calculationMethodology": "Front-End DTI is calculated as (Housing Expense / Gross Monthly Income) * 100. Back-End DTI is calculated as ((Housing + Auto + Student Loans + Credit Card Minimums + Other Debt) / Gross Monthly Income) * 100. The tool evaluates back-end DTI against underwriting thresholds: <=36% (Conventional Approved), <=43% (Standard Mortgage Limit), <=50% (Marginal / FHA), >50% (High Risk).",
+    "formula": {
+      "equationText": "Front-End DTI = (Housing / Income) * 100; Back-End DTI = (Total Debt / Income) * 100",
+      "latexExpression": "\\text{DTI}_{\\text{front}} = \\frac{\\text{Housing}}{\\text{Income}} \\times 100\\%, \\quad \\text{DTI}_{\\text{back}} = \\frac{\\text{Total Debt}}{\\text{Income}} \\times 100\\%",
+      "variables": [
+        {
+          "symbol": "Housing",
+          "name": "Housing Expense",
+          "description": "Principal, interest, taxes, and insurance (PITI)",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Total Debt",
+          "name": "All Recurring Debt",
+          "description": "Housing + auto loans + student debt + credit card minimums + other debt",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Income",
+          "name": "Gross Monthly Income",
+          "description": "Pre-tax recurring monthly household income",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Conventional Home Purchase DTI Qualification Scenario",
+      "scenarioDescription": "A borrower earning $9,000/month gross income applies for a mortgage with a $2,400 monthly payment, holding $450 car, $300 student loan, and $150 credit card obligations.",
+      "inputs": [
+        {
+          "name": "grossMonthlyIncome",
+          "label": "Gross Monthly Income",
+          "sampleValue": "$9,000",
+          "unit": "USD"
+        },
+        {
+          "name": "housingExpense",
+          "label": "Proposed Housing Payment",
+          "sampleValue": "$2,400",
+          "unit": "USD"
+        },
+        {
+          "name": "carPayments",
+          "label": "Auto Loan Payment",
+          "sampleValue": "$450",
+          "unit": "USD"
+        },
+        {
+          "name": "studentLoans",
+          "label": "Student Loan Payment",
+          "sampleValue": "$300",
+          "unit": "USD"
+        },
+        {
+          "name": "creditCardMin",
+          "label": "Credit Card Minimums",
+          "sampleValue": "$150",
+          "unit": "USD"
+        },
+        {
+          "name": "otherDebt",
+          "label": "Other Debt",
+          "sampleValue": "$0",
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Non-Housing Monthly Debt Obligations",
+          "calculation": "$450 (Auto) + $300 (Student) + $150 (Credit Cards) + $0 (Other)",
+          "result": "$900.00 / month non-housing debt"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Total Monthly Debt Load",
+          "calculation": "$2,400 (Housing) + $900 (Non-Housing Debt)",
+          "result": "$3,300.00 / month total debt"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Front-End Housing Ratio",
+          "calculation": "($2,400 / $9,000) * 100",
+          "result": "26.67% Front-End DTI"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Back-End Total Debt Ratio",
+          "calculation": "($3,300 / $9,000) * 100",
+          "result": "36.67% Back-End DTI"
+        }
+      ],
+      "finalResult": {
+        "label": "Underwriting Compliance & Status",
+        "value": "26.7% Front-End / 36.7% Back-End (Good: Standard Mortgage Limit)"
+      },
+      "interpretation": "The applicant easily qualifies under standard conventional loan guidelines (28/36 rule). The 26.7% front-end ratio is well below the 28% ceiling, and the 36.7% back-end ratio is comfortably beneath the 43% conventional conforming ceiling."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard conventional mortgage guidelines target a front-end DTI of 28% and a back-end DTI of 36%. Automated underwriting systems (Fannie Mae DU / Freddie Mac LP) routinely approve loans up to 43%–45% with strong credit scores and cash reserves.",
+      "goodVsBadBenchmarks": "A back-end DTI <= 36% is optimal and qualifies for the best interest rates. A DTI between 37% and 43% qualifies for standard conforming mortgages. A DTI of 44% to 50% generally requires FHA financing or significant compensating factors. Above 50% indicates severe default risk.",
+      "actionableGuidance": "To lower DTI quickly prior to mortgage application, eliminate debts with high monthly payments relative to balance (such as auto loans with < 10 months remaining or high-interest credit cards), rather than large low-payment balances like student loans."
+    },
+    "assumptionsAndLimitations": [
+      "Gross income reflects verified pre-tax earnings acceptable under Fannie Mae and Freddie Mac underwriting standards.",
+      "Debt payments reflect minimum monthly contractual payments reported on consumer credit reports, not full balances.",
+      "Excludes non-debt living expenses such as utilities, food, healthcare premiums, and entertainment."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between front-end and back-end DTI?",
+        "directAnswer": "Front-end DTI measures only monthly housing expenses divided by gross monthly income. Back-end DTI measures all monthly debt obligations combined (housing plus auto loans, student debt, and credit cards) divided by gross income."
+      },
+      {
+        "question": "What is the 28/36 rule in mortgage underwriting?",
+        "directAnswer": "The 28/36 rule is a classic underwriting benchmark stating that a household should spend no more than 28% of gross monthly income on housing costs (front-end) and no more than 36% on total debt service (back-end)."
+      },
+      {
+        "question": "What is the absolute maximum DTI allowed to get a mortgage?",
+        "directAnswer": "Conventional conforming mortgages typically cap at 43% to 45% back-end DTI, though automated underwriting can approve up to 50% with strong compensating factors. FHA loans can approve up to 50% to 56.9%."
+      },
+      {
+        "question": "Do living expenses like groceries and utilities count toward DTI?",
+        "directAnswer": "No. DTI only includes contractual debt obligations that appear on your credit report (loans, credit cards, mortgages) plus court-ordered obligations like child support. Utilities, groceries, and insurance are excluded."
+      },
+      {
+        "question": "How do student loans in deferment impact DTI calculations?",
+        "directAnswer": "Underwriters cannot ignore deferred student loans. If no payment is reported on credit files, lenders calculate a payment equal to 0.5% (FHA) or 1.0% (Conventional) of the total loan balance."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculator provides estimated underwriting ratios and does not represent an automated mortgage loan approval.",
+      "Different loan programs (FHA, VA, USDA, Conventional, Jumbo) enforce distinct DTI caps and compensating factor rules.",
+      "Lenders may calculate self-employed income differently based on tax depreciation add-backs and one-time expense adjustments."
+    ],
+    "relatedEntityIds": [
+      "mortgage-refinance-break-even-calculator",
+      "debt-snowball-avalanche-calculator",
+      "debt-service-coverage-ratio-real-estate",
+      "sba-7a-loan-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

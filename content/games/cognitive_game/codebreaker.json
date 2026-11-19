@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "codebreaker",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_codebreaker",
+    "recordKey": "content/games/cognitive_game/codebreaker.json",
+    "generatedAt": "2026-11-18T07:01:01.067Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/CodebreakerGame.tsx",
+        "fingerprintSha256": "fb21cead95e6b7245406e9a91a59476ffe686aa6cb35265c4677a0e34cf0d9b8",
+        "charCount": 13361,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.067Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "codebreaker",
+    "name": "Codebreaker",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_codebreaker",
+    "recordKey": "content/games/cognitive_game/codebreaker.json",
+    "category": "mind-suite",
+    "subcategory": "mind:logic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Bulls and Cows / Mastermind Information Theory & Deduction",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Mastermind Game",
+      "Bulls and Cows",
+      "Information Theory",
+      "Feedback Minimization",
+      "Combinatorial Deduction",
+      "Entropy Reduction"
+    ],
+    "summaryDirectAnswer": "The Codebreaker game tests combinatorial deduction and information-theory optimization based on the classic Mastermind and Bulls and Cows paradigms. Players guess a hidden 4-element code, using feedback on exact position matches and wrong-position matches to crack the code in minimum turns.",
+    "seo": {
+      "title": "Codebreaker Game - Mastermind & Bulls and Cows Logic Puzzle",
+      "description": "Free online Mastermind codebreaker game. Crack the secret 4-color code using deductive feedback in minimum turns against the clock.",
+      "keywords": [
+        "codebreaker game",
+        "mastermind game online",
+        "bulls and cows puzzle",
+        "deductive code cracking",
+        "information theory logic puzzle"
+      ],
+      "targetQueries": [
+        "play mastermind codebreaker online",
+        "bulls and cows code cracking game",
+        "deductive code guessing puzzle"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Combinatorial Deduction & Information Theory",
+      "bestFor": "Programmers, cybersecurity enthusiasts, cryptographers, and puzzle fans",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "1–2 Minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Code Length",
+          "value": "4 Discrete Color/Number Pegs"
+        },
+        {
+          "label": "Permutation Space",
+          "value": "6^4 = 1,296 Possible Secret Codes"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates a secret 4-peg code from 6 distinct colors. On each turn, the player proposes a 4-peg guess. The game returns feedback: exact matches (correct color in correct position) and partial matches (correct color in wrong position).",
+      "whoShouldUseIt": "Software engineers, cybersecurity analysts, math students, and anyone wanting to practice hypothesis pruning under uncertainty.",
+      "whenToUseIt": "Play to stimulate analytical problem-solving before tackling complex debugging or cryptographic investigations.",
+      "whyItIsUseful": "Mastermind exemplifies Shannon entropy reduction. Choosing guesses that maximize information gain regardless of whether they \"hit\" is the key to algorithmic optimization."
+    },
+    "keyFeatures": [
+      {
+        "title": "Authentic Peg Feedback System",
+        "description": "Displays green/black pegs for exact hits and yellow/white pegs for misplaced hits."
+      },
+      {
+        "title": "Turn History Ledger",
+        "description": "Chronicles all prior guesses and their corresponding feedback to enable rigorous backward deduction."
+      },
+      {
+        "title": "Move Count & Timer Scoring",
+        "description": "Rewards cracking the code in fewer turns (Knuth's 5-guess benchmark) with high score bonuses."
+      },
+      {
+        "title": "100% Client-Side RNG",
+        "description": "Secret codes are generated locally via browser random generators with zero server transmission."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select 4 Pegs",
+          "instruction": "Click colors from the palette to place 4 pegs on your active guess row."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Submit Guess",
+          "instruction": "Click \"Check Guess\" to submit your sequence and receive feedback pegs."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Analyze Feedback",
+          "instruction": "Count exact position hits and misplaced color hits, cross-referencing with earlier guesses."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Crack the Code",
+          "instruction": "Refine your hypothesis until you achieve 4 exact hits and unlock the secret combination."
+        }
+      ]
+    },
+    "gameObjective": "Deduce the secret 4-element code in the fewest possible turns before running out of attempts.",
+    "mechanics": [
+      {
+        "phase": "Code Creation",
+        "description": "Procedurally selects 4 pegs from 6 colors (duplicates allowed or disallowed by difficulty).",
+        "scoringImpact": "Establishes the hidden state."
+      },
+      {
+        "phase": "Guess Evaluation",
+        "description": "Calculates exact hits (Bulls) and misplaced hits (Cows).",
+        "scoringImpact": "Each turn costs score; cracking code awards +500 completion bonus."
+      },
+      {
+        "phase": "Victory / Failure",
+        "description": "Reveals the secret code upon successful solve or after 8 failed guesses.",
+        "scoringImpact": "Calculates final efficiency rating based on turns taken."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Place Color Peg",
+        "keyOrGesture": "Click Color Palette Swatch or Keys 1-6"
+      },
+      {
+        "action": "Submit Guess",
+        "keyOrGesture": "Click \"Check Guess\" or Press Enter"
+      },
+      {
+        "action": "Clear Current Row",
+        "keyOrGesture": "Click Clear or Backspace"
+      }
+    ],
+    "sessionStructure": "Multi-turn puzzle with up to 8 guess attempts per secret code",
+    "difficultyProgression": {
+      "stagesOrLevels": "Starts with no-duplicate 4-peg codes; hard mode permits duplicate colors",
+      "adaptationTrigger": "Solving a code in under 5 turns advances difficulty to allow repeated color pegs."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = 1,000 Base - (Turns Taken * 80) + Time Bonus (up to +200)",
+      "penalties": "-80 points per guess turn consumed; 0 points if code is uncracked after 8 turns.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Intuitive Guesser",
+          "scoreThreshold": "< 500 points",
+          "description": "Requires 7 to 8 turns to crack codes; occasionally repeats ruled-out colors."
+        },
+        {
+          "tierName": "Deductive Cryptanalyst",
+          "scoreThreshold": "500 – 750 points",
+          "description": "Consistently cracks codes in 5 to 6 turns using structured elimination."
+        },
+        {
+          "tierName": "Master Codebreaker",
+          "scoreThreshold": "> 750 points",
+          "description": "Optimizes information gain (Knuth-level efficiency), solving in 4 or fewer turns."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Combinatorial Information Theory",
+        "description": "Choosing queries that partition the remaining candidate space as evenly as possible."
+      },
+      {
+        "skillName": "Hypothesis Elimination",
+        "description": "Using negative feedback to prune large subsets of the 1,296 possible code permutations."
+      },
+      {
+        "skillName": "Constraint Consistency Checking",
+        "description": "Ensuring that new candidate guesses satisfy the feedback received from ALL prior turns."
+      }
+    ],
+    "educationalBackground": "Invented by Mordecai Meirowitz in 1970, Mastermind is an adaptation of the century-old pencil-and-paper game Bulls and Cows. In 1977, computer scientist Donald Knuth published a five-guess algorithm proving that any code can be solved in at most five turns using a minimax information-theoretic strategy.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Start with Two Pairs",
+        "explanation": "A strong opening guess is two of one color and two of another (e.g. Red-Red-Blue-Blue), testing two colors efficiently."
+      },
+      {
+        "tipTitle": "Never Guess a Color Ruled Out",
+        "explanation": "If a turn returned 0 exact and 0 misplaced hits, those 4 colors are dead. Never include them in future guesses."
+      },
+      {
+        "tipTitle": "Test Swapped Positions",
+        "explanation": "If you have misplaced hits, keep the same colors on the next turn but rotate their positions to pinpoint the right slots."
+      }
+    ],
+    "performanceInterpretation": "Turns-to-solve directly measures information-theoretic reasoning and disciplined hypothesis testing.",
+    "faqs": [
+      {
+        "question": "Can colors be repeated in the secret code?",
+        "directAnswer": "In Standard Mode, all 4 pegs are distinct colors. In Advanced Mode, duplicate colors (e.g. two Reds) can appear in the code, expanding complexity."
+      },
+      {
+        "question": "What is Donald Knuth's five-guess rule?",
+        "directAnswer": "In 1977, Donald Knuth proved mathematically that any Mastermind code can be cracked in 5 guesses or fewer by selecting guesses that minimize the maximum remaining possible codes in the worst-case scenario."
+      },
+      {
+        "question": "Is the secret code generated online?",
+        "directAnswer": "No. The secret code is generated locally in your browser memory using client-side randomization; zero data is sent to a remote server."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a professional cryptanalysis tool.",
+      "Color-blind accessible indicators (numbers 1-6) are provided alongside color swatches for visual accessibility."
+    ],
+    "relatedEntityIds": [
+      "logic-grid",
+      "rule-discovery",
+      "pattern-challenge"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

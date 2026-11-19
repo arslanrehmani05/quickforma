@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "probability-lab",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_probability-lab",
+    "recordKey": "content/games/cognitive_game/probability-lab.json",
+    "generatedAt": "2026-11-18T07:01:01.090Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/ProbabilityLabGame.tsx",
+        "fingerprintSha256": "69bcbc9bdfb4256e3d7c4a4d0c7332479c81f2e6ad29a09dc9aa58afea41f113",
+        "charCount": 9953,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.090Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "probability-lab",
+    "name": "Probability Lab",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_probability-lab",
+    "recordKey": "content/games/cognitive_game/probability-lab.json",
+    "category": "mind-suite",
+    "subcategory": "mind:probability",
+    "pillar": "mind-suite",
+    "primaryTopic": "Law of Large Numbers, Monte Carlo Simulation & Empirical Distributions",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Law of Large Numbers (LLN)",
+      "Monte Carlo Simulation",
+      "Central Limit Theorem",
+      "Empirical vs Theoretical Probability",
+      "Random Walk",
+      "Binomial Distribution"
+    ],
+    "summaryDirectAnswer": "The Probability Lab is an interactive statistical simulation and intuition game. Players explore the Law of Large Numbers, binomial random walks, and Monte Carlo trials to observe how small sample noise smooths into predictable theoretical distributions.",
+    "seo": {
+      "title": "Probability Lab - Monte Carlo Simulation & Statistics Game",
+      "description": "Free interactive probability lab. Simulate random walks, Law of Large Numbers, coin tosses, and dice distributions in real time.",
+      "keywords": [
+        "probability lab game",
+        "monte carlo simulation online",
+        "law of large numbers interactive",
+        "statistics simulation game",
+        "binomial distribution visualizer"
+      ],
+      "targetQueries": [
+        "interactive probability simulation game",
+        "law of large numbers visualizer online",
+        "monte carlo coin toss simulation"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Empirical Statistics & Simulation Modeling",
+      "bestFor": "Data scientists, finance professionals, educators, and curious thinkers",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "1–2 Minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Simulation Engines",
+          "value": "Coin Toss, Galton Board / Binomial, Random Walk"
+        },
+        {
+          "label": "Trial Capacity",
+          "value": "1 to 10,000 Client-Side Monte Carlo Runs"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Allows players to run real-time Monte Carlo simulations of random processes, testing their predictions against empirical convergence curves and discovering the emergence of the Gaussian bell curve.",
+      "whoShouldUseIt": "Traders seeking an intuitive grasp of volatility clustering, statistics students, and programmers learning simulation algorithms.",
+      "whenToUseIt": "Use when explaining probability distributions, evaluating sample size reliability, or exploring statistical convergence.",
+      "whyItIsUseful": "Small samples deceive human intuition with streaks and clusters. Watching 10,000 simulated iterations demonstrates why large sample sizes are indispensable for truth."
+    },
+    "keyFeatures": [
+      {
+        "title": "Real-Time Monte Carlo Engine",
+        "description": "Runs thousands of iterations per second directly inside browser JavaScript using Web Workers."
+      },
+      {
+        "title": "Dynamic Convergence Graphing",
+        "description": "Plots empirical frequencies against theoretical mathematical lines as sample sizes grow from N=10 to N=10,000."
+      },
+      {
+        "title": "Prediction Challenge Mode",
+        "description": "Gamified forecasting challenges players to predict convergence intervals and variance bounds."
+      },
+      {
+        "title": "Zero Latency Client-Side Rendering",
+        "description": "All graphs render via local HTML5 Canvas with zero server bandwidth or tracking cookies."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Simulation Paradigm",
+          "instruction": "Choose between Coin Toss (Binomial), Multi-Dice Sums (Central Limit Theorem), or 1D Random Walk."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Adjust Sample Size",
+          "instruction": "Set the trial count slider from 10 to 10,000 iterations."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Make a Convergence Prediction",
+          "instruction": "Forecast whether empirical results will fall within 1%, 2%, or 5% of the theoretical expectation."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Run Simulation & Observe",
+          "instruction": "Click \"Simulate\" to watch the real-time distribution form and evaluate your forecast accuracy."
+        }
+      ]
+    },
+    "gameObjective": "Accurately predict sample variance, convergence bounds, and distribution parameters across simulated random experiments.",
+    "mechanics": [
+      {
+        "phase": "Scenario Configuration",
+        "description": "User selects parameters (sample size N, probability P, number of trials).",
+        "scoringImpact": "Establishes statistical environment."
+      },
+      {
+        "phase": "Forecast Submission",
+        "description": "Player predicts empirical deviation range.",
+        "scoringImpact": "Correct bounds prediction awards points based on precision tier."
+      },
+      {
+        "phase": "Monte Carlo Execution",
+        "description": "Canvas plots empirical distribution against theoretical Gaussian curve.",
+        "scoringImpact": "Reveals statistical convergence and scores forecast."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Adjust Sample Slider",
+        "keyOrGesture": "Slider Drag or Arrow Keys"
+      },
+      {
+        "action": "Run Simulation",
+        "keyOrGesture": "Click \"Run Simulation\" Button"
+      },
+      {
+        "action": "Reset Canvas",
+        "keyOrGesture": "Click \"Reset\" Button"
+      }
+    ],
+    "sessionStructure": "Interactive lab with prediction challenge milestones",
+    "difficultyProgression": {
+      "stagesOrLevels": "Challenges scale from simple binary coin tosses to skewed asymmetric distribution forecasts",
+      "adaptationTrigger": "Accurate variance predictions unlock fat-tailed and multi-variable random walk simulations."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Accurate Forecasts * 150) + Precision Bonus - (Variance Outliers * 30)",
+      "penalties": "-30 points for forecasts that underestimate small-sample volatility.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Sample Observer",
+          "scoreThreshold": "< 600 points",
+          "description": "Grasps general trends; surprised by small-sample clustering and streaks."
+        },
+        {
+          "tierName": "Empirical Modeler",
+          "scoreThreshold": "600 – 1,200 points",
+          "description": "Accurately anticipates 1/sqrt(N) error decay across sample sizes."
+        },
+        {
+          "tierName": "Monte Carlo Specialist",
+          "scoreThreshold": "> 1,200 points",
+          "description": "Flawless statistical intuition on variance bounds and confidence intervals."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Law of Large Numbers Intuition",
+        "description": "Understanding how sample means converge on expected values as N approaches infinity."
+      },
+      {
+        "skillName": "Variance & Sample Size Scaling",
+        "description": "Recognizing that estimation error shrinks proportionally to 1/sqrt(N)."
+      },
+      {
+        "skillName": "Central Limit Theorem Recognition",
+        "description": "Observing how independent sums naturally shape into normal Gaussian distributions."
+      }
+    ],
+    "educationalBackground": "The Law of Large Numbers was proven by Jacob Bernoulli in Ars Conjectandi (1713). Monte Carlo methods were developed in the 1940s by Stanislaw Ulam, John von Neumann, and Nicholas Metropolis during the Manhattan Project to solve deterministic problems using repeated random sampling.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Expect Wild Swings at Low N",
+        "explanation": "At N = 10, a coin can easily land on 80% heads without defying probability. Small samples are noisy."
+      },
+      {
+        "tipTitle": "Remember the Square Root Rule",
+        "explanation": "To cut your estimation error in half, you must quadruple (4x) your sample size, not double it."
+      },
+      {
+        "tipTitle": "Distinguish Variance from Expectation",
+        "explanation": "The proportion of heads converges to 50%, but the absolute difference between heads and tails grows over time!"
+      }
+    ],
+    "performanceInterpretation": "Predictive accuracy across sample sizes reflects mature statistical intuition free from the law of small numbers bias.",
+    "faqs": [
+      {
+        "question": "What is the Law of Large Numbers?",
+        "directAnswer": "The Law of Large Numbers states that as the number of trials in a random experiment increases, the empirical average outcome will get closer and closer to the expected theoretical value."
+      },
+      {
+        "question": "Why does the bell curve appear when rolling multiple dice?",
+        "directAnswer": "Because of the Central Limit Theorem. When you add multiple independent random variables together, their sum tends toward a normal (bell-shaped) distribution regardless of the underlying variable's shape."
+      },
+      {
+        "question": "Are the simulated coin flips genuinely random?",
+        "directAnswer": "The simulation uses the Web Crypto API's cryptographically secure pseudo-random number generator (CSPRNG), providing uniform entropy for mathematical simulation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a formal financial risk modeling suite.",
+      "High sample sizes (>50,000) may throttle display frame rates on older mobile devices."
+    ],
+    "relatedEntityIds": [
+      "probability-challenge",
+      "evidence-update",
+      "number-sense"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "contractor-agreement-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_contractor-agreement-generator",
+    "recordKey": "content/tools/generator/contractor-agreement-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.240Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ContractorAgreementGenerator.tsx",
+        "fingerprintSha256": "f0a4e82cf2561142b9d2de6bd4809e38d75d88b6bba2cb033c7bab70f72a665e",
+        "charCount": 5289,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.153Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "contractor-agreement-generator",
+    "name": "Independent Contractor Agreement PDF",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_contractor-agreement-generator",
+    "recordKey": "content/tools/generator/contractor-agreement-generator.json",
+    "category": "documents",
+    "subcategory": "documents:contracts-agreements",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Independent Contractor Agreements & Freelance Contracts",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "independent contractor agreement",
+      "contractor vs employee",
+      "intellectual property assignment",
+      "work made for hire",
+      "confidentiality clause",
+      "independent contractor status"
+    ],
+    "summaryDirectAnswer": "The Independent Contractor Agreement Generator produces formal commercial contractor contracts that define project deliverables, compensation rates, intellectual property assignment, and explicit non-employee status.",
+    "seo": {
+      "title": "Free Independent Contractor Agreement - Create Legal Contractor Contracts",
+      "description": "Create customizable legal independent contractor agreements with IP assignment, confidentiality, and payment terms. Free and printable.",
+      "keywords": [
+        "independent contractor agreement generator",
+        "free contractor contract template",
+        "1099 contractor agreement pdf",
+        "freelance consulting contract maker",
+        "subcontractor agreement online"
+      ],
+      "targetQueries": [
+        "create independent contractor agreement free",
+        "printable contractor contract template",
+        "independent contractor agreement with ip assignment"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Legal Documents",
+      "bestFor": "Business owners, startup founders, and commercial hiring managers engaging 1099 freelance talent",
+      "privacy": "100% Client-Side RAM (Zero contract terms or party names stored externally)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Agreement Type",
+          "value": "Bilateral Contractor Agreement"
+        },
+        {
+          "label": "Legal Safeguards",
+          "value": "Work-for-Hire & IP Transfer"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Independent Contractor Agreement Generator creates legally structured consulting agreements between a client company and an independent freelance contractor, detailing scope of work, billing milestones, confidentiality obligations, and full intellectual property assignment.",
+      "whoShouldUseIt": "Founders, operations executives, agencies, and small business operators hiring external contractors, software developers, designers, or marketing consultants.",
+      "whenToUseIt": "Execute this contract before any contractor commences billable work or gains access to proprietary source code, internal software, or corporate marketing databases.",
+      "whyItIsUseful": "Without a written agreement explicitly assigning intellectual property and establishing independent contractor status, companies risk severe worker misclassification penalties and can forfeit ownership of deliverables created by contractors."
+    },
+    "keyFeatures": [
+      {
+        "title": "Comprehensive IP Assignment Clause",
+        "description": "Includes robust \"work made for hire\" and present assignment covenants ensuring all inventions, code, and graphics belong exclusively to the client."
+      },
+      {
+        "title": "Independent Contractor Safe Harbor",
+        "description": "Explicitly specifies non-employee status, disclaiming employee benefits, payroll withholdings, and workers compensation obligations."
+      },
+      {
+        "title": "Confidentiality & Non-Disclosure Protections",
+        "description": "Binds the contractor to strict confidentiality regarding client business strategies, financial records, and proprietary algorithms."
+      },
+      {
+        "title": "Print-Ready PDF Formatting",
+        "description": "Generates clean, formal corporate contracts with standard legal margins, numbered paragraphs, and signature execution blocks."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Contracting Party Names",
+          "instruction": "Specify the legal corporate name of the client company and the full legal or registered entity name of the independent contractor."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Define Project Scope & Compensation",
+          "instruction": "Describe the deliverables, completion deadlines, and payment structure (hourly billing rate, flat fee, or milestone disbursements)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Jurisdiction & Term",
+          "instruction": "Select the governing state or country law and specify effective contract start and termination provisions."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print & Execute Bilateral Agreement",
+          "instruction": "Print or export the document as a PDF and obtain authorized wet or electronic signatures from both parties."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a binding commercial independent contractor agreement defining deliverables, compensation, non-employee classification, and intellectual property ownership.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "clientName",
+        "label": "Client Company Name",
+        "description": "Legal corporate or business entity engaging the contractor services.",
+        "required": true
+      },
+      {
+        "fieldName": "contractorName",
+        "label": "Contractor Name",
+        "description": "Legal name or registered corporate entity of the independent professional.",
+        "required": true
+      },
+      {
+        "fieldName": "servicesDescription",
+        "label": "Scope of Services",
+        "description": "Detailed description of the deliverables, milestones, or professional advisory provided.",
+        "required": true
+      },
+      {
+        "fieldName": "compensationTerms",
+        "label": "Compensation & Payment Terms",
+        "description": "Agreed hourly rate, project retainer, or milestone payment schedule and invoice cycle.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Clean Legal A4"
+    ],
+    "sampleDocument": {
+      "title": "Independent Contractor Agreement",
+      "scenarioDescription": "Engaging an external senior frontend engineer to build React component libraries.",
+      "sampleInputFields": [
+        {
+          "label": "Client",
+          "value": "Vanguard Software Inc."
+        },
+        {
+          "label": "Contractor",
+          "value": "Alex Chen (d/b/a Chen Digital)"
+        },
+        {
+          "label": "Services",
+          "value": "Frontend UI architecture and TypeScript design system development"
+        },
+        {
+          "label": "Compensation",
+          "value": "$95/hour invoiced bi-weekly on Net 15 terms"
+        }
+      ],
+      "outputSummary": "Complete commercial independent contractor agreement containing 8 standard legal clauses covering IP assignment, confidentiality, tax responsibilities, and termination.",
+      "keyIncludedSections": [
+        "Services & Deliverables",
+        "Independent Contractor Status",
+        "Compensation & Invoicing",
+        "Work Made for Hire / IP Assignment",
+        "Confidentiality",
+        "Governing Law"
+      ]
+    },
+    "practicalTips": [
+      "To defend against worker misclassification under IRS guidelines, do not dictate the contractor specific daily working hours or equipment.",
+      "Ensure the contractor invoices through a separate legal entity (LLC or Inc) whenever feasible for stronger independent status defense.",
+      "Never allow billable work to begin before both parties have fully executed the written agreement."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This independent contractor agreement template provides a standard commercial consulting framework. It does not constitute formal legal counsel. State and federal worker classification laws (such as California AB 5 and IRS 20-Factor tests) evaluate actual operational control rather than contract wording alone.",
+      "jurisdictionGuidance": "Governed by general state contract law and federal independent contractor tax regulations (US 26 U.S.C. § 3401).",
+      "limitations": [
+        "Does not protect against misclassification if the employer exercises behavioral control",
+        "Does not include jurisdiction-specific restrictive covenants (e.g., non-competes)"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why is an Intellectual Property Assignment clause crucial in contractor agreements?",
+        "directAnswer": "Under US copyright law, independent contractors own the copyright to the works they create unless there is an explicit written agreement assigning ownership or designating the deliverables as \"work made for hire\".",
+        "expandedAnswer": "Without this clause, your company may not legally own the code, graphics, or copy you paid the contractor to develop."
+      },
+      {
+        "question": "What is the main legal test for determining independent contractor status?",
+        "directAnswer": "Tax and labor authorities primarily evaluate the degree of behavioral and financial control: whether the business directs how the work is done, provides tools, requires set working hours, or offers employee-style benefits.",
+        "expandedAnswer": "Contractors must maintain autonomy over their execution methods to preserve independent classification."
+      },
+      {
+        "question": "Can this agreement include a non-compete clause?",
+        "directAnswer": "While some contractor agreements attempt to restrict competition, many jurisdictions (including California and FTC rulemaking) strictly ban or invalidate non-compete clauses for contractors.",
+        "expandedAnswer": "Focus instead on rigorous non-disclosure and intellectual property assignment covenants, which remain enforceable."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Operational Reality Over Paper Contracts: Signing an agreement does not protect against misclassification if your day-to-day management acts like an employer.",
+      "Local Employment Regulations: Specific states require mandatory contractor notices or registered business licenses."
+    ],
+    "relatedEntityIds": [
+      "nda-template-generator",
+      "statement-of-work-generator",
+      "freelance-contract-generator",
+      "consulting-proposal-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

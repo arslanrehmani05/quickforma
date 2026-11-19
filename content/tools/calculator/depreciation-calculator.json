@@ -1,0 +1,262 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "depreciation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_depreciation-calculator",
+    "recordKey": "content/tools/calculator/depreciation-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.445Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DepreciationCalculator.tsx",
+        "fingerprintSha256": "890f97f162e8b02484c6d7ffd1ce88191a3891e21b45022271f014b9b45df6db",
+        "charCount": 6314,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.435Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "depreciation-calculator",
+    "name": "Asset Depreciation Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_depreciation-calculator",
+    "recordKey": "content/tools/calculator/depreciation-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Straight-Line Asset Depreciation, Salvage Value & Balance Sheet Amortization",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Straight-Line Depreciation",
+      "Salvage Value",
+      "Depreciable Basis",
+      "Useful Life (Years)",
+      "Accumulated Depreciation",
+      "Net Book Value (NBV)",
+      "Capitalized Cost",
+      "IRS MACRS Guidelines"
+    ],
+    "summaryDirectAnswer": "Straight-line asset depreciation calculates the uniform annual expense of a capitalized fixed asset over its useful operational life by subtracting estimated salvage value from historical acquisition cost and dividing by total useful years. Annual Depreciation = (Initial Cost - Salvage Value) / Useful Life.",
+    "seo": {
+      "title": "Asset Depreciation Calculator | Straight-Line Tax Schedule",
+      "description": "Calculate annual and monthly straight-line asset depreciation, salvage value deductions, and complete multi-year balance sheet amortization schedules.",
+      "keywords": [
+        "asset depreciation calculator",
+        "straight line depreciation",
+        "salvage value calculator",
+        "depreciation schedule",
+        "fixed asset amortization",
+        "tax write off depreciation"
+      ],
+      "targetQueries": [
+        "how to calculate straight line depreciation formula",
+        "asset depreciation schedule calculator online free",
+        "salvage value depreciation write off calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Finance & Tax Accounting",
+      "bestFor": "Corporate controllers, small business owners, management accountants, and tax preparers",
+      "privacy": "100% Client-Side RAM (Zero financial data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Depreciation Method",
+          "value": "GAAP / IFRS Straight-Line Amortization"
+        },
+        {
+          "label": "Basis Calculation",
+          "value": "Cost minus Estimated Salvage Floor"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the annual depreciation expense, monthly write-off allocation, total accumulated depreciation, and remaining end-of-life book value using the GAAP/IFRS straight-line method.",
+      "whoShouldUseIt": "Corporate controllers, small business owners, management accountants, tax preparers, and financial analysts tracking capitalized equipment, vehicles, and technology investments.",
+      "whenToUseIt": "Deploy when onboarding newly acquired capital assets (CapEx), establishing multi-year balance sheet amortization schedules, or preparing annual tax return write-off projections.",
+      "whyItIsUseful": "Matches the capitalized economic cost of long-term equipment against the ongoing commercial revenues it generates, preventing artificial single-year net income crashes."
+    },
+    "keyFeatures": [
+      {
+        "title": "Straight-Line Depreciation Engine",
+        "description": "Implements standard GAAP straight-line depreciation dividing net depreciable asset basis evenly across useful life years.",
+        "benefit": "Ensures audit-compliant, predictable cost allocation for financial statement reporting."
+      },
+      {
+        "title": "Monthly Write-Off Derivation",
+        "description": "Breaks down annual amortization into precise monthly journal entry amounts for recurring managerial accounting closes.",
+        "benefit": "Streamlines monthly bookkeeping without requiring manual spreadsheet rounding adjustments."
+      },
+      {
+        "title": "Depreciable Basis Isolation",
+        "description": "Separates residual salvage liquidation value from capitalized purchase price to prevent over-depreciating asset books below zero.",
+        "benefit": "Guarantees compliance with statutory balance sheet carrying value floors."
+      },
+      {
+        "title": "Complete Financial Privacy",
+        "description": "Executes 100% client-side in browser memory with zero tracking, external telemetry, or data retention.",
+        "benefit": "Protects proprietary machinery purchase prices and corporate balance sheet figures."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Capitalized Initial Cost",
+          "instruction": "Enter the total historical capitalized purchase cost including invoice price, freight delivery, sales taxes, and installation charges.",
+          "tip": "Ensure incidental delivery and electrical commissioning costs are capitalized into initial basis according to GAAP guidelines."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify Estimated Salvage Value",
+          "instruction": "Enter the projected net scrap value or resale market proceeds anticipated at the end of the equipment operational lifespan.",
+          "tip": "If the equipment will be completely retired or scrapped with zero residual market value, enter 0."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Define Useful Economic Life",
+          "instruction": "Enter the anticipated operational lifespan in years based on IRS MACRS asset recovery periods or management guidelines.",
+          "tip": "Typical recovery periods are 5 years for computer hardware and vehicles, 7 years for office machinery, and 15 years for fixtures."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Amortization Schedule",
+          "instruction": "Review the computed annual depreciation expense, monthly journal entry write-off, and ending book value schedule.",
+          "tip": "Export or copy the monthly figure directly into your general ledger software recurring journal entry template."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides financial controllers, tax advisors, and operations executives with an instant straight-line depreciation engine to allocate capital expenditures across statutory operational lifespans, forecast non-cash balance sheet expenses, and maintain corporate tax compliance.",
+    "calculationMethodology": "Computes depreciable basis by deducting salvage value from the historical acquisition cost: Depreciable Basis = Initial Cost - Salvage Value. Divides depreciable basis by useful life years to establish uniform Annual Depreciation Expense, and divides annual expense by 12 for monthly accruals.",
+    "formula": {
+      "equationText": "Annual Depreciation = (Initial Cost - Salvage Value) / Useful Life Years",
+      "latexExpression": "D_{\\text{annual}} = \\frac{C_0 - S_n}{L}",
+      "variables": [
+        {
+          "symbol": "C_0",
+          "name": "Initial Cost",
+          "description": "Total capitalized acquisition cost including delivery, tax, and site preparation",
+          "unit": "USD"
+        },
+        {
+          "symbol": "S_n",
+          "name": "Salvage Value",
+          "description": "Estimated residual market liquidation value at the end of asset recovery life",
+          "unit": "USD"
+        },
+        {
+          "symbol": "L",
+          "name": "Useful Life",
+          "description": "Anticipated operational accounting lifespan of the asset in full years",
+          "unit": "Years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Industrial CNC Milling Machine Capitalization",
+      "scenarioDescription": "A commercial machine shop purchases a precision 5-axis CNC mill for $100,000. Delivery, tooling, and electrical rigging cost $10,000, bringing capitalized basis to $110,000. The estimated salvage value after 5 years is $10,000.",
+      "inputs": [
+        {
+          "name": "initialCost",
+          "label": "Initial Capitalized Cost",
+          "sampleValue": 110000,
+          "unit": "USD"
+        },
+        {
+          "name": "salvageValue",
+          "label": "Salvage / Residual Value",
+          "sampleValue": 10000,
+          "unit": "USD"
+        },
+        {
+          "name": "usefulLifeYears",
+          "label": "Useful Life (Years)",
+          "sampleValue": 5,
+          "unit": "Years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determine Depreciable Basis",
+          "calculation": "$110,000 Initial Cost - $10,000 Salvage Value",
+          "result": "$100,000 Net Depreciable Basis"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Annual Straight-Line Depreciation",
+          "calculation": "$100,000 Basis / 5 Years Useful Life",
+          "result": "$20,000 per Year"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Derive Monthly General Ledger Expense",
+          "calculation": "$20,000 Annual / 12 Months",
+          "result": "$1,666.67 per Month"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual Depreciation Expense",
+        "value": "$20,000 / year ($1,666.67 / month)"
+      },
+      "interpretation": "The enterprise deducts $20,000 in non-cash depreciation each fiscal year. Net book value on the balance sheet steps down from $110,000 in Year 0 to $90,000 (Year 1), $70,000 (Year 2), $50,000 (Year 3), $30,000 (Year 4), and precisely equals the $10,000 salvage floor at Year 5."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Straight-line write-offs account for 85%+ of financial reporting (GAAP/IFRS) worldwide due to audit simplicity and consistent earnings reporting.",
+      "goodVsBadBenchmarks": "Accurate salvage estimates align within 5% to 10% of real secondary auction values. Setting zero salvage on high-residual vehicles or heavy plant artificially suppresses mid-lifecycle book valuations.",
+      "actionableGuidance": "While straight-line is standard for GAAP financial book reporting, consult IRS Section 179 and MACRS tables for tax filings where accelerated 200% declining balance or immediate expensing may yield higher upfront tax shelters."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes asset utility, wear, and economic output degrade evenly at a uniform constant rate across each calendar month.",
+      "Does not model accelerated tax depreciation schemes such as IRS Section 179 immediate deductions or MACRS half-year conventions.",
+      "Requires periodic impairment reviews if market obsolescence or mechanical degradation reduces asset value below carrying book value before Year 5."
+    ],
+    "faqs": [
+      {
+        "question": "What is the fundamental difference between straight-line and accelerated depreciation?",
+        "directAnswer": "Straight-line depreciation spreads net asset cost evenly over every year of useful life, producing identical annual deductions. Accelerated methods (such as MACRS or double declining balance) write off larger percentages in early operational years, reducing upfront taxable income."
+      },
+      {
+        "question": "Can an asset be depreciated below its estimated salvage value?",
+        "directAnswer": "No. Under GAAP and IFRS rules, accumulated depreciation stops as soon as the net book value equals the salvage value. You cannot write off residual value below that threshold unless an unexpected physical scrap impairment occurs."
+      },
+      {
+        "question": "What happens to depreciation when an asset is sold before its useful life ends?",
+        "directAnswer": "When sold, the net book value (initial cost minus accumulated depreciation to date) is compared to the gross sales proceeds. If sales price exceeds book value, the company records a taxable capital gain; if sold below, a recognized loss on disposal is posted."
+      },
+      {
+        "question": "Are land and building purchases depreciated using the same schedule?",
+        "directAnswer": "No. Land has an indefinite economic lifespan and is never depreciable under accounting standards. Buildings and physical structural improvements are depreciated over long periods (typically 27.5 years for residential rental and 39 years for commercial real estate)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculator models straight-line financial reporting depreciation and should not replace professional CPA guidance regarding IRS MACRS tax filing conventions.",
+      "Always consult applicable local corporate tax schedules and Section 179 deduction caps before filing tax write-offs."
+    ],
+    "relatedEntityIds": [
+      "cost-of-goods-sold-calculator",
+      "working-capital-calculator",
+      "cash-flow-runway-calculator",
+      "free-cash-flow-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

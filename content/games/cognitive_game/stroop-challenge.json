@@ -1,0 +1,258 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "stroop-challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_stroop-challenge",
+    "recordKey": "content/games/cognitive_game/stroop-challenge.json",
+    "generatedAt": "2026-11-15T19:16:06.166Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/StroopGame.tsx",
+        "fingerprintSha256": "6256a6a5377572310e3b7e3134552d0e4827f8ea7e3ea891b48bed4925ce2572",
+        "charCount": 14002,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "stroop-challenge",
+    "name": "Stroop Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_stroop-challenge",
+    "recordKey": "content/games/cognitive_game/stroop-challenge.json",
+    "category": "mind-suite",
+    "subcategory": "attention",
+    "pillar": "Cognitive",
+    "primaryTopic": "Inhibitory Control, Selective Attention & Stroop Interference",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "stroop effect",
+      "inhibitory control",
+      "selective attention",
+      "cognitive interference",
+      "congruent vs incongruent trials",
+      "reaction time latency"
+    ],
+    "summaryDirectAnswer": "The Stroop Challenge is an interactive 60-second cognitive task adapted from the classic 1935 Stroop color-word paradigm. Players must rapidly identify the physical ink color of words while actively suppressing the automatic reflex to read the written text, measuring reaction time latencies and cognitive interference across congruent and incongruent trials.",
+    "seo": {
+      "title": "Stroop Effect Challenge - Test Inhibitory Control & Reaction Speed",
+      "description": "Test your mental agility and cognitive focus with the online Stroop Challenge. Measure your reaction time, accuracy, and Stroop interference delay in a fast 60-second sprint.",
+      "keywords": [
+        "stroop effect test online",
+        "inhibitory control game",
+        "stroop challenge mind suite",
+        "test reaction time focus",
+        "cognitive interference test",
+        "brain speed color test"
+      ],
+      "targetQueries": [
+        "stroop test online 60 seconds",
+        "measure stroop interference delay",
+        "inhibitory control test game"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cognitive Agility & Attention",
+      "bestFor": "Knowledge workers, students, gamers, and professionals seeking mental warmups",
+      "privacy": "100% Client-Side RAM (Zero score logging to external servers)",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Task Paradigm",
+          "value": "Classic 1935 Stroop Color-Word"
+        },
+        {
+          "label": "Session Duration",
+          "value": "60-Second Timed Sprint"
+        },
+        {
+          "label": "Color Palette",
+          "value": "4 Colors (Red, Blue, Green, Yellow)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Stroop Challenge measures your ability to inhibit automatic cognitive processing. During a 60-second sprint, words appear on screen rendered in colored fonts (Red, Blue, Green, Yellow). Players must click the button matching the physical INK COLOR of the word, actively suppressing the brain’s overlearned reflex to read the written word itself.",
+      "whoShouldUseIt": "Professionals seeking an engaging mental focus warmup before high-leverage work, students preparing for exams, and curious individuals exploring cognitive psychology metrics.",
+      "whenToUseIt": "Play as a quick 1-minute morning cognitive activator, between deep work blocks to reset selective attention, or to benchmark reaction speed across different times of the day.",
+      "whyItIsUseful": "Reading words is an automated cognitive process that requires virtually zero conscious effort in literate adults. Identifying ink colors, by contrast, requires deliberate executive control. When the word \"RED\" is written in green ink, your brain experiences cognitive interference. Tracking this delay provides real-time insights into mental speed and focus."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dynamic Trial Generation",
+        "description": "Randomly distributes 35% congruent trials (word matches ink) and 65% incongruent trials (word conflicts with ink) to maintain mental challenge."
+      },
+      {
+        "title": "High-Precision Latency Tracking",
+        "description": "Measures reaction time down to the millisecond using performance.now() across both trial conditions."
+      },
+      {
+        "title": "Stroop Interference Calculation",
+        "description": "Calculates your exact Stroop Delay (the millisecond gap between average incongruent and congruent reaction times)."
+      },
+      {
+        "title": "Weighted Performance Scoring",
+        "description": "Awards 100 points for congruent successes, 150 points for harder incongruent successes, and deducts 50 points for errors."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start the Challenge",
+          "instruction": "Click the \"Start 60s Challenge\" button to initiate the 60-second game clock."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify the Ink Color",
+          "instruction": "Look at the word displayed on screen and immediately identify the color of the text (the ink), ignoring what the word actually says."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Matching Color Button",
+          "instruction": "Click or tap one of the four color options: Red, Blue, Green, or Yellow."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Maintain Rhythm & Accuracy",
+          "instruction": "Work as rapidly as possible while minimizing mistakes. Incorrect choices deduct 50 points and reset your mental rhythm."
+        },
+        {
+          "stepNumber": 5,
+          "title": "Review Cognitive Metrics",
+          "instruction": "At the conclusion of the 60-second timer, review your Total Score, Accuracy %, and Stroop Interference Delay."
+        }
+      ]
+    },
+    "gameObjective": "Score the maximum possible points within 60 seconds by correctly selecting the physical ink color of presented words while suppressing the automated tendency to read the word text.",
+    "mechanics": [
+      {
+        "phase": "Stimulus Presentation",
+        "description": "A single capitalized color word appears in high-contrast colored font against a neutral card background.",
+        "scoringImpact": "Establishes the visual trial stimulus."
+      },
+      {
+        "phase": "Decision & Input",
+        "description": "Player clicks one of four randomized color buttons (Red, Blue, Green, Yellow).",
+        "scoringImpact": "Correct congruent trial: +100 points. Correct incongruent trial: +150 points. Incorrect trial: -50 points."
+      },
+      {
+        "phase": "Feedback & Transition",
+        "description": "A subtle 120ms feedback transition flashes green or red before loading the next randomized stimulus trial.",
+        "scoringImpact": "Smooth visual feedback prevents disorientation."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Select Red",
+        "keyOrGesture": "Click or Tap the \"Red\" button"
+      },
+      {
+        "action": "Select Blue",
+        "keyOrGesture": "Click or Tap the \"Blue\" button"
+      },
+      {
+        "action": "Select Green",
+        "keyOrGesture": "Click or Tap the \"Green\" button"
+      },
+      {
+        "action": "Select Yellow",
+        "keyOrGesture": "Click or Tap the \"Yellow\" button"
+      }
+    ],
+    "sessionStructure": "Single 60-second timed sprint with continuous trial progression",
+    "difficultyProgression": {
+      "stagesOrLevels": "Fixed duration with balanced 35/65 congruent-incongruent trial weighting",
+      "adaptationTrigger": "Trial presentation is randomized continuously throughout the 60-second duration to prevent visual pattern adaptation."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Total Score = (Correct Congruent Hits * 100) + (Correct Incongruent Hits * 150) - (Errors * 50). Minimum score is clamped at 0.",
+      "penalties": "-50 points per incorrect color selection.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Novice Focus",
+          "scoreThreshold": "< 2,500 points",
+          "description": "Developing speed-accuracy trade-off; significant reading interference observed."
+        },
+        {
+          "tierName": "Agile Operator",
+          "scoreThreshold": "2,500 – 4,500 points",
+          "description": "Strong selective attention with consistent inhibitory control under time pressure."
+        },
+        {
+          "tierName": "Executive Precision",
+          "scoreThreshold": "> 4,500 points",
+          "description": "Exceptional visual response speed with minimal Stroop interference delay (< 50ms)."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Inhibitory Control",
+        "description": "The ability to suppress an automated prepotent response (word reading) in favor of a goal-directed response (color identification)."
+      },
+      {
+        "skillName": "Selective Attention",
+        "description": "Focusing cognitive resources on specific visual features (font color) while filtering out competing sensory dimensions (word meaning)."
+      },
+      {
+        "skillName": "Response Latency Management",
+        "description": "Balancing cognitive processing speed with response precision under rapid sequential time limits."
+      }
+    ],
+    "educationalBackground": "First documented by American psychologist John Ridley Stroop in his seminal 1935 paper \"Studies of Interference in Serial Verbal Reactions,\" the Stroop Effect demonstrates the fundamental competition between automatic and controlled cognitive processes. In literate individuals, reading is an overlearned, automatic reflex that occurs faster than conscious color naming. When the stimulus is incongruent (e.g. the word \"BLUE\" printed in red ink), the brain must resolve the conflict in the anterior cingulate cortex and dorsolateral prefrontal cortex before executing an answer.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Defocus from Word Shapes",
+        "explanation": "Try softening your gaze or focusing on a specific letter stroke or font corner rather than looking at the entire word shape."
+      },
+      {
+        "tipTitle": "Establish a Physical Rhythm",
+        "explanation": "Accuracy is more rewarding than frantic guessing. Because incorrect answers carry a 50-point penalty and break your flow, a steady cadence yields higher final scores."
+      },
+      {
+        "tipTitle": "Learn the Button Quadrants",
+        "explanation": "Familiarize yourself with the relative positions of the four color buttons so you can click them without glancing away from the center stimulus."
+      }
+    ],
+    "performanceInterpretation": "Stroop Delay reflects the additional milliseconds required by your brain to resolve incongruent visual conflict. Typical healthy delays range between 60ms and 150ms. A lower delay indicates strong inhibitory control during the session.",
+    "faqs": [
+      {
+        "question": "What is Stroop Delay / Stroop Interference?",
+        "directAnswer": "Stroop Delay is the difference in milliseconds between your average reaction time on incongruent trials (where word meaning and font color conflict) versus congruent trials (where word meaning matches font color). It directly quantifies the cognitive cost of suppressing the automatic reading response."
+      },
+      {
+        "question": "Is this game a diagnostic test for ADHD or brain injury?",
+        "directAnswer": "No. While clinical neuropsychologists use standardized versions of the Stroop test in comprehensive diagnostic batteries, this online game is designed purely for recreational and educational focus benchmarking. It does not diagnose, treat, or assess medical or neurological conditions."
+      },
+      {
+        "question": "Why do incongruent trials award more points than congruent trials?",
+        "directAnswer": "Incongruent trials (e.g. the word \"GREEN\" printed in red font) require active mental inhibition and consistently take 70ms to 150ms longer to process than congruent trials. The scoring system awards 150 points for incongruent trials versus 100 points for congruent trials to reflect this increased cognitive effort."
+      },
+      {
+        "question": "Are my scores or reaction times recorded on a server?",
+        "directAnswer": "No. All game states, timers, reaction times, and scores exist solely in your client browser memory during the active sprint. When you navigate away or refresh, all session data is immediately cleared."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic medical assessment.",
+      "Screen brightness, display refresh rates, and mouse/touch responsiveness can subtly influence recorded millisecond latencies."
+    ],
+    "relatedEntityIds": [
+      "freelance-hourly-rate-calculator",
+      "json-formatter-validator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

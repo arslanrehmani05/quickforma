@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "matrix-reasoning",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_matrix-reasoning",
+    "recordKey": "content/games/cognitive_game/matrix-reasoning.json",
+    "generatedAt": "2026-11-18T07:01:01.059Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/MatrixReasoningGame.tsx",
+        "fingerprintSha256": "fabaf9521061a4c820c7fec34214054179158fd8fa77c3585e930501bc283abb",
+        "charCount": 15148,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.058Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "matrix-reasoning",
+    "name": "Matrix Reasoning",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_matrix-reasoning",
+    "recordKey": "content/games/cognitive_game/matrix-reasoning.json",
+    "category": "mind-suite",
+    "subcategory": "mind:logic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Non-Verbal Inductive Reasoning & Progressive Matrices",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Raven's Progressive Matrices",
+      "Fluid Intelligence (Gf)",
+      "Matrix Reasoning",
+      "Dual-Axis Rule Induction",
+      "Abstract Visual Logic",
+      "Relational Integration"
+    ],
+    "summaryDirectAnswer": "The Matrix Reasoning challenge tests non-verbal abstract problem solving based on the classic Raven's Progressive Matrices paradigm. Players examine 3×3 visual grids of geometric figures changing along horizontal rows and vertical columns to deduce the missing 9th figure.",
+    "seo": {
+      "title": "Matrix Reasoning Game - Non-Verbal Fluid Logic & Matrix Test",
+      "description": "Free progressive matrix reasoning game. Test fluid intelligence, abstract pattern induction, and relational visual logic in timed 60-second rounds.",
+      "keywords": [
+        "matrix reasoning game",
+        "progressive matrices online",
+        "fluid intelligence test",
+        "abstract logic matrix game",
+        "non verbal reasoning test"
+      ],
+      "targetQueries": [
+        "matrix reasoning test online",
+        "raven progressive matrices game",
+        "abstract 3x3 matrix logic puzzle"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Non-Verbal Logic & Fluid Intelligence",
+      "bestFor": "Engineers, researchers, analysts, and students preparing for cognitive assessments",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "3×3 Abstract Geometric Matrix"
+        },
+        {
+          "label": "Relational Rules",
+          "value": "Row-wise & Column-wise Dual Transformations"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents a 3×3 matrix where 8 cells contain abstract geometric figures and the bottom-right cell is empty. The player must discover the rules governing both rows and columns to select the correct 9th tile from 6 candidate options.",
+      "whoShouldUseIt": "Software architects, researchers, and professionals wanting to exercise relational integration and inductive logic without linguistic cues.",
+      "whenToUseIt": "Play before strategic planning, complex system modeling, or as a mental focus activator.",
+      "whyItIsUseful": "Progressive matrix tasks are widely considered the gold standard measure of Spearman's \"g\" and fluid intelligence, activating the rostrolateral prefrontal cortex for complex relational reasoning."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dual-Axis Transformation Rules",
+        "description": "Features compound rules including visual addition/XOR, progressive shading, and rotational symmetry."
+      },
+      {
+        "title": "Calibrated Distractor Options",
+        "description": "Includes plausible answer options that satisfy row rules but violate column rules to test deep integration."
+      },
+      {
+        "title": "Progressive Difficulty Ladder",
+        "description": "Starts with 1-rule matrices and scales up to 3-rule intersecting transformations."
+      },
+      {
+        "title": "100% Client-Side Execution",
+        "description": "Generates and validates all geometric matrices locally in browser memory with zero tracking."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Matrix Trial",
+          "instruction": "Click \"Start Matrix Reasoning\" to reveal the first 3×3 grid puzzle."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Analyze Horizontal Rows",
+          "instruction": "Identify how shapes, counts, and orientations change across Row 1 and Row 2."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Verify Vertical Columns",
+          "instruction": "Check that your hypothesized rule also explains the changes from Top to Bottom in Columns 1 and 2."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Select Missing 9th Tile",
+          "instruction": "Click the candidate card that satisfies both row and column transformations simultaneously."
+        }
+      ]
+    },
+    "gameObjective": "Deduce the intersecting row and column rules to select the correct missing tile for as many 3×3 matrices as possible within 60 seconds.",
+    "mechanics": [
+      {
+        "phase": "Matrix Display",
+        "description": "Renders an 8-panel grid with an empty target slot in the bottom-right.",
+        "scoringImpact": "Establishes relational reasoning problem."
+      },
+      {
+        "phase": "Candidate Selection",
+        "description": "Player selects from 6 candidate options below the matrix.",
+        "scoringImpact": "Correct: +140 points. Incorrect: -45 points."
+      },
+      {
+        "phase": "Procedural Advance",
+        "description": "Loads the next randomized relational matrix configuration.",
+        "scoringImpact": "Maintains rapid problem-solving tempo."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Choose Option",
+        "keyOrGesture": "Click Option Tile (1-6) or Number Keys 1-6"
+      },
+      {
+        "action": "Skip",
+        "keyOrGesture": "Click Skip Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with progressive relational matrix puzzles",
+    "difficultyProgression": {
+      "stagesOrLevels": "Levels scale from single-rule visual shifts to compound 3-attribute Boolean operations",
+      "adaptationTrigger": "Two consecutive correct answers introduce XOR overlay and rotational transformation rules."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Net Score = (Correct Matches * 140) + Speed Bonus - (Errors * 45)",
+      "penalties": "-45 points per incorrect tile selection.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Pattern Solver",
+          "scoreThreshold": "< 1,100 points",
+          "description": "Solves single-rule progressive shapes; occasional confusion on multi-rule overlays."
+        },
+        {
+          "tierName": "Relational Analyst",
+          "scoreThreshold": "1,100 – 2,200 points",
+          "description": "Consistently integrates horizontal and vertical rules simultaneously."
+        },
+        {
+          "tierName": "Fluid Architect",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Rapidly deciphers compound Boolean matrices in under 3 seconds per grid."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Relational Integration",
+        "description": "Coordinating multiple independent relations across rows and columns into a unified solution."
+      },
+      {
+        "skillName": "Fluid Problem Solving",
+        "description": "Solving novel abstract problems without relying on prior factual or verbal knowledge."
+      },
+      {
+        "skillName": "Systematic Feature Verification",
+        "description": "Checking shape, line count, fill pattern, and rotation sequentially to eliminate candidate errors."
+      }
+    ],
+    "educationalBackground": "Created by John C. Raven in 1936, progressive matrices were developed to assess Spearman's \"eductive\" ability—the capacity to forge new insights and discern meaning from confusion. Neuroimaging confirms that matrix solving recruits the frontoparietal control network.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Test Rows First, Then Columns",
+        "explanation": "Find the rule along the top row (left to right). Then verify that the exact same logic works going down the left column."
+      },
+      {
+        "tipTitle": "Look for Feature Conservation",
+        "explanation": "Many matrices use conservation rules where each row must have exactly one circle, one square, and one triangle."
+      },
+      {
+        "tipTitle": "Watch for Visual Arithmetic",
+        "explanation": "Sometimes Shape 1 + Shape 2 = Shape 3, where overlapping lines either combine or cancel each other out (XOR logic)."
+      }
+    ],
+    "performanceInterpretation": "Matrix reasoning speed and accuracy reflect non-verbal abstract cognitive capacity and relational integration efficiency.",
+    "faqs": [
+      {
+        "question": "Is this game an official Raven's Progressive Matrices test?",
+        "directAnswer": "No. It is a recreational cognitive game built on the open scientific principles of progressive matrices; it is not an official Raven's test and does not produce clinical IQ scores."
+      },
+      {
+        "question": "Why are there multiple candidate options that look almost right?",
+        "directAnswer": "The distractor options are intentionally designed to satisfy only ONE rule (e.g. correct shape, but wrong rotation) to test whether you fully integrated both axes."
+      },
+      {
+        "question": "Are my scores saved to a profile?",
+        "directAnswer": "No. All game states and score calculations execute purely in client-side browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a formal psychometric or clinical IQ assessment.",
+      "Screen size and display contrast can influence perception of subtle grid fill line styles."
+    ],
+    "relatedEntityIds": [
+      "pattern-challenge",
+      "rule-discovery",
+      "logic-grid"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

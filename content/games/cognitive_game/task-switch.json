@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "task-switch",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_task-switch",
+    "recordKey": "content/games/cognitive_game/task-switch.json",
+    "generatedAt": "2026-11-18T07:01:01.048Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/TaskSwitchGame.tsx",
+        "fingerprintSha256": "1ebaf2a39b0788b33fcefefd121e1669fde96b8e18f55a8a3bd0090c4cbaa0f7",
+        "charCount": 14559,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.048Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "task-switch",
+    "name": "Task Switch",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_task-switch",
+    "recordKey": "content/games/cognitive_game/task-switch.json",
+    "category": "mind-suite",
+    "subcategory": "mind:flexibility",
+    "pillar": "mind-suite",
+    "primaryTopic": "Cognitive Flexibility & Switch Cost Latency",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Cognitive Flexibility",
+      "Task Switching",
+      "Switch Cost Latency",
+      "Rule Alternation",
+      "Executive Function",
+      "Mental Set Shifting"
+    ],
+    "summaryDirectAnswer": "The Task Switch game measures cognitive flexibility and executive shifting. Players alternate between two distinct categorization rules (such as Number Parity vs Number Magnitude) based on color or position cues, quantifying the cognitive switch cost in milliseconds.",
+    "seo": {
+      "title": "Task Switch Game - Cognitive Flexibility & Switch Cost Test",
+      "description": "Free cognitive flexibility game. Train mental set shifting, rule alternation, and minimize switch cost latency in timed 60-second rounds.",
+      "keywords": [
+        "task switch game",
+        "cognitive flexibility test",
+        "switch cost latency game",
+        "mental set shifting exercise",
+        "executive function training"
+      ],
+      "targetQueries": [
+        "task switching cognitive game online",
+        "test mental flexibility switch cost",
+        "rule alternation cognitive exercise"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cognitive Flexibility & Mental Shifting",
+      "bestFor": "Multitaskers, executives, software engineers, and project managers",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Rogers & Monsell Alternating Runs"
+        },
+        {
+          "label": "Rule Sets",
+          "value": "Even/Odd vs Greater/Less Than 5"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents numbers inside colored or positioned boxes. When in the top box (or blue frame), classify the number as Even or Odd. When in the bottom box (or yellow frame), classify it as Greater or Less than 5. Measures the reaction time difference between repeat trials and switch trials.",
+      "whoShouldUseIt": "Anyone managing rapid context shifts throughout their workday, including managers, developers, and writers.",
+      "whenToUseIt": "Play before shifting between disparate project contexts to stimulate cognitive flexibility networks.",
+      "whyItIsUseful": "Switching mental sets requires reconfiguring neural task representations. Calculating your switch cost shows how much speed is lost during rapid context changes."
+    },
+    "keyFeatures": [
+      {
+        "title": "Alternating Runs Paradigm",
+        "description": "Standardized 2-repeat / 2-switch sequence allows clean comparison between repeat trials and switch trials."
+      },
+      {
+        "title": "Switch Cost Calculation",
+        "description": "Measures exact millisecond difference between repeat latency and switch latency."
+      },
+      {
+        "title": "Multi-Rule Congruency",
+        "description": "Features both congruent stimuli (same key for both rules) and incongruent stimuli (competing keys)."
+      },
+      {
+        "title": "Zero Latency Client-Side Execution",
+        "description": "Measures keypresses locally in browser memory with zero network delay or server telemetry."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Sprint",
+          "instruction": "Click \"Start 60s Task Switch\" to launch the session."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Observe Cue & Location",
+          "instruction": "Check whether the number is displayed in the Top (Parity) or Bottom (Magnitude) zone."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply Active Rule",
+          "instruction": "Top Zone: Press Left for Even, Right for Odd. Bottom Zone: Press Left for < 5, Right for > 5."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Switch Cost",
+          "instruction": "Review your average switch delay and overall accuracy across rule shifts."
+        }
+      ]
+    },
+    "gameObjective": "Categorize numbers accurately as the governing classification rule rapidly alternates, minimizing switch latency penalties.",
+    "mechanics": [
+      {
+        "phase": "Rule Cueing",
+        "description": "Visual position (top/bottom) cues which classification rule is currently active.",
+        "scoringImpact": "Establishes task set."
+      },
+      {
+        "phase": "Categorization Response",
+        "description": "Player responds with Left or Right key.",
+        "scoringImpact": "Correct: +110 points. Incorrect: -45 points."
+      },
+      {
+        "phase": "Latency Tagging",
+        "description": "Tags trial as \"Repeat\" (same rule as prior) or \"Switch\" (new rule).",
+        "scoringImpact": "Quantifies millisecond switch cost."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Left Category (Even / < 5)",
+        "keyOrGesture": "Left Arrow Key or Left Button"
+      },
+      {
+        "action": "Right Category (Odd / > 5)",
+        "keyOrGesture": "Right Arrow Key or Right Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with alternating classification rules",
+    "difficultyProgression": {
+      "stagesOrLevels": "Predictable alternating runs transition to randomized rule switches",
+      "adaptationTrigger": "High accuracy introduces unpredictable color cues requiring instant reorientation."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Hits * 110) + Latency Bonus - (Errors * 45)",
+      "penalties": "-45 points per incorrect category assignment.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Structured Shifter",
+          "scoreThreshold": "< 1,200 points",
+          "description": "High accuracy on repeat trials with noticeable switch cost (> 250ms)."
+        },
+        {
+          "tierName": "Flexible Operator",
+          "scoreThreshold": "1,200 – 2,300 points",
+          "description": "Smooth rule shifting with switch costs under 150ms."
+        },
+        {
+          "tierName": "Cognitive Polymath",
+          "scoreThreshold": "> 2,300 points",
+          "description": "Near-instantaneous task re-configuration with sub-80ms switch delay."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Cognitive Flexibility",
+        "description": "Disengaging from a previously active mental task set and activating an alternate set."
+      },
+      {
+        "skillName": "Rule Representation in Working Memory",
+        "description": "Maintaining two competing rule sets simultaneously and referencing environmental cues to select the active one."
+      },
+      {
+        "skillName": "Inhibition of Prior Response Mapping",
+        "description": "Suppressing the motor response associated with the recently completed trial."
+      }
+    ],
+    "educationalBackground": "Formalized by Rogers and Monsell (1995), task switching paradigms demonstrate that switching between tasks takes significantly longer than repeating the same task. This \"switch cost\" persists even when players know in advance which task is coming, demonstrating the physical time required for executive neural reconfiguration in the prefrontal cortex.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Say the Active Rule Silently",
+        "explanation": "Briefly subvocalizing \"Even/Odd\" or \"High/Low\" as the box moves helps prime the correct neural map."
+      },
+      {
+        "tipTitle": "Rest Fingers on Both Keys",
+        "explanation": "Keep your index fingers steady on the Left and Right keys to avoid hand repositioning latency."
+      },
+      {
+        "tipTitle": "Do Not Guess on Switch Trials",
+        "explanation": "A 50ms pause to ensure you are using the correct rule is far better than losing 45 points on a mistake."
+      }
+    ],
+    "performanceInterpretation": "Switch cost latency reveals the overhead of mental reorientation. Lower switch costs correlate with easier task transitions during workday multitasking.",
+    "faqs": [
+      {
+        "question": "Why do switch trials feel noticeably slower?",
+        "directAnswer": "Your brain must suppress the previous rule's stimulus-response mapping and load the new rule into working memory. This neural reconfiguration takes between 100ms and 300ms even in young, healthy adults."
+      },
+      {
+        "question": "Is multitasking actually beneficial?",
+        "directAnswer": "Cognitive psychology shows that multitasking is actually rapid task-switching. Every switch incurs a latency and error cost, which is why batching similar tasks is generally more productive."
+      },
+      {
+        "question": "Are my reaction times tracked on an external server?",
+        "directAnswer": "No. All millisecond timings and switch cost computations exist solely in local browser memory and are never transmitted externally."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic assessment.",
+      "Keyboard latency and finger motor habits can contribute slightly to recorded reaction times."
+    ],
+    "relatedEntityIds": [
+      "stroop-challenge",
+      "focus-challenge",
+      "sustained-attention"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

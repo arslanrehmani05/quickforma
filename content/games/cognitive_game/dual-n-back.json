@@ -1,0 +1,219 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "dual-n-back",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_dual-n-back",
+    "recordKey": "content/games/cognitive_game/dual-n-back.json",
+    "generatedAt": "2026-11-17T07:50:46.364Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/DualNBackGame.tsx",
+        "fingerprintSha256": "1ba116bf5acd3f59ff655aab5be9170839f28787c96f62219cc6749488c67b60",
+        "charCount": 17057,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "dual-n-back",
+    "name": "Dual N-Back Cognitive Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_dual-n-back",
+    "recordKey": "content/games/cognitive_game/dual-n-back.json",
+    "category": "mind-suite",
+    "subcategory": "memory",
+    "pillar": "Cognitive",
+    "primaryTopic": "Working Memory Updating & Dual-Modality Executive Control",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Dual N-Back",
+      "working memory capacity",
+      "executive control",
+      "n-back level",
+      "visuospatial memory",
+      "auditory memory"
+    ],
+    "summaryDirectAnswer": "Dual N-Back is a validated cognitive training task where participants continuously monitor two independent stimulus streams (visual grid positions and spoken letters) and identify when the current stimulus matches the one presented exactly N steps earlier in the sequence.",
+    "seo": {
+      "title": "Dual N-Back Game Online - Train Working Memory & Executive Control",
+      "description": "Play Dual N-Back online. Challenge working memory capacity by tracking simultaneous visual position and auditory letter streams N steps back.",
+      "keywords": [
+        "dual n-back online",
+        "dual n back game",
+        "train working memory",
+        "fluid intelligence game",
+        "n back cognitive task"
+      ],
+      "targetQueries": [
+        "how to play dual n back",
+        "dual n back online free",
+        "working memory n back test"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Executive Function & Working Memory",
+      "bestFor": "Knowledge workers, software developers, researchers, and students",
+      "privacy": "100% Client-Side RAM (Zero score telemetry)",
+      "timeRequired": "2 to 3 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Jaeggi et al. Dual Sensory Stream"
+        },
+        {
+          "label": "Default Level",
+          "value": "2-Back Dual Modality"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents a sequence of trials combining a spatial position on a 3x3 grid and an auditory letter. Players press keys or click buttons whenever either modality matches the item from N trials prior.",
+      "whoShouldUseIt": "Cognitive fitness enthusiasts, competitive gamers, professionals managing high mental workloads, and students preparing for intense cognitive tasks.",
+      "whenToUseIt": "Use as an intense mental activation exercise before complex analytical problem-solving or coding sessions.",
+      "whyItIsUseful": "Unlike static memory recall, Dual N-Back requires continuous working memory updating: remembering new information while actively discarding expired representations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dual Modality Tracking",
+        "description": "Simultaneously exercises visual-spatial memory (grid coordinates) and phonological loop memory (spoken letters)."
+      },
+      {
+        "title": "Adjustable N-Back Depth",
+        "description": "Allows players to train at 1-Back, 2-Back, or 3-Back levels to progressively expand cognitive load."
+      },
+      {
+        "title": "Detailed Signal Detection Scoring",
+        "description": "Tracks hits, misses, and false alarms separately for visual and auditory streams to compute true discrimination accuracy."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select N-Back Level",
+          "instruction": "Choose your training depth (start with 2-Back for standard cognitive challenge)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Observe Stimulus Trials",
+          "instruction": "Watch the blue square appear on the 3x3 grid and listen to or read the concurrent letter stimulus."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Identify N-Back Matches",
+          "instruction": "Press Position (or A key) if the grid square matches N steps ago; press Letter (or L key) if the letter matches N steps ago."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Performance",
+          "instruction": "Examine your final accuracy percentage, hit rate, and false alarm rate at the end of the 20-trial block."
+        }
+      ]
+    },
+    "gameObjective": "Maximize accuracy by correctly flagging position and letter matches that appeared exactly N trials prior while avoiding false alarms on non-matching trials.",
+    "mechanics": [
+      {
+        "phase": "Stimulus Presentation",
+        "description": "A blue square flashes in one of 9 grid cells accompanied by a letter identifier for 1,200ms.",
+        "scoringImpact": "Establishes the visual and auditory trial memory item."
+      },
+      {
+        "phase": "User Response Window",
+        "description": "Player presses Position or Letter match buttons before the next trial commences.",
+        "scoringImpact": "Correct matches score hits; incorrect presses generate false alarms."
+      },
+      {
+        "phase": "Sequence Shift",
+        "description": "The stimulus advances and the oldest memory buffer slot is discarded.",
+        "scoringImpact": "Requires continuous working memory updating."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Match Position",
+        "keyOrGesture": "Click \"Position Match\" button or press \"A\" key"
+      },
+      {
+        "action": "Match Letter",
+        "keyOrGesture": "Click \"Letter Match\" button or press \"L\" key"
+      }
+    ],
+    "sessionStructure": "20 trials per block with 2,500ms inter-trial interval",
+    "difficultyProgression": {
+      "stagesOrLevels": "Configurable from 1-Back up to 3-Back",
+      "adaptationTrigger": "Maintain >85% accuracy across two consecutive blocks to justify moving to N+1 depth."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Accuracy (%) = (Total Position Hits + Total Letter Hits) / Math.max(1, Total Available Target Matches) * 100.",
+      "penalties": "False alarms reduce overall signal detection sensitivity.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Foundational",
+          "scoreThreshold": "< 60% at 2-Back",
+          "description": "Developing working memory buffer control."
+        },
+        {
+          "tierName": "Proficient",
+          "scoreThreshold": "60% - 85% at 2-Back",
+          "description": "Solid dual-stream tracking capacity."
+        },
+        {
+          "tierName": "Mastery",
+          "scoreThreshold": "> 85% at 2-Back or > 70% at 3-Back",
+          "description": "Exceptional executive working memory updating."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skill": "Working Memory Updating",
+        "cognitiveDomain": "Executive Function",
+        "realWorldApplication": "Holding multiple code variables or conversational threads in active memory."
+      },
+      {
+        "skill": "Divided Attention",
+        "cognitiveDomain": "Attentional Control",
+        "realWorldApplication": "Monitoring multiple data streams during live operational management."
+      }
+    ],
+    "educationalBackground": "Pioneered by Susanne Jaeggi et al. (2008), the Dual N-Back task demonstrated that practicing working memory updating could transfer to improvements in fluid intelligence (Gf).",
+    "gameplayTips": [
+      "Subvocalize the letters rhythmically while maintaining visual focus on the grid center.",
+      "Do not try to remember the entire history; actively forget the N+1 item as soon as a new trial appears."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between 1-Back, 2-Back, and 3-Back?",
+        "directAnswer": "In 1-Back, you compare against the immediately preceding trial. In 2-Back, you compare against the stimulus from 2 trials ago. In 3-Back, you hold 3 items in memory simultaneously, significantly increasing cognitive load."
+      },
+      {
+        "question": "Why is Dual N-Back harder than Single N-Back?",
+        "directAnswer": "Dual N-Back forces your brain to divide executive attention between the visual-spatial sketchpad (grid coordinates) and the phonological loop (letters), preventing single-modality memorization tricks."
+      },
+      {
+        "question": "How often should Dual N-Back be practiced for cognitive benefits?",
+        "directAnswer": "Research protocols typically evaluate 15 to 20 minutes of daily practice, 4 to 5 days per week, over a 4 to 6 week period to observe measurable working memory gains."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This cognitive training tool is designed for educational and self-enrichment purposes and does not diagnose or treat medical cognitive impairments."
+    ],
+    "relatedEntityIds": [
+      "spatial-sequence",
+      "stroop-challenge",
+      "go-no-go"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

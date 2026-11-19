@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "take-home-pay-paycheck-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_take-home-pay-paycheck-calculator",
+    "recordKey": "content/tools/calculator/take-home-pay-paycheck-calculator.json",
+    "generatedAt": "2026-11-19T03:23:59.198Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TakeHomePayCalculator.tsx",
+        "fingerprintSha256": "13e59980dfb77289cc7e9f4ab9e48e28e780e5018d74c54b5421e55d33747feb",
+        "charCount": 6746,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T03:23:59.198Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "take-home-pay-paycheck-calculator",
+    "name": "US Gross to Net Paycheck Tax Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_take-home-pay-paycheck-calculator",
+    "recordKey": "content/tools/calculator/take-home-pay-paycheck-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:payroll-taxes",
+    "pillar": "hr",
+    "primaryTopic": "Gross to Net Paycheck Calculation, Federal/State Tax Withholding & FICA",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Take-Home Pay",
+      "Gross Paycheck vs Net Pay",
+      "Federal Income Tax Withholding",
+      "FICA Social Security (6.2%)",
+      "FICA Medicare (1.45%)",
+      "State Income Tax Rate",
+      "Pre-Tax Deductions (401k/HSA)",
+      "Effective Tax Rate"
+    ],
+    "summaryDirectAnswer": "The Take-Home Pay Calculator computes net paycheck earnings after deducting pre-tax contributions and statutory payroll taxes: Net Pay = Gross Salary - Pre-Tax Deductions - Federal Tax - FICA (7.65%) - State Tax. Net take-home pay typically ranges between 68% and 78% of gross salary for most US wage earners.",
+    "seo": {
+      "title": "Take-Home Pay Calculator | Gross to Net Paycheck Estimator",
+      "description": "Calculate your net take-home paycheck from gross salary, estimating federal income taxes, state tax withholding, FICA, and pre-tax deductions.",
+      "keywords": [
+        "take home pay calculator",
+        "paycheck calculator gross to net",
+        "net pay calculator",
+        "salary paycheck estimator",
+        "tax withholding calculator",
+        "biweekly paycheck net"
+      ],
+      "targetQueries": [
+        "how to calculate net take home pay from gross annual salary",
+        "biweekly gross to net paycheck tax withholding estimator",
+        "free federal state tax FICA take home pay calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payroll Accounting & Personal Finance",
+      "bestFor": "Employees, hiring candidates, payroll officers, and financial budget planners",
+      "privacy": "100% Client-Side RAM (Zero personal tax records logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Pay Frequencies",
+          "value": "Weekly (52), Biweekly (26), Semimonthly (24), Monthly (12)"
+        },
+        {
+          "label": "Taxes Deducted",
+          "value": "Federal Progressive Brackets, FICA 7.65%, State Tax"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts gross annual or hourly salary into net per-paycheck take-home cash by subtracting pre-tax healthcare/retirement savings and modeling federal, state, and FICA statutory tax withholdings.",
+      "whoShouldUseIt": "Job candidates evaluating new compensation offers, employees adjusting 401(k) contribution rates, and households constructing monthly living expense budgets.",
+      "whenToUseIt": "Deploy when receiving a promotion, relocating to a state with different income tax rates, adjusting payroll tax withholding, or evaluating a new job offer.",
+      "whyItIsUseful": "Prevents severe household budgeting shortfalls caused by confusing top-line gross contract salary with actual deposited net cash in personal bank accounts."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Frequency Paycheck Breakdown",
+        "description": "Displays take-home pay across weekly, biweekly, semimonthly, and monthly payroll frequencies.",
+        "benefit": "Matches your exact corporate paycheck distribution schedule."
+      },
+      {
+        "title": "Comprehensive Tax Deduction Engine",
+        "description": "Models progressive federal tax brackets, mandatory FICA payroll contributions (7.65%), and state tax rates.",
+        "benefit": "Provides a realistic, granular view of statutory paycheck withholdings."
+      },
+      {
+        "title": "Pre-Tax Savings Optimization",
+        "description": "Illustrates how pre-tax contributions to 401(k), HSA, or FSA accounts reduce taxable income and lower total tax liability.",
+        "benefit": "Demonstrates the cash savings generated by pre-tax benefit elections."
+      },
+      {
+        "title": "Strict Financial Privacy",
+        "description": "Executes 100% in local browser memory with zero tracking, server transmission, or identity profiling.",
+        "benefit": "Safely calculate personal salary withholdings without exposing earnings data."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Gross Annual Salary",
+          "instruction": "Input your total contractual gross annual base salary before taxes or deductions.",
+          "tip": "If paid hourly, multiply your hourly rate by 2,080 to find standard full-time annual salary."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Paycheck Frequency",
+          "instruction": "Choose your employer payroll schedule: Weekly (52 per year), Biweekly (26 per year), Semimonthly (24 per year), or Monthly (12 per year).",
+          "tip": "Biweekly workers receive 26 paychecks per year, including two months with three paydays."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input State Income Tax Rate",
+          "instruction": "Enter your state estimated flat or effective income tax percentage (e.g., 4.5% for mid-tier states, 0% for TX/FL/WA/NV).",
+          "tip": "If you reside in a state with no individual wage income tax, enter 0."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Input Pre-Tax Benefit Deductions",
+          "instruction": "Enter annual pre-tax payroll deductions for traditional 401(k) contributions, health insurance premiums, and HSA/FSA savings.",
+          "tip": "Pre-tax deductions bypass federal and state income taxes, increasing tax efficiency."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables workers, HR professionals, and financial planners to forecast net deposited paycheck amounts, evaluate the take-home impact of pre-tax retirement elections, and plan household living expenses against actual net income.",
+    "calculationMethodology": "Solves Taxable Income = Gross Salary - Pre-Tax Deductions. Models estimated Federal Tax using standard single brackets with standard deduction. Computes FICA SS = min(Gross Salary, $168,600) * 0.062 and FICA Medicare = Gross Salary * 0.0145. Solves State Tax = Taxable Income * (State Rate / 100). Subtracts total taxes from Taxable Income to determine Annual Net Pay. Divides Annual Net Pay by periods per year for Paycheck Net Pay.",
+    "formula": {
+      "equationText": "Net Paycheck = (Gross Salary - Pre-Tax - Federal Tax - FICA (7.65%) - State Tax) / Pay Periods per Year",
+      "latexExpression": "P_{\\text{net}} = \\frac{S - D_{\\text{pre}} - T_{\\text{fed}} - T_{\\text{FICA}} - T_{\\text{state}}}{N_{\\text{periods}}}",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Gross Salary",
+          "description": "Total annual gross contractual salary",
+          "unit": "USD"
+        },
+        {
+          "symbol": "D_{pre}",
+          "name": "Pre-Tax Deductions",
+          "description": "Annual contributions to 401(k), health premiums, and HSA/FSA",
+          "unit": "USD"
+        },
+        {
+          "symbol": "T_{FICA}",
+          "name": "FICA Taxes",
+          "description": "Employee Social Security (6.2%) and Medicare (1.45%) withholdings",
+          "unit": "USD"
+        },
+        {
+          "symbol": "N_{periods}",
+          "name": "Pay Periods",
+          "description": "Total payroll disbursement periods per calendar year",
+          "unit": "Periods"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Biweekly Full-Time Professional Net Paycheck Audit",
+      "scenarioDescription": "A full-time corporate employee earns $85,000 gross annual salary on a biweekly payroll schedule (26 paychecks). She contributes $4,000 annually to a traditional 401(k) and health insurance pre-tax. Her state tax rate is 4.5%.",
+      "inputs": [
+        {
+          "name": "grossSalary",
+          "label": "Gross Annual Salary",
+          "sampleValue": 85000,
+          "unit": "USD"
+        },
+        {
+          "name": "payFrequency",
+          "label": "Pay Frequency",
+          "sampleValue": "biweekly",
+          "unit": "26 periods/yr"
+        },
+        {
+          "name": "stateTaxRate",
+          "label": "State Tax Rate",
+          "sampleValue": 4.5,
+          "unit": "%"
+        },
+        {
+          "name": "preTaxDeductions",
+          "label": "Pre-Tax 401(k) & Benefits",
+          "sampleValue": 4000,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determine Adjusted Taxable Gross Income",
+          "calculation": "$85,000 Gross Salary - $4,000 Pre-Tax Deductions",
+          "result": "$81,000 Taxable Income"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Statutory Payroll Taxes (Annual)",
+          "calculation": "FICA SS ($5,270) + FICA Med ($1,232.50) + Est. Fed Tax ($9,450) + State Tax ($3,645)",
+          "result": "$19,597.50 Total Annual Taxes"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Solve Total Annual Take-Home Pay",
+          "calculation": "$81,000 Taxable Income - $19,597.50 Total Taxes",
+          "result": "$61,402.50 Annual Net Income"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Biweekly Paycheck Net Deposit",
+          "calculation": "$61,402.50 Annual Net / 26 Pay Periods",
+          "result": "$2,361.63 Net per Paycheck"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Paycheck Take-Home Pay",
+        "value": "$2,361.63 / biweekly ($61,402.50 annual net)"
+      },
+      "interpretation": "On an $85,000 gross salary with $4,000 in pre-tax savings, the employee takes home $2,361.63 every two weeks. Total taxes consume 23.06% of gross earnings, resulting in an effective net take-home realization rate of 72.24%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Effective tax rates typically range from 18% to 26% for US median earners ($50k–$90k), and 28% to 38% for higher income brackets ($120k–$250k), depending on state tax laws.",
+      "goodVsBadBenchmarks": "A net realization rate above 75% indicates favorable tax efficiency or residence in a zero-income-tax state. Realization below 65% signals high state tax rates or aggressive pre-tax retirement savings.",
+      "actionableGuidance": "Maximize pre-tax 401(k) and HSA contributions to lower your top marginal federal tax bracket, saving up to 22% to 24% in federal taxes on every contributed dollar."
+    },
+    "assumptionsAndLimitations": [
+      "Models tax withholdings based on standard single filing status with standard IRS deduction thresholds.",
+      "Does not model child tax credits, itemized deductions, or student loan interest deductions.",
+      "Treats state income tax as an estimated effective percentage rather than simulating multi-tier state bracket schedules."
+    ],
+    "faqs": [
+      {
+        "question": "Why is my take-home pay lower than my gross salary divided by 26?",
+        "directAnswer": "Gross pay represents total contractual earnings before any deductions. Employers are required by law to withhold federal income tax, state income tax, and FICA payroll taxes (6.2% Social Security and 1.45% Medicare), plus any elective benefit deductions."
+      },
+      {
+        "question": "How do pre-tax deductions increase my take-home efficiency?",
+        "directAnswer": "Pre-tax deductions (like traditional 401k contributions and healthcare premiums) are subtracted from your salary before income taxes are calculated. This lowers your taxable income, meaning you pay less in federal and state income taxes."
+      },
+      {
+        "question": "What US states have zero state income tax on paycheck earnings?",
+        "directAnswer": "Currently, Alaska, Florida, Nevada, New Hampshire (dividends/interest only), South Dakota, Tennessee, Texas, Washington, and Wyoming have no state income tax on earned wage income, maximizing net take-home pay."
+      },
+      {
+        "question": "What is the Social Security wage limit cap?",
+        "directAnswer": "The IRS caps Social Security tax withholding at an annual wage threshold ($168,600). Earnings above this threshold are exempt from the 6.2% Social Security tax for the remainder of that calendar year."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculation is an estimate for budgeting purposes and does not replace official IRS Form W-4 withholding calculations or professional tax advice.",
+      "Local city payroll taxes (such as NYC or Philadelphia) are not modeled and may reduce net pay further."
+    ],
+    "relatedEntityIds": [
+      "employee-cost-to-employer-calculator",
+      "total-compensation-calculator",
+      "pto-calculator",
+      "overtime-pay-calculator"
+    ],
+    "lastUpdated": "2026-11-19"
+  }
+}

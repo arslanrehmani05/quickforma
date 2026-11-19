@@ -1,0 +1,215 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "visual-search",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_visual-search",
+    "recordKey": "content/games/cognitive_game/visual-search.json",
+    "generatedAt": "2026-11-17T07:52:57.093Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/VisualSearchGame.tsx",
+        "fingerprintSha256": "0f1d00423a5dc8f1a6c06d64373e96a8928fe124af112bd5a78a5eff89a7e9b6",
+        "charCount": 12610,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "visual-search",
+    "name": "Visual Search Attention Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_visual-search",
+    "recordKey": "content/games/cognitive_game/visual-search.json",
+    "category": "mind-suite",
+    "subcategory": "attention",
+    "pillar": "Cognitive",
+    "primaryTopic": "Visual Search Efficiency, Pop-Out Effects & Clutter Scan",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Visual Search",
+      "feature search vs conjunction search",
+      "Treisman feature integration",
+      "distractor clutter",
+      "saccadic search latency",
+      "pop-out effect"
+    ],
+    "summaryDirectAnswer": "The Visual Search Attention Challenge tests selective visual attention and scan efficiency. Players must locate a specific target shape and color among an increasing field of confounding distractor items across successive timed rounds.",
+    "seo": {
+      "title": "Visual Search Challenge - Test Visual Scanning Speed & Attention",
+      "description": "Test your visual search efficiency and selective focus. Spot target objects hidden among visual distractor clutter across progressive difficulty rounds.",
+      "keywords": [
+        "visual search test online",
+        "visual attention game",
+        "feature integration test",
+        "visual scanning speed game",
+        "spot the target cognitive challenge"
+      ],
+      "targetQueries": [
+        "test visual search speed online",
+        "visual attention and scan test",
+        "find target in distractor clutter game"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Visual Perception & Selective Focus",
+      "bestFor": "Inspectors, radiologists, quality assurance engineers, pilots, and researchers",
+      "privacy": "100% Client-Side RAM (Zero score transmission)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Treisman Feature Integration Model"
+        },
+        {
+          "label": "Search Type",
+          "value": "Conjunction & Feature Search"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates an array of visual objects on screen with a designated target (e.g. Red Circle). Players must spot and click the target as rapidly as possible while distractor count scales up each round.",
+      "whoShouldUseIt": "Quality inspectors scanning products for defects, developers reviewing code diffs, and individuals wanting to sharpen everyday visual observation speed.",
+      "whenToUseIt": "Use before tasks that require intense proofreading, visual auditing, complex dashboard monitoring, or data visualization analysis.",
+      "whyItIsUseful": "In feature searches (differing by only color), targets \"pop out\" effortlessly. In conjunction searches (sharing color with some distractors and shape with others), the brain must deploy serial visual attention, measuring true scan efficiency."
+    },
+    "keyFeatures": [
+      {
+        "title": "Progressive Clutter Scaling",
+        "description": "Expands distractor count from 16 items up to 40 items across 10 rounds to measure search latency degradation under visual noise."
+      },
+      {
+        "title": "Precision Saccade Latency Timing",
+        "description": "Records response time per round down to the millisecond using performance.now() to measure visual search slopes."
+      },
+      {
+        "title": "Conjunction Distractor Generation",
+        "description": "Distributes distractors that share partial features (same color or same shape) to prevent simple peripheral preattentive filtering."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Review Target Specification",
+          "instruction": "Inspect the target shape and color displayed in the header banner before each round begins."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scan the Field",
+          "instruction": "Search the visual grid as rapidly as possible to isolate the unique target object."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Click the Target",
+          "instruction": "Click the target object immediately upon identification to stop the round timer."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Advance Through Rounds",
+          "instruction": "Complete all 10 rounds to view your overall search speed score and average latency."
+        }
+      ]
+    },
+    "gameObjective": "Locate and click the target object across all 10 rounds with the lowest possible cumulative search time.",
+    "mechanics": [
+      {
+        "phase": "Round Initiation",
+        "description": "Field of distractors spawns with exactly one target object placed at randomized coordinates.",
+        "scoringImpact": "Starts round timer."
+      },
+      {
+        "phase": "Target Identification",
+        "description": "Player clicks the target object; latency is recorded.",
+        "scoringImpact": "Faster latency awards higher point multipliers."
+      },
+      {
+        "phase": "Round Transition",
+        "description": "Distractor density increases for the subsequent round.",
+        "scoringImpact": "Scales difficulty."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Select Target",
+        "keyOrGesture": "Click or tap the target shape on screen"
+      }
+    ],
+    "sessionStructure": "10 progressive rounds with increasing distractor density",
+    "difficultyProgression": {
+      "stagesOrLevels": "10 rounds starting with 16 distractors and ending with 40 distractors",
+      "adaptationTrigger": "Each successful target click advances to the next round with +4 distractors."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum across 10 rounds of Math.max(100, 2000 - Round Latency in ms). Faster clicks yield higher scores.",
+      "penalties": "Misclicking on a distractor costs 250 points and adds search latency.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Casual Scanner",
+          "scoreThreshold": "< 10,000 points",
+          "description": "Average scan time > 1,000ms per round."
+        },
+        {
+          "tierName": "Eagle Eye",
+          "scoreThreshold": "10,000 - 15,000 points",
+          "description": "Swift visual scanning averaging 500-800ms per round."
+        },
+        {
+          "tierName": "Apex Saccade",
+          "scoreThreshold": "> 15,000 points",
+          "description": "Elite visual search speed averaging < 500ms even in dense clutter."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skill": "Selective Visual Search",
+        "cognitiveDomain": "Visual Perception",
+        "realWorldApplication": "Spotting code syntax errors or security anomalies in log files."
+      },
+      {
+        "skill": "Attentional Filtering",
+        "cognitiveDomain": "Visual Attention",
+        "realWorldApplication": "Ignoring visual UI clutter to find relevant data on complex dashboards."
+      }
+    ],
+    "educationalBackground": "Grounded in Anne Treisman’s Feature Integration Theory (1980), visual search experiments demonstrate how the brain binds independent visual primitives (color, orientation, size) through focal attention.",
+    "gameplayTips": [
+      "Scan in an orderly raster pattern (top-to-bottom, left-to-right) rather than jumping your eyes randomly across the canvas.",
+      "Defocus slightly to allow peripheral color filters to eliminate half of the distractor candidates instantly."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between feature search and conjunction search?",
+        "directAnswer": "In a feature search, the target differs by a single property (e.g. red among green) and pops out instantly. In a conjunction search, the target combines two features (e.g. red square among red circles and blue squares), requiring serial inspection of items."
+      },
+      {
+        "question": "Does visual search speed decrease with age?",
+        "directAnswer": "Conjunction search slopes tend to become slower with age as saccadic eye movement velocity and visual processing speed naturally decline, though regular practice helps preserve efficiency."
+      },
+      {
+        "question": "How does distractor set size affect search time?",
+        "directAnswer": "In serial conjunction searches, each additional distractor adds approximately 20 to 40 milliseconds to target search time, creating a linear search slope."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Performance can be influenced by monitor resolution, refresh rate, and display scaling settings."
+    ],
+    "relatedEntityIds": [
+      "go-no-go",
+      "stroop-challenge",
+      "spatial-sequence"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

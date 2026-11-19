@@ -1,0 +1,227 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "markdown-table-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_markdown-table-generator",
+    "recordKey": "content/tools/generator/markdown-table-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.252Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MarkdownTableGenerator.tsx",
+        "fingerprintSha256": "dd4276bff0491a625ed4e51ce18c46e2f0d2af10953f7c7e1a8c22be0cfca2d3",
+        "charCount": 7117,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.168Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "markdown-table-generator",
+    "name": "Visual GUI Markdown Table Builder",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_markdown-table-generator",
+    "recordKey": "content/tools/generator/markdown-table-generator.json",
+    "category": "writing",
+    "subcategory": "writing:developer-docs",
+    "pillar": "developer",
+    "primaryTopic": "Markdown Table Formatting & GitHub Flavored Markdown (GFM) Generation",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "markdown table",
+      "github flavored markdown",
+      "GFM table",
+      "column alignment",
+      "pipe table formatting",
+      "markdown generator"
+    ],
+    "summaryDirectAnswer": "The Visual GUI Markdown Table Builder allows you to construct, format, and align GitHub-Flavored Markdown tables with visual cell editing and one-click copy-ready output.",
+    "seo": {
+      "title": "Free Markdown Table Generator - Visual Table Builder Online",
+      "description": "Visually construct, format, and align Markdown tables with column management and one-click export. 100% free and client-side.",
+      "keywords": [
+        "markdown table generator",
+        "visual markdown table builder",
+        "gfm table generator",
+        "markdown table maker online",
+        "github markdown table format"
+      ],
+      "targetQueries": [
+        "create markdown table online visual",
+        "github flavored markdown table generator",
+        "visual pipe table maker for markdown"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer & Writing Tools",
+      "bestFor": "Software developers, technical writers, and documentation authors writing Markdown",
+      "privacy": "100% Client-Side RAM (Zero documentation or table data leaves your browser)",
+      "timeRequired": "Under 30 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard",
+          "value": "CommonMark & GFM"
+        },
+        {
+          "label": "Alignment Support",
+          "value": "Left, Center, Right"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Visual GUI Markdown Table Builder provides an interactive spreadsheet-like interface for creating, editing, and managing table rows and columns, automatically converting your content into clean, aligned Markdown pipe-table syntax.",
+      "whoShouldUseIt": "Technical writers, GitHub README maintainers, documentation engineers, and content creators writing for static site generators like Docusaurus, Astro, or Hugo.",
+      "whenToUseIt": "Use this utility whenever manual pipe and dash (|---|) alignment becomes cumbersome or error-prone during documentation authoring.",
+      "whyItIsUseful": "Hand-crafting Markdown tables with correct spacing and column alignment is tedious; a visual GUI ensures clean readability in both raw code and rendered view."
+    },
+    "keyFeatures": [
+      {
+        "title": "Visual Interactive Grid",
+        "description": "Edit cells directly inside a fluid GUI table with intuitive add/remove controls for rows and columns."
+      },
+      {
+        "title": "Column Text Alignment",
+        "description": "Supports standard GFM alignment syntax: left (:---), center (:---:), and right (---:)."
+      },
+      {
+        "title": "Pre-Padded Column Pipes",
+        "description": "Generates beautifully aligned pipe (|) syntax with proportional whitespace for pristine raw code readability."
+      },
+      {
+        "title": "Instant Clipboard Copy",
+        "description": "Copies ready-to-paste Markdown code directly to your clipboard for instant embedding in README.md files."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Configure Row & Column Dimensions",
+          "instruction": "Add or remove rows and columns to match your dataset structure."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Table Content",
+          "instruction": "Type header titles and cell content directly into the visual spreadsheet grid."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Column Alignments",
+          "instruction": "Set column text alignments to Left, Center, or Right based on numeric or textual content."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Generated Markdown",
+          "instruction": "Click Copy Markdown to transfer the formatted pipe-table string into your documentation files."
+        }
+      ]
+    },
+    "documentPurpose": "Transforms tabular data into standards-compliant GitHub Flavored Markdown (GFM) pipe-table syntax.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "headers",
+        "label": "Column Headers",
+        "description": "Titles for each table column defining the data dimensions.",
+        "required": true
+      },
+      {
+        "fieldName": "alignment",
+        "label": "Column Alignment",
+        "description": "Text orientation controls: left (:---), center (:---:), or right (---:).",
+        "required": false
+      },
+      {
+        "fieldName": "rows",
+        "label": "Table Rows",
+        "description": "Data cells containing textual or numeric entries across all defined columns.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Raw Markdown Text",
+      "GitHub Flavored Markdown"
+    ],
+    "sampleDocument": {
+      "title": "API Endpoint Documentation Table",
+      "scenarioDescription": "Documenting REST API endpoints, HTTP methods, and status codes in a project README.",
+      "sampleInputFields": [
+        {
+          "label": "Headers",
+          "value": "Method | Endpoint | Description | Auth"
+        },
+        {
+          "label": "Row 1",
+          "value": "GET | /api/v1/users | List all accounts | Bearer JWT"
+        },
+        {
+          "label": "Row 2",
+          "value": "POST | /api/v1/auth | Authenticate user | Public"
+        }
+      ],
+      "outputSummary": "Clean, padded Markdown pipe-table with left and center aligned columns ready for GitHub repository display.",
+      "keyIncludedSections": [
+        "Markdown Header Row",
+        "Alignment Separator Line",
+        "Data Rows"
+      ]
+    },
+    "practicalTips": [
+      "Right-align numeric and currency columns to improve numerical readability in rendered tables.",
+      "Avoid placing multi-line paragraph text inside table cells; Markdown tables do not support native row spanning or complex blocks.",
+      "Use HTML line breaks (<br>) within table cells if you require forced line splitting inside a single row."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This Markdown table generator creates standard GitHub Flavored Markdown (GFM) and CommonMark compliant pipe tables. Display formatting may vary depending on the active CSS styling of your target Markdown parser.",
+      "jurisdictionGuidance": "Conforms to CommonMark specifications and GitHub Flavored Markdown (GFM) Spec v0.29.",
+      "limitations": [
+        "Does not support cell colspan or rowspan (native Markdown limitation)",
+        "Does not render nested blockquotes or code blocks inside cells"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Does standard Markdown support merging cells (colspan or rowspan)?",
+        "directAnswer": "No, native Markdown pipe-table specifications (GFM and CommonMark) do not support colspan or rowspan; to merge cells, you must write raw HTML <table> tags instead.",
+        "expandedAnswer": "Most Markdown renderers allow mixing raw HTML tables when advanced layout is required."
+      },
+      {
+        "question": "How do you align text in a Markdown table column?",
+        "directAnswer": "Add colons to the delimiter row dashes: \":---\" aligns left, \":---:\" centers, and \"---:\" aligns right.",
+        "expandedAnswer": "The visual builder handles this syntax automatically when you select alignment options."
+      },
+      {
+        "question": "Can I include hyperlinks and formatting inside Markdown table cells?",
+        "directAnswer": "Yes, Markdown inline formatting including bold (**text**), italics (*text*), inline code (`code`), and hyperlinks ([text](url)) works inside table cells.",
+        "expandedAnswer": "Avoid unescaped vertical pipes (|) inside cells; write \\| instead to prevent table layout corruption."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Parser Compatibility: Legacy Markdown parsers lacking GFM extensions may render pipe tables as plain monospace text.",
+      "Mobile Responsiveness: Wide Markdown tables may require horizontal scrollbars on narrow mobile viewports."
+    ],
+    "relatedEntityIds": [
+      "markdown-to-html-converter",
+      "text-diff-checker",
+      "slug-generator",
+      "lorem-markdown-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

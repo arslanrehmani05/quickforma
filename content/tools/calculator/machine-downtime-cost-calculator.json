@@ -1,0 +1,268 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "machine-downtime-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_machine-downtime-cost-calculator",
+    "recordKey": "content/tools/calculator/machine-downtime-cost-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.061Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MachineDowntimeCostCalculator.tsx",
+        "fingerprintSha256": "db0f4dacd01634d8bef5a9b9f8ea742af29ec41784cd5321133ad0289921f048",
+        "charCount": 4690,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "machine-downtime-cost-calculator",
+    "name": "Machine Downtime Cost Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_machine-downtime-cost-calculator",
+    "recordKey": "content/tools/calculator/machine-downtime-cost-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:manufacturing",
+    "pillar": "operations",
+    "primaryTopic": "Manufacturing Downtime Expense, Idle Labor & Lost Production Profit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Machine Downtime Cost",
+      "Idle Labor Cost",
+      "Lost Production Profit",
+      "Unplanned Stoppage",
+      "Repair Parts Cost",
+      "Cost per Downtime Hour"
+    ],
+    "summaryDirectAnswer": "Machine downtime cost measures the total financial loss incurred when industrial equipment stops operating unexpectedly. It is calculated by summing idle labor costs (downtime hours × hourly labor rate), lost production profit (downtime hours × lost units/hour × unit profit margin), and emergency repair and replacement parts expenses.",
+    "seo": {
+      "title": "Machine Downtime Cost Calculator - Quantify Total Financial Loss of Equipment Outages",
+      "description": "Free client-side machine downtime cost calculator. Calculate total financial losses from industrial equipment breakdowns, including idle operator labor, lost production profit, and repair costs.",
+      "keywords": [
+        "machine downtime cost calculator",
+        "cost of downtime calculator",
+        "manufacturing downtime financial impact",
+        "equipment breakdown loss calculator",
+        "idle labor cost calculator"
+      ],
+      "targetQueries": [
+        "how to calculate cost of machine downtime",
+        "downtime cost formula manufacturing",
+        "cost per hour of machine downtime calculation"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Maintenance Engineering",
+      "bestFor": "Plant controllers, maintenance directors, VP of manufacturing, and factory financial officers",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Loss Scope",
+          "value": "Labor + Lost Gross Profit + Parts"
+        },
+        {
+          "label": "Key Output",
+          "value": "Total Dollar Loss & Cost per Hour"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Transforms industrial equipment outages into precise financial dollar figures, demonstrating the true compounded cost of idle operators, unproduced profit margin, and emergency tooling repairs.",
+      "whoShouldUseIt": "Manufacturing financial controllers justifying preventative maintenance investments, maintenance managers prioritizing critical spare parts, and production supervisors auditing shift losses.",
+      "whenToUseIt": "Use when analyzing post-incident equipment failures, building return-on-investment (ROI) models for new machinery, or evaluating predictive maintenance software.",
+      "whyItIsUseful": "Facilities frequently underestimate downtime by counting only repair parts, ignoring the massive silent losses of idle labor shifts and unrecoverable gross margin on lost production throughput."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three-Factor Loss Aggregation",
+        "description": "Aggregates direct idle labor payroll, lost unit contribution margin, and direct maintenance parts costs into one unified loss figure."
+      },
+      {
+        "title": "Normalized Cost per Hour",
+        "description": "Derives the exact dollar burn rate per hour of equipment failure to support SLA penalty enforcement and uptime incentives."
+      },
+      {
+        "title": "Maintenance ROI Justification",
+        "description": "Provides the financial benchmark needed to evaluate whether preventative maintenance contracts or redundant backup machinery are economically justified."
+      },
+      {
+        "title": "100% Private Local Compute",
+        "description": "Sensitive labor wage rates, unit profit margins, and production speeds remain strictly inside the local browser session."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Downtime Duration (Hours)",
+          "instruction": "Input the total elapsed hours the machine was out of service during the unplanned outage."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify Idle Labor Cost per Hour ($)",
+          "instruction": "Enter the combined hourly wages and employer burden for all operators and line workers rendered unproductive during the stoppage."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Production Speed & Unit Profit Margin",
+          "instruction": "Input the nominal units produced per hour alongside the net profit margin (contribution margin) earned per completed unit."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Add Direct Repair & Replacement Parts Costs ($)",
+          "instruction": "Input any replacement hardware, electrical components, hydraulic fluids, or external technician contractor billing incurred."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Empowers plant leadership to quantify the true commercial impact of equipment downtime in concrete currency terms, bridging the gap between maintenance engineering and executive finance.",
+    "calculationMethodology": "The calculator computes lost labor as hours * laborCostPerHour, lost production profit as hours * unitsLostPerHour * profitMarginPerUnit, total downtime loss as lostLabor + lostProfit + repairPartsCost, and cost per hour as totalLoss / hours.",
+    "formula": {
+      "equationText": "Lost Labor = Hours * Labor Cost/Hr; Lost Profit = Hours * Units/Hr * Margin/Unit; Total Loss = Lost Labor + Lost Profit + Parts Cost; Cost/Hr = Total Loss / Hours",
+      "latexExpression": "C_{\\text{total}} = (H \\times C_L) + (H \\times U_H \\times M_U) + C_R",
+      "variables": [
+        {
+          "symbol": "H",
+          "name": "Downtime Hours",
+          "description": "Total duration of equipment stoppage",
+          "unit": "Hours"
+        },
+        {
+          "symbol": "C_L",
+          "name": "Labor Cost per Hour",
+          "description": "Combined hourly wage and burden of idle personnel",
+          "unit": "USD/hr"
+        },
+        {
+          "symbol": "U_H",
+          "name": "Units Lost per Hour",
+          "description": "Normal hourly production throughput volume",
+          "unit": "Units/hr"
+        },
+        {
+          "symbol": "M_U",
+          "name": "Profit Margin per Unit",
+          "description": "Gross contribution profit margin earned per completed unit",
+          "unit": "USD/unit"
+        },
+        {
+          "symbol": "C_R",
+          "name": "Repair Parts Cost",
+          "description": "Emergency replacement components and contractor expense",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "CNC Milling Spindle Failure Loss Calculation",
+      "scenarioDescription": "A precision CNC milling center suffers an unexpected spindle bearing seizure causing 4.5 hours of complete downtime. The line employs 3 operators with a combined labor cost of $80/hr. The machine normally produces 120 components per hour with a $4.50 contribution margin per unit. Replacement bearings and hydraulic oil cost $1,250.",
+      "inputs": [
+        {
+          "name": "downtimeHours",
+          "label": "Downtime Duration",
+          "sampleValue": 4.5,
+          "unit": "hours"
+        },
+        {
+          "name": "laborCostPerHour",
+          "label": "Labor Cost / Hour",
+          "sampleValue": 80,
+          "unit": "USD/hr"
+        },
+        {
+          "name": "unitsLostPerHour",
+          "label": "Units Lost / Hour",
+          "sampleValue": 120,
+          "unit": "units/hr"
+        },
+        {
+          "name": "profitMarginPerUnit",
+          "label": "Profit Margin / Unit",
+          "sampleValue": 4.5,
+          "unit": "USD/unit"
+        },
+        {
+          "name": "repairPartsCost",
+          "label": "Repair Parts Cost",
+          "sampleValue": 1250,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Compute Idle Labor Loss",
+          "calculation": "4.5 hours * $80.00/hr",
+          "result": "$360.00 Lost Labor"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Lost Production Profit",
+          "calculation": "4.5 hours * 120 units/hr * $4.50/unit",
+          "result": "$2,430.00 Lost Profit"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Sum Labor, Profit and Parts Cost",
+          "calculation": "$360.00 + $2,430.00 + $1,250.00",
+          "result": "$4,040.00 Total Downtime Loss"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Effective Cost per Hour",
+          "calculation": "$4,040.00 / 4.5 hours",
+          "result": "$897.78 / hour"
+        }
+      ],
+      "finalResult": {
+        "label": "Total Downtime Financial Loss",
+        "value": "$4,040.00 ($897.78 per downtime hour)"
+      },
+      "interpretation": "The 4.5-hour spindle failure cost the business $4,040.00 in total financial impact. The physical repair parts ($1,250) accounted for only 31% of the total loss, while lost production margin ($2,430) represented 60% of the true damage, illustrating why speed of recovery is paramount."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Industrial machine downtime ranges from $200/hr in light assembly to over $20,000/hr in automotive stamping and semiconductor fabrication.",
+      "goodVsBadBenchmarks": "Lost profit exceeding 70% of total loss signals a critical production bottleneck where redundant standby machinery is economically justified.",
+      "actionableGuidance": "Multiply average cost per downtime hour by historical annual downtime to establish the maximum justifiable budget for predictive maintenance sensors."
+    },
+    "assumptionsAndLimitations": [
+      "Operators on the stalled line cannot be reassigned to other productive equipment during the stoppage.",
+      "Demand for the product exists such that lost units represent permanently lost revenue.",
+      "Repair costs reflect all emergency direct replacement components."
+    ],
+    "faqs": [
+      {
+        "question": "Why should I use contribution margin instead of net profit per unit?",
+        "directAnswer": "Contribution margin (Selling Price minus Variable Materials) reflects the cash profit actually lost when a unit is not made. Fixed overheads (like factory rent or management salaries) continue to be paid regardless of whether the machine runs, so subtracting them would artificially understate the immediate cash loss of the stoppage."
+      },
+      {
+        "question": "What if we can make up the lost production by running overtime?",
+        "directAnswer": "If lost volume is recovered during overtime, you still incur the overtime wage premium (e.g., 1.5× labor rates), utility expenses, and delayed shipping risks. The lost production margin is recovered, but at significantly higher cost."
+      },
+      {
+        "question": "How do hidden downtime costs affect the total?",
+        "directAnswer": "Beyond direct labor and parts, extended downtime causes hidden costs such as customer goodwill loss, carrier expedited freight premiums, expedited vendor parts delivery, and downstream assembly line starvation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Assumes that lost production cannot be made up on straight-time shifts; if made up using overtime, the incremental overtime premium should be evaluated.",
+      "Does not automatically factor in downstream customer shipping delay penalties or expedited freight charges.",
+      "Unit profit margin should reflect contribution margin (Revenue - Direct Materials) to avoid distorting fixed overhead allocations."
+    ],
+    "relatedEntityIds": [
+      "oee-calculator",
+      "eoq-calculator",
+      "safety-stock-calculator"
+    ]
+  }
+}

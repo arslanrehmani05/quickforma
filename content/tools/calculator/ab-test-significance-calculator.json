@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ab-test-significance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ab-test-significance-calculator",
+    "recordKey": "content/tools/calculator/ab-test-significance-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.546Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AbTestSignificanceCalculator.tsx",
+        "fingerprintSha256": "a6da6415302dc20007e7e1d2cb43b1a846cfd56b1abf518af1d01d235709bfb4",
+        "charCount": 5172,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.546Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "ab-test-significance-calculator",
+    "name": "Statistical Significance & Confidence Level Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ab-test-significance-calculator",
+    "recordKey": "content/tools/calculator/ab-test-significance-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "A/B Test Statistical Significance, P-Value & Confidence Intervals",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Statistical Significance",
+      "Two-Proportion Z-Test",
+      "P-Value",
+      "Confidence Level (95% Threshold)",
+      "Relative Conversion Uplift",
+      "Control vs Variant",
+      "Type I Error (False Positive)",
+      "Conversion Rate Optimization (CRO)"
+    ],
+    "summaryDirectAnswer": "A/B Test Statistical Significance determines whether a measured difference in conversion rates between a Control and a Variant is genuine or merely the result of random chance. A 95% confidence level (p-value < 0.05, Z-score >= 1.96) proves the experimental uplift is statistically valid.",
+    "seo": {
+      "title": "A/B Test Significance Calculator | Statistical Confidence & P-Value",
+      "description": "Calculate A/B test statistical significance, Z-score, p-value, relative uplift, and confidence level percentage for conversion rate split tests.",
+      "keywords": [
+        "ab test significance calculator",
+        "statistical significance calculator",
+        "split test calculator",
+        "z score calculator conversion",
+        "ab test p value",
+        "conversion rate uplift"
+      ],
+      "targetQueries": [
+        "how to calculate A/B test statistical significance formula",
+        "two proportion z test split test confidence calculator online",
+        "conversion rate uplift and p-value statistical solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "CRO & Growth Experimentation",
+      "bestFor": "CRO specialists, product growth managers, digital marketers, UX designers, and data analysts",
+      "privacy": "100% Client-Side RAM (Zero experimentation data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Statistical Engine",
+          "value": "Two-Tailed Pooled Two-Proportion Z-Test"
+        },
+        {
+          "label": "Scientific Significance Threshold",
+          "value": "p-value < 0.05 (>= 95.0% Confidence)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates conversion rates for Control (A) and Variant (B), derives relative percentage uplift, and runs a two-proportion Z-test to establish p-value, Z-score, and statistical confidence levels.",
+      "whoShouldUseIt": "Conversion Rate Optimization (CRO) specialists, product growth managers, digital marketers, UX designers, and data analysts running landing page experiments.",
+      "whenToUseIt": "Deploy before declaring an A/B split test winner or rolling out new checkout flows, pricing changes, or landing page redesigns to production.",
+      "whyItIsUseful": "Prevents costly false positives (Type I errors) where companies prematurely roll out cosmetic changes that fail to deliver real long-term revenue increases."
+    },
+    "keyFeatures": [
+      {
+        "title": "Two-Proportion Z-Test Engine",
+        "description": "Implements rigorous standard normal distribution algorithms to test conversion rate hypotheses with empirical statistical validity.",
+        "benefit": "Ensures decisions are grounded in mathematics rather than gut feelings."
+      },
+      {
+        "title": "Relative Uplift Calculation",
+        "description": "Measures exact percentage improvement generated by the experimental variant relative to baseline control performance.",
+        "benefit": "Quantifies the exact commercial gain expected from rolling out the change."
+      },
+      {
+        "title": "P-Value & Confidence Determination",
+        "description": "Computes exact p-value and confidence percentage, benchmarking against the standard 95% scientific certainty threshold.",
+        "benefit": "Prevents false-positive errors that harm enterprise conversion rates."
+      },
+      {
+        "title": "Complete Split Test Secrecy",
+        "description": "Runs entirely client-side in browser memory with zero tracking or telemetry.",
+        "benefit": "Protects proprietary CRO test results and conversion volumes."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Control Group Data (Variant A)",
+          "instruction": "Input total unique visitors and recorded conversions for the existing baseline control version.",
+          "tip": "Ensure visitors are randomly assigned and unique to prevent repeated counts from skewing proportions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Treatment Group Data (Variant B)",
+          "instruction": "Input total unique visitors and recorded conversions for the new experimental treatment version.",
+          "tip": "Ensure the test ran concurrently over identical calendar days to control for external seasonal factors."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Analyze Relative Uplift and Z-Score",
+          "instruction": "Review the calculated conversion rates, percentage uplift, standard error, and normal distribution Z-score.",
+          "tip": "A Z-score exceeding 1.96 corresponds to standard 95% two-tailed statistical significance."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Evaluate P-Value and Declare Winner",
+          "instruction": "Verify that the p-value is below 0.05 (or confidence level exceeds 95%) before declaring a definitive winning version.",
+          "tip": "If confidence is below 90%, continue running the experiment until sufficient sample size is accumulated."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables digital growth teams, conversion rate optimization practitioners, and product managers to mathematically validate experimental split tests, avoid false-positive conclusions, and scale winning designs with statistical confidence.",
+    "calculationMethodology": "Calculates Conversion Rate A = Conversions A / Visitors A; Conversion Rate B = Conversions B / Visitors B. Calculates Relative Uplift = ((CR_B - CR_A) / CR_A) * 100. Computes Pooled Proportion p = (Conversions A + Conversions B) / (Visitors A + Visitors B). Derives Standard Error SE = sqrt(p * (1 - p) * (1/Visitors A + 1/Visitors B)). Solves Z = (CR_B - CR_A) / SE. Evaluates cumulative normal distribution for p-value and Confidence Level.",
+    "formula": {
+      "equationText": "Z = (p_B - p_A) / sqrt(p * (1 - p) * (1/n_A + 1/n_B)); Uplift (%) = ((p_B - p_A) / p_A) * 100",
+      "latexExpression": "Z = \\frac{\\hat{p}_B - \\hat{p}_A}{\\sqrt{\\hat{p}(1 - \\hat{p})\\left(\\frac{1}{n_A} + \\frac{1}{n_B}\\right)}}; \\quad \\text{Uplift}\\% = \\frac{\\hat{p}_B - \\hat{p}_A}{\\hat{p}_A} \\times 100",
+      "variables": [
+        {
+          "symbol": "\\hat{p}_A",
+          "name": "Control Conversion Rate",
+          "description": "Observed conversion rate of baseline control group (Conversions / Visitors)",
+          "unit": "Decimal"
+        },
+        {
+          "symbol": "\\hat{p}_B",
+          "name": "Variant Conversion Rate",
+          "description": "Observed conversion rate of experimental treatment group",
+          "unit": "Decimal"
+        },
+        {
+          "symbol": "\\hat{p}",
+          "name": "Pooled Proportion",
+          "description": "Combined total conversions divided by combined total visitors",
+          "unit": "Decimal"
+        },
+        {
+          "symbol": "Z",
+          "name": "Z-Score",
+          "description": "Number of standard deviations separating variant from control mean",
+          "unit": "Z-Value"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "E-Commerce One-Page Checkout Redesign Split Test",
+      "scenarioDescription": "A direct-to-consumer brand tests a simplified one-page checkout (Variant B) against its legacy multi-step checkout (Control A). Over two full weeks, each version receives 5,000 randomized unique visitors. Control A produces 200 orders, while Variant B produces 260 orders.",
+      "inputs": [
+        {
+          "name": "controlVisitors",
+          "label": "Control Visitors (A)",
+          "sampleValue": 5000,
+          "unit": "Visitors"
+        },
+        {
+          "name": "controlConversions",
+          "label": "Control Conversions (A)",
+          "sampleValue": 200,
+          "unit": "Conversions"
+        },
+        {
+          "name": "variantVisitors",
+          "label": "Variant Visitors (B)",
+          "sampleValue": 5000,
+          "unit": "Visitors"
+        },
+        {
+          "name": "variantConversions",
+          "label": "Variant Conversions (B)",
+          "sampleValue": 260,
+          "unit": "Conversions"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Baseline & Variant Conversion Rates",
+          "calculation": "CR A = 200 / 5,000 (4.00%); CR B = 260 / 5,000 (5.20%)",
+          "result": "4.00% vs 5.20%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Determine Relative Conversion Uplift",
+          "calculation": "((5.20% - 4.00%) / 4.00%) * 100",
+          "result": "+30.00% Relative Uplift"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Pooled Proportion & Standard Error",
+          "calculation": "p = (200 + 260) / 10,000 = 0.046; SE = sqrt(0.046 * 0.954 * (1/5000 + 1/5000))",
+          "result": "0.004189 Standard Error"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Z-Score and Significance",
+          "calculation": "(0.0520 - 0.0400) / 0.004189",
+          "result": "Z = 2.86 (p-value = 0.0042, Confidence = 99.58%)"
+        }
+      ],
+      "finalResult": {
+        "label": "A/B Test Statistical Significance",
+        "value": "Statistically Significant (Confidence: 99.58%, Z: 2.86, Uplift: +30.00%)"
+      },
+      "interpretation": "The test achieves conclusive statistical significance. With a 99.58% confidence level (far exceeding the 95% scientific threshold) and a p-value of 0.0042, there is less than a 0.42% probability that this 30% conversion uplift occurred by random chance. Management can safely roll out Variant B to 100% of website traffic."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard commercial CRO tests require a 95% confidence level (p < 0.05) and a minimum of 250 to 350 conversions per variant before concluding an experiment.",
+      "goodVsBadBenchmarks": "Calling a test winner with confidence under 90% carries a 1-in-10 probability of adopting an ineffective or harmful change. Reaching 95%+ confidence guarantees high scientific reliability.",
+      "actionableGuidance": "Always run tests for at least one to two full business cycles (typically 14 full days) to account for weekday versus weekend purchasing behavior variations, even if significance is reached in early days."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes independent, identically distributed binomial sampling where each visitor has an independent probability of converting.",
+      "Susceptible to the \"peeking problem\" if continuous monitoring is conducted without formal sample size pre-determination.",
+      "Does not capture novelty effects where returning users click new buttons out of curiosity before behavior normalizes."
+    ],
+    "faqs": [
+      {
+        "question": "What is the \"peeking problem\" in A/B testing?",
+        "directAnswer": "The peeking problem occurs when researchers continuously check statistical significance and stop the experiment the exact moment it hits 95% confidence. This dramatically inflates false-positive rates (Type I errors) because random sampling fluctuations can temporarily breach significance thresholds."
+      },
+      {
+        "question": "Why should an A/B test run for at least 7 to 14 full days?",
+        "directAnswer": "Consumer behavior varies substantially across days of the week (e.g., weekend mobile shoppers versus weekday desktop buyers). Running an experiment for full 7-day cycles ensures all cyclical behavior patterns are evenly represented in both variants."
+      },
+      {
+        "question": "What is the difference between relative uplift and absolute uplift?",
+        "directAnswer": "Absolute uplift is the raw percentage point difference: 5% minus 4% = 1.0% absolute increase. Relative uplift measures how much the new version improved compared to the original baseline: (5% - 4%) / 4% = +25.0% relative improvement."
+      },
+      {
+        "question": "What should you do if an A/B test reaches an inconclusive result?",
+        "directAnswer": "If after reaching the pre-determined sample size the confidence level remains between 50% and 90%, the result is statistically inconclusive. Revert to the control version to avoid unnecessary code complexity, and formulate a bolder hypothesis to test next."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Ensure traffic is split 50/50 randomly to prevent sample ratio mismatch (SRM) distortions.",
+      "Never declare an early winner based on few conversions; wait for minimum sample size thresholds."
+    ],
+    "relatedEntityIds": [
+      "click-through-rate-ctr-calculator",
+      "return-on-ad-spend-roas",
+      "customer-acquisition-cost-cac",
+      "cpm-ad-cost-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

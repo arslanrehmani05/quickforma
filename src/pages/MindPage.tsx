@@ -84,6 +84,7 @@ import { NumberComparisonGame } from '../components/mind/NumberComparisonGame';
 import { ProbabilityLabGame } from '../components/mind/ProbabilityLabGame';
 import { EvidenceUpdateGame } from '../components/mind/EvidenceUpdateGame';
 import { ArithmeticStrategiesGame } from '../components/mind/ArithmeticStrategiesGame';
+import { GameEducationalSection } from '../components/content/GameEducationalSection';
 
 interface MindPageProps {
   onSelectView: (view: string) => void;
@@ -190,8 +191,8 @@ export const MindPage: React.FC<MindPageProps> = () => {
     }
   };
 
-  // --- RENDER SELECTED GAME ---
-  if (activeGame) {
+  // Helper to render the active game component
+  const renderActiveGameComponent = () => {
     const handleBack = () => handleSelectGame(null);
 
     switch (activeGame) {
@@ -244,6 +245,16 @@ export const MindPage: React.FC<MindPageProps> = () => {
       default:
         return <MentalMathSprint onBack={handleBack} />;
     }
+  };
+
+  // --- RENDER SELECTED GAME WITH EDUCATIONAL INTEGRATION ---
+  if (activeGame) {
+    return (
+      <div className="space-y-12 py-4 max-w-5xl mx-auto">
+        {renderActiveGameComponent()}
+        <GameEducationalSection gameId={activeGame} />
+      </div>
+    );
   }
 
   // --- RENDER 32-GAME LIBRARY HUB ---

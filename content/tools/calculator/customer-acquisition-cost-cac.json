@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "customer-acquisition-cost-cac",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_customer-acquisition-cost-cac",
+    "recordKey": "content/tools/calculator/customer-acquisition-cost-cac.json",
+    "generatedAt": "2026-11-18T17:28:45.532Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CustomerAcquisitionCostCac.tsx",
+        "fingerprintSha256": "01d0bbe15b47e23ba88b98ece4a2f6820a6a3c876a02883e59792a3c4f2daede",
+        "charCount": 4637,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.532Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "customer-acquisition-cost-cac",
+    "name": "Blended vs Paid CAC & Channel Efficiency Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_customer-acquisition-cost-cac",
+    "recordKey": "content/tools/calculator/customer-acquisition-cost-cac.json",
+    "category": "marketing",
+    "subcategory": "marketing:customer-retention",
+    "pillar": "marketing",
+    "primaryTopic": "Blended vs Paid Customer Acquisition Cost (CAC) & Channel Payback",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Customer Acquisition Cost (CAC)",
+      "Blended CAC",
+      "Paid CAC",
+      "Marketing Efficiency Ratio (MER)",
+      "Sales and Marketing Overhead",
+      "Customer Lifetime Value (LTV)",
+      "LTV:CAC Ratio",
+      "CAC Payback Period"
+    ],
+    "summaryDirectAnswer": "Customer Acquisition Cost (CAC) quantifies the total capital expenditure required to acquire a single new customer: CAC = Total Marketing & Sales Expenses / Total New Customers Acquired. Paid CAC isolates paid ad spend against paid channel customers: Paid Ad Spend / Paid Customers.",
+    "seo": {
+      "title": "Customer Acquisition Cost Calculator | Blended & Paid CAC",
+      "description": "Calculate blended CAC, paid acquisition cost, and marketing channel efficiency by factoring ad spend, sales salaries, and software overhead.",
+      "keywords": [
+        "customer acquisition cost calculator",
+        "CAC solver",
+        "blended CAC calculator",
+        "paid customer acquisition cost",
+        "marketing efficiency ratio",
+        "SaaS CAC"
+      ],
+      "targetQueries": [
+        "how to calculate blended vs paid customer acquisition cost",
+        "CAC formula with sales marketing salaries and ad spend",
+        "free SaaS e-commerce customer acquisition cost calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Digital Marketing & Growth Economics",
+      "bestFor": "CMOs, growth marketers, venture capital analysts, SaaS executives, and e-commerce founders",
+      "privacy": "100% Client-Side RAM (Zero marketing budget data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Evaluation Perspectives",
+          "value": "Blended CAC ($) vs Paid CAC ($)"
+        },
+        {
+          "label": "Viability Target",
+          "value": "LTV to CAC Ratio >= 3.0x"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates fully loaded Blended CAC across ad spend, sales salaries, and software tooling, and contrasts it against direct Paid CAC across acquired customers.",
+      "whoShouldUseIt": "Chief Marketing Officers, venture capital investors, growth marketing managers, SaaS executives, and e-commerce founders.",
+      "whenToUseIt": "Evaluate monthly to audit marketing channel efficiency, determine payback timelines, or calculate LTV:CAC ratios prior to venture fundraising.",
+      "whyItIsUseful": "Prevents deceptive growth reporting by combining all hidden sales salaries and agency costs with ad spend, revealing true unit commercial profitability."
+    },
+    "keyFeatures": [
+      {
+        "title": "Fully Loaded Cost Aggregation",
+        "description": "Combines direct advertising media spend with sales team salaries, agency retainers, and marketing tech stack software licenses.",
+        "benefit": "Captures true commercial burn rather than superficial ad manager numbers."
+      },
+      {
+        "title": "Blended vs Paid Channel Contrast",
+        "description": "Distinguishes between holistic organic-assisted customer acquisition and pure paid channel performance.",
+        "benefit": "Prevents organic brand spillover from masking deteriorating paid ad performance."
+      },
+      {
+        "title": "Channel Efficiency Evaluation",
+        "description": "Exposes rising customer acquisition costs early to prevent cash depletion on unprofitable ad campaigns.",
+        "benefit": "Provides prompt signals to reallocate media budgets to higher-yield channels."
+      },
+      {
+        "title": "100% Client-Side Secrecy",
+        "description": "All payroll and media expenditures remain in browser memory without external tracking or reporting.",
+        "benefit": "Guarantees competitive marketing spend data is never exposed."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Advertising Media Spend",
+          "instruction": "Enter all direct gross advertising expenditures across Google Ads, Meta, TikTok, LinkedIn, and print channels during the reporting window.",
+          "tip": "Ensure all regional ad accounts and agency media fees are fully captured."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Sales & Marketing Personnel Overhead",
+          "instruction": "Enter gross salaries, performance bonuses, sales rep commissions, and benefits for your internal acquisition teams.",
+          "tip": "Omitting sales headcount salaries artificially deflates CAC, masking true operational burn."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add Agency Retainers & Software Tools",
+          "instruction": "Include external marketing agency retainers, CRM subscriptions (HubSpot, Salesforce), and marketing automation software costs.",
+          "tip": "Capture all SaaS tools directly dedicated to prospect lead generation and nurturing."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Input Acquired Customer Counts",
+          "instruction": "Enter the exact number of net new paying customers acquired during the identical time window, separated by paid and organic sources.",
+          "tip": "Review calculated Blended CAC ($) and Paid CAC ($) against your Average Order Value (AOV) and Customer Lifetime Value (LTV)."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides marketing executives, SaaS founders, and financial controllers with a comprehensive unit economic audit to determine the true fully loaded capital cost of acquiring new paying customers and verify long-term business model viability.",
+    "calculationMethodology": "Calculates Total Acquisition Cost = Ad Spend + Salaries & Overhead + Agency & Tooling Fees. Solves Blended CAC = Total Acquisition Cost / (Paid Customers + Organic Customers). Solves Paid CAC = Total Acquisition Cost / Paid Customers.",
+    "formula": {
+      "equationText": "Blended CAC = (Ad Spend + Salaries + Agency + Tools) / Total Customers Acquired; Paid CAC = (Ad Spend + Salaries + Agency + Tools) / Paid Customers",
+      "latexExpression": "\\text{CAC}_{\\text{blended}} = \\frac{C_{\\text{ads}} + C_{\\text{salaries}} + C_{\\text{tools}}}{N_{\\text{paid}} + N_{\\text{organic}}}; \\quad \\text{CAC}_{\\text{paid}} = \\frac{C_{\\text{total}}}{N_{\\text{paid}}}",
+      "variables": [
+        {
+          "symbol": "C_{total}",
+          "name": "Total Marketing Cost",
+          "description": "Sum of media spend, payroll, agency fees, and marketing technology",
+          "unit": "USD"
+        },
+        {
+          "symbol": "N_{paid}",
+          "name": "Paid Customers",
+          "description": "New paying customers directly attributed to paid acquisition channels",
+          "unit": "Customers"
+        },
+        {
+          "symbol": "N_{organic}",
+          "name": "Organic Customers",
+          "description": "New paying customers acquired via SEO, direct word-of-mouth, and referrals",
+          "unit": "Customers"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "B2B SaaS Growth Marketing Channel Efficiency Audit",
+      "scenarioDescription": "A subscription software company spends $35,000 on digital ads, $22,000 on sales and marketing headcount, and $8,000 on HubSpot and agency retainers in March. It acquires 450 customers from paid ads and 150 customers from organic search.",
+      "inputs": [
+        {
+          "name": "adSpend",
+          "label": "Advertising Media Spend",
+          "sampleValue": 35000,
+          "unit": "USD"
+        },
+        {
+          "name": "salariesAndOverhead",
+          "label": "Sales & Marketing Salaries",
+          "sampleValue": 22000,
+          "unit": "USD"
+        },
+        {
+          "name": "agencyAndToolsCost",
+          "label": "Agency & Software Overhead",
+          "sampleValue": 8000,
+          "unit": "USD"
+        },
+        {
+          "name": "paidCustomers",
+          "label": "Paid Channel Customers Acquired",
+          "sampleValue": 450,
+          "unit": "Customers"
+        },
+        {
+          "name": "organicCustomers",
+          "label": "Organic / Referral Customers Acquired",
+          "sampleValue": 150,
+          "unit": "Customers"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Aggregate Total Fully Loaded Acquisition Costs",
+          "calculation": "$35,000 (Ads) + $22,000 (Salaries) + $8,000 (Agency & Tools)",
+          "result": "$65,000 Total Acquisition Spend"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Blended Customer Acquisition Cost",
+          "calculation": "$65,000 Total Spend / (450 Paid + 150 Organic = 600 Total Customers)",
+          "result": "$108.33 Blended CAC"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Pure Paid Channel Acquisition Cost",
+          "calculation": "$65,000 Total Spend / 450 Paid Customers",
+          "result": "$144.44 Paid CAC"
+        }
+      ],
+      "finalResult": {
+        "label": "Customer Acquisition Cost (CAC)",
+        "value": "$108.33 Blended CAC ($144.44 Paid CAC)"
+      },
+      "interpretation": "The company incurs a fully loaded blended acquisition cost of $108.33 per customer across all marketing initiatives. If the average software annual contract value (ACV) or gross profit per customer is $400, the company achieves an attractive 3.7x payback ratio, establishing commercial viability for further ad spend scaling."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "CAC varies drastically by business model: $20 to $80 for direct-to-consumer e-commerce, $300 to $1,500 for mid-market B2B SaaS, and $5,000 to $25,000+ for enterprise software.",
+      "goodVsBadBenchmarks": "A healthy business model requires an LTV to CAC ratio of at least 3.0x (Customer Lifetime Value is 3x higher than acquisition cost). A ratio below 1.5x indicates imminent cash burn insolvency.",
+      "actionableGuidance": "If Paid CAC increases while Blended CAC holds stable, organic and referral channels are masking declining paid ad efficiency. Optimize ad creative, improve landing page conversion rates, or prune unprofitable keywords."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes sales cycles occur within the same reporting period; long multi-month enterprise deals require cohort lag modeling.",
+      "Treats organic customers as cost-free beneficiaries of brand spillover from paid campaigns.",
+      "Does not distinguish between customer expansion revenue from existing accounts and initial new-customer revenue."
+    ],
+    "faqs": [
+      {
+        "question": "What is the danger of relying exclusively on Blended CAC?",
+        "directAnswer": "Relying exclusively on Blended CAC can conceal deteriorating paid advertising performance. A surge in organic or viral customers can make CAC look healthy overall even when paid ad channels are burning cash at a loss per acquired customer."
+      },
+      {
+        "question": "What is considered an ideal CAC Payback Period for SaaS?",
+        "directAnswer": "For high-growth B2B SaaS companies, an ideal CAC payback period is under 12 months (meaning customer gross margin recovers the acquisition cost within the first year of contract subscription)."
+      },
+      {
+        "question": "Should customer success and onboarding salaries be included in CAC?",
+        "directAnswer": "Generally no. Customer success and onboarding salaries are post-sale retention activities and should be categorized as Cost of Goods Sold (COGS) or retention OpEx, not initial acquisition CAC."
+      },
+      {
+        "question": "How does Customer Lifetime Value (LTV) interact with CAC?",
+        "directAnswer": "LTV measures the total gross margin a customer generates over their entire relationship. Dividing LTV by CAC establishes your unit economic multiple. An LTV:CAC ratio of 3:1 to 5:1 represents the gold standard of sustainable commercial growth."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "CAC does not account for customer churn; always evaluate CAC alongside Customer Lifetime Value (LTV) and monthly churn rates.",
+      "Long enterprise sales cycles exceeding 90 days require cohort lag analysis rather than single-month cash matching."
+    ],
+    "relatedEntityIds": [
+      "customer-ltv-calculator",
+      "return-on-ad-spend-roas",
+      "click-through-rate-ctr-calculator",
+      "ecommerce-net-profit-margin-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

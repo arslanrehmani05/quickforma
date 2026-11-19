@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sustained-attention",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_sustained-attention",
+    "recordKey": "content/games/cognitive_game/sustained-attention.json",
+    "generatedAt": "2026-11-18T07:01:01.043Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/SustainedAttentionGame.tsx",
+        "fingerprintSha256": "21115fdda48b8c6a9912a7a4fedc061efa8cccd21aec1534ad99e5ba315aae15",
+        "charCount": 12987,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.043Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sustained-attention",
+    "name": "Sustained Attention",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_sustained-attention",
+    "recordKey": "content/games/cognitive_game/sustained-attention.json",
+    "category": "mind-suite",
+    "subcategory": "mind:attention",
+    "pillar": "mind-suite",
+    "primaryTopic": "Continuous Performance Task (CPT) & Vigilance Stamina",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Continuous Performance Task (CPT)",
+      "Vigilance Decrement",
+      "Sustained Attention",
+      "Commission Errors",
+      "Omission Errors",
+      "Signal Detection Theory"
+    ],
+    "summaryDirectAnswer": "The Sustained Attention challenge measures attentional endurance and vigilance based on the clinical Continuous Performance Task (CPT). Players monitor rapid stimulus sequences over continuous rounds, responding to rare targets while suppressing responses to frequent non-targets.",
+    "seo": {
+      "title": "Sustained Attention Game - Continuous Performance & Vigilance Test",
+      "description": "Free sustained attention game. Measure your vigilance stamina, reaction consistency, and error inhibition with a continuous performance challenge.",
+      "keywords": [
+        "sustained attention game",
+        "continuous performance task cpt",
+        "vigilance test online",
+        "attention stamina training",
+        "focus endurance challenge"
+      ],
+      "targetQueries": [
+        "continuous performance task game online",
+        "test sustained attention stamina",
+        "vigilance decrement focus test"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Attention Endurance & Vigilance Stamina",
+      "bestFor": "Knowledge workers, air traffic controllers, drivers, and students",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "90 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Conners Continuous Performance Task (CPT)"
+        },
+        {
+          "label": "Target Frequency",
+          "value": "15% Rare Targets vs 85% Non-Targets"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Streams rapid visual letters or shapes every few hundred milliseconds. Players must press spacebar only when a specific rare target appears (e.g. letter \"X\" immediately following \"A\"), withholding responses for all other stimuli.",
+      "whoShouldUseIt": "Professionals monitoring critical control panels, students tracking focus stamina, and anyone working on long deep-work tasks.",
+      "whenToUseIt": "Play in the afternoon to gauge mental fatigue or before long study blocks to prime attentional vigilance.",
+      "whyItIsUseful": "Maintaining attention over repetitive streams is biologically taxing. Tracking omission errors (misses) and commission errors (false alarms) reveals vigilance endurance over time."
+    },
+    "keyFeatures": [
+      {
+        "title": "Rare Target Distribution",
+        "description": "Features an authentic 15/85 target-to-non-target ratio to simulate real-world surveillance tasks."
+      },
+      {
+        "title": "Variable Inter-Stimulus Intervals",
+        "description": "Jitters timing between 800ms and 1500ms to prevent rhythmic guessing and test true vigilance."
+      },
+      {
+        "title": "Signal Detection Theory Metrics",
+        "description": "Calculates d-prime sensitivity and response bias (beta) to separate perceptual acuity from trigger-happy guessing."
+      },
+      {
+        "title": "Completely Local Execution",
+        "description": "Zero score uploads or cloud monitoring; all latencies calculate locally in browser memory."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Vigilance Session",
+          "instruction": "Click \"Start Vigilance Task\" to begin the continuous stimulus stream."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Monitor Continuous Stream",
+          "instruction": "Keep your eyes on the screen as letters appear sequentially at variable intervals."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Trigger on Target",
+          "instruction": "Press Spacebar immediately when the target stimulus appears; do not press for any other stimulus."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Vigilance Report",
+          "instruction": "Examine your hit rate, false alarm rate, and reaction time stability across the 90-second duration."
+        }
+      ]
+    },
+    "gameObjective": "Maximize target detection accuracy while avoiding false alarm presses during a continuous 90-second stimulus stream.",
+    "mechanics": [
+      {
+        "phase": "Stimulus Presentation",
+        "description": "Letters appear for 250ms with jittered 800ms–1500ms blank intervals.",
+        "scoringImpact": "Establishes continuous vigilance requirement."
+      },
+      {
+        "phase": "Response Decision",
+        "description": "Press Spacebar for target. Omission (missed target): -40 points. Commission (pressed non-target): -50 points.",
+        "scoringImpact": "Correct hit: +120 points + speed bonus."
+      },
+      {
+        "phase": "Session Breakdown",
+        "description": "Calculates performance decay across first half vs second half of the session.",
+        "scoringImpact": "Identifies vigilance decrement slope."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Target Detection Hit",
+        "keyOrGesture": "Spacebar or Tap On-Screen Button"
+      }
+    ],
+    "sessionStructure": "90-second continuous vigilance stream with randomized inter-stimulus intervals",
+    "difficultyProgression": {
+      "stagesOrLevels": "Target ratios and stimulus speeds adjust based on false alarm rates",
+      "adaptationTrigger": "High accuracy speeds up stimulus presentation rate to test peak attentional throughput."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Net Score = (Hits * 120) + Speed Bonus - (Misses * 40) - (False Alarms * 50)",
+      "penalties": "-40 points per missed target; -50 points per false alarm press on non-targets.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Variable Vigilance",
+          "scoreThreshold": "< 1,200 points",
+          "description": "Notable false alarm rate or missed targets during vigilance dips."
+        },
+        {
+          "tierName": "Consistent Monitor",
+          "scoreThreshold": "1,200 – 2,200 points",
+          "description": "High target detection (>90%) with disciplined inhibition on non-targets."
+        },
+        {
+          "tierName": "Unwavering Focus",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Near-zero false alarms with rapid sub-300ms hit latencies throughout 90 seconds."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Sustained Vigilance",
+        "description": "Maintaining conscious alertness over repetitive, low-salience stimulus streams."
+      },
+      {
+        "skillName": "Impulse Inhibition",
+        "description": "Suppressing automatic motor triggers when frequent non-target letters appear."
+      },
+      {
+        "skillName": "Reaction Consistency",
+        "description": "Minimizing reaction time standard deviation across extended monitoring periods."
+      }
+    ],
+    "educationalBackground": "Continuous Performance Tasks were created by H.E. Rosvold in 1956 to evaluate sustained attention and brain dysfunction. Vigilance decrement—the natural decay in perceptual detection over time—was famously documented by N.H. Mackworth (1948) when studying World War II radar operators.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Maintain Relaxed Posture",
+        "explanation": "Do not tense your shoulders. Tense muscles lead to impulsive trigger-happy misclicks."
+      },
+      {
+        "tipTitle": "Keep Eyes Centered",
+        "explanation": "Fixate on the center point so your peripheral vision catches the stimulus immediately."
+      },
+      {
+        "tipTitle": "Prioritize Accuracy Over Wild Pushes",
+        "explanation": "A false alarm carries a heavy -50 point penalty. Confirm target identity before pressing."
+      }
+    ],
+    "performanceInterpretation": "Reaction time standard deviation (intra-individual variability) is often more revealing than mean reaction time in sustained attention tasks.",
+    "faqs": [
+      {
+        "question": "Why are non-targets shown so much more often than targets?",
+        "directAnswer": "Frequent non-targets create a strong prepotent habit to remain passive (or respond impulsively). Rare targets require active sustained alertness to detect."
+      },
+      {
+        "question": "Is this game a clinical ADHD assessment?",
+        "directAnswer": "No. While clinical CPT tests share similar mechanics, this web game is intended strictly for educational focus practice and cognitive self-benchmarking; it is not a medical diagnostic."
+      },
+      {
+        "question": "Are my vigilance metrics shared with any third party?",
+        "directAnswer": "No. All calculations exist purely in local browser memory and are deleted immediately upon closing the page."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic medical assessment.",
+      "Sleep deprivation, caffeine, and environmental distractions can significantly impact vigilance endurance scores."
+    ],
+    "relatedEntityIds": [
+      "focus-challenge",
+      "go-no-go",
+      "task-switch"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

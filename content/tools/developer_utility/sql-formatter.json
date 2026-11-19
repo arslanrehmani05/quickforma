@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sql-formatter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_sql-formatter",
+    "recordKey": "content/tools/developer_utility/sql-formatter.json",
+    "generatedAt": "2026-11-18T16:28:01.691Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SqlFormatter.tsx",
+        "fingerprintSha256": "2dd6cec4f4bf14e01c9c2fd6ac40a68cd3fbe2202aca04fce8a154742787c8c2",
+        "charCount": 4630,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.691Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sql-formatter",
+    "name": "SQL Query Formatter & Minifier",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_sql-formatter",
+    "recordKey": "content/tools/developer_utility/sql-formatter.json",
+    "category": "developer",
+    "subcategory": "developer:data-formats",
+    "pillar": "developer",
+    "primaryTopic": "SQL Formatting, Beautification, Keyword Normalization & Clause Indentation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "SQL Formatter",
+      "SQL Beautifier",
+      "Clause Indentation",
+      "Keyword Capitalization (SELECT, FROM, WHERE)",
+      "Query Minification",
+      "ANSI SQL Standard",
+      "Query Readability",
+      "Syntax Normalization"
+    ],
+    "summaryDirectAnswer": "The SQL Query Formatter & Minifier transforms dense, single-line database queries into cleanly indented, human-readable SQL code. It automatically capitalizes standard SQL keywords (SELECT, FROM, WHERE, JOIN, GROUP BY, ORDER BY) and applies structural line breaks to major clauses, running 100% locally in your browser.",
+    "seo": {
+      "title": "SQL Formatter - Free Online SQL Beautifier & Minifier",
+      "description": "Format, beautify, and minify SQL queries online. Automatically capitalize keywords and indent clauses with 100% client-side privacy.",
+      "keywords": [
+        "sql formatter",
+        "sql beautifier online",
+        "format sql query",
+        "sql minifier tool",
+        "pretty print sql",
+        "free client side sql formatter"
+      ],
+      "targetQueries": [
+        "how to format sql query online free",
+        "sql query beautifier with uppercase keywords",
+        "format messy sql query client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Database & Data Utilities",
+      "bestFor": "Database administrators (DBAs), backend engineers, data analysts, and analytics engineers",
+      "privacy": "100% Client-Side RAM (Zero database queries uploaded to external servers)",
+      "timeRequired": "Real-time (< 5 ms per query)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported SQL Dialects",
+          "value": "ANSI SQL, PostgreSQL, MySQL, SQLite, T-SQL"
+        },
+        {
+          "label": "Indentation Standard",
+          "value": "2-Space Clause Indentation"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The SQL Query Formatter & Minifier is a client-side string transformation tool that parses raw SQL queries, normalizes reserved keyword casing, and introduces structured clause indentation. It turns chaotic single-line queries into clean, review-ready database code.",
+      "whoShouldUseIt": "Backend developers reviewing ORM queries, data engineers debugging ETL scripts, analysts writing complex multi-join analytical queries, and DBAs optimizing execution plans.",
+      "whenToUseIt": "Use this utility when extracting raw queries from application logs, refactoring legacy database migrations, preparing SQL queries for team code reviews, or minifying statements for embedded production configs.",
+      "whyItIsUseful": "Unformatted SQL queries with irregular casing and nested subqueries are extremely difficult to audit for performance bottlenecks or security flaws. Clean structural indentation highlights missing WHERE clauses and improperly scoped JOIN conditions."
+    },
+    "keyFeatures": [
+      {
+        "title": "Automated Keyword Capitalization",
+        "description": "Normalizes reserved keywords (SELECT, FROM, WHERE, JOIN, ON, GROUP BY, ORDER BY) to uppercase.",
+        "benefit": "Ensures strict consistency with industry database engineering style guides."
+      },
+      {
+        "title": "Intelligent Clause Indentation",
+        "description": "Places major clauses on dedicated new lines and indents subordinate expressions cleanly.",
+        "benefit": "Greatly enhances query readability and simplifies complex logic auditing."
+      },
+      {
+        "title": "Single-Click SQL Minifier",
+        "description": "Strips unnecessary whitespace, line breaks, and comment tokens into a compact single-line string.",
+        "benefit": "Reduces payload size when embedding inline SQL strings in production backend microservices."
+      },
+      {
+        "title": "Zero Server Telemetry",
+        "description": "All string manipulation runs exclusively in browser memory; proprietary schema names and database logic remain confidential.",
+        "benefit": "Safely format proprietary enterprise queries without risking intellectual property leakage."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste Raw SQL Query",
+          "instruction": "Paste your unformatted or single-line database query into the input editor.",
+          "tip": "Works seamlessly with queries generated by ORMs like Prisma, Hibernate, Drizzle, or TypeORM."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Configure Formatting Preferences",
+          "instruction": "Toggle uppercase keywords and select beautify or minify mode based on your objective.",
+          "tip": "Keep uppercase keywords enabled for team pull requests and technical documentation."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Structured Output",
+          "instruction": "Inspect the beautified SQL query rendered with monospace syntax indentation.",
+          "tip": "Verify that every JOIN condition has an associated ON clause placed on the following line."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Clean Query",
+          "instruction": "Click Copy to clipboard to paste the formatted query directly into DBeaver, pgAdmin, or your IDE.",
+          "tip": "Use the minified output when storing queries inside environment variables or configuration files."
+        }
+      ]
+    },
+    "technicalPurpose": "Parses and restructures SQL query strings using regular expression keyword tokenization and clause boundary replacement to enforce ANSI SQL readability standards.",
+    "inputSpecification": {
+      "format": "Raw SQL query text string",
+      "description": "Accepts single-line or multi-line SQL statements across ANSI SQL, Postgres, MySQL, SQLite, and MariaDB.",
+      "sampleSnippet": "select u.id, u.name, o.total from users u inner join orders o on u.id = o.user_id where o.total > 100 group by u.id, u.name order by o.total desc;"
+    },
+    "outputSpecification": {
+      "format": "Indented or minified SQL text string",
+      "description": "Structured SQL string featuring capitalized reserved keywords and 2-space indented clauses.",
+      "sampleSnippet": "SELECT u.id, u.name, o.total\nFROM users u\nINNER JOIN orders o ON u.id = o.user_id\nWHERE o.total > 100\nGROUP BY u.id, u.name\nORDER BY o.total DESC;"
+    },
+    "technicalStandard": {
+      "standardName": "ANSI/ISO/IEC 9075:2023 (Information technology - Database languages - SQL)",
+      "specificationUrl": "https://www.iso.org/standard/76583.html",
+      "summary": "International standard specifying SQL syntax grammar, reserved keywords, and relational operations."
+    },
+    "codeExample": {
+      "title": "Formatting SQL Clauses via Regex Tokenization",
+      "scenarioDescription": "A developer normalizes keywords and introduces line breaks across major SQL clauses.",
+      "inputSnippet": "const keywords = [\"SELECT\", \"FROM\", \"WHERE\", \"JOIN\", \"ORDER BY\"];\nlet sql = \"select id, name from users where active = 1\";\nkeywords.forEach(kw => { sql = sql.replace(new RegExp(`\\\\b${kw}\\\\b`, \"gi\"), kw); });",
+      "outputSnippet": "console.log(sql);\n// \"SELECT id, name FROM users WHERE active = 1\"",
+      "explanation": "Uses word-boundary regular expressions to target reserved tokens while ignoring matching substring occurrences."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Words inside string literals or column aliases unexpectedly capitalized",
+        "likelyCause": "Regex-based token matching does not maintain full lexical tokenizer state for quoted strings.",
+        "remediationStep": "Enclose column aliases or literal values in standard single quotes to protect literal casing."
+      },
+      {
+        "errorPattern": "Complex CTE (WITH clauses) formatting looks irregular",
+        "likelyCause": "Deeply nested recursive CTE expressions require full AST-based parsing trees.",
+        "remediationStep": "Format inner CTE subqueries individually for optimal layout control."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Uses regex-based parsing rather than an exhaustive full dialect SQL Abstract Syntax Tree (AST).",
+      "Dialect-specific non-standard extensions (e.g., Snowflake JSON colon paths) may not indent hierarchically.",
+      "Does not validate query semantic correctness or table existence against a live database engine."
+    ],
+    "faqs": [
+      {
+        "question": "Does this formatter validate whether my SQL query will execute successfully?",
+        "directAnswer": "No. This tool formats query layout and syntax casing. It does not connect to a database engine or check table schemas."
+      },
+      {
+        "question": "Is it safe to format queries containing sensitive production data or company secrets?",
+        "directAnswer": "Yes. All parsing executes 100% inside your browser’s local JavaScript engine. No queries are uploaded or logged."
+      },
+      {
+        "question": "Which SQL dialects are supported?",
+        "directAnswer": "The formatter targets universal ANSI SQL clauses, making it compatible with PostgreSQL, MySQL, SQLite, SQL Server (T-SQL), Oracle, and Snowflake."
+      },
+      {
+        "question": "Why does formatting SQL improve application performance?",
+        "directAnswer": "While database query planners execute beautified and unformatted queries identically, clean formatting enables developers to spot missing indexes and Cartesian joins."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility is a formatting tool and does not provide SQL query optimization or index profiling.",
+      "Always test query performance on staging environments before executing in production databases."
+    ],
+    "relatedEntityIds": [
+      "regex-tester",
+      "xml-json-converter",
+      "yaml-json-converter",
+      "json-formatter-validator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "unix-timestamp-converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_unix-timestamp-converter",
+    "recordKey": "content/tools/developer_utility/unix-timestamp-converter.json",
+    "generatedAt": "2026-11-18T16:28:01.704Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/UnixTimestampConverter.tsx",
+        "fingerprintSha256": "d93b80fc626142e5a5bec44107e732b1ab551724709fca9a0d266b1dee0703f0",
+        "charCount": 4054,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.704Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "unix-timestamp-converter",
+    "name": "Unix Epoch Timestamp to ISO Date Converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_unix-timestamp-converter",
+    "recordKey": "content/tools/developer_utility/unix-timestamp-converter.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "Unix Timestamp, Epoch Time, POSIX Time, ISO 8601 & UTC Date Conversion",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Unix Epoch (January 1, 1970 UTC)",
+      "POSIX Time",
+      "Epoch Timestamp",
+      "Seconds vs Milliseconds",
+      "ISO 8601 Standard",
+      "UTC (Coordinated Universal Time)",
+      "Year 2038 Problem (Y2038)",
+      "Date.prototype.toISOString()"
+    ],
+    "summaryDirectAnswer": "The Unix Epoch Timestamp to ISO Date Converter translates integer epoch timestamps into human-readable calendar dates and vice versa. It automatically distinguishes between 10-digit second timestamps and 13-digit millisecond timestamps, rendering UTC strings, ISO 8601 timestamps, and localized times in real time with 100% client-side privacy.",
+    "seo": {
+      "title": "Unix Timestamp Converter - Epoch to Human Readable Date",
+      "description": "Convert Unix epoch timestamps to human-readable dates and ISO 8601 format. Live epoch clock, seconds and milliseconds support, 100% client-side.",
+      "keywords": [
+        "unix timestamp converter",
+        "epoch to date online",
+        "epoch timestamp converter",
+        "convert unix time to utc",
+        "timestamp to iso 8601",
+        "free unix epoch clock"
+      ],
+      "targetQueries": [
+        "convert unix timestamp to human readable date",
+        "difference between 10 digit and 13 digit epoch timestamp",
+        "free online unix epoch converter client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Date & Time Utilities",
+      "bestFor": "Backend developers, systems architects, database engineers, and API integration specialists",
+      "privacy": "100% Client-Side RAM (Zero remote logging of timestamp queries)",
+      "timeRequired": "Real-time (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Epoch Baseline",
+          "value": "00:00:00 UTC, 1 January 1970"
+        },
+        {
+          "label": "Supported Formats",
+          "value": "10-Digit Seconds & 13-Digit Milliseconds"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Unix Epoch Timestamp to ISO Date Converter is an interactive time utility that translates raw integer epoch timestamps into human-readable calendar dates and standard ISO 8601 strings. It includes a live ticking current epoch clock and instant format detection.",
+      "whoShouldUseIt": "Software engineers parsing server logs, database administrators inspecting created_at timestamps, API developers debugging JWT token expiration (exp/iat) claims, and QA testers.",
+      "whenToUseIt": "Use this converter when deciphering database epoch columns, verifying JSON Web Token validity windows, analyzing microservice distributed trace logs, or formatting system events.",
+      "whyItIsUseful": "Epoch timestamps (e.g., 1731950400) are machine-friendly but impossible for human engineers to interpret without software tools. Instant multi-timezone and ISO 8601 conversion accelerates log debugging and root-cause analysis."
+    },
+    "keyFeatures": [
+      {
+        "title": "Live Ticking Epoch Clock",
+        "description": "Displays the current Unix epoch timestamp updating every single second in real time.",
+        "benefit": "Provides an immediate, authoritative reference for current UTC time."
+      },
+      {
+        "title": "Automatic Seconds vs Milliseconds Detection",
+        "description": "Automatically detects whether an entered timestamp is in seconds (10 digits) or milliseconds (13 digits).",
+        "benefit": "Prevents off-by-a-thousand date translation errors across different programming language conventions."
+      },
+      {
+        "title": "Comprehensive Date Representations",
+        "description": "Renders ISO 8601 format, UTC GMT string, and local browser time simultaneously.",
+        "benefit": "Cross-reference server UTC time against your local office timezone instantly."
+      },
+      {
+        "title": "Zero Server Telemetry",
+        "description": "All date math executes inside local browser memory via native JavaScript Date objects.",
+        "benefit": "Safely decode timestamps containing sensitive transaction or authentication log metadata."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inspect Current Unix Epoch",
+          "instruction": "View the live ticking Unix epoch clock at the top of the card to see the current second integer.",
+          "tip": "Click Copy adjacent to the current epoch clock to capture the current timestamp instantly."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Target Timestamp",
+          "instruction": "Type or paste your integer timestamp into the input field (e.g., 1731950400).",
+          "tip": "The tool accepts standard 10-digit second timestamps or 13-digit millisecond timestamps."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Analyze Converted Date Outputs",
+          "instruction": "Review the formatted outputs including UTC string, ISO 8601 format, and Local Time.",
+          "tip": "Verify whether the timestamp represents a past historical event or a future expiration date."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Formatted ISO String",
+          "instruction": "Copy the required date format directly to your clipboard for database queries or documentation.",
+          "tip": "ISO 8601 strings (YYYY-MM-DDTHH:mm:ss.sssZ) are universally accepted across modern SQL databases."
+        }
+      ]
+    },
+    "technicalPurpose": "Converts integer seconds or milliseconds elapsed since the Unix epoch (January 1, 1970 00:00:00 UTC) into formatted ISO 8601 and UTC date strings using the JavaScript Date API.",
+    "inputSpecification": {
+      "format": "Numeric integer string representing seconds (10 digits) or milliseconds (13 digits)",
+      "description": "Standard positive integer representing time elapsed since the Unix epoch.",
+      "sampleSnippet": "inputTimestamp: \"1731950400\""
+    },
+    "outputSpecification": {
+      "format": "Structured date representation strings across UTC, ISO 8601, and Local Time",
+      "description": "Formatted date strings derived via Date.prototype.toISOString() and Date.prototype.toUTCString().",
+      "sampleSnippet": "iso: \"2024-11-18T17:20:00.000Z\", utc: \"Mon, 18 Nov 2024 17:20:00 GMT\""
+    },
+    "technicalStandard": {
+      "standardName": "ISO 8601:2019 / IEEE POSIX 1003.1 Seconds Since the Epoch",
+      "specificationUrl": "https://www.iso.org/standard/70907.html",
+      "summary": "International standard for the representation of dates and times, and POSIX epoch definition."
+    },
+    "codeExample": {
+      "title": "Converting Epoch Timestamp to ISO 8601 in JavaScript",
+      "scenarioDescription": "A developer converts a 10-digit Unix timestamp to an ISO string.",
+      "inputSnippet": "const tsNum = 1731950400;\nconst isMillis = tsNum > 10000000000;\nconst date = new Date(isMillis ? tsNum : tsNum * 1000);",
+      "outputSnippet": "console.log(date.toISOString());\n// \"2024-11-18T17:20:00.000Z\"",
+      "explanation": "Multiplies second timestamps by 1,000 to satisfy JavaScript Date constructor millisecond requirements."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Date converts to year 1970 or December 31, 1969",
+        "likelyCause": "A 0 or extremely small timestamp value was entered, or a non-numeric string was parsed.",
+        "remediationStep": "Ensure you enter a valid 10-digit (seconds) or 13-digit (milliseconds) integer timestamp."
+      },
+      {
+        "errorPattern": "Date converts to year 53000 or far into the future",
+        "likelyCause": "A millisecond timestamp was treated as seconds and multiplied by 1,000 twice.",
+        "remediationStep": "The tool automatically detects 13-digit timestamps; do not multiply millisecond timestamps before entering."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Bounded by JavaScript Date object range (+/- 100,000,000 days from epoch).",
+      "Leap seconds are not accounted for in POSIX time representations.",
+      "Local time representation depends on the user’s local operating system timezone settings."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Unix Epoch?",
+        "directAnswer": "The Unix Epoch is midnight UTC on January 1, 1970 (1970-01-01T00:00:00Z). It serves as the universal zero reference point for computer timekeeping."
+      },
+      {
+        "question": "How do I tell if a timestamp is in seconds or milliseconds?",
+        "directAnswer": "Standard timestamps in seconds currently have 10 digits (e.g., 1731950400), while millisecond timestamps currently have 13 digits (e.g., 1731950400000)."
+      },
+      {
+        "question": "What is the Year 2038 Problem (Y2038)?",
+        "directAnswer": "On January 19, 2038, 32-bit signed integers will overflow. Modern 64-bit systems represent timestamps well beyond billions of years into the future."
+      },
+      {
+        "question": "Does this converter make any API calls to time servers?",
+        "directAnswer": "No. The conversion executes entirely using the client browser’s internal JavaScript Date engine without network latency."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is intended for software development and debugging; do not rely on it for microsecond high-frequency trading clocks.",
+      "Local time conversions reflect the time zone configured on the client device."
+    ],
+    "relatedEntityIds": [
+      "cron-expression-generator",
+      "base-converter",
+      "chmod-calculator",
+      "sql-formatter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

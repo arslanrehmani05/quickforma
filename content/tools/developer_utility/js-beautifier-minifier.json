@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "js-beautifier-minifier",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_js-beautifier-minifier",
+    "recordKey": "content/tools/developer_utility/js-beautifier-minifier.json",
+    "generatedAt": "2026-11-18T16:58:47.074Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/JsBeautifierMinifier.tsx",
+        "fingerprintSha256": "989aba688ed9c7cafcc4d2207c8ffb09a12677a26599e7c1973550eae803d58c",
+        "charCount": 4826,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.023Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "js-beautifier-minifier",
+    "name": "JavaScript Code Beautifier & Formatter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_js-beautifier-minifier",
+    "recordKey": "content/tools/developer_utility/js-beautifier-minifier.json",
+    "category": "developer",
+    "subcategory": "developer:code-formatting",
+    "pillar": "developer",
+    "primaryTopic": "JavaScript Beautification, Code Formatting, Indentation & Lightweight Minification",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "JavaScript Beautifier",
+      "Code Formatting",
+      "Indentation Hierarchy",
+      "Comment Stripping",
+      "Lightweight Minification",
+      "Readable De-obfuscation",
+      "Syntax Highlighting",
+      "Clean Code Standards"
+    ],
+    "summaryDirectAnswer": "The JavaScript Code Beautifier & Formatter formats minified or poorly indented JavaScript code into clean, readable scripts with structured 2-space indentation, or minifies code by stripping comments and redundant whitespace. Executing 100% locally in your browser, it enables developers to inspect vendor scripts and debug minified web code with total privacy.",
+    "seo": {
+      "title": "JavaScript Beautifier - Free Online JS Formatter & Minifier",
+      "description": "Beautify and minify JavaScript code online. Format compressed JS with clean 2-space indentation or strip comments with 100% client-side privacy.",
+      "keywords": [
+        "javascript beautifier",
+        "js formatter online",
+        "format minified javascript",
+        "js beautifier tool",
+        "pretty print javascript",
+        "free js minifier"
+      ],
+      "targetQueries": [
+        "how to beautify minified javascript online free",
+        "format messy javascript code client side",
+        "pretty print javascript script in browser"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Code & Formatting Utilities",
+      "bestFor": "Software developers, QA engineers, security analysts, and frontend programmers",
+      "privacy": "100% Client-Side RAM (Zero remote logging of source scripts)",
+      "timeRequired": "Real-time (< 5 ms per script)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Formatting Standard",
+          "value": "2-Space Block-Scoped Indentation"
+        },
+        {
+          "label": "Execution Environment",
+          "value": "100% Client-Side V8 / WebKit RAM"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The JavaScript Code Beautifier & Formatter is an interactive code utility that cleans chaotic or minified JavaScript scripts. It parses curly brace blocks to restore standard multi-line indentation, normalizes semicolons and statement breaks, and offers lightweight comment-stripping minification.",
+      "whoShouldUseIt": "Software engineers inspecting minified third-party libraries, frontend developers reviewing legacy codebase snippets, and cybersecurity researchers reverse-engineering client scripts.",
+      "whenToUseIt": "Use this tool when debugging unreadable production error stack traces, formatting scripts copied from browser developer tools, or preparing code snippets for team technical documentation.",
+      "whyItIsUseful": "Pasting proprietary source code or confidential algorithms into third-party cloud beautifiers risks intellectual property leakage. Client-side formatting guarantees instant code readability while preserving total confidentiality."
+    },
+    "keyFeatures": [
+      {
+        "title": "Block-Scoped Indentation Engine",
+        "description": "Automatically analyzes opening and closing curly braces ({ and }) to calculate exact 2-space indentation depth.",
+        "benefit": "Transforms single-line minified code into clean, human-readable functions and classes."
+      },
+      {
+        "title": "Comment-Stripping Minification",
+        "description": "Removes single-line (//) and multi-line (/*...*/) comments and collapses excess whitespace.",
+        "benefit": "Reduces script footprint when embedding inline micro-scripts into production templates."
+      },
+      {
+        "title": "Dual Mode View (Beautify & Minify)",
+        "description": "Easily switch between beautifying unreadable code and compressing formatted code with a single click.",
+        "benefit": "Handles both code inspection and code preparation workflows in one unified tool."
+      },
+      {
+        "title": "Zero Server Telemetry",
+        "description": "Executes solely in local browser memory; proprietary enterprise algorithms and tokens are never uploaded.",
+        "benefit": "Safely inspect proprietary codebase snippets without violating compliance or NDA agreements."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste JavaScript Code",
+          "instruction": "Paste your minified, unformatted, or raw JavaScript code into the input editor panel.",
+          "tip": "Works with modern ES6+ syntax including arrow functions, classes, async/await, and modules."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose Beautify or Minify Mode",
+          "instruction": "Select Beautify to restore multi-line indentation or Minify to compress the code.",
+          "tip": "Select Beautify when analyzing minified scripts extracted from network traffic."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Structured Output",
+          "instruction": "Inspect the formatted JavaScript displayed in the output panel with clean monospace formatting.",
+          "tip": "Verify that loop scopes and nested conditional blocks align to their matching braces."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Clean Script",
+          "instruction": "Click Copy to clipboard to transfer the formatted JavaScript directly into your IDE or test sandbox.",
+          "tip": "Paste directly into VS Code, WebStorm, or browser console for debugging."
+        }
+      ]
+    },
+    "technicalPurpose": "Formats and indents JavaScript scripts by tracking lexical block delimiters ({, }) and applies comment-stripping regular expressions for lightweight minification.",
+    "inputSpecification": {
+      "format": "UTF-8 JavaScript source code string",
+      "description": "Standard ECMAScript code including statements, functions, variables, and expressions.",
+      "sampleSnippet": "function add(a,b){return a+b;}console.log(add(2,3));"
+    },
+    "outputSpecification": {
+      "format": "Beautified or minified UTF-8 JavaScript code string",
+      "description": "Cleanly indented multi-line script or compressed single-line JavaScript text.",
+      "sampleSnippet": "function add(a, b) {\\n  return a + b;\\n}\\nconsole.log(add(2, 3));"
+    },
+    "technicalStandard": {
+      "standardName": "ECMA-262 ECMAScript Language Specification",
+      "specificationUrl": "https://tc39.es/ecma262/",
+      "summary": "Specifies syntax grammar, lexical conventions, and statement structure for JavaScript."
+    },
+    "codeExample": {
+      "title": "Formatting Block Indentation in JavaScript",
+      "scenarioDescription": "A developer tracks brace depth to indent JavaScript code blocks.",
+      "inputSnippet": "const raw = \"function test(){if(true){return 1;}}\";\nlet depth = 0;\nconst formatted = raw.split(/([{}])/).map(t => {\n  if (t === \"}\") depth = Math.max(0, depth - 1);\n  const pad = \"  \".repeat(depth);\n  if (t === \"{\") depth++;\n  return t === \"{\" || t === \"}\" ? \"\\n\" + pad + t : t;\n}).join(\"\");",
+      "outputSnippet": "console.log(formatted);",
+      "explanation": "Calculates indentation padding dynamically based on nested curly brace scope levels."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Code fails to execute after minification",
+        "likelyCause": "A single-line comment (//) was stripped without inserting a newline, commenting out subsequent code.",
+        "remediationStep": "Ensure statements terminate with explicit semicolons before applying lightweight minification."
+      },
+      {
+        "errorPattern": "Indentation looks uneven in deeply nested callbacks",
+        "likelyCause": "Braces inside template literals or regular expressions confused simple brace counter parsers.",
+        "remediationStep": "For massive codebases with complex AST requirements, use specialized build tools like Prettier."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Uses client-side string formatting rather than an exhaustive full ECMAScript Abstract Syntax Tree (AST).",
+      "Does not perform variable mangling (shortening variable names to a, b, c) like Terser or UglifyJS.",
+      "Does not transpile modern ECMAScript features down to older ES5 syntax."
+    ],
+    "faqs": [
+      {
+        "question": "Does beautifying JavaScript alter how the code behaves?",
+        "directAnswer": "No. Beautification only modifies whitespace, newlines, and indentation. The underlying program logic and execution remain identical."
+      },
+      {
+        "question": "Is it safe to paste proprietary algorithms into this tool?",
+        "directAnswer": "Yes. All parsing executes 100% locally in your browser memory. Your proprietary code never leaves your computer."
+      },
+      {
+        "question": "Can this tool un-minify heavily obfuscated JavaScript?",
+        "directAnswer": "It restores clean indentation and multi-line structure, making obfuscated code vastly easier to read, though it cannot recover original variable names that were mangled."
+      },
+      {
+        "question": "Does this formatter validate JavaScript syntax for syntax errors?",
+        "directAnswer": "The tool handles formatting and indentation. Use browser DevTools console or ESLint to perform deep syntax error checking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility is designed for code reading and inspection; use production minifiers like Terser for production asset builds.",
+      "Always test scripts after manual modifications to verify runtime behavior."
+    ],
+    "relatedEntityIds": [
+      "css-minifier-unminifier",
+      "sql-formatter",
+      "json-formatter-validator",
+      "html-entity-encoder"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

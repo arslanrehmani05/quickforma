@@ -1,0 +1,258 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "oee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_oee-calculator",
+    "recordKey": "content/tools/calculator/oee-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.056Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OeeCalculator.tsx",
+        "fingerprintSha256": "520c4321ac7173996dca59363f0b5185b7626cbe16edabb91027d486d7ac0288",
+        "charCount": 6638,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "oee-calculator",
+    "name": "Overall Equipment Effectiveness (OEE) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_oee-calculator",
+    "recordKey": "content/tools/calculator/oee-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:manufacturing",
+    "pillar": "operations",
+    "primaryTopic": "Overall Equipment Effectiveness, Availability, Performance & Quality",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Overall Equipment Effectiveness (OEE)",
+      "Availability Rate",
+      "Performance Rate",
+      "Quality Rate",
+      "Planned Production Time",
+      "Operating Time",
+      "Ideal Cycle Time",
+      "Six Big Losses"
+    ],
+    "summaryDirectAnswer": "Overall Equipment Effectiveness (OEE) is the gold standard manufacturing metric measuring the percentage of planned production time that is truly productive. It is calculated by multiplying three independent ratios: Availability (operating time vs planned time), Performance (actual operating speed vs ideal cycle speed), and Quality (good defect-free units vs total units produced).",
+    "seo": {
+      "title": "OEE Calculator - Overall Equipment Effectiveness (Availability, Performance, Quality)",
+      "description": "Free client-side Overall Equipment Effectiveness (OEE) calculator. Measure manufacturing machine productivity, downtime losses, speed losses, and defect rates in real time.",
+      "keywords": [
+        "oee calculator",
+        "overall equipment effectiveness formula",
+        "how to calculate oee",
+        "manufacturing availability performance quality",
+        "machine efficiency calculator"
+      ],
+      "targetQueries": [
+        "how to calculate oee with example",
+        "oee calculation formula availability performance quality",
+        "overall equipment effectiveness excel calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Manufacturing Engineering",
+      "bestFor": "Plant managers, continuous improvement leads, Six Sigma practitioners, and production supervisors",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 15 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Global Standard",
+          "value": "Availability × Performance × Quality"
+        },
+        {
+          "label": "World-Class Target",
+          "value": "85.0% Benchmark"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Evaluates industrial production efficiency by decomposing machine throughput into the \"Six Big Losses\" across downtime (Availability), slow running (Performance), and scrap (Quality).",
+      "whoShouldUseIt": "Operations executives, manufacturing engineers, and lean production teams identifying bottlenecks and justifying capital expenditures on machinery.",
+      "whenToUseIt": "Use during daily production tier meetings, shift changeovers, post-mortem line audits, and Kaizen continuous improvement events.",
+      "whyItIsUseful": "A line running at full speed producing defective parts has high speed but zero productivity; an idle machine produces perfect parts when running but squanders plant capacity. OEE captures the true unified picture of operational health."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three-Pillar Decomposed Analysis",
+        "description": "Isolates Availability %, Performance %, and Quality % independently to pinpoint exactly which operational constraint is dragging down line effectiveness."
+      },
+      {
+        "title": "Ideal Cycle Time Conversion",
+        "description": "Translates ideal cycle times in seconds into theoretical production capacity to benchmark actual operator pace against nameplate engineering specs."
+      },
+      {
+        "title": "World-Class Benchmark Comparison",
+        "description": "Evaluates line score against international manufacturing standards (World Class: 85%, Typical: 60%, Inefficient: < 40%)."
+      },
+      {
+        "title": "Zero Latency Private Compute",
+        "description": "Factory floor throughput numbers, scrap rates, and proprietary cycle times remain completely confidential in local browser memory."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Planned Time & Downtime (Hours)",
+          "instruction": "Input the total planned shift duration (excluding scheduled plant breaks or lunch) alongside unplanned downtime (breakdowns, changeovers)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Total Units Produced & Ideal Cycle Time",
+          "instruction": "Enter the total unit count produced during the shift and the machine’s theoretical ideal cycle time in seconds per unit."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Defective Units (Scrap & Rework)",
+          "instruction": "Input the number of rejected, scrapped, or rework units produced during the operating window."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Interpret Availability, Performance & Quality",
+          "instruction": "Review the individual percentages alongside the final composite OEE score to identify your highest-leverage improvement area."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides manufacturing facilities with an unassailable mathematical standard to eliminate equipment waste, increase throughput, and measure lean manufacturing progress.",
+    "calculationMethodology": "Operating time is computed as Math.max(0, plannedTimeHours - downtimeHours). Availability is (operatingTime / plannedTime) * 100. Performance is computed from idealHours = (totalUnits * idealCycleTimeSec) / 3600, yielding Math.min(100, (idealHours / operatingTime) * 100). Quality is (goodUnits / totalUnits) * 100. Overall OEE is (Availability * Performance * Quality) / 10000.",
+    "formula": {
+      "equationText": "OEE = Availability * Performance * Quality; Availability = Operating Time / Planned Time; Performance = Ideal Time / Operating Time; Quality = Good Units / Total Units",
+      "latexExpression": "\\text{OEE} = A \\times P \\times Q = \\left(\\frac{T_o}{T_p}\\right) \\times \\left(\\frac{U_t \\cdot t_i}{T_o}\\right) \\times \\left(\\frac{U_g}{U_t}\\right)",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Availability",
+          "description": "Ratio of actual operating time to planned production time",
+          "unit": "Percentage (%)"
+        },
+        {
+          "symbol": "P",
+          "name": "Performance",
+          "description": "Ratio of theoretical ideal production time to actual operating time",
+          "unit": "Percentage (%)"
+        },
+        {
+          "symbol": "Q",
+          "name": "Quality",
+          "description": "Ratio of first-pass defect-free units to total units produced",
+          "unit": "Percentage (%)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Injection Molding Shift Performance Audit",
+      "scenarioDescription": "An 8-hour manufacturing shift has 8.0 planned production hours. The injection molding machine suffered 1.2 hours of maintenance downtime. Total units produced were 2,400 units, with an ideal cycle time of 8.0 seconds per unit. 96 units were rejected by quality control.",
+      "inputs": [
+        {
+          "name": "plannedTimeHours",
+          "label": "Planned Production Time",
+          "sampleValue": 8,
+          "unit": "hours"
+        },
+        {
+          "name": "downtimeHours",
+          "label": "Unplanned Downtime",
+          "sampleValue": 1.2,
+          "unit": "hours"
+        },
+        {
+          "name": "totalUnitsProduced",
+          "label": "Total Units Produced",
+          "sampleValue": 2400,
+          "unit": "units"
+        },
+        {
+          "name": "idealCycleTimeSec",
+          "label": "Ideal Cycle Time",
+          "sampleValue": 8,
+          "unit": "seconds/unit"
+        },
+        {
+          "name": "defectiveUnits",
+          "label": "Defective Units",
+          "sampleValue": 96,
+          "unit": "units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Compute Operating Time & Availability",
+          "calculation": "8.0 - 1.2 = 6.8 hrs; (6.8 / 8.0) * 100",
+          "result": "85.00% Availability"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Ideal Operating Hours & Performance",
+          "calculation": "(2,400 units * 8 sec) / 3600 = 5.33 hrs; (5.33 / 6.8) * 100",
+          "result": "78.43% Performance"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Good Units & Quality",
+          "calculation": "2,400 - 96 = 2,304 units; (2,304 / 2,400) * 100",
+          "result": "96.00% Quality"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Multiply Ratios for Composite OEE",
+          "calculation": "(85.00 * 78.43 * 96.00) / 10000",
+          "result": "64.00% OEE"
+        }
+      ],
+      "finalResult": {
+        "label": "Overall Equipment Effectiveness (OEE)",
+        "value": "64.00% (Availability: 85.0%, Performance: 78.4%, Quality: 96.0%)"
+      },
+      "interpretation": "The machine achieved an OEE of 64.00%. While Quality (96.0%) and Availability (85.0%) were strong, Performance (78.4%) was the primary bottleneck: the machine ran significantly slower than its 8-second ideal cycle time while operating, costing the plant 1.47 hours of equivalent output."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical manufacturing plants average 60% OEE; world-class benchmark operations achieve 85% or higher.",
+      "goodVsBadBenchmarks": "Scores below 50% signal serious downtime or speed bottlenecks; scores between 60% and 75% represent solid progress; 85%+ indicates top-tier discrete manufacturing.",
+      "actionableGuidance": "Target the lowest of the three individual scores first for the quickest return on continuous improvement effort."
+    },
+    "assumptionsAndLimitations": [
+      "Operating time equals planned production time minus unplanned stops.",
+      "Ideal cycle time represents the fastest achievable production speed per unit.",
+      "Good units include only first-pass defect-free production."
+    ],
+    "faqs": [
+      {
+        "question": "What is considered a \"World Class\" OEE score?",
+        "directAnswer": "Globally, an OEE score of 85% or higher is considered \"World Class\" for discrete manufacturing. This typically breaks down into 90% Availability, 95% Performance, and 99.9% Quality."
+      },
+      {
+        "question": "Can OEE ever exceed 100%?",
+        "directAnswer": "No. In rigorous manufacturing accounting, an OEE exceeding 100% indicates that the baseline ideal cycle time was set too conservatively. When machines consistently outpace the ideal cycle time, the engineering baseline must be updated."
+      },
+      {
+        "question": "What are the \"Six Big Losses\" measured by OEE?",
+        "directAnswer": "The Six Big Losses are: (1) Equipment Breakdowns and (2) Setup/Adjustments under Availability; (3) Minor Stops/Idling and (4) Reduced Speed under Performance; and (5) Startup Rejects and (6) Production Rejects under Quality."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Performance rate is clamped at 100% in this calculator to prevent false over-performance readings caused by inaccurate cycle time estimates.",
+      "Scheduled downtime (such as planned facility maintenance or national holidays) should be excluded from Planned Production Time.",
+      "OEE measures machine capability, not labor allocation or commercial profitability; pair with financial downtime metrics."
+    ],
+    "relatedEntityIds": [
+      "machine-downtime-cost-calculator",
+      "eoq-calculator",
+      "safety-stock-calculator"
+    ]
+  }
+}

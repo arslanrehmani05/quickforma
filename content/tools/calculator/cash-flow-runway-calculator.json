@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cash-flow-runway-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cash-flow-runway-calculator",
+    "recordKey": "content/tools/calculator/cash-flow-runway-calculator.json",
+    "generatedAt": "2026-11-18T17:10:40.375Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CashFlowRunwayCalculator.tsx",
+        "fingerprintSha256": "1fcd4af68bd389f3bb9484464d66a991bf1d489e982c1ca6ddd09196ee1779fc",
+        "charCount": 6578,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.419Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "cash-flow-runway-calculator",
+    "name": "Cash Flow Runway & Burn Rate Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cash-flow-runway-calculator",
+    "recordKey": "content/tools/calculator/cash-flow-runway-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Cash Runway, Net Burn Rate, Gross Burn Rate & Out-of-Cash Zero Date",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Cash Flow Runway (Months)",
+      "Net Burn Rate",
+      "Gross Burn Rate",
+      "Cash Out Zero Date",
+      "Effective Cash Reserves",
+      "Startup Survival Metric",
+      "Venture Capital Capital Efficiency",
+      "Default Alive vs Default Dead"
+    ],
+    "summaryDirectAnswer": "The Cash Flow Runway & Burn Rate Calculator models startup survival time by dividing available cash reserves by monthly net burn rate (monthly expenses minus monthly revenue). For example, a business with $250,000 in cash reserves generating $45,000 in monthly revenue with $65,000 in expenses has a net burn rate of $20,000 per month, providing exactly 12.5 months of cash runway before reaching its zero-cash date.",
+    "seo": {
+      "title": "Cash Runway Calculator - Startup Burn Rate & Survival Tool",
+      "description": "Calculate startup cash flow runway and monthly net burn rate online. Determine your exact out-of-cash zero date with 100% client-side privacy.",
+      "keywords": [
+        "cash runway calculator",
+        "burn rate calculator",
+        "startup runway calculator",
+        "net burn rate tool",
+        "calculate zero cash date",
+        "free startup finance tool"
+      ],
+      "targetQueries": [
+        "how to calculate cash runway from burn rate and revenue",
+        "startup net burn rate and zero cash date calculator",
+        "free cash flow runway calculator for venture startups"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Startup Finance & Treasury Management",
+      "bestFor": "Startup founders, CFOs, venture capital investors, and cash management directors",
+      "privacy": "100% Client-Side RAM (Zero bank balance or burn rate data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Core Survival Output",
+          "value": "Runway Months & Out-of-Cash Calendar Zero Date"
+        },
+        {
+          "label": "Burn Rate Distinction",
+          "value": "Gross Burn ($Expenses) vs Net Burn ($Expenses - $Revenue)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Cash Flow Runway & Burn Rate Calculator computes the exact number of months a company can continue operating before running out of money at its current spending rate. It determines gross monthly burn, net monthly burn, available runway in months, and the precise calendar date when bank reserves will hit zero.",
+      "whoShouldUseIt": "Seed and Series A founders planning fundraising timelines, bootstrapped business owners navigating lean cash cycles, and board directors monitoring cash solvency.",
+      "whenToUseIt": "Use this calculator at the start of every month during treasury reviews, when planning new hires, when modeling revenue expansion timelines, or when establishing fundraising start deadlines.",
+      "whyItIsUseful": "Fundraising rounds typically take 4 to 6 months to negotiate and close. If founders do not track exact net burn and runway, they start fundraising too late, forcing predatory term sheet acceptances or emergency bridge loans. Real-time runway modeling ensures proactive capital planning."
+    },
+    "keyFeatures": [
+      {
+        "title": "Calendar Zero-Date Projection",
+        "description": "Translates decimal runway months (e.g. 12.5 months) into a concrete future calendar date (e.g., December 3, 2027).",
+        "benefit": "Provides visual urgency for board alignment and fundraising roadmap planning."
+      },
+      {
+        "title": "Gross vs Net Burn Breakdown",
+        "description": "Separates total monthly outgoing expenses (gross burn) from real net cash loss after customer revenue (net burn).",
+        "benefit": "Clarifies whether cash drain is caused by excessive spending or inadequate revenue velocity."
+      },
+      {
+        "title": "One-Time Expense Deductions",
+        "description": "Allows inclusion of immediate planned one-time capital expenditures (e.g., equipment purchases or legal retainers).",
+        "benefit": "Models real-world effective cash reserves rather than optimistic gross bank balances."
+      },
+      {
+        "title": "100% Client-Side Treasury Privacy",
+        "description": "Executes solely in local browser memory; bank account balances and confidential burn rates are never sent to any server.",
+        "benefit": "Safely evaluate highly sensitive cash runway figures without risking confidential data leaks."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Current Cash Balance",
+          "instruction": "Type your total liquid bank account balances and short-term cash equivalents.",
+          "tip": "Do not include accounts receivable or illiquid assets in cash balance."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Monthly Recurring Revenue",
+          "instruction": "Input your expected reliable monthly collected customer cash receipts.",
+          "tip": "Use actual cash collected rather than booked accrual revenue."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Total Monthly Expenses",
+          "instruction": "Input all monthly cash outflows including payroll, server hosting, marketing, and office rent.",
+          "tip": "This represents your Gross Burn Rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Runway & Zero Date",
+          "instruction": "Inspect the Runway Months and Projected Zero Cash Date cards.",
+          "tip": "If runway is less than 6 months, initiate immediate fundraising or cost restructuring."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates startup monthly burn rates (gross and net) and determines remaining survival runway in months alongside projected out-of-cash calendar dates.",
+    "calculationMethodology": "Net burn equals monthly expenses minus monthly revenue. Effective cash equals cash balance minus one-time expenses. Runway months equals effective cash divided by net burn. If revenue exceeds expenses, runway is infinite (default alive).",
+    "formula": {
+      "equationText": "Net Burn = Monthly Expenses - Monthly Revenue; Runway (Months) = (Cash Balance - One-Time Expenses) / Net Burn",
+      "latexExpression": "\\text{Net Burn} = E - R, \\quad \\text{Runway} = \\frac{B - X_{\\text{one-time}}}{E - R}",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Cash Balance",
+          "description": "Liquid cash reserves in bank accounts",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "R",
+          "name": "Monthly Revenue",
+          "description": "Cash collected from customer sales each month",
+          "unit": "USD/mo"
+        },
+        {
+          "symbol": "E",
+          "name": "Monthly Expenses",
+          "description": "Total monthly cash expenditures (Gross Burn)",
+          "unit": "USD/mo"
+        },
+        {
+          "symbol": "X_one-time",
+          "name": "One-Time Expenses",
+          "description": "Immediate capital or severance deductions",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Venture-Backed Seed Startup Runway Example",
+      "scenarioDescription": "A technology startup holds $250,000 in bank cash reserves. They collect $45,000 in monthly customer revenue and spend $65,000 in monthly operating payroll and cloud infrastructure.",
+      "inputs": [
+        {
+          "name": "cashBalance",
+          "label": "Cash Balance in Bank",
+          "sampleValue": 250000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "monthlyRevenue",
+          "label": "Monthly Cash Revenue",
+          "sampleValue": 45000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "monthlyExpenses",
+          "label": "Monthly Operating Expenses",
+          "sampleValue": 65000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "oneTimeExpense",
+          "label": "Planned One-Time Expenses",
+          "sampleValue": 0,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Gross Monthly Burn Rate",
+          "calculation": "Total monthly cash expenditures",
+          "result": "$65,000.00 / month Gross Burn"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net Monthly Burn Rate",
+          "calculation": "$65,000 - $45,000",
+          "result": "$20,000.00 / month Net Burn"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cash Runway Calculation",
+          "calculation": "$250,000 / $20,000",
+          "result": "12.50 Months of Runway"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calendar Zero Date",
+          "calculation": "Current Date + 12.5 months",
+          "result": "Out of cash in 12.5 months"
+        }
+      ],
+      "finalResult": {
+        "label": "Cash Runway & Monthly Net Burn",
+        "value": "12.50 Months Runway ($20,000/mo Net Burn)"
+      },
+      "interpretation": "The startup loses $20,000 in cash each month. With $250,000 in liquid reserves, they have exactly 12.5 months of operational runway. Because venture fundraising takes 4 to 6 months, founders must launch their next funding round by month 6 (when 6.5 months of runway remain)."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Under 6 months: Critical danger zone (fundraise immediately or cut burn); 6–12 months: Caution zone (active fundraising required); 18–24 months: Healthy venture baseline.",
+      "goodVsBadBenchmarks": "Paul Graham’s \"Default Alive\": If current revenue growth will cause the company to achieve profitability before running out of cash, the company is Default Alive. Otherwise, it is Default Dead.",
+      "actionableGuidance": "Never allow cash runway to fall below 3 months before signing a term sheet; investors discount valuations heavily when they know a company cannot survive another 90 days."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes net burn remains flat over time; does not account for monthly compounding revenue growth or seasonal hiring increases.",
+      "Treats all bank balances as immediately accessible liquid cash.",
+      "Does not model future accounts receivable collection delays or customer churn."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between Gross Burn and Net Burn?",
+        "directAnswer": "Gross burn is your total cash spending each month ($65,000). Net burn is your actual cash loss after deducting revenue ($65,000 - $45,000 = $20,000)."
+      },
+      {
+        "question": "What happens if monthly revenue is greater than monthly expenses?",
+        "directAnswer": "When revenue exceeds expenses, net burn is negative ($0 cash lost), and runway becomes infinite. The business is self-sustaining and cash-flow positive."
+      },
+      {
+        "question": "When should a startup begin fundraising for its next round?",
+        "directAnswer": "Start fundraising when you have 6 to 9 months of runway remaining. Fundraising rarely takes less than 3 months and frequently stretches to 6 months."
+      },
+      {
+        "question": "Does this calculator store or report my company’s bank balance?",
+        "directAnswer": "No. All calculations run 100% locally in your browser memory. Your bank balance and burn numbers are never transmitted or logged."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is an operational forecasting model; always consult treasury cash flow schedules for precise payroll solvency.",
+      "Ensure one-time tax liabilities and annual software contract renewals are factored into effective cash reserves."
+    ],
+    "relatedEntityIds": [
+      "burn-multiple-calculator",
+      "free-cash-flow-calculator",
+      "operating-cash-flow-to-sales-calculator",
+      "ebitda-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

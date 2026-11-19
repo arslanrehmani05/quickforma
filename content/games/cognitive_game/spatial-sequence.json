@@ -1,0 +1,215 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "spatial-sequence",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_spatial-sequence",
+    "recordKey": "content/games/cognitive_game/spatial-sequence.json",
+    "generatedAt": "2026-11-17T07:52:57.065Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/SpatialSequenceGame.tsx",
+        "fingerprintSha256": "00d20f7809d05f1a57f728ee9792da86a3742ae0aa97179dd4d96d5576982d9d",
+        "charCount": 12492,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "spatial-sequence",
+    "name": "Spatial Sequence Memory Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_spatial-sequence",
+    "recordKey": "content/games/cognitive_game/spatial-sequence.json",
+    "category": "mind-suite",
+    "subcategory": "memory",
+    "pillar": "Cognitive",
+    "primaryTopic": "Visuospatial Working Memory & Corsi Block Span",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Spatial Sequence Memory",
+      "Corsi block tapping",
+      "visuospatial sketchpad",
+      "memory span",
+      "sequence recall",
+      "spatial working memory"
+    ],
+    "summaryDirectAnswer": "Spatial Sequence Memory is a computerized adaptation of the classic Corsi block-tapping task. A grid of blocks illuminates in an increasingly long sequential order, and players must reproduce the exact pattern from memory to measure their visuospatial span.",
+    "seo": {
+      "title": "Spatial Sequence Memory Game - Test Visuospatial Memory Span",
+      "description": "Test your visuospatial working memory with the Spatial Sequence Memory challenge. Remember and reproduce illuminated grid sequences to discover your maximum memory span.",
+      "keywords": [
+        "spatial sequence memory",
+        "corsi block test online",
+        "visuospatial working memory test",
+        "pattern memory game",
+        "memory span test"
+      ],
+      "targetQueries": [
+        "test spatial memory span online",
+        "corsi block tapping task online free",
+        "spatial sequence memory test"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Visuospatial Memory & Recall",
+      "bestFor": "Designers, architects, chess players, and professionals relying on mental mapping",
+      "privacy": "100% Client-Side RAM (Zero score transmission)",
+      "timeRequired": "1 to 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Corsi Block-Tapping Paradigm"
+        },
+        {
+          "label": "Grid Size",
+          "value": "3x3 (9 Visual Cells)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Illuminates a sequence of grid squares in random order. Once the demonstration completes, the player must click the squares in the identical sequential order. Each successful round adds an additional step to the pattern.",
+      "whoShouldUseIt": "Professionals and students who want to assess their visual memory capacity, mental navigation capability, and pattern retention under pressure.",
+      "whenToUseIt": "Use as a cognitive warmup before tasks that involve navigation, spatial CAD modeling, complex system architectures, or tactical games.",
+      "whyItIsUseful": "The human visuospatial memory span typically averages 5 to 6 items. Testing your spatial span reveals how effectively your right hemisphere encodes location sequences without verbal cues."
+    },
+    "keyFeatures": [
+      {
+        "title": "Adaptive Sequence Length",
+        "description": "Begins with a simple 3-item sequence and automatically expands length by 1 after each correct trial."
+      },
+      {
+        "title": "Three-Life Error Buffer",
+        "description": "Allows players 3 lives so an accidental slip does not immediately terminate an otherwise strong memory run."
+      },
+      {
+        "title": "Highest Span Benchmark",
+        "description": "Tracks and displays your highest achieved sequence span for immediate comparison against human normative baselines."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Round",
+          "instruction": "Click \"Start Challenge\" to observe the first sequence demonstration."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Memorize the Sequence",
+          "instruction": "Watch carefully as grid cells light up in sequential order without clicking."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Replicate the Pattern",
+          "instruction": "Click each cell in the exact order it was illuminated during the demonstration phase."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Advance to Longer Spans",
+          "instruction": "Successfully completing a sequence increases the length by one block for the next round."
+        }
+      ]
+    },
+    "gameObjective": "Achieve the longest possible spatial memory span by accurately reproducing illuminated grid sequences without losing all 3 lives.",
+    "mechanics": [
+      {
+        "phase": "Demonstration Phase",
+        "description": "Cells flash in amber/indigo sequence at 600ms intervals.",
+        "scoringImpact": "Presents the target pattern to be encoded into working memory."
+      },
+      {
+        "phase": "Player Recall Phase",
+        "description": "Player clicks grid cells in sequential order.",
+        "scoringImpact": "Correct tap advances sequence; incorrect tap costs 1 life."
+      },
+      {
+        "phase": "Progression Phase",
+        "description": "If pattern is completed, sequence length increments by 1; if 3 lives are lost, game ends.",
+        "scoringImpact": "Records highest span achieved."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Tap Cell",
+        "keyOrGesture": "Click or touch the target grid square"
+      }
+    ],
+    "sessionStructure": "Progressive difficulty session lasting until 3 lives are depleted",
+    "difficultyProgression": {
+      "stagesOrLevels": "Starts at span 3, increases infinitely until player fails 3 times",
+      "adaptationTrigger": "Each successful sequence recall triggers a +1 length expansion."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Highest Span Achieved * 100) + (Total Successful Sequences * 50).",
+      "penalties": "Incorrect cell selection costs 1 life; 3 errors terminates the session.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Average Span",
+          "scoreThreshold": "Span 4 - 5",
+          "description": "Standard adult baseline visuospatial memory span."
+        },
+        {
+          "tierName": "High Span",
+          "scoreThreshold": "Span 6 - 7",
+          "description": "Superior spatial working memory and sequence retention."
+        },
+        {
+          "tierName": "Elite Span",
+          "scoreThreshold": "Span 8+",
+          "description": "Exceptional visuospatial memory capacity typical of chess masters."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skill": "Visuospatial Encoding",
+        "cognitiveDomain": "Visual Memory",
+        "realWorldApplication": "Remembering directions, architectural layouts, and complex UI navigations."
+      },
+      {
+        "skill": "Sequential Organization",
+        "cognitiveDomain": "Executive Memory",
+        "realWorldApplication": "Executing multi-step procedural workflows without checking checklists."
+      }
+    ],
+    "educationalBackground": "Originating from PM Corsi in 1972, the Corsi block-tapping task is one of the most widely used neuropsychological assessments of visuospatial short-term memory.",
+    "gameplayTips": [
+      "Mentally trace a continuous line or geometric shape between the blocks rather than memorizing isolated numbers.",
+      "Maintain steady gaze at the center of the grid to capture peripheral flashes with minimal eye saccades."
+    ],
+    "faqs": [
+      {
+        "question": "What is the average human spatial sequence memory span?",
+        "directAnswer": "The average human Corsi spatial span is approximately 5 to 6 blocks, which is typically slightly lower than the auditory digit span (7 items) due to how visuospatial information is compressed."
+      },
+      {
+        "question": "Can you improve spatial sequence memory through regular training?",
+        "directAnswer": "Yes, regular spatial memory practice trains chunking strategies (grouping adjacent points into geometric shapes), which allows the brain to hold longer sequences in working memory."
+      },
+      {
+        "question": "How does spatial sequence memory differ from pattern recognition?",
+        "directAnswer": "Pattern recognition evaluates static arrangements of elements, whereas spatial sequence memory requires retaining the temporal order in which spatial elements occurred."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This memory game is an educational cognitive challenge and is not a clinical assessment of neurological health."
+    ],
+    "relatedEntityIds": [
+      "dual-n-back",
+      "stroop-challenge",
+      "tower-of-hanoi"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

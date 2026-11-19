@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "subcontractor-agreement-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_subcontractor-agreement-generator",
+    "recordKey": "content/tools/generator/subcontractor-agreement-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.671Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SubcontractorAgreementGenerator.tsx",
+        "fingerprintSha256": "cff28ea413ac0d4d39e71a3c1bbf08937051b8f556969d9c06b3aafeae0278b4",
+        "charCount": 5099,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.670Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "subcontractor-agreement-generator",
+    "name": "Subcontractor Service Agreement Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_subcontractor-agreement-generator",
+    "recordKey": "content/tools/generator/subcontractor-agreement-generator.json",
+    "category": "documents",
+    "subcategory": "documents:contracts-agreements",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Subcontractor Agreements & Trade Contractor Pass-Through Covenants",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "subcontractor agreement",
+      "trade contract",
+      "prime contract flow-down",
+      "mechanic lien waiver",
+      "retainage withholding",
+      "commercial general liability"
+    ],
+    "summaryDirectAnswer": "The Subcontractor Service Agreement Generator creates comprehensive trade and construction subcontracts detailing scope specifications, prime contract flow-down terms, retainage withholding percentages, and mechanic lien indemnification.",
+    "seo": {
+      "title": "Free Subcontractor Agreement Generator - Trade Contractor Contracts",
+      "description": "Draft construction and professional trade subcontract agreements: retainage withholding, insurance covenants, and mechanic lien indemnification. Free and printable.",
+      "keywords": [
+        "subcontractor agreement generator",
+        "free subcontract template",
+        "construction trade contract maker",
+        "mechanic lien waiver agreement",
+        "prime contractor subcontract pdf"
+      ],
+      "targetQueries": [
+        "create subcontractor agreement free online",
+        "printable construction subcontract template",
+        "trade contractor agreement with retainage and lien waiver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Construction & Trade Documents",
+      "bestFor": "General contractors, trade project managers, and specialty trade subcontractors",
+      "privacy": "100% Client-Side RAM (Zero construction trade or pricing data stored remotely)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Trade Subcontract Agreement"
+        },
+        {
+          "label": "Risk Protection",
+          "value": "Lien Waivers & Flow-Down Terms"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Subcontractor Service Agreement Generator produces a binding commercial agreement between a prime contractor and a specialized trade subcontractor, defining exact trade deliverables, insurance minimums, retainage withholdings, and mechanic lien releases.",
+      "whoShouldUseIt": "General contractors, commercial builders, trade specialists (electrical, HVAC, plumbing, drywall), and IT system integrators hiring subcontractors.",
+      "whenToUseIt": "Execute this contract before any subcontractor personnel, heavy equipment, or materials arrive on the commercial jobsite or project work environment.",
+      "whyItIsUseful": "Without a specialized subcontract agreement, general contractors risk unpaid mechanic liens filed against property owners, costly worker liability lawsuits, and breach of prime contract warranty covenants."
+    },
+    "keyFeatures": [
+      {
+        "title": "Prime Contract Flow-Down Clauses",
+        "description": "Binds the subcontractor to all relevant quality standards, schedules, and warranties established in the prime client contract."
+      },
+      {
+        "title": "Mechanic Lien Waiver Protection",
+        "description": "Requires the subcontractor to furnish interim and final lien waivers upon receipt of progress payments, protecting property titles."
+      },
+      {
+        "title": "Retainage Withholding Controls",
+        "description": "Defines standard percentage retainage (typically 5% to 10%) withheld until final job completion and punch-list sign-off."
+      },
+      {
+        "title": "Comprehensive Insurance Covenants",
+        "description": "Mandates Commercial General Liability (CGL) minimums and named Additional Insured endorsements prior to site entry."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Contractor & Subcontractor Entities",
+          "instruction": "Specify the legal corporate names, business licenses, and registered office addresses for both contractor parties."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Define Project Site & Scope of Trade Work",
+          "instruction": "Detail the physical project site address, specialized trade scope, and master schedule completion milestones."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Retainage & Payment Terms",
+          "instruction": "Enter agreed subcontract pricing, progress billing schedule, and retainage percentage withheld until final completion."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export for Bilateral Signature",
+          "instruction": "Print or export the document as a formal PDF contract ready for authorized signature and certificate of insurance attachment."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a binding commercial subcontract agreement defining trade deliverables, compensation, retainage, flow-down terms, and lien protections.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "primeContractor",
+        "label": "General / Prime Contractor Name",
+        "description": "Legal registered commercial entity holding the master project contract.",
+        "required": true
+      },
+      {
+        "fieldName": "subcontractor",
+        "label": "Subcontractor Business Name",
+        "description": "Specialized trade contractor performing the defined scope of work.",
+        "required": true
+      },
+      {
+        "fieldName": "jobsiteLocation",
+        "label": "Project Name & Jobsite Address",
+        "description": "Physical location of the commercial development or facility.",
+        "required": true
+      },
+      {
+        "fieldName": "retainagePercent",
+        "label": "Retainage Withholding (%)",
+        "description": "Standard percentage deducted from progress billings until final completion (e.g. 10%).",
+        "required": true,
+        "formatOrValidationHint": "e.g. 10%"
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Construction Trade Contract"
+    ],
+    "sampleDocument": {
+      "title": "Commercial Trade Subcontract Agreement",
+      "scenarioDescription": "General contractor hiring an electrical trade subcontractor for a commercial retail buildout.",
+      "sampleInputFields": [
+        {
+          "label": "General Contractor",
+          "value": "Pinnacle Commercial Builders LLC"
+        },
+        {
+          "label": "Subcontractor",
+          "value": "Apex Electrical Systems Inc."
+        },
+        {
+          "label": "Project Location",
+          "value": "Northgate Retail Plaza, Suite 400"
+        },
+        {
+          "label": "Subcontract Price",
+          "value": "$85,000 with 10% Retainage ($8,500)"
+        }
+      ],
+      "outputSummary": "Comprehensive 4-page trade subcontract containing 10 formal articles covering scope specifications, payment milestones, retainage release, mechanic lien waivers, and insurance minimums.",
+      "keyIncludedSections": [
+        "Subcontract Scope & Worksite",
+        "Subcontract Price & Progress Payments",
+        "Retainage Withholding & Final Release",
+        "Mechanic Lien Waivers",
+        "Insurance & Indemnification",
+        "Prime Contract Pass-Through"
+      ]
+    },
+    "practicalTips": [
+      "Always collect an official Certificate of Insurance (COI) naming your company as Additional Insured before allowing trade workers on site.",
+      "Mandate that conditional lien waivers accompany every progress invoice, and unconditional waivers accompany every received payment.",
+      "Ensure retainage release is strictly conditioned upon passing final municipal building inspections and architect punch-list sign-off."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This subcontractor agreement template provides standard commercial construction trade terms. State mechanic lien laws and prompt payment acts (such as California Civil Code § 8800) impose strict statutory deadlines for retainage release and progress disbursements.",
+      "jurisdictionGuidance": "Complies with US standard construction law principles and AIA/AGC trade subcontract framework guidelines.",
+      "limitations": [
+        "Does not replace state-specific statutory preliminary notice forms",
+        "Requires project-specific architectural specifications and drawings as exhibits"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why is retainage standard in commercial construction subcontracts?",
+        "directAnswer": "Retainage (typically 5% to 10%) protects the prime contractor and property owner by providing a financial reserve to ensure all punch-list items, warranty repairs, and cleanups are completed before final payout.",
+        "expandedAnswer": "Retainage is released only after final inspection certificates and complete lien waivers are delivered."
+      },
+      {
+        "question": "What is a prime contract \"flow-down\" clause?",
+        "directAnswer": "A flow-down (or conduit) clause binds the subcontractor to the same obligations, quality standards, and warranty terms that the prime contractor owes to the ultimate project owner.",
+        "expandedAnswer": "This alignment ensures consistent legal responsibility across every tier of the project."
+      },
+      {
+        "question": "How do mechanic lien waivers protect property owners?",
+        "directAnswer": "A mechanic lien waiver is a legal receipt in which the subcontractor waives their statutory right to place a lien against the real property in exchange for receiving payment.",
+        "expandedAnswer": "Collecting waivers prevents double-liability where an owner pays a contractor who fails to pay downstream subs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Prompt Payment Statutes: State laws limit how long general contractors can hold retainage after owner payment is received.",
+      "Trade Licensing: Subcontractors must maintain active trade licenses and worker compensation policies in the project state."
+    ],
+    "relatedEntityIds": [
+      "contractor-agreement-generator",
+      "statement-of-work-generator",
+      "certificate-of-completion-generator",
+      "bill-of-sale-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

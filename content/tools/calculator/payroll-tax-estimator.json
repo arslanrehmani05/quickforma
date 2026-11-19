@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "payroll-tax-estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_payroll-tax-estimator",
+    "recordKey": "content/tools/calculator/payroll-tax-estimator.json",
+    "generatedAt": "2026-11-18T04:44:14.835Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PayrollTaxEstimator.tsx",
+        "fingerprintSha256": "bfddba461044b26a0ff085fe3dc5891588669534a180c04e6a36f2e0f54f040a",
+        "charCount": 9589,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/payrollTax.ts",
+        "fingerprintSha256": "7a72f7167f164c74a3a120d8ecb55c30d8f42dfd1f0e46247e35a12e5d717e86",
+        "charCount": 7938,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "payroll-tax-estimator",
+    "name": "Payroll Tax Estimator (US)",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_payroll-tax-estimator",
+    "recordKey": "content/tools/calculator/payroll-tax-estimator.json",
+    "category": "hr",
+    "subcategory": "hr:payroll-taxes",
+    "pillar": "hr",
+    "primaryTopic": "US Federal Payroll Taxes, FICA Withholding & Net Pay Calculation",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "FICA Tax",
+      "Social Security Tax",
+      "Medicare Tax",
+      "Additional Medicare Tax",
+      "Federal Income Tax Withholding",
+      "Standard Deduction",
+      "Marginal Tax Rate",
+      "Effective Tax Rate",
+      "Gross Pay vs Net Take-Home Pay"
+    ],
+    "summaryDirectAnswer": "The US Payroll Tax Estimator calculates net take-home pay and employee-side tax withholdings using 2024 IRS rules. It computes 6.2% Social Security tax up to the $168,600 wage base limit, 1.45% Medicare tax (plus 0.9% Additional Medicare above $200k/$250k thresholds), and progressive federal income tax brackets (10% to 37%) after subtracting the 2024 standard deduction.",
+    "seo": {
+      "title": "US Payroll Tax Estimator 2024 - Calculate FICA, Federal Tax & Net Pay",
+      "description": "Free client-side US payroll calculator. Estimate 2024 employee Social Security, Medicare, federal income tax withholding, and net take-home pay per pay period.",
+      "keywords": [
+        "payroll tax estimator",
+        "fica tax calculator 2024",
+        "social security tax wage base 2024",
+        "federal tax withholding calculator",
+        "paycheck net pay calculator",
+        "medicare tax rate 2024"
+      ],
+      "targetQueries": [
+        "how to calculate payroll taxes for employee",
+        "2024 fica tax calculation example",
+        "estimate net take home pay from gross salary"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources & Payroll Administration",
+      "bestFor": "Small business owners, HR managers, payroll administrators, and W-2 employees",
+      "privacy": "100% Client-Side RAM (Zero server telemetry or IRS data transmission)",
+      "timeRequired": "Under 15 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Tax Year Rules",
+          "value": "2024 IRS Tax Code"
+        },
+        {
+          "label": "Social Security Cap",
+          "value": "$168,600 (2024 Wage Base)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Estimates employee payroll deductions and net take-home earnings per pay period by applying 2024 IRS federal income tax brackets, standard deductions, and FICA statutory percentages.",
+      "whoShouldUseIt": "Employers preparing payroll budgets, payroll officers verifying automated software withholdings, and employees reviewing their pay stubs.",
+      "whenToUseIt": "Use when onboarding new hires, planning wage adjustments, budgeting company payroll overhead, or analyzing net pay across different pay frequencies.",
+      "whyItIsUseful": "Payroll tax compliance is heavily regulated. Understanding exact FICA thresholds and progressive tax withholding prevents year-end tax underpayment penalties and payroll budgeting errors."
+    },
+    "keyFeatures": [
+      {
+        "title": "2024 IRS Bracket & Standard Deduction Engine",
+        "description": "Applies progressive tax rates (10%, 12%, 22%, 24%, 32%, 35%, 37%) and standard deductions for Single ($14,600), Married Filing Jointly ($29,200), and Head of Household ($21,900)."
+      },
+      {
+        "title": "Statutory FICA & Medicare Surtax Modeling",
+        "description": "Calculates exact 6.2% Social Security withholding with automatic cap enforcement at $168,600, plus 1.45% base Medicare and 0.9% Additional Medicare above statutory thresholds."
+      },
+      {
+        "title": "Flexible Pay Frequency Normalization",
+        "description": "Supports weekly (52/yr), bi-weekly (26/yr), semi-monthly (24/yr), monthly (12/yr), and annual pay schedules with exact period-to-annualized conversions."
+      },
+      {
+        "title": "100% Client-Side Confidentiality",
+        "description": "Compensation records and sensitive employee salary numbers never leave the browser. Zero server transmission or database logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Gross Pay Per Period",
+          "instruction": "Input the agreed regular gross wages or salary earned in a single pay cycle before any deductions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Pay Frequency",
+          "instruction": "Choose your payroll distribution cycle: Weekly (52 periods), Bi-Weekly (26), Semi-Monthly (24), Monthly (12), or Annual (1)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify IRS Filing Status",
+          "instruction": "Select Single, Married Filing Jointly, or Head of Household to apply the corresponding standard deduction and tax brackets."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Net Pay & Tax Breakdown",
+          "instruction": "Analyze the calculated Net Pay Per Period alongside itemized Social Security, Medicare, and Federal Income Tax withholdings."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Designed to provide transparent, instant estimates of employee-side payroll tax liabilities under US federal law. Crucial for comparing job compensation offers, budgeting total employee cost, and validating pay stub calculations.",
+    "calculationMethodology": "Gross pay is annualized by multiplying period wages by the frequency factor (52, 26, 24, 12, or 1). FICA Social Security is calculated at 6.2% up to the 2024 cap ($168,600). Base Medicare is 1.45% uncapped; Additional Medicare is 0.9% on wages over $200,000 ($250,000 for married). Annual federal income tax is calculated by subtracting the standard deduction from gross pay and evaluating the remaining taxable income through IRS progressive brackets. Annual taxes are then divided back by the frequency factor to yield per-period withholding.",
+    "formula": {
+      "equationText": "Net Pay = Gross Pay - (Social Security + Base Medicare + Additional Medicare + Federal Income Tax Withholding)",
+      "latexExpression": "\\text{Net} = \\text{Gross} - (\\text{SS} + \\text{Med} + \\text{AddMed} + \\text{FIT})",
+      "variables": [
+        {
+          "symbol": "Gross",
+          "name": "Gross Pay",
+          "description": "Gross wages earned in the pay period",
+          "unit": "USD"
+        },
+        {
+          "symbol": "SS",
+          "name": "Social Security",
+          "description": "Social Security tax (6.2% up to $168,600 annual wage cap)",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Med",
+          "name": "Medicare",
+          "description": "Medicare tax (1.45% uncapped + 0.9% surtax over statutory threshold)",
+          "unit": "USD"
+        },
+        {
+          "symbol": "FIT",
+          "name": "Federal Income Tax",
+          "description": "Progressive Federal Income Tax withholding based on IRS tax tables",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Monthly Payroll Tax Calculation for Single Employee",
+      "scenarioDescription": "A single employee earns $5,000.00 gross pay per month ($60,000.00 annualized). Calculate employee payroll tax withholdings and net take-home pay under 2024 rules.",
+      "inputs": [
+        {
+          "label": "Gross Pay Per Period",
+          "value": "$5,000.00"
+        },
+        {
+          "label": "Pay Frequency",
+          "value": "Monthly (12/year)"
+        },
+        {
+          "label": "Filing Status",
+          "value": "Single"
+        },
+        {
+          "label": "Annualized Gross Pay",
+          "value": "$60,000.00"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Calculate monthly Social Security withholding at 6.2%",
+          "intermediateResult": "$5,000.00 × 6.2% = $310.00/mo ($3,720.00/yr)"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Calculate monthly Medicare withholding at 1.45%",
+          "intermediateResult": "$5,000.00 × 1.45% = $72.50/mo ($870.00/yr)"
+        },
+        {
+          "stepNumber": 3,
+          "description": "Calculate taxable wage base after 2024 Single standard deduction ($14,600)",
+          "intermediateResult": "$60,000.00 - $14,600.00 = $45,400.00 taxable income"
+        },
+        {
+          "stepNumber": 4,
+          "description": "Apply 2024 progressive tax brackets (10% on first $11,600 + 12% on remainder)",
+          "intermediateResult": "($1,160.00) + ($33,800 × 12% = $4,056.00) = $5,216.00 annual FIT ($434.67/mo)"
+        },
+        {
+          "stepNumber": 5,
+          "description": "Sum total monthly withholdings ($310.00 + $72.50 + $434.67 = $817.17) and subtract from gross",
+          "intermediateResult": "$5,000.00 - $817.17 = $4,182.83 net monthly pay"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated Net Monthly Pay",
+        "value": "$4,182.83"
+      },
+      "interpretation": "The employee retains approximately 83.66% of gross wages. Total federal and FICA deductions equal $817.17 per month ($9,806.00 annually), yielding an effective federal withholding rate of 16.34%."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Low Bracket (Under $45k Gross)",
+          "range": "10% – 15% Total Effective Federal Withholding",
+          "description": "Standard deduction shields a large percentage of income; FICA represents a higher share of deductions than income tax."
+        },
+        {
+          "label": "Mid Bracket ($45k – $120k Gross)",
+          "range": "16% – 24% Total Effective Federal Withholding",
+          "description": "Typical for professional salaries where 12% and 22% marginal brackets apply."
+        },
+        {
+          "label": "High Bracket ($120k+ Gross)",
+          "range": "25% – 35%+ Total Effective Federal Withholding",
+          "description": "Higher marginal brackets (24%–37%) apply; Social Security cap reached once year-to-date wages exceed $168,600."
+        }
+      ],
+      "actionableGuidance": "Review your W-4 allowances and pre-tax benefit elections (401k, HSA, health insurance) with your payroll administrator. Pre-tax contributions reduce your taxable wage base and lower your federal income tax withholding."
+    },
+    "assumptionsAndLimitations": [
+      "Applies 2024 IRS federal income tax brackets and standard deductions. Tax rules are updated annually by the IRS.",
+      "Does not calculate state or local income taxes, which vary widely by jurisdiction (e.g., 0% in TX/FL to over 10% in CA/NY).",
+      "Assumes standard deduction only; does not account for itemized deductions, child tax credits, or specific Form W-4 Step 2–4 adjustments.",
+      "Does not include voluntary pre-tax deductions (401k retirement, Section 125 health insurance, HSA/FSA) or post-tax garnishments.",
+      "Does not compute employer-side payroll taxes (employer matching 6.2% SS, 1.45% Medicare, FUTA, or state SUTA)."
+    ],
+    "faqs": [
+      {
+        "question": "What is FICA tax and why is it deducted from my paycheck?",
+        "directAnswer": "FICA stands for Federal Insurance Contributions Act. It is a mandatory federal payroll tax split equally between employees and employers, funding Social Security retirement/disability (6.2%) and Medicare healthcare (1.45%).",
+        "contextOrTip": "Employers must match your 6.2% and 1.45% contributions dollar-for-dollar, meaning the total FICA contribution is actually 15.3% of wages."
+      },
+      {
+        "question": "What happens when my income exceeds the Social Security wage base limit?",
+        "directAnswer": "Once your cumulative year-to-date wages surpass the IRS cap ($168,600 in 2024), the 6.2% Social Security deduction stops for the remainder of the calendar year, resulting in higher net take-home pay.",
+        "contextOrTip": "Medicare tax (1.45%) does not stop; it has no wage ceiling and increases by 0.9% for high earners above $200,000."
+      },
+      {
+        "question": "How do state taxes affect this net pay estimate?",
+        "directAnswer": "This tool estimates federal and FICA taxes only. If you reside in a state with state income tax (such as California, New York, or Illinois), additional state withholding will further reduce your final take-home pay.",
+        "contextOrTip": "Nine US states currently have no state personal income tax: Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington, and Wyoming."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational & Estimating Tool Only: This calculator provides estimated federal withholdings based on standard 2024 IRS tables. It does not constitute formal tax, legal, or accounting advice.",
+      "Third-Party & Statutory Rates Subject to Change: Federal tax brackets, standard deductions, and FICA wage caps are established by Congress and the IRS and are subject to annual adjustments and legislative reform.",
+      "Consult Qualified Professionals: For accurate enterprise payroll processing or personal tax planning, consult a licensed Certified Public Accountant (CPA) or certified payroll professional (CPP)."
+    ],
+    "relatedEntityIds": [
+      "salary-hourly-converter",
+      "freelance-hourly-rate-calculator",
+      "mortgage-loan-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

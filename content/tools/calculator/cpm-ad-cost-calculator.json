@@ -1,0 +1,238 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cpm-ad-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cpm-ad-cost-calculator",
+    "recordKey": "content/tools/calculator/cpm-ad-cost-calculator.json",
+    "generatedAt": "2026-11-18T04:44:14.872Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CpmAdCostCalculator.tsx",
+        "fingerprintSha256": "d68b5a4b60ce3611a874d55b4226eb5b23c4634c05b5b091532511c5331c89b9",
+        "charCount": 2870,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cpm-ad-cost-calculator",
+    "name": "CPM (Cost Per Mille) Ad Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cpm-ad-cost-calculator",
+    "recordKey": "content/tools/calculator/cpm-ad-cost-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:paid-ads",
+    "pillar": "ecommerce",
+    "primaryTopic": "CPM Advertising Metrics, Impression Costs & Media Budget Allocation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Cost Per Mille (CPM)",
+      "Ad Impressions",
+      "Media Spend Budget",
+      "Effective CPM (eCPM)",
+      "Click-Through Rate (CTR)",
+      "Cost Per Click (CPC)",
+      "Programmatic Media Buying",
+      "Demand-Side Platform (DSP)"
+    ],
+    "summaryDirectAnswer": "The CPM (Cost Per Mille) Ad Calculator computes the cost per 1,000 advertising impressions across digital media channels. By dividing total campaign expenditure by total impressions delivered and multiplying by 1,000, marketers evaluate media pricing efficiency. A campaign costing $1,500 that delivers 250,000 impressions yields a CPM of exactly $6.00.",
+    "seo": {
+      "title": "CPM Calculator - Calculate Cost Per Thousand Impressions",
+      "description": "Free CPM advertising calculator. Calculate cost per mille (CPM), total ad campaign budget, and required impressions for Meta, Google, TikTok, and programmatic ads.",
+      "keywords": [
+        "cpm calculator",
+        "cost per mille calculator",
+        "advertising cost per thousand impressions",
+        "cpm formula advertising",
+        "facebook ad cpm calculator",
+        "digital media buying calculator"
+      ],
+      "targetQueries": [
+        "how to calculate cpm in advertising",
+        "cpm formula with worked example",
+        "calculate ad spend from impressions and cpm"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Digital Marketing & Paid Media Procurement",
+      "bestFor": "Growth marketers, performance media buyers, e-commerce brand managers, and agency planners",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Industry Standard",
+          "value": "Cost Per 1,000 Impressions (Mille)"
+        },
+        {
+          "label": "Channel Scope",
+          "value": "Meta, Google Display, TikTok, YouTube, LinkedIn"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the standard Cost Per Mille (CPM) metric, allowing marketers to evaluate media pricing efficiency, forecast ad budgets, and normalize reach across diverse advertising channels.",
+      "whoShouldUseIt": "Paid acquisition specialists planning brand awareness flights, e-commerce directors assessing Facebook/TikTok ad fatigue, and media planners comparing publisher rate cards.",
+      "whenToUseIt": "Use when forecasting campaign budgets, benchmarking publisher rate cards, diagnosing unexpected rises in customer acquisition costs (CAC), or setting programmatic bidding caps.",
+      "whyItIsUseful": "CPM is the universal currency of digital display and video advertising. Tracking CPM trends helps identify rising auction competition, creative audience saturation, or inefficient targeting before ad budgets are wasted."
+    },
+    "keyFeatures": [
+      {
+        "title": "Universal Media Cost Metric",
+        "description": "Converts raw total campaign cost and total impressions into standard Cost Per 1,000 impressions (CPM)."
+      },
+      {
+        "title": "Multi-Channel Benchmarking",
+        "description": "Enables apples-to-apples cost comparisons across Meta Ads, Google Ads, TikTok, Connected TV (CTV), and direct publisher sponsorships."
+      },
+      {
+        "title": "Zero Latency & Client-Side Privacy",
+        "description": "Campaign expenditures and sensitive media performance metrics remain 100% private in browser memory."
+      },
+      {
+        "title": "Robust Zero-Division Safeguards",
+        "description": "Handles zero impression inputs cleanly without arithmetic errors or infinite metric displays."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Total Campaign Cost",
+          "instruction": "Input the total advertising expenditure or budget allocated to the media flight in dollars (e.g., $1,500)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Total Impressions",
+          "instruction": "Enter the number of ad views or impressions delivered (or projected) by the ad network (e.g., 250,000)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate Calculated CPM",
+          "instruction": "Inspect the resulting Cost Per Mille to determine if the auction price matches your target acquisition economics."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Standardizes advertising inventory valuation. Used to model customer acquisition funnels, compare programmatic ad exchanges, and project upper-funnel brand awareness flight costs.",
+    "calculationMethodology": "CPM stands for \"Cost Per Mille\" (\"mille\" is Latin for thousand). The formula divides total campaign spend by total impressions, then multiplies by 1,000: CPM = (Total Cost / Total Impressions) × 1,000. Inversely, if CPM and target impressions are known: Cost = (CPM × Impressions) / 1,000.",
+    "formula": {
+      "equationText": "CPM = (Total Campaign Cost / Total Impressions) * 1,000",
+      "latexExpression": "\\text{CPM} = \\left(\\frac{C}{I}\\right) \\times 1000",
+      "variables": [
+        {
+          "symbol": "CPM",
+          "name": "Cost Per Mille",
+          "description": "Cost per 1,000 ad impressions",
+          "unit": "USD"
+        },
+        {
+          "symbol": "C",
+          "name": "Campaign Cost",
+          "description": "Total advertising expenditure",
+          "unit": "USD"
+        },
+        {
+          "symbol": "I",
+          "name": "Ad Impressions",
+          "description": "Total ad views delivered by network",
+          "unit": "impressions"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Calculating CPM for a Paid Social Campaign",
+      "scenarioDescription": "An e-commerce brand spends $1,500.00 on a Meta video ad flight that delivers 250,000 verified impressions. Calculate the campaign CPM.",
+      "inputs": [
+        {
+          "label": "Total Campaign Cost",
+          "value": "$1,500.00"
+        },
+        {
+          "label": "Delivered Impressions",
+          "value": "250,000"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Divide total spend by total impressions to get cost per individual impression",
+          "intermediateResult": "$1,500.00 ÷ 250,000 = $0.006 per impression"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Multiply by 1,000 to determine Cost Per Mille (CPM)",
+          "intermediateResult": "$0.006 × 1,000 = $6.00"
+        }
+      ],
+      "finalResult": {
+        "label": "Campaign CPM",
+        "value": "$6.00 / 1,000 Impressions"
+      },
+      "interpretation": "The advertiser paid exactly $6.00 for every 1,000 times their ad was served to target users. This indicates an efficient upper-funnel prospecting rate for social video inventory."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Low CPM ($2.00 – $6.00)",
+          "range": "Display Networks, Broad Tier-2/Tier-3 Geographies",
+          "description": "High volume, lower purchase intent inventory; excellent for broad reach and retargeting pools."
+        },
+        {
+          "label": "Standard Social CPM ($8.00 – $18.00)",
+          "range": "Meta (FB/IG), TikTok, YouTube Non-Skippable",
+          "description": "Standard competitive auction prices for US consumer e-commerce targeting."
+        },
+        {
+          "label": "Premium / B2B CPM ($25.00 – $75.00+)",
+          "range": "LinkedIn Sponsored Content, High-Net-Worth Finance, Niche B2B",
+          "description": "Highly competitive niche targeting with executive decision-makers and high customer lifetime values (LTV)."
+        }
+      ],
+      "actionableGuidance": "A sudden spike in CPM often signals ad fatigue, declining audience relevance scores, or increased Q4 holiday auction competition. If your CPM rises while conversion rate stays constant, your Customer Acquisition Cost (CAC) will increase proportionately."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes standard ad network impression counting standards (e.g., IAB standard: 50% of pixels in view for at least 1 continuous second).",
+      "Does not distinguish between unique reach and repeated impressions (frequency).",
+      "Measures ad delivery cost only; does not evaluate engagement quality, click-through rates (CTR), or down-funnel conversion rates (CVR).",
+      "Does not factor in ad agency management fees, creative production costs, or platform technology surcharges."
+    ],
+    "faqs": [
+      {
+        "question": "What does \"Mille\" mean in CPM?",
+        "directAnswer": "\"Mille\" is the Latin word for thousand. CPM therefore literally translates to \"Cost Per Thousand\" impressions.",
+        "contextOrTip": "In traditional print and broadcast media, CPM has been the universal pricing metric for over 80 years."
+      },
+      {
+        "question": "What is the relationship between CPM and Cost Per Click (CPC)?",
+        "directAnswer": "CPM measures impression delivery cost, while CPC measures actual user clicks. They are linked through Click-Through Rate (CTR): CPC = CPM / (CTR × 1,000).",
+        "contextOrTip": "If your CPM is $10.00 and your ad achieves a 2.0% CTR, your effective CPC is exactly $0.50 ($10 / (0.02 × 1,000))."
+      },
+      {
+        "question": "Why are LinkedIn CPMs so much higher than Meta or TikTok?",
+        "directAnswer": "LinkedIn allows precise targeting by verified job titles, company size, seniority, and industry. B2B software and enterprise deals have high contract values, justifying auction bids of $30 to $80+ per thousand impressions.",
+        "contextOrTip": "While LinkedIn CPM is higher, the conversion-to-pipeline quality for enterprise SaaS often produces a lower overall Customer Acquisition Cost."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Auction Pricing Volatility: Real-time bidding (RTB) auctions fluctuate hourly based on seasonality (Black Friday/Cyber Monday), advertiser demand, and targeting granularity.",
+      "Third-Party Platform Disclaimers: Platform fee structures and minimum spend rules set by Meta, Google, TikTok, and LinkedIn are proprietary and subject to platform terms of service."
+    ],
+    "relatedEntityIds": [
+      "customer-ltv-calculator",
+      "cac-payback-calculator",
+      "roi-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "rent-receipt-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_rent-receipt-generator",
+    "recordKey": "content/tools/generator/rent-receipt-generator.json",
+    "generatedAt": "2026-11-18T04:44:14.889Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RentReceiptGenerator.tsx",
+        "fingerprintSha256": "fc58edb8e9ecc4b063dc57acf6dd5bb43717c1ad65b52e7a9d491757b2d30bcd",
+        "charCount": 4371,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "rent-receipt-generator",
+    "name": "Tenant Rent Receipt Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_rent-receipt-generator",
+    "recordKey": "content/tools/generator/rent-receipt-generator.json",
+    "category": "documents",
+    "subcategory": "documents:real-estate",
+    "pillar": "documents",
+    "primaryTopic": "Rent Receipts, Tenant Payment Records & Landlord Compliance",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Rent Payment Receipt",
+      "Landlord & Tenant Identification",
+      "Rental Property Address",
+      "Rental Period Covered",
+      "Payment Method (Check/ACH/Cash)",
+      "Remaining Balance / Arrears",
+      "Proof of Housing Payment",
+      "Landlord Statutory Obligation"
+    ],
+    "summaryDirectAnswer": "The Tenant Rent Receipt Generator creates official, printable rent payment vouchers confirming tenant rental payments. It records landlord and tenant identities, property address, payment amount received, payment method, rental period covered, and outstanding balance status.",
+    "seo": {
+      "title": "Free Rent Receipt Generator - Create Printable Tenant Payment Receipts",
+      "description": "Free rent receipt generator. Generate instant official landlord rent receipts confirming tenant payment, rental period, and property address with clean print layout.",
+      "keywords": [
+        "rent receipt generator",
+        "free printable rent receipt",
+        "landlord rent payment receipt template",
+        "tenant proof of rent payment document",
+        "monthly rental receipt builder",
+        "cash rent receipt form"
+      ],
+      "targetQueries": [
+        "how to make a rent receipt for tenant",
+        "free printable rent receipt with landlord signature",
+        "proof of rent payment receipt template client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real Estate & Property Management",
+      "bestFor": "Landlords, property managers, tenants requiring tax proof, and sublease operators",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 20 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Documentation Standard",
+          "value": "Statutory Landlord-Tenant Compliance"
+        },
+        {
+          "label": "Format Output",
+          "value": "Printable Voucher with Signature Line"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates formal payment acknowledgment receipts documenting the receipt of residential or commercial rent payments from tenants.",
+      "whoShouldUseIt": "Independent residential landlords, property management firms, and tenants needing proof of payment for tax credits or rent reimbursement.",
+      "whenToUseIt": "Use each month upon receiving rental payments—especially when rent is paid in cash, cashier check, money order, or peer-to-peer digital transfers.",
+      "whyItIsUseful": "Many jurisdictions legally mandate that landlords provide written receipts upon request. Written receipts prevent disputes over unpaid rent, late fees, and eviction claims, while providing tenants with documentation for renter tax credits."
+    },
+    "keyFeatures": [
+      {
+        "title": "Complete Payment Voucher Layout",
+        "description": "Includes receipt serial numbers, payment date, period covered, method of payment, and landlord acknowledgment signatures."
+      },
+      {
+        "title": "Statutory Compliance Support",
+        "description": "Satisfies municipal and state legal requirements mandating written receipts for cash and non-electronic rent payments."
+      },
+      {
+        "title": "Zero Server Telemetry & 100% Privacy",
+        "description": "Tenant personal details, rental amounts, and residential addresses are processed strictly in browser memory."
+      },
+      {
+        "title": "Instant Hardcopy & PDF Printing",
+        "description": "Pre-formatted with clean print CSS to generate professional physical vouchers directly from the browser."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Landlord & Tenant Names",
+          "instruction": "Provide the full name of the property manager/landlord and the paying tenant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Property Address",
+          "instruction": "Specify the leased rental premises, including street address, apartment or suite number, city, and zip code."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Rent Amount & Payment Details",
+          "instruction": "Enter the dollar amount received, the rental period covered (e.g., November 1 to November 30), and payment method."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print, Sign & Issue",
+          "instruction": "Print the voucher, sign the landlord authorization line, and deliver a copy to the tenant."
+        }
+      ]
+    },
+    "documentPurpose": "Provides legally sufficient written proof of rental payment from a tenant to a property owner, preventing accounting disputes and satisfying statutory disclosure laws.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "landlordName",
+        "description": "Full name or property management company name of the entity receiving payment.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Use registered property entity name if held in an LLC."
+      },
+      {
+        "fieldName": "tenantName",
+        "description": "Full legal name of the primary leaseholder making the payment.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure name matches the lease agreement."
+      },
+      {
+        "fieldName": "propertyAddress",
+        "description": "Full physical address of the rental property including unit number.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Include apartment/suite number to distinguish between multi-family units."
+      },
+      {
+        "fieldName": "rentAmount",
+        "description": "Total numerical dollar amount received for the specified period.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "State whether payment covers full rent or partial payment."
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Clean Standard Letter (8.5\" x 11\")",
+      "Printable Payment Voucher"
+    ],
+    "sampleDocument": {
+      "title": "Official Tenant Rent Payment Receipt Voucher",
+      "outputSummary": "Printable receipt voucher featuring landlord credentials, tenant name, rental premises address, rent amount received, payment method, rental period covered, and signature acknowledgment.",
+      "metadata": {
+        "documentType": "Rent Receipt Voucher",
+        "dateGenerated": "2026-11-18",
+        "governingLaw": "Uniform Residential Landlord and Tenant Act (URLTA)"
+      },
+      "sampleInputFields": [
+        {
+          "name": "landlordName",
+          "label": "Landlord / Management",
+          "sampleValue": "Robert California Properties LLC"
+        },
+        {
+          "name": "tenantName",
+          "label": "Tenant Name",
+          "sampleValue": "Pam Beesly"
+        },
+        {
+          "name": "propertyAddress",
+          "label": "Rental Property Address",
+          "sampleValue": "1725 Slough Avenue, Suite 200, Scranton, PA 18503"
+        },
+        {
+          "name": "rentAmount",
+          "label": "Amount Received",
+          "sampleValue": 1450
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "1. Receipt & Payment Confirmation",
+          "bodyText": "Landlord acknowledges receipt of $1,450.00 USD from Tenant representing payment in full for the rental premises located at 1725 Slough Avenue, Suite 200, Scranton, PA."
+        },
+        {
+          "heading": "2. Period Covered & Account Status",
+          "bodyText": "This payment is credited toward the monthly rental period beginning on the 1st and ending on the final day of the calendar month. Account balance remaining: $0.00."
+        },
+        {
+          "heading": "3. Authorized Landlord Signature",
+          "bodyText": "Received by authorized landlord/agent on the date indicated below. Thank you for your prompt payment."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Always issue receipts for cash: Never accept cash payments without providing an immediate signed physical receipt.",
+      "Maintain sequential numbering: Keep a duplicate numbered receipt book to streamline year-end bookkeeping and tax audits.",
+      "Note partial payments clearly: If a tenant pays less than the full rent, write \"Partial Payment Only - Balance Remaining: $X\" directly on the receipt.",
+      "Retain records for three years: Retain copies of all issued receipts for a minimum of 3 years to defend against tax or legal audits."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This rent receipt generator provides standard commercial and residential rent documentation. State landlord-tenant laws and municipal rent control ordinances may impose specific disclosure requirements.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Complies with general US residential tenancy practices. Many states legally require receipts for cash rent payments."
+    },
+    "faqs": [
+      {
+        "question": "Are landlords legally required to provide rent receipts?",
+        "directAnswer": "In many US states (including New York, California, Washington, and Massachusetts), landlords are legally mandated to provide a written receipt whenever rent is paid in cash, and upon request for electronic or check payments.",
+        "contextOrTip": "Failing to provide a required rent receipt can subject landlords to statutory fines in tenant-friendly jurisdictions."
+      },
+      {
+        "question": "Can tenants use rent receipts for tax deductions or credits?",
+        "directAnswer": "Yes. Tenants in states with renter property tax credits (e.g., California, New Jersey, Minnesota) require rent receipts to prove annual rent paid. Self-employed tenants claiming a home office deduction also need receipts to document housing expenses.",
+        "contextOrTip": "Save monthly receipts together with your annual lease for tax preparation."
+      },
+      {
+        "question": "What information must appear on a valid rent receipt?",
+        "directAnswer": "A valid rent receipt should include the date payment was received, tenant name, landlord name, exact dollar amount, rental property address with unit number, rental period covered, and the landlord signature.",
+        "contextOrTip": "Adding the payment method (check number, ACH transaction ID) provides additional verification."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Transactional Proof Only: A rent receipt confirms payment receipt for the specified period; it does not modify the terms or covenants of the governing lease agreement."
+    ],
+    "relatedEntityIds": [
+      "receipt-generator",
+      "invoice-generator",
+      "bill-of-sale-generator",
+      "mortgage-loan-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

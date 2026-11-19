@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "freelance-contract-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_freelance-contract-generator",
+    "recordKey": "content/tools/generator/freelance-contract-generator.json",
+    "generatedAt": "2026-11-18T04:44:14.883Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FreelanceContractGenerator.tsx",
+        "fingerprintSha256": "93832b1ef01159b1014ffadabb3b45de23e33e6319d659e8390aed9e4ced225f",
+        "charCount": 4495,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "freelance-contract-generator",
+    "name": "Freelance Agreement Builder",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_freelance-contract-generator",
+    "recordKey": "content/tools/generator/freelance-contract-generator.json",
+    "category": "documents",
+    "subcategory": "documents:service-agreements",
+    "pillar": "documents",
+    "primaryTopic": "Freelance Service Agreements, Scope of Work & IP Protection",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Independent Contractor Agreement",
+      "Scope of Work (SOW)",
+      "Contract Rate & Payment Terms",
+      "Intellectual Property Assignment",
+      "Confidentiality & Non-Disclosure",
+      "Termination for Convenience",
+      "Independent Contractor Status",
+      "Work Made for Hire"
+    ],
+    "summaryDirectAnswer": "The Freelance Agreement Builder generates professional independent contractor service contracts. It establishes contractor and client identities, defined scope of work deliverables, contract compensation rates, intellectual property ownership transfers upon full payment, and mutual confidentiality protections.",
+    "seo": {
+      "title": "Free Freelance Contract Generator - Create Contractor Agreements",
+      "description": "Free freelance agreement generator. Generate professional independent contractor contracts with defined scope of work, IP ownership, and payment terms.",
+      "keywords": [
+        "freelance contract generator",
+        "independent contractor agreement template",
+        "free freelance contract builder",
+        "consulting agreement generator",
+        "freelance scope of work contract",
+        "freelancer ip protection agreement"
+      ],
+      "targetQueries": [
+        "how to write a freelance contract for client",
+        "free contractor agreement template client side",
+        "freelance consulting contract with ip assignment clause"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Documents & Professional Services",
+      "bestFor": "Freelancers, consultants, creative agencies, software developers, and client businesses",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Key Clauses",
+          "value": "IP Assignment, SOW, Independent Status"
+        },
+        {
+          "label": "Standard Terms",
+          "value": "Net 15/30 & Termination Protections"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Produces tailored independent contractor service contracts outlining deliverables, payment schedules, intellectual property rights, and liability terms between freelance professionals and hiring clients.",
+      "whoShouldUseIt": "Freelance software engineers, graphic designers, copywriters, marketing consultants, and small business clients hiring specialist contractors.",
+      "whenToUseIt": "Use before commencing any paid freelance project, consulting engagement, or creative commission to align expectations and protect payment rights.",
+      "whyItIsUseful": "Working without a contract exposes freelancers to scope creep, payment delays, and non-payment. This generator secures your right to compensation and clarifies when intellectual property ownership transfers to the client."
+    },
+    "keyFeatures": [
+      {
+        "title": "Conditional IP Assignment Upon Full Payment",
+        "description": "Protects freelancers by legally retaining copyright ownership until invoice fees are paid in full by the client."
+      },
+      {
+        "title": "Clear Independent Contractor Classification",
+        "description": "Includes statutory language establishing non-employee status to prevent IRS/Department of Labor worker misclassification disputes."
+      },
+      {
+        "title": "Defined Scope of Work & Revision Boundaries",
+        "description": "Provides clear boundaries around agreed deliverables to prevent unpaid scope creep and endless revision cycles."
+      },
+      {
+        "title": "Executive Print Formatting",
+        "description": "Renders ready-to-sign legal agreements with page-break controls and clean signature blocks for physical or digital signing."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Contractor & Client Details",
+          "instruction": "Input the legal name or business entity of the freelance contractor and the hiring client company."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Define the Scope of Work",
+          "instruction": "Describe specific project milestones, deliverables, deadlines, and technical specifications agreed upon."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Establish Contract Rate & Payment Schedule",
+          "instruction": "Specify the flat project rate, hourly fee, or milestone payments along with payment terms (e.g., Net 15 or 50% upfront)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Generate, Review & Sign",
+          "instruction": "Review the generated clauses, print or export to PDF, and obtain signatures from both parties before starting work."
+        }
+      ]
+    },
+    "documentPurpose": "Establishes a binding commercial contract defining services, fees, deliverables, and intellectual property terms between an independent professional and a client.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "freelancerName",
+        "description": "Legal name or registered business entity of the independent contractor providing services.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Use your registered LLC or trade name if operating through an entity."
+      },
+      {
+        "fieldName": "clientName",
+        "description": "Legal business name or individual name of the paying client organization.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Identify the exact contracting entity rather than a casual brand name."
+      },
+      {
+        "fieldName": "scopeOfWork",
+        "description": "Detailed description of the professional tasks, deliverables, and technical outputs to be delivered.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Be specific about what is included and exclude out-of-scope revisions."
+      },
+      {
+        "fieldName": "contractRate",
+        "description": "Agreed monetary compensation in dollars (flat fee or estimated total).",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "State deposit terms (e.g., 50% upon signing, 50% upon delivery) in the scope description."
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Clean Standard Letter (8.5\" x 11\")",
+      "Hardcopy Signature Document"
+    ],
+    "sampleDocument": {
+      "title": "Independent Contractor Services Agreement",
+      "outputSummary": "Standard multi-clause professional services contract featuring contractor status, scope of work, payment schedules, IP assignment upon full payment, and confidentiality terms.",
+      "metadata": {
+        "documentType": "Services Agreement",
+        "dateGenerated": "2026-11-18",
+        "governingLaw": "State Commercial Contract Law"
+      },
+      "sampleInputFields": [
+        {
+          "name": "freelancerName",
+          "label": "Contractor Name",
+          "sampleValue": "Sarah Connor"
+        },
+        {
+          "name": "clientName",
+          "label": "Client Company",
+          "sampleValue": "Cyberdyne Systems Corp"
+        },
+        {
+          "name": "scopeOfWork",
+          "label": "Scope of Deliverables",
+          "sampleValue": "UI/UX design and frontend React/TypeScript implementation of the customer analytics portal, including responsive dashboard views and component library integration."
+        },
+        {
+          "name": "contractRate",
+          "label": "Project Fee",
+          "sampleValue": 3500
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "1. Services & Scope of Work",
+          "bodyText": "Contractor agrees to perform the professional services and provide the deliverables described in the Scope of Work with professional skill and diligence."
+        },
+        {
+          "heading": "2. Compensation & Payment Terms",
+          "bodyText": "Client agrees to pay Contractor the total fee of $3,500.00 USD. Invoices are payable within fifteen (15) calendar days of receipt. Late payments accrue interest at 1.5% per month."
+        },
+        {
+          "heading": "3. Intellectual Property Assignment",
+          "bodyText": "Upon full and final payment of all fees due hereunder, Contractor assigns to Client all right, title, and copyright interest in the custom deliverables created under this Agreement. Contractor reserves the right to showcase non-confidential deliverables in professional portfolios."
+        },
+        {
+          "heading": "4. Independent Contractor Status",
+          "bodyText": "Contractor is an independent contractor, not an employee or agent of Client. Contractor is solely responsible for all federal, state, and local income and self-employment taxes."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Never begin work without a signed agreement: Written agreements eliminate misunderstandings and ensure legal enforceability.",
+      "Require an upfront deposit: For new clients, require a 30% to 50% non-refundable deposit before work commences.",
+      "Tie IP transfer to full payment: Never assign copyright to the client until final payment has cleared your bank account.",
+      "Define revision limits: Explicitly state that additional revisions beyond the agreed scope will be billed at an agreed hourly rate."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This freelance contract template is intended for general commercial contracting purposes. Specific regulatory requirements, non-compete enforceability, and worker classification rules vary across states and countries.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Applicable under US commercial law. For high-value enterprise engagements exceeding $25,000, consult an attorney."
+    },
+    "faqs": [
+      {
+        "question": "Why should intellectual property transfer only after full payment?",
+        "directAnswer": "If you transfer copyright upon creation rather than upon payment, a client could legally use your work without paying you, leaving you with only breach-of-contract claims rather than copyright infringement remedies.",
+        "contextOrTip": "Copyright infringement provides statutory damages and attorney fee recovery, giving you immense leverage against non-paying clients."
+      },
+      {
+        "question": "What happens if a client asks for endless revisions (scope creep)?",
+        "directAnswer": "Your contract should define the scope of deliverables and specify how many rounds of revision are included (typically 1 or 2). Any additional requests require a written change order billed at your regular hourly rate.",
+        "contextOrTip": "Always respond to out-of-scope requests with: \"I'd love to build that for you! That falls outside our current SOW, so here is a quick change order estimate for the additional hours.\""
+      },
+      {
+        "question": "What is the difference between a freelance contract and an employment contract?",
+        "directAnswer": "A freelance contract establishes an independent business-to-business contractor relationship where the contractor controls how, when, and where the work is performed and pays their own taxes. An employment contract implies behavioral control, set hours, benefits, and statutory tax withholding.",
+        "contextOrTip": "State laws (such as California AB 5) enforce strict tests for contractor classification."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General Commercial Contract Template: Does not substitute for individualized legal counsel from a licensed attorney.",
+      "Worker Classification Notice: Businesses must ensure contractor relationships comply with federal IRS and state Department of Labor worker classification guidelines."
+    ],
+    "relatedEntityIds": [
+      "freelance-hourly-rate-calculator",
+      "bill-of-sale-generator",
+      "invoice-generator",
+      "receipt-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

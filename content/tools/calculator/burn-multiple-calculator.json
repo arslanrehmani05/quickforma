@@ -1,0 +1,244 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "burn-multiple-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_burn-multiple-calculator",
+    "recordKey": "content/tools/calculator/burn-multiple-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.958Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BurnMultipleCalculator.tsx",
+        "fingerprintSha256": "f11babf87677b204847713f8acde28a8dd973d6824c00c2b5f3082af72ee07f0",
+        "charCount": 2846,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.433Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "burn-multiple-calculator",
+    "name": "Startup Capital Efficiency Burn Multiple Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_burn-multiple-calculator",
+    "recordKey": "content/tools/calculator/burn-multiple-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Burn Multiple, Capital Efficiency, Venture Capital Benchmarks & Net New ARR",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Burn Multiple",
+      "Capital Efficiency",
+      "Net New ARR (Annual Recurring Revenue)",
+      "Net Cash Burn",
+      "David Sacks Capital Efficiency Benchmark",
+      "SaaS Growth Efficiency",
+      "Venture Capital Valuation Metric",
+      "Cash Burn-to-ARR Expansion"
+    ],
+    "summaryDirectAnswer": "The Startup Capital Efficiency Burn Multiple Solver calculates David Sacks’s renowned venture benchmark: Net Cash Burn divided by Net New ARR added. For example, burning $350,000 in cash to generate $280,000 in net new ARR yields a Burn Multiple of 1.25x—placing the company firmly in the \"Good\" capital efficiency tier (1.0x to 1.5x) for venture fundraising.",
+    "seo": {
+      "title": "Burn Multiple Calculator - Startup Capital Efficiency Tool",
+      "description": "Calculate your startup Burn Multiple online. Benchmark venture capital efficiency (Net Cash Burn / Net New ARR) with 100% client-side privacy.",
+      "keywords": [
+        "burn multiple calculator",
+        "capital efficiency calculator",
+        "startup burn multiple tool",
+        "net burn to arr ratio",
+        "david sacks burn multiple",
+        "free saas metrics calculator"
+      ],
+      "targetQueries": [
+        "how to calculate startup burn multiple online free",
+        "david sacks capital efficiency benchmark calculator",
+        "burn multiple formula net cash burn divided by net new arr"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Venture Capital & SaaS Metrics",
+      "bestFor": "SaaS founders, venture capital investors, growth-stage CFOs, and board directors",
+      "privacy": "100% Client-Side RAM (Zero burn or ARR metrics logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Industry Standard Benchmark",
+          "value": "David Sacks (Craft Ventures) Burn Multiple Framework"
+        },
+        {
+          "label": "Efficiency Tiers",
+          "value": "< 1.0x (Amazing), 1.0x-1.5x (Good), 1.5x-2.0x (Fair), > 2.0x (Poor)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Startup Capital Efficiency Burn Multiple Solver evaluates how efficiently a startup converts cash burn into annual recurring revenue (ARR). By dividing net cash burn by net new ARR added over the same period, it benchmarks capital efficiency against established venture capital investment tiers.",
+      "whoShouldUseIt": "B2B SaaS founders preparing for Series A or Series B fundraising, venture capital partners evaluating deal term sheets, and corporate CFOs managing sales and marketing spend efficiency.",
+      "whenToUseIt": "Use this calculator during quarterly board meetings, when budgeting annual marketing customer acquisition budgets, or when preparing pitch decks for institutional venture capital investors.",
+      "whyItIsUseful": "Growth at all costs is no longer rewarded by venture markets. Investors prioritize startups that can generate ARR efficiently: a company burning $2 to generate $1 of ARR (2.0x Burn Multiple) faces punishing down-rounds, while a company generating $1 of ARR for $1 of burn (1.0x) commands premium valuations."
+    },
+    "keyFeatures": [
+      {
+        "title": "David Sacks Framework Benchmarking",
+        "description": "Categorizes efficiency into standard Craft Ventures tiers: Amazing (< 1.0x), Good (1.0x–1.5x), Fair (1.5x–2.0x), and Poor (> 2.0x).",
+        "benefit": "Know exactly how top-tier venture investors will perceive your capital allocation efficiency."
+      },
+      {
+        "title": "Net New ARR Focus",
+        "description": "Evaluates net new ARR (new bookings + expansion ARR minus churn) rather than misleading gross ARR additions.",
+        "benefit": "Penalizes high customer churn, rewarding true sustainable net subscription growth."
+      },
+      {
+        "title": "Dynamic Efficiency Interpretation",
+        "description": "Provides actionable qualitative guidance based on your exact calculated multiple tier.",
+        "benefit": "Guides strategic decisions on whether to accelerate go-to-market spending or optimize unit economics."
+      },
+      {
+        "title": "100% Client-Side Confidentiality",
+        "description": "All calculations execute exclusively within local browser RAM; sensitive ARR and cash burn figures are never transmitted.",
+        "benefit": "Safely evaluate internal capital efficiency metrics without risking disclosure to competitors."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Net Cash Burn for Period",
+          "instruction": "Type your total net cash loss over the evaluated period (e.g., quarter or trailing twelve months).",
+          "tip": "Net Cash Burn = Cash at Beginning of Period - Cash at End of Period (excluding new equity financing)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Net New ARR Added",
+          "instruction": "Input the net increase in Annual Recurring Revenue over the exact same time period.",
+          "tip": "Net New ARR = New Customer ARR + Expansion ARR - Churned ARR."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Inspect Burn Multiple Output",
+          "instruction": "Review the calculated Burn Multiple card and the associated efficiency benchmark badge.",
+          "tip": "A Burn Multiple of 1.25x means you burned $1.25 to generate each $1.00 of recurring revenue."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Venture Benchmark Guidance",
+          "instruction": "Examine the actionable guidance card to determine whether your efficiency supports aggressive hiring.",
+          "tip": "If your Burn Multiple exceeds 2.0x, focus on retention and sales cycle velocity before increasing ad spend."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates the Burn Multiple (Net Cash Burn / Net New ARR) to benchmark startup capital efficiency against venture capital investment standards.",
+    "calculationMethodology": "Burn Multiple equals Net Cash Burn divided by Net New ARR added over the evaluated period. Lower multiples represent superior capital efficiency.",
+    "formula": {
+      "equationText": "Burn Multiple = Net Cash Burn / Net New ARR Added",
+      "latexExpression": "\\text{Burn Multiple} = \\frac{\\text{Net Cash Burn}}{\\Delta \\text{ARR}_{\\text{net}}}",
+      "variables": [
+        {
+          "symbol": "Net Cash Burn",
+          "name": "Net Cash Burn",
+          "description": "Total cash consumed over the period (Cash Beginning - Cash End)",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "Delta ARR",
+          "name": "Net New ARR",
+          "description": "Net recurring revenue added (New + Expansion - Churn)",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "B2B SaaS Series A Efficiency Example",
+      "scenarioDescription": "A subscription software company burns $350,000 in cash during Q3. Over that same quarter, they add $280,000 in Net New Annual Recurring Revenue (ARR).",
+      "inputs": [
+        {
+          "name": "netCashBurnPeriod",
+          "label": "Net Cash Burn for Period",
+          "sampleValue": 350000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "netNewArrAdded",
+          "label": "Net New ARR Added",
+          "sampleValue": 280000,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Burn Multiple Calculation",
+          "calculation": "$350,000 / $280,000",
+          "result": "1.25x Burn Multiple"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Efficiency Benchmark Evaluation",
+          "calculation": "1.25x falls between 1.0x and 1.5x",
+          "result": "Good Efficiency Tier"
+        }
+      ],
+      "finalResult": {
+        "label": "Burn Multiple & Capital Efficiency",
+        "value": "1.25x Burn Multiple (Good Tier: 1.0x - 1.5x)"
+      },
+      "interpretation": "The startup burned $1.25 for every $1.00 of net new annual recurring revenue generated. This 1.25x multiple places the company in the \"Good\" tier of venture capital efficiency, signaling to prospective Series A investors that go-to-market capital is being deployed productively."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Under 1.0x: Amazing (Top 10% elite capital efficiency); 1.0x–1.5x: Good (Healthy venture standard); 1.5x–2.0x: Fair (Needs improvement); Above 2.0x: Poor (Capital destruction).",
+      "goodVsBadBenchmarks": "Early-stage seed startups often see high burn multiples (> 2.0x) while searching for Product-Market Fit. By Series A ($1M+ ARR), investors expect the Burn Multiple to compress toward 1.5x or lower.",
+      "actionableGuidance": "If your Burn Multiple is above 2.0x, analyze customer churn. High churn forces the sales team to run on a treadmill, burning cash just to replace lost subscription revenue."
+    },
+    "assumptionsAndLimitations": [
+      "Designed specifically for recurring revenue (ARR/MRR) subscription business models; less applicable to one-time transaction models.",
+      "Assumes the evaluated time period is sufficiently long (quarterly or annual) to smooth out single-month revenue booking lumpy cycles.",
+      "Excludes non-dilutive grant funding or equity capital raises from the net cash burn calculation."
+    ],
+    "faqs": [
+      {
+        "question": "Who created the Burn Multiple metric?",
+        "directAnswer": "The Burn Multiple was popularized by David Sacks, General Partner at Craft Ventures, as the premier metric for evaluating SaaS startup capital efficiency."
+      },
+      {
+        "question": "What is considered a \"good\" Burn Multiple?",
+        "directAnswer": "A Burn Multiple between 1.0x and 1.5x is considered good. Any multiple below 1.0x is considered amazing, meaning the startup generated more than $1 of ARR for every $1 of cash burned."
+      },
+      {
+        "question": "Why is Net New ARR used instead of Gross New ARR?",
+        "directAnswer": "Gross ARR ignores customer cancellations. Net New ARR subtracts churned revenue, ensuring the metric reflects real, durable top-line expansion."
+      },
+      {
+        "question": "Is my confidential startup revenue or burn data sent to any server?",
+        "directAnswer": "No. All calculations execute 100% locally in your web browser memory with complete privacy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool evaluates capital efficiency and does not replace complete venture financial model audits.",
+      "Pre-revenue startups should focus on product validation rather than premature burn multiple optimization."
+    ],
+    "relatedEntityIds": [
+      "cash-flow-runway-calculator",
+      "operating-leverage-calculator",
+      "ebitda-calculator",
+      "free-cash-flow-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

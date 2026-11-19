@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "http-header-generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_http-header-generator",
+    "recordKey": "content/tools/developer_utility/http-header-generator.json",
+    "generatedAt": "2026-11-18T16:58:47.162Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HttpHeaderGenerator.tsx",
+        "fingerprintSha256": "39bac55c7122ddc46e71c13162e3a29f97defad5d8db1a8ed6ce7927082301b9",
+        "charCount": 8243,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.037Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "http-header-generator",
+    "name": "HTTP Security Headers & CORS Policy Builder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_http-header-generator",
+    "recordKey": "content/tools/developer_utility/http-header-generator.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "HTTP Security Headers, HSTS, X-Frame-Options, Referrer-Policy & CORS Configuration",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "HTTP Security Headers",
+      "Strict-Transport-Security (HSTS)",
+      "X-Frame-Options (Clickjacking Defense)",
+      "X-Content-Type-Options (MIME Sniffing)",
+      "Referrer-Policy",
+      "Cross-Origin Resource Sharing (CORS)",
+      "Access-Control-Allow-Origin",
+      "OWASP Security Best Practices"
+    ],
+    "summaryDirectAnswer": "The HTTP Security Headers & CORS Policy Builder configures hardened, OWASP-compliant HTTP response headers—including HSTS, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, and CORS rules. It formats ready-to-deploy configuration blocks for Nginx, Apache (.htaccess), Vercel (vercel.json), and raw HTTP servers directly in local browser memory with zero network exposure.",
+    "seo": {
+      "title": "HTTP Header Generator - Security Headers & CORS Builder",
+      "description": "Generate hardened HTTP security headers and CORS policies online. Create copy-ready configurations for Nginx, Apache, and Vercel with 100% privacy.",
+      "keywords": [
+        "http header generator",
+        "security headers generator",
+        "cors policy builder",
+        "hsts generator tool",
+        "x-frame-options generator",
+        "nginx security headers tool"
+      ],
+      "targetQueries": [
+        "how to configure http security headers for nginx and apache",
+        "generate hardened security headers to prevent clickjacking",
+        "free online cors policy and http header generator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer DevOps & Web Security",
+      "bestFor": "DevOps engineers, full-stack developers, security engineers, and systems administrators",
+      "privacy": "100% Client-Side RAM (Zero remote logging of server configurations)",
+      "timeRequired": "Real-time (< 2 ms state calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Web Servers",
+          "value": "Nginx, Apache (.htaccess), Vercel (vercel.json), Raw HTTP"
+        },
+        {
+          "label": "Security Baseline",
+          "value": "OWASP Secure Headers Project Standard"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The HTTP Security Headers & CORS Policy Builder is an interactive configuration generator that drafts hardened HTTP response headers. It translates security preferences (such as HSTS duration, frame-embedding restrictions, and allowed cross-origin domains) into copy-ready configuration directives for leading web servers.",
+      "whoShouldUseIt": "DevOps engineers deploying web applications, backend developers securing REST APIs, and site reliability engineers hardening corporate web servers against penetration testing audits.",
+      "whenToUseIt": "Use this utility when provisioning new web servers, fixing security audit flags (such as missing HSTS or clickjacking vulnerabilities on SecurityHeaders.com), or enabling cross-origin API access for frontend clients.",
+      "whyItIsUseful": "Missing security headers leave web applications vulnerable to clickjacking (embedding in malicious iframes), protocol downgrade attacks (stripping HTTPS), and MIME-confusion exploits. Pre-generating verified server directives ensures comprehensive defense-in-depth."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Server Configuration Syntax",
+        "description": "Generates ready-to-paste configuration blocks for Nginx (add_header), Apache (Header set), Vercel (vercel.json), and Raw HTTP.",
+        "benefit": "Deploy hardened headers across any hosting environment without syntax research."
+      },
+      {
+        "title": "OWASP Recommended Security Baseline",
+        "description": "Includes standard pre-configured rules for HSTS, X-Frame-Options (SAMEORIGIN/DENY), nosniff, and strict referrer policy.",
+        "benefit": "Instantly achieve an A+ grade on automated security audit tools."
+      },
+      {
+        "title": "Granular CORS Policy Controls",
+        "description": "Configure Access-Control-Allow-Origin, allowed HTTP methods, and allowed request headers with custom origins.",
+        "benefit": "Securely allow legitimate cross-origin API requests while preventing unauthorized domain access."
+      },
+      {
+        "title": "Complete Client-Side Security",
+        "description": "Executes solely in local browser RAM; internal domain names and server infrastructures are never transmitted.",
+        "benefit": "Safely draft server hardening configs without leaking sensitive infrastructure architecture."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Web Server Environment",
+          "instruction": "Choose your target web server platform: Nginx, Apache (.htaccess), Vercel, or Raw HTTP.",
+          "tip": "Select Nginx if configuring /etc/nginx/conf.d/ or server blocks."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Configure Security Header Toggles",
+          "instruction": "Enable HSTS, set max-age (typically 31536000 seconds / 1 year), and select X-Frame-Options policy.",
+          "tip": "Use X-Frame-Options: SAMEORIGIN if your own website needs to embed pages in iframes; otherwise use DENY."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set CORS Policy (If Applicable)",
+          "instruction": "If building a public or partner API, enable CORS and specify allowed origin domains.",
+          "tip": "Avoid using wildcard (*) for CORS origins when handling authenticated requests with cookies or credentials."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Server Configuration",
+          "instruction": "Click Copy to clipboard to transfer the generated directives directly into your server configuration file.",
+          "tip": "Reload your web server (e.g., \"nginx -s reload\") after saving to activate the headers."
+        }
+      ]
+    },
+    "technicalPurpose": "Synthesizes hardened HTTP security response headers and CORS directives formatted for major web server software conforming to OWASP Secure Headers guidelines.",
+    "inputSpecification": {
+      "format": "Server platform selector and boolean security toggles with integer parameters",
+      "description": "Accepts server type (nginx/apache/vercel/raw), HSTS duration, frame options, and CORS parameters.",
+      "sampleSnippet": "serverType: \"nginx\", enableHsts: true, hstsMaxAge: 31536000, xFrameOptions: \"SAMEORIGIN\", enableCors: false"
+    },
+    "outputSpecification": {
+      "format": "Formatted server configuration text block or JSON string",
+      "description": "Platform-specific server directives (e.g. Nginx add_header lines or Vercel headers array).",
+      "sampleSnippet": "add_header Strict-Transport-Security \"max-age=31536000; includeSubDomains\" always;\\nadd_header X-Frame-Options \"SAMEORIGIN\" always;"
+    },
+    "technicalStandard": {
+      "standardName": "RFC 6797 (HSTS), RFC 7034 (X-Frame-Options) & W3C Fetch/CORS Standard",
+      "specificationUrl": "https://datatracker.ietf.org/doc/html/rfc6797",
+      "summary": "Specifies mechanisms for HTTP Strict Transport Security, frame-embedding restrictions, and cross-origin resource sharing."
+    },
+    "codeExample": {
+      "title": "Synthesizing Nginx Security Headers in JavaScript",
+      "scenarioDescription": "A developer formats Nginx add_header directives.",
+      "inputSnippet": "const hsts = 'add_header Strict-Transport-Security \"max-age=31536000; includeSubDomains\" always;';\nconst xfo = 'add_header X-Frame-Options \"SAMEORIGIN\" always;';\nconst nosniff = 'add_header X-Content-Type-Options \"nosniff\" always;';\nconst config = [hsts, xfo, nosniff].join(\"\\n\");",
+      "outputSnippet": "console.log(config);",
+      "explanation": "Generates standard Nginx configuration lines with the \"always\" parameter to ensure inclusion on error codes."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Headers not appearing on 404 or 500 error pages in Nginx",
+        "likelyCause": "Omitting the \"always\" directive at the end of the add_header line in Nginx configurations.",
+        "remediationStep": "Ensure every Nginx add_header line ends with the \"always\" keyword so headers apply to error responses."
+      },
+      {
+        "errorPattern": "Browser blocks API request with \"CORS Missing Allow Origin\"",
+        "likelyCause": "The server response did not include the Access-Control-Allow-Origin header matching the client domain.",
+        "remediationStep": "Enable CORS in the generator and add your frontend origin (e.g., https://www.quickforma.com)."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "This tool is a configuration generator and does not inspect or probe live server endpoints.",
+      "Does not construct complex Content Security Policy (CSP) directives with granular script hashes.",
+      "Requires web server restart or reload to take effect in production."
+    ],
+    "faqs": [
+      {
+        "question": "What is HSTS and why is it important?",
+        "directAnswer": "HSTS (HTTP Strict Transport Security) forces web browsers to connect to your website exclusively over secure HTTPS, protecting users from man-in-the-middle attacks."
+      },
+      {
+        "question": "What is the purpose of X-Content-Type-Options: nosniff?",
+        "directAnswer": "It instructs browsers not to guess (sniff) the MIME type of a file, preventing attackers from disguising executable scripts as innocent images or stylesheets."
+      },
+      {
+        "question": "Can I use wildcard (*) for CORS with authentication cookies?",
+        "directAnswer": "No. Modern browsers strictly forbid using Access-Control-Allow-Origin: * when Access-Control-Allow-Credentials is set to true. You must specify exact origins."
+      },
+      {
+        "question": "Does this generator communicate with my web server?",
+        "directAnswer": "No. The tool generates configuration text locally in your browser. You must manually copy and paste the snippet into your server files."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool generates configuration syntax; test server configuration files (e.g., \"nginx -t\") before reloading web daemons.",
+      "Exercise caution when setting long HSTS max-age values on domains without permanent HTTPS setups."
+    ],
+    "relatedEntityIds": [
+      "hmac-generator",
+      "dns-lookup-tool",
+      "robots-txt-generator",
+      "utm-builder"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

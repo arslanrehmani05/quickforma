@@ -1,0 +1,226 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "discount-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_discount-calculator",
+    "recordKey": "content/tools/calculator/discount-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.948Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DiscountCalculator.tsx",
+        "fingerprintSha256": "162c6b26f7083c6082e14308870a4ed46f97924a66d04595247bb7ae3374223d",
+        "charCount": 1823,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/components/templates/SimpleCalculatorTemplate.tsx",
+        "fingerprintSha256": "bb1ee1837703f8f61aee8b48d58fbb04f1cac3e086a3371e8ea7d415df201fcd",
+        "charCount": 795,
+        "role": "template_dependency"
+      }
+    ]
+  },
+  "content": {
+    "id": "discount-calculator",
+    "name": "Discount & Sale Price Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_discount-calculator",
+    "recordKey": "content/tools/calculator/discount-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:pricing-discounts",
+    "pillar": "ecommerce",
+    "primaryTopic": "Promotional Discounting & Net Sale Price Calculation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Original Retail Price",
+      "Discount Percentage",
+      "Promotional Savings",
+      "Net Sale Price",
+      "Mark-Down Rate"
+    ],
+    "summaryDirectAnswer": "A discounted sale price is calculated by multiplying the original retail price by the discount percentage divided by 100 to determine total dollar savings, and subtracting that savings from the original price.",
+    "seo": {
+      "title": "Discount & Sale Price Calculator - Calculate Dollar Savings & Final Price",
+      "description": "Calculate exact percentage discount savings and final sale price for retail purchases, seasonal promotions, and wholesale clearance pricing.",
+      "keywords": [
+        "discount calculator",
+        "sale price calculator",
+        "how to calculate discount",
+        "percentage off calculator",
+        "retail markdown calculator"
+      ],
+      "targetQueries": [
+        "how to calculate percent off a price",
+        "formula for discount and sale price",
+        "calculate final price after percentage discount"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce & Retail Pricing",
+      "bestFor": "Shoppers, online store operators, merchandising managers, and retail clerks",
+      "privacy": "100% Client-Side RAM (Zero server transmission)",
+      "timeRequired": "Under 5 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Discount Model",
+          "value": "Single-Tier Percentage Off"
+        },
+        {
+          "label": "Boundaries",
+          "value": "0% to 100% Floor"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the net reduced purchase price and total dollar amount saved when applying a percentage discount to an original retail price.",
+      "whoShouldUseIt": "Consumers shopping during sales events and e-commerce merchants planning coupon promotions or clearance markdowns.",
+      "whenToUseIt": "Use before purchasing on-sale merchandise or when designing promotional campaign discount tiers in Shopify or WooCommerce.",
+      "whyItIsUseful": "Quickly verifies promotional pricing accuracy and prevents budget overspending by displaying exact dollar savings immediately."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Savings and Final Price Display",
+        "description": "Simultaneously displays total dollar savings and the final checkout price as discount sliders or inputs are adjusted."
+      },
+      {
+        "title": "Negative Price Protection",
+        "description": "Caps final price at zero, preventing erroneous negative balances if discount rates exceed 100%."
+      },
+      {
+        "title": "Zero Latency Performance",
+        "description": "Runs entirely in local browser memory with zero tracking cookies, third-party analytics, or server round-trips."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Original Retail Price",
+          "instruction": "Input the full list price or manufacturer suggested retail price (MSRP) of the product."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Discount Percentage",
+          "instruction": "Input the promotional discount percentage off (e.g. 20% or 35%)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "View Savings and Final Price",
+          "instruction": "Review the dollar savings amount and the discounted net price to be paid."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by shoppers and digital merchants to calculate net price reductions, model promotional discount margins, and verify clearance sale savings.",
+    "calculationMethodology": "Discount amount equals (originalPrice * discountPercent) / 100. Final price equals Math.max(0, originalPrice - discountAmount).",
+    "formula": {
+      "equationText": "Discount Amount = (Original Price * Discount %) / 100; Final Price = Original Price - Discount Amount",
+      "latexExpression": "D = \\frac{P_{\\text{orig}} \\times d}{100}, \\quad P_{\\text{final}} = \\max(0, P_{\\text{orig}} - D)",
+      "variables": [
+        {
+          "symbol": "P_{\\text{orig}}",
+          "name": "Original Price",
+          "description": "Full un-discounted retail list price",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "d",
+          "name": "Discount Percentage",
+          "description": "Promotional percentage deduction",
+          "unit": "Percentage (%)"
+        },
+        {
+          "symbol": "D",
+          "name": "Discount Amount",
+          "description": "Net cash savings realized",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Seasonal Sale Markdown Example",
+      "scenarioDescription": "An electronics retailer offers a 20% promotional discount on a $100.00 wireless headphone set.",
+      "inputs": [
+        {
+          "name": "originalPrice",
+          "label": "Original Price",
+          "sampleValue": 100,
+          "unit": "USD"
+        },
+        {
+          "name": "discountPercent",
+          "label": "Discount Percentage",
+          "sampleValue": 20,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Multiply Price by Discount Rate",
+          "calculation": "$100.00 * 20",
+          "result": "2,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by 100 to Find Dollar Savings",
+          "calculation": "2,000 / 100",
+          "result": "$20.00 Savings"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Subtract Savings from Original Price",
+          "calculation": "$100.00 - $20.00",
+          "result": "$80.00 Final Price"
+        }
+      ],
+      "finalResult": {
+        "label": "Discounted Final Price",
+        "value": "$80.00 (You Save $20.00)"
+      },
+      "interpretation": "The customer pays $80.00 at checkout, saving $20.00 off the original $100.00 sticker price."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard promotional discounts range from 10% to 25%; seasonal clearance events typically reach 40% to 60%; final closeouts can exceed 70%.",
+      "goodVsBadBenchmarks": "Discounts that push unit price below landed wholesale cost result in negative gross profit and should be reserved only for dead inventory liquidation.",
+      "actionableGuidance": "Test percentage-off discounts against equivalent flat dollar-off coupons ($20 off $100) to measure customer conversion elasticity."
+    },
+    "assumptionsAndLimitations": [
+      "Applies a single uniform percentage discount to the base price.",
+      "Does not compute progressive volume tiers or conditional buy-one-get-one (BOGO) mechanisms."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate a 20% discount on any price?",
+        "directAnswer": "To calculate 20% off, multiply the original price by 0.20 to find total dollar savings, then subtract that amount from the original price (or multiply original price directly by 0.80)."
+      },
+      {
+        "question": "Does this discount calculator include sales tax?",
+        "directAnswer": "This tool computes the pre-tax sale price. In most tax jurisdictions, sales tax is assessed on the discounted net price rather than original MSRP."
+      },
+      {
+        "question": "Can this tool calculate stacked or sequential discounts?",
+        "directAnswer": "This calculator computes single-tier percentage discounts. If stacking discounts (e.g. 20% off plus an extra 10% coupon), apply the second percentage to the discounted intermediate price."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Calculations do not account for post-purchase manufacturer rebates, shipping fees, or state tax rules on coupon reimbursements."
+    ],
+    "relatedEntityIds": [
+      "sales-tax-calculator",
+      "markup-margin-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

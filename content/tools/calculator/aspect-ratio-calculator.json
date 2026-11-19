@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "aspect-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_aspect-ratio-calculator",
+    "recordKey": "content/tools/calculator/aspect-ratio-calculator.json",
+    "generatedAt": "2026-11-18T06:15:03.747Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AspectCalculator.tsx",
+        "fingerprintSha256": "7270c06690a6ed77deb8d2819e6bb702ce2db03c4377d41bb505ce96d03ed10e",
+        "charCount": 3665,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "aspect-ratio-calculator",
+    "name": "Aspect Ratio Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_aspect-ratio-calculator",
+    "recordKey": "content/tools/calculator/aspect-ratio-calculator.json",
+    "category": "converters",
+    "subcategory": "converters:design-media",
+    "pillar": "converters",
+    "primaryTopic": "Aspect Ratio Calculation, Proportional Scaling & Video Dimensions",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Aspect Ratio",
+      "Proportional Scaling",
+      "16:9 Widescreen (1080p, 4K UHD)",
+      "9:16 Vertical Video (TikTok, Reels, Shorts)",
+      "4:3 Standard Television",
+      "1:1 Square (Instagram Post)",
+      "21:9 Ultra-Widescreen Cinema",
+      "Pixel Aspect Ratio (PAR)"
+    ],
+    "summaryDirectAnswer": "The Aspect Ratio Calculator calculates proportional dimensions for video, images, web responsive viewports, and displays. Given an original width and height (such as 1920 × 1080), it computes the proportional height for any new target width (e.g. 1280 pixels width scales to exactly 720 pixels height for standard 16:9 video).",
+    "seo": {
+      "title": "Aspect Ratio Calculator - Calculate Proportional Image & Video Dimensions",
+      "description": "Free aspect ratio calculator. Calculate proportional width and height for 16:9, 4:3, 1:1, and 21:9 video, UI design, and responsive image scaling.",
+      "keywords": [
+        "aspect ratio calculator",
+        "calculate image aspect ratio",
+        "16:9 ratio calculator",
+        "proportional resize calculator",
+        "video resolution aspect ratio tool",
+        "screen dimension calculator"
+      ],
+      "targetQueries": [
+        "how to calculate aspect ratio dimensions",
+        "1920x1080 proportional resize calculator",
+        "calculate new height from aspect ratio and width"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Graphic Design, Video Production & UI Engineering",
+      "bestFor": "Video editors, frontend developers, graphic designers, and social media creators",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard Ratios",
+          "value": "16:9, 4:3, 1:1, 9:16, 21:9"
+        },
+        {
+          "label": "Calculation Formula",
+          "value": "New Height = New Width / (Width / Height)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates proportional dimension adjustments for images, video resolutions, and display canvases, maintaining exact geometrical aspect ratios without stretching or distortion.",
+      "whoShouldUseIt": "Frontend web developers coding responsive CSS image containers, video editors conforming multi-format social exports, and graphic designers resizing canvas assets.",
+      "whenToUseIt": "Use when downscaling high-resolution media (e.g., 4K to 720p), creating responsive web banners, or resizing thumbnails for mobile screens.",
+      "whyItIsUseful": "Arbitrary resizing causes distorted, squished, or stretched visuals. Calculating exact proportional dimensions guarantees that visual content maintains its intended framing across devices."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Proportional Dimension Solving",
+        "description": "Instantly calculates target height whenever original width, original height, or target width are modified."
+      },
+      {
+        "title": "Standard Broadcast & Web Presets",
+        "description": "Easily scales industry-standard dimensions for 1080p, 4K, 720p, 1440p, and standard social media viewports."
+      },
+      {
+        "title": "Integer Pixel Rounding",
+        "description": "Rounds output heights to the nearest whole integer pixel (`Math.round`) to prevent sub-pixel rendering blur in CSS and video codecs."
+      },
+      {
+        "title": "100% Private Client-Side Calculation",
+        "description": "Dimensions and creative media specifications remain completely private in local browser memory."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Original Dimensions",
+          "instruction": "Input the baseline width and height of your original media in pixels (e.g., 1920 width and 1080 height)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify New Target Width",
+          "instruction": "Input your desired new width in pixels (e.g., 1280)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Proportional Height",
+          "instruction": "Read the calculated height (e.g., 720 px) that preserves the exact original aspect ratio."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves proportional scaling challenges for video production, game design, responsive web development, and digital marketing banners.",
+    "calculationMethodology": "The widget calculates the aspect ratio multiplier as `aspectRatio = (width || 1) / (height || 1)`. For a given new width, the calculated height is `Math.round((newWidth || 0) / aspectRatio)`. For 1920 × 1080: ratio is 1.777778 (16:9). A new width of 1280 divided by 1.777778 yields exactly 720 pixels.",
+    "formula": {
+      "equationText": "Aspect Ratio = Original Width / Original Height; New Height = Math.round(New Width / Aspect Ratio)",
+      "latexExpression": "R = \\frac{W_{\\text{orig}}}{H_{\\text{orig}}}, \\quad H_{\\text{new}} = \\left\\lfloor \\frac{W_{\\text{new}}}{R} + 0.5 \\right\\rfloor",
+      "variables": [
+        {
+          "symbol": "W_orig",
+          "name": "Original Width",
+          "description": "Source width in pixels or units",
+          "unit": "px"
+        },
+        {
+          "symbol": "H_orig",
+          "name": "Original Height",
+          "description": "Source height in pixels or units",
+          "unit": "px"
+        },
+        {
+          "symbol": "R",
+          "name": "Aspect Ratio",
+          "description": "Width-to-height geometric multiplier",
+          "unit": "ratio"
+        },
+        {
+          "symbol": "W_new",
+          "name": "Target Width",
+          "description": "Desired new width dimension",
+          "unit": "px"
+        },
+        {
+          "symbol": "H_new",
+          "name": "Calculated Height",
+          "description": "Proportional target height preserving ratio",
+          "unit": "px"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Downscaling 1080p (1920×1080) to 720p (1280 Width)",
+      "scenarioDescription": "A web developer wants to generate a high-efficiency 720p preview video from an original 1080p Full HD master without distorting the 16:9 picture.",
+      "inputs": [
+        {
+          "label": "Original Width",
+          "value": "1920 px"
+        },
+        {
+          "label": "Original Height",
+          "value": "1080 px"
+        },
+        {
+          "label": "New Target Width",
+          "value": "1280 px"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Calculate baseline aspect ratio (1920 ÷ 1080)",
+          "intermediateResult": "1920 ÷ 1080 = 1.777778 (16:9)"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Divide new width by aspect ratio to compute new height",
+          "intermediateResult": "1280 ÷ 1.777778 = 720.0 px"
+        }
+      ],
+      "finalResult": {
+        "label": "Proportional Dimensions",
+        "value": "1280 × 720 px (16:9)"
+      },
+      "interpretation": "The resulting dimension is exactly 1280 × 720 pixels. The image preserves 100% of the original 16:9 visual composition without letterboxing or distortion."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "16:9 (1.78:1)",
+          "range": "1920×1080, 2560×1440, 3840×2160",
+          "description": "Universal standard for HDTV, YouTube, computer monitors, and streaming media."
+        },
+        {
+          "label": "9:16 (0.56:1)",
+          "range": "1080×1920",
+          "description": "Vertical video format used by TikTok, Instagram Reels, and YouTube Shorts."
+        },
+        {
+          "label": "1:1 (1.00:1)",
+          "range": "1080×1080",
+          "description": "Square aspect ratio popularized by Instagram feed posts and profile avatars."
+        },
+        {
+          "label": "21:9 (2.33:1)",
+          "range": "3440×1440, 2560×1080",
+          "description": "Cinematic widescreen and ultrawide desktop monitors."
+        }
+      ],
+      "actionableGuidance": "When developing modern responsive web interfaces, use the CSS property `aspect-ratio: 16 / 9;` on media containers. This reserves the correct height in the DOM before images load, preventing Cumulative Layout Shift (CLS) penalties in Google Core Web Vitals."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes square pixel aspect ratio (PAR 1:1), which is the standard for modern digital displays and web video.",
+      "Does not model non-square legacy pixel formats (e.g. anamorphic DVD PAL 720×576 with 1.422 PAR).",
+      "Solves for height based on new width; does not automatically letterbox or pillarbox."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between resolution and aspect ratio?",
+        "directAnswer": "Aspect ratio is the proportional relationship between width and height (e.g., 16:9). Resolution is the actual number of individual pixels that make up the image (e.g., 1920 × 1080 vs 3840 × 2160). Two videos can have completely different resolutions while sharing the exact same 16:9 aspect ratio.",
+        "contextOrTip": "Both 1080p and 4K have a 16:9 aspect ratio, but 4K contains four times as many pixels."
+      },
+      {
+        "question": "What does \"letterboxing\" mean in video playback?",
+        "directAnswer": "Letterboxing occurs when a video with a wider aspect ratio (e.g. 21:9 movie) is displayed on a narrower screen (e.g. 16:9 TV). Black bars are added to the top and bottom to preserve the full original image without cropping or stretching.",
+        "contextOrTip": "\"Pillarboxing\" refers to vertical black bars placed on the left and right sides when playing 4:3 content on a 16:9 screen."
+      },
+      {
+        "question": "Why should I avoid odd pixel dimensions (like 1280 × 721)?",
+        "directAnswer": "Most modern video compression codecs (H.264, H.265/HEVC, AV1) compress video in blocks of 2×2, 8×8, or 16×16 pixels (macroblocks). Odd pixel dimensions cause encoding errors or green line artifacts along the video edge.",
+        "contextOrTip": "Always round your dimensions to even numbers, preferably multiples of 8 or 16."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Pixel Geometry Notice: Calculations assume standard square digital pixels (1:1 PAR). Analog television standards (NTSC/PAL) may require anamorphic compensation."
+    ],
+    "relatedEntityIds": [
+      "unit-converter",
+      "pdf-page-counter",
+      "color-picker-converter",
+      "volumetric-weight-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

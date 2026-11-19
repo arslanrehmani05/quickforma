@@ -1,0 +1,287 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "hsa-triple-tax-advantage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_hsa-triple-tax-advantage-calculator",
+    "recordKey": "content/tools/calculator/hsa-triple-tax-advantage-calculator.json",
+    "generatedAt": "2026-11-19T17:26:07.582Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
+        "fingerprintSha256": "a8ff30c1e9edd5da9c5471d0865dfe29602304649e17171bb13edec35d6ac815",
+        "charCount": 4549,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:26:07.581Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "hsa-triple-tax-advantage-calculator",
+    "name": "Health Savings Account (HSA) Triple Tax Advantage & Growth Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_hsa-triple-tax-advantage-calculator",
+    "recordKey": "content/tools/calculator/hsa-triple-tax-advantage-calculator.json",
+    "category": "business-finance",
+    "subcategory": "business-finance:payroll-tax",
+    "pillar": "finance",
+    "primaryTopic": "HSA Triple Tax Shield, Pretax Payroll Savings & Long-Term Compounded Growth",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "HSA Triple Tax Advantage",
+      "Pre-Tax Contributions",
+      "FICA Tax Exemption (7.65%)",
+      "Tax-Free Growth",
+      "Qualified Medical Expenses",
+      "High-Deductible Health Plan (HDHP)",
+      "Future HSA Portfolio Balance",
+      "Compound Interest"
+    ],
+    "summaryDirectAnswer": "The HSA Triple Tax Advantage Calculator calculates long-term tax sheltering: Upfront Annual Tax Savings = Annual Contribution * (Marginal Rate% + 7.65% FICA); Future HSA Balance = Contribution * [((1 + r)^n - 1) / r] where r = annual return and n = years; Tax-Free Investment Gains = Future Balance - Total Cash Contributed; Total Tax Savings = Annual Savings * Years. It demonstrates why HSAs are superior to Traditional and Roth IRAs.",
+    "seo": {
+      "title": "HSA Triple Tax Advantage Calculator | Growth & Tax Shield",
+      "description": "Calculate HSA triple tax savings, payroll FICA tax shielding, future investment compound growth, and lifetime tax-free healthcare wealth.",
+      "keywords": [
+        "HSA triple tax advantage calculator",
+        "health savings account calculator",
+        "HSA investment growth calculator",
+        "HSA tax savings formula",
+        "HDHP HSA tax benefit",
+        "pre tax HSA contribution FICA",
+        "HSA compound interest"
+      ],
+      "targetQueries": [
+        "hsa triple tax advantage compound growth calculator",
+        "how to calculate hsa tax savings and future balance formula",
+        "hdhp hsa pre tax payroll savings investment calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Tax Planning & Retirement Wealth",
+      "bestFor": "Employees in HDHPs, corporate benefits managers, financial planners, and long-term index investors",
+      "privacy": "100% Client-Side RAM (Zero personal healthcare or income data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Tax Advantage Model",
+          "value": "Complete triple-tax-exempt compounding engine"
+        },
+        {
+          "label": "Payroll Advantage",
+          "value": "Includes 7.65% FICA payroll tax exemption from Section 125 plans"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Models the long-term wealth accumulation of a Health Savings Account (HSA), quantifying upfront federal, state, and FICA payroll tax deductions, annual compound investment growth, and tax-free retirement medical gains.",
+      "whoShouldUseIt": "Professionals enrolled in High-Deductible Health Plans, corporate HR administrators explaining open enrollment benefits, and wealth planners optimizing tax-sheltered investment accounts.",
+      "whenToUseIt": "During employee benefits open enrollment, when choosing between HDHP and PPO plans, or when evaluating the HSA as a supplemental retirement vehicle.",
+      "whyItIsUseful": "HSAs are the only vehicle in the U.S. tax code offering a triple tax shield: tax-deductible contributions, tax-free investment compounding, and tax-free withdrawals for medical expenses."
+    },
+    "keyFeatures": [
+      {
+        "title": "True Triple Tax Shield Modeling",
+        "description": "Captures pre-tax contributions, tax-free compound growth, and tax-free qualified withdrawals.",
+        "iconName": "Shield"
+      },
+      {
+        "title": "FICA 7.65% Payroll Exemption Calculation",
+        "description": "Includes the FICA payroll tax savings unique to Section 125 cafeteria payroll deductions.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Long-Term Compound Growth Engine",
+        "description": "Applies standard future value annuity formulas to model diversified index fund compounding.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Tax-Free Capital Gains Separation",
+        "description": "Separates out-of-pocket cash contributions from cumulative untaxed market earnings.",
+        "iconName": "DollarSign"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Annual Contribution",
+          "instruction": "Input your planned annual HSA deposit (up to statutory single or family IRS caps).",
+          "tip": "Individuals age 55 or older can contribute an additional $1,000 catch-up contribution per year."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify Marginal Tax Bracket",
+          "instruction": "Enter your top marginal federal income tax bracket (typically 22%, 24%, or 32%).",
+          "tip": "Combine with state tax if you reside in one of the 48 states recognizing HSA deductions (excluding CA & NJ)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Horizon & Expected Return",
+          "instruction": "Input your investment timeline in years and anticipated annualized rate of return.",
+          "tip": "Broad market index funds historically return approximately 7% to 8% annualized after inflation."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Future Wealth & Tax Shield",
+          "instruction": "Analyze the projected future balance and cumulative lifetime tax dollars saved.",
+          "tip": "Save all medical receipts digitally to reimburse yourself tax-free decades later after maximum compounding."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The HSA Triple Tax Advantage Calculator models the compounding power of Health Savings Accounts. It helps individuals and corporate workers evaluate the financial advantage of treating the HSA as a long-term investment vehicle rather than a short-term medical spending account.",
+    "calculationMethodology": "Annual Tax Savings = Annual Contribution * ((Marginal Tax Bracket + 7.65% FICA) / 100). Cumulative Tax Savings = Annual Tax Savings * Investment Years. Future HSA Balance = Annual Contribution * [((1 + r)^n - 1) / r] where r = Annual Growth Rate / 100 and n = Investment Years. Total Cash Contributed = Annual Contribution * Investment Years. Tax-Free Investment Gains = Future HSA Balance - Total Cash Contributed.",
+    "formula": {
+      "equationText": "Future Value = PMT * [ ((1 + r)^n - 1) / r ]; Annual Tax Shield = PMT * (Marginal% + 7.65% FICA)",
+      "latexExpression": "\\text{FV} = \\text{PMT} \\times \\frac{(1+r)^n - 1}{r}, \\quad \\text{Tax Shield} = \\text{PMT} \\times (r_{\\text{marginal}} + 0.0765)",
+      "variables": [
+        {
+          "symbol": "PMT",
+          "name": "Annual Contribution",
+          "description": "Annual pre-tax cash contribution to the HSA",
+          "unit": "USD"
+        },
+        {
+          "symbol": "r",
+          "name": "Annual Growth Rate",
+          "description": "Annual investment rate of return (e.g., 7.5% = 0.075)",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "n",
+          "name": "Investment Horizon",
+          "description": "Number of compounding years",
+          "unit": "years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "20-Year Long-Term HSA Retirement Wealth Accumulation",
+      "scenarioDescription": "A professional contributes $4,150 annually to an HSA via payroll deduction in the 24% marginal tax bracket over 20 years at a 7.5% annual return.",
+      "inputs": [
+        {
+          "name": "annualHsaContribution",
+          "label": "Annual Contribution",
+          "sampleValue": "$4,150",
+          "unit": "USD"
+        },
+        {
+          "name": "marginalTaxBracketPercent",
+          "label": "Federal Marginal Bracket",
+          "sampleValue": "24.0%",
+          "unit": "%"
+        },
+        {
+          "name": "investmentYears",
+          "label": "Investment Horizon",
+          "sampleValue": "20",
+          "unit": "Years"
+        },
+        {
+          "name": "annualGrowthRatePercent",
+          "label": "Annual Investment Return",
+          "sampleValue": "7.50%",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Annual Upfront Tax Savings (Income + FICA)",
+          "calculation": "$4,150 * (24.0% federal + 7.65% FICA) = $4,150 * 31.65%",
+          "result": "$1,313.48 / year saved"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Total 20-Year Upfront Tax Savings",
+          "calculation": "$1,313.48 * 20 years",
+          "result": "$26,269.50 Cumulative Tax Shield"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Total Out-of-Pocket Cash Contributed",
+          "calculation": "$4,150 * 20 years",
+          "result": "$83,000.00 Total Cash Contributed"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Future Invested HSA Portfolio Balance",
+          "calculation": "$4,150 * [ ((1 + 0.075)^20 - 1) / 0.075 ] = $4,150 * 43.3047",
+          "result": "$179,714.50 Future HSA Balance"
+        },
+        {
+          "stepIndex": 5,
+          "label": "Determine Tax-Free Compounded Gains",
+          "calculation": "$179,714.50 future balance - $83,000 contributed capital",
+          "result": "$96,714.50 Tax-Free Investment Growth"
+        }
+      ],
+      "finalResult": {
+        "label": "Projected Wealth & Combined Tax Shield",
+        "value": "$179,714.50 Portfolio Balance ($96,714.50 growth + $26,269.50 upfront tax savings)"
+      },
+      "interpretation": "Over 20 years, contributing $4,150 annually accumulates $179,714.50 tax-free. In addition to $96,714.50 in completely untaxed investment growth, the contributor saved $26,269.50 in upfront taxes, producing an extraordinary risk-adjusted return on healthcare capital."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A maxed single HSA ($4,150) generates $1,200 to $1,500 in upfront tax savings annually. Over 20 years at 7.5% returns, it compounds into $175,000 to $185,000. Family plans ($8,300) double these numbers, surpassing $360,000 in tax-free wealth.",
+      "goodVsBadBenchmarks": "Using an HSA as a checking account to pay immediate $50 copays loses all compounding advantage. Treating the HSA as a pure investment vehicle—paying out-of-pocket and letting contributions compound—maximizes financial leverage.",
+      "actionableGuidance": "If cash flow permits, invest 100% of your HSA balance in low-cost total stock market or S&P 500 index funds. Maintain a small cash buffer only if required by your HSA custodian."
+    },
+    "assumptionsAndLimitations": [
+      "Contributions are made via employer Section 125 payroll deduction, exempting both federal income tax and 7.65% FICA.",
+      "Withdrawals are utilized for qualified medical expenses, ensuring 100% tax-free distributions.",
+      "Investment returns compound annually and dividends are automatically reinvested tax-free."
+    ],
+    "faqs": [
+      {
+        "question": "What makes the HSA a \"Triple Tax Advantage\" account?",
+        "directAnswer": "1) Contributions are pre-tax (exempt from federal, state, and FICA payroll taxes); 2) All interest, dividends, and capital gains grow 100% tax-free; and 3) Withdrawals for qualified medical expenses are 100% tax-free at any age."
+      },
+      {
+        "question": "Can I invest my HSA money in the stock market?",
+        "directAnswer": "Yes. Most HSA administrators (such as Fidelity, HealthEquity, and Lively) allow you to invest contributions in mutual funds, ETFs, and stocks once you maintain their minimum cash balance requirement."
+      },
+      {
+        "question": "What happens to my HSA funds if I do not spend them each year?",
+        "directAnswer": "Unlike Flexible Spending Accounts (FSAs), HSAs have no \"use-it-or-lose-it\" rule. All unused balances roll over indefinitely year after year, remain yours if you change employers, and continue compounding."
+      },
+      {
+        "question": "How does the \"shoebox receipt\" strategy work with an HSA?",
+        "directAnswer": "The IRS imposes no deadline on when you must reimburse yourself for qualified medical expenses incurred while covered by an HDHP. You can pay out-of-pocket today, save receipts digitally for 20 years, and withdraw tax-free later."
+      },
+      {
+        "question": "What happens to an HSA after age 65?",
+        "directAnswer": "After age 65, you can withdraw HSA funds for non-medical expenses penalty-free, paying only ordinary income tax (identical to a Traditional IRA), while medical withdrawals remain 100% tax-free."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "To contribute to an HSA, you must be enrolled in an eligible High-Deductible Health Plan (HDHP) and have no other disqualifying coverage.",
+      "California and New Jersey do not allow state tax deductions for HSA contributions and tax annual investment earnings.",
+      "Non-qualified withdrawals before age 65 incur regular income tax plus a 20% IRS penalty (after 65, non-medical withdrawals are taxed as ordinary income without penalty)."
+    ],
+    "relatedEntityIds": [
+      "side-hustle-tax-calculator",
+      "annual-bonus-tax-withholding-calculator",
+      "debt-snowball-avalanche-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

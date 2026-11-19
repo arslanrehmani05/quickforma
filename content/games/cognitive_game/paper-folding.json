@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "paper-folding",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_paper-folding",
+    "recordKey": "content/games/cognitive_game/paper-folding.json",
+    "generatedAt": "2026-11-18T07:01:01.053Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/PaperFoldingGame.tsx",
+        "fingerprintSha256": "a66f13908e0965a42daabc7a29c55b7d543ec8216d8766a316311267d24da673",
+        "charCount": 15469,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.053Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "paper-folding",
+    "name": "Paper Folding",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_paper-folding",
+    "recordKey": "content/games/cognitive_game/paper-folding.json",
+    "category": "mind-suite",
+    "subcategory": "mind:spatial",
+    "pillar": "mind-suite",
+    "primaryTopic": "Spatial Visualization, Mental Unfolding & Hole-Punch Projection",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Paper Folding Test (PFT)",
+      "Spatial Folding & Unfolding",
+      "Hole-Punch Problem",
+      "Symmetry Axis Reflection",
+      "Coordinate Projection",
+      "Visuospatial Reasoning"
+    ],
+    "summaryDirectAnswer": "The Paper Folding game tests spatial visualization and multi-step mental transformation. Players visualize a square sheet of paper being folded in sequence, punched with a hole, and mentally unfolded to identify the correct hole pattern on the unfolded sheet.",
+    "seo": {
+      "title": "Paper Folding Game - Spatial Reasoning & Hole Punch Test",
+      "description": "Free paper folding spatial test game. Practice mental folding, reflection symmetry, and hole-punch coordinate projection in timed rounds.",
+      "keywords": [
+        "paper folding test game",
+        "hole punch spatial test",
+        "mental folding exercise",
+        "spatial reasoning test online",
+        "visual unfolding challenge"
+      ],
+      "targetQueries": [
+        "paper folding test online practice",
+        "hole punch spatial reasoning game",
+        "mental paper unfolding test"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Spatial Visualization & Coordinate Projection",
+      "bestFor": "Aviation candidates, origami enthusiasts, mechanical engineers, and students",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Test Standard",
+          "value": "ETS Paper Folding Test (PFT) Paradigm"
+        },
+        {
+          "label": "Fold Counts",
+          "value": "1 to 3 Successive Folds (Horizontal, Vertical, Diagonal)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Shows step-by-step diagrams of a square paper folded along dashed lines, followed by a hole punch. The player mentally traces the reverse unfolding process to determine which candidate unfolded sheet displays the correct hole positions.",
+      "whoShouldUseIt": "Engineering students, aviation flight applicants, dental school PAT candidates, and anyone sharpening spatial working memory.",
+      "whenToUseIt": "Play before studying geometry, sheet metal fabrication, architectural drafting, or technical drawing.",
+      "whyItIsUseful": "Multi-step folding requires maintaining successive axis-reflection operations in working memory without losing track of paper layer thicknesses."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Axis Fold Configurations",
+        "description": "Features horizontal, vertical, and diagonal folds with 1, 2, or 3 progressive steps."
+      },
+      {
+        "title": "Rigorous Reflection Logic",
+        "description": "Accurately mirrors hole coordinates across each fold crease during the unfolding sequence."
+      },
+      {
+        "title": "Plausible Symmetry Distractors",
+        "description": "Includes multiple-choice options with common reflection errors (such as missing fold layers or inverted axes)."
+      },
+      {
+        "title": "Completely Air-Gapped Local Code",
+        "description": "Zero external network dependencies; all diagrams render dynamically on local HTML5 Canvas."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Test",
+          "instruction": "Click \"Start Paper Folding\" to begin the 60-second spatial challenge."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Trace Folds in Order",
+          "instruction": "Examine the fold arrows from Step 1 to Step 3, visualizing how the layers stack."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mentally Unfold Across Creases",
+          "instruction": "Work backwards from the hole punch, reflecting the hole across each crease line in reverse order."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Select Unfolded Pattern",
+          "instruction": "Click the unfolded sheet (A, B, C, or D) that correctly matches the final hole coordinates."
+        }
+      ]
+    },
+    "gameObjective": "Determine the exact location of all punched holes on an unfolded paper sheet after mental reverse-reflection across all fold creases.",
+    "mechanics": [
+      {
+        "phase": "Fold Sequence Display",
+        "description": "Shows 2 to 3 folding steps with direction arrows followed by a hole punch icon.",
+        "scoringImpact": "Establishes the spatial transformation problem."
+      },
+      {
+        "phase": "Candidate Selection",
+        "description": "Player selects from 4 unfolded candidate patterns.",
+        "scoringImpact": "Correct: +130 points. Incorrect: -40 points."
+      },
+      {
+        "phase": "Feedback & Advance",
+        "description": "Reveals true fold lines and crease reflections on error before advancing.",
+        "scoringImpact": "Reinforces multi-axis reflection mechanics."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Choose Unfolded Pattern",
+        "keyOrGesture": "Click Option (A, B, C, D) or Keys 1-4"
+      },
+      {
+        "action": "Skip",
+        "keyOrGesture": "Click Skip Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with progressive folding complexity",
+    "difficultyProgression": {
+      "stagesOrLevels": "Progresses from single horizontal folds to 3-fold compound diagonal sequences",
+      "adaptationTrigger": "Two consecutive correct answers introduce diagonal 45° crease folds."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Total Score = (Correct Matches * 130) + Speed Bonus - (Errors * 40)",
+      "penalties": "-40 points per incorrect pattern choice.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Single-Crease Visualizer",
+          "scoreThreshold": "< 1,100 points",
+          "description": "Reliable on 1-fold and 2-fold orthogonal reflections; challenged by diagonal folds."
+        },
+        {
+          "tierName": "Spatial Engineer",
+          "scoreThreshold": "1,100 – 2,300 points",
+          "description": "Accurately tracks 2-fold and 3-fold reflections with high consistency."
+        },
+        {
+          "tierName": "Origami Master",
+          "scoreThreshold": "> 2,300 points",
+          "description": "Flawless mental unfolding across multi-layer diagonal creases in under 3 seconds."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Axis Reflection Symmetry",
+        "description": "Projecting spatial coordinates across orthogonal and diagonal lines of symmetry."
+      },
+      {
+        "skillName": "Spatial Working Memory Stack",
+        "description": "Holding multi-step sequential transformations in mind and unwinding them in reverse chronological order."
+      },
+      {
+        "skillName": "Layer Depth Tracking",
+        "description": "Determining which paper layers receive the hole punch based on fold overlap boundaries."
+      }
+    ],
+    "educationalBackground": "The Paper Folding Test was standardized by the Educational Testing Service (ETS, Ekstrom et al., 1976) as part of the Kit of Factor-Referenced Cognitive Tests, isolating the \"VZ\" (Spatial Visualization) factor from perceptual speed.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Work Backwards from Last Fold",
+        "explanation": "Always reverse the very last fold first. Reflect the hole across that crease line, then reverse the second-to-last fold."
+      },
+      {
+        "tipTitle": "Count the Number of Holes",
+        "explanation": "Each orthogonal fold doubles the number of layers. A 2-fold sheet often has 4 holes. Eliminate options with wrong hole counts immediately."
+      },
+      {
+        "tipTitle": "Watch for Folds that Miss the Hole",
+        "explanation": "If a fold covers only half the paper, make sure the hole was punched through that specific section before multiplying holes."
+      }
+    ],
+    "performanceInterpretation": "Spatial visualization accuracy demonstrates the capacity to manipulate internal mental models without external tactile aids.",
+    "faqs": [
+      {
+        "question": "Why do diagonal folds seem so much harder than straight folds?",
+        "directAnswer": "Straight horizontal and vertical folds preserve grid coordinates (x stays x, or y stays y). Diagonal folds invert both x and y coordinates simultaneously (x becomes y), requiring higher cognitive control."
+      },
+      {
+        "question": "Does this skill help with standardized entrance tests?",
+        "directAnswer": "Yes. Paper folding and hole punch tests appear extensively on the Dental Admission Test (DAT Perceptual Ability Test) and military aviation officer qualifying tests."
+      },
+      {
+        "question": "Is any session data sent to an outside server?",
+        "directAnswer": "No. All tests, answers, and score evaluations execute 100% client-side in browser RAM with complete privacy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not an accredited psychometric exam certification.",
+      "Paper thickness physics (e.g. crease displacement) is simplified to idealized zero-thickness 2D plane geometry."
+    ],
+    "relatedEntityIds": [
+      "mental-rotation",
+      "pathfinding",
+      "pattern-challenge"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

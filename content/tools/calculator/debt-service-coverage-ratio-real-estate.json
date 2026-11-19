@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "debt-service-coverage-ratio-real-estate",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_debt-service-coverage-ratio-real-estate",
+    "recordKey": "content/tools/calculator/debt-service-coverage-ratio-real-estate.json",
+    "generatedAt": "2026-11-19T17:26:07.546Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DebtServiceCoverageRatioRealEstate.tsx",
+        "fingerprintSha256": "97d382be79e6ac18c24e94fd8f940740830835eef19b8c12ac4a46911362f54a",
+        "charCount": 4420,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:26:07.546Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "debt-service-coverage-ratio-real-estate",
+    "name": "Real Estate Debt Service Coverage Ratio (DSCR) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_debt-service-coverage-ratio-real-estate",
+    "recordKey": "content/tools/calculator/debt-service-coverage-ratio-real-estate.json",
+    "category": "business-finance",
+    "subcategory": "business-finance:commercial-real-estate",
+    "pillar": "finance",
+    "primaryTopic": "Commercial Real Estate DSCR, Net Operating Income & Debt Underwriting Limits",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Debt Service Coverage Ratio",
+      "DSCR",
+      "Net Operating Income (NOI)",
+      "Annual Debt Service (ADS)",
+      "Commercial Underwriting",
+      "Lender Minimum Covenant",
+      "Cash Flow After Debt",
+      "Max Allowable Debt Service"
+    ],
+    "summaryDirectAnswer": "The Real Estate DSCR Calculator computes commercial loan coverage: DSCR = Net Operating Income (NOI) / Annual Debt Service (ADS); Max Allowable Debt Service = NOI / Lender Minimum DSCR; Annual Cash Flow After Debt = NOI - ADS. A ratio >= 1.25x represents standard commercial bank underwriting threshold.",
+    "seo": {
+      "title": "Real Estate DSCR Calculator | Debt Service Coverage Underwriting",
+      "description": "Calculate commercial real estate Debt Service Coverage Ratio (DSCR), maximum supportable debt service, loan underwriting status, and net cash flow.",
+      "keywords": [
+        "DSCR calculator real estate",
+        "debt service coverage ratio calculator",
+        "commercial loan underwriting DSCR",
+        "NOI debt service ratio",
+        "minimum DSCR benchmark",
+        "commercial mortgage coverage",
+        "cash flow after debt service"
+      ],
+      "targetQueries": [
+        "commercial real estate dscr calculator formula",
+        "how to calculate debt service coverage ratio real estate",
+        "noi to annual debt service underwriting calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Commercial Real Estate & Debt Underwriting",
+      "bestFor": "Commercial real estate investors, mortgage brokers, loan underwriters, and asset managers",
+      "privacy": "100% Client-Side RAM (Zero property financials or loan details transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Underwriting Benchmark",
+          "value": "Interactive lender covenant thresholds (1.0x to 3.0x)"
+        },
+        {
+          "label": "Sizing Solver",
+          "value": "Calculates maximum allowable annual debt service"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Evaluates commercial real estate loan qualification by dividing annual Net Operating Income (NOI) by total annual mortgage debt service, determining lender covenant compliance and residual pre-tax cash flow.",
+      "whoShouldUseIt": "Multifamily syndicators, retail and industrial property investors, commercial mortgage brokers, and bank credit officers assessing debt sizing.",
+      "whenToUseIt": "When screening acquisition opportunities, structuring commercial refinance applications, or performing annual property debt covenant audits.",
+      "whyItIsUseful": "Commercial banks do not underwrite loans based on borrower personal income alone; they require property cash flows to independently cover debt payments with a safety margin (typically 1.20x to 1.35x)."
+    },
+    "keyFeatures": [
+      {
+        "title": "Commercial Underwriting Ratio Engine",
+        "description": "Instantaneously computes DSCR to confirm loan approval viability.",
+        "iconName": "CheckCircle"
+      },
+      {
+        "title": "Maximum Debt Service Solver",
+        "description": "Calculates the exact maximum annual debt service allowed by lender covenants.",
+        "iconName": "Maximize2"
+      },
+      {
+        "title": "Residual Cash Flow Projection",
+        "description": "Computes net distributable pre-tax cash flow remaining after servicing debt.",
+        "iconName": "DollarSign"
+      },
+      {
+        "title": "Covenant Sensitivity Benchmark",
+        "description": "Adjusts lender minimum thresholds from 1.15x (agency) to 1.35x (conservative bank).",
+        "iconName": "Sliders"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Annual Net Operating Income",
+          "instruction": "Enter stabilized property NOI (gross effective revenues minus operating expenses).",
+          "tip": "Do not deduct mortgage payments, income taxes, or non-cash depreciation when determining NOI."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Annual Debt Service",
+          "instruction": "Input the combined annual principal and interest payment obligation.",
+          "tip": "Multiply monthly principal and interest payments by 12; include mandatory escrow fees if applicable."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Lender Minimum DSCR",
+          "instruction": "Select the required lender covenant ratio (typically 1.20x to 1.30x for commercial banks).",
+          "tip": "Multifamily agency loans (Fannie/Freddie) often accept 1.20x–1.25x, whereas hospitality may require 1.35x+."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Approval Status & Cash Flow",
+          "instruction": "Review the calculated DSCR, compliance status, and net post-debt annual cash flow cushion.",
+          "tip": "If DSCR is below 1.25x, negotiate longer amortization periods or increase down payment equity."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The Real Estate DSCR Calculator is a cornerstone commercial mortgage underwriting tool used to measure a property cash flow cushion against mortgage debt obligations. It assists investors and lenders in sizing debt to prevent financial distress during vacancy spikes or expense surges.",
+    "calculationMethodology": "The tool computes Debt Service Coverage Ratio as DSCR = Net Operating Income (NOI) / Annual Debt Service (ADS). It evaluates whether DSCR >= Lender Minimum DSCR, calculates the Maximum Allowable Debt Service as NOI / Minimum DSCR, and calculates residual owner cash flow as NOI - ADS.",
+    "formula": {
+      "equationText": "DSCR = Net Operating Income (NOI) / Annual Debt Service (ADS)",
+      "latexExpression": "\\text{DSCR} = \\frac{\\text{NOI}}{\\text{ADS}}, \\quad \\text{Max ADS} = \\frac{\\text{NOI}}{\\text{DSCR}_{\\min}}",
+      "variables": [
+        {
+          "symbol": "NOI",
+          "name": "Net Operating Income",
+          "description": "Gross revenue minus all operating expenses before depreciation and financing costs",
+          "unit": "USD"
+        },
+        {
+          "symbol": "ADS",
+          "name": "Annual Debt Service",
+          "description": "12 months of mortgage principal and interest payments",
+          "unit": "USD"
+        },
+        {
+          "symbol": "DSCR_min",
+          "name": "Lender Minimum Covenant",
+          "description": "Mandatory coverage buffer required by mortgage agreement",
+          "unit": "ratio"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Commercial Office Building Acquisition Underwriting",
+      "scenarioDescription": "An investor analyzes a commercial property generating $95,000 in NOI. The proposed mortgage requires $72,000 annual debt service, and the lender mandates a 1.25x DSCR minimum.",
+      "inputs": [
+        {
+          "name": "netOperatingIncome",
+          "label": "Net Operating Income (NOI)",
+          "sampleValue": "$95,000",
+          "unit": "USD"
+        },
+        {
+          "name": "annualDebtService",
+          "label": "Annual Debt Service",
+          "sampleValue": "$72,000",
+          "unit": "USD"
+        },
+        {
+          "name": "lenderMinimumDscr",
+          "label": "Lender Minimum DSCR",
+          "sampleValue": "1.25x",
+          "unit": "x"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Actual Property DSCR",
+          "calculation": "$95,000 NOI / $72,000 Annual Debt Service",
+          "result": "1.319x Actual DSCR"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Evaluate Lender Underwriting Covenant",
+          "calculation": "1.319x >= 1.25x minimum benchmark",
+          "result": "Approved (Compliant with 0.069x buffer)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Determine Maximum Permissible Annual Debt Service",
+          "calculation": "$95,000 NOI / 1.25 minimum DSCR",
+          "result": "$76,000 Max Allowable Debt Service"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Residual Cash Flow After Debt Service",
+          "calculation": "$95,000 NOI - $72,000 Debt Service",
+          "result": "$23,000 Annual Pre-Tax Cash Flow"
+        }
+      ],
+      "finalResult": {
+        "label": "DSCR Underwriting Outcome",
+        "value": "1.32x DSCR (Approved, $23,000 residual annual cash flow)"
+      },
+      "interpretation": "The property satisfies commercial underwriting guidelines with a 1.32x coverage ratio, exceeding the 1.25x minimum by $4,000 in annual borrowing capacity. It produces $23,000 in annual net cash flow after debt service."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Commercial multifamily typically requires a DSCR between 1.20x and 1.25x. Industrial and retail properties target 1.25x to 1.35x, while riskier assets like hospitality or restaurants often mandate 1.40x to 1.60x.",
+      "goodVsBadBenchmarks": "A DSCR above 1.35x is considered strong, providing ample cushion against economic downturns and tenant vacancies. A DSCR between 1.00x and 1.15x is marginal and vulnerable to default. A DSCR below 1.00x indicates negative cash flow where property revenue cannot cover debt service.",
+      "actionableGuidance": "If the calculated DSCR falls below lender thresholds, explore three remedies: 1) increase the equity injection to reduce required loan principal; 2) negotiate a 30-year versus 25-year amortization schedule; or 3) optimize property operations to increase gross rents or cut operating expenses."
+    },
+    "assumptionsAndLimitations": [
+      "Net Operating Income excludes capital expenditures reserves unless explicitly mandated by lender covenant.",
+      "Debt service includes interest and principal amortization; interest-only loans reflect interest-only payments.",
+      "Calculations reflect property-level cash flows independent of investor income taxes or depreciation deductions."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good Debt Service Coverage Ratio (DSCR) for commercial real estate?",
+        "directAnswer": "Most commercial lenders consider a DSCR of 1.25x as the standard baseline benchmark. This indicates that property net operating income exceeds annual debt service by 25%, providing a cushion against tenant vacancies."
+      },
+      {
+        "question": "What happens if a property DSCR drops below 1.0x?",
+        "directAnswer": "A DSCR below 1.0x indicates negative cash flow, meaning the property generates insufficient operating income to cover mortgage payments. The owner must inject outside capital to prevent loan default."
+      },
+      {
+        "question": "Does DSCR consider operating expenses like property taxes and insurance?",
+        "directAnswer": "Yes, operating expenses like taxes, insurance, utilities, and repairs are deducted from gross revenues to calculate Net Operating Income (NOI). Financing costs and income taxes remain below the NOI line."
+      },
+      {
+        "question": "How do interest-only loan periods affect DSCR?",
+        "directAnswer": "An interest-only period lowers annual debt service by eliminating principal repayment, temporarily elevating DSCR. Conservative underwriters evaluate coverage based on the fully amortizing payment."
+      },
+      {
+        "question": "What is the difference between DSCR and Debt Yield?",
+        "directAnswer": "DSCR measures cash flow coverage against debt service (which depends on interest rates and terms). Debt Yield measures NOI divided by total loan amount, providing a rate-independent metric of lender risk."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculator models property-level debt coverage and does not account for secondary subordinate debt or mezzanine financing covenants.",
+      "Lenders may calculate NOI differently, such as requiring mandatory capital replacement reserves (e.g., $250–$350 per unit/year) deducted prior to debt service.",
+      "Results are for financial modeling purposes and do not represent a commercial loan approval guarantee."
+    ],
+    "relatedEntityIds": [
+      "real-estate-debt-yield-calculator",
+      "sba-7a-loan-calculator",
+      "mortgage-refinance-break-even-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

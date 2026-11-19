@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "debit-note-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_debit-note-generator",
+    "recordKey": "content/tools/generator/debit-note-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.652Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DebitNoteGenerator.tsx",
+        "fingerprintSha256": "84d02387dfd8b86bd9e4b113f93ec62d5a284dac918347aa160034c85a0a0dbe",
+        "charCount": 4359,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.649Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "debit-note-generator",
+    "name": "Vendor Debit Note Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_debit-note-generator",
+    "recordKey": "content/tools/generator/debit-note-generator.json",
+    "category": "documents",
+    "subcategory": "documents:invoices-billing",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Buyer Debit Notes & Supplier Reimbursement Claims",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "debit note",
+      "debit memo",
+      "vendor credit request",
+      "accounts payable adjustment",
+      "supplier return claim",
+      "invoice dispute"
+    ],
+    "summaryDirectAnswer": "The Vendor Debit Note Generator creates formal commercial accounting documents issued by a buyer to a supplier, formally demanding credit adjustments or deductions against accounts payable for defective merchandise or billing errors.",
+    "seo": {
+      "title": "Free Debit Note Generator - Create Vendor Debit Memos Online",
+      "description": "Generate commercial debit notes to request supplier credits for damaged goods, inventory returns, or invoice overbilling. Free and printable.",
+      "keywords": [
+        "debit note generator",
+        "free debit memo maker",
+        "vendor debit note template",
+        "accounts payable debit note",
+        "supplier credit request pdf"
+      ],
+      "targetQueries": [
+        "create debit note online free",
+        "printable vendor debit memo template",
+        "commercial debit note for returned inventory"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting & Procurement Documents",
+      "bestFor": "Procurement managers, accounts payable teams, and wholesale buyers managing vendor disputes",
+      "privacy": "100% Client-Side RAM (Zero corporate procurement or vendor data uploaded)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Formal Vendor Debit Note"
+        },
+        {
+          "label": "Direction",
+          "value": "Buyer-to-Seller Claim"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Vendor Debit Note Generator produces formal commercial procurement documentation sent from a purchasing company to a supplier, recording unilateral deductions from accounts payable or formally requesting a matching credit note for returned inventory.",
+      "whoShouldUseIt": "Accounts payable specialists, retail purchasing agents, manufacturing supply-chain coordinators, and commercial buyers.",
+      "whenToUseIt": "Issue a debit note immediately when warehouse receiving detects damaged freight, when a vendor bills above contract pricing, or upon returning unsold consignment goods.",
+      "whyItIsUseful": "Issuing a structured debit note establishes an auditable commercial paper trail, preventing double-payment disputes and giving procurement leverage during monthly vendor statement reconciliations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Original Vendor Invoice Linkage",
+        "description": "Directly references original purchase orders and supplier invoice numbers for transparent cross-ledger reconciliation."
+      },
+      {
+        "title": "Categorized Defect Reason Codes",
+        "description": "Records specific commercial claim justifications including Short Shipment, Damaged Freight, Price Variance, or Return to Vendor (RTV)."
+      },
+      {
+        "title": "Automated Offset Calculations",
+        "description": "Computes itemized debit subtotals, tax adjustments, and net balance deductions automatically."
+      },
+      {
+        "title": "Audit-Ready Executive Formatting",
+        "description": "Prints a clean corporate document with dual party addresses, line-item itemization, and authorized procurement signatures."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Debit Note & Vendor Reference Data",
+          "instruction": "Specify the unique debit note serial number (e.g., DN-501), issue date, and the supplier invoice number being adjusted."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Company & Supplier Details",
+          "instruction": "Provide the purchasing company name, supplier business details, and vendor account ID."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Itemize Disputed Items & Quantities",
+          "instruction": "Enter descriptions, rejected quantities, contract unit rates, and the commercial rationale for each debit item."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export & Transmit to Vendor",
+          "instruction": "Print or export the debit note as a PDF, transmitting it to the supplier accounts receivable department for immediate credit confirmation."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a formal commercial debit note issued by a purchaser to document financial deductions or claim credits against supplier invoices.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "debitNoteNumber",
+        "label": "Debit Note Number",
+        "description": "Unique internal accounting serial number tracking the payable deduction.",
+        "required": true,
+        "formatOrValidationHint": "e.g. DN-501"
+      },
+      {
+        "fieldName": "supplierInvoiceNumber",
+        "label": "Supplier Invoice Reference",
+        "description": "Original vendor invoice number containing the disputed charge or returned line item.",
+        "required": true,
+        "formatOrValidationHint": "e.g. VINV-8492"
+      },
+      {
+        "fieldName": "vendorName",
+        "label": "Vendor / Supplier Name",
+        "description": "Legal registered business name of the supplying vendor.",
+        "required": true
+      },
+      {
+        "fieldName": "claimItems",
+        "label": "Disputed Line Items",
+        "description": "Itemized list detailing item code, description, quantity rejected, and unit debit value.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Procurement Audit Copy"
+    ],
+    "sampleDocument": {
+      "title": "Commercial Debit Note #DN-501",
+      "scenarioDescription": "Claiming credit against an electronics supplier for 15 defective display controllers received at warehouse receiving.",
+      "sampleInputFields": [
+        {
+          "label": "Debit Note Number",
+          "value": "DN-501"
+        },
+        {
+          "label": "Supplier Invoice",
+          "value": "VINV-8492"
+        },
+        {
+          "label": "Vendor",
+          "value": "Nexus Component Technologies Ltd"
+        },
+        {
+          "label": "Debit Reason",
+          "value": "15 units failed initial QA inspection (cracked OLED panels)"
+        }
+      ],
+      "outputSummary": "Formal debit note deducting $1,875.00 from outstanding accounts payable on Invoice #VINV-8492 with complete RMA cross-reference.",
+      "keyIncludedSections": [
+        "Debit Note Header",
+        "Vendor & Purchaser Details",
+        "Original Invoice Cross-Reference",
+        "Itemized Defect Schedule",
+        "Authorized Procurement Signature"
+      ]
+    },
+    "practicalTips": [
+      "Always obtain an authorized Return Merchandise Authorization (RMA) number from the vendor and record it on the debit note.",
+      "Notify the vendor accounts receivable team immediately upon issuing a debit note so they do not flag your account as delinquent.",
+      "Retain carrier freight return tracking numbers alongside the debit note to prove physical shipment of returned inventory."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This debit note generator produces commercial procurement claim documentation. In business accounting, a debit note represents a buyer claim; formal balance reduction in your official general ledger typically requires a matching credit note issued by the supplier or mutual written agreement.",
+      "jurisdictionGuidance": "Complies with standard commercial procurement UCC Article 2 standards and international trade billing practices.",
+      "limitations": [
+        "Does not constitute a unilateral court judgment for debt recovery",
+        "Requires vendor reconciliation or matching credit note for formal tax relief"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is the fundamental difference between a debit note and a credit note?",
+        "directAnswer": "A debit note is created by the buyer to request a reduction in payment owed, whereas a credit note is created by the seller to formally grant that reduction.",
+        "expandedAnswer": "Buyers issue debit notes to signal deductions; sellers respond by issuing formal credit notes."
+      },
+      {
+        "question": "Can a buyer withhold invoice payments based solely on an issued debit note?",
+        "directAnswer": "Yes, if the commercial purchase agreement permits deductions for defective goods or if mutual trade terms allow short-payments against verified debit notes.",
+        "expandedAnswer": "Review your vendor master purchase agreement to confirm deduction withholding covenants."
+      },
+      {
+        "question": "Does a debit note adjust sales tax liabilities directly?",
+        "directAnswer": "In most tax jurisdictions, the buyer cannot adjust their input tax deduction until the seller issues an official credit note reflecting the tax adjustment.",
+        "expandedAnswer": "This rule prevents tax deduction discrepancies between trading partners during government tax audits."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Vendor Agreement Terms: Unilateral short-payment of vendor invoices without prior agreement may violate commercial supply contracts.",
+      "Tax Authority Requirements: Formal input tax recovery adjustments require seller credit note documentation in VAT/GST jurisdictions."
+    ],
+    "relatedEntityIds": [
+      "credit-note-generator",
+      "purchase-order-generator",
+      "invoice-generator",
+      "packing-slip-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

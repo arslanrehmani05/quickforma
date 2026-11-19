@@ -1,0 +1,204 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "barcode-generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_barcode-generator",
+    "recordKey": "content/tools/developer_utility/barcode-generator.json",
+    "generatedAt": "2026-11-18T06:27:26.155Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BarcodeGenerator.tsx",
+        "fingerprintSha256": "0b2e2ea702800fd33ce8f1a1311267ebad8601e2174948d2a42e8d4d5092fb23",
+        "charCount": 3361,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "barcode-generator",
+    "name": "Barcode Generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_barcode-generator",
+    "recordKey": "content/tools/developer_utility/barcode-generator.json",
+    "category": "developer",
+    "subcategory": "developer:data-encoding",
+    "pillar": "developer",
+    "primaryTopic": "Barcode Generation, Visual Symbology Mockups & 1D Barcode Basics",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "1D Linear Barcode",
+      "Code 128 (ISO/IEC 15417)",
+      "UPC-A & EAN-13",
+      "GS1 Standard",
+      "Quiet Zone",
+      "Barcode Check Digit (Modulo 10 / Modulo 103)",
+      "Optical Laser Scanner",
+      "Canvas 2D Rendering"
+    ],
+    "summaryDirectAnswer": "The Barcode Generator provides a client-side visual barcode generator on HTML5 Canvas. It renders decorative 1D vertical bar patterns based on input character ASCII codes with human-readable text captions, and allows instant PNG image download for UI mockups and design prototyping.",
+    "seo": {
+      "title": "Barcode Generator - Create Visual Barcode Mockups Online",
+      "description": "Free client-side barcode generator. Create visual 1D barcode mockups on HTML5 Canvas for UI design, packaging mockups, and prototypes with instant PNG download.",
+      "keywords": [
+        "barcode generator",
+        "free barcode generator online",
+        "create barcode image png",
+        "1d barcode mockup tool",
+        "canvas barcode generator",
+        "download barcode image"
+      ],
+      "targetQueries": [
+        "how to generate a barcode image online",
+        "free barcode generator client side canvas",
+        "create barcode png for packaging mockup"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Tools, Graphic Prototyping & Packaging Mockups",
+      "bestFor": "UI/UX designers, packaging mock up artists, frontend developers, and logistics students",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (< 10 ms)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Rendering Engine",
+          "value": "HTML5 Canvas 2D Context"
+        },
+        {
+          "label": "Export Format",
+          "value": "Lossless PNG Image Download"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Renders visual vertical bar representations from text input onto an HTML5 Canvas, displaying human-readable text below the bars and providing a one-click PNG file download.",
+      "whoShouldUseIt": "Designers creating packaging mockups for product boxes, frontend developers building inventory dashboard wireframes, and creators needing visual barcode graphics.",
+      "whenToUseIt": "Use when designing e-commerce invoice mockups, prototyping retail product labels, or styling inventory management user interfaces.",
+      "whyItIsUseful": "Visual mockups often require realistic barcode graphics to validate label sizing and print layout before formal GS1 UPC registration is complete."
+    },
+    "keyFeatures": [
+      {
+        "title": "Real-Time HTML5 Canvas Generation",
+        "description": "Draws bar patterns dynamically to an in-memory Canvas element whenever the input text string changes."
+      },
+      {
+        "title": "Instant Lossless PNG Export",
+        "description": "Exports the rendered Canvas directly to a high-contrast PNG image file via `canvas.toDataURL()` with automatic download trigger."
+      },
+      {
+        "title": "Human-Readable Text Label",
+        "description": "Centers the alphanumeric text code directly below the vertical bars in a clean monospace font for easy visual reference."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "SKU numbers, proprietary serial strings, and product codes remain strictly in local browser memory without cloud logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Barcode Text String",
+          "instruction": "Type or paste your desired alphanumeric code (e.g., QUICKFORMA-9921) into the text input."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inspect Visual Bar Pattern",
+          "instruction": "Review the rendered black vertical bars and human-readable caption on the Canvas preview."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Download PNG Image",
+          "instruction": "Click the \"Download PNG\" button to save the barcode image directly to your local files."
+        }
+      ]
+    },
+    "technicalPurpose": "Provides client-side HTML5 Canvas rendering of visual 1D barcode graphics for UI prototyping, packaging design, and visual asset generation.",
+    "inputSpecification": {
+      "format": "Alphanumeric text string",
+      "characterEncoding": "ASCII string",
+      "maxPayloadSize": "Up to 50 characters recommended for canvas width bounds",
+      "acceptedFormats": [
+        "Alphanumeric SKU strings",
+        "Serial numbers",
+        "Product codes"
+      ],
+      "sampleValidInput": "QUICKFORMA-9921"
+    },
+    "outputSpecification": {
+      "format": "HTML5 Canvas 2D image and downloadable PNG data URL",
+      "structureDescription": "Alternating vertical black bars with variable widths and white gaps, accompanied by centered monospace caption text.",
+      "sampleOutput": "Lossless PNG image (barcode-QUICKFORMA-9921.png)",
+      "formattingNotes": "High-contrast black (#0f172a) on pure white (#ffffff) background."
+    },
+    "technicalStandard": "HTML5 Canvas 2D Context API & W3C Data URL Specification",
+    "codeExample": {
+      "language": "javascript",
+      "title": "Canvas 2D Barcode Rendering & PNG Download",
+      "code": "// Export canvas to downloadable PNG image\nfunction downloadBarcode(canvas, filename) {\n  const link = document.createElement('a');\n  link.download = filename;\n  link.href = canvas.toDataURL('image/png');\n  link.click();\n}",
+      "inputSnippet": "downloadBarcode(canvas, 'barcode-QUICKFORMA-9921.png')",
+      "outputSnippet": "Triggers local browser file download of PNG image",
+      "explanation": "HTML5 Canvas elements can be serialized into base64 PNG data URLs client-side without sending data to a server."
+    },
+    "commonDiagnostics": [
+      {
+        "issue": "Barcode does not scan with laser scanner",
+        "cause": "IMPLEMENTATION REALITY: The current component generates a decorative visual simulation based on character ASCII codes. It does NOT implement formal GS1 Code 128 or EAN-13 mathematical symbology with start/stop characters and modulo check digits.",
+        "solution": "For commercial retail POS laser scanning, generate barcodes using certified GS1-compliant libraries (such as JsBarcode configured for CODE128 or EAN13)."
+      },
+      {
+        "issue": "Bars cut off on the right",
+        "cause": "Input text string exceeds the fixed width of the HTML5 canvas element.",
+        "solution": "Shorten the input string to 20 characters or fewer for optimal canvas fitting."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "Client-side V8 / Canvas 2D engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network requests or image uploads",
+      "zeroDataPersistence": true,
+      "browserSandboxLevel": "Standard HTML5 Canvas sandbox"
+    },
+    "technicalLimitations": [
+      "CRITICAL TECHNICAL LIMITATION: Generates visual mockups on Canvas for design and prototyping. It does NOT compute official GS1/EAN/UPC check digits (Modulo 10) or Code 128 start/stop/checksum characters (Modulo 103).",
+      "Not intended for commercial retail checkout point-of-sale laser scanners.",
+      "Fixed canvas dimensions of 400 × 160 pixels."
+    ],
+    "faqs": [
+      {
+        "question": "Can this barcode be scanned by a retail store scanner?",
+        "directAnswer": "No. This tool generates visual barcode mockups designed for packaging mockups, wireframing, and UI prototypes. Commercial retail scanners require strict ISO/IEC standard symbologies (such as UPC-A, EAN-13, or GS1-128) with exact millimeter bar widths, quiet zones, and mathematical checksum digits.",
+        "contextOrTip": "For retail products sold in stores, you must purchase official registered barcodes from GS1 (gs1.org)."
+      },
+      {
+        "question": "What is the \"Quiet Zone\" on a barcode?",
+        "directAnswer": "The Quiet Zone is the mandatory blank white margin on the left and right sides of a barcode. Optical scanners require this clear space to calibrate their laser sensors before reading the alternating black bars.",
+        "contextOrTip": "A quiet zone must be at least 10 times the width of the narrowest bar (or 0.25 inches)."
+      },
+      {
+        "question": "What is the difference between 1D barcodes and 2D QR codes?",
+        "directAnswer": "1D linear barcodes encode data in one horizontal direction using alternating vertical lines, typically holding 10 to 30 alphanumeric characters. 2D QR codes encode data both horizontally and vertically in a matrix grid, allowing them to store up to 7,089 numeric characters or 4,296 alphanumeric characters including URLs.",
+        "contextOrTip": "Use 1D barcodes for inventory part numbers and retail SKUs; use 2D QR codes for website URLs and mobile scanning."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Visual Mockup Disclaimer: This tool generates decorative 1D barcode graphics for graphic design, packaging mockups, and UI wireframing. It is NOT compliant with GS1, ISO/IEC 15417, or UCC specifications and must not be used for retail checkout transactions or regulated pharmaceutical labeling."
+    ],
+    "relatedEntityIds": [
+      "qr-code-generator",
+      "bill-of-lading-generator",
+      "aspect-ratio-calculator",
+      "hash-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

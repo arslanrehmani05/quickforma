@@ -1,0 +1,256 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "operating-cash-flow-to-sales-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_operating-cash-flow-to-sales-calculator",
+    "recordKey": "content/tools/calculator/operating-cash-flow-to-sales-calculator.json",
+    "generatedAt": "2026-11-18T17:10:40.382Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OperatingCashFlowToSalesCalculator.tsx",
+        "fingerprintSha256": "defe3f6147021918b0dad513c8aaff8ab7e433b23ed1ade8ec98623bb6b36073",
+        "charCount": 4642,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.429Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "operating-cash-flow-to-sales-calculator",
+    "name": "OCF Margin & Operating Cash Flow Ratio",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_operating-cash-flow-to-sales-calculator",
+    "recordKey": "content/tools/calculator/operating-cash-flow-to-sales-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Operating Cash Flow Margin, OCF-to-Sales Ratio & Earnings Quality Analysis",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Operating Cash Flow Margin (OCF Margin)",
+      "Cash Flow-to-Sales Ratio",
+      "Quality of Earnings",
+      "Cash from Operating Activities",
+      "Revenue Cash Conversion",
+      "Working Capital Efficiency",
+      "Cash Flow Quality Ratio",
+      "Financial Solvency Ratio"
+    ],
+    "summaryDirectAnswer": "The OCF Margin & Operating Cash Flow Ratio Calculator measures the percentage of every sales dollar converted into real operating cash flow. For example, generating $420,000 in operating cash flow from $2,500,000 in net sales yields an OCF margin of 16.80%. Comparing this against $280,000 in net income yields a 1.50x cash-to-net-income quality ratio, confirming strong cash-generative earnings.",
+    "seo": {
+      "title": "Operating Cash Flow Margin Calculator - OCF to Sales Ratio",
+      "description": "Calculate operating cash flow margin and cash-to-sales ratios online. Assess quality of earnings and revenue cash conversion with 100% client-side privacy.",
+      "keywords": [
+        "operating cash flow margin calculator",
+        "ocf to sales ratio",
+        "cash flow margin calculator",
+        "quality of earnings tool",
+        "cash from operations to revenue",
+        "free financial ratio calculator"
+      ],
+      "targetQueries": [
+        "how to calculate operating cash flow margin online free",
+        "operating cash flow to sales ratio formula and benchmarks",
+        "evaluate quality of earnings using ocf ratio client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Finance & Solvency Ratios",
+      "bestFor": "Credit analysts, commercial lenders, CFOs, and equity research analysts",
+      "privacy": "100% Client-Side RAM (Zero corporate financial data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Primary Ratio Metric",
+          "value": "OCF Margin % = (Operating Cash Flow / Net Sales) * 100"
+        },
+        {
+          "label": "Quality of Earnings Multiplier",
+          "value": "Cash-to-Net-Income Ratio = OCF / Net Income"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The OCF Margin & Operating Cash Flow Ratio Calculator determines how effectively a company turns top-line sales revenue into real operating cash in the bank. It computes the Operating Cash Flow Margin percentage and the Cash-to-Net-Income quality ratio to detect aggressive accounting practices or inventory bloat.",
+      "whoShouldUseIt": "Bank loan officers evaluating credit risk, corporate financial controllers optimizing accounts receivable collections, and institutional investors auditing financial reporting integrity.",
+      "whenToUseIt": "Use this calculator during quarterly earnings reviews, credit assessment for commercial loan facilities, corporate solvency stress tests, or supplier credit health audits.",
+      "whyItIsUseful": "A business can report growing accounting revenue while simultaneously running out of cash if customers delay invoice payments or inventory sits unsold in warehouses. Tracking the OCF-to-sales margin ensures that revenue growth translates into liquid bank deposits."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant OCF-to-Sales Conversion",
+        "description": "Computes the exact percentage of sales revenue converted into liquid operating cash flow.",
+        "benefit": "Evaluate corporate cash generation efficiency independent of capital investment cycles."
+      },
+      {
+        "title": "Quality of Earnings Multiplier",
+        "description": "Calculates the ratio of operating cash flow to accounting net income (OCF / Net Income).",
+        "benefit": "Detect uncollected receivables or aggressive revenue recognition before accounting restatements occur."
+      },
+      {
+        "title": "Credit Solvency Benchmark Analysis",
+        "description": "Compares calculated cash margins against industry solvency standards.",
+        "benefit": "Enables commercial lenders to assess loan debt repayment capacity accurately."
+      },
+      {
+        "title": "Complete Financial Secrecy",
+        "description": "All calculations execute exclusively within local browser memory with zero network telemetry.",
+        "benefit": "Safely audit confidential corporate financial statements without risking data compromise."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Net Sales Revenue",
+          "instruction": "Type your total net commercial sales revenue from the top line of the income statement.",
+          "tip": "Use net revenue after deducting customer sales returns and allowances."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Operating Cash Flow (OCF)",
+          "instruction": "Enter Cash Flow from Operating Activities from the corporate cash flow statement.",
+          "tip": "This reflects cash generated by operations after working capital changes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Reported Net Income",
+          "instruction": "Input bottom-line accounting net profit for the same period.",
+          "tip": "Used to compute the Cash-to-Net-Income earnings quality ratio."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Ratios & Quality",
+          "instruction": "Review the Operating Cash Flow Margin % and Quality of Earnings cards.",
+          "tip": "An OCF margin above 15% paired with a quality ratio above 1.0x indicates outstanding financial strength."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates the Operating Cash Flow Margin and Cash-to-Net-Income quality ratio to measure how effectively a business converts sales revenue into liquid operating cash.",
+    "calculationMethodology": "OCF margin percentage equals operating cash flow divided by net sales revenue multiplied by 100. Quality of earnings equals operating cash flow divided by net income.",
+    "formula": {
+      "equationText": "OCF Margin % = (Operating Cash Flow / Net Sales Revenue) * 100; Quality of Earnings = Operating Cash Flow / Net Income",
+      "latexExpression": "\\text{OCF Margin} = \\frac{\\text{OCF}}{\\text{Revenue}} \\times 100, \\quad Q_{\\text{earnings}} = \\frac{\\text{OCF}}{\\text{Net Income}}",
+      "variables": [
+        {
+          "symbol": "OCF",
+          "name": "Operating Cash Flow",
+          "description": "Cash generated from operating activities",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "Revenue",
+          "name": "Net Sales Revenue",
+          "description": "Total net commercial sales revenue",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "Net Income",
+          "name": "Net Income",
+          "description": "Reported GAAP net bottom-line profit",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Industrial Manufacturing OCF Analysis Example",
+      "scenarioDescription": "A mid-sized manufacturing corporation reports $2,500,000 in annual net sales, generates $420,000 in Operating Cash Flow, and reports $280,000 in accounting Net Income.",
+      "inputs": [
+        {
+          "name": "netSalesRevenue",
+          "label": "Net Sales Revenue",
+          "sampleValue": 2500000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "operatingCashFlow",
+          "label": "Cash Flow from Operations (OCF)",
+          "sampleValue": 420000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "netIncome",
+          "label": "Reported Net Income",
+          "sampleValue": 280000,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Operating Cash Flow Margin %",
+          "calculation": "($420,000 / $2,500,000) * 100",
+          "result": "16.80% OCF Margin"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quality of Earnings Multiplier",
+          "calculation": "$420,000 / $280,000",
+          "result": "1.50x Cash-to-Net-Income"
+        }
+      ],
+      "finalResult": {
+        "label": "Operating Cash Flow Margin & Earnings Quality",
+        "value": "16.80% OCF Margin | 1.50x Quality Ratio ($420,000 OCF)"
+      },
+      "interpretation": "The corporation converts 16.80% of every sales dollar into liquid operating cash flow. The 1.50x quality ratio demonstrates that operating cash flow exceeds reported accounting net income by 50%, confirming robust working capital collection and high-integrity earnings."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Technology & software: 20%–35%; Consumer staples & retail: 8%–15%; Heavy industrials: 10%–18%; Construction & contracting: 4%–8%.",
+      "goodVsBadBenchmarks": "A quality ratio below 0.8x over multiple consecutive years suggests that reported profits are tied up in uncollected accounts receivable or unsold inventory.",
+      "actionableGuidance": "If OCF margin is falling while revenue is growing, audit customer payment terms and enforce stricter credit limits to accelerate invoice cash collections."
+    },
+    "assumptionsAndLimitations": [
+      "Operating Cash Flow reflects the specific evaluated accounting period and may be distorted by single-quarter working capital adjustments.",
+      "Does not deduct capital expenditures (use Free Cash Flow to evaluate discretionary cash after reinvestment).",
+      "Assumes sales revenue and OCF are denominated in matching currency units."
+    ],
+    "faqs": [
+      {
+        "question": "Why is the OCF-to-Sales margin superior to Net Profit margin?",
+        "directAnswer": "Operating cash flow cannot be manipulated by accounting accrual estimates, depreciation conventions, or aggressive revenue booking policies. Cash in the bank is definitive."
+      },
+      {
+        "question": "What does a Quality of Earnings ratio of 1.5x indicate?",
+        "directAnswer": "It indicates that the business generated $1.50 in real operating cash flow for every $1.00 of reported net accounting profit, representing high-quality earnings."
+      },
+      {
+        "question": "Can a company have a positive net income but negative operating cash flow?",
+        "directAnswer": "Yes. If a company sells $1M of goods on credit but collects zero cash while paying suppliers in cash, net income is positive while operating cash flow is deeply negative."
+      },
+      {
+        "question": "Does this calculator transmit corporate financial ratios to any server?",
+        "directAnswer": "No. All calculations run strictly in client-side browser RAM with zero external server transmission."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool computes financial performance ratios and does not evaluate corporate credit default risk independently.",
+      "Always examine multi-year trend lines rather than single isolated quarters when evaluating cash flow margins."
+    ],
+    "relatedEntityIds": [
+      "free-cash-flow-calculator",
+      "ebitda-calculator",
+      "cash-flow-runway-calculator",
+      "contribution-margin-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

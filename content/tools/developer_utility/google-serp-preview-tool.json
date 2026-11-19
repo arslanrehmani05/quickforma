@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "google-serp-preview-tool",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_google-serp-preview-tool",
+    "recordKey": "content/tools/developer_utility/google-serp-preview-tool.json",
+    "generatedAt": "2026-11-18T16:28:01.687Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GoogleSerpPreviewTool.tsx",
+        "fingerprintSha256": "ecf8514076aba034ccc8ed49cfaec7c87d945538602c4033080079c4442849d7",
+        "charCount": 5129,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.687Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "google-serp-preview-tool",
+    "name": "Google Desktop & Mobile SERP Snippet Preview",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_google-serp-preview-tool",
+    "recordKey": "content/tools/developer_utility/google-serp-preview-tool.json",
+    "category": "writing",
+    "subcategory": "writing:content-optimization",
+    "pillar": "writing",
+    "primaryTopic": "Google SERP Preview, SEO Title Tags, Meta Descriptions & Search Snippet CTR",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Google SERP Snippet",
+      "SEO Title Tag",
+      "Meta Description",
+      "Pixel Width Cutoff",
+      "Desktop vs Mobile SERP",
+      "Click-Through Rate (CTR)",
+      "Search Engine Results Page",
+      "Breadcrumb URL Path"
+    ],
+    "summaryDirectAnswer": "The Google SERP Preview Tool simulates real-time search engine result cards for both desktop and mobile viewports. It calculates exact character lengths against Google’s cutoff boundaries—recommending 50–60 characters for SEO title tags and 120–160 characters for meta descriptions—enabling SEO specialists and publishers to optimize CTR and eliminate truncated ellipsis (...).",
+    "seo": {
+      "title": "Google SERP Preview Tool - Search Result Snippet Simulator",
+      "description": "Preview how your webpage title and meta description will appear in Google search results. Live desktop and mobile SERP preview with character counter.",
+      "keywords": [
+        "serp preview tool",
+        "google serp simulator",
+        "meta tag preview online",
+        "seo title tag counter",
+        "meta description snippet preview",
+        "free google snippet generator"
+      ],
+      "targetQueries": [
+        "how to preview google search snippet",
+        "google title tag character limit preview",
+        "desktop and mobile serp simulator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SEO & Content Marketing Tools",
+      "bestFor": "SEO specialists, content strategists, bloggers, copywriters, and e-commerce webmasters",
+      "privacy": "100% Client-Side RAM (Zero storage or logging of draft SEO titles)",
+      "timeRequired": "Real-time (< 2 ms per keystroke)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Recommended Title Length",
+          "value": "50 to 60 Characters (~600px Max)"
+        },
+        {
+          "label": "Recommended Meta Description",
+          "value": "120 to 160 Characters (~960px Max)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Google SERP Preview Tool is a visual simulation utility that mirrors Google’s desktop and mobile organic search listing typography, spacing, and styling. It provides immediate visual feedback and character count meters to ensure your search snippets look compelling and professional.",
+      "whoShouldUseIt": "SEO consultants, digital copywriters, content marketing managers, and web developers optimizing metadata for high organic click-through rates across search engines.",
+      "whenToUseIt": "Use this tool whenever drafting new blog posts, optimizing e-commerce product pages, auditing legacy title tags, or preparing client SEO deliverables.",
+      "whyItIsUseful": "Google truncates titles and descriptions that exceed pixel boundaries, replacing your persuasive call-to-action with an unsightly ellipsis (...). Pre-testing snippet length guarantees your primary keywords and brand messaging remain fully visible."
+    },
+    "keyFeatures": [
+      {
+        "title": "Desktop & Mobile Viewport Toggle",
+        "description": "Switch between desktop and mobile SERP preview cards with authentic font sizes, favicons, and URL breadcrumbs.",
+        "benefit": "Ensure your snippets look polished across smartphone searchers and desktop workstations."
+      },
+      {
+        "title": "Real-Time Character Count Gauges",
+        "description": "Visual status badges indicate optimal, warning, and truncated states as you type title and description copy.",
+        "benefit": "Eliminate guesswork by staying strictly within search engine display thresholds."
+      },
+      {
+        "title": "Breadcrumb & Slug Simulation",
+        "description": "Renders full website hierarchy breadcrumbs showing clean subfolder paths rather than raw query strings.",
+        "benefit": "Inspect how navigational architecture influences user search trust and CTR."
+      },
+      {
+        "title": "Complete Client-Side Privacy",
+        "description": "All copy stays in ephemeral browser RAM; proprietary marketing keywords and unreleased product names remain secret.",
+        "benefit": "Safely draft confidential product launch metadata without leaking information to third parties."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Proposed Page Title",
+          "instruction": "Type your SEO page title (e.g., Best Financial Calculators for Small Business (100% Free)).",
+          "tip": "Aim for 50–60 characters with primary keywords placed near the beginning of the title."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Draft Persuasive Meta Description",
+          "instruction": "Write a concise 120–160 character summary highlighting your unique value proposition.",
+          "tip": "Include a clear call to action such as \"Explore free tools,\" \"Calculate ROI,\" or \"Download now.\""
+        },
+        {
+          "stepNumber": 3,
+          "title": "Configure URL Slug Path",
+          "instruction": "Enter your page slug (e.g., business/financial-calculators) to simulate organic search breadcrumbs.",
+          "tip": "Use lowercase alphanumeric words separated by single hyphens for clean readability."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Toggle Desktop and Mobile Previews",
+          "instruction": "Inspect the live rendered Google SERP cards to verify typography, hierarchy, and absence of cutoff dots.",
+          "tip": "Check that critical brand terms remain visible even under mobile screen constraints."
+        }
+      ]
+    },
+    "technicalPurpose": "Renders simulated Google SERP snippets conforming to Google Material Search UI specifications while tracking character length bounds.",
+    "inputSpecification": {
+      "format": "UTF-8 strings for title, description, and slug path",
+      "description": "Standard metadata copy inputs evaluated against organic search snippet guidelines.",
+      "sampleSnippet": "title: \"Modern Business Calculators\", description: \"Access free client-side financial tools.\", slug: \"tools/finance\""
+    },
+    "outputSpecification": {
+      "format": "Simulated HTML/CSS SERP card preview and character length validation counters",
+      "description": "Visual desktop and mobile cards rendered with Google Blue links (#1a0dab) and Charcoal snippet text (#4d5156).",
+      "sampleSnippet": "Title length: 28 chars (Optimal), Description length: 42 chars (Short)"
+    },
+    "technicalStandard": {
+      "standardName": "Google Search Central: Title Links and Snippet Best Practices",
+      "specificationUrl": "https://developers.google.com/search/docs/appearance/title-link",
+      "summary": "Guidelines on title link length, snippet generation, and mobile search result rendering."
+    },
+    "codeExample": {
+      "title": "Evaluating Meta Length Thresholds in React",
+      "scenarioDescription": "A developer displays character counters and warning classes based on snippet limits.",
+      "inputSnippet": "const titleLength = title.length;\nconst isTitleOptimal = titleLength >= 40 && titleLength <= 60;\nconst titleWarning = titleLength > 60 ? \"Too Long (Truncated)\" : \"Optimal\";",
+      "outputSnippet": "console.log(`Title status: ${titleWarning} (${titleLength} chars)`);\n// \"Title status: Optimal (52 chars)\"",
+      "explanation": "Calculates string character lengths and sets conditional badge colors to guide copywriters."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Title displays truncated ellipsis (...) in Google despite being under 60 characters",
+        "likelyCause": "Wide uppercase characters (like W, M) consume more pixel width than narrow lowercase letters (i, l).",
+        "remediationStep": "Google truncates based on container pixel width (~600px). Reduce all-caps words to fit within the pixel limit."
+      },
+      {
+        "errorPattern": "Meta description is marked as too short",
+        "likelyCause": "The description has fewer than 100 characters, failing to fully utilize available search real estate.",
+        "remediationStep": "Expand the description with secondary keywords and a compelling user call-to-action."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Calculates string character counts rather than proportional pixel font metrics (renders close approximation).",
+      "Google algorithms may dynamically rewrite page title tags or pull snippet text directly from page body paragraphs.",
+      "Does not render rich snippets (stars, pricing, FAQs) in the basic snippet preview."
+    ],
+    "faqs": [
+      {
+        "question": "What is the absolute maximum character limit for a Google title tag?",
+        "directAnswer": "While Google does not enforce a hard character limit, titles exceeding approximately 60 characters or 600 pixels are cut off with an ellipsis (...)."
+      },
+      {
+        "question": "Will Google always display the exact meta description I provide?",
+        "directAnswer": "No. Search engines frequently generate dynamic snippets from on-page content if they determine body text better answers the user’s specific search query."
+      },
+      {
+        "question": "Does this tool save or store my unreleased content ideas?",
+        "directAnswer": "No. Everything typed into this tool executes solely within your local web browser session memory."
+      },
+      {
+        "question": "How does mobile SERP preview differ from desktop?",
+        "directAnswer": "Mobile search cards feature larger touch-friendly typography, distinct favicon placement, and narrower text container widths."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is an editorial simulator and cannot guarantee that Google will not rewrite your title tag in live search results.",
+      "Always test published pages in Google Search Console to verify live search performance."
+    ],
+    "relatedEntityIds": [
+      "utm-builder",
+      "meta-tag-generator",
+      "schema-markup-generator",
+      "robots-txt-generator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

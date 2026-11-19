@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "peg-solitaire",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_peg-solitaire",
+    "recordKey": "content/games/cognitive_game/peg-solitaire.json",
+    "generatedAt": "2026-11-18T07:01:01.072Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/PegSolitaireGame.tsx",
+        "fingerprintSha256": "d8268b3f84872be066ba989ba3de294a265a038c2f2e6dbffccd6774bca7318d",
+        "charCount": 13409,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.072Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "peg-solitaire",
+    "name": "Peg Solitaire",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_peg-solitaire",
+    "recordKey": "content/games/cognitive_game/peg-solitaire.json",
+    "category": "mind-suite",
+    "subcategory": "mind:planning",
+    "pillar": "mind-suite",
+    "primaryTopic": "Combinatorial Optimization & Forward Jump Elimination",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Peg Solitaire",
+      "English 33-Hole Cross Board",
+      "Forward Planning & Search",
+      "Dead-State Avoidance",
+      "Jump Elimination Mechanics",
+      "Combinatorial Invariants"
+    ],
+    "summaryDirectAnswer": "Peg Solitaire is a classical combinatorial planning board puzzle. Starting on a traditional 33-hole cross-shaped board filled with pegs except for the center hole, players jump pegs over adjacent pegs into vacant holes to remove them, aiming to leave exactly one peg in the center.",
+    "seo": {
+      "title": "Peg Solitaire Game - Classical English Board Puzzle Online",
+      "description": "Free online Peg Solitaire board puzzle. Test forward planning, tree search, and jump elimination on the traditional 33-hole cross board.",
+      "keywords": [
+        "peg solitaire online",
+        "english board peg puzzle",
+        "hi-q puzzle game",
+        "peg jumping strategy game",
+        "forward planning board game"
+      ],
+      "targetQueries": [
+        "play peg solitaire online free",
+        "english 33 hole peg puzzle game",
+        "peg solitaire strategy and solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Combinatorial Planning & Forward Tree Search",
+      "bestFor": "Board gamers, mathematicians, strategists, and puzzle enthusiasts",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "2–3 Minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Board Style",
+          "value": "English 33-Hole Cross-Shaped Board"
+        },
+        {
+          "label": "Starting Pegs",
+          "value": "32 Pegs with Center Hole Empty"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Simulates the classic 33-hole English cross board. Valid moves consist of jumping one peg horizontally or vertically over an adjacent peg into an empty hole, removing the jumped peg. The game tracks move counts, undo history, and remaining peg counts.",
+      "whoShouldUseIt": "Engineers, chess players, strategists, and anyone training multi-step lookahead and irreversible decision planning.",
+      "whenToUseIt": "Play as a meditative strategic puzzle during breaks to exercise non-verbal spatial forward planning.",
+      "whyItIsUseful": "Peg solitaire is governed by Klein four-group mathematical invariants. Because early jumps can inadvertently isolate pegs into unsolvable dead states, every move requires deep forward tree search."
+    },
+    "keyFeatures": [
+      {
+        "title": "Authentic 33-Hole English Cross Layout",
+        "description": "Standard 33-hole grid layout with 32 starting pegs and centered empty position."
+      },
+      {
+        "title": "Interactive Jump Highlighting",
+        "description": "Clicking a peg highlights all valid orthogonal jump destination holes."
+      },
+      {
+        "title": "Multi-Step Move History & Undo",
+        "description": "Supports full move history and step-by-step undo to facilitate exploration of alternate branches."
+      },
+      {
+        "title": "Zero Latency Client-Side Mechanics",
+        "description": "Executes board state updates locally in browser RAM with zero server latency or score logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select a Peg",
+          "instruction": "Click on any peg that has an adjacent peg with an empty hole immediately beyond it."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Execute the Jump",
+          "instruction": "Click the highlighted destination hole to jump over and eliminate the intervening peg."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Plan Ahead to Avoid Isolation",
+          "instruction": "Work systematically inward toward the center, ensuring pegs are not left stranded in outer arms."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Clear the Board",
+          "instruction": "Continue jumping until only one peg remains, ideally in the exact center hole."
+        }
+      ]
+    },
+    "gameObjective": "Eliminate 31 pegs through sequential orthogonal jumps, leaving exactly one final peg in the center hole of the board.",
+    "mechanics": [
+      {
+        "phase": "Board Initialization",
+        "description": "Sets up 32 pegs on the 33-hole cross board with coordinate (3,3) vacant.",
+        "scoringImpact": "Establishes initial state space."
+      },
+      {
+        "phase": "Jump Execution",
+        "description": "Validates jump legality (distance = 2, middle = peg, landing = empty).",
+        "scoringImpact": "Each successful jump removes 1 peg and awards points."
+      },
+      {
+        "phase": "Game Over Verification",
+        "description": "Detects victory (1 peg remaining) or stalemate (no valid jumps remaining).",
+        "scoringImpact": "Final score calculated based on remaining pegs and time."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Select / Move Peg",
+        "keyOrGesture": "Click Peg, then Click Target Hole"
+      },
+      {
+        "action": "Undo Last Move",
+        "keyOrGesture": "Click \"Undo\" Button"
+      },
+      {
+        "action": "Reset Board",
+        "keyOrGesture": "Click \"Reset\" Button"
+      }
+    ],
+    "sessionStructure": "Single-session strategy puzzle with move counter and timer",
+    "difficultyProgression": {
+      "stagesOrLevels": "Full 33-hole English board with mini-puzzle presets (e.g. cross, plus, arrow mini-boards)",
+      "adaptationTrigger": "Completing smaller board configurations unlocks the full 32-peg challenge."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = 1,000 Base - (Remaining Pegs * 80) + Time Bonus",
+      "penalties": "-80 points per peg remaining on the board at stalemate.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Casual Jumper",
+          "scoreThreshold": "< 400 points",
+          "description": "Leaves 5 to 8 isolated pegs stranded in corner pockets."
+        },
+        {
+          "tierName": "Strategic Pruner",
+          "scoreThreshold": "400 – 800 points",
+          "description": "Cleans up outer arms, leaving only 2 to 3 pegs near the center."
+        },
+        {
+          "tierName": "Solitaire Master",
+          "scoreThreshold": "> 800 points",
+          "description": "Achieves the perfect 1-peg center solution with zero isolated dead-ends."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Forward Tree Search",
+        "description": "Visualizing branching sequences of jumps several plies ahead before executing moves."
+      },
+      {
+        "skillName": "Invariance Reasoning",
+        "description": "Maintaining balanced parity across the board's quadrants to prevent un-jumpable isolated pegs."
+      },
+      {
+        "skillName": "Dead-State Recognition",
+        "description": "Recognizing positions from which a complete clearance is mathematically impossible."
+      }
+    ],
+    "educationalBackground": "Peg Solitaire dates back to the court of Louis XIV in 1697. In 1961, mathematician John Conway analyzed the game using the Klein four-group, proving that certain board states are mathematically impossible to solve due to parity invariants.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Clear Outer Arms First",
+        "explanation": "The 3-peg outer branches (top, bottom, left, right) easily become isolated. Clean them out early."
+      },
+      {
+        "tipTitle": "Keep Pegs Clustered",
+        "explanation": "A peg cannot jump without a partner. Never leave single isolated pegs alone in corner holes."
+      },
+      {
+        "tipTitle": "Work in Symmetrical Pairs",
+        "explanation": "Maintaining rotational or reflective symmetry across the board often preserves legal jumping paths."
+      }
+    ],
+    "performanceInterpretation": "The number of remaining pegs at stalemate reflects planning horizon depth and spatial lookahead discipline.",
+    "faqs": [
+      {
+        "question": "Is it always possible to leave the final peg in the center?",
+        "directAnswer": "Yes. There are numerous mathematically proven solution paths (such as the standard 31-move solution) that culminate with the last peg in the center."
+      },
+      {
+        "question": "Can pegs jump diagonally?",
+        "directAnswer": "No. In traditional English peg solitaire, jumps must be strictly horizontal or vertical."
+      },
+      {
+        "question": "Is my puzzle progress saved to a database?",
+        "directAnswer": "No. All board states and move histories execute purely in local browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical assessment.",
+      "Touchscreen dragging versus two-click selection behavior can vary based on device browser support."
+    ],
+    "relatedEntityIds": [
+      "pathfinding",
+      "tactical-planner",
+      "tower-of-hanoi"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

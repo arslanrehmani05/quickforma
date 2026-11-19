@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "eoq-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_eoq-calculator",
+    "recordKey": "content/tools/calculator/eoq-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.043Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EoqCalculator.tsx",
+        "fingerprintSha256": "82ed0316b60118c1457e231bca1e849dcd2328a693d557b2eb05966daefa7262",
+        "charCount": 4695,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "eoq-calculator",
+    "name": "Economic Order Quantity (EOQ) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_eoq-calculator",
+    "recordKey": "content/tools/calculator/eoq-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-management",
+    "pillar": "operations",
+    "primaryTopic": "Economic Order Quantity, Inventory Holding Cost & Order Optimization",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Economic Order Quantity",
+      "Annual Demand",
+      "Ordering Cost (Setup Cost)",
+      "Holding Cost (Carrying Cost)",
+      "Total Annual Inventory Cost",
+      "Order Frequency",
+      "Cycle Stock"
+    ],
+    "summaryDirectAnswer": "The Economic Order Quantity (EOQ) is the optimal order size that minimizes total annual inventory costs by finding the exact equilibrium where annual ordering costs equal annual holding (carrying) costs. It is calculated as the square root of (2 × Annual Demand × Order Cost) divided by Annual Holding Cost per unit.",
+    "seo": {
+      "title": "Economic Order Quantity (EOQ) Calculator - Optimize Order Size & Holding Costs",
+      "description": "Free client-side EOQ calculator. Calculate the optimal order size, number of annual orders, ordering costs, and holding costs to minimize total inventory expense.",
+      "keywords": [
+        "eoq calculator",
+        "economic order quantity formula",
+        "inventory order quantity calculator",
+        "optimal order quantity",
+        "annual holding cost vs ordering cost"
+      ],
+      "targetQueries": [
+        "how to calculate economic order quantity",
+        "eoq formula with example",
+        "inventory holding cost vs setup cost calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Supply Chain Management",
+      "bestFor": "Supply chain directors, procurement officers, warehouse managers, and e-commerce operators",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 15 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Mathematical Model",
+          "value": "Wilson-Harris EOQ Model"
+        },
+        {
+          "label": "Cost Equilibrium",
+          "value": "Holding Cost = Ordering Cost"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the mathematically ideal batch purchase quantity that minimizes the sum of procurement setup costs and inventory carrying costs across a 12-month period.",
+      "whoShouldUseIt": "Procurement managers negotiating purchase orders, warehouse planners managing space constraints, and inventory analysts reducing working capital drag.",
+      "whenToUseIt": "Use when forecasting recurring SKU replenishment cycles, establishing blanket purchase agreements, or optimizing batch production runs with steady demand.",
+      "whyItIsUseful": "Ordering too frequently spikes purchasing overhead and shipping expenses; ordering excessively ties up cash in working capital, insurance, and warehouse storage. EOQ identifies the exact minimum cost point."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Cost Equilibrium Breakdown",
+        "description": "Simultaneously computes total annual ordering cost, annual holding cost, and combined inventory cost to demonstrate mathematical cost convergence."
+      },
+      {
+        "title": "Order Frequency & Cadence",
+        "description": "Calculates the exact number of purchase orders required per year to satisfy annual demand based on the computed EOQ batch size."
+      },
+      {
+        "title": "100% Private Client-Side Calculation",
+        "description": "Proprietary procurement data, supplier costs, and demand numbers remain entirely in browser memory with zero external transmission."
+      },
+      {
+        "title": "Zero-Division Edge Case Protection",
+        "description": "Gracefully handles zero or negative holding cost inputs to prevent arithmetic division errors or infinite ordering anomalies."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Annual Demand (Units)",
+          "instruction": "Input the total forecasted or historical unit consumption for the SKU over a 12-month operating period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Fixed Order Cost ($ per order)",
+          "instruction": "Enter the fixed administrative, handling, and logistics expense incurred each time a purchase order is transmitted to the vendor."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Annual Holding Cost ($ per unit/year)",
+          "instruction": "Input the direct cost to store, insure, finance, and handle one unit of inventory in the warehouse for one full year."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze EOQ & Cost Curves",
+          "instruction": "Review the optimal order quantity, recommended annual order frequency, and the minimized total annual inventory cost."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by procurement and supply chain professionals to determine the most cost-effective batch size for recurring purchase orders, balancing administrative ordering costs against warehouse carrying expenses.",
+    "calculationMethodology": "The calculator computes EOQ using the formula Math.sqrt((2 * annualDemand * orderCost) / holdingCost). It derives annual orders as annualDemand / eoq, annual ordering cost as orders * orderCost, and annual holding cost as (eoq / 2) * holdingCost.",
+    "formula": {
+      "equationText": "EOQ = sqrt((2 * D * S) / H); Total Cost = (D / EOQ * S) + (EOQ / 2 * H)",
+      "latexExpression": "Q^* = \\sqrt{\\frac{2DS}{H}}, \\quad TC = \\left(\\frac{D}{Q^*} \\cdot S\\right) + \\left(\\frac{Q^*}{2} \\cdot H\\right)",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Annual Demand",
+          "description": "Total unit demand per 12-month operating year",
+          "unit": "Units/year"
+        },
+        {
+          "symbol": "S",
+          "name": "Order Cost",
+          "description": "Fixed administrative and setup cost per purchase order",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "H",
+          "name": "Holding Cost",
+          "description": "Annual carrying cost to store one unit of inventory for one year",
+          "unit": "USD/unit/year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Industrial Filter Batch Order Optimization",
+      "scenarioDescription": "A manufacturing plant consumes 12,000 industrial hydraulic filters annually. Each purchase order costs $50 in administrative overhead and receiving inspection. The warehouse carrying cost is $3.00 per filter per year.",
+      "inputs": [
+        {
+          "name": "annualDemand",
+          "label": "Annual Demand (D)",
+          "sampleValue": 12000,
+          "unit": "units"
+        },
+        {
+          "name": "orderCost",
+          "label": "Order Cost (S)",
+          "sampleValue": 50,
+          "unit": "USD"
+        },
+        {
+          "name": "holdingCost",
+          "label": "Holding Cost (H)",
+          "sampleValue": 3,
+          "unit": "USD/unit/yr"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Multiply 2 * Demand * Order Cost",
+          "calculation": "2 * 12,000 * $50",
+          "result": "1,200,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by Annual Holding Cost",
+          "calculation": "1,200,000 / $3.00",
+          "result": "400,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Square Root for EOQ",
+          "calculation": "sqrt(400,000)",
+          "result": "632.45 units (632 units)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Verify Cost Equilibrium",
+          "calculation": "(12,000 / 632.45 * $50) + (632.45 / 2 * $3.00)",
+          "result": "$948.68 (Ordering) + $948.68 (Holding) = $1,897.37 Total Cost"
+        }
+      ],
+      "finalResult": {
+        "label": "Optimal Order Quantity (EOQ)",
+        "value": "632 units ($1,897.37 Total Annual Cost)"
+      },
+      "interpretation": "Ordering in batches of 632 units approximately 19 times per year balances ordering and carrying costs at exactly $948.68 each, achieving the lowest possible annual inventory operating cost of $1,897.37."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Holding costs typically range from 15% to 30% of unit product cost annually; order costs range from $25 to $150 depending on ERP automation level.",
+      "goodVsBadBenchmarks": "Batch sizes smaller than EOQ waste cash on excessive purchase orders and freight; batch sizes larger than EOQ lock up excess working capital in warehouse storage.",
+      "actionableGuidance": "Adopt the calculated EOQ as standard replenishment batch size in ERP/MRP purchase order settings, and compare total costs against supplier quantity discount tiers."
+    },
+    "assumptionsAndLimitations": [
+      "Demand rate is uniform and continuous throughout the year without seasonal spikes.",
+      "Holding cost per unit per year is linear and independent of storage volume constraints.",
+      "Lead time is deterministic and orders arrive in full discrete shipments."
+    ],
+    "faqs": [
+      {
+        "question": "What is the fundamental purpose of the EOQ formula?",
+        "directAnswer": "The fundamental purpose of the Economic Order Quantity (EOQ) formula is to find the exact order volume that minimizes the total combined expense of ordering inventory (purchase order administration, delivery, and receiving) and holding inventory (storage, insurance, obsolescence, and tied-up capital)."
+      },
+      {
+        "question": "Why do annual holding costs equal annual ordering costs at the EOQ?",
+        "directAnswer": "Mathematically, total inventory cost is the sum of a downward-sloping ordering cost curve (fewer orders as batch size grows) and an upward-sloping holding cost curve (more storage as batch size grows). The mathematical minimum of this combined curve occurs precisely at the intersection where ordering cost equals holding cost."
+      },
+      {
+        "question": "How do supplier quantity discounts affect EOQ?",
+        "directAnswer": "Quantity discounts reduce the per-unit purchase price for larger orders. To evaluate a discount, calculate the total annual cost (Purchase Cost + Ordering Cost + Holding Cost) at the standard EOQ versus the discounted price tier order quantity. If the annual purchase savings outweigh the added holding cost, ordering above EOQ is justified."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "The classic EOQ model assumes constant, deterministic demand throughout the year without seasonal spikes or stockouts.",
+      "Assumes instantaneous replenishment without supply disruptions or supplier lead-time variance.",
+      "Does not automatically factor in tiered volume quantity discounts or supplier Minimum Order Quantities (MOQs); compare tiered landed costs separately."
+    ],
+    "relatedEntityIds": [
+      "reorder-point-calculator",
+      "safety-stock-calculator",
+      "volumetric-weight-calculator"
+    ]
+  }
+}

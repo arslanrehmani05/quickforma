@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "poshmark-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_poshmark-fee-calculator",
+    "recordKey": "content/tools/calculator/poshmark-fee-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.375Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PoshmarkFeeCalculator.tsx",
+        "fingerprintSha256": "2ebd09ed2372b27b16fecf7645ad0dc5d3ee1ff1102f9bbc80330ba1828722b4",
+        "charCount": 3313,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.375Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "poshmark-fee-calculator",
+    "name": "Poshmark Flat vs 20% Seller Commission Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_poshmark-fee-calculator",
+    "recordKey": "content/tools/calculator/poshmark-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Poshmark Seller Commission ($2.95 Flat vs 20%), Shipping Discounts & Net Profit",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Poshmark Seller Commission",
+      "Flat Fee ($2.95)",
+      "20% Commission Threshold ($15)",
+      "Seller Shipping Discount",
+      "Net Payout",
+      "Wholesale Item Cost",
+      "Closet Reselling Margin",
+      "Take-Home Profit"
+    ],
+    "summaryDirectAnswer": "The Poshmark Fee Calculator computes seller payout: For sales under $15, Poshmark charges a flat $2.95 fee; for sales $15 and above, commission is 20%. Net Payout = Sale Price - Poshmark Fee - Seller Shipping Discount. Net Profit = Net Payout - Item Acquisition Cost.",
+    "seo": {
+      "title": "Poshmark Fee Calculator | Seller Commission & Net Payout Estimator",
+      "description": "Calculate Poshmark seller commission fees ($2.95 flat under $15 vs 20% above $15), seller shipping discounts, and net take-home profit.",
+      "keywords": [
+        "poshmark fee calculator",
+        "poshmark commission calculator",
+        "poshmark profit calculator",
+        "poshmark seller fee",
+        "poshmark net payout calculator",
+        "poshmark shipping discount deduction"
+      ],
+      "targetQueries": [
+        "how much does poshmark take in fees calculator formula",
+        "poshmark 20 percent commission vs 2.95 flat fee calculator",
+        "free poshmark seller payout and net profit estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Reselling & Fashion Marketplace Fees",
+      "bestFor": "Poshmark sellers, fashion resellers, thrift flippers, and boutique closet owners",
+      "privacy": "100% Client-Side RAM (Zero personal or closet data stored)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Sales Under $15",
+          "value": "Flat $2.95 fee"
+        },
+        {
+          "label": "Sales $15 and Above",
+          "value": "20% commission fee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates Poshmark exact seller commission based on the $15 pricing threshold, subtracts seller-offered shipping discounts, and deduces wholesale acquisition cost to determine net cash payout and profit margin percentage.",
+      "whoShouldUseIt": "Wardrobe and boutique resellers on Poshmark US and Canada, consignment shop owners, and vintage fashion dealers making offer-to-likers.",
+      "whenToUseIt": "When listing apparel items, when evaluating buyer offers, and when participating in Closet Clear Out promotions with shipping discounts.",
+      "whyItIsUseful": "Poshmark 20% commission is among the highest in marketplace reselling, and offering mandatory $2.02 shipping discounts on offers can quickly turn lower-priced sales into net cash losses."
+    },
+    "keyFeatures": [
+      {
+        "title": "Bifurcated Commission Threshold Logic",
+        "description": "Automatically switches between Poshmark flat $2.95 fee (under $15) and 20% percentage commission ($15+).",
+        "benefit": "Ensures mathematical accuracy across budget fashion and premium luxury listings."
+      },
+      {
+        "title": "Seller Shipping Discount Deduction",
+        "description": "Factors seller-funded shipping discounts (e.g., standard $2.02 or full free shipping) into payout totals.",
+        "benefit": "Prevents surprising fee deductions on \"Offer to Likers\" transactions."
+      },
+      {
+        "title": "Instant Net Payout & Profit Breakdown",
+        "description": "Displays both gross funds deposited by Poshmark and true economic profit after item acquisition cost.",
+        "benefit": "Provides clear visibility into actual cash flow versus top-line sales figures."
+      },
+      {
+        "title": "Margin Threshold Warnings",
+        "description": "Highlights when low-price sales with shipping discounts create razor-thin or negative net returns.",
+        "benefit": "Helps sellers set minimum bundle thresholds rather than accepting low single-item offers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Listing / Offer Price",
+          "instruction": "Input the final agreed sale price of the garment or accessory on Poshmark.",
+          "tip": "Note that the fee structure shifts from $2.95 flat to 20% at exactly $15.00."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Wholesale Acquisition Cost",
+          "instruction": "Enter what you paid to acquire the item at thrift, wholesale, or consignment.",
+          "tip": "If selling personal closet items with zero cash outlay, enter $0.00."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Seller Shipping Discount",
+          "instruction": "Enter any shipping discount you offered the buyer (typically $2.02 for standard discount).",
+          "tip": "Enter $0.00 if the buyer pays the full standard Poshmark shipping label."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Payout & Profit Margin",
+          "instruction": "Analyze your net bank payout, net dollar profit, and realized profit margin percentage.",
+          "tip": "Bundle lower-priced items under $15 to escape the punitive flat $2.95 fee."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Poshmark is the premier peer-to-peer social marketplace for fashion, shoes, and home decor. This calculator is essential for resellers determining whether sending a private discount offer to likers leaves enough profit margin after factoring in Poshmark 20% take and mandatory shipping subsidies. It is also used to evaluate bundle discounts and thrift store sourcing viability.",
+    "calculationMethodology": "The calculation evaluates the listing sale price. If Sale Price < $15.00, Poshmark fee is $2.95. If Sale Price >= $15.00, Poshmark fee is Sale Price * 0.20. Net Payout is max(0, Sale Price - Poshmark Fee - Seller Shipping Discount). Net Profit is Net Payout - Item Cost, and Profit Margin is (Net Profit / Sale Price) * 100.",
+    "formula": {
+      "equationText": "Poshmark Fee = Sale Price < 15 ? 2.95 : (Sale Price * 0.20); Net Payout = max(0, Sale Price - Poshmark Fee - Shipping Discount); Net Profit = Net Payout - Item Cost",
+      "latexExpression": "\\text{Fee} = \\begin{cases} 2.95 & \\text{if } P < 15 \\\\ P \\times 0.20 & \\text{if } P \\ge 15 \\end{cases}, \\quad \\text{Net Profit} = \\max(0, P - \\text{Fee} - D_{ship}) - C",
+      "variables": [
+        {
+          "symbol": "P",
+          "label": "Sale Price",
+          "unit": "USD ($)",
+          "description": "Agreed final selling price on Poshmark"
+        },
+        {
+          "symbol": "D_{ship}",
+          "label": "Shipping Discount",
+          "unit": "USD ($)",
+          "description": "Seller-subsidized shipping deduction"
+        },
+        {
+          "symbol": "C",
+          "label": "Item Cost",
+          "unit": "USD ($)",
+          "description": "Acquisition or thrift cost of the garment"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Offer to Likers with Standard Seller Shipping Discount",
+      "scenarioDescription": "A seller sends a private offer to likers for a designer denim jacket at $38.00 with a standard $2.02 shipping discount. The jacket was thrifted for $12.00.",
+      "inputs": [
+        {
+          "name": "salePrice",
+          "label": "Agreed Sale Price",
+          "sampleValue": 38,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "itemCost",
+          "label": "Item Acquisition Cost",
+          "sampleValue": 12,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "sellerShippingDiscount",
+          "label": "Seller Shipping Discount",
+          "sampleValue": 2.02,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Evaluate Poshmark Fee Threshold",
+          "calculation": "$38.00 >= $15.00 threshold -> 20% commission applies",
+          "result": "20% Commission Rate"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Poshmark Commission Fee",
+          "calculation": "$38.00 sale price * 0.20 commission rate",
+          "result": "$7.60 Poshmark Fee"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Net Payout from Poshmark",
+          "calculation": "$38.00 - $7.60 fee - $2.02 shipping discount",
+          "result": "$28.38 Poshmark Payout"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute True Net Profit and Margin",
+          "calculation": "Net Profit: $28.38 - $12.00 cost = $16.38; Margin: ($16.38 / $38.00) * 100",
+          "result": "$16.38 Net Profit"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Seller Take-Home Profit",
+        "value": "$16.38 Net Profit (43.1% Profit Margin)"
+      },
+      "interpretation": "The seller takes home $16.38 in clean profit on a $12 acquisition investment, representing a strong 43.1% margin. The $7.60 commission and $2.02 shipping discount are easily absorbed by the initial retail markup."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Thrift and vintage fashion flips average 40% to 60% net margins; wholesale boutique reselling achieves 20% to 35%; sub-$15 low-ticket items struggle between 0% and 15% due to flat fee overhead.",
+      "goodVsBadBenchmarks": "Maintaining sales prices above $25 yields healthy payouts that absorb Poshmark 20% fee. Accepting private offers on items under $15 frequently results in sub-$5 net payouts.",
+      "actionableGuidance": "Avoid selling single garments under $15 individually; group lower-priced items into themed 2-pack or 3-pack closet bundles to surpass the $30 mark where 20% commission is much less punitive than the flat $2.95 fee."
+    },
+    "assumptionsAndLimitations": [
+      "Models current US Poshmark fee structure: $2.95 flat on sales under $15.00, and 20% on sales $15.00 and above.",
+      "Does not model Canadian Poshmark fee thresholds (C$3.95 flat under C$20, 20% above C$20).",
+      "Assumes buyer pays standard Priority Mail shipping charge unless seller discount is explicitly entered."
+    ],
+    "faqs": [
+      {
+        "question": "What is Poshmark fee for selling clothes?",
+        "directAnswer": "Poshmark charges a flat $2.95 fee for all sales under $15.00. For sales of $15.00 or more, Poshmark keeps a flat 20% commission fee, and the seller keeps 80%."
+      },
+      {
+        "question": "Who pays for shipping on Poshmark?",
+        "directAnswer": "The buyer pays a flat-rate shipping fee (currently $7.97 for up to 5 lbs via USPS Priority Mail). However, when sellers send private \"Offer to Likers\", Poshmark requires the seller to subsidize at least a $2.02 shipping discount."
+      },
+      {
+        "question": "Does Poshmark charge listing or subscription fees?",
+        "directAnswer": "No. Listing items on Poshmark is completely free. There are no insertion fees, monthly store subscription costs, or withdrawal fees for standard direct deposit."
+      },
+      {
+        "question": "Why is selling items under $15 on Poshmark risky?",
+        "directAnswer": "On a $10 sale, the $2.95 flat fee represents a 29.5% effective commission. If the seller also offers a $2.02 shipping discount, platform deductions total $4.97 (nearly 50%), leaving only $5.03."
+      },
+      {
+        "question": "How fast does Poshmark release earnings to sellers?",
+        "directAnswer": "Funds are released within 3 days of confirmed delivery, or immediately once the buyer accepts the item in the app and leaves a rating."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Currency & Jurisdiction: Rates reflect US Poshmark terms; Canadian listings use C$3.95 threshold below C$20 and Canadian GST/HST rules.",
+      "Overweight Packages: Poshmark standard label covers up to 5 lbs; overweight packages up to 10 lbs require extra seller-paid postage upgrades ($4.50 to $22.50).",
+      "Direct Deposit: Standard ACH transfers are free, while optional instant transfers incur a 2% fee ($0.50 minimum)."
+    ],
+    "relatedEntityIds": [
+      "mercari-seller-fee-calculator",
+      "ebay-final-value-fee-calculator",
+      "etsy-fee-calculator",
+      "product-bundle-pricing-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

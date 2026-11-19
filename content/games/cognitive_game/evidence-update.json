@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "evidence-update",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_evidence-update",
+    "recordKey": "content/games/cognitive_game/evidence-update.json",
+    "generatedAt": "2026-11-18T07:01:01.092Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/EvidenceUpdateGame.tsx",
+        "fingerprintSha256": "ab1006650a19d64d85d42fda93a6c2e74995a27a91e78e8260be3f78ae2196f9",
+        "charCount": 13083,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.092Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "evidence-update",
+    "name": "Evidence Update",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_evidence-update",
+    "recordKey": "content/games/cognitive_game/evidence-update.json",
+    "category": "mind-suite",
+    "subcategory": "mind:probability",
+    "pillar": "mind-suite",
+    "primaryTopic": "Bayesian Probability Revision & Likelihood Ratio Updating",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Bayes' Theorem",
+      "Prior Probability",
+      "Likelihood Ratio",
+      "Posterior Probability",
+      "Base Rate Fallacy",
+      "False Positive Paradox"
+    ],
+    "summaryDirectAnswer": "The Evidence Update game trains Bayesian thinking and posterior probability revision. Players adjust their confidence in hypotheses as new diagnostic evidence arrives, calculating the true posterior probability and overcoming the universal Base Rate Fallacy.",
+    "seo": {
+      "title": "Evidence Update Game - Bayesian Probability & Base Rate Test",
+      "description": "Free Bayesian reasoning game. Practice updating beliefs with Bayes' Theorem, avoid the base rate fallacy, and calculate posterior odds.",
+      "keywords": [
+        "evidence update game",
+        "bayesian reasoning game",
+        "bayes theorem test online",
+        "base rate fallacy puzzle",
+        "posterior probability calculator game"
+      ],
+      "targetQueries": [
+        "bayesian thinking game online",
+        "test bayesian reasoning and base rate",
+        "interactive bayes theorem puzzle"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Bayesian Reasoning & Belief Revision",
+      "bestFor": "Doctors, diagnosticians, forecasters, investors, and scientists",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60–90 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Equation",
+          "value": "P(H|E) = [P(E|H) * P(H)] / P(E)"
+        },
+        {
+          "label": "Scenarios",
+          "value": "Medical Screening, Fraud Detection, Signal Alerts"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents scenarios with a rare base rate (e.g. 1 in 1,000 condition) and a test with a 95% accuracy rate. When a test comes back positive, the player must estimate the true probability that the hypothesis is true, avoiding the instinct to guess \"95%\".",
+      "whoShouldUseIt": "Physicians, intelligence analysts, risk managers, AI researchers, and students who need to evaluate diagnostic test results rationally.",
+      "whenToUseIt": "Play before reviewing medical screening tests, spam filter parameters, or security incident logs.",
+      "whyItIsUseful": "When base rates are low, false positives vastly outnumber true positives. Most untrained professionals over-estimate probability by 500% to 1,000% due to base rate neglect."
+    },
+    "keyFeatures": [
+      {
+        "title": "Classic Diagnostic Paradox Scenarios",
+        "description": "Features medical screenings, factory defect inspections, and fraud alert case studies."
+      },
+      {
+        "title": "Visual Frequency Tree Layouts",
+        "description": "Translates confusing percentage probabilities into intuitive natural frequency trees (e.g. \"out of 10,000 people\")."
+      },
+      {
+        "title": "Step-by-Step Bayesian Updating",
+        "description": "Allows successive updating as multiple independent pieces of evidence arrive over time."
+      },
+      {
+        "title": "100% Local Browser Computation",
+        "description": "All calculations execute in browser memory with zero tracking or remote logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Note the Base Rate (Prior)",
+          "instruction": "Read the background prevalence of the condition in the general population."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Examine Test Sensitivity & False Alarms",
+          "instruction": "Identify the true positive rate (sensitivity) and the false positive rate (1 - specificity)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Estimate Posterior Probability",
+          "instruction": "Input your estimated probability that the condition is present given the positive result."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Bayesian Natural Frequencies",
+          "instruction": "Compare your estimate against the exact mathematical answer and examine the visual population matrix."
+        }
+      ]
+    },
+    "gameObjective": "Accurately calculate and estimate posterior probabilities using Bayesian principles across varied evidence scenarios within the time limit.",
+    "mechanics": [
+      {
+        "phase": "Scenario Presentation",
+        "description": "Provides prior base rate P(H), sensitivity P(E|H), and false positive rate P(E|~H).",
+        "scoringImpact": "Establishes Bayesian inquiry."
+      },
+      {
+        "phase": "Probability Estimation",
+        "description": "Player selects or inputs estimated posterior percentage.",
+        "scoringImpact": "Within 5% of true posterior: +150 points. Within 15%: +75 points. Falling for base rate trap: -40 points."
+      },
+      {
+        "phase": "Visual Frequency Breakdown",
+        "description": "Renders 100-person or 1,000-person grid showing exact count of true positives vs false positives.",
+        "scoringImpact": "Reinforces intuitive frequency tree cognition."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Select Probability Option",
+        "keyOrGesture": "Click Option (A, B, C, D) or Slider"
+      },
+      {
+        "action": "Submit Estimate",
+        "keyOrGesture": "Click \"Submit Estimate\" Button"
+      }
+    ],
+    "sessionStructure": "Multi-round challenge with timed scenario evaluations",
+    "difficultyProgression": {
+      "stagesOrLevels": "Progresses from simple single-test binary updates to sequential dual-test evidence updating",
+      "adaptationTrigger": "High accuracy introduces counter-intuitive evidence that updates beliefs in the opposite direction."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (Accuracy Points [75-150] - Base Rate Trap Penalties)",
+      "penalties": "-40 points for guessing the raw test accuracy (the classic Base Rate Fallacy).",
+      "benchmarkTiers": [
+        {
+          "tierName": "Heuristic Thinker",
+          "scoreThreshold": "< 500 points",
+          "description": "Repeatedly confuses test accuracy with posterior probability (Base Rate Fallacy)."
+        },
+        {
+          "tierName": "Bayesian Apprentice",
+          "scoreThreshold": "500 – 1,000 points",
+          "description": "Recognizes the diluting power of rare base rates; estimates within realistic bounds."
+        },
+        {
+          "tierName": "Master Rationalist",
+          "scoreThreshold": "> 1,000 points",
+          "description": "Rapidly converts percentages to natural frequencies, calculating exact posteriors mentally."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Bayesian Updating",
+        "description": "Formally revising the probability of a hypothesis as new evidence or test results appear."
+      },
+      {
+        "skillName": "Base Rate Integration",
+        "description": "Anchoring diagnostic evidence against background population prevalence."
+      },
+      {
+        "skillName": "Natural Frequency Conversion",
+        "description": "Translating confusing conditional probabilities into intuitive counts of people or objects."
+      }
+    ],
+    "educationalBackground": "Formulated by Reverend Thomas Bayes and published posthumously in 1763 by Richard Price, Bayes' Theorem is the foundation of modern statistical inference, machine learning, and rational decision science. Gerd Gigerenzer's cognitive research proved that presenting Bayesian problems in natural frequencies eliminates cognitive errors in physicians and judges.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Think in Groups of 1,000",
+        "explanation": "If a disease is 1 in 1,000: out of 1,000 people, 1 has it (tests positive). Out of the 999 healthy people, a 5% false alarm rate produces ~50 false positives! Total positives = 51. The true positive is only 1 out of 51 (~2%)!"
+      },
+      {
+        "tipTitle": "Never Guess the Test's Accuracy",
+        "explanation": "If a test is 99% accurate on a rare disease, the answer is almost NEVER 99%. Don't fall for the trap."
+      },
+      {
+        "tipTitle": "Watch for High Base Rates",
+        "explanation": "When the base rate is high (e.g. 50%), then the test result IS close to the test's accuracy."
+      }
+    ],
+    "performanceInterpretation": "Estimating posteriors within 10% of true Bayesian values demonstrates immunity to the single most common statistical fallacy in professional life.",
+    "faqs": [
+      {
+        "question": "Why is the chance of having the disease so low despite a positive test?",
+        "directAnswer": "Because healthy people vastly outnumber sick people. Even a small 5% false alarm rate among a massive healthy population creates far more false positive alarms than the handful of real sick people testing positive."
+      },
+      {
+        "question": "What is the natural frequency method?",
+        "directAnswer": "Instead of calculating with decimals, imagine 10,000 people. Calculate how many are sick and test positive (e.g. 10), and how many are healthy and test positive (e.g. 99). The probability is simply 10 / (10 + 99) = ~9.1%."
+      },
+      {
+        "question": "Is my statistical score saved online?",
+        "directAnswer": "No. All calculations and estimations execute purely in your local browser memory with zero server telemetry."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical medical diagnostic assessment.",
+      "Scenarios use simplified discrete probabilities for educational clarity."
+    ],
+    "relatedEntityIds": [
+      "probability-challenge",
+      "probability-lab",
+      "number-sense"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "lorem-markdown-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_lorem-markdown-generator",
+    "recordKey": "content/tools/generator/lorem-markdown-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.701Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LoremMarkdownGenerator.tsx",
+        "fingerprintSha256": "3a9470402ffba2de6422b44ad5350f0ff28668107ae7b973c2d10701f7ddc815",
+        "charCount": 6686,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.700Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "lorem-markdown-generator",
+    "name": "Rich Markdown Placeholder Text & Heading Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_lorem-markdown-generator",
+    "recordKey": "content/tools/generator/lorem-markdown-generator.json",
+    "category": "writing",
+    "subcategory": "writing:developer-docs",
+    "pillar": "developer",
+    "primaryTopic": "Structured Markdown Dummy Content & Documentation Layout Prototyping",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "markdown lorem ipsum",
+      "markdown placeholder generator",
+      "dummy markdown text",
+      "documentation mockup",
+      "markdown heading generator",
+      "gfm dummy content"
+    ],
+    "summaryDirectAnswer": "The Rich Markdown Placeholder Text & Heading Generator produces structured dummy documentation with hierarchical headings (H1–H4), bulleted lists, code blocks, tables, and blockquotes for web typography and documentation testing.",
+    "seo": {
+      "title": "Free Markdown Placeholder Generator - Rich Dummy Text Maker",
+      "description": "Generate formatted Markdown lorem ipsum with headings, bullet lists, markdown tables, and code snippets for docs. Free and client-side.",
+      "keywords": [
+        "markdown placeholder generator",
+        "markdown lorem ipsum generator",
+        "dummy markdown content maker",
+        "rich text markdown mockup",
+        "markdown typography testing tool"
+      ],
+      "targetQueries": [
+        "generate rich markdown placeholder text free",
+        "markdown lorem ipsum with headings and tables",
+        "dummy markdown documentation generator online"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer & Writing Tools",
+      "bestFor": "Frontend developers, documentation designers, Markdown theme authors, and content architects",
+      "privacy": "100% Client-Side RAM (Zero document data leaves your browser)",
+      "timeRequired": "Under 30 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Output Syntax",
+          "value": "GitHub Flavored Markdown"
+        },
+        {
+          "label": "Element Support",
+          "value": "Headings, Code, Tables, Quotes"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Rich Markdown Placeholder Generator produces syntactically varied Markdown dummy text complete with multiple heading levels, lists, blockquotes, fenced code blocks, and tables, enabling developers to test typography styles and layout rendering.",
+      "whoShouldUseIt": "Static site generator developers (Docusaurus, VitePress, Hugo), Markdown theme designers, and technical documentation writers.",
+      "whenToUseIt": "Use this utility when designing CSS stylesheets for Markdown blogs, building documentation templates, or prototyping knowledge base layouts.",
+      "whyItIsUseful": "Testing documentation layouts with simple plain-text dummy paragraphs fails to stress-test complex CSS rendering like code blocks, table borders, and nested blockquotes; rich dummy Markdown validates full visual typography."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full GFM Element Coverage",
+        "description": "Generates headers (H1-H4), ordered/unordered lists, bold/italic inline text, blockquotes, code blocks, and tables."
+      },
+      {
+        "title": "Configurable Document Depth",
+        "description": "Allows toggling specific structural components (tables, code snippets, lists) to suit your layout testing requirements."
+      },
+      {
+        "title": "Realistic Content Hierarchy",
+        "description": "Organizes placeholder sections into realistic documentation architectures with section intros, sub-features, and code examples."
+      },
+      {
+        "title": "One-Click Raw Markdown Export",
+        "description": "Copies clean, syntactically pristine Markdown code directly to your clipboard for instant testing in text editors."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Desired Markdown Elements",
+          "instruction": "Choose which elements to include: headings, blockquotes, fenced code blocks, tables, or numbered lists."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Configure Document Length",
+          "instruction": "Specify the desired paragraph count and structural complexity for your testing layout."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Preview Rendered Typography",
+          "instruction": "Inspect the live rendered Markdown output to evaluate visual typographic hierarchy and spacing."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Raw Markdown to Clipboard",
+          "instruction": "Click Copy Markdown to paste the formatted dummy code directly into your repository documentation files."
+        }
+      ]
+    },
+    "documentPurpose": "Creates rich, syntactically complete Markdown placeholder content for stress-testing typography, CSS styling, and documentation layouts.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "paragraphCount",
+        "label": "Paragraph Count",
+        "description": "Number of body text paragraphs generated within the document structure.",
+        "required": true,
+        "formatOrValidationHint": "1 to 10 paragraphs"
+      },
+      {
+        "fieldName": "includeElements",
+        "label": "Included Formatting Elements",
+        "description": "Toggles for code blocks, tables, blockquotes, and lists.",
+        "required": true
+      },
+      {
+        "fieldName": "headingDepth",
+        "label": "Heading Depth Hierarchy",
+        "description": "Maximum heading levels included (H1 through H4).",
+        "required": false
+      }
+    ],
+    "exportFormats": [
+      "Raw Markdown (.md)",
+      "GitHub Flavored Markdown Text",
+      "Rendered HTML Preview"
+    ],
+    "sampleDocument": {
+      "title": "Documentation Prototype: Component Guide",
+      "scenarioDescription": "Testing typographic styles and CSS responsiveness on an Astro Starlight documentation portal.",
+      "sampleInputFields": [
+        {
+          "label": "Paragraphs",
+          "value": "4 Paragraphs"
+        },
+        {
+          "label": "Elements",
+          "value": "H1-H3, TypeScript Code Block, GFM Table, Blockquote"
+        },
+        {
+          "label": "Output",
+          "value": "Complete README Template"
+        }
+      ],
+      "outputSummary": "Multi-tiered Markdown sample with main H1 title, feature list, formatted TypeScript code snippet, 3x3 comparison table, and informational blockquote.",
+      "keyIncludedSections": [
+        "Document Heading (H1)",
+        "Section Introduction (H2)",
+        "Fenced Code Block",
+        "GFM Data Table",
+        "Callout Blockquote"
+      ]
+    },
+    "practicalTips": [
+      "Use this generator to test edge cases in Markdown CSS styling, such as horizontal scrolling on wide tables and code blocks on mobile viewports.",
+      "Verify that blockquotes have distinct left border styling and subdued text colors for clear visual separation from standard paragraph copy.",
+      "Check that heading tags (H1-H4) render with proportionate line-heights and margins to avoid overlapping text on responsive screens."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This Markdown generator produces dummy structural content for development, typography stress-testing, and layout prototyping. It does not contain authoritative technical documentation.",
+      "jurisdictionGuidance": "Conforms strictly to CommonMark and GitHub Flavored Markdown (GFM) Spec v0.29 standards.",
+      "limitations": [
+        "Does not generate specialized MDX custom component tags",
+        "Not a substitute for authentic product user documentation"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why is rich Markdown dummy text better than standard lorem ipsum?",
+        "directAnswer": "Standard lorem ipsum only tests basic paragraph text; rich Markdown dummy text tests code syntax highlighting, table borders, heading hierarchy, and responsive margins across your entire design system.",
+        "expandedAnswer": "It uncovers layout bugs that plain text never reveals."
+      },
+      {
+        "question": "Does this generator produce valid GitHub Flavored Markdown (GFM)?",
+        "directAnswer": "Yes, all generated tables, task lists, strikethrough text, and fenced code blocks strictly comply with official GitHub Flavored Markdown specifications.",
+        "expandedAnswer": "The code renders identically on GitHub, GitLab, and standard static site engines."
+      },
+      {
+        "question": "Can I copy both the raw Markdown and the rendered HTML?",
+        "directAnswer": "Yes, you can copy the raw Markdown syntax directly to your clipboard or preview the fully rendered HTML typography in your browser.",
+        "expandedAnswer": "This allows immediate testing across both source code and rendered web pages."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Prototyping Content Only: Placeholder copy must be replaced with substantive technical documentation prior to product release.",
+      "Custom MDX Extensions: Custom React component tags used in tools like Docusaurus require manual insertion."
+    ],
+    "relatedEntityIds": [
+      "markdown-table-generator",
+      "markdown-to-html-converter",
+      "slug-generator",
+      "word-counter"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

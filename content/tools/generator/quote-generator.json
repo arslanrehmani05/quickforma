@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "quote-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_quote-generator",
+    "recordKey": "content/tools/generator/quote-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.210Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/QuoteGenerator.tsx",
+        "fingerprintSha256": "607849c70e42965bcaaf14502b1a70c36952f35b09ad7f0fc209821292b35976",
+        "charCount": 6583,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.119Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "quote-generator",
+    "name": "Client Price Quote & Estimate Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_quote-generator",
+    "recordKey": "content/tools/generator/quote-generator.json",
+    "category": "documents",
+    "subcategory": "documents:invoices-billing",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Price Quotations & Project Cost Estimates",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "price quote",
+      "cost estimate",
+      "deliverable scope",
+      "discount percentage",
+      "valid through date",
+      "client proposal"
+    ],
+    "summaryDirectAnswer": "The Client Price Quote & Estimate Generator produces clean, professional commercial price estimates with line-item deliverables, quantity multipliers, percentage discounts, and expiration dates for prospective clients.",
+    "seo": {
+      "title": "Free Price Quote Generator - Create Professional Estimates Online",
+      "description": "Generate, customize, and print client project quotes in seconds. Add deliverables, discounts, and expiration dates with instant client-side execution.",
+      "keywords": [
+        "price quote generator",
+        "free estimate template",
+        "client quotation builder",
+        "project cost estimate pdf",
+        "commercial quote maker"
+      ],
+      "targetQueries": [
+        "create price quote for client free",
+        "project estimate generator printable",
+        "online quotation builder with discount"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Billing Documents",
+      "bestFor": "Agencies, consultants, freelancers, and trade contractors proposing project scopes",
+      "privacy": "100% Client-Side RAM (Zero quote data stored on external servers)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Formal Price Estimate"
+        },
+        {
+          "label": "Calculations",
+          "value": "Auto-Subtotal & Discounts"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Client Price Quote Generator enables service providers and commercial vendors to rapidly itemize deliverable descriptions, labor rates, and equipment costs into a formal quote with automated discount calculations and validity windows.",
+      "whoShouldUseIt": "Freelance designers, software developers, marketing agencies, general contractors, and corporate account executives who pitch custom project work to clients.",
+      "whenToUseIt": "Send this quotation following discovery calls or RFP receipts, establishing agreed pricing boundaries before drafting binding legal contracts or commencing billable work.",
+      "whyItIsUseful": "Providing transparent, itemized cost estimates prevents scope misunderstandings and builds client trust, while client-side execution guarantees commercial pricing strategies remain completely confidential."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dynamic Line Item Scoping",
+        "description": "Easily add, modify, or remove deliverable line items with individual quantity counters and hourly or unit rates."
+      },
+      {
+        "title": "Automated Discount Multipliers",
+        "description": "Applies promotional or early-acceptance discount percentages with real-time recalculation of net totals."
+      },
+      {
+        "title": "Validity Expiration Controls",
+        "description": "Sets clear expiration dates to protect your business against supplier price inflation and scope shifts."
+      },
+      {
+        "title": "Print-Ready PDF Styling",
+        "description": "Employs CSS print stylesheets that suppress application chrome for a crisp, corporate letterhead finish."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Header & Client Metadata",
+          "instruction": "Specify your unique quote reference number, client or company name, quote issue date, and validity deadline."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Itemize Deliverables & Rates",
+          "instruction": "Add line items describing each deliverable, entering corresponding unit quantities and hourly or flat billing rates."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Apply Optional Discount",
+          "instruction": "Enter any agreed partner or promotional discount percentage to update the final payable estimate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export Print-Ready Quotation",
+          "instruction": "Use the print command to generate an executive PDF or hard copy to transmit to the decision maker."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a formal commercial price quotation itemizing proposed deliverables, quantities, billing rates, and validity windows for prospective clients.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "quoteNumber",
+        "label": "Quote Number",
+        "description": "Unique internal tracking code for quote recordkeeping and CRM reference.",
+        "required": true,
+        "formatOrValidationHint": "e.g. QT-1042"
+      },
+      {
+        "fieldName": "clientName",
+        "label": "Client / Company Name",
+        "description": "Legal name of the customer, enterprise, or individual receiving the estimate.",
+        "required": true
+      },
+      {
+        "fieldName": "validUntil",
+        "label": "Valid Through Date",
+        "description": "Cutoff date after which the proposed pricing and deliverable schedule are subject to review.",
+        "required": true
+      },
+      {
+        "fieldName": "items",
+        "label": "Deliverables & Rates",
+        "description": "Itemized list containing scope descriptions, billable units/hours, and unit rates.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Clean A4 Print"
+    ],
+    "sampleDocument": {
+      "title": "Commercial Price Quotation #QT-1042",
+      "scenarioDescription": "Website redesign and design system implementation for a mid-market media client.",
+      "sampleInputFields": [
+        {
+          "label": "Quote Number",
+          "value": "QT-1042"
+        },
+        {
+          "label": "Client Name",
+          "value": "Sterling Media Group"
+        },
+        {
+          "label": "Deliverables",
+          "value": "Website Redesign ($4,500) + Design System ($2,200)"
+        },
+        {
+          "label": "Discount",
+          "value": "5%"
+        }
+      ],
+      "outputSummary": "Subtotal of $6,700 with a 5% discount ($335) yielding a net quoted estimate of $6,365 valid for 30 days.",
+      "keyIncludedSections": [
+        "Quote Identification",
+        "Client Information",
+        "Deliverable Breakdown",
+        "Discount & Net Total",
+        "Terms of Validity"
+      ]
+    },
+    "practicalTips": [
+      "Always set a 14 to 30-day validity window so seasonal demand or resource rates do not lock you into outdated pricing.",
+      "Group deliverables into distinct phases (e.g., Discovery, Build, QA) so clients clearly see the value breakdown.",
+      "Specify whether taxes, software licensing fees, or third-party hosting costs are excluded from the estimate."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This price quote generator produces non-binding commercial estimates for informational and preliminary scoping purposes. Formal delivery obligations arise only upon execution of a bilateral service contract or Statement of Work.",
+      "jurisdictionGuidance": "Subject to commercial UCC principles and mutual agreement between contracting parties.",
+      "limitations": [
+        "Does not include formal dispute arbitration clauses",
+        "Not a substitute for an executed Statement of Work or master services agreement"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is a price quote legally binding on the service provider?",
+        "directAnswer": "In commercial law, a price quote is typically considered an invitation to treat rather than a binding contract, unless the document explicitly states it constitutes an irrevocable offer upon acceptance.",
+        "expandedAnswer": "To protect your business, include validity expiration dates and clear language stating that final terms require an executed contract."
+      },
+      {
+        "question": "What is the main difference between an estimate and a quote?",
+        "directAnswer": "An estimate provides an approximate anticipated cost that may adjust as project scope evolves, whereas a formal quote represents a fixed price commitment for a designated scope if accepted within the validity window.",
+        "expandedAnswer": "Use quotes when requirements are strictly defined, and estimates when project discovery is still underway."
+      },
+      {
+        "question": "Can I add multiple currencies to this price quote generator?",
+        "directAnswer": "The generator accepts standard numeric values for rates and amounts, allowing you to quote in USD, EUR, GBP, or your local operational currency seamlessly.",
+        "expandedAnswer": "Simply communicate the currency in your client communications or item descriptions for complete clarity."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Non-Binding Estimation: Pricing remains subject to formal agreement unless explicitly specified as a firm offer.",
+      "Third-Party Pass-Through Costs: Domain registration, cloud hosting, and font licensing are not automatically calculated."
+    ],
+    "relatedEntityIds": [
+      "invoice-generator",
+      "consulting-proposal-generator",
+      "statement-of-work-generator",
+      "freelance-hourly-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

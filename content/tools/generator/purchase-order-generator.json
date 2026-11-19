@@ -1,0 +1,224 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "purchase-order-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_purchase-order-generator",
+    "recordKey": "content/tools/generator/purchase-order-generator.json",
+    "generatedAt": "2026-11-17T07:52:57.408Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PurchaseOrderGenerator.tsx",
+        "fingerprintSha256": "8411ca0df22fecd48933f7f79e029cd69bb5747ad36315d9719a672215fed99b",
+        "charCount": 7112,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "purchase-order-generator",
+    "name": "Commercial Purchase Order (PO) Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_purchase-order-generator",
+    "recordKey": "content/tools/generator/purchase-order-generator.json",
+    "category": "documents",
+    "subcategory": "documents:purchasing-procurement",
+    "pillar": "documents",
+    "primaryTopic": "Procurement Management, Vendor Purchase Orders & Delivery Terms",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Purchase Order (PO)",
+      "Procurement Contract",
+      "Vendor Details",
+      "Line Item Quantity",
+      "Payment Terms (Net 30/60)",
+      "Authorized Signature"
+    ],
+    "summaryDirectAnswer": "The Commercial Purchase Order Generator produces an official B2B contract document sent from a buyer to a vendor, specifying items required, quantities, agreed unit prices, delivery terms, and payment conditions before goods are shipped.",
+    "seo": {
+      "title": "Free Purchase Order Generator - Create, Print & Download POs Online",
+      "description": "Create professional B2B purchase orders in seconds. Add vendor details, buyer information, line items, and payment terms. 100% free with clean print and PDF export.",
+      "keywords": [
+        "purchase order generator",
+        "create po online free",
+        "b2b purchase order template",
+        "print purchase order pdf",
+        "procurement po maker"
+      ],
+      "targetQueries": [
+        "how to create purchase order online",
+        "free purchase order generator for vendors",
+        "printable commercial purchase order template"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Procurement & Vendor Purchasing",
+      "bestFor": "Purchasing managers, inventory controllers, manufacturing buyers, and business operators",
+      "privacy": "100% Client-Side RAM (Zero procurement data sent to servers)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Contract Type",
+          "value": "Binding Buyer Purchase Order"
+        },
+        {
+          "label": "Terms Supported",
+          "value": "Net 15, Net 30, Net 60, Advance"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates formal, itemized B2B Purchase Orders complete with buyer and vendor company information, shipping addresses, delivery dates, itemized rows, tax calculations, and authorized signature lines.",
+      "whoShouldUseIt": "Procurement officers ordering factory raw materials, office managers buying bulk equipment, and retail store buyers ordering inventory from wholesale distributors.",
+      "whenToUseIt": "Send to vendors before order fulfillment to lock in unit prices, establish legally binding quantities, and authorize vendor manufacturing or dispatch.",
+      "whyItIsUseful": "Placing large business orders via informal emails leads to billing disputes, incorrect product quantities, and price discrepancies. A standardized PO establishes a clear audit trail."
+    },
+    "keyFeatures": [
+      {
+        "title": "Itemized Procurement Ledger",
+        "description": "Add products with item descriptions, unit quantities, and contract prices with automated running subtotal arithmetic."
+      },
+      {
+        "title": "Vendor and Buyer Address Blocks",
+        "description": "Explicitly distinguishes between billing entities, vendor accounts, and physical delivery destinations."
+      },
+      {
+        "title": "Authorized Approval Lines",
+        "description": "Features formal approval blocks for procurement manager signature, title, and authorization date."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter PO Metadata",
+          "instruction": "Specify a unique PO Number and order date for corporate tracking."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Buyer and Vendor Information",
+          "instruction": "Fill in your company purchasing details and the vendor company name and address."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add Required Line Items",
+          "instruction": "Add item descriptions, required quantities, and agreed wholesale unit prices."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Specify Terms & Print",
+          "instruction": "Select commercial payment terms (e.g. Net 30) and print to PDF for transmission to your vendor."
+        }
+      ]
+    },
+    "documentPurpose": "Authorizes a vendor to supply specified products or services under agreed pricing and delivery terms, becoming a legally binding contract once accepted by the vendor.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "poNumber",
+        "description": "Unique tracking identifier for corporate audit records.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Format with year and vendor code (e.g. PO-2026-V101)."
+      },
+      {
+        "fieldName": "vendorName",
+        "description": "Legal name of the supplying business.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure name matches vendor bank accounts."
+      },
+      {
+        "fieldName": "paymentTerms",
+        "description": "Agreed commercial credit timeline (Net 30, Net 60).",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Align with vendor credit agreement."
+      },
+      {
+        "fieldName": "items",
+        "description": "List of SKUs, descriptions, quantities, and prices.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Include exact part numbers to avoid shipment errors."
+      }
+    ],
+    "exportFormats": [
+      {
+        "format": "print",
+        "description": "Print-ready procurement sheet."
+      },
+      {
+        "format": "pdf",
+        "description": "Downloadable PDF through browser print dialogue."
+      }
+    ],
+    "sampleDocument": {
+      "title": "Official Commercial Purchase Order",
+      "outputSummary": "Formal B2B purchase order with vendor details, line items, payment terms, and authorization block.",
+      "metadata": {
+        "poNumber": "PO-2026-881",
+        "date": "2026-11-15"
+      },
+      "sampleInputFields": [
+        {
+          "name": "buyerName",
+          "label": "Buyer",
+          "sampleValue": "Titan Industrial Works"
+        },
+        {
+          "name": "vendorName",
+          "label": "Vendor",
+          "sampleValue": "Global Metals Supply Corp"
+        },
+        {
+          "name": "totalAmount",
+          "label": "Total Value",
+          "sampleValue": 8400
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "Commercial Terms",
+          "bodyText": "Payment due Net 30 from bill of lading date. FOB Destination."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Never authorize vendor production without securing written confirmation of PO receipt and price acceptance.",
+      "Match incoming vendor invoices against the original PO line items before authorizing accounts payable disbursements."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "Once accepted by the vendor, a purchase order constitutes a legally binding commitment to purchase. Verify all quantities and specifications before transmission.",
+      "requiresLegalProfessionalReview": false
+    },
+    "faqs": [
+      {
+        "question": "What is the difference between a purchase order and an invoice?",
+        "directAnswer": "A purchase order is created by the buyer and sent to the vendor to authorize an order. An invoice is created by the vendor and sent to the buyer to request payment after the order is fulfilled."
+      },
+      {
+        "question": "Does a purchase order legally obligate the buyer to pay?",
+        "directAnswer": "Yes, once the vendor confirms and accepts the purchase order, it becomes a legally binding commercial contract obligating the buyer to accept and pay for conforming goods."
+      },
+      {
+        "question": "What does \"Net 30\" mean on a purchase order?",
+        "directAnswer": "Net 30 indicates that the buyer must settle the full invoice amount within 30 calendar days following the invoice date or physical receipt of conforming goods."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Does not provide automated three-way matching against warehouse receiving slips or enterprise ERP inventory databases."
+    ],
+    "relatedEntityIds": [
+      "invoice-generator",
+      "receipt-generator",
+      "nda-template-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

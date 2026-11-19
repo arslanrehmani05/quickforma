@@ -1,0 +1,232 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "reorder-point-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_reorder-point-calculator",
+    "recordKey": "content/tools/calculator/reorder-point-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.050Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ReorderPointCalculator.tsx",
+        "fingerprintSha256": "59ee5a78a803a3090b897791bde80ada6217e8a29ff1a1a7c87238375940581a",
+        "charCount": 4245,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "reorder-point-calculator",
+    "name": "Reorder Point (ROP) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_reorder-point-calculator",
+    "recordKey": "content/tools/calculator/reorder-point-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:inventory",
+    "pillar": "ecommerce",
+    "primaryTopic": "Inventory Reorder Point, Lead Time Demand & Stockout Prevention",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Reorder Point (ROP)",
+      "Lead Time Demand",
+      "Daily Usage Rate",
+      "Supplier Lead Time",
+      "Safety Stock Buffer",
+      "Stockout Risk"
+    ],
+    "summaryDirectAnswer": "The Reorder Point (ROP) is the predetermined inventory threshold that triggers a new replenishment order to prevent stockouts while waiting for supplier delivery. It is calculated by multiplying average daily unit usage by supplier lead time in days, then adding safety stock buffer units.",
+    "seo": {
+      "title": "Reorder Point (ROP) Calculator - Prevent Stockouts & Optimize Restock Timing",
+      "description": "Free client-side Reorder Point (ROP) calculator. Calculate exact inventory replenishment triggers based on daily sales velocity, supplier lead time, and safety stock.",
+      "keywords": [
+        "reorder point calculator",
+        "rop formula",
+        "how to calculate reorder point",
+        "lead time demand calculator",
+        "inventory restock trigger"
+      ],
+      "targetQueries": [
+        "how to calculate inventory reorder point",
+        "reorder point formula with safety stock",
+        "ecommerce inventory replenishment calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce & Warehouse Inventory",
+      "bestFor": "Amazon FBA sellers, Shopify merchants, inventory planners, and retail operations teams",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Core Formula",
+          "value": "Lead Time Demand + Safety Stock"
+        },
+        {
+          "label": "Time Horizon",
+          "value": "Days to Supplier Delivery"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Identifies the exact physical stock level at which a new purchase order must be issued to the supplier so the shipment arrives precisely as existing stock is depleted to safety buffer levels.",
+      "whoShouldUseIt": "E-commerce brand owners, logistics coordinators, and inventory managers preventing costly stockouts and backorders across retail distribution channels.",
+      "whenToUseIt": "Use when setting automated inventory reorder alerts in Shopify, Amazon Seller Central, or ERP inventory management modules.",
+      "whyItIsUseful": "Stockouts destroy organic Amazon rankings, trigger lost ad spend momentum, and cause customer churn. Ordering too early congests storage; ordering too late creates stockouts. ROP provides a clear, quantitative trigger."
+    },
+    "keyFeatures": [
+      {
+        "title": "Lead Time Demand Isolation",
+        "description": "Explicitly separates baseline consumption during manufacturing and transit from discretionary buffer safety stock."
+      },
+      {
+        "title": "Instant Replenishment Threshold",
+        "description": "Outputs the exact integer unit threshold for immediate entry into inventory management alert systems."
+      },
+      {
+        "title": "Multi-Channel Restock Modeling",
+        "description": "Adaptable for direct-to-consumer (DTC) parcels, Amazon FBA replenishment, or wholesale container procurement."
+      },
+      {
+        "title": "Zero Latency Private Compute",
+        "description": "Runs entirely in local browser RAM without transmitting SKU sales velocity or supplier turnaround days to external servers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Average Daily Usage (Units/Day)",
+          "instruction": "Input the expected average daily sales volume or manufacturing consumption rate for the item."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Supplier Lead Time (Days)",
+          "instruction": "Enter the total elapsed calendar days from purchase order transmission until goods are checked into your warehouse."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Safety Stock (Units)",
+          "instruction": "Enter the reserve buffer stock maintained to protect against unforeseen demand surges or shipping delays."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Set Your Reorder Trigger",
+          "instruction": "Note the final Reorder Point figure and enter it as the minimum stock reorder threshold in your warehouse software."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides supply chain managers and online sellers with an automated, mathematical reorder threshold to guarantee inventory replenishment continuity without human guesswork.",
+    "calculationMethodology": "The calculator computes lead time demand by multiplying dailyUsage by leadTimeDays. It derives the final reorder point by adding safetyStock to lead time demand.",
+    "formula": {
+      "equationText": "Lead Time Demand = Daily Usage * Lead Time; Reorder Point = Lead Time Demand + Safety Stock",
+      "latexExpression": "\\text{ROP} = (d \\times L) + \\text{SS}",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": "Daily Usage",
+          "description": "Average unit sales or consumption per calendar day",
+          "unit": "Units/day"
+        },
+        {
+          "symbol": "L",
+          "name": "Lead Time",
+          "description": "Total supplier manufacturing and transit turnaround duration",
+          "unit": "Days"
+        },
+        {
+          "symbol": "SS",
+          "name": "Safety Stock",
+          "description": "Buffer inventory maintained to protect against demand surges and delays",
+          "unit": "Units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "E-Commerce Earbuds Restock Trigger",
+      "scenarioDescription": "An online electronics retailer sells an average of 45 wireless earbuds per day. The overseas supplier requires 21 days for manufacturing, air freight, and customs clearance. The retailer maintains a 250-unit safety stock buffer.",
+      "inputs": [
+        {
+          "name": "dailyUsage",
+          "label": "Daily Usage Rate",
+          "sampleValue": 45,
+          "unit": "units/day"
+        },
+        {
+          "name": "leadTimeDays",
+          "label": "Lead Time",
+          "sampleValue": 21,
+          "unit": "days"
+        },
+        {
+          "name": "safetyStock",
+          "label": "Safety Stock",
+          "sampleValue": 250,
+          "unit": "units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Lead Time Demand",
+          "calculation": "45 units/day * 21 days",
+          "result": "945 units"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Add Safety Stock Buffer",
+          "calculation": "945 units + 250 units",
+          "result": "1,195 units Reorder Point"
+        }
+      ],
+      "finalResult": {
+        "label": "Calculated Reorder Point (ROP)",
+        "value": "1,195 units"
+      },
+      "interpretation": "The moment inventory drops to 1,195 units, a new purchase order must be issued immediately. During the 21 days of supplier delivery, the business will sell approximately 945 units, leaving exactly the 250-unit safety stock buffer intact when the shipment arrives."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lead time demand typically covers 14 to 45 days of sales for overseas procurement; safety stock typically adds 10 to 30 days of buffer.",
+      "goodVsBadBenchmarks": "Reordering above ROP creates warehouse congestion and ties up liquidity; reordering below ROP guarantees burning through safety stock and risking stockouts.",
+      "actionableGuidance": "Set automated reorder alerts in inventory software at the exact ROP and audit supplier lead time performance quarterly."
+    },
+    "assumptionsAndLimitations": [
+      "Daily sales velocity and supplier lead times are modeled as stable averages.",
+      "Lead time encompasses total dock-to-stock duration including customs and receiving.",
+      "Safety stock is treated as a fixed buffer."
+    ],
+    "faqs": [
+      {
+        "question": "What happens if I set my Reorder Point without safety stock?",
+        "directAnswer": "If you set your ROP using only lead time demand (Daily Usage × Lead Time) without safety stock, any minor supplier delay or unexpected sales surge will immediately cause a complete stockout before the new shipment arrives."
+      },
+      {
+        "question": "Should lead time include manufacturing or just shipping time?",
+        "directAnswer": "Lead time must include the total \"dock-to-stock\" duration: purchase order processing, factory manufacturing, ocean or air freight transit, customs clearance, and warehouse inbound receiving time."
+      },
+      {
+        "question": "How often should a business recalculate its Reorder Point?",
+        "directAnswer": "A business should recalculate ROP whenever sales velocity shifts significantly (e.g., entering peak holiday seasons, running major marketing campaigns) or when supplier lead times change due to shipping supply chain constraints."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Assumes a relatively stable daily consumption rate; highly seasonal products should use dynamic forecasting rather than static ROP.",
+      "Lead time must reflect total dock-to-stock duration (including factory production, transit, and receiving), not just freight transit time.",
+      "Does not replace regular physical inventory counts; inaccurate inventory stock records lead to premature or late reorders."
+    ],
+    "relatedEntityIds": [
+      "safety-stock-calculator",
+      "eoq-calculator",
+      "volumetric-weight-calculator"
+    ]
+  }
+}

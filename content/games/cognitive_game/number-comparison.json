@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "number-comparison",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_number-comparison",
+    "recordKey": "content/games/cognitive_game/number-comparison.json",
+    "generatedAt": "2026-11-18T07:01:01.087Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/NumberComparisonGame.tsx",
+        "fingerprintSha256": "53b87f2306d70b5ec54112201f2feded7781582c5a2cb9ccde2e0650653a127f",
+        "charCount": 13165,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.087Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "number-comparison",
+    "name": "Number Comparison & Estimation",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_number-comparison",
+    "recordKey": "content/games/cognitive_game/number-comparison.json",
+    "category": "mind-suite",
+    "subcategory": "mind:arithmetic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Numerical Magnitude Comparison across Fractions, Decimals & Scientific Notation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Numerical Distance Effect",
+      "Fraction Magnitude Comparison",
+      "Mental Number Line",
+      "Scientific Notation Scaling",
+      "Ratio Estimation",
+      "Mathematical Fluency"
+    ],
+    "summaryDirectAnswer": "The Number Comparison & Estimation challenge exercises symbolic numerical cognition. Players compare fractions, decimals, percentages, and scientific powers under rapid time limits, evaluating which numerical value is greater.",
+    "seo": {
+      "title": "Number Comparison Game - Fraction, Decimal & Magnitude Test",
+      "description": "Free math magnitude comparison game. Practice fast fraction comparison, decimal estimation, and scientific notation ordering in timed rounds.",
+      "keywords": [
+        "number comparison game",
+        "fraction comparison practice",
+        "decimal magnitude test",
+        "mental number line exercise",
+        "math speed comparison online"
+      ],
+      "targetQueries": [
+        "number comparison math game online",
+        "compare fractions and decimals speed drill",
+        "magnitude estimation cognitive game"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Symbolic Math Cognition & Magnitude Ordering",
+      "bestFor": "Finance professionals, STEM students, traders, and educators",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Number Formats",
+          "value": "Fractions (3/7 vs 4/9), Decimals, Percentages"
+        },
+        {
+          "label": "Cognitive Effect",
+          "value": "Numerical Distance & Size Congruity Effects"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents two numerical expressions in different formats (e.g. \"5/8\" vs \"0.65\" or \"72%\" vs \"7/10\"). Players must decide within fractions of a second which expression represents the larger quantity.",
+      "whoShouldUseIt": "Traders glancing at market bond spreads, STEM students, and professionals working with mixed numerical formats.",
+      "whenToUseIt": "Play before quantitative data analysis or financial modeling to calibrate mental number line representations.",
+      "whyItIsUseful": "Fractions and decimals are represented differently in the brain than natural integers. Comparing them requires mentally mapping diverse symbolic formats onto a unified mental number line."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cross-Format Numerical Pairs",
+        "description": "Seamlessly blends vulgar fractions, repeating decimals, percentages, and scientific exponents."
+      },
+      {
+        "title": "Close Distance Discrimination",
+        "description": "Features subtle value differences (e.g. 0.74 vs 3/4) that test fine-grained magnitude resolution."
+      },
+      {
+        "title": "Adaptive Speed Pacing",
+        "description": "Sub-second presentation intervals enforce reliance on rapid approximation rather than long division."
+      },
+      {
+        "title": "Zero Latency Client-Side Computation",
+        "description": "All values and accuracy evaluations calculate locally in browser memory with zero server lag."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Sprint",
+          "instruction": "Click \"Start Comparison Sprint\" to begin the 60-second trial."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Observe Pair",
+          "instruction": "Compare the Left value against the Right value on screen."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Greater Quantity",
+          "instruction": "Press Left Arrow if Left is larger; press Right Arrow if Right is larger (or click the corresponding side)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Accuracy",
+          "instruction": "Examine your final correct hits, speed bonus, and accuracy across fraction vs decimal trials."
+        }
+      ]
+    },
+    "gameObjective": "Accurately identify the larger numerical quantity between mixed-format expressions as quickly as possible within 60 seconds.",
+    "mechanics": [
+      {
+        "phase": "Expression Display",
+        "description": "Shows two competing numerical expressions against neutral cards.",
+        "scoringImpact": "Establishes magnitude comparison trial."
+      },
+      {
+        "phase": "Directional Decision",
+        "description": "Player selects Left or Right.",
+        "scoringImpact": "Correct: +100 points + speed bonus. Error: -35 points."
+      },
+      {
+        "phase": "Adaptive Delta Scaling",
+        "description": "Tightens the percentage difference between competing numbers on consecutive correct streaks.",
+        "scoringImpact": "Tighter deltas reward higher score multipliers."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Left Expression is Greater",
+        "keyOrGesture": "Left Arrow Key or Click Left Box"
+      },
+      {
+        "action": "Right Expression is Greater",
+        "keyOrGesture": "Right Arrow Key or Click Right Box"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with rapid continuous numerical pairs",
+    "difficultyProgression": {
+      "stagesOrLevels": "Scales from wide decimal gaps (0.2 vs 0.8) to close fraction spreads (7/11 vs 5/8)",
+      "adaptationTrigger": "Three consecutive correct answers tighten the numerical distance delta."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Hits * 100) + Latency Bonus - (Errors * 35)",
+      "penalties": "-35 points per incorrect magnitude choice.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Integer Thinker",
+          "scoreThreshold": "< 1,200 points",
+          "description": "Quick on decimals; slower conversion on non-standard fractions."
+        },
+        {
+          "tierName": "Quantitative Analyst",
+          "scoreThreshold": "1,200 – 2,400 points",
+          "description": "Rapidly cross-converts fractions and percentages with high accuracy."
+        },
+        {
+          "tierName": "Numerical Virtuoso",
+          "scoreThreshold": "> 2,400 points",
+          "description": "Near-instantaneous magnitude resolution on subtle <2% deltas."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Mental Number Line Alignment",
+        "description": "Mapping disparate symbolic representations (fractions, decimals) onto a single internal magnitude continuum."
+      },
+      {
+        "skillName": "Fraction Cross-Multiplication",
+        "description": "Using rapid mental cross-products (a*d vs b*c) to compare fractions without long division."
+      },
+      {
+        "skillName": "Distance Effect Resolution",
+        "description": "Discriminating between numbers that are separated by narrow mathematical distances."
+      }
+    ],
+    "educationalBackground": "The Numerical Distance Effect was first documented by Moyer and Landauer (1967), showing that the time required to compare two numbers increases as the distance between them decreases. Stanislas Dehaene's research in cognitive neuroscience demonstrates that symbolic numbers are mapped onto analog magnitude representations in the intraparietal sulcus.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Use the Cross-Multiply Trick",
+        "explanation": "To compare a/b and c/d, simply compare (a * d) against (b * c). E.g., for 3/7 vs 4/9: 3*9=27 vs 7*4=28. Since 28 > 27, 4/9 is greater!"
+      },
+      {
+        "tipTitle": "Convert to Benchmark Percentages",
+        "explanation": "Anchor to known benchmarks: 1/4 = 25%, 1/3 = 33.3%, 1/2 = 50%, 2/3 = 66.7%, 3/4 = 75%."
+      },
+      {
+        "tipTitle": "Don't Calculate Exact Values",
+        "explanation": "You only need to know which is LARGER, not the exact decimal difference. Approximation is faster than exact calculation."
+      }
+    ],
+    "performanceInterpretation": "Comparison speed across narrow deltas reflects the spatial resolution of your internal mental number line.",
+    "faqs": [
+      {
+        "question": "Why is comparing 7/9 and 8/10 harder than comparing 2 and 9?",
+        "directAnswer": "Due to the Numerical Distance Effect. The closer two numbers are in value, the more their internal neural activation curves overlap, requiring more cognitive effort to separate them."
+      },
+      {
+        "question": "Does this game require scratch paper?",
+        "directAnswer": "No! The game is designed to build mental approximation and rapid intuition. Relying on paper slows down the sprint."
+      },
+      {
+        "question": "Are my scores recorded to an account?",
+        "directAnswer": "No. All game states and score calculations execute purely in client-side browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a formal educational evaluation.",
+      "Keyboard typing speed and device touchscreen responsiveness can influence overall sprint scores."
+    ],
+    "relatedEntityIds": [
+      "math-sprint",
+      "number-sense",
+      "probability-challenge"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

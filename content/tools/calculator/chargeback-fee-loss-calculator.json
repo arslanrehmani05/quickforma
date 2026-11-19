@@ -1,0 +1,298 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "chargeback-fee-loss-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_chargeback-fee-loss-calculator",
+    "recordKey": "content/tools/calculator/chargeback-fee-loss-calculator.json",
+    "generatedAt": "2026-11-19T17:02:22.557Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ChargebackFeeLossCalculator.tsx",
+        "fingerprintSha256": "80fb0f7048fbc311fd95f057ce7f1ae8c4250716a2a82e4b103ed99a1ef849cf",
+        "charCount": 5196,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:02:22.556Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "chargeback-fee-loss-calculator",
+    "name": "Merchant Chargeback Ratio & Fine Risk Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_chargeback-fee-loss-calculator",
+    "recordKey": "content/tools/calculator/chargeback-fee-loss-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Merchant Chargeback Ratios, Card Brand Dispute Fines (Visa/Mastercard) & Total Fraud Loss",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Merchant Chargeback Ratio",
+      "Visa Dispute Monitoring Program (VDMP)",
+      "Bank Non-Refundable Dispute Fee ($15–$25)",
+      "Card Brand Fine Threshold (0.90%)",
+      "Lost Merchandise Cost",
+      "Annualized Financial Dispute Loss",
+      "Merchant Account Termination Risk",
+      "Fraud Mitigation"
+    ],
+    "summaryDirectAnswer": "The Merchant Chargeback Ratio & Fine Risk Calculator computes payment processing risk: Chargeback Ratio% = (Monthly Chargebacks / Monthly Orders) * 100; Direct Bank Fees = Chargebacks * Bank Fee ($20); Lost Product Cost = Chargebacks * AOV * COGS%; Total Loss = Direct Fees + Lost Revenue; Visa/Mastercard excessive fine risk triggers when ratio >= 0.90%.",
+    "seo": {
+      "title": "Merchant Chargeback Calculator | Dispute Ratio & Fine Risk Solver",
+      "description": "Calculate merchant chargeback ratios, Visa/Mastercard monitoring risk thresholds (0.90%), direct bank dispute fees, and total annualized fraud losses.",
+      "keywords": [
+        "chargeback fee calculator",
+        "chargeback ratio calculator",
+        "merchant dispute fee calculator",
+        "visa chargeback monitoring threshold",
+        "credit card fraud loss calculator",
+        "ecommerce chargeback loss solver"
+      ],
+      "targetQueries": [
+        "how to calculate merchant chargeback ratio formula visa mastercard",
+        "free ecommerce chargeback fee and fraud loss calculator",
+        "merchant chargeback dispute fee and account risk estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payment Processing & Fraud Risk",
+      "bestFor": "E-commerce merchants, fraud prevention specialists, payment operations managers, and CFOs",
+      "privacy": "100% Client-Side RAM (Zero order or dispute records stored)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Card Brand Thresholds",
+          "value": "Standard (<0.65%), Warning (0.65%-0.90%), Excessive (>=0.90%)"
+        },
+        {
+          "label": "Loss Scope",
+          "value": "Direct bank dispute fees + lost merchandise + reversed revenue"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates a merchant official credit card dispute ratio (chargebacks divided by transactions), determines risk exposure to Visa (VDMP) and Mastercard (ECP) monitoring fines, and tallies total financial leakage across non-refundable bank fees, wholesale product loss, and lost sales revenue.",
+      "whoShouldUseIt": "E-commerce merchants, high-risk merchant account holders, subscription billing companies, and fraud prevention managers auditing payment gateway dispute health.",
+      "whenToUseIt": "When monitoring monthly merchant statement dispute rates, assessing whether fraud velocity threatens merchant account termination, and budgeting fraud prevention tooling (Kount, Sift, Signifyd).",
+      "whyItIsUseful": "Exceeding card brand dispute thresholds (typically 0.90% for Visa) triggers automatic fines of $25 to $50 per dispute, mandatory $1,000+ monthly audit surcharges, and eventual termination of credit card processing privileges (the MATCH / TMF blacklist)."
+    },
+    "keyFeatures": [
+      {
+        "title": "Card Brand Compliance Threshold Engine",
+        "description": "Evaluates dispute ratios against official Visa (0.90%) and Mastercard (1.00%) monitoring program triggers.",
+        "benefit": "Provides early warning before processors impose heavy compliance fines or terminate accounts."
+      },
+      {
+        "title": "Triple-Threat Fraud Loss Accounting",
+        "description": "Tallies non-refundable bank dispute fees ($15–$25 each), lost physical merchandise, and reversed revenue.",
+        "benefit": "Reveals that a $75 chargeback actually costs the merchant over $95 to $115 in true economic loss."
+      },
+      {
+        "title": "Annualized Exposure Projections",
+        "description": "Projects current monthly chargeback rates and financial losses across a full 12-month operating year.",
+        "benefit": "Justifies executive investment in 3D Secure (3DS) authentication and pre-dispute alert networks (Ethoca, Verifi)."
+      },
+      {
+        "title": "Dynamic Risk Tier Alert System",
+        "description": "Color-codes merchant risk into Low/Standard, Warning Threshold, or Excessive/Visa Monitoring tiers.",
+        "benefit": "Provides clear status reporting for executive and board-level risk committees."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Monthly Orders & Chargebacks",
+          "instruction": "Input your total completed monthly transactions and the number of chargeback disputes received.",
+          "tip": "Count all dispute notifications received from your processor, regardless of whether you plan to contest them."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Average Order Value (AOV)",
+          "instruction": "Enter your average order value to accurately quantify lost product cost and refunded revenue.",
+          "tip": "Use standard store AOV across credit card transactions."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Bank Dispute Fee & Product COGS",
+          "instruction": "Enter your payment processor dispute fee (typically $15 to $25 per chargeback) and unit COGS percentage.",
+          "tip": "Bank dispute fees are non-refundable even if you subsequently win the representment dispute."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Risk Tier & Total Financial Loss",
+          "instruction": "Check your chargeback ratio against the 0.90% threshold and review monthly and annual financial loss.",
+          "tip": "If your ratio exceeds 0.65%, immediately deploy pre-dispute alert services like Ethoca or Verifi."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Chargebacks represent an existential threat to online businesses. Beyond direct financial losses, processors automatically shut down accounts that breach card brand monitoring thresholds. Merchants use this calculator to track dispute velocity, assess whether implementing stricter fraud rules will save more in chargeback penalties than lost false-positive sales, and budget chargeback representment services.",
+    "calculationMethodology": "The engine computes Chargeback Ratio = (Monthly Chargebacks / Monthly Orders) * 100. Direct Bank Fees = Monthly Chargebacks * Bank Fee per Dispute. Lost Product Cost = Monthly Chargebacks * AOV * (COGS Percentage / 100). Lost Revenue = Monthly Chargebacks * AOV. Total Financial Loss = Direct Bank Fees + Lost Revenue. Annualized Loss = Total Financial Loss * 12. The tool flags risk: Low (< 0.65%), Warning (0.65% – 0.90%), and Excessive / Visa Monitoring (>= 0.90%).",
+    "formula": {
+      "equationText": "Ratio% = (Disputes / Orders) * 100; Direct Fees = Disputes * Bank Fee; Lost Product = Disputes * AOV * COGS%; Total Loss = Direct Fees + Lost Revenue; Annual Loss = Total Loss * 12",
+      "latexExpression": "r_{\\text{cb}} = \\frac{N_{\\text{cb}}}{N_{\\text{ord}}} \\times 100\\%, \\quad L_{\\text{tot}} = (N_{\\text{cb}} \\times F_{\\text{bank}}) + (N_{\\text{cb}} \\times \\text{AOV}), \\quad L_{\\text{annual}} = 12 \\times L_{\\text{tot}}",
+      "variables": [
+        {
+          "symbol": "N_{\\text{ord}}",
+          "label": "Monthly Orders",
+          "unit": "transactions",
+          "description": "Total settled credit card transactions"
+        },
+        {
+          "symbol": "N_{\\text{cb}}",
+          "label": "Monthly Chargebacks",
+          "unit": "disputes",
+          "description": "Total chargeback notices received in the month"
+        },
+        {
+          "symbol": "F_{\\text{bank}}",
+          "label": "Bank Dispute Fee",
+          "unit": "USD ($)",
+          "description": "Acquiring bank non-refundable dispute fee ($15–$25)"
+        },
+        {
+          "symbol": "\\text{AOV}",
+          "label": "Average Order Value",
+          "unit": "USD ($)",
+          "description": "Average order value of disputed transactions"
+        },
+        {
+          "symbol": "r_{\\text{cb}}",
+          "label": "Chargeback Ratio",
+          "unit": "percentage (%)",
+          "description": "Card brand regulatory dispute percentage"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Evaluating Mid-Sized Merchant Chargeback Health (3,500 Monthly Orders)",
+      "scenarioDescription": "An e-commerce store processes 3,500 orders monthly at an AOV of $75.00 with a 40% product COGS. The store received 24 chargebacks during the month. The processor charges a $20 non-refundable dispute fee per claim.",
+      "inputs": [
+        {
+          "name": "monthlyOrders",
+          "label": "Monthly Order Count",
+          "sampleValue": 3500,
+          "unit": "Orders"
+        },
+        {
+          "name": "monthlyChargebacks",
+          "label": "Monthly Dispute Count",
+          "sampleValue": 24,
+          "unit": "Disputes"
+        },
+        {
+          "name": "avgOrderValue",
+          "label": "Average Order Value (AOV)",
+          "sampleValue": 75,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "bankFeePerDispute",
+          "label": "Acquiring Bank Fee",
+          "sampleValue": 20,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "cogsPercentage",
+          "label": "Product COGS Rate",
+          "sampleValue": 40,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Regulatory Chargeback Ratio",
+          "calculation": "(24 disputes / 3,500 orders) * 100",
+          "result": "0.686% (Warning Threshold: 0.65% – 0.90%)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Direct Bank Dispute Processing Fees",
+          "calculation": "24 disputes * $20.00 non-refundable bank fee",
+          "result": "$480.00 Direct Bank Fees"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Determine Lost Revenue and Physical Merchandise Cost",
+          "calculation": "Lost Revenue: 24 * $75.00 = $1,800.00; Physical COGS Lost: $1,800 * 0.40 = $720.00",
+          "result": "$1,800.00 Lost Revenue ($720.00 Product Cost)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Total Monthly and Annual Financial Loss",
+          "calculation": "Monthly: $480 fees + $1,800 revenue = $2,280.00; Annual: $2,280 * 12",
+          "result": "$2,280.00 Monthly Loss ($27,360.00 / year)"
+        }
+      ],
+      "finalResult": {
+        "label": "Chargeback Ratio & Total Exposure",
+        "value": "0.69% Dispute Ratio (Warning Threshold) | $2,280/mo Financial Loss ($27,360/year)"
+      },
+      "interpretation": "At 0.69%, the merchant has breached the early warning threshold (0.65%) and is only 8 chargebacks away from hitting the critical 0.90% Visa Monitoring Program cap. Beyond the $2,280 monthly cash leakage, immediate fraud filters must be activated to prevent processor fines."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard e-commerce dispute ratios average 0.20% to 0.45%; high-risk verticals (travel, gaming, supplements) average 0.60% to 0.85%; ratios exceeding 0.90% trigger formal card brand penalty programs.",
+      "goodVsBadBenchmarks": "Maintaining a dispute ratio below 0.50% guarantees clean merchant standing. A ratio above 0.90% incurs mandatory $25–$50 dispute penalties and risks processor merchant account termination within 60–90 days.",
+      "actionableGuidance": "Enroll in Visa Order Insight and Mastercard Consumer Clarity to provide real-time purchase receipts to banks before a dispute is filed, and implement pre-dispute automated refunds via Ethoca or Verifi."
+    },
+    "assumptionsAndLimitations": [
+      "Calculates ratio based on transaction count (standard for Visa/Mastercard); some domestic processors calculate dispute ratios by dollar volume.",
+      "Assumes zero dispute representment recovery; winning chargebacks recovers refunded revenue but does not refund the bank processing fee.",
+      "Does not model processor reserve holds (typically 10% rolling reserve for 180 days) imposed on accounts entering monitoring."
+    ],
+    "faqs": [
+      {
+        "question": "What is the maximum allowed chargeback ratio on Visa and Mastercard?",
+        "directAnswer": "Visa enforcement threshold under the Visa Dispute Monitoring Program (VDMP) is 0.90% (with an early warning threshold at 0.65%). Mastercard threshold under the Excessive Chargeback Program (ECP) is 1.00%."
+      },
+      {
+        "question": "Are bank dispute fees refundable if you win the chargeback?",
+        "directAnswer": "No. In virtually all acquiring bank and processor agreements (including Stripe, Shopify Payments, and PayPal), the $15 to $25 dispute administration fee is non-refundable regardless of the outcome."
+      },
+      {
+        "question": "What is the MATCH list or Terminated Merchant File (TMF)?",
+        "directAnswer": "The MATCH list is an industry-wide blacklist operated by Mastercard and shared across acquiring banks. If a processor terminates your account for excessive chargebacks, your business and owners are placed on MATCH, preventing credit card processing approval for up to 5 years."
+      },
+      {
+        "question": "What is \"friendly fraud\" in e-commerce?",
+        "directAnswer": "Friendly fraud occurs when a legitimate customer makes a purchase and receives the goods, but dishonestly claims to their bank that they never authorized the transaction or never received the product to obtain a free refund."
+      },
+      {
+        "question": "How do pre-dispute alert networks (Ethoca/Verifi) work?",
+        "directAnswer": "Pre-dispute alert networks notify merchants within 24 to 72 hours when a customer calls their bank to dispute a charge, allowing the merchant to immediately issue a refund and prevent a formal chargeback from registering against their ratio."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Reporting Lag Time: Customers have up to 120 days from transaction date to initiate chargebacks; current monthly dispute figures reflect sales made 1 to 4 months prior.",
+      "Cross-Border Fraud Variance: International transactions experience 2x to 4x higher chargeback rates due to looser issuer fraud scoring and currency confusion.",
+      "Legal Representment Costs: Contesting chargebacks requires substantial administrative staff time and document gathering that adds to dispute expenses."
+    ],
+    "relatedEntityIds": [
+      "cross-border-currency-conversion-fee",
+      "return-rate-profit-impact-calculator",
+      "stripe-fee-calculator",
+      "paypal-fee-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

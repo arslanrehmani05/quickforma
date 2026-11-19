@@ -1,0 +1,240 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "meeting-minutes-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_meeting-minutes-generator",
+    "recordKey": "content/tools/generator/meeting-minutes-generator.json",
+    "generatedAt": "2026-11-18T04:44:14.886Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MeetingMinutesGenerator.tsx",
+        "fingerprintSha256": "32f5c6142749a27c6464e0ee9783001f5b340005166a7291bb65e9ca38a9cedd",
+        "charCount": 3701,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "meeting-minutes-generator",
+    "name": "Meeting Minutes & Notes Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_meeting-minutes-generator",
+    "recordKey": "content/tools/generator/meeting-minutes-generator.json",
+    "category": "documents",
+    "subcategory": "documents:corporate-governance",
+    "pillar": "documents",
+    "primaryTopic": "Corporate Meeting Minutes, Action Items & Executive Governance",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Meeting Minutes",
+      "Corporate Governance",
+      "Roll Call & Attendee Record",
+      "Agenda Items & Motions",
+      "Key Decisions & Resolutions",
+      "Action Item Assignment",
+      "Board Meeting Compliance",
+      "Adjournment Record"
+    ],
+    "summaryDirectAnswer": "The Meeting Minutes & Notes Generator transforms informal meeting discussions into structured, executive-grade corporate minutes and action item logs. It captures meeting titles, dates, attendees, key decisions, formal resolutions, and accountable task assignments in a clean, audit-ready document format.",
+    "seo": {
+      "title": "Free Meeting Minutes Generator - Create Formal Meeting Records",
+      "description": "Free meeting minutes generator. Create structured executive meeting notes, board minutes, action items, and decision logs with instant print formatting.",
+      "keywords": [
+        "meeting minutes generator",
+        "free meeting notes template",
+        "board meeting minutes builder",
+        "executive action items generator",
+        "corporate meeting minutes format",
+        "printable meeting record document"
+      ],
+      "targetQueries": [
+        "how to write formal meeting minutes",
+        "free corporate meeting minutes generator",
+        "meeting minutes template with action items and decisions"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Governance & Executive Administration",
+      "bestFor": "Corporate secretaries, project managers, board directors, department heads, and agile leads",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Documentation Standard",
+          "value": "Corporate Governance & Robert's Rules"
+        },
+        {
+          "label": "Action Tracking",
+          "value": "Decisions, Owners & Follow-ups"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Structures corporate discussions, strategic reviews, board motions, and team meetings into clear, archival documents recording attendance, decisions, and action owners.",
+      "whoShouldUseIt": "Corporate secretaries maintaining corporate record books, agile project managers running sprint retrospectives, and executives documenting strategic board resolutions.",
+      "whenToUseIt": "Use during or immediately after executive committee meetings, annual shareholder assemblies, board of directors sessions, or cross-functional strategy syncs.",
+      "whyItIsUseful": "Unrecorded meetings lead to forgotten commitments and conflicting recollections. Formal minutes establish an indisputable historical record that satisfies corporate audit requirements and holds team members accountable."
+    },
+    "keyFeatures": [
+      {
+        "title": "Structured Governance Layout",
+        "description": "Formats header metadata (title, date, attendees, roll call) followed by discussions, formal resolutions, and action assignments."
+      },
+      {
+        "title": "Action Item Ownership Matrix",
+        "description": "Enforces accountability by highlighting specific action items, responsible assignees, and target completion dates."
+      },
+      {
+        "title": "100% Confidential Client-Side Processing",
+        "description": "Sensitive strategic discussions, merger plans, and personnel reviews remain private in local RAM without cloud exposure."
+      },
+      {
+        "title": "Instant Printable Document Formatting",
+        "description": "Clean print styling ensures documents print cleanly for corporate minute books or export seamlessly to PDF."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Meeting Header Details",
+          "instruction": "Input the meeting title, date, convening time, and location (or virtual conference link)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Record Attendees & Quorum",
+          "instruction": "List all attending members, noting who chaired the session, recorded the minutes, and any absent members."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Document Key Decisions & Discussions",
+          "instruction": "Summarize the core topics debated, formal votes taken, and consensus resolutions adopted by the committee."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Generate, Review & Distribute",
+          "instruction": "Print or export the document to PDF for archival in the corporate record book and distribution to all stakeholders."
+        }
+      ]
+    },
+    "documentPurpose": "Provides an official written record of proceedings, decisions, and action items from corporate, departmental, or board meetings to ensure governance compliance and operational continuity.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "meetingTitle",
+        "description": "Descriptive title of the meeting session (e.g., Q3 Strategic Planning & Product Roadmap).",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Include department or committee name for easy historical indexing."
+      },
+      {
+        "fieldName": "attendees",
+        "description": "Names and titles of all present participants, as well as excused absentees.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Note whether quorum was established for formal corporate boards."
+      },
+      {
+        "fieldName": "keyDecisions",
+        "description": "Bullet-point summary of agreements reached, policies enacted, or motions approved.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Record the outcome of formal votes (unanimous, approved 4-1, etc.)."
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Clean Standard Letter (8.5\" x 11\")",
+      "Corporate Record Hardcopy"
+    ],
+    "sampleDocument": {
+      "title": "Formal Meeting Minutes & Executive Decision Record",
+      "outputSummary": "Corporate record documenting meeting title, convening date, attendee roll call, agenda topics, resolutions passed, and action item ownership assignments.",
+      "metadata": {
+        "documentType": "Corporate Meeting Minutes",
+        "dateGenerated": "2026-11-18",
+        "governingStandard": "Corporate Governance & Governance Best Practices"
+      },
+      "sampleInputFields": [
+        {
+          "name": "meetingTitle",
+          "label": "Meeting Subject",
+          "sampleValue": "Executive Committee: Q3 Strategic Roadmap & Budget Review"
+        },
+        {
+          "name": "attendees",
+          "label": "Present Members",
+          "sampleValue": "Alex Rivera (CEO/Chair), Sarah Connor (CTO), Dwight Schrute (VP Operations), Michael Scott (Regional Dir)"
+        },
+        {
+          "name": "keyDecisions",
+          "label": "Decisions & Resolutions",
+          "sampleValue": "- Approved $45,000 infrastructure migration budget.\n- Established Q3 launch deadline of October 15.\n- Adopted zero-server client-side data privacy standard across all tools."
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "1. Call to Order & Roll Call",
+          "bodyText": "The meeting was officially called to order at 10:00 AM by Chair Alex Rivera. A quorum of executive voting members was confirmed present."
+        },
+        {
+          "heading": "2. Review & Approval of Previous Minutes",
+          "bodyText": "The minutes of the prior executive committee session were reviewed, seconded, and unanimously approved without alteration."
+        },
+        {
+          "heading": "3. Resolutions & Key Decisions",
+          "bodyText": "Upon motion duly made and seconded, the committee unanimously adopted the strategic decisions and capital allocations recorded above."
+        },
+        {
+          "heading": "4. Action Items & Adjournment",
+          "bodyText": "Assigned responsibilities were recorded for follow-up. Meeting adjourned at 11:15 AM until the next scheduled quarterly session."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Focus on decisions, not transcripts: Meeting minutes are a record of what was decided and done, not a verbatim transcript of everything said.",
+      "Distribute within 24 hours: Send draft minutes to attendees while discussions and commitments are fresh in memory.",
+      "Record formal motions accurately: For corporate board minutes, document who made the motion, who seconded, and the vote tally.",
+      "Archive in a central corporate repository: Maintain signed minutes chronologically in your official corporate records book."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "These meeting minutes provide an operational governance template. Corporate boards of directors and statutory committees must comply with state corporate governance statutes and their company bylaws regarding quorum, notice, and formal signing.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Standard corporate governance documentation applicable across US and international corporate entities."
+    },
+    "faqs": [
+      {
+        "question": "Why are formal meeting minutes legally important for corporations?",
+        "directAnswer": "Minutes serve as prima facie legal evidence of corporate actions. In shareholder disputes, IRS audits, or liability lawsuits, official signed minutes prove that the board exercised fiduciary duty and business judgment.",
+        "contextOrTip": "Maintaining regular board minutes is essential to protecting the \"corporate veil\" that shields shareholders from personal liability."
+      },
+      {
+        "question": "What is the difference between minutes and notes?",
+        "directAnswer": "Notes are informal personal records of discussions. Minutes are an official, formally approved organizational document recording motions, resolutions, and authorized corporate decisions.",
+        "contextOrTip": "Minutes must be formally approved by vote at the subsequent meeting."
+      },
+      {
+        "question": "What should be included in the action items section?",
+        "directAnswer": "Every action item should specify three components: exactly what task must be delivered, who owns the responsibility, and the strict calendar due date.",
+        "contextOrTip": "Avoid assigning action items to \"the team\"—always designate a single accountable individual."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Operational Template: This generator provides standard executive meeting minutes formatting. For formal corporate board resolutions, verify compliance with your company bylaws."
+    ],
+    "relatedEntityIds": [
+      "freelance-contract-generator",
+      "bill-of-sale-generator",
+      "invoice-generator",
+      "receipt-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

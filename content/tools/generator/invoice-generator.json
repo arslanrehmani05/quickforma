@@ -1,0 +1,243 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "invoice-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_invoice-generator",
+    "recordKey": "content/tools/generator/invoice-generator.json",
+    "generatedAt": "2026-11-17T07:52:57.112Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InvoiceGenerator.tsx",
+        "fingerprintSha256": "7e0378c698cf8362ee8da9ba2d40e2c9709d93dc5599fb596dce7890f9801931",
+        "charCount": 18138,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "invoice-generator",
+    "name": "Professional Invoice Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_invoice-generator",
+    "recordKey": "content/tools/generator/invoice-generator.json",
+    "category": "documents",
+    "subcategory": "documents:invoices-billing",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Billing, Line-Item Invoicing & Payment Terms",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Commercial Invoice",
+      "Line-Item Billing",
+      "Net Payment Terms",
+      "Taxable Subtotal",
+      "Discount Rate",
+      "Print-Ready PDF"
+    ],
+    "summaryDirectAnswer": "The Professional Invoice Generator creates customizable, print-ready commercial invoices in your browser. It calculates line-item totals, applies percentage discounts and taxes, formats currency, and renders a clean, printable PDF document without server transmission.",
+    "seo": {
+      "title": "Free Invoice Generator - Create, Print & Download Invoices Online",
+      "description": "Create professional business invoices in seconds. Add line items, taxes, discounts, and payment terms. 100% free client-side invoice generator with print and PDF export.",
+      "keywords": [
+        "free invoice generator",
+        "create invoice online",
+        "print invoice pdf",
+        "freelance invoice maker",
+        "small business invoice template"
+      ],
+      "targetQueries": [
+        "how to create an invoice online free",
+        "print invoice template without watermark",
+        "free contractor billing invoice generator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Billing & Invoicing",
+      "bestFor": "Freelancers, consultants, small business owners, and service contractors",
+      "privacy": "100% Client-Side RAM (Zero invoice data stored on servers)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Export Options",
+          "value": "Print & Clean PDF via Browser"
+        },
+        {
+          "label": "Currency Support",
+          "value": "Multi-Currency Selector"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates formal, itemized business invoices with customizable company information, client billing addresses, dynamic multi-item rows, automatic tax and discount calculations, and payment notes.",
+      "whoShouldUseIt": "Freelancers billing hourly or project rates, agency operators sending monthly retainers, and trade contractors issuing invoices upon job completion.",
+      "whenToUseIt": "Use whenever you deliver completed work, reach a project contract milestone, or need to send a formal payment request to a corporate client.",
+      "whyItIsUseful": "Commercial invoicing software often requires monthly subscriptions and stores confidential client financial data in third-party clouds. QuickForma provides a free, instant, 100% private in-browser generator."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dynamic Multi-Row Line Items",
+        "description": "Add, edit, and remove line items with automatic quantity times unit price calculation and running subtotals."
+      },
+      {
+        "title": "Automated Tax and Discount Adjustments",
+        "description": "Applies percentage discounts to gross subtotals and calculates local sales tax or VAT on the taxable balance."
+      },
+      {
+        "title": "Print-Optimized Clean PDF Styling",
+        "description": "Includes CSS @media print styling that strips UI buttons and formats a pristine, professional document on standard Letter or A4 paper."
+      },
+      {
+        "title": "Zero Cloud Logging Privacy",
+        "description": "Operates 100% in client-side JavaScript memory; no client names, invoice amounts, or bank details are stored."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Company and Client Details",
+          "instruction": "Fill in your business name, address, and client billing contact information."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify Invoice Numbers and Dates",
+          "instruction": "Enter a unique invoice tracking number, issue date, and payment due date."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add Itemized Products or Services",
+          "instruction": "Add line items detailing description, hours or quantity, and unit rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Configure Tax, Discounts & Notes",
+          "instruction": "Input sales tax rate percentage, discounts, and payment instructions (bank transfer, wire, PayPal)."
+        },
+        {
+          "stepNumber": 5,
+          "title": "Print or Save as PDF",
+          "instruction": "Click the Print button and choose \"Save as PDF\" in your browser print dialogue."
+        }
+      ]
+    },
+    "documentPurpose": "Provides a legally binding commercial demand for payment documenting goods delivered or services rendered, itemized costs, tax obligations, and payment terms.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "invoiceNumber",
+        "description": "Sequential alphanumeric code used for accounting and tax records.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Use a prefix like INV-2026-001 for organized record keeping."
+      },
+      {
+        "fieldName": "items",
+        "description": "Array of line items containing description, quantity, and unit rate.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Be specific with deliverables to prevent client payment delays."
+      },
+      {
+        "fieldName": "taxPercent",
+        "description": "Applicable sales tax or VAT percentage.",
+        "requirementLevel": "recommended",
+        "bestPracticeTip": "Ensure rate matches local destination tax rules."
+      },
+      {
+        "fieldName": "paymentTerms",
+        "description": "Payment timeline policy (e.g. Net 30, Due Upon Receipt).",
+        "requirementLevel": "recommended",
+        "bestPracticeTip": "State accepted payment methods clearly."
+      }
+    ],
+    "exportFormats": [
+      {
+        "format": "print",
+        "description": "Standard high-resolution browser print layout for physical paper."
+      },
+      {
+        "format": "pdf",
+        "description": "Vector PDF generation via browser Print-to-PDF dialogue."
+      }
+    ],
+    "sampleDocument": {
+      "title": "Commercial Services Invoice",
+      "outputSummary": "Printable Letter-sized PDF with itemized rows, subtotal, sales tax, and payment instructions.",
+      "metadata": {
+        "invoiceNumber": "INV-2026-104",
+        "date": "2026-11-15",
+        "dueDate": "2026-12-15"
+      },
+      "sampleInputFields": [
+        {
+          "name": "senderName",
+          "label": "Business Name",
+          "sampleValue": "Apex Consulting LLC"
+        },
+        {
+          "name": "clientName",
+          "label": "Client Name",
+          "sampleValue": "Horizon Enterprises Inc."
+        },
+        {
+          "name": "subtotal",
+          "label": "Subtotal",
+          "sampleValue": 3200
+        },
+        {
+          "name": "taxPercent",
+          "label": "Sales Tax Rate",
+          "sampleValue": 8.5
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "Line Items Summary",
+          "bodyText": "40 hours of Senior Systems Architecture Consulting at $80.00/hour = $3,200.00."
+        },
+        {
+          "heading": "Payment Instructions",
+          "bodyText": "Payment due within 30 days via ACH/Wire Transfer to Account ending in 4921."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Always issue invoices within 24 hours of milestone completion to reduce days sales outstanding (DSO).",
+      "Clearly specify late payment penalty clauses (e.g. 1.5% monthly interest on balances past 30 days)."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This generator provides an un-audited commercial billing template. Ensure all required tax registration numbers (EIN, VAT ID) and statutory disclosures meet your local revenue authority mandates.",
+      "requiresLegalProfessionalReview": false
+    },
+    "faqs": [
+      {
+        "question": "How do I download my invoice as a PDF file?",
+        "directAnswer": "Click the \"Print\" button on the invoice interface, and in your browser print settings, change the Destination to \"Save as PDF\" and click Save."
+      },
+      {
+        "question": "Are my invoice amounts or client names stored on QuickForma servers?",
+        "directAnswer": "No. QuickForma runs 100% client-side in your browser. No invoice details, client contacts, or bank accounts are ever transmitted or saved."
+      },
+      {
+        "question": "What is the standard payment term for commercial business invoices?",
+        "directAnswer": "Net 30 (payment due 30 calendar days from invoice date) is the most common B2B standard, though freelancers often use \"Due Upon Receipt\" or Net 14."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Does not provide automated payment gateway processing (e.g. Stripe checkout links) or automated recurring email dispatch."
+    ],
+    "relatedEntityIds": [
+      "receipt-generator",
+      "purchase-order-generator",
+      "freelance-hourly-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

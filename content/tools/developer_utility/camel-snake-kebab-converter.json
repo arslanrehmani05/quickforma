@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "camel-snake-kebab-converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_camel-snake-kebab-converter",
+    "recordKey": "content/tools/developer_utility/camel-snake-kebab-converter.json",
+    "generatedAt": "2026-11-18T16:58:47.054Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CamelSnakeKebabConverter.tsx",
+        "fingerprintSha256": "64d07633c7926212ac5f8bc7b5519a4982eab41d7199f7e346a40517dfebbede",
+        "charCount": 3867,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:25.990Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "camel-snake-kebab-converter",
+    "name": "Developer Naming Convention Converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_camel-snake-kebab-converter",
+    "recordKey": "content/tools/developer_utility/camel-snake-kebab-converter.json",
+    "category": "writing",
+    "subcategory": "writing:text-transformation",
+    "pillar": "writing",
+    "primaryTopic": "Variable Naming Conventions, camelCase, snake_case, kebab-case & PascalCase",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "camelCase",
+      "PascalCase",
+      "snake_case",
+      "CONSTANT_CASE / SCREAMING_SNAKE_CASE",
+      "kebab-case",
+      "Title Case",
+      "dot.case",
+      "Identifier Tokenization"
+    ],
+    "summaryDirectAnswer": "The Developer Naming Convention Converter translates variable names, database keys, and API tokens across 7 programming conventions: camelCase, PascalCase, snake_case, CONSTANT_CASE, kebab-case, Title Case, and dot.case. Entering any phrase—such as \"annual recurring revenue target\"—instantly computes its representations (e.g. annualRecurringRevenueTarget, annual_recurring_revenue_target, annual-recurring-revenue-target) with 100% client-side speed.",
+    "seo": {
+      "title": "Naming Convention Converter - camelCase, snake_case, kebab-case",
+      "description": "Convert variable names between camelCase, PascalCase, snake_case, CONSTANT_CASE, and kebab-case instantly. Free online developer naming tool.",
+      "keywords": [
+        "camelcase to snake_case",
+        "kebab-case converter",
+        "variable naming convention tool",
+        "pascalcase converter",
+        "constant case generator",
+        "developer case converter"
+      ],
+      "targetQueries": [
+        "how to convert string to camelcase and snake_case online",
+        "developer naming convention converter free",
+        "convert phrase to kebab-case client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Code & Naming Utilities",
+      "bestFor": "Full-stack developers, software engineers, database architects, and API designers",
+      "privacy": "100% Client-Side RAM (Zero remote logging of variable names)",
+      "timeRequired": "Instant (< 1 ms conversion)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Conventions",
+          "value": "7 Formats (camel, Pascal, snake, CONSTANT, kebab, Title, dot)"
+        },
+        {
+          "label": "Parsing Engine",
+          "value": "Boundary Regex Word Tokenizer"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Developer Naming Convention Converter is an interactive string transformer that converts identifiers and phrases into standard software casing conventions. It handles input in any format—spaced words, hyphenated slugs, or mixed camelCase—and outputs 7 industry-standard formats simultaneously.",
+      "whoShouldUseIt": "Engineers mapping frontend JavaScript objects to SQL database columns, API developers authoring JSON schemas, and technical writers documenting REST endpoints.",
+      "whenToUseIt": "Use this tool when translating backend Python/PostgreSQL snake_case fields into frontend React/TypeScript camelCase models, generating CSS kebab-case class names, or creating UPPERCASE environment variable constants.",
+      "whyItIsUseful": "Switching between language conventions (Python snake_case vs JavaScript camelCase vs CSS kebab-case) manually is tedious and causes typographical bugs in API payloads. Instant multi-casing ensures precision across the entire software stack."
+    },
+    "keyFeatures": [
+      {
+        "title": "Simultaneous 7-Format Output",
+        "description": "Generates camelCase, PascalCase, snake_case, CONSTANT_CASE, kebab-case, Title Case, and dot.case at once.",
+        "benefit": "Inspect all standard developer casing conventions in a single unified view."
+      },
+      {
+        "title": "Intelligent Boundary Tokenization",
+        "description": "Correctly splits words on spaces, hyphens, underscores, dots, and camelCase uppercase letter boundaries.",
+        "benefit": "Handles messy input regardless of whether it starts as camelCase or hyphenated text."
+      },
+      {
+        "title": "Single-Click Clipboard Copying",
+        "description": "Instant copy button adjacent to each formatted convention card with visual confirmation.",
+        "benefit": "Quickly transfer converted identifiers directly into your code editor or schema file."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "All string manipulation runs exclusively in local browser RAM without sending tokens over the internet.",
+        "benefit": "Safely convert proprietary internal database column names and secret configuration keys."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Identifier or Phrase",
+          "instruction": "Type or paste your variable name, database column, or phrase into the input field.",
+          "tip": "You can enter plain text (\"user profile photo\"), camelCase (\"userProfilePhoto\"), or snake_case (\"user_profile_photo\")."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inspect Converted Formats",
+          "instruction": "Review the 7 synchronized cards displaying the phrase transformed into each standard software convention.",
+          "tip": "PascalCase is standard for React components and TypeScript classes; camelCase for object properties."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Verify Word Boundaries",
+          "instruction": "Check that acronyms and word transitions are parsed cleanly according to your programming conventions.",
+          "tip": "For database schema columns, snake_case is standard across PostgreSQL and MySQL."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Required Format",
+          "instruction": "Click the Copy button next to the desired convention to paste it directly into your codebase.",
+          "tip": "Use CONSTANT_CASE when naming configuration constants or environment variables in .env files."
+        }
+      ]
+    },
+    "technicalPurpose": "Tokenizes input strings across whitespace and punctuation boundaries and reconstructs identifiers into 7 programmatic casing conventions using standard string transformations.",
+    "inputSpecification": {
+      "format": "UTF-8 string representing an identifier, slug, or phrase",
+      "description": "Accepts spaced words, camelCase strings, snake_case identifiers, or hyphenated slugs.",
+      "sampleSnippet": "annual recurring revenue target"
+    },
+    "outputSpecification": {
+      "format": "Structured object containing 7 standard casing strings",
+      "description": "Returns camelCase, PascalCase, snake_case, CONSTANT_CASE, kebab-case, Title Case, and dot.case.",
+      "sampleSnippet": "camelCase: \"annualRecurringRevenueTarget\", snake_case: \"annual_recurring_revenue_target\", kebab-case: \"annual-recurring-revenue-target\""
+    },
+    "technicalStandard": {
+      "standardName": "Industry Programming Style Guides (PEP 8, Google TS Style, POSIX)",
+      "specificationUrl": "https://google.github.io/styleguide/tsguide.html",
+      "summary": "Specifies identifier casing rules across programming languages: camelCase for variables, PascalCase for types."
+    },
+    "codeExample": {
+      "title": "Tokenizing and Converting to camelCase and snake_case",
+      "scenarioDescription": "A developer converts a space-delimited string into camelCase and snake_case.",
+      "inputSnippet": "const words = \"annual recurring revenue\".toLowerCase().split(/[^a-zA-Z0-9]+/);\nconst camel = words.map((w, i) => i === 0 ? w : w.charAt(0).toUpperCase() + w.slice(1)).join(\"\");\nconst snake = words.join(\"_\");",
+      "outputSnippet": "console.log({ camel, snake });\n// { camel: \"annualRecurringRevenue\", snake: \"annual_recurring_revenue\" }",
+      "explanation": "Splits on non-alphanumeric boundaries and capitalizes subsequent word initials to form camelCase."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Numbers attached to words causing unexpected capitalization",
+        "likelyCause": "Alphanumeric tokens like \"item1\" are treated as single words unless separated by delimiters.",
+        "remediationStep": "Insert an underscore or space between the word and number (e.g. \"item_1\") if you need them separated."
+      },
+      {
+        "errorPattern": "Consecutive uppercase acronyms (e.g., \"XMLHTTPRequest\") breaking casing flow",
+        "likelyCause": "Multiple capital letters in sequence may be parsed as individual single-letter words.",
+        "remediationStep": "Separate acronyms with spaces or hyphens before converting for optimal tokenization."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Operates on standard English alphanumeric characters; non-Latin alphabets may not have uppercase/lowercase equivalents.",
+      "Does not automatically handle language-specific stem word variations.",
+      "Special mathematical symbols are stripped during word tokenization."
+    ],
+    "faqs": [
+      {
+        "question": "When should I use camelCase versus PascalCase?",
+        "directAnswer": "Use camelCase for variable names, function names, and JSON object keys. Use PascalCase for class names, React components, and TypeScript interfaces."
+      },
+      {
+        "question": "What is CONSTANT_CASE also known as?",
+        "directAnswer": "CONSTANT_CASE is also commonly referred to as SCREAMING_SNAKE_CASE or MACRO_CASE, widely used for configuration constants and environment variables."
+      },
+      {
+        "question": "Does this converter store or upload my variable names?",
+        "directAnswer": "No. All conversion logic executes 100% locally in your web browser tab with zero network transmission."
+      },
+      {
+        "question": "Can I convert CSS class names into React component names?",
+        "directAnswer": "Yes! Simply paste a CSS kebab-case class name (e.g., \"primary-nav-bar\") and copy the resulting PascalCase output (\"PrimaryNavBar\")."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool formats identifier casing and does not validate whether the resulting string is a reserved keyword in your language.",
+      "Verify that converted names do not collide with existing identifiers in your codebase."
+    ],
+    "relatedEntityIds": [
+      "slug-to-title-converter",
+      "text-cleaner-sanitizer",
+      "duplicate-line-remover",
+      "html-entity-encoder"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

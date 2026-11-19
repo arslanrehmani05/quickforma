@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sequence-ordering",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_sequence-ordering",
+    "recordKey": "content/games/cognitive_game/sequence-ordering.json",
+    "generatedAt": "2026-11-18T07:01:01.070Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/SequenceOrderingGame.tsx",
+        "fingerprintSha256": "15c8f71a8a9051906c98c192c98dd798c0aff2dc06865934f102e44566535010",
+        "charCount": 13676,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.069Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sequence-ordering",
+    "name": "Sequence Ordering",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_sequence-ordering",
+    "recordKey": "content/games/cognitive_game/sequence-ordering.json",
+    "category": "mind-suite",
+    "subcategory": "mind:memory",
+    "pillar": "mind-suite",
+    "primaryTopic": "Working Memory Manipulation & Numerical/Alphabetical Re-Ordering",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Working Memory Manipulation",
+      "Letter-Number Sequencing",
+      "Central Executive",
+      "Mental Re-Ordering",
+      "Cognitive Sorting",
+      "Serial Position"
+    ],
+    "summaryDirectAnswer": "The Sequence Ordering game tests working memory manipulation based on clinical Letter-Number Sequencing tests. Players receive a scrambled list of numbers and letters, mentally re-ordering them (e.g. numbers in ascending order, then letters alphabetically) before submission.",
+    "seo": {
+      "title": "Sequence Ordering Game - Working Memory Manipulation & Sorting",
+      "description": "Free sequence ordering memory game. Train active working memory manipulation, mental sorting, and executive control in timed rounds.",
+      "keywords": [
+        "sequence ordering game",
+        "letter number sequencing test",
+        "working memory manipulation",
+        "mental sorting exercise",
+        "cognitive ordering game"
+      ],
+      "targetQueries": [
+        "letter number sequencing game online",
+        "working memory mental sorting test",
+        "practice sequence ordering cognitive exercise"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Working Memory Manipulation & Executive Control",
+      "bestFor": "Students, researchers, editors, programmers, and speech therapists",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Wechsler Letter-Number Sequencing (LNS)"
+        },
+        {
+          "label": "Sequence Length",
+          "value": "4 to 8 Mixed Alphanumeric Elements"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Flashes a mixed, scrambled series of digits and letters (e.g. \"7 - C - 2 - K - 4\"). The player must mentally sort them into numbers first in ascending order, then letters alphabetically (\"2 - 4 - 7 - C - K\"), testing active mental manipulation.",
+      "whoShouldUseIt": "Anyone seeking to strengthen the Central Executive component of working memory, not just passive rote recall.",
+      "whenToUseIt": "Play as an intense 60-second mental activator to challenge active working memory capacity.",
+      "whyItIsUseful": "Passive recall (remembering in order) tests memory storage. Sequence ordering tests active manipulation—the true hallmark of high-level cognitive working memory."
+    },
+    "keyFeatures": [
+      {
+        "title": "Mixed Alphanumeric Stimuli",
+        "description": "Combines integers (1-9) and uppercase letters (A-Z) in randomized scrambled sequences."
+      },
+      {
+        "title": "Dual-Sorting Rule Execution",
+        "description": "Requires sorting numbers ascendingly first, followed by letters alphabetically."
+      },
+      {
+        "title": "Timed Presentation Rate",
+        "description": "Presents items at 900ms intervals to prevent premature external sorting before the full list appears."
+      },
+      {
+        "title": "Zero Latency Browser Execution",
+        "description": "Runs entirely in local browser RAM with zero server communication or telemetry."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Round",
+          "instruction": "Click \"Start Sequence Ordering\" to launch the timed session."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Observe Mixed Sequence",
+          "instruction": "Watch the scrambled sequence of numbers and letters appear on screen."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mentally Re-Order",
+          "instruction": "Sort the numbers from lowest to highest, then sort the letters alphabetically."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Submit Sorted Sequence",
+          "instruction": "Type or click the items in their correctly sorted order and press Submit."
+        }
+      ]
+    },
+    "gameObjective": "Mentally re-order scrambled alphanumeric sequences into ascending numbers followed by alphabetical letters and submit accurately within the time limit.",
+    "mechanics": [
+      {
+        "phase": "Presentation Phase",
+        "description": "Shows scrambled elements (e.g. 5, M, 2, B) sequentially.",
+        "scoringImpact": "Encodes mixed working memory buffer."
+      },
+      {
+        "phase": "Mental Sorting & Input",
+        "description": "Player submits re-ordered answer (2, 5, B, M).",
+        "scoringImpact": "Correct: +130 points + speed bonus. Incorrect: -40 points."
+      },
+      {
+        "phase": "Span Increment",
+        "description": "Successful trials increase the sequence length by +1 element.",
+        "scoringImpact": "Scales mental manipulation difficulty."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Input Character",
+        "keyOrGesture": "Keyboard letter/number keys or on-screen buttons"
+      },
+      {
+        "action": "Submit Answer",
+        "keyOrGesture": "Enter Key or \"Submit\" Button"
+      },
+      {
+        "action": "Backspace / Undo",
+        "keyOrGesture": "Backspace Key"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with progressive sequence lengths",
+    "difficultyProgression": {
+      "stagesOrLevels": "Sequence spans scale from 4 items up to 8 mixed alphanumeric characters",
+      "adaptationTrigger": "Two consecutive correct submissions add +1 item to the next sequence."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Submissions * 130) + (Span Length * 20) - (Errors * 40)",
+      "penalties": "-40 points per incorrect sequence ordering submission.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Linear Recaller",
+          "scoreThreshold": "< 1,000 points",
+          "description": "Handles 4-item sequences; working memory drops items during 5+ item mental sorting."
+        },
+        {
+          "tierName": "Mental Organizer",
+          "scoreThreshold": "1,000 – 2,200 points",
+          "description": "Flawlessly sorts 5 and 6-item mixed alphanumeric sequences with steady speed."
+        },
+        {
+          "tierName": "Executive Arranger",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Masterfully manipulates 7 to 8-item scrambled sequences in under 3 seconds."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Working Memory Manipulation",
+        "description": "Actively transforming and re-ordering information held in the temporary cognitive buffer."
+      },
+      {
+        "skillName": "Dual-Track Categorization",
+        "description": "Separating numerical items from alphabetical items while retaining all items in memory."
+      },
+      {
+        "skillName": "Sequential Output Planning",
+        "description": "Inhibiting the impulse to output items in their presentation order in favor of the target sorted order."
+      }
+    ],
+    "educationalBackground": "Letter-Number Sequencing was introduced by David Wechsler into the WAIS-III (Wechsler Adult Intelligence Scale, 1997) to specifically evaluate the Working Memory Index (WMI). Unlike simple digit span, it requires active mental manipulation governed by the central executive in the dorsolateral prefrontal cortex.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Create Two Mental Bins",
+        "explanation": "As items appear, mentally assign numbers to your \"left bin\" and letters to your \"right bin\"."
+      },
+      {
+        "tipTitle": "Sort Numbers as They Arrive",
+        "explanation": "If you see 7 then 3, store them immediately as \"3, 7\" in memory so you don't have to sort at the end."
+      },
+      {
+        "tipTitle": "Whisper the Letter Alphabet",
+        "explanation": "For letters, quickly run through the alphabet sequence (A, B, C...) to find their relative order."
+      }
+    ],
+    "performanceInterpretation": "Sequence ordering ability reflects executive manipulation bandwidth, which strongly correlates with complex reading comprehension and programming competence.",
+    "faqs": [
+      {
+        "question": "Why is this harder than regular sequence recall?",
+        "directAnswer": "Regular recall only requires passive playback in the order you saw it. Sequence ordering forces you to hold the items while simultaneously running a mental sorting algorithm."
+      },
+      {
+        "question": "Is this game an official WAIS-IV test?",
+        "directAnswer": "No. It is an educational cognitive game inspired by clinical letter-number sequencing tasks; it does not provide an official psychological evaluation."
+      },
+      {
+        "question": "Are my scores or answers recorded on a server?",
+        "directAnswer": "No. All trials, inputs, and score calculations execute 100% locally in browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical neuropsychological assessment.",
+      "Keyboard typing speed and device layout can slightly affect final sprint completion times."
+    ],
+    "relatedEntityIds": [
+      "sequence-recall",
+      "dual-n-back",
+      "math-sprint"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

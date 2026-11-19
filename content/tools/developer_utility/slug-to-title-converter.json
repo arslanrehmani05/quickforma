@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "slug-to-title-converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_slug-to-title-converter",
+    "recordKey": "content/tools/developer_utility/slug-to-title-converter.json",
+    "generatedAt": "2026-11-18T16:58:47.168Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SlugToTitleConverter.tsx",
+        "fingerprintSha256": "4318c99b3ab74e22cb36ca91e57fe793709adc1b63aef4e23e002f1292ea5882",
+        "charCount": 4114,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.046Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "slug-to-title-converter",
+    "name": "URL Slug to Clean Headline Title Converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_slug-to-title-converter",
+    "recordKey": "content/tools/developer_utility/slug-to-title-converter.json",
+    "category": "writing",
+    "subcategory": "writing:text-transformation",
+    "pillar": "writing",
+    "primaryTopic": "URL Slug Conversion, Headline Formatting, Title Casing & AP Stylebook Rules",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "URL Slug",
+      "Kebab-Case De-hyphenation",
+      "Title Casing Rules",
+      "AP Stylebook Formatting",
+      "Stop Words / Minor Words",
+      "Sentence Case",
+      "Capital Case",
+      "Editorial Headline Formatting"
+    ],
+    "summaryDirectAnswer": "The URL Slug to Clean Headline Title Converter transforms kebab-case and snake_case URL slugs into polished, human-readable editorial headlines. It applies professional Title Case formatting—intelligently keeping minor stop words (such as a, an, the, and, but, for, in, of, to) in lowercase—or converts to Capital Case or Sentence Case with 100% client-side privacy.",
+    "seo": {
+      "title": "Slug to Title Converter - Turn URL Slugs into Clean Headlines",
+      "description": "Convert URL slugs and kebab-case strings into clean, capitalized article headlines online. Supports AP Title Case, Capital Case, and Sentence Case.",
+      "keywords": [
+        "slug to title converter",
+        "convert slug to headline",
+        "kebab case to title case",
+        "url to title converter",
+        "slug to text tool",
+        "free headline formatter"
+      ],
+      "targetQueries": [
+        "how to convert url slug to title case headline online",
+        "turn hyphenated url into clean title with ap style rules",
+        "free client side slug to title converter"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Content Writing & Text Transformation",
+      "bestFor": "Bloggers, content managers, technical writers, SEO specialists, and web publishers",
+      "privacy": "100% Client-Side RAM (Zero remote logging of draft headlines)",
+      "timeRequired": "Real-time (< 2 ms per conversion)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Casing Styles",
+          "value": "Title Case (AP Rules), Capital Case, Sentence Case"
+        },
+        {
+          "label": "Stop Words Handled",
+          "value": "a, an, the, and, but, or, for, nor, on, at, to, from, by, with, in, of"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The URL Slug to Clean Headline Title Converter is an editorial text utility that converts hyphenated and underscored URL slugs into beautifully capitalized headline titles. It recognizes minor English prepositions and conjunctions, ensuring titles conform to professional editorial publishing standards.",
+      "whoShouldUseIt": "Content editors generating blog titles from URL paths, developers building dynamic breadcrumb navigation systems, and technical writers converting markdown file names into documentation headings.",
+      "whenToUseIt": "Use this tool when migrating legacy URLs, converting filenames into article titles, drafting H1 headings from existing website slugs, or formatting automated navigation links.",
+      "whyItIsUseful": "Manually de-hyphenating URLs and fixing capitalization on hundreds of articles is tedious. Capitalizing every word blindly looks amateurish; professional Title Case requires lowercasing minor prepositions and articles while keeping the first and last words capitalized."
+    },
+    "keyFeatures": [
+      {
+        "title": "Intelligent Stop Word Lowercasing",
+        "description": "Maintains lowercase formatting on minor conjunctions and prepositions (a, an, the, and, for, in, of, to).",
+        "benefit": "Generates professional, publication-ready headlines conforming to AP and Chicago Manual of Style standards."
+      },
+      {
+        "title": "3 Flexible Casing Modes",
+        "description": "Easily toggle between Title Case (editorial), Capital Case (all words capitalized), and Sentence Case (first word only).",
+        "benefit": "Satisfies specific editorial style guides across blogs, technical manuals, and corporate websites."
+      },
+      {
+        "title": "Automated Slug De-Hyphenation",
+        "description": "Converts hyphens (-), underscores (_), and plus signs (+) into clean, single space word separators.",
+        "benefit": "Handles URLs from any CMS platform including WordPress, Shopify, and custom frameworks."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "All string transformations run exclusively in local browser memory without network communication.",
+        "benefit": "Safely format titles for unreleased product announcements and confidential articles."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste URL Slug or Path",
+          "instruction": "Paste your hyphenated or underscored slug (e.g., best-financial-calculators-for-small-business) into the input box.",
+          "tip": "You can paste full URL paths; the tool automatically extracts and processes the slug."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Casing Convention",
+          "instruction": "Choose between Title Case (AP Stylebook rules), Capital Case, or Sentence Case.",
+          "tip": "Use Title Case for article headlines and Sentence Case for button labels or microcopy."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Cleaned Headline",
+          "instruction": "Inspect the generated title in the output panel to verify that words and acronyms are capitalized properly.",
+          "tip": "Notice that words like \"for\", \"in\", and \"the\" remain lowercase in Title Case mode."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Formatted Title",
+          "instruction": "Click Copy to clipboard to transfer the cleaned headline directly into your CMS editor or document.",
+          "tip": "Paste directly into WordPress H1 fields or markdown # headers."
+        }
+      ]
+    },
+    "technicalPurpose": "Transforms delimiter-separated slug strings into editorial headlines by replacing delimiters with spaces and applying AP Stylebook title casing rules.",
+    "inputSpecification": {
+      "format": "UTF-8 string representing a hyphenated, underscored, or delimited slug",
+      "description": "Standard kebab-case or snake_case string used in website URL paths.",
+      "sampleSnippet": "quarter-to-semester-gpa-converter-for-college-transfers"
+    },
+    "outputSpecification": {
+      "format": "Formatted UTF-8 headline title string",
+      "description": "Human-readable title string capitalized according to chosen editorial casing style.",
+      "sampleSnippet": "Quarter to Semester GPA Converter for College Transfers"
+    },
+    "technicalStandard": {
+      "standardName": "Associated Press (AP) Stylebook Headline Capitalization Guidelines",
+      "specificationUrl": "https://www.apstylebook.com/",
+      "summary": "Specifies rules for title casing: capitalize first word, last word, nouns, verbs; lowercase prepositions under four letters."
+    },
+    "codeExample": {
+      "title": "Converting Slug to AP Title Case in JavaScript",
+      "scenarioDescription": "A developer transforms a hyphenated slug into a Title Case string.",
+      "inputSnippet": "const stopWords = new Set([\"a\", \"an\", \"the\", \"and\", \"but\", \"or\", \"for\", \"in\", \"of\", \"to\"]);\nconst slug = \"best-tools-for-business\";\nconst words = slug.split(\"-\");\nconst title = words.map((w, idx) => {\n  if (idx === 0 || idx === words.length - 1 || !stopWords.has(w.toLowerCase())) {\n    return w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();\n  }\n  return w.toLowerCase();\n}).join(\" \");",
+      "outputSnippet": "console.log(title);\n// \"Best Tools for Business\"",
+      "explanation": "Applies stop-word lookups while guaranteeing capitalization of the initial and terminal words."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "First word remains in lowercase",
+        "likelyCause": "The first word is a stop word (e.g. \"the-definitive-guide\") and was not exempted from lowercasing.",
+        "remediationStep": "The tool explicitly forces capitalization on the first word (index 0) regardless of stop word status."
+      },
+      {
+        "errorPattern": "Industry acronyms (SEO, API, CRM) rendered as \"Seo\", \"Api\", \"Crm\"",
+        "likelyCause": "Standard title casing capitalizes only the first letter of each word.",
+        "remediationStep": "Manually capitalize multi-letter acronyms in your CMS after converting the main sentence words."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Does not automatically identify domain-specific acronyms (e.g. AWS, HIPAA, ROI) that require all-caps styling.",
+      "Operates on standard English stop words; non-English language articles require manual adjustment.",
+      "Punctuation marks inside slugs (e.g. hyphens intended as dashes) are converted into spaces."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between Title Case and Capital Case?",
+        "directAnswer": "Title Case keeps minor stop words (a, an, the, for, in, of) in lowercase for natural editorial rhythm. Capital Case capitalizes the first letter of every single word indiscriminately."
+      },
+      {
+        "question": "Why should I avoid capitalizing every word in a title?",
+        "directAnswer": "Capitalizing small prepositions and conjunctions (e.g. \"Guide Of The Year\") looks jarring and violates professional publishing guidelines like AP and Chicago style."
+      },
+      {
+        "question": "Does this tool save or log my unreleased article titles?",
+        "directAnswer": "No. All conversion logic executes 100% locally in your web browser memory with zero network calls."
+      },
+      {
+        "question": "Can I convert snake_case database column names into titles?",
+        "directAnswer": "Yes. The converter seamlessly splits underscores (e.g. \"annual_recurring_revenue\" -> \"Annual Recurring Revenue\")."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool formats headline casing and does not perform spelling or grammatical corrections.",
+      "Always review capitalized headlines to ensure proper nouns and acronyms are accurately capitalized."
+    ],
+    "relatedEntityIds": [
+      "camel-snake-kebab-converter",
+      "text-cleaner-sanitizer",
+      "word-counter",
+      "google-serp-preview-tool"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

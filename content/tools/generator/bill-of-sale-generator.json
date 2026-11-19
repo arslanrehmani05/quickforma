@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bill-of-sale-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_bill-of-sale-generator",
+    "recordKey": "content/tools/generator/bill-of-sale-generator.json",
+    "generatedAt": "2026-11-18T04:44:14.875Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BillOfSaleGenerator.tsx",
+        "fingerprintSha256": "6d0ae6852cc00ecd64346e19e92bcafc97b96b6c89d2c8325d740766ad6cf82a",
+        "charCount": 4380,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bill-of-sale-generator",
+    "name": "General Bill of Sale Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_bill-of-sale-generator",
+    "recordKey": "content/tools/generator/bill-of-sale-generator.json",
+    "category": "documents",
+    "subcategory": "documents:commercial-sales",
+    "pillar": "documents",
+    "primaryTopic": "Bill of Sale Generation, Asset Ownership Transfer & As-Is Disclaimers",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Bill of Sale",
+      "Seller & Buyer Identification",
+      "As-Is Condition Clause",
+      "Vehicle Identification Number (VIN)",
+      "Proof of Purchase & Ownership",
+      "Warranty Disclaimer",
+      "Title Transfer",
+      "Consideration / Purchase Price"
+    ],
+    "summaryDirectAnswer": "The General Bill of Sale Generator creates printable, legally structured ownership transfer documents for vehicles, machinery, electronics, and personal property. It establishes seller and buyer identities, item descriptions (including VIN or serial numbers), financial consideration, and strict \"As-Is\" warranty disclaimers.",
+    "seo": {
+      "title": "Free Bill of Sale Generator - Create Printable Asset Transfer Documents",
+      "description": "Free client-side Bill of Sale generator. Generate instant legal bills of sale for cars, motorcycles, equipment, and personal property with As-Is clauses.",
+      "keywords": [
+        "bill of sale generator",
+        "free printable bill of sale",
+        "car bill of sale template",
+        "as is bill of sale generator",
+        "equipment bill of sale document",
+        "vehicle ownership transfer document"
+      ],
+      "targetQueries": [
+        "how to create a simple bill of sale",
+        "printable vehicle bill of sale with vin",
+        "generate as is bill of sale document client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Documents & Commercial Transactions",
+      "bestFor": "Vehicle sellers, private asset buyers, equipment brokers, and small businesses",
+      "privacy": "100% Client-Side RAM (Zero server telemetry or document storage)",
+      "timeRequired": "Under 30 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Clauses",
+          "value": "As-Is Warranty & Title Transfer"
+        },
+        {
+          "label": "Output Format",
+          "value": "Printable Formatted Letter Document"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates formal legal bills of sale documenting the sale and physical transfer of personal property, vehicles, or business equipment from a seller to a buyer.",
+      "whoShouldUseIt": "Private individuals selling used cars or boats, business owners liquidating commercial fixtures or machinery, and buyers requiring proof of legal purchase.",
+      "whenToUseIt": "Use whenever conducting private sales of valuable personal property, motor vehicles, office hardware, or machinery requiring written proof of ownership and payment.",
+      "whyItIsUseful": "A written bill of sale protects the seller from post-sale liability and future warranty claims (\"As-Is\"), while providing the buyer with written proof of clean title and payment for DMV registration or insurance."
+    },
+    "keyFeatures": [
+      {
+        "title": "Comprehensive As-Is Warranty Protection",
+        "description": "Includes explicit legal disclaimers confirming the property is sold in its present condition with no express or implied warranties."
+      },
+      {
+        "title": "Vehicle & Serialized Asset Support",
+        "description": "Structured fields accommodate Vehicle Identification Numbers (VIN), engine serials, make, model, year, and odometer disclosures."
+      },
+      {
+        "title": "Instant Clean Browser Printing",
+        "description": "Optimized with print CSS stylesheet rules to produce clean, executive-formatted paper documents directly from browser print dialogs."
+      },
+      {
+        "title": "Complete Data Privacy",
+        "description": "Names, physical addresses, sale amounts, and vehicle identification data never leave your browser RAM. Zero database persistence."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Seller & Buyer Information",
+          "instruction": "Provide the legal full names and contact information of both the transferor (seller) and transferee (buyer)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Describe the Item Sold",
+          "instruction": "Detail the asset being transferred, including make, model, year, VIN number, serial code, and any notable physical characteristics."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Sale Price & Payment Terms",
+          "instruction": "Enter the agreed monetary consideration paid in US Dollars (or other currency) along with payment receipt confirmation."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print & Execute Signatures",
+          "instruction": "Click Print Document to generate physical copies. Both parties should sign and date in the presence of a witness or notary public."
+        }
+      ]
+    },
+    "documentPurpose": "Provides a legally binding receipt and written acknowledgment of title transfer for tangible personal property, protecting sellers from post-transaction defect claims and equipping buyers with proof of lawful ownership.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "sellerName",
+        "description": "Full legal name or registered business entity name of the current owner transferring the asset.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure name matches state vehicle title or corporate registration exactly."
+      },
+      {
+        "fieldName": "buyerName",
+        "description": "Full legal name or business name of the individual or entity acquiring the asset.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Include full legal spelling as it will appear on registration or tax documentation."
+      },
+      {
+        "fieldName": "itemDescription",
+        "description": "Detailed description of the asset, including make, model, year, color, and unique identification number (VIN/Serial).",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Always include VIN for vehicles or manufacturer serial numbers for machinery."
+      },
+      {
+        "fieldName": "salePrice",
+        "description": "Total purchase price paid by the buyer in exchange for ownership.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Enter exact numerical consideration; if gifted, state nominal consideration ($1.00 or Gift)."
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Clean Standard Letter (8.5\" x 11\")",
+      "Hardcopy Physical Printout"
+    ],
+    "sampleDocument": {
+      "title": "General Bill of Sale & Ownership Transfer Agreement",
+      "outputSummary": "Formatted single-page legal document detailing seller, buyer, property description, purchase price, As-Is condition disclosure, and dual signature blocks.",
+      "metadata": {
+        "documentType": "Bill of Sale",
+        "dateGenerated": "2026-11-18",
+        "governingLaw": "Uniform Commercial Code (UCC) Principles"
+      },
+      "sampleInputFields": [
+        {
+          "name": "sellerName",
+          "label": "Seller Name",
+          "sampleValue": "Michael Scott"
+        },
+        {
+          "name": "buyerName",
+          "label": "Buyer Name",
+          "sampleValue": "Dwight Schrute"
+        },
+        {
+          "name": "itemDescription",
+          "label": "Asset Description",
+          "sampleValue": "2018 Toyota Camry Sedan (VIN: 4T1B11HK8JU098712, Silver, 68,400 Miles)"
+        },
+        {
+          "name": "salePrice",
+          "label": "Purchase Consideration",
+          "sampleValue": 12500
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "1. Transfer of Ownership & Consideration",
+          "bodyText": "For and in consideration of the sum of $12,500.00 USD, receipt and sufficiency of which is hereby acknowledged, Seller grants, sells, and transfers all right, title, and interest in the described property unto Buyer."
+        },
+        {
+          "heading": "2. Warranty of Title",
+          "bodyText": "Seller warrants that Seller is the lawful owner of the property, that it is free and clear of all liens, encumbrances, and security interests, and that Seller has full legal authority to sell and transfer the same."
+        },
+        {
+          "heading": "3. \"As-Is\" Condition Disclaimer",
+          "bodyText": "The property is sold strictly in \"AS-IS, WHERE-IS\" condition, with all faults. Seller makes no express or implied warranties of merchantability or fitness for any particular purpose."
+        },
+        {
+          "heading": "4. Signatures & Acknowledgment",
+          "bodyText": "IN WITNESS WHEREOF, the parties have executed this Bill of Sale on the date specified below."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Always verify identification: Check the buyer or seller government-issued photo ID prior to signing.",
+      "Obtain duplicate originals: Print two copies so both seller and buyer retain signed physical originals for their records.",
+      "Check DMV requirements: Many state motor vehicle departments require an official state title signature or specific odometer disclosure alongside a bill of sale.",
+      "Consider notarization: For high-value transactions exceeding $10,000, signing in front of a licensed notary public adds significant evidentiary protection."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This bill of sale template is provided for general informational and transactional convenience. It does not substitute for formal state-specific DMV title transfer forms, notary certifications, or statutory disclosures required by your state Department of Revenue or Motor Vehicles.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Complies with general US Uniform Commercial Code (UCC) sales provisions. Check local DMV rules for motor vehicle title requirements."
+    },
+    "faqs": [
+      {
+        "question": "Does a bill of sale prove ownership of a car?",
+        "directAnswer": "A bill of sale proves that a financial transaction took place and ownership was transferred between parties, but it does not replace a state-issued vehicle Title. You must present the signed title and bill of sale to your state DMV to register the vehicle.",
+        "contextOrTip": "A bill of sale protects the seller from parking tickets, toll violations, or liabilities incurred by the buyer before the title is officially transferred at the DMV."
+      },
+      {
+        "question": "What does \"As-Is\" mean in a bill of sale?",
+        "directAnswer": "\"As-Is\" means the buyer accepts the item in its existing state with all defects, known or unknown. The seller provides zero warranty and is not responsible for repairs after the sale is completed.",
+        "contextOrTip": "Buyers should always conduct a mechanical or technical inspection prior to executing an As-Is bill of sale."
+      },
+      {
+        "question": "Does a bill of sale have to be notarized?",
+        "directAnswer": "In most states, a general bill of sale does not require notarization to be legally valid between private parties. However, six US states (including Louisiana, Maryland, Nebraska, New Hampshire, Montana, and West Virginia) require notarized bills of sale for vehicle title transfers under certain conditions.",
+        "contextOrTip": "Notarization is strongly recommended for high-value sales or whenever registering out-of-state assets."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Document Template Only: This generated document provides standard commercial contractual language. It does not constitute formal legal counsel.",
+      "State DMV Specifics: Motor vehicle transactions may require specific state odometer disclosure statements or mandatory DMV title reassignment paperwork."
+    ],
+    "relatedEntityIds": [
+      "promissory-note-generator",
+      "freelance-contract-generator",
+      "receipt-generator",
+      "invoice-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

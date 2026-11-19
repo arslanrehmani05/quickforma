@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "currency-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_currency-converter",
+    "recordKey": "content/tools/calculator/currency-converter.json",
+    "generatedAt": "2026-11-18T06:15:03.732Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CurrencyConverter.tsx",
+        "fingerprintSha256": "834177b6f2a01a1f76ab8811d31e8fb60ab40c242c513fe9f63409fd9941ad03",
+        "charCount": 3718,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "currency-converter",
+    "name": "Universal Currency Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_currency-converter",
+    "recordKey": "content/tools/calculator/currency-converter.json",
+    "category": "converters",
+    "subcategory": "converters:financial",
+    "pillar": "converters",
+    "primaryTopic": "Foreign Exchange Rates, Currency Conversion Mechanics & Forex Spreads",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Foreign Exchange (Forex / FX)",
+      "Currency Pair (e.g., EUR/USD)",
+      "Exchange Rate",
+      "Base Currency vs Quote Currency",
+      "Interbank Spot Rate",
+      "Bid-Ask Spread",
+      "Foreign Transaction Fee",
+      "Currency Peg"
+    ],
+    "summaryDirectAnswer": "The Universal Currency Converter demonstrates foreign exchange rate mathematics between major global currencies (USD, EUR, GBP, CAD, AUD, JPY). Using standard reference parity ratios, it computes cross-rate currency valuations. For example, converting $100.00 USD at a baseline rate of 0.92 yields €92.00 EUR.",
+    "seo": {
+      "title": "Currency Converter - Calculate Foreign Exchange Rates",
+      "description": "Free universal currency converter. Convert between USD, EUR, GBP, CAD, AUD, and JPY with instant cross-currency calculations and forex spread explanations.",
+      "keywords": [
+        "currency converter",
+        "usd to eur calculator",
+        "foreign exchange rate converter",
+        "forex currency conversion tool",
+        "dollar to pound converter",
+        "cross rate currency calculator"
+      ],
+      "targetQueries": [
+        "convert 100 usd to eur",
+        "foreign exchange calculation formula",
+        "how to calculate cross currency exchange rate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Financial Valuation & Global Commerce",
+      "bestFor": "E-commerce cross-border sellers, international travelers, business finance managers, and students",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Currencies",
+          "value": "USD, EUR, GBP, CAD, AUD, JPY"
+        },
+        {
+          "label": "Operational Model",
+          "value": "Client-Side Reference Exchange Ratios"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates cross-currency conversions between major global trade currencies using benchmark exchange parity factors.",
+      "whoShouldUseIt": "Online merchants pricing products in international currencies, financial analysts comparing multi-currency contracts, and travelers estimating purchasing power.",
+      "whenToUseIt": "Use when analyzing foreign invoices, understanding how exchange rates affect product margins, or learning cross-rate currency conversion mechanics.",
+      "whyItIsUseful": "Global commerce requires continuous translation between differing monetary units. Understanding how currency cross-rates work helps businesses identify hidden conversion spreads charged by payment processors and banks."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Multi-Currency Cross Conversion",
+        "description": "Supports multi-directional conversion across US Dollars (USD), Euros (EUR), British Pounds (GBP), Canadian Dollars (CAD), Australian Dollars (AUD), and Japanese Yen (JPY)."
+      },
+      {
+        "title": "100% Client-Side Execution & Privacy",
+        "description": "Proprietary business transaction amounts and conversion inquiries remain strictly in your browser RAM without external transmission."
+      },
+      {
+        "title": "Cross-Rate Parity Triangulation",
+        "description": "Converts non-USD pairs (such as EUR to JPY) by triangulating through the USD base reserve benchmark."
+      },
+      {
+        "title": "Zero Latency Performance",
+        "description": "Executes instantaneously in browser JavaScript without waiting for external API network handshakes."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Amount to Convert",
+          "instruction": "Input the monetary sum in your source currency (e.g., $100.00)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Source Currency",
+          "instruction": "Choose the currency you currently hold (e.g., USD, EUR, GBP, CAD, AUD, JPY)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Target Currency",
+          "instruction": "Choose the desired destination currency for the conversion."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Converted Total & Spread Notes",
+          "instruction": "Examine the resulting valuation and note that live bank transactions include intermediary spreads."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides transparent educational demonstrations of cross-currency calculations and forex mechanics for international trade and personal budgeting.",
+    "calculationMethodology": "The component evaluates currency conversions using static reference parity rates normalized to USD (USD: 1.0, EUR: 0.92, GBP: 0.79, CAD: 0.74/1.36, AUD: 1.52, JPY: 155.4). Converted amount equals: (Amount / Rate[From]) × Rate[To]. For example, converting 100 EUR to USD: (100 / 0.92) × 1.0 = $108.70 USD.",
+    "formula": {
+      "equationText": "Converted Amount = (Amount / Rate[From]) * Rate[To]",
+      "latexExpression": "A_{\\text{to}} = \\left(\\frac{A_{\\text{from}}}{R_{\\text{from}}}\\right) \\times R_{\\text{to}}",
+      "variables": [
+        {
+          "symbol": "A_from",
+          "name": "Source Amount",
+          "description": "Monetary quantity in the initial currency",
+          "unit": "Currency units"
+        },
+        {
+          "symbol": "R_from",
+          "name": "From Currency Rate",
+          "description": "Base USD parity exchange rate of source currency",
+          "unit": "Rate ratio"
+        },
+        {
+          "symbol": "R_to",
+          "name": "To Currency Rate",
+          "description": "Base USD parity exchange rate of destination currency",
+          "unit": "Rate ratio"
+        },
+        {
+          "symbol": "A_to",
+          "name": "Converted Result",
+          "description": "Resulting value in target currency",
+          "unit": "Currency units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Converting 100 USD to Euros (EUR)",
+      "scenarioDescription": "An e-commerce business sells a digital subscription for $100.00 USD and needs to display the benchmark equivalent price in Euros for European customers.",
+      "inputs": [
+        {
+          "label": "Source Amount",
+          "value": "$100.00 USD"
+        },
+        {
+          "label": "From Currency",
+          "value": "USD (Rate: 1.00)"
+        },
+        {
+          "label": "To Currency",
+          "value": "EUR (Benchmark Rate: 0.92)"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Divide source amount by source currency baseline factor (USD = 1.0)",
+          "intermediateResult": "$100.00 ÷ 1.0 = 100.00 base units"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Multiply by target currency benchmark rate (EUR = 0.92)",
+          "intermediateResult": "100.00 × 0.92 = 92.00 EUR"
+        }
+      ],
+      "finalResult": {
+        "label": "Converted Amount",
+        "value": "€92.00 EUR"
+      },
+      "interpretation": "At the baseline reference rate of 0.92, $100.00 USD equals €92.00 EUR. In actual banking transactions, payment processors charge a 1%–3% FX conversion spread."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Interbank Spot Rate",
+          "range": "Mid-Market Benchmark (Zero Spread)",
+          "description": "The pure mathematical exchange rate available only to multinational banks trading $5M+ tranches."
+        },
+        {
+          "label": "Payment Processor Spread (Stripe/PayPal/Shopify)",
+          "range": "1.5% – 3.0% Above Spot Rate",
+          "description": "Standard retail markup deducted on cross-border merchant sales and credit card settlements."
+        },
+        {
+          "label": "Airport & Retail Bureau de Change",
+          "range": "5.0% – 15.0% Surcharge",
+          "description": "High retail fees for physical cash exchange booths at transit hubs."
+        }
+      ],
+      "actionableGuidance": "CRITICAL FACTUAL DISTINCTION: This interactive calculator uses static baseline reference exchange rates to demonstrate conversion mechanics with zero external API calls. Real-world foreign exchange rates fluctuate 24 hours a day during market hours. Before executing real financial trades, multi-currency invoice payments, or bank wire settlements, always verify current live spot rates with your financial institution."
+    },
+    "assumptionsAndLimitations": [
+      "IMPLEMENTATION DISCREPANCY NOTE: Uses fixed reference rates embedded in local source code (USD: 1.0, EUR: 0.92, GBP: 0.79, CAD: 1.36, AUD: 1.52, JPY: 155.4). It does NOT fetch live Forex feeds, complying with QuickForma zero-API client-side architecture.",
+      "Does not include real-world bank wire fees ($15–$45) or retail credit card foreign transaction fees (1%–3%).",
+      "Does not model weekend market closures or overnight swap fees."
+    ],
+    "faqs": [
+      {
+        "question": "Why do real-world exchange rates differ from online calculator figures?",
+        "directAnswer": "Online calculators often display the \"mid-market\" or reference interbank rate. However, commercial banks, credit cards, and PayPal add a retail \"spread\" (markup) of 1% to 3.5% on top of the market rate to generate profit on the transaction.",
+        "contextOrTip": "A credit card charging a 3% foreign transaction fee on a €100 purchase means you pay roughly $3 extra compared to the pure spot conversion."
+      },
+      {
+        "question": "What is a cross-rate in foreign currency exchange?",
+        "directAnswer": "A cross-rate is an exchange rate between two currencies that does not directly involve the US Dollar (such as EUR/JPY or GBP/AUD). In financial markets, these rates are calculated by dividing each currency against the US Dollar.",
+        "contextOrTip": "If EUR/USD is 1.08 and USD/JPY is 155.0, the EUR/JPY cross-rate is 1.08 × 155.0 = 167.4 JPY per Euro."
+      },
+      {
+        "question": "Does this calculator update automatically in real time?",
+        "directAnswer": "No. QuickForma tools operate 100% locally in your web browser with zero external API calls to protect your privacy and guarantee zero downtime. It uses baseline reference conversion ratios for educational and planning purposes.",
+        "contextOrTip": "Always check live interbank spot rates on financial platforms (like Bloomberg or Reuters) before executing major foreign currency transfers."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Static Reference Rate Disclaimer: This tool uses static reference conversion factors to illustrate foreign exchange mathematical relationships. It does NOT provide live real-time market data and must not be used as the sole basis for high-value financial trading or Forex execution.",
+      "Statutory & Regulatory Disclosure: Foreign exchange trading carries market risk. Consult licensed financial institutions for commercial hedging and currency contract execution."
+    ],
+    "relatedEntityIds": [
+      "unit-converter",
+      "stripe-fee-calculator",
+      "paypal-fee-calculator",
+      "shopify-fee-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

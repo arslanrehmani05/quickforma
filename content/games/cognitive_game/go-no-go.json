@@ -1,0 +1,214 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "go-no-go",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_go-no-go",
+    "recordKey": "content/games/cognitive_game/go-no-go.json",
+    "generatedAt": "2026-11-17T07:50:46.391Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/GoNoGoGame.tsx",
+        "fingerprintSha256": "1482cb0627ab5f4d13364c8d6b084a2d1e6a51c67c65839693e8512295dddcdb",
+        "charCount": 13599,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "go-no-go",
+    "name": "Go / No-Go Inhibitory Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_go-no-go",
+    "recordKey": "content/games/cognitive_game/go-no-go.json",
+    "category": "mind-suite",
+    "subcategory": "attention",
+    "pillar": "Cognitive",
+    "primaryTopic": "Response Inhibition, Sustained Attention & Motor Impulse Control",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Go/No-Go task",
+      "response inhibition",
+      "motor impulse control",
+      "commission error",
+      "omission error",
+      "prefrontal cortex"
+    ],
+    "summaryDirectAnswer": "The Go / No-Go task is a gold-standard behavioral paradigm that measures response inhibition and motor impulse control. Players must rapidly press a key when frequent \"Go\" stimuli appear while actively withholding responses when rare \"No-Go\" stimuli appear.",
+    "seo": {
+      "title": "Go / No-Go Test Online - Measure Response Inhibition & Impulse Control",
+      "description": "Test your mental brakes and response inhibition with the online Go / No-Go challenge. Measure reaction time and impulse control across 60 seconds.",
+      "keywords": [
+        "go no go test online",
+        "response inhibition game",
+        "impulse control test",
+        "measure reaction time and inhibition",
+        "adhd attention test go no go"
+      ],
+      "targetQueries": [
+        "go no go task online free",
+        "measure motor response inhibition",
+        "online go no go attention test"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Inhibitory Control & Sustained Attention",
+      "bestFor": "Traders, gamers, athletes, and professionals operating in fast-paced decision environments",
+      "privacy": "100% Client-Side RAM (Zero score logging)",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Go Stimulus",
+          "value": "Green Circle (75% Probability)"
+        },
+        {
+          "label": "No-Go Stimulus",
+          "value": "Red Square (25% Probability)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents rapid visual stimuli: frequent green circles (Go) and occasional red squares (No-Go). Players must click or hit spacebar as fast as possible for Go, but hold back completely when a No-Go appears.",
+      "whoShouldUseIt": "Financial day traders needing disciplined execution, athletes wanting sharp reaction brakes, and professionals seeking to measure mental fatigue.",
+      "whenToUseIt": "Play in the morning to benchmark baseline reaction speed or in the afternoon to test whether decision fatigue is degrading impulse control.",
+      "whyItIsUseful": "Because Go trials occur 75% of the time, the brain builds strong motor prepotency (an automatic urge to click). Suppressing that urge on No-Go trials exercises the prefrontal cortex’s inhibitory control circuitry."
+    },
+    "keyFeatures": [
+      {
+        "title": "Biased Stimulus Distribution",
+        "description": "Maintains a 75/25 Go-to-No-Go ratio to build automatic motor momentum and challenge impulse suppression."
+      },
+      {
+        "title": "Millisecond Latency Logging",
+        "description": "Measures reaction time down to the exact millisecond using the browser performance.now() API."
+      },
+      {
+        "title": "Error Discrimination Tracking",
+        "description": "Separates false alarms (clicking on a red square) from misses (failing to click on a green circle)."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start 60s Session",
+          "instruction": "Click \"Start Challenge\" to begin the 60-second timed trial sequence."
+        },
+        {
+          "stepNumber": 2,
+          "title": "React to Green Circles (Go)",
+          "instruction": "Immediately click the button or press Spacebar whenever a Green Circle appears."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Withhold on Red Squares (No-Go)",
+          "instruction": "Do not click or touch anything when a Red Square appears; let the stimulus pass."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Performance",
+          "instruction": "Inspect your mean reaction time, hit rate, and commission error count."
+        }
+      ]
+    },
+    "gameObjective": "Score maximum points by reacting rapidly to Go signals while maintaining zero false alarms on No-Go signals over 60 seconds.",
+    "mechanics": [
+      {
+        "phase": "Stimulus Presentation",
+        "description": "Green circle or red square appears for 450ms followed by a randomized 600-900ms inter-stimulus delay.",
+        "scoringImpact": "Establishes rapid decision window."
+      },
+      {
+        "phase": "Response Evaluation",
+        "description": "Hits on Go award points; clicks on No-Go (false alarms) deduct points and break streaks.",
+        "scoringImpact": "Hit: +100 pts. Correct Rejection: +50 pts. False Alarm: -150 pts. Miss: -50 pts."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Go Response",
+        "keyOrGesture": "Click the \"GO!\" button or tap Spacebar"
+      },
+      {
+        "action": "No-Go Response",
+        "keyOrGesture": "Do nothing (withhold response)"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with randomized inter-stimulus intervals",
+    "difficultyProgression": {
+      "stagesOrLevels": "Fixed duration with randomized presentation delays to prevent rhythmic anticipation",
+      "adaptationTrigger": "Random interval jitter prevents motor habituation."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Hits * 100) + (Correct Rejections * 50) - (False Alarms * 150) - (Misses * 50). Minimum score is 0.",
+      "penalties": "-150 points for clicking on No-Go stimuli.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Impulsive",
+          "scoreThreshold": "< 2,000 points",
+          "description": "Frequent commission errors; difficulty suppressing motor impulses."
+        },
+        {
+          "tierName": "Disciplined",
+          "scoreThreshold": "2,000 - 3,500 points",
+          "description": "Strong balance of reaction speed and impulse control."
+        },
+        {
+          "tierName": "Sharpshooter",
+          "scoreThreshold": "> 3,500 points",
+          "description": "Sub-300ms reaction times with zero or near-zero false alarms."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skill": "Motor Inhibition",
+        "cognitiveDomain": "Inhibitory Control",
+        "realWorldApplication": "Stopping an impulsive email send or avoiding clicking on phishing links."
+      },
+      {
+        "skill": "Sustained Vigilance",
+        "cognitiveDomain": "Selective Attention",
+        "realWorldApplication": "Monitoring operational dashboards and ignoring routine telemetry."
+      }
+    ],
+    "educationalBackground": "The Go/No-Go task originated in neurophysiology to measure executive inhibition localized in the right inferior frontal gyrus and pre-supplementary motor area.",
+    "gameplayTips": [
+      "Rest your finger lightly on the spacebar or button to minimize mechanical latency.",
+      "Focus your eyes on the center marker and look for color rather than shape to trigger faster recognition."
+    ],
+    "faqs": [
+      {
+        "question": "What is a commission error in a Go/No-Go test?",
+        "directAnswer": "A commission error (false alarm) occurs when a player responds to a No-Go stimulus. It indicates a failure of inhibitory control, where motor momentum overpowered executive braking."
+      },
+      {
+        "question": "What is considered a fast Go reaction time for adults?",
+        "directAnswer": "Average healthy adult reaction times on visual Go stimuli range from 280ms to 380ms. Elite gamers and athletes frequently achieve reaction times below 250ms."
+      },
+      {
+        "question": "How does fatigue affect Go/No-Go performance?",
+        "directAnswer": "Cognitive fatigue and sleep deprivation significantly increase commission error rates on No-Go trials while increasing reaction time variability on Go trials."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is for personal cognitive measurement and is not a certified diagnostic assessment for clinical ADHD or neurological disorders."
+    ],
+    "relatedEntityIds": [
+      "stroop-challenge",
+      "visual-search",
+      "dual-n-back"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

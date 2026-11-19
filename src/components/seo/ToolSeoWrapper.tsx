@@ -17,6 +17,7 @@ import { RelatedGuides } from './RelatedGuides';
 import { WorkflowProgression } from './WorkflowProgression';
 import { getRelatedGuides } from '../../lib/sanity';
 import { ShareSection } from '../social/ShareSection';
+import { getToolSeoDataWithFallback } from '../../engine/content/contentLoader';
 
 interface ToolSeoWrapperProps {
   seoData?: ToolSeoData;
@@ -177,7 +178,7 @@ export const ToolSeoWrapper: React.FC<ToolSeoWrapperProps> = ({
     }
   };
 
-  const activeSeoData = seoData || fallbackSeoData;
+  const activeSeoData = seoData || (toolId ? getToolSeoDataWithFallback(toolId) : fallbackSeoData);
 
   // 1. WebApplication Schema
   const webAppSchema = {

@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "time-card-hours-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_time-card-hours-calculator",
+    "recordKey": "content/tools/calculator/time-card-hours-calculator.json",
+    "generatedAt": "2026-11-19T03:23:59.201Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TimeCardHoursCalculator.tsx",
+        "fingerprintSha256": "e374e7f6a0c6b0c365eaf91005d0788e02da5e72387d3520d44b9d4e8d22d6bd",
+        "charCount": 7057,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T03:23:59.200Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "time-card-hours-calculator",
+    "name": "Weekly Time Card Clock-In / Clock-Out Total Hours",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_time-card-hours-calculator",
+    "recordKey": "content/tools/calculator/time-card-hours-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:overtime-shifts",
+    "pillar": "hr",
+    "primaryTopic": "Weekly Time Card Hours, Clock-In / Clock-Out Totals & Gross Wages",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Time Card Hours Calculator",
+      "Clock-In and Clock-Out",
+      "Unpaid Meal Break Deductions",
+      "Decimal Hours Conversion",
+      "Regular vs Overtime Hours",
+      "FLSA 40-Hour Workweek",
+      "Time-and-a-Half Overtime Rate",
+      "Gross Weekly Wages"
+    ],
+    "summaryDirectAnswer": "The Time Card Hours Calculator sums daily shift times, deducts unpaid meal breaks, and converts clock-in/out times into decimal hours: Net Daily Hours = (Out Time - In Time) - Lunch Minutes. Total Weekly Gross Pay = (Regular Hours <= 40 * Hourly Wage) + (Overtime Hours * Hourly Wage * 1.5).",
+    "seo": {
+      "title": "Time Card Calculator | Weekly Clock-In / Clock-Out Hours & Pay",
+      "description": "Calculate total weekly time card hours, convert clock in/out times to decimal hours, deduct lunch breaks, and compute gross regular and overtime pay.",
+      "keywords": [
+        "time card calculator",
+        "clock in clock out calculator",
+        "time card hours calculator",
+        "timesheet calculator with lunch",
+        "weekly hours and overtime calculator",
+        "decimal hours calculator"
+      ],
+      "targetQueries": [
+        "how to calculate time card hours from clock in clock out timesheet",
+        "free weekly timesheet calculator with lunch breaks and overtime pay",
+        "convert clock in out times to decimal hours gross pay calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payroll Operations & Hourly Shift Tracking",
+      "bestFor": "Hourly employees, payroll clerks, shift supervisors, small business managers, and contractors",
+      "privacy": "100% Client-Side RAM (Zero timesheet data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Time Tracking Format",
+          "value": "Standard In/Out Daily Clock with Lunch Deductions"
+        },
+        {
+          "label": "Wage Calculation",
+          "value": "Regular (<= 40 hrs) + 1.5x Overtime (> 40 hrs)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates daily shift durations from clock-in and clock-out timestamps, automatically converts minutes into decimal payroll hours, subtracts unpaid lunch breaks, and separates total hours into regular and 1.5x overtime gross wages.",
+      "whoShouldUseIt": "Hourly workers verifying paycheck hours, payroll administrators auditing manual punch cards, and small business owners running weekly payroll.",
+      "whenToUseIt": "Deploy at the close of each weekly pay period to calculate total payroll liabilities, verify timesheet accuracy, or resolve punch-card discrepancy disputes.",
+      "whyItIsUseful": "Eliminates manual decimal conversion errors (e.g., mistaking 45 minutes for 0.45 hours instead of the correct 0.75 hours), ensuring full compliance with FLSA wage and hour regulations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Precision Decimal Conversion Engine",
+        "description": "Converts clock-in and clock-out hours and minutes into exact decimal payroll units (e.g., 8 hours 15 minutes = 8.25 hours).",
+        "benefit": "Prevents payroll calculation rounding errors that lead to wage disputes."
+      },
+      {
+        "title": "Automatic Meal Break Deductions",
+        "description": "Deducts unpaid lunch break minutes from daily gross elapsed time before computing billable hours.",
+        "benefit": "Ensures labor compliance with statutory meal period requirements."
+      },
+      {
+        "title": "FLSA Overtime Splitter",
+        "description": "Automatically caps regular hours at 40 and routes surplus hours to time-and-a-half (1.5x) overtime compensation.",
+        "benefit": "Guarantees compliance with federal FLSA overtime payment rules."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "Processes timesheet entries entirely in browser memory without sending worker schedules to external cloud servers.",
+        "benefit": "Maintains confidential shift patterns and payroll records."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Hourly Pay Rate and Overtime Multiplier",
+          "instruction": "Input the standard hourly wage in dollars and verify the overtime rate multiplier (default is 1.5x for standard time-and-a-half).",
+          "tip": "Ensure the hourly rate matches the employee designated regular wage rate."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Daily Clock-In and Clock-Out Times",
+          "instruction": "Input the morning arrival time (e.g., 08:00 AM) and evening departure time (e.g., 05:00 PM) for each workday Monday through Friday.",
+          "tip": "Ensure AM/PM designations are accurately selected for each shift."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Unpaid Lunch Break Minutes",
+          "instruction": "Enter the duration of unpaid meal breaks taken during each shift in minutes (e.g., 30 or 60 minutes).",
+          "tip": "Paid short rest breaks (15 minutes or less) should not be deducted per FLSA guidelines."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Weekly Hours and Gross Wages",
+          "instruction": "Analyze total hours worked, regular hours (up to 40), overtime hours, and total gross pay breakdown.",
+          "tip": "Copy or export total hours directly into your corporate payroll processing software."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables hourly workers, payroll coordinators, and team supervisors to convert weekly clock-in/out timestamps into accurate decimal hours, compute regular and overtime pay, and prevent payroll discrepancies.",
+    "calculationMethodology": "Calculates Elapsed Daily Minutes = (Out Time Minutes - In Time Minutes) - Lunch Minutes. Converts Daily Decimal Hours = Elapsed Minutes / 60. Sums Total Weekly Hours. Computes Regular Hours = min(Total Hours, 40). Solves Overtime Hours = max(0, Total Hours - 40). Calculates Regular Pay = Regular Hours * Hourly Rate. Calculates Overtime Pay = Overtime Hours * Hourly Rate * 1.5. Solves Total Gross Pay = Regular Pay + Overtime Pay.",
+    "formula": {
+      "equationText": "Total Hours = Sum(Daily Hours - Lunch); Gross Pay = (Regular Hours * Rate) + (Overtime Hours * Rate * 1.5)",
+      "latexExpression": "H_{\\text{total}} = \\sum_{i=1}^5 \\left(T_{\\text{out},i} - T_{\\text{in},i} - \\frac{M_{\\text{lunch},i}}{60}\\right); \\quad W_{\\text{gross}} = (H_{\\text{reg}} \\times R) + (H_{\\text{ot}} \\times R \\times 1.5)",
+      "variables": [
+        {
+          "symbol": "H_{total}",
+          "name": "Total Weekly Hours",
+          "description": "Sum of all net daily decimal working hours across the week",
+          "unit": "Hours"
+        },
+        {
+          "symbol": "H_{reg}",
+          "name": "Regular Hours",
+          "description": "Standard working hours up to the 40-hour weekly statutory threshold",
+          "unit": "Hours"
+        },
+        {
+          "symbol": "H_{ot}",
+          "name": "Overtime Hours",
+          "description": "Hours worked in excess of 40 hours during the workweek",
+          "unit": "Hours"
+        },
+        {
+          "symbol": "R",
+          "name": "Hourly Wage Rate",
+          "description": "Base hourly wage rate per standard working hour",
+          "unit": "USD / Hour"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Warehouse Specialist 5-Day Weekly Timesheet Audit",
+      "scenarioDescription": "A full-time logistics warehouse specialist earns $24.00/hour. Over five shifts (Monday through Friday), he clocks in at 8:00 AM and clocks out at 5:00 PM each day with a 30-minute unpaid lunch (8.5 hours/day = 42.5 hours total). Overtime is paid at 1.5x.",
+      "inputs": [
+        {
+          "name": "hourlyRate",
+          "label": "Base Hourly Rate",
+          "sampleValue": 24,
+          "unit": "USD / hr"
+        },
+        {
+          "name": "otMultiplier",
+          "label": "Overtime Multiplier",
+          "sampleValue": 1.5,
+          "unit": "Multiplier"
+        },
+        {
+          "name": "dailyHoursNet",
+          "label": "Daily Net Hours (5 days @ 8.5h)",
+          "sampleValue": 42.5,
+          "unit": "Hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Net Daily Decimal Hours per Shift",
+          "calculation": "9 hours elapsed (8:00 AM to 5:00 PM) - 30 min lunch (0.5 hr) = 8.5 hours / day",
+          "result": "8.50 Hours per Day"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Sum Total Weekly Hours and Separate Overtime",
+          "calculation": "5 Days * 8.5 Hours = 42.50 Total Hours (40.00 Regular + 2.50 Overtime)",
+          "result": "40.00 Regular, 2.50 Overtime Hours"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Regular Gross Earnings",
+          "calculation": "40.00 Regular Hours * $24.00 / hr",
+          "result": "$960.00 Regular Gross Pay"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Overtime Pay and Total Gross Wages",
+          "calculation": "2.50 OT Hours * ($24.00 * 1.5 = $36.00 / hr) = $90.00; Total = $960 + $90",
+          "result": "$1,050.00 Total Gross Pay"
+        }
+      ],
+      "finalResult": {
+        "label": "Weekly Gross Earnings",
+        "value": "$1,050.00 (42.50 Total Hours: 40h Regular + 2.5h Overtime)"
+      },
+      "interpretation": "Working an extra 30 minutes beyond 8 hours each day yields 2.5 hours of weekly overtime. The employee earns $960 in regular pay and $90 in overtime pay, producing a gross weekly paycheck of $1,050.00 before payroll taxes."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard full-time commercial hourly roles schedule 35 to 40 regular hours per week. Industrial manufacturing and logistics operations often run 45 to 55 hours per week including overtime.",
+      "goodVsBadBenchmarks": "Converting timesheet minutes incorrectly (e.g., entering 8 hours and 15 minutes as 8.15 instead of 8.25) shortchanges employees by 6 minutes per day, risking FLSA wage compliance claims.",
+      "actionableGuidance": "Always convert minutes to hundredths of an hour (15 min = 0.25, 30 min = 0.50, 45 min = 0.75) to maintain audit compliance with federal payroll standards."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a single standard 7-day workweek under federal FLSA rules; does not model daily overtime rules (e.g., California > 8 hours/day).",
+      "Assumes lunch breaks are completely duty-free and non-compensable under Department of Labor standards.",
+      "Does not model differential night-shift or weekend holiday premium multipliers."
+    ],
+    "faqs": [
+      {
+        "question": "How do you convert timesheet minutes into decimal hours for payroll?",
+        "directAnswer": "Divide the minutes by 60. For example: 15 minutes / 60 = 0.25 hours; 30 minutes / 60 = 0.50 hours; 45 minutes / 60 = 0.75 hours. An employee working 8 hours and 20 minutes worked 8 + (20/60) = 8.33 decimal hours."
+      },
+      {
+        "question": "Does federal law require overtime pay for working more than 8 hours in a single day?",
+        "directAnswer": "Under federal FLSA rules, overtime is calculated based strictly on working more than 40 hours in a 7-day workweek, not daily hours. However, states like California, Nevada, and Alaska mandate daily overtime pay for hours exceeding 8 in a single day."
+      },
+      {
+        "question": "Are employers legally required to pay for employee meal breaks?",
+        "directAnswer": "Under federal law, bona fide meal periods (typically 30 minutes or more where the employee is completely relieved of all duties) are unpaid. Rest periods lasting 20 minutes or less must be counted as compensable paid hours."
+      },
+      {
+        "question": "What is the standard overtime pay rate multiplier in the United States?",
+        "directAnswer": "Under the Fair Labor Standards Act (FLSA), the standard overtime multiplier is 1.5x the employee regular hourly rate (commonly called time-and-a-half) for all hours worked beyond 40 in a workweek."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "State-specific daily overtime statutes (such as California Labor Code Section 510) are not modeled in this federal 40-hour calculator.",
+      "Ensure recorded hours reflect actual clock punches rather than pre-scheduled shifts to maintain Fair Labor Standards Act compliance."
+    ],
+    "relatedEntityIds": [
+      "overtime-pay-calculator",
+      "take-home-pay-paycheck-calculator",
+      "shift-differential-pay-calculator",
+      "employee-cost-to-employer-calculator"
+    ],
+    "lastUpdated": "2026-11-19"
+  }
+}

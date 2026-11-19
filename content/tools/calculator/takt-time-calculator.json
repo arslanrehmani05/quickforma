@@ -1,0 +1,262 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "takt-time-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_takt-time-calculator",
+    "recordKey": "content/tools/calculator/takt-time-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.529Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TaktTimeCalculator.tsx",
+        "fingerprintSha256": "4558e84ccf39ea49468e441010d6b2b5295dbc4c0a066765a666c171d3407beb",
+        "charCount": 4030,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.527Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "takt-time-calculator",
+    "name": "Production Pace & Customer Demand Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_takt-time-calculator",
+    "recordKey": "content/tools/calculator/takt-time-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Lean Takt Time Pace, Cycle Time Balancing & Customer Demand Rate",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Takt Time",
+      "Customer Demand Rate",
+      "Net Available Production Time",
+      "Workstation Cycle Time",
+      "Assembly Line Balancing",
+      "Overproduction Waste (Muda)",
+      "Just-In-Time (JIT) Flow",
+      "Toyota Production System (TPS)"
+    ],
+    "summaryDirectAnswer": "Takt Time is the precise heartbeat pace at which a manufacturing line must produce finished goods to satisfy customer demand without overproduction: Takt Time = Net Available Operating Time / Customer Demand. A 60-second takt time means one unit must be completed every 60 seconds.",
+    "seo": {
+      "title": "Takt Time Calculator | Production Pace & Cycle Time Solver",
+      "description": "Calculate manufacturing takt time in seconds and minutes based on net available production shift time and daily customer demand volume.",
+      "keywords": [
+        "takt time calculator",
+        "production pace solver",
+        "lean manufacturing takt time",
+        "customer demand pace",
+        "cycle time vs takt time",
+        "assembly line balancing"
+      ],
+      "targetQueries": [
+        "how to calculate takt time in seconds formula lean",
+        "takt time vs cycle time assembly line calculator",
+        "free manufacturing takt time and net operating hours solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Production Pace",
+      "bestFor": "Lean manufacturing engineers, plant superintendents, production supervisors, and industrial designers",
+      "privacy": "100% Client-Side RAM (Zero production data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Pace Output Units",
+          "value": "Seconds per Unit & Minutes per Unit"
+        },
+        {
+          "label": "Operating Standard",
+          "value": "Toyota Production System Lean JIT Cadence"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the required manufacturing production pace in seconds and minutes by deducting planned break times from gross shift hours and dividing by daily customer demand.",
+      "whoShouldUseIt": "Lean manufacturing engineers, plant superintendents, production line supervisors, and continuous improvement practitioners balancing assembly workflows.",
+      "whenToUseIt": "Deploy when designing new assembly lines, rebalancing workstations after customer order rate shifts, or implementing just-in-time (JIT) Kanban systems.",
+      "whyItIsUseful": "Synchronizes production output exactly with customer demand, preventing costly warehouse inventory accumulation (overproduction) and eliminating customer backorders."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net Available Time Derivation",
+        "description": "Deducts scheduled worker meal breaks, team meetings, and cleanups from gross shift hours to isolate true operating production seconds.",
+        "benefit": "Ensures the pace calculation is based on genuine active production time."
+      },
+      {
+        "title": "Precision Pace Output",
+        "description": "Delivers required cycle pace in both minutes and seconds per unit for direct integration with line-balancing stopwatch studies.",
+        "benefit": "Translates high-level demand directly into stopwatch-level floor targets."
+      },
+      {
+        "title": "Overproduction Elimination",
+        "description": "Establishes the empirical manufacturing speed limit to eliminate overproduction waste, the most severe category of lean manufacturing muda.",
+        "benefit": "Prevents excess work-in-progress (WIP) from clogging factory aisles."
+      },
+      {
+        "title": "Assembly Workstation Balancing",
+        "description": "Provides industrial engineers with the target benchmark to allocate work elements across assembly operators and workstations.",
+        "benefit": "Eliminates bottleneck workstations and uneven operator workloads."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Gross Shift Duration",
+          "instruction": "Input the total gross operating shift duration in hours (e.g., 8 hours for a standard single shift, or 16 for a double shift).",
+          "tip": "Ensure the time window matches the corresponding customer demand period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Planned Non-Production Breaks",
+          "instruction": "Enter total minutes of scheduled non-working downtime: lunch breaks, paid rest periods, morning shift huddles, and 5S cleanups.",
+          "tip": "Only include planned breaks; do not subtract unplanned equipment breakdowns or defect troubleshooting."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Daily Customer Demand Units",
+          "instruction": "Input the required volume of finished units demanded by customers per shift or production day.",
+          "tip": "Use smoothed average daily demand rather than extreme single-day shipment spikes."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Takt Pace & Balance Stations",
+          "instruction": "Review the calculated Takt Time in seconds and minutes per unit to balance individual workstation cycle times.",
+          "tip": "Ensure every workstation cycle time is engineered slightly below takt time (e.g., 90% of takt) to absorb human variance."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables lean manufacturing leaders, industrial engineers, and plant managers to calculate the exact operational pace required to meet customer order commitments, balance assembly line stations, eliminate overproduction, and implement just-in-time flow.",
+    "calculationMethodology": "Calculates Net Available Operating Minutes = (Gross Shift Hours * 60) - Planned Breaks Minutes. Converts to Net Operating Seconds = Minutes * 60. Solves Takt Time = Net Operating Seconds / Daily Customer Demand.",
+    "formula": {
+      "equationText": "Takt Time = Net Available Operating Time (Seconds) / Customer Demand (Units)",
+      "latexExpression": "T_{\\text{takt}} = \\frac{T_{\\text{available}}}{D} = \\frac{(H_{\\text{shift}} \\times 60 - M_{\\text{breaks}}) \\times 60}{D}",
+      "variables": [
+        {
+          "symbol": "T_{available}",
+          "name": "Net Available Time",
+          "description": "Gross shift time minus scheduled meal breaks, meetings, and cleanups",
+          "unit": "Seconds"
+        },
+        {
+          "symbol": "D",
+          "name": "Customer Demand",
+          "description": "Total quantity of finished units required by customer orders per shift",
+          "unit": "Units"
+        },
+        {
+          "symbol": "T_{takt}",
+          "name": "Takt Time",
+          "description": "Required manufacturing rhythm pace per individual finished unit",
+          "unit": "Seconds / Unit"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Medical Diagnostic Device Assembly Line Pace Design",
+      "scenarioDescription": "A medical device cleanroom operates an 8-hour shift. Scheduled non-working time includes a 30-minute lunch, two 15-minute paid rest breaks, and a 10-minute shift startup huddle (70 minutes total breaks). Hospital orders require 420 diagnostic units per day.",
+      "inputs": [
+        {
+          "name": "shiftHours",
+          "label": "Shift Duration",
+          "sampleValue": 8,
+          "unit": "Hours"
+        },
+        {
+          "name": "breaksMinutes",
+          "label": "Planned Breaks & Huddles",
+          "sampleValue": 70,
+          "unit": "Minutes"
+        },
+        {
+          "name": "dailyCustomerDemand",
+          "label": "Daily Customer Demand",
+          "sampleValue": 420,
+          "unit": "Units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Net Available Operating Minutes",
+          "calculation": "(8 Hours * 60 Min) - 70 Minutes Planned Breaks",
+          "result": "410 Net Operating Minutes"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Convert Net Available Time to Seconds",
+          "calculation": "410 Minutes * 60 Seconds",
+          "result": "24,600 Operating Seconds"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Solve Required Takt Time Pace",
+          "calculation": "24,600 Seconds / 420 Demanded Units",
+          "result": "58.57 Seconds per Unit"
+        }
+      ],
+      "finalResult": {
+        "label": "Required Takt Time",
+        "value": "58.57 seconds / unit (0.98 minutes / unit)"
+      },
+      "interpretation": "To fulfill customer hospital demand without overtime or backorders, the cleanroom assembly line must complete one finished diagnostic unit every 58.57 seconds. Industrial engineers should balance individual assembly workstations so each station cycle time takes between 50 and 55 seconds, leaving a 10% safety cushion for operator fatigue."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Takt times vary from 45 to 90 seconds in high-volume automotive final assembly to several hours in aerospace satellite integration.",
+      "goodVsBadBenchmarks": "If actual workstation cycle time is higher than takt time, the line will fail to meet customer demand and require emergency overtime. If cycle time is significantly faster than takt time, operators will overproduce inventory or sit idle.",
+      "actionableGuidance": "Never speed up a line beyond customer demand simply because machines can run faster. Match takt pace, and redeploy surplus worker hours into preventative maintenance or cross-training."
+    },
+    "assumptionsAndLimitations": [
+      "Takt time represents customer demand pace, not machine cycle capability; cycle time is the actual measured time taken by equipment.",
+      "Assumes level production scheduling (Heijunka); extreme seasonal volatility requires recalculating takt time for each scheduling horizon.",
+      "Unplanned equipment maintenance and quality defects must not be deducted from available operating time."
+    ],
+    "faqs": [
+      {
+        "question": "What is the critical distinction between Takt Time and Cycle Time?",
+        "directAnswer": "Takt Time is the rate at which you NEED to produce goods to satisfy customer demand (a calculated demand metric). Cycle Time is the actual time it TAKES for an operator or machine to complete one unit of work (a physical performance metric)."
+      },
+      {
+        "question": "Should unplanned machine downtime be subtracted when calculating available time?",
+        "directAnswer": "No. Only scheduled non-production events (lunches, planned maintenance, team briefings) are deducted. Subtracting unexpected breakdowns or defects masks operational waste and artificially slows down the true takt pace required by customers."
+      },
+      {
+        "question": "What happens when customer demand doubles suddenly?",
+        "directAnswer": "When customer demand doubles, takt time cuts in half, meaning units must come off the line twice as fast. To meet this pace, management must add a second shift, duplicate the assembly line, or rebalance tasks across additional operators."
+      },
+      {
+        "question": "Why is Takt Time considered the foundation of the Toyota Production System?",
+        "directAnswer": "Takt time establishes the rhythmic drumbeat for just-in-time manufacturing. It prevents overproduction—the worst form of waste in lean systems—ensuring products are made only when customers order them, minimizing inventory holding costs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Do not confuse Takt Time with Cycle Time; Takt Time is solely customer-demand driven and cannot be altered by buying faster machines.",
+      "Ensure workstation cycle times are engineered with a 10% buffer below Takt Time to accommodate normal human variability."
+    ],
+    "relatedEntityIds": [
+      "capacity-utilization-calculator",
+      "oee-calculator",
+      "eoq-calculator",
+      "reorder-point-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

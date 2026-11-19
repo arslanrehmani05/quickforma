@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "robots-txt-generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_robots-txt-generator",
+    "recordKey": "content/tools/developer_utility/robots-txt-generator.json",
+    "generatedAt": "2026-11-18T16:28:01.711Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RobotsTxtGenerator.tsx",
+        "fingerprintSha256": "cffb9efe213769b5c05d8639638428385bda6a9416713816e1d4cce27e352c74",
+        "charCount": 4626,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.711Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "robots-txt-generator",
+    "name": "Robots.txt File Generator & Validator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_robots-txt-generator",
+    "recordKey": "content/tools/developer_utility/robots-txt-generator.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "Robots.txt Directives, Web Crawlers, Search Engine Indexing & AI Bot Governance",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "robots.txt",
+      "Robots Exclusion Protocol (RFC 9309)",
+      "User-agent Directive",
+      "Disallow / Allow Directives",
+      "Crawl-delay",
+      "Sitemap Declaration",
+      "AI Scraper Bots (GPTBot, CCBot)",
+      "Crawl Budget Optimization"
+    ],
+    "summaryDirectAnswer": "The Robots.txt File Generator & Validator creates standardized, RFC 9309-compliant crawl directive files to govern how search engine bots and AI web scrapers crawl your website. It generates clean User-agent rules, disallow paths for sensitive directories (/admin, /api), XML sitemap declarations, and optional AI crawler opt-outs with 100% client-side privacy.",
+    "seo": {
+      "title": "Robots.txt Generator - Free Online Web Crawler Directive Tool",
+      "description": "Create valid robots.txt files online. Configure search engine crawling rules, block admin paths, declare XML sitemaps, and govern AI scraping bots.",
+      "keywords": [
+        "robots txt generator",
+        "create robots txt online",
+        "robots txt builder",
+        "block ai bots robots txt",
+        "robots exclusion protocol tool",
+        "free robots txt generator"
+      ],
+      "targetQueries": [
+        "how to generate robots txt file for website",
+        "block ai scrapers in robots txt client side",
+        "robots txt generator with sitemap and crawl delay"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer SEO & DevOps Utilities",
+      "bestFor": "Webmasters, SEO specialists, full-stack developers, and website administrators",
+      "privacy": "100% Client-Side RAM (Zero remote logging of site architectures)",
+      "timeRequired": "Real-time (< 2 ms state synthesis)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Protocol Standard",
+          "value": "RFC 9309 (Robots Exclusion Protocol)"
+        },
+        {
+          "label": "Supported Crawler Directives",
+          "value": "User-agent, Disallow, Allow, Crawl-delay, Sitemap"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Robots.txt File Generator & Validator is an essential webmaster utility that crafts compliant robots.txt text files to instruct automated search engine web spiders (such as Googlebot, Bingbot) and AI scrapers on which URL paths they are permitted or forbidden to crawl.",
+      "whoShouldUseIt": "Website owners, SEO professionals protecting crawl budget, developers securing internal administrative routes, and content creators wishing to opt out of AI training crawlers.",
+      "whenToUseIt": "Use this generator when launching a new website, redesigning URL architectures, adding an XML sitemap location, or updating crawler governance policies to restrict automated scrapers.",
+      "whyItIsUseful": "A single misplaced slash or syntax error in a robots.txt file can inadvertently de-index an entire commercial website from Google overnight, destroying organic traffic. Automated generation guarantees correct RFC 9309 syntax."
+    },
+    "keyFeatures": [
+      {
+        "title": "RFC 9309 Compliant Directives",
+        "description": "Generates standard User-agent, Disallow, Allow, and Sitemap directives formatted according to modern standards.",
+        "benefit": "Ensures major search engines correctly parse and respect your crawling instructions."
+      },
+      {
+        "title": "One-Click Sensitive Route Protection",
+        "description": "Instantly toggle disallow rules for common internal directories including /admin, /api, and private cart sessions.",
+        "benefit": "Prevents search bots from wasting crawl budget on private administrative pages."
+      },
+      {
+        "title": "Dedicated AI Bot Scraping Governance",
+        "description": "Includes a dedicated toggle to disallow aggressive commercial AI training crawlers (GPTBot, CCBot, Anthropic).",
+        "benefit": "Protects proprietary content and bandwidth without impacting organic search visibility."
+      },
+      {
+        "title": "Complete Client-Side Privacy",
+        "description": "All string concatenation executes solely in local browser memory without transmitting your sitemap URL.",
+        "benefit": "Safely draft crawling rules for unreleased websites without leaking internal folder paths."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter XML Sitemap Location",
+          "instruction": "Input the full HTTPS URL to your XML sitemap (e.g., https://www.quickforma.com/sitemap.xml).",
+          "tip": "Including your sitemap in robots.txt helps search engines discover new content faster."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Directory Restrictions",
+          "instruction": "Check options to disallow /admin and /api paths from automated crawler indexing.",
+          "tip": "Disallow prevents crawling, but remember that robots.txt is not an access control mechanism."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Configure AI Scraper Policy",
+          "instruction": "Toggle the Block AI Crawlers option if you wish to disallow GPTBot and Common Crawl.",
+          "tip": "Blocking AI bots does not harm your Google or Bing organic search rankings."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy or Download File",
+          "instruction": "Click Copy to clipboard and save the file as \"robots.txt\" in your website’s public root directory.",
+          "tip": "Verify accessibility by navigating to yourdomain.com/robots.txt in your web browser."
+        }
+      ]
+    },
+    "technicalPurpose": "Generates syntactically valid robots.txt text files conforming to the RFC 9309 Robots Exclusion Protocol using client-side directive assembly.",
+    "inputSpecification": {
+      "format": "UTF-8 string for sitemap URL, crawl delay integer, and boolean protection toggles",
+      "description": "Standard website configuration inputs governing search engine crawler permissions.",
+      "sampleSnippet": "sitemapUrl: \"https://www.quickforma.com/sitemap.xml\", crawlDelay: \"5\", disallowAdmin: true, disallowApi: true, blockAiBots: false"
+    },
+    "outputSpecification": {
+      "format": "Plaintext RFC 9309-compliant robots.txt file string",
+      "description": "Text string containing User-agent directives, Disallow rules, and Sitemap URL declarations.",
+      "sampleSnippet": "User-agent: *\nDisallow: /admin\nDisallow: /api\nCrawl-delay: 5\n\nSitemap: https://www.quickforma.com/sitemap.xml"
+    },
+    "technicalStandard": {
+      "standardName": "RFC 9309 (Robots Exclusion Protocol)",
+      "specificationUrl": "https://datatracker.ietf.org/doc/html/rfc9309",
+      "summary": "IETF standard specifying the syntax and parsing semantics of robots.txt files for web crawlers."
+    },
+    "codeExample": {
+      "title": "Synthesizing RFC 9309 Directives in JavaScript",
+      "scenarioDescription": "A developer programmatically constructs a robots.txt file string.",
+      "inputSnippet": "const lines = [\"User-agent: *\", \"Disallow: /admin\", \"Disallow: /api\"];\nlines.push(`Sitemap: https://www.quickforma.com/sitemap.xml`);\nconst robotsTxt = lines.join(\"\\n\");",
+      "outputSnippet": "console.log(robotsTxt);\n// User-agent: *\n// Disallow: /admin\n// Disallow: /api\n// Sitemap: https://www.quickforma.com/sitemap.xml",
+      "explanation": "Assembles standard newline-delimited crawl directives for placement in the web server root directory."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Googlebot de-indexes the entire site unexpectedly",
+        "likelyCause": "Accidentally specifying \"Disallow: /\" under \"User-agent: *\", which forbids crawling of all pages.",
+        "remediationStep": "Ensure \"Disallow: /\" is only used on staging environments, not production websites."
+      },
+      {
+        "errorPattern": "Sensitive pages still appear in Google search results despite robots.txt disallow",
+        "likelyCause": "Robots.txt blocks crawling of content, but if external websites link to the URL, Google may still index the link.",
+        "remediationStep": "Use a <meta name=\"robots\" content=\"noindex\"> tag on the page if you need to guarantee de-indexing."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Robots.txt is an advisory protocol; malicious scraping bots and bad actors frequently ignore disallow rules.",
+      "Does not provide password authentication or access control for sensitive backend routes.",
+      "Googlebot ignores the Crawl-delay directive (managed instead in Google Search Console)."
+    ],
+    "faqs": [
+      {
+        "question": "Where should I place the robots.txt file on my web server?",
+        "directAnswer": "It must be placed at the root level of your website domain (e.g., https://yourdomain.com/robots.txt). Search crawlers will not look in subfolders."
+      },
+      {
+        "question": "Does robots.txt prevent users from viewing my pages?",
+        "directAnswer": "No. Robots.txt only provides instructions to automated web crawlers. It is not an access control system or password protection mechanism."
+      },
+      {
+        "question": "Will blocking AI bots harm my organic search rankings?",
+        "directAnswer": "No. Disallowing AI training bots like GPTBot or CCBot does not affect Googlebot, Bingbot, or your organic search performance."
+      },
+      {
+        "question": "Can I test my generated robots.txt before uploading it to my server?",
+        "directAnswer": "Yes. You can test the generated syntax in Google Search Console’s Robots.txt Tester or Bing Webmaster Tools."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Robots.txt directives are voluntarily respected by compliant search spiders and do not stop malicious web scrapers.",
+      "Always implement proper authentication guards for private API and administrative endpoints."
+    ],
+    "relatedEntityIds": [
+      "google-serp-preview-tool",
+      "utm-builder",
+      "meta-tag-generator",
+      "schema-markup-generator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

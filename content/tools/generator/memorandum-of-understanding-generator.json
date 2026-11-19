@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "memorandum-of-understanding-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_memorandum-of-understanding-generator",
+    "recordKey": "content/tools/generator/memorandum-of-understanding-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.698Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MemorandumOfUnderstandingGenerator.tsx",
+        "fingerprintSha256": "1100631e4df1ba62099d36bfb52f3989fe39c57853fbf701ee1bba1fea1cfe42",
+        "charCount": 8159,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.697Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "memorandum-of-understanding-generator",
+    "name": "MOU Partnership Agreement Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_memorandum-of-understanding-generator",
+    "recordKey": "content/tools/generator/memorandum-of-understanding-generator.json",
+    "category": "documents",
+    "subcategory": "documents:contracts-agreements",
+    "pillar": "documents",
+    "primaryTopic": "Memorandum of Understanding (MOU) & Strategic Partnership Frameworks",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "memorandum of understanding",
+      "MOU generator",
+      "letter of intent",
+      "strategic partnership agreement",
+      "non-binding collaboration",
+      "mutual cooperation"
+    ],
+    "summaryDirectAnswer": "The Memorandum of Understanding (MOU) Generator creates professional bilateral partnership agreements defining shared goals, mutual responsibilities, collaborative terms, and non-binding frameworks for commercial alliances.",
+    "seo": {
+      "title": "Free MOU Generator - Create Memorandum of Understanding Online",
+      "description": "Draft professional partnership MOUs outlining collaborative intent, mutual responsibilities, and non-binding frameworks. Free and printable.",
+      "keywords": [
+        "mou generator",
+        "free memorandum of understanding template",
+        "partnership mou maker",
+        "collaborative agreement generator",
+        "print strategic mou online"
+      ],
+      "targetQueries": [
+        "create memorandum of understanding free online",
+        "printable partnership mou template",
+        "formal non-binding memorandum of understanding"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Partnership Documents",
+      "bestFor": "Entrepreneurs, corporate business development executives, non-profits, and educational partners",
+      "privacy": "100% Client-Side RAM (Zero strategic partnership details uploaded)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Strategic Partnership Framework"
+        },
+        {
+          "label": "Legal Nature",
+          "value": "Statement of Mutual Intent"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Memorandum of Understanding (MOU) Generator drafts an executive-level agreement between two or more parties establishing collaborative intent, project scope, allocated responsibilities, and resource sharing without creating premature financial or legal liabilities.",
+      "whoShouldUseIt": "Corporate business development directors, technology founders, academic institutions, non-profit organizers, and co-marketing partners.",
+      "whenToUseIt": "Execute an MOU during initial alliance negotiations to align expectations and establish strategic momentum prior to drafting definitive commercial joint venture contracts.",
+      "whyItIsUseful": "Entering collaborative initiatives without a written MOU frequently leads to misaligned expectations over resource commitments, while attempting to draft heavy definitive contracts too early can stall partnership discussions."
+    },
+    "keyFeatures": [
+      {
+        "title": "Clear Mutual Intent Framing",
+        "description": "Articulates shared strategic goals and the overarching purpose of the institutional alliance."
+      },
+      {
+        "title": "Bilateral Responsibility Division",
+        "description": "Separately itemizes commitments for Party A and Party B to establish balanced collaboration."
+      },
+      {
+        "title": "Non-Binding Intent Safe Harbor",
+        "description": "Explicitly clarifies that the MOU represents an expression of intent rather than a binding financial contract."
+      },
+      {
+        "title": "Confidentiality & Expiration Provisions",
+        "description": "Contains binding covenants protecting exchanged proprietary ideas and sets clear expiration sunset dates."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify Partnering Organizations",
+          "instruction": "Specify the full legal names, organizational types, and authorized signatories for both partnering entities."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Define Strategic Purpose & Objectives",
+          "instruction": "Outline the shared vision, joint initiative scope, and intended strategic commercial outcomes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Itemize Respective Roles & Contributions",
+          "instruction": "Detail the distinct technical, promotional, or resource contributions pledged by each organization."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export for Executive Countersignature",
+          "instruction": "Print or export the document as a formal PDF partnership memo ready for executive sign-off."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a formal Memorandum of Understanding establishing strategic partnership goals, mutual contributions, and collaborative intent.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "partyAName",
+        "label": "First Partner Organization",
+        "description": "Legal name of the primary partnering organization or institution.",
+        "required": true
+      },
+      {
+        "fieldName": "partyBName",
+        "label": "Second Partner Organization",
+        "description": "Legal name of the counterpart partnering enterprise.",
+        "required": true
+      },
+      {
+        "fieldName": "partnershipPurpose",
+        "label": "Purpose of the Partnership",
+        "description": "Executive narrative explaining the strategic focus and objectives of the alliance.",
+        "required": true
+      },
+      {
+        "fieldName": "effectiveTerm",
+        "label": "MOU Term & Sunset Date",
+        "description": "Duration of the preliminary agreement before formal contract execution or expiration.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Executive Partnership Memo"
+    ],
+    "sampleDocument": {
+      "title": "Memorandum of Understanding: Joint Co-Marketing & Integration",
+      "scenarioDescription": "Strategic technology partnership between a cloud CRM platform and an email marketing analytics tool.",
+      "sampleInputFields": [
+        {
+          "label": "Party A",
+          "value": "Vanguard CRM Technologies Inc."
+        },
+        {
+          "label": "Party B",
+          "value": "PulseFlow Email Analytics LLC"
+        },
+        {
+          "label": "Purpose",
+          "value": "Joint API integration development, co-branded webinars, and shared marketplace app distribution"
+        },
+        {
+          "label": "Term",
+          "value": "12 Months with 30-day written termination"
+        }
+      ],
+      "outputSummary": "Professional 3-page Memorandum of Understanding detailing mutual technical integration commitments, co-marketing allocations, intellectual property protection, and non-binding safe harbors.",
+      "keyIncludedSections": [
+        "Purpose & Scope of Collaboration",
+        "Responsibilities of Party A",
+        "Responsibilities of Party B",
+        "Confidentiality & Intellectual Property",
+        "Non-Binding Status",
+        "Term & Termination Signatures"
+      ]
+    },
+    "practicalTips": [
+      "State explicitly whether confidentiality clauses within the MOU are legally binding, even if the rest of the operational terms are non-binding.",
+      "Include a clear sunset date (e.g. 6 to 12 months) so stale, unexecuted partner talks dissolve automatically.",
+      "Avoid using definitive contract terminology such as \"shall pay\", \"guarantees\", or \"breach of covenant\" to maintain non-binding classification."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This Memorandum of Understanding template provides a framework for preliminary strategic collaboration. MOUs are generally non-binding statements of mutual intent unless language explicitly creates legally enforceable commitments. Pair this agreement with formal commercial contracts when capital or licensing transfers occur.",
+      "jurisdictionGuidance": "Governed by general commercial contract law principles regarding letters of intent and preliminary agreements.",
+      "limitations": [
+        "Does not constitute a formal equity joint venture or legal partnership entity",
+        "Financial disbursements require separate definitive service agreements"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Is a Memorandum of Understanding legally binding in court?",
+        "directAnswer": "An MOU is typically presumed non-binding unless the text includes definitive legal covenants, explicit consideration, or promises of performance that convey binding intent.",
+        "expandedAnswer": "To ensure it remains non-binding, include an explicit clause stating it represents non-binding intent."
+      },
+      {
+        "question": "What is the main difference between an MOU and a Letter of Intent (LOI)?",
+        "directAnswer": "An MOU typically establishes ongoing bilateral cooperation or partnership principles between equals, whereas an LOI is commonly used in one-way acquisitions or commercial purchase bids.",
+        "expandedAnswer": "Both documents serve as preliminary frameworks prior to definitive contracts."
+      },
+      {
+        "question": "Can an MOU include a binding non-disclosure clause?",
+        "directAnswer": "Yes, it is common industry practice for an MOU to declare operational terms non-binding while explicitly designating confidentiality and intellectual property clauses as legally binding.",
+        "expandedAnswer": "This protects proprietary business data shared during exploratory partnership discussions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Intent vs Performance: If parties begin transferring funds or assets under an MOU, courts may treat the agreement as a de facto binding contract.",
+      "Fiduciary Duty Disclaimers: MOUs should explicitly disclaim any fiduciary partnership status between the parties."
+    ],
+    "relatedEntityIds": [
+      "consulting-proposal-generator",
+      "contractor-agreement-generator",
+      "nda-template-generator",
+      "statement-of-work-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

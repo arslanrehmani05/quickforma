@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "probability-challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_probability-challenge",
+    "recordKey": "content/games/cognitive_game/probability-challenge.json",
+    "generatedAt": "2026-11-18T07:01:01.013Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/ProbabilityChallengeGame.tsx",
+        "fingerprintSha256": "c2462bcfd33c12a627985356d0369fe64d33961073fd577f23046e0e01834434",
+        "charCount": 15063,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mindGenerators.ts",
+        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
+        "charCount": 50076,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/components/mind/SprintReviewPanel.tsx",
+        "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
+        "charCount": 7471,
+        "role": "secondary_utility"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.011Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "probability-challenge",
+    "name": "Probability Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_probability-challenge",
+    "recordKey": "content/games/cognitive_game/probability-challenge.json",
+    "category": "mind-suite",
+    "subcategory": "mind:probability",
+    "pillar": "mind-suite",
+    "primaryTopic": "Probabilistic Reasoning, Combinatorics & Expected Value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Probability Estimation",
+      "Combinatorics",
+      "Expected Value (EV)",
+      "Bayesian Thinking",
+      "Gambler's Fallacy",
+      "Base Rate Neglect"
+    ],
+    "summaryDirectAnswer": "The Probability Challenge tests statistical intuition, combinatorics, and risk estimation. Players evaluate coin tosses, dice rolls, card draws, and compound event odds against a 60-second timer to overcome common probabilistic cognitive biases.",
+    "seo": {
+      "title": "Probability Challenge - Statistical Intuition & Odds Game",
+      "description": "Free online probability game. Practice rapid odds calculation, expected value estimation, and combinatorics in competitive 60-second rounds.",
+      "keywords": [
+        "probability challenge game",
+        "statistical intuition game",
+        "odds calculation practice",
+        "expected value game",
+        "combinatorics training online"
+      ],
+      "targetQueries": [
+        "probability training game online",
+        "test my statistical intuition",
+        "odds and probability speed drills"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistical Cognition & Risk Estimation",
+      "bestFor": "Traders, poker players, data scientists, and risk managers",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Event Scenarios",
+          "value": "Coins, Dice, Urns, Card Permutations"
+        },
+        {
+          "label": "Calculations",
+          "value": "Independent, Conditional, Compound Odds"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents rapid-fire probability scenarios (e.g. \"What are the odds of rolling at least one 6 on three dice?\"), challenging players to select the correct probability fraction or comparative likelihood.",
+      "whoShouldUseIt": "Quantitative traders, game designers, poker enthusiasts, investors, and students seeking to eliminate gut-feeling fallacies in risk calculations.",
+      "whenToUseIt": "Play before trading sessions, financial risk evaluations, or strategic games requiring rapid odds calculation.",
+      "whyItIsUseful": "Human brains evolved to look for patterns rather than probabilities, making us deeply vulnerable to the Gambler's Fallacy, base rate neglect, and loss aversion. Deliberate practice builds authentic statistical intuition."
+    },
+    "keyFeatures": [
+      {
+        "title": "Diverse Random Event Scenarios",
+        "description": "Features dice permutations, urn draws with and without replacement, and independent coin trials."
+      },
+      {
+        "title": "Comparative Odds Decisions",
+        "description": "Tests which of two competing probabilistic wagers carries higher expected value or win probability."
+      },
+      {
+        "title": "Fallacy-Busting Prompts",
+        "description": "Includes classic cognitive traps (e.g. hot hand fallacy, Monty Hall dilemmas) to test genuine understanding."
+      },
+      {
+        "title": "Zero Latency Client-Side Computation",
+        "description": "Evaluates permutations locally in browser memory with zero server roundtrips."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Sprint",
+          "instruction": "Click \"Start Probability Sprint\" to initiate the 60-second countdown timer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Assess Probability Conditions",
+          "instruction": "Read the event scenario and determine whether events are independent, mutually exclusive, or conditional."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Odds or Compare Scenarios",
+          "instruction": "Click the fraction, percentage, or favored option that accurately reflects the mathematical probability."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Examine Probabilistic Accuracy",
+          "instruction": "Review your total score, speed-accuracy balance, and accuracy on compound vs simple odds."
+        }
+      ]
+    },
+    "gameObjective": "Accurately calculate and compare probability values across varied scenarios within 60 seconds to maximize net score.",
+    "mechanics": [
+      {
+        "phase": "Scenario Presentation",
+        "description": "Displays a probability problem with sample space and target event.",
+        "scoringImpact": "Establishes the statistical query."
+      },
+      {
+        "phase": "Probability Selection",
+        "description": "Player selects from 4 probability options (fractions/percentages).",
+        "scoringImpact": "Correct: +115 points. Incorrect: -40 points."
+      },
+      {
+        "phase": "Analytical Feedback",
+        "description": "Displays exact mathematical formula breakdown (e.g. P(A∪B) = P(A)+P(B)-P(A∩B)) on error.",
+        "scoringImpact": "Reinforces foundational statistical mechanics."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Choose Option",
+        "keyOrGesture": "Click or Tap Option Card (A, B, C, D) or Keys 1-4"
+      },
+      {
+        "action": "Skip",
+        "keyOrGesture": "Click Skip Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with procedural probability calculations",
+    "difficultyProgression": {
+      "stagesOrLevels": "Scales from single-die odds (1/6) to multi-stage conditional draws without replacement",
+      "adaptationTrigger": "Three consecutive correct answers introduce compound permutations and binomial coefficients."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Hits * 115) + (Streak Multipliers * 25) - (Errors * 40)",
+      "penalties": "-40 points per incorrect probability calculation.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Heuristic Thinker",
+          "scoreThreshold": "< 1,150 points",
+          "description": "Good intuition on simple independent events; occasionally misled by conditional dependencies."
+        },
+        {
+          "tierName": "Statistical Analyst",
+          "scoreThreshold": "1,150 – 2,300 points",
+          "description": "Rapid, dependable calculation of compound probabilities and sample space ratios."
+        },
+        {
+          "tierName": "Quant Strategist",
+          "scoreThreshold": "> 2,300 points",
+          "description": "Exceptional probabilistic fluency calculating expected values in under 2 seconds."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Probabilistic Modeling",
+        "description": "Translating narrative real-world scenarios into formal sample spaces and event probabilities."
+      },
+      {
+        "skillName": "Combinatorial Counting",
+        "description": "Calculating permutations and combinations under replacement and non-replacement constraints."
+      },
+      {
+        "skillName": "Cognitive Bias Resistance",
+        "description": "Overcoming the Gambler's Fallacy and availability heuristic through systematic mathematical logic."
+      }
+    ],
+    "educationalBackground": "Probability theory emerged from correspondence between Blaise Pascal and Pierre de Fermat in 1654 regarding the division of gambling stakes. Research by Kahneman and Tversky (1974) demonstrated that human decision-makers rely on flawed heuristics (representativeness, availability) rather than normative probability axioms.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Calculate the Complementary Event",
+        "explanation": "For \"at least one\" problems, calculate the probability of ZERO occurrences and subtract from 1 (1 - P(none))."
+      },
+      {
+        "tipTitle": "Remember Past Rolls Have No Memory",
+        "explanation": "Flipping 5 heads in a row does NOT make tails more likely on the 6th flip. Independent trials remain 50/50."
+      },
+      {
+        "tipTitle": "Simplify Fractions First",
+        "explanation": "Reduce fractions early (e.g. 12/36 = 1/3) to quickly match multiple-choice answers."
+      }
+    ],
+    "performanceInterpretation": "Probabilistic accuracy indicates your capacity to evaluate uncertain outcomes rationally rather than emotionally under time constraints.",
+    "faqs": [
+      {
+        "question": "Why is calculating \"at least one\" easier via the complement?",
+        "directAnswer": "Calculating all combinations of 1, 2, or 3 successes requires multiple binomial terms. Calculating zero successes requires only one term: (5/6)^3. Subtracting from 1 gives the exact answer instantly."
+      },
+      {
+        "question": "Does this game require advanced calculus?",
+        "directAnswer": "No. All questions rely on discrete probability, basic fractions, and combinatorics suitable for mental calculation."
+      },
+      {
+        "question": "Is my statistical performance logged anywhere?",
+        "directAnswer": "No. All calculations and scores remain strictly local to your browser session with zero server tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a professional financial or actuarial certification.",
+      "Mental approximation is encouraged; scratch paper may be used during practice if needed."
+    ],
+    "relatedEntityIds": [
+      "probability-lab",
+      "evidence-update",
+      "number-sense"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

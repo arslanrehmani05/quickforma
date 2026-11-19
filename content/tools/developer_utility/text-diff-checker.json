@@ -1,0 +1,204 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "text-diff-checker",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_text-diff-checker",
+    "recordKey": "content/tools/developer_utility/text-diff-checker.json",
+    "generatedAt": "2026-11-18T06:27:26.168Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TextDiffChecker.tsx",
+        "fingerprintSha256": "72d8f014c85017209452abf81981706a59a63e03859b35af481bc02188682252",
+        "charCount": 3115,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "text-diff-checker",
+    "name": "Text Diff & Compare Tool",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_text-diff-checker",
+    "recordKey": "content/tools/developer_utility/text-diff-checker.json",
+    "category": "writing",
+    "subcategory": "writing:text-comparison",
+    "pillar": "writing",
+    "primaryTopic": "Text Comparison, Line-by-Line Diff & Modification Highlighting",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Text Diff (Difference Comparison)",
+      "Line-by-Line Comparison",
+      "Side-by-Side Visual Comparison",
+      "Myers Diff Algorithm",
+      "Longest Common Subsequence (LCS)",
+      "Git Diff Format",
+      "Code & Contract Redlining",
+      "Whitespace Normalization"
+    ],
+    "summaryDirectAnswer": "The Text Diff & Compare Tool compares two text blocks line-by-line directly in your web browser. It identifies modifications, additions, and deletions between original and modified text versions, highlighting differences in real time with 100% client-side privacy.",
+    "seo": {
+      "title": "Text Diff Checker - Compare Text & Find Differences Online",
+      "description": "Free client-side text diff and compare tool. Compare two text files or code snippets line-by-line to highlight differences, additions, and modifications instantly.",
+      "keywords": [
+        "text diff checker",
+        "compare text online",
+        "text difference tool",
+        "line by line text compare",
+        "code diff tool online",
+        "contract diff redline tool"
+      ],
+      "targetQueries": [
+        "how to compare two text files line by line",
+        "find differences between two text documents online",
+        "free text diff tool client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Tools, Code Comparison & Document Redlining",
+      "bestFor": "Software developers, legal paralegals comparing contract versions, copy editors, and QA engineers",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (< 10 ms)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Comparison Mode",
+          "value": "Positional Line-by-Line Alignment"
+        },
+        {
+          "label": "Data Security",
+          "value": "100% Air-Gapped Local Browser RAM"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Performs line-by-line comparison between an original text block and a revised text block, highlighting identical lines versus modified or mismatched lines.",
+      "whoShouldUseIt": "Developers reviewing configuration file changes, legal professionals checking contract revisions, copywriters inspecting editorial redlines, and students comparing draft versions.",
+      "whenToUseIt": "Use when inspecting changes between software config files (.env, JSON, YAML), comparing revisions of legal clauses, or reviewing proofreading changes.",
+      "whyItIsUseful": "Spotting subtle changes across multi-line documents with human eyes is exhausting and prone to missing critical edits (such as altered numbers or flipped booleans). Automated diffing highlights modifications instantly."
+    },
+    "keyFeatures": [
+      {
+        "title": "Side-by-Side Dual Textarea Input",
+        "description": "Dedicated input panes for Original Text (left) and Modified Text (right) allow clear visual inspection."
+      },
+      {
+        "title": "Positional Line-by-Line Matching",
+        "description": "Splits both documents on newline characters (`\\n`) and evaluates identical versus modified content per line index."
+      },
+      {
+        "title": "Total Confidentiality Guarantee",
+        "description": "Proprietary source code, sensitive legal contracts, and non-disclosure agreements never leave your local browser RAM."
+      },
+      {
+        "title": "Zero Latency Execution",
+        "description": "Executes in pure client-side JavaScript without server upload queues or bandwidth delays."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste Original Text",
+          "instruction": "Paste your baseline document or source code into the \"Original Text\" box on the left."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Paste Modified Text",
+          "instruction": "Paste your revised or edited text into the \"Modified Text\" box on the right."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Line-by-Line Differences",
+          "instruction": "Inspect the highlighted results to identify changed lines, deletions, and additions."
+        }
+      ]
+    },
+    "technicalPurpose": "Provides fast, private line-by-line textual comparison for developers, editors, and legal professionals.",
+    "inputSpecification": {
+      "format": "Two multi-line UTF-8 text strings (Original Text and Modified Text)",
+      "characterEncoding": "UTF-8",
+      "maxPayloadSize": "Browser memory constrained (thousands of lines)",
+      "acceptedFormats": [
+        "Plain text",
+        "Source code",
+        "JSON/YAML configurations",
+        "Legal clauses"
+      ],
+      "sampleValidInput": "Text 1: Line 1\\nLine 2\\nLine 3; Text 2: Line 1\\nModified Line 2\\nLine 3"
+    },
+    "outputSpecification": {
+      "format": "Line-by-line visual comparison matrix",
+      "structureDescription": "Iterates through max(lines1.length, lines2.length), identifying matching lines versus modified lines.",
+      "sampleOutput": "Line 2 modified: \"Original line 2\" -> \"Modified line 2\"",
+      "formattingNotes": "Preserves line numbering and original indentation."
+    },
+    "technicalStandard": "Line-based text comparison & POSIX diff concepts",
+    "codeExample": {
+      "language": "javascript",
+      "title": "Positional Line-by-Line Diff Comparison Logic",
+      "code": "// Simple positional line-by-line diff algorithm\nfunction compareLines(text1, text2) {\n  const lines1 = text1.split('\\n');\n  const lines2 = text2.split('\\n');\n  const maxLines = Math.max(lines1.length, lines2.length);\n\n  const diff = [];\n  for (let i = 0; i < maxLines; i++) {\n    const l1 = lines1[i] ?? '';\n    const l2 = lines2[i] ?? '';\n    diff.push({\n      lineNumber: i + 1,\n      isMatch: l1 === l2,\n      original: l1,\n      modified: l2,\n    });\n  }\n  return diff;\n}",
+      "inputSnippet": "compareLines('Hello\\nWorld', 'Hello\\nThere')",
+      "outputSnippet": "[{ line: 1, match: true }, { line: 2, match: false }]",
+      "explanation": "Evaluates each line index sequentially to spot discrepancies between two document versions."
+    },
+    "commonDiagnostics": [
+      {
+        "issue": "All subsequent lines flagged as changed after single inserted line",
+        "cause": "IMPLEMENTATION FACT: The current tool implements direct positional comparison (`lines1[i] !== lines2[i]`). If a single line is inserted at line 2, line 3 of original compares against line 4 of modified, causing an offset shift.",
+        "solution": "For large code refactoring with shifted blocks, use Git or full Myers LCS graph diff algorithms. This tool is optimized for comparing matching-structure files (e.g. contracts, config files with fixed keys)."
+      },
+      {
+        "issue": "Invisible differences flagged",
+        "cause": "Trailing whitespace, invisible carriage returns (\\r\\n vs \\n), or non-breaking spaces (\\u00A0).",
+        "solution": "Trim trailing spaces and normalize line endings before pasting."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network transmission",
+      "zeroDataPersistence": true,
+      "browserSandboxLevel": "Standard DOM sandbox"
+    },
+    "technicalLimitations": [
+      "CRITICAL TECHNICAL FACT: Uses positional line-by-line matching (`lines1[i] === lines2[i]`). It does not compute the Longest Common Subsequence (LCS) or Myers Graph Diff algorithm used by Git.",
+      "Does not highlight character-level differences within a line."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between positional diff and Myers diff (like Git)?",
+        "directAnswer": "Positional diff compares line 1 to line 1, line 2 to line 2, and so forth. The Myers diff algorithm (used by Git) finds the Longest Common Subsequence (LCS), meaning that if you insert a brand-new line in the middle of a file, Git recognizes that subsequent lines were merely shifted down rather than rewritten.",
+        "contextOrTip": "Positional comparison is ideal for auditing config files and tabular text where lines have fixed positions."
+      },
+      {
+        "question": "Is it safe to compare confidential legal contracts or secret API keys here?",
+        "directAnswer": "Yes. Both text blocks are held strictly in your browser local memory (React state) and processed via client-side JavaScript. Zero bytes are uploaded to any server or recorded in any database.",
+        "contextOrTip": "You can disconnect your Wi-Fi before pasting to verify that the tool functions air-gapped."
+      },
+      {
+        "question": "Why do two lines that look identical get flagged as different?",
+        "directAnswer": "The most common cause is invisible whitespace differences: Windows carriage returns (`\\r\\n`) vs Unix linefeeds (`\\n`), trailing spaces at the end of a line, or a non-breaking space (`\\u00A0`) copied from a web page.",
+        "contextOrTip": "A single invisible space character causes a strict equality (`===`) check to fail."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Positional Comparison Disclaimer: This tool uses direct positional line indexing. Complex code refactoring with large block insertions or deletions should be inspected using Git diff or an LCS-based comparison engine."
+    ],
+    "relatedEntityIds": [
+      "word-counter",
+      "case-converter",
+      "lorem-ipsum-generator",
+      "slug-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

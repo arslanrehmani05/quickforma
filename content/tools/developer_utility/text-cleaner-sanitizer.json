@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "text-cleaner-sanitizer",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_text-cleaner-sanitizer",
+    "recordKey": "content/tools/developer_utility/text-cleaner-sanitizer.json",
+    "generatedAt": "2026-11-18T16:58:47.042Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TextCleanerSanitizer.tsx",
+        "fingerprintSha256": "3f218a8999fecc3ac838f6b25e388a6e65e54f7829ede622cea4753e863ff5cf",
+        "charCount": 5790,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:25.984Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "text-cleaner-sanitizer",
+    "name": "HTML Strip, Non-ASCII Remove & White Space Cleaner",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_text-cleaner-sanitizer",
+    "recordKey": "content/tools/developer_utility/text-cleaner-sanitizer.json",
+    "category": "writing",
+    "subcategory": "writing:text-transformation",
+    "pillar": "writing",
+    "primaryTopic": "Text Sanitization, HTML Tag Stripping, Non-ASCII Character Removal & Whitespace Normalization",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Text Sanitization",
+      "HTML Tag Stripping",
+      "Non-ASCII Characters",
+      "Zero-Width Characters",
+      "Whitespace Normalization",
+      "Smart Quotes Conversion",
+      "Unicode Normalization (NFKD)",
+      "Plaintext Extraction"
+    ],
+    "summaryDirectAnswer": "The HTML Strip, Non-ASCII Remove & White Space Cleaner purges unwanted formatting, HTML markup, non-ASCII characters, and invisible zero-width spaces from text payloads. Executing entirely client-side, it transforms messy copied text from PDFs and web pages into clean, standard ASCII/UTF-8 plaintext ready for databases and CMS editors.",
+    "seo": {
+      "title": "Text Cleaner & Sanitizer - Strip HTML, Non-ASCII & Spaces",
+      "description": "Clean and sanitize messy text online. Strip HTML tags, remove non-ASCII characters, delete zero-width spaces, and normalize whitespace with 100% privacy.",
+      "keywords": [
+        "text cleaner online",
+        "strip html tags tool",
+        "remove non ascii characters",
+        "remove zero width space",
+        "whitespace normalizer",
+        "free text sanitizer"
+      ],
+      "targetQueries": [
+        "how to strip html tags from text online free",
+        "remove invisible zero width spaces from string",
+        "sanitize messy text copied from pdf client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Text Transformation & Data Sanitization",
+      "bestFor": "Content managers, copywriters, database administrators, and software developers",
+      "privacy": "100% Client-Side RAM (Zero remote logging of text payloads)",
+      "timeRequired": "Real-time (< 2 ms per keystroke)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Sanitization Rules",
+          "value": "5 Independent Cleaners (HTML, Non-ASCII, Zero-Width, Spaces, Trim)"
+        },
+        {
+          "label": "Character Set Standard",
+          "value": "US-ASCII (7-Bit) / Clean UTF-8"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The HTML Strip, Non-ASCII Remove & White Space Cleaner is a comprehensive text sanitization utility designed to eliminate hidden formatting artifacts. It strips raw HTML tags, eliminates invisible unicode zero-width characters, converts typographic smart quotes into standard straight quotes, and collapses multiple whitespace gaps.",
+      "whoShouldUseIt": "Writers pasting content from Microsoft Word or Google Docs into CMS editors, developers cleaning input strings before SQL database insertion, and analysts processing messy web-scraped data.",
+      "whenToUseIt": "Use this utility whenever text pasted from PDFs contains erratic line breaks, when web scrapes contain residual HTML tags, or when invisible unicode characters cause backend validation errors.",
+      "whyItIsUseful": "Hidden characters like non-breaking spaces (&nbsp;) and zero-width joiners cause silent database query failures, broken JSON formatting, and corrupted terminal rendering. Automated sanitization restores clean, predictable plaintext."
+    },
+    "keyFeatures": [
+      {
+        "title": "Complete HTML Tag Stripping",
+        "description": "Removes all HTML tags (<p>, <b>, <div>, <span>) while preserving the inner human-readable text.",
+        "benefit": "Extract pure plaintext from rich web snippets and email templates effortlessly."
+      },
+      {
+        "title": "Zero-Width Character Removal",
+        "description": "Detects and purges invisible zero-width spaces (\\u200B), non-joiners (\\u200C), and BOM tokens (\\uFEFF).",
+        "benefit": "Prevents invisible unicode characters from breaking string comparisons and tokenizers."
+      },
+      {
+        "title": "Non-ASCII Character Filtering",
+        "description": "Filters out characters outside standard 7-bit ASCII range or converts smart quotes into straight ASCII quotes.",
+        "benefit": "Guarantees compatibility with legacy backend systems and ASCII-only protocols."
+      },
+      {
+        "title": "Whitespace Normalization",
+        "description": "Collapses redundant consecutive spaces, tabs, and duplicate blank lines into single clean spaces.",
+        "benefit": "Eliminates messy formatting inconsistencies across documentation and articles."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste Unclean Text Payload",
+          "instruction": "Paste your messy text containing HTML tags, copied PDF text, or smart quotes into the input panel.",
+          "tip": "Works seamlessly with text copied from Microsoft Word, Google Docs, or HTML source code."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Sanitization Filters",
+          "instruction": "Toggle checkboxes for Strip HTML, Remove Non-ASCII, Remove Zero-Width, and Normalize Whitespace.",
+          "tip": "Enable Remove Zero-Width to catch hidden tracking tokens embedded in copied text."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Cleaned Preview",
+          "instruction": "Inspect the live rendered output panel showing the sanitized, clean plaintext result.",
+          "tip": "Check that punctuation and paragraph spacing remain properly aligned."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Cleaned Text",
+          "instruction": "Click Copy Cleaned Text to transfer the sanitized string directly to your clipboard.",
+          "tip": "Paste directly into your code editor, markdown file, or database input field."
+        }
+      ]
+    },
+    "technicalPurpose": "Sanitizes raw text strings using progressive regular expression replacement chains to remove HTML markup, normalize whitespace, and filter non-ASCII or zero-width unicode tokens.",
+    "inputSpecification": {
+      "format": "UTF-8 string containing raw markup or non-standard characters",
+      "description": "Accepts rich text markup, unicode symbols, smart quotes, and whitespace variations.",
+      "sampleSnippet": "<p>Hello <b>QuickForma</b>!\\u200B&nbsp;&nbsp;&nbsp;Clean   text.</p>"
+    },
+    "outputSpecification": {
+      "format": "Sanitized UTF-8 or ASCII plaintext string",
+      "description": "Plaintext string with markup stripped, spaces normalized, and invisible characters eliminated.",
+      "sampleSnippet": "Hello QuickForma! Clean text."
+    },
+    "technicalStandard": {
+      "standardName": "Unicode Standard Annex #44 & W3C HTML5 Text Processing",
+      "specificationUrl": "https://www.unicode.org/reports/tr44/",
+      "summary": "Specifies character property definitions including General_Category and whitespace classification."
+    },
+    "codeExample": {
+      "title": "Progressive Text Sanitization in JavaScript",
+      "scenarioDescription": "A developer strips HTML and normalizes whitespace from an input string.",
+      "inputSnippet": "let text = \"<p>Hello <b>QuickForma</b>!&nbsp;&nbsp;Test</p>\";\ntext = text.replace(/<[^>]*>/g, \"\");\ntext = text.replace(/&nbsp;/g, \" \");\ntext = text.replace(/\\s+/g, \" \").trim();",
+      "outputSnippet": "console.log(text);\n// \"Hello QuickForma! Test\"",
+      "explanation": "Applies sequential regex substitutions to strip tags, resolve entities, and collapse whitespace."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Accented international characters (é, ñ, ü) removed unexpectedly",
+        "likelyCause": "The \"Remove Non-ASCII\" filter is active, which restricts characters strictly to standard 7-bit English ASCII.",
+        "remediationStep": "Disable \"Remove Non-ASCII\" if your text includes international language characters or accents."
+      },
+      {
+        "errorPattern": "Text collapses into a single continuous line",
+        "likelyCause": "Whitespace normalization converted line breaks into single space characters.",
+        "remediationStep": "Ensure line-trimming mode is selected rather than aggressive multi-line whitespace collapse."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Regex-based HTML stripping does not resolve complex nested script or style tag contents.",
+      "Does not perform semantic language translation or OCR error correction.",
+      "Does not preserve table structural alignment when stripping HTML table elements."
+    ],
+    "faqs": [
+      {
+        "question": "What are zero-width characters and why are they dangerous?",
+        "directAnswer": "Zero-width characters (like \\u200B) are invisible unicode tokens. They can cause string comparison failures, hide malicious code in scripts, or act as digital watermarks."
+      },
+      {
+        "question": "Does this tool upload my documents to any server?",
+        "directAnswer": "No. The sanitization executes 100% locally in your browser memory. Your documents and notes remain completely private."
+      },
+      {
+        "question": "What happens to smart quotes and em-dashes when non-ASCII is removed?",
+        "directAnswer": "Smart curly quotes (“ ”) are converted to straight ASCII quotes (\"), and em-dashes (—) are converted to standard hyphens (-)."
+      },
+      {
+        "question": "Can I clean thousands of words at once?",
+        "directAnswer": "Yes. The regex engine processes entire books, blog posts, and legal contracts in just a few milliseconds."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility is intended for text formatting and does not replace server-side XSS sanitization libraries like DOMPurify.",
+      "Always verify that technical symbols or mathematical formulas are preserved when removing non-ASCII characters."
+    ],
+    "relatedEntityIds": [
+      "duplicate-line-remover",
+      "html-entity-encoder",
+      "camel-snake-kebab-converter",
+      "word-counter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cac-payback-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cac-payback-calculator",
+    "recordKey": "content/tools/calculator/cac-payback-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.965Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CacPaybackCalculator.tsx",
+        "fingerprintSha256": "dc49bc015e81f62028c6bc6fb682b8e1ae72c210949c84ce28df41d9abb06abf",
+        "charCount": 4770,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cac-payback-calculator",
+    "name": "Customer Acquisition Cost (CAC) & Payback Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cac-payback-calculator",
+    "recordKey": "content/tools/calculator/cac-payback-calculator.json",
+    "category": "saas",
+    "subcategory": "saas:unit-economics",
+    "pillar": "finance",
+    "primaryTopic": "Customer Acquisition Cost (CAC), Payback Period, and LTV:CAC Ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Customer Acquisition Cost (CAC)",
+      "CAC Payback Period",
+      "Average Revenue Per User (ARPU)",
+      "Gross Margin Adjusted LTV",
+      "LTV:CAC Ratio",
+      "Cash Flow Payback Velocity"
+    ],
+    "summaryDirectAnswer": "The CAC Payback Period measures the number of months required for a subscription customer to generate enough gross profit to fully recover the upfront cost spent to acquire them. It is calculated by dividing CAC by monthly gross profit per account (Monthly ARPU multiplied by Gross Margin percentage).",
+    "seo": {
+      "title": "CAC Payback Calculator - Calculate Acquisition Cost Payback Period & LTV:CAC",
+      "description": "Calculate SaaS customer acquisition cost (CAC) payback period in months and LTV:CAC ratio. Benchmark capital efficiency and cash flow velocity for subscription businesses.",
+      "keywords": [
+        "cac payback calculator",
+        "cac payback period formula",
+        "customer acquisition cost calculator",
+        "ltv to cac ratio calculator",
+        "saas unit economics calculator"
+      ],
+      "targetQueries": [
+        "how to calculate cac payback period in months",
+        "formula for saas cac payback",
+        "ltv to cac ratio calculator with gross margin"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS & Subscription Finance",
+      "bestFor": "SaaS founders, subscription app managers, growth marketers, and venture investors",
+      "privacy": "100% Client-Side RAM (Zero server transmission)",
+      "timeRequired": "Under 15 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Recovery Model",
+          "value": "Gross-Margin-Adjusted Payback"
+        },
+        {
+          "label": "Key Outputs",
+          "value": "Payback Months, LTV, and LTV:CAC Ratio"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the exact number of months needed to recover customer acquisition expenses, along with lifetime gross profit and the LTV:CAC unit economics ratio.",
+      "whoShouldUseIt": "SaaS founders setting marketing budgets, finance directors forecasting working capital cash burn, and venture investors evaluating business model durability.",
+      "whenToUseIt": "Use when evaluating marketing channel performance, setting sales compensation commissions, or preparing venture fundraising metrics.",
+      "whyItIsUseful": "A short CAC payback period recycles working capital rapidly, enabling a subscription business to self-fund aggressive customer acquisition without dilutive equity raises."
+    },
+    "keyFeatures": [
+      {
+        "title": "Gross-Margin-Adjusted Velocity",
+        "description": "Multiplies monthly ARPU by gross margin percentage, ensuring payback reflects true cash gross profit rather than unadjusted top-line revenue."
+      },
+      {
+        "title": "Simultaneous LTV:CAC Ratio Analysis",
+        "description": "Computes the complete relationship between customer acquisition cost and lifetime gross margin contribution."
+      },
+      {
+        "title": "Infinite Payback Prevention",
+        "description": "Handles zero-profit and zero-CAC scenarios with mathematical safety guards to prevent UI errors."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Customer Acquisition Cost (CAC)",
+          "instruction": "Input total marketing and sales expenses spent to acquire a single customer account."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Average Monthly ARPU",
+          "instruction": "Input the average recurring monthly subscription revenue billed to an active account."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Gross Margin Percentage",
+          "instruction": "Input gross profit margin percentage after deducting hosting, customer support, and direct payment processing fees."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter Customer Lifespan in Months",
+          "instruction": "Input the average number of months an account stays subscribed before canceling."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by SaaS finance leaders to measure how quickly marketing cash outlays are recovered and benchmark subscription capital velocity against venture standards.",
+    "calculationMethodology": "Monthly gross profit equals arpuMonthly * (grossMarginPercent / 100). Payback months equals monthlyGrossProfit > 0 ? (cac / monthlyGrossProfit) : Infinity. LTV equals monthlyGrossProfit * avgCustomerLifespanMonths. LTV:CAC equals cac > 0 ? ltv / cac : 0.",
+    "formula": {
+      "equationText": "Monthly GP = ARPU * Gross Margin %; Payback Months = CAC / Monthly GP; LTV:CAC = (Monthly GP * Lifespan Months) / CAC",
+      "latexExpression": "\\text{Payback} = \\frac{\\text{CAC}}{\\text{ARPU} \\times \\text{GM}\\%}, \\quad \\text{LTV:CAC} = \\frac{\\text{LTV}}{\\text{CAC}}",
+      "variables": [
+        {
+          "symbol": "CAC",
+          "name": "Customer Acquisition Cost",
+          "description": "Fully loaded sales and marketing cost to acquire one customer",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "ARPU",
+          "name": "Average Revenue Per User",
+          "description": "Monthly recurring revenue billed per account",
+          "unit": "USD / Month ($)"
+        },
+        {
+          "symbol": "GM",
+          "name": "Gross Margin %",
+          "description": "Gross profit percentage after direct cost of goods sold",
+          "unit": "Percentage (%)"
+        },
+        {
+          "symbol": "Payback",
+          "name": "Payback Period",
+          "description": "Duration required in months to recover acquisition investment",
+          "unit": "Months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "B2B SaaS Unit Economics Example",
+      "scenarioDescription": "A subscription software company spends $1,800 to acquire an enterprise seat. The account pays $250/month with an 80% gross margin and an estimated 24-month lifespan.",
+      "inputs": [
+        {
+          "name": "cac",
+          "label": "Customer Acquisition Cost (CAC)",
+          "sampleValue": 1800,
+          "unit": "USD"
+        },
+        {
+          "name": "arpuMonthly",
+          "label": "Average Monthly Revenue (ARPU)",
+          "sampleValue": 250,
+          "unit": "USD/mo"
+        },
+        {
+          "name": "grossMarginPercent",
+          "label": "Gross Margin",
+          "sampleValue": 80,
+          "unit": "%"
+        },
+        {
+          "name": "avgCustomerLifespanMonths",
+          "label": "Estimated Customer Lifespan",
+          "sampleValue": 24,
+          "unit": "months"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Monthly Gross Profit per User",
+          "calculation": "$250.00 * (80 / 100)",
+          "result": "$200.00 / month Gross Profit"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate CAC Payback Period",
+          "calculation": "$1,800.00 / $200.00",
+          "result": "9.0 Months Payback"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Gross-Margin LTV",
+          "calculation": "$200.00 * 24 months",
+          "result": "$4,800.00 LTV"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate LTV:CAC Ratio",
+          "calculation": "$4,800.00 / $1,800.00",
+          "result": "2.67x LTV:CAC"
+        }
+      ],
+      "finalResult": {
+        "label": "CAC Payback & LTV:CAC Summary",
+        "value": "9.0 Months Payback | 2.67x LTV:CAC ($4,800.00 LTV)"
+      },
+      "interpretation": "The company recovers its $1,800 acquisition spend in 9.0 months (meeting the <12 month SaaS benchmark), generating $4,800 in lifetime gross profit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Self-serve SMB software targets 5-10 months payback; mid-market software averages 12-16 months; enterprise software targets 15-24 months.",
+      "goodVsBadBenchmarks": "A payback period under 12 months allows a business to reinvest capital within the same calendar year, creating compounding organic growth.",
+      "actionableGuidance": "To accelerate payback velocity, require annual upfront contract payments or charge onboarding implementation fees that offset upfront CAC."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes monthly ARPU and gross margin remain constant over the payback window without seat expansion.",
+      "Does not model working capital delayed invoice payment collections."
+    ],
+    "faqs": [
+      {
+        "question": "Why must CAC payback be adjusted for gross margin instead of top-line revenue?",
+        "directAnswer": "If you use top-line revenue, you ignore the ongoing direct cost to deliver the service (server hosting, software licenses, customer support). True payback measures when the company is cash-neutral on the acquisition."
+      },
+      {
+        "question": "What is considered a healthy CAC payback period for SaaS?",
+        "directAnswer": "For self-serve SMB SaaS, a payback under 6 to 12 months is standard. For enterprise contracts with multi-year commitments, payback periods up to 18 to 24 months are acceptable due to higher retention and expansion revenue."
+      },
+      {
+        "question": "How does high customer churn impact the CAC payback calculation?",
+        "directAnswer": "If the average customer churns before reaching the payback period (e.g. churns at month 6 when payback requires 9 months), the business loses money on every customer acquired, destroying enterprise value."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Calculations assume a constant monthly ARPU and gross margin. In enterprise models, account expansion and contract upgrades can accelerate payback velocity."
+    ],
+    "relatedEntityIds": [
+      "customer-ltv-calculator",
+      "burn-multiple-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

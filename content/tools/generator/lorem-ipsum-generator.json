@@ -1,0 +1,214 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "lorem-ipsum-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_lorem-ipsum-generator",
+    "recordKey": "content/tools/generator/lorem-ipsum-generator.json",
+    "generatedAt": "2026-11-18T06:27:26.147Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LoremIpsumGenerator.tsx",
+        "fingerprintSha256": "296be55189d482ef90c97396ebcc2c1862cd27d4624671a5badf2a8704b0e51f",
+        "charCount": 3413,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "lorem-ipsum-generator",
+    "name": "Lorem Ipsum Placeholder Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_lorem-ipsum-generator",
+    "recordKey": "content/tools/generator/lorem-ipsum-generator.json",
+    "category": "writing",
+    "subcategory": "writing:placeholder",
+    "pillar": "writing",
+    "primaryTopic": "Lorem Ipsum Text Generation, Typography Mockups & Dummy Text Layout",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Lorem Ipsum",
+      "Dummy Text / Greeking",
+      "Cicero (De finibus bonorum et malorum)",
+      "Typography Layout Mockup",
+      "Letterform Distribution",
+      "Placeholder Content",
+      "Wireframing & UI Prototyping",
+      "Typesetting Standard"
+    ],
+    "summaryDirectAnswer": "The Lorem Ipsum Placeholder Generator produces classical pseudo-Latin placeholder text for web design, graphic layouts, and typography prototyping. Based on 1st-century BC Cicero text, it provides an authentic letter-frequency distribution that mimics natural English copy without conveying readable meaning that distracts stakeholders from visual design.",
+    "seo": {
+      "title": "Lorem Ipsum Generator - Generate Dummy Text for Design & Mockups",
+      "description": "Free client-side Lorem Ipsum dummy text generator. Generate placeholder paragraphs instantly for UI design, web development, and print layouts with one-click copy.",
+      "keywords": [
+        "lorem ipsum generator",
+        "dummy text generator",
+        "placeholder text generator",
+        "free lorem ipsum tool",
+        "greeking text generator",
+        "latin placeholder text"
+      ],
+      "targetQueries": [
+        "generate 3 paragraphs of lorem ipsum",
+        "lorem ipsum dummy text copy paste",
+        "free lorem ipsum generator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Graphic Design, Typesetting & UI Prototyping",
+      "bestFor": "UI/UX designers, frontend developers, print typesetters, and marketing layout artists",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (< 1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Historical Origin",
+          "value": "Cicero, De finibus bonorum et malorum (45 BC)"
+        },
+        {
+          "label": "Output Format",
+          "value": "Multi-Paragraph Pseudo-Latin Text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates configurable paragraphs of standard Lorem Ipsum dummy text to populate visual design mockups, wireframes, and web templates.",
+      "whoShouldUseIt": "Frontend web developers testing responsive typography, graphic designers building brochure layouts, and product managers assembling Figma prototypes.",
+      "whenToUseIt": "Use when designing user interfaces before final marketing copy is written, testing font pairings, or formatting multi-column publication templates.",
+      "whyItIsUseful": "When reviewing visual designs with clients, readable English copy causes reviewers to focus on copyediting words rather than evaluating layout, hierarchy, and typography. Lorem Ipsum creates realistic visual texture while keeping focus on design."
+    },
+    "keyFeatures": [
+      {
+        "title": "Configurable Paragraph Volume",
+        "description": "Adjust paragraph counts dynamically to fill small mobile cards, multi-column web grids, or multi-page publication layouts."
+      },
+      {
+        "title": "Authentic Classical Cicero Vocabulary",
+        "description": "Utilizes the standardized passage beginning with \"Lorem ipsum dolor sit amet, consectetur adipiscing elit...\" recognized by designers worldwide."
+      },
+      {
+        "title": "One-Click Instant Clipboard Copy",
+        "description": "Transfers clean formatted multi-paragraph text directly to your clipboard for instant pasting into Figma, VS Code, or Adobe InDesign."
+      },
+      {
+        "title": "100% Client-Side Generation",
+        "description": "Generates text locally in browser JavaScript with zero server network latency or external API calls."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Number of Paragraphs",
+          "instruction": "Adjust the numerical input or slider to specify how many paragraphs of dummy text you need (e.g., 3)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Review Generated Output",
+          "instruction": "Inspect the formatted Latin paragraphs displayed in the text preview box."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy to Clipboard",
+          "instruction": "Click the \"Copy\" button to transfer the dummy text to your clipboard for pasting into your design tool."
+        }
+      ]
+    },
+    "documentPurpose": "Provides standardized filler text for design mockups, preventing readable text from distracting stakeholders during visual hierarchy evaluations.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "paragraphs",
+        "description": "Integer quantity of discrete text paragraphs to generate (ranges from 1 to 10).",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Use 1–2 paragraphs for cards and modals; 4–6 paragraphs for article reading templates."
+      },
+      {
+        "fieldName": "paragraphSpacing",
+        "description": "Double-linebreak paragraph separation formatting for immediate clipboard insertion.",
+        "requirementLevel": "optional",
+        "bestPracticeTip": "Standard double linebreaks ensure paragraph blocks paste cleanly into Figma, Webflow, and code editors without requiring manual reformatting."
+      }
+    ],
+    "exportFormats": [
+      "Plain Text Clipboard Copy",
+      "Multi-Line Paragraph Format",
+      "HTML/CSS Markup Insertion"
+    ],
+    "sampleDocument": {
+      "title": "Standard Classical Lorem Ipsum Text",
+      "outputSummary": "Multi-paragraph dummy text passage starting with the classical passage: Lorem ipsum dolor sit amet, consectetur adipiscing elit...",
+      "metadata": {
+        "documentType": "Placeholder Text",
+        "dateGenerated": "2026-11-18",
+        "textOrigin": "Cicero, De Finibus Bonorum et Malorum (Sections 1.10.32–33)"
+      },
+      "sampleInputFields": [
+        {
+          "name": "paragraphs",
+          "label": "Paragraph Count",
+          "sampleValue": 3
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "Paragraph 1",
+          "bodyText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        },
+        {
+          "heading": "Paragraph 2",
+          "bodyText": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+        },
+        {
+          "heading": "Paragraph 3",
+          "bodyText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Never publish dummy text to production: Always run an automated build-step regex scan (`/lorem ipsum/i`) to ensure placeholder text is never indexed by Google.",
+      "Test extreme character lengths: When building responsive components, test both short sentences and long strings to verify responsive container wraps.",
+      "Replace with real copy early: While Lorem Ipsum is excellent for wireframing, real production content has varying line lengths and headings that impact final UI balance."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "Lorem Ipsum is nonsensical pseudo-Latin text intended solely as temporary visual placeholder material for typography and design. It conveys no legal, contractual, or factual meaning and must never be left in public production websites.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Universally recognized design placeholder text across global digital and print publishing."
+    },
+    "faqs": [
+      {
+        "question": "What does \"Lorem Ipsum\" actually mean in English?",
+        "directAnswer": "Lorem Ipsum is not actual meaningful Latin. It is a corrupted, scrambled excerpt from Marcus Tullius Cicero's 45 BC philosophical treatise \"De finibus bonorum et malorum\" (On the Ends of Good and Evil). The words \"dolorem ipsum\" translate roughly to \"pain itself\" (\"Neque porro quisquam est qui dolorem ipsum quia dolor sit amet...\").",
+        "contextOrTip": "A 16th-century typesetter scrambled the original text to create a specimen book of font types."
+      },
+      {
+        "question": "Why do designers use Lorem Ipsum instead of real text?",
+        "directAnswer": "If a mock design contains readable English text, clients and stakeholders instinctively read the content and critique the wording rather than assessing the layout, visual hierarchy, color scheme, and typography.",
+        "contextOrTip": "Lorem Ipsum mimics natural English letter distribution (word lengths and character frequencies) without conveying meaning."
+      },
+      {
+        "question": "Can leaving Lorem Ipsum on a website harm SEO?",
+        "directAnswer": "Yes. Google search crawlers easily identify Lorem Ipsum text. Indexing pages with placeholder text signals low quality, unfinished content, or \"thin content\" under Google Search Essentials, which can suppress organic search rankings.",
+        "contextOrTip": "Always audit your site for \"lorem\" before launching to production."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Design Placeholder Disclaimer: This text contains no coherent meaning and is not intended for publication. Ensure all dummy text is replaced with authentic copy prior to production deployment."
+    ],
+    "relatedEntityIds": [
+      "word-counter",
+      "case-converter",
+      "text-diff-checker",
+      "slug-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

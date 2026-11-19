@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "salary-hourly-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_salary-hourly-converter",
+    "recordKey": "content/tools/calculator/salary-hourly-converter.json",
+    "generatedAt": "2026-11-18T04:44:14.855Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SalaryHourlyConverter.tsx",
+        "fingerprintSha256": "b72d3bad5a10be27ebda1a593dbb2d13856e629f704292df0f970be33d8fdcfc",
+        "charCount": 3431,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "salary-hourly-converter",
+    "name": "Salary to Hourly Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_salary-hourly-converter",
+    "recordKey": "content/tools/calculator/salary-hourly-converter.json",
+    "category": "hr",
+    "subcategory": "hr:wages-salary",
+    "pillar": "hr",
+    "primaryTopic": "Annual Salary to Hourly Wage Conversion & Equivalent Pay Cycles",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Annual Salary",
+      "Hourly Wage Rate",
+      "Standard Working Hours (2,080 hrs/yr)",
+      "Equivalent Pay Cycles",
+      "Bi-Weekly Gross Pay",
+      "Monthly Compensation",
+      "Full-Time Equivalent (FTE)",
+      "Overtime Exemption"
+    ],
+    "summaryDirectAnswer": "The Salary to Hourly Converter converts annual compensation to an equivalent hourly wage rate (and vice versa) based on the standard US business benchmark of 2,080 working hours per year (40 hours per week × 52 weeks). An annual salary of $75,000 equals approximately $36.06 per hour.",
+    "seo": {
+      "title": "Salary to Hourly Converter - Convert Annual Wage to Hourly Pay",
+      "description": "Free salary to hourly converter. Quickly calculate equivalent hourly rate, weekly, bi-weekly, and monthly earnings from annual salary based on 2,080 working hours.",
+      "keywords": [
+        "salary to hourly converter",
+        "convert salary to hourly rate",
+        "hourly to annual salary calculator",
+        "2080 working hours per year",
+        "biweekly salary calculator",
+        "wages to salary conversion"
+      ],
+      "targetQueries": [
+        "how much is 75k a year hourly",
+        "convert hourly rate to yearly salary",
+        "calculate hourly wage from annual salary 40 hours week"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources & Compensation Management",
+      "bestFor": "Hiring managers, job seekers evaluating offers, recruiters, and wage analysts",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard Full-Time Baseline",
+          "value": "2,080 Hours/Year"
+        },
+        {
+          "label": "Weekly Schedule",
+          "value": "40 Hours / 5 Days"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Translates lump-sum annual compensation figures into precise hourly, weekly, bi-weekly, and monthly equivalents using standard industrial workweek baselines.",
+      "whoShouldUseIt": "Hiring managers framing job offers, candidates comparing salaried roles against hourly contract rates, and employees budgeting recurring expenses.",
+      "whenToUseIt": "Use during compensation negotiations, performance review wage adjustments, contractor-to-FTE conversions, or personal budget planning.",
+      "whyItIsUseful": "Salaried roles often obscure true hourly compensation when work weeks extend beyond 40 hours. This converter establishes the baseline benchmark for fair wage comparison."
+    },
+    "keyFeatures": [
+      {
+        "title": "Bi-Directional Conversion",
+        "description": "Switch seamlessly between converting Annual Salary to Hourly Rate or calculating Annual Salary from a target Hourly Rate."
+      },
+      {
+        "title": "Comprehensive Pay Period Breakdown",
+        "description": "Simultaneously calculates equivalent earnings across hourly, daily (8 hours), weekly (40 hours), bi-weekly (80 hours), and monthly (1/12) periods."
+      },
+      {
+        "title": "Industry Standard Benchmark",
+        "description": "Employs the universally accepted corporate benchmark of 2,080 working hours per calendar year (52 weeks × 40 hours)."
+      },
+      {
+        "title": "Zero Latency & 100% Privacy",
+        "description": "Calculations execute entirely in local browser JavaScript with zero external telemetry or salary logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Conversion Mode",
+          "instruction": "Choose between \"Salary to Hourly\" (to convert annual pay to an hourly wage) or \"Hourly to Salary\" (to scale an hourly rate into annual earnings)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Wage Amount",
+          "instruction": "Enter the compensation number in dollars (e.g., $75,000 for annual salary, or $35.00 for hourly rate)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Equivalent Rates",
+          "instruction": "Inspect the computed equivalent figures across hourly, weekly, bi-weekly, monthly, and annual time horizons."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides instant compensation parity analysis. Essential when comparing W-2 salaried positions with 1099 hourly consulting contracts or analyzing the true hourly impact of promotions.",
+    "calculationMethodology": "Standard full-time employment is defined as 40 hours per week across 52 weeks in a calendar year, totaling 2,080 working hours. For Salary to Hourly: Hourly Rate = Annual Salary / 2,080. For Hourly to Salary: Annual Salary = Hourly Rate × 2,080. Secondary metrics follow standard divisions: Weekly = Annual / 52; Bi-Weekly = Annual / 26; Monthly = Annual / 12.",
+    "formula": {
+      "equationText": "Hourly Rate = Annual Salary / (52 weeks * 40 hours/week) = Annual Salary / 2,080",
+      "latexExpression": "R_{\\text{hourly}} = \\frac{S_{\\text{annual}}}{52 \\times 40} = \\frac{S_{\\text{annual}}}{2080}",
+      "variables": [
+        {
+          "symbol": "S_annual",
+          "name": "Annual Salary",
+          "description": "Total annual gross compensation",
+          "unit": "USD/year"
+        },
+        {
+          "symbol": "2,080",
+          "name": "Annual Work Hours",
+          "description": "Standard annual full-time working hours (52 weeks * 40 hours)",
+          "unit": "hours"
+        },
+        {
+          "symbol": "R_hourly",
+          "name": "Hourly Rate",
+          "description": "Equivalent regular hourly pay rate",
+          "unit": "USD/hour"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Converting a $75,000 Annual Salary to Hourly Equivalent",
+      "scenarioDescription": "An employee receives a job offer of $75,000 per year for a standard 40-hour work week. Calculate the hourly wage and all standard pay period equivalents.",
+      "inputs": [
+        {
+          "label": "Annual Salary",
+          "value": "$75,000.00"
+        },
+        {
+          "label": "Work Schedule",
+          "value": "40 hours/week, 52 weeks/year (2,080 hours)"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Divide annual salary by 2,080 standard annual work hours",
+          "intermediateResult": "$75,000.00 ÷ 2,080 = $36.0577 per hour"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Calculate weekly gross pay ($75,000 ÷ 52 weeks)",
+          "intermediateResult": "$75,000.00 ÷ 52 = $1,442.31 per week"
+        },
+        {
+          "stepNumber": 3,
+          "description": "Calculate bi-weekly gross pay ($75,000 ÷ 26 pay periods)",
+          "intermediateResult": "$75,000.00 ÷ 26 = $2,884.62 per bi-weekly paycheck"
+        },
+        {
+          "stepNumber": 4,
+          "description": "Calculate monthly gross pay ($75,000 ÷ 12 months)",
+          "intermediateResult": "$75,000.00 ÷ 12 = $6,250.00 per month"
+        }
+      ],
+      "finalResult": {
+        "label": "Equivalent Hourly Wage Rate",
+        "value": "$36.06 / hour"
+      },
+      "interpretation": "A $75,000.00 annual salary yields a standard base rate of $36.06 per hour. In a typical bi-weekly payroll cycle, the gross paycheck before deductions is $2,884.62."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Entry Level ($15 – $25/hr)",
+          "range": "$31,200 – $52,000 Annual",
+          "description": "Standard range for administrative, customer support, and junior operational positions."
+        },
+        {
+          "label": "Mid Professional ($25 – $50/hr)",
+          "range": "$52,000 – $104,000 Annual",
+          "description": "Typical range for specialized analysts, engineers, project managers, and supervisors."
+        },
+        {
+          "label": "Senior & Executive ($50 – $100+/hr)",
+          "range": "$104,000 – $208,000+ Annual",
+          "description": "Advanced technical, medical, legal, and executive corporate roles."
+        }
+      ],
+      "actionableGuidance": "When comparing an hourly contractor role (1099) to a salaried role (W-2), remember that 1099 contractors must pay the full 15.3% self-employment tax (SECA) and fund their own healthcare, PTO, and retirement. Contractors generally need to charge 25% to 50% more per hour than a W-2 equivalent to achieve true compensation parity."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a standard 40-hour work week and 52 working weeks per year (2,080 annual hours).",
+      "Does not account for paid time off (PTO), paid sick leave, or unpaid vacation policies.",
+      "Does not factor in overtime pay (1.5x time-and-a-half) required for non-exempt hourly employees under the FLSA.",
+      "Excludes non-wage compensation such as employer-sponsored health benefits, 401k match, bonuses, equity, or commissions.",
+      "Reflects gross pre-tax earnings before federal, state, and local income tax withholdings."
+    ],
+    "faqs": [
+      {
+        "question": "Why do payroll calculations use 2,080 hours per year?",
+        "directAnswer": "2,080 hours is derived from multiplying 40 standard hours per week by 52 weeks in a calendar year (40 × 52 = 2,080). It is the universal standard used by the federal government and corporate payroll departments.",
+        "contextOrTip": "Leap years or calendar years with 261 or 262 work days may actually have 2,088 or 2,096 hours, but 2,080 remains the universal accounting standard."
+      },
+      {
+        "question": "How do I compare an hourly consulting rate to a salaried job offer?",
+        "directAnswer": "Divide the annual salary by 2,080, then add 25% to 40% to account for self-employment taxes (15.3%), health insurance, retirement contributions, and unpaid vacation that salaried employees receive.",
+        "contextOrTip": "A $100,000 salaried employee costs an employer around $125k–$135k in total burden. As an independent contractor, you must bill approximately $65–$75/hour to match a $100,000 W-2 offer."
+      },
+      {
+        "question": "What is the difference between bi-weekly and semi-monthly pay?",
+        "directAnswer": "Bi-weekly pay occurs every two weeks (26 paychecks per year), meaning two months per year will have three paychecks. Semi-monthly pay occurs twice per month on fixed dates (e.g., 15th and end of month), totaling exactly 24 paychecks per year.",
+        "contextOrTip": "Bi-weekly gross checks equal Annual / 26; semi-monthly checks equal Annual / 24."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Gross Wage Estimate Only: Calculations represent gross compensation before any mandatory tax withholdings, voluntary retirement contributions, or insurance premiums.",
+      "Schedule Variations Apply: Employees working irregular hours, part-time shifts, or overtime schedules should compute actual billed hours rather than relying on the 2,080 benchmark."
+    ],
+    "relatedEntityIds": [
+      "payroll-tax-estimator",
+      "freelance-hourly-rate-calculator",
+      "break-even-calculator",
+      "cpm-ad-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "nonogram-logic",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_nonogram-logic",
+    "recordKey": "content/games/cognitive_game/nonogram-logic.json",
+    "generatedAt": "2026-11-18T07:01:01.077Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/NonogramGame.tsx",
+        "fingerprintSha256": "36d43706fa30571805fde44d74a6505f733c3378553ccff11b56940ee62dbeac",
+        "charCount": 14374,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.077Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "nonogram-logic",
+    "name": "Nonogram Logic",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_nonogram-logic",
+    "recordKey": "content/games/cognitive_game/nonogram-logic.json",
+    "category": "mind-suite",
+    "subcategory": "mind:logic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Discrete Grid Deduction & Nonogram Clue Overlap",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Nonogram / Picross",
+      "Japanese Crossword",
+      "Clue Overlap Principle",
+      "Discrete Binary Grid Deduction",
+      "Row and Column Invariants",
+      "Pixel Art Decoding"
+    ],
+    "summaryDirectAnswer": "The Nonogram Logic game tests deterministic discrete deduction based on Japanese picture logic puzzles (Picross). Players use numerical clues along grid axes (e.g. \"3 1\") to deduce which cells are shaded and which are empty, revealing hidden pixel artwork.",
+    "seo": {
+      "title": "Nonogram Logic Game - Picross & Japanese Picture Puzzle Online",
+      "description": "Free nonogram logic puzzle game. Solve Japanese Picross grids, deduce cell shading using numerical clues, and reveal hidden pixel art.",
+      "keywords": [
+        "nonogram logic game",
+        "picross online free",
+        "japanese picture puzzle",
+        "grid deduction puzzle",
+        "paint by numbers puzzle"
+      ],
+      "targetQueries": [
+        "play nonograms online free",
+        "picross logic puzzle game",
+        "japanese grid deduction puzzle"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Discrete Logic & Grid Deduction",
+      "bestFor": "Puzzle enthusiasts, programmers, Sudoku fans, and visual logic lovers",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "2–3 Minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Grid Sizes",
+          "value": "5×5 (Quick) and 10×10 (Standard) Grids"
+        },
+        {
+          "label": "Clue Types",
+          "value": "Multi-Block Runs with Mandatory Single Spacers"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents a blank grid with numbers outside each row and column representing consecutive blocks of colored cells. The player applies mathematical overlap rules to shade guaranteed cells and mark guaranteed empty cells with X.",
+      "whoShouldUseIt": "Programmers, Sudoku players, math enthusiasts, and anyone seeking meditative, 100% deterministic deductive reasoning.",
+      "whenToUseIt": "Play during breaks to exercise working memory, systematic scanning, and spatial logic.",
+      "whyItIsUseful": "Nonograms never require guessing. Every move is mathematically provable via clue overlap and boundary intersection, cultivating disciplined analytical deduction."
+    },
+    "keyFeatures": [
+      {
+        "title": "Mathematically Unique Solutions",
+        "description": "Every puzzle is verified to have exactly one valid solution reachable through pure logical deduction."
+      },
+      {
+        "title": "Dual Cell State Toggle",
+        "description": "Effortlessly toggle between Shaded (filled), Cross (confirmed empty), and Blank cell states."
+      },
+      {
+        "title": "Automated Clue Cross-Out",
+        "description": "Completed row and column numbers dim or cross out automatically as you satisfy their run requirements."
+      },
+      {
+        "title": "100% Client-Side Execution",
+        "description": "Generates puzzles and verifies solutions locally in browser memory with zero server telemetry."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Examine Axis Clues",
+          "instruction": "Read the numbers at the top and left of the grid. \"3 1\" means a run of 3 shaded cells, then at least one empty space, then 1 shaded cell."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Overlap Principle",
+          "instruction": "If a 5-cell row has a clue of \"4\", the middle 3 cells MUST be shaded regardless of whether the run starts left or right."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mark Confirmed Empty Cells",
+          "instruction": "Place an \"X\" in cells that cannot possibly be shaded to constrain remaining possibilities."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Reveal the Hidden Picture",
+          "instruction": "Continue alternating between rows and columns until the entire pixel image is uncovered."
+        }
+      ]
+    },
+    "gameObjective": "Correctly deduce and shade all target cells on the grid based on numerical clues without making errors.",
+    "mechanics": [
+      {
+        "phase": "Grid Clue Rendering",
+        "description": "Displays numerical runs outside the grid boundaries.",
+        "scoringImpact": "Establishes discrete logical constraints."
+      },
+      {
+        "phase": "Cell State Marking",
+        "description": "Player shades or marks crosses. Shading a cell that should be empty incurs a strike.",
+        "scoringImpact": "Correct cell: +20 points. Mistake: -30 points."
+      },
+      {
+        "phase": "Picture Completion",
+        "description": "Validates 100% parity with hidden pixel art template.",
+        "scoringImpact": "Completing puzzle: +500 points + time bonus."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Shade Cell",
+        "keyOrGesture": "Left Click or Tap Cell"
+      },
+      {
+        "action": "Mark Cross (X)",
+        "keyOrGesture": "Right Click / Toggle Mode / Hold Key"
+      },
+      {
+        "action": "Reset Grid",
+        "keyOrGesture": "Click Reset Button"
+      }
+    ],
+    "sessionStructure": "Untimed or timed puzzle solving with move error tracking",
+    "difficultyProgression": {
+      "stagesOrLevels": "Starts with 5×5 introductory grids; advances to 10×10 multi-block pixel artworks",
+      "adaptationTrigger": "Completing a 5×5 puzzle with zero mistakes unlocks the 10×10 grid challenge."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = 800 Base + Time Bonus (up to +300) - (Mistakes * 30)",
+      "penalties": "-30 points per incorrect cell shading action.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Novice Picrosser",
+          "scoreThreshold": "< 600 points",
+          "description": "Solves 5×5 grids; occasionally resorts to guessing on complex intersections."
+        },
+        {
+          "tierName": "Logical Deductor",
+          "scoreThreshold": "600 – 950 points",
+          "description": "Systematically applies line overlap rules; solves 10×10 grids cleanly."
+        },
+        {
+          "tierName": "Nonogram Master",
+          "scoreThreshold": "> 950 points",
+          "description": "Flawlessly completes 10×10 puzzles in under 90 seconds with zero mistakes."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Line Overlap Deduction",
+        "description": "Calculating the guaranteed intersection between left-justified and right-justified clue placements."
+      },
+      {
+        "skillName": "Bidirectional Constraint Propagation",
+        "description": "Using row discoveries to immediately constrain intersecting column deductions."
+      },
+      {
+        "skillName": "Systematic Elimination",
+        "description": "Marking negative evidence (X marks) to narrow the problem space."
+      }
+    ],
+    "educationalBackground": "Nonograms were invented independently in 1987 by Japanese graphics editor Non Ishida and puzzle inventor Tetsuya Nishio. In 1995, Nintendo popularized them globally under the \"Picross\" brand. Computer science research shows that solving generalized nonograms is NP-complete, though standard recreational puzzles are designed to be strictly polynomial-time solvable via line-by-line logic.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Look for Full Rows First",
+        "explanation": "In a 5-cell grid, a clue of \"5\" means every single cell in that line is shaded immediately."
+      },
+      {
+        "tipTitle": "Calculate the Overlap",
+        "explanation": "For a clue of N in a line of length L, the number of overlapping guaranteed cells is 2N - L."
+      },
+      {
+        "tipTitle": "Mark Xs Generously",
+        "explanation": "Marking cells that CANNOT be shaded is just as important as shading cells; it shrinks the remaining line."
+      }
+    ],
+    "performanceInterpretation": "Completion time and zero-error rate indicate mastery of deterministic deductive heuristics without trial-and-error guessing.",
+    "faqs": [
+      {
+        "question": "Do nonograms ever require guessing?",
+        "directAnswer": "No! Well-designed nonograms NEVER require guessing. If you feel stuck, there is always at least one row or column where the overlap rule or edge clue yields a definite move."
+      },
+      {
+        "question": "What does a clue of \"2 2\" in a 5-cell grid mean?",
+        "directAnswer": "A \"2 2\" clue requires 2 shaded cells, at least 1 empty space, and 2 shaded cells (2 + 1 + 2 = 5). This accounts for all 5 cells: Shaded-Shaded-Empty-Shaded-Shaded!"
+      },
+      {
+        "question": "Is my puzzle data saved on a server?",
+        "directAnswer": "No. All grid states, cell toggles, and timers run 100% locally in your browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical assessment.",
+      "On mobile touchscreens, use the dedicated mode toggle switch to alternate between shading and marking X."
+    ],
+    "relatedEntityIds": [
+      "logic-grid",
+      "pattern-challenge",
+      "codebreaker"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

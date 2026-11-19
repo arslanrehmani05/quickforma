@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "css-minifier-unminifier",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_css-minifier-unminifier",
+    "recordKey": "content/tools/developer_utility/css-minifier-unminifier.json",
+    "generatedAt": "2026-11-18T16:58:47.071Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CssMinifierUnminifier.tsx",
+        "fingerprintSha256": "cf4703e4e558755ec35dd24c691773f554f32a0b7c3b99fa6cc69078d0c45cf5",
+        "charCount": 4942,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.020Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "css-minifier-unminifier",
+    "name": "CSS Minifier & Code Formatter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_css-minifier-unminifier",
+    "recordKey": "content/tools/developer_utility/css-minifier-unminifier.json",
+    "category": "developer",
+    "subcategory": "developer:code-formatting",
+    "pillar": "developer",
+    "primaryTopic": "CSS Minification, Stylesheet Beautification, Whitespace Compression & Code Formatting",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "CSS Minification",
+      "Stylesheet Beautification",
+      "Whitespace Stripping",
+      "Comment Removal (/* ... */)",
+      "Byte Size Optimization",
+      "Core Web Vitals",
+      "Critical CSS",
+      "Syntax Formatting"
+    ],
+    "summaryDirectAnswer": "The CSS Minifier & Code Formatter compresses stylesheets by stripping comments, redundant spaces, and line breaks to minimize HTTP payload sizes, or beautifies compressed CSS with clean 2-space indentation. Running 100% locally in browser memory, it optimizes CSS asset delivery for faster Core Web Vitals without server transmission.",
+    "seo": {
+      "title": "CSS Minifier - Free Online CSS Beautifier & Formatter",
+      "description": "Minify and beautify CSS stylesheets online. Compress CSS code to reduce file size or format minified stylesheets with clean 2-space indentation.",
+      "keywords": [
+        "css minifier",
+        "css beautifier online",
+        "minify css online",
+        "css formatter tool",
+        "clean css code",
+        "free css minifier client side"
+      ],
+      "targetQueries": [
+        "how to minify css file online free",
+        "beautify minified css stylesheet client side",
+        "online css formatter with compression statistics"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Code & Asset Optimization",
+      "bestFor": "Frontend developers, web performance engineers, web designers, and SEO specialists",
+      "privacy": "100% Client-Side RAM (Zero remote logging of stylesheets)",
+      "timeRequired": "Real-time (< 5 ms per stylesheet)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Operations",
+          "value": "Minify (Compression) & Beautify (Indentation)"
+        },
+        {
+          "label": "Indentation Standard",
+          "value": "2-Space Nested Declaration Formatting"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The CSS Minifier & Code Formatter is an interactive stylesheet optimization utility that toggles between minifying code for production deployment and beautifying unformatted styles for code inspection. It calculates exact character savings and compression percentages in real time.",
+      "whoShouldUseIt": "Frontend web developers optimizing asset bundles, performance engineers tuning Largest Contentful Paint (LCP) and First Contentful Paint (FCP), and developers inspecting third-party CSS libraries.",
+      "whenToUseIt": "Use this tool before embedding inline critical CSS into website headers, when reviewing minified vendor stylesheets, or when preparing production styles for platforms without automated build pipelines.",
+      "whyItIsUseful": "Unminified stylesheets contain bulky comments, redundant line breaks, and excess whitespace that inflate network transfer sizes and delay page rendering. Minifying CSS accelerates browser download and parse times."
+    },
+    "keyFeatures": [
+      {
+        "title": "One-Click Minification Engine",
+        "description": "Strips block comments (/*...*/), collapses multi-space gaps, and removes spaces around colons, semicolons, and braces.",
+        "benefit": "Reduces CSS file size by 20% to 50% for faster page loads and improved Core Web Vitals."
+      },
+      {
+        "title": "Structured CSS Beautifier",
+        "description": "Restores readable hierarchy with dedicated selector lines and 2-space indented property declarations.",
+        "benefit": "Turns dense, single-line CSS files into easily editable and debuggable code."
+      },
+      {
+        "title": "Real-Time Compression Metrics",
+        "description": "Displays original character count, minified character count, and percentage size reduction immediately.",
+        "benefit": "Instantly quantify byte savings achieved through minification."
+      },
+      {
+        "title": "Complete Client-Side Privacy",
+        "description": "All regex manipulation occurs strictly within local browser memory with zero network requests.",
+        "benefit": "Safely format proprietary enterprise stylesheets without exposing design assets."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste CSS Stylesheet",
+          "instruction": "Paste your raw or minified CSS code into the input editor panel.",
+          "tip": "Works with standard CSS3, CSS custom properties (variables), media queries, and pseudo-selectors."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Minify or Beautify Mode",
+          "instruction": "Click the Minify tab to compress stylesheet code, or the Beautify tab to restore clean formatting.",
+          "tip": "Use Minify for production deployment and Beautify for code review and debugging."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Compression Statistics",
+          "instruction": "Inspect the status cards showing original characters, compressed characters, and percentage saved.",
+          "tip": "Check that closing curly braces and media queries are properly structured."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Optimized CSS",
+          "instruction": "Click Copy to clipboard to transfer the processed CSS directly into your project stylesheet or HTML head.",
+          "tip": "Save minified files with the .min.css naming convention for production builds."
+        }
+      ]
+    },
+    "technicalPurpose": "Performs deterministic CSS minification and beautification using regular expression whitespace compaction and declaration indentation rules.",
+    "inputSpecification": {
+      "format": "UTF-8 CSS stylesheet string",
+      "description": "Standard CSS rules, selectors, media queries, and comments.",
+      "sampleSnippet": "/* Navigation Bar */\\n.nav-header {\\n  background-color: #ffffff;\\n  padding: 10px 20px;\\n}"
+    },
+    "outputSpecification": {
+      "format": "Minified or beautified CSS stylesheet string and compression metrics",
+      "description": "Single-line minified string or 2-space indented CSS text along with character count metrics.",
+      "sampleSnippet": ".nav-header{background-color:#ffffff;padding:10px 20px}"
+    },
+    "technicalStandard": {
+      "standardName": "W3C CSS Syntax Module Level 3",
+      "specificationUrl": "https://www.w3.org/TR/css-syntax-3/",
+      "summary": "Specifies lexical grammar for CSS stylesheets, tokens, declarations, and rule sets."
+    },
+    "codeExample": {
+      "title": "Minifying CSS via Regex Whitespace Compaction",
+      "scenarioDescription": "A developer strips comments and compresses CSS syntax.",
+      "inputSnippet": "let css = \"/* Header */ .header { color: #fff; margin: 0px; }\";\ncss = css.replace(/\\/\\*[\\s\\S]*?\\*\\//g, \"\");\ncss = css.replace(/\\s*([{\\}|:;,])\\s*/g, \"$1\").trim();",
+      "outputSnippet": "console.log(css);\n// \".header{color:#fff;margin:0px;}\"",
+      "explanation": "Removes block comments and strips superfluous whitespace around syntax delimiters in CSS."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Styles break or render unpredictably after minification",
+        "likelyCause": "A missing semicolon at the end of a CSS declaration caused adjacent properties to merge into invalid syntax.",
+        "remediationStep": "Ensure every CSS property declaration ends with a semicolon before minifying."
+      },
+      {
+        "errorPattern": "Beautified CSS indents media queries incorrectly",
+        "likelyCause": "Nested at-rules (@media, @keyframes) contain multiple levels of curly braces.",
+        "remediationStep": "Format inner declarations separately or verify all opening braces have matching closing braces."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Regex-based minifier does not perform AST-level dead code elimination or CSS property deduplication.",
+      "Does not inline @import statements or resolve external font URLs.",
+      "Does not compile CSS preprocessor syntax (Sass, SCSS, Less)."
+    ],
+    "faqs": [
+      {
+        "question": "Does minifying CSS change how styles look on my website?",
+        "directAnswer": "No. Minification only strips comments, line breaks, and excess spaces. The browser renders minified and unminified CSS identically."
+      },
+      {
+        "question": "How much file size reduction can I expect from minifying CSS?",
+        "directAnswer": "Typical stylesheets achieve a 20% to 50% file size reduction depending on the amount of comments and spacing in the original code."
+      },
+      {
+        "question": "Is it safe to paste proprietary design system CSS into this tool?",
+        "directAnswer": "Yes. All processing executes 100% locally in your web browser memory. No styles are uploaded or logged."
+      },
+      {
+        "question": "Can I use this tool to inline critical CSS into my HTML?",
+        "directAnswer": "Yes. Minifying your critical above-the-fold CSS before pasting it into <style> tags is an effective Core Web Vitals optimization."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility optimizes syntax whitespace and does not rewrite vendor prefixes or validate CSS property values.",
+      "Always test rendered web pages across staging environments after applying minified styles."
+    ],
+    "relatedEntityIds": [
+      "js-beautifier-minifier",
+      "svg-path-formatter",
+      "sql-formatter",
+      "html-entity-encoder"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

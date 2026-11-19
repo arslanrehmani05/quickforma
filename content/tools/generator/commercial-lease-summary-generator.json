@@ -1,0 +1,243 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "commercial-lease-summary-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_commercial-lease-summary-generator",
+    "recordKey": "content/tools/generator/commercial-lease-summary-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.681Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CommercialLeaseSummaryGenerator.tsx",
+        "fingerprintSha256": "df1607a9373cf0db9dbe84cd3d48ab8ef66fb9ec73dc2e4806d62109d79b0f78",
+        "charCount": 5031,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.674Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "commercial-lease-summary-generator",
+    "name": "Commercial Lease Abstract Summary Sheet",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_commercial-lease-summary-generator",
+    "recordKey": "content/tools/generator/commercial-lease-summary-generator.json",
+    "category": "documents",
+    "subcategory": "documents:real-estate",
+    "pillar": "finance",
+    "primaryTopic": "Commercial Real Estate Lease Abstracts & Tenant Obligation Summaries",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "commercial lease abstract",
+      "triple net lease",
+      "rentable square footage",
+      "base rent vs CAM",
+      "renewal option window",
+      "tenant improvement allowance"
+    ],
+    "summaryDirectAnswer": "The Commercial Lease Abstract Summary Sheet creates executive-level summaries of commercial real estate leases, highlighting rentable square footage (RSF), Triple Net (NNN) expense structures, base rent escalations, and renewal deadlines.",
+    "seo": {
+      "title": "Free Commercial Lease Abstract Generator - Lease Summary Sheet",
+      "description": "Create an executive lease abstract: Rentable Square Footage (RSF), Triple Net (NNN) expense structures, monthly rent, and renewal options. Free and printable.",
+      "keywords": [
+        "commercial lease abstract generator",
+        "free lease summary sheet template",
+        "real estate lease abstract maker",
+        "commercial tenant lease summary pdf",
+        "triple net lease abstract"
+      ],
+      "targetQueries": [
+        "create commercial lease abstract free",
+        "printable commercial lease summary sheet",
+        "executive real estate lease abstract template"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Commercial Real Estate Documents",
+      "bestFor": "Property managers, commercial tenants, real estate brokers, and corporate asset managers",
+      "privacy": "100% Client-Side RAM (Zero confidential lease terms uploaded)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Executive Lease Abstract"
+        },
+        {
+          "label": "Lease Structures",
+          "value": "Full Service, Modified, NNN"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Commercial Lease Abstract Generator condenses dense 50+ page legal leases into an executive summary capturing square footage, base rent, annual escalation percentages, Common Area Maintenance (CAM) obligations, and critical option deadlines.",
+      "whoShouldUseIt": "Corporate facilities managers, commercial real estate investors, retail tenants, lease administrators, and accounting teams managing lease portfolios.",
+      "whenToUseIt": "Compile this abstract upon lease execution, during quarterly property financial audits, or when preparing commercial properties for acquisition due diligence.",
+      "whyItIsUseful": "Commercial leases bury vital financial dates and escalation formulas in complex legal boilerplate; an executive abstract ensures timely rent adjustments and prevents accidental forfeiture of lease renewal windows."
+    },
+    "keyFeatures": [
+      {
+        "title": "Core Real Estate Metric Highlights",
+        "description": "Itemizes Rentable Square Feet (RSF), Usable Square Feet (USF), load factors, and calculated annual rent per square foot."
+      },
+      {
+        "title": "Lease Expense Structure Identification",
+        "description": "Categorizes operating expenses across Full Service Gross, Modified Gross, or Triple Net (NNN) tenant obligations."
+      },
+      {
+        "title": "Critical Date Milestone Tracking",
+        "description": "Highlights lease commencement, rent commencement, expiration, and strict advance renewal notice notification deadlines."
+      },
+      {
+        "title": "Executive Due Diligence Layout",
+        "description": "Formats a clean two-page document ideal for investment committee binders, asset management reviews, and lender audits."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Property & Tenant Identification",
+          "instruction": "Specify the commercial building address, suite number, landlord legal entity, and tenant business name."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Space Dimensions & Lease Term",
+          "instruction": "Enter Rentable Square Footage (RSF), initial lease commencement date, and final lease expiration date."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Detail Rent Schedule & Operating Expenses",
+          "instruction": "Record initial monthly base rent, annual escalation percentage (e.g. 3% per year), and estimated NNN charges."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export Executive Abstract PDF",
+          "instruction": "Print or export the summary sheet as an executive PDF to file in your corporate lease administration binder."
+        }
+      ]
+    },
+    "documentPurpose": "Condenses complex commercial real estate lease agreements into an actionable executive abstract summarizing financial terms and critical deadlines.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "propertyAddress",
+        "label": "Property Address & Suite",
+        "description": "Physical building address, floor, and suite identification.",
+        "required": true
+      },
+      {
+        "fieldName": "rentableSquareFeet",
+        "label": "Rentable Square Feet (RSF)",
+        "description": "Total leased square footage including pro-rata share of common building areas.",
+        "required": true,
+        "formatOrValidationHint": "e.g. 4,500 RSF"
+      },
+      {
+        "fieldName": "leaseType",
+        "label": "Lease Structure Type",
+        "description": "Operating cost structure (Full Service Gross, Modified Gross, or Triple Net NNN).",
+        "required": true
+      },
+      {
+        "fieldName": "monthlyBaseRent",
+        "label": "Initial Monthly Base Rent",
+        "description": "Starting monthly rent disbursement before operating expense reconciliations.",
+        "required": true,
+        "formatOrValidationHint": "e.g. $11,250"
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Executive Due Diligence Memo"
+    ],
+    "sampleDocument": {
+      "title": "Commercial Lease Abstract: Suite 300 Tech Park",
+      "scenarioDescription": "Abstracting a 5-year commercial office lease for a growing technology company.",
+      "sampleInputFields": [
+        {
+          "label": "Premises",
+          "value": "450 Technology Way, Suite 300, Austin, TX"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4,500 RSF ($30.00/RSF Annual Base)"
+        },
+        {
+          "label": "Structure",
+          "value": "Triple Net (NNN) — Estimated $8.50/RSF OpEx"
+        },
+        {
+          "label": "Monthly Obligation",
+          "value": "$11,250 Base Rent + $3,187.50 NNN = $14,437.50 Total"
+        }
+      ],
+      "outputSummary": "Comprehensive 2-page commercial lease abstract documenting 5-year term, 3% annual rent escalations, two 3-year renewal options, and mandatory 9-month advance renewal notice.",
+      "keyIncludedSections": [
+        "Premises & Parties",
+        "Term & Critical Milestones",
+        "Rent Schedule & Escalation",
+        "Operating Expenses & NNN Pass-Throughs",
+        "Renewal & Expansion Options",
+        "Security Deposit & Guaranty"
+      ]
+    },
+    "practicalTips": [
+      "Calendar the renewal notice deadline 30 days earlier than the contract deadline so your team has ample time to assess commercial space needs.",
+      "Always clarify whether square footage is based on BOMA Standard Method of Measurement (ANSI/BOMA Z65.1).",
+      "Review the CAM audit rights clause to confirm tenant rights to inspect landlord building operating expense records."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This commercial lease abstract summary provides an informational overview of lease terms for operational and administrative convenience. It does not replace the executed lease agreement, which remains the sole binding legal contract between landlord and tenant.",
+      "jurisdictionGuidance": "Complies with standard commercial real estate asset management practices and BOMA leasing guidelines.",
+      "limitations": [
+        "Does not constitute a formal legal title opinion",
+        "In the event of discrepancy, the underlying executed lease agreement governs"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is the difference between Rentable (RSF) and Usable (USF) Square Footage?",
+        "directAnswer": "Usable Square Feet is the actual private space occupied exclusively by the tenant, whereas Rentable Square Feet includes a proportionate share of shared building common areas (lobbies, restrooms, hallways).",
+        "expandedAnswer": "The ratio between RSF and USF is known as the common area load factor."
+      },
+      {
+        "question": "What costs are included in a Triple Net (NNN) commercial lease?",
+        "directAnswer": "In a Triple Net lease, the tenant pays base rent plus their proportionate share of the three \"nets\": property real estate taxes, building hazard insurance, and Common Area Maintenance (CAM) operational costs.",
+        "expandedAnswer": "Triple Net leases transfer building operational cost fluctuations directly to tenants."
+      },
+      {
+        "question": "Why are renewal option notification windows strictly enforced in commercial leases?",
+        "directAnswer": "Commercial lease renewal clauses mandate written notice within a specific advance window (e.g., 6 to 9 months prior to expiration); failing to give timely written notice permanently extinguishes the option.",
+        "expandedAnswer": "Courts rarely grant equitable relief to commercial tenants who miss strict option deadlines."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Legal Primacy: In any dispute between this summary abstract and the signed lease contract, the original contract language prevails.",
+      "Operating Cost True-Ups: Triple Net charges are estimates subject to annual landlord reconciliation statements."
+    ],
+    "relatedEntityIds": [
+      "rent-receipt-generator",
+      "contractor-agreement-generator",
+      "square-footage-calculator",
+      "depreciation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "warehouse-storage-cbm-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_warehouse-storage-cbm-calculator",
+    "recordKey": "content/tools/calculator/warehouse-storage-cbm-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.399Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WarehouseStorageCbmCalculator.tsx",
+        "fingerprintSha256": "e4037fd46f235e5ad5e8fd30d738fe948968170a709ab626d6c0968cdf2978af",
+        "charCount": 4465,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.399Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "warehouse-storage-cbm-calculator",
+    "name": "Pallet Racking & Warehouse CBM Storage Cost",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_warehouse-storage-cbm-calculator",
+    "recordKey": "content/tools/calculator/warehouse-storage-cbm-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Warehouse Pallet Storage Billing, Cubic Meters (CBM), Inbound Handling & 3PL Logistics",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Cubic Meters (CBM / m³)",
+      "Pallet Positions",
+      "Standard Pallet Dimensions (1.2m x 1.0m x 1.5m)",
+      "Monthly CBM Storage Rate",
+      "Inbound/Outbound Handling Fee",
+      "Third-Party Logistics (3PL)",
+      "First-Month Total Logistics Cost",
+      "Cost per Pallet Position"
+    ],
+    "summaryDirectAnswer": "The Warehouse Storage CBM Calculator models 3PL logistics charges: Total CBM = Pallet Count * Volume per Pallet (m³); Monthly Storage Fee = Total CBM * Monthly Rate per CBM ($18.50). One-Time Handling = Pallet Count * Handling Fee ($6.50); First-Month Total = Monthly Storage + Handling.",
+    "seo": {
+      "title": "Warehouse CBM Storage Calculator | Pallet Volume & 3PL Cost",
+      "description": "Calculate warehouse cubic meter (CBM) storage costs, pallet racking positions, 3PL inbound handling fees, and monthly logistics storage budgets.",
+      "keywords": [
+        "warehouse cbm storage calculator",
+        "pallet storage cost calculator",
+        "3pl warehousing fee estimator",
+        "cbm storage rate calculator",
+        "warehouse pallet position cost",
+        "logistics storage and handling calculator"
+      ],
+      "targetQueries": [
+        "how to calculate warehouse storage cost per cbm formula",
+        "3pl pallet storage and inbound handling fee calculator",
+        "free warehouse cubic meter storage cost estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Contract Logistics",
+      "bestFor": "3PL warehouse operators, freight forwarders, supply chain directors, and e-commerce importers",
+      "privacy": "100% Client-Side RAM (Zero freight or warehouse data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Volumetric Standard",
+          "value": "CBM (m³) per pallet position (default 1.8 m³)"
+        },
+        {
+          "label": "Contract Components",
+          "value": "Monthly recurring storage + one-time handling fee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates total cubic meter (CBM) volume, monthly recurring warehousing storage fees, one-time inbound/outbound cross-dock handling fees, and per-pallet monthly costs for contract logistics and 3PL warehousing.",
+      "whoShouldUseIt": "Import/export logistics coordinators, 3PL account managers, warehouse billing specialists, and e-commerce supply chain planners.",
+      "whenToUseIt": "When evaluating commercial 3PL warehousing proposals, budgeting container offloading and pallet storage, and calculating landed storage overhead per product SKU.",
+      "whyItIsUseful": "Warehouses bill commercial storage in either cubic meters (CBM) or flat pallet positions, and confusing gross pallet volume with racking CBM or neglecting pallet handling fees leads to major logistics budget overruns."
+    },
+    "keyFeatures": [
+      {
+        "title": "Pallet-to-CBM Volumetric Conversion",
+        "description": "Multiplies pallet count by individual pallet cubic volume (default 1.8 m³ for 1.2m x 1.0m x 1.5m loaded pallets).",
+        "benefit": "Accurately translates pallet counts into chargeable cubic storage space."
+      },
+      {
+        "title": "Two-Tiered Logistics Billing Structure",
+        "description": "Separates monthly recurring cubic storage rent from one-time inbound cross-dock handling charges.",
+        "benefit": "Reflects standard commercial 3PL master service agreement (MSA) contracts."
+      },
+      {
+        "title": "Cost per Pallet Normalization",
+        "description": "Converts aggregate volumetric CBM monthly billing back into intuitive cost-per-pallet metrics.",
+        "benefit": "Enables quick benchmarking across competing 3PL quotes."
+      },
+      {
+        "title": "First-Month Total Cash Commitment",
+        "description": "Combines initial handling and first month storage into total upfront logistics cash requirements.",
+        "benefit": "Provides accurate working capital projections for container arrival schedules."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Total Pallet Positions",
+          "instruction": "Input the total number of pallets requiring warehouse storage.",
+          "tip": "A standard 40ft High Cube container typically yields 20 to 24 standard pallets."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify Volume per Pallet (CBM)",
+          "instruction": "Enter the cubic volume of each loaded pallet in cubic meters (m³).",
+          "tip": "A standard loaded pallet (1.2m x 1.0m x 1.5m height) equals 1.80 CBM."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Monthly Storage Rate per CBM",
+          "instruction": "Enter your 3PL monthly storage fee per cubic meter.",
+          "tip": "Commercial 3PL storage rates in major US metropolitan logistics hubs range from $15 to $25 per CBM."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Provide Handling Fee per Pallet",
+          "instruction": "Enter the one-time inbound/outbound handling fee charged per pallet for cross-docking and racking.",
+          "tip": "Pallet handling fees typically range from $5.00 to $10.00 per pallet movement."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Contract logistics and 3PL warehouses rely on cubic meter (CBM) billing to monetize physical warehouse volume. This calculator is used by importers to budget container storage after customs clearance, by 3PLs to generate customer quotes, and by procurement managers to allocate warehouse overhead across individual product units.",
+    "calculationMethodology": "Total CBM is calculated as Pallet Count * Pallet CBM. Monthly Storage Fee is Total CBM * Monthly Storage Rate per CBM. One-Time Handling Fee is Pallet Count * Handling Fee per Pallet. Total First Month Cost is Monthly Storage Fee + One-Time Handling. Cost per Pallet per Month is Monthly Storage Fee / Pallet Count.",
+    "formula": {
+      "equationText": "Total CBM = Pallets * Pallet CBM; Monthly Storage = Total CBM * Rate/CBM; Handling = Pallets * Handling Fee; First Month Total = Monthly Storage + Handling; Cost/Pallet/Mo = Monthly Storage / Pallets",
+      "latexExpression": "V_{\\text{tot}} = N_{\\text{pal}} \\times V_{\\text{pal}}, \\quad C_{\\text{mo}} = V_{\\text{tot}} \\times R_{\\text{cbm}}, \\quad C_{\\text{first}} = C_{\\text{mo}} + (N_{\\text{pal}} \\times F_{\\text{hand}})",
+      "variables": [
+        {
+          "symbol": "N_{\\text{pal}}",
+          "label": "Pallet Positions",
+          "unit": "pallets",
+          "description": "Total number of pallet positions stored"
+        },
+        {
+          "symbol": "V_{\\text{pal}}",
+          "label": "Volume per Pallet",
+          "unit": "CBM (m³)",
+          "description": "Volume of loaded pallet (length x width x height)"
+        },
+        {
+          "symbol": "R_{\\text{cbm}}",
+          "label": "Monthly Rate per CBM",
+          "unit": "USD ($)",
+          "description": "Monthly storage lease rate per cubic meter"
+        },
+        {
+          "symbol": "F_{\\text{hand}}",
+          "label": "Handling Fee",
+          "unit": "USD ($)",
+          "description": "One-time inbound handling charge per pallet"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Commercial 3PL Storage for 45 Standard Pallets",
+      "scenarioDescription": "An importer stores 45 standard pallets (1.2m x 1.0m x 1.5m = 1.8 CBM each) in a regional 3PL logistics facility. The warehouse charges $18.50 per CBM per month and a one-time pallet handling fee of $6.50.",
+      "inputs": [
+        {
+          "name": "palletCount",
+          "label": "Total Pallet Positions",
+          "sampleValue": 45,
+          "unit": "Pallets"
+        },
+        {
+          "name": "palletCbm",
+          "label": "Volume per Pallet",
+          "sampleValue": 1.8,
+          "unit": "CBM (m³)"
+        },
+        {
+          "name": "monthlyStorageRatePerCbm",
+          "label": "Monthly Storage Rate",
+          "sampleValue": 18.5,
+          "unit": "USD / CBM"
+        },
+        {
+          "name": "handlingFeePerPallet",
+          "label": "Inbound Pallet Handling Fee",
+          "sampleValue": 6.5,
+          "unit": "USD / Pallet"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Total Warehouse Storage Volume",
+          "calculation": "45 pallets * 1.8 m³ volume per pallet",
+          "result": "81.00 CBM (m³)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Recurring Monthly Storage Fee",
+          "calculation": "81.00 CBM * $18.50 per CBM rate",
+          "result": "$1,498.50 / month"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate One-Time Inbound Handling Charge",
+          "calculation": "45 pallets * $6.50 per pallet handling fee",
+          "result": "$292.50 Handling Charge"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Determine First-Month Total and Cost per Pallet",
+          "calculation": "First Month: $1,498.50 + $292.50 = $1,791.00; Cost per Pallet: $1,498.50 / 45",
+          "result": "$1,791.00 Total First Month ($33.30 / pallet / month)"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly Warehousing Storage Commitment",
+        "value": "$1,498.50 Monthly Storage ($33.30/pallet/mo, $1,791 First Month Total)"
+      },
+      "interpretation": "The importer incurs an ongoing monthly storage cost of $1,498.50 ($33.30 per pallet position). The initial container receipt requires $1,791.00 including inbound handling fees, providing an exact figure for landed cost per unit calculation."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard ambient dry storage ranges from $14 to $22 per CBM per month; refrigerated and temperature-controlled storage ranges from $25 to $40 per CBM; prime port-adjacent warehousing exceeds $30 to $55.",
+      "goodVsBadBenchmarks": "A monthly cost per pallet position under $35 indicates competitive contract logistics pricing. Monthly pallet costs over $55 signal inefficient pallet height stacking or excessive metropolitan facility overhead.",
+      "actionableGuidance": "Build pallets to maximum allowable vertical height (up to 2.0m) to fully exploit racking height limits without paying for additional floor positions, and request pallet consolidation as picking depletes inventory."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes standard ambient pallet racking storage without specialized cold-chain refrigeration or hazardous materials (hazmat) surcharges.",
+      "One-time handling fee models standard inbound pallet offload and does not include individual case-level pick and pack fees.",
+      "CBM volume is calculated purely on loaded pallet physical dimensions without adding mandatory racking clearance margins unless specified."
+    ],
+    "faqs": [
+      {
+        "question": "What is a CBM in warehousing and shipping?",
+        "directAnswer": "CBM stands for Cubic Meter (m³). It is the standard international metric unit of volumetric measurement used in shipping, freight forwarding, and warehousing, calculated as Length (m) x Width (m) x Height (m)."
+      },
+      {
+        "question": "How many CBM is a standard wooden pallet?",
+        "directAnswer": "A standard US pallet (48\" x 40\" or 1.2m x 1.0m) loaded to a height of 1.5 meters occupies approximately 1.80 CBM. An Euro pallet (1.2m x 0.8m) loaded to 1.5m occupies approximately 1.44 CBM."
+      },
+      {
+        "question": "Is it cheaper to pay by CBM or by pallet position?",
+        "directAnswer": "If your pallets are short (under 1.2m / 48 inches high), paying by CBM is usually cheaper because you only pay for the actual volume occupied. For tall pallets (over 1.8m), fixed per-pallet position pricing is often more economical."
+      },
+      {
+        "question": "What does a warehouse pallet handling fee cover?",
+        "directAnswer": "The handling fee covers the labor and forklift equipment required to unload the pallet from an inbound shipping container or truck, stage it on the dock, scan it into the warehouse management system (WMS), and place it into a racking slot."
+      },
+      {
+        "question": "How many pallets fit in a standard 40-foot shipping container?",
+        "directAnswer": "A standard 40-foot ocean shipping container typically holds 20 to 21 standard US pallets (48\" x 40\") or 24 to 25 standard European pallets (120cm x 80cm) in a single floor layer."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Racking Flue & Clearance Spaces: Some 3PL facilities add a 10% to 15% flue space and aisle overhead factor to loaded pallet dimensions when calculating billable CBM.",
+      "Peak Season Surcharges: Major 3PL operators implement seasonal storage surcharges (typically 1.5x to 3x) during Q4 retail peak periods (October through December).",
+      "Value-Added Service Exclusions: Outbound carton labeling, pallet restacking, shrink-wrapping, and disposal fees are billed separately from base storage."
+    ],
+    "relatedEntityIds": [
+      "inventory-holding-cost-calculator",
+      "volumetric-weight-calculator",
+      "inventory-turnover-ratio-calculator",
+      "working-capital-calculator",
+      "cost-of-goods-sold-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

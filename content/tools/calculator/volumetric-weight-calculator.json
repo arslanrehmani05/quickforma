@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "volumetric-weight-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_volumetric-weight-calculator",
+    "recordKey": "content/tools/calculator/volumetric-weight-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.064Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/VolumetricWeightCalculator.tsx",
+        "fingerprintSha256": "99a016232817f3184ace3ed47cdf62878a6213d724bbca154945f78877a146d2",
+        "charCount": 5879,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "volumetric-weight-calculator",
+    "name": "Volumetric Weight Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_volumetric-weight-calculator",
+    "recordKey": "content/tools/calculator/volumetric-weight-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics",
+    "pillar": "operations",
+    "primaryTopic": "Dimensional Weight, Billable Freight Weight & Package Volume Optimization",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Volumetric Weight (Dimensional Weight / DIM Weight)",
+      "Actual Weight (Gross Weight)",
+      "Billable Weight",
+      "DIM Divisor (DIM Factor)",
+      "Cubic Volume",
+      "IATA Standard (5000 cm³/kg)",
+      "Domestic Express Divisor"
+    ],
+    "summaryDirectAnswer": "Volumetric weight (dimensional or DIM weight) is a shipping pricing technique that reflects a package’s density by converting its cubic volume into an equivalent billing weight. Commercial carriers bill based on whichever is greater: the actual scale weight or the volumetric weight (Cubic Volume in cm³ divided by the DIM factor, typically 5,000 for international express).",
+    "seo": {
+      "title": "Volumetric Weight Calculator - Calculate Dimensional vs Actual Billable Freight Weight",
+      "description": "Free client-side volumetric weight calculator. Compare actual scale weight against dimensional weight for air, courier, and ocean freight using standard DIM divisors.",
+      "keywords": [
+        "volumetric weight calculator",
+        "dimensional weight calculator",
+        "dim weight formula",
+        "billable weight calculator",
+        "iata volumetric weight 5000"
+      ],
+      "targetQueries": [
+        "how to calculate volumetric weight",
+        "dimensional weight formula kg cm",
+        "billable weight calculator dhl fedex ups"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Logistics",
+      "bestFor": "E-commerce shippers, freight forwarders, warehouse packaging teams, and export/import managers",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard Divisor",
+          "value": "5,000 cm³/kg (IATA / Express)"
+        },
+        {
+          "label": "Billing Basis",
+          "value": "Max(Actual Weight, Volumetric Weight)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the exact dimensional weight of packages in kilograms based on carton dimensions (Length × Width × Height in cm) and compares it against scale weight to determine actual billable freight weight.",
+      "whoShouldUseIt": "Logistics coordinators, Amazon FBA sellers, packaging engineers, and e-commerce merchants packaging low-density, bulky goods.",
+      "whenToUseIt": "Use before purchasing carrier shipping labels, negotiating 3PL contract packaging, or designing custom product packaging cartons.",
+      "whyItIsUseful": "Shipping lightweight products in oversized boxes causes carriers to charge for empty air. Identifying whether volumetric weight exceeds scale weight allows packaging teams to downsize box dimensions and cut freight costs by 20% to 50%."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Billable Weight Determination",
+        "description": "Instantly flags whether the carrier will charge based on actual physical weight or dimensional volumetric weight."
+      },
+      {
+        "title": "Customizable DIM Divisor (Factor)",
+        "description": "Supports standard international express divisors (5,000 cm³/kg) alongside custom commercial 3PL carrier divisors (e.g., 4,000, 6,000)."
+      },
+      {
+        "title": "Metric Volume & Cubic Centimeter Computation",
+        "description": "Calculates total cubic volume in cm³ to aid in container loading and warehouse pallet space estimation."
+      },
+      {
+        "title": "Zero Latency Private Compute",
+        "description": "Carton dimensions, product weights, and proprietary shipping specifications are processed strictly client-side."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Measure Carton Dimensions (Length, Width, Height in cm)",
+          "instruction": "Enter the outer dimensions of the shipping carton in centimeters, including any bulge or tape overhang."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Actual Scale Weight (kg)",
+          "instruction": "Enter the physical gross weight of the package in kilograms as weighed on a calibrated scale."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select or Verify the DIM Divisor",
+          "instruction": "Verify the DIM divisor specified in your carrier contract (standard international air/courier is 5,000; domestic carriers may vary)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Identify Billable Weight & Optimize Packaging",
+          "instruction": "Review whether volumetric weight exceeds actual weight; if dimensional weight is charged, explore reducing carton dimensions."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides supply chain and fulfillment operators with an immediate check against unexpected dimensional carrier surcharges, enabling data-driven packaging optimization.",
+    "calculationMethodology": "Cubic volume is calculated as lengthCm * widthCm * heightCm. Volumetric weight is cubicVolume / dimFactor. Billable weight is Math.max(actualWeightKg, volumetricWeightKg).",
+    "formula": {
+      "equationText": "Cubic Volume = Length * Width * Height; Volumetric Weight = Cubic Volume / DIM Factor; Billable Weight = Max(Actual Weight, Volumetric Weight)",
+      "latexExpression": "V = L \\times W \\times H, \\quad W_{\\text{vol}} = \\frac{V}{\\text{DIM}}, \\quad W_{\\text{bill}} = \\max(W_{\\text{actual}}, W_{\\text{vol}})",
+      "variables": [
+        {
+          "symbol": "L, W, H",
+          "name": "Dimensions",
+          "description": "Package length, width, and height measured from outermost points",
+          "unit": "Centimeters (cm)"
+        },
+        {
+          "symbol": "DIM",
+          "name": "DIM Divisor",
+          "description": "Carrier dimensional conversion factor (default: 5,000 cm³/kg)",
+          "unit": "cm³/kg"
+        },
+        {
+          "symbol": "W_actual",
+          "name": "Actual Weight",
+          "description": "Gross scale weight of package including contents and dunnage",
+          "unit": "Kilograms (kg)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "E-Commerce Winter Jacket Air Freight Shipment",
+      "scenarioDescription": "An apparel company ships a winter down coat in a cardboard box measuring 50 cm long, 40 cm wide, and 25 cm high. The packaged coat weighs 2.2 kg on a scale. The international courier contract uses a standard DIM factor of 5,000 cm³/kg.",
+      "inputs": [
+        {
+          "name": "lengthCm",
+          "label": "Length",
+          "sampleValue": 50,
+          "unit": "cm"
+        },
+        {
+          "name": "widthCm",
+          "label": "Width",
+          "sampleValue": 40,
+          "unit": "cm"
+        },
+        {
+          "name": "heightCm",
+          "label": "Height",
+          "sampleValue": 25,
+          "unit": "cm"
+        },
+        {
+          "name": "actualWeightKg",
+          "label": "Actual Scale Weight",
+          "sampleValue": 2.2,
+          "unit": "kg"
+        },
+        {
+          "name": "dimFactor",
+          "label": "DIM Factor",
+          "sampleValue": 5000,
+          "unit": "cm³/kg"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Cubic Volume",
+          "calculation": "50 cm * 40 cm * 25 cm",
+          "result": "50,000 cm³"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Volumetric Weight",
+          "calculation": "50,000 cm³ / 5,000",
+          "result": "10.00 kg Volumetric Weight"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compare Scale vs Dimensional Weight",
+          "calculation": "Max(2.20 kg, 10.00 kg)",
+          "result": "10.00 kg Billable Weight"
+        }
+      ],
+      "finalResult": {
+        "label": "Carrier Billable Weight",
+        "value": "10.00 kg (Dimensional Penalty: +7.80 kg)"
+      },
+      "interpretation": "Although the physical coat weighs only 2.20 kg, the carrier bills for 10.00 kg because the bulky box occupies significant aircraft cargo space. By using vacuum compression packaging to reduce the box height from 25 cm to 10 cm, volumetric weight would drop to 4.00 kg, saving 60% on freight costs."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Express air couriers use 5,000 cm³/kg; domestic ground couriers range from 4,000 to 6,000 cm³/kg; ocean LCL freight bills per cubic meter (CBM).",
+      "goodVsBadBenchmarks": "Volumetric weight exceeding actual weight by more than 25% indicates inefficient packaging that wastes freight budget.",
+      "actionableGuidance": "Standardize on 3 to 5 snug-fit carton sizes, replace rigid boxes with poly mailers for soft goods, and negotiate higher DIM divisors in carrier contracts."
+    },
+    "assumptionsAndLimitations": [
+      "Package is measured as a rectangular prism based on outermost dimensions.",
+      "Dimensions are provided in centimeters and weight in kilograms.",
+      "Carrier applies standard greater-of-actual-or-dimensional billing logic."
+    ],
+    "faqs": [
+      {
+        "question": "Why do logistics carriers use volumetric weight instead of actual weight?",
+        "directAnswer": "Cargo aircraft, delivery vans, and shipping containers have limited cubic capacity as well as weight limits. If carriers billed only by scale weight, a plane filled with lightweight pillows would generate virtually no revenue while being completely full. Volumetric weight ensures carriers are paid fairly for space utilized."
+      },
+      {
+        "question": "What is the standard IATA DIM factor?",
+        "directAnswer": "The International Air Transport Association (IATA) standard volumetric factor for international express air freight is 5,000 cm³/kg (equivalent to 139 cubic inches per pound in the imperial system)."
+      },
+      {
+        "question": "How can e-commerce businesses reduce volumetric weight penalties?",
+        "directAnswer": "Businesses can reduce volumetric weight penalties by using custom right-sized shipping boxes, switching from rigid cartons to flexible poly mailers for soft goods, using vacuum-sealed packaging for apparel, and minimizing interior dunnage."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Different carriers and service levels enforce varying DIM divisors (e.g., FedEx/UPS domestic vs DHL express vs air freight); always consult your negotiated carrier contract.",
+      "Irregularly shaped or unboxed parcels are measured by the dimensions of the smallest rectangular cuboid that can enclose the package.",
+      "Some ocean freight LCL (Less than Container Load) shipments use cubic meters (CBM) with a 1:1,000 kg rule rather than standard 5,000 cm³/kg courier divisors."
+    ],
+    "relatedEntityIds": [
+      "eoq-calculator",
+      "reorder-point-calculator",
+      "safety-stock-calculator"
+    ]
+  }
+}

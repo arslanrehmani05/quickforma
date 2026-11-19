@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cron-expression-generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_cron-expression-generator",
+    "recordKey": "content/tools/developer_utility/cron-expression-generator.json",
+    "generatedAt": "2026-11-18T16:28:01.702Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CronExpressionGenerator.tsx",
+        "fingerprintSha256": "18edd67ff62a96edd57719ac4bd127e819329cd225afcfb5c1e890124fde6ebd",
+        "charCount": 4938,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.702Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "cron-expression-generator",
+    "name": "Cron Schedule Expression Builder & Visualizer",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_cron-expression-generator",
+    "recordKey": "content/tools/developer_utility/cron-expression-generator.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "Cron Expressions, Task Scheduling, POSIX Crontab Syntax & Recurring Intervals",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Cron Expression",
+      "Crontab Syntax",
+      "5-Field POSIX Format",
+      "Minute (0-59)",
+      "Hour (0-23)",
+      "Day of Month (1-31)",
+      "Month (1-12)",
+      "Day of Week (0-6 / 1-5)"
+    ],
+    "summaryDirectAnswer": "The Cron Schedule Expression Builder constructs standard 5-field POSIX crontab strings (Minute, Hour, Day of Month, Month, Day of Week) with plain-English schedule interpretations. For example, the expression \"0 9 * * 1-5\" translates directly to \"At 09:00 AM, Monday through Friday,\" eliminating scheduling misconfigurations across servers and cloud schedulers.",
+    "seo": {
+      "title": "Cron Expression Generator - Free Online Crontab Schedule Builder",
+      "description": "Build, visualize, and debug cron schedule expressions online. Generate standard 5-field POSIX crontab syntax with instant human-readable explanations.",
+      "keywords": [
+        "cron expression generator",
+        "crontab builder online",
+        "cron schedule maker",
+        "cron visualizer tool",
+        "cron syntax explainer",
+        "free cron job generator"
+      ],
+      "targetQueries": [
+        "how to create cron expression for every weekday at 9am",
+        "free cron schedule generator online",
+        "translate cron expression into plain english"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer DevOps & Automation Utilities",
+      "bestFor": "DevOps engineers, backend developers, system administrators, and cloud automation specialists",
+      "privacy": "100% Client-Side RAM (Zero remote logging of infrastructure schedules)",
+      "timeRequired": "Real-time (< 1 ms state calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Syntax Standard",
+          "value": "POSIX 5-Field Crontab (Minute, Hour, DOM, Month, DOW)"
+        },
+        {
+          "label": "Time Representation",
+          "value": "24-Hour & 12-Hour AM/PM Translation"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Cron Schedule Expression Builder is an interactive scheduling utility that constructs valid 5-field crontab strings while providing instant human-readable sentence translations. It removes the ambiguity from cron asterisks (*), step values (/), and hyphenated ranges (-).",
+      "whoShouldUseIt": "DevOps engineers scheduling server cronjobs, backend engineers configuring node-cron or Celery beat tasks, AWS CloudWatch / EventBridge automation architects, and systems administrators.",
+      "whenToUseIt": "Use this utility when setting up database backup routines, automated nightly report generation, scheduled email dispatchers, or recurring cloud server maintenance tasks.",
+      "whyItIsUseful": "Misconfigured cron expressions can trigger tasks every minute instead of once per day, flooding production databases and crashing server clusters. Visual builders guarantee that schedule intentions match actual server execution."
+    },
+    "keyFeatures": [
+      {
+        "title": "Interactive 5-Field Configurator",
+        "description": "Independently configure Minute, Hour, Day of Month, Month, and Day of Week fields with instant updates.",
+        "benefit": "Construct complex recurring intervals without memorizing crontab column ordering."
+      },
+      {
+        "title": "Plain-English Schedule Translation",
+        "description": "Translates cryptographic cron expressions (e.g., \"0 9 * * 1-5\") into clear sentences (\"At 09:00 AM, Monday through Friday\").",
+        "benefit": "Enables quick verification of schedule timing before committing to production."
+      },
+      {
+        "title": "Preset Quick Templates",
+        "description": "Includes common operational presets such as every hour, daily at midnight, weekdays at 9 AM, and weekly backups.",
+        "benefit": "Accelerates workflow by applying proven industry scheduling patterns in a single click."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "All string concatenation and parsing operates locally in browser memory without network requests.",
+        "benefit": "Keep server maintenance schedules and internal cron job timing completely private."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Minute and Hour",
+          "instruction": "Choose the exact minute (0–59) and hour (0–23) when your scheduled job should execute.",
+          "tip": "For hourly execution at the top of the hour, set Minute to \"0\" and Hour to \"*\"."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set Day and Month Intervals",
+          "instruction": "Specify day of month (1–31) or leave as wildcard (*) to execute every single day.",
+          "tip": "Use asterisks (*) whenever a field should match all possible time values."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Day of Week Range",
+          "instruction": "Choose specific weekdays or ranges (e.g., 1–5 for Monday through Friday, 0 for Sunday).",
+          "tip": "In standard POSIX crontab, 0 represents Sunday and 1 represents Monday."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Crontab String",
+          "instruction": "Review the human-readable explanation and copy the final 5-field expression into your server crontab.",
+          "tip": "Paste into your terminal using \"crontab -e\" to install the job on Linux systems."
+        }
+      ]
+    },
+    "technicalPurpose": "Synthesizes standard POSIX 5-field crontab schedule expressions and derives human-readable timing descriptions using structured JavaScript state mapping.",
+    "inputSpecification": {
+      "format": "5 individual field strings (Minute, Hour, Day of Month, Month, Day of Week)",
+      "description": "Accepts numeric values (0-59), wildcards (*), ranges (1-5), and step expressions.",
+      "sampleSnippet": "minute: \"0\", hour: \"9\", dayOfMonth: \"*\", month: \"*\", dayOfWeek: \"1-5\""
+    },
+    "outputSpecification": {
+      "format": "5-field cron expression string and plain-English description",
+      "description": "Standard space-separated crontab string combined with natural-language schedule sentence.",
+      "sampleSnippet": "expression: \"0 9 * * 1-5\", description: \"At 09:00 AM, Monday through Friday\""
+    },
+    "technicalStandard": {
+      "standardName": "IEEE Std 1003.1 (POSIX.1-2017) crontab Specification",
+      "specificationUrl": "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/crontab.html",
+      "summary": "Specifies the 5-field cron file format, field ranges, and wildcard interpretation for UNIX systems."
+    },
+    "codeExample": {
+      "title": "Synthesizing Cron String and Human Description in React",
+      "scenarioDescription": "A developer generates a cron expression for a daily 9 AM business day job.",
+      "inputSnippet": "const minute = \"0\";\nconst hour = \"9\";\nconst cronExpression = `${minute} ${hour} * * 1-5`;\nconst description = `At ${hour}:00 AM, Monday through Friday`;",
+      "outputSnippet": "console.log({ cronExpression, description });\n// { cronExpression: \"0 9 * * 1-5\", description: \"At 9:00 AM, Monday through Friday\" }",
+      "explanation": "Concatenates the 5 space-delimited parameters to form standard UNIX crontab schedule syntax."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Job executes every single minute instead of once per hour",
+        "likelyCause": "Setting Minute to \"*\" instead of \"0\" (e.g., \"* 9 * * *\").",
+        "remediationStep": "Ensure Minute is set to a fixed number (like 0) if you want the job to run only once per hour."
+      },
+      {
+        "errorPattern": "Confusion regarding Sunday numeric index (0 vs 7)",
+        "likelyCause": "Standard POSIX designates 0 as Sunday, while some schedulers (like Quartz) accept 7.",
+        "remediationStep": "Use 0 for Sunday in standard POSIX/Linux crontabs for maximum cross-platform compatibility."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Generates standard 5-field POSIX crontab strings; does not include non-standard 6-field (seconds) Quartz formats.",
+      "Does not calculate the exact next execution timestamp relative to localized timezone offsets.",
+      "Special symbols like L (Last) or W (Weekday) from non-POSIX implementations are not supported."
+    ],
+    "faqs": [
+      {
+        "question": "What does the asterisk (*) mean in a cron expression?",
+        "directAnswer": "The asterisk (*) is a wildcard that means \"every\" value for that field. For example, * in the hour position means \"every hour.\""
+      },
+      {
+        "question": "What is the difference between 5-field and 6-field cron expressions?",
+        "directAnswer": "Standard POSIX crontabs use 5 fields (Minute, Hour, Day, Month, Weekday). Java Quartz and AWS EventBridge sometimes add a 6th field for Seconds or Year."
+      },
+      {
+        "question": "How do I run a cron job every 15 minutes?",
+        "directAnswer": "Set the Minute field to \"*/15\" and all other fields to asterisks: \"*/15 * * * *\"."
+      },
+      {
+        "question": "Does this tool transmit my cron schedule or server details over the network?",
+        "directAnswer": "No. The builder operates 100% client-side inside your browser tab memory with zero network requests."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This builder generates standard POSIX 5-field syntax. Check your target scheduling daemon (e.g., AWS, Spring) for dialect variations.",
+      "Always verify server timezone settings (UTC vs local time) when deploying scheduled crontab tasks."
+    ],
+    "relatedEntityIds": [
+      "unix-timestamp-converter",
+      "chmod-calculator",
+      "subnet-calculator",
+      "pomodoro-timer"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

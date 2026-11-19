@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "focus-challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_focus-challenge",
+    "recordKey": "content/games/cognitive_game/focus-challenge.json",
+    "generatedAt": "2026-11-18T07:01:01.017Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/FocusChallengeGame.tsx",
+        "fingerprintSha256": "dc4ce63f53e559432038e7814bf2e29a775fbdb4ed2fd2ae6a69fca055e19bbf",
+        "charCount": 16013,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mindGenerators.ts",
+        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
+        "charCount": 50076,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/components/mind/SprintReviewPanel.tsx",
+        "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
+        "charCount": 7471,
+        "role": "secondary_utility"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.016Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "focus-challenge",
+    "name": "Focus Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_focus-challenge",
+    "recordKey": "content/games/cognitive_game/focus-challenge.json",
+    "category": "mind-suite",
+    "subcategory": "mind:attention",
+    "pillar": "mind-suite",
+    "primaryTopic": "Visual Flanker Interference & Distractor Suppression",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Eriksen Flanker Task",
+      "Selective Attention",
+      "Distractor Suppression",
+      "Inhibitory Control",
+      "Visual Spatial Resolution",
+      "Flanker Interference Cost"
+    ],
+    "summaryDirectAnswer": "The Focus Challenge tests selective visual attention and distractor suppression based on the classic Eriksen Flanker Task. Players identify the direction of a central target arrow while actively ignoring conflicting surrounding arrows.",
+    "seo": {
+      "title": "Focus Challenge - Visual Flanker Attention & Reaction Game",
+      "description": "Free visual focus game. Train selective attention, flanker interference suppression, and millisecond reaction speed in timed 60-second sprints.",
+      "keywords": [
+        "focus challenge game",
+        "eriksen flanker task online",
+        "selective attention test",
+        "distractor suppression game",
+        "visual focus reaction speed"
+      ],
+      "targetQueries": [
+        "online flanker task focus game",
+        "test selective attention 60 seconds",
+        "visual distractor suppression exercise"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Selective Visual Attention & Inhibition",
+      "bestFor": "Gamers, pilots, drivers, athletes, and knowledge workers",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Eriksen Flanker Arrow Array"
+        },
+        {
+          "label": "Stimulus Set",
+          "value": "5-Arrow Horizontal Arrays"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Displays horizontal rows of 5 arrows (e.g. \"<<<<<\" or \"<<><<\"). The player must respond exclusively to the pointing direction of the SINGLE CENTER ARROW while ignoring the flanking distractors.",
+      "whoShouldUseIt": "Anyone seeking to sharpen selective visual focus, reduce distractibility during deep work, or benchmark reaction times under cognitive conflict.",
+      "whenToUseIt": "Use as an executive warmup before high-stimulus tasks or between study sessions to reset visual attention.",
+      "whyItIsUseful": "Surrounding visual noise automatically activates motor response preparation in the brain. Overriding conflicting flanking stimuli trains executive attention networks in the anterior cingulate cortex."
+    },
+    "keyFeatures": [
+      {
+        "title": "Congruent & Incongruent Arrow Arrays",
+        "description": "Randomizes matching flankers (>>>>>) and conflicting flankers (>><>>) to measure visual interference cost."
+      },
+      {
+        "title": "Sub-Millisecond Response Latency",
+        "description": "Captures precise keydown timestamps using performance.now() to measure exact flanker delay."
+      },
+      {
+        "title": "High-Paced Saccadic Flow",
+        "description": "Brief inter-stimulus intervals demand continuous visual fixation and rapid motor execution."
+      },
+      {
+        "title": "Completely Air-Gapped Local State",
+        "description": "Zero external network calls; executes 100% inside your browser memory."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Game",
+          "instruction": "Click \"Start 60s Focus Sprint\" to initiate the session."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Fixate on Center",
+          "instruction": "Keep your eyes anchored to the center fixation point where the arrow array appears."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Respond to Center Arrow",
+          "instruction": "Press Left Arrow if the center arrow points left (<); press Right Arrow if it points right (>)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Flanker Cost",
+          "instruction": "Examine your average reaction times across congruent vs incongruent arrays."
+        }
+      ]
+    },
+    "gameObjective": "Accurately identify the direction of the center target arrow as rapidly as possible while ignoring conflicting flanking distractors.",
+    "mechanics": [
+      {
+        "phase": "Array Display",
+        "description": "Displays a 5-arrow array (e.g. \"<<><<\") against high-contrast background.",
+        "scoringImpact": "Establishes target and distractor stimuli."
+      },
+      {
+        "phase": "Directional Response",
+        "description": "Player responds with Left or Right key/touch.",
+        "scoringImpact": "Correct: +100 base score + latency bonus. Error: -50 penalty."
+      },
+      {
+        "phase": "Feedback & Saccade",
+        "description": "Immediate 100ms blank interval before next array presentation.",
+        "scoringImpact": "Prevents stimulus overlapping."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Target Points Left",
+        "keyOrGesture": "Left Arrow Key or Left Touch Panel"
+      },
+      {
+        "action": "Target Points Right",
+        "keyOrGesture": "Right Arrow Key or Right Touch Panel"
+      }
+    ],
+    "sessionStructure": "60-second continuous reaction sprint with randomized flanker configurations",
+    "difficultyProgression": {
+      "stagesOrLevels": "Balanced mix of congruent (match) and incongruent (conflict) trials",
+      "adaptationTrigger": "Faster response latencies increase presentation frequency, testing peak attentional throughput."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Hits * 100) + Speed Bonus (up to +50 per hit) - (Errors * 50)",
+      "penalties": "-50 points per incorrect direction choice.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Baseline Focus",
+          "scoreThreshold": "< 3,000 points",
+          "description": "Solid accuracy with noticeable flanker interference delay (> 80ms)."
+        },
+        {
+          "tierName": "Sharp Operator",
+          "scoreThreshold": "3,000 – 4,800 points",
+          "description": "High selective attention with minimal distraction from conflicting flankers."
+        },
+        {
+          "tierName": "Elite Vigilance",
+          "scoreThreshold": "> 4,800 points",
+          "description": "Sub-350ms response times with near-zero flanker interference cost."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Selective Visual Attention",
+        "description": "Concentrating visual processing resources strictly on a narrow spatial locus."
+      },
+      {
+        "skillName": "Distractor Inhibition",
+        "description": "Suppressing automatic motor triggers initiated by peripheral visual cues."
+      },
+      {
+        "skillName": "Sensorimotor Reaction Speed",
+        "description": "Translating visual target perception into precise motor keypresses within fractions of a second."
+      }
+    ],
+    "educationalBackground": "Developed by Barbara and Charles Eriksen in 1974, the Eriksen Flanker Task is a cornerstone paradigm in cognitive psychology for studying selective attention and response competition. The difference in response time between incongruent and congruent arrays reflects the Flanker Interference Effect.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Anchor Your Eyes on the Center",
+        "explanation": "Do not look at the outer arrows. Narrow your visual focus solely on the middle character."
+      },
+      {
+        "tipTitle": "Keep Fingers on the Keys",
+        "explanation": "Rest your left and right index fingers directly on the Left and Right arrow keys for instant response."
+      },
+      {
+        "tipTitle": "Maintain a Steady Cadence",
+        "explanation": "Avoid rushing into misclicks; error penalties cost more points than a 30ms verification pause."
+      }
+    ],
+    "performanceInterpretation": "The difference between your incongruent and congruent reaction times quantifies your Flanker Interference Cost. Lower interference signifies superior distractor suppression.",
+    "faqs": [
+      {
+        "question": "Why do incongruent arrows take longer to answer?",
+        "directAnswer": "Your visual system processes all 5 arrows in parallel before selective attention filters them. When flanking arrows point the opposite way, they prime the wrong motor response, requiring conscious inhibition."
+      },
+      {
+        "question": "Is this game a diagnostic test for ADHD?",
+        "directAnswer": "No. While flanker tasks are used in neuropsychological research, this web game is purely for cognitive warmup and self-benchmarking; it does not diagnose medical conditions."
+      },
+      {
+        "question": "Are my millisecond response times recorded on a server?",
+        "directAnswer": "No. All timestamp measurements execute strictly in your browser memory and are discarded upon page reload."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic medical assessment.",
+      "Keyboard switch actuation mechanisms and display refresh rates can subtly affect measured latencies."
+    ],
+    "relatedEntityIds": [
+      "stroop-challenge",
+      "sustained-attention",
+      "task-switch"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

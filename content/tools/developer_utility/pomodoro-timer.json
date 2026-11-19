@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pomodoro-timer",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_pomodoro-timer",
+    "recordKey": "content/tools/developer_utility/pomodoro-timer.json",
+    "generatedAt": "2026-11-18T16:28:01.673Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PomodoroTimer.tsx",
+        "fingerprintSha256": "769d40c1f2c8be82447c6cabc2ebca9f8e7d98d3059f2e001e2cd8035b4810cc",
+        "charCount": 3673,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.671Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "pomodoro-timer",
+    "name": "Pomodoro Focus Timer",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_pomodoro-timer",
+    "recordKey": "content/tools/developer_utility/pomodoro-timer.json",
+    "category": "productivity",
+    "subcategory": "productivity:time-management",
+    "pillar": "productivity",
+    "primaryTopic": "Pomodoro Technique, Timeboxing & Interval Focus Sessions",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Pomodoro Technique",
+      "Timeboxing",
+      "Focus Interval",
+      "Work Sprint (25 min)",
+      "Short Break (5 min)",
+      "Deep Work",
+      "Cognitive Fatigue Mitigation",
+      "Task Chunking"
+    ],
+    "summaryDirectAnswer": "The Pomodoro Focus Timer provides a lightweight, client-side timeboxing tool implementing the classic 25-minute focus and 5-minute break cycles. Running directly in browser memory without tracking or audio popups, it helps developers, writers, and analysts sustain deep cognitive flow while systematically preventing mental fatigue.",
+    "seo": {
+      "title": "Pomodoro Focus Timer - Free Online 25-Min Work Interval",
+      "description": "Boost deep work and eliminate distractions with this free, private Pomodoro focus timer. Toggle 25-minute work sprints and 5-minute restorative breaks.",
+      "keywords": [
+        "pomodoro timer online",
+        "focus timer for developers",
+        "25 minute work timer",
+        "timeboxing productivity tool",
+        "pomodoro technique web app",
+        "free interval timer"
+      ],
+      "targetQueries": [
+        "free pomodoro timer online",
+        "how to use pomodoro for coding sessions",
+        "interval timer for deep work and studying"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Productivity & Time Management",
+      "bestFor": "Software engineers, researchers, technical writers, and students managing deep work",
+      "privacy": "100% Client-Side RAM (Zero telemetry or storage tracking)",
+      "timeRequired": "Instant (< 1 ms state transition)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard Focus Interval",
+          "value": "25 Minutes (1,500 Seconds)"
+        },
+        {
+          "label": "Standard Rest Interval",
+          "value": "5 Minutes (300 Seconds)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Pomodoro Focus Timer is an interactive browser-based interval clock engineered around Francesco Cirillo’s renowned Pomodoro Technique. It alternates between a 25-minute uninterrupted work sprint and a 5-minute recovery break, giving professionals an effortless visual cadence for daily output.",
+      "whoShouldUseIt": "Engineers, technical writers, designers, and business operators who struggle with context switching or prolonged cognitive strain benefit immediately from this tool. It establishes strict operational boundaries between focused execution and necessary mental recovery.",
+      "whenToUseIt": "Use this utility during active coding, architectural drafting, documentation authoring, or inbox triage when uninterrupted focus is critical. It is especially valuable during high-demand afternoon sprints to prevent burnout.",
+      "whyItIsUseful": "Context switching and digital interruptions degrade developer throughput and elevate stress levels. By committing to defined 25-minute intervals, you build sustained cognitive momentum while regular 5-minute breaks maintain mental sharpness throughout the entire workday."
+    },
+    "keyFeatures": [
+      {
+        "title": "Single-Click Sprint Toggle",
+        "description": "Start, pause, and resume your active countdown timer seamlessly with instantaneous state updates.",
+        "benefit": "Zero configuration friction so you can enter deep work without setup delays."
+      },
+      {
+        "title": "Automated Mode Switching",
+        "description": "Effortlessly toggle between standard 25-minute focus sprints and 5-minute restorative intervals.",
+        "benefit": "Ensures structured discipline between high-output coding and physical eye rest."
+      },
+      {
+        "title": "High-Contrast Monospace Display",
+        "description": "Clean numerical time display styled with crisp monospace typography that remains readable at a glance.",
+        "benefit": "Inspect remaining sprint duration instantly without disrupting mental focus."
+      },
+      {
+        "title": "Complete Client-Side Isolation",
+        "description": "Executes solely in the browser DOM via standard React state hooks with zero network analytics.",
+        "benefit": "Your daily schedule, session frequency, and work habits remain completely private."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Your Session Mode",
+          "instruction": "Choose Work Session (25 minutes) or Break Session (5 minutes) depending on your current phase.",
+          "tip": "Begin your morning with a dedicated 25-minute work session for your highest-priority engineering task."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Initiate the Countdown Timer",
+          "instruction": "Click Start to begin the 1-second interval decrement loop in your active browser tab.",
+          "tip": "Close extraneous communication channels and chat applications before starting the clock."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Pause or Reset as Needed",
+          "instruction": "If an unavoidable interruption occurs, click Pause or Reset to restore the default cycle duration.",
+          "tip": "If interrupted for more than two minutes, reset the timer to ensure pure 25-minute blocks."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Transition to Rest Interval",
+          "instruction": "When the timer reaches 00:00, switch to the 5-minute break mode, stand up, and rest your eyes.",
+          "tip": "After four consecutive work sprints, take an extended 15- to 30-minute break away from your desk."
+        }
+      ]
+    },
+    "technicalPurpose": "Implements a deterministic client-side interval timer using React hooks (useState, useEffect) and setInterval to orchestrate Pomodoro sprint intervals without external dependencies.",
+    "inputSpecification": {
+      "format": "Interactive UI button controls (Start, Pause, Reset, Mode Toggle)",
+      "description": "User clicks toggle the active timer state and set interval durations (1,500s work, 300s rest).",
+      "sampleSnippet": "mode: \"work\", secondsLeft: 1500, isActive: true"
+    },
+    "outputSpecification": {
+      "format": "Formatted MM:SS string rendered in high-contrast monospace typography",
+      "description": "Real-time countdown display calculating Math.floor(seconds / 60) and zero-padded remainder seconds.",
+      "sampleSnippet": "24:59"
+    },
+    "technicalStandard": {
+      "standardName": "Pomodoro Technique Specification (Cirillo Consulting)",
+      "specificationUrl": "https://francescocirillo.com/products/the-pomodoro-technique",
+      "summary": "Defines 25-minute focused effort intervals followed by 5-minute short breaks and 4-cycle long breaks."
+    },
+    "codeExample": {
+      "title": "Interval State Orchestration in React",
+      "scenarioDescription": "A developer initializes a 25-minute work sprint and monitors timer state decrements.",
+      "inputSnippet": "const [secondsLeft, setSecondsLeft] = useState(25 * 60);\nconst [isActive, setIsActive] = useState(true);",
+      "outputSnippet": "const minutes = Math.floor(secondsLeft / 60);\nconst seconds = secondsLeft % 60;\n// Render: \"25:00\"",
+      "explanation": "Uses a 1,000ms window setInterval hook to decrement remaining seconds whenever isActive is true."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Timer pauses or falls behind when browser tab is backgrounded",
+        "likelyCause": "Modern browser tab throttling restricts setInterval execution to once per minute on inactive tabs.",
+        "remediationStep": "Keep the timer tab visible or pinned in a dedicated browser window during active sprints."
+      },
+      {
+        "errorPattern": "Timer unexpectedly resets upon browser reload",
+        "likelyCause": "State is held strictly in volatile RAM memory to uphold complete client-side privacy.",
+        "remediationStep": "Avoid hard-reloading the browser tab during an active work interval."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Relies on browser window setInterval which may experience slight jitter under heavy CPU load.",
+      "Does not persist state across browser page refreshes or device reboots.",
+      "Audio alerts are intentionally omitted to avoid disruptive browser permission prompts."
+    ],
+    "faqs": [
+      {
+        "question": "Why does the timer use 25 minutes instead of 60 minutes?",
+        "directAnswer": "The 25-minute interval is the empirically proven duration that maximizes cognitive focus while preventing mental burnout and decision fatigue."
+      },
+      {
+        "question": "Does the timer store my productivity history or completed sessions?",
+        "directAnswer": "No. The timer operates entirely in ephemeral browser memory. No tracking, cookies, or historical session data are stored or uploaded."
+      },
+      {
+        "question": "What should I do during the 5-minute break period?",
+        "directAnswer": "Step away from all screens, stretch, hydrate, and relax your visual focus to allow neural resting circuits to recharge."
+      },
+      {
+        "question": "Can I use this timer offline without an active internet connection?",
+        "directAnswer": "Yes. Once loaded in your browser cache, the tool functions completely offline with zero server dependencies."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This utility is an operational focus aid and does not replace medical or ergonomic advice for RSI prevention.",
+      "Browser tab throttling may slow background timer loops on memory-constrained mobile devices."
+    ],
+    "relatedEntityIds": [
+      "word-counter",
+      "markdown-to-html-converter",
+      "cron-expression-generator",
+      "unix-timestamp-converter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

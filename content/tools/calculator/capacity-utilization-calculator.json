@@ -1,0 +1,256 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "capacity-utilization-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_capacity-utilization-calculator",
+    "recordKey": "content/tools/calculator/capacity-utilization-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.466Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CapacityUtilizationCalculator.tsx",
+        "fingerprintSha256": "8353a582e580c641c1b0c6aed406c9ab27f1700652d9a79871fc6e16d5c5d11b",
+        "charCount": 3774,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.466Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "capacity-utilization-calculator",
+    "name": "Machine Hours Available vs Actual Run Time",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_capacity-utilization-calculator",
+    "recordKey": "content/tools/calculator/capacity-utilization-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Plant Capacity Utilization Rate, Idle Capacity & Machine Run Time",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Capacity Utilization Rate",
+      "Actual Output",
+      "Maximum Potential Output",
+      "Idle Capacity Rate",
+      "Output Gap",
+      "Rated Machine Hours",
+      "Fixed Cost Absorption",
+      "Lean Plant Efficiency"
+    ],
+    "summaryDirectAnswer": "Capacity Utilization measures the proportion of maximum potential manufacturing output or machine runtime currently being realized: Capacity Utilization Rate (%) = (Actual Output / Maximum Potential Output) * 100. Idle Capacity (%) = 100% - Utilization Rate.",
+    "seo": {
+      "title": "Capacity Utilization Calculator | Machine Run Time & Output Gap",
+      "description": "Calculate manufacturing plant capacity utilization percentage, idle capacity rate, and output gap from actual vs maximum potential production hours.",
+      "keywords": [
+        "capacity utilization calculator",
+        "machine utilization rate",
+        "plant capacity percentage",
+        "output gap calculator",
+        "production efficiency",
+        "manufacturing capacity"
+      ],
+      "targetQueries": [
+        "how to calculate capacity utilization rate formula percentage",
+        "machine hours available vs actual run time calculator",
+        "factory output gap and idle capacity solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Manufacturing Capacity",
+      "bestFor": "Plant superintendents, industrial engineers, operations directors, and asset managers",
+      "privacy": "100% Client-Side RAM (Zero operational metrics logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Efficiency Benchmark Target",
+          "value": "80% - 85% Optimal Industrial Range"
+        },
+        {
+          "label": "Core Variance Metric",
+          "value": "Output Gap (Potential minus Actual)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates factory and machine capacity utilization percentage, identifies idle capacity percentage, and determines the unharvested output gap in physical production units or machine hours.",
+      "whoShouldUseIt": "Manufacturing operations directors, plant managers, industrial engineers, supply chain planners, and equipment asset managers.",
+      "whenToUseIt": "Review weekly to detect production bottlenecks, determine whether capital investment in new machinery is warranted, or plan shift additions.",
+      "whyItIsUseful": "Operating at low utilization drives up fixed cost absorption per unit, while operating above 90% creates excessive machine maintenance downtime and work-in-progress bottlenecks."
+    },
+    "keyFeatures": [
+      {
+        "title": "Percentage Utilization Engine",
+        "description": "Computes exact capacity percentage by contrasting actual production output or machine runtime against engineered theoretical maximums.",
+        "benefit": "Provides transparent visibility into equipment asset utilization."
+      },
+      {
+        "title": "Idle Capacity Quantifier",
+        "description": "Isolates unused production capacity to determine available bandwidth for absorbing new customer purchase orders.",
+        "benefit": "Prevents unnecessary capital expenditure when existing assets have headroom."
+      },
+      {
+        "title": "Output Gap Calculation",
+        "description": "Calculates the exact deficit between peak plant capability and current throughput in units or machine operating hours.",
+        "benefit": "Quantifies lost production opportunity in concrete unit terms."
+      },
+      {
+        "title": "100% Client-Side Security",
+        "description": "Runs completely locally in browser memory without sending proprietary factory production volumes to external clouds.",
+        "benefit": "Protects confidential manufacturing schedules and throughput figures."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Actual Output or Operating Hours",
+          "instruction": "Input the actual volume of finished units produced, or the net machine runtime logged during the evaluation window.",
+          "tip": "Ensure units of measurement (hours, units, or batches) match between actual and maximum inputs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Maximum Potential Output",
+          "instruction": "Input the rated design capacity or theoretical maximum production capacity assuming continuous optimal operating conditions.",
+          "tip": "Account for realistic shift constraints (e.g., 2 shifts of 8 hours across 5 working days = 80 max weekly hours per machine)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Calculate Utilization and Output Gap",
+          "instruction": "Review the calculated Capacity Utilization Rate (%), Idle Capacity Rate (%), and absolute Output Gap in units or hours.",
+          "tip": "Benchmark utilization against the 80% to 85% industrial sweet spot for optimal equipment longevity and agility."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Formulate Operational Strategy",
+          "instruction": "Use idle capacity metrics to decide whether to take on contract manufacturing work or implement lean maintenance protocols.",
+          "tip": "Sustained utilization above 88% is a clear operational signal to initiate CapEx planning for secondary equipment lines."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables industrial operations directors, plant superintendents, and lean manufacturing consultants to quantify production capacity utilization, eliminate idle asset drag, plan machine maintenance schedules, and evaluate capital investment requirements.",
+    "calculationMethodology": "Solves Utilization Rate (%) = (Actual Output / Maximum Potential Output) * 100. Computes Idle Capacity Rate (%) = 100% - Utilization Rate. Solves Output Gap = Maximum Potential Output - Actual Output.",
+    "formula": {
+      "equationText": "Utilization Rate (%) = (Actual Output / Max Potential Output) * 100; Output Gap = Max Potential Output - Actual Output",
+      "latexExpression": "\\text{Utilization}\\% = \\frac{Q_{\\text{actual}}}{Q_{\\text{max}}} \\times 100; \\quad \\Delta Q = Q_{\\text{max}} - Q_{\\text{actual}}",
+      "variables": [
+        {
+          "symbol": "Q_{actual}",
+          "name": "Actual Output",
+          "description": "Actual units produced or machine runtime logged over the reporting period",
+          "unit": "Units / Hours"
+        },
+        {
+          "symbol": "Q_{max}",
+          "name": "Max Potential Output",
+          "description": "Theoretical maximum engineered capacity under optimal conditions",
+          "unit": "Units / Hours"
+        },
+        {
+          "symbol": "\\Delta Q",
+          "name": "Output Gap",
+          "description": "Unutilized production capacity available for commercial deployment",
+          "unit": "Units / Hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Automated Injection Molding Facility Capacity Audit",
+      "scenarioDescription": "A custom plastics injection molding plant operates a 12-press production cell rated for a maximum theoretical output of 10,000 automotive trim clips per 8-hour shift. During a monitored shift, the facility produces 7,800 inspected, defect-free clips.",
+      "inputs": [
+        {
+          "name": "actualOutput",
+          "label": "Actual Shift Output",
+          "sampleValue": 7800,
+          "unit": "Units"
+        },
+        {
+          "name": "maxPotentialOutput",
+          "label": "Rated Shift Capacity",
+          "sampleValue": 10000,
+          "unit": "Units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Compute Capacity Utilization Rate",
+          "calculation": "(7,800 Actual Units / 10,000 Rated Max Units) * 100",
+          "result": "78.00% Utilization"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Determine Idle Capacity Percentage",
+          "calculation": "100.00% - 78.00% Utilization",
+          "result": "22.00% Idle Capacity"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Output Gap in Finished Units",
+          "calculation": "10,000 Max Units - 7,800 Actual Units",
+          "result": "2,200 Unharvested Units"
+        }
+      ],
+      "finalResult": {
+        "label": "Capacity Utilization Rate",
+        "value": "78.00% (Idle Capacity: 22.00%, Output Gap: 2,200 units)"
+      },
+      "interpretation": "The injection molding cell operates at 78% capacity utilization, closely approaching the 80% to 85% lean manufacturing efficiency target. The remaining 22% (2,200 units) of idle capacity provides buffer bandwidth to accommodate mold changeovers, preventative maintenance, and sudden rush customer order surges without requiring overtime."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Across general manufacturing, capacity utilization typically averages between 70% and 85%. Peak capital-intensive sectors (semiconductors, oil refining) aim for 90% to 95%.",
+      "goodVsBadBenchmarks": "Utilization under 65% indicates severe fixed asset underutilization and excessive depreciation drag per unit. Utilization sustained over 90% frequently leads to catastrophic machine breakdowns and customer shipping delays.",
+      "actionableGuidance": "The optimal target range is 80% to 85%. This maximizes fixed cost absorption while leaving a 15% to 20% operational cushion for preventative tooling maintenance and urgent priority jobs."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes maximum potential output reflects realistic standard shift schedules rather than unreachable 24/7/365 continuous operation.",
+      "Measures gross output volume and must be paired with scrap and scrap rate analysis to evaluate net first-pass yield.",
+      "Does not account for product mix complexity variations where complex SKUs naturally require slower machine cycle times."
+    ],
+    "faqs": [
+      {
+        "question": "Why is 100% capacity utilization generally not recommended in manufacturing?",
+        "directAnswer": "Operating at 100% capacity leaves zero buffer for machine breakdowns, mold tooling wear, raw material delivery delays, or operator breaks. It leads to severe queueing delays, extended lead times, operator fatigue, and quality defects."
+      },
+      {
+        "question": "How does capacity utilization directly affect unit production costs?",
+        "directAnswer": "Higher capacity utilization spreads fixed facility costs (factory rent, machine depreciation, supervisor salaries) across a larger volume of finished units, lowering the fixed cost per unit and boosting gross profit margins."
+      },
+      {
+        "question": "What is the difference between design capacity and effective capacity?",
+        "directAnswer": "Design capacity is the theoretical maximum output of an engineered system under ideal, non-stop conditions. Effective capacity is the maximum realistic output after accounting for planned maintenance, shift handovers, and standard product changeovers."
+      },
+      {
+        "question": "How should a business respond when utilization consistently exceeds 85%?",
+        "directAnswer": "When utilization consistently exceeds 85%, management should initiate capital expenditure planning for supplementary production machinery, explore adding a second or third operating shift, or outsource lower-margin overflow volume to contract manufacturers."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Capacity utilization does not measure product quality or scrap; pair with Overall Equipment Effectiveness (OEE) for complete operational auditing.",
+      "Ensure maximum potential output accounts for scheduled preventative maintenance cycles."
+    ],
+    "relatedEntityIds": [
+      "takt-time-calculator",
+      "oee-calculator",
+      "operating-leverage-calculator",
+      "machine-downtime-cost-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

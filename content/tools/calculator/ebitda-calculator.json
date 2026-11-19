@@ -1,0 +1,304 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ebitda-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ebitda-calculator",
+    "recordKey": "content/tools/calculator/ebitda-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.951Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EbitdaCalculator.tsx",
+        "fingerprintSha256": "893434d33b0568a789964bc5115d46e394cf4194f656f755be43fd183714073a",
+        "charCount": 6511,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.411Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "ebitda-calculator",
+    "name": "EBITDA & Operating Margin Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ebitda-calculator",
+    "recordKey": "content/tools/calculator/ebitda-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "EBITDA Calculation, Operating Margin, Depreciation, Amortization & Enterprise Valuation",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "EBITDA (Earnings Before Interest, Taxes, Depreciation, Amortization)",
+      "EBIT (Operating Income)",
+      "EBITDA Margin %",
+      "Depreciation & Amortization (D&A)",
+      "Operating Cash Generation",
+      "Enterprise Value Multiples (EV/EBITDA)",
+      "Capital Structure Neutrality",
+      "GAAP vs Non-GAAP Metrics"
+    ],
+    "summaryDirectAnswer": "The EBITDA & Operating Margin Calculator computes Earnings Before Interest, Taxes, Depreciation, and Amortization to measure core operating cash generation independent of financing structure and tax jurisdictions. For example, a business with $1,200,000 in revenue, $450,000 COGS, and $380,000 OPEX generates $370,000 in EBIT; adding back $45,000 depreciation and $15,000 amortization yields $430,000 in EBITDA (a 35.83% EBITDA margin).",
+    "seo": {
+      "title": "EBITDA Calculator - Calculate EBITDA & Operating Margin Online",
+      "description": "Calculate EBITDA, EBIT, and EBITDA margin online. Free non-GAAP financial ratio tool for M&A valuation, business acquisitions, and private equity analysis.",
+      "keywords": [
+        "ebitda calculator",
+        "calculate ebitda online",
+        "ebitda margin calculator",
+        "ebit to ebitda tool",
+        "business valuation ebitda",
+        "free ebitda calculator"
+      ],
+      "targetQueries": [
+        "how to calculate ebitda from revenue and expenses",
+        "ebitda margin formula and worked financial example",
+        "free ebitda calculator for business valuation client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Finance & Valuation Multiples",
+      "bestFor": "M&A advisors, private equity analysts, investment bankers, and corporate CFOs",
+      "privacy": "100% Client-Side RAM (Zero corporate financial records transmitted)",
+      "timeRequired": "Real-time (< 2 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Core Metric Standard",
+          "value": "Non-GAAP Operating Cash Earnings"
+        },
+        {
+          "label": "Key Outputs",
+          "value": "Gross Profit, EBIT, EBITDA, EBITDA Margin %, Net Income"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The EBITDA & Operating Margin Calculator calculates Earnings Before Interest, Taxes, Depreciation, and Amortization from standard profit and loss inputs. It strips out non-operating distortions—such as capital debt financing costs, geographic corporate tax rates, and non-cash accounting depreciation—to isolate pure operational profitability.",
+      "whoShouldUseIt": "Private equity associates evaluating acquisition targets, investment bankers establishing enterprise valuation multiples, CFOs preparing board pitch decks, and commercial business brokers valuing companies for sale.",
+      "whenToUseIt": "Use this calculator when preparing a company for sale, evaluating comparable industry buyout multiples (e.g. 6x–10x EV/EBITDA), negotiating bank loan debt covenants, or comparing operating efficiency across firms in different tax jurisdictions.",
+      "whyItIsUseful": "Net income is heavily distorted by debt interest rates, tax jurisdiction differences, and historical accounting depreciation schedules. EBITDA standardizes operating performance across companies with different capital structures, making it the universal benchmark for corporate valuation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full P&L Waterfall Breakdown",
+        "description": "Calculates Gross Profit, Operating Income (EBIT), EBITDA, EBITDA Margin %, and Net Income in a structured waterfall.",
+        "benefit": "See how revenue flows from top-line sales down to bottom-line net profit and cash earnings."
+      },
+      {
+        "title": "Capital Structure Neutrality",
+        "description": "Isolates core operational efficiency by adding back non-cash depreciation, amortization, interest, and taxes.",
+        "benefit": "Enables fair side-by-side benchmarking of debt-free vs heavily leveraged acquisition targets."
+      },
+      {
+        "title": "EBITDA Margin Percentage Tracking",
+        "description": "Computes EBITDA as a percentage of revenue to provide an immediate operational profitability ratio.",
+        "benefit": "Compare corporate cash generation against industry peer benchmarks effortlessly."
+      },
+      {
+        "title": "Complete Financial Secrecy",
+        "description": "All calculations run exclusively in browser memory; proprietary revenue and expense figures are never uploaded.",
+        "benefit": "Safely evaluate confidential M&A acquisition models without NDA data compliance concerns."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Top-Line Revenue & COGS",
+          "instruction": "Type your total sales revenue and direct cost of goods sold into the respective fields.",
+          "tip": "Revenue minus COGS establishes the initial gross profit baseline."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Operating Expenses (SG&A)",
+          "instruction": "Enter all selling, general, and administrative operating overhead expenses.",
+          "tip": "Exclude depreciation, amortization, interest, and income taxes from this OPEX input field."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add Non-Cash D&A and Financing Items",
+          "instruction": "Input depreciation, amortization, interest expense, and tax expense.",
+          "tip": "Depreciation represents tangible equipment wear; amortization covers intangible asset write-offs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review EBITDA & Valuation Ratios",
+          "instruction": "Inspect the EBITDA Dollar amount and EBITDA Margin % cards.",
+          "tip": "Multiply EBITDA by your industry average multiple (e.g., 8x) to estimate baseline Enterprise Value."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates Earnings Before Interest, Taxes, Depreciation, and Amortization (EBITDA) and EBITDA Margin to measure core operational profitability for business valuation and M&A benchmarking.",
+    "calculationMethodology": "EBITDA equals Operating Income (EBIT) plus Depreciation and Amortization expenses. EBIT equals Revenue minus COGS minus Operating Expenses. EBITDA Margin is EBITDA divided by Revenue multiplied by 100.",
+    "formula": {
+      "equationText": "EBITDA = (Revenue - COGS - OPEX) + Depreciation + Amortization; EBITDA Margin % = (EBITDA / Revenue) * 100",
+      "latexExpression": "\\text{EBITDA} = \\text{EBIT} + D + A, \\quad M_{\\text{EBITDA}} = \\frac{\\text{EBITDA}}{\\text{Revenue}} \\times 100",
+      "variables": [
+        {
+          "symbol": "Revenue",
+          "name": "Revenue",
+          "description": "Total annual or period sales revenue",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "EBIT",
+          "name": "Operating Income",
+          "description": "Earnings before interest and taxes (Gross Profit - OPEX)",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "D",
+          "name": "Depreciation",
+          "description": "Non-cash accounting expense for tangible fixed assets",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "A",
+          "name": "Amortization",
+          "description": "Non-cash accounting expense for intangible assets",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Mid-Market SaaS / Manufacturing Company Valuation Example",
+      "scenarioDescription": "A regional manufacturing firm generates $1,200,000 in annual revenue with $450,000 in COGS and $380,000 in SG&A operating expenses. Non-cash depreciation is $45,000, amortization is $15,000, interest is $22,000, and income tax is $58,000.",
+      "inputs": [
+        {
+          "name": "revenue",
+          "label": "Sales Revenue",
+          "sampleValue": 1200000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "cogs",
+          "label": "Cost of Goods Sold (COGS)",
+          "sampleValue": 450000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "operatingExpenses",
+          "label": "Operating Expenses (SG&A)",
+          "sampleValue": 380000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "depreciation",
+          "label": "Depreciation Expense",
+          "sampleValue": 45000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "amortization",
+          "label": "Amortization Expense",
+          "sampleValue": 15000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "interestExpense",
+          "label": "Interest Expense",
+          "sampleValue": 22000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "taxExpense",
+          "label": "Tax Expense",
+          "sampleValue": 58000,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Gross Profit",
+          "calculation": "$1,200,000 - $450,000",
+          "result": "$750,000.00 Gross Profit"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Operating Income (EBIT)",
+          "calculation": "$750,000 - $380,000",
+          "result": "$370,000.00 EBIT"
+        },
+        {
+          "stepIndex": 3,
+          "label": "EBITDA Calculation",
+          "calculation": "$370,000 + $45,000 + $15,000",
+          "result": "$430,000.00 EBITDA"
+        },
+        {
+          "stepIndex": 4,
+          "label": "EBITDA Margin %",
+          "calculation": "($430,000 / $1,200,000) * 100",
+          "result": "35.83% EBITDA Margin"
+        },
+        {
+          "stepIndex": 5,
+          "label": "GAAP Net Income",
+          "calculation": "$370,000 - $22,000 - $58,000",
+          "result": "$290,000.00 Net Income"
+        }
+      ],
+      "finalResult": {
+        "label": "EBITDA & EBITDA Margin",
+        "value": "$430,000.00 EBITDA (35.83% EBITDA Margin)"
+      },
+      "interpretation": "The company generates $430,000 in core operating cash earnings before accounting write-offs and financing charges, achieving a 35.83% EBITDA margin. While GAAP net income is $290,000, an acquirer valuing the business on a 7x EBITDA multiple would assess an implied Enterprise Value of $3,010,000."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "SaaS & enterprise software: 25%–40%; Manufacturing: 12%–20%; Healthcare services: 15%–25%; Retail & distribution: 5%–12%.",
+      "goodVsBadBenchmarks": "An EBITDA margin above 25% indicates strong pricing power and competitive moat. A margin below 10% signals vulnerability to input cost inflation and overhead creep.",
+      "actionableGuidance": "Remember that EBITDA does not account for capital expenditures (CapEx) required to replace worn-out machinery. Always examine Free Cash Flow (FCF) alongside EBITDA during acquisition due diligence."
+    },
+    "assumptionsAndLimitations": [
+      "EBITDA is a non-GAAP financial metric and does not represent actual cash in bank accounts.",
+      "Does not deduct mandatory capital expenditures (CapEx) required to maintain equipment assets.",
+      "Assumes all depreciation and amortization figures represent legitimate GAAP non-cash asset allocations."
+    ],
+    "faqs": [
+      {
+        "question": "Why do investors and acquirers prefer EBITDA over Net Income?",
+        "directAnswer": "EBITDA strips out debt interest rates and local tax policies, allowing buyers to compare operational cash efficiency between companies regardless of how they are capitalized or financed."
+      },
+      {
+        "question": "What is the main criticism of EBITDA?",
+        "directAnswer": "As Warren Buffett famously observed, EBITDA ignores capital expenditures (\"Does management think the tooth fairy pays for CapEx?\"). Heavy machinery must eventually be replaced with real cash."
+      },
+      {
+        "question": "What is Adjusted EBITDA?",
+        "directAnswer": "Adjusted EBITDA normalizes standard EBITDA by adding back one-time non-recurring expenses, owner personal perks, or extraordinary legal settlement costs."
+      },
+      {
+        "question": "Is my company financial data sent to any cloud server?",
+        "directAnswer": "No. All financial calculations occur strictly inside your local web browser memory with 100% confidentiality."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "EBITDA is an operational metric and does not reflect changes in working capital, debt service obligations, or tax cash payments.",
+      "Use EBITDA in conjunction with audited Free Cash Flow statements for formal corporate valuations."
+    ],
+    "relatedEntityIds": [
+      "operating-leverage-calculator",
+      "free-cash-flow-calculator",
+      "operating-cash-flow-to-sales-calculator",
+      "contribution-margin-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "operating-leverage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_operating-leverage-calculator",
+    "recordKey": "content/tools/calculator/operating-leverage-calculator.json",
+    "generatedAt": "2026-11-18T17:10:40.371Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OperatingLeverageCalculator.tsx",
+        "fingerprintSha256": "39887e635a884d837b4ae90b491264c1b3497c1f2f523a3016abf0327550e28a",
+        "charCount": 4847,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.416Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "operating-leverage-calculator",
+    "name": "Degree of Operating Leverage (DOL) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_operating-leverage-calculator",
+    "recordKey": "content/tools/calculator/operating-leverage-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Degree of Operating Leverage (DOL), Fixed vs Variable Costs & Profit Sensitivity",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Degree of Operating Leverage (DOL)",
+      "Operating Leverage",
+      "Fixed Cost Structure",
+      "Variable Cost Structure",
+      "Contribution Margin",
+      "EBIT Sensitivity",
+      "Cost-Volume-Profit (CVP)",
+      "Operational Risk Multiplier"
+    ],
+    "summaryDirectAnswer": "The Degree of Operating Leverage (DOL) Calculator quantifies how sensitive a company’s operating profit (EBIT) is to changes in sales revenue based on its fixed vs variable cost structure. For example, a business with $1,000,000 in revenue, $400,000 variable costs ($600,000 CM), and $350,000 fixed costs ($250,000 EBIT) has a DOL of 2.40x—meaning every 10% increase in revenue yields a 24% surge in operating profit.",
+    "seo": {
+      "title": "Operating Leverage Calculator - Degree of Operating Leverage (DOL)",
+      "description": "Calculate Degree of Operating Leverage (DOL) online. Measure operating profit sensitivity to revenue changes based on fixed and variable cost structures.",
+      "keywords": [
+        "operating leverage calculator",
+        "degree of operating leverage tool",
+        "dol calculator online",
+        "operating profit sensitivity",
+        "fixed cost leverage calculator",
+        "free financial ratio calculator"
+      ],
+      "targetQueries": [
+        "how to calculate degree of operating leverage online",
+        "degree of operating leverage formula and worked example",
+        "operating leverage sensitivity to sales changes client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Finance & Risk Analysis",
+      "bestFor": "CFOs, financial analysts, venture capitalists, and corporate strategy directors",
+      "privacy": "100% Client-Side RAM (Zero corporate data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Core Ratio Metric",
+          "value": "Degree of Operating Leverage (DOL = CM / EBIT)"
+        },
+        {
+          "label": "Sensitivity Output",
+          "value": "% EBIT Growth per 10% Revenue Increase"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Degree of Operating Leverage (DOL) Calculator evaluates the ratio of fixed costs to variable costs in a company’s cost structure to measure operating risk and profit acceleration. It computes contribution margin, operating income (EBIT), and the exact DOL multiplier showing how percentage changes in revenue amplify into percentage changes in operating income.",
+      "whoShouldUseIt": "Corporate financial planners modeling revenue sensitivity, private equity investors assessing operating risk in portfolio companies, and founders deciding whether to invest in high-fixed-cost automation.",
+      "whenToUseIt": "Use this calculator when evaluating strategic capital investments (like automated manufacturing plants), preparing downside stress tests for economic downturns, or projecting earnings growth from top-line revenue expansion.",
+      "whyItIsUseful": "High operating leverage is a powerful double-edged sword: in boom times, high fixed costs enable rapid profit expansion without proportional cost increases; in downturns, high fixed costs rapidly trigger catastrophic operating losses. Understanding your DOL multiplier is essential for managing enterprise risk."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant DOL Sensitivity Multiplier",
+        "description": "Computes the exact Degree of Operating Leverage ratio (DOL = Contribution Margin / Operating Income).",
+        "benefit": "Know precisely how much operating profit will expand or contract for any percentage shift in sales."
+      },
+      {
+        "title": "Dynamic Profit Impact Modeling",
+        "description": "Calculates the projected operating profit outcome resulting from a 10% increase or decrease in sales revenue.",
+        "benefit": "Provides executive leadership with clear sensitivity scenarios for strategic board presentations."
+      },
+      {
+        "title": "Fixed vs Variable Cost Visualizer",
+        "description": "Exposes the balance between volume-dependent variable costs and non-negotiable fixed operational commitments.",
+        "benefit": "Highlights opportunities to de-risk corporate cost structures through outsourcing or cloud scaling."
+      },
+      {
+        "title": "100% Client-Side Confidentiality",
+        "description": "Executes solely in local browser RAM; internal revenue, cost breakdowns, and margin models remain completely private.",
+        "benefit": "Safely stress-test sensitive corporate budget forecasts without third-party data transmission."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Total Sales Revenue",
+          "instruction": "Type your baseline sales revenue for the evaluated operating period into the Revenue field.",
+          "tip": "Use full-year or trailing-twelve-month (TTM) figures for stable leverage ratios."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Variable Expenses",
+          "instruction": "Enter costs that scale directly with sales volume (raw materials, commissions, shipping).",
+          "tip": "Ensure variable costs do not include fixed corporate salaries or building lease obligations."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Fixed Operational Costs",
+          "instruction": "Enter all fixed operating overhead that does not change with output volume (salaries, rent, software).",
+          "tip": "Do not include debt interest or corporate income taxes in fixed operating costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review DOL Multiplier & Scenarios",
+          "instruction": "Inspect the Degree of Operating Leverage card and sensitivity forecast scenarios.",
+          "tip": "A DOL of 2.5x means a 5% increase in sales will increase operating profit by 12.5% (5% * 2.5x)."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates the Degree of Operating Leverage (DOL) to measure how a company’s fixed vs variable cost structure amplifies operating profit sensitivity to revenue shifts.",
+    "calculationMethodology": "Contribution margin equals revenue minus variable costs. Operating income (EBIT) equals contribution margin minus fixed costs. Degree of Operating Leverage (DOL) is contribution margin divided by operating income.",
+    "formula": {
+      "equationText": "DOL = Contribution Margin / Operating Income (EBIT) = (Revenue - Variable Costs) / (Revenue - Variable Costs - Fixed Costs)",
+      "latexExpression": "\\text{DOL} = \\frac{\\text{CM}}{\\text{EBIT}} = \\frac{R - V}{R - V - F}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Revenue",
+          "description": "Total baseline sales revenue",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "V",
+          "name": "Variable Costs",
+          "description": "Volume-dependent variable costs",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "F",
+          "name": "Fixed Costs",
+          "description": "Non-variable fixed operating overhead",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "CM",
+          "name": "Contribution Margin",
+          "description": "Revenue minus variable costs",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Software Platform Operating Leverage Analysis",
+      "scenarioDescription": "A B2B SaaS company generates $1,000,000 in annual recurring revenue. Variable cloud hosting and payment processing costs total $400,000 ($600,000 CM), while fixed engineering salaries and office leases total $350,000 ($250,000 EBIT).",
+      "inputs": [
+        {
+          "name": "revenue",
+          "label": "Sales Revenue",
+          "sampleValue": 1000000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "variableCosts",
+          "label": "Variable Costs",
+          "sampleValue": 400000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "fixedCosts",
+          "label": "Fixed Costs",
+          "sampleValue": 350000,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Contribution Margin Calculation",
+          "calculation": "$1,000,000 - $400,000",
+          "result": "$600,000.00 Contribution Margin"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Operating Income (EBIT)",
+          "calculation": "$600,000 - $350,000",
+          "result": "$250,000.00 EBIT"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Degree of Operating Leverage (DOL)",
+          "calculation": "$600,000 / $250,000",
+          "result": "2.40x DOL Multiplier"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Sensitivity on 10% Revenue Growth",
+          "calculation": "10% * 2.40x",
+          "result": "+24.00% Operating Profit Growth"
+        }
+      ],
+      "finalResult": {
+        "label": "Degree of Operating Leverage (DOL)",
+        "value": "2.40x DOL Multiplier (+24% EBIT on +10% Sales)"
+      },
+      "interpretation": "The company operates with a DOL of 2.40x. If sales increase by 10% (an extra $100,000), operating income will surge by 24% (an extra $60,000, reaching $310,000). Conversely, if sales decline by 10%, operating income will drop by 24% down to $190,000."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Capital-heavy industries (airlines, automotive, software): 2.5x to 5.0x DOL; Variable-cost businesses (consulting, staffing, retail): 1.2x to 1.8x DOL.",
+      "goodVsBadBenchmarks": "A DOL above 4.0x indicates extreme operational risk: high fixed overhead means even minor sales downturns will trigger large operating losses.",
+      "actionableGuidance": "If operating in a volatile, cyclical industry, keep DOL low by outsourcing non-core functions to variable contractors rather than taking on permanent fixed payroll."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes sales price and variable cost per unit remain constant across the evaluated range of revenue.",
+      "Fixed costs are assumed to remain completely invariant within the relevant operating capacity.",
+      "DOL changes at different levels of sales volume; DOL is highest near the break-even point and decreases as volume expands."
+    ],
+    "faqs": [
+      {
+        "question": "What does a Degree of Operating Leverage of 3.0 mean?",
+        "directAnswer": "A DOL of 3.0 means that for every 1% change in sales revenue, operating income will change by 3% in the same direction."
+      },
+      {
+        "question": "Why does operating leverage increase near the break-even point?",
+        "directAnswer": "As operating income approaches zero at break-even, the denominator in the DOL formula (EBIT) becomes very small, making the leverage multiplier approach infinity."
+      },
+      {
+        "question": "How does Operating Leverage differ from Financial Leverage?",
+        "directAnswer": "Operating leverage measures sensitivity of EBIT to sales due to fixed operating costs. Financial leverage measures sensitivity of Net Income (EPS) to EBIT due to fixed debt interest charges."
+      },
+      {
+        "question": "Does this calculator transmit corporate operational models?",
+        "directAnswer": "No. All calculations run strictly inside local browser memory with zero external transmission."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool evaluates operating income (EBIT) and does not calculate financial leverage or interest expense burdens.",
+      "Always test both upside and downside revenue scenarios when presenting leverage sensitivity models to investors."
+    ],
+    "relatedEntityIds": [
+      "contribution-margin-calculator",
+      "ebitda-calculator",
+      "markup-margin-calculator",
+      "free-cash-flow-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

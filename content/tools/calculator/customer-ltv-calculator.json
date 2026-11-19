@@ -1,0 +1,226 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "customer-ltv-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_customer-ltv-calculator",
+    "recordKey": "content/tools/calculator/customer-ltv-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.962Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CustomerLtvCalculator.tsx",
+        "fingerprintSha256": "3e0d9c540da4f8b2c51b345a3f0b595f8da3ae00c97830ae2ed6646b4fb7f54b",
+        "charCount": 3738,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "customer-ltv-calculator",
+    "name": "Customer Lifetime Value (LTV) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_customer-ltv-calculator",
+    "recordKey": "content/tools/calculator/customer-ltv-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:retention-ltv",
+    "pillar": "ecommerce",
+    "primaryTopic": "Customer Lifetime Value (LTV / CLV) Modeling",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Customer Lifetime Value (LTV)",
+      "Average Order Value (AOV)",
+      "Purchase Frequency",
+      "Customer Lifespan",
+      "Churn Rate",
+      "Customer Acquisition Cost (CAC)"
+    ],
+    "summaryDirectAnswer": "Customer Lifetime Value (LTV) estimates the total gross revenue a single customer account generates throughout their commercial relationship with your business. It is calculated by multiplying average purchase order value by annual purchase frequency times average customer lifespan in years.",
+    "seo": {
+      "title": "Customer Lifetime Value (LTV) Calculator - Calculate CLV & Customer Worth",
+      "description": "Calculate Customer Lifetime Value (LTV/CLV) for e-commerce stores and subscription businesses based on average order value, purchase frequency, and customer lifespan.",
+      "keywords": [
+        "customer lifetime value calculator",
+        "ltv calculator",
+        "clv calculator",
+        "how to calculate customer ltv",
+        "ecommerce ltv formula"
+      ],
+      "targetQueries": [
+        "formula for customer lifetime value",
+        "how to calculate ltv from order value and frequency",
+        "online customer ltv calculator for ecommerce"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce & SaaS Analytics",
+      "bestFor": "E-commerce founders, digital marketers, growth analysts, and subscription operators",
+      "privacy": "100% Client-Side RAM (Zero server transmission)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Calculation Model",
+          "value": "Order Value * Frequency * Lifespan"
+        },
+        {
+          "label": "Application",
+          "value": "D2C E-commerce and Subscription Retail"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates total estimated lifetime revenue per customer by combining average order value, repeat purchase frequency per year, and customer retention lifespan.",
+      "whoShouldUseIt": "E-commerce merchants setting target customer acquisition bids, marketing managers optimizing retention campaigns, and business owners building financial models.",
+      "whenToUseIt": "Use when determining maximum allowable ad spend on Meta or Google, evaluating customer loyalty programs, or forecasting multi-year customer cohort revenues.",
+      "whyItIsUseful": "Establishes the empirical ceiling for customer acquisition costs (CAC), ensuring marketing spend remains sustainable and profitable over the customer lifecycle."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Variable E-Commerce Retention Model",
+        "description": "Synthesizes basket size, purchase cadence, and retention duration into a single definitive customer value metric."
+      },
+      {
+        "title": "Instant Ad Spend Ceiling Formulation",
+        "description": "Provides the benchmark necessary to ensure your CAC-to-LTV ratio stays above the healthy 1:3 industry standard."
+      },
+      {
+        "title": "Zero Server Tracking",
+        "description": "Computes locally in web browser memory without transmitting proprietary customer transaction data over the internet."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Average Purchase Order Value",
+          "instruction": "Input the mean dollar revenue generated per customer transaction across your store or catalog."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Purchases Per Year",
+          "instruction": "Input how many times an active customer purchases from your brand in a typical 12-month period."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Average Customer Lifespan",
+          "instruction": "Enter how many years customers typically remain active and engaged before churning."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Expected Customer LTV",
+          "instruction": "Examine total lifetime revenue per account to calibrate your marketing acquisition budget."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by e-commerce brands and subscription retail businesses to model cumulative customer purchasing worth and cap paid acquisition budgets.",
+    "calculationMethodology": "LTV equals (avgPurchaseValue || 0) * (purchaseFrequencyYear || 0) * (customerLifespanYears || 0).",
+    "formula": {
+      "equationText": "LTV = Average Order Value * Purchases Per Year * Customer Lifespan in Years",
+      "latexExpression": "\\text{LTV} = \\text{AOV} \\times f \\times t",
+      "variables": [
+        {
+          "symbol": "AOV",
+          "name": "Average Order Value",
+          "description": "Mean revenue generated per customer checkout transaction",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "f",
+          "name": "Purchase Frequency",
+          "description": "Number of distinct orders placed per customer per year",
+          "unit": "Orders / Year"
+        },
+        {
+          "symbol": "t",
+          "name": "Customer Lifespan",
+          "description": "Duration in years before the customer churns",
+          "unit": "Years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Direct-to-Consumer Brand LTV Example",
+      "scenarioDescription": "A specialty coffee subscription brand has an average order value of $85.00. Customers reorder an average of 4 times per year and remain active subscribers for 3 years.",
+      "inputs": [
+        {
+          "name": "avgPurchaseValue",
+          "label": "Avg Purchase Order Value",
+          "sampleValue": 85,
+          "unit": "USD"
+        },
+        {
+          "name": "purchaseFrequencyYear",
+          "label": "Purchases Per Year",
+          "sampleValue": 4,
+          "unit": "orders/yr"
+        },
+        {
+          "name": "customerLifespanYears",
+          "label": "Avg Customer Lifespan",
+          "sampleValue": 3,
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Annual Customer Revenue",
+          "calculation": "$85.00 * 4 orders/year",
+          "result": "$340.00 Annual Revenue"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Multiply by Customer Lifespan in Years",
+          "calculation": "$340.00 * 3 years",
+          "result": "$1,020.00 Lifetime Value"
+        }
+      ],
+      "finalResult": {
+        "label": "Gross Customer Lifetime Value",
+        "value": "$1,020.00 LTV"
+      },
+      "interpretation": "Each newly acquired customer generates $1,020.00 in cumulative gross revenue over their 3-year relationship with the brand."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Fast fashion and impulse retail LTV averages $100-$300; specialized consumable subscriptions average $600-$1,500; B2B software LTV exceeds $5,000-$50,000+.",
+      "goodVsBadBenchmarks": "Ensure customer LTV exceeds fully loaded acquisition cost (CAC) by at least 3:1 to sustain operating overhead and achieve net profitability.",
+      "actionableGuidance": "To increase LTV rapidly, introduce recurring subscription discount incentives or implement post-purchase automated replenishment flows."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes steady order cadence and average order size across all years of customer engagement.",
+      "Reflects gross revenue LTV; direct product manufacturing costs must be deducted separately to determine gross margin contribution."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between revenue LTV and gross margin LTV?",
+        "directAnswer": "Revenue LTV measures total gross customer spend, while Gross Margin LTV multiplies that figure by your gross margin percentage, representing the actual cash available to cover operating overhead and acquisition costs."
+      },
+      {
+        "question": "What is an optimal LTV to CAC ratio for a healthy business?",
+        "directAnswer": "A healthy benchmark is 3:1 (LTV is three times CAC). A 1:1 ratio indicates money lost after overhead, while a ratio above 5:1 suggests the business is under-investing in growth and leaving market share on the table."
+      },
+      {
+        "question": "How do you determine average customer lifespan if you do not have years of historical data?",
+        "directAnswer": "In subscription and repeat retail models, average lifespan can be estimated as 1 divided by your annual customer churn rate (e.g. a 25% annual churn rate implies an average lifespan of 1 / 0.25 = 4 years)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculation reflects gross customer lifetime revenue. It does not deduct production COGS, payment processor fees, return rates, or customer support costs."
+    ],
+    "relatedEntityIds": [
+      "cac-payback-calculator",
+      "burn-multiple-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

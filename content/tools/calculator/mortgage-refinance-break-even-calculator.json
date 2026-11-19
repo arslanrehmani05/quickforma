@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "mortgage-refinance-break-even-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_mortgage-refinance-break-even-calculator",
+    "recordKey": "content/tools/calculator/mortgage-refinance-break-even-calculator.json",
+    "generatedAt": "2026-11-19T17:26:07.559Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MortgageRefinanceBreakEvenCalculator.tsx",
+        "fingerprintSha256": "ac94182d2d46e6bf106fd334878a7668f32fb6f49d008e025c6d2c8689152696",
+        "charCount": 4211,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:26:07.559Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "mortgage-refinance-break-even-calculator",
+    "name": "Mortgage Refinance Break-Even Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_mortgage-refinance-break-even-calculator",
+    "recordKey": "content/tools/calculator/mortgage-refinance-break-even-calculator.json",
+    "category": "business-finance",
+    "subcategory": "business-finance:commercial-real-estate",
+    "pillar": "finance",
+    "primaryTopic": "Mortgage Refinancing Payback Analysis, Closing Costs & Net 5-Year Cash Flow Savings",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Mortgage Refinance",
+      "Break-Even Horizon",
+      "Closing Costs",
+      "Monthly Payment Savings",
+      "Net 5-Year Savings",
+      "Origination Fees",
+      "Loan Restructuring",
+      "Payback Period"
+    ],
+    "summaryDirectAnswer": "The Mortgage Refinance Break-Even Calculator determines payback timelines: Monthly Savings = Current Payment - New Payment; Break-Even Months = Total Closing Costs / Monthly Savings; Break-Even Years = Break-Even Months / 12; 5-Year Net Savings = (Monthly Savings * 60) - Total Closing Costs. A payback period under 24 to 36 months generally validates refinancing.",
+    "seo": {
+      "title": "Mortgage Refinance Break-Even Calculator | Payback Analysis",
+      "description": "Calculate mortgage refinance break-even months, closing cost recovery timelines, monthly cash flow savings, and 5-year cumulative net benefit.",
+      "keywords": [
+        "mortgage refinance break even calculator",
+        "refinance payback period",
+        "mortgage refinance closing costs",
+        "refinance monthly savings calculator",
+        "commercial mortgage refinance break even",
+        "home refinance breakeven formula",
+        "refinancing net 5 year savings"
+      ],
+      "targetQueries": [
+        "how to calculate mortgage refinance break even point",
+        "closing costs monthly savings refinance break even calculator",
+        "mortgage refinance payback period formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Mortgage Restructuring & Real Estate Debt",
+      "bestFor": "Commercial real estate investors, residential homeowners, and mortgage brokers evaluating refinance viability",
+      "privacy": "100% Client-Side RAM (Zero loan balances or payment data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Payback Engine",
+          "value": "Direct closing cost amortization recovery solver"
+        },
+        {
+          "label": "Horizon Projections",
+          "value": "Monthly break-even horizon and 5-year cumulative net savings"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Quantifies the financial viability of refinancing a mortgage by comparing monthly payment reductions against upfront transaction closing costs, calculating exact break-even months and 5-year net wealth impact.",
+      "whoShouldUseIt": "Commercial property owners restructuring debt, residential real estate investors reducing debt service, and homeowners deciding whether to pay points or take lender credits.",
+      "whenToUseIt": "When market interest rates drop, when deciding between multiple lender refinance quotes with differing closing fees, or when considering refinancing before selling an asset.",
+      "whyItIsUseful": "Lowering a monthly payment by $300 is not profitable if the transaction requires $12,000 in closing costs and the property will be sold in two years, resulting in a net cash loss."
+    },
+    "keyFeatures": [
+      {
+        "title": "Precision Break-Even Horizon Solver",
+        "description": "Calculates the exact months and years required to recoup all refinance transaction expenses.",
+        "iconName": "Clock"
+      },
+      {
+        "title": "5-Year Cumulative Net Wealth Projection",
+        "description": "Quantifies net cash flow savings accumulated over a standardized 60-month ownership period.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Closing Cost Sensitivity Analysis",
+        "description": "Evaluates the direct payback impact of paying upfront discount points versus higher rates.",
+        "iconName": "DollarSign"
+      },
+      {
+        "title": "Universal Debt Restructuring Utility",
+        "description": "Applies cleanly across residential mortgages, multifamily commercial notes, and retail debt.",
+        "iconName": "Home"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Current Monthly Payment",
+          "instruction": "Input your existing monthly mortgage principal and interest payment.",
+          "tip": "Exclude property taxes and insurance escrows, as these remain identical regardless of lender."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Proposed New Payment",
+          "instruction": "Enter the proposed monthly principal and interest payment from the lender loan estimate.",
+          "tip": "Verify whether the new payment reflects an extended 30-year term that restarts your amortization schedule."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Total Closing Costs",
+          "instruction": "Input all origination, appraisal, title, escrow, and recording fees.",
+          "tip": "Exclude prepaid interest and initial escrow deposits; they represent pre-funded expenses rather than closing fees."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare Break-Even to Holding Horizon",
+          "instruction": "Compare the break-even months to your intended ownership duration.",
+          "tip": "If you plan to sell or relocate before reaching the break-even month, refinancing produces a net financial loss."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The Mortgage Refinance Break-Even Calculator helps property owners evaluate loan modifications and interest rate reductions. By comparing immediate monthly cash flow relief against upfront closing fees, it prevents borrowers from executing uneconomic refinances that fail to recoup transaction costs.",
+    "calculationMethodology": "Monthly Savings = Current Monthly Payment - New Monthly Payment. Break-Even Months = Total Closing Costs / Monthly Savings. Break-Even Years = Break-Even Months / 12. Five-Year Net Savings = (Monthly Savings * 60) - Total Closing Costs.",
+    "formula": {
+      "equationText": "Break-Even Months = Total Closing Costs / (Current Payment - New Payment)",
+      "latexExpression": "\\text{Break-Even Months} = \\frac{\\text{Closing Costs}}{\\Delta P_{\\text{monthly}}}, \\quad \\text{Net}_{5\\text{yr}} = (\\Delta P_{\\text{monthly}} \\times 60) - \\text{Closing Costs}",
+      "variables": [
+        {
+          "symbol": "Closing Costs",
+          "name": "Total Refinance Costs",
+          "description": "Sum of origination, title, appraisal, and discount points",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Delta P_monthly",
+          "name": "Monthly Payment Savings",
+          "description": "Current Monthly P&I - New Monthly P&I",
+          "unit": "USD"
+        },
+        {
+          "symbol": "Net_5yr",
+          "name": "Five-Year Net Benefit",
+          "description": "Cumulative financial surplus realized after 60 payment cycles",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Commercial Rental Property 30-Year Refinance Analysis",
+      "scenarioDescription": "A real estate investor paying $2,450/month evaluates a refinance opportunity offering a new payment of $2,120/month with $6,800 in total closing expenses.",
+      "inputs": [
+        {
+          "name": "currentMonthlyPayment",
+          "label": "Current Payment",
+          "sampleValue": "$2,450",
+          "unit": "USD"
+        },
+        {
+          "name": "newMonthlyPayment",
+          "label": "New Payment",
+          "sampleValue": "$2,120",
+          "unit": "USD"
+        },
+        {
+          "name": "totalClosingCosts",
+          "label": "Total Closing Costs",
+          "sampleValue": "$6,800",
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Monthly Cash Flow Savings",
+          "calculation": "$2,450 current payment - $2,120 new payment",
+          "result": "$330.00 / month savings"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Break-Even Horizon in Months",
+          "calculation": "$6,800 total closing costs / $330 monthly savings",
+          "result": "20.61 Months"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Convert Break-Even Timeline to Years",
+          "calculation": "20.61 months / 12 months per year",
+          "result": "1.72 Years"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate 5-Year Cumulative Net Financial Savings",
+          "calculation": "($330 monthly savings * 60 months) - $6,800 closing costs",
+          "result": "$19,800 gross savings - $6,800 costs = $13,000 Net Savings"
+        }
+      ],
+      "finalResult": {
+        "label": "Refinance Feasibility & Payback Horizon",
+        "value": "20.6 Months to Break Even ($13,000 net savings over 5 years)"
+      },
+      "interpretation": "The refinance breaks even in under 21 months (1.72 years). Because the investor plans to retain the asset for at least 5 years, the transaction generates $13,000 in net cumulative cash flow savings after reimbursing all closing costs."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard mortgage refinance break-even horizons range between 18 and 36 months. High-balance loans with minimal fees can break even in under 12 months, whereas transactions involving multiple discount points may extend to 48 months or more.",
+      "goodVsBadBenchmarks": "A break-even horizon under 24 months is considered excellent. Horizons between 24 and 36 months are viable if property holding plans extend beyond 5 years. Horizons exceeding 48 months are generally uneconomic unless driven by cash-out restructuring needs.",
+      "actionableGuidance": "If the calculated break-even horizon exceeds your planned ownership duration, consider requesting lender credits in exchange for a slightly higher interest rate (a \"no-cost\" refinance) to eliminate upfront payback risk."
+    },
+    "assumptionsAndLimitations": [
+      "Property taxes and insurance escrows remain constant and are excluded from principal and interest savings.",
+      "The borrower retains the property and maintains the refinanced loan beyond the calculated break-even horizon.",
+      "Closing costs are either paid out-of-pocket or factored into debt without affecting the stated new monthly payment."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good break-even period for a mortgage refinance?",
+        "directAnswer": "A break-even period under 24 months (2 years) is considered very good. A 24 to 36 month window is acceptable if you plan to hold the property for at least 5 to 7 years. Anything beyond 48 months carries high risk."
+      },
+      {
+        "question": "What fees should be included in total refinance closing costs?",
+        "directAnswer": "Include true transaction expenses: loan origination fees, appraisal costs, title search and insurance, legal fees, and discount points. Exclude prepaid items like property taxes and homeowners insurance escrows."
+      },
+      {
+        "question": "What happens if I sell the property before reaching the break-even point?",
+        "directAnswer": "If you sell or refinance before the break-even horizon, you incur a net financial loss because the cumulative monthly payment savings did not fully reimburse the upfront closing costs paid."
+      },
+      {
+        "question": "Does refinancing reset my amortization schedule?",
+        "directAnswer": "Yes, if you refinance into a standard new 30-year loan, your amortization clock restarts. While your monthly payment may decrease, early payments will be weighted heavily toward interest rather than principal."
+      },
+      {
+        "question": "What is a \"no-cost\" refinance and does it have a break-even point?",
+        "directAnswer": "In a \"no-cost\" refinance, the lender covers closing costs in exchange for a slightly higher interest rate. Because upfront out-of-pocket costs are zero, the break-even point is immediate (0 months)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculation assumes constant monthly payments and does not factor in potential tax deduction impacts from reduced mortgage interest.",
+      "Extending loan duration (e.g., refinancing an existing 22-year remaining mortgage back to a 30-year schedule) may lower monthly payments while increasing total lifetime interest paid.",
+      "Estimates are for planning purposes and do not constitute an official loan estimate or lending agreement."
+    ],
+    "relatedEntityIds": [
+      "debt-service-coverage-ratio-real-estate",
+      "real-estate-debt-yield-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "sba-7a-loan-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

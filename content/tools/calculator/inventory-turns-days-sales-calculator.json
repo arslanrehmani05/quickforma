@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "inventory-turns-days-sales-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_inventory-turns-days-sales-calculator",
+    "recordKey": "content/tools/calculator/inventory-turns-days-sales-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.395Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InventoryTurnsDaysSalesCalculator.tsx",
+        "fingerprintSha256": "e8e729b32473d2b7880d31480906c8efeed2239cf444081f29b980886d81cd7c",
+        "charCount": 4457,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.395Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "inventory-turns-days-sales-calculator",
+    "name": "Days Inventory Outstanding (DIO) Standalone Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_inventory-turns-days-sales-calculator",
+    "recordKey": "content/tools/calculator/inventory-turns-days-sales-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Days Inventory Outstanding (DIO), Cash Conversion Velocity & Working Capital Cycle",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Days Inventory Outstanding (DIO)",
+      "Days Sales of Inventory (DSI)",
+      "Cost of Goods Sold (COGS)",
+      "Average Inventory Valuation",
+      "Daily COGS Burn",
+      "Cash Conversion Cycle (CCC)",
+      "Working Capital Efficiency",
+      "Inventory Velocity Rating"
+    ],
+    "summaryDirectAnswer": "The Days Inventory Outstanding (DIO) Calculator computes days to sell stock: Average Inventory = (Beginning + Ending) / 2; Inventory Turns = COGS / Average Inventory. DIO = Analysis Period (Days) / Inventory Turns; Daily COGS = COGS / Period Days.",
+    "seo": {
+      "title": "Days Inventory Outstanding Calculator | DIO & Inventory Turns",
+      "description": "Calculate Days Inventory Outstanding (DIO), annual stock turns, and daily COGS to assess cash conversion velocity and working capital efficiency.",
+      "keywords": [
+        "days inventory outstanding calculator",
+        "dio calculator",
+        "inventory turns calculator",
+        "days sales of inventory formula",
+        "cash conversion cycle dio",
+        "daily cogs calculator"
+      ],
+      "targetQueries": [
+        "how to calculate days inventory outstanding dio formula",
+        "free days inventory outstanding and stock turns calculator",
+        "calculate dio and daily cogs burn rate estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Finance & Treasury Metrics",
+      "bestFor": "Corporate treasurers, CFOs, supply chain controllers, and commercial lenders",
+      "privacy": "100% Client-Side RAM (Zero corporate accounting data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Analysis Flexibility",
+          "value": "Custom period days (365 annual, 90 quarterly, 30 monthly)"
+        },
+        {
+          "label": "Core Application",
+          "value": "Direct input into Cash Conversion Cycle (CCC = DIO + DSO - DPO)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Measures the average number of days a company holds inventory before converting it into sales across any custom accounting period (annual 365, quarterly 90, or monthly 30 days), rating inventory turnover velocity.",
+      "whoShouldUseIt": "Corporate finance teams, treasury analysts, commercial credit underwriters, and supply chain managers assessing operational working capital health.",
+      "whenToUseIt": "When modeling the Cash Conversion Cycle, auditing quarterly balance sheet velocity, and setting supplier payment terms and purchase batch sizes.",
+      "whyItIsUseful": "Days Inventory Outstanding directly dictates how long corporate cash is immobilized inside warehouse shelving before it can be collected as accounts receivable and cash."
+    },
+    "keyFeatures": [
+      {
+        "title": "Custom Accounting Period Analysis",
+        "description": "Supports flexible analysis intervals (365 annual days, 90-day quarters, or 30-day monthly sprints).",
+        "benefit": "Enables precise quarterly and monthly tracking without requiring artificial annualization."
+      },
+      {
+        "title": "Daily COGS Burn Computation",
+        "description": "Calculates the exact dollar volume of inventory liquidated through sales every single day.",
+        "benefit": "Assists treasury teams in matching inventory replenishment orders with daily cash generation."
+      },
+      {
+        "title": "Automated Velocity Classification",
+        "description": "Categorizes turns into High Velocity (Top Quartile), Healthy Turnover, or Slow Moving / Overstocked Risk.",
+        "benefit": "Provides instant qualitative context to executive stakeholders."
+      },
+      {
+        "title": "Cash Conversion Cycle (CCC) Grounding",
+        "description": "Outputs standardized DIO figures ready for immediate insertion into Cash Conversion Cycle models.",
+        "benefit": "Bridges physical warehouse logistics with treasury working capital management."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Total Period COGS",
+          "instruction": "Enter total Cost of Goods Sold from the relevant accounting period income statement.",
+          "tip": "Ensure COGS matches the exact duration specified in the analysis period field."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Beginning & Ending Inventory",
+          "instruction": "Provide the balance sheet inventory valuation at the beginning and end of the period.",
+          "tip": "Use consistent valuation methods (e.g., standard cost or FIFO)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Analysis Period Days",
+          "instruction": "Specify the number of days in the analysis period (e.g., 365 for full year, 90 for quarter, 30 for month).",
+          "tip": "Default is 365 days for standard annual financial reporting."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Examine DIO, Turns & Velocity Rating",
+          "instruction": "Review your Days Inventory Outstanding (DIO), turnover multiple, and inventory health classification.",
+          "tip": "Reducing DIO by 5 to 10 days releases substantial liquidity into corporate cash balances."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Days Inventory Outstanding (DIO)—also called Days Sales of Inventory (DSI)—is a foundational component of the Cash Conversion Cycle formula: $\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO}$. This standalone solver is used by financial controllers and treasury executives to isolate the inventory leg of working capital, benchmark supply chain efficiency, and evaluate loan covenant compliance.",
+    "calculationMethodology": "The solver computes Average Inventory as (Beginning Inventory + Ending Inventory) / 2. Inventory Turns is computed as COGS / Average Inventory. Days Inventory Outstanding (DIO) is Period Days / Inventory Turns. Daily COGS is computed as COGS / Period Days. The tool assigns an automated velocity rating based on turns thresholds (>=8 High Velocity, >=4 Healthy, <4 Slow Moving).",
+    "formula": {
+      "equationText": "Avg Inventory = (Beginning + Ending) / 2; Turns = COGS / Avg Inventory; DIO = Period Days / Turns; Daily COGS = COGS / Period Days",
+      "latexExpression": "\\text{DIO} = \\frac{\\text{Period Days}}{\\frac{\\text{COGS}}{\\frac{\\text{Inv}_{\\text{beg}} + \\text{Inv}_{\\text{end}}}{2}}} = \\frac{\\text{Avg Inventory} \\times \\text{Period Days}}{\\text{COGS}}",
+      "variables": [
+        {
+          "symbol": "\\text{COGS}",
+          "label": "Cost of Goods Sold",
+          "unit": "USD ($)",
+          "description": "Cost of goods sold over analysis period"
+        },
+        {
+          "symbol": "\\text{Inv}_{\\text{beg}}",
+          "label": "Beginning Inventory",
+          "unit": "USD ($)",
+          "description": "Inventory valuation at start of period"
+        },
+        {
+          "symbol": "\\text{Inv}_{\\text{end}}",
+          "label": "Ending Inventory",
+          "unit": "USD ($)",
+          "description": "Inventory valuation at end of period"
+        },
+        {
+          "symbol": "\\text{Period Days}",
+          "label": "Analysis Period",
+          "unit": "days",
+          "description": "Duration of period (default 365 days)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Annual Working Capital Audit for Consumer Wholesale",
+      "scenarioDescription": "A manufacturing distributor conducts an annual working capital review. Over a 365-day fiscal year, COGS totaled $450,000. Beginning inventory was $75,000 and ending inventory closed at $85,000.",
+      "inputs": [
+        {
+          "name": "cogs",
+          "label": "Annual Cost of Goods Sold",
+          "sampleValue": 450000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "beginningInventory",
+          "label": "Beginning Inventory Valuation",
+          "sampleValue": 75000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "endingInventory",
+          "label": "Ending Inventory Valuation",
+          "sampleValue": 85000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "periodDays",
+          "label": "Accounting Period Days",
+          "sampleValue": 365,
+          "unit": "Days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Average Inventory Valuation",
+          "calculation": "($75,000 beginning + $85,000 ending) / 2",
+          "result": "$80,000.00 Average Inventory"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Annual Inventory Turns",
+          "calculation": "$450,000 COGS / $80,000 average inventory",
+          "result": "5.625 turns per year"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Days Inventory Outstanding (DIO)",
+          "calculation": "365 days / 5.625 turns",
+          "result": "64.89 days"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Daily COGS Cash Burn and Velocity Rating",
+          "calculation": "$450,000 / 365 days = $1,232.88/day; Turns 5.625 >= 4.0",
+          "result": "$1,232.88/day (Healthy Turnover)"
+        }
+      ],
+      "finalResult": {
+        "label": "Days Inventory Outstanding (DIO)",
+        "value": "64.89 Days DIO / 5.63 Turns / Healthy Turnover"
+      },
+      "interpretation": "The business holds inventory for an average of 64.89 days before converting it into sales, liquidating $1,232.88 in stock daily. Operating at 5.63 turns per year places the firm in the healthy commercial turnover bracket."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "FMCG distributors operate between 20 and 40 days DIO; industrial and wholesale distribution averages 50 to 80 days; custom fabrication and heavy equipment range from 90 to 150+ days.",
+      "goodVsBadBenchmarks": "A DIO under 60 days demonstrates high liquidity and minimal risk of obsolescence. DIO exceeding 95 days flags stagnant inventory and excessive working capital tie-up.",
+      "actionableGuidance": "Integrate DIO with DSO (Days Sales Outstanding) and DPO (Days Payable Outstanding) to manage the full Cash Conversion Cycle, and negotiate Net 60 supplier terms to finance the inventory holding duration."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes inventory levels and sales rates remain relatively uniform across the specified analysis period.",
+      "Does not account for supplier consignment stock where inventory is held on-site but owned by the vendor until sale.",
+      "Analysis period days must correspond precisely to the timeframe during which the reported COGS was incurred."
+    ],
+    "faqs": [
+      {
+        "question": "What is Days Inventory Outstanding (DIO)?",
+        "directAnswer": "Days Inventory Outstanding (DIO)—also known as Days Sales of Inventory (DSI)—measures the average number of days it takes for a company to turn its inventory inventory into sales."
+      },
+      {
+        "question": "Why is a lower DIO generally preferred in business?",
+        "directAnswer": "A lower DIO indicates that inventory is sold quickly, meaning working capital is tied up for a shorter period, holding costs are minimized, and risk of obsolescence or spoilage is reduced."
+      },
+      {
+        "question": "How does DIO fit into the Cash Conversion Cycle (CCC)?",
+        "directAnswer": "In the Cash Conversion Cycle formula (CCC = DIO + DSO - DPO), DIO represents the first operational phase: the time required to purchase, manufacture, and sell inventory before generating accounts receivable."
+      },
+      {
+        "question": "How do you calculate DIO for a quarterly period?",
+        "directAnswer": "For a quarter, enter the quarterly COGS, the average inventory across those 3 months, and set Period Days to 90. The formula (Average Inventory * 90 / Quarterly COGS) outputs exact quarterly DIO."
+      },
+      {
+        "question": "What causes a sudden spike in a company DIO?",
+        "directAnswer": "A spike in DIO is typically caused by unexpected sales slumps, overzealous inventory procurement, production bottlenecks, or accumulating unsellable discontinued merchandise."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Accounting Policy Dependencies: Inventory write-downs or revaluations directly impact ending inventory, causing sudden artificial drops in DIO.",
+      "Industry Incomparability: Direct comparison of DIO across different industries (e.g., aerospace vs fresh dairy) is invalid due to divergent supply chain physics.",
+      "Stockout Trade-Off: Driving DIO too low creates stockout vulnerabilities, leading to lost customer orders and supplier expediting fees."
+    ],
+    "relatedEntityIds": [
+      "inventory-turnover-ratio-calculator",
+      "cash-conversion-cycle-calculator",
+      "working-capital-calculator",
+      "inventory-holding-cost-calculator",
+      "cost-of-goods-sold-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

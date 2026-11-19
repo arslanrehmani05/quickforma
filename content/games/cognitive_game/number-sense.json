@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "number-sense",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_number-sense",
+    "recordKey": "content/games/cognitive_game/number-sense.json",
+    "generatedAt": "2026-11-18T07:01:01.000Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/NumberSenseGame.tsx",
+        "fingerprintSha256": "308226f9a4fb3cb6289c3895fb4cca80e082c55121fa1d0a6567bc1b3e2c0e55",
+        "charCount": 15075,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mindGenerators.ts",
+        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
+        "charCount": 50076,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/components/mind/SprintReviewPanel.tsx",
+        "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
+        "charCount": 7471,
+        "role": "secondary_utility"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.000Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "number-sense",
+    "name": "Number Sense",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_number-sense",
+    "recordKey": "content/games/cognitive_game/number-sense.json",
+    "category": "mind-suite",
+    "subcategory": "mind:arithmetic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Approximate Number System (ANS) & Magnitude Estimation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Number Sense",
+      "Approximate Number System (ANS)",
+      "Magnitude Estimation",
+      "Weber Fraction",
+      "Subitizing vs Estimation",
+      "Mental Number Line"
+    ],
+    "summaryDirectAnswer": "The Number Sense challenge exercises non-symbolic numerical magnitude comparison and estimation. Players quickly identify larger arrays of visual dots and estimate numerical quantities on bounded number lines to sharpen intuitive mathematical intuition.",
+    "seo": {
+      "title": "Number Sense Game - Approximate Number System & Estimation",
+      "description": "Free online number sense game. Train your Approximate Number System (ANS), visual dot array estimation, and intuitive magnitude comparison.",
+      "keywords": [
+        "number sense game",
+        "approximate number system test",
+        "dot array estimation game",
+        "magnitude comparison exercise",
+        "intuitive math cognition"
+      ],
+      "targetQueries": [
+        "test my number sense online",
+        "approximate number system training game",
+        "dot estimation cognition game"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Numerical Intuition & Magnitude Estimation",
+      "bestFor": "Students, educators, data analysts, and individuals wanting sharper numerical intuition",
+      "privacy": "100% Client-Side RAM (Zero telemetry)",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Visual Dot Array Ratio Comparison"
+        },
+        {
+          "label": "Ratio Range",
+          "value": "1:2 (Easy) down to 9:10 (Challenging)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Flashes two competing dot arrays or numerical magnitudes side by side for brief intervals, requiring players to choose the greater set before individual dots can be counted.",
+      "whoShouldUseIt": "Educators, STEM students, and professionals wishing to develop instinctive numerical fluency and magnitude estimation accuracy.",
+      "whenToUseIt": "Play as a quick visual warmup before data visualization tasks or as part of a daily cognitive agility routine.",
+      "whyItIsUseful": "A finely tuned Approximate Number System underlies higher mathematical intuition, helping people spot order-of-magnitude errors in business forecasts instantly."
+    },
+    "keyFeatures": [
+      {
+        "title": "Non-Symbolic Dot Displays",
+        "description": "Displays randomized arrays with controlled surface area to prevent visual density artifacts from skewing counts."
+      },
+      {
+        "title": "Adaptive Ratio Discrimination",
+        "description": "Adjusts ratio difficulty from wide ratios (e.g. 10 vs 20) to subtle ratios (e.g. 18 vs 20) based on accuracy."
+      },
+      {
+        "title": "Sub-Second Stimulus Duration",
+        "description": "Flashes stimuli briefly to prevent sequential counting, forcing reliance on genuine magnitude estimation."
+      },
+      {
+        "title": "100% Private Client-Side RAM",
+        "description": "All canvas rendering and response timings execute locally inside browser memory with zero tracking."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Initiate the Challenge",
+          "instruction": "Click \"Start Game\" to begin the sequence of rapid visual magnitude comparisons."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Observe Flashed Arrays",
+          "instruction": "Observe the two side-by-side dot arrays without attempting to sequentially count individual dots."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the Greater Set",
+          "instruction": "Press the Left or Right arrow key (or tap the corresponding panel) to indicate which side contains more dots."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Weber Ratio Score",
+          "instruction": "Examine your final threshold ratio and accuracy curve across trial difficulties."
+        }
+      ]
+    },
+    "gameObjective": "Accurately identify which side contains the greater quantity of elements across rapid visual trials without counting individual items.",
+    "mechanics": [
+      {
+        "phase": "Brief Exposure",
+        "description": "Two dot clouds appear on screen for 500ms before masking.",
+        "scoringImpact": "Prevents symbolic counting reflexes."
+      },
+      {
+        "phase": "Discrimination Response",
+        "description": "Player selects Left or Right using keyboard or touch.",
+        "scoringImpact": "Correct: +100 base score. Faster responses receive up to +50 speed bonus."
+      },
+      {
+        "phase": "Adaptive Ratio Shift",
+        "description": "Ratio between sets tightens following consecutive correct responses.",
+        "scoringImpact": "Tighter ratios award higher score multipliers."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Choose Left Array",
+        "keyOrGesture": "Left Arrow Key or Click Left Side"
+      },
+      {
+        "action": "Choose Right Array",
+        "keyOrGesture": "Right Arrow Key or Click Right Side"
+      }
+    ],
+    "sessionStructure": "20 rapid discrimination trials with adaptive ratio difficulty",
+    "difficultyProgression": {
+      "stagesOrLevels": "Weber ratios scale from 1:2 to 4:5 and 9:10",
+      "adaptationTrigger": "Two consecutive correct answers narrow the ratio; an error widens the ratio to maintain optimal challenge."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (Trial Ratio Difficulty Multiplier * 100) + Latency Bonus - (Errors * 40)",
+      "penalties": "-40 points per incorrect magnitude judgment.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Foundational Estimator",
+          "scoreThreshold": "< 1,400 points",
+          "description": "Reliable discrimination down to a 3:4 ratio; occasional density interference."
+        },
+        {
+          "tierName": "Intuitive Analyst",
+          "scoreThreshold": "1,400 – 2,200 points",
+          "description": "Strong Approximate Number System acuity discriminating fine 4:5 and 5:6 ratios."
+        },
+        {
+          "tierName": "Master Estimator",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Exceptional magnitude intuition resolving subtle 8:9 differences under 400ms."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Approximate Number System (ANS)",
+        "description": "Non-symbolic cognitive capacity to perceive and differentiate continuous quantities without counting."
+      },
+      {
+        "skillName": "Perceptual Discrimination",
+        "description": "Separating aggregate visual quantity from secondary cues such as surface area and dot size."
+      },
+      {
+        "skillName": "Rapid Decision-Making",
+        "description": "Evaluating perceptual evidence and committing to an answer within tight temporal windows."
+      }
+    ],
+    "educationalBackground": "The Approximate Number System (ANS) is a phylogenetically ancient cognitive mechanism shared across species (Feigenson et al., 2004). Individual differences in ANS acuity correlate with formal symbolic mathematical competence in both children and adults.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Trust Your Peripheral Vision",
+        "explanation": "Fixate your gaze on the center dividing line rather than looking back and forth between sides."
+      },
+      {
+        "tipTitle": "Look at Overall Cloud Density",
+        "explanation": "Try to perceive the clouds as textures rather than clusters of individual shapes."
+      },
+      {
+        "tipTitle": "Commit Without Overthinking",
+        "explanation": "First impressions in magnitude estimation are often more accurate than second-guessing."
+      }
+    ],
+    "performanceInterpretation": "ANS acuity is quantified by the Weber fraction, representing the minimum proportional difference between two sets that you can reliably detect.",
+    "faqs": [
+      {
+        "question": "Why are the dots shown for such a short duration?",
+        "directAnswer": "Subitizing (instant counting) works only up to 4 items. By keeping the display duration under 600ms, the game prevents sequential counting and forces the brain to use pure magnitude estimation."
+      },
+      {
+        "question": "Does dot size influence estimation accuracy?",
+        "directAnswer": "Yes, people naturally conflate total surface area with quantity. The game balances dot sizes across trials so that sometimes the smaller set has larger dots, isolating pure numerical intuition."
+      },
+      {
+        "question": "Is this game a medical diagnostic test?",
+        "directAnswer": "No. It is an educational cognitive exercise based on psychological research paradigms and does not constitute a diagnostic medical evaluation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for educational insight and cognitive exercise; not a clinical diagnostic assessment.",
+      "Display size and viewing distance can influence visual dot field perception."
+    ],
+    "relatedEntityIds": [
+      "math-sprint",
+      "probability-challenge",
+      "stroop-challenge"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

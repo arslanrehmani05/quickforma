@@ -1,0 +1,298 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "amazon-repricing-margin-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_amazon-repricing-margin-calculator",
+    "recordKey": "content/tools/calculator/amazon-repricing-margin-calculator.json",
+    "generatedAt": "2026-11-19T17:02:22.538Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AmazonRepricingMarginCalculator.tsx",
+        "fingerprintSha256": "73f30197315868d41b2fe4f21eb95ede9e558f55495434543bb4394a5005b96d",
+        "charCount": 5324,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:02:22.538Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "amazon-repricing-margin-calculator",
+    "name": "Automated Amazon Repricer Minimum Floor Price Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_amazon-repricing-margin-calculator",
+    "recordKey": "content/tools/calculator/amazon-repricing-margin-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Amazon Algorithmic Repricing, Minimum Floor Price Protection & FBA Breakeven Formulas",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Automated Algorithmic Repricer",
+      "Minimum Floor Price",
+      "Zero-Profit Breakeven Floor",
+      "Amazon Referral Fee (15%)",
+      "FBA Pick & Pack Fee",
+      "Inbound Freight per Unit",
+      "Landed Product Cost",
+      "Target Dollar Profit Floor"
+    ],
+    "summaryDirectAnswer": "The Amazon Repricer Floor Calculator solves the exact minimum price for algorithmic repricers (Aura, Bqool, Repricer.com): Minimum Floor Price P = (Landed Cost + FBA Fee + Inbound Freight + Target Profit) / (1 - Referral Fee%). Zero-Profit Floor = (Landed Cost + FBA Fee + Inbound Freight) / (1 - Referral Fee%).",
+    "seo": {
+      "title": "Amazon Repricing Floor Calculator | Minimum Price & Margin Solver",
+      "description": "Calculate the exact minimum floor price and zero-profit breakeven point for automated Amazon algorithmic repricers to prevent race-to-the-bottom losses.",
+      "keywords": [
+        "amazon repricing calculator",
+        "amazon repricer floor price",
+        "amazon minimum price calculator",
+        "fba breakeven calculator",
+        "amazon referral fee formula",
+        "algorithmic repricer margin protection"
+      ],
+      "targetQueries": [
+        "how to calculate minimum floor price for amazon repricer formula",
+        "free amazon fba repricing floor and zero profit breakeven calculator",
+        "algorithmic repricer floor price and referral fee solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Amazon Marketplace & Algorithmic Selling",
+      "bestFor": "Amazon FBA sellers, private label brands, wholesale resellers, and e-commerce automated repricer users",
+      "privacy": "100% Client-Side RAM (Zero catalog or cost data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Repricer Compatibility",
+          "value": "Aura, Bqool, RepricerExpress, FeedVisor, Seller Snap"
+        },
+        {
+          "label": "Outputs Generated",
+          "value": "Target-profit floor price and zero-profit breakeven price"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Solves the exact mathematical floor price for automated Amazon repricing software, factoring in circular referral fee percentages (e.g., 15%), fixed FBA pick-pack charges, inbound shipping freight, and desired target dollar profit buffers.",
+      "whoShouldUseIt": "Amazon professional sellers competing for the Buy Box using algorithmic repricing tools who need to protect margins against predatory price wars and race-to-the-bottom competitors.",
+      "whenToUseIt": "When onboarding new inventory into repricing software, when Amazon increases FBA fulfillment rate cards, and before launching seasonal promotional campaigns.",
+      "whyItIsUseful": "Because Amazon assesses its 15% referral fee on the final listed price ($P$), naive sellers calculate fees on cost rather than solving the algebraic equation: $P = (\\text{Costs} + \\text{Profit}) / (1 - 0.15)$, which causes repricers to drop below real breakeven during price wars."
+    },
+    "keyFeatures": [
+      {
+        "title": "Circular Algebraic Fee Solver",
+        "description": "Mathematically solves for $P$ in the equation $P - (P \\times r) - \\text{Costs} = \\text{Profit}$, preventing circular reference errors.",
+        "benefit": "Ensures 100% mathematical accuracy for automated repricer software configurations."
+      },
+      {
+        "title": "Zero-Profit Breakeven Floor",
+        "description": "Computes the absolute rock-bottom price where net profit is exactly $0.00 after all Amazon fees.",
+        "benefit": "Provides the definitive threshold where a seller should forfeit the Buy Box rather than lose cash."
+      },
+      {
+        "title": "Inbound Freight Amortization",
+        "description": "Includes per-unit pallet or parcel shipping freight to Amazon fulfillment centers.",
+        "benefit": "Prevents inbound logistics overhead from silently eroding repricing margins."
+      },
+      {
+        "title": "Target Dollar Profit Buffer",
+        "description": "Allows sellers to embed a guaranteed cash profit floor (e.g., $4.00/unit) into the algorithm.",
+        "benefit": "Guarantees that winning the Buy Box always delivers meaningful bottom-line cash."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Landed Cost & Inbound Freight",
+          "instruction": "Input your wholesale unit product cost and per-unit inbound freight cost to Amazon fulfillment centers.",
+          "tip": "Inbound LTL pallet freight typically averages $0.50 to $1.20 per unit."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Amazon FBA Pick & Pack Fee",
+          "instruction": "Enter the exact FBA fulfillment fee for your item size and shipping weight tier.",
+          "tip": "Check your Amazon Manage Inventory dashboard for active FBA fulfillment fees."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Category Referral Rate & Target Profit",
+          "instruction": "Specify the Amazon referral percentage (typically 15%) and your minimum acceptable dollar profit.",
+          "tip": "Set target profit to at least $3.00 to $5.00 to cover occasional customer returns."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Floor Price into Repricer Software",
+          "instruction": "Take the calculated minimum floor price and paste it into your repricer min-price input field.",
+          "tip": "Also set your repricer ceiling price to 1.5x–2.0x floor to capture sales during competitor stockouts."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Algorithmic repricers like Aura, Bqool, and Seller Snap automatically adjust Amazon listing prices every few minutes to capture the Buy Box. However, without a mathematically sound floor price, repricers can enter recursive downward spirals with rival bots, driving prices down until every sale generates a cash loss. This calculator gives sellers institutional margin defense.",
+    "calculationMethodology": "The engine sets up the profit equation: Price - (Price * Referral Fee Rate) - Landed Cost - FBA Fee - Inbound Freight = Target Profit. Factoring out Price: Price * (1 - Referral Fee Rate) = Landed Cost + FBA Fee + Inbound Freight + Target Profit. Therefore, Minimum Floor Price = (Landed Cost + FBA Fee + Inbound Freight + Target Profit) / (1 - Referral Fee Rate). The Zero-Profit Floor sets Target Profit to 0.",
+    "formula": {
+      "equationText": "Floor Price = (Landed Cost + FBA Fee + Inbound Freight + Target Profit) / (1 - Referral Fee%); Zero-Profit Floor = (Landed Cost + FBA Fee + Inbound Freight) / (1 - Referral Fee%)",
+      "latexExpression": "P_{\\text{floor}} = \\frac{C_{\\text{landed}} + F_{\\text{fba}} + F_{\\text{inbound}} + \\Pi_{\\text{target}}}{1 - \\frac{r_{\\text{ref}}}{100}}, \\quad P_{\\text{zero}} = \\frac{C_{\\text{landed}} + F_{\\text{fba}} + F_{\\text{inbound}}}{1 - \\frac{r_{\\text{ref}}}{100}}",
+      "variables": [
+        {
+          "symbol": "C_{\\text{landed}}",
+          "label": "Landed Cost",
+          "unit": "USD ($)",
+          "description": "Wholesale acquisition cost of product"
+        },
+        {
+          "symbol": "F_{\\text{fba}}",
+          "label": "FBA Pick & Pack Fee",
+          "unit": "USD ($)",
+          "description": "Amazon fulfillment fee per unit"
+        },
+        {
+          "symbol": "F_{\\text{inbound}}",
+          "label": "Inbound Freight",
+          "unit": "USD ($)",
+          "description": "Inbound shipping to Amazon warehouse per unit"
+        },
+        {
+          "symbol": "\\Pi_{\\text{target}}",
+          "label": "Target Profit",
+          "unit": "USD ($)",
+          "description": "Desired minimum profit buffer in dollars"
+        },
+        {
+          "symbol": "r_{\\text{ref}}",
+          "label": "Referral Fee Rate",
+          "unit": "percentage (%)",
+          "description": "Amazon category referral fee (default 15%)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Setting Floor Price for $14.50 Landed Product on Amazon FBA",
+      "scenarioDescription": "An Amazon seller sources a kitchen utensil with a landed cost of $14.50, FBA pick-pack fee of $5.40, and inbound shipping of $0.85 per unit. The seller requires a minimum profit of $4.00 per unit, and Amazon charges a 15% referral fee.",
+      "inputs": [
+        {
+          "name": "landedCost",
+          "label": "Landed Product Cost",
+          "sampleValue": 14.5,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "fbaPickPackFee",
+          "label": "Amazon FBA Pick & Pack Fee",
+          "sampleValue": 5.4,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "inboundFreight",
+          "label": "Inbound Freight to FBA",
+          "sampleValue": 0.85,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "minTargetProfitDollars",
+          "label": "Minimum Target Profit",
+          "sampleValue": 4,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "referralFeePercent",
+          "label": "Amazon Referral Fee Rate",
+          "sampleValue": 15,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sum Non-Referral Fixed Costs and Profit Target",
+          "calculation": "$14.50 landed cost + $5.40 FBA fee + $0.85 freight + $4.00 profit",
+          "result": "$24.75 Required Cash Outlay"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Solve for Minimum Floor Price P",
+          "calculation": "$24.75 / (1 - 0.15 referral rate) = $24.75 / 0.85",
+          "result": "$29.12 Minimum Floor Price"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Verify Referral Fee at Floor Price",
+          "calculation": "$29.12 * 0.15 referral fee = $4.37; Net: $29.12 - $4.37 - $20.75 costs",
+          "result": "$4.00 Verified Net Profit"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Zero-Profit Breakeven Floor",
+          "calculation": "($14.50 + $5.40 + $0.85) / 0.85 = $20.75 / 0.85",
+          "result": "$24.41 Zero-Profit Floor"
+        }
+      ],
+      "finalResult": {
+        "label": "Calculated Repricer Floor Settings",
+        "value": "Minimum Floor: $29.12 ($4.00 Profit) | Zero-Profit Floor: $24.41"
+      },
+      "interpretation": "Configuring $29.12 as the repricer floor ensures that even in the most intense price war, the seller always pockets at least $4.00 net cash profit (13.74% margin). If prices drop below $24.41, sales generate active cash losses."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Healthy Amazon FBA floor margins range from 15% to 25%; competitive wholesale arbitrage operates with tight 8% to 12% profit floors; zero-profit liquidation floors are used strictly to clear stranded seasonal inventory.",
+      "goodVsBadBenchmarks": "A floor price configured with a target profit buffer of $3.00+ protects against returns and storage drag. Setting floor prices equal to raw cost without accounting for the circular 15% referral fee guarantees negative cash flow.",
+      "actionableGuidance": "Never set your repricer floor equal to zero-profit breakeven during active seasons; always preserve a $3.00 to $5.00 cash buffer to absorb Amazon return processing fees and customer concessions."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes standard category Amazon referral rate of 15% (rate adjustments apply to consumer electronics at 8% and computers at 6%).",
+      "Excludes Amazon monthly storage fees ($0.78–$2.40/cu ft) and long-term aged inventory surcharges.",
+      "Does not model Amazon PPC ad spend or coupon redemption transaction fees ($0.60 per redemption)."
+    ],
+    "faqs": [
+      {
+        "question": "Why can you not simply add 15% to your costs to find your floor price?",
+        "directAnswer": "Because Amazon takes 15% of the final retail price, not your cost. If costs are $85, adding 15% gives $97.75. Amazon then takes 15% of $97.75 ($14.66), leaving you with $83.09, creating an unexpected $1.91 cash loss."
+      },
+      {
+        "question": "What is the correct algebraic formula for Amazon floor pricing?",
+        "directAnswer": "The correct formula is: Floor Price = (Landed Cost + FBA Fee + Inbound Shipping + Target Profit) / (1 - Referral Fee Rate). Dividing by 0.85 correctly gross-up the price."
+      },
+      {
+        "question": "What happens if you set a repricer floor price too low?",
+        "directAnswer": "If two sellers use automated repricers with low floor prices, the algorithms will penny-drop each other recursively until reaching the lowest floor, resulting in thousands of dollars in lost profit margin."
+      },
+      {
+        "question": "What is a zero-profit floor on Amazon?",
+        "directAnswer": "A zero-profit floor is the exact price where selling the item yields exactly $0.00 in profit after product cost, inbound shipping, FBA fees, and referral fees. It is the absolute point of economic breakeven."
+      },
+      {
+        "question": "How should repricer ceiling prices be set?",
+        "directAnswer": "Repricer ceilings should be set 50% to 100% above floor price, just below the Amazon Fair Pricing Policy threshold, allowing the repricer to maximize profit when competitors run out of stock."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Amazon Fair Pricing Rule: Setting ceiling prices too high can trigger Amazon potential pricing error alerts and deactivate the listing.",
+      "Aged Inventory Surcharges: For inventory stored in FBA over 180 days, escalating aged inventory surcharges will increase true unit breakeven costs.",
+      "Low-Price FBA Rates: Items priced under $10 qualify for Amazon Low-Price FBA fee discounts, which lowers the required floor price."
+    ],
+    "relatedEntityIds": [
+      "walmart-marketplace-fee-calculator",
+      "ebay-final-value-fee-calculator",
+      "cost-of-goods-sold-calculator",
+      "gross-margin-standalone-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

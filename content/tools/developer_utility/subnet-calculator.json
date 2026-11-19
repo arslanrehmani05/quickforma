@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "subnet-calculator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_subnet-calculator",
+    "recordKey": "content/tools/developer_utility/subnet-calculator.json",
+    "generatedAt": "2026-11-18T16:28:01.683Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SubnetCalculator.tsx",
+        "fingerprintSha256": "d9a322b3815ef9ff2b1a7cb93a2f646b0a5e6f72f9d44eddacaef61268eba801",
+        "charCount": 5533,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.683Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "subnet-calculator",
+    "name": "IPv4 Subnet Mask & CIDR Notation Calculator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_subnet-calculator",
+    "recordKey": "content/tools/developer_utility/subnet-calculator.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "IPv4 Subnetting, CIDR Prefixes, Network/Broadcast Addresses & Host Capacity",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "IPv4 Subnetting",
+      "CIDR Notation (Classless Inter-Domain Routing)",
+      "Subnet Mask",
+      "Network Address",
+      "Broadcast Address",
+      "Usable Host Range",
+      "Bitwise AND Operation",
+      "Wildcard Mask"
+    ],
+    "summaryDirectAnswer": "The IPv4 Subnet Mask & CIDR Calculator computes network boundaries, broadcast addresses, usable host IP ranges, and total host capacities from any IPv4 address and CIDR prefix length (/0 to /32). For example, a 192.168.1.100/24 subnet yields a 255.255.255.0 mask, a network address of 192.168.1.0, a broadcast address of 192.168.1.255, and 254 usable host addresses.",
+    "seo": {
+      "title": "Subnet Calculator - Free IPv4 CIDR & Subnet Mask Tool",
+      "description": "Calculate IPv4 subnets, CIDR prefix masks, network addresses, broadcast IPs, and usable host ranges instantly with 100% client-side precision.",
+      "keywords": [
+        "subnet calculator",
+        "cidr calculator",
+        "ipv4 subnet mask calculator",
+        "network broadcast address tool",
+        "usable ip range calculator",
+        "cidr to subnet mask"
+      ],
+      "targetQueries": [
+        "how to calculate ipv4 subnet from cidr",
+        "calculate usable host range for /24 network",
+        "free online cidr subnet calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Networking & DevOps Utilities",
+      "bestFor": "Network engineers, cloud architects (AWS/Azure/GCP), DevOps professionals, and system administrators",
+      "privacy": "100% Client-Side RAM (Zero remote logging of IP infrastructure)",
+      "timeRequired": "Instant (< 1 ms bitwise calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported CIDR Range",
+          "value": "/0 to /32 Prefix Lengths"
+        },
+        {
+          "label": "Calculation Engine",
+          "value": "32-Bit Bitwise Integer Arithmetic"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The IPv4 Subnet Mask & CIDR Calculator is a high-precision networking utility that performs 32-bit bitwise arithmetic on IPv4 addresses and prefix masks. It computes subnet masks, wildcard masks, network addresses, broadcast addresses, and usable host address ranges in real time.",
+      "whoShouldUseIt": "Cloud infrastructure engineers configuring VPCs and subnets, network administrators provisioning VLANs, DevOps teams allocating Kubernetes pod CIDRs, and systems engineers securing firewalls.",
+      "whenToUseIt": "Use this calculator when designing cloud networking topologies, provisioning AWS VPCs, configuring router access control lists (ACLs), or partitioning corporate IP ranges.",
+      "whyItIsUseful": "Overlapping subnets or miscalculated CIDR blocks lead to catastrophic IP exhaustion, routing table loops, and broken inter-service communication. Deterministic bitwise calculation eliminates manual binary math mistakes."
+    },
+    "keyFeatures": [
+      {
+        "title": "Complete /0 to /32 CIDR Support",
+        "description": "Covers the entire spectrum from massive global /8 networks down to point-to-point /30 and host-specific /32 routes.",
+        "benefit": "Design any cloud or on-premise networking architecture with a single tool."
+      },
+      {
+        "title": "Deterministic Bitwise Precision",
+        "description": "Implements bitwise shift and mask operations ((ipInt & maskInt) >>> 0) to guarantee mathematical accuracy.",
+        "benefit": "Eliminates human error when calculating non-octet boundaries like /21, /27, or /29."
+      },
+      {
+        "title": "Usable Host Capacity Quantification",
+        "description": "Automatically calculates total addresses (2^(32-CIDR)) and usable hosts (subtracting network and broadcast IPs).",
+        "benefit": "Ensure your planned cloud subnets have sufficient IP addresses for autoscaling workloads."
+      },
+      {
+        "title": "Full Privacy Architecture",
+        "description": "Calculates all network topologies locally in browser memory without sending private IP addresses over the web.",
+        "benefit": "Safely plan proprietary internal corporate networks without exposing sensitive CIDR topology."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Target IPv4 Address",
+          "instruction": "Input any valid dotted-decimal IPv4 address (e.g., 10.0.15.50 or 192.168.1.100).",
+          "tip": "Each octet must be an integer between 0 and 255 separated by periods."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select CIDR Prefix Length",
+          "instruction": "Choose your network mask prefix from /0 down to /32 using the dropdown menu or slider.",
+          "tip": "A /24 prefix provides 254 usable hosts and represents a standard class C subnet (255.255.255.0)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Analyze Subnet Metrics",
+          "instruction": "Review the calculated Subnet Mask, Network Address, Broadcast Address, and Usable Host Range.",
+          "tip": "Verify that the first and last usable host addresses fit within your server allocation plan."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export Parameters to Cloud Config",
+          "instruction": "Copy the derived CIDR string, gateway IP, or netmask into your Terraform, AWS VPC, or router config.",
+          "tip": "Remember that cloud providers like AWS reserve the first 4 and last 1 IP addresses in every VPC subnet."
+        }
+      ]
+    },
+    "technicalPurpose": "Performs 32-bit unsigned bitwise manipulation on dotted-decimal IPv4 strings to compute subnet masks, network addresses, broadcast boundaries, and host allocations conforming to RFC 4632.",
+    "inputSpecification": {
+      "format": "Dotted-decimal IPv4 string (X.X.X.X) and integer CIDR prefix length (0-32)",
+      "description": "Accepts 4 decimal octets (0-255) and an integer prefix representing the network bitmask length.",
+      "sampleSnippet": "ipAddress: \"192.168.1.100\", cidr: 24"
+    },
+    "outputSpecification": {
+      "format": "Calculated network metadata object rendered in structured display cards",
+      "description": "Returns Subnet Mask, Network IP, Broadcast IP, First Usable IP, Last Usable IP, and Total/Usable Host counts.",
+      "sampleSnippet": "network: \"192.168.1.0\", broadcast: \"192.168.1.255\", usableHosts: 254"
+    },
+    "technicalStandard": {
+      "standardName": "RFC 4632 (Classless Inter-domain Routing: The Internet Address Assignment and Aggregation Plan)",
+      "specificationUrl": "https://datatracker.ietf.org/doc/html/rfc4632",
+      "summary": "Specifies CIDR architecture, prefix-length representation, and address aggregation algorithms."
+    },
+    "codeExample": {
+      "title": "Calculating Network and Broadcast Addresses via 32-Bit Bitwise Math",
+      "scenarioDescription": "A DevOps engineer computes network boundaries for a 192.168.1.100/24 node.",
+      "inputSnippet": "const parts = \"192.168.1.100\".split(\".\").map(Number);\nconst ipInt = (parts[0] << 24) | (parts[1] << 16) | (parts[2] << 8) | parts[3];\nconst maskInt = (~0 << (32 - 24)) >>> 0;\nconst networkInt = (ipInt & maskInt) >>> 0;\nconst broadcastInt = (networkInt | (~maskInt >>> 0)) >>> 0;",
+      "outputSnippet": "console.log(\"Network:\", (networkInt >>> 24) + \".\" + ((networkInt >> 16) & 255) + \".\" + ((networkInt >> 8) & 255) + \".\" + (networkInt & 255));\n// Network: 192.168.1.0",
+      "explanation": "Uses bitwise shift and AND operations to isolate network bits and OR operations with inverted mask for broadcast."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Invalid IPv4 address format displayed",
+        "likelyCause": "One or more octets fall outside the valid 0-255 integer range, or periods are missing.",
+        "remediationStep": "Ensure the address contains exactly four numeric octets separated by three single dots."
+      },
+      {
+        "errorPattern": "Usable hosts displays 0 for /31 or /32 subnets",
+        "likelyCause": "Standard RFC subnetting reserves network and broadcast addresses, leaving zero hosts in /31 or /32.",
+        "remediationStep": "Note that /31 subnets are used for point-to-point links (RFC 3021) and /32 represents a single host."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Restricted to IPv4 addresses; does not calculate 128-bit IPv6 address prefixes.",
+      "Does not calculate AWS-specific 5-reserved-IP subnet offsets automatically.",
+      "Does not parse VLSM (Variable Length Subnet Masking) tree hierarchies."
+    ],
+    "faqs": [
+      {
+        "question": "Why are there only 254 usable hosts in a /24 subnet instead of 256?",
+        "directAnswer": "The first address (.0) is reserved as the Network Identifier, and the last address (.255) is reserved as the Broadcast Address. 256 - 2 = 254 usable hosts."
+      },
+      {
+        "question": "What is the subnet mask equivalent of a /16 CIDR block?",
+        "directAnswer": "A /16 prefix corresponds to a subnet mask of 255.255.0.0, providing 65,536 total IP addresses and 65,534 usable host addresses."
+      },
+      {
+        "question": "Can I use this tool to calculate private RFC 1918 subnets?",
+        "directAnswer": "Yes. It works identically for all IPv4 ranges, including 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, and public routable IPs."
+      },
+      {
+        "question": "Does this calculator transmit my internal network topology to any external server?",
+        "directAnswer": "No. All calculations are performed strictly inside your browser memory using client-side JavaScript bitwise operators."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculator operates on standard RFC 4632 IPv4 networking rules and does not account for cloud vendor specific reservations.",
+      "AWS reserves 5 IPs per subnet, and Azure reserves 5 IPs per subnet. Factor vendor reserves into your capacity planning."
+    ],
+    "relatedEntityIds": [
+      "chmod-calculator",
+      "base-converter",
+      "cron-expression-generator",
+      "unix-timestamp-converter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

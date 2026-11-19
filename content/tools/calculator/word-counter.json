@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "word-counter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_word-counter",
+    "recordKey": "content/tools/calculator/word-counter.json",
+    "generatedAt": "2026-11-18T06:27:26.116Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WordCounter.tsx",
+        "fingerprintSha256": "641376df39dbcd4f91f52a1f17a385f86b7cbb98b297300cf7307384267f190d",
+        "charCount": 3654,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "word-counter",
+    "name": "Real-Time Word & Character Counter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_word-counter",
+    "recordKey": "content/tools/calculator/word-counter.json",
+    "category": "writing",
+    "subcategory": "writing:text-metrics",
+    "pillar": "writing",
+    "primaryTopic": "Word Count, Character Count, Sentence Metrics & Reading Time Estimation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Word Count",
+      "Character Count (with/without spaces)",
+      "Sentence Count",
+      "Words Per Minute (WPM)",
+      "Estimated Reading Time",
+      "Social Media Character Limits",
+      "SEO Title & Description Bounds",
+      "Academic Essay Limits"
+    ],
+    "summaryDirectAnswer": "The Real-Time Word & Character Counter analyzes text length, counting total words, characters, sentences, and estimated reading time directly in your web browser. Using whitespace regex tokenization, it calculates metrics in real time; for example, a 500-word document takes approximately 3 minutes of silent reading time at the standard benchmark of 200 words per minute.",
+    "seo": {
+      "title": "Word Counter - Real-Time Word, Character & Sentence Counter",
+      "description": "Free online word counter and character counter. Calculate words, characters, sentences, and reading time in real time with 100% client-side privacy.",
+      "keywords": [
+        "word counter",
+        "character counter online",
+        "word count calculator",
+        "reading time calculator",
+        "sentence counter tool",
+        "free word counter client side"
+      ],
+      "targetQueries": [
+        "count words in text online",
+        "how to calculate reading time from word count",
+        "character counter for twitter and seo"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Content Writing, Copywriting & Text Analytics",
+      "bestFor": "Copywriters, students writing essays, technical authors, SEO specialists, and journalists",
+      "privacy": "100% Client-Side RAM (Zero server transmission or logging)",
+      "timeRequired": "Real-time (< 5 ms per keystroke)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Reading Speed Benchmark",
+          "value": "200 Words / Minute (Adult Silent Reading)"
+        },
+        {
+          "label": "Tokenization Engine",
+          "value": "Client-Side Regular Expression Matching"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Analyzes text blocks in real time to count total words, characters, sentences, and estimated reading time as you type or paste content.",
+      "whoShouldUseIt": "Authors meeting publisher word targets, students adhering to academic essay ceilings, social media managers fitting tweet limits, and SEOs crafting meta descriptions.",
+      "whenToUseIt": "Use when drafting speeches, reviewing blog posts, preparing newsletter copy, or auditing content length against platform-specific constraints.",
+      "whyItIsUseful": "Content length dictates readability, user attention span, and search engine optimization. Monitoring length prevents exceeding character cutoffs and ensures optimal pacing for presentations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Keystroke Analysis",
+        "description": "Computes word count, character count, sentence count, and reading duration instantly with every keystroke without lag."
+      },
+      {
+        "title": "Standard Reading Speed Model",
+        "description": "Applies the universally accepted standard of 200 words per minute (`Math.ceil(words / 200)`) for silent adult reading."
+      },
+      {
+        "title": "100% Confidential Client-Side Memory",
+        "description": "Sensitive draft manuscripts, unpublished articles, and private correspondence remain strictly in your browser RAM."
+      },
+      {
+        "title": "Whitespace & Punctuation Robustness",
+        "description": "Utilizes `\\s+` whitespace matching and `[.!?]+` sentence delimiter boundaries to handle irregular spacing accurately."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste or Type Text Content",
+          "instruction": "Enter your draft text into the large interactive textarea box."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Review Metric Dashboard",
+          "instruction": "Inspect the real-time stat cards displaying Word Count, Character Count, Sentence Count, and Estimated Reading Time."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy or Clear with One Click",
+          "instruction": "Use the quick action buttons to copy your text to the clipboard or reset the textarea."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides instant length verification for articles, academic assignments, social media posts, and public speaking speeches.",
+    "calculationMethodology": "The widget trims input text. Word count is computed as `text.trim().split(/\\s+/).length` (returning 0 for empty strings). Character count equals `text.length`. Sentence count is evaluated as `text.split(/[.!?]+/).filter(Boolean).length`. Estimated reading time in minutes is computed as `Math.ceil(wordCount / 200)`, rounding up to the nearest whole minute.",
+    "formula": {
+      "equationText": "Words = Text.trim().split(/\\s+/).length; Characters = Text.length; Reading Time = Math.ceil(Words / 200)",
+      "latexExpression": "W = |\\text{split}(T, \\backslash s+)|, \\quad C = |T|, \\quad R_{\\text{min}} = \\left\\lceil \\frac{W}{200} \\right\\rceil",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Input Text",
+          "description": "Raw string content entered in the textarea",
+          "unit": "characters"
+        },
+        {
+          "symbol": "W",
+          "name": "Word Count",
+          "description": "Total whitespace-separated word tokens",
+          "unit": "words"
+        },
+        {
+          "symbol": "C",
+          "name": "Character Count",
+          "description": "Total length including spaces and punctuation",
+          "unit": "characters"
+        },
+        {
+          "symbol": "R_min",
+          "name": "Reading Time",
+          "description": "Estimated silent reading time in whole minutes",
+          "unit": "minutes"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Analyzing a 450-Word Blog Post Draft",
+      "scenarioDescription": "A content marketer drafts an introductory blog post consisting of 450 words, 2,850 characters, and 24 sentences, and needs to estimate reading time.",
+      "inputs": [
+        {
+          "label": "Sample Text Length",
+          "value": "450 words, 24 sentences"
+        },
+        {
+          "label": "Reading Speed Model",
+          "value": "200 words per minute"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Divide word count by 200 words per minute standard reading speed",
+          "intermediateResult": "450 ÷ 200 = 2.25 minutes"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Apply Math.ceil() to round up to the nearest whole minute",
+          "intermediateResult": "Math.ceil(2.25) = 3 minutes"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated Reading Time",
+        "value": "3 Minutes"
+      },
+      "interpretation": "A reader will take approximately 2 minutes and 15 seconds of focused reading, displayed as a 3-minute read on blog headers."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Social Media Limits",
+          "range": "X/Twitter: 280 chars | LinkedIn: 3,000 chars | Instagram: 2,200 chars",
+          "description": "Platform character constraints where exceeding limits causes truncation or rejected posts."
+        },
+        {
+          "label": "SEO Metadata Bounds",
+          "range": "Title: 50–60 chars | Meta Description: 150–160 chars",
+          "description": "Search engine snippet display boundaries in Google SERPs."
+        },
+        {
+          "label": "Speech Delivery Speed",
+          "range": "130 – 150 Words / Minute",
+          "description": "Spoken presentations are slower than silent reading (200 WPM); a 1,000-word keynote takes ~7 minutes."
+        }
+      ],
+      "actionableGuidance": "IMPLEMENTATION DETAIL NOTE: The counter uses standard regex tokenization (`/\\s+/`). Hyphenated terms (e.g., \"client-side\") are counted as a single word, while contractions (\"don't\") remain single words. For academic submissions with strict formatting (MLA/APA), always check if your instructor counts footnotes or bibliographies."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes standard adult silent reading rate of 200 words per minute; technical, scientific, or dense legal reading typically slows to 100–140 WPM.",
+      "Sentence detection splits on periods, exclamation points, and question marks; standard abbreviations (e.g., \"Dr.\", \"Inc.\", \"e.g.\") may trigger false sentence boundaries.",
+      "Character count includes spaces and punctuation."
+    ],
+    "faqs": [
+      {
+        "question": "How is reading time calculated?",
+        "directAnswer": "Reading time is calculated by dividing total words by 200 words per minute (the average silent reading speed of an adult) and rounding up to the nearest whole minute. For example, 350 words divided by 200 is 1.75 minutes, which rounds up to a 2-minute read.",
+        "contextOrTip": "Technical documentation or dense medical papers often require 120–150 WPM to absorb."
+      },
+      {
+        "question": "Does this word counter count spaces as characters?",
+        "directAnswer": "Yes. The Character Count reflects the total string length including spaces, tabs, and punctuation. For character-capped platforms (like Twitter/X or SMS), spaces count toward your total allowance.",
+        "contextOrTip": "In publishing, \"characters without spaces\" is often used to measure raw typography density."
+      },
+      {
+        "question": "Are my typed or pasted documents saved on any server?",
+        "directAnswer": "No. All counting executes strictly within your browser local memory (V8 engine). When you close or refresh the browser tab, the text is completely purged from RAM. Zero data is ever transmitted to any cloud server.",
+        "contextOrTip": "You can safely count words in confidential manuscripts, legal briefs, and proprietary business plans."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Natural Language Processing Disclaimer: Tokenization uses standard regular expression rules. Complex linguistic nuances, non-Latin scripts (Chinese/Japanese without spaces), and abbreviations may yield slight variances compared to deep NLP parsing libraries."
+    ],
+    "relatedEntityIds": [
+      "case-converter",
+      "text-diff-checker",
+      "lorem-ipsum-generator",
+      "slug-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

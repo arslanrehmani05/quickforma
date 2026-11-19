@@ -1,0 +1,304 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "product-bundle-pricing-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_product-bundle-pricing-calculator",
+    "recordKey": "content/tools/calculator/product-bundle-pricing-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.387Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ProductBundlePricingCalculator.tsx",
+        "fingerprintSha256": "d333d0d571eb2c01a93c44ff027458744a8cc2d9b6e8ed396493478f363f7d5b",
+        "charCount": 7986,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.387Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "product-bundle-pricing-calculator",
+    "name": "Kit Bundling & Tiered Volume Discount Pricing",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_product-bundle-pricing-calculator",
+    "recordKey": "content/tools/calculator/product-bundle-pricing-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:pricing-profitability",
+    "pillar": "ecommerce",
+    "primaryTopic": "Product Bundle Pricing, Discount Preservation, Average Order Value (AOV) & Gross Margins",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Bundle Retail Price",
+      "Standalone Item Price",
+      "Bundle Discount Percentage",
+      "Combined Landed COGS",
+      "Perceived Customer Savings",
+      "Bundle Gross Profit",
+      "Blended Contribution Margin",
+      "Average Order Value (AOV)"
+    ],
+    "summaryDirectAnswer": "The Product Bundle Pricing Calculator computes package pricing and margins: Total Standalone Retail = Sum(Individual Prices); Bundle Sale Price = Total Standalone * (1 - Discount% / 100). Bundle Gross Profit = Bundle Sale Price - Sum(COGS); Bundle Gross Margin% = (Bundle Profit / Bundle Sale Price) * 100.",
+    "seo": {
+      "title": "Product Bundle Pricing Calculator | Bundle Discount & Margin Solver",
+      "description": "Calculate kit and product bundle pricing, perceived buyer savings, combined product COGS, and preserved blended gross profit margins.",
+      "keywords": [
+        "product bundle pricing calculator",
+        "bundle discount calculator",
+        "kit pricing calculator",
+        "ecommerce bundle margin solver",
+        "bundle profit margin calculator",
+        "package deal discount calculator"
+      ],
+      "targetQueries": [
+        "how to price a product bundle and preserve profit margin formula",
+        "free ecommerce product kit bundling and discount calculator",
+        "calculate bundle retail price and gross profit margin estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce Pricing & Merchandising",
+      "bestFor": "E-commerce founders, D2C brand managers, Shopify merchants, and retail merchandisers",
+      "privacy": "100% Client-Side RAM (Zero catalog or COGS data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Bundle Mechanics",
+          "value": "Multi-SKU aggregation with custom discount rate"
+        },
+        {
+          "label": "Margin Visibility",
+          "value": "Preserved dollar profit and percentage margin"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Models multi-product kit and bundle pricing by summing standalone retail prices and individual unit COGS, applying customer discount percentages, and calculating preserved gross dollar profit and percentage margins.",
+      "whoShouldUseIt": "D2C brand operators, Amazon FBA private label sellers, retail merchandisers, and digital marketing managers structuring promotional gift sets and starter kits.",
+      "whenToUseIt": "When designing seasonal gift bundles (e.g., Black Friday, holiday kits), creating starter packs to increase Average Order Value (AOV), and liquidating slow-moving accessories alongside hero products.",
+      "whyItIsUseful": "Discounting individual products damages brand prestige and unit economics, whereas bundling pairs high-margin accessories with core products to deliver compelling customer value while increasing total gross profit dollars per order."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-SKU Itemization",
+        "description": "Supports dynamic item lists with individual standalone retail prices and specific manufacturing COGS.",
+        "benefit": "Ensures granular cost tracking across diverse component products within a single bundle."
+      },
+      {
+        "title": "Tiered Discount Sensitivity",
+        "description": "Dynamically scales bundle discount percentages from 0% to 50%+ to model customer perceived savings.",
+        "benefit": "Identifies the optimal discount percentage that maximizes conversion without sacrificing margins."
+      },
+      {
+        "title": "Dollar Savings vs Margin Preservation",
+        "description": "Simultaneously displays customer dollar savings and merchant preserved contribution margin.",
+        "benefit": "Validates marketing messaging (e.g., \"Save $20 today\") against financial realities."
+      },
+      {
+        "title": "AOV Expansion Modeling",
+        "description": "Illustrates how bundling raises average cart size and gross profit per transaction.",
+        "benefit": "Justifies higher customer acquisition costs (CAC) in paid advertising campaigns."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add Bundle Component Items",
+          "instruction": "List each product included in the kit, entering its standalone retail price and landed unit COGS.",
+          "tip": "Pair a flagship core product with high-margin, low-cost accessories for best financial results."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set Desired Bundle Discount Percentage",
+          "instruction": "Specify the promotional discount percentage offered to customers (e.g., 15%, 20%, 25%).",
+          "tip": "Discounts between 15% and 25% represent the sweet spot for perceived customer value."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Bundle Retail Price & Savings",
+          "instruction": "Examine the final package retail price and total dollar savings displayed to the shopper.",
+          "tip": "Use clean round numbers or psychological pricing ($89.00 or $89.99) on product pages."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Verify Blended Gross Margin",
+          "instruction": "Check that blended gross margin percentage remains above your baseline operating threshold.",
+          "tip": "Ensure gross profit dollars per bundle exceed standalone sales by at least 30% to 50%."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Product bundling is a proven growth strategy in e-commerce. By offering starter kits, routine replenishment packages, or complementary accessory bundles, brands boost Average Order Value (AOV), dilute fixed pick-pack and shipping expenses, and improve marketing efficiency. This tool ensures that marketing discounts are mathematically sustainable before launching promotional campaigns.",
+    "calculationMethodology": "Total Standalone Retail Price is the sum of standalone prices for all items in the bundle. Total COGS is the sum of individual unit COGS. The Bundle Sale Price is computed as Total Standalone Retail * (1 - Bundle Discount Percentage / 100). Customer Dollar Savings is Total Standalone Retail - Bundle Sale Price. Bundle Gross Profit is Bundle Sale Price - Total COGS, and Bundle Margin Percentage is (Bundle Gross Profit / Bundle Sale Price) * 100.",
+    "formula": {
+      "equationText": "Retail Sum = Sum(P_i); COGS Sum = Sum(C_i); Bundle Price = Retail Sum * (1 - Discount% / 100); Gross Profit = Bundle Price - COGS Sum; Margin% = (Gross Profit / Bundle Price) * 100",
+      "latexExpression": "P_{\\text{bundle}} = \\left( \\sum_{i=1}^n P_i \\right) \\times \\left(1 - \\frac{d}{100}\\right), \\quad \\text{Margin} = \\frac{P_{\\text{bundle}} - \\sum_{i=1}^n C_i}{P_{\\text{bundle}}} \\times 100\\%",
+      "variables": [
+        {
+          "symbol": "P_i",
+          "label": "Item Retail Price",
+          "unit": "USD ($)",
+          "description": "Standalone retail price of component item i"
+        },
+        {
+          "symbol": "C_i",
+          "label": "Item COGS",
+          "unit": "USD ($)",
+          "description": "Landed cost of goods sold for component item i"
+        },
+        {
+          "symbol": "d",
+          "label": "Bundle Discount",
+          "unit": "percentage (%)",
+          "description": "Promotional discount percentage off combined standalone price"
+        },
+        {
+          "symbol": "P_{\\text{bundle}}",
+          "label": "Bundle Sale Price",
+          "unit": "USD ($)",
+          "description": "Final retail price of the complete package"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Three-Piece Tech Starter Kit with 20% Bundle Discount",
+      "scenarioDescription": "A D2C electronics brand bundles a Main Unit ($60 retail, $18 COGS), a Protective Case ($25 retail, $6 COGS), and a Premium Cable ($15 retail, $3 COGS) with a 20% promotional bundle discount.",
+      "inputs": [
+        {
+          "name": "mainUnitRetail",
+          "label": "Main Unit Standalone Price",
+          "sampleValue": 60,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "mainUnitCogs",
+          "label": "Main Unit COGS",
+          "sampleValue": 18,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "caseRetail",
+          "label": "Protective Case Standalone Price",
+          "sampleValue": 25,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "caseCogs",
+          "label": "Protective Case COGS",
+          "sampleValue": 6,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "cableRetail",
+          "label": "Cable Standalone Price",
+          "sampleValue": 15,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "cableCogs",
+          "label": "Cable COGS",
+          "sampleValue": 3,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "bundleDiscountPct",
+          "label": "Promotional Bundle Discount",
+          "sampleValue": 20,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sum Standalone Retail Prices and Landed COGS",
+          "calculation": "Retail: $60 + $25 + $15 = $100.00; COGS: $18 + $6 + $3 = $27.00",
+          "result": "$100.00 Retail / $27.00 Total COGS"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Apply 20% Bundle Discount to Package",
+          "calculation": "$100.00 total retail * (1 - 0.20 discount)",
+          "result": "$80.00 Bundle Retail Price"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Customer Dollar Savings",
+          "calculation": "$100.00 standalone retail - $80.00 bundle price",
+          "result": "$20.00 Customer Savings (20%)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Preserved Gross Profit and Margin",
+          "calculation": "Gross Profit: $80.00 - $27.00 = $53.00; Margin: ($53.00 / $80.00) * 100",
+          "result": "$53.00 Gross Profit (66.25% Margin)"
+        }
+      ],
+      "finalResult": {
+        "label": "Bundle Sale Price and Preserved Gross Profit",
+        "value": "$80.00 Bundle Price ($53.00 Profit, 66.25% Margin)"
+      },
+      "interpretation": "Selling the bundle generates $53.00 in gross profit per order compared to just $42.00 if selling the Main Unit alone. The merchant earns $11.00 more cash per customer while delivering $20.00 in perceived value to the shopper."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "High-margin cosmetics and fashion kits maintain 65% to 80% bundle gross margins; standard consumer goods operate between 45% and 64%; electronics hardware bundles range from 25% to 44%.",
+      "goodVsBadBenchmarks": "A bundle is financially accretive when gross profit dollars increase by at least 25% over single-unit sales while maintaining a blended margin above 60%. Bundles with margins below 35% create margin erosion.",
+      "actionableGuidance": "Anchor bundles around high-margin accessories to preserve gross margin and highlight absolute dollar savings (\"Save $20 Today\") on landing pages to maximize conversion rates."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes items are packaged together in a single outbound shipment to realize shipping and fulfillment efficiencies.",
+      "Does not model custom kit packaging costs (e.g., specialized gift boxes or shrink wrapping).",
+      "Calculations focus on gross product margin before payment processing and marketing ad spend."
+    ],
+    "faqs": [
+      {
+        "question": "Why is product bundling more profitable than individual discounts?",
+        "directAnswer": "Bundling increases Average Order Value (AOV) while requiring only one pick-and-pack fee, one carrier shipping label, and one customer acquisition marketing cost, creating higher total gross profit dollars per order."
+      },
+      {
+        "question": "What is an ideal discount percentage for an e-commerce bundle?",
+        "directAnswer": "Most successful e-commerce brands offer between 15% and 25% discount on bundles. Discounts below 10% fail to motivate shoppers, while discounts above 30% unnecessarily sacrifice gross profit."
+      },
+      {
+        "question": "How do I choose which products to bundle together?",
+        "directAnswer": "Select a core bestseller (hero product) and pair it with 1–2 high-margin complementary accessories (e.g., camera + case + memory card, or coffee maker + beans + mug) that enhance product utility."
+      },
+      {
+        "question": "Can bundling help liquidate slow-moving inventory?",
+        "directAnswer": "Yes. Known as \"mixed leader bundling\", pairing a slow-moving accessory at cost alongside a popular core item clears warehouse inventory without diluting brand value through public clearance markdowns."
+      },
+      {
+        "question": "Does bundling increase return rates?",
+        "directAnswer": "Generally no, provided bundle return policies require the return of the complete kit. Clear return terms prevent customers from keeping discounted accessories while returning the core product."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Inventory Synchronization: Bundles composed of individual SKUs require real-time inventory syncing across ERP systems to avoid overselling component parts.",
+      "Carrier Dimension Thresholds: Combining items may push package dimensions past carrier cubic thresholds, triggering dimensional weight penalties.",
+      "Accounting Allocation: For accounting purposes, bundle revenue must often be allocated across individual SKUs in ERP software based on standalone selling prices."
+    ],
+    "relatedEntityIds": [
+      "shopify-fee-calculator",
+      "return-on-ad-spend-roas",
+      "customer-acquisition-cost-cac",
+      "cost-of-goods-sold-calculator",
+      "gross-margin-standalone-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

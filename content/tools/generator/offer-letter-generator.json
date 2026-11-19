@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "offer-letter-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_offer-letter-generator",
+    "recordKey": "content/tools/generator/offer-letter-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.243Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OfferLetterGenerator.tsx",
+        "fingerprintSha256": "929bcf5cd3fb105602cd99802b502550d60bfd12e8fd9a33cc08ce9caa162945",
+        "charCount": 4842,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.159Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "offer-letter-generator",
+    "name": "Employee Job Offer Letter Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_offer-letter-generator",
+    "recordKey": "content/tools/generator/offer-letter-generator.json",
+    "category": "documents",
+    "subcategory": "documents:human-resources",
+    "pillar": "documents",
+    "primaryTopic": "Corporate Employee Job Offers & Employment Compensation Terms",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "job offer letter",
+      "at-will employment",
+      "exempt vs non-exempt salary",
+      "reporting hierarchy",
+      "contingent offer",
+      "employment acceptance"
+    ],
+    "summaryDirectAnswer": "The Employee Job Offer Letter Generator creates formal, professional employment offer letters detailing job titles, annual salary, benefits, reporting structure, and at-will employment terms.",
+    "seo": {
+      "title": "Free Job Offer Letter Generator - Create Employee Offer Letters",
+      "description": "Generate formal corporate job offer letters with salary terms, reporting hierarchy, at-will clauses, and signing lines. 100% free and client-side.",
+      "keywords": [
+        "job offer letter generator",
+        "free employment offer letter template",
+        "corporate job offer maker",
+        "at-will offer letter generator",
+        "print employee offer letter"
+      ],
+      "targetQueries": [
+        "create job offer letter online free",
+        "printable employee offer letter template",
+        "formal job offer letter with at-will clause"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources Documents",
+      "bestFor": "HR directors, recruiters, and business owners extending formal employment offers",
+      "privacy": "100% Client-Side RAM (Zero candidate names or salary numbers saved externally)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Formal Corporate Job Offer"
+        },
+        {
+          "label": "Standard Clause",
+          "value": "At-Will Employment Safe Harbor"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Employee Job Offer Letter Generator crafts an executive employment offer letter specifying role title, base annualized salary, payroll frequency, supervisor reporting relationship, standard benefits, and at-will status for prospective hires.",
+      "whoShouldUseIt": "Human resources personnel, talent acquisition specialists, department heads, and startup founders extending formal job offers to candidates.",
+      "whenToUseIt": "Send this formal written letter immediately following verbal agreement during the hiring process to establish clear, mutually understood terms of employment.",
+      "whyItIsUseful": "Clear offer letters prevent compensation misunderstandings, ensure background check contingencies are documented, and protect the organization from unintended fixed-term employment contracts through explicit at-will language."
+    },
+    "keyFeatures": [
+      {
+        "title": "At-Will Employment Safe Harbor",
+        "description": "Contains standard legal language clarifying that employment remains at-will, terminable by either party at any time."
+      },
+      {
+        "title": "Structured Compensation Parameters",
+        "description": "Clearly displays base annual salary, hourly equivalency, and payroll schedule (semi-monthly or bi-weekly)."
+      },
+      {
+        "title": "Reporting Hierarchy & Location",
+        "description": "Specifies direct supervisor job title, primary work location (on-site, hybrid, or remote), and department."
+      },
+      {
+        "title": "Formal Acceptance Execution Block",
+        "description": "Includes a countersigned candidate acceptance section with deadline date and physical signature fields."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Candidate & Position Metadata",
+          "instruction": "Specify the candidate full legal name, proposed job title, department, and direct supervisor title."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Define Compensation & Benefits",
+          "instruction": "Enter the annualized base salary, payroll disbursement frequency, and standard corporate benefits package."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set Start Date & Acceptance Deadline",
+          "instruction": "Designate the candidate anticipated first day of work and the deadline for signing and returning the offer."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print or Export PDF for Signature",
+          "instruction": "Print or export the document as a corporate PDF and transmit it to the candidate for formal countersignature."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a formal employment offer letter detailing job duties, compensation, reporting lines, at-will terms, and candidate acceptance.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "candidateName",
+        "label": "Candidate Full Name",
+        "description": "Legal name of the prospective employee receiving the formal job offer.",
+        "required": true
+      },
+      {
+        "fieldName": "jobTitle",
+        "label": "Proposed Job Title",
+        "description": "Official corporate position title within the organizational structure.",
+        "required": true,
+        "formatOrValidationHint": "e.g. Senior Backend Engineer"
+      },
+      {
+        "fieldName": "salary",
+        "label": "Annualized Base Salary",
+        "description": "Gross annual compensation before statutory payroll taxes and deductions.",
+        "required": true,
+        "formatOrValidationHint": "e.g. $125,000"
+      },
+      {
+        "fieldName": "startDate",
+        "label": "Anticipated Start Date",
+        "description": "First official calendar day of employment and corporate onboarding.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Clean Corporate Letterhead"
+    ],
+    "sampleDocument": {
+      "title": "Formal Job Offer Letter",
+      "scenarioDescription": "Extending a full-time employment offer for a Senior Product Manager role.",
+      "sampleInputFields": [
+        {
+          "label": "Candidate",
+          "value": "Jordan Reynolds"
+        },
+        {
+          "label": "Position",
+          "value": "Senior Product Manager"
+        },
+        {
+          "label": "Salary",
+          "value": "$140,000 per year (Bi-weekly payroll)"
+        },
+        {
+          "label": "Start Date",
+          "value": "December 1, 2026"
+        }
+      ],
+      "outputSummary": "Professional 2-page employment offer letter including salary terms, standard benefits overview, at-will clause, and candidate acceptance signature block.",
+      "keyIncludedSections": [
+        "Offer Statement",
+        "Position & Reporting Structure",
+        "Compensation & Benefits",
+        "At-Will Status",
+        "Acceptance & Execution"
+      ]
+    },
+    "practicalTips": [
+      "State compensation in annualized terms rather than guaranteeing a full annual payout to avoid implying a guaranteed one-year term.",
+      "Specify that the offer is contingent upon satisfactory completion of standard reference and background checks.",
+      "Always include an explicit expiration date (typically 3 to 7 business days) to manage recruitment pipeline timelines."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This employment offer letter template provides standard corporate employment terms. In the United States, employment relationships outside Montana are presumed to be at-will unless contracted otherwise. Consult qualified legal or HR counsel for executive agreements containing severance guarantees.",
+      "jurisdictionGuidance": "Conforms to US federal Fair Labor Standards Act (FLSA) guidelines and standard state employment practices.",
+      "limitations": [
+        "Does not constitute a fixed-term executive employment contract",
+        "Does not include detailed stock option grant agreements"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why is the at-will employment clause critical in an offer letter?",
+        "directAnswer": "An explicit at-will clause confirms that either the employer or employee may terminate the employment relationship at any time, for any lawful reason, preventing claims of an implied contract for guaranteed tenure.",
+        "expandedAnswer": "Without clear at-will language, candidates may argue the letter constituted a guaranteed employment contract."
+      },
+      {
+        "question": "Can an employer rescind a signed job offer letter?",
+        "directAnswer": "In at-will employment jurisdictions, an employer may legally rescind an offer before or after signature for lawful business reasons, provided the revocation is not based on unlawful discriminatory grounds.",
+        "expandedAnswer": "However, promissory estoppel claims can arise if a candidate incurred significant relocation expenses in reliance on the offer."
+      },
+      {
+        "question": "What contingencies should always be included in a formal offer letter?",
+        "directAnswer": "Standard contingencies include proof of legal authorization to work (Form I-9 compliance), satisfactory background checks, and execution of the company standard confidentiality agreement.",
+        "expandedAnswer": "Stating these contingencies clearly prevents disputes if verification issues arise."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Executive C-Suite Contracts: Executive hires requiring golden parachute severance or board equity grants require custom legal counsel.",
+      "Montana Employment Law: Montana requires \"good cause\" for termination after completing a probationary period, unlike other US states."
+    ],
+    "relatedEntityIds": [
+      "contractor-agreement-generator",
+      "termination-letter-generator",
+      "nda-template-generator",
+      "payroll-tax-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

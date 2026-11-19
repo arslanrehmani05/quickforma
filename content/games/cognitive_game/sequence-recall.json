@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sequence-recall",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_sequence-recall",
+    "recordKey": "content/games/cognitive_game/sequence-recall.json",
+    "generatedAt": "2026-11-18T07:01:01.037Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/SequenceRecallGame.tsx",
+        "fingerprintSha256": "82ac8b6dff4a57c1604cde0efef950da5332ded414c22abf8e840f1386ab8f86",
+        "charCount": 13757,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.027Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sequence-recall",
+    "name": "Sequence Recall",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_sequence-recall",
+    "recordKey": "content/games/cognitive_game/sequence-recall.json",
+    "category": "mind-suite",
+    "subcategory": "mind:memory",
+    "pillar": "mind-suite",
+    "primaryTopic": "Sequential Working Memory & Serial Order Retention",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Working Memory Span",
+      "Serial Order Recall",
+      "Phonological Loop",
+      "Chunking Strategy",
+      "Forward vs Backward Digit Span",
+      "Memory Retention"
+    ],
+    "summaryDirectAnswer": "Sequence Recall tests serial working memory and short-term recall. Players observe a progressively lengthening sequence of numbers, symbols, or flashed positions and reproduce the exact order from memory, measuring working memory span.",
+    "seo": {
+      "title": "Sequence Recall Game - Working Memory & Serial Span Training",
+      "description": "Free sequence recall memory game. Train short-term memory, serial order retention, and working memory chunking with progressive difficulty.",
+      "keywords": [
+        "sequence recall game",
+        "working memory span test",
+        "serial memory training",
+        "digit sequence memory",
+        "short term memory game online"
+      ],
+      "targetQueries": [
+        "test my sequence memory online",
+        "working memory sequence recall game",
+        "serial order memory training"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Working Memory & Serial Order Retention",
+      "bestFor": "Students, programmers, language learners, and professionals",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "2–3 Minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Span Range",
+          "value": "4 items up to 12 items"
+        },
+        {
+          "label": "Presentation Rate",
+          "value": "800ms per element"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Flashes sequential items on screen one at a time. Once the presentation finishes, the player must click or type the exact sequence in identical serial order to advance to longer spans.",
+      "whoShouldUseIt": "Software developers tracking complex call stacks, students studying dense concepts, and anyone seeking to expand active working memory capacity.",
+      "whenToUseIt": "Play before intense study blocks or as a focused afternoon mental exercise.",
+      "whyItIsUseful": "Working memory capacity is one of the strongest cognitive predictors of fluid problem-solving ability. Serial recall challenges train the phonological loop and mental chunking."
+    },
+    "keyFeatures": [
+      {
+        "title": "Progressive Span Scaling",
+        "description": "Begins with accessible 4-item sequences and scales by 1 item after each successful trial."
+      },
+      {
+        "title": "Error Tolerance & Strikes",
+        "description": "Features a 3-strike tolerance system allowing players to reach their true maximum memory ceiling."
+      },
+      {
+        "title": "Controlled Flash Cadence",
+        "description": "Fixed 800ms stimulus timing prevents verbal rehearsal advantages and standardizes benchmark testing."
+      },
+      {
+        "title": "Zero Cloud Storage",
+        "description": "All recall trials execute strictly in local browser memory with zero tracking."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Test",
+          "instruction": "Click \"Start Sequence Recall\" to begin the introductory 4-item trial."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Memorize Sequence",
+          "instruction": "Watch the sequence flash on screen element by element, encoding the serial order in mind."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Reproduce Sequence",
+          "instruction": "Click the response buttons in the exact order the items appeared."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Memory Span",
+          "instruction": "Examine your final maximum span capacity and compare against peer benchmark percentiles."
+        }
+      ]
+    },
+    "gameObjective": "Accurately reproduce progressively longer sequences from memory to reach the highest possible working memory span.",
+    "mechanics": [
+      {
+        "phase": "Presentation Phase",
+        "description": "Sequential elements flash sequentially at 800ms intervals with 200ms blank gaps.",
+        "scoringImpact": "Encodes visual/verbal working memory trace."
+      },
+      {
+        "phase": "Recall Phase",
+        "description": "Response buttons unlock; player inputs the sequence in exact serial order.",
+        "scoringImpact": "Correct: +100 points per item in span. Incorrect: records a strike."
+      },
+      {
+        "phase": "Span Escalation",
+        "description": "Successful recall adds +1 element to the next round; 3 strikes concludes the game.",
+        "scoringImpact": "Establishes peak span limit."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Input Sequence Item",
+        "keyOrGesture": "Click or Tap On-Screen Button or Press Number Key"
+      },
+      {
+        "action": "Clear Input",
+        "keyOrGesture": "Click Reset / Clear Button"
+      }
+    ],
+    "sessionStructure": "Progressive round-based trial until 3 cumulative errors are made",
+    "difficultyProgression": {
+      "stagesOrLevels": "Span increases from 4 to 12 items sequentially",
+      "adaptationTrigger": "Each successful sequence recall increases sequence length by 1 item."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (Span Length * 150) for all completed rounds",
+      "penalties": "Strike recorded per incorrect sequence reproduction; 3 strikes ends the session.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Standard Span",
+          "scoreThreshold": "< 1,500 points",
+          "description": "Recalls 5 to 6 items reliably (Miller's typical 7 ± 2 baseline)."
+        },
+        {
+          "tierName": "Expanded Working Memory",
+          "scoreThreshold": "1,500 – 3,000 points",
+          "description": "Maintains serial accuracy up to 8 to 9 items using chunking strategies."
+        },
+        {
+          "tierName": "Exceptional Serial Capacity",
+          "scoreThreshold": "> 3,000 points",
+          "description": "Sustains 10+ items in active working memory with flawless order recall."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Serial Working Memory",
+        "description": "Retaining both the identity of elements and their strict temporal order."
+      },
+      {
+        "skillName": "Mental Chunking",
+        "description": "Grouping individual items into higher-order clusters (e.g. 7-1-9 -> 719) to bypass span limits."
+      },
+      {
+        "skillName": "Phonological Rehearsal",
+        "description": "Subvocal repetition of item names in working memory during presentation delays."
+      }
+    ],
+    "educationalBackground": "Serial recall is one of the classic paradigms in experimental psychology, originating with Hermann Ebbinghaus (1885) and formalized by George Miller (1956) in his landmark paper on \"The Magical Number Seven, Plus or Minus Two.\" Alan Baddeley's working memory model establishes the phonological loop as the core buffer supporting this task.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Chunk Into Groups of Three",
+        "explanation": "Group digits into triplets (e.g. 3-8-4, 9-1-2) rather than trying to memorize a single 6-digit chain."
+      },
+      {
+        "tipTitle": "Subvocalize the Rhythm",
+        "explanation": "Silently repeat the sequence in your head with a consistent rhythmic cadence."
+      },
+      {
+        "tipTitle": "Anchor the Ends First",
+        "explanation": "Human memory exhibits primacy and recency effects. Secure the first and last elements firmly."
+      }
+    ],
+    "performanceInterpretation": "Maximum span length indicates active working memory buffer capacity under standardized serial presentation constraints.",
+    "faqs": [
+      {
+        "question": "What is the average human working memory span?",
+        "directAnswer": "Most healthy adults have a working memory span of 5 to 8 items for digits. Using chunking strategies can expand functional recall substantially."
+      },
+      {
+        "question": "Does this game test long-term memory?",
+        "directAnswer": "No. It specifically measures working memory—the temporary workspace used to hold and manipulate information over seconds."
+      },
+      {
+        "question": "Are sequence trials saved to a remote database?",
+        "directAnswer": "No. All trials, responses, and scores exist purely in your browser session memory and disappear when you navigate away."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and memory benchmarking; not a clinical neuropsychological memory assessment.",
+      "Auditory vs visual presentation modes yield slightly different span measurements in laboratory settings."
+    ],
+    "relatedEntityIds": [
+      "sequence-ordering",
+      "dual-n-back",
+      "digit-span"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

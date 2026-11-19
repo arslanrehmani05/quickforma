@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "compound-interest-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_compound-interest-calculator",
+    "recordKey": "content/tools/calculator/compound-interest-calculator.json",
+    "generatedAt": "2026-11-18T04:44:14.859Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CompoundInterestCalculator.tsx",
+        "fingerprintSha256": "7ac18431cea03182ce8038dd31f288fb3758feb22bf38ce7aec61987b20d8bb9",
+        "charCount": 3661,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "compound-interest-calculator",
+    "name": "Compound Interest Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_compound-interest-calculator",
+    "recordKey": "content/tools/calculator/compound-interest-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Compound Interest, Exponential Capital Growth & Future Investment Value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Compound Interest",
+      "Principal Capital",
+      "Annual Percentage Rate (APR)",
+      "Annual Percentage Yield (APY)",
+      "Compounding Frequency",
+      "Future Value (FV)",
+      "Exponential Growth",
+      "Rule of 72"
+    ],
+    "summaryDirectAnswer": "The Compound Interest Calculator computes the exponential future value of an initial investment over time. By calculating interest on accumulated prior interest in addition to the principal base, it demonstrates exponential wealth acceleration. An initial deposit of $10,000 at 7% annual interest grows to $19,671.51 over 10 years, earning $9,671.51 in pure compound growth.",
+    "seo": {
+      "title": "Compound Interest Calculator - Calculate Exponential Investment Growth",
+      "description": "Free compound interest calculator. Calculate future value, total interest earned, and annual capital growth on investments, savings, and retirement funds.",
+      "keywords": [
+        "compound interest calculator",
+        "calculate compound growth",
+        "investment future value calculator",
+        "compound interest formula",
+        "rule of 72 calculator",
+        "exponential interest savings calculator"
+      ],
+      "targetQueries": [
+        "how to calculate compound interest on 10000",
+        "compound interest formula with example",
+        "future value of investment calculator client-side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Finance & Wealth Management",
+      "bestFor": "Corporate treasury managers, business owners, individual investors, and financial analysts",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Compounding Model",
+          "value": "Annual Exponential Compounding"
+        },
+        {
+          "label": "Growth Equation",
+          "value": "A = P(1 + r)^t"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Projects the cumulative future balance and total earned interest of an upfront capital deposit compounded annually across a chosen investment horizon.",
+      "whoShouldUseIt": "Corporate finance directors projecting yield on cash reserves, founders managing working capital, and retail investors modeling long-term portfolio growth.",
+      "whenToUseIt": "Use when evaluating high-yield treasury instruments, certificate of deposit (CD) yields, retirement account horizons, or corporate debt financing structures.",
+      "whyItIsUseful": "Simple interest grows linearly, whereas compound interest accelerates exponentially. Understanding compounding dynamics is the fundamental building block of capital allocation and wealth generation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Future Value Calculation",
+        "description": "Projects final balance and total accrued interest immediately upon adjusting principal, interest rate, or investment duration."
+      },
+      {
+        "title": "Interest vs Principal Breakdown",
+        "description": "Separates the original principal investment from the accumulated compound interest gains to demonstrate the compounding multiplier."
+      },
+      {
+        "title": "Zero Latency Client-Side Execution",
+        "description": "Calculates mathematical powers and exponential curves locally inside your browser memory with zero network latency."
+      },
+      {
+        "title": "Zero Server Telemetry",
+        "description": "Financial assets, treasury balances, and yield expectations remain completely confidential on your machine."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Initial Principal",
+          "instruction": "Input the initial lump-sum dollar deposit or opening capital investment (e.g., $10,000)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set Annual Interest Rate",
+          "instruction": "Specify the expected nominal annual interest rate or expected investment return percentage (e.g., 7.0%)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Investment Horizon",
+          "instruction": "Input the duration in years over which the capital will compound uninterrupted (e.g., 10 years)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Final Balance & Earnings",
+          "instruction": "Review the calculated Future Value alongside the total accumulated interest earned over the period."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Demonstrates the power of exponential growth on capital assets. Used for treasury planning, evaluating yield on commercial savings accounts, and illustrating retirement accumulation curves.",
+    "calculationMethodology": "Calculated using the standard exponential compound growth formula: A = P × (1 + r)^t, where A is the future value, P is initial principal, r is annual interest rate expressed as a decimal (rate / 100), and t is time in years. Total interest earned equals A minus P.",
+    "formula": {
+      "equationText": "Future Value = Principal * (1 + Rate / 100)^Years; Total Interest = Future Value - Principal",
+      "latexExpression": "A = P \\left(1 + \\frac{r}{100}\\right)^t, \\quad I = A - P",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Future Value",
+          "description": "Final balance of the investment after compounding",
+          "unit": "USD"
+        },
+        {
+          "symbol": "P",
+          "name": "Principal",
+          "description": "Initial lump-sum capital deposit",
+          "unit": "USD"
+        },
+        {
+          "symbol": "r",
+          "name": "Annual Interest Rate",
+          "description": "Nominal annual return percentage",
+          "unit": "%"
+        },
+        {
+          "symbol": "t",
+          "name": "Time Duration",
+          "description": "Investment horizon in years",
+          "unit": "years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Compounding $10,000 at 7.0% Over 10 Years",
+      "scenarioDescription": "A business allocates $10,000.00 of retained earnings into a high-grade corporate bond fund yielding 7.0% annual compound interest for a 10-year term. Calculate the ending balance and interest generated.",
+      "inputs": [
+        {
+          "label": "Initial Principal (P)",
+          "value": "$10,000.00"
+        },
+        {
+          "label": "Annual Interest Rate (r)",
+          "value": "7.0%"
+        },
+        {
+          "label": "Time Horizon (t)",
+          "value": "10 Years"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Convert annual interest rate percentage to decimal form",
+          "intermediateResult": "7.0% ÷ 100 = 0.07"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Compute base growth multiplier (1 + r)",
+          "intermediateResult": "1 + 0.07 = 1.07"
+        },
+        {
+          "stepNumber": 3,
+          "description": "Raise the growth multiplier to the 10th power (1.07^10)",
+          "intermediateResult": "1.07^10 ≈ 1.967151357"
+        },
+        {
+          "stepNumber": 4,
+          "description": "Multiply initial principal by exponential multiplier",
+          "intermediateResult": "$10,000.00 × 1.967151357 = $19,671.51"
+        },
+        {
+          "stepNumber": 5,
+          "description": "Subtract initial principal to determine total interest earned",
+          "intermediateResult": "$19,671.51 - $10,000.00 = $9,671.51"
+        }
+      ],
+      "finalResult": {
+        "label": "Total Future Balance",
+        "value": "$19,671.51 (Total Interest: $9,671.51)"
+      },
+      "interpretation": "Over 10 years, the initial deposit nearly doubles, gaining 96.72% in pure interest. More than 49% of the final balance consists of accumulated interest rather than the original capital deposit."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Low Yield (1% – 3% Cash / Savings)",
+          "range": "Rule of 72: 24 to 72 years to double",
+          "description": "Standard for conservative short-term bank savings accounts, generally tracking or lagging inflation."
+        },
+        {
+          "label": "Moderate Yield (4% – 6% Fixed Income)",
+          "range": "Rule of 72: 12 to 18 years to double",
+          "description": "Typical for investment-grade bonds, high-yield corporate CDs, and Treasury bills."
+        },
+        {
+          "label": "Historical Equity Growth (7% – 10% Equities)",
+          "range": "Rule of 72: 7 to 10 years to double",
+          "description": "Long-term historical annualized return of diversified broad-market indices (e.g., S&P 500)."
+        }
+      ],
+      "actionableGuidance": "Use the \"Rule of 72\" for mental math: divide 72 by the annual interest rate to approximate how many years it takes for your investment to double (e.g., at 7%, 72 / 7 ≈ 10.3 years). Increasing the compounding frequency (e.g., monthly or daily) slightly boosts annual yield due to faster compounding reinvestment."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes annual compounding frequency with interest reinvested at the end of each calendar year.",
+      "Assumes a constant, unvarying annual rate of return; does not account for market volatility or negative return years.",
+      "Assumes zero intermediate deposits or capital withdrawals during the investment horizon.",
+      "Calculations are gross pre-tax figures; does not deduct capital gains tax, ordinary income tax, or asset management fees.",
+      "Does not adjust for inflation or purchasing power erosion over the multi-year duration."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between simple interest and compound interest?",
+        "directAnswer": "Simple interest is calculated exclusively on the original principal sum. Compound interest is calculated on both the initial principal and the accumulated interest from prior periods, creating exponential rather than linear growth.",
+        "contextOrTip": "At 7% simple interest, $10,000 earns exactly $700 per year ($7,000 over 10 years). With compound interest, it earns $9,671.51—yielding an additional $2,671.51 purely from interest compounding on interest."
+      },
+      {
+        "question": "What is the Rule of 72 and how does it work?",
+        "directAnswer": "The Rule of 72 is a quick mathematical shortcut to estimate how many years it takes for an investment to double at a given annual interest rate. Divide 72 by the annual percentage rate (e.g., 72 / 8% = 9 years).",
+        "contextOrTip": "The rule is remarkably accurate for interest rates between 5% and 12%."
+      },
+      {
+        "question": "How does compounding frequency (monthly vs annual) affect returns?",
+        "directAnswer": "More frequent compounding (monthly, daily) accelerates growth because interest is credited sooner and begins generating its own interest faster. However, the difference between monthly and annual compounding on modest balances is typically 0.2%–0.4% effective yield.",
+        "contextOrTip": "To compare accounts with different compounding frequencies, always look at the Annual Percentage Yield (APY) rather than the nominal APR."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Theoretical Projections Only: Projections assume constant yield and continuous reinvestment. Real-world financial returns fluctuate and can involve loss of principal.",
+      "Tax & Fee Disclaimers: Investment yields may be subject to federal, state, and local taxation, as well as brokerage fees and inflation drag."
+    ],
+    "relatedEntityIds": [
+      "roi-calculator",
+      "mortgage-loan-calculator",
+      "loan-payoff-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

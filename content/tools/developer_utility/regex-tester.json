@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "regex-tester",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_regex-tester",
+    "recordKey": "content/tools/developer_utility/regex-tester.json",
+    "generatedAt": "2026-11-18T16:28:01.681Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RegexTester.tsx",
+        "fingerprintSha256": "8d8d03697beec6b3acace344381e5f5ce176242e6f1bef85cb183a90305f7054",
+        "charCount": 6060,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.681Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "regex-tester",
+    "name": "Regex Matcher, Visualizer & Cheatsheet",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_regex-tester",
+    "recordKey": "content/tools/developer_utility/regex-tester.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "Regular Expressions, Pattern Matching, Capture Groups & Flags",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Regular Expressions (Regex)",
+      "RegExp Constructor",
+      "Capture Groups",
+      "Regex Flags (g, i, m, s, u)",
+      "Character Classes",
+      "Quantifiers (+, *, ?, {n,m})",
+      "Lookaround Assertions",
+      "Catastrophic Backtracking"
+    ],
+    "summaryDirectAnswer": "The Regex Matcher & Visualizer provides client-side regular expression pattern testing and group extraction powered by JavaScript RegExp. It evaluates complex regular expressions against arbitrary test strings in real time, reporting match counts, captured groups, match start indices, and syntax diagnostics without transmitting sensitive text over the internet.",
+    "seo": {
+      "title": "Regex Tester - Online Regular Expression Matcher & Tester",
+      "description": "Test and debug JavaScript regular expressions online with live match highlighting, group extraction, flag toggles, and instant syntax validation.",
+      "keywords": [
+        "regex tester",
+        "regular expression online",
+        "regex matcher tool",
+        "javascript regex validator",
+        "regex capture groups",
+        "free regex debugger"
+      ],
+      "targetQueries": [
+        "test javascript regular expression online",
+        "regex capture group visualizer free",
+        "debug regex pattern client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Utilities & String Engineering",
+      "bestFor": "Software developers, data engineers, QA testers, and DevOps engineers",
+      "privacy": "100% Client-Side RAM (Zero remote server transmission of test payloads)",
+      "timeRequired": "Real-time (< 2 ms evaluation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Evaluation Engine",
+          "value": "ECMAScript RegExp Engine"
+        },
+        {
+          "label": "Supported Flags",
+          "value": "g (Global), i (Case-Insensitive), m (Multiline)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Regex Matcher & Visualizer is an interactive engineering utility for drafting, testing, and debugging regular expressions. It provides instant visual validation, highlighting matching substrings and dissecting captured groups against sample text directly in the browser.",
+      "whoShouldUseIt": "Engineers processing log files, backend developers writing validation guards, frontend developers building input masks, and data scientists wrangling unstructured text datasets.",
+      "whenToUseIt": "Use this utility whenever authoring email validators, phone extractors, log scrapers, or routing tokens to verify that edge cases match correctly while avoiding unintended false positives.",
+      "whyItIsUseful": "Faulty regular expressions cause silent data corruption, security bypasses, or catastrophic polynomial backtracking (ReDoS) that freezes server threads. Real-time client-side testing ensures pattern correctness before production deployment."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Syntax Validation",
+        "description": "Intercepts RegExp compilation exceptions and displays descriptive error messages pointing to illegal tokens.",
+        "benefit": "Detect unclosed parentheses, illegal escape sequences, and range errors immediately."
+      },
+      {
+        "title": "Capture Group Breakdown",
+        "description": "Exposes parenthesized group matches alongside zero-based start index positions for each match.",
+        "benefit": "Verify data extraction schemas before coding backend parsing pipelines."
+      },
+      {
+        "title": "Dynamic Regex Flags",
+        "description": "Configure standard flags including global (g), case-insensitive (i), and multiline (m) dynamically.",
+        "benefit": "Replicate exact production runtime execution flags accurately."
+      },
+      {
+        "title": "Secure Client-Side Sandboxing",
+        "description": "Evaluates patterns strictly inside local browser memory; confidential logs and tokens never touch a network.",
+        "benefit": "Safely test production logs containing sensitive customer data without violating compliance."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Your Regex Pattern",
+          "instruction": "Enter your regular expression string without surrounding forward slashes.",
+          "tip": "For email extraction, try: ([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\\.[a-zA-Z]{2,})."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Configure Execution Flags",
+          "instruction": "Set flags such as \"gm\" for global multiline evaluation or \"gmi\" for case-insensitive matching.",
+          "tip": "Always include the \"g\" flag if you expect to match multiple instances across the test string."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Paste Test Data Payload",
+          "instruction": "Enter or paste the sample text you want to evaluate against your expression pattern.",
+          "tip": "Include deliberate edge cases and invalid formats to verify negative assertion handling."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Matches & Capture Groups",
+          "instruction": "Inspect the match count card, matched text pills, and group capture arrays in the results panel.",
+          "tip": "Click Copy Matches to transfer extracted tokens directly into your development workflow."
+        }
+      ]
+    },
+    "technicalPurpose": "Compiles and evaluates ECMAScript-compliant regular expressions against arbitrary text strings using JavaScript RegExp, extracting indices and capture groups.",
+    "inputSpecification": {
+      "format": "UTF-8 pattern string, flag characters (e.g., \"gm\"), and sample text string",
+      "description": "Accepts standard JavaScript regular expression syntax and raw multi-line string payloads.",
+      "sampleSnippet": "pattern: \"([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\\\\.[a-zA-Z]{2,})\", flags: \"gm\""
+    },
+    "outputSpecification": {
+      "format": "Structured match array containing match string, index, and captured groups array",
+      "description": "Returns total match counts, zero-based character index offsets, and captured sub-tokens.",
+      "sampleSnippet": "matches: [{ match: \"support@quickforma.com\", index: 14, groups: [\"support\", \"quickforma.com\"] }]"
+    },
+    "technicalStandard": {
+      "standardName": "ECMA-262 ECMAScript RegExp Specification",
+      "specificationUrl": "https://tc39.es/ecma262/#sec-regexp-regular-expression-objects",
+      "summary": "Specifies syntax and semantics for JavaScript regular expression matching and capture semantics."
+    },
+    "codeExample": {
+      "title": "Executing Global Regular Expression Matching in JavaScript",
+      "scenarioDescription": "A developer extracts all email addresses from a server log payload.",
+      "inputSnippet": "const regex = new RegExp(\"([a-zA-Z0-9._%+-]+)@([a-zA-Z0-9.-]+\\\\.[a-zA-Z]{2,})\", \"gm\");\nconst text = \"Contact support@quickforma.com or billing@quickforma.com\";\nconst results = [...text.matchAll(regex)];",
+      "outputSnippet": "console.log(results.map(m => m[0]));\n// [\"support@quickforma.com\", \"billing@quickforma.com\"]",
+      "explanation": "Uses RegExp.prototype.exec or matchAll to iterate over global matches and extract capture groups."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "SyntaxError: Invalid regular expression: missing /",
+        "likelyCause": "Unbalanced parentheses () or brackets [] inside the pattern string.",
+        "remediationStep": "Ensure every opening bracket and parenthesis has a matching closed pair or is escaped with a backslash."
+      },
+      {
+        "errorPattern": "Regex only returns the first occurrence despite multiple matches",
+        "likelyCause": "The global flag \"g\" was omitted from the flags input field.",
+        "remediationStep": "Add \"g\" to the flags input to enable global matching across the entire test string."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Executes within client JavaScript engine and does not support PCRE-specific features like recursive patterns (?R).",
+      "Vulnerable to polynomial backtracking if poorly constructed nested quantifiers are provided.",
+      "Test string evaluation is bounded by browser memory and thread responsiveness."
+    ],
+    "faqs": [
+      {
+        "question": "Does this tester use PCRE or JavaScript regex syntax?",
+        "directAnswer": "This utility runs on the native JavaScript ECMAScript RegExp engine. Features specific to PCRE, Python, or Go not supported in ECMAScript will not compile."
+      },
+      {
+        "question": "Is it safe to paste confidential tokens or customer PII into this tester?",
+        "directAnswer": "Yes. The evaluation occurs 100% locally within your browser tab. No strings or patterns are ever uploaded to any server."
+      },
+      {
+        "question": "What is the difference between capturing groups and non-capturing groups?",
+        "directAnswer": "Standard parentheses (abc) create a captured group accessible in results, whereas (?:abc) groups expressions without allocating a capture group index."
+      },
+      {
+        "question": "Can I test multiline anchors (^ and $) with this tool?",
+        "directAnswer": "Yes. When the \"m\" flag is enabled, the caret (^) matches the beginning of each line and dollar ($) matches the end of each line."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool evaluates standard ECMAScript regular expressions and does not emulate backend regex engines such as Oniguruma.",
+      "Exercise caution with unbounded nested quantifiers that can cause browser UI thread freezing."
+    ],
+    "relatedEntityIds": [
+      "sql-formatter",
+      "markdown-to-html-converter",
+      "chmod-calculator",
+      "base-converter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

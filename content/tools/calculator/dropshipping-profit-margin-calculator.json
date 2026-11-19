@@ -1,0 +1,304 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "dropshipping-profit-margin-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_dropshipping-profit-margin-calculator",
+    "recordKey": "content/tools/calculator/dropshipping-profit-margin-calculator.json",
+    "generatedAt": "2026-11-18T17:13:47.445Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DropshippingProfitMarginCalculator.tsx",
+        "fingerprintSha256": "6bea27f5d542c38e734bf27facd29ef0e7f9b13fb9dcfb44c23703a0d544fbe5",
+        "charCount": 5553,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.445Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "dropshipping-profit-margin-calculator",
+    "name": "All-in Dropshipping Order Unit Economics Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_dropshipping-profit-margin-calculator",
+    "recordKey": "content/tools/calculator/dropshipping-profit-margin-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:pricing-profitability",
+    "pillar": "ecommerce",
+    "primaryTopic": "Dropshipping Unit Economics, Ad Spend CPA, Supplier Costs & Net Order Profit",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Dropshipping Unit Economics",
+      "Supplier Item Cost (AliExpress / CJ)",
+      "Supplier Packet Shipping Cost",
+      "Cost Per Acquisition (Ad Spend CPA)",
+      "Payment Gateway Friction (2.9% + $0.30)",
+      "Net Profit Per Order",
+      "Net Margin Percentage",
+      "Break-Even ROAS"
+    ],
+    "summaryDirectAnswer": "The All-in Dropshipping Order Unit Economics Solver models per-order profitability by deducting supplier item cost, ePacket shipping, advertising CPA, and payment gateway fees from the retail price. For example, retailing an item for $49.99 with a $12.50 supplier cost, $4.20 shipping, $18.00 Meta ad CPA, and $1.75 gateway fees yields $13.54 in net profit per order (a 27.09% net margin).",
+    "seo": {
+      "title": "Dropshipping Profit Calculator - Unit Economics & Margin Tool",
+      "description": "Calculate dropshipping net profit and order margins online. Factor supplier costs, ePacket shipping, ad spend CPA, and gateway fees with 100% privacy.",
+      "keywords": [
+        "dropshipping profit calculator",
+        "dropshipping margin tool",
+        "dropshipping unit economics",
+        "calculate cpa for dropshipping",
+        "aliexpress profit calculator",
+        "free ecommerce dropship tool"
+      ],
+      "targetQueries": [
+        "how to calculate dropshipping profit margin per order",
+        "dropshipping unit economics calculator after ad spend cpa",
+        "aliexpress and shopify dropshipping profit margin tool client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-commerce Operations & Dropshipping Economics",
+      "bestFor": "Dropshippers, e-commerce media buyers, Shopify store operators, and product researchers",
+      "privacy": "100% Client-Side RAM (Zero store sales or winning product data logged)",
+      "timeRequired": "Real-time (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Unit Economics Stack",
+          "value": "Retail Price - (Supplier + Shipping + CPA + Gateway)"
+        },
+        {
+          "label": "Break-Even Metric",
+          "value": "Max Allowable Ad Spend CPA & Break-Even ROAS"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The All-in Dropshipping Order Unit Economics Solver calculates exact take-home profit on every individual dropship order. Unlike optimistic top-line calculators, it models real-world operational friction: supplier wholesale cost, supplier shipping fees (ePacket / YunExpress), customer acquisition ad spend (CPA), and gateway credit card processing fees.",
+      "whoShouldUseIt": "Dropshippers sourcing from AliExpress, CJ Dropshipping, or private agents, media buyers setting target bidding caps on TikTok and Meta Ads, and product researchers validating catalog viability.",
+      "whenToUseIt": "Use this tool before launching ad campaigns for a new product, when testing product pricing elasticity, when setting target ROAS benchmarks in ad managers, or when negotiating supplier bulk discounts.",
+      "whyItIsUseful": "Dropshipping stores frequently lose money despite high sales volume because paid advertising costs (CPA) and payment processing fees consume the entire margin. Calculating true per-order unit economics reveals the exact break-even CPA required before spending a dollar on ads."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full Order Cost Stack Decomposition",
+        "description": "Deducts supplier item cost, supplier shipping, ad spend CPA, percentage fee, and fixed gateway fee ($0.30).",
+        "benefit": "Prevents misleading calculations that forget payment gateway friction or shipping surcharges."
+      },
+      {
+        "title": "Break-Even Ad Spend (CPA) Solver",
+        "description": "Calculates the absolute maximum allowable ad spend per customer acquisition before losing money.",
+        "benefit": "Gives media buyers a hard ceiling for cost-per-purchase bidding rules."
+      },
+      {
+        "title": "Break-Even ROAS Derivation",
+        "description": "Computes the minimum Return on Ad Spend (ROAS) required to break even on advertising dollars.",
+        "benefit": "Set precise automated stop-loss rules in Meta and TikTok ad accounts."
+      },
+      {
+        "title": "Complete Winning Product Secrecy",
+        "description": "Runs entirely in local browser RAM; winning product pricing, supplier costs, and CPA targets are never transmitted.",
+        "benefit": "Safely test confidential winning product ideas without alerting third-party scrapers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Customer Retail Price",
+          "instruction": "Type your planned customer retail price on Shopify (e.g., $49.99).",
+          "tip": "Psychological price points ending in .99 or .95 are standard in consumer dropshipping."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Supplier Cost & Shipping",
+          "instruction": "Enter your supplier’s item cost and shipping fee from AliExpress, CJ Dropshipping, or your agent.",
+          "tip": "Ensure shipping costs reflect your primary customer delivery market (e.g., US or UK tier 1 rates)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Target Ad Spend CPA",
+          "instruction": "Input your estimated or current Cost Per Acquisition on Meta, Google, or TikTok Ads.",
+          "tip": "If testing a new product, estimate a CPA of approximately 35% to 45% of retail price."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Net Profit & Break-Even ROAS",
+          "instruction": "Inspect the Net Profit Per Order and Break-Even ROAS metrics.",
+          "tip": "Aim for at least $10.00 to $15.00 net profit per order to absorb customer returns and chargebacks."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates dropshipping per-order net profit, net margin percentage, and maximum allowable customer acquisition cost (CPA) to validate product advertising viability.",
+    "calculationMethodology": "Payment gateway fee equals (Retail Price * Fee %) + Fixed Fee. Total order cost equals Supplier Cost + Supplier Shipping + Ad CPA + Gateway Fee. Net profit is Retail Price minus Total Order Cost. Break-even ROAS is Retail Price divided by (Retail Price - Non-Ad Costs).",
+    "formula": {
+      "equationText": "Net Profit = Retail Price - (Supplier Cost + Shipping + Ad CPA + (Retail * Fee% + $0.30)); Break-Even ROAS = Retail Price / (Retail Price - Supplier - Shipping - Gateway)",
+      "latexExpression": "\\text{Net Profit} = P - \\left[ C_{\\text{sup}} + S + \\text{CPA} + (P \\times r_{\\text{fee}} + F_{\\text{fixed}}) \\right], \\quad \\text{ROAS}_{\\text{BE}} = \\frac{P}{P - C_{\\text{sup}} - S - F_{\\text{gw}}}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Retail Price",
+          "description": "Customer selling price on online store",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "C_sup",
+          "name": "Supplier Cost",
+          "description": "Direct item cost paid to supplier / manufacturer",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "S",
+          "name": "Supplier Shipping",
+          "description": "ePacket, YunExpress, or carrier shipping fee",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "CPA",
+          "name": "Ad Spend CPA",
+          "description": "Cost Per Acquisition / cost per purchase in ad networks",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "F_gw",
+          "name": "Gateway Fee",
+          "description": "Payment processor fee (e.g. 2.9% + $0.30)",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Fitness Accessory Dropshipping Unit Economics Example",
+      "scenarioDescription": "A dropshipper sells an orthopedic posture brace for $49.99 on Shopify. Supplier charges $12.50 for the brace and $4.20 for YunExpress US shipping. Meta ads cost $18.00 per purchase (CPA), and Shopify Payments charges 2.9% + $0.30.",
+      "inputs": [
+        {
+          "name": "retailPrice",
+          "label": "Retail Selling Price",
+          "sampleValue": 49.99,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "supplierCost",
+          "label": "Supplier Item Cost",
+          "sampleValue": 12.5,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "shippingSupplierCost",
+          "label": "Supplier Shipping Fee",
+          "sampleValue": 4.2,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "adSpendCpa",
+          "label": "Target Ad Spend CPA",
+          "sampleValue": 18,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "paymentGatewayPct",
+          "label": "Gateway Percentage Fee",
+          "sampleValue": 2.9,
+          "unit": "%"
+        },
+        {
+          "name": "paymentGatewayFixed",
+          "label": "Gateway Fixed Fee",
+          "sampleValue": 0.3,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Payment Gateway Fee",
+          "calculation": "($49.99 * 2.9%) + $0.30",
+          "result": "$1.75 Payment Fee"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total Order Costs",
+          "calculation": "$12.50 + $4.20 + $18.00 + $1.75",
+          "result": "$36.45 Total Cost / order"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net Profit per Order",
+          "calculation": "$49.99 - $36.45",
+          "result": "$13.54 Net Profit / order"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net Margin Percentage",
+          "calculation": "($13.54 / $49.99) * 100",
+          "result": "27.09% Net Margin"
+        },
+        {
+          "stepIndex": 5,
+          "label": "Break-Even ROAS",
+          "calculation": "$49.99 / ($49.99 - $12.50 - $4.20 - $1.75) = $49.99 / $31.54",
+          "result": "1.58x Break-Even ROAS"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Profit Per Order & Break-Even ROAS",
+        "value": "$13.54 Profit per Order (27.09% Net Margin | 1.58x Break-Even ROAS)"
+      },
+      "interpretation": "The product generates $13.54 in net profit on every sale after paying the supplier, shipping carrier, Meta ads, and Shopify Payments. As long as Meta ad campaigns maintain a ROAS above 1.58x (or CPA below $31.54), the product remains profitable."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Target net margin per dropship order: Below 15%: High risk (returns will wipe out profit); 15%–25%: Standard viable product; Above 25%: Winning high-margin product.",
+      "goodVsBadBenchmarks": "If Break-Even ROAS is above 2.5x, the product leaves almost zero margin for error in ad testing. Winning dropship products typically feature a Break-Even ROAS below 1.8x.",
+      "actionableGuidance": "Negotiate bulk private agent pricing once order volume passes 30 orders/day; reducing supplier cost by $2.50 increases your net order profit margin by 18%."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a single-item purchase per order without multi-item upsell bundling.",
+      "Does not deduct store monthly Shopify app subscription overhead (handled in store P&L calculators).",
+      "Assumes supplier shipping rates remain stable without sudden seasonal surcharges."
+    ],
+    "faqs": [
+      {
+        "question": "What is Break-Even ROAS and how do I use it in Ads Manager?",
+        "directAnswer": "Break-Even ROAS is the minimum Return on Ad Spend required to avoid losing money. In this example, 1.58x means you must generate at least $1.58 in revenue for every $1.00 spent on ads."
+      },
+      {
+        "question": "What is maximum allowable CPA?",
+        "directAnswer": "Maximum allowable CPA is your retail price minus all non-ad costs ($49.99 - $12.50 - $4.20 - $1.75 = $31.54). If your ad cost per purchase exceeds $31.54, you lose money on every order."
+      },
+      {
+        "question": "Why do dropshipping products need at least $15 net profit per order?",
+        "directAnswer": "Customer returns, refunds, damaged transit items, and chargeback dispute fees inevitably occur. A buffer of $15/order absorbs these operational losses while preserving net profitability."
+      },
+      {
+        "question": "Does this calculator expose my winning dropshipping products?",
+        "directAnswer": "No. All calculations run strictly in your local browser memory with zero network requests or third-party tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool evaluates single-order unit economics and does not factor customer lifetime value (LTV) from repeat purchases.",
+      "Always include return reserves (typically 3%–5% of revenue) in your annual dropshipping budget."
+    ],
+    "relatedEntityIds": [
+      "ecommerce-net-profit-margin-calculator",
+      "markup-margin-calculator",
+      "gross-margin-standalone-calculator",
+      "contribution-margin-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

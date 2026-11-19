@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "mental-arithmetic-strategies",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_mental-arithmetic-strategies",
+    "recordKey": "content/games/cognitive_game/mental-arithmetic-strategies.json",
+    "generatedAt": "2026-11-18T07:01:01.097Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/ArithmeticStrategiesGame.tsx",
+        "fingerprintSha256": "1c12d46a97f6a3da80b68318c38fe5a653387bf78eb3760d31bf9257e311475f",
+        "charCount": 12714,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.096Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "mental-arithmetic-strategies",
+    "name": "Mental Arithmetic Strategies",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_mental-arithmetic-strategies",
+    "recordKey": "content/games/cognitive_game/mental-arithmetic-strategies.json",
+    "category": "mind-suite",
+    "subcategory": "mind:arithmetic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Algorithmic Mental Calculation Shortcuts & Decomposition",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Compensation Strategy",
+      "Factoring & Decomposition",
+      "Near-Doubles Method",
+      "Algebraic Shortcut (a² - b²)",
+      "Vedic Math Principles",
+      "Modular Arithmetic"
+    ],
+    "summaryDirectAnswer": "The Mental Arithmetic Strategies game trains rapid algorithmic mental calculation shortcuts. Rather than tedious column arithmetic, players apply mathematical heuristics—such as compensation, factoring, near-doubles, and difference of squares—to solve complex multiplications and additions in seconds.",
+    "seo": {
+      "title": "Mental Arithmetic Strategies Game - Math Shortcuts & Tricks",
+      "description": "Free mental math strategies game. Master compensation, factoring, near-doubles, and algebraic shortcuts to calculate complex arithmetic in your head.",
+      "keywords": [
+        "mental arithmetic strategies",
+        "mental math shortcuts game",
+        "vedic math tricks practice",
+        "speed calculation strategies",
+        "math decomposition game"
+      ],
+      "targetQueries": [
+        "mental math calculation strategies game",
+        "practice mental arithmetic shortcuts online",
+        "speed math decomposition training"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Numerical Strategy & Mental Heuristics",
+      "bestFor": "STEM students, competitive math participants, traders, and engineers",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Strategy Toolkit",
+          "value": "Compensation, Factoring, Difference of Squares"
+        },
+        {
+          "label": "Problem Scope",
+          "value": "Double-Digit Multiplication & Multi-Term Addition"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents challenging arithmetic problems paired with guided strategic prompts (e.g. solving 48 × 52 by recognizing (50 - 2)(50 + 2) = 2500 - 4 = 2496). Players select and execute the optimal strategic shortcut to calculate solutions rapidly.",
+      "whoShouldUseIt": "Students preparing for quantitative tests, programmers, and professionals looking to replace mechanical brute-force calculation with elegant number theory.",
+      "whenToUseIt": "Play to stimulate creative numerical problem solving before tackling complex quantitative analysis.",
+      "whyItIsUseful": "Standard pencil-and-paper algorithms are optimized for physical paper, not human working memory. Mental math heuristics dramatically reduce working memory load by leveraging round numbers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Strategy Categorization Modules",
+        "description": "Dedicated drills for Compensation, Factoring (Doubling and Halving), and Near-Doubles."
+      },
+      {
+        "title": "Interactive Shortcut Explanations",
+        "description": "Displays the step-by-step algebraic simplification alongside every problem to build transferable mastery."
+      },
+      {
+        "title": "Speed & Elegance Scoring",
+        "description": "Rewards applying the most efficient decomposition strategy over slow brute-force iteration."
+      },
+      {
+        "title": "100% Local Execution",
+        "description": "Generates arithmetic problems locally in browser RAM with zero server communication."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Examine Equation Structure",
+          "instruction": "Look at the numbers to identify structural shortcuts (e.g. numbers near round tens, or numbers centered around an average)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply the Shortcut Heuristic",
+          "instruction": "Use the indicated strategy (such as (x - y)(x + y) or doubling and halving) to simplify the calculation."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Submit the Solution",
+          "instruction": "Type your final numerical answer or choose the correct option from the candidate cards."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review the Elegant Decomposition",
+          "instruction": "Read the breakdown explanation to cement the mathematical principle in memory."
+        }
+      ]
+    },
+    "gameObjective": "Solve multi-digit arithmetic problems rapidly by applying algebraic decomposition shortcuts within the 60-second sprint.",
+    "mechanics": [
+      {
+        "phase": "Problem Display",
+        "description": "Presents equation with subtle cue tags (e.g. \"Difference of Squares\").",
+        "scoringImpact": "Establishes the shortcut opportunity."
+      },
+      {
+        "phase": "Calculation & Answer",
+        "description": "Player inputs numerical solution.",
+        "scoringImpact": "Correct shortcut solution: +130 points. Brute force / slow answer: reduced bonus. Error: -35 points."
+      },
+      {
+        "phase": "Strategic Feedback",
+        "description": "Displays full algebraic breakdown (e.g. 35 × 16 = 70 × 8 = 560).",
+        "scoringImpact": "Reinforces procedural knowledge."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Type Answer",
+        "keyOrGesture": "Numeric keys (0-9) or on-screen keypad"
+      },
+      {
+        "action": "Submit",
+        "keyOrGesture": "Enter Key or \"Submit\" Button"
+      },
+      {
+        "action": "Clear",
+        "keyOrGesture": "Backspace Key"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with progressive shortcut problem archetypes",
+    "difficultyProgression": {
+      "stagesOrLevels": "Scales from compensation addition (99 + 47) to double-digit difference of squares (63 × 57)",
+      "adaptationTrigger": "Three consecutive fast answers advance to multi-step factoring problems."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Shortcuts * 130) + Speed Bonus - (Errors * 35)",
+      "penalties": "-35 points per incorrect arithmetic answer.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Arithmetic Beginner",
+          "scoreThreshold": "< 1,000 points",
+          "description": "Uses standard column carry methods; beginning to adopt basic compensation."
+        },
+        {
+          "tierName": "Strategic Calculator",
+          "scoreThreshold": "1,000 – 2,200 points",
+          "description": "Routinely applies doubling/halving and round-number compensations in under 3 seconds."
+        },
+        {
+          "tierName": "Mental Math Master",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Effortlessly executes algebraic shortcuts on complex double-digit multiplications."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Mathematical Decomposition",
+        "description": "Breaking difficult numbers into friendly components (tens, fives, factors) that require zero carry tracking."
+      },
+      {
+        "skillName": "Algebraic Shortcut Application",
+        "description": "Applying identities like (a+b)(a-b) = a² - b² and a(b+c) = ab + ac to mental numbers."
+      },
+      {
+        "skillName": "Working Memory Load Minimization",
+        "description": "Restructuring problems to minimize the number of intermediate digits that must be actively held."
+      }
+    ],
+    "educationalBackground": "Mental arithmetic strategies were formalized by Swiss engineer Jakow Trachtenberg in Nazi concentration camps and by Bharati Krishna Tirthaji in Vedic Mathematics. Research in mathematical cognition (Siegler & Shrager, 1984) shows that elite mathematical performers possess a flexible repertoire of adaptive strategies rather than relying on a single rote algorithm.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Doubling and Halving",
+        "explanation": "When multiplying by an even number, double one side and halve the other: 35 × 14 = 70 × 7 = 490!"
+      },
+      {
+        "tipTitle": "Use Difference of Squares",
+        "explanation": "When multiplying two numbers centered around a round number (like 39 × 41), calculate 40² - 1² = 1600 - 1 = 1599!"
+      },
+      {
+        "tipTitle": "Multiply by 5 by Halving and Adding a Zero",
+        "explanation": "Never multiply by 5 directly. Take half the number and multiply by 10: 64 × 5 = 32 × 10 = 320."
+      }
+    ],
+    "performanceInterpretation": "Calculation speed on shortcut-amenable problems reflects cognitive strategy flexibility and number sense depth.",
+    "faqs": [
+      {
+        "question": "Why is standard school math slower for mental calculation?",
+        "directAnswer": "School algorithms (like right-to-left carrying) were designed 500 years ago for pencil and paper. In your head, carrying digits from right to left overflows working memory. Mental strategies work left-to-right using friendly round numbers."
+      },
+      {
+        "question": "Can anyone learn these mental math shortcuts?",
+        "directAnswer": "Yes! Mental calculation is not a genetic gift; it is a collection of 5 to 6 simple algebraic patterns that anyone can learn and practice."
+      },
+      {
+        "question": "Are my scores or calculations uploaded to an external server?",
+        "directAnswer": "No. All problems and calculations execute 100% locally in your browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic assessment.",
+      "Keyboard typing speed and device layout can slightly affect final sprint completion times."
+    ],
+    "relatedEntityIds": [
+      "math-sprint",
+      "number-sense",
+      "number-comparison"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

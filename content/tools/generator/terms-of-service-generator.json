@@ -1,0 +1,243 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "terms-of-service-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_terms-of-service-generator",
+    "recordKey": "content/tools/generator/terms-of-service-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.690Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TermsOfServiceGenerator.tsx",
+        "fingerprintSha256": "9a27136875f29626ff9d036226cf871a891723ed3ee0ce9498c69dcff0af23b4",
+        "charCount": 9615,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.690Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "terms-of-service-generator",
+    "name": "Website & SaaS Terms of Service Builder",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_terms-of-service-generator",
+    "recordKey": "content/tools/generator/terms-of-service-generator.json",
+    "category": "documents",
+    "subcategory": "documents:legal-privacy",
+    "pillar": "documents",
+    "primaryTopic": "Website Terms of Service, Acceptable Use Policies, & SaaS User Agreements",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "terms of service",
+      "terms and conditions",
+      "acceptable use policy",
+      "limitation of liability",
+      "warranty disclaimer",
+      "intellectual property reservation"
+    ],
+    "summaryDirectAnswer": "The Website & SaaS Terms of Service Builder creates legally binding website terms and conditions with user account rules, acceptable use covenants, intellectual property protections, warranty disclaimers, and liability caps.",
+    "seo": {
+      "title": "Free Terms of Service Generator - Create Website Terms & Conditions",
+      "description": "Generate customized, enforceable legal terms of service for SaaS applications, digital products, and commercial websites. Free and printable.",
+      "keywords": [
+        "terms of service generator",
+        "free terms and conditions template",
+        "saas user agreement maker",
+        "website terms of service pdf",
+        "acceptable use policy generator"
+      ],
+      "targetQueries": [
+        "create terms of service free online",
+        "website terms and conditions generator printable",
+        "saas terms of service with limitation of liability"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Digital Compliance & Legal Documents",
+      "bestFor": "SaaS platforms, ecommerce stores, web application founders, and digital publishers",
+      "privacy": "100% Client-Side RAM (Zero corporate legal configurations stored externally)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Binding User Agreement"
+        },
+        {
+          "label": "Core Protection",
+          "value": "Liability Caps & As-Is Disclaimers"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Website & SaaS Terms of Service Generator creates an enforceable user agreement governing access to your web application, establishing acceptable conduct rules, safeguarding proprietary intellectual property, disclaiming warranties, and capping financial liability.",
+      "whoShouldUseIt": "Software founders, web application developers, ecommerce entrepreneurs, and digital content creators launching online services.",
+      "whenToUseIt": "Deploy these Terms of Service on your website prior to onboarding users, processing customer payments, or opening user registration portals.",
+      "whyItIsUseful": "Without explicit Terms of Service, online businesses face unlimited liability exposure for server downtime or data loss, lack contractual grounds to ban abusive users, and risk intellectual property infringement disputes."
+    },
+    "keyFeatures": [
+      {
+        "title": "Robust Limitation of Liability",
+        "description": "Caps maximum financial liability to fees paid by the user in the preceding 12 months, shielding founders from catastrophic claims."
+      },
+      {
+        "title": "Comprehensive \"As-Is\" Warranty Disclaimer",
+        "description": "Disclaims all implied warranties of merchantability and fitness for a particular purpose under UCC Article 2."
+      },
+      {
+        "title": "Acceptable Use Covenants",
+        "description": "Explicitly bans reverse-engineering, automated scraping, malicious bot activity, and unlawful content distribution."
+      },
+      {
+        "title": "Governing Law & Dispute Arbitration",
+        "description": "Specifies the exclusive governing state jurisdiction and mandates binding arbitration to prevent class action exposure."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Company & Service Name",
+          "instruction": "Specify your company legal name, service platform title, and official website URL."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Configure Account & Billing Terms",
+          "instruction": "Indicate whether your service requires user registration, recurring subscriptions, or paid transactions."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Establish Governing Jurisdiction",
+          "instruction": "Select your state or national jurisdiction governing legal dispute resolution."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Publish Terms of Service",
+          "instruction": "Export the generated terms in Markdown or HTML and link them conspicuously in your application footer and signup forms."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a binding commercial agreement governing end-user access, acceptable use, intellectual property, and liability limitations for websites and SaaS platforms.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "companyName",
+        "label": "Company Legal Name",
+        "description": "Corporate business entity providing the web application service.",
+        "required": true
+      },
+      {
+        "fieldName": "serviceName",
+        "label": "Platform / App Name",
+        "description": "Commercial title of the software product or website service.",
+        "required": true,
+        "formatOrValidationHint": "e.g. QuickForma Productivity Suite"
+      },
+      {
+        "fieldName": "governingLaw",
+        "label": "Governing Jurisdiction",
+        "description": "State or country holding exclusive jurisdiction over contract disputes.",
+        "required": true
+      },
+      {
+        "fieldName": "liabilityCapAmount",
+        "label": "Liability Cap Description",
+        "description": "Monetary ceiling capping maximum aggregate liability (e.g. Amount paid in last 12 months or $100).",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "HTML Web Page Code",
+      "Formatted Markdown (.md)",
+      "Browser Print to PDF"
+    ],
+    "sampleDocument": {
+      "title": "Website Terms of Service & User Agreement",
+      "scenarioDescription": "Standard terms of service for an online software application with user accounts and digital tools.",
+      "sampleInputFields": [
+        {
+          "label": "Company",
+          "value": "QuickForma Technologies Inc."
+        },
+        {
+          "label": "Platform",
+          "value": "QuickForma Web Applications"
+        },
+        {
+          "label": "Jurisdiction",
+          "value": "Delaware, United States"
+        },
+        {
+          "label": "Liability Cap",
+          "value": "Greater of total fees paid in prior 12 months or $100.00"
+        }
+      ],
+      "outputSummary": "Complete 10-clause SaaS terms of service agreement featuring user accounts, acceptable use rules, intellectual property ownership, \"AS IS\" warranty disclaimers, and mandatory arbitration.",
+      "keyIncludedSections": [
+        "Acceptance of Terms",
+        "User Accounts & Registration",
+        "Intellectual Property Rights",
+        "Acceptable Use Policy",
+        "Warranty Disclaimers",
+        "Limitation of Liability",
+        "Termination & Governing Law"
+      ]
+    },
+    "practicalTips": [
+      "Implement \"clickwrap\" agreement mechanisms where users must actively check a box agreeing to terms during signup; clickwrap agreements have far higher legal enforceability than passive browsewrap links.",
+      "Keep capital letter formatting for warranty disclaimers and liability caps; US commercial law requires conspicuous presentation for disclaimer enforceability.",
+      "Reserve the explicit right to modify terms at any time with notice posted to the website."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This terms of service generator produces standard commercial terms for websites and software applications. It does not constitute formal legal counsel. For high-risk consumer financial apps or multi-jurisdictional marketplaces, consult qualified technology legal counsel.",
+      "jurisdictionGuidance": "Drafted in accordance with US Uniform Commercial Code (UCC) and federal electronic contracting standards (E-SIGN Act).",
+      "limitations": [
+        "Does not include specialized financial services regulatory compliance (e.g., SEC / FINRA)",
+        "Requires conspicuous clickwrap acceptance mechanisms for maximum court enforceability"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is the legal difference between clickwrap and browsewrap agreements?",
+        "directAnswer": "A clickwrap agreement requires the user to affirmatively check a box or click \"I Agree\" before using the service, whereas browsewrap merely places a link in the website footer.",
+        "expandedAnswer": "Courts overwhelmingly enforce clickwrap agreements but frequently strike down browsewrap terms as lacking clear mutual assent."
+      },
+      {
+        "question": "Why are warranty disclaimers written in ALL CAPS in terms of service?",
+        "directAnswer": "The Uniform Commercial Code (UCC § 2-316) legally mandates that disclaimers of implied warranties (such as merchantability and fitness) must be \"conspicuous\" to be enforceable in court.",
+        "expandedAnswer": "Capitalized bold typography is the industry standard for satisfying this statutory requirement."
+      },
+      {
+        "question": "Can terms of service prevent users from participating in class-action lawsuits?",
+        "directAnswer": "Yes, modern terms of service frequently include a Class Action Waiver paired with binding individual arbitration, which US federal courts generally enforce under the Federal Arbitration Act.",
+        "expandedAnswer": "This provision provides vital protection against collective litigation risk."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Court Enforceability: Passive footer links have lower court enforceability than active signup checkbox confirmations.",
+      "Consumer Protection Exclusions: Certain state laws (such as New Jersey and California) limit the enforceability of liability disclaimers against gross negligence."
+    ],
+    "relatedEntityIds": [
+      "privacy-policy-template-generator",
+      "service-level-agreement-generator",
+      "contractor-agreement-generator",
+      "nda-template-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

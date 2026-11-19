@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sitemap-xml-builder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_sitemap-xml-builder",
+    "recordKey": "content/tools/developer_utility/sitemap-xml-builder.json",
+    "generatedAt": "2026-11-18T16:58:47.164Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SitemapXmlBuilder.tsx",
+        "fingerprintSha256": "6b86c16e193d9face901f68bc454af5ee9cabee07c899014a0a21b43c1318405",
+        "charCount": 7189,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.040Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sitemap-xml-builder",
+    "name": "Visual XML Sitemap Path Builder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_sitemap-xml-builder",
+    "recordKey": "content/tools/developer_utility/sitemap-xml-builder.json",
+    "category": "developer",
+    "subcategory": "developer:data-formats",
+    "pillar": "developer",
+    "primaryTopic": "XML Sitemaps, Search Engine Indexing, Sitemap Protocol 0.9 & URL Metadata",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "XML Sitemap",
+      "Sitemap Protocol 0.9",
+      "<urlset> & <url> Tags",
+      "<loc> (Location URL)",
+      "<lastmod> (W3C Datetime)",
+      "<changefreq> (Update Cadence)",
+      "<priority> (0.0 to 1.0 Weight)",
+      "Search Engine Discovery"
+    ],
+    "summaryDirectAnswer": "The Visual XML Sitemap Path Builder constructs valid, standards-compliant sitemap.xml files adhering to the official Sitemap Protocol 0.9 schema. It provides an interactive path management interface for configuring <loc>, <lastmod>, <changefreq>, and <priority> parameters with real-time XML syntax highlighting, enabling webmasters to improve Google and Bing search engine crawling.",
+    "seo": {
+      "title": "XML Sitemap Builder - Visual Sitemap.xml File Generator",
+      "description": "Build and validate XML sitemaps online. Create clean sitemap.xml files conforming to Sitemap Protocol 0.9 with custom priorities, changefreq, and dates.",
+      "keywords": [
+        "xml sitemap builder",
+        "sitemap generator online",
+        "create sitemap.xml",
+        "sitemap protocol 0.9 tool",
+        "google sitemap creator",
+        "free sitemap generator"
+      ],
+      "targetQueries": [
+        "how to build sitemap xml file for website online",
+        "create sitemap.xml with custom priorities and dates",
+        "free visual xml sitemap path generator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer SEO & Data Formats",
+      "bestFor": "SEO professionals, webmasters, full-stack developers, and content architects",
+      "privacy": "100% Client-Side RAM (Zero remote logging of site URLs)",
+      "timeRequired": "Real-time (< 2 ms state updates)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Schema Standard",
+          "value": "Sitemap Protocol 0.9 (sitemaps.org)"
+        },
+        {
+          "label": "Date Format Standard",
+          "value": "W3C Datetime / ISO 8601 (YYYY-MM-DD)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Visual XML Sitemap Path Builder is an interactive webmaster utility that compiles clean, properly tagged sitemap.xml documents. It allows users to add and manage website routes, assign crawl priorities (from 0.1 to 1.0), declare update frequencies (daily, weekly, monthly), and specify last modified timestamps.",
+      "whoShouldUseIt": "Developers launching custom static websites, webmasters managing CMS platforms without automated sitemap plugins, and SEO consultants structuring indexation priority hierarchies for client sites.",
+      "whenToUseIt": "Use this tool when creating a new website sitemap, auditing existing XML sitemap syntax, or preparing an authoritative URL list for submission to Google Search Console and Bing Webmaster Tools.",
+      "whyItIsUseful": "Hand-coding XML tags (<urlset>, <url>, <loc>, <priority>) is tedious and prone to syntax errors such as unescaped ampersands or missing protocol declarations. Automated visual builders guarantee schema-valid XML that search spiders parse without errors."
+    },
+    "keyFeatures": [
+      {
+        "title": "Sitemap Protocol 0.9 Compliance",
+        "description": "Generates standard XML headers with the official xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" namespace.",
+        "benefit": "Ensures 100% compatibility across Googlebot, Bingbot, Yandex, and DuckDuckGo crawlers."
+      },
+      {
+        "title": "Interactive Route Management",
+        "description": "Easily add, edit, and remove URL paths with dedicated dropdown controls for changefreq and priority values.",
+        "benefit": "Build and refine comprehensive website architectures visually without touching raw XML tags."
+      },
+      {
+        "title": "Automated ISO Date Stamping",
+        "description": "Automatically inserts current W3C ISO 8601 timestamps (YYYY-MM-DD) into <lastmod> tags upon entry.",
+        "benefit": "Notifies search engine spiders when fresh content has been published or updated."
+      },
+      {
+        "title": "Complete Client-Side Privacy",
+        "description": "All XML generation runs strictly in local browser memory without transmitting your URL inventory.",
+        "benefit": "Safely build sitemaps for unreleased commercial products and confidential staging pages."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Define Base Website URL",
+          "instruction": "Enter your domain address (e.g., https://www.quickforma.com) into the Base URL field.",
+          "tip": "Ensure you include the exact canonical protocol (https://) and domain format used on your live site."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add Website Paths & Routes",
+          "instruction": "Type relative paths (e.g., /tools/roi-calculator) and click Add Path to include them in the sitemap.",
+          "tip": "Assign high priority (0.9 to 1.0) to your homepage and primary revenue pages."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Configure Priorities & Frequency",
+          "instruction": "Adjust changefreq (daily, weekly, monthly) and priority weights (0.1 to 1.0) for each route.",
+          "tip": "Use \"daily\" or \"weekly\" for active blogs and \"monthly\" or \"yearly\" for static terms and privacy policies."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export Sitemap.xml File",
+          "instruction": "Inspect the live rendered XML document and click Copy to clipboard to save the file as \"sitemap.xml\".",
+          "tip": "Place the saved file in your website root folder (yourdomain.com/sitemap.xml) and reference it in robots.txt."
+        }
+      ]
+    },
+    "technicalPurpose": "Assembles RFC-compliant XML documents structured with the Sitemap Protocol 0.9 schema, mapping website route hierarchies to search engine indexing metadata.",
+    "inputSpecification": {
+      "format": "UTF-8 string for base domain URL and array of route objects (path, priority, changefreq, lastmod)",
+      "description": "Standard sitemap metadata parameters defining website page inventory.",
+      "sampleSnippet": "baseUrl: \"https://www.quickforma.com\", entries: [{ path: \"/tools/roi\", priority: \"0.8\", changefreq: \"weekly\" }]"
+    },
+    "outputSpecification": {
+      "format": "Well-formed XML document string adhering to Sitemap Protocol 0.9",
+      "description": "XML text containing XML declaration, <urlset> root node, and nested <url> elements.",
+      "sampleSnippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\\n  <url>\\n    <loc>https://www.quickforma.com/tools/roi</loc>\\n  </url>\\n</urlset>"
+    },
+    "technicalStandard": {
+      "standardName": "Sitemap Protocol 0.9 (sitemaps.org)",
+      "specificationUrl": "https://www.sitemaps.org/protocol.html",
+      "summary": "Joint standard supported by Google, Microsoft, and Yahoo specifying XML schema for web search indexing."
+    },
+    "codeExample": {
+      "title": "Synthesizing Sitemap XML String in JavaScript",
+      "scenarioDescription": "A developer generates a sitemap XML document from an array of routes.",
+      "inputSnippet": "const urls = [\"https://www.quickforma.com\", \"https://www.quickforma.com/pricing\"];\nconst xml = `<?xml version=\"1.0\" encoding=\"UTF-8\"?>\\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\\n` +\n  urls.map(u => `  <url>\\n    <loc>${u}</loc>\\n    <priority>0.8</priority>\\n  </url>`).join(\"\\n\") +\n`\\n</urlset>`;",
+      "outputSnippet": "console.log(xml);",
+      "explanation": "Constructs compliant XML with proper namespace declarations and nested URL tags."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Google Search Console reports \"Sitemap is HTML\" error",
+        "likelyCause": "The sitemap URL returns a 404 page or HTML error document instead of serving the raw XML file.",
+        "remediationStep": "Ensure your web server serves sitemap.xml with the \"application/xml\" or \"text/xml\" Content-Type header."
+      },
+      {
+        "errorPattern": "XML parsing error on URLs containing ampersands (&)",
+        "likelyCause": "Unescaped ampersands in query strings (e.g. \"?page=1&sort=asc\").",
+        "remediationStep": "Escape ampersands as &amp; in XML sitemap URLs conforming to XML specification rules."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Standard single sitemap files are limited to 50,000 URLs and 50MB uncompressed size (use a sitemap index for larger sites).",
+      "Google treats <priority> and <changefreq> as optional hints rather than absolute indexing mandates.",
+      "Does not spider external websites to automatically discover unlinked pages."
+    ],
+    "faqs": [
+      {
+        "question": "What is the maximum number of URLs allowed in a single sitemap.xml file?",
+        "directAnswer": "The official Sitemap 0.9 protocol limits a single sitemap file to 50,000 URLs and 50MB in file size. Websites with more URLs must use a sitemap index file."
+      },
+      {
+        "question": "Does having a sitemap guarantee that all my pages will be indexed by Google?",
+        "directAnswer": "No. Sitemaps inform search engines that pages exist, but indexing decisions depend on page quality, uniqueness, and search intent relevance."
+      },
+      {
+        "question": "Where should I upload my sitemap.xml file?",
+        "directAnswer": "Upload it to the root public folder of your web server (e.g., https://yourdomain.com/sitemap.xml) and declare it in your robots.txt file."
+      },
+      {
+        "question": "Does this builder store my private website URL paths?",
+        "directAnswer": "No. All XML construction executes locally in your browser memory. Your URL architecture is never sent to any server."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool creates static XML sitemaps; dynamic websites with frequent daily publishing should implement automated CMS sitemap feeds.",
+      "Ensure all URLs in your sitemap return HTTP 200 status codes rather than 301 redirects or 404 errors."
+    ],
+    "relatedEntityIds": [
+      "robots-txt-generator",
+      "xml-json-converter",
+      "google-serp-preview-tool",
+      "utm-builder"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

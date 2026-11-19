@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "startup-seed-runway-planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_startup-seed-runway-planner",
+    "recordKey": "content/tools/calculator/startup-seed-runway-planner.json",
+    "generatedAt": "2026-11-18T17:13:47.437Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StartupSeedRunwayPlanner.tsx",
+        "fingerprintSha256": "39310ffda82568a7f9187d9f314fa459b5e0f45374538761eb1dd9fb3b888959",
+        "charCount": 4637,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:13:47.436Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "startup-seed-runway-planner",
+    "name": "Pre-Seed/Seed Round Funding Runway Planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_startup-seed-runway-planner",
+    "recordKey": "content/tools/calculator/startup-seed-runway-planner.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Seed Round Runway Planning, Headcount Burn Growth & Milestone Timelines",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Seed Funding Runway",
+      "Compounding Monthly Burn Growth",
+      "Headcount Hiring Plan",
+      "Runway In Months",
+      "Series A Milestone Horizon",
+      "Pre-Seed / Seed Round Capital",
+      "Cash Depletion Curve",
+      "Venture Capital Capital Deployment"
+    ],
+    "summaryDirectAnswer": "The Pre-Seed/Seed Round Funding Runway Planner models startup cash depletion under dynamic, compounding monthly expense growth (such as hiring engineering talent). For example, raising a $1,500,000 seed round with a starting net burn of $53,000/month growing at 4.0% monthly provides approximately 18.2 months of dynamic runway—giving founders an actionable calendar timeline to achieve Series A revenue milestones.",
+    "seo": {
+      "title": "Startup Runway Planner - Seed Funding & Burn Growth Tool",
+      "description": "Plan startup seed funding runway with dynamic compounding burn growth. Calculate survival months and Series A milestones with 100% client-side privacy.",
+      "keywords": [
+        "startup runway planner",
+        "seed round runway calculator",
+        "burn rate growth planner",
+        "venture capital runway tool",
+        "series a milestone planner",
+        "free startup finance calculator"
+      ],
+      "targetQueries": [
+        "how to calculate startup runway with hiring burn growth",
+        "seed round runway planner with monthly burn rate compounding",
+        "free startup cash flow runway planning tool client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Startup Finance & Venture Capital Planning",
+      "bestFor": "Venture-backed founders, seed-stage CFOs, accelerator participants, and angel investors",
+      "privacy": "100% Client-Side RAM (Zero fundraising or cash data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Modeling Engine",
+          "value": "Iterative Month-by-Month Compounding Cash Burn"
+        },
+        {
+          "label": "Key Outputs",
+          "value": "Dynamic Runway Months, Peak Monthly Burn, Zero Date"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Pre-Seed/Seed Round Funding Runway Planner models startup survival trajectories under realistic, dynamic expenditure growth. Rather than assuming a static flat burn rate, it simulates month-by-month compounding payroll expansion as technical teams grow toward product-market fit.",
+      "whoShouldUseIt": "Seed-stage founders mapping headcount hiring schedules, venture partners advising portfolio companies on cash deployment velocity, and accelerator cohort companies budgeting runway.",
+      "whenToUseIt": "Use this planner immediately after closing a seed funding round, during quarterly hiring budget reviews, or when evaluating whether to accelerate product development hiring.",
+      "whyItIsUseful": "Startups rarely maintain a flat burn rate; hiring engineers and scaling marketing causes monthly burn to grow by 3% to 6% each month. Assuming a flat burn overestimates runway by 4 to 8 months, blinding founders to an impending cash cliff."
+    },
+    "keyFeatures": [
+      {
+        "title": "Compounding Burn Growth Modeling",
+        "description": "Simulates monthly expense increases (e.g. 4.0% per month) reflecting team expansion and cloud infrastructure costs.",
+        "benefit": "Prevents sudden cash cliffs caused by optimistic flat-burn assumptions."
+      },
+      {
+        "title": "Revenue Offset Integration",
+        "description": "Incorporates early customer subscription revenue to model true net cash drain over the survival horizon.",
+        "benefit": "Demonstrates the power of early monetization in extending venture runway."
+      },
+      {
+        "title": "Milestone Timeline Alignment",
+        "description": "Aligns projected runway months directly against typical 18-to-24 month Series A traction milestones.",
+        "benefit": "Ensures the startup reaches proof-of-repeatable-growth metrics before cash expires."
+      },
+      {
+        "title": "Complete Financial Secrecy",
+        "description": "Executes solely in local browser memory; confidential seed round size and hiring trajectories are never uploaded.",
+        "benefit": "Safely model sensitive founder treasury scenarios in complete privacy."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Total Seed Capital Raised",
+          "instruction": "Type your total round funding proceeds available in the bank account (e.g., $1,500,000).",
+          "tip": "Deduct legal closing costs and safe note advisor fees from initial capital."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Baseline Monthly Expenses",
+          "instruction": "Input your initial monthly operating expenditures before future headcount additions.",
+          "tip": "Include current founder compensation, legal, cloud servers, and office tools."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Specify Monthly Burn Growth Rate %",
+          "instruction": "Enter your anticipated monthly expense growth percentage (typically 3.0% to 5.0%).",
+          "tip": "Factor in scheduled developer hires occurring every 2 to 3 months."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Dynamic Runway Months",
+          "instruction": "Inspect the Dynamic Runway Months and Peak Burn Rate cards.",
+          "tip": "Target at least 18 to 24 months of runway to allow 6 months for Series A fundraising."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Projects startup cash survival timelines under compounding monthly expenditure growth to ensure venture rounds provide sufficient runway to hit Series A metrics.",
+    "calculationMethodology": "Iteratively simulates month-by-month cash balances where expenses compound by the growth rate each period while deducting monthly revenue. Total runway is the integer and fractional months before remaining cash drops to zero.",
+    "formula": {
+      "equationText": "Month_n Cash = Month_(n-1) Cash - (Starting Burn * (1 + Growth Rate)^n - Revenue)",
+      "latexExpression": "B_n = B_{n-1} - \\left[ E_0 (1 + g)^n - R \\right], \\quad \\text{Runway} = n \\text{ where } B_n = 0",
+      "variables": [
+        {
+          "symbol": "B_0",
+          "name": "Seed Capital Raised",
+          "description": "Total starting liquid cash reserves",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "E_0",
+          "name": "Starting Burn",
+          "description": "Initial monthly operating expenditure",
+          "unit": "USD/mo"
+        },
+        {
+          "symbol": "g",
+          "name": "Burn Growth Rate",
+          "description": "Monthly percentage increase in expenses",
+          "unit": "Rate (0-1)"
+        },
+        {
+          "symbol": "R",
+          "name": "Monthly Revenue",
+          "description": "Recurring customer revenue collected monthly",
+          "unit": "USD/mo"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "B2B Software $1.5M Seed Round Runway Plan",
+      "scenarioDescription": "A developer tools startup closes a $1,500,000 seed round. Starting monthly expenses are $65,000 with $12,000 in early MRR ($53,000 starting net burn). They plan to grow expenses by 4.0% per month as new engineers join.",
+      "inputs": [
+        {
+          "name": "seedRoundRaised",
+          "label": "Seed Round Capital",
+          "sampleValue": 1500000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "startingMonthlyBurn",
+          "label": "Starting Monthly Expenses",
+          "sampleValue": 65000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "monthlyBurnGrowthPercent",
+          "label": "Monthly Burn Growth %",
+          "sampleValue": 4,
+          "unit": "%"
+        },
+        {
+          "name": "monthlyRevenue",
+          "label": "Monthly Revenue",
+          "sampleValue": 12000,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Starting Net Burn Rate",
+          "calculation": "$65,000 - $12,000",
+          "result": "$53,000.00 / month Net Burn"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compounding Burn Iteration",
+          "calculation": "Iterate B_n = B_(n-1) - [65000*(1.04)^n - 12000] until B_n <= 0",
+          "result": "Zero balance reached at month 18.2"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Flat Burn Comparison",
+          "calculation": "$1,500,000 / $53,000",
+          "result": "28.3 Months (Overestimates by 10.1 months!)"
+        }
+      ],
+      "finalResult": {
+        "label": "Dynamic Runway with 4% Monthly Growth",
+        "value": "18.20 Months Dynamic Runway (vs 28.3 mo flat burn)"
+      },
+      "interpretation": "With 4% compounding monthly burn growth, the $1.5M seed round provides 18.2 months of real-world runway. Assuming a flat burn would have dangerously suggested 28.3 months of runway—a massive 10.1-month discrepancy that would have led to an unexpected cash crisis."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Pre-seed rounds typically target 12–18 months of runway; Seed rounds target 18–24 months; Series A rounds target 24–30 months.",
+      "goodVsBadBenchmarks": "If dynamic runway is under 15 months on day one of a seed round, the startup is hiring too aggressively for its capital base and will run out of cash before hitting Series A milestones.",
+      "actionableGuidance": "Begin planning your Series A fundraise at month 12 when you still have 6.2 months of cash remaining. Never negotiate venture rounds with fewer than 4 months of runway."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes monthly revenue remains constant at entered baseline (provides a conservative safety buffer).",
+      "Assumes compounding burn growth occurs predictably each month without mid-flight headcount freezes.",
+      "Excludes interest earned on bank treasury deposits."
+    ],
+    "faqs": [
+      {
+        "question": "Why does compounding burn growth shorten runway so dramatically?",
+        "directAnswer": "Compound growth accelerates rapidly: a $65,000 monthly burn growing at 4% monthly balloons to over $130,000/month by month 18, draining cash reserves twice as fast as initial flat estimates."
+      },
+      {
+        "question": "How much runway should a seed round buy?",
+        "directAnswer": "A seed round should buy at least 18 to 24 months of runway: 12 to 18 months to build product and prove initial traction, and 6 months to run a competitive Series A fundraising process."
+      },
+      {
+        "question": "What is the most common reason seed startups fail to raise Series A?",
+        "directAnswer": "Running out of runway before proving repeatable customer acquisition. Founders spend too much on premature hiring before reaching genuine product-market fit."
+      },
+      {
+        "question": "Does this tool transmit my fundraising numbers to any server?",
+        "directAnswer": "No. All modeling runs 100% locally in your browser memory with zero network transmission."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This planner is an exploratory treasury forecasting model and does not replace detailed line-item financial budgets.",
+      "Review and calibrate actual monthly cash burn against this model at the close of every financial quarter."
+    ],
+    "relatedEntityIds": [
+      "cash-flow-runway-calculator",
+      "burn-multiple-calculator",
+      "ebitda-calculator",
+      "free-cash-flow-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

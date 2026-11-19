@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "logic-grid",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_logic-grid",
+    "recordKey": "content/games/cognitive_game/logic-grid.json",
+    "generatedAt": "2026-11-18T07:01:01.066Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/LogicGridGame.tsx",
+        "fingerprintSha256": "09b932630690df395d6940c59ce6555385920d99896eb666479800b73f48f270",
+        "charCount": 15153,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.065Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "logic-grid",
+    "name": "Deductive Logic Grid",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_logic-grid",
+    "recordKey": "content/games/cognitive_game/logic-grid.json",
+    "category": "mind-suite",
+    "subcategory": "mind:logic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Constraint Satisfaction & Elimination Matrix Deduction",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Logic Grid Puzzle",
+      "Constraint Satisfaction Problem (CSP)",
+      "Elimination Matrix",
+      "Cross-Referencing Deduction",
+      "Zebra Puzzle / Einstein's Puzzle",
+      "Deductive Proof"
+    ],
+    "summaryDirectAnswer": "The Deductive Logic Grid game exercises constraint satisfaction and relational elimination. Players use a visual matrix to cross-reference positive and negative clues (such as \"The person with the green hat lives in House 2\"), deducing exact 1-to-1 relationships across multiple categories.",
+    "seo": {
+      "title": "Logic Grid Puzzle Game - Deductive Elimination & Matrix Reasoning",
+      "description": "Free logic grid puzzle game. Solve constraint satisfaction puzzles, cross-reference clues, and deduce 1-to-1 relationships on interactive elimination grids.",
+      "keywords": [
+        "logic grid game",
+        "deductive logic puzzle online",
+        "constraint satisfaction game",
+        "einstein zebra puzzle",
+        "elimination grid puzzle"
+      ],
+      "targetQueries": [
+        "logic grid puzzle game online",
+        "deductive elimination grid challenge",
+        "solve constraint satisfaction logic grids"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Deductive Logic & Constraint Satisfaction",
+      "bestFor": "Puzzle solvers, mystery fans, developers, and logic game enthusiasts",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "2–3 Minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Grid Format",
+          "value": "3×3 and 4×4 Relational Elimination Matrices"
+        },
+        {
+          "label": "Clue Archetypes",
+          "value": "Direct Links, Mutual Exclusions, Relative Ordering"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents a classic logic puzzle scenario with clues about people, attributes, and locations. Players mark checkmarks (positive matches) and X marks (negative eliminations) on an interactive grid to reveal the unique true configuration.",
+      "whoShouldUseIt": "Database architects managing relational joins, software engineers modeling business constraints, and puzzle enthusiasts.",
+      "whenToUseIt": "Play to stimulate systematic structured thinking before debugging relational architectures or legal contracts.",
+      "whyItIsUseful": "Logic grids train systematic elimination. When you prove that 3 options are impossible, the remaining option must be the truth, developing rigorous proof habits."
+    },
+    "keyFeatures": [
+      {
+        "title": "Interactive Elimination Grid",
+        "description": "Click cells to toggle between Empty, Eliminate (X), and Match (Checkmark) with automated row/column exclusion."
+      },
+      {
+        "title": "Multi-Category Relational Tracking",
+        "description": "Cross-references 3 distinct categories (e.g. Name, Profession, City) simultaneously."
+      },
+      {
+        "title": "Dynamic Clue Interpretation",
+        "description": "Includes direct clues (\"Alice is the doctor\"), negative clues (\"Bob does not live in Paris\"), and relational clues."
+      },
+      {
+        "title": "100% Client-Side Verification",
+        "description": "Evaluates puzzle solvability and tracks progress locally in browser RAM with zero server logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the Clues",
+          "instruction": "Examine the list of clues carefully, identifying direct matches and direct exclusions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Mark Grid Coordinates",
+          "instruction": "Click once to mark an \"X\" for impossible pairings; click twice to mark a \"✓\" for confirmed matches."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Cross-Reference Indirect Links",
+          "instruction": "If Alice is the Doctor and the Doctor lives in Paris, deduce that Alice lives in Paris."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Complete the Grid",
+          "instruction": "Fill every cell until every entity has exactly one match across all categories."
+        }
+      ]
+    },
+    "gameObjective": "Deduce all correct 1-to-1 relational pairings across all categories using the minimum number of hint checks in the fastest time.",
+    "mechanics": [
+      {
+        "phase": "Clue Reading",
+        "description": "Displays scenario backstory and 4 to 6 relational constraint clues.",
+        "scoringImpact": "Establishes constraint satisfaction problem."
+      },
+      {
+        "phase": "Grid Manipulation",
+        "description": "Player marks cells. Setting a Checkmark automatically fills the rest of that row/column with X marks.",
+        "scoringImpact": "Correct confirmation: +50 points. Incorrect claim: -30 points."
+      },
+      {
+        "phase": "Final Deduction Validation",
+        "description": "Verifies complete grid consistency against the unique puzzle solution.",
+        "scoringImpact": "Completing puzzle: +300 bonus points + time multiplier."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Toggle Cell State",
+        "keyOrGesture": "Click / Tap cell (Cycle: Empty -> X -> ✓ -> Empty)"
+      },
+      {
+        "action": "Reset Grid",
+        "keyOrGesture": "Click Reset Grid Button"
+      }
+    ],
+    "sessionStructure": "Procedural logic puzzle with untimed or timed challenge options",
+    "difficultyProgression": {
+      "stagesOrLevels": "Puzzles scale from 3×3 grids with direct clues to 4×4 grids with relational ordering clues",
+      "adaptationTrigger": "Completing a puzzle without errors unlocks larger multi-tier attribute matrices."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = 500 Base + (Remaining Time * 5) - (Errors * 30)",
+      "penalties": "-30 points per incorrect cell marked as a confirmed match.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Deductive Student",
+          "scoreThreshold": "< 400 points",
+          "description": "Relies on direct clues; struggles with multi-hop transitive deductions."
+        },
+        {
+          "tierName": "Systematic Investigator",
+          "scoreThreshold": "400 – 750 points",
+          "description": "Effortlessly cross-references indirect clues to eliminate possibilities cleanly."
+        },
+        {
+          "tierName": "Master Sleuth",
+          "scoreThreshold": "> 750 points",
+          "description": "Solves complex 4×4 constraint matrices in under 90 seconds with zero errors."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Constraint Satisfaction",
+        "description": "Finding states that satisfy a comprehensive set of simultaneous logical constraints."
+      },
+      {
+        "skillName": "Transitive Relational Deduction",
+        "description": "Inferring unstated relationships through intermediate linked entities (If A=B and B=C, then A=C)."
+      },
+      {
+        "skillName": "Exclusion-Based Reasoning",
+        "description": "Proving an outcome by systematically ruling out every possible alternative."
+      }
+    ],
+    "educationalBackground": "Logic grid puzzles were popularized by puzzle magazines and logic textbooks in the 20th century, culminating in famous brainteasers like the Zebra Puzzle (often attributed to Lewis Carroll or Albert Einstein). In computer science, constraint satisfaction forms the core of logic programming languages like Prolog.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Cross-Reference Instantly",
+        "explanation": "Whenever you place a checkmark (e.g. Alice = Doctor), look at all clues mentioning the Doctor and apply them directly to Alice."
+      },
+      {
+        "tipTitle": "Fill Negative Rows Automatically",
+        "explanation": "Once you confirm an entity in a column, put an X in all other cells in that same row and column."
+      },
+      {
+        "tipTitle": "Look for the Last Remaining Cell",
+        "explanation": "If a 3-cell row has two X marks, the third cell MUST be a checkmark by law of the excluded middle."
+      }
+    ],
+    "performanceInterpretation": "Deductive speed and grid accuracy reflect the rigor of your systematic thinking and ability to avoid jumping to unproven conclusions.",
+    "faqs": [
+      {
+        "question": "Does every puzzle have a unique solution?",
+        "directAnswer": "Yes. All procedural logic grid puzzles are algorithmically pre-solved to guarantee exactly one mathematically unique solution without requiring guessing."
+      },
+      {
+        "question": "What does a red cell indicate?",
+        "directAnswer": "If you mark a cell with a checkmark that contradicts one of the stated clues, the system alerts you to prevent building deductions on a false premise."
+      },
+      {
+        "question": "Is my puzzle progress saved online?",
+        "directAnswer": "No. All puzzle states, cell marks, and timer values exist solely in local browser memory with complete privacy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a formal psychometric test.",
+      "Larger 4×4 grids are best viewed on desktop screens or tablets for optimal cell readability."
+    ],
+    "relatedEntityIds": [
+      "logic-challenge",
+      "codebreaker",
+      "matrix-reasoning"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

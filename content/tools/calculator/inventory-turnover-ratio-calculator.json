@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "inventory-turnover-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_inventory-turnover-ratio-calculator",
+    "recordKey": "content/tools/calculator/inventory-turnover-ratio-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.390Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InventoryTurnoverRatioCalculator.tsx",
+        "fingerprintSha256": "823495e2db695cbf4804080d6eb9dd7ebf9f9a198267ba8ef84a74e3f6511765",
+        "charCount": 5847,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.390Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "inventory-turnover-ratio-calculator",
+    "name": "Inventory Velocity, DSI & GMROI Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_inventory-turnover-ratio-calculator",
+    "recordKey": "content/tools/calculator/inventory-turnover-ratio-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:inventory-fulfillment",
+    "pillar": "ecommerce",
+    "primaryTopic": "Inventory Turnover Ratio, Days Sales of Inventory (DSI) & GMROI Capital Efficiency",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Inventory Turnover Ratio",
+      "Cost of Goods Sold (COGS)",
+      "Beginning Inventory",
+      "Ending Inventory",
+      "Average Inventory Valuation",
+      "Days Sales of Inventory (DSI)",
+      "Gross Margin Return on Investment (GMROI)",
+      "Working Capital Velocity"
+    ],
+    "summaryDirectAnswer": "The Inventory Turnover Ratio Calculator measures working capital velocity under GAAP: Average Inventory = (Beginning + Ending) / 2; Inventory Turnover = Annual COGS / Average Inventory. Days Sales of Inventory (DSI) = 365 / Turnover Ratio. GMROI = Gross Profit / Average Inventory.",
+    "seo": {
+      "title": "Inventory Turnover Calculator | Stock Turns, DSI & GMROI Solver",
+      "description": "Calculate inventory turnover ratio, days sales of inventory (DSI), average inventory valuation, and GMROI capital efficiency under GAAP.",
+      "keywords": [
+        "inventory turnover calculator",
+        "inventory turnover ratio formula",
+        "days sales of inventory calculator",
+        "dsi calculator",
+        "gmroi calculator",
+        "stock turn calculator"
+      ],
+      "targetQueries": [
+        "how to calculate inventory turnover ratio from cogs formula",
+        "days sales of inventory dsi and stock turns calculator",
+        "free gmroi and inventory turnover ratio estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retail Finance & Supply Chain Metrics",
+      "bestFor": "E-commerce operators, retail buyers, inventory controllers, and corporate financial analysts",
+      "privacy": "100% Client-Side RAM (Zero corporate financial records stored)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "GAAP Compliant Formula",
+          "value": "COGS / Average Inventory (No revenue distortion)"
+        },
+        {
+          "label": "Integrated Metrics",
+          "value": "Turnover Ratio, DSI (Days), and GMROI Multiplier"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the speed at which a business sells and replaces its inventory over an annual period, calculating the Inventory Turnover Ratio, Days Sales of Inventory (DSI), and Gross Margin Return on Investment (GMROI).",
+      "whoShouldUseIt": "Inventory planners, chief financial officers, commercial retail merchandisers, and warehouse controllers monitoring inventory health.",
+      "whenToUseIt": "During quarterly and annual financial close, when benchmarking inventory velocity against industry peers, and before finalizing next year inventory purchase orders.",
+      "whyItIsUseful": "Stock sitting on warehouse shelves ties up critical cash and incurs holding drag. A higher turnover ratio means working capital cycles rapidly, while a low ratio flags overstocking and cash flow strangulation."
+    },
+    "keyFeatures": [
+      {
+        "title": "GAAP/IFRS Standard Compliance",
+        "description": "Uses Cost of Goods Sold (COGS) in the numerator rather than sales revenue to avoid retail markup distortions.",
+        "benefit": "Ensures compliance with institutional accounting standards and financial audits."
+      },
+      {
+        "title": "Average Inventory Normalization",
+        "description": "Averages beginning and ending inventory values to smooth out seasonal inventory fluctuations.",
+        "benefit": "Prevents misleading turnover spikes caused by post-holiday stock depletions."
+      },
+      {
+        "title": "Days Sales of Inventory (DSI) Conversion",
+        "description": "Converts annual turnover multiples into exact days required to convert stock into finished sales.",
+        "benefit": "Translates abstract turnover ratios into intuitive operational days on hand."
+      },
+      {
+        "title": "GMROI Capital Productivity Modeling",
+        "description": "Calculates Gross Margin Return on Investment to measure how many gross profit dollars each dollar of inventory generates.",
+        "benefit": "Identifies which product categories generate the highest return on invested working capital."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Annual Cost of Goods Sold (COGS)",
+          "instruction": "Input the total COGS from your annual income statement (do not enter gross revenue).",
+          "tip": "COGS reflects wholesale product costs, inbound freight, and direct labor."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Provide Beginning & Ending Inventory",
+          "instruction": "Enter your inventory valuation at the start and end of the accounting period from balance sheets.",
+          "tip": "Use standard FIFO or weighted-average cost valuations."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Annual Gross Revenue",
+          "instruction": "Enter total annual sales revenue to enable GMROI and gross profit calculations.",
+          "tip": "Ensure the revenue period matches the 12-month COGS timeframe."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Turnover Ratio, DSI & GMROI",
+          "instruction": "Review your inventory turnover multiple, days of inventory on hand, and GMROI ratio.",
+          "tip": "Target 4 to 8 turns annually for healthy consumer retail operations."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Inventory turnover is one of the most vital balance sheet efficiency ratios in commercial enterprise. Retailers use it to detect obsolete inventory before it becomes unsellable, bankers use it to evaluate working capital loan risk, and procurement directors use it to calibrate lead times. Pairing turnover with GMROI helps merchandisers decide whether high-margin slow-moving goods outperform low-margin fast-moving goods.",
+    "calculationMethodology": "Average Inventory is computed as (Beginning Inventory + Ending Inventory) / 2. Inventory Turnover Ratio is COGS / Average Inventory. Days Sales of Inventory (DSI) is 365 / Turnover Ratio. Gross Profit is Annual Revenue - COGS. GMROI (Gross Margin Return on Investment) is Gross Profit / Average Inventory.",
+    "formula": {
+      "equationText": "Avg Inventory = (Beg + End) / 2; Inventory Turnover = COGS / Avg Inventory; DSI = 365 / Turnover; Gross Profit = Revenue - COGS; GMROI = Gross Profit / Avg Inventory",
+      "latexExpression": "\\text{Turnover} = \\frac{\\text{COGS}}{\\frac{\\text{Inv}_{\\text{beg}} + \\text{Inv}_{\\text{end}}}{2}}, \\quad \\text{DSI} = \\frac{365}{\\text{Turnover}}, \\quad \\text{GMROI} = \\frac{\\text{Revenue} - \\text{COGS}}{\\text{Avg Inventory}}",
+      "variables": [
+        {
+          "symbol": "\\text{COGS}",
+          "label": "Cost of Goods Sold",
+          "unit": "USD ($)",
+          "description": "Annual direct cost of goods sold"
+        },
+        {
+          "symbol": "\\text{Inv}_{\\text{beg}}",
+          "label": "Beginning Inventory",
+          "unit": "USD ($)",
+          "description": "Inventory valuation at start of period"
+        },
+        {
+          "symbol": "\\text{Inv}_{\\text{end}}",
+          "label": "Ending Inventory",
+          "unit": "USD ($)",
+          "description": "Inventory valuation at end of period"
+        },
+        {
+          "symbol": "\\text{Revenue}",
+          "label": "Annual Revenue",
+          "unit": "USD ($)",
+          "description": "Total gross sales generated over the period"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Consumer Retailer Measuring Annual Stock Velocity and GMROI",
+      "scenarioDescription": "An e-commerce apparel store reports annual COGS of $450,000 against gross sales revenue of $750,000. Beginning inventory was $85,000 and ending inventory closed at $95,000.",
+      "inputs": [
+        {
+          "name": "cogs",
+          "label": "Annual Cost of Goods Sold",
+          "sampleValue": 450000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "beginningInventory",
+          "label": "Beginning Inventory Valuation",
+          "sampleValue": 85000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "endingInventory",
+          "label": "Ending Inventory Valuation",
+          "sampleValue": 95000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "annualRevenue",
+          "label": "Annual Gross Sales Revenue",
+          "sampleValue": 750000,
+          "unit": "USD ($)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Average Inventory Valuation",
+          "calculation": "($85,000 beginning + $95,000 ending) / 2",
+          "result": "$90,000.00 Average Inventory"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Inventory Turnover Ratio",
+          "calculation": "$450,000 annual COGS / $90,000 average inventory",
+          "result": "5.00 turns per year"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Days Sales of Inventory (DSI)",
+          "calculation": "365 days / 5.00 turnover ratio",
+          "result": "73.00 days on hand"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Gross Profit and GMROI",
+          "calculation": "Gross Profit: $750,000 - $450,000 = $300,000; GMROI: $300,000 / $90,000",
+          "result": "3.33x ($3.33 profit per $1.00 inventory)"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual Turnover Multiplier & DSI",
+        "value": "5.00 Turns / 73.0 Days DSI / 3.33x GMROI"
+      },
+      "interpretation": "The retailer turns over its stock every 73 days (5 times per year). Every dollar tied up in warehouse stock generates $3.33 in annual gross profit, demonstrating strong capital efficiency and low obsolescence risk."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Grocery stores turn inventory 14 to 25 times annually (15–26 days DSI); standard apparel retailers turn 4 to 8 times (45–90 days DSI); luxury and capital machinery operate between 1.5 and 3 turns (120–240 days DSI).",
+      "goodVsBadBenchmarks": "A turnover ratio of 5.0x with GMROI above 3.0x indicates healthy liquidity and capital efficiency. Turns below 2.5x signal capital trapped in warehouse inventory with elevated holding costs.",
+      "actionableGuidance": "Calculate inventory turnover monthly using rolling 12-month trailing COGS to identify slowing product categories before inventory obsolescence forces steep clearance write-downs."
+    },
+    "assumptionsAndLimitations": [
+      "Complies with standard GAAP: COGS is strictly used in the numerator; using sales revenue distorts turnover by factoring in gross profit markup.",
+      "Averaging beginning and ending inventory values may mask intra-year spikes if the business experiences massive seasonality.",
+      "Does not differentiate between finished goods, raw materials, and work-in-progress (WIP) inventory."
+    ],
+    "faqs": [
+      {
+        "question": "Why should COGS be used instead of Sales Revenue for inventory turnover?",
+        "directAnswer": "Under GAAP and IFRS, inventory on the balance sheet is recorded at cost. Dividing Sales Revenue (which includes retail markup) by Inventory at cost creates an apples-to-oranges comparison that artificially inflates turnover."
+      },
+      {
+        "question": "What is a good inventory turnover ratio for an e-commerce brand?",
+        "directAnswer": "For most consumer e-commerce businesses, an inventory turnover ratio between 4 and 8 turns per year (45 to 90 days of inventory on hand) represents a healthy balance between cash liquidity and stockout prevention."
+      },
+      {
+        "question": "What does Days Sales of Inventory (DSI) indicate?",
+        "directAnswer": "DSI indicates the average number of days it takes for a company to turn its existing inventory into sales. A lower DSI means inventory moves quickly, freeing up cash faster."
+      },
+      {
+        "question": "What is GMROI and how does it relate to turnover?",
+        "directAnswer": "GMROI (Gross Margin Return on Investment) measures how many dollars of gross profit a firm produces for every dollar invested in inventory. It multiplies gross margin percentage by inventory turnover."
+      },
+      {
+        "question": "Can an inventory turnover ratio be too high?",
+        "directAnswer": "Yes. An excessively high turnover ratio (e.g., > 12–15x in standard retail) often signals under-stocking, frequent out-of-stock lost sales, and excessive freight rush shipping charges."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Valuation Method Impact: FIFO vs LIFO vs Weighted-Average inventory accounting methods yield differing ending inventory valuations that influence the calculated ratio.",
+      "Seasonality Smoothing: Retailers with extreme Q4 spikes should calculate average inventory using 12 monthly balance sheet data points rather than simple beginning/ending averages.",
+      "Defective Stock Masking: Stale or unsellable stock remaining on balance sheets artificially suppresses turnover ratios until formal inventory write-downs occur."
+    ],
+    "relatedEntityIds": [
+      "inventory-turns-days-sales-calculator",
+      "inventory-holding-cost-calculator",
+      "cost-of-goods-sold-calculator",
+      "cash-conversion-cycle-calculator",
+      "working-capital-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

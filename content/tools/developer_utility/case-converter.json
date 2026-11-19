@@ -1,0 +1,202 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "case-converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_case-converter",
+    "recordKey": "content/tools/developer_utility/case-converter.json",
+    "generatedAt": "2026-11-18T06:27:26.164Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CaseConverter.tsx",
+        "fingerprintSha256": "6b12663c190259290a0f188d1fe3d16804150c94ad84d11de48e661a4f338bea",
+        "charCount": 3323,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "case-converter",
+    "name": "Text Case Converter",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_case-converter",
+    "recordKey": "content/tools/developer_utility/case-converter.json",
+    "category": "writing",
+    "subcategory": "writing:text-formatting",
+    "pillar": "writing",
+    "primaryTopic": "Text Case Transformation, CamelCase, Title Case & Sentence Formatting",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Text Case Transformation",
+      "UPPERCASE / ALL CAPS",
+      "lowercase",
+      "Title Case (Capitalize Every Word)",
+      "Sentence case",
+      "camelCase (Programming Convention)",
+      "PascalCase & snake_case",
+      "String Normalization"
+    ],
+    "summaryDirectAnswer": "The Text Case Converter transforms text strings between grammatical and programming casing formats in real time. It converts text to UPPERCASE, lowercase, Title Case, Sentence case, and camelCase with instant one-click clipboard copying directly in local browser JavaScript.",
+    "seo": {
+      "title": "Text Case Converter - Convert to Uppercase, Lowercase & Title Case",
+      "description": "Free text case converter. Convert text between UPPERCASE, lowercase, Title Case, Sentence case, and camelCase instantly with 100% client-side privacy.",
+      "keywords": [
+        "case converter",
+        "text case converter",
+        "uppercase to lowercase converter",
+        "title case converter",
+        "camelcase generator",
+        "sentence case tool online"
+      ],
+      "targetQueries": [
+        "convert all caps to lowercase text",
+        "how to change text to title case online",
+        "camelcase text converter client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Text Editing, Content Formatting & Developer Utilities",
+      "bestFor": "Software developers, content writers, data entry specialists, and graphic designers",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (< 5 ms)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Supported Cases",
+          "value": "UPPER, lower, Title, Sentence, camelCase"
+        },
+        {
+          "label": "Transformation Engine",
+          "value": "Client-Side Regular Expression Matching"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts text strings between distinct casing styles including all-caps, all-lowercase, headline title casing, grammatical sentence casing, and camelCase programming notation.",
+      "whoShouldUseIt": "Programmers standardizing variable names and database keys, writers formatting article headlines, and administrative staff fixing accidental Caps Lock typing.",
+      "whenToUseIt": "Use when cleaning messy data import spreadsheets, fixing accidentally capitalized paragraphs, or converting prose titles into software code identifiers.",
+      "whyItIsUseful": "Manually retyping text to change letter casing is tedious and error-prone. One-click case transformation instantly reformats thousands of characters without manual re-entry."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five Core Casing Modes",
+        "description": "Supports UPPERCASE, lowercase, Title Case, Sentence case, and camelCase transformations."
+      },
+      {
+        "title": "Intelligent Regex Sentence Detection",
+        "description": "Capitalizes the first letter following sentence-ending punctuation (`.`, `!`, `?`) in Sentence case mode."
+      },
+      {
+        "title": "Programming Identifier Normalization",
+        "description": "camelCase strips special characters and spaces, capitalizing each subsequent word for programming variable conformity."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "Confidential business proposals, code snippets, and customer lists are transformed strictly in browser RAM without server calls."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Text to Reformat",
+          "instruction": "Paste or type your text into the textarea input box."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Desired Casing Mode",
+          "instruction": "Click the button corresponding to your target format (UPPERCASE, lowercase, Title Case, Sentence Case, or camelCase)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy Transformed Text",
+          "instruction": "Click the \"Copy\" button to transfer the reformatted text to your clipboard."
+        }
+      ]
+    },
+    "technicalPurpose": "Provides instantaneous client-side string transformation across standard grammatical, editorial, and software programming naming conventions.",
+    "inputSpecification": {
+      "format": "UTF-8 string of arbitrary length",
+      "characterEncoding": "UTF-8",
+      "acceptedFormats": [
+        "Prose paragraphs",
+        "Article headlines",
+        "Source code identifiers"
+      ],
+      "sampleValidInput": "the quick brown fox jumps over the lazy dog"
+    },
+    "outputSpecification": {
+      "format": "Transformed UTF-8 text string",
+      "structureDescription": "Reformatted according to the selected grammatical or programming casing rules.",
+      "sampleOutput": "The Quick Brown Fox Jumps Over The Lazy Dog",
+      "formattingNotes": "Preserves line breaks and paragraph spacing where applicable."
+    },
+    "technicalStandard": "ECMAScript String.prototype casing specifications & Unicode Case Mapping",
+    "codeExample": {
+      "language": "javascript",
+      "title": "JavaScript Casing Transformation Regular Expressions",
+      "code": "// Title Case: capitalize first letter of each word\nconst titleCase = (str) =>\n  str.replace(/\\w\\S*/g, (w) => w.charAt(0).toUpperCase() + w.substr(1).toLowerCase());\n\n// Sentence Case: capitalize first letter of each sentence\nconst sentenceCase = (str) =>\n  str.toLowerCase().replace(/(^\\s*\\w|[\\.\\!\\?]\\s*\\w)/g, (c) => c.toUpperCase());\n\n// camelCase: remove spaces and capitalize subsequent words\nconst camelCase = (str) =>\n  str.toLowerCase().replace(/[^a-zA-Z0-9]+(.)/g, (_, chr) => chr.toUpperCase());",
+      "inputSnippet": "titleCase('the quick brown fox')",
+      "outputSnippet": "'The Quick Brown Fox'",
+      "explanation": "Uses standard regular expressions with replacement functions for clean string reformatting."
+    },
+    "commonDiagnostics": [
+      {
+        "issue": "Acronyms lowercased in Title Case",
+        "cause": "Title Case regex converts all letters after the first character to lowercase (e.g., NASA becomes Nasa).",
+        "solution": "Review capitalized abbreviations and acronyms after applying Title Case transformation."
+      },
+      {
+        "issue": "Minor words capitalized in Title Case",
+        "cause": "Standard regex Title Case capitalizes every word indiscriminately, unlike formal Chicago/AP style which keeps articles (\"the\", \"a\", \"an\") and prepositions lowercase.",
+        "solution": "For strict editorial publishing, manually lowercase minor prepositions and conjunctions."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network transmission",
+      "zeroDataPersistence": true,
+      "browserSandboxLevel": "Standard DOM sandbox"
+    },
+    "technicalLimitations": [
+      "Operates on standard Unicode case mappings; language-specific casing rules (e.g., Turkish dotted/dotless I) follow standard browser locale defaults.",
+      "Title Case does not parse grammatical parts of speech to automatically lowercase short prepositions."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between camelCase and PascalCase?",
+        "directAnswer": "camelCase starts with a lowercase letter and capitalizes each subsequent word (e.g., `userProfileData`). PascalCase capitalizes the very first letter as well (e.g., `UserProfileData`). In programming, camelCase is typically used for variables and functions, while PascalCase is used for classes and React components.",
+        "contextOrTip": "snake_case uses underscores (`user_profile_data`) and is standard in Python and database columns."
+      },
+      {
+        "question": "How does Sentence case handle multiple punctuation marks?",
+        "directAnswer": "Sentence case converts the entire text to lowercase, then identifies the beginning of the text and any letter immediately following `.`, `!`, or `?` (plus optional whitespace) and capitalizes that specific character.",
+        "contextOrTip": "Proper nouns within sentences (like names of cities or people) will be lowercased and should be manually adjusted."
+      },
+      {
+        "question": "Is my text sent to any external server during case conversion?",
+        "directAnswer": "No. All string processing executes 100% within your local browser memory using JavaScript native string replacement methods. Zero bytes are transmitted to any server.",
+        "contextOrTip": "You can safely clean private databases, customer emails, and confidential documents."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Grammatical Formatting Notice: Algorithmic case conversion uses pattern-based regular expressions. Editorial headline styles (Chicago Manual of Style, AP Style) requiring lowercase prepositions should be reviewed by an editor."
+    ],
+    "relatedEntityIds": [
+      "word-counter",
+      "slug-generator",
+      "text-diff-checker",
+      "lorem-ipsum-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

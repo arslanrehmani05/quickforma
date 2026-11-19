@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "planning-constraints",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_planning-constraints",
+    "recordKey": "content/games/cognitive_game/planning-constraints.json",
+    "generatedAt": "2026-11-18T07:01:01.082Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/PlanningConstraintsGame.tsx",
+        "fingerprintSha256": "2fd7065e215f97aafcc18cb579766e62d4cc5518c156c17e50d13d5c203f4e83",
+        "charCount": 15464,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.082Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "planning-constraints",
+    "name": "Planning Under Constraints",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_planning-constraints",
+    "recordKey": "content/games/cognitive_game/planning-constraints.json",
+    "category": "mind-suite",
+    "subcategory": "mind:planning",
+    "pillar": "mind-suite",
+    "primaryTopic": "Resource-Bounded Scheduling & Constraint Optimization",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Constrained Scheduling",
+      "Knapsack Optimization",
+      "Critical Path Planning",
+      "Time-Budget Tradeoff",
+      "Resource Allocation",
+      "Combinatorial Feasibility"
+    ],
+    "summaryDirectAnswer": "Planning Under Constraints tests multi-variable scheduling and resource optimization. Players schedule activities, allocate budgets, and sequence project tasks while satisfying intersecting deadlines, dependencies, and capacity limits.",
+    "seo": {
+      "title": "Planning Under Constraints Game - Resource Scheduling Challenge",
+      "description": "Free resource planning and scheduling game. Optimize project tasks, manage intersecting budgets and time constraints in competitive rounds.",
+      "keywords": [
+        "planning under constraints game",
+        "resource scheduling puzzle",
+        "knapsack optimization game",
+        "critical path planning challenge",
+        "project planning logic game"
+      ],
+      "targetQueries": [
+        "planning under constraints cognitive game",
+        "resource scheduling logic puzzle online",
+        "multi-constraint project management game"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations Planning & Resource Optimization",
+      "bestFor": "Project managers, operations directors, supply chain analysts, and planners",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Constraint Types",
+          "value": "Time Windows, Budget Caps, Prerequisite Chains"
+        },
+        {
+          "label": "Optimization Metric",
+          "value": "Total Value Yield / Resource Ratio"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents candidate tasks with associated costs, durations, dependencies, and point values. The player must assemble a valid schedule that maximizes total value without violating budget ceilings or sequential prerequisites.",
+      "whoShouldUseIt": "Operations coordinators, sprint planners, logistical planners, and anyone training multi-factor tradeoff evaluation.",
+      "whenToUseIt": "Play before quarterly capacity planning, sprint grooming, or complex logistical scheduling.",
+      "whyItIsUseful": "Real-world business planning is rarely unconstrained. Success requires finding the Pareto-optimal frontier where budget, time, and quality intersect."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Resource Constraint Tracking",
+        "description": "Simultaneously enforces time limits (hours), budget caps ($), and prerequisite dependency links."
+      },
+      {
+        "title": "Knapsack Value Optimization",
+        "description": "Challenges players to prioritize high-yield items while fitting snugly within finite capacity boundaries."
+      },
+      {
+        "title": "Instant Constraint Violation Alerts",
+        "description": "Real-time color-coded meters warn if a proposed schedule breaches maximum resource limits."
+      },
+      {
+        "title": "100% Client-Side Computation",
+        "description": "Calculates combinatorial permutations locally in browser memory with complete privacy."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Review Project Parameters",
+          "instruction": "Note your total available budget, time window, and the list of available candidate activities."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check Prerequisites",
+          "instruction": "Ensure foundational prerequisite tasks are scheduled before selecting advanced dependent tasks."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Assign Tasks to Schedule",
+          "instruction": "Click or drag tasks into your project plan, watching your resource meters stay under 100%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Submit Optimal Schedule",
+          "instruction": "Lock in your schedule to score points based on total value created minus wasted idle capacity."
+        }
+      ]
+    },
+    "gameObjective": "Construct a valid activity schedule that maximizes total output value without violating budget, time, or dependency constraints.",
+    "mechanics": [
+      {
+        "phase": "Scenario Presentation",
+        "description": "Displays 5 to 8 candidate tasks with point values, time costs, budget costs, and dependencies.",
+        "scoringImpact": "Establishes constraint optimization problem."
+      },
+      {
+        "phase": "Schedule Assembly",
+        "description": "Player selects tasks. Exceeding budget or violating dependencies flags invalid status.",
+        "scoringImpact": "Valid schedule: +150 points + efficiency bonus. Invalid submission: -50 penalty."
+      },
+      {
+        "phase": "Round Progression",
+        "description": "Introduces tighter resource margins and deeper dependency chains in subsequent rounds.",
+        "scoringImpact": "Scales optimization complexity."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Toggle Task Selection",
+        "keyOrGesture": "Click or Tap Task Card"
+      },
+      {
+        "action": "Submit Schedule",
+        "keyOrGesture": "Click \"Submit Schedule\" Button"
+      },
+      {
+        "action": "Clear Schedule",
+        "keyOrGesture": "Click \"Clear\" Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint to complete as many optimal schedules as possible",
+    "difficultyProgression": {
+      "stagesOrLevels": "Progresses from simple 1-resource knapsack problems to multi-stage 3-resource dependency networks",
+      "adaptationTrigger": "Achieving >90% optimal value advances difficulty to tighter resource bounds."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (Achieved Value Points + Efficiency Bonus - Constraint Penalty)",
+      "penalties": "-50 points for submitting an invalid schedule that breaches constraints.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Linear Scheduler",
+          "scoreThreshold": "< 800 points",
+          "description": "Builds valid schedules; leaves significant unused budget or selects lower-value tasks."
+        },
+        {
+          "tierName": "Operations Optimizer",
+          "scoreThreshold": "800 – 1,800 points",
+          "description": "Consistently finds solutions near the theoretical mathematical maximum."
+        },
+        {
+          "tierName": "Master Resource Planner",
+          "scoreThreshold": "> 1,800 points",
+          "description": "Rapidly deciphers multi-dependency knapsack frontiers in under 8 seconds per scenario."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Multi-Objective Optimization",
+        "description": "Balancing competing resource constraints to maximize aggregate yield."
+      },
+      {
+        "skillName": "Dependency Sequencing",
+        "description": "Ensuring sequential workflows satisfy prerequisite prerequisites in chronological order."
+      },
+      {
+        "skillName": "Tradeoff Evaluation",
+        "description": "Quickly calculating value-per-cost ratios to identify high-leverage activities."
+      }
+    ],
+    "educationalBackground": "Planning under constraints bridges cognitive executive function with industrial engineering operations research (OR). The underlying mathematical model is related to the 0/1 Knapsack Problem and Project Evaluation and Review Techniques (PERT), foundational concepts in computer science and project management.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Calculate Value per Cost",
+        "explanation": "Quickly divide each task's point value by its cost. Always pick the highest value-density tasks first."
+      },
+      {
+        "tipTitle": "Lock Prerequisites Early",
+        "explanation": "If a massive 100-point task requires Task A, add Task A to your plan immediately."
+      },
+      {
+        "tipTitle": "Fill Remaining Slacks with Small Tasks",
+        "explanation": "Use small 1-hour or $5 tasks to absorb leftover capacity so zero resources go to waste."
+      }
+    ],
+    "performanceInterpretation": "Schedule yield percentage measures how closely your intuitive solutions approach the theoretical linear programming optimum.",
+    "faqs": [
+      {
+        "question": "What happens if I exceed my budget by $1?",
+        "directAnswer": "In constraint optimization, constraints are hard boundaries. A schedule that exceeds budget by even $1 is invalid and cannot be scored."
+      },
+      {
+        "question": "Is this game an accredited PMP or project management exam?",
+        "directAnswer": "No. It is an educational cognitive game designed to exercise multi-factor tradeoff evaluation, not a professional certification."
+      },
+      {
+        "question": "Are my scheduling solutions sent to a cloud server?",
+        "directAnswer": "No. All scenarios and calculations execute 100% locally in your browser memory with complete privacy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a formal project management software suite.",
+      "Task parameters are discretized into integer units for rapid mental calculation."
+    ],
+    "relatedEntityIds": [
+      "tactical-planner",
+      "pathfinding",
+      "logic-grid"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

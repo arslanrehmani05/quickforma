@@ -1,0 +1,292 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-of-goods-sold-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-of-goods-sold-calculator",
+    "recordKey": "content/tools/calculator/cost-of-goods-sold-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.463Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostOfGoodsSoldCalculator.tsx",
+        "fingerprintSha256": "6dc0e8b9474a0ebdd7dfc9e4036fb197d3150aba2fbd6b0b1268767f2131730d",
+        "charCount": 5519,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.463Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "cost-of-goods-sold-calculator",
+    "name": "COGS & Ending Inventory Cost Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-of-goods-sold-calculator",
+    "recordKey": "content/tools/calculator/cost-of-goods-sold-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Cost of Goods Sold (COGS), Gross Profit & Ending Inventory Accounting",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Cost of Goods Sold (COGS)",
+      "Beginning Inventory",
+      "Direct Material Purchases",
+      "Direct Labor Wages",
+      "Manufacturing Overhead",
+      "Ending Inventory",
+      "Cost of Goods Available for Sale",
+      "GAAP Absorption Costing"
+    ],
+    "summaryDirectAnswer": "Cost of Goods Sold (COGS) calculates the direct costs of producing or acquiring products sold during an accounting period: COGS = Beginning Inventory + Direct Purchases + Direct Labor + Manufacturing Overhead - Ending Inventory. Gross Profit = Revenue - COGS.",
+    "seo": {
+      "title": "COGS Calculator | Cost of Goods Sold & Gross Profit Margin",
+      "description": "Calculate Cost of Goods Sold (COGS), gross profit dollars, gross margin percentage, and ending inventory balance for retail and manufacturing.",
+      "keywords": [
+        "cost of goods sold calculator",
+        "COGS solver",
+        "gross profit calculator",
+        "gross margin percentage",
+        "inventory cost accounting",
+        "manufacturing COGS"
+      ],
+      "targetQueries": [
+        "how to calculate COGS with beginning and ending inventory",
+        "cost of goods sold and gross margin percentage calculator",
+        "free manufacturing absorption COGS formula solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Finance & Tax Accounting",
+      "bestFor": "Financial accountants, retail store operators, e-commerce brands, and manufacturing controllers",
+      "privacy": "100% Client-Side RAM (Zero financial data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Costing Basis",
+          "value": "GAAP Periodic Absorption Costing Model"
+        },
+        {
+          "label": "Key Outputs",
+          "value": "COGS ($), Gross Profit ($), Gross Margin (%)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates Cost of Goods Sold across manufacturing and retail cost inputs, derives dollar Gross Profit, and calculates the resulting Gross Margin percentage against total sales revenue.",
+      "whoShouldUseIt": "Financial accountants, retail store operators, e-commerce brands, manufacturing controllers, and pricing managers evaluating product profitability.",
+      "whenToUseIt": "Use during month-end inventory reconciliations, quarterly corporate tax filings, and when updating product pricing tiers to reflect rising direct material or labor costs.",
+      "whyItIsUseful": "Establishes precise product cost accounting according to GAAP absorption costing rules, preventing distortion of operating expenses and ensuring tax-deductible COGS compliance."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full Absorption Costing Engine",
+        "description": "Combines raw material purchases, direct shop-floor labor, and factory overhead with beginning and ending inventory reconciliations.",
+        "benefit": "Provides accurate cost of sales for both simple merchandising and complex manufacturing."
+      },
+      {
+        "title": "Gross Profit & Margin Solver",
+        "description": "Instantly computes gross profit dollars and gross margin percentage to measure unit commercial viability.",
+        "benefit": "Connects direct cost accounting immediately with income statement profitability."
+      },
+      {
+        "title": "Manufacturing & Retail Adaptability",
+        "description": "Configurable for pure merchandise distributors (purchases only) or industrial manufacturers (labor and factory overhead).",
+        "benefit": "Flexible calculation across diverse business models and inventory types."
+      },
+      {
+        "title": "Local Client-Side Execution",
+        "description": "Runs entirely in browser memory without sending proprietary supplier unit costs to external cloud servers.",
+        "benefit": "Maintains absolute confidentiality of wholesale manufacturing costs."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Beginning Inventory Balance",
+          "instruction": "Input the verified balance sheet book value of physical inventory held in stock at the start of the accounting period.",
+          "tip": "Must match exactly the prior accounting period ending inventory balance."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Inventory Purchases and Direct Additions",
+          "instruction": "Enter total net purchases of finished goods or raw materials acquired during the period, plus incoming freight and customs duties.",
+          "tip": "Deduct any vendor purchase returns and purchase allowances from gross invoice totals."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add Direct Labor and Overhead (If Manufacturing)",
+          "instruction": "Enter direct wages paid to assembly workers and allocated factory utilities/equipment depreciation directly tied to production.",
+          "tip": "Do not include administrative sales salaries, general marketing, or executive office overhead."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Input Ending Inventory and Period Revenue",
+          "instruction": "Enter physical count ending inventory valuation and total sales revenue generated during the identical reporting window.",
+          "tip": "Review calculated COGS, Gross Profit ($), and Gross Margin (%) to verify product unit economics."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables commercial business owners, manufacturing plant controllers, and corporate accountants to determine precise product costs, calculate tax-deductible inventory expenses on corporate tax returns, and track gross margin performance across fiscal cycles.",
+    "calculationMethodology": "Computes Cost of Goods Available for Sale = Beginning Inventory + Purchases + Direct Labor + Manufacturing Overhead. Solves COGS = Goods Available for Sale - Ending Inventory. Derives Gross Profit = Revenue - COGS, and Gross Margin % = (Gross Profit / Revenue) * 100.",
+    "formula": {
+      "equationText": "COGS = Beginning Inventory + Purchases + Direct Labor + Overhead - Ending Inventory; Gross Margin % = ((Revenue - COGS) / Revenue) * 100",
+      "latexExpression": "\\text{COGS} = \\text{BI} + P + \\text{DL} + \\text{MOH} - \\text{EI}; \\quad \\text{GM}\\% = \\frac{\\text{Rev} - \\text{COGS}}{\\text{Rev}} \\times 100",
+      "variables": [
+        {
+          "symbol": "BI",
+          "name": "Beginning Inventory",
+          "description": "Carrying inventory value at start of accounting period",
+          "unit": "USD"
+        },
+        {
+          "symbol": "P",
+          "name": "Purchases",
+          "description": "Net direct inventory purchases and raw materials acquired",
+          "unit": "USD"
+        },
+        {
+          "symbol": "DL",
+          "name": "Direct Labor",
+          "description": "Shop-floor wages directly attributed to manufacturing goods",
+          "unit": "USD"
+        },
+        {
+          "symbol": "EI",
+          "name": "Ending Inventory",
+          "description": "Carrying value of unsold physical inventory at close of period",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Precision Metal Fabrication Shop Quarterly COGS Audit",
+      "scenarioDescription": "A custom metal fabrication business starts Q2 with $75,000 in raw sheet stock. During the quarter, it purchases $240,000 in steel and hardware, incurs $85,000 in machinist direct wages, and incurs $35,000 in machine power and coolant overhead. Ending stock is counted at $65,000. Total Q2 revenue is $600,000.",
+      "inputs": [
+        {
+          "name": "beginningInventory",
+          "label": "Beginning Inventory",
+          "sampleValue": 75000,
+          "unit": "USD"
+        },
+        {
+          "name": "purchases",
+          "label": "Material Purchases",
+          "sampleValue": 240000,
+          "unit": "USD"
+        },
+        {
+          "name": "directLabor",
+          "label": "Direct Labor Wages",
+          "sampleValue": 85000,
+          "unit": "USD"
+        },
+        {
+          "name": "manufacturingOverhead",
+          "label": "Manufacturing Overhead",
+          "sampleValue": 35000,
+          "unit": "USD"
+        },
+        {
+          "name": "endingInventory",
+          "label": "Ending Physical Inventory",
+          "sampleValue": 65000,
+          "unit": "USD"
+        },
+        {
+          "name": "totalRevenue",
+          "label": "Total Revenue",
+          "sampleValue": 600000,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determine Total Cost of Goods Available for Sale",
+          "calculation": "$75,000 (BI) + $240,000 (Purchases) + $85,000 (Labor) + $35,000 (Overhead)",
+          "result": "$435,000 Total Available"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Subtract Ending Inventory to Solve COGS",
+          "calculation": "$435,000 Goods Available - $65,000 Ending Inventory",
+          "result": "$370,000 Cost of Goods Sold"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Dollar Gross Profit",
+          "calculation": "$600,000 Revenue - $370,000 COGS",
+          "result": "$230,000 Gross Profit"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compute Gross Profit Margin Percentage",
+          "calculation": "($230,000 Gross Profit / $600,000 Revenue) * 100",
+          "result": "38.33% Gross Margin"
+        }
+      ],
+      "finalResult": {
+        "label": "Cost of Goods Sold (COGS)",
+        "value": "$370,000 (Gross Profit: $230,000, Gross Margin: 38.33%)"
+      },
+      "interpretation": "The manufacturing operation yields a 38.33% gross profit margin. Direct production costs absorbed 61.67% ($370,000) of incoming top-line revenues, leaving $230,000 in gross contribution to cover administrative operating expenses (OpEx), marketing, and bottom-line net profit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Gross margins range widely by industry: 20% to 35% in wholesale distribution and grocery, 35% to 55% in custom manufacturing, and 60% to 80% in branded consumer goods and apparel.",
+      "goodVsBadBenchmarks": "A declining gross margin percentage across quarters indicates rising vendor material prices, inefficient manufacturing scrap, or unauthorized sales discounting.",
+      "actionableGuidance": "If COGS percentage rises above historical benchmarks, audit scrap rates on production lines and renegotiate bulk supply contracts to restore gross profitability."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes consistent inventory valuation methodology (FIFO, LIFO, or Weighted Average Cost) across beginning and ending periods.",
+      "Does not include indirect operating expenses (sales commissions, legal fees, general corporate advertising) as COGS per GAAP.",
+      "Physical inventory counts must reflect actual shelf audits rather than theoretical perpetual software logs to prevent shrinkage distortion."
+    ],
+    "faqs": [
+      {
+        "question": "What expenses are legally included in COGS under IRS guidelines?",
+        "directAnswer": "COGS includes direct material costs, freight-in shipping on supplies, direct labor wages for production workers, and factory overhead directly associated with manufacturing products. General office administrative salaries and customer delivery freight-out cannot be classified as COGS."
+      },
+      {
+        "question": "How does ending inventory valuation directly impact reported net income?",
+        "directAnswer": "Because ending inventory is subtracted from goods available for sale, a higher ending inventory balance decreases COGS, which directly increases reported Gross Profit and taxable Net Income. Conversely, a lower ending inventory increases COGS and reduces reported income."
+      },
+      {
+        "question": "What is the difference between COGS and Operating Expenses (OpEx)?",
+        "directAnswer": "COGS reflects direct production costs that scale directly with physical units produced. OpEx includes indirect operating costs required to run the overall company (such as corporate executive salaries, office rent, software subscriptions, and general advertising)."
+      },
+      {
+        "question": "Can a service business report Cost of Goods Sold?",
+        "directAnswer": "Yes, often termed Cost of Services (COS) or Cost of Revenue. For professional consulting, legal, or software agencies, direct billable consultant hourly wages and dedicated client infrastructure hosting are categorized as direct cost of revenue."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Ensure inventory write-downs for damaged or obsolete goods follow GAAP lower-of-cost-or-market rules.",
+      "Do not include indirect marketing or selling expenses in COGS to maintain tax filing compliance."
+    ],
+    "relatedEntityIds": [
+      "gross-margin-standalone-calculator",
+      "working-capital-calculator",
+      "cash-conversion-cycle-calculator",
+      "contribution-margin-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

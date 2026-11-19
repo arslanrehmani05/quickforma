@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cash-conversion-cycle-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cash-conversion-cycle-calculator",
+    "recordKey": "content/tools/calculator/cash-conversion-cycle-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.461Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CashConversionCycleCalculator.tsx",
+        "fingerprintSha256": "ac23fb24a1a7be9269cb1c7be9bd17ff721fd3e8935ce3c55bf77eeae492cb76",
+        "charCount": 4643,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.460Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "cash-conversion-cycle-calculator",
+    "name": "Cash Conversion Cycle (CCC) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cash-conversion-cycle-calculator",
+    "recordKey": "content/tools/calculator/cash-conversion-cycle-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Cash Conversion Cycle (CCC), Days Inventory, Days Sales & Days Payable",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Cash Conversion Cycle (CCC)",
+      "Days Inventory Outstanding (DIO)",
+      "Days Sales Outstanding (DSO)",
+      "Days Payable Outstanding (DPO)",
+      "Operating Working Capital Cycle",
+      "Working Capital Velocity",
+      "Supplier Trade Credit",
+      "Inventory Turnover Duration"
+    ],
+    "summaryDirectAnswer": "The Cash Conversion Cycle (CCC) measures the elapsed time in days required for a company to convert raw inventory purchases and cash outlays back into received cash inflows from customer sales: CCC = DIO (Days Inventory) + DSO (Days Sales) - DPO (Days Payable).",
+    "seo": {
+      "title": "Cash Conversion Cycle Calculator | CCC, DIO, DSO, DPO",
+      "description": "Calculate cash conversion cycle (CCC), Days Sales of Inventory (DIO), Days Sales Outstanding (DSO), and Days Payable Outstanding (DPO) in days.",
+      "keywords": [
+        "cash conversion cycle calculator",
+        "CCC solver",
+        "days sales of inventory",
+        "days sales outstanding",
+        "days payable outstanding",
+        "working capital cycle"
+      ],
+      "targetQueries": [
+        "how to calculate cash conversion cycle formula in days",
+        "DIO DSO DPO calculator online free",
+        "working capital cash conversion cycle solver"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Finance & Cash Flow Budgeting",
+      "bestFor": "Supply chain managers, CFOs, inventory controllers, and e-commerce directors",
+      "privacy": "100% Client-Side RAM (Zero financial data logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Cycle Timeline Units",
+          "value": "Calendar Days (DIO + DSO - DPO)"
+        },
+        {
+          "label": "Target Direction",
+          "value": "Shorter or Negative is Superior"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the complete operating working capital timeline: Days Inventory Outstanding (DIO), Days Sales Outstanding (DSO), Days Payable Outstanding (DPO), and Net Cash Conversion Cycle (CCC) in calendar days.",
+      "whoShouldUseIt": "Supply chain managers, Chief Financial Officers, inventory controllers, and e-commerce directors optimizing balance sheet cash turnover.",
+      "whenToUseIt": "Deploy quarterly to evaluate inventory velocity, renegotiate supplier payment terms, or benchmark receivable collection efficiency against industry peers.",
+      "whyItIsUseful": "A shorter or negative cash conversion cycle allows an enterprise to fund rapid commercial growth internally from vendor supplier credit rather than borrowing expensive external capital."
+    },
+    "keyFeatures": [
+      {
+        "title": "3-Way Working Capital Cycle Engine",
+        "description": "Combines inventory holding duration, customer payment latency, and vendor trade credit into a unified operational timeline.",
+        "benefit": "Provides a single comprehensive metric for operational liquidity health."
+      },
+      {
+        "title": "Days Inventory Outstanding (DIO)",
+        "description": "Measures how many calendar days warehouse inventory sits before being converted into completed sales shipments.",
+        "benefit": "Pinpoints inventory stagnation and warehouse holding costs."
+      },
+      {
+        "title": "Days Sales Outstanding (DSO)",
+        "description": "Tracks the average number of days required to collect invoice cash payments after delivering goods to customers.",
+        "benefit": "Highlights credit collection bottlenecks and slow-paying client accounts."
+      },
+      {
+        "title": "Days Payable Outstanding (DPO)",
+        "description": "Calculates the average duration the enterprise takes to pay trade suppliers and vendors for raw materials and stock.",
+        "benefit": "Identifies opportunities to negotiate extended trade credit terms."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Annual Revenue and COGS",
+          "instruction": "Input total annual gross sales revenue and the corresponding annual Cost of Goods Sold (COGS) from your income statement.",
+          "tip": "Ensure values cover the identical 12-month trailing financial period for mathematical consistency."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Average Inventory Balance",
+          "instruction": "Enter average warehouse inventory carried across the fiscal year: (Beginning Inventory + Ending Inventory) / 2.",
+          "tip": "Using trailing 12-month average inventory smooths out seasonal inventory stock build-up spikes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Receivables and Payables Balances",
+          "instruction": "Input average outstanding customer Accounts Receivable and average trade supplier Accounts Payable balances.",
+          "tip": "Ensure accounts payable reflects merchandise and raw material trade payables tied to COGS."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Net Operating Timeline",
+          "instruction": "Review the calculated DIO, DSO, DPO, and Net CCC in days to identify cash-drain bottlenecks across operations.",
+          "tip": "A downward trending CCC across quarters indicates increasing cash generation efficiency."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides operations executives, commercial supply chain analysts, and CFOs with an empirical metric of operational capital efficiency, exposing how many days corporate liquidity remains trapped in warehouse shelves and unpaid customer billing.",
+    "calculationMethodology": "Calculates DIO = (Average Inventory / COGS) * 365. Calculates DSO = (Average Accounts Receivable / Revenue) * 365. Calculates DPO = (Average Accounts Payable / COGS) * 365. Solves Net CCC = DIO + DSO - DPO.",
+    "formula": {
+      "equationText": "CCC = DIO + DSO - DPO = ((Inventory / COGS) * 365) + ((AR / Revenue) * 365) - ((AP / COGS) * 365)",
+      "latexExpression": "\\text{CCC} = \\text{DIO} + \\text{DSO} - \\text{DPO} = \\left(\\frac{\\text{Inv}}{\\text{COGS}} \\times 365\\right) + \\left(\\frac{\\text{AR}}{\\text{Rev}} \\times 365\\right) - \\left(\\frac{\\text{AP}}{\\text{COGS}} \\times 365\\right)",
+      "variables": [
+        {
+          "symbol": "DIO",
+          "name": "Days Inventory Outstanding",
+          "description": "Average days inventory sits in stock before sale",
+          "unit": "Days"
+        },
+        {
+          "symbol": "DSO",
+          "name": "Days Sales Outstanding",
+          "description": "Average days required to collect payment on customer receivables",
+          "unit": "Days"
+        },
+        {
+          "symbol": "DPO",
+          "name": "Days Payable Outstanding",
+          "description": "Average days taken to pay vendor and supplier trade invoices",
+          "unit": "Days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Consumer Electronics Brand Working Capital Cycle",
+      "scenarioDescription": "A direct-to-consumer hardware brand records $2,400,000 in annual sales and $1,400,000 in COGS. Average inventory held is $180,000, average customer receivables are $220,000, and average supplier payables are $140,000.",
+      "inputs": [
+        {
+          "name": "annualRevenue",
+          "label": "Annual Revenue",
+          "sampleValue": 2400000,
+          "unit": "USD"
+        },
+        {
+          "name": "annualCogs",
+          "label": "Annual COGS",
+          "sampleValue": 1400000,
+          "unit": "USD"
+        },
+        {
+          "name": "avgInventory",
+          "label": "Average Inventory",
+          "sampleValue": 180000,
+          "unit": "USD"
+        },
+        {
+          "name": "avgReceivables",
+          "label": "Average Accounts Receivable",
+          "sampleValue": 220000,
+          "unit": "USD"
+        },
+        {
+          "name": "avgPayables",
+          "label": "Average Accounts Payable",
+          "sampleValue": 140000,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Days Inventory Outstanding (DIO)",
+          "calculation": "($180,000 Inventory / $1,400,000 COGS) * 365",
+          "result": "46.9 Days"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Days Sales Outstanding (DSO)",
+          "calculation": "($220,000 Receivables / $2,400,000 Revenue) * 365",
+          "result": "33.5 Days"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Days Payable Outstanding (DPO)",
+          "calculation": "($140,000 Payables / $1,400,000 COGS) * 365",
+          "result": "36.5 Days"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Net Cash Conversion Cycle (CCC)",
+          "calculation": "46.9 DIO + 33.5 DSO - 36.5 DPO",
+          "result": "43.9 Days"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Cash Conversion Cycle",
+        "value": "43.9 Days (DIO: 46.9d, DSO: 33.5d, DPO: 36.5d)"
+      },
+      "interpretation": "The enterprise requires 43.9 days of operating cash buffer to finance its operations from the time supplier materials are paid for until cash is collected from end customers. Compressing inventory holding by 10 days or extending vendor payment terms to Net 45 would release over $38,000 in permanent liquid cash."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical CCC ranges from 30 to 75 days in consumer wholesale and manufacturing, 15 to 30 days in fast retail, and can be negative (-10 to -30 days) in Amazon-scale e-commerce giants.",
+      "goodVsBadBenchmarks": "A cycle exceeding 90 days indicates severe inventory bloat or loose customer credit policies. A negative cycle means customers pay upfront while suppliers provide interest-free working capital.",
+      "actionableGuidance": "To reduce CCC: 1) Implement just-in-time inventory to cut DIO; 2) Enforce strict Net-30 customer payment terms with automated dunning to lower DSO; 3) Negotiate Net-60 vendor terms to expand DPO."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a standard 365-day annual basis across all revenue and cost of sales calculations.",
+      "Treats all accounts receivable as trade sales credit; non-trade receivables can distort DSO.",
+      "Averaged figures do not capture seasonal holiday inventory spikes or intra-month liquidity swings."
+    ],
+    "faqs": [
+      {
+        "question": "What does a negative Cash Conversion Cycle signify?",
+        "directAnswer": "A negative CCC means the business collects cash from customers before it has to pay its suppliers for the goods sold. Companies like Amazon, Dell, and grocery chains operate with negative cycles, effectively allowing vendor trade credit to finance their business expansion."
+      },
+      {
+        "question": "Why is DPO subtracted in the Cash Conversion Cycle formula?",
+        "directAnswer": "Days Payable Outstanding (DPO) represents interest-free supplier financing. Because you hold onto cash longer before paying vendor bills, higher DPO shortens the net time your own capital is tied up in operations."
+      },
+      {
+        "question": "How does an increasing DSO impact business liquidity?",
+        "directAnswer": "An increasing DSO indicates customers are taking longer to pay invoices. This drains available cash from corporate bank accounts, forcing the company to borrow on revolving credit lines to meet payroll and operating overhead."
+      },
+      {
+        "question": "Can expanding DPO damage supplier relationships?",
+        "directAnswer": "Yes. Artificially inflating DPO by delaying supplier payments past agreed contractual terms can damage vendor credit ratings, forfeit early payment discounts (e.g., 2/10 Net 30), and lead to shipment holds during critical inventory shortages."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Annualized averages may conceal intra-year quarterly seasonality in working capital requirements.",
+      "Ensure Cost of Goods Sold excludes non-merchandise depreciation for accurate DIO and DPO calculations."
+    ],
+    "relatedEntityIds": [
+      "working-capital-calculator",
+      "cost-of-goods-sold-calculator",
+      "cash-flow-runway-calculator",
+      "free-cash-flow-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

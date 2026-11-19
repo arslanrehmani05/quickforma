@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "chmod-calculator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_chmod-calculator",
+    "recordKey": "content/tools/developer_utility/chmod-calculator.json",
+    "generatedAt": "2026-11-18T16:28:01.708Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ChmodCalculator.tsx",
+        "fingerprintSha256": "702a175f20148030b973a2d09e4346b5400cf37700fbd5f683d6ad7a072c1952",
+        "charCount": 6776,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:28:01.708Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "chmod-calculator",
+    "name": "Linux File Permission Chmod Octal Calculator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_chmod-calculator",
+    "recordKey": "content/tools/developer_utility/chmod-calculator.json",
+    "category": "developer",
+    "subcategory": "developer:networking-devops",
+    "pillar": "developer",
+    "primaryTopic": "Linux File Permissions, Chmod Octal Masks, Symbolic Notation & POSIX Security",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "chmod Command",
+      "POSIX File Permissions",
+      "Octal Notation (e.g. 755, 644)",
+      "Symbolic Notation (e.g. -rwxr-xr-x)",
+      "Owner / User (u)",
+      "Group (g)",
+      "Public / Others (o)",
+      "Read (4), Write (2), Execute (1)"
+    ],
+    "summaryDirectAnswer": "The Linux File Permission Chmod Calculator computes numeric octal masks and symbolic permission strings for UNIX and Linux file systems. Toggling Read (4), Write (2), and Execute (1) checkboxes across Owner, Group, and Public scopes instantly calculates the command syntax—for example, granting full access to Owner and read/execute to others yields \"chmod 755\" and \"-rwxr-xr-x\".",
+    "seo": {
+      "title": "Chmod Calculator - Linux File Permission Octal Generator",
+      "description": "Calculate Linux file permissions, octal chmod values, and symbolic strings online. Free interactive visual permission matrix with common server presets.",
+      "keywords": [
+        "chmod calculator",
+        "linux file permission calculator",
+        "chmod permissions generator",
+        "chmod 755 vs 644",
+        "octal permissions calculator",
+        "symbolic chmod converter"
+      ],
+      "targetQueries": [
+        "how to calculate chmod permissions in linux",
+        "difference between chmod 777 and chmod 755",
+        "online visual chmod calculator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer DevOps & Linux Utilities",
+      "bestFor": "DevOps engineers, Linux system administrators, backend developers, and cloud server operators",
+      "privacy": "100% Client-Side RAM (Zero telemetry or tracking)",
+      "timeRequired": "Instant (< 1 ms state calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Calculation Matrix",
+          "value": "3 Scopes (Owner, Group, Public) x 3 Modes (R, W, X)"
+        },
+        {
+          "label": "Common Presets",
+          "value": "777 (Full), 755 (Web Executable), 644 (Standard File), 400 (SSH Key)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Linux File Permission Chmod Calculator is an interactive security utility that visualizes POSIX file permission matrices. It translates interactive checkboxes across Owner, Group, and Others into exact numeric octal notation (e.g., 755) and standard symbolic notation (e.g., -rwxr-xr-x).",
+      "whoShouldUseIt": "Linux administrators securing web servers, DevOps engineers provisioning Docker containers, backend developers configuring file upload directories, and students learning UNIX systems.",
+      "whenToUseIt": "Use this calculator when configuring SSH private key permissions (chmod 400 or 600), securing WordPress directories (chmod 755 for folders, 644 for files), or granting execute permissions to shell scripts.",
+      "whyItIsUseful": "Overly permissive permissions like chmod 777 introduce catastrophic security vulnerabilities, allowing unauthorized local users or malicious processes to overwrite sensitive scripts. Precise octal calculation enforces the principle of least privilege."
+    },
+    "keyFeatures": [
+      {
+        "title": "Interactive 3x3 Permission Matrix",
+        "description": "Toggle Read (4), Write (2), and Execute (1) checkboxes for Owner, Group, and Public/Others scopes.",
+        "benefit": "Visualizes how individual permission bits combine to create octal and symbolic values."
+      },
+      {
+        "title": "Instant Command Synthesis",
+        "description": "Generates ready-to-run shell commands (e.g., \"chmod 755 filename\") alongside symbolic string formats.",
+        "benefit": "Eliminates mental calculation errors when writing deployment scripts and documentation."
+      },
+      {
+        "title": "One-Click Common Presets",
+        "description": "Quick-access preset buttons for industry standards: 777 (All Access), 755 (Standard Directory), 644 (Standard File), and 400 (SSH Key).",
+        "benefit": "Apply safe, standard security profiles with a single click."
+      },
+      {
+        "title": "Complete Client-Side Security",
+        "description": "Calculates all permissions in local browser memory without network communication.",
+        "benefit": "Plan server hardening policies without disclosing infrastructure details."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Toggle Permission Checkboxes",
+          "instruction": "Check or uncheck Read (4), Write (2), and Execute (1) across Owner, Group, and Public columns.",
+          "tip": "Notice that Owner full access equals 4 + 2 + 1 = 7."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Apply Standard Presets",
+          "instruction": "Click any preset button (such as 755 for web scripts or 644 for HTML/CSS files) for instant configuration.",
+          "tip": "Never use 777 in production environments unless explicitly required for temporary debugging."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Inspect Octal and Symbolic Strings",
+          "instruction": "Review the generated 3-digit octal number (e.g., 755) and the 10-character symbolic string (e.g., -rwxr-xr-x).",
+          "tip": "The leading hyphen in symbolic notation denotes a regular file rather than a directory (d)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Shell Command",
+          "instruction": "Click Copy to capture the full command string \"chmod 755 filename\" for execution in your terminal.",
+          "tip": "Use \"chmod -R 755 /path\" if applying permissions recursively across an entire directory tree."
+        }
+      ]
+    },
+    "technicalPurpose": "Calculates POSIX file mode bits, numeric octal representations, and symbolic permission strings via bitwise addition of permission flags.",
+    "inputSpecification": {
+      "format": "9 boolean states across 3 scopes (Owner R/W/X, Group R/W/X, Public R/W/X)",
+      "description": "Standard binary flags representing read, write, and execute permissions.",
+      "sampleSnippet": "ownerR: true, ownerW: true, ownerX: true, groupR: true, groupW: false, groupX: true, publicR: true, publicW: false, publicX: true"
+    },
+    "outputSpecification": {
+      "format": "3-digit octal string, 10-character symbolic string, and executable shell command",
+      "description": "POSIX file mode representations and standard shell terminal command syntax.",
+      "sampleSnippet": "octal: \"755\", symbolic: \"-rwxr-xr-x\", command: \"chmod 755 filename\""
+    },
+    "technicalStandard": {
+      "standardName": "IEEE Std 1003.1 (POSIX.1-2017) chmod Specification",
+      "specificationUrl": "https://pubs.opengroup.org/onlinepubs/9699919799/utilities/chmod.html",
+      "summary": "Specifies file mode creation masks, octal values, and symbolic permission notation."
+    },
+    "codeExample": {
+      "title": "Calculating Octal Permission Mask in JavaScript",
+      "scenarioDescription": "A developer computes octal digits from individual permission boolean states.",
+      "inputSnippet": "const ownerR = true, ownerW = true, ownerX = true;\nconst ownerOctal = (ownerR ? 4 : 0) + (ownerW ? 2 : 0) + (ownerX ? 1 : 0);\nconst groupOctal = (true ? 4 : 0) + (false ? 2 : 0) + (true ? 1 : 0);",
+      "outputSnippet": "console.log(`Octal: ${ownerOctal}${groupOctal}5`);\n// \"Octal: 755\"",
+      "explanation": "Sums numeric weights (Read=4, Write=2, Execute=1) for each scope to derive standard octal notation."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "SSH connection fails with \"WARNING: UNPROTECTED PRIVATE KEY FILE!\"",
+        "likelyCause": "Private key file permissions are too open (e.g., 644 or 777), allowing other users to read it.",
+        "remediationStep": "Run \"chmod 400 ~/.ssh/id_rsa\" or \"chmod 600 ~/.ssh/id_rsa\" to restrict access strictly to the owner."
+      },
+      {
+        "errorPattern": "Web server returns 403 Forbidden on uploaded images or scripts",
+        "likelyCause": "Files lack read permissions for the Public/Others scope, preventing the web server user from reading them.",
+        "remediationStep": "Set file permissions to 644 (-rw-r--r--) and folder permissions to 755 (-rwxr-xr-x)."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Calculates standard 3-digit basic POSIX permissions; does not calculate special bits (SUID 4000, SGID 2000, Sticky Bit 1000).",
+      "Does not configure POSIX Access Control Lists (getfacl/setfacl) for granular multi-user access.",
+      "Does not interact with live filesystems; purely an analytical calculation utility."
+    ],
+    "faqs": [
+      {
+        "question": "Why should I avoid using \"chmod 777\" on a production server?",
+        "directAnswer": "chmod 777 grants everyone on the system permission to read, write, and execute the file. If an attacker gains limited access, they can overwrite code and execute malicious scripts."
+      },
+      {
+        "question": "What is the recommended permission for web files versus web directories?",
+        "directAnswer": "Industry best practice is chmod 755 for directories (allowing web servers to navigate and list files) and chmod 644 for static files (preventing unauthorized modification)."
+      },
+      {
+        "question": "What do the numbers 4, 2, and 1 represent?",
+        "directAnswer": "They represent binary bits: Read is 4 (binary 100), Write is 2 (binary 010), and Execute is 1 (binary 001). Combining them yields unique sums from 0 to 7."
+      },
+      {
+        "question": "Does this tool run any commands on my computer?",
+        "directAnswer": "No. The calculator generates text strings locally in your browser. It has no access to your operating system terminal or filesystem."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is an informational permission calculator and does not alter permissions on your computer.",
+      "Always verify file ownership (chown) alongside file permissions (chmod) when diagnosing access issues."
+    ],
+    "relatedEntityIds": [
+      "subnet-calculator",
+      "base-converter",
+      "cron-expression-generator",
+      "unix-timestamp-converter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sales-tax-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_sales-tax-calculator",
+    "recordKey": "content/tools/calculator/sales-tax-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.941Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SalesTaxCalculator.tsx",
+        "fingerprintSha256": "223760c5bf9018f29b6c66b8e5609c00b6d88db87d8e9058bb7934e54b2a95c7",
+        "charCount": 2983,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "sales-tax-calculator",
+    "name": "Sales Tax Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_sales-tax-calculator",
+    "recordKey": "content/tools/calculator/sales-tax-calculator.json",
+    "category": "tax",
+    "subcategory": "tax:sales-vat",
+    "pillar": "finance",
+    "primaryTopic": "Retail Sales Tax & Total Purchase Price Computation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Sales Tax Rate",
+      "Pre-Tax Subtotal",
+      "Total Price Including Tax",
+      "Local Jurisdiction Surtax",
+      "Effective Tax Rate"
+    ],
+    "summaryDirectAnswer": "Sales tax is calculated by multiplying the pre-tax purchase price by the local sales tax percentage and dividing by 100. Adding this tax amount to the pre-tax price gives the final total invoice amount payable by the consumer.",
+    "seo": {
+      "title": "Sales Tax Calculator - Calculate Tax Amount and Total Price",
+      "description": "Calculate exact sales tax amount and total purchase cost from pre-tax prices and state/local tax rates. Free online retail sales tax calculator.",
+      "keywords": [
+        "sales tax calculator",
+        "how to calculate sales tax",
+        "sales tax formula",
+        "calculate tax on purchase",
+        "sales tax percentage calculator"
+      ],
+      "targetQueries": [
+        "how to compute sales tax on an item",
+        "formula for sales tax and total",
+        "online sales tax percentage calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retail & Consumer Tax Finance",
+      "bestFor": "Shoppers, small business owners, freelancers, and billing accountants",
+      "privacy": "100% Client-Side RAM (Zero server transmission)",
+      "timeRequired": "Under 5 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Tax Model",
+          "value": "Point-of-Sale Ad Valorem"
+        },
+        {
+          "label": "Precision",
+          "value": "Two-Decimal Currency Rounding"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the exact dollar tax surcharge and final combined total price for any transaction based on pre-tax subtotal and sales tax rate percentage.",
+      "whoShouldUseIt": "Consumers checking checkout totals, retailers calculating point-of-sale pricing, and accountants drafting invoices.",
+      "whenToUseIt": "Use before purchasing high-value merchandise or when generating sales invoices for clients across different state or municipal tax jurisdictions.",
+      "whyItIsUseful": "Provides immediate clarity on the true out-of-pocket cost of purchases, avoiding surprises at checkout counters and billing audits."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Subtotal and Tax Separation",
+        "description": "Clearly distinguishes between base merchandise subtotal, added sales tax surcharge, and total combined invoice cost."
+      },
+      {
+        "title": "Decimal Precision Tax Rates",
+        "description": "Supports granular fractional tax rates (e.g. 7.25% or 8.875%) matching municipal and county tax schedules."
+      },
+      {
+        "title": "Zero Latency Browser Computation",
+        "description": "Calculates instantly in local client memory without sending purchasing data to third-party tracking servers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Pre-Tax Amount",
+          "instruction": "Input the subtotal price of goods or services before sales tax is added."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Sales Tax Rate",
+          "instruction": "Input your combined state, county, and municipal sales tax percentage rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "View Total Due",
+          "instruction": "Examine the added tax dollar amount and final total payable amount."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by retailers, consumers, and accountants to compute required point-of-sale tax additions on commercial invoices and receipts.",
+    "calculationMethodology": "Tax amount equals (amount * taxRate) / 100. Total amount equals amount plus tax amount.",
+    "formula": {
+      "equationText": "Tax Amount = (Amount * Tax Rate) / 100; Total = Amount + Tax Amount",
+      "latexExpression": "T = \\frac{A \\times r}{100}, \\quad \\text{Total} = A + T",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Pre-Tax Amount",
+          "description": "Subtotal cost of items before tax",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "r",
+          "name": "Sales Tax Rate",
+          "description": "Statutory combined tax percentage",
+          "unit": "Percentage (%)"
+        },
+        {
+          "symbol": "T",
+          "name": "Tax Amount",
+          "description": "Calculated sales tax obligation",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Retail Electronics Sales Tax Example",
+      "scenarioDescription": "A consumer buys $250.00 worth of computer accessories in a municipality with a 7.50% combined sales tax rate.",
+      "inputs": [
+        {
+          "name": "amount",
+          "label": "Pre-Tax Amount",
+          "sampleValue": 250,
+          "unit": "USD"
+        },
+        {
+          "name": "taxRate",
+          "label": "Sales Tax Rate",
+          "sampleValue": 7.5,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Multiply by Tax Rate",
+          "calculation": "$250.00 * 7.50",
+          "result": "1,875"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by 100 to Find Tax Amount",
+          "calculation": "1,875 / 100",
+          "result": "$18.75 Added Tax"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Add Tax to Pre-Tax Subtotal",
+          "calculation": "$250.00 + $18.75",
+          "result": "$268.75 Total"
+        }
+      ],
+      "finalResult": {
+        "label": "Total Cost Including Tax",
+        "value": "$268.75 ($18.75 Tax Added)"
+      },
+      "interpretation": "The buyer pays $18.75 in municipal sales tax, resulting in a total payment of $268.75."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "US state sales tax rates range from 0% (Delaware, Oregon, Montana, New Hampshire, Alaska) up to 9.5%+ in high combined local jurisdictions.",
+      "goodVsBadBenchmarks": "Ensure invoice tax line items match exact local municipal nexus requirements to prevent under-collection liability.",
+      "actionableGuidance": "When selling across state lines, verify economic nexus thresholds ($100k or 200 transactions) before collecting destination sales tax."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all items on the invoice are subject to the same standard ad valorem tax rate.",
+      "Does not apply special category exemptions (e.g. untaxed groceries, prescription medicine)."
+    ],
+    "faqs": [
+      {
+        "question": "How is sales tax calculated on a purchase?",
+        "directAnswer": "Sales tax is calculated by multiplying the item subtotal by the local tax percentage and dividing by 100. The result is added to the subtotal to give the final customer price."
+      },
+      {
+        "question": "What is the difference between sales tax and value-added tax (VAT)?",
+        "directAnswer": "Sales tax is collected only once at the final point of retail sale to the consumer, whereas VAT is assessed incrementally at each stage of the production and distribution chain."
+      },
+      {
+        "question": "Can sales tax rates vary within the same state?",
+        "directAnswer": "Yes, overall sales tax typically combines a statewide base rate with additional county, city, and special district local option taxes, causing rates to vary by ZIP code."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Tax rates vary across jurisdictions and product categories (e.g. food and medicine exemptions). Consult local tax authorities for specific statutory rate schedules."
+    ],
+    "relatedEntityIds": [
+      "discount-calculator",
+      "markup-margin-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

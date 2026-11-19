@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "change-detection",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_change-detection",
+    "recordKey": "content/games/cognitive_game/change-detection.json",
+    "generatedAt": "2026-11-18T07:01:01.040Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/ChangeDetectionGame.tsx",
+        "fingerprintSha256": "dddd577fbfde6c29aa4caa48231ec70b5ce13902e333c3b02dc43504b2b9fef6",
+        "charCount": 14234,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.040Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "change-detection",
+    "name": "Change Detection",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_change-detection",
+    "recordKey": "content/games/cognitive_game/change-detection.json",
+    "category": "mind-suite",
+    "subcategory": "mind:attention",
+    "pillar": "mind-suite",
+    "primaryTopic": "Visual Change Blindness & Flicker Paradigm",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Change Blindness",
+      "Flicker Paradigm",
+      "Visual Search",
+      "Saccadic Suppression",
+      "Attentional Spotlight",
+      "Visual Representation"
+    ],
+    "summaryDirectAnswer": "The Change Detection game exercises visual attention and perceptual scanning using the classic Rensink Flicker Paradigm. Players spot subtle alterations between two alternating images separated by brief gray flicker masks, overcoming natural change blindness.",
+    "seo": {
+      "title": "Change Detection Game - Visual Change Blindness & Flicker Test",
+      "description": "Free online change detection game. Test visual attention, overcome change blindness, and spot subtle image differences using the flicker paradigm.",
+      "keywords": [
+        "change detection game",
+        "change blindness test",
+        "flicker paradigm online",
+        "visual attention exercise",
+        "spot the difference game"
+      ],
+      "targetQueries": [
+        "change blindness test game",
+        "flicker paradigm change detection online",
+        "test visual attention spot differences"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Visual Attention & Perceptual Scanning",
+      "bestFor": "Designers, quality control inspectors, pilots, and visual artists",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Rensink Flicker Paradigm"
+        },
+        {
+          "label": "Flicker Interval",
+          "value": "240ms Image / 80ms Blank"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Alternates between an original and modified image with an intervening brief gray flicker mask. Players must visually scan the scene to locate the specific color, shape, or position change.",
+      "whoShouldUseIt": "Inspectors, radiologist trainees, UI/UX designers, and anyone looking to enhance visual attentional stamina.",
+      "whenToUseIt": "Use before proofreading visual graphics, conducting code reviews, or inspecting design layouts.",
+      "whyItIsUseful": "The human visual system does not form complete internal photographs of scenes; we only encode elements attended directly. Practicing change detection trains systematic visual scanning strategies."
+    },
+    "keyFeatures": [
+      {
+        "title": "Authentic Flicker Paradigm",
+        "description": "Uses standardized 80ms blank masks to disrupt motion transients that would otherwise give away the change."
+      },
+      {
+        "title": "Diverse Scene Modifications",
+        "description": "Features color shifts, item disappearances, and geometric rotations across varied visual complexity."
+      },
+      {
+        "title": "Precision Click Coordinate Tracking",
+        "description": "Accurately verifies whether user click coordinates fall within the bounding box of the altered element."
+      },
+      {
+        "title": "Zero Latency Client-Side Rendering",
+        "description": "Renders all image frames and masks in local browser memory with zero server latency."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Round",
+          "instruction": "Click \"Start Detection Challenge\" to begin the alternating flicker sequence."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Scan the Scene",
+          "instruction": "Systematically scan the image quadrants to spot which element is altering between flickers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Click the Altered Region",
+          "instruction": "Click or tap directly on the changing element as soon as you identify it."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Latency",
+          "instruction": "Analyze how many seconds were required to detect the change on each visual trial."
+        }
+      ]
+    },
+    "gameObjective": "Locate and click the changing visual element in each scene as quickly as possible despite the disruptive flicker mask.",
+    "mechanics": [
+      {
+        "phase": "Flicker Loop",
+        "description": "Alternates Image A (240ms) -> Blank (80ms) -> Image B (240ms) -> Blank (80ms).",
+        "scoringImpact": "Masks the global luminance transient."
+      },
+      {
+        "phase": "Target Acquisition",
+        "description": "Player clicks target coordinates.",
+        "scoringImpact": "Correct: +150 points with speed bonus. Incorrect click: -30 points."
+      },
+      {
+        "phase": "Next Scene Loading",
+        "description": "Advances immediately to a new visual composition.",
+        "scoringImpact": "Measures detection latency across trials."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Identify Change",
+        "keyOrGesture": "Click or Tap on Changing Element"
+      },
+      {
+        "action": "Skip Scene",
+        "keyOrGesture": "Click Skip Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with sequential change detection trials",
+    "difficultyProgression": {
+      "stagesOrLevels": "Scenes scale from high-salience color changes to subtle peripheral position shifts",
+      "adaptationTrigger": "Faster correct detections introduce scenes with higher visual clutter density."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (150 Base Points + Max(0, 100 - Elapsed Seconds * 10)) - (Misclicks * 30)",
+      "penalties": "-30 points per incorrect click outside the target area.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Casual Observer",
+          "scoreThreshold": "< 600 points",
+          "description": "Requires 8+ seconds per change; prone to central fixation bias."
+        },
+        {
+          "tierName": "Vigilant Inspector",
+          "scoreThreshold": "600 – 1,200 points",
+          "description": "Systematic quadrant scanning discovering changes within 3 to 5 seconds."
+        },
+        {
+          "tierName": "Eagle Eye",
+          "scoreThreshold": "> 1,200 points",
+          "description": "Rapid perceptual detection locating subtle modifications in under 2 seconds."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Visual Attentional Scanning",
+        "description": "Moving the attentional spotlight systematically across visual scenes rather than wandering randomly."
+      },
+      {
+        "skillName": "Change Blindness Mitigation",
+        "description": "Encoding detailed visual feature representations to compare against sequential memory."
+      },
+      {
+        "skillName": "Saccadic Coordination",
+        "description": "Coordinating rapid eye movements with perceptual comparison cycles."
+      }
+    ],
+    "educationalBackground": "Pioneered by Ronald Rensink and colleagues in 1997, the flicker paradigm demonstrated that visual change is almost impossible to notice if the motion transient is disrupted by a brief blank mask or saccade. This proves that visual awareness requires focused spatial attention.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Scan by Quadrants",
+        "explanation": "Divide the screen mentally into 4 boxes and inspect each box completely before moving to the next."
+      },
+      {
+        "tipTitle": "Look Beyond the Center",
+        "explanation": "Changes often occur in background textures, foliage, or peripheral objects rather than the main subject."
+      },
+      {
+        "tipTitle": "Do Not Click Randomly",
+        "explanation": "Misclicks carry a -30 point penalty. Confirm the change occurs before clicking."
+      }
+    ],
+    "performanceInterpretation": "Detection speed reflects the efficiency of your visual search strategy and working memory comparison speed.",
+    "faqs": [
+      {
+        "question": "Why does the screen flash gray between images?",
+        "directAnswer": "In natural vision, changes create a motion transient that draws your eyes automatically. The gray flicker creates a global screen-wide transient that masks the local change, revealing how much visual information you actually retain."
+      },
+      {
+        "question": "Does this test 20/20 visual acuity?",
+        "directAnswer": "No. Change detection measures attentional allocation and cognitive visual encoding, not optical sharpness or prescription acuity."
+      },
+      {
+        "question": "Are my scores or click locations sent anywhere?",
+        "directAnswer": "No. All image displays and click coordinates execute 100% locally in browser RAM with zero server transmission."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical vision or neurological assessment.",
+      "Monitor color calibration and viewing angles can influence the visibility of subtle color shifts."
+    ],
+    "relatedEntityIds": [
+      "focus-challenge",
+      "sustained-attention",
+      "visual-search"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

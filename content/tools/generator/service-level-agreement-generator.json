@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "service-level-agreement-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_service-level-agreement-generator",
+    "recordKey": "content/tools/generator/service-level-agreement-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.665Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ServiceLevelAgreementGenerator.tsx",
+        "fingerprintSha256": "4fca928b1e72f0623e6ce9762507557387c3c01cb27200c61a150c4fc11bf90b",
+        "charCount": 4967,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.665Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "service-level-agreement-generator",
+    "name": "SLA Terms & Uptime SLA Builder",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_service-level-agreement-generator",
+    "recordKey": "content/tools/generator/service-level-agreement-generator.json",
+    "category": "documents",
+    "subcategory": "documents:contracts-agreements",
+    "pillar": "developer",
+    "primaryTopic": "B2B Software Service Level Agreements (SLA) & Uptime Commitments",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "service level agreement",
+      "SLA generator",
+      "uptime percentage",
+      "incident response severity",
+      "service credits",
+      "scheduled maintenance window"
+    ],
+    "summaryDirectAnswer": "The Service Level Agreement (SLA) & Uptime SLA Builder generates binding B2B SaaS uptime commitments, incident response time tiers (Sev 1 to Sev 4), scheduled maintenance exclusions, and service credit payout schedules.",
+    "seo": {
+      "title": "Free SLA Generator - Create SaaS Service Level Agreements",
+      "description": "Draft binding B2B SaaS and technical SLA terms: uptime target percentages, incident response severity tiers, and penalty credit structures. Free and printable.",
+      "keywords": [
+        "service level agreement generator",
+        "free sla template",
+        "saas uptime sla maker",
+        "service credit schedule builder",
+        "b2b technical sla contract"
+      ],
+      "targetQueries": [
+        "create service level agreement online free",
+        "printable saas uptime sla template",
+        "b2b software sla with service credit tiers"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Software & Cloud Service Documents",
+      "bestFor": "SaaS founders, cloud infrastructure providers, IT managed services, and enterprise software vendors",
+      "privacy": "100% Client-Side RAM (Zero enterprise infrastructure metrics stored remotely)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Uptime Targets",
+          "value": "99.0% to 99.99%"
+        },
+        {
+          "label": "Governance",
+          "value": "Severity Response Matrix"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The SLA Generator creates formal legal service level commitments governing cloud software availability, establishing measurable uptime thresholds (e.g., 99.9%), rapid incident resolution tiers, and financial service credit rebates for service outages.",
+      "whoShouldUseIt": "SaaS executives, CTOs, IT service managers, web hosting operators, and API platform providers delivering enterprise software.",
+      "whenToUseIt": "Attach this SLA as an exhibit to customer enterprise subscription agreements or master service agreements during procurement negotiations.",
+      "whyItIsUseful": "Clear uptime and support metrics build customer trust, satisfy enterprise vendor security assessments, and place a contractual ceiling on financial liability during unforeseen server downtime."
+    },
+    "keyFeatures": [
+      {
+        "title": "Configurable Uptime Percentages",
+        "description": "Sets precise monthly availability targets from standard 99.5% commercial tiers to high-availability 99.99% infrastructure standards."
+      },
+      {
+        "title": "Four-Tier Incident Response Matrix",
+        "description": "Categorizes ticket severity from Critical Emergency (Sev 1: 1-hour response) to General Inquiry (Sev 4: 24-hour response)."
+      },
+      {
+        "title": "Service Credit Sliding Scale",
+        "description": "Establishes clear, non-cash billing discount percentages tied proportionally to the duration of monthly outage windows."
+      },
+      {
+        "title": "Standard Downtime Exclusions",
+        "description": "Protects vendors by explicitly excluding scheduled maintenance, force majeure events, and client DNS misconfigurations from downtime tallies."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Define Provider & Service Scope",
+          "instruction": "Specify the SaaS vendor company name, customer enterprise name, and the core software platform covered."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Availability Uptime Target",
+          "instruction": "Designate the monthly uptime commitment percentage (e.g., 99.9% availability allowing 43.8 minutes downtime/month)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Configure Incident Severity Tiers",
+          "instruction": "Set response and resolution time targets for Critical (Sev 1), Major (Sev 2), and Minor (Sev 3) support tickets."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Export Enforceable SLA Exhibit",
+          "instruction": "Print or export the document as a formal PDF exhibit to attach directly to your customer master software agreement."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a binding Service Level Agreement specifying software availability standards, incident response times, exclusions, and financial credit remedies.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "serviceProvider",
+        "label": "Service Provider Name",
+        "description": "Legal corporate name of the cloud software or hosting vendor.",
+        "required": true
+      },
+      {
+        "fieldName": "uptimeTarget",
+        "label": "Monthly Uptime Target (%)",
+        "description": "Guaranteed percentage of monthly availability (e.g. 99.9%).",
+        "required": true,
+        "formatOrValidationHint": "e.g. 99.9%"
+      },
+      {
+        "fieldName": "maintenanceWindow",
+        "label": "Scheduled Maintenance Windows",
+        "description": "Designated recurring low-traffic hours reserved for planned infrastructure upgrades.",
+        "required": true,
+        "formatOrValidationHint": "e.g. Sundays 02:00 - 04:00 UTC"
+      },
+      {
+        "fieldName": "serviceCredits",
+        "label": "Service Credit Schedule",
+        "description": "Percentage fee rebate applied against subsequent billing cycles for breach of uptime commitments.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Contract Exhibit PDF"
+    ],
+    "sampleDocument": {
+      "title": "Service Level Agreement (SLA): Enterprise Cloud Platform",
+      "scenarioDescription": "Enterprise B2B software agreement guaranteeing 99.9% monthly uptime and 1-hour critical emergency support.",
+      "sampleInputFields": [
+        {
+          "label": "Provider",
+          "value": "Strata Cloud Systems Inc."
+        },
+        {
+          "label": "Uptime Target",
+          "value": "99.9% Monthly Availability"
+        },
+        {
+          "label": "Sev 1 Response",
+          "value": "Within 60 Minutes (24/7/365)"
+        },
+        {
+          "label": "Credit Structure",
+          "value": "10% credit for <99.9%, 25% credit for <99.0%, 50% credit for <95.0%"
+        }
+      ],
+      "outputSummary": "Professional 3-page SaaS Service Level Agreement including uptime mathematical definitions, severity response table, scheduled maintenance terms, and service credit claims process.",
+      "keyIncludedSections": [
+        "Service Availability Commitment",
+        "Downtime Calculation & Exclusions",
+        "Support Incident Severity Matrix",
+        "Service Credit Claim Protocol",
+        "Sole and Exclusive Remedy Clause"
+      ]
+    },
+    "practicalTips": [
+      "Always insert a \"Sole and Exclusive Remedy\" clause stating that service credits constitute the customer exclusive financial remedy for downtime, preventing direct damages lawsuits.",
+      "Cap cumulative monthly service credits at a reasonable ceiling (typically 50% or 100% of that month recurring subscription fee).",
+      "Require customers to submit written credit claims within 30 days of the qualifying outage event to prevent retroactive claims."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This Service Level Agreement template provides standard commercial B2B cloud terms. Service credits are designed to operate as liquidated damages and exclusive remedies. Consult qualified enterprise technology counsel when negotiating agreements with enterprise procurement teams with custom indemnity requirements.",
+      "jurisdictionGuidance": "Conforms to standard US and international B2B SaaS software licensing practices.",
+      "limitations": [
+        "Does not include customized HIPAA Business Associate Agreement (BAA) provisions",
+        "Does not audit real-time server monitoring uptime logs"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What is the actual downtime allowed by 99.9% (\"Three Nines\") uptime?",
+        "directAnswer": "A 99.9% availability commitment permits up to 43 minutes and 49 seconds of unscheduled downtime in a standard 30-day calendar month.",
+        "expandedAnswer": "By contrast, 99.99% (\"Four Nines\") allows only 4 minutes and 23 seconds of downtime per month."
+      },
+      {
+        "question": "Are service credits paid out as cash refunds?",
+        "directAnswer": "No, standard commercial SLAs explicitly specify that service credits are applied as non-cash deductions against future recurring subscription invoices.",
+        "expandedAnswer": "If a customer terminates upon contract expiration, unused credits typically expire without cash value."
+      },
+      {
+        "question": "What events are universally excluded from SLA downtime calculations?",
+        "directAnswer": "Universal exclusions include pre-announced scheduled maintenance, customer internet or DNS failures, cyberattacks (DDoS), and broad external telecommunications outages.",
+        "expandedAnswer": "Documenting these exclusions protects cloud vendors from factors outside their technical control."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Exclusive Remedy Enforcement: The contract must explicitly state that service credits are the customer exclusive remedy for availability breaches.",
+      "Monitoring Source of Truth: The agreement should define the provider public status page or monitoring service as the authoritative measurement system."
+    ],
+    "relatedEntityIds": [
+      "statement-of-work-generator",
+      "contractor-agreement-generator",
+      "terms-of-service-generator",
+      "cron-expression-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

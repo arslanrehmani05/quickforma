@@ -1,0 +1,192 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "base64-encoder-decoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_base64-encoder-decoder",
+    "recordKey": "content/tools/developer_utility/base64-encoder-decoder.json",
+    "generatedAt": "2026-11-17T07:52:57.461Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/Base64EncoderDecoder.tsx",
+        "fingerprintSha256": "4fd436f7dfa08e59a418bbcb87ccb5f58175aace4d6d4a2df66173b8e53f0492",
+        "charCount": 3505,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "base64-encoder-decoder",
+    "name": "Base64 Encoder & Decoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_base64-encoder-decoder",
+    "recordKey": "content/tools/developer_utility/base64-encoder-decoder.json",
+    "category": "developer",
+    "subcategory": "developer:data-encoding",
+    "pillar": "developer",
+    "primaryTopic": "RFC 4648 Base64 String Encoding & Decoding",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Base64 encoding",
+      "Base64 decoding",
+      "RFC 4648",
+      "binary-to-text",
+      "btoa / atob",
+      "UTF-8 byte stream"
+    ],
+    "summaryDirectAnswer": "The Base64 Encoder & Decoder converts plain text into ASCII-safe Base64 strings (RFC 4648) and decodes Base64 data back into human-readable text. It executes entirely in client-side memory with instant copy support and zero server transmission.",
+    "seo": {
+      "title": "Base64 Encoder & Decoder - Encode & Decode Base64 Text Online",
+      "description": "Encode text to Base64 and decode Base64 strings online. 100% private, client-side RFC 4648 conversion with live conversion and one-click copy.",
+      "keywords": [
+        "base64 encoder online",
+        "base64 decoder free",
+        "encode text to base64",
+        "decode base64 string",
+        "client side base64 tool"
+      ],
+      "targetQueries": [
+        "encode string to base64 online free",
+        "decode base64 to plain text private",
+        "online base64 encoder decoder"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Encoding Utilities",
+      "bestFor": "Web developers, API engineers, network administrators, and security analysts",
+      "privacy": "100% Client-Side RAM (Zero payload transmission)",
+      "timeRequired": "Instant (< 1ms execution)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Specification",
+          "value": "RFC 4648 Base64 Data Encoding"
+        },
+        {
+          "label": "Radix",
+          "value": "64-Character ASCII Alphabet (A-Z, a-z, 0-9, +, /)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Provides two-way binary-to-text conversion: encodes raw UTF-8 strings into ASCII-safe Base64 format and decodes Base64 encoded payloads back into plain text with real-time error catching.",
+      "whoShouldUseIt": "API developers debugging Authorization Basic header tokens, web engineers embedding data URIs in CSS/HTML, and DevOps engineers inspecting Kubernetes secret manifests.",
+      "whenToUseIt": "Use when encoding API authorization credentials, extracting payloads from JWT tokens, or inspecting Base64 encoded strings in configuration files.",
+      "whyItIsUseful": "Sending confidential API keys, tokens, or configuration strings to online third-party encoder websites risks leaking sensitive credentials. QuickForma executes all encoding locally in your browser."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Two-Way Conversion",
+        "description": "Switch seamlessly between Encode mode and Decode mode with live real-time output updates as you type."
+      },
+      {
+        "title": "Zero-Transmission Privacy",
+        "description": "Executes strictly within browser memory using native JavaScript algorithms; zero data is sent across the network."
+      },
+      {
+        "title": "Syntax Exception Catching",
+        "description": "Catches malformed Base64 character exceptions and informs the user if a string contains invalid padding or characters."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Operation Mode",
+          "instruction": "Choose \"Encode\" to convert plain text to Base64, or \"Decode\" to convert Base64 back to plain text."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Text or Base64",
+          "instruction": "Type or paste your content into the input text area."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Converted Output",
+          "instruction": "View the instant converted result in the output card."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Result",
+          "instruction": "Click the \"Copy\" button to transfer the converted payload directly to your clipboard."
+        }
+      ]
+    },
+    "technicalPurpose": "Transfers binary or multi-byte data safely across network channels (such as email or HTTP headers) that are historically designed for 7-bit ASCII data transmission.",
+    "inputSpecification": {
+      "format": "UTF-8 plain text string (Encode mode) or RFC 4648 Base64 string (Decode mode)",
+      "acceptedFormats": [
+        "UTF-8 plain text string (Encode mode)",
+        "RFC 4648 Base64 string with optional padding (Decode mode)"
+      ],
+      "sampleValidInput": "Hello QuickForma!"
+    },
+    "outputSpecification": {
+      "format": "RFC 4648 Base64 string (Encode) or UTF-8 plain text (Decode)",
+      "formatType": "RFC 4648 Base64 string (Encode) or UTF-8 plain text (Decode)",
+      "sampleOutput": "SGVsbG8gUXVpY2tGb3JtYSE=",
+      "formattingNotes": "Base64 uses 64 ASCII characters with optional trailing = padding to align 4-character blocks."
+    },
+    "technicalStandard": {
+      "name": "RFC 4648: The Base16, Base32, and Base64 Data Encodings",
+      "organization": "Internet Engineering Task Force (IETF)",
+      "summary": "Specifies the canonical 64-character alphabet (A-Z, a-z, 0-9, +, /) and padding rules (=) for representing arbitrary binary data in printable ASCII."
+    },
+    "codeExample": {
+      "language": "javascript",
+      "title": "Browser btoa and atob Encoding",
+      "code": "// Browser native Base64 encoding and decoding\nconst text = \"Hello QuickForma!\";\nconst encoded = btoa(text);\nconsole.log(encoded); // \"SGVsbG8gUXVpY2tGb3JtYSE=\"\n\nconst decoded = atob(encoded);\nconsole.log(decoded); // \"Hello QuickForma!\"",
+      "inputSnippet": "btoa(\"Hello QuickForma!\")",
+      "outputSnippet": "SGVsbG8gUXVpY2tGb3JtYSE=",
+      "explanation": "The browser global methods btoa() (binary to ASCII) and atob() (ASCII to binary) perform native Base64 transformations."
+    },
+    "commonDiagnostics": [
+      {
+        "errorCodeOrSymptom": "InvalidCharacterError: The string to be decoded is not correctly encoded",
+        "explanation": "The input contains characters outside the valid 64-character alphabet or has incorrect padding.",
+        "resolutionStep": "Ensure input contains only A-Z, a-z, 0-9, +, /, and trailing = characters with total length divisible by 4."
+      }
+    ],
+    "securityAndPrivacy": {
+      "clientSideExecution": true,
+      "zeroTransmissionGuarantee": true,
+      "executionEnvironment": "Client-side JavaScript engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
+      "memorySanitization": "Data exists exclusively in ephemeral component state and is never persisted to disk or sent over network sockets."
+    },
+    "technicalLimitations": [
+      "Base64 is an encoding format, NOT an encryption algorithm. Never treat Base64 as secure protection for sensitive passwords."
+    ],
+    "faqs": [
+      {
+        "question": "Is Base64 considered secure encryption for passwords?",
+        "directAnswer": "No! Base64 is an encoding format designed for data transmission, not encryption. Anyone can decode a Base64 string instantly without a key. Never use Base64 to conceal passwords or sensitive data."
+      },
+      {
+        "question": "Why does Base64 text end with \"=\" or \"==\" signs?",
+        "directAnswer": "Base64 processes data in 3-byte blocks. If the input length is not divisible by 3, the \"=\" character is appended as padding to ensure the final block contains exactly 4 characters."
+      },
+      {
+        "question": "How much does Base64 encoding increase file size?",
+        "directAnswer": "Base64 increases data size by approximately 33%. Every 3 bytes (24 bits) of raw data are represented using 4 ASCII characters (32 bits)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is designed for text strings. For multi-megabyte binary files (images, audio), use specialized file-based encoders."
+    ],
+    "relatedEntityIds": [
+      "uuid-generator",
+      "json-formatter-validator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

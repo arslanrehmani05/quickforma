@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "duplicate-line-remover",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_duplicate-line-remover",
+    "recordKey": "content/tools/developer_utility/duplicate-line-remover.json",
+    "generatedAt": "2026-11-18T16:58:47.032Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DuplicateLineRemover.tsx",
+        "fingerprintSha256": "3481245b045f3c94d19f3f0b7eecaea634087b51743decbbe7b813412a260bd2",
+        "charCount": 5302,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:25.965Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "duplicate-line-remover",
+    "name": "Text Deduplication & Line Sorter Tool",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_duplicate-line-remover",
+    "recordKey": "content/tools/developer_utility/duplicate-line-remover.json",
+    "category": "writing",
+    "subcategory": "writing:text-transformation",
+    "pillar": "writing",
+    "primaryTopic": "Text Deduplication, Line Sorter, Unique Line Filtering & Whitespace Trimming",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Line Deduplication",
+      "Unique Line Filtering",
+      "Set Data Structure",
+      "Case-Insensitive Deduplication",
+      "Whitespace Trimming",
+      "Alphabetical Sorting",
+      "O(N) Set Lookups",
+      "Data Scrubbing"
+    ],
+    "summaryDirectAnswer": "The Text Deduplication & Line Sorter Tool removes duplicate lines from text lists, database exports, and log files using client-side JavaScript Set structures. It offers optional case-sensitivity toggles, whitespace trimming, and alphabetical sorting, reporting original, unique, and removed line counts in real time without sending data over the network.",
+    "seo": {
+      "title": "Duplicate Line Remover - Free Online Text Deduplication Tool",
+      "description": "Remove duplicate lines and sort text lists online. Free client-side text deduplication tool with case sensitivity, trimming, and alphabetical sorting.",
+      "keywords": [
+        "duplicate line remover",
+        "remove duplicate lines online",
+        "text deduplication tool",
+        "unique line filter",
+        "sort lines alphabetically",
+        "free list deduplicator"
+      ],
+      "targetQueries": [
+        "how to remove duplicate lines from list online",
+        "filter unique lines in text file free",
+        "online line sorter and deduplicator client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Text Transformation & Data Scrubbing",
+      "bestFor": "Data engineers, marketing specialists cleaning email lists, backend developers, and system administrators",
+      "privacy": "100% Client-Side RAM (Zero storage or transmission of text payloads)",
+      "timeRequired": "Real-time (< 5 ms for thousands of lines)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Algorithm Complexity",
+          "value": "O(N) Hash Set Lookup"
+        },
+        {
+          "label": "Sorting Standard",
+          "value": "Lexicographical UTF-16 Code Unit Order"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Text Deduplication & Line Sorter Tool inspects multi-line text payloads, identifies repeated entries, and outputs an error-free list containing only unique items. It processes thousands of entries instantaneously while giving users granular control over letter casing, whitespace normalization, and sorting.",
+      "whoShouldUseIt": "Marketing professionals cleaning newsletter subscriber lists, data analysts preparing raw CSV columns for ingestion, and software engineers scrubbing server log files or API endpoint lists.",
+      "whenToUseIt": "Use this tool whenever processing raw data dumps, consolidating email marketing contacts, eliminating duplicate configuration keys, or preparing clean datasets for spreadsheet analysis.",
+      "whyItIsUseful": "Duplicate entries skew data analytics, cause duplicate billing or emails, and inflate server database payloads. Automated client-side deduplication guarantees data cleanliness without exposing sensitive records to third-party cloud servers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Hash Set Deduplication",
+        "description": "Leverages native JavaScript Set structures for O(N) single-pass deduplication across large text lists.",
+        "benefit": "Scrubs thousands of lines in milliseconds with zero browser UI freezing."
+      },
+      {
+        "title": "Configurable Case Sensitivity",
+        "description": "Toggle between strict case matching and case-insensitive normalization based on data requirements.",
+        "benefit": "Clean mixed-case email lists without losing case formatting in programming code."
+      },
+      {
+        "title": "Automated Whitespace Trimming",
+        "description": "Strips leading and trailing spaces and tabs from each line prior to performing equality comparisons.",
+        "benefit": "Prevents invisible spaces from creating false non-duplicate entries."
+      },
+      {
+        "title": "Alphabetical Line Sorting",
+        "description": "Sorts remaining unique lines in clean alphabetical order with a single click.",
+        "benefit": "Transforms disorganized data lists into structured, easy-to-read reference lists."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste Text or Data List",
+          "instruction": "Paste your raw multi-line text, email list, or log lines into the input editor area.",
+          "tip": "Each item must be separated by a standard newline break."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Configure Processing Options",
+          "instruction": "Select whether to enforce case-sensitivity, trim outer whitespace, or sort lines alphabetically.",
+          "tip": "Enable Trim Whitespace when scrubbing customer contact lists to remove accidental trailing spaces."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Inspect Summary Metrics",
+          "instruction": "Review the stats counter displaying Original Lines, Unique Lines, and Duplicate Lines Removed.",
+          "tip": "Confirm the duplicate count matches expectations before copying the cleaned data."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Clean Result",
+          "instruction": "Click Copy Cleaned Text to transfer the deduplicated list directly to your clipboard or spreadsheet.",
+          "tip": "Paste directly into Microsoft Excel, Google Sheets, or your CRM marketing tool."
+        }
+      ]
+    },
+    "technicalPurpose": "Performs deterministic line deduplication and lexicographical sorting using JavaScript Array.prototype.filter and Set data structures with O(N) time complexity.",
+    "inputSpecification": {
+      "format": "UTF-8 multi-line plaintext string",
+      "description": "Accepts raw text separated by newline characters (\\n or \\r\\n).",
+      "sampleSnippet": "apple\\nbanana\\napple\\norange\\nbanana"
+    },
+    "outputSpecification": {
+      "format": "Deduplicated UTF-8 plaintext string and statistics object",
+      "description": "Cleaned text string containing only unique lines alongside original and duplicate count metrics.",
+      "sampleSnippet": "apple\\nbanana\\norange\\n(Original: 5, Unique: 3, Removed: 2)"
+    },
+    "technicalStandard": {
+      "standardName": "ECMA-262 ECMAScript Set & Array Specification",
+      "specificationUrl": "https://tc39.es/ecma262/#sec-set-objects",
+      "summary": "Specifies collection of unique values where equality is evaluated using SameValueZero algorithm."
+    },
+    "codeExample": {
+      "title": "Deduplicating Lines with JavaScript Set",
+      "scenarioDescription": "A developer removes duplicate lines from an array of strings.",
+      "inputSnippet": "const lines = [\"newsletter\", \"updates\", \"newsletter\"];\nconst seen = new Set();\nconst unique = lines.filter(l => { const key = l.trim().toLowerCase(); if (seen.has(key)) return false; seen.add(key); return true; });",
+      "outputSnippet": "console.log(unique);\n// [\"newsletter\", \"updates\"]",
+      "explanation": "Uses a hash set to track previously encountered lines and filter duplicates in O(N) time."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Identical-looking lines are not being removed",
+        "likelyCause": "Lines contain trailing spaces or invisible zero-width unicode characters.",
+        "remediationStep": "Ensure \"Trim Whitespace\" is enabled, or run the text through the Text Cleaner Sanitizer first."
+      },
+      {
+        "errorPattern": "Uppercase and lowercase variants treated as separate entries",
+        "likelyCause": "Case-sensitive mode is active, treating \"Admin\" and \"admin\" as distinct values.",
+        "remediationStep": "Disable the \"Case Sensitive\" toggle to merge entries regardless of capitalization."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Bounded by browser tab heap memory (typically processes lists up to 100,000 lines smoothly).",
+      "Does not perform fuzzy matching or Levenshtein distance duplicate detection.",
+      "Operates on whole-line units; does not deduplicate delimited columns within a single line."
+    ],
+    "faqs": [
+      {
+        "question": "Does this tool preserve the original order of lines?",
+        "directAnswer": "Yes. Unless you check the Alphabetical Sort option, the tool preserves the first appearance order of each unique line."
+      },
+      {
+        "question": "Can I safely paste private customer email lists into this tool?",
+        "directAnswer": "Yes. All deduplication runs 100% locally within your browser tab memory. No customer data is ever uploaded or logged."
+      },
+      {
+        "question": "How does the tool handle empty blank lines?",
+        "directAnswer": "Empty lines are treated as valid lines; only the first empty line is retained while subsequent blank lines are removed."
+      },
+      {
+        "question": "What is the maximum number of lines I can deduplicate?",
+        "directAnswer": "Modern web browsers easily handle 50,000 to 100,000 lines in memory within a few milliseconds."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool evaluates literal string equality and does not resolve near-duplicate typos or phonetic variations.",
+      "Always retain a backup of your original raw dataset before replacing files with deduplicated lists."
+    ],
+    "relatedEntityIds": [
+      "text-cleaner-sanitizer",
+      "camel-snake-kebab-converter",
+      "word-counter",
+      "slug-to-title-converter"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

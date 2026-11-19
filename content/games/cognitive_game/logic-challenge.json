@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "logic-challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_logic-challenge",
+    "recordKey": "content/games/cognitive_game/logic-challenge.json",
+    "generatedAt": "2026-11-18T07:01:01.008Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/LogicChallengeGame.tsx",
+        "fingerprintSha256": "d7757c15459516349792225c0494da529c1f5761e8da94643d2900ef768fe3da",
+        "charCount": 15161,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mindGenerators.ts",
+        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
+        "charCount": 50076,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/components/mind/SprintReviewPanel.tsx",
+        "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
+        "charCount": 7471,
+        "role": "secondary_utility"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.008Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "logic-challenge",
+    "name": "Logic Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_logic-challenge",
+    "recordKey": "content/games/cognitive_game/logic-challenge.json",
+    "category": "mind-suite",
+    "subcategory": "mind:logic",
+    "pillar": "mind-suite",
+    "primaryTopic": "Deductive Logic, Syllogisms & Propositional Truth Values",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Deductive Logic",
+      "Categorical Syllogism",
+      "Modus Ponens & Modus Tollens",
+      "Propositional Logic",
+      "Fallacy Avoidance",
+      "Truth Value Evaluation"
+    ],
+    "summaryDirectAnswer": "The Logic Challenge tests deductive logical reasoning through formal premises, conditional rules, and syllogistic evaluations. Players assess whether conclusions follow necessarily from stated premises, sharpening formal propositional deduction.",
+    "seo": {
+      "title": "Logic Challenge - Deductive Reasoning & Syllogism Game",
+      "description": "Free deductive logic puzzle game. Test syllogisms, conditional arguments, and formal propositional truth values in fast-paced 60-second rounds.",
+      "keywords": [
+        "logic challenge game",
+        "deductive reasoning puzzles",
+        "syllogism practice online",
+        "propositional logic game",
+        "critical thinking exercises"
+      ],
+      "targetQueries": [
+        "deductive logic practice game",
+        "test deductive reasoning online",
+        "syllogism logic game 60 seconds"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Deductive Logic & Critical Reasoning",
+      "bestFor": "Law students, software architects, debaters, and philosophy enthusiasts",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Logic Frameworks",
+          "value": "Categorical Syllogisms, Conditionals"
+        },
+        {
+          "label": "Evaluation Types",
+          "value": "Valid, Invalid, Logically Sound"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents paired premises (e.g. \"All A are B; Some B are C\") alongside proposed conclusions, requiring players to determine whether the conclusion is logically guaranteed or invalid.",
+      "whoShouldUseIt": "Lawyers, developers, technical writers, and students preparing for the LSAT, GMAT, or coding logic interviews.",
+      "whenToUseIt": "Play before drafting technical specifications, reviewing contractual terms, or structuring philosophical arguments.",
+      "whyItIsUseful": "Untrained human reasoning frequently confuses real-world plausibility with formal logical validity. Practicing formal syllogisms builds immunity to deductive fallacies."
+    },
+    "keyFeatures": [
+      {
+        "title": "Formal Syllogistic Arguments",
+        "description": "Features universal affirmatives (All), particular negatives (Some not), and hypothetical syllogisms."
+      },
+      {
+        "title": "Belief-Bias Fallacy Traps",
+        "description": "Presents factually counter-intuitive premises that are formally valid to test strict logical adherence."
+      },
+      {
+        "title": "Rapid True/False Verification",
+        "description": "Quick binary or multi-choice responses allow rapid evaluation of 15+ arguments per minute."
+      },
+      {
+        "title": "Zero Cloud Storage",
+        "description": "No telemetry, user tracking, or backend recording; runs strictly in your local browser."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Round",
+          "instruction": "Click \"Start Logic Challenge\" to launch the timed argument evaluation sprint."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read Stated Premises",
+          "instruction": "Accept all stated premises as 100% true, regardless of real-world scientific or everyday facts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Evaluate Proposed Conclusion",
+          "instruction": "Determine whether the conclusion MUST be true based solely on the provided premises."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Deductive Accuracy",
+          "instruction": "Analyze your correct hit count, error deductions, and average seconds taken per argument."
+        }
+      ]
+    },
+    "gameObjective": "Correctly classify the logical validity of as many formal deductive conclusions as possible within the 60-second limit.",
+    "mechanics": [
+      {
+        "phase": "Argument Display",
+        "description": "Shows Major Premise, Minor Premise, and Proposed Conclusion.",
+        "scoringImpact": "Establishes the logical framework."
+      },
+      {
+        "phase": "Validity Decision",
+        "description": "Player selects \"Logically Valid\" or \"Invalid / Does Not Follow\".",
+        "scoringImpact": "Correct: +110 points. Incorrect: -45 points."
+      },
+      {
+        "phase": "Feedback Cycle",
+        "description": "Shows brief explanation of the governing rule (e.g. undistributed middle) before advancing.",
+        "scoringImpact": "Enhances educational reinforcement."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Choose Valid",
+        "keyOrGesture": "Click \"Valid\" Button or Left Arrow Key"
+      },
+      {
+        "action": "Choose Invalid",
+        "keyOrGesture": "Click \"Invalid\" Button or Right Arrow Key"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with randomized formal deductive logic trials",
+    "difficultyProgression": {
+      "stagesOrLevels": "Progresses from simple Modus Ponens to complex negative categorical syllogisms",
+      "adaptationTrigger": "Four consecutive correct answers introduce multi-step hypothetical chain syllogisms."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Net Score = (Correct Validations * 110) + (Streak Bonus * 25) - (Errors * 45)",
+      "penalties": "-45 points per incorrect validity judgment.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Apprentice Thinker",
+          "scoreThreshold": "< 1,100 points",
+          "description": "Solid intuition on basic conditionals; susceptible to belief-bias traps."
+        },
+        {
+          "tierName": "Rigorous Deductor",
+          "scoreThreshold": "1,100 – 2,200 points",
+          "description": "Distinguishes validity from factual plausibility with high consistency."
+        },
+        {
+          "tierName": "Master Logician",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Flawless deductive execution across complex syllogistic structures."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Formal Deductive Reasoning",
+        "description": "Evaluating argument structures strictly by inferential validity independent of empirical content."
+      },
+      {
+        "skillName": "Belief-Bias Suppression",
+        "description": "Inhibiting the reflex to accept an invalid conclusion simply because it sounds true in everyday life."
+      },
+      {
+        "skillName": "Propositional Analysis",
+        "description": "Tracing logical implications through conditional (if-then) and disjunctive (either-or) statements."
+      }
+    ],
+    "educationalBackground": "Deductive reasoning originated with Aristotle's Prior Analytics (4th century BC) and forms the foundation of modern mathematical proof and Boolean computer architecture. Psychological research (Evans et al., 1983) shows that separating validity from prior belief requires active prefrontal cognitive control.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Never Use Outside Knowledge",
+        "explanation": "If a premise says \"All fish can fly\", you must treat flying fish as a guaranteed truth within the puzzle."
+      },
+      {
+        "tipTitle": "Search for Counterexamples",
+        "explanation": "An argument is valid ONLY if there is zero possible universe where the premises are true and the conclusion is false."
+      },
+      {
+        "tipTitle": "Watch for \"Some\" vs \"All\"",
+        "explanation": "\"Some\" means at least one; it never implies \"all\". Many invalid arguments depend on conflating the two."
+      }
+    ],
+    "performanceInterpretation": "Deductive accuracy reflects your ability to decouple structural logical necessity from prior subjective beliefs and verbal intuition.",
+    "faqs": [
+      {
+        "question": "What is the difference between valid and true?",
+        "directAnswer": "Validity refers strictly to the argument structure: if the premises are true, the conclusion MUST follow. Truth refers to empirical facts. An argument can be 100% valid even if its premises are factually absurd."
+      },
+      {
+        "question": "Why did I lose points on an argument that made sense?",
+        "directAnswer": "You likely fell into the \"belief-bias\" trap—a conclusion may sound sensible in real life, but if it does not strictly follow from the provided premises, it is logically invalid."
+      },
+      {
+        "question": "Does this game prepare for standardized tests?",
+        "directAnswer": "Yes. Formal syllogisms and conditional evaluations form the core of the LSAT Logical Reasoning and GMAT Critical Reasoning sections."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and critical thinking practice; not an accredited academic credential.",
+      "Operates under classical two-valued Boolean logic; does not model fuzzy or non-monotonic logic systems."
+    ],
+    "relatedEntityIds": [
+      "pattern-challenge",
+      "logic-grid",
+      "rule-discovery"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

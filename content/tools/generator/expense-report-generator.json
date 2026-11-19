@@ -1,0 +1,240 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "expense-report-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_expense-report-generator",
+    "recordKey": "content/tools/generator/expense-report-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.246Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ExpenseReportGenerator.tsx",
+        "fingerprintSha256": "c5739905c185d44106362addf5ab920f93bf58e6c1216232d38af2c438f41456",
+        "charCount": 6710,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.161Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "expense-report-generator",
+    "name": "Employee Expense Reimbursement Sheet",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_expense-report-generator",
+    "recordKey": "content/tools/generator/expense-report-generator.json",
+    "category": "documents",
+    "subcategory": "documents:human-resources",
+    "pillar": "documents",
+    "primaryTopic": "Corporate Employee Travel & Business Expense Reimbursement Reporting",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "expense report",
+      "expense reimbursement",
+      "accountable plan",
+      "per diem travel",
+      "business meal deduction",
+      "receipt reconciliation"
+    ],
+    "summaryDirectAnswer": "The Employee Expense Reimbursement Sheet generates itemized corporate expense reports for travel, meals, lodging, and software purchases with category subtotals and approval signature lines.",
+    "seo": {
+      "title": "Free Expense Report Generator - Employee Reimbursement Sheet",
+      "description": "Itemize travel, client entertainment, lodging, and software expenditures for corporate expense reimbursement. Free and client-side.",
+      "keywords": [
+        "expense report generator",
+        "free expense reimbursement template",
+        "employee expense report sheet",
+        "travel expense claim maker",
+        "business expense report printable"
+      ],
+      "targetQueries": [
+        "create employee expense report free",
+        "printable expense reimbursement sheet",
+        "corporate travel expense claim template"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting & Human Resources Documents",
+      "bestFor": "Employees, remote workers, and traveling sales executives submitting business expenses",
+      "privacy": "100% Client-Side RAM (Zero corporate financial expenditure data saved remotely)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Corporate Expense Claim"
+        },
+        {
+          "label": "Tax Standard",
+          "value": "IRS Accountable Plan Ready"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Employee Expense Reimbursement Sheet produces an itemized corporate financial claim form documenting dates, expense categories, business purposes, and individual expenditure amounts for reimbursement.",
+      "whoShouldUseIt": "Salaried employees, field engineers, traveling sales representatives, and corporate accountants managing employee out-of-pocket reimbursements.",
+      "whenToUseIt": "Submit this report at the conclusion of business travel, at month-end, or following approved corporate expenditures paid using personal funds.",
+      "whyItIsUseful": "Under IRS \"accountable plan\" rules, structured expense reports with itemized business justifications allow employers to reimburse employees tax-free without counting the funds as taxable W-2 wages."
+    },
+    "keyFeatures": [
+      {
+        "title": "Categorized Expenditure Itemization",
+        "description": "Organizes out-of-pocket costs into standard accounting categories: Travel, Lodging, Meals, Software, and Supplies."
+      },
+      {
+        "title": "Real-Time Subtotal Summation",
+        "description": "Automatically calculates cumulative claim totals, minimizing bookkeeping arithmetic errors."
+      },
+      {
+        "title": "Business Purpose Documentation",
+        "description": "Provides mandatory description fields documenting the explicit commercial rationale for each expense entry."
+      },
+      {
+        "title": "Manager Approval Signature Block",
+        "description": "Includes formal employee submission and supervisory approval sign-off blocks for accounting audit compliance."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Employee & Department Header",
+          "instruction": "Provide your full employee name, department, employee ID, and reporting date period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add Individual Expense Items",
+          "instruction": "For each expenditure, record the date, expense category, vendor name, business justification, and dollar amount."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Attach Corresponding Receipts",
+          "instruction": "Assemble digital or paper receipts corresponding to every itemized expenditure on the claim form."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print & Submit for Manager Approval",
+          "instruction": "Print or export the completed sheet as a PDF and forward it to your direct supervisor for sign-off."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a standardized employee expense reimbursement claim itemizing out-of-pocket business expenditures for managerial sign-off and payroll reimbursement.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "employeeName",
+        "label": "Employee Name",
+        "description": "Full legal name of the staff member submitting the reimbursement claim.",
+        "required": true
+      },
+      {
+        "fieldName": "department",
+        "label": "Department / Cost Center",
+        "description": "Corporate organizational unit or project billing code funding the expense.",
+        "required": true
+      },
+      {
+        "fieldName": "reportDate",
+        "label": "Report Submission Date",
+        "description": "Date the expense sheet is formally compiled and submitted for accounting review.",
+        "required": true
+      },
+      {
+        "fieldName": "expenses",
+        "label": "Itemized Expenses",
+        "description": "Detailed list containing expenditure date, category, business purpose, and amount.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Accounting Audit Schedule"
+    ],
+    "sampleDocument": {
+      "title": "Employee Expense Reimbursement Claim",
+      "scenarioDescription": "Regional sales representative travel reimbursement for client quarterly business reviews.",
+      "sampleInputFields": [
+        {
+          "label": "Employee",
+          "value": "Marcus Vance (Sales Engineering)"
+        },
+        {
+          "label": "Period",
+          "value": "November 10 - November 14, 2026"
+        },
+        {
+          "label": "Expenses",
+          "value": "Delta Flight ($420.50), Marriott Hotel ($385.00), Client Dinner ($145.20)"
+        },
+        {
+          "label": "Total",
+          "value": "$950.70"
+        }
+      ],
+      "outputSummary": "Structured corporate expense claim totaling $950.70 across travel, lodging, and client meal categories with receipt cross-references.",
+      "keyIncludedSections": [
+        "Employee & Department Header",
+        "Itemized Expense Schedule",
+        "Category Subtotals & Grand Total",
+        "Employee Certification",
+        "Management Approval"
+      ]
+    },
+    "practicalTips": [
+      "Under IRS guidelines, retain original receipts for all lodging expenses regardless of amount and for any general business expense over $75.",
+      "Submit expense claims within 60 days of incurring costs to satisfy IRS accountable plan safe harbor requirements.",
+      "Document client attendee names and explicit business topics discussed for all business meal reimbursement claims."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This expense report sheet template supports IRS \"accountable plan\" reimbursement standards under 26 CFR § 1.62-2. Employers must require timely submission and return of excess advances to prevent reimbursements from being reclassified as taxable compensation.",
+      "jurisdictionGuidance": "Complies with US Internal Revenue Code Section 62 and standard corporate travel policies.",
+      "limitations": [
+        "Does not verify merchant receipt authenticity automatically",
+        "Mileage per-diem rates must follow current statutory IRS standard mileage rates"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Are employee expense reimbursements subject to income tax?",
+        "directAnswer": "Under an IRS-compliant accountable plan, employee expense reimbursements are 100% tax-free and are not reported as taxable wages on Form W-2 or subject to payroll withholding.",
+        "expandedAnswer": "If an expense plan is non-accountable (e.g. no receipts required), reimbursements become fully taxable compensation."
+      },
+      {
+        "question": "What documentation is mandatory for business meal deductions?",
+        "directAnswer": "The IRS requires documentation of the meal cost, date, location, the business purpose of the meeting, and the professional names and relationships of all attendees.",
+        "expandedAnswer": "Failure to record attendee names can result in deduction disallowance during corporate tax audits."
+      },
+      {
+        "question": "How long do employees have to submit reimbursement reports?",
+        "directAnswer": "IRS accountable plan rules generally require expenses to be substantiated within a \"reasonable period\", defined as within 60 days after the expenses were paid or incurred.",
+        "expandedAnswer": "Corporate travel policies frequently mandate faster 30-day submission windows."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Accountable Plan Compliance: Employers must enforce receipt retention policies to protect the non-taxable status of reimbursements.",
+      "Currency Conversions: Foreign currency expenditures should document the exchange rate applicable on the date of transaction."
+    ],
+    "relatedEntityIds": [
+      "receipt-generator",
+      "invoice-generator",
+      "mileage-reimbursement-calculator",
+      "payroll-tax-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

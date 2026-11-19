@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "credit-note-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_credit-note-generator",
+    "recordKey": "content/tools/generator/credit-note-generator.json",
+    "generatedAt": "2026-11-18T07:11:17.236Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CreditNoteGenerator.tsx",
+        "fingerprintSha256": "9ccd6a8e0d416b8bf3e07aab2d15575302b47e9cef864a78914675e07ca5870e",
+        "charCount": 5866,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.149Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "credit-note-generator",
+    "name": "Credit Note & Adjustment Note Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_credit-note-generator",
+    "recordKey": "content/tools/generator/credit-note-generator.json",
+    "category": "documents",
+    "subcategory": "documents:invoices-billing",
+    "pillar": "documents",
+    "primaryTopic": "Commercial Accounting Credit Notes & Invoice Adjustments",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "credit note",
+      "credit memo",
+      "invoice adjustment",
+      "product return credit",
+      "billing adjustment",
+      "accounts receivable balance"
+    ],
+    "summaryDirectAnswer": "The Credit Note & Adjustment Note Generator produces formal commercial accounting credit notes that offset original invoice balances for product returns, pricing errors, or service disputes.",
+    "seo": {
+      "title": "Free Credit Note Generator - Create Accounting Credit Memos Online",
+      "description": "Generate, customize, and print commercial credit notes for product returns, invoice overbillings, or service adjustments. 100% free and client-side.",
+      "keywords": [
+        "credit note generator",
+        "free credit memo maker",
+        "accounting credit note template",
+        "invoice adjustment generator",
+        "print credit memo online"
+      ],
+      "targetQueries": [
+        "create credit note online free",
+        "printable credit memo template for customer",
+        "invoice refund credit note generator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting & Billing Documents",
+      "bestFor": "Finance managers, bookkeepers, and business owners issuing accounts receivable credits",
+      "privacy": "100% Client-Side RAM (Zero corporate customer financial data saved)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Formal Accounting Credit Note"
+        },
+        {
+          "label": "Audit Trail",
+          "value": "Original Invoice Cross-Reference"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Credit Note Generator creates formal commercial accounting documents issued by a seller to a buyer, legally reducing or canceling the amounts owed on a previously issued sales invoice due to returns, overbilling, or defective items.",
+      "whoShouldUseIt": "Corporate accounting teams, small business bookkeepers, ecommerce retailers, and service agencies handling customer refunds and invoice revisions.",
+      "whenToUseIt": "Issue a credit note whenever a client returns damaged inventory, when an original invoice contained billing calculation errors, or to settle commercial quality disputes.",
+      "whyItIsUseful": "In formal double-entry bookkeeping and GAAP/IFRS standards, invoices cannot simply be deleted; issuing an audited credit note ensures your accounts receivable and sales tax liabilities reconcile cleanly."
+    },
+    "keyFeatures": [
+      {
+        "title": "Original Invoice Cross-Referencing",
+        "description": "Directly links credit notes to the specific original invoice reference number for a clear corporate audit trail."
+      },
+      {
+        "title": "Itemized Reason Codes",
+        "description": "Records specific adjustment justifications such as Damaged Merchandise, Billing Rate Discrepancy, or Good-Faith Concession."
+      },
+      {
+        "title": "Automated Negative Balance Calculation",
+        "description": "Calculates credited subtotals, applicable tax adjustments, and net credited amounts automatically."
+      },
+      {
+        "title": "Print-Optimized Corporate Layout",
+        "description": "Formats a clean Letter/A4 document with company letterhead, client recipient details, and authorized signature lines."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Credit Note & Original Invoice References",
+          "instruction": "Specify the unique credit note number (e.g., CN-204), issue date, and the original invoice number being adjusted."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Client & Issuer Details",
+          "instruction": "Provide the company legal names, billing addresses, and tax identification numbers for both parties."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Itemize Credited Line Items & Reasons",
+          "instruction": "List the returned or adjusted items, quantities, credited unit rates, and the commercial reason for the adjustment."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print or Save Accounting Document",
+          "instruction": "Print or export the document as a PDF to send to the client and file in your accounts receivable audit binder."
+        }
+      ]
+    },
+    "documentPurpose": "Provides a legally documented accounting credit note that formally reduces or extinguishes an outstanding invoice debt.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "creditNoteNumber",
+        "label": "Credit Note Number",
+        "description": "Unique serial identification code for credit adjustment accounting.",
+        "required": true,
+        "formatOrValidationHint": "e.g. CN-204"
+      },
+      {
+        "fieldName": "originalInvoiceNumber",
+        "label": "Original Invoice Reference",
+        "description": "Cross-referenced original invoice identifier against which this credit applies.",
+        "required": true,
+        "formatOrValidationHint": "e.g. INV-1049"
+      },
+      {
+        "fieldName": "clientName",
+        "label": "Client / Buyer Name",
+        "description": "Name and billing address of the customer receiving the balance credit.",
+        "required": true
+      },
+      {
+        "fieldName": "creditedItems",
+        "label": "Credited Line Items",
+        "description": "Itemized list detailing description, quantity returned or adjusted, and unit credit value.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Accounting Audit Hardcopy"
+    ],
+    "sampleDocument": {
+      "title": "Commercial Credit Note #CN-204",
+      "scenarioDescription": "Credit adjustment for damaged goods returned by a commercial distributor.",
+      "sampleInputFields": [
+        {
+          "label": "Credit Note Number",
+          "value": "CN-204"
+        },
+        {
+          "label": "Original Invoice",
+          "value": "INV-1049"
+        },
+        {
+          "label": "Client",
+          "value": "Apex Logistics Corp"
+        },
+        {
+          "label": "Credit Reason",
+          "value": "10 units damaged in transit during initial delivery"
+        }
+      ],
+      "outputSummary": "Credit note reducing accounts receivable by $1,250.00 against Invoice #INV-1049 with complete tax audit cross-reference.",
+      "keyIncludedSections": [
+        "Credit Note Header",
+        "Original Invoice Cross-Reference",
+        "Client Identification",
+        "Credited Itemization",
+        "Authorized Signature"
+      ]
+    },
+    "practicalTips": [
+      "Never delete a finalized invoice; always issue a credit note to maintain unbroken sequential accounting numbers for financial audits.",
+      "Clearly specify whether the credit note represents cash refund entitlement or credit towards future invoices.",
+      "Record sales tax adjustments accurately so your monthly VAT/GST or state sales tax returns accurately reflect net revenue."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This credit note generator creates formal commercial accounting adjustment records. Tax authorities (such as the IRS, HMRC, and CRA) mandate that credit notes reference original invoice tax IDs and preserve unbroken sequential numbering for audit compliance.",
+      "jurisdictionGuidance": "Complies with standard GAAP, IFRS, and VAT/GST invoice adjustment documentation standards.",
+      "limitations": [
+        "Does not automatically trigger banking electronic fund transfers",
+        "Requires manual posting to external ERP / accounting ledgers"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can a credit note be issued for a higher amount than the original invoice?",
+        "directAnswer": "No, a credit note cannot exceed the original invoice gross amount for that specific transaction; if an additional payment is owed to a customer, a separate vendor disbursement or debit note should be issued.",
+        "expandedAnswer": "Credit notes are strictly corrective offsets against previously recognized receivables."
+      },
+      {
+        "question": "What is the accounting difference between a credit note and a debit note?",
+        "directAnswer": "A credit note is issued by a seller to a buyer to decrease what the buyer owes, whereas a debit note is issued by a buyer to a seller to formally request a credit or document returned goods.",
+        "expandedAnswer": "Sellers issue credit notes; buyers issue debit notes."
+      },
+      {
+        "question": "How do credit notes affect sales tax and VAT reporting?",
+        "directAnswer": "A credit note decreases your gross taxable sales and output tax liability for the tax reporting period in which it is issued, ensuring you do not overpay sales tax on refunded or unpaid goods.",
+        "expandedAnswer": "Retain signed copies of both the original invoice and credit note for tax audit verification."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Accounting Integration: This generator produces printable source documents but does not automatically synchronize with third-party ERP ledgers.",
+      "Tax Compliance: Businesses in VAT jurisdictions must verify that credit notes meet local mandatory statutory disclosure rules."
+    ],
+    "relatedEntityIds": [
+      "invoice-generator",
+      "debit-note-generator",
+      "quote-generator",
+      "receipt-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

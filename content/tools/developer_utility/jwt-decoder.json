@@ -1,0 +1,204 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "jwt-decoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_jwt-decoder",
+    "recordKey": "content/tools/developer_utility/jwt-decoder.json",
+    "generatedAt": "2026-11-18T06:27:26.175Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/JwtDecoder.tsx",
+        "fingerprintSha256": "2e5a807e4a74e8e3e50c75d56bff4c39bb7d2299fae5efe4f828035e55afd2b7",
+        "charCount": 4332,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "jwt-decoder",
+    "name": "JWT Decoder",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_jwt-decoder",
+    "recordKey": "content/tools/developer_utility/jwt-decoder.json",
+    "category": "developer",
+    "subcategory": "developer:authentication-tokens",
+    "pillar": "developer",
+    "primaryTopic": "JSON Web Token (JWT) Decoding, Base64URL Deserialization & Token Inspection",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "JSON Web Token (JWT / RFC 7519)",
+      "Base64URL Decoding",
+      "JWT Header (alg, typ)",
+      "JWT Payload Claims (sub, iss, exp, iat, aud)",
+      "JWT Signature Verification",
+      "HMAC SHA-256 (HS256) vs RSA (RS256)",
+      "Token Expiration (exp timestamp)",
+      "Air-Gapped Client-Side Debugging"
+    ],
+    "summaryDirectAnswer": "The JWT Decoder decodes and formats JSON Web Tokens (RFC 7519) into human-readable JSON header and payload structures directly inside your web browser. Using client-side Base64URL deserialization, it inspects token claims (`sub`, `iss`, `exp`, `iat`) in local browser RAM without sending your sensitive authentication tokens to any external server.",
+    "seo": {
+      "title": "JWT Decoder - Decode JSON Web Tokens Online (100% Client-Side)",
+      "description": "Free client-side JWT decoder. Inspect JSON Web Token headers, payload claims, and expiration timestamps with 100% privacy—tokens are never transmitted to any server.",
+      "keywords": [
+        "jwt decoder",
+        "decode jwt online",
+        "json web token decoder",
+        "jwt debugger client side",
+        "inspect jwt claims",
+        "private jwt decoder zero upload"
+      ],
+      "targetQueries": [
+        "how to decode jwt token in browser",
+        "view jwt payload claims online",
+        "client side json web token decoder without server upload"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Security, Authentication & API Engineering",
+      "bestFor": "Backend developers, frontend engineers, API architects, security auditors, and DevOps specialists",
+      "privacy": "100% Client-Side RAM (Zero server transmission or logging)",
+      "timeRequired": "Instantaneous (< 5 ms)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Token Standard",
+          "value": "IETF RFC 7519 / RFC 7515 (JWS)"
+        },
+        {
+          "label": "Security Model",
+          "value": "100% Local In-Memory Base64URL Parsing"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits 3-part JSON Web Tokens into their Header, Payload, and Signature segments, deserializing the Base64URL-encoded strings into formatted, indented JSON trees for inspection.",
+      "whoShouldUseIt": "Web developers debugging OAuth 2.0 / OpenID Connect authorization flows, engineers verifying Auth0 or Firebase token claims, and security auditors inspecting token expiration.",
+      "whenToUseIt": "Use when troubleshooting authentication errors (e.g. 401 Unauthorized or 403 Forbidden), verifying user role permissions, checking token expiration timestamps, or debugging API integrations.",
+      "whyItIsUseful": "Third-party cloud JWT debuggers transmit entered tokens across the public internet to remote servers, exposing active corporate session credentials and user identity data to server logs. This tool decodes tokens 100% locally in your browser RAM with zero network traffic."
+    },
+    "keyFeatures": [
+      {
+        "title": "Zero-Knowledge Client-Side Decoding",
+        "description": "Tokens are decoded entirely in local browser JavaScript; zero bytes are transmitted to any remote API or database."
+      },
+      {
+        "title": "Formatted JSON Tree Output",
+        "description": "Renders decoded Headers and Payloads with 2-space indentation and clean syntax for effortless reading of claims."
+      },
+      {
+        "title": "Three-Part Format Validation",
+        "description": "Validates the presence of standard dot-separated segments (`header.payload.signature`) and reports malformed token syntax gracefully."
+      },
+      {
+        "title": "RFC 7515 Base64URL Normalization",
+        "description": "Handles URL-safe characters (`-` and `_`) and automatic padding restoration (`=`) for robust decoding."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste JSON Web Token",
+          "instruction": "Paste your compact encoded JWT string (e.g. eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...) into the input field."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inspect Decoded Header & Claims",
+          "instruction": "Review the parsed JSON Header (algorithm and type) and Payload claims (subject, issuer, expiration)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy Formatted JSON",
+          "instruction": "Click the copy button on either the Header or Payload panel to transfer the formatted JSON to your clipboard."
+        }
+      ]
+    },
+    "technicalPurpose": "Provides secure, air-gapped client-side deserialization and inspection of JSON Web Tokens (JWT) for authentication debugging and claims verification.",
+    "inputSpecification": {
+      "format": "Compact serialization: three dot-separated Base64URL strings (header.payload.signature)",
+      "characterEncoding": "ASCII Base64URL string",
+      "maxPayloadSize": "Browser RAM constrained (standard tokens range from 500 bytes to 8 KB)",
+      "acceptedFormats": [
+        "Signed JWS tokens",
+        "OAuth2 access tokens",
+        "OIDC ID tokens"
+      ],
+      "sampleValidInput": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkFye2xhbiIsImlhdCI6MTUxNjIzOTAyMn0.signature"
+    },
+    "outputSpecification": {
+      "format": "Two formatted JSON blocks (Header and Payload)",
+      "structureDescription": "Header: algorithm and token type; Payload: registered and custom claims (sub, name, exp, roles).",
+      "sampleOutput": "Header: { \"alg\": \"HS256\", \"typ\": \"JWT\" }\nPayload: { \"sub\": \"1234567890\", \"name\": \"Arslan\" }",
+      "formattingNotes": "JSON.stringify with 2-space indentation."
+    },
+    "technicalStandard": "IETF RFC 7519 (JSON Web Token) & RFC 7515 (JSON Web Signature)",
+    "codeExample": {
+      "language": "javascript",
+      "title": "Client-Side Base64URL JWT Decoding in JavaScript",
+      "code": "// Decodes a JWT payload without external libraries\nfunction parseJwt(token) {\n  const base64Url = token.split('.')[1];\n  const base64 = base64Url.replace(/-/g, '+').replace(/_/g, '/');\n  const jsonPayload = decodeURIComponent(\n    atob(base64)\n      .split('')\n      .map((c) => '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2))\n      .join('')\n  );\n  return JSON.parse(jsonPayload);\n}\n\n// Example usage:\n// const payload = parseJwt('eyJhbGciOi...');\n// console.log(payload.sub, payload.exp);",
+      "inputSnippet": "parseJwt('eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIn0.sig')",
+      "outputSnippet": "{ sub: \"1234567890\" }",
+      "explanation": "Handles Base64URL URL-safe character mapping (- to +, _ to /) and UTF-8 multi-byte decoding."
+    },
+    "commonDiagnostics": [
+      {
+        "issue": "Invalid JWT format error",
+        "cause": "The input string does not contain exactly two period (.) characters separating the three segments.",
+        "solution": "Verify you copied the complete token, including both dots and the trailing signature."
+      },
+      {
+        "issue": "Token is decoded, but does that mean it is valid?",
+        "cause": "CRITICAL SECURITY DISTINCTION: Decoding is NOT verification! A decoded token merely displays the claims. The signature has NOT been verified against a cryptographic secret key.",
+        "solution": "Production backend systems must always cryptographically verify the signature using the issuer public key (RS256) or secret (HS256) before granting access."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
+      "zeroDataPersistence": true,
+      "browserSandboxLevel": "Standard DOM sandbox"
+    },
+    "technicalLimitations": [
+      "CRITICAL SECURITY FACT: This tool DECODES token contents for inspection; it DOES NOT VERIFY cryptographic signatures. Never trust an unverified token in a security context.",
+      "Does not automatically evaluate if expiration timestamp (exp) has passed; check the exp Unix timestamp manually.",
+      "Does not decrypt encrypted JWTs (JWE / RFC 7516); only decodes standard signed JWS tokens."
+    ],
+    "faqs": [
+      {
+        "question": "What is the critical difference between decoding a JWT and verifying a JWT?",
+        "directAnswer": "Decoding is simply translating Base64URL text back into readable JSON—anyone with the token can decode it without a password. Verification means checking the cryptographic signature using the secret key (for HS256) or public certificate (for RS256) to guarantee that the token was genuinely issued by the server and has not been tampered with.",
+        "contextOrTip": "An attacker can easily edit the payload to say \"role: admin\" and Base64-encode it, but they cannot forge the cryptographic signature."
+      },
+      {
+        "question": "What are the most common standard JWT claims?",
+        "directAnswer": "Standard claims defined by RFC 7519 include: `sub` (Subject: unique user ID), `iss` (Issuer: auth server domain), `aud` (Audience: target API), `exp` (Expiration Time: Unix epoch seconds), `nbf` (Not Before: activation timestamp), and `iat` (Issued At: generation timestamp).",
+        "contextOrTip": "To check if a token is expired, compare `exp * 1000` against `Date.now()`."
+      },
+      {
+        "question": "Why is it dangerous to paste production JWTs into third-party cloud websites?",
+        "directAnswer": "A JWT often serves as an active session credential or Bearer token granting complete account access. Pasting an active token into third-party websites exposes it to remote server logs, analytics trackers, and potential proxy interception. QuickForma executes 100% in your local browser RAM with zero server communication.",
+        "contextOrTip": "You can verify our zero-server architecture by using this tool in Airplane Mode."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Signature Verification Disclaimer: This tool decodes and formats JSON Web Tokens for inspection and debugging. It does NOT verify cryptographic signatures or attest to token authenticity. Never rely solely on decoded claims without server-side cryptographic signature verification."
+    ],
+    "relatedEntityIds": [
+      "password-generator",
+      "hash-generator",
+      "base64-encoder-decoder",
+      "json-formatter-validator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

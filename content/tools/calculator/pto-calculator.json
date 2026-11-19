@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pto-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_pto-calculator",
+    "recordKey": "content/tools/calculator/pto-calculator.json",
+    "generatedAt": "2026-11-19T03:23:59.179Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PtoCalculator.tsx",
+        "fingerprintSha256": "0dad61b9880ddf64afc12e071e9859836e006d5bfb6df155d792c29aa85eec0f",
+        "charCount": 6088,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T03:23:59.177Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "pto-calculator",
+    "name": "PTO Accrual & Balance Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_pto-calculator",
+    "recordKey": "content/tools/calculator/pto-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "Paid Time Off (PTO) Accrual Rates, Future Balance Projections & Leave Planning",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "PTO Accrual Rate",
+      "Pay Period Frequency",
+      "Beginning Leave Balance",
+      "Projected PTO Balance",
+      "Biweekly vs Semimonthly Accrual",
+      "Annual Vacation Allowance",
+      "Carryover Rollover Limits",
+      "Hourly Leave Accrual"
+    ],
+    "summaryDirectAnswer": "The PTO Accrual Calculator projects future paid leave balances across biweekly (26), semimonthly (24), or monthly (12) payroll cycles: Future Balance = Starting Balance + (Accrual Rate per Period * Pay Periods in Window) - Planned Leave Used. A typical full-time rate is 3.33 to 4.62 hours per biweekly pay period.",
+    "seo": {
+      "title": "PTO Calculator | Paid Time Off Accrual & Balance Estimator",
+      "description": "Calculate future paid time off (PTO) accruals, annual leave balances, and vacation hours across biweekly, semimonthly, and monthly pay periods.",
+      "keywords": [
+        "pto calculator",
+        "paid time off accrual calculator",
+        "vacation accrual estimator",
+        "biweekly pto calculator",
+        "pto balance projection",
+        "leave accrual rate"
+      ],
+      "targetQueries": [
+        "how to calculate pto accrual per pay period formula",
+        "biweekly paid time off balance projection calculator",
+        "free employee vacation hours accrual estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources & Employee Leave",
+      "bestFor": "HR managers, payroll administrators, department supervisors, and full-time employees",
+      "privacy": "100% Client-Side RAM (Zero personnel records logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Payroll Cycles Supported",
+          "value": "Biweekly (26), Semimonthly (24), Monthly (12)"
+        },
+        {
+          "label": "Calculation Output",
+          "value": "Projected Future Balance & Annualized Accrual"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Projects future available paid time off balances based on starting leave hours, per-period accrual rates, pay frequency, and anticipated vacation dates.",
+      "whoShouldUseIt": "HR professionals auditing employee leave liabilities, payroll officers setting up accrual schedules, and workers planning upcoming vacations.",
+      "whenToUseIt": "Deploy when onboarding new hires, planning extended parental or sabbatical leaves, checking year-end rollover caps, or approving vacation requests.",
+      "whyItIsUseful": "Prevents negative leave balances, guarantees employees do not forfeit unused vacation due to \"use-it-or-lose-it\" caps, and helps finance teams forecast year-end PTO liabilities."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Frequency Accrual Solver",
+        "description": "Supports standard corporate payroll cycles: biweekly (26 periods/year), semimonthly (24 periods/year), and monthly (12 periods/year).",
+        "benefit": "Adapts seamlessly to any corporate payroll schedule without manual conversion."
+      },
+      {
+        "title": "Future Balance Projection",
+        "description": "Calculates the exact number of accumulated hours available at any designated future month horizon.",
+        "benefit": "Allows employees and managers to confirm leave availability before booking travel."
+      },
+      {
+        "title": "Annualized Accrual Benchmarking",
+        "description": "Converts per-period accrual hours into total annual paid vacation days based on standard 8-hour work shifts.",
+        "benefit": "Ensures employee benefits packages align with market competitive compensation standards."
+      },
+      {
+        "title": "Complete Personnel Privacy",
+        "description": "Executes strictly in client browser memory with zero tracking, external telemetry, or data transmission.",
+        "benefit": "Protects sensitive employee compensation and leave records from external storage."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select Pay Period Frequency",
+          "instruction": "Choose your organization payroll cycle: Biweekly (every 2 weeks, 26 per year), Semimonthly (twice per month, 24 per year), or Monthly (12 per year).",
+          "tip": "Most US corporate employers operate on a 26-period biweekly calendar."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Accrual Rate per Pay Period",
+          "instruction": "Input the exact number of PTO hours earned per paycheck from your employee handbook or stub (e.g., 3.33 hours for 10.8 days/year).",
+          "tip": "To earn 15 vacation days (120 hours) biweekly, enter 120 / 26 = 4.62 hours per pay period."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Current Balance and Planned Usage",
+          "instruction": "Enter your current starting balance of unused hours and any planned vacation time already approved for use during the projection period.",
+          "tip": "Input hours rather than days (e.g., 2 weeks off equals 80 hours for full-time roles)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Set Months Ahead Horizon",
+          "instruction": "Specify how many calendar months in advance you wish to project your available leave balance.",
+          "tip": "Check your balance against your company maximum rollover date (typically December 31)."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables HR operations specialists, corporate controllers, and employees to model paid time off accumulation over multi-month windows, ensure compliance with corporate leave caps, and prevent unexpected negative balance payroll deductions.",
+    "calculationMethodology": "Determines total annual pay periods based on frequency (biweekly = 26, semimonthly = 24, monthly = 12). Calculates pay periods within the projection window: Periods = round((Annual Periods / 12) * Months Ahead). Solves Accrued Hours = Periods * Accrual Rate. Computes Final Balance = Starting Balance + Accrued Hours - Planned PTO Used.",
+    "formula": {
+      "equationText": "Future PTO Balance = Starting Balance + (Accrual Rate * Pay Periods in Window) - PTO Used",
+      "latexExpression": "B_{\\text{future}} = B_0 + \\left(R_{\\text{accrual}} \\times \\left\\lfloor \\frac{N_{\\text{annual}}}{12} \\times M \\right\\rceil\\right) - U_{\\text{used}}",
+      "variables": [
+        {
+          "symbol": "B_0",
+          "name": "Starting Balance",
+          "description": "Current verified unused PTO hours in payroll account",
+          "unit": "Hours"
+        },
+        {
+          "symbol": "R_{accrual}",
+          "name": "Accrual Rate",
+          "description": "Leave hours earned per individual pay period",
+          "unit": "Hours / Period"
+        },
+        {
+          "symbol": "N_{annual}",
+          "name": "Annual Pay Periods",
+          "description": "Total number of payroll cycles per calendar year (26, 24, or 12)",
+          "unit": "Periods"
+        },
+        {
+          "symbol": "M",
+          "name": "Months Ahead",
+          "description": "Forward-looking projection horizon in calendar months",
+          "unit": "Months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Biweekly Corporate Employee Summer Vacation Planning",
+      "scenarioDescription": "A full-time corporate employee currently has 16 hours of unused PTO. She earns 3.33 hours per biweekly pay period. She wants to plan a 1-week summer vacation (40 hours) in 6 months, and has 8 hours of holiday medical appointments scheduled in the interim.",
+      "inputs": [
+        {
+          "name": "accrualRate",
+          "label": "Accrual Rate per Pay Period",
+          "sampleValue": 3.33,
+          "unit": "Hours"
+        },
+        {
+          "name": "payPeriod",
+          "label": "Pay Frequency",
+          "sampleValue": "biweekly",
+          "unit": "26 periods/yr"
+        },
+        {
+          "name": "startingBalance",
+          "label": "Starting Leave Balance",
+          "sampleValue": 16,
+          "unit": "Hours"
+        },
+        {
+          "name": "ptoUsed",
+          "label": "Interim Planned PTO Used",
+          "sampleValue": 8,
+          "unit": "Hours"
+        },
+        {
+          "name": "monthsAhead",
+          "label": "Projection Horizon",
+          "sampleValue": 6,
+          "unit": "Months"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determine Pay Periods in 6-Month Window",
+          "calculation": "round((26 biweekly periods / 12 months) * 6 months) = 13 pay periods",
+          "result": "13 Pay Periods"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Gross Hours Accrued",
+          "calculation": "13 Pay Periods * 3.33 Hours per Period",
+          "result": "43.29 Hours Accrued"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Net Future Balance",
+          "calculation": "16 Starting Hours + 43.29 Accrued Hours - 8 Used Hours",
+          "result": "51.29 Available Hours"
+        }
+      ],
+      "finalResult": {
+        "label": "Projected Available PTO Balance",
+        "value": "51.29 Hours (6.41 Work Days)"
+      },
+      "interpretation": "At the 6-month mark, the employee will have accumulated 51.29 hours of available leave. Because her planned 1-week summer vacation requires 40 hours, she has sufficient balance to cover the vacation with 11.29 hours of surplus buffer remaining."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard US private-sector leave policies grant 10 to 15 days (80 to 120 hours) for new employees, scaling to 20 to 25 days (160 to 200 hours) for senior staff.",
+      "goodVsBadBenchmarks": "Accumulating excessive PTO near company rollover caps (e.g., > 200 hours) risks forfeiting earned leave. Carrying negative balances creates unexpected paycheck clawbacks upon resignation.",
+      "actionableGuidance": "Audit leave balances quarterly. If projected balances will exceed annual rollover ceilings, schedule staggered time off before year-end to preserve full compensation value."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes uninterrupted active employment and continuous pay cycles without unpaid leave status.",
+      "Does not model employer-specific maximum accrual \"caps\" where PTO stops accumulating once a ceiling is hit.",
+      "Treats biweekly cycles as exactly 26 pay periods per year; does not account for leap-year 27-pay-period calendar anomalies."
+    ],
+    "faqs": [
+      {
+        "question": "How do you convert annual vacation days into a biweekly accrual rate?",
+        "directAnswer": "Multiply your total annual vacation days by 8 hours to find total hours, then divide by 26 pay periods. For example, 15 days = 120 hours. Dividing 120 by 26 yields an accrual rate of 4.615 hours per paycheck."
+      },
+      {
+        "question": "What is a PTO accrual cap?",
+        "directAnswer": "A PTO cap is an employer policy limit on the total number of unused leave hours an employee can bank. Once this ceiling is reached (e.g., 160 hours), you stop earning additional PTO until you take time off and reduce your balance below the cap."
+      },
+      {
+        "question": "What happens to accrued PTO when an employee leaves the company?",
+        "directAnswer": "In many US states (such as California, New York, and Colorado), earned unused PTO is classified as earned wages and must be paid out in full on the final paycheck. In other states, payout depends strictly on company handbook policy."
+      },
+      {
+        "question": "What is the difference between unlimited PTO and traditional accrual?",
+        "directAnswer": "Traditional accrual banks a specific number of earned hours per paycheck that carry a monetary balance sheet liability for employers. Unlimited PTO has no fixed hour allotment, meaning employees request time off as needed and companies carry no terminal payout liability."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculation is an estimate and does not supersede your employer official payroll ledger records.",
+      "State labor statutes govern terminal PTO payouts; consult local labor boards for statutory final pay rules."
+    ],
+    "relatedEntityIds": [
+      "pto-payout-upon-termination",
+      "take-home-pay-paycheck-calculator",
+      "employee-cost-to-employer-calculator",
+      "total-compensation-calculator"
+    ],
+    "lastUpdated": "2026-11-19"
+  }
+}

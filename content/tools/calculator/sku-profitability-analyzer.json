@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sku-profitability-analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_sku-profitability-analyzer",
+    "recordKey": "content/tools/calculator/sku-profitability-analyzer.json",
+    "generatedAt": "2026-11-19T17:02:22.497Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SkuProfitabilityAnalyzer.tsx",
+        "fingerprintSha256": "0e2adb88d7441b8b3846a0acef0581cebcf5310570e771a26867054afa2eacf3",
+        "charCount": 8215,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:02:22.491Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "sku-profitability-analyzer",
+    "name": "SKU ABC Analysis & Contribution Margin Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_sku-profitability-analyzer",
+    "recordKey": "content/tools/calculator/sku-profitability-analyzer.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:pricing-profitability",
+    "pillar": "ecommerce",
+    "primaryTopic": "SKU Contribution Margins, Product Line Profitability & Pareto ABC Inventory Ranking",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "SKU Contribution Margin",
+      "ABC Inventory Classification",
+      "Gross Profit Contribution",
+      "Blended Catalog Margin",
+      "Pareto 80/20 Rule",
+      "Unit COGS Allocation",
+      "Top Gross Margin Contributor",
+      "Catalog Velocity"
+    ],
+    "summaryDirectAnswer": "The SKU Profitability Analyzer calculates product-line profitability: SKU Gross Profit = Units Sold * (Price - COGS); Total Catalog Revenue = Sum(Units * Price); Blended Margin% = (Total Gross Profit / Total Revenue) * 100. It ranks SKUs by absolute profit contribution to pinpoint hero versus dilutive products.",
+    "seo": {
+      "title": "SKU Profitability Analyzer | Contribution Margin & ABC Solver",
+      "description": "Analyze product SKU profitability, individual unit contribution margins, blended gross profit, and Pareto ABC inventory rankings for e-commerce.",
+      "keywords": [
+        "sku profitability analyzer",
+        "sku contribution margin calculator",
+        "product profitability calculator",
+        "abc analysis calculator",
+        "ecommerce sku margin solver",
+        "catalog gross profit analyzer"
+      ],
+      "targetQueries": [
+        "how to calculate sku profitability and contribution margin formula",
+        "free ecommerce sku gross profit and abc analysis calculator",
+        "catalog blended margin and product line profit estimator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce Merchandising & Finance",
+      "bestFor": "E-commerce founders, inventory merchandisers, category managers, and retail CFOs",
+      "privacy": "100% Client-Side RAM (Zero catalog or cost data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Ranking Engine",
+          "value": "Sorts by absolute dollar gross profit contribution"
+        },
+        {
+          "label": "Catalog Health",
+          "value": "Blended gross profit margin across all active SKUs"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Analyzes multi-SKU product lines by computing individual unit gross profits, total revenue generated per SKU, catalog-wide blended profit margin, and identifying top profit-driving products using Pareto ABC principles.",
+      "whoShouldUseIt": "Direct-to-consumer brand operators, retail buyers, Amazon FBA sellers, and multichannel catalog directors managing diverse product portfolios.",
+      "whenToUseIt": "During quarterly product line reviews, before allocating marketing ad spend across product lines, and when deciding which low-margin SKUs to discontinue.",
+      "whyItIsUseful": "Revenue per SKU is often deeply deceptive: top-selling volume SKUs with thin margins can generate less gross cash than mid-volume items with premium margins, masking catalog profit leaks."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-SKU Portfolio Analysis",
+        "description": "Evaluates unit sales volume, retail price points, and unit COGS across multiple product lines simultaneously.",
+        "benefit": "Delivers a bird-eye view of catalog performance in a single consolidated interface."
+      },
+      {
+        "title": "Pareto Top-Contributor Ranking",
+        "description": "Automatically identifies and surfaces the primary profit-driving SKU generating the bulk of gross earnings.",
+        "benefit": "Ensures marketing ad spend is focused on products generating true cash returns."
+      },
+      {
+        "title": "Blended Catalog Margin Tracking",
+        "description": "Calculates the weighted average margin across all active inventory items.",
+        "benefit": "Prevents low-margin loss leaders from dragging overall business margin below breakeven."
+      },
+      {
+        "title": "Dilutive SKU Identification",
+        "description": "Exposes SKUs that consume warehouse storage and working capital while producing negligible cash returns.",
+        "benefit": "Justifies catalog rationalization and phased product discontinuations."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input SKU Details & Volume",
+          "instruction": "Enter SKU identifier, periodic units sold, retail selling price, and unit landed COGS.",
+          "tip": "Include landed freight and packaging within unit COGS for accurate contribution margins."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add Additional Portfolio SKUs",
+          "instruction": "Click add SKU to model your complete product family or top 5 core revenue drivers.",
+          "tip": "Analyze complementary variants (e.g., sizes, colors, bundles) separately."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Gross Profit by SKU",
+          "instruction": "Examine dollar profit contribution per unit and aggregate dollar gross profit per product line.",
+          "tip": "Identify which SKU accounts for over 50% of your total gross earnings."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Examine Blended Portfolio Margin",
+          "instruction": "Verify that overall blended catalog margin meets your company target (typically 50%+ for D2C).",
+          "tip": "Discontinue or re-price SKUs with margins below 25% that drag down catalog averages."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The SKU Profitability Analyzer is an essential operational tool for retail and e-commerce companies. It enables merchants to execute ABC inventory analysis, allocating resources toward Class A hero products while clearing Class C deadweight. It is used to evaluate retail pricing changes, negotiate vendor cost reductions, and optimize pay-per-click (PPC) advertising allocations.",
+    "calculationMethodology": "For each SKU, Unit Profit = Price - COGS, and SKU Gross Profit = Units Sold * Unit Profit. Total Revenue is Sum(Units Sold * Price), and Total Gross Profit is Sum(SKU Gross Profit). Blended Margin Percentage is (Total Gross Profit / Total Revenue) * 100. SKUs are sorted in descending order of Gross Profit to identify the top contributor.",
+    "formula": {
+      "equationText": "SKU Profit = Units * (Price - COGS); Total Revenue = Sum(Units_i * Price_i); Total Profit = Sum(SKU Profit_i); Blended Margin% = (Total Profit / Total Revenue) * 100",
+      "latexExpression": "\\Pi_i = Q_i \\times (P_i - C_i), \\quad R_{\\text{tot}} = \\sum_{i=1}^n Q_i P_i, \\quad \\text{Margin}_{\\text{blend}} = \\frac{\\sum_{i=1}^n \\Pi_i}{R_{\\text{tot}}} \\times 100\\%",
+      "variables": [
+        {
+          "symbol": "Q_i",
+          "label": "Units Sold",
+          "unit": "units",
+          "description": "Volume of units sold for SKU i"
+        },
+        {
+          "symbol": "P_i",
+          "label": "Unit Retail Price",
+          "unit": "USD ($)",
+          "description": "Selling price per unit for SKU i"
+        },
+        {
+          "symbol": "C_i",
+          "label": "Unit COGS",
+          "unit": "USD ($)",
+          "description": "Landed cost of goods sold for SKU i"
+        },
+        {
+          "symbol": "\\Pi_i",
+          "label": "SKU Gross Profit",
+          "unit": "USD ($)",
+          "description": "Total gross profit generated by SKU i"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Three-SKU Catalog Contribution Margin Analysis",
+      "scenarioDescription": "An apparel brand evaluates three core SKUs: SKU-BLK-01 (450 units @ $40, COGS $12), SKU-WHT-02 (280 units @ $55, COGS $18), and SKU-BLU-03 (90 units @ $70, COGS $30).",
+      "inputs": [
+        {
+          "name": "sku1",
+          "label": "SKU-BLK-01 (450 units @ $40, $12 cost)",
+          "sampleValue": "450 units",
+          "unit": "SKU 1"
+        },
+        {
+          "name": "sku2",
+          "label": "SKU-WHT-02 (280 units @ $55, $18 cost)",
+          "sampleValue": "280 units",
+          "unit": "SKU 2"
+        },
+        {
+          "name": "sku3",
+          "label": "SKU-BLU-03 (90 units @ $70, $30 cost)",
+          "sampleValue": "90 units",
+          "unit": "SKU 3"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate SKU-BLK-01 Revenue and Profit",
+          "calculation": "Revenue: 450 * $40 = $18,000; Profit: 450 * ($40 - $12) = 450 * $28",
+          "result": "$12,600.00 Gross Profit"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate SKU-WHT-02 Revenue and Profit",
+          "calculation": "Revenue: 280 * $55 = $15,400; Profit: 280 * ($55 - $18) = 280 * $37",
+          "result": "$10,360.00 Gross Profit"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate SKU-BLU-03 Revenue and Profit",
+          "calculation": "Revenue: 90 * $70 = $6,300; Profit: 90 * ($70 - $30) = 90 * $40",
+          "result": "$3,600.00 Gross Profit"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Aggregate Total Catalog Metrics",
+          "calculation": "Total Revenue: $18,000 + $15,400 + $6,300 = $39,700; Total Profit: $12,600 + $10,360 + $3,600 = $26,560; Blended Margin: ($26,560 / $39,700) * 100",
+          "result": "$26,560 Profit (66.90% Blended Margin)"
+        }
+      ],
+      "finalResult": {
+        "label": "Total Catalog Profit & Top Contributor",
+        "value": "$26,560 Total Gross Profit (Top Contributor: SKU-BLK-01 with $12,600)"
+      },
+      "interpretation": "SKU-BLK-01 produces 47.4% of all gross profit dollars in the catalog despite having the lowest retail price, driven by high unit velocity and healthy unit margins. The blended catalog margin is strong at 66.90%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "High-performing D2C e-commerce brands maintain blended gross margins between 60% and 75%; wholesale consumer goods operate between 35% and 50%; consumer electronics range from 20% to 35%.",
+      "goodVsBadBenchmarks": "Top 20% of SKUs generating 70% to 80% of profit reflects healthy Pareto dynamics. If a single SKU accounts for over 85% of total gross profit, the brand suffers from extreme single-product concentration risk.",
+      "actionableGuidance": "Direct 70% of paid ad budget to Class A hero SKUs that produce the highest absolute profit dollars, and re-price or bundle low-velocity Class C SKUs to liquidate trapped working capital."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes landed unit COGS includes manufacturing, inbound ocean freight, customs duties, and primary packaging.",
+      "Does not allocate variable payment gateway processing fees or platform marketplace commissions at the line-item level.",
+      "Fixed operating overhead (software subscriptions, warehouse rent, corporate salaries) is excluded from unit gross profit."
+    ],
+    "faqs": [
+      {
+        "question": "What is SKU ABC analysis in retail?",
+        "directAnswer": "ABC analysis categorizes inventory based on profitability and sales volume: Class A represents the top 20% of SKUs producing ~80% of profit, Class B represents the next 30% producing ~15%, and Class C represents the bottom 50% producing only ~5%."
+      },
+      {
+        "question": "Why is unit contribution margin more important than revenue?",
+        "directAnswer": "A SKU generating $100,000 in revenue at a 10% margin produces only $10,000 in gross profit, whereas a SKU generating $30,000 at a 60% margin produces $18,000 in cash. Profit pays bills, not revenue."
+      },
+      {
+        "question": "How do you calculate blended gross margin?",
+        "directAnswer": "Blended gross margin is calculated by dividing total catalog gross profit dollars by total catalog gross revenue dollars across all SKUs, expressed as a percentage."
+      },
+      {
+        "question": "When should an unprofitable or low-margin SKU be discontinued?",
+        "directAnswer": "A SKU should generally be discontinued if its contribution margin fails to cover pick-pack and advertising acquisition costs, unless it acts as an essential gateway product that drives profitable repeat subscription orders."
+      },
+      {
+        "question": "How does SKU proliferation affect warehouse efficiency?",
+        "directAnswer": "Adding too many slow-moving SKUs (SKU proliferation) fragments inventory capital, consumes valuable warehouse racking positions, increases pick-pack errors, and elevates annual inventory holding drag."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Marketing CAC Exclusion: Direct paid advertising costs vary significantly by SKU; factor specific ROAS and CAC into individual line items before making final discontinuations.",
+      "Return Rate Disparities: Apparel and footwear SKUs experience widely divergent return rates by size and color that affect realized net profitability.",
+      "Supplier Minimum Order Quantities: Discontinuing low-velocity SKUs may impact volume tiers for other related products manufactured in the same factory run."
+    ],
+    "relatedEntityIds": [
+      "product-bundle-pricing-calculator",
+      "inventory-turnover-ratio-calculator",
+      "gross-margin-standalone-calculator",
+      "cost-of-goods-sold-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "inventory-holding-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_inventory-holding-cost-calculator",
+    "recordKey": "content/tools/calculator/inventory-holding-cost-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.384Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InventoryHoldingCostCalculator.tsx",
+        "fingerprintSha256": "c62603337b93f4a54ea42ad85847d329d9b88064c7766510b4f0829da4a531e8",
+        "charCount": 4665,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.384Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "inventory-holding-cost-calculator",
+    "name": "Inventory Carrying & Holding Cost Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_inventory-holding-cost-calculator",
+    "recordKey": "content/tools/calculator/inventory-holding-cost-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "Inventory Carrying Costs, Capital Drag, Storage Expense, Shrinkage & Daily Holding Loss",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Inventory Carrying Cost Rate",
+      "Capital Cost / WACC",
+      "Warehousing & Storage Rate",
+      "Insurance & Property Taxes",
+      "Shrinkage & Obsolescence Rate",
+      "Average Inventory Valuation",
+      "Annual Carrying Drag",
+      "Daily Inventory Holding Cost"
+    ],
+    "summaryDirectAnswer": "The Inventory Holding Cost Calculator computes the full carrying drag of warehousing inventory: Total Carrying Rate = Capital Cost (8%) + Warehousing (5.5%) + Insurance/Taxes (2.5%) + Shrinkage/Obsolescence (4%) = 20.0%. Annual Holding Cost = Average Inventory Value * Total Carrying Rate; Daily Holding Drag = Annual Cost / 365.",
+    "seo": {
+      "title": "Inventory Holding Cost Calculator | Carrying Cost & Capital Drag",
+      "description": "Calculate annual, monthly, and daily inventory carrying costs, capital tie-up rates, warehousing rent, shrinkage, and stock obsolescence.",
+      "keywords": [
+        "inventory holding cost calculator",
+        "inventory carrying cost calculator",
+        "holding cost percentage formula",
+        "cost of holding inventory",
+        "warehouse storage carrying cost",
+        "inventory shrinkage and obsolescence rate"
+      ],
+      "targetQueries": [
+        "how to calculate annual inventory carrying cost percentage formula",
+        "free inventory holding cost and capital drag estimator",
+        "daily cost of holding warehouse inventory calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Supply Chain Management",
+      "bestFor": "Supply chain directors, warehouse managers, CFOs, and wholesale distribution operators",
+      "privacy": "100% Client-Side RAM (Zero corporate inventory valuations logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Industry Carrying Standard",
+          "value": "18% to 30% of inventory value per year"
+        },
+        {
+          "label": "Granular Breakdown",
+          "value": "Annual, monthly, and daily holding drag"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes total annual, monthly, and daily inventory carrying costs by synthesizing capital opportunity cost (WACC), warehouse facility expenses, insurance and municipal property taxes, and stock shrinkage/obsolescence.",
+      "whoShouldUseIt": "Operations executives, inventory planners, logistics controllers, and enterprise finance teams evaluating Economic Order Quantities (EOQ) and working capital allocations.",
+      "whenToUseIt": "When negotiating bulk supplier order discounts, determining safety stock levels, setting warehouse storage budgets, and evaluating whether slow-moving stock should be discounted or liquidated.",
+      "whyItIsUseful": "Inventory sitting in a warehouse silently consumes 20% to 30% of its capitalized value every year in rent, insurance, financing interest, and damage, making excess inventory one of the largest hidden profit drains."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four-Pillar Carrying Cost Model",
+        "description": "Separates holding drag into Capital Cost, Warehousing Expense, Insurance/Taxes, and Shrinkage/Obsolescence.",
+        "benefit": "Provides transparent visibility into specific operational levers causing inventory cost inflation."
+      },
+      {
+        "title": "Multi-Frequency Expense Projections",
+        "description": "Outputs total holding burden across annual, monthly, and daily cash flow intervals.",
+        "benefit": "Helps executives visualize the daily cash burn of holding unsold stock."
+      },
+      {
+        "title": "Capital Opportunity Cost (WACC) Isolation",
+        "description": "Quantifies the financing interest and hurdle rate of money trapped in warehouse pallets.",
+        "benefit": "Justifies lean inventory and just-in-time (JIT) initiatives to executive boards."
+      },
+      {
+        "title": "Supplier Discount Trade-Off Evaluation",
+        "description": "Enables precise comparison between volume purchase discounts and the incremental carrying costs incurred.",
+        "benefit": "Prevents buying 12 months of bulk stock when holding costs exceed the volume savings."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Average Inventory Valuation",
+          "instruction": "Input the average dollar value of inventory held in stock across the year.",
+          "tip": "Use standard GAAP cost of goods valuation (cost to acquire), not retail selling price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set Capital Opportunity Cost Rate",
+          "instruction": "Enter your company Weighted Average Cost of Capital (WACC) or bank credit line interest rate.",
+          "tip": "Typical commercial bank credit line or corporate WACC rates range from 6% to 12%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Input Facility, Insurance & Tax Rates",
+          "instruction": "Specify annual warehousing space rent rate (typically 4–8%) and inventory insurance/property taxes (1–3%).",
+          "tip": "Include warehouse utilities, material handling equipment maintenance, and security."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Configure Shrinkage & Obsolescence Rate",
+          "instruction": "Provide estimated annual percentage loss from pilferage, expiration, damage, and technological obsolescence.",
+          "tip": "Consumer electronics and fashion typically experience 5–10% obsolescence drag."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Inventory carrying cost is a cornerstone metric of modern industrial engineering and corporate finance. It forms the direct holding cost parameter ($H$) in Economic Order Quantity (EOQ) calculations, safety stock sizing, and inventory turnover evaluations. Businesses use this calculator to quantify the true cost of slow-moving inventory, justify warehouse automation investments, and optimize reorder cadences.",
+    "calculationMethodology": "The engine computes Total Carrying Rate as Capital Cost Rate + Warehousing Rate + Insurance/Tax Rate + Shrinkage/Obsolescence Rate. Annual Holding Cost is Average Inventory Value * (Total Carrying Rate / 100). Monthly Holding Cost is Annual Holding Cost / 12, and Daily Holding Cost is Annual Holding Cost / 365.",
+    "formula": {
+      "equationText": "Carrying Rate (%) = Capital Rate + Warehousing Rate + Insurance Rate + Shrinkage Rate; Annual Holding Cost = Avg Inventory * (Carrying Rate / 100); Daily Holding Drag = Annual Holding Cost / 365",
+      "latexExpression": "C_{\\text{hold}} = V_{\\text{inv}} \\times \\left( \\frac{r_{\\text{cap}} + r_{\\text{wh}} + r_{\\text{ins}} + r_{\\text{obs}}}{100} \\right), \\quad C_{\\text{daily}} = \\frac{C_{\\text{hold}}}{365}",
+      "variables": [
+        {
+          "symbol": "V_{\\text{inv}}",
+          "label": "Average Inventory Value",
+          "unit": "USD ($)",
+          "description": "Average annual inventory asset value at cost"
+        },
+        {
+          "symbol": "r_{\\text{cap}}",
+          "label": "Capital Rate",
+          "unit": "percentage (%)",
+          "description": "Opportunity cost of capital or credit interest"
+        },
+        {
+          "symbol": "r_{\\text{wh}}",
+          "label": "Warehousing Rate",
+          "unit": "percentage (%)",
+          "description": "Storage lease, utilities, and facility handling rate"
+        },
+        {
+          "symbol": "r_{\\text{ins}}",
+          "label": "Insurance/Tax Rate",
+          "unit": "percentage (%)",
+          "description": "Property insurance and inventory taxes"
+        },
+        {
+          "symbol": "r_{\\text{obs}}",
+          "label": "Shrinkage Rate",
+          "unit": "percentage (%)",
+          "description": "Damage, spoilage, theft, and obsolescence loss rate"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Wholesale Distributor Holding $500,000 in Average Inventory",
+      "scenarioDescription": "An industrial equipment distributor maintains an average inventory valuation of $500,000. Capital financing rate is 8.0%, warehouse rent and labor run at 5.5%, inventory insurance and taxes cost 2.5%, and shrinkage/obsolescence is estimated at 4.0%.",
+      "inputs": [
+        {
+          "name": "averageInventoryValue",
+          "label": "Average Annual Inventory Value",
+          "sampleValue": 500000,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "capitalCostRate",
+          "label": "Capital Financing / WACC Rate",
+          "sampleValue": 8,
+          "unit": "%"
+        },
+        {
+          "name": "warehousingRate",
+          "label": "Storage Space & Labor Rate",
+          "sampleValue": 5.5,
+          "unit": "%"
+        },
+        {
+          "name": "insuranceTaxRate",
+          "label": "Property Tax & Insurance Rate",
+          "sampleValue": 2.5,
+          "unit": "%"
+        },
+        {
+          "name": "shrinkageObsolescenceRate",
+          "label": "Shrinkage & Obsolescence Rate",
+          "sampleValue": 4,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sum Component Carrying Rates",
+          "calculation": "8.0% capital + 5.5% warehousing + 2.5% tax/insurance + 4.0% obsolescence",
+          "result": "20.0% Total Annual Carrying Rate"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Annual Inventory Holding Cost",
+          "calculation": "$500,000 inventory valuation * 0.20 carrying rate",
+          "result": "$100,000.00 / year"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Monthly Holding Burden",
+          "calculation": "$100,000 annual holding cost / 12 months",
+          "result": "$8,333.33 / month"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Determine Daily Capital & Operational Drag",
+          "calculation": "$100,000 annual holding cost / 365 calendar days",
+          "result": "$273.97 / day"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual Inventory Carrying Burden",
+        "value": "$100,000 Annual Holding Cost ($8,333/mo, $273.97/day)"
+      },
+      "interpretation": "Holding $500,000 of stock drains $273.97 every single day in silent overhead. Reducing average inventory by just 20% through leaner reorder cycles directly unlocks $20,000 in annual net pre-tax profit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lean JIT manufacturers achieve 15% to 20% carrying rates; standard commercial wholesale ranges between 21% and 28%; high-risk apparel and perishables experience 30% to 45% annual holding drag.",
+      "goodVsBadBenchmarks": "Total carrying rates below 20% indicate disciplined supply chain operations. Rates exceeding 30% represent severe capital drain, signaling overstocked warehouses and stale inventory.",
+      "actionableGuidance": "Conduct ABC inventory classification to identify slow-moving C-items for clearance and factor the annual carrying rate directly into bulk vendor discounts to verify whether large purchase orders yield genuine net savings."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes linear inventory carrying rates proportional to average inventory valuation.",
+      "Does not model step-function facility rent increases (e.g., needing to lease an entire second warehouse facility).",
+      "Inventory valuation is based on standard GAAP cost of goods sold, excluding speculative market appreciation."
+    ],
+    "faqs": [
+      {
+        "question": "What is a typical inventory carrying cost percentage?",
+        "directAnswer": "In most commercial and manufacturing industries, inventory carrying cost ranges between 20% and 30% of average inventory value annually, with 25% commonly used as the standard benchmark."
+      },
+      {
+        "question": "What are the four main components of inventory holding cost?",
+        "directAnswer": "The four primary components are: (1) Capital Cost (financing interest or opportunity cost of money), (2) Storage Space Cost (rent, utilities, and material handling), (3) Inventory Service Cost (insurance and property taxes), and (4) Inventory Risk Cost (shrinkage, theft, damage, and obsolescence)."
+      },
+      {
+        "question": "Why does capital cost make up the largest share of holding cost?",
+        "directAnswer": "Capital cost reflects the interest paid on commercial credit lines to purchase stock, or the return the company could have earned by investing that working capital into marketing, R&D, or interest-bearing securities."
+      },
+      {
+        "question": "How does inventory holding cost affect Economic Order Quantity (EOQ)?",
+        "directAnswer": "In the EOQ formula, holding cost ($H$) appears in the denominator. When holding costs rise, optimal order quantities decrease, prompting companies to place smaller, more frequent purchase orders."
+      },
+      {
+        "question": "How can a company reduce its daily inventory holding drag?",
+        "directAnswer": "Companies reduce holding drag by shortening supplier lead times, implementing just-in-time replenishment, clearing dead stock via clearance markdowns, and improving demand forecasting accuracy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Facility Fixed vs Variable Costs: Warehouse lease contracts are often fixed in the short term; reducing inventory does not immediately reduce rent unless excess square footage can be subleased.",
+      "Tax Variations: Inventory property tax policies vary significantly by US state and country, with some jurisdictions assessing zero inventory taxes.",
+      "Seasonal Spikes: Peak season inventory buildups create temporary surges in holding drag that require separate monthly modeling."
+    ],
+    "relatedEntityIds": [
+      "inventory-turnover-ratio-calculator",
+      "inventory-turns-days-sales-calculator",
+      "warehouse-storage-cbm-calculator",
+      "working-capital-calculator",
+      "cash-conversion-cycle-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

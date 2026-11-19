@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "promissory-note-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_promissory-note-generator",
+    "recordKey": "content/tools/generator/promissory-note-generator.json",
+    "generatedAt": "2026-11-18T04:44:14.895Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PromissoryNoteGenerator.tsx",
+        "fingerprintSha256": "3be0e2cd28c31e6eaa001ad01c81bd572578e1c8651bad3b80fcaef26fa5bc05",
+        "charCount": 4238,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "promissory-note-generator",
+    "name": "Promissory Note Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_promissory-note-generator",
+    "recordKey": "content/tools/generator/promissory-note-generator.json",
+    "category": "documents",
+    "subcategory": "documents:commercial-loans",
+    "pillar": "documents",
+    "primaryTopic": "Promissory Notes, Commercial Loan Agreements & Debt Repayment Terms",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "Promissory Note",
+      "Borrower & Lender Identification",
+      "Principal Debt Amount",
+      "Annual Interest Rate (APR)",
+      "Promise to Pay Clause",
+      "Maturity Date & Amortization",
+      "Default & Acceleration Clause",
+      "Governing Law & Attorney Fees"
+    ],
+    "summaryDirectAnswer": "The Promissory Note Generator creates legally enforceable loan promise agreements between lenders and borrowers. It establishes borrower and lender credentials, principal loan sum, annual interest percentage, repayment frequency, maturity date, default penalties, and acceleration clauses.",
+    "seo": {
+      "title": "Free Promissory Note Generator - Create Legal Loan Agreements",
+      "description": "Free promissory note generator. Create legally binding IOU loan agreements, personal notes, and business debt repayment contracts with interest terms.",
+      "keywords": [
+        "promissory note generator",
+        "free printable promissory note",
+        "iou loan agreement template",
+        "personal loan contract builder",
+        "business promissory note form",
+        "demand promissory note generator"
+      ],
+      "targetQueries": [
+        "how to write a legally binding promissory note",
+        "free promissory note template with interest rate",
+        "printable loan promise note between individuals client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business Documents & Lending Instruments",
+      "bestFor": "Private lenders, small business borrowers, family loan participants, and commercial creditors",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Instrument Type",
+          "value": "Negotiable Debt Instrument (UCC Article 3)"
+        },
+        {
+          "label": "Key Clauses",
+          "value": "Promise to Pay, Acceleration, Default"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Generates formal, legally enforceable promissory notes establishing a borrower unconditional written promise to repay a defined loan principal plus interest to a lender.",
+      "whoShouldUseIt": "Business owners lending working capital to subsidiaries, private investors issuing peer-to-peer loans, and individuals formalizing personal or family financing.",
+      "whenToUseIt": "Use whenever lending or borrowing substantial sums of money where clear repayment terms, interest rates, and legal remedies in event of default must be documented.",
+      "whyItIsUseful": "Informal handshakes or casual emails create ambiguity and are difficult to enforce in court. A properly drafted promissory note provides conclusive legal proof of the debt, enabling swift collection or legal judgment if default occurs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Unconditional Promise to Pay Clause",
+        "description": "Contains standard UCC Article 3 legal language ensuring the note functions as an enforceable negotiable debt instrument."
+      },
+      {
+        "title": "Acceleration & Default Remedy Protection",
+        "description": "Protects lenders with acceleration clauses making the entire remaining balance immediately due upon missed payments or insolvency."
+      },
+      {
+        "title": "Flexible Interest & Maturity Terms",
+        "description": "Accommodates fixed interest rates, amortized monthly installments, lump-sum balloon payments, or on-demand maturity dates."
+      },
+      {
+        "title": "100% Client-Side RAM Confidentiality",
+        "description": "Borrower identities, sensitive loan principals, and interest rates remain completely confidential in your browser without cloud storage."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Borrower & Lender Credentials",
+          "instruction": "Provide the full legal names and physical contact addresses of the borrower (debtor) and lender (creditor)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Loan Principal & Interest Rate",
+          "instruction": "Enter the total principal amount borrowed in dollars and the annual percentage rate (APR) of interest agreed upon."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Define Repayment Schedule & Maturity",
+          "instruction": "Specify whether repayment occurs in monthly installments or a lump sum, and set the final maturity target date."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print & Execute Signatures",
+          "instruction": "Print the note, review all legal clauses, and execute signatures with a notary public or neutral witness."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a binding written promise by a borrower to pay a specific sum of money to a lender under agreed interest and repayment schedules, providing clear evidence of debt.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "borrowerName",
+        "description": "Full legal name or corporate entity name of the party borrowing the money and assuming liability.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure name matches official government identification or corporate filings."
+      },
+      {
+        "fieldName": "lenderName",
+        "description": "Full legal name or corporate entity name of the party advancing the loan funds.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Identify the exact entity funding the loan to ensure proper standing."
+      },
+      {
+        "fieldName": "principalAmount",
+        "description": "Total numerical principal sum loaned to the borrower in dollars.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "State the exact net funds disbursed."
+      },
+      {
+        "fieldName": "interestRate",
+        "description": "Nominal annual interest rate percentage charged on the unpaid principal.",
+        "requirementLevel": "mandatory",
+        "bestPracticeTip": "Ensure the rate does not violate state usury rate limits."
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Clean Standard Letter (8.5\" x 11\")",
+      "Legal Debt Instrument Hardcopy"
+    ],
+    "sampleDocument": {
+      "title": "Formal Negotiable Promissory Note",
+      "outputSummary": "Binding legal debt instrument containing unconditional promise to pay, principal sum, interest rate, repayment schedule, acceleration clause, default provisions, and signature blocks.",
+      "metadata": {
+        "documentType": "Promissory Note",
+        "dateGenerated": "2026-11-18",
+        "governingLaw": "Uniform Commercial Code (UCC) Article 3"
+      },
+      "sampleInputFields": [
+        {
+          "name": "borrowerName",
+          "label": "Borrower Name",
+          "sampleValue": "Andy Bernard"
+        },
+        {
+          "name": "lenderName",
+          "label": "Lender Name",
+          "sampleValue": "Scranton Financial Corp LLC"
+        },
+        {
+          "name": "principalAmount",
+          "label": "Principal Sum",
+          "sampleValue": 5000
+        },
+        {
+          "name": "interestRate",
+          "label": "Annual Interest Rate",
+          "sampleValue": 5
+        }
+      ],
+      "sectionsOrClauses": [
+        {
+          "heading": "1. Unconditional Promise to Pay",
+          "bodyText": "FOR VALUE RECEIVED, Borrower unconditionally promises to pay to the order of Lender the principal sum of $5,000.00 USD, together with interest accrued on the unpaid principal balance at the rate of 5.0% per annum."
+        },
+        {
+          "heading": "2. Payment Terms & Schedule",
+          "bodyText": "Principal and interest shall be paid in consecutive monthly installments or in full on the maturity date. Payments shall be applied first to accrued interest, then to principal."
+        },
+        {
+          "heading": "3. Default & Acceleration",
+          "bodyText": "If Borrower fails to make any payment when due and such default continues for 15 days following written notice, the entire unpaid principal balance plus accrued interest shall become immediately due and payable at the option of the Lender."
+        },
+        {
+          "heading": "4. Attorney Fees & Collection Costs",
+          "bodyText": "If this Note is placed in the hands of an attorney for collection following default, Borrower agrees to pay all reasonable attorney fees and court costs incurred by Lender."
+        }
+      ]
+    },
+    "practicalTips": [
+      "Check state usury limits: Ensure the agreed interest rate does not exceed maximum allowable statutory interest rates under your state usury laws.",
+      "Specify payment methods: Clearly record whether payments should be sent via ACH, check, or wire transfer, and specify the payment address.",
+      "Always notarize for significant sums: While not strictly mandatory for validity, notarization prevents the borrower from later claiming signature forgery.",
+      "Retain the physical original: The lender should store the ink-signed original promissory note in a fireproof safe, as physical possession can be required to enforce negotiable instruments in court."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This promissory note template is designed for standard commercial and personal lending arrangements. State usury laws restrict maximum allowable interest rates, especially on personal and non-commercial loans.",
+      "requiresLegalProfessionalReview": false,
+      "jurisdictionNotes": "Governed by general US commercial debt instrument rules under Uniform Commercial Code (UCC) Article 3."
+    },
+    "faqs": [
+      {
+        "question": "What makes a promissory note legally binding?",
+        "directAnswer": "To be legally enforceable, a promissory note must contain an unconditional promise to pay a sum certain in money, identify both borrower and lender, state the repayment terms or maturity date, and be signed by the borrower.",
+        "contextOrTip": "Consideration (the actual transfer of loan funds to the borrower) must also be proven."
+      },
+      {
+        "question": "What is an acceleration clause in a loan note?",
+        "directAnswer": "An acceleration clause gives the lender the legal right to demand immediate full repayment of the entire loan balance (plus accrued interest) if the borrower misses a payment or breaches loan terms.",
+        "contextOrTip": "Without an acceleration clause, a lender could only sue for individual missed monthly payments as they become due."
+      },
+      {
+        "question": "What is the maximum interest rate I can legally charge (usury law)?",
+        "directAnswer": "Usury laws set maximum legal interest rates to prevent predatory lending. Legal limits vary significantly by state and loan type (e.g., 6% to 12% for private individuals in some states, while commercial business loans often have higher or exempt limits).",
+        "contextOrTip": "Always verify your state statutory maximum interest rate before finalizing the note."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Lending Law Compliance: Lenders must ensure interest rates comply with applicable state usury statutes and truth-in-lending disclosure regulations where applicable.",
+      "Seek Professional Legal Advice: For complex loan transactions involving collateral pledges, mortgages, or guarantees, consult a licensed financial attorney."
+    ],
+    "relatedEntityIds": [
+      "loan-payoff-calculator",
+      "bill-of-sale-generator",
+      "compound-interest-calculator",
+      "mortgage-loan-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

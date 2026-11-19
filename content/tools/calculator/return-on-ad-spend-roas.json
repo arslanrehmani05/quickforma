@@ -1,0 +1,262 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "return-on-ad-spend-roas",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_return-on-ad-spend-roas",
+    "recordKey": "content/tools/calculator/return-on-ad-spend-roas.json",
+    "generatedAt": "2026-11-18T17:28:45.534Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ReturnOnAdSpendRoas.tsx",
+        "fingerprintSha256": "4a4009c1807af355a728fc678cf263a82b8df60613f9f9dadefe23c6fb4e4692",
+        "charCount": 4225,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.534Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "return-on-ad-spend-roas",
+    "name": "Google, Meta, TikTok Ad Spend ROAS & Break-Even",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_return-on-ad-spend-roas",
+    "recordKey": "content/tools/calculator/return-on-ad-spend-roas.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Return on Ad Spend (ROAS), Break-Even Targets & Ad Net Profitability",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Return on Ad Spend (ROAS)",
+      "Break-Even ROAS",
+      "Target ROAS (tROAS)",
+      "Gross Profit Margin",
+      "Marketing Efficiency Ratio (MER)",
+      "Net Profit After Ad Spend",
+      "Performance Media Buying",
+      "Attributed Revenue"
+    ],
+    "summaryDirectAnswer": "Return on Ad Spend (ROAS) measures the gross revenue generated for every dollar spent on advertising: ROAS = Attributed Revenue / Advertising Spend. Break-Even ROAS calculates the minimum return needed to avoid losses: Break-Even ROAS = 1 / Gross Profit Margin.",
+    "seo": {
+      "title": "ROAS Calculator | Return on Ad Spend & Break-Even Target",
+      "description": "Calculate Return on Ad Spend (ROAS), break-even minimum ROAS target, and net profit after ad spend based on product gross margin.",
+      "keywords": [
+        "roas calculator",
+        "return on ad spend",
+        "break even roas",
+        "target roas calculator",
+        "ecommerce ad profitability",
+        "ad spend return"
+      ],
+      "targetQueries": [
+        "how to calculate break-even ROAS formula from gross margin",
+        "ROAS vs ROI advertising profitability calculator online",
+        "target ROAS calculator for Meta and Google Performance Max"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Digital Advertising & Performance Media",
+      "bestFor": "E-commerce media buyers, performance marketers, agency directors, and online brand founders",
+      "privacy": "100% Client-Side RAM (Zero revenue or ad spend data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Evaluation Metrics",
+          "value": "ROAS (x), Break-Even Floor (x), Net Ad Profit ($)"
+        },
+        {
+          "label": "Break-Even Formula",
+          "value": "1 divided by Product Gross Margin Decimal"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates Return on Ad Spend as both a multiplier and percentage, solves the exact Break-Even ROAS threshold based on product margin, and computes net dollar profit after accounting for product COGS and ad spend.",
+      "whoShouldUseIt": "E-commerce media buyers, performance marketers, agency directors, and online store founders managing Meta, Google, TikTok, and Amazon PPC campaigns.",
+      "whenToUseIt": "Review daily during paid media optimization, when setting automated Target ROAS (tROAS) bidding in Google Ads, or before scaling ad budgets.",
+      "whyItIsUseful": "Prevents media buyers from celebrating high revenue campaigns that are actually losing money once underlying product manufacturing and shipping costs are deducted."
+    },
+    "keyFeatures": [
+      {
+        "title": "ROAS Multiplier & Percentage Engine",
+        "description": "Computes direct ad return as both an institutional revenue multiplier (e.g., 4.00x) and a performance percentage (400%).",
+        "benefit": "Enables quick campaign comparison across different ad platforms."
+      },
+      {
+        "title": "Break-Even ROAS Solver",
+        "description": "Calculates the exact mathematical floor where ad revenue perfectly covers ad spend and product cost of goods sold.",
+        "benefit": "Prevents scaling unprofitable ad sets that bleed cash."
+      },
+      {
+        "title": "Net Profit After Ad Spend",
+        "description": "Deducts direct product cost from attributed revenue and subtracts ad spend to reveal true dollar profit added to the bank.",
+        "benefit": "Reveals the actual bottom-line cash contribution of marketing campaigns."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "Runs entirely in local browser RAM without sending revenue figures or ad account margins to external servers.",
+        "benefit": "Protects proprietary campaign returns and margin data from competitors."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Total Advertising Spend",
+          "instruction": "Input the exact gross ad spend incurred on the campaign or platform during the evaluated timeframe.",
+          "tip": "Ensure currency matching and exclude agency management retainers for pure media ROAS audits."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Attributed Gross Revenue",
+          "instruction": "Enter total gross top-line sales revenue directly attributed to the advertising spend via tracking pixels or UTM parameters.",
+          "tip": "Deduct customer refund reserves and sales tax if your analytics reporting includes gross checkout totals."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Product Gross Margin Percentage",
+          "instruction": "Enter your average product gross profit margin percentage: (Selling Price - COGS - Shipping) / Selling Price.",
+          "tip": "For example, if a product sells for $100 and direct production/shipping costs $35, enter 65%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Break-Even & Profit Yield",
+          "instruction": "Review the calculated ROAS (x), Break-Even ROAS threshold, and Net Dollar Profit after advertising spend.",
+          "tip": "If campaign ROAS is higher than Break-Even ROAS, the campaign is generating positive bottom-line cash."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables digital marketing directors, e-commerce brand owners, and performance agency media buyers to calculate advertising revenue returns, pinpoint break-even ROAS thresholds, and make mathematically grounded ad scaling decisions.",
+    "calculationMethodology": "Solves ROAS = Attributed Revenue / Ad Spend. Converts product gross margin percentage to decimal (Margin / 100). Computes Break-Even ROAS = 1 / Decimal Margin. Calculates Net Dollar Profit = (Revenue * Decimal Margin) - Ad Spend.",
+    "formula": {
+      "equationText": "ROAS = Revenue / Ad Spend; Break-Even ROAS = 1 / Gross Margin %; Net Profit = (Revenue * Gross Margin %) - Ad Spend",
+      "latexExpression": "\\text{ROAS} = \\frac{R}{S_{\\text{ad}}}; \\quad \\text{ROAS}_{\\text{BE}} = \\frac{1}{M_{\\text{gross}}}; \\quad \\Pi_{\\text{net}} = (R \\times M_{\\text{gross}}) - S_{\\text{ad}}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Attributed Revenue",
+          "description": "Gross sales revenue directly generated by advertising spend",
+          "unit": "USD"
+        },
+        {
+          "symbol": "S_{ad}",
+          "name": "Advertising Spend",
+          "description": "Gross capital spent on advertising media and clicks",
+          "unit": "USD"
+        },
+        {
+          "symbol": "M_{gross}",
+          "name": "Gross Margin",
+          "description": "Product gross profit margin percentage as a decimal (0.0 to 1.0)",
+          "unit": "Decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Shopify Apparel Brand Meta Ad Campaign Optimization",
+      "scenarioDescription": "An online apparel brand spends $8,500 on Meta Facebook and Instagram ads over 14 days. Pixel attribution tracks $34,000 in gross customer checkout sales. The brand product line maintains an average gross profit margin of 65% after accounting for garments and fulfillment.",
+      "inputs": [
+        {
+          "name": "adSpend",
+          "label": "Advertising Spend",
+          "sampleValue": 8500,
+          "unit": "USD"
+        },
+        {
+          "name": "revenue",
+          "label": "Attributed Sales Revenue",
+          "sampleValue": 34000,
+          "unit": "USD"
+        },
+        {
+          "name": "grossMargin",
+          "label": "Product Gross Margin",
+          "sampleValue": 65,
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Realized ROAS Multiplier",
+          "calculation": "$34,000 Revenue / $8,500 Ad Spend",
+          "result": "4.00x ROAS (400%)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Determine Minimum Break-Even ROAS Threshold",
+          "calculation": "1 / (65% / 100 = 0.65)",
+          "result": "1.54x Break-Even ROAS"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Net Dollar Profit Generated",
+          "calculation": "($34,000 Revenue * 0.65 Margin) - $8,500 Ad Spend",
+          "result": "$22,100 Gross Profit - $8,500 Ads = $13,600 Net Profit"
+        }
+      ],
+      "finalResult": {
+        "label": "Realized ROAS & Net Profit",
+        "value": "4.00x ROAS (Break-Even: 1.54x, Net Profit: $13,600)"
+      },
+      "interpretation": "The campaign performs exceptionally well. With a 4.00x ROAS comfortably exceeding the 1.54x break-even floor, every $1.00 spent on Meta ads returns $4.00 in top-line revenue and $1.60 in clean net cash profit after deducting both the ad cost and physical garment COGS."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical e-commerce ROAS benchmarks range between 2.5x and 4.5x for cold prospect acquisition, and 6.0x to 12.0x for retargeting campaigns.",
+      "goodVsBadBenchmarks": "Any campaign running below your calculated Break-Even ROAS produces a net cash loss on every single order. Running above 3.5x indicates healthy room to scale daily budgets.",
+      "actionableGuidance": "Never scale ad spend based solely on top-line ROAS. Monitor your blended Marketing Efficiency Ratio (MER = Total Store Revenue / Total Ad Spend) to ensure paid ad scale does not cannibalize organic profit."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes tracking pixel attribution accurately reflects incremental sales without over-crediting view-through conversions.",
+      "Does not model long-term customer repeat purchase reorders (LTV) which justify running front-end ads at lower immediate ROAS.",
+      "Treats gross product margin as uniform across all cart order configurations."
+    ],
+    "faqs": [
+      {
+        "question": "Why does a high ROAS not automatically guarantee business profitability?",
+        "directAnswer": "ROAS measures top-line revenue, not net profit. If a business has a slim 20% gross margin, it requires a 5.0x ROAS just to break even. A campaign with a 3.0x ROAS would look impressive in ad managers but would actually be losing money on every sale."
+      },
+      {
+        "question": "How do you calculate Break-Even ROAS for an e-commerce store?",
+        "directAnswer": "Divide 1 by your decimal gross profit margin: Break-Even ROAS = 1 / Gross Margin. For example, with a 50% gross margin (0.50), Break-Even ROAS is 1 / 0.50 = 2.0x. You must generate at least $2.00 of revenue for every $1.00 spent to cover costs."
+      },
+      {
+        "question": "What is the difference between ROAS and ROI?",
+        "directAnswer": "ROAS measures revenue relative only to advertising spend (Revenue / Ad Spend). Return on Investment (ROI) measures net profit relative to all total business costs including ad spend, inventory, wages, and overhead ((Net Profit / Total Investment) * 100)."
+      },
+      {
+        "question": "How should iOS 14+ tracking limitations be factored into ROAS?",
+        "directAnswer": "Pixel tracking often under-reports conversions due to browser privacy restrictions. Compare in-platform reported ROAS with server-side conversion API (CAPI) data and overall store Marketing Efficiency Ratio (MER) to establish true commercial ad performance."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Attributed ROAS is sensitive to ad network attribution window models (e.g. 7-day click vs 1-day view).",
+      "Ensure gross margin input incorporates merchant credit card processing fees and packaging costs."
+    ],
+    "relatedEntityIds": [
+      "customer-acquisition-cost-cac",
+      "click-through-rate-ctr-calculator",
+      "cpm-ad-cost-calculator",
+      "ecommerce-net-profit-margin-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

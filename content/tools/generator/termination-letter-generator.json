@@ -1,0 +1,241 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "termination-letter-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_termination-letter-generator",
+    "recordKey": "content/tools/generator/termination-letter-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.668Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TerminationLetterGenerator.tsx",
+        "fingerprintSha256": "a41f3631eb56a7270ad8855a0f75cec6cb0f40a01f0fa6e252cddcfd1625c0e3",
+        "charCount": 5133,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.668Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "termination-letter-generator",
+    "name": "Employee Separation & Termination Notice",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_termination-letter-generator",
+    "recordKey": "content/tools/generator/termination-letter-generator.json",
+    "category": "documents",
+    "subcategory": "documents:human-resources",
+    "pillar": "documents",
+    "primaryTopic": "Corporate Employee Separation & Termination Notice Documentation",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "termination letter",
+      "employee separation notice",
+      "severance terms",
+      "COBRA continuation",
+      "final paycheck compliance",
+      "company property return"
+    ],
+    "summaryDirectAnswer": "The Employee Separation & Termination Notice Generator produces legally structured employment termination letters specifying effective separation dates, severance terms, final paycheck timing, COBRA health continuation, and company property return.",
+    "seo": {
+      "title": "Free Employee Termination Letter - Create Separation Notices",
+      "description": "Generate compliant employment termination letters with or without cause, specifying severance, final pay, and COBRA benefits continuation. Free and printable.",
+      "keywords": [
+        "termination letter generator",
+        "free employee separation notice template",
+        "job termination letter maker",
+        "severance termination letter pdf",
+        "print employee discharge letter"
+      ],
+      "targetQueries": [
+        "create employee termination letter free",
+        "printable employee separation notice template",
+        "formal employee termination letter with severance"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources Documents",
+      "bestFor": "HR managers, business executives, and corporate legal departments conducting employee offboarding",
+      "privacy": "100% Client-Side RAM (Zero sensitive personnel separation details saved externally)",
+      "timeRequired": "Under 1 minute",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Document Type",
+          "value": "Formal Separation Notice"
+        },
+        {
+          "label": "Compliance Focus",
+          "value": "COBRA & Final Pay Rules"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Employee Separation & Termination Notice Generator produces an official corporate offboarding document confirming the conclusion of an employment relationship, outlining separation dates, final paycheck delivery, benefits termination, and post-employment obligations.",
+      "whoShouldUseIt": "Human resources directors, corporate recruiters, business owners, and operations executives managing employee dismissals.",
+      "whenToUseIt": "Deliver this written letter directly to the departing employee during the formal separation meeting to provide clear written documentation of separation details.",
+      "whyItIsUseful": "Clear written termination documentation protects organizations against wrongful termination claims, clarifies benefits continuation under federal law (COBRA), and mandates the prompt return of corporate laptops and credentials."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cause & Without-Cause Options",
+        "description": "Adapts wording for standard at-will separations without cause (layoffs, corporate restructuring) or dismissals with cause."
+      },
+      {
+        "title": "Final Compensation & Accrued PTO Timing",
+        "description": "Explicitly outlines final paycheck disbursement dates, accrued vacation payout, and statutory state compliance."
+      },
+      {
+        "title": "Statutory Health Benefits Continuation (COBRA)",
+        "description": "Provides mandatory notifications regarding health insurance policy termination and eligibility for federal COBRA continuation."
+      },
+      {
+        "title": "Company Property Return Checklist",
+        "description": "Itemizes physical assets to be returned: laptop hardware, security access badges, corporate credit cards, and confidential documents."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Employee & Department Header",
+          "instruction": "Specify the employee legal name, job title, department, and the official effective termination date."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Separation Type & Severance",
+          "instruction": "Indicate whether the separation is without cause or for cause, and enter any offered severance pay amounts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Detail Benefits & Final Pay Date",
+          "instruction": "Record the exact final paycheck delivery date, accrued PTO hours paid, and health insurance termination cutoff."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Print for Offboarding Meeting",
+          "instruction": "Print or export the completed letter as a formal corporate PDF for presentation during the employee exit interview."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a formal employment termination notice detailing separation dates, compensation settlement, benefits continuation, and asset return obligations.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "employeeName",
+        "label": "Employee Full Name",
+        "description": "Legal name of the departing employee receiving the separation notice.",
+        "required": true
+      },
+      {
+        "fieldName": "terminationDate",
+        "label": "Effective Separation Date",
+        "description": "Final calendar day of employment and corporate payroll eligibility.",
+        "required": true
+      },
+      {
+        "fieldName": "severanceTerms",
+        "label": "Severance Pay Terms",
+        "description": "Number of weeks of continuation salary or lump-sum severance offered, if applicable.",
+        "required": false
+      },
+      {
+        "fieldName": "finalPayDate",
+        "label": "Final Paycheck Date",
+        "description": "Calendar date when all earned wages, overtime, and accrued PTO will be disbursed.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "Confidential HR Record"
+    ],
+    "sampleDocument": {
+      "title": "Notice of Employment Separation",
+      "scenarioDescription": "Standard commercial workforce restructuring separation notice for a mid-level marketing coordinator.",
+      "sampleInputFields": [
+        {
+          "label": "Employee",
+          "value": "Taylor Brooks"
+        },
+        {
+          "label": "Position",
+          "value": "Marketing Operations Coordinator"
+        },
+        {
+          "label": "Effective Date",
+          "value": "November 30, 2026"
+        },
+        {
+          "label": "Severance",
+          "value": "4 weeks base salary contingent upon signed separation agreement"
+        }
+      ],
+      "outputSummary": "Official 2-page corporate employment separation notice detailing effective date, final pay schedule, 4-week severance offer, COBRA health packet dispatch, and laptop return instructions.",
+      "keyIncludedSections": [
+        "Notice of Separation",
+        "Final Paycheck & Accrued Vacation",
+        "Severance Package Terms",
+        "Health Benefits & COBRA Notice",
+        "Return of Company Assets",
+        "Ongoing Confidentiality Reminder"
+      ]
+    },
+    "practicalTips": [
+      "In states like California, statutory law mandates that involuntary termination requires immediate payment of all earned wages and accrued PTO on the employee final day.",
+      "Never condition the payment of standard earned wages or accrued vacation on signing a severance waiver; severance alone may be conditioned on a release of claims.",
+      "Remind the employee that ongoing obligations under their previously signed Non-Disclosure Agreement (NDA) survive termination of employment."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This employment separation notice template provides a standard corporate HR framework. State laws govern final paycheck delivery deadlines (e.g. California Labor Code § 201 mandates immediate payment upon involuntary discharge). Consult qualified employment counsel when conducting group layoffs subject to the federal WARN Act.",
+      "jurisdictionGuidance": "Conforms to US federal labor regulations, Fair Labor Standards Act (FLSA), and Consolidated Omnibus Budget Reconciliation Act (COBRA).",
+      "limitations": [
+        "Does not include a comprehensive mutual release and waiver of claims agreement",
+        "Does not calculate statutory group layoff notifications under the federal WARN Act"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "When must an employer deliver an employee final paycheck?",
+        "directAnswer": "Timing varies strictly by state: California, Nevada, and Hawaii require immediate payment upon involuntary termination, while other states permit payment on the next regular scheduled payday.",
+        "expandedAnswer": "Failure to comply with state final pay rules can trigger severe waiting time penalties payable to the employee."
+      },
+      {
+        "question": "Can severance pay be made conditional on signing a release of claims?",
+        "directAnswer": "Yes, employers routinely condition discretionary severance pay on the employee signing a formal separation agreement waiving wrongful termination and discrimination claims.",
+        "expandedAnswer": "However, earned wages and statutory PTO cannot legally be withheld for this purpose."
+      },
+      {
+        "question": "What is the employer obligation regarding COBRA notification?",
+        "directAnswer": "Employers with 20 or more employees must notify their health plan administrator within 30 days of an employee termination, and the administrator must provide COBRA election paperwork within 14 days thereafter.",
+        "expandedAnswer": "This notice ensures departing staff have the legal option to continue their group healthcare coverage at their own expense."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "State-Specific Wage Deadlines: Penalties for late final paychecks vary by state and must be verified against local labor department rules.",
+      "Separation Agreement Distinction: This document serves as a notice; a separate comprehensive Release of Claims Agreement is needed for severance liability protection."
+    ],
+    "relatedEntityIds": [
+      "offer-letter-generator",
+      "contractor-agreement-generator",
+      "nda-template-generator",
+      "payroll-tax-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

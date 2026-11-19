@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pattern-challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_pattern-challenge",
+    "recordKey": "content/games/cognitive_game/pattern-challenge.json",
+    "generatedAt": "2026-11-18T07:01:01.005Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/PatternChallengeGame.tsx",
+        "fingerprintSha256": "3d7fa642cb1ee7ffa788e86e9587a264c62192ed4203090da257c317c1626943",
+        "charCount": 14855,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mindGenerators.ts",
+        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
+        "charCount": 50076,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/components/mind/SprintReviewPanel.tsx",
+        "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
+        "charCount": 7471,
+        "role": "secondary_utility"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.005Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "pattern-challenge",
+    "name": "Pattern Challenge",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_pattern-challenge",
+    "recordKey": "content/games/cognitive_game/pattern-challenge.json",
+    "category": "mind-suite",
+    "subcategory": "mind:pattern",
+    "pillar": "mind-suite",
+    "primaryTopic": "Inductive Pattern Recognition & Sequence Extrapolation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Inductive Reasoning",
+      "Pattern Recognition",
+      "Sequence Extrapolation",
+      "Fluid Intelligence",
+      "Abstract Visual Logic",
+      "Rule Induction"
+    ],
+    "summaryDirectAnswer": "The Pattern Challenge exercises inductive logical reasoning by presenting visual, numerical, and geometric sequences with missing elements. Players deduce the underlying transformation rule (such as rotation, progression, or alternation) to select the correct completing piece.",
+    "seo": {
+      "title": "Pattern Challenge - Inductive Logic & Sequence Reasoning Game",
+      "description": "Free pattern reasoning game. Train abstract pattern recognition, inductive logic, and geometric sequence extrapolation in progressive 60-second rounds.",
+      "keywords": [
+        "pattern challenge game",
+        "inductive reasoning game",
+        "sequence pattern puzzle",
+        "visual pattern recognition",
+        "abstract logic exercises"
+      ],
+      "targetQueries": [
+        "online pattern challenge game",
+        "test visual pattern recognition",
+        "abstract sequence completion practice"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Inductive Logic & Abstract Reasoning",
+      "bestFor": "Software developers, strategists, chess players, and logic enthusiasts",
+      "privacy": "100% Client-Side RAM (Zero score transmission)",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Sequence Types",
+          "value": "Geometric, Numerical, Alternating"
+        },
+        {
+          "label": "Rule Transformations",
+          "value": "Rotation, Reflection, Incrementation"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents abstract symbol and number sequences with a question mark in place of the final item, requiring players to identify the governing pattern and select the correct completing tile from multiple candidates.",
+      "whoShouldUseIt": "Data analysts, software engineers, problem-solvers, and anyone preparing for technical interviews or cognitive assessments.",
+      "whenToUseIt": "Play before debugging complex systems or as a daily workout to stimulate pattern recognition faculties in the prefrontal cortex.",
+      "whyItIsUseful": "Recognizing abstract patterns allows engineers and managers to detect structural anomalies, anticipate workflow bottlenecks, and synthesize complex datasets."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Modal Pattern Sequences",
+        "description": "Combines geometric rotations, arithmetic step progressions, and modular alternating symbol sequences."
+      },
+      {
+        "title": "Distractor Option Generation",
+        "description": "Features plausible distractor options that test common cognitive failure modes (e.g. inverted rotations or off-by-one steps)."
+      },
+      {
+        "title": "Dynamic Streak Multipliers",
+        "description": "Boosts final scores for sustained strings of accurate rule inductions without hesitation."
+      },
+      {
+        "title": "Complete Local Execution",
+        "description": "Runs entirely in browser state with zero third-party scripts, trackers, or cookies."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start the Challenge",
+          "instruction": "Click \"Start Challenge\" to open the first sequence and trigger the 60-second timer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Deduce the Transformation Rule",
+          "instruction": "Analyze how the shapes, numbers, or symbols evolve from left to right across the sequence."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the Matching Option",
+          "instruction": "Click the answer card that correctly completes the sequence based on the deduced rule."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Inductive Accuracy",
+          "instruction": "Check your streak count, accuracy percentage, and average seconds spent per deduction."
+        }
+      ]
+    },
+    "gameObjective": "Deduce the logical rule governing each presented sequence and select the correct completing tile as quickly and accurately as possible.",
+    "mechanics": [
+      {
+        "phase": "Sequence Display",
+        "description": "Shows 3 to 5 sequence items followed by a target query tile.",
+        "scoringImpact": "Establishes the problem stimulus."
+      },
+      {
+        "phase": "Candidate Selection",
+        "description": "Player evaluates 4 multiple-choice options.",
+        "scoringImpact": "Correct: +120 points. Incorrect: -40 points."
+      },
+      {
+        "phase": "Feedback Transition",
+        "description": "Flashes green or red highlight and immediately loads the next procedural pattern.",
+        "scoringImpact": "Maintains rapid problem-solving tempo."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Select Candidate Option",
+        "keyOrGesture": "Click or Tap Option Card (A, B, C, D) or Keys 1-4"
+      },
+      {
+        "action": "Skip Question",
+        "keyOrGesture": "Click Skip Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with sequential multiple-choice pattern questions",
+    "difficultyProgression": {
+      "stagesOrLevels": "Levels scale from single-variable arithmetic to multi-attribute geometric transforms",
+      "adaptationTrigger": "Consecutive correct answers advance difficulty from 1-rule to 2-rule compound transformations."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Total Score = (Correct Answers * 120) + (Streak Bonus * 30) - (Incorrect * 40)",
+      "penalties": "-40 points per incorrect option selected.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Novice Patternist",
+          "scoreThreshold": "< 1,200 points",
+          "description": "Solves basic linear arithmetic and straightforward color rotations."
+        },
+        {
+          "tierName": "Logical Deductor",
+          "scoreThreshold": "1,200 – 2,400 points",
+          "description": "Quickly identifies multi-rule sequences including simultaneous size and angle shifts."
+        },
+        {
+          "tierName": "Abstract Visionary",
+          "scoreThreshold": "> 2,400 points",
+          "description": "Exceptional fluid induction resolving complex matrix patterns in under 2 seconds."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Inductive Reasoning",
+        "description": "Deriving general transformational principles from a limited set of visual observations."
+      },
+      {
+        "skillName": "Visual Feature Decomposition",
+        "description": "Isolating distinct visual attributes (color, position, shape, scale) to test hypotheses independently."
+      },
+      {
+        "skillName": "Hypothesis Testing",
+        "description": "Formulating a proposed rule and verifying it against all prior sequence items before selecting an answer."
+      }
+    ],
+    "educationalBackground": "Pattern sequence tasks draw heavily on Spearman's concept of \"g\" (general intelligence) and Cattell's fluid reasoning (Gf), engaging bilateral frontoparietal networks to manipulate abstract relations without verbal mediation.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Track One Attribute at a Time",
+        "explanation": "If items change in both color and rotation, check the color rule first, eliminate wrong options, then check rotation."
+      },
+      {
+        "tipTitle": "Look for Step Differences",
+        "explanation": "In numerical sequences, write down the delta between consecutive terms (+2, +4, +8) to identify exponential trends."
+      },
+      {
+        "tipTitle": "Check for Alternation Cycles",
+        "explanation": "Some patterns skip every other item (A-B-A-B). If items don't progress smoothly, check odd vs even positions."
+      }
+    ],
+    "performanceInterpretation": "Inductive performance measures how effectively your brain discards irrelevant visual noise and isolates governing rules under time pressure.",
+    "faqs": [
+      {
+        "question": "Are the pattern challenges randomly generated?",
+        "directAnswer": "Yes. The game procedurally generates sequences using algorithmic rules (linear, quadratic, alternating, geometric rotation) so you never encounter the exact same test repeatedly."
+      },
+      {
+        "question": "What happens if I make a mistake?",
+        "directAnswer": "Incorrect selections deduct 40 points and reset your current streak multiplier back to 1x."
+      },
+      {
+        "question": "Does this game test IQ?",
+        "directAnswer": "No. While similar matrix items appear on nonverbal fluid reasoning tests, this game is a recreational exercise designed for mental warmup and cognitive agility."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic assessment or standardized IQ score.",
+      "Small mobile screens may require zoom adjustments to discern fine visual geometric rotations."
+    ],
+    "relatedEntityIds": [
+      "matrix-reasoning",
+      "rule-discovery",
+      "logic-challenge"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

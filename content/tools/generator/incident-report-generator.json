@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "incident-report-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_incident-report-generator",
+    "recordKey": "content/tools/generator/incident-report-generator.json",
+    "generatedAt": "2026-11-18T16:10:45.693Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/IncidentReportGenerator.tsx",
+        "fingerprintSha256": "c0d52d508c29edaa0994ed66ee80b9ca5e8e31e1f7b024c663f4d606ae0bf32f",
+        "charCount": 8988,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:10:45.693Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "incident-report-generator",
+    "name": "Workplace Incident & Safety Report PDF",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_incident-report-generator",
+    "recordKey": "content/tools/generator/incident-report-generator.json",
+    "category": "documents",
+    "subcategory": "documents:human-resources",
+    "pillar": "operations",
+    "primaryTopic": "Workplace Safety Incident Reporting, OSHA Documentation, & Facility Hazard Logs",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "incident report",
+      "workplace safety report",
+      "OSHA recordkeeping",
+      "injury report sheet",
+      "near miss reporting",
+      "root cause corrective action"
+    ],
+    "summaryDirectAnswer": "The Workplace Incident & Safety Report Generator creates standardized OSHA-compliant incident documentation for recording workplace injuries, equipment malfunctions, facility hazards, and near-miss occurrences.",
+    "seo": {
+      "title": "Free Workplace Incident Report Generator - Safety Report PDF",
+      "description": "Standardized OSHA and safety compliance documentation for workplace injuries, equipment failures, and near-miss incidents. Free and printable.",
+      "keywords": [
+        "workplace incident report generator",
+        "free safety incident report template",
+        "osha incident report form maker",
+        "employee injury report sheet",
+        "near miss incident log pdf"
+      ],
+      "targetQueries": [
+        "create workplace incident report free online",
+        "printable safety incident report template",
+        "osha compliant employee injury report generator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Safety Documents",
+      "bestFor": "Safety directors, facility managers, warehouse supervisors, and HR compliance officers",
+      "privacy": "100% Client-Side RAM (Zero sensitive medical or facility safety records uploaded)",
+      "timeRequired": "Under 2 minutes",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Compliance Focus",
+          "value": "OSHA 300 Log Supportive"
+        },
+        {
+          "label": "Event Types",
+          "value": "Injury, Equipment, Near-Miss"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The Workplace Incident & Safety Report Generator produces an official safety compliance document recording the date, location, individuals involved, injury details, root cause analysis, and immediate corrective actions following workplace accidents or near-misses.",
+      "whoShouldUseIt": "Safety coordinators, plant managers, warehouse supervisors, construction site foremen, and human resources directors.",
+      "whenToUseIt": "Complete this report immediately (within 24 hours) following any workplace injury, medical emergency, chemical spill, mechanical failure, or significant near-miss.",
+      "whyItIsUseful": "Prompt, detailed incident documentation satisfies OSHA compliance mandates, establishes an objective evidentiary record for workers compensation claims, and uncovers root causes to prevent recurring workplace injuries."
+    },
+    "keyFeatures": [
+      {
+        "title": "Comprehensive Event Categorization",
+        "description": "Records incidents across specific classifications: First Aid Injury, Medical Treatment, Equipment Failure, Chemical Exposure, or Near Miss."
+      },
+      {
+        "title": "Structured Environmental Chronology",
+        "description": "Captures exact date, time, weather/lighting conditions, facility location, and physical machinery involved."
+      },
+      {
+        "title": "Root Cause & Corrective Action Planning",
+        "description": "Documents underlying system failures (training, PPE, maintenance) and assigns time-bound corrective remediation actions."
+      },
+      {
+        "title": "Supervisor & Witness Sign-Off Blocks",
+        "description": "Provides formal signature sections for injured employees, eye-witnesses, and inspecting safety officers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Record Time, Location & Event Category",
+          "instruction": "Specify the exact date, time of day, facility zone, and incident category (e.g. Slips, Trips & Falls, Equipment Jam)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Document Individuals & Witness Accounts",
+          "instruction": "Record names, job titles, and statements of injured employees, supervisors, and on-scene eyewitnesses."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Detail Injuries & Medical Response",
+          "instruction": "Describe body parts affected, first aid treatment administered, and off-site hospital transport details if required."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Assign Corrective Actions & Export",
+          "instruction": "Outline permanent engineering controls to eliminate recurrence, print the formal PDF, and log in your OSHA file."
+        }
+      ]
+    },
+    "documentPurpose": "Creates a standardized workplace safety incident report documenting accidents, injuries, witness testimonies, and corrective actions for OSHA compliance.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "incidentDate",
+        "label": "Date & Time of Incident",
+        "description": "Exact calendar date and timestamp when the safety event took place.",
+        "required": true
+      },
+      {
+        "fieldName": "location",
+        "label": "Facility Location / Workstation",
+        "description": "Specific building area, assembly line, dock number, or jobsite zone.",
+        "required": true
+      },
+      {
+        "fieldName": "injuredPerson",
+        "label": "Name of Injured Employee",
+        "description": "Legal name and employee ID of the individual requiring first aid or medical care.",
+        "required": true
+      },
+      {
+        "fieldName": "incidentDescription",
+        "label": "Detailed Narrative of Events",
+        "description": "Objective chronological description of what occurred, equipment used, and immediate response.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Browser Print to PDF",
+      "Standard Letter (8.5\" x 11\")",
+      "OSHA Compliance Archive"
+    ],
+    "sampleDocument": {
+      "title": "Workplace Safety Incident Report #IR-2026-88",
+      "scenarioDescription": "Documenting an employee slip-and-fall near a warehouse loading dock during wet weather conditions.",
+      "sampleInputFields": [
+        {
+          "label": "Date/Time",
+          "value": "November 18, 2026 at 09:15 AM"
+        },
+        {
+          "label": "Location",
+          "value": "Warehouse Dock Bay 4"
+        },
+        {
+          "label": "Injured Person",
+          "value": "David Miller (Forklift Operator)"
+        },
+        {
+          "label": "Description",
+          "value": "Slipped on rainwater accumulation near dock plate; twisted left ankle; first aid ice pack applied"
+        }
+      ],
+      "outputSummary": "Official 2-page workplace incident report documenting incident timeline, first aid treatment, witness statement, and corrective maintenance work order for rubber floor traction mats.",
+      "keyIncludedSections": [
+        "General Incident Data",
+        "Involved Parties & Witnesses",
+        "Injury & Medical Response Details",
+        "Incident Chronology Narrative",
+        "Root Cause Analysis",
+        "Corrective Remediation Actions",
+        "Signatures"
+      ]
+    },
+    "practicalTips": [
+      "Document facts objectively without assigning personal blame or speculating on fault (e.g. state \"floor was wet\" rather than \"employee was careless\").",
+      "Take photographs of the physical scene, machinery settings, and personal protective equipment immediately after securing medical attention.",
+      "Under OSHA regulations, work-related fatalities must be reported within 8 hours, and in-patient hospitalizations or amputations within 24 hours."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This workplace safety report template provides general incident documentation supporting internal safety audits and workers compensation records. Formal OSHA recordable events must also be transcribed into your official OSHA Form 300 log and annual Form 300A summary.",
+      "jurisdictionGuidance": "Conforms to US Occupational Safety and Health Administration (OSHA) 29 CFR Part 1904 recordkeeping guidelines.",
+      "limitations": [
+        "Does not submit automated electronic reports to federal or state OSHA portals",
+        "Not a substitute for official workers compensation insurance claim filings"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "What constitutes an OSHA recordable workplace injury?",
+        "directAnswer": "An injury is OSHA recordable if it results in death, days away from work, restricted work or transfer to another job, medical treatment beyond basic first aid, loss of consciousness, or significant diagnosed illness.",
+        "expandedAnswer": "Minor first aid treatment (e.g. applying basic bandages or ice packs) is not OSHA recordable."
+      },
+      {
+        "question": "How quickly should a workplace incident report be filed?",
+        "directAnswer": "Best practice is to complete the report within 24 hours of the event while memories are fresh and physical evidence is preserved.",
+        "expandedAnswer": "Prompt completion facilitates accurate workers compensation claim processing."
+      },
+      {
+        "question": "What is the purpose of documenting \"near misses\"?",
+        "directAnswer": "Documenting near-misses (incidents where no injury occurred but had potential to cause harm) identifies hazards before catastrophic injuries occur, reinforcing proactive safety culture.",
+        "expandedAnswer": "Studies show that for every severe injury, hundreds of precursor near-misses occurred."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Medical Privacy: Ensure employee personal medical records are stored confidentially in compliance with HIPAA and ADA standards.",
+      "OSHA Reporting Triggers: Severe events (amputations, eye loss, in-patient hospitalizations) trigger mandatory rapid phone notifications to OSHA."
+    ],
+    "relatedEntityIds": [
+      "expense-report-generator",
+      "termination-letter-generator",
+      "contractor-agreement-generator",
+      "certificate-of-completion-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

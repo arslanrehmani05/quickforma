@@ -1,0 +1,242 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "color-picker-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_color-picker-converter",
+    "recordKey": "content/tools/calculator/color-picker-converter.json",
+    "generatedAt": "2026-11-18T06:15:03.750Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ColorPickerConverter.tsx",
+        "fingerprintSha256": "e6aa761efefe332bdbe374940f9fd92644de92fd2622c2af3fa332e1cfaeb4b8",
+        "charCount": 3139,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "color-picker-converter",
+    "name": "Color Picker & HEX/RGB/HSL Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_color-picker-converter",
+    "recordKey": "content/tools/calculator/color-picker-converter.json",
+    "category": "converters",
+    "subcategory": "converters:design-color",
+    "pillar": "converters",
+    "primaryTopic": "Color Model Conversion, Hexadecimal to RGB & CSS Color Spaces",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Hexadecimal Color Code (HEX)",
+      "RGB Color Model (Red, Green, Blue)",
+      "HSL Color Model (Hue, Saturation, Lightness)",
+      "sRGB Color Space",
+      "Radix 16 Parsing",
+      "Web-Safe Colors",
+      "CSS Color Module Level 4",
+      "Color Contrast Ratio"
+    ],
+    "summaryDirectAnswer": "The Color Picker & HEX/RGB/HSL Converter translates color values between hexadecimal format (#RRGGBB) and Red-Green-Blue functional notation (rgb(R, G, B)). For example, the brand indigo color #4f46e5 converts to rgb(79, 70, 229).",
+    "seo": {
+      "title": "HEX to RGB Color Converter - Convert Hex Codes to RGB & HSL",
+      "description": "Free client-side HEX to RGB converter. Convert hexadecimal color codes to RGB values instantly with real-time browser preview and one-click copy.",
+      "keywords": [
+        "hex to rgb converter",
+        "color picker converter",
+        "convert hex to rgb online",
+        "hexadecimal color code calculator",
+        "css color converter",
+        "hex to rgb generator"
+      ],
+      "targetQueries": [
+        "how to convert hex color to rgb formula",
+        "convert #4f46e5 to rgb",
+        "hex to rgb color code converter client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "UI/UX Design, CSS Styling & Creative Media",
+      "bestFor": "Web designers, frontend engineers, brand design teams, and digital artists",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Color Formats",
+          "value": "HEX (#RRGGBB) to RGB (0-255)"
+        },
+        {
+          "label": "Color Standard",
+          "value": "sRGB Color Space (IEC 61966-2-1)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts 6-character hexadecimal color strings into their standard 8-bit integer RGB (Red, Green, Blue) decimal channel equivalents.",
+      "whoShouldUseIt": "Frontend developers styling CSS components, digital graphic designers translating brand guides, and UI engineers configuring Tailwind themes.",
+      "whenToUseIt": "Use when converting design hex codes into CSS `rgba()` with opacity channels, configuring charting libraries that require integer arrays, or building accessible UI palettes.",
+      "whyItIsUseful": "Hexadecimal codes are concise for storage, but CSS transparency, dynamic blending, and canvas animations frequently require discrete integer channels between 0 and 255. Automated conversion eliminates manual base-16 calculations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Radix-16 Parsing",
+        "description": "Converts paired hex characters into exact 8-bit integer color intensities ranging from 0 to 255."
+      },
+      {
+        "title": "Real-Time Visual Swatch Preview",
+        "description": "Renders live color preview swatches in real time as hex values are entered."
+      },
+      {
+        "title": "One-Click Clipboard Copying",
+        "description": "Copies clean formatted CSS values (`rgb(79, 70, 229)`) directly to the system clipboard."
+      },
+      {
+        "title": "100% Client-Side Privacy",
+        "description": "Brand color palettes and unreleased project styling remain strictly in local browser memory."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter 6-Digit Hex Code",
+          "instruction": "Type or paste a 6-character hex color code (with or without the leading `#`, e.g., `#4f46e5`)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inspect Converted RGB Channels",
+          "instruction": "Review the calculated Red, Green, and Blue decimal values (0 to 255)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy Formatted CSS String",
+          "instruction": "Click the copy button to transfer the ready-to-paste CSS `rgb(...)` string to your clipboard."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Bridges the gap between hex-based design mockups and codebases requiring RGB channel manipulation for opacity, CSS filters, or SVG fills.",
+    "calculationMethodology": "The component strips any leading `#` symbol. It validates that the string contains 6 characters. It slices the string into three 2-character substrings: Red (chars 0–2), Green (chars 2–4), and Blue (chars 4–6). Each substring is parsed from base 16 into base 10 using `parseInt(substring, 16)`. The result is formatted as `rgb(r, g, b)`.",
+    "formula": {
+      "equationText": "Red = parseInt(Hex[0..1], 16); Green = parseInt(Hex[2..3], 16); Blue = parseInt(Hex[4..5], 16)",
+      "latexExpression": "R = 16 \\cdot H_0 + H_1, \\quad G = 16 \\cdot H_2 + H_3, \\quad B = 16 \\cdot H_4 + H_5",
+      "variables": [
+        {
+          "symbol": "Hex",
+          "name": "Hexadecimal String",
+          "description": "6-digit base-16 color representation",
+          "unit": "hex"
+        },
+        {
+          "symbol": "R",
+          "name": "Red Channel",
+          "description": "Red intensity decimal integer (0 to 255)",
+          "unit": "integer"
+        },
+        {
+          "symbol": "G",
+          "name": "Green Channel",
+          "description": "Green intensity decimal integer (0 to 255)",
+          "unit": "integer"
+        },
+        {
+          "symbol": "B",
+          "name": "Blue Channel",
+          "description": "Blue intensity decimal integer (0 to 255)",
+          "unit": "integer"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Converting Brand Indigo Hex #4f46e5 to RGB",
+      "scenarioDescription": "A developer wants to use the QuickForma brand color #4f46e5 in a CSS background with 20% opacity using `rgba(r, g, b, 0.2)`.",
+      "inputs": [
+        {
+          "label": "Hex Code",
+          "value": "#4f46e5"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Extract Red pair \"4f\" and convert from base 16 to decimal (4 × 16 + 15)",
+          "intermediateResult": "(4 × 16) + 15 = 64 + 15 = 79"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Extract Green pair \"46\" and convert from base 16 to decimal (4 × 16 + 6)",
+          "intermediateResult": "(4 × 16) + 6 = 64 + 6 = 70"
+        },
+        {
+          "stepNumber": 3,
+          "description": "Extract Blue pair \"e5\" and convert from base 16 to decimal (14 × 16 + 5)",
+          "intermediateResult": "(14 × 16) + 5 = 224 + 5 = 229"
+        }
+      ],
+      "finalResult": {
+        "label": "Resulting RGB Function",
+        "value": "rgb(79, 70, 229)"
+      },
+      "interpretation": "The hexadecimal code #4f46e5 equates to Red: 79, Green: 70, Blue: 229. For 20% opacity in CSS, the developer writes `rgba(79, 70, 229, 0.2)`."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "Channel Value Range",
+          "range": "0 to 255 (8-bit Depth)",
+          "description": "0 represents complete absence of light; 255 represents maximum intensity."
+        },
+        {
+          "label": "Pure Black vs Pure White",
+          "range": "#000000 rgb(0,0,0) to #ffffff rgb(255,255,255)",
+          "description": "In additive RGB color models, all channels at zero produce black; all channels at maximum produce white."
+        },
+        {
+          "label": "Total Color Palette",
+          "range": "256 × 256 × 256 = 16,777,216 Colors",
+          "description": "Standard 24-bit TrueColor gamut supported by virtually all modern digital displays."
+        }
+      ],
+      "actionableGuidance": "Always ensure proper color contrast for accessibility (WCAG 2.1). Under AA compliance standards, regular body text must achieve a contrast ratio of at least 4.5:1 against its background color, while large text (18pt+) requires at least 3.0:1."
+    },
+    "assumptionsAndLimitations": [
+      "IMPLEMENTATION BEHAVIOR: Parses standard 6-digit hex format (#RRGGBB). Short 3-digit shorthand (#RGB) or 8-digit alpha hex (#RRGGBBAA) default to fallback values in the current component.",
+      "Operates within standard sRGB color space; does not compute Display P3 wide-gamut coordinates."
+    ],
+    "faqs": [
+      {
+        "question": "Why do hex color codes use the letters A through F?",
+        "directAnswer": "Hexadecimal is a base-16 number system. Because standard decimal numbers only have ten digits (0 through 9), the letters A, B, C, D, E, and F represent the values 10, 11, 12, 13, 14, and 15 respectively.",
+        "contextOrTip": "FF in hex equals (15 × 16) + 15 = 255 in decimal, which is the maximum value for an 8-bit color channel."
+      },
+      {
+        "question": "What is the advantage of HSL over RGB for designers?",
+        "directAnswer": "RGB defines colors by hardware light levels (red, green, blue). HSL defines colors intuitively: Hue (the color wheel angle from 0 to 360), Saturation (vibrancy 0% to 100%), and Lightness (brightness 0% to 100%). HSL makes it effortless to create lighter or darker shades of the same color simply by tweaking Lightness.",
+        "contextOrTip": "Increasing Lightness from 50% to 70% in HSL creates an instant pastel tint without altering the color tone."
+      },
+      {
+        "question": "How do I add transparency (opacity) to a hex color in modern CSS?",
+        "directAnswer": "In modern CSS, you can append two extra hexadecimal digits to the end of a 6-digit hex code (#RRGGBBAA). For example, 50% opacity equals 128 in decimal, which is 80 in hex: `#4f46e580`.",
+        "contextOrTip": "Alternatively, use CSS rgb with a slash: `rgb(79 70 229 / 50%)`."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Color Gamut Notice: Conversions represent digital sRGB coordinates. Printed CMYK inks or Pantone spot colors require specialized color profiling and physical proofing."
+    ],
+    "relatedEntityIds": [
+      "aspect-ratio-calculator",
+      "unit-converter",
+      "url-encoder-decoder",
+      "hash-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

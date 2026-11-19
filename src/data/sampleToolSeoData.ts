@@ -1753,8 +1753,25 @@ export const createFallbackToolSeoData = (toolId: string): ToolSeoData => {
   };
 };
 
+let generatedResolver: ((id: string) => ToolSeoData | null) | null = null;
+
+/**
+ * Registers the CIS generated content resolver with the legacy SEO map.
+ * Inversion of control eliminates circular dependencies between sampleToolSeoData and contentLoader.
+ */
+export function registerGeneratedContentResolver(resolver: (id: string) => ToolSeoData | null) {
+  generatedResolver = resolver;
+}
+
 export const TOOL_SEO_DATA_MAP = new Proxy(RAW_TOOL_SEO_DATA_MAP, {
-  get(target, prop: string) {
+  get(target, prop: string | symbol) {
+    if (typeof prop !== 'string') {
+      return Reflect.get(target, prop);
+    }
+    if (generatedResolver) {
+      const generated = generatedResolver(prop);
+      if (generated) return generated;
+    }
     if (prop in target) {
       return target[prop];
     }

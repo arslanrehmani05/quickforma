@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "stripe-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_stripe-fee-calculator",
+    "recordKey": "content/tools/calculator/stripe-fee-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.072Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StripeFeeCalculator.tsx",
+        "fingerprintSha256": "d21d6410b1dc9a046ab3427facefef8061e43ab04239201223e0a36a5a138da2",
+        "charCount": 4798,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "stripe-fee-calculator",
+    "name": "Stripe Fee & Net Payout Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_stripe-fee-calculator",
+    "recordKey": "content/tools/calculator/stripe-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Stripe Merchant Fees, Net Payouts & Invoice Gross-Up Calculation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Stripe Processing Fee",
+      "Net Payout Amount",
+      "Gross Invoice Amount (Gross-Up)",
+      "Domestic Card Rate (2.9% + $0.30)",
+      "International Card Surcharge (+1.0%)",
+      "Interchange-Plus Pricing",
+      "Fixed Per-Transaction Fee"
+    ],
+    "summaryDirectAnswer": "The Stripe Fee Calculator computes exact payment processing deductions for credit card transactions based on Stripe’s standard US fee schedule (2.9% + $0.30 for domestic cards, with an additional +1.0% for international cards). It provides two critical calculations: net proceeds received after Stripe deductions, and the reverse gross-up amount to invoice a client so you receive an exact net target.",
+    "seo": {
+      "title": "Stripe Fee Calculator - Calculate Stripe Processing Fees & Invoice Gross-Up",
+      "description": "Free client-side Stripe fee calculator. Calculate net payout after Stripe fees or find the exact gross invoice amount needed to cover fees and receive your target net amount.",
+      "keywords": [
+        "stripe fee calculator",
+        "stripe processing fees",
+        "how much does stripe charge",
+        "stripe fee formula",
+        "stripe invoice gross up calculator"
+      ],
+      "targetQueries": [
+        "how to calculate stripe fee",
+        "stripe fee calculator reverse invoice",
+        "how much to charge to get exact amount after stripe fee"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payment Processing & Financial Operations",
+      "bestFor": "Freelancers, SaaS founders, agency owners, consultants, and online merchants",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 5 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard US Domestic",
+          "value": "2.9% + $0.30 per charge"
+        },
+        {
+          "label": "International Surcharge",
+          "value": "+1.0% (+2.0% with currency conversion)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates exact Stripe deductions in both directions: forward (how much you receive after Stripe takes their fee) and reverse (how much to invoice a client so that Stripe fees leave you with your target net payout).",
+      "whoShouldUseIt": "Service providers invoicing clients, SaaS founders modeling subscription revenue margins, and digital product sellers budgeting card processing overhead.",
+      "whenToUseIt": "Use when quoting fixed-fee consulting proposals, pricing digital software tiers, or auditing bank payout deposits against Stripe dashboard receipts.",
+      "whyItIsUseful": "Many business owners make the mistake of adding 2.9% to an invoice to cover fees, only to find Stripe takes 2.9% of the *new higher total*, leaving them short. The mathematically correct gross-up formula prevents this silent revenue leakage."
+    },
+    "keyFeatures": [
+      {
+        "title": "Bidirectional Fee Computation",
+        "description": "Simultaneously calculates standard forward fee deductions and reverse gross-up invoice pricing on the exact same screen."
+      },
+      {
+        "title": "International Card Surcharge Modeling",
+        "description": "Includes an instant toggle for international cross-border cards, automatically adjusting the base rate from 2.9% to 3.9%."
+      },
+      {
+        "title": "Mathematically Sound Gross-Up Logic",
+        "description": "Uses the formula (Target Amount + $0.30) / (1 - Rate) to guarantee you receive 100% of your targeted revenue after Stripe fees."
+      },
+      {
+        "title": "Zero Latency Private Compute",
+        "description": "Financial invoicing numbers, client billing amounts, and fee breakdowns are computed locally without transmitting data to external servers."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Transaction Amount ($)",
+          "instruction": "Input the dollar value of the transaction or invoice in US Dollars."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Toggle International Card Status",
+          "instruction": "Check the box if the customer is paying with a non-US issued credit or debit card (+1.0% surcharge)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Forward Net Payout",
+          "instruction": "If you charge this amount, review the exact Stripe fee deducted and the net cash deposited into your bank account."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Reverse Invoice Recommendation",
+          "instruction": "If you want this exact amount in your pocket, review the \"Amount to Invoice\" figure to bill the client."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides digital businesses and service professionals with an exact, mathematically correct tool to price invoices and predict bank deposit settlements without surprise fee deductions.",
+    "calculationMethodology": "Standard fee is calculated as (amount * rateDecimal) + fixedFee. Net received is amount - standardFee. Gross invoice amount to receive target is (amount + fixedFee) / (1 - rateDecimal), and required fee is grossAmount - amount.",
+    "formula": {
+      "equationText": "Standard Fee = (Amount * Rate) + Fixed Fee; Net Received = Amount - Standard Fee; Gross Invoice = (Amount + Fixed Fee) / (1 - Rate)",
+      "latexExpression": "F = (A \\times r) + f_{\\text{fix}}, \\quad A_{\\text{net}} = A - F, \\quad A_{\\text{gross}} = \\frac{A_{\\text{target}} + f_{\\text{fix}}}{1 - r}",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Transaction Amount",
+          "description": "Gross charge amount billed to the customer",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "r",
+          "name": "Fee Rate",
+          "description": "Stripe transaction percentage rate (2.9% domestic or 3.9% international)",
+          "unit": "Decimal"
+        },
+        {
+          "symbol": "f_fix",
+          "name": "Fixed Fee",
+          "description": "Fixed per-transaction fee ($0.30 per successful charge)",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Consulting Retainer Invoice Gross-Up Calculation",
+      "scenarioDescription": "A digital marketing consultant wants to receive exactly $2,500.00 net in their business bank account for a monthly client retainer. The client pays via domestic credit card through Stripe. What amount must the consultant invoice to cover all Stripe fees?",
+      "inputs": [
+        {
+          "name": "amount",
+          "label": "Target Net Amount",
+          "sampleValue": 2500,
+          "unit": "USD"
+        },
+        {
+          "name": "feeRate",
+          "label": "Stripe Fee Rate",
+          "sampleValue": 2.9,
+          "unit": "%"
+        },
+        {
+          "name": "fixedFee",
+          "label": "Fixed Transaction Fee",
+          "sampleValue": 0.3,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Add Fixed Fee to Target Net Amount",
+          "calculation": "$2,500.00 + $0.30",
+          "result": "$2,500.30"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Denominator (1 - Rate)",
+          "calculation": "1 - 0.029",
+          "result": "0.971"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Divide to Derive Gross Invoice Amount",
+          "calculation": "$2,500.30 / 0.971",
+          "result": "$2,574.97 Required Invoice"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Verify Stripe Fee Deducted",
+          "calculation": "($2,574.97 * 0.029) + $0.30",
+          "result": "$74.97 Stripe Fee ($2,500.00 Net Deposited)"
+        }
+      ],
+      "finalResult": {
+        "label": "Gross Amount to Invoice",
+        "value": "$2,574.97 (Stripe Fee: $74.97, Net Payout: $2,500.00)"
+      },
+      "interpretation": "By invoicing $2,574.97, Stripe will deduct exactly $74.97 in fees ($2,574.97 × 0.029 + $0.30 = $74.97), leaving the consultant with exactly $2,500.00 net cash deposited in their account."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Card processing fees across the US average 2.9% + $0.30 for standard online credit cards; ACH direct debit fees are capped at $5.00.",
+      "goodVsBadBenchmarks": "Simply adding 2.9% to an invoice leaves the seller short by $0.30 to $10.00+ depending on ticket size due to compounding fee mechanics.",
+      "actionableGuidance": "Always use the gross-up formula when asking clients to cover processing fees, and steer B2B clients toward ACH direct debit for invoices over $2,000."
+    },
+    "assumptionsAndLimitations": [
+      "Card processed online via standard Stripe US merchant account.",
+      "Effective rate is 2.9% domestic or 3.9% international plus $0.30 fixed fee.",
+      "Excludes dispute/chargeback fees ($15.00) and optional Stripe Billing billing-meter fees."
+    ],
+    "faqs": [
+      {
+        "question": "Why can’t I just add 2.9% to my bill to cover Stripe fees?",
+        "directAnswer": "If you add 2.9% to a $100 bill and charge $102.90, Stripe takes 2.9% of the *entire $102.90* ($2.98) plus the $0.30 fixed fee (total: $3.28). You are left with $99.62, losing $0.38. The reverse gross-up formula accounts for this compounding effect."
+      },
+      {
+        "question": "Does Stripe charge a fee for failed payments?",
+        "directAnswer": "No. Stripe charges processing fees only on successful transactions. Failed charges or declines do not incur processing fees."
+      },
+      {
+        "question": "Are Stripe fees tax deductible for businesses?",
+        "directAnswer": "Yes. Payment processing fees paid to Stripe are fully deductible as ordinary and necessary merchant processing business expenses on US corporate and schedule C tax returns."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Reflects standard Stripe US blended pricing (2.9% + $0.30); does not reflect custom enterprise volume pricing, ACH direct debit fees ($0.80 capped), or Radar fraud screening fees.",
+      "International cards subject to currency conversion incur an additional +1.0% currency exchange fee not included in standard card cross-border pricing.",
+      "Credit card processing fees are non-refundable when issuing customer refunds under Stripe terms of service."
+    ],
+    "relatedEntityIds": [
+      "shopify-fee-calculator",
+      "paypal-fee-calculator",
+      "etsy-fee-calculator"
+    ]
+  }
+}

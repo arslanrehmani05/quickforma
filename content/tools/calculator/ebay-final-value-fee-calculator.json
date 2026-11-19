@@ -1,0 +1,310 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ebay-final-value-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ebay-final-value-fee-calculator",
+    "recordKey": "content/tools/calculator/ebay-final-value-fee-calculator.json",
+    "generatedAt": "2026-11-19T16:01:49.349Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EbayFinalValueFeeCalculator.tsx",
+        "fingerprintSha256": "b87e2120b86912c515f06efffebbb16247c2fe661e096babbfd5fc5332827fcd",
+        "charCount": 5480,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T16:01:49.340Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "ebay-final-value-fee-calculator",
+    "name": "eBay Seller Fee & Store Subscription Profit",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ebay-final-value-fee-calculator",
+    "recordKey": "content/tools/calculator/ebay-final-value-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "eBay Final Value Fees (FVF), Promoted Listings Standard & Top Rated Seller Profit Margins",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Final Value Fee (FVF)",
+      "Order Total Paid",
+      "Top Rated Seller Plus Discount",
+      "Promoted Listings Standard Ad Fee",
+      "Fixed Order Fee ($0.30)",
+      "Selling Category Fee Rates",
+      "Net Realized Profit",
+      "Seller Take-Home Margin"
+    ],
+    "summaryDirectAnswer": "The eBay Seller Fee Calculator computes total marketplace deductions: Total Fees = (Order Total * Base FVF Rate [13.25%] + $0.30) * (0.90 if Top Rated) + (Order Total * Promoted Ad Rate). Net Profit = Total Buyer Paid - Item Cost - Actual Shipping Cost - Total eBay Fees.",
+    "seo": {
+      "title": "eBay Fee Calculator | Final Value Fees & Profit Estimator",
+      "description": "Calculate eBay final value fees, promoted ad fees, Top-Rated Seller discounts, and net take-home profit margins for marketplace sellers.",
+      "keywords": [
+        "ebay fee calculator",
+        "ebay final value fee calculator",
+        "ebay profit calculator",
+        "ebay seller fee estimator",
+        "ebay promoted listings fee",
+        "top rated seller fee discount"
+      ],
+      "targetQueries": [
+        "how to calculate ebay final value fees on sales",
+        "free ebay seller profit and promoted ad calculator",
+        "ebay top rated plus 10 percent discount calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce Marketplace Fees",
+      "bestFor": "eBay sellers, dropshippers, antique dealers, and reselling business operators",
+      "privacy": "100% Client-Side RAM (Zero order or pricing data transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Standard FVF Rate",
+          "value": "13.25% + $0.30 per order"
+        },
+        {
+          "label": "Top Rated Benefit",
+          "value": "10% discount on final value fee portion"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates standard eBay Final Value Fees (FVF), per-order transaction surcharges ($0.30), optional Promoted Listings Standard ad costs, and 10% Top Rated Plus discounts to report exact seller net profit and percentage take-home margin.",
+      "whoShouldUseIt": "Individual eBay resellers, commercial power sellers, liquidation merchants, and multichannel brand managers setting listing prices and evaluating promotional ad spend.",
+      "whenToUseIt": "Prior to listing inventory on eBay, when deciding whether to activate Promoted Listings at given ad percentages, and during monthly marketplace accounting reconciliation.",
+      "whyItIsUseful": "eBay assesses final value fees across the gross buyer-paid total (including shipping and sales tax), making naive pricing models severely underestimate platform overhead and erode operating margins."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full Gross Order Valuation",
+        "description": "Computes fees against the total order value paid by the buyer including item price and shipping charged.",
+        "benefit": "Prevents under-budgeting fees on items with separate customer-paid shipping charges."
+      },
+      {
+        "title": "Top Rated Seller Plus Discount",
+        "description": "Applies the official 10% reduction to the base Final Value Fee portion for qualified Top Rated Plus listings.",
+        "benefit": "Quantifies the monetary value of maintaining top-tier eBay seller performance status."
+      },
+      {
+        "title": "Promoted Listings Standard Modeling",
+        "description": "Dynamically layers custom percentage-based ad rates on top of standard marketplace commissions.",
+        "benefit": "Allows sellers to test whether ad-driven sales velocity justifies incremental marketing drag."
+      },
+      {
+        "title": "Shipping Spread Isolation",
+        "description": "Separates customer-charged shipping revenue from actual carrier shipping label expenses.",
+        "benefit": "Reveals whether shipping charges generate marginal cash flow or create cost leakage."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Listing Price & Shipping Charged",
+          "instruction": "Enter your retail item sale price and the shipping amount charged to the buyer at checkout.",
+          "tip": "If offering free shipping, enter $0.00 in the shipping charged field."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Acquisition Cost & Carrier Shipping",
+          "instruction": "Provide the wholesale product purchase cost (COGS) and your actual carrier postage expense.",
+          "tip": "Include packaging materials (bubble mailers, labels) within the actual shipping cost."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Configure Seller Status & Promoted Rate",
+          "instruction": "Toggle Top Rated Seller status on or off, and specify your Promoted Listings ad percentage.",
+          "tip": "Standard eBay promoted rates typically range from 2.0% to 5.0% for competitive search rank."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Evaluate Net Profit & Payout Margin",
+          "instruction": "Review total eBay platform deductions, clean net dollar profit, and realized profit margin percentage.",
+          "tip": "Target a minimum net margin of 20% to absorb customer returns and storage overhead."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The eBay Seller Fee Calculator empowers marketplace entrepreneurs to determine precise profit margins before listing items. It is routinely used to benchmark retail pricing against competitor listings, evaluate the profitability of Promoted Listings campaigns, verify monthly eBay managed payments statements, and decide whether maintaining Top Rated Plus status justifies 30-day free returns policies.",
+    "calculationMethodology": "The engine computes total customer payment as Sale Price + Shipping Charged. It applies standard eBay managed payments base commission (13.25%) plus a fixed $0.30 per-order transaction fee. If Top Rated status is active, the final value fee portion is discounted by 10%. Promoted ad fees are calculated as Gross Order Total * (Promoted Rate / 100). Total seller deductions comprise product COGS, actual shipping label cost, final value fees, and promoted fees. Net profit and margin are computed instantaneously.",
+    "formula": {
+      "equationText": "Order Total = Item Price + Shipping Charged; FVF = (Order Total * 0.1325 + 0.30) * (0.90 if Top Rated); Promoted Fee = Order Total * (Promoted Rate / 100); Net Profit = Order Total - (COGS + Actual Shipping + FVF + Promoted Fee)",
+      "latexExpression": "\\text{Net Profit} = (P + S_c) - \\left( C + S_a + \\left[(P + S_c) \\times 0.1325 + 0.30\\right] \\times \\delta + (P + S_c) \\times r_{ad} \\right)",
+      "variables": [
+        {
+          "symbol": "P",
+          "label": "Item Price",
+          "unit": "USD ($)",
+          "description": "Listed sales price of the product"
+        },
+        {
+          "symbol": "S_c",
+          "label": "Shipping Charged",
+          "unit": "USD ($)",
+          "description": "Postage amount charged to the buyer"
+        },
+        {
+          "symbol": "C",
+          "label": "Item COGS",
+          "unit": "USD ($)",
+          "description": "Wholesale acquisition cost of the merchandise"
+        },
+        {
+          "symbol": "S_a",
+          "label": "Actual Shipping Cost",
+          "unit": "USD ($)",
+          "description": "True cost of postage and packing materials"
+        },
+        {
+          "symbol": "\\delta",
+          "label": "Top Rated Multiplier",
+          "unit": "scalar",
+          "description": "0.90 if Top Rated Plus qualified, 1.00 otherwise"
+        },
+        {
+          "symbol": "r_{ad}",
+          "label": "Promoted Ad Rate",
+          "unit": "percentage (%)",
+          "description": "Promoted Listings Standard ad fee rate"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Top Rated Plus Electronics Sale with Promoted Listings",
+      "scenarioDescription": "A Top Rated seller lists a vintage camera on eBay for $85.00 with $10.00 standard shipping charged. The item wholesale cost was $30.00, actual carrier shipping costs $8.50, and the seller applied a 3.0% Promoted Listings Standard ad campaign.",
+      "inputs": [
+        {
+          "name": "itemPrice",
+          "label": "Listing Item Price",
+          "sampleValue": 85,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "shippingCharged",
+          "label": "Customer Shipping Charged",
+          "sampleValue": 10,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "itemCost",
+          "label": "Item Wholesale COGS",
+          "sampleValue": 30,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "actualShippingCost",
+          "label": "Actual Carrier Postage",
+          "sampleValue": 8.5,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "promotedRate",
+          "label": "Promoted Listings Ad Rate",
+          "sampleValue": 3,
+          "unit": "%"
+        },
+        {
+          "name": "isTopRated",
+          "label": "Top Rated Plus Status",
+          "sampleValue": "Active",
+          "unit": "10% FVF Rebate"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Total Buyer Payment",
+          "calculation": "$85.00 item price + $10.00 shipping charged",
+          "result": "$95.00 Gross Order Value"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Base Final Value Fee with 10% Top Rated Discount",
+          "calculation": "($95.00 * 0.1325 + $0.30) * 0.90 = ($12.5875 + $0.30) * 0.90 = $12.8875 * 0.90",
+          "result": "$11.60 Final Value Fee"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compute Promoted Listings Ad Fee",
+          "calculation": "$95.00 gross order * 0.03 promoted rate",
+          "result": "$2.85 Promoted Ad Fee"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Net Profit and Margin",
+          "calculation": "$95.00 - ($30.00 COGS + $8.50 postage + $11.60 FVF + $2.85 ads) = $95.00 - $52.95",
+          "result": "$42.05 Net Take-Home Profit"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Take-Home Seller Profit",
+        "value": "$42.05 Net Profit (44.26% Margin)"
+      },
+      "interpretation": "The seller preserves an excellent 44.26% net margin despite advertising and marketplace commissions. The Top Rated Plus discount saves $1.29 per unit, effectively subsidizing nearly half of the $2.85 promoted listing fee."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Collectibles and vintage resale yield 35% to 55% net margins; standard retail arbitrage produces 18% to 30%; commodity consumer electronics operate on thinner 8% to 15% margins.",
+      "goodVsBadBenchmarks": "A net margin above 25% provides adequate buffer against returns and carrier adjustments. Margins below 12% present severe risk where a single buyer return erases multiple profitable transactions.",
+      "actionableGuidance": "Cap Promoted Listings rates at 2% to 4% in competitive categories and maintain 1-day handling with 30-day free returns to secure the automatic 10% Top Rated Plus Final Value Fee discount."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes standard eBay general category Final Value Fee rate of 13.25% plus $0.30 fixed order transaction fee.",
+      "Does not model category-specific reduced fee rates (such as musical guitars at 6.35% or heavy equipment), jewelry surcharges, or luxury sneaker fees.",
+      "Excludes optional monthly eBay Store subscription tiers ($7.95 to $349.95/mo), international cross-border payment surcharges (typically 1.65%), and state sales taxes remitted by eBay."
+    ],
+    "faqs": [
+      {
+        "question": "Does eBay charge Final Value Fees on shipping and sales tax?",
+        "directAnswer": "Yes. eBay calculates Final Value Fees on the total amount of the sale, which includes the item price, shipping charged to the buyer, handling services, and applicable sales tax remitted by eBay."
+      },
+      {
+        "question": "What is the Top Rated Seller Plus discount on eBay?",
+        "directAnswer": "Sellers who achieve Top Rated status and provide same-day or 1-business-day handling plus a 30-day or longer free return policy receive a 10% discount on the Final Value Fee portion of qualified listings."
+      },
+      {
+        "question": "How do Promoted Listings Standard fees work?",
+        "directAnswer": "Promoted Listings Standard uses an ad-rate percentage chosen by the seller (from 2% to 100%). The seller only pays the fee when a buyer clicks on the promoted listing and purchases the item within 30 days."
+      },
+      {
+        "question": "What is the standard fixed order fee on eBay?",
+        "directAnswer": "eBay charges a flat $0.30 per order fee for sales of $10.00 or greater ($0.40 in select international regions or $0.30 for sales under $10 in newer fee structures)."
+      },
+      {
+        "question": "Can eBay fees be reduced by opening an eBay Store?",
+        "directAnswer": "Yes. Basic, Premium, and Anchor store subscriptions lower the base Final Value Fee in many consumer categories from 13.25% down to 9.0%–12.35%, which pays for itself once monthly gross sales exceed roughly $1,500."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Marketplace Fee Accuracy: Fee calculations reflect standard consumer category managed payments rates and do not incorporate specialized category rate tables or insertion fee allowances.",
+      "Tax Exclusions: State sales taxes collected and automatically remitted by eBay under Marketplace Facilitator laws are not included in net profit calculations.",
+      "Policy Updates: eBay periodically adjusts fee caps, promotional minimums, and category rates; always verify active seller rate schedules in your eBay Seller Hub."
+    ],
+    "relatedEntityIds": [
+      "shopify-fee-calculator",
+      "stripe-fee-calculator",
+      "paypal-fee-calculator",
+      "etsy-fee-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

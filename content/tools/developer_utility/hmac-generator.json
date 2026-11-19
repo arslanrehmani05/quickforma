@@ -1,0 +1,222 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "hmac-generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_hmac-generator",
+    "recordKey": "content/tools/developer_utility/hmac-generator.json",
+    "generatedAt": "2026-11-18T16:58:47.067Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HmacGenerator.tsx",
+        "fingerprintSha256": "406e984e781080eba24b9419f7df6ab399990d7f93f46973d959f81564702afb",
+        "charCount": 5924,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T16:59:26.017Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "hmac-generator",
+    "name": "HMAC-SHA256 Signature Generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_hmac-generator",
+    "recordKey": "content/tools/developer_utility/hmac-generator.json",
+    "category": "developer",
+    "subcategory": "developer:cryptography-security",
+    "pillar": "developer",
+    "primaryTopic": "HMAC Authentication, SHA-256 Signatures, Webhook Verification & Web Crypto API",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "HMAC (Hash-based Message Authentication Code)",
+      "HMAC-SHA256",
+      "HMAC-SHA384 / HMAC-SHA512",
+      "Web Crypto API (crypto.subtle)",
+      "Webhook Signature Verification",
+      "Shared Secret Key",
+      "Hex vs Base64 Encoding",
+      "Message Integrity & Authenticity"
+    ],
+    "summaryDirectAnswer": "The HMAC-SHA256 Signature Generator computes cryptographically secure Hash-based Message Authentication Codes (HMAC) using the browser’s native Web Crypto API (SubtleCrypto). Supporting SHA-256, SHA-384, and SHA-512 algorithms with Hex and Base64 output formatting, it enables developers to generate and verify webhook signatures (Stripe, GitHub, Shopify) directly in local memory with zero server transmission.",
+    "seo": {
+      "title": "HMAC Generator - HMAC-SHA256 Webhook Signature Tool",
+      "description": "Generate and verify HMAC-SHA256, HMAC-SHA384, and HMAC-SHA512 signatures online. Free client-side Web Crypto API tool for webhook signature debugging.",
+      "keywords": [
+        "hmac generator",
+        "hmac sha256 online",
+        "webhook signature generator",
+        "hmac calculator tool",
+        "web crypto hmac sha256",
+        "free hmac tool client side"
+      ],
+      "targetQueries": [
+        "how to generate hmac sha256 signature online",
+        "test stripe or github webhook hmac signature",
+        "client side hmac sha256 generator with secret key"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer Cryptography & Security",
+      "bestFor": "Backend developers, API integration engineers, security auditors, and DevOps teams",
+      "privacy": "100% Client-Side Web Crypto (Secret keys never transmitted across a network)",
+      "timeRequired": "Real-time (< 5 ms async cryptographic execution)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Cryptographic Engine",
+          "value": "W3C Web Cryptography API (SubtleCrypto)"
+        },
+        {
+          "label": "Supported Hash Functions",
+          "value": "HMAC-SHA-256, HMAC-SHA-384, HMAC-SHA-512"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The HMAC-SHA256 Signature Generator is a client-side cryptographic tool that combines a private secret key with a message payload to compute a verifiable message authentication code. It allows developers to test webhook signing logic, verify payload authenticity, and debug API authentication headers in real time.",
+      "whoShouldUseIt": "Backend developers implementing webhook receivers (for Stripe, GitHub, Shopify, Slack), API developers testing signed request headers, and security engineers auditing cryptographic signatures.",
+      "whenToUseIt": "Use this utility when verifying incoming webhook signatures in local development, diagnosing signature mismatch errors in API integrations, or generating test tokens for automated integration tests.",
+      "whyItIsUseful": "Testing webhook authentication on third-party cloud tools exposes private API signing secrets to untrusted servers. Leveraging the browser’s native `window.crypto.subtle` API guarantees genuine cryptographic security while keeping secret keys 100% private."
+    },
+    "keyFeatures": [
+      {
+        "title": "Hardware-Accelerated Web Crypto API",
+        "description": "Computes signatures via browser native SubtleCrypto for genuine cryptographic performance and safety.",
+        "benefit": "Avoids fragile third-party JavaScript math libraries while delivering instant cryptographic hashing."
+      },
+      {
+        "title": "Multi-Algorithm Support (SHA-256/384/512)",
+        "description": "Easily toggle between industry-standard SHA-256, SHA-384, and SHA-512 cryptographic digest functions.",
+        "benefit": "Test webhook signatures across diverse enterprise API architectures and platforms."
+      },
+      {
+        "title": "Dual Output Formats (Hex & Base64)",
+        "description": "Output resulting signatures in lowercase Hexadecimal notation or standard Base64 encoding.",
+        "benefit": "Matches the exact signature format expected by different webhook providers (e.g. Stripe hex vs AWS base64)."
+      },
+      {
+        "title": "Complete Zero-Knowledge Security",
+        "description": "Secret keys and message payloads never leave your browser RAM; zero telemetry or server logging.",
+        "benefit": "Safely test production webhook signing secrets without risking key leakage or security compromise."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Secret Signing Key",
+          "instruction": "Type or paste your webhook signing secret (e.g., whsec_... from Stripe or your API secret) into the Secret Key field.",
+          "tip": "Ensure no accidental leading or trailing whitespace is included when copying your secret key."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Paste Message Payload",
+          "instruction": "Enter the exact raw message string or JSON payload body received from the webhook dispatcher.",
+          "tip": "Webhook signatures are extremely sensitive to whitespace; paste the exact raw unformatted body string."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Hash Algorithm & Encoding",
+          "instruction": "Choose HMAC-SHA-256 (most common), SHA-384, or SHA-512, and select Hex or Base64 output format.",
+          "tip": "GitHub and Stripe webhooks use HMAC-SHA-256 with Hexadecimal encoding."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy Generated HMAC Digest",
+          "instruction": "Compare the resulting cryptographic digest against your incoming request signature header.",
+          "tip": "Click Copy Digest to transfer the signature directly into your unit tests or Postman collections."
+        }
+      ]
+    },
+    "technicalPurpose": "Generates cryptographically valid Hash-based Message Authentication Codes adhering to RFC 2104 using the browser W3C Web Cryptography API (SubtleCrypto.sign).",
+    "inputSpecification": {
+      "format": "UTF-8 string for secret key and raw UTF-8 string for message payload",
+      "description": "Standard cryptographic key and payload inputs encoded to Uint8Array byte streams via TextEncoder.",
+      "sampleSnippet": "secretKey: \"whsec_test_secret_123\", messagePayload: '{\"event\":\"charge.succeeded\"}'"
+    },
+    "outputSpecification": {
+      "format": "Hexadecimal string or Base64-encoded digest string",
+      "description": "Cryptographic authentication digest representing the keyed message hash.",
+      "sampleSnippet": "a4b8c9d0e1f2a3b4c5d6e7f8... (64 hex characters for SHA-256)"
+    },
+    "technicalStandard": {
+      "standardName": "RFC 2104 (HMAC: Keyed-Hashing for Message Authentication) & W3C Web Crypto API",
+      "specificationUrl": "https://datatracker.ietf.org/doc/html/rfc2104",
+      "summary": "Specifies the construction of keyed hash message authentication codes using iterative cryptographic functions."
+    },
+    "codeExample": {
+      "title": "Computing HMAC-SHA256 with SubtleCrypto in JavaScript",
+      "scenarioDescription": "A developer computes an HMAC signature using browser Web Crypto.",
+      "inputSnippet": "const encoder = new TextEncoder();\nconst key = await crypto.subtle.importKey(\"raw\", encoder.encode(\"secret\"), { name: \"HMAC\", hash: \"SHA-256\" }, false, [\"sign\"]);\nconst signature = await crypto.subtle.sign(\"HMAC\", key, encoder.encode(\"message\"));",
+      "outputSnippet": "const hex = Array.from(new Uint8Array(signature)).map(b => b.toString(16).padStart(2, \"0\")).join(\"\");\nconsole.log(hex);",
+      "explanation": "Uses native SubtleCrypto importKey and sign methods to generate cryptographically authentic signatures."
+    },
+    "commonDiagnostics": [
+      {
+        "errorPattern": "Generated signature does not match webhook header signature",
+        "likelyCause": "Whitespace differences in the JSON payload (e.g., pretty-printed JSON vs raw minified JSON string).",
+        "remediationStep": "Always sign the exact raw byte string received over the wire before any JSON parsing occurs."
+      },
+      {
+        "errorPattern": "Web Crypto API fails with \"crypto.subtle is undefined\"",
+        "likelyCause": "SubtleCrypto is a Secure Context Web API available only over HTTPS or localhost connections.",
+        "remediationStep": "Ensure your web browser is accessing the application over a secure HTTPS connection."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "100% Client-Side Web Cryptography API (SubtleCrypto)",
+      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
+      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+    },
+    "technicalLimitations": [
+      "Bounded by W3C Web Cryptography API capabilities in the active browser engine.",
+      "Does not calculate legacy HMAC-MD5 or HMAC-SHA1 signatures (omitted due to known cryptographic collision weaknesses).",
+      "Requires a secure context (HTTPS) in modern web browser engines."
+    ],
+    "faqs": [
+      {
+        "question": "What is the purpose of an HMAC signature in webhooks?",
+        "directAnswer": "An HMAC proves two things: the payload was sent by someone possessing the shared secret (authenticity), and the message was not modified in transit (integrity)."
+      },
+      {
+        "question": "Is it safe to enter my live production webhook secret into this tool?",
+        "directAnswer": "Yes. All hashing executes locally on your CPU via SubtleCrypto. Your key never traverses any network or touches any server."
+      },
+      {
+        "question": "Why does Stripe prepend \"t=...\" and \"v1=...\" to their webhook signatures?",
+        "directAnswer": "Stripe includes a UNIX timestamp (t) to prevent replay attacks. The actual HMAC is calculated over \"${timestamp}.${rawBody}\"."
+      },
+      {
+        "question": "What is the length of an HMAC-SHA256 signature in hexadecimal?",
+        "directAnswer": "HMAC-SHA256 produces a 256-bit (32-byte) digest, which represents exactly 64 hexadecimal characters."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool is intended for testing and verification; production backend systems must verify signatures in their server code.",
+      "Always use timing-safe comparison functions (like crypto.timingSafeEqual in Node.js) to avoid timing attacks."
+    ],
+    "relatedEntityIds": [
+      "http-header-generator",
+      "base-converter",
+      "unix-timestamp-converter",
+      "regex-tester"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

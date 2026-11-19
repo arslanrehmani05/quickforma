@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "time-zone-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_time-zone-converter",
+    "recordKey": "content/tools/calculator/time-zone-converter.json",
+    "generatedAt": "2026-11-18T06:15:03.738Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TimeZoneConverter.tsx",
+        "fingerprintSha256": "08d0592b669d076c8a5cb87cdf3df865aa99e85c0518309e223bea56ab476cc6",
+        "charCount": 3980,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "time-zone-converter",
+    "name": "Time Zone Converter & Meeting Planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_time-zone-converter",
+    "recordKey": "content/tools/calculator/time-zone-converter.json",
+    "category": "converters",
+    "subcategory": "converters:time",
+    "pillar": "converters",
+    "primaryTopic": "Time Zone Conversion, UTC Offsets & Daylight Saving Time (DST)",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Coordinated Universal Time (UTC)",
+      "Greenwich Mean Time (GMT)",
+      "UTC Offset",
+      "Daylight Saving Time (DST)",
+      "Eastern Standard Time (EST) vs EDT",
+      "Pacific Standard Time (PST) vs PDT",
+      "Central European Time (CET) vs CEST",
+      "India Standard Time (IST)"
+    ],
+    "summaryDirectAnswer": "The Time Zone Converter translates clock times between international time zones (UTC, EST, PST, GMT, CET, IST) using standard UTC offset mathematics. For example, 14:00 (2:00 PM) UTC corresponds to 09:00 (9:00 AM) EST, and 19:30 (7:30 PM) in India (IST).",
+    "seo": {
+      "title": "Time Zone Converter - Convert Meeting Times Across World Zones",
+      "description": "Free time zone converter. Convert meeting times between UTC, EST, PST, GMT, CET, and IST with instant 24-hour clock synchronization.",
+      "keywords": [
+        "time zone converter",
+        "utc to est converter",
+        "pst to gmt time calculator",
+        "world clock meeting planner",
+        "convert time between time zones",
+        "ist to est time converter"
+      ],
+      "targetQueries": [
+        "convert 14:00 utc to est",
+        "time zone offset formula",
+        "world time converter client side"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Global Communication & Remote Collaboration",
+      "bestFor": "Remote distributed teams, executive assistants, international webinar hosts, and travel planners",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (1 second)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Reference Baseline",
+          "value": "Coordinated Universal Time (UTC)"
+        },
+        {
+          "label": "Clock Format",
+          "value": "24-Hour International Standard (HH:MM)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts time of day between major global time zones using mathematical hour differentials from UTC.",
+      "whoShouldUseIt": "Distributed engineering teams coordinating standups, business professionals scheduling international client calls, and global event planners.",
+      "whenToUseIt": "Use when planning cross-border Zoom conferences, coordinating deployment release windows, or planning travel arrivals across continents.",
+      "whyItIsUseful": "Scheduling across multi-hour time zone spreads often causes embarrassing missed meetings or midnight awakenings. Calculating exact destination local time prevents miscommunication."
+    },
+    "keyFeatures": [
+      {
+        "title": "Core Global Zone Support",
+        "description": "Supports key international business hubs: UTC/GMT, EST (US East), PST (US West), CET (Europe), and IST (India)."
+      },
+      {
+        "title": "24-Hour Modulo Arithmetic",
+        "description": "Employs circular 24-hour modulo math (`(hours + diff + 24) % 24`) to handle day rollovers cleanly across midnight boundaries."
+      },
+      {
+        "title": "Half-Hour Offset Accommodation",
+        "description": "Accurately handles non-integer offsets like India Standard Time (UTC+5.5) without truncation errors."
+      },
+      {
+        "title": "100% Private Client-Side Calculation",
+        "description": "Confidential executive meeting times and travel itineraries remain strictly on your local computer."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Time of Day",
+          "instruction": "Input the time in 24-hour military/international format (e.g., 14:00 for 2:00 PM)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Source Time Zone",
+          "instruction": "Choose your originating time zone (e.g., UTC, EST, PST, GMT, CET, IST)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Destination Time Zone",
+          "instruction": "Choose the target time zone of your remote colleague or meeting participants."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read Converted Local Time",
+          "instruction": "Inspect the calculated target clock time and verify whether it crosses into the prior or following calendar day."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Eliminates confusion when scheduling meetings across global time zones, coordinating cross-border webinars, and managing international project deadlines.",
+    "calculationMethodology": "The component evaluates time zone conversion using fixed standard offsets from UTC: UTC: 0, EST: -5, PST: -8, GMT: 0, CET: +1, IST: +5.5. Difference is computed as: `toOffset - fromOffset`. Target hour equals `(sourceHour + diff + 24) % 24`. Target minute mirrors source minute (or adjusts by 30 mins for half-hour zones).",
+    "formula": {
+      "equationText": "Target Hour = (Source Hour + (Target Offset - Source Offset) + 24) % 24",
+      "latexExpression": "H_{\\text{target}} = \\left(H_{\\text{source}} + (O_{\\text{target}} - O_{\\text{source}}) + 24\\right) \\pmod{24}",
+      "variables": [
+        {
+          "symbol": "H_source",
+          "name": "Source Hour",
+          "description": "Input hour on 24-hour clock (0 to 23)",
+          "unit": "hours"
+        },
+        {
+          "symbol": "O_source",
+          "name": "Source UTC Offset",
+          "description": "Standard UTC hour offset of originating zone",
+          "unit": "hours"
+        },
+        {
+          "symbol": "O_target",
+          "name": "Target UTC Offset",
+          "description": "Standard UTC hour offset of destination zone",
+          "unit": "hours"
+        },
+        {
+          "symbol": "H_target",
+          "name": "Target Hour",
+          "description": "Calculated local hour in destination zone",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Converting 14:00 UTC to US Eastern Standard Time (EST)",
+      "scenarioDescription": "A team lead schedules a global software release for 14:00 UTC and needs to notify team members in New York of their local start time.",
+      "inputs": [
+        {
+          "label": "Time",
+          "value": "14:00 (2:00 PM)"
+        },
+        {
+          "label": "From Zone",
+          "value": "UTC (Offset: 0)"
+        },
+        {
+          "label": "To Zone",
+          "value": "EST (Standard Offset: -5)"
+        }
+      ],
+      "steps": [
+        {
+          "stepNumber": 1,
+          "description": "Calculate offset differential (To Offset - From Offset)",
+          "intermediateResult": "-5 - 0 = -5 hours"
+        },
+        {
+          "stepNumber": 2,
+          "description": "Apply differential to source hour with 24-hour wrap: (14 + (-5) + 24) % 24",
+          "intermediateResult": "(9 + 24) % 24 = 9:00"
+        }
+      ],
+      "finalResult": {
+        "label": "Local Time in EST",
+        "value": "09:00 (9:00 AM EST)"
+      },
+      "interpretation": "14:00 UTC corresponds to 9:00 AM Eastern Standard Time. When Eastern Daylight Time (EDT) is active in summer, the offset shifts to UTC-4 (10:00 AM EDT)."
+    },
+    "interpretResults": {
+      "rangesOrBenchmarks": [
+        {
+          "label": "UTC / GMT (Zero Meridian)",
+          "range": "UTC+0",
+          "description": "The universal atomic time baseline centered at the Royal Observatory in Greenwich, UK."
+        },
+        {
+          "label": "US Continental Spread",
+          "range": "PST (UTC-8) to EST (UTC-5)",
+          "description": "A 3-hour spread across the continental US; 9:00 AM in New York is 6:00 AM in San Francisco."
+        },
+        {
+          "label": "India Standard Time (IST)",
+          "range": "UTC+5:30 (Fixed Year-Round)",
+          "description": "Does not observe Daylight Saving Time; maintains a constant 5.5 hour advance ahead of UTC."
+        }
+      ],
+      "actionableGuidance": "CRITICAL FACTUAL DISTINCTION: This widget implements fixed standard time offsets (EST = UTC-5, PST = UTC-8, CET = UTC+1). In real-world business operations, North America and Europe observe Daylight Saving Time (DST) during spring, summer, and early autumn (EST becomes EDT = UTC-4, PST becomes PDT = UTC-7, CET becomes CEST = UTC+2). Regions change clocks on different dates (e.g. US changes in early March, EU changes in late March), creating temporary 1-hour divergence windows. Always verify local DST status when scheduling critical events."
+    },
+    "assumptionsAndLimitations": [
+      "IMPLEMENTATION BEHAVIOR: Uses fixed standard astronomical offsets. Does not automatically toggle Daylight Saving Time (DST) offsets (EDT, PDT, CEST).",
+      "Covers 6 representative international hubs; does not include fractional 45-minute zones (e.g. Nepal UTC+5:45).",
+      "Does not output full date shifts (e.g. crossing the International Date Line)."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between UTC and GMT?",
+        "directAnswer": "UTC (Coordinated Universal Time) is the modern, high-precision atomic time standard used globally in aviation, computing, and science. GMT (Greenwich Mean Time) is a historical solar time zone based on the Earth rotation at the Greenwich prime meridian. In practice, both share the exact same clock time (UTC+0).",
+        "contextOrTip": "Software systems almost universally use UTC to avoid ambiguity."
+      },
+      {
+        "question": "How does Daylight Saving Time (DST) affect my meeting time?",
+        "directAnswer": "When an area enters Daylight Saving Time in spring, clocks \"spring forward\" by one hour, advancing the UTC offset by +1 (e.g., EST at UTC-5 becomes EDT at UTC-4). If your location observes DST but your partner location does not (like India or Arizona), your meeting gap changes by 1 hour.",
+        "contextOrTip": "US and European DST transition dates do not align, creating two weeks every March and October where time differences are unusual."
+      },
+      {
+        "question": "Why does India have a half-hour offset (UTC+5:30)?",
+        "directAnswer": "India encompasses an expansive geographic width. Rather than splitting the country into two separate time zones, the Indian government adopted a single compromise meridian located at 82.5° East longitude, which equates to exactly 5 hours and 30 minutes ahead of UTC.",
+        "contextOrTip": "Other fractional zones include Iran (UTC+3.5), Afghanistan (UTC+4.5), and parts of Australia (UTC+9.5)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Standard Offset Notice: This tool provides quick standard time conversions. Users must adjust for seasonal Daylight Saving Time (DST) changes in their respective municipalities."
+    ],
+    "relatedEntityIds": [
+      "date-difference-calculator",
+      "unit-converter",
+      "meeting-minutes-generator",
+      "freelance-hourly-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

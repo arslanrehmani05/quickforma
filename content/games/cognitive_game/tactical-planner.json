@@ -1,0 +1,249 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "tactical-planner",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_tactical-planner",
+    "recordKey": "content/games/cognitive_game/tactical-planner.json",
+    "generatedAt": "2026-11-18T07:01:01.075Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/TacticalPlannerGame.tsx",
+        "fingerprintSha256": "8efb1a4eda338402ec6d785f2723aa30974e6f85d6d99489f854642370055f0a",
+        "charCount": 13501,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.074Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "tactical-planner",
+    "name": "Tactical Planner",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_tactical-planner",
+    "recordKey": "content/games/cognitive_game/tactical-planner.json",
+    "category": "mind-suite",
+    "subcategory": "mind:planning",
+    "pillar": "mind-suite",
+    "primaryTopic": "Multi-Step Goal Planning & Resource Movement Optimization",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Tower of London / Shallice Planning",
+      "Tactical Planning",
+      "Subgoal Sequencing",
+      "Lookahead Horizon",
+      "Step-Bounded Optimization",
+      "Working Memory State Buffer"
+    ],
+    "summaryDirectAnswer": "The Tactical Planner challenge tests multi-step forward planning and goal-directed resource movement based on the Tower of London paradigm. Players configure tokens or resources to match a target goal state within the minimum allowable move threshold.",
+    "seo": {
+      "title": "Tactical Planner Game - Multi-Step Executive Planning Challenge",
+      "description": "Free executive planning game. Practice multi-step lookahead, subgoal generation, and resource movement optimization in timed rounds.",
+      "keywords": [
+        "tactical planner game",
+        "tower of london task online",
+        "executive planning puzzle",
+        "subgoal sequencing game",
+        "step bounded problem solving"
+      ],
+      "targetQueries": [
+        "tactical planning cognitive game online",
+        "tower of london planning puzzle",
+        "test multi step forward planning"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Executive Planning & Subgoal Generation",
+      "bestFor": "Managers, logistics coordinators, chess players, and software architects",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Shallice Tower of London (TOL)"
+        },
+        {
+          "label": "Minimum Moves",
+          "value": "3 to 6 Optimal Plies per Problem"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Presents an initial configuration of colored pegs or resource tokens on pegs of unequal capacity alongside a target goal image. The player must plan and execute the exact sequence of moves to replicate the target in the fewest moves possible.",
+      "whoShouldUseIt": "Project managers, engineers, developers, and strategists seeking to build disciplined mental lookahead and intermediate subgoal structuring.",
+      "whenToUseIt": "Play before complex sprint planning, architectural design, or strategic logistics evaluations.",
+      "whyItIsUseful": "Complex real-world tasks require decomposing big goals into sequential subgoals. Forward planning tasks isolate the prefrontal executive control network responsible for lookahead."
+    },
+    "keyFeatures": [
+      {
+        "title": "Unequal Peg Capacity Constraints",
+        "description": "Features 3 pegs that hold a maximum of 3, 2, and 1 token respectively, enforcing strict move routing."
+      },
+      {
+        "title": "Optimal Move Benchmarking",
+        "description": "Compares user move counts against the mathematically proven minimum move solution."
+      },
+      {
+        "title": "Undo & Branch Exploration",
+        "description": "Allows non-destructive undoing of moves to facilitate exploring alternate branches of the state space."
+      },
+      {
+        "title": "Zero Latency Browser Architecture",
+        "description": "Runs entirely in local browser memory with zero network delay or remote score transmission."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Inspect Target State",
+          "instruction": "Examine the target goal diagram on the right, noting which colored balls belong on which pegs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Identify Intermediate Blockers",
+          "instruction": "Determine which tokens must be temporarily relocated to free up target peg slots."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Execute Move Sequence",
+          "instruction": "Click a peg to pick up its top ball, then click the destination peg to drop it."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Match Target in Minimum Moves",
+          "instruction": "Achieve the goal state within the target move limit to earn the maximum efficiency multiplier."
+        }
+      ]
+    },
+    "gameObjective": "Transform the initial token configuration into the target goal state in the minimum possible number of moves within the 60-second timer.",
+    "mechanics": [
+      {
+        "phase": "Problem Setup",
+        "description": "Shows start arrangement (left) and target goal (right) with peg capacity limits (3, 2, 1).",
+        "scoringImpact": "Establishes state space and optimal move baseline."
+      },
+      {
+        "phase": "Move Execution",
+        "description": "Player moves top balls between legal pegs. Exceeding minimum moves incurs minor score decay.",
+        "scoringImpact": "Optimal solve: +200 points. Extra moves reduce bonus."
+      },
+      {
+        "phase": "Progressive Escalation",
+        "description": "Each completed puzzle loads a configuration requiring 1 additional move in its optimal path.",
+        "scoringImpact": "Scales planning horizon from 3 plies to 6 plies."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Select Source Peg",
+        "keyOrGesture": "Click Peg 1, 2, or 3"
+      },
+      {
+        "action": "Select Destination Peg",
+        "keyOrGesture": "Click Target Peg 1, 2, or 3"
+      },
+      {
+        "action": "Undo Move",
+        "keyOrGesture": "Click \"Undo\" Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint to solve sequential tactical planning puzzles",
+    "difficultyProgression": {
+      "stagesOrLevels": "Puzzles scale from 3-move introductory setups to deep 6-move branching problems",
+      "adaptationTrigger": "Solving a problem in the minimum move count unlocks the next complexity tier."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (200 Base + Max(0, 100 - (Actual Moves - Min Moves) * 25))",
+      "penalties": "-25 points per move taken beyond the theoretical minimum.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Reactive Mover",
+          "scoreThreshold": "< 600 points",
+          "description": "Solves 3-move puzzles; struggles with counter-intuitive intermediate moves on 5-move problems."
+        },
+        {
+          "tierName": "Tactical Planner",
+          "scoreThreshold": "600 – 1,200 points",
+          "description": "Consistently identifies optimal move paths up to 5 plies ahead."
+        },
+        {
+          "tierName": "Master Grandmaster",
+          "scoreThreshold": "> 1,200 points",
+          "description": "Flawlessly executes 6-move optimal sequences in under 8 seconds per puzzle."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Forward Lookahead Horizon",
+        "description": "Mentally maintaining and evaluating future board states several moves ahead of action."
+      },
+      {
+        "skillName": "Subgoal Decomposition",
+        "description": "Identifying necessary intermediate steps that temporarily look further from the final goal."
+      },
+      {
+        "skillName": "Working Memory Buffer",
+        "description": "Holding constraints and intermediate states active while planning subsequent moves."
+      }
+    ],
+    "educationalBackground": "Developed by neuropsychologist Tim Shallice in 1982, the Tower of London test is a widely recognized cognitive paradigm for assessing executive function and frontal lobe planning ability. Patients with dorsolateral prefrontal lesions show significant deficits in generating subgoals.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Don't Move Immediately",
+        "explanation": "Spend the first 3 seconds thinking through the entire sequence before clicking any pegs."
+      },
+      {
+        "tipTitle": "Look at the Tallest Peg First",
+        "explanation": "Peg 1 can hold 3 balls. The ball at the bottom of Peg 1 must be placed first before stacking others on top."
+      },
+      {
+        "tipTitle": "Embrace Counter-Intuitive Moves",
+        "explanation": "Sometimes you must move a ball AWAY from its target destination to clear space for another ball."
+      }
+    ],
+    "performanceInterpretation": "The ratio of actual moves to minimum moves and planning time before the first move indicate executive planning efficiency.",
+    "faqs": [
+      {
+        "question": "How is this different from the Tower of Hanoi?",
+        "directAnswer": "In Tower of Hanoi, disks have different sizes and all 3 pegs have equal capacity. In Tower of London (Tactical Planner), balls are the same size but pegs have different capacities (3, 2, 1), requiring distinct routing strategies."
+      },
+      {
+        "question": "What is a counter-intuitive intermediate move?",
+        "directAnswer": "A counter-intuitive move is a step where you place a token into a non-target spot temporarily. People who plan reactively resist these moves, leading to deadlocks."
+      },
+      {
+        "question": "Are my move paths stored on a server?",
+        "directAnswer": "No. All state calculations and move validations execute purely in client-side browser memory with zero tracking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical neurological diagnostic assessment.",
+      "Touch interaction latency may vary slightly based on mobile device hardware."
+    ],
+    "relatedEntityIds": [
+      "peg-solitaire",
+      "tower-of-hanoi",
+      "pathfinding"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

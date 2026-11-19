@@ -1,0 +1,240 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "meta-tag-generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "generationId": "gen_tool_generator_meta-tag-generator",
+    "recordKey": "content/tools/generator/meta-tag-generator.json",
+    "generatedAt": "2026-11-18T07:11:29.144Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MetaTagGenerator.tsx",
+        "fingerprintSha256": "15ba4aad5e507518e330b9e922ef723bd6b596f67cc7f8ac309a421bba0a6564",
+        "charCount": 4893,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:11:29.143Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "meta-tag-generator",
+    "name": "SEO Meta Title & Open Graph Tag Generator",
+    "entityKind": "tool",
+    "contentType": "generator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_generator_meta-tag-generator",
+    "recordKey": "content/tools/generator/meta-tag-generator.json",
+    "category": "writing",
+    "subcategory": "writing:seo-marketing",
+    "pillar": "developer",
+    "primaryTopic": "HTML SEO Meta Tags & Open Graph Social Media Card Optimization",
+    "searchIntent": "transactional",
+    "relevantTerminology": [
+      "meta title",
+      "meta description",
+      "open graph protocol",
+      "twitter card",
+      "canonical tag",
+      "robots meta tag"
+    ],
+    "summaryDirectAnswer": "The SEO Meta Title & Open Graph Tag Generator creates standards-compliant HTML head tags, Open Graph properties, and Twitter Summary Card markup to maximize search CTR and social sharing previews.",
+    "seo": {
+      "title": "Free SEO Meta Tag Generator - HTML & Open Graph Tag Maker",
+      "description": "Generate HTML meta tags, OpenGraph social cards, and Twitter summary tags for web pages. Instant copy-paste code with zero signup.",
+      "keywords": [
+        "meta tag generator",
+        "open graph generator",
+        "seo meta tag builder",
+        "social share card generator",
+        "html meta title description maker"
+      ],
+      "targetQueries": [
+        "generate html meta tags free",
+        "open graph social card generator",
+        "meta description and title tag builder"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Developer & SEO Tools",
+      "bestFor": "Web developers, SEO practitioners, and digital marketers optimizing webpage metadata",
+      "privacy": "100% Client-Side RAM (Zero website URLs or titles sent to remote servers)",
+      "timeRequired": "Under 30 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Protocols",
+          "value": "HTML5, OpenGraph, Twitter"
+        },
+        {
+          "label": "Output Format",
+          "value": "Copy-Ready HTML Snippet"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "The SEO Meta Tag Generator converts webpage titles, descriptions, canonical URLs, and preview image links into valid HTML5 header code, Open Graph metadata (og:title, og:image), and Twitter Cards.",
+      "whoShouldUseIt": "Frontend engineers, Next.js / React developers, content creators, and technical SEO specialists configuring website head tags.",
+      "whenToUseIt": "Use this utility whenever creating new landing pages, publishing blog articles, or auditing existing site social previews across LinkedIn, X (Twitter), and Slack.",
+      "whyItIsUseful": "Properly configured Open Graph and title tags ensure search engines crawl clean titles and social messaging apps render appealing preview cards instead of broken links."
+    },
+    "keyFeatures": [
+      {
+        "title": "Triple Protocol Generation",
+        "description": "Simultaneously generates standard HTML5 search metadata, Open Graph (Facebook/LinkedIn), and Twitter Summary Card markup."
+      },
+      {
+        "title": "Robots Directives Control",
+        "description": "Configures search crawler indexing behavior with customizable robots instructions such as index, follow or noindex, nofollow."
+      },
+      {
+        "title": "Canonical URL Binding",
+        "description": "Specifies absolute canonical link tags to prevent duplicate content indexing penalties across mirrored domains."
+      },
+      {
+        "title": "One-Click Clipboard Export",
+        "description": "Instantly copies formatted, syntactically clean HTML tags directly into your clipboard for immediate header insertion."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Core Page Identity",
+          "instruction": "Input your webpage title (under 60 characters) and substantive meta description (120-160 characters)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Specify Canonical & Image URLs",
+          "instruction": "Provide the permanent HTTPS canonical URL and absolute link to your 1200x630px social preview image."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select Robots Directive",
+          "instruction": "Choose index, follow for public pages or restrict search visibility using noindex directives."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy & Paste into HTML Head",
+          "instruction": "Click Copy HTML Code and paste the resulting snippet inside the <head> block of your web application."
+        }
+      ]
+    },
+    "documentPurpose": "Generates valid HTML meta tags, Open Graph protocol attributes, and Twitter card directives for embedding into web page headers.",
+    "inputFieldExplanations": [
+      {
+        "fieldName": "title",
+        "label": "Page Title",
+        "description": "Primary title displayed in browser tabs and search engine result pages (SERPs).",
+        "required": true,
+        "formatOrValidationHint": "50-60 characters recommended"
+      },
+      {
+        "fieldName": "description",
+        "label": "Meta Description",
+        "description": "Concise summary of page content rendered beneath search snippets and social cards.",
+        "required": true,
+        "formatOrValidationHint": "120-160 characters recommended"
+      },
+      {
+        "fieldName": "canonical",
+        "label": "Canonical URL",
+        "description": "Absolute authoritative URL for the webpage to resolve duplicate content indexing.",
+        "required": true,
+        "formatOrValidationHint": "https://www.quickforma.com/tools/custom-page"
+      },
+      {
+        "fieldName": "ogImage",
+        "label": "Open Graph Image URL",
+        "description": "Absolute link to a 1200x630 pixel graphic rendered on Facebook, LinkedIn, and messaging apps.",
+        "required": true
+      }
+    ],
+    "exportFormats": [
+      "Formatted HTML Snippet",
+      "Raw Tag Text"
+    ],
+    "sampleDocument": {
+      "title": "HTML Head Metadata for QuickForma",
+      "scenarioDescription": "Configuring SEO and social card preview tags for a high-traffic SaaS landing page.",
+      "sampleInputFields": [
+        {
+          "label": "Title",
+          "value": "QuickForma — Free Client-Side Business Calculators"
+        },
+        {
+          "label": "Description",
+          "value": "Free online financial calculators, document generators, and operational tools."
+        },
+        {
+          "label": "Canonical",
+          "value": "https://www.quickforma.com"
+        },
+        {
+          "label": "OG Image",
+          "value": "https://www.quickforma.com/og-image.jpg"
+        }
+      ],
+      "outputSummary": "Fully compliant HTML snippet including title, description, canonical link, og:title, og:image, and twitter:card tags.",
+      "keyIncludedSections": [
+        "Primary Meta Tags",
+        "Open Graph Protocol",
+        "Twitter Card Specifications"
+      ]
+    },
+    "practicalTips": [
+      "Maintain Open Graph image dimensions at 1200 x 630 pixels (1.91:1 aspect ratio) for crisp display on high-DPI smartphone screens.",
+      "Always use absolute URLs (starting with https://) for og:image and canonical tags; relative paths often fail social crawler scrapers.",
+      "Avoid keyword stuffing in meta descriptions; focus on compelling click-through-rate benefits for human readers."
+    ],
+    "complianceNotice": {
+      "disclaimerText": "This meta tag generator produces standard HTML head markup conforming to W3C HTML5 and Open Graph Protocol specifications. Search engines reserve discretion regarding whether to display user-supplied descriptions in SERP snippets.",
+      "jurisdictionGuidance": "Conforms to Open Graph Protocol standards and Google Search Central technical guidelines.",
+      "limitations": [
+        "Does not audit server-side rendering execution",
+        "Does not automatically generate dynamic Open Graph images"
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why does Google sometimes ignore my meta description?",
+        "directAnswer": "Google search algorithms evaluate user search queries dynamically; if the algorithm determines that an on-page paragraph matches user query intent better than your meta description, it will dynamically excerpt page text instead.",
+        "expandedAnswer": "Writing accurate, query-focused meta descriptions increases the probability that Google will display your specified text."
+      },
+      {
+        "question": "What is the optimal size for Open Graph social share images?",
+        "directAnswer": "The industry standard is 1200 x 630 pixels with an aspect ratio of 1.91:1, saved as PNG or high-quality JPEG under 5MB in file size.",
+        "expandedAnswer": "This format guarantees sharp rendering on mobile devices, LinkedIn feeds, and Slack unfurling previews."
+      },
+      {
+        "question": "Do meta keywords still help search engine rankings?",
+        "directAnswer": "No, major search engines including Google, Bing, and Yahoo completely ignore the meta keywords tag for web search rankings due to historical spam abuse.",
+        "expandedAnswer": "Focus your technical optimization efforts on descriptive titles, structured data, fast loading speeds, and substantive content."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Search Snippet Discretion: Search engines dynamically determine whether to display your exact meta description or an on-page snippet.",
+      "Image Hosting: Preview images must be publicly accessible via HTTPS without authentication barriers."
+    ],
+    "relatedEntityIds": [
+      "schema-markup-generator",
+      "google-serp-preview-tool",
+      "robots-txt-generator",
+      "sitemap-xml-builder"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

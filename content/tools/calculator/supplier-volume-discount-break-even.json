@@ -1,0 +1,310 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "supplier-volume-discount-break-even",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_supplier-volume-discount-break-even",
+    "recordKey": "content/tools/calculator/supplier-volume-discount-break-even.json",
+    "generatedAt": "2026-11-19T17:02:22.510Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SupplierVolumeDiscountBreakEven.tsx",
+        "fingerprintSha256": "6ba1469571aecffdb2034119c08815c27a2786b88628dce609a08b2ceba3a8b5",
+        "charCount": 6118,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T17:02:22.509Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "supplier-volume-discount-break-even",
+    "name": "MoQ Supplier Tiered Discount ROI Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_supplier-volume-discount-break-even",
+    "recordKey": "content/tools/calculator/supplier-volume-discount-break-even.json",
+    "category": "finance",
+    "subcategory": "finance:profitability-margins",
+    "pillar": "finance",
+    "primaryTopic": "Supplier Volume Discounts, Minimum Order Quantities (MOQ), Holding Costs & Extra Capital ROI",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Supplier Volume Discount",
+      "Minimum Order Quantity (MOQ)",
+      "Price Break Threshold",
+      "Incremental Inventory Holding Cost",
+      "Annual Purchase Savings",
+      "Extra Capital Required",
+      "ROI on Extra Capital",
+      "Net Annual Cash Savings"
+    ],
+    "summaryDirectAnswer": "The Supplier Volume Discount Break-Even Calculator evaluates bulk price breaks: Annual Purchase Savings = Demand * (Standard Price - Discounted Price); Incremental Holding Cost = (Discount MOQ / 2 * Discount Price * Holding%) - (Standard MOQ / 2 * Standard Price * Holding%); Net Annual Savings = Purchase Savings - Incremental Holding Cost; Extra Capital ROI = (Net Savings / Extra Capital) * 100.",
+    "seo": {
+      "title": "Supplier Volume Discount Calculator | MOQ Break-Even & Holding ROI",
+      "description": "Evaluate supplier tiered volume discounts against incremental inventory holding costs and working capital commitments to verify net annual savings.",
+      "keywords": [
+        "supplier volume discount calculator",
+        "moq discount calculator",
+        "volume pricing break even calculator",
+        "bulk purchase discount roi",
+        "inventory holding cost vs discount",
+        "price break economic order quantity"
+      ],
+      "targetQueries": [
+        "how to calculate supplier volume discount break even formula",
+        "free supplier moq bulk discount and holding cost calculator",
+        "evaluate bulk purchase discount against inventory carrying cost"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Procurement & Supply Chain Finance",
+      "bestFor": "Procurement directors, supply chain controllers, wholesale buyers, and enterprise CFOs",
+      "privacy": "100% Client-Side RAM (Zero vendor contract data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Evaluation Methodology",
+          "value": "Trade-off between purchase price savings and holding drag"
+        },
+        {
+          "label": "Capital Hurdle Metric",
+          "value": "Annualized ROI on incremental working capital required"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Evaluates vendor tiered volume pricing and higher Minimum Order Quantities (MOQ) by comparing gross annual procurement savings against the incremental inventory carrying costs and working capital tied up in warehouse stock.",
+      "whoShouldUseIt": "Purchasing managers, inventory planners, manufacturing supply officers, and business owners negotiating supplier contract price breaks.",
+      "whenToUseIt": "When a vendor offers a lower unit price in exchange for doubling or quadrupling order quantities, and before issuing purchase orders exceeding standard quarterly demand.",
+      "whyItIsUseful": "Suppliers frequently entice buyers with 10% to 15% unit discounts for larger purchase orders; however, if holding the excess stock costs 20% to 25% annually in warehousing, financing interest, and obsolescence, bulk buying creates net cash losses."
+    },
+    "keyFeatures": [
+      {
+        "title": "Rigorous Holding Cost Integration",
+        "description": "Calculates the true average inventory holding cost difference: $(Q / 2) \\times P \\times \\text{Holding Rate}$.",
+        "benefit": "Prevents deceptive unit price savings from masking catastrophic warehouse carrying cost increases."
+      },
+      {
+        "title": "Extra Working Capital Isolation",
+        "description": "Quantifies the additional cash upfront required to execute the higher MOQ purchase order.",
+        "benefit": "Ensures purchasing decisions do not create corporate liquidity crunches."
+      },
+      {
+        "title": "Return on Incremental Capital (ROI)",
+        "description": "Computes the annual percentage return generated by the extra cash invested in bulk inventory.",
+        "benefit": "Allows executives to compare inventory savings against alternative capital investments."
+      },
+      {
+        "title": "Definitive Net Savings Verdict",
+        "description": "Reports exact net annual dollar savings after deducting all incremental carrying expenses.",
+        "benefit": "Provides objective mathematical proof for purchasing authorization."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Standard Price & Baseline MOQ",
+          "instruction": "Input your current unit purchasing price and standard baseline order batch quantity.",
+          "tip": "Use standard order quantities aligned with your normal 30-to-60-day replenishment cycle."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Discounted Price & Higher MOQ",
+          "instruction": "Enter the supplier promotional price break and the minimum required order quantity.",
+          "tip": "Ensure the vendor guarantees shelf-life or obsolescence protection for the extended volume."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Provide Annual Demand & Holding Cost Rate",
+          "instruction": "Enter expected total annual unit sales demand and your annual inventory carrying cost percentage.",
+          "tip": "Standard industrial carrying costs range between 18% and 25% of inventory value annually."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Analyze Net Annual Savings & ROI",
+          "instruction": "Review gross purchase savings, incremental holding cost drag, net savings, and ROI on extra capital.",
+          "tip": "Accept the volume discount only if ROI on extra capital exceeds your corporate hurdle rate (typically 15%+)."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Procurement decisions involve a fundamental economic tension between purchasing economies of scale and working capital carrying costs. This calculator resolves that tension mathematically, providing commercial buyers with the exact financial proof required to justify either accepting a volume price break or declining it in favor of lean just-in-time replenishment.",
+    "calculationMethodology": "Annual Purchase Standard = Annual Demand * Standard Price. Annual Purchase Discounted = Annual Demand * Discounted Price. Annual Purchase Savings = Standard - Discounted. Average holding cost for each tier is computed as (MOQ / 2) * Price * (Annual Holding Cost Rate / 100). Incremental Holding Cost = Discounted Holding - Standard Holding. Net Annual Savings = Annual Purchase Savings - Incremental Holding Cost. Extra Capital Required = (Discount MOQ * Discount Price) - (Standard MOQ * Standard Price). ROI on Extra Capital = (Net Annual Savings / Extra Capital Required) * 100.",
+    "formula": {
+      "equationText": "Purchase Savings = Demand * (P_std - P_disc); Incr Holding = [(MOQ_disc/2)*P_disc*H%] - [(MOQ_std/2)*P_std*H%]; Net Savings = Purchase Savings - Incr Holding; Capital ROI = (Net Savings / Extra Capital) * 100",
+      "latexExpression": "\\Delta S = D (P_{\\text{std}} - P_{\\text{disc}}), \\quad \\Delta H = \\frac{H}{100} \\left( \\frac{Q_{\\text{disc}} P_{\\text{disc}}}{2} - \\frac{Q_{\\text{std}} P_{\\text{std}}}{2} \\right), \\quad \\text{ROI} = \\frac{\\Delta S - \\Delta H}{Q_{\\text{disc}} P_{\\text{disc}} - Q_{\\text{std}} P_{\\text{std}}} \\times 100\\%",
+      "variables": [
+        {
+          "symbol": "D",
+          "label": "Annual Demand",
+          "unit": "units",
+          "description": "Total annual units required"
+        },
+        {
+          "symbol": "P_{\\text{std}}",
+          "label": "Standard Price",
+          "unit": "USD ($)",
+          "description": "Baseline price per unit at standard MOQ"
+        },
+        {
+          "symbol": "P_{\\text{disc}}",
+          "label": "Discounted Price",
+          "unit": "USD ($)",
+          "description": "Tiered discounted price per unit at higher MOQ"
+        },
+        {
+          "symbol": "Q_{\\text{std}}",
+          "label": "Standard MOQ",
+          "unit": "units",
+          "description": "Baseline order quantity"
+        },
+        {
+          "symbol": "Q_{\\text{disc}}",
+          "label": "Discount MOQ",
+          "unit": "units",
+          "description": "Higher order quantity required for price break"
+        },
+        {
+          "symbol": "H",
+          "label": "Annual Holding Cost Rate",
+          "unit": "percentage (%)",
+          "description": "Annual percentage inventory carrying cost"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Evaluating Bulk Raw Material Discount (500 vs 2,000 Units)",
+      "scenarioDescription": "A manufacturer consumes 4,000 units of a component annually. Standard price is $25.00 for an MOQ of 500 units. The supplier offers a discounted price of $21.50 if the MOQ is increased to 2,000 units. The company annual inventory holding cost rate is 22%.",
+      "inputs": [
+        {
+          "name": "standardPrice",
+          "label": "Standard Unit Price",
+          "sampleValue": 25,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "standardMoq",
+          "label": "Standard MOQ",
+          "sampleValue": 500,
+          "unit": "Units"
+        },
+        {
+          "name": "discountedPrice",
+          "label": "Discounted Unit Price",
+          "sampleValue": 21.5,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "discountMoq",
+          "label": "Discount Tier MOQ",
+          "sampleValue": 2000,
+          "unit": "Units"
+        },
+        {
+          "name": "annualHoldingCostPercent",
+          "label": "Annual Holding Cost Rate",
+          "sampleValue": 22,
+          "unit": "%"
+        },
+        {
+          "name": "annualDemandUnits",
+          "label": "Annual Total Demand",
+          "sampleValue": 4000,
+          "unit": "Units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Gross Annual Purchase Savings",
+          "calculation": "4,000 units * ($25.00 standard - $21.50 discount) = 4,000 * $3.50",
+          "result": "$14,000.00 Annual Purchase Savings"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compute Average Inventory Holding Costs for Both Tiers",
+          "calculation": "Standard: (500/2) * $25 * 0.22 = $1,375.00; Discounted: (2000/2) * $21.50 * 0.22 = $4,730.00",
+          "result": "Standard $1,375.00 / Discounted $4,730.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Determine Incremental Carrying Cost and Net Savings",
+          "calculation": "Incremental Holding: $4,730 - $1,375 = $3,355.00; Net Savings: $14,000 - $3,355.00",
+          "result": "$10,645.00 Net Annual Savings"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Calculate Extra Capital Required and ROI",
+          "calculation": "Extra Capital: (2000 * $21.50) - (500 * $25.00) = $43,000 - $12,500 = $30,500; ROI: ($10,645 / $30,500) * 100",
+          "result": "$30,500 Extra Capital (34.90% ROI)"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Annual Savings and Capital ROI",
+        "value": "$10,645.00 Net Savings ($30,500 Extra Capital, 34.90% ROI)"
+      },
+      "interpretation": "Accepting the 2,000-unit tier is highly profitable: even after paying $3,355 in extra annual warehouse holding costs, the firm saves $10,645 per year. The 34.90% ROI on the $30,500 incremental capital outlay far exceeds corporate cost of capital."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Procurement ROI on extra capital above 25% strongly justifies bulk orders; ROI between 12% and 24% is marginal and depends on corporate cash reserves; ROI below 10% signals that excess inventory holding drag cancels out the price break.",
+      "goodVsBadBenchmarks": "A net annual savings figure that remains positive after full holding cost deductions validates bulk purchasing. Negative net savings mean the price break is an economic trap that destroys shareholder value.",
+      "actionableGuidance": "Before committing to higher MOQs, confirm that the larger batch size does not exceed 6 months of forecasted demand to protect against obsolescence and product engineering redesigns."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes steady demand depletion where average cycle stock inventory equals exactly half the batch size ($Q / 2$).",
+      "Does not model warehouse physical capacity constraints (e.g., triggering the lease of overflow off-site storage).",
+      "Assumes supplier quality and on-time delivery remain consistent across both small and large batch runs."
+    ],
+    "faqs": [
+      {
+        "question": "When is a supplier volume discount not worth accepting?",
+        "directAnswer": "A volume discount is not worth accepting when the incremental inventory carrying costs (financing interest, warehouse storage, insurance, and risk of obsolescence) exceed the total annual purchase price savings."
+      },
+      {
+        "question": "How does inventory holding cost reduce volume discount savings?",
+        "directAnswer": "Ordering larger quantities means holding higher average inventory in your warehouse for longer durations. A 20% annual holding rate on excess stock can easily erase a 5% to 10% unit purchase discount."
+      },
+      {
+        "question": "What is ROI on extra capital in procurement?",
+        "directAnswer": "ROI on extra capital measures the annualized rate of return generated by the additional cash required to place the larger bulk order compared to the standard smaller order."
+      },
+      {
+        "question": "How do minimum order quantities (MOQ) affect working capital?",
+        "directAnswer": "Higher MOQs immobilize cash in physical inventory, reducing corporate liquidity and increasing reliance on credit lines, which elevates interest expenses and financial risk."
+      },
+      {
+        "question": "Can buyers negotiate split deliveries for volume discounts?",
+        "directAnswer": "Yes. A common procurement best practice is to negotiate a contract for the annual volume discount tier while arranging scheduled monthly or quarterly staggered releases to minimize on-hand holding costs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Demand Volatility: Demand forecasts can shift rapidly; committing to 12 months of inventory based on temporary peak sales introduces high obsolescence exposure.",
+      "Cash Flow Liquidity Risk: Even with positive ROI, tying up cash in bulk inventory can create working capital shortages for payroll or marketing obligations.",
+      "Supplier Lead Time Buffers: If supplier lead times are erratic, holding costs may rise further as extra safety stock must be maintained alongside bulk cycle stock."
+    ],
+    "relatedEntityIds": [
+      "inventory-holding-cost-calculator",
+      "inventory-turnover-ratio-calculator",
+      "working-capital-calculator",
+      "cost-of-goods-sold-calculator",
+      "cash-conversion-cycle-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

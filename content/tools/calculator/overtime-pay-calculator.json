@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "overtime-pay-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_overtime-pay-calculator",
+    "recordKey": "content/tools/calculator/overtime-pay-calculator.json",
+    "generatedAt": "2026-11-19T03:23:59.212Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OvertimePayCalculator.tsx",
+        "fingerprintSha256": "82c8ee1973ba47a4773a7597e6a0c679f24304fe638235ada2ed37a7e580cf6e",
+        "charCount": 4168,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-19T03:23:59.212Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "overtime-pay-calculator",
+    "name": "Fair Labor Standards Act FLSA 1.5x Overtime Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_overtime-pay-calculator",
+    "recordKey": "content/tools/calculator/overtime-pay-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:overtime-shifts",
+    "pillar": "hr",
+    "primaryTopic": "FLSA 1.5x Overtime Pay, Time-and-a-Half Rates & Weekly Wages",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Overtime Pay Calculator",
+      "Fair Labor Standards Act (FLSA)",
+      "Time-and-a-Half Rate",
+      "Regular Hourly Wage",
+      "Overtime Threshold Hours",
+      "Weekly Overtime Wages",
+      "Effective Average Hourly Wage",
+      "Non-Exempt Hourly Workers"
+    ],
+    "summaryDirectAnswer": "The Overtime Pay Calculator derives gross weekly wages under federal FLSA time-and-a-half standards: Regular Pay = min(Hours, 40) * Hourly Wage. Overtime Pay = max(0, Hours - 40) * Hourly Wage * 1.5. Total Weekly Pay = Regular Pay + Overtime Pay. Hours beyond 40 are compensated at 150% of the regular hourly rate.",
+    "seo": {
+      "title": "Overtime Pay Calculator | FLSA Time-and-a-Half Wage Solver",
+      "description": "Calculate overtime wages and gross weekly pay under FLSA time-and-a-half standards (1.5x rate) for hours worked beyond 40 hours per workweek.",
+      "keywords": [
+        "overtime pay calculator",
+        "time and a half calculator",
+        "flsa overtime calculator",
+        "overtime rate solver",
+        "calculate overtime pay",
+        "weekly overtime wages"
+      ],
+      "targetQueries": [
+        "how to calculate time and a half overtime pay formula",
+        "FLSA weekly overtime calculator 40 hour threshold",
+        "free overtime hourly wage and gross paycheck calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Human Resources & FLSA Wage Compliance",
+      "bestFor": "Non-exempt hourly employees, payroll managers, shift supervisors, and production coordinators",
+      "privacy": "100% Client-Side RAM (Zero wage records logged or transmitted)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Federal Statutory Standard",
+          "value": "FLSA 40-Hour Workweek Threshold"
+        },
+        {
+          "label": "Standard Premium Rate",
+          "value": "1.5x Regular Hourly Wage (Time-and-a-Half)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates regular pay, overtime premium pay, total gross weekly earnings, and effective average hourly wage for non-exempt hourly employees working beyond statutory weekly hour thresholds.",
+      "whoShouldUseIt": "Hourly workers verifying paycheck accuracy, payroll specialists processing overtime disbursements, and operations supervisors budgeting extra shift costs.",
+      "whenToUseIt": "Deploy weekly to calculate hourly shift payroll, verify holiday overtime rates, or plan shift schedules to balance overtime expenses against production deadlines.",
+      "whyItIsUseful": "Guarantees full statutory compliance with Department of Labor Fair Labor Standards Act (FLSA) regulations, preventing costly Department of Labor wage audits and back-pay penalties."
+    },
+    "keyFeatures": [
+      {
+        "title": "FLSA Time-and-a-Half Engine",
+        "description": "Implements standard federal 1.5x overtime wage multipliers on all hours worked in excess of the 40-hour weekly threshold.",
+        "benefit": "Ensures strict legal compliance with federal labor standards."
+      },
+      {
+        "title": "Effective Average Hourly Rate",
+        "description": "Computes the blended effective hourly earnings across all hours worked during the pay period.",
+        "benefit": "Demonstrates the exact earnings boost generated by overtime hours."
+      },
+      {
+        "title": "Configurable Hour Thresholds & Multipliers",
+        "description": "Allows custom threshold inputs (e.g., 35-hour contracts) and premium multipliers (e.g., 2.0x for Sunday double-time shifts).",
+        "benefit": "Adapts to union collective bargaining agreements and regional labor laws."
+      },
+      {
+        "title": "Confidential Client-Side Execution",
+        "description": "Runs entirely in browser memory with zero tracking, external telemetry, or data retention.",
+        "benefit": "Protects proprietary corporate hourly wage structures and overtime records."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Regular Hourly Wage",
+          "instruction": "Input your standard base hourly wage rate in dollars (e.g., $24.00 per hour).",
+          "tip": "Ensure non-discretionary production bonuses are factored into the regular rate of pay per FLSA rules."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Total Hours Worked in Workweek",
+          "instruction": "Input the total cumulative hours worked during the 7-day statutory workweek (e.g., 52 hours).",
+          "tip": "Include all hours on the clock, deducting only bona fide unpaid meal periods."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Verify Overtime Threshold Hours",
+          "instruction": "Confirm the weekly overtime threshold hours (default is 40 hours under standard US federal FLSA rules).",
+          "tip": "Union contracts or municipal laws may specify a lower threshold (e.g., 35 or 37.5 hours)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Overtime Pay & Total Gross Earnings",
+          "instruction": "Analyze calculated Regular Pay ($), Overtime Pay ($), Total Gross Weekly Wages ($), and Effective Hourly Rate ($/hr).",
+          "tip": "Verify that the overtime hourly rate equals exactly 1.5x your regular base hourly wage."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables non-exempt hourly employees, payroll coordinators, and team supervisors to calculate accurate overtime wage earnings, enforce FLSA compliance, and budget extra-shift manufacturing costs.",
+    "calculationMethodology": "Solves Regular Hours = min(Total Hours, Threshold Hours). Solves Overtime Hours = max(0, Total Hours - Threshold Hours). Computes Overtime Rate = Regular Wage * Multiplier (1.5x). Calculates Regular Pay = Regular Hours * Regular Wage. Solves Overtime Pay = Overtime Hours * Overtime Rate. Sums Total Gross Pay = Regular Pay + Overtime Pay. Calculates Effective Hourly Rate = Total Gross Pay / Total Hours Worked.",
+    "formula": {
+      "equationText": "Regular Pay = min(Hours, 40) * Rate; Overtime Pay = max(0, Hours - 40) * (Rate * 1.5); Total Pay = Regular + Overtime",
+      "latexExpression": "W_{\\text{total}} = \\left(\\min(H, 40) \\times R\\right) + \\left(\\max(0, H - 40) \\times R \\times 1.5\\right)",
+      "variables": [
+        {
+          "symbol": "H",
+          "name": "Total Hours Worked",
+          "description": "Cumulative working hours logged across the 7-day payroll workweek",
+          "unit": "Hours"
+        },
+        {
+          "symbol": "R",
+          "name": "Regular Wage Rate",
+          "description": "Base hourly wage rate per standard working hour",
+          "unit": "USD / Hour"
+        },
+        {
+          "symbol": "W_{total}",
+          "name": "Total Gross Wages",
+          "description": "Combined regular and overtime earnings before payroll taxes",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Manufacturing Assembly Line 52-Hour Overtime Pay Audit",
+      "scenarioDescription": "A full-time manufacturing assembly technician earns $24.00/hour. During an urgent production deadline, she logs 52 total hours in a single 7-day workweek. Overtime is paid at standard time-and-a-half (1.5x) for hours exceeding 40.",
+      "inputs": [
+        {
+          "name": "regularHourlyWage",
+          "label": "Regular Hourly Wage",
+          "sampleValue": 24,
+          "unit": "USD / hr"
+        },
+        {
+          "name": "totalHoursWorked",
+          "label": "Total Hours Worked",
+          "sampleValue": 52,
+          "unit": "Hours"
+        },
+        {
+          "name": "overtimeThresholdHours",
+          "label": "Overtime Threshold",
+          "sampleValue": 40,
+          "unit": "Hours"
+        },
+        {
+          "name": "overtimeRateMultiplier",
+          "label": "Overtime Multiplier",
+          "sampleValue": 1.5,
+          "unit": "Multiplier"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determine Regular and Overtime Hours",
+          "calculation": "min(52, 40) = 40 Regular Hours; max(0, 52 - 40) = 12 Overtime Hours",
+          "result": "40 Regular, 12 Overtime Hours"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Overtime Hourly Pay Rate",
+          "calculation": "$24.00 Regular Rate * 1.5 Multiplier",
+          "result": "$36.00 / hour Overtime Rate"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Regular and Overtime Pay Components",
+          "calculation": "(40 Regular Hours * $24.00 = $960.00) + (12 OT Hours * $36.00 = $432.00)",
+          "result": "$960.00 Regular, $432.00 Overtime"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Sum Total Gross Pay and Effective Hourly Rate",
+          "calculation": "$960.00 + $432.00 = $1,392.00; $1,392.00 / 52 Hours = $26.77 / hr",
+          "result": "$1,392.00 Total Gross Pay ($26.77 / hr effective)"
+        }
+      ],
+      "finalResult": {
+        "label": "Gross Weekly Wages",
+        "value": "$1,392.00 ($960 regular + $432 overtime at $36/hr)"
+      },
+      "interpretation": "Working 12 hours of overtime earned the technician an additional $432.00 in premium wages, lifting her gross weekly compensation to $1,392.00 and elevating her effective average wage across all hours from $24.00 to $26.77 per hour."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Under federal law, all non-exempt hourly employees must receive at least 1.5x their regular hourly rate for hours worked over 40 in a workweek. Salaried exempt employees are not entitled to overtime pay.",
+      "goodVsBadBenchmarks": "Consistently scheduling employees for > 60 hours per week leads to severe worker fatigue, higher scrap/defect rates, and elevated workers compensation accidents.",
+      "actionableGuidance": "If an employee regularly works 15+ hours of overtime every week, compare the overtime premium cost ($36/hr in this example) against hiring a part-time or additional full-time worker at the regular $24/hr rate."
+    },
+    "assumptionsAndLimitations": [
+      "Applies to non-exempt employees covered under the US Fair Labor Standards Act (FLSA).",
+      "Assumes a single fixed hourly rate; blended weighted-average rates apply when an employee works two different jobs at different wage rates in the same week.",
+      "Does not model daily overtime rules (e.g., California Labor Code Section 510 overtime after 8 daily hours and double-time after 12)."
+    ],
+    "faqs": [
+      {
+        "question": "What is the definition of a non-exempt employee under FLSA?",
+        "directAnswer": "A non-exempt employee is a worker who is entitled to minimum wage and overtime pay under the Fair Labor Standards Act. Most hourly wage earners are non-exempt, while executive, administrative, and professional salaried workers earning above statutory salary thresholds are typically exempt."
+      },
+      {
+        "question": "Can an employer offer compensatory \"comp time\" instead of paying overtime?",
+        "directAnswer": "In the private sector, private employers cannot legally offer compensatory time off in lieu of paying overtime wages to non-exempt employees. Comp time is only legally permitted for certain public sector state and municipal government employees."
+      },
+      {
+        "question": "How do production bonuses affect overtime pay calculations?",
+        "directAnswer": "Under FLSA rules, non-discretionary bonuses (such as productivity bonuses or attendance bonuses) must be added into total weekly earnings to calculate a higher \"regular rate of pay,\" which subsequently increases the required overtime hourly rate."
+      },
+      {
+        "question": "Is overtime mandatory if an employer requests it?",
+        "directAnswer": "Under federal law, an employer can mandate overtime hours, provided the employee is compensated at the required time-and-a-half rate. An employee who refuses mandatory overtime can be legally disciplined or terminated, unless limited by union contracts or safety statutes."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This tool calculates federal 40-hour weekly overtime and does not include California daily 8-hour overtime or 12-hour double-time provisions.",
+      "Always confirm worker FLSA exemption status (executive, administrative, professional) with legal counsel."
+    ],
+    "relatedEntityIds": [
+      "time-card-hours-calculator",
+      "take-home-pay-paycheck-calculator",
+      "employee-cost-to-employer-calculator",
+      "pto-calculator"
+    ],
+    "lastUpdated": "2026-11-19"
+  }
+}

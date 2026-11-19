@@ -1,0 +1,215 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_roi-calculator",
+    "recordKey": "content/tools/calculator/roi-calculator.json",
+    "generatedAt": "2026-11-17T07:46:08.915Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RoiCalculator.tsx",
+        "fingerprintSha256": "d10ec7455a7080694af9103f651b03d784e4ad1c4086e1d4afd0db403a91f6c9",
+        "charCount": 3294,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "roi-calculator",
+    "name": "Return on Investment (ROI) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_roi-calculator",
+    "recordKey": "content/tools/calculator/roi-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Return on Investment (ROI) Calculation & Profitability Analysis",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Return on Investment",
+      "Net Profit",
+      "Initial Capital Outlay",
+      "Cost Basis",
+      "Hurdle Rate",
+      "Capital Efficiency"
+    ],
+    "summaryDirectAnswer": "Return on Investment (ROI) measures the percentage net profit generated relative to the initial capital invested. It is calculated by subtracting initial investment cost from final value received, dividing that net profit by the initial investment amount, and multiplying by 100.",
+    "seo": {
+      "title": "Return on Investment (ROI) Calculator - Calculate Percentage Return & Net Profit",
+      "description": "Free client-side ROI calculator. Calculate percentage return on investment, net dollar profit, and capital efficiency for marketing campaigns, stocks, and business capital expenditures.",
+      "keywords": [
+        "roi calculator",
+        "return on investment formula",
+        "how to calculate roi",
+        "investment profitability calculator",
+        "marketing roi calculator"
+      ],
+      "targetQueries": [
+        "how to calculate return on investment",
+        "roi percentage formula",
+        "simple roi calculator with steps"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate Finance & Valuation",
+      "bestFor": "Business executives, marketing directors, equity investors, and entrepreneurs",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Evaluation Model",
+          "value": "Simple Net Profit / Cost Basis"
+        },
+        {
+          "label": "Time Horizon",
+          "value": "Flexible Single-Period"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the exact percentage financial return and total dollar net profit earned on an investment based on initial capital outlay and gross final value received.",
+      "whoShouldUseIt": "Financial analysts evaluating project hurdle rates, marketing managers assessing campaign profitability, and founders tracking capital deployment returns.",
+      "whenToUseIt": "Use before allocating business funds to compare competing investment proposals or after a project concludes to evaluate actual performance against projected returns.",
+      "whyItIsUseful": "Provides an objective, standardized metric that normalizes performance across different asset sizes and investment vehicles without requiring complex spreadsheets."
+    },
+    "keyFeatures": [
+      {
+        "title": "Instant Net Profit & Percentage Return",
+        "description": "Dynamically calculates net dollar gain and percentage return in real time as inputs change, with zero network lag or page reloads."
+      },
+      {
+        "title": "Negative Return & Loss Detection",
+        "description": "Accurately calculates capital depreciation and negative percentage yields when final proceeds are lower than initial invested capital."
+      },
+      {
+        "title": "Zero Data Retention Privacy",
+        "description": "Executes 100% in client-side browser memory, keeping sensitive corporate financial figures and deal valuations completely private."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Initial Invested Amount",
+          "instruction": "Input the total upfront cash or capital spent to acquire the asset, fund the project, or initiate the campaign."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Final Value Received",
+          "instruction": "Input the total gross revenue, redemption value, or asset sale proceeds realized at the conclusion of the holding period."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review ROI & Net Profit",
+          "instruction": "Examine the resulting percentage return and net profit figure to verify whether the return exceeds your minimum cost of capital."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Used by business operators to compare competing capital expenditure options, assess advertising channel profitability, and quantify net shareholder gains across projects.",
+    "calculationMethodology": "The calculator computes net profit by subtracting initial investment from final value received. If the initial investment is greater than zero, it divides net profit by the initial investment and multiplies by 100.",
+    "formula": {
+      "equationText": "ROI (%) = ((Final Value - Initial Investment) / Initial Investment) * 100",
+      "latexExpression": "\\text{ROI} = \\left( \\frac{V_f - V_i}{V_i} \\right) \\times 100",
+      "variables": [
+        {
+          "symbol": "V_f",
+          "name": "Final Value",
+          "description": "Gross proceeds or total value realized at the conclusion of the investment",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "V_i",
+          "name": "Initial Investment",
+          "description": "Total upfront capital or cost invested at inception",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Marketing Campaign ROI Example",
+      "scenarioDescription": "A B2B SaaS company invests $10,000 into a targeted account-based marketing campaign and generates $14,500 in attributed first-year gross contract value.",
+      "inputs": [
+        {
+          "name": "initialInvestment",
+          "label": "Initial Amount Invested",
+          "sampleValue": 10000,
+          "unit": "USD"
+        },
+        {
+          "name": "finalValue",
+          "label": "Final Value Received",
+          "sampleValue": 14500,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Net Profit",
+          "calculation": "$14,500 - $10,000",
+          "result": "$4,500.00 Net Profit"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by Initial Investment",
+          "calculation": "$4,500 / $10,000",
+          "result": "0.45"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Convert to Percentage",
+          "calculation": "0.45 * 100",
+          "result": "45.00% ROI"
+        }
+      ],
+      "finalResult": {
+        "label": "Return on Investment (ROI)",
+        "value": "45.00% ($4,500.00 Net Profit)"
+      },
+      "interpretation": "The campaign generated $1.45 in revenue for every $1.00 spent, delivering a 45% net return above principal recovery."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Public equity market averages range between 7% and 10% annualized; venture investments target 30%+; marketing campaigns typically aim for 200% to 500% ROI.",
+      "goodVsBadBenchmarks": "Negative ROI indicates capital loss. Positive ROI below your cost of capital (typically 8%-12%) represents an opportunity cost loss.",
+      "actionableGuidance": "Rank projects by projected ROI and allocate capital first to highest-yielding initiatives that exceed your corporate hurdle rate."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a single-period holding timeframe and does not calculate annualized compound growth (CAGR).",
+      "Does not deduct capital gains taxes, dividend withholding, or transaction fees unless manually included in inputs."
+    ],
+    "faqs": [
+      {
+        "question": "What is the standard formula for calculating Return on Investment?",
+        "directAnswer": "The standard ROI formula is ((Final Value - Initial Investment) / Initial Investment) * 100, which yields the percentage net gain or loss relative to the original capital cost."
+      },
+      {
+        "question": "Does this ROI calculator account for annualization or compounding?",
+        "directAnswer": "This tool calculates simple single-period holding ROI. For investments spanning multiple years with compounding returns, consider calculating the Compound Annual Growth Rate (CAGR)."
+      },
+      {
+        "question": "Can this calculator be used for marketing campaigns and ad spend?",
+        "directAnswer": "Yes, enter total campaign ad spend and creative production as the initial investment, and attributed gross revenue as the final value to determine your marketing campaign ROI."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This calculation represents simple holding period return. It does not account for income taxes, inflation, time value of money, or ongoing maintenance expenses."
+    ],
+    "relatedEntityIds": [
+      "ebitda-calculator",
+      "markup-margin-calculator",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "slug-generator",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "generationId": "gen_tool_developer_utility_slug-generator",
+    "recordKey": "content/tools/developer_utility/slug-generator.json",
+    "generatedAt": "2026-11-18T06:27:26.171Z",
+    "model": "gemini-2.5-pro",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SlugGenerator.tsx",
+        "fingerprintSha256": "883f2b5a7106150fedcb90e23c65b0137e7640c01af17fda465ee7281f491cf5",
+        "charCount": 2398,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "slug-generator",
+    "name": "SEO URL Slug Sanitizer",
+    "entityKind": "tool",
+    "contentType": "developer_utility",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_developer_utility_slug-generator",
+    "recordKey": "content/tools/developer_utility/slug-generator.json",
+    "category": "developer",
+    "subcategory": "developer:seo-web",
+    "pillar": "developer",
+    "primaryTopic": "URL Slug Generation, SEO Keyword Sanitization & Clean Permalinks",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "URL Slug",
+      "Clean Permalink",
+      "RFC 3986 Unreserved Characters",
+      "Kebab-Case Formatting",
+      "Stop Words Removal",
+      "Punctuation Stripping",
+      "Consecutive Hyphen Collapsing",
+      "Search Engine Friendly URLs"
+    ],
+    "summaryDirectAnswer": "The SEO URL Slug Sanitizer converts article headlines, blog titles, and product names into clean, lowercase, hyphenated URL slugs. For example, the title \"10 Best Client Side Utility Tools For Freelancers In 2026!\" converts into the clean permalink slug `10-best-client-side-utility-tools-for-freelancers-in-2026`.",
+    "seo": {
+      "title": "SEO URL Slug Sanitizer - Convert Titles to Clean Permalinks",
+      "description": "Free SEO URL slug generator. Sanitize headlines into clean, lowercase, hyphenated permalinks for WordPress, Next.js, and static site generators.",
+      "keywords": [
+        "slug generator",
+        "url slug sanitizer",
+        "seo permalink generator",
+        "title to slug converter",
+        "kebab case url maker",
+        "clean url generator"
+      ],
+      "targetQueries": [
+        "how to create seo friendly url slug from title",
+        "convert article headline to url permalink",
+        "clean url slug generator online"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Technical SEO, CMS Administration & Web Architecture",
+      "bestFor": "SEO specialists, content bloggers, web developers, CMS editors, and digital publishers",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Instantaneous (< 2 ms)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Formatting Standard",
+          "value": "Lowercase Kebab-Case (Hyphen-Delimited)"
+        },
+        {
+          "label": "Character Normalization",
+          "value": "Strips Special Symbols & Collapses Hyphens"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sanitizes raw article titles and product headlines into standardized, search-engine-friendly URL slugs by lowercasing, stripping invalid punctuation, and replacing spaces with single hyphens.",
+      "whoShouldUseIt": "Content editors creating WordPress or Sanity blog posts, web developers setting up Next.js dynamic routing paths, and technical SEOs standardizing permalink architectures.",
+      "whenToUseIt": "Use when publishing new blog articles, creating product category URLs, designing REST API endpoint paths, or generating markdown file basenames.",
+      "whyItIsUseful": "Raw titles contain spaces, exclamation marks, question marks, and uppercase letters that create messy, percent-encoded URLs (e.g., `%20`, `%21`) if not sanitized. Clean slugs improve search engine click-through rates (CTR) and user trust."
+    },
+    "keyFeatures": [
+      {
+        "title": "Multi-Step Regex Sanitization Pipeline",
+        "description": "Converts to lowercase, removes all non-word/non-hyphen characters, collapses multiple spaces/underscores into single hyphens, and trims leading/trailing hyphens."
+      },
+      {
+        "title": "One-Click Permlink Copy",
+        "description": "Transfers the sanitized slug directly to your clipboard for instant pasting into your CMS slug field or code repository."
+      },
+      {
+        "title": "Instant Keystroke Feedback",
+        "description": "Updates the resulting URL slug in real time as you edit the headline input field."
+      },
+      {
+        "title": "100% Private Client-Side Processing",
+        "description": "Unpublished article headlines, confidential product launch names, and proprietary content titles remain strictly in your browser RAM."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Headline or Title",
+          "instruction": "Type or paste your article title (e.g., 10 Best Client Side Utility Tools For Freelancers In 2026!)."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Inspect Sanitized Slug",
+          "instruction": "Review the generated lowercase, hyphenated slug in the output card."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy Clean Permalink",
+          "instruction": "Click the copy button to transfer the slug to your clipboard."
+        }
+      ]
+    },
+    "technicalPurpose": "Provides standardized string sanitization converting raw prose headlines into RFC 3986 friendly URL slugs for web routing and SEO.",
+    "inputSpecification": {
+      "format": "UTF-8 headline or title string",
+      "characterEncoding": "UTF-8",
+      "acceptedFormats": [
+        "Prose article titles",
+        "Product names",
+        "Documentation headings"
+      ],
+      "sampleValidInput": "10 Best Client Side Utility Tools For Freelancers In 2026!"
+    },
+    "outputSpecification": {
+      "format": "Lowercase hyphen-delimited ASCII slug",
+      "structureDescription": "Contains only alphanumeric characters and single hyphens, with zero leading or trailing hyphens.",
+      "sampleOutput": "10-best-client-side-utility-tools-for-freelancers-in-2026",
+      "formattingNotes": "Complies with Google SEO URL structure recommendations."
+    },
+    "technicalStandard": "IETF RFC 3986 & Google Search Essentials URL Structure Guidelines",
+    "codeExample": {
+      "language": "javascript",
+      "title": "Robust SEO URL Slug Sanitization Pipeline",
+      "code": "// Standard SEO slug generator pipeline in JavaScript\nfunction createSlug(title) {\n  return title\n    .toLowerCase()\n    .trim()\n    .replace(/[^\\w\\s-]/g, '')     // Remove non-word chars (except spaces and hyphens)\n    .replace(/[\\s_-]+/g, '-')       // Replace spaces, underscores, and consecutive hyphens with a single hyphen\n    .replace(/^-+|-+$/g, '');       // Trim leading and trailing hyphens\n}\n\nconsole.log(createSlug('10 Best Client Side Tools In 2026!'));\n// Output: \"10-best-client-side-tools-in-2026\"",
+      "inputSnippet": "createSlug('10 Best Client Side Tools In 2026!')",
+      "outputSnippet": "'10-best-client-side-tools-in-2026'",
+      "explanation": "Sequentially applies lowercase normalization, symbol stripping, space-to-hyphen conversion, and boundary trimming."
+    },
+    "commonDiagnostics": [
+      {
+        "issue": "Accented characters stripped completely (e.g., café -> caf)",
+        "cause": "The basic regex [^\\w\\s-] treats accented Unicode characters as non-word characters in standard ASCII regexes.",
+        "solution": "For international multilingual sites, apply String.prototype.normalize(\"NFD\").replace(/[\\u0300-\\u036f]/g, \"\") prior to slugification to convert \"café\" to \"cafe\"."
+      },
+      {
+        "issue": "Consecutive hyphens (e.g., word---word)",
+        "cause": "When multiple symbols or punctuation marks sit between words (e.g. \"word - - word\").",
+        "solution": "The replacement rule /[\\s_-]+/g ensures any sequence of spaces and hyphens collapses into exactly one hyphen."
+      }
+    ],
+    "securityAndPrivacy": {
+      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
+      "networkIsolation": "100% in-browser RAM execution, zero network transmission",
+      "zeroDataPersistence": true,
+      "browserSandboxLevel": "Standard DOM sandbox"
+    },
+    "technicalLimitations": [
+      "Standard regex operates on ASCII alphanumeric characters; non-Latin alphabets (Cyrillic, Arabic, Chinese) require transliteration libraries (like slugify/transliteration).",
+      "Does not automatically filter English stop words (e.g. \"the\", \"and\", \"of\"); editors can manually prune words for brevity."
+    ],
+    "faqs": [
+      {
+        "question": "Why are hyphens preferred over underscores in URL slugs?",
+        "directAnswer": "Google official search guidelines explicitly recommend using hyphens (`-`) rather than underscores (`_`) to separate words in URLs. Google crawler treats hyphens as word separators (reading \"free-tools\" as two separate words: \"free\" and \"tools\"), whereas underscores may be treated as connecting characters (reading \"free_tools\" as one single compound token).",
+        "contextOrTip": "Always use hyphens for web permalinks and routing paths."
+      },
+      {
+        "question": "What is the ideal length for an SEO URL slug?",
+        "directAnswer": "The ideal SEO slug is concise: between 3 to 5 words (approximately 30 to 60 characters). Shorter URLs are easier for users to read, copy, and share, and search engines award greater topical prominence to focused keywords.",
+        "contextOrTip": "Omit unnecessary stop words (like \"in\", \"a\", \"the\", \"for\") if they don't change the meaning of the topic."
+      },
+      {
+        "question": "Why should URL slugs always be strictly lowercase?",
+        "directAnswer": "While Windows web servers are case-insensitive, Linux web servers (which power ~90% of the web) are strictly case-sensitive. Having uppercase letters in slugs can lead to 404 Not Found errors or duplicate content penalties if search engines crawl both `/Tools` and `/tools`.",
+        "contextOrTip": "Enforcing lowercase slugs at creation eliminates casing mismatch bugs completely."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Transliteration Notice: This tool sanitizes standard Latin/ASCII text. Non-Latin writing systems (Chinese, Japanese, Arabic, Cyrillic) should be paired with specialized transliteration packages."
+    ],
+    "relatedEntityIds": [
+      "url-encoder-decoder",
+      "case-converter",
+      "word-counter",
+      "hash-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

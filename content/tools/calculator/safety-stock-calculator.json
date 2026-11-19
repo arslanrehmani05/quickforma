@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "safety-stock-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_safety-stock-calculator",
+    "recordKey": "content/tools/calculator/safety-stock-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.053Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SafetyStockCalculator.tsx",
+        "fingerprintSha256": "cdae56f2eb997b39fc84430fd26f9209027b2433ea6eef4e570f502301bc2c7f",
+        "charCount": 4352,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "safety-stock-calculator",
+    "name": "Safety Stock Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_safety-stock-calculator",
+    "recordKey": "content/tools/calculator/safety-stock-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-management",
+    "pillar": "operations",
+    "primaryTopic": "Safety Stock Buffer, Max vs Average Demand Variance & Buffer Stock",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Safety Stock",
+      "Maximum Daily Usage",
+      "Average Daily Usage",
+      "Maximum Lead Time",
+      "Average Lead Time",
+      "Demand Variance",
+      "Buffer Inventory"
+    ],
+    "summaryDirectAnswer": "Safety stock is the emergency reserve inventory held to insulate a business against unexpected spikes in customer demand and unforeseen supplier shipment delays. Using the classic extreme-variance model, it is calculated as (Maximum Daily Usage × Maximum Lead Time) minus (Average Daily Usage × Average Lead Time).",
+    "seo": {
+      "title": "Safety Stock Calculator - Calculate Buffer Stock for Demand & Lead Time Variance",
+      "description": "Free client-side safety stock calculator. Determine the exact buffer inventory needed to protect against supplier delays and sudden demand surges using maximum versus average variance.",
+      "keywords": [
+        "safety stock calculator",
+        "how to calculate safety stock",
+        "safety stock formula",
+        "buffer stock calculation",
+        "inventory variance calculator"
+      ],
+      "targetQueries": [
+        "safety stock formula with max and average",
+        "how to calculate buffer stock for inventory",
+        "safety stock calculation example with lead time"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations & Inventory Management",
+      "bestFor": "Warehouse operators, manufacturing plant managers, e-commerce brand founders, and distribution planners",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Calculation Model",
+          "value": "Max-Average Variance Method"
+        },
+        {
+          "label": "Protection Scope",
+          "value": "Demand Surges & Supplier Delays"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the required reserve unit buffer needed to absorb worst-case combinations of maximum customer buying spikes and extended vendor delivery delays.",
+      "whoShouldUseIt": "Operations executives, supply chain analysts, and e-commerce store managers seeking a quantitative defense against supply chain volatility.",
+      "whenToUseIt": "Use when establishing baseline inventory stocking rules, onboarding new overseas suppliers with uncertain delivery times, or auditing safety buffer investments.",
+      "whyItIsUseful": "Too little safety stock results in lost sales, canceled backorders, and damaged customer trust. Too much safety stock inflates inventory carrying costs and risks inventory obsolescence."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dual-Factor Variance Analysis",
+        "description": "Simultaneously accounts for volatility on the demand side (daily sales fluctuations) and the supply side (lead time delays)."
+      },
+      {
+        "title": "Integrated Reorder Point Generation",
+        "description": "Automatically combines average lead time consumption with the computed safety stock to provide an actionable reorder point."
+      },
+      {
+        "title": "Negative Variance Clamping",
+        "description": "Ensures mathematical safety by clamping reserve stock to zero if average inputs mistakenly exceed maximum inputs."
+      },
+      {
+        "title": "Confidential Browser-Based Execution",
+        "description": "Sensitive sales volume and supplier operational turnaround statistics remain private in browser memory without server tracking."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Maximum & Average Daily Usage",
+          "instruction": "Input the highest single-day unit sales volume observed during peak spikes alongside your standard average daily sales volume."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Input Maximum & Average Lead Time (Days)",
+          "instruction": "Enter the longest recorded calendar days from PO submission to delivery, followed by your typical average lead time."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Review Computed Safety Stock Buffer",
+          "instruction": "Examine the calculated safety stock units required to shield your business under worst-case simultaneous delays and surges."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Implement in Reorder Point Rules",
+          "instruction": "Add this safety stock figure into your ERP or inventory software as the static buffer component of your Reorder Point (ROP)."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides procurement teams with a clear mathematical safety margin to prevent stockout crises during unexpected supplier delays or seasonal sales surges.",
+    "calculationMethodology": "The calculator computes the maximum usage scenario as maxDailyUsage * maxLeadTime, the average scenario as avgDailyUsage * avgLeadTime, safetyStock as Math.max(0, maxScenario - avgScenario), and the combined reorderPoint as avgScenario + safetyStock.",
+    "formula": {
+      "equationText": "Safety Stock = (Max Daily Usage * Max Lead Time) - (Avg Daily Usage * Avg Lead Time)",
+      "latexExpression": "\\text{SS} = (D_{\\max} \\times L_{\\max}) - (D_{\\text{avg}} \\times L_{\\text{avg}})",
+      "variables": [
+        {
+          "symbol": "D_max",
+          "name": "Max Daily Usage",
+          "description": "Peak unit sales or consumption observed in a single day",
+          "unit": "Units/day"
+        },
+        {
+          "symbol": "D_avg",
+          "name": "Avg Daily Usage",
+          "description": "Normal average unit sales or consumption per day",
+          "unit": "Units/day"
+        },
+        {
+          "symbol": "L_max",
+          "name": "Max Lead Time",
+          "description": "Longest recorded calendar days to receive a replenishment delivery",
+          "unit": "Days"
+        },
+        {
+          "symbol": "L_avg",
+          "name": "Avg Lead Time",
+          "description": "Normal average calendar days for delivery replenishment",
+          "unit": "Days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Automotive Component Inventory Safety Buffer",
+      "scenarioDescription": "A distribution center sells an average of 30 commercial brake pads per day, with peak demand reaching 55 pads per day. Supplier lead time averages 14 days but has stretched to 22 days during freight disruptions.",
+      "inputs": [
+        {
+          "name": "maxDailyUsage",
+          "label": "Max Daily Usage",
+          "sampleValue": 55,
+          "unit": "units/day"
+        },
+        {
+          "name": "avgDailyUsage",
+          "label": "Avg Daily Usage",
+          "sampleValue": 30,
+          "unit": "units/day"
+        },
+        {
+          "name": "maxLeadTime",
+          "label": "Max Lead Time",
+          "sampleValue": 22,
+          "unit": "days"
+        },
+        {
+          "name": "avgLeadTime",
+          "label": "Avg Lead Time",
+          "sampleValue": 14,
+          "unit": "days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Maximum Usage Scenario",
+          "calculation": "55 units/day * 22 days",
+          "result": "1,210 units"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Average Usage Scenario",
+          "calculation": "30 units/day * 14 days",
+          "result": "420 units"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Subtract Average from Maximum Scenario",
+          "calculation": "1,210 units - 420 units",
+          "result": "790 units Safety Stock"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Derive Associated Reorder Point",
+          "calculation": "420 units (Avg Demand) + 790 units (Safety Stock)",
+          "result": "1,210 units ROP"
+        }
+      ],
+      "finalResult": {
+        "label": "Recommended Safety Stock",
+        "value": "790 units (ROP: 1,210 units)"
+      },
+      "interpretation": "Holding a safety stock buffer of 790 units guarantees that even if customer demand peaks at 55 units per day while the shipment is delayed to the maximum 22 days, the warehouse will satisfy every customer order without stocking out."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Fast-moving consumer goods hold 7 to 14 days of safety stock; complex industrial machinery parts hold 30 to 60 days of safety stock.",
+      "goodVsBadBenchmarks": "Zero safety stock exposes business to guaranteed stockouts; safety stock exceeding 90 days of normal sales signals excessive working capital allocation.",
+      "actionableGuidance": "Segment inventory using ABC classification: assign higher safety stock buffers to high-margin \"A\" items and lower buffers to slow-moving \"C\" items."
+    },
+    "assumptionsAndLimitations": [
+      "Maximum values reflect realistic peak operational conditions rather than impossible black-swan events.",
+      "Units of measure for usage and lead time are uniform (units/day and calendar days).",
+      "Inventory is replenished in full discrete shipments."
+    ],
+    "faqs": [
+      {
+        "question": "What is the main difference between safety stock and reorder point?",
+        "directAnswer": "Safety stock is the static reserve buffer kept in the warehouse for emergencies. The Reorder Point is the trigger level that initiates a new purchase order, equal to the expected demand during the delivery lead time plus the safety stock buffer."
+      },
+      {
+        "question": "Can safety stock be calculated using normal distribution Z-scores?",
+        "directAnswer": "Yes. Advanced statistical models use standard deviation of lead time demand multiplied by a service-level Z-score (such as 1.65 for 95% service level). The Max-Average formula used here provides an intuitive, robust worst-case bound without requiring complex variance statistics."
+      },
+      {
+        "question": "Does safety stock protect against forecast error?",
+        "directAnswer": "Yes. Safety stock specifically protects against forecast inaccuracies, unpredicted promotional spikes, supplier factory backlogs, and logistics port congestion."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "The Max-Average formula models extreme worst-case scenarios and can lead to conservative (higher) buffer quantities compared to normal distribution statistical Z-score models.",
+      "Does not replace supplier accountability; safety stock buffers should not be used as an excuse to tolerate chronically unreliable vendors.",
+      "Perishable goods and fast-depreciating tech products require dynamic buffer balancing to avoid spoilage and price depreciation."
+    ],
+    "relatedEntityIds": [
+      "reorder-point-calculator",
+      "eoq-calculator",
+      "volumetric-weight-calculator"
+    ]
+  }
+}

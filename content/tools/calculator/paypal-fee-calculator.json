@@ -1,0 +1,233 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "paypal-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_paypal-fee-calculator",
+    "recordKey": "content/tools/calculator/paypal-fee-calculator.json",
+    "generatedAt": "2026-11-18T04:34:32.075Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PaypalFeeCalculator.tsx",
+        "fingerprintSha256": "8e6bfb0f7fa85bc71259a6e81bb0580863a8407ffbb57d42dd8247ba3e84a113",
+        "charCount": 4917,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "paypal-fee-calculator",
+    "name": "PayPal Merchant Fee & Net Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_paypal-fee-calculator",
+    "recordKey": "content/tools/calculator/paypal-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "PayPal Merchant Fees, Commercial Transaction Rates & Invoicing",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "PayPal Merchant Fee",
+      "Domestic Standard Rate (3.49% + $0.49)",
+      "International Rate (4.99% + $0.49)",
+      "Net Payout Amount",
+      "Gross Invoice Amount",
+      "Goods and Services Fee",
+      "Fixed Transaction Fee"
+    ],
+    "summaryDirectAnswer": "The PayPal Fee Calculator models merchant processing fees for commercial transactions under PayPal’s standard US fee schedule (3.49% + $0.49 for domestic transactions and 4.99% + $0.49 for international transactions). It provides both standard net payout after fee deductions and the reverse gross invoice amount required to cover all PayPal deductions.",
+    "seo": {
+      "title": "PayPal Fee Calculator - Calculate Commercial Merchant Fees & Net Payout",
+      "description": "Free client-side PayPal fee calculator. Calculate exact PayPal merchant fees for domestic (3.49% + $0.49) and international (4.99% + $0.49) goods and services transactions.",
+      "keywords": [
+        "paypal fee calculator",
+        "paypal transaction fees",
+        "how much does paypal charge for goods and services",
+        "paypal fee formula",
+        "paypal invoice calculator"
+      ],
+      "targetQueries": [
+        "how to calculate paypal fees",
+        "paypal fee calculator goods and services",
+        "how much to charge on paypal to get exact amount"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "E-Commerce & Digital Payments",
+      "bestFor": "E-commerce sellers, freelance contractors, digital creators, and international vendors",
+      "privacy": "100% Client-Side RAM (Zero server telemetry)",
+      "timeRequired": "Under 5 seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Domestic Commercial",
+          "value": "3.49% + $0.49 per transaction"
+        },
+        {
+          "label": "International Commercial",
+          "value": "4.99% + $0.49 per transaction"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates exact deductions for PayPal commercial \"Goods & Services\" transactions, computing forward net proceeds and reverse invoice gross-ups across domestic and international transaction types.",
+      "whoShouldUseIt": "Freelancers accepting payments via PayPal invoice, e-commerce stores offering PayPal checkout, and digital creators selling overseas products.",
+      "whenToUseIt": "Use before sending a PayPal invoice, accepting international commercial payments, or auditing merchant monthly processing deductions.",
+      "whyItIsUseful": "PayPal’s standard commercial rate (3.49% + $0.49) is materially higher than standard credit card rates (2.9% + $0.30). Failing to calculate fees accurately eats directly into product gross margins."
+    },
+    "keyFeatures": [
+      {
+        "title": "Domestic & International Presets",
+        "description": "Pre-configures current US merchant rates: 3.49% + $0.49 for domestic payments and 4.99% + $0.49 for cross-border international sales."
+      },
+      {
+        "title": "Reverse Gross-Up Invoice Calculation",
+        "description": "Derives the exact billing amount to invoice a customer so that PayPal fees leave you with your exact target net payout."
+      },
+      {
+        "title": "Instant Fee Dissection",
+        "description": "Breaks down the percentage commission fee versus the fixed $0.49 per-transaction overhead in real time."
+      },
+      {
+        "title": "100% Private Local Compute",
+        "description": "Financial invoicing data and business customer billing amounts remain strictly in local browser memory without server transmission."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Transaction Amount ($)",
+          "instruction": "Input the transaction dollar value or your desired net take-home payment in US Dollars."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select Transaction Type (Domestic vs International)",
+          "instruction": "Choose Domestic (3.49% + $0.49) for US customer payments or International (4.99% + $0.49) for overseas customer payments."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Examine Forward Net Payout",
+          "instruction": "Review the fee deducted by PayPal and the exact net balance deposited into your PayPal account."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use Reverse Invoice Figure for Client Billing",
+          "instruction": "If sending a commercial invoice where the client agrees to cover processing overhead, bill the calculated gross amount."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Provides commercial sellers and online service providers with an instant mathematical verification of PayPal transaction fees to ensure proper pricing and profit margin protection.",
+    "calculationMethodology": "For domestic transactions, rate is 3.49% and fixed fee is $0.49. For international transactions, rate is 4.99% and fixed fee is $0.49. Forward fee is (amount * rate) + fixedFee; net is amount - fee. Reverse gross invoice is (amount + fixedFee) / (1 - rate); fee to ask is grossInvoice - amount.",
+    "formula": {
+      "equationText": "Fee Amount = (Amount * Rate) + Fixed Fee; Net Amount = Amount - Fee Amount; Gross Invoice = (Amount + Fixed Fee) / (1 - Rate)",
+      "latexExpression": "F_{\\text{paypal}} = (A \\times r) + 0.49, \\quad A_{\\text{net}} = A - F_{\\text{paypal}}, \\quad A_{\\text{gross}} = \\frac{A_{\\text{target}} + 0.49}{1 - r}",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Transaction Amount",
+          "description": "Gross charge billed to customer or received via PayPal invoice",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "r",
+          "name": "Fee Rate",
+          "description": "PayPal commercial rate: 3.49% domestic or 4.99% international",
+          "unit": "Decimal"
+        },
+        {
+          "symbol": "0.49",
+          "name": "Fixed Fee",
+          "description": "Fixed per-transaction commercial fee ($0.49)",
+          "unit": "USD ($)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Freelance Design Retainer via PayPal Invoice",
+      "scenarioDescription": "A graphic designer invoices an international client $1,200.00 for brand identity guidelines. The client pays via PayPal Goods & Services using an overseas credit card (4.99% + $0.49 rate). How much does PayPal deduct, and what is the net payout?",
+      "inputs": [
+        {
+          "name": "amount",
+          "label": "Invoice Amount",
+          "sampleValue": 1200,
+          "unit": "USD"
+        },
+        {
+          "name": "transactionType",
+          "label": "Transaction Type",
+          "sampleValue": "International (4.99% + $0.49)",
+          "unit": "Preset"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Calculate Percentage Commission Fee",
+          "calculation": "$1,200.00 * 0.0499",
+          "result": "$59.88"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Add Fixed Per-Transaction Fee",
+          "calculation": "$59.88 + $0.49",
+          "result": "$60.37 Total PayPal Fee"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Deduct Fee to Determine Net Payout",
+          "calculation": "$1,200.00 - $60.37",
+          "result": "$1,139.63 Net Payout"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Payout Received",
+        "value": "$1,139.63 (Total PayPal Fee: $60.37)"
+      },
+      "interpretation": "On a $1,200.00 international transaction, PayPal retains $60.37 (5.03% effective fee), leaving the designer with $1,139.63. If the designer wanted to clear exactly $1,200.00 net, they would have needed to invoice $1,263.54 (($1,200 + $0.49) / (1 - 0.0499))."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Domestic PayPal Goods & Services fees average 3.49% + $0.49; international transactions average 4.99% + $0.49.",
+      "goodVsBadBenchmarks": "Paying 5%+ on large commercial transactions represents significant margin erosion; high-value invoices over $1,000 should explore direct bank rails.",
+      "actionableGuidance": "Use the reverse invoice calculation when drafting proposals, and apply for PayPal Micropayments (5% + $0.05) if selling products under $10."
+    },
+    "assumptionsAndLimitations": [
+      "Standard US PayPal merchant account rates applied.",
+      "Commercial Goods and Services transaction classification.",
+      "Excludes micropayment tiered pricing (5.0% + $0.05) and QR code in-person rates."
+    ],
+    "faqs": [
+      {
+        "question": "Why are PayPal commercial fees higher than Stripe?",
+        "directAnswer": "PayPal charges higher fees (3.49% + $0.49 vs Stripe’s 2.9% + $0.30) primarily because of brand equity, high customer conversion rates, built-in fraud screening, and buyer protection guarantees trusted by consumers worldwide."
+      },
+      {
+        "question": "What is PayPal’s Micropayments fee rate?",
+        "directAnswer": "For businesses selling low-cost digital goods (under $10), PayPal offers a Micropayments rate of 5.0% + $0.05 per transaction upon request. For a $3.00 transaction, micropayments charge $0.20 instead of the standard $0.59."
+      },
+      {
+        "question": "Does PayPal refund fees when I issue a customer refund?",
+        "directAnswer": "No. Effective October 2019, PayPal does not return the original transaction fees (percentage or fixed fee) when you refund a customer payment."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Applies strictly to commercial Goods & Services transactions and PayPal Invoicing; personal \"Friends & Family\" payments have different zero-fee rules for bank-funded transfers.",
+      "International transactions involving currency exchange carry an additional 3.0% to 4.0% foreign exchange spread retained by PayPal.",
+      "PayPal does not return payment processing fees when issuing refunds to buyers."
+    ],
+    "relatedEntityIds": [
+      "stripe-fee-calculator",
+      "shopify-fee-calculator",
+      "etsy-fee-calculator"
+    ]
+  }
+}

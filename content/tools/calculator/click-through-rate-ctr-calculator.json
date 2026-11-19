@@ -1,0 +1,262 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "click-through-rate-ctr-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_click-through-rate-ctr-calculator",
+    "recordKey": "content/tools/calculator/click-through-rate-ctr-calculator.json",
+    "generatedAt": "2026-11-18T17:28:45.543Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ClickThroughRateCtrCalculator.tsx",
+        "fingerprintSha256": "62cbac29f56ad7be8274a2687964380c10bf82a28471241665d5edb7c96abab9",
+        "charCount": 3649,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T17:28:45.543Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "click-through-rate-ctr-calculator",
+    "name": "Impressions & Clicks CTR Percentage Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_click-through-rate-ctr-calculator",
+    "recordKey": "content/tools/calculator/click-through-rate-ctr-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Click-Through Rate (CTR), Cost Per Click (CPC) & CPM Solvers",
+    "searchIntent": "commercial",
+    "relevantTerminology": [
+      "Click-Through Rate (CTR)",
+      "Cost Per Click (CPC)",
+      "Cost Per Mille (CPM)",
+      "Ad Impressions",
+      "Total Clicks",
+      "Quality Score & Ad Rank",
+      "Search Engine Result Pages (SERP)",
+      "Conversion Funnel Velocity"
+    ],
+    "summaryDirectAnswer": "Click-Through Rate (CTR) measures the percentage of people who click on a hyperlink, digital advertisement, or search engine result after viewing it: CTR (%) = (Total Clicks / Total Impressions) * 100. Cost Per Click (CPC) = Total Cost / Total Clicks.",
+    "seo": {
+      "title": "CTR Calculator | Click-Through Rate, CPC & CPM Solver",
+      "description": "Calculate click-through rate (CTR percentage), Cost Per Click (CPC), and Cost Per Mille (CPM) from impressions, clicks, and marketing spend.",
+      "keywords": [
+        "ctr calculator",
+        "click through rate calculator",
+        "cpc calculator",
+        "cpm calculator",
+        "ad impression clicks",
+        "conversion rate optimization"
+      ],
+      "targetQueries": [
+        "how to calculate CTR formula from impressions and clicks",
+        "CTR CPC CPM marketing calculator online free",
+        "click through rate benchmarks for Google Ads and Meta"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Digital Marketing & SEO Analytics",
+      "bestFor": "Digital marketers, SEO specialists, social media advertisers, and performance analysts",
+      "privacy": "100% Client-Side RAM (Zero impression or spend data logged)",
+      "timeRequired": "Instant (< 1 ms calculation)",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Calculated Outputs",
+          "value": "CTR (%), CPC ($), CPM ($)"
+        },
+        {
+          "label": "Evaluation Basis",
+          "value": "Digital Impressions vs Link Clicks"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates Click-Through Rate (CTR) percentage, derives average Cost Per Click (CPC), and computes Cost Per Thousand Impressions (CPM) across digital advertising and organic search campaigns.",
+      "whoShouldUseIt": "Digital marketers, SEO specialists, social media advertisers, email marketing managers, and performance media analysts.",
+      "whenToUseIt": "Evaluate daily to assess creative ad engagement, benchmark organic Google Search Console snippet performance, or audit email newsletter open-to-click rates.",
+      "whyItIsUseful": "CTR is the premier barometer of creative resonance and audience intent; higher CTR lowers bidding costs in ad auctions and signals high relevance to search engine ranking algorithms."
+    },
+    "keyFeatures": [
+      {
+        "title": "Precision CTR Percentage Engine",
+        "description": "Computes exact click-through percentage to two decimal places from raw impression and click engagement data.",
+        "benefit": "Instantly quantifies creative headline and thumbnail resonance."
+      },
+      {
+        "title": "Cost Per Click (CPC) Derivation",
+        "description": "Calculates the effective monetary cost incurred for each individual site visitor driven from marketing spend.",
+        "benefit": "Enables precise traffic acquisition budgeting."
+      },
+      {
+        "title": "Cost Per Mille (CPM) Solver",
+        "description": "Standardizes advertising reach costs per 1,000 impressions to benchmark media efficiency across display and social networks.",
+        "benefit": "Allows apples-to-apples cost comparisons across disparate ad channels."
+      },
+      {
+        "title": "Private In-Browser Execution",
+        "description": "Runs entirely client-side with zero data logging or server transmission.",
+        "benefit": "Protects proprietary campaign spend and conversion metrics."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Input Total Impressions",
+          "instruction": "Enter the total count of times your advertisement, email, or search result snippet was displayed to users.",
+          "tip": "Ensure impressions reflect unique or total ad views according to your reporting platform standard."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Total Recorded Clicks",
+          "instruction": "Input the exact number of user link clicks logged across the campaign or reporting timeframe.",
+          "tip": "Use link clicks or landing page views rather than general social media reactions."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Total Campaign Cost (Optional)",
+          "instruction": "Enter total monetary spend incurred during the evaluated period to automatically derive CPC and CPM metrics.",
+          "tip": "If evaluating organic SEO or free social traffic, enter 0 to focus exclusively on percentage CTR."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Benchmark Metrics Against Averages",
+          "instruction": "Review calculated CTR (%), CPC ($), and CPM ($) against industry benchmarks to optimize ad copy and headlines.",
+          "tip": "A high impression volume with low CTR indicates weak ad headlines or poor audience targeting."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Enables digital marketing specialists, PPC account managers, and SEO directors to benchmark creative engagement, diagnose ad fatigue, optimize search engine snippet CTR, and calculate accurate cost-per-click metrics.",
+    "calculationMethodology": "Solves CTR (%) = (Total Clicks / Total Impressions) * 100. Computes CPC = Total Cost / Total Clicks. Solves CPM = (Total Cost / Total Impressions) * 1,000.",
+    "formula": {
+      "equationText": "CTR (%) = (Clicks / Impressions) * 100; CPC = Cost / Clicks; CPM = (Cost / Impressions) * 1000",
+      "latexExpression": "\\text{CTR}\\% = \\frac{\\text{Clicks}}{\\text{Impressions}} \\times 100; \\quad \\text{CPC} = \\frac{\\text{Cost}}{\\text{Clicks}}; \\quad \\text{CPM} = \\frac{\\text{Cost}}{\\text{Impressions}} \\times 1000",
+      "variables": [
+        {
+          "symbol": "Clicks",
+          "name": "Total Clicks",
+          "description": "Number of recorded user clicks on the link or creative",
+          "unit": "Clicks"
+        },
+        {
+          "symbol": "Impressions",
+          "name": "Total Impressions",
+          "description": "Total number of times the asset was displayed on screen",
+          "unit": "Views"
+        },
+        {
+          "symbol": "Cost",
+          "name": "Total Spend",
+          "description": "Monetary capital spent on advertising media and distribution",
+          "unit": "USD"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Google Search Ads Lead Generation Campaign Audit",
+      "scenarioDescription": "A commercial insurance brokerage runs a targeted Google Search Ads campaign. Over one month, the campaign logs 450,000 impressions, generates 9,450 website link clicks, and incurs a total media spend of $4,200.",
+      "inputs": [
+        {
+          "name": "impressions",
+          "label": "Ad Impressions",
+          "sampleValue": 450000,
+          "unit": "Views"
+        },
+        {
+          "name": "clicks",
+          "label": "Recorded Clicks",
+          "sampleValue": 9450,
+          "unit": "Clicks"
+        },
+        {
+          "name": "totalCost",
+          "label": "Campaign Media Spend",
+          "sampleValue": 4200,
+          "unit": "USD"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Compute Click-Through Rate (CTR)",
+          "calculation": "(9,450 Clicks / 450,000 Impressions) * 100",
+          "result": "2.10% CTR"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculate Cost Per Click (CPC)",
+          "calculation": "$4,200 Total Cost / 9,450 Clicks",
+          "result": "$0.44 Cost Per Click"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculate Cost Per Mille (CPM)",
+          "calculation": "($4,200 Total Cost / 450,000 Impressions) * 1,000",
+          "result": "$9.33 CPM"
+        }
+      ],
+      "finalResult": {
+        "label": "Click-Through Rate (CTR)",
+        "value": "2.10% (CPC: $0.44, CPM: $9.33)"
+      },
+      "interpretation": "The Google Search Ads campaign achieves a healthy 2.10% CTR with an efficient $0.44 average CPC. High relevance between search intent keywords and landing page ad copy keeps auction costs down, delivering qualified prospective insurance leads at an economical $9.33 CPM."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Average CTR benchmarks vary significantly by format: 1.5% to 3.5% for Google Search Ads, 0.8% to 1.6% for Facebook feed ads, 0.2% to 0.5% for Display banner networks, and 2.5% to 5.0% for targeted email newsletters.",
+      "goodVsBadBenchmarks": "A search ad CTR below 1.0% signals weak headline copy or poor keyword matching, which penalizes Google Quality Scores. A search ad CTR above 4.0% indicates top-tier relevance.",
+      "actionableGuidance": "To increase CTR: A/B test compelling hook headlines, include numerical data or percentages in ad copy, and utilize site link and callout ad extensions."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes tracking systems deduplicate rapid double-clicks and filter out automated malicious bot scrapers.",
+      "CTR measures initial link interest and click volume, but does not guarantee on-site conversion rate or purchase intent.",
+      "Audience saturation can lead to ad fatigue over time, causing CTR to naturally decay across multi-week campaigns."
+    ],
+    "faqs": [
+      {
+        "question": "Why does Google Ads reward campaigns that achieve higher CTRs?",
+        "directAnswer": "Google operates an auction system combining bid price with Quality Score. A higher expected CTR proves to Google that users find your ad relevant, resulting in higher ad rank positions at substantially lower actual cost-per-click charges."
+      },
+      {
+        "question": "What is the relationship between CTR and Conversion Rate (CVR)?",
+        "directAnswer": "CTR measures the percentage of ad viewers who click through to your landing page. Conversion Rate (CVR) measures the percentage of those landing page visitors who take an ultimate business action (such as buying a product or submitting a lead form)."
+      },
+      {
+        "question": "How does ad placement impact expected CTR benchmarks?",
+        "directAnswer": "Ad placement fundamentally dictates baseline CTR. Top-of-page search ads capture immediate high-intent searchers and achieve 3% to 6% CTRs, while passive sidebar display banners frequently generate CTRs below 0.3% due to banner blindness."
+      },
+      {
+        "question": "What is considered a healthy Click-to-Open Rate (CTOR) in email marketing?",
+        "directAnswer": "In email marketing, CTOR measures clicks divided by unique opens (rather than total sends). A healthy email CTOR typically ranges between 10% and 18%, indicating that subscribers who read your subject line found the internal newsletter content engaging."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "A high CTR with zero on-page conversions indicates misleading clickbait ad copy or a slow landing page.",
+      "Always evaluate CTR in conjunction with Cost Per Acquisition (CPA) and total return on ad spend."
+    ],
+    "relatedEntityIds": [
+      "cpm-ad-cost-calculator",
+      "return-on-ad-spend-roas",
+      "customer-acquisition-cost-cac",
+      "ab-test-significance-calculator"
+    ],
+    "lastUpdated": "2026-11-18"
+  }
+}

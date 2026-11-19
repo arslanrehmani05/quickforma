@@ -1,0 +1,253 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pathfinding",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_pathfinding",
+    "recordKey": "content/games/cognitive_game/pathfinding.json",
+    "generatedAt": "2026-11-18T07:01:01.056Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/PathfindingGame.tsx",
+        "fingerprintSha256": "f90710d7ac3d8551b82693889c5d3d0388a0b9d340d4a68671e7960f76b7e84a",
+        "charCount": 16284,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.056Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "pathfinding",
+    "name": "Pathfinding",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_pathfinding",
+    "recordKey": "content/games/cognitive_game/pathfinding.json",
+    "category": "mind-suite",
+    "subcategory": "mind:planning",
+    "pillar": "mind-suite",
+    "primaryTopic": "Maze Traversal, Spatial Planning & Shortest Path Heuristics",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Spatial Pathfinding",
+      "Maze Traversal",
+      "Shortest Path Heuristic",
+      "Dead-End Pruning",
+      "Mental Forward Search",
+      "Graph Search Algorithms (A* / Dijkstra)"
+    ],
+    "summaryDirectAnswer": "The Pathfinding game tests forward spatial planning, maze navigation, and heuristic search. Players analyze complex grid labyrinths to find the shortest viable route between start and goal nodes while avoiding dead ends and calculating optimal move counts.",
+    "seo": {
+      "title": "Pathfinding Game - Maze Traversal & Spatial Planning Puzzle",
+      "description": "Free spatial pathfinding puzzle game. Practice mental maze traversal, forward planning, and shortest path search against the clock.",
+      "keywords": [
+        "pathfinding game",
+        "maze traversal puzzle",
+        "spatial planning game",
+        "shortest path puzzle online",
+        "forward search cognitive game"
+      ],
+      "targetQueries": [
+        "pathfinding puzzle game online",
+        "maze navigation spatial planning",
+        "shortest path logic puzzle 60 seconds"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Spatial Planning & Heuristic Search",
+      "bestFor": "Gamers, robotics engineers, programmers, logistics planners, and chess players",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Grid Sizes",
+          "value": "10×10 up to 20×20 Procedural Mazes"
+        },
+        {
+          "label": "Algorithm",
+          "value": "Kruskal / Prim Maze Generation with A* Validation"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Renders procedural 2D labyrinths with walls, obstacles, start nodes, and target exit points. Players trace and select the shortest viable route or navigate a token to the exit within a time limit.",
+      "whoShouldUseIt": "Developers learning pathfinding algorithms, logistics coordinators, drone pilots, and strategy game players.",
+      "whenToUseIt": "Play before strategic planning sessions or as a mental exercise in tree pruning and lookahead.",
+      "whyItIsUseful": "Spatial navigation engages place cells and grid cells in the hippocampus and entorhinal cortex. Practicing lookahead improves forward tree-search abilities."
+    },
+    "keyFeatures": [
+      {
+        "title": "Procedurally Generated Mazes",
+        "description": "Creates unique labyrinths with guaranteed solvability and calibrated dead-end branch depths."
+      },
+      {
+        "title": "Shortest Path Distance Benchmarking",
+        "description": "Computes true Manhattan and Dijkstra optimal move counts to compare against player path efficiency."
+      },
+      {
+        "title": "Smooth Arrow / Touch Navigation",
+        "description": "Responsive directional controls allow rapid mental navigation without cursor lag."
+      },
+      {
+        "title": "Zero Server Telemetry",
+        "description": "Generates and solves all mazes locally inside your browser memory with zero network delay."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Maze",
+          "instruction": "Click \"Start Pathfinding\" to load the initial procedural labyrinth and start the timer."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Trace Route Mentally",
+          "instruction": "Scan ahead from the green Start node toward the red Exit node, pruning dead-end branches."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Navigate to Exit",
+          "instruction": "Use Arrow Keys or Swipe gestures to move the runner token through the corridors."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review Efficiency",
+          "instruction": "Check your completion time and path efficiency ratio compared to the mathematical optimal path."
+        }
+      ]
+    },
+    "gameObjective": "Navigate the runner token from start to finish along the most direct path in the minimum possible time without getting trapped in dead ends.",
+    "mechanics": [
+      {
+        "phase": "Maze Construction",
+        "description": "Procedurally renders grid walls with single or multi-solution corridors.",
+        "scoringImpact": "Establishes spatial environment."
+      },
+      {
+        "phase": "Active Traversal",
+        "description": "Player moves token through corridors. Backtracking incurs time cost.",
+        "scoringImpact": "Reaching exit: +150 points + efficiency bonus."
+      },
+      {
+        "phase": "Round Progression",
+        "description": "Expands maze grid dimensions (10x10 -> 14x14 -> 18x18) upon successful completion.",
+        "scoringImpact": "Scales difficulty and reward multipliers."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Move Up",
+        "keyOrGesture": "Up Arrow / \"W\" Key / Swipe Up"
+      },
+      {
+        "action": "Move Down",
+        "keyOrGesture": "Down Arrow / \"S\" Key / Swipe Down"
+      },
+      {
+        "action": "Move Left",
+        "keyOrGesture": "Left Arrow / \"A\" Key / Swipe Left"
+      },
+      {
+        "action": "Move Right",
+        "keyOrGesture": "Right Arrow / \"D\" Key / Swipe Right"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint to complete as many progressive mazes as possible",
+    "difficultyProgression": {
+      "stagesOrLevels": "Grid size expands from 10×10 to 18×18 with deeper dead-end branch complexity",
+      "adaptationTrigger": "Completing a maze with >85% path efficiency advances to a larger grid."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = Sum of (Maze Clear Points [150-300] + Path Efficiency Bonus - Time Penalties)",
+      "penalties": "-20 points per dead-end entry requiring full reversal.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Corridor Walker",
+          "scoreThreshold": "< 1,000 points",
+          "description": "Solves small mazes with frequent backtrack reversals."
+        },
+        {
+          "tierName": "Route Navigator",
+          "scoreThreshold": "1,000 – 2,200 points",
+          "description": "Effective forward scanning pruning obvious dead ends before entering."
+        },
+        {
+          "tierName": "Topological Pathfinder",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Fluid continuous lookahead clearing complex 18×18 mazes on optimal paths."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "Spatial Forward Planning",
+        "description": "Simulating sequential route branches ahead of physical execution."
+      },
+      {
+        "skillName": "Dead-End Pruning",
+        "description": "Visually eliminating blind corridors without having to physically walk them."
+      },
+      {
+        "skillName": "Spatial Working Memory",
+        "description": "Remembering previously explored junctions and maintaining orientation within the maze."
+      }
+    ],
+    "educationalBackground": "Maze solving is a foundational problem in artificial intelligence and cognitive science. Porteus (1965) established the Porteus Maze Test to measure planning and impulsivity. In neuroscience, O'Keefe and Nadel (1978) discovered that hippocampal place cells create an internal cognitive map supporting spatial pathfinding.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Trace Backwards from the Goal",
+        "explanation": "Mazes often have many decoy branches from the start, but fewer branches leading into the exit. Tracing from exit to start can reveal the path faster."
+      },
+      {
+        "tipTitle": "Identify Corridor Bottlenecks",
+        "explanation": "Look for the single corridor that bridges the left and right halves of the maze; your path must pass through it."
+      },
+      {
+        "tipTitle": "Keep Moving Smoothly",
+        "explanation": "Do not stop at every junction. Scan 3 steps ahead so your fingers move continuously."
+      }
+    ],
+    "performanceInterpretation": "Path efficiency (actual steps divided by optimal steps) measures spatial planning discipline versus impulsive trial-and-error wandering.",
+    "faqs": [
+      {
+        "question": "Does the game always guarantee a valid path exists?",
+        "directAnswer": "Yes. Every generated maze is mathematically validated using the A* pathfinding algorithm before being displayed to ensure at least one valid path exists."
+      },
+      {
+        "question": "What is path efficiency?",
+        "directAnswer": "Path efficiency is the ratio of the shortest possible path length to the number of moves you actually took. An efficiency of 100% means you never took a single wrong turn."
+      },
+      {
+        "question": "Are my maze routes saved or monitored?",
+        "directAnswer": "No. All mazes are generated, played, and discarded purely within local browser RAM with zero telemetry."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a clinical neurological diagnostic test.",
+      "Keyboard and touch input response latency can affect rapid navigation speed."
+    ],
+    "relatedEntityIds": [
+      "tactical-planner",
+      "peg-solitaire",
+      "mental-rotation"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

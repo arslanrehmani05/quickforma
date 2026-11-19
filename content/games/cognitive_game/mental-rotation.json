@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "mental-rotation",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "generationId": "gen_game_cognitive_game_mental-rotation",
+    "recordKey": "content/games/cognitive_game/mental-rotation.json",
+    "generatedAt": "2026-11-18T07:01:01.050Z",
+    "model": "antigravity-gemini",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/mind/MentalRotationGame.tsx",
+        "fingerprintSha256": "86fe0c6cfd69aeb0a0342a48e020868f4f0ad0b066cd676be61b95691faae859",
+        "charCount": 13384,
+        "role": "primary_component"
+      }
+    ],
+    "editorialReview": {
+      "status": "ready_for_editorial_review",
+      "reviewedAt": "2026-11-18T07:01:01.050Z",
+      "reviewer": "antigravity-gemini-agent",
+      "deterministicScore": 100,
+      "passedDeterministic": true,
+      "notes": "Initial production generation passing 100% of deterministic checks."
+    }
+  },
+  "content": {
+    "id": "mental-rotation",
+    "name": "Mental Rotation",
+    "entityKind": "game",
+    "contentType": "cognitive_game",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_game_cognitive_game_mental-rotation",
+    "recordKey": "content/games/cognitive_game/mental-rotation.json",
+    "category": "mind-suite",
+    "subcategory": "mind:spatial",
+    "pillar": "mind-suite",
+    "primaryTopic": "3D/2D Mental Spatial Rotation & Spatial Working Memory",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Shepard-Metzler Paradigm",
+      "Mental Rotation",
+      "Spatial Working Memory",
+      "Angular Disparity",
+      "Visuospatial Sketchpad",
+      "Isometric 3D Blocks"
+    ],
+    "summaryDirectAnswer": "The Mental Rotation game measures spatial visualization and manipulation based on the Shepard-Metzler paradigm. Players examine paired 2D and 3D shapes rotated at varied angular disparities to determine whether they are identical rotated objects or mirrored enantiomers.",
+    "seo": {
+      "title": "Mental Rotation Game - 3D Spatial Visualization & Rotation Test",
+      "description": "Free mental rotation test game. Train 3D spatial visualization, mental rotation speed, and angular disparity matching in 60-second rounds.",
+      "keywords": [
+        "mental rotation game",
+        "shepard metzler test online",
+        "3d spatial visualization game",
+        "spatial reasoning exercise",
+        "mental rotation speed test"
+      ],
+      "targetQueries": [
+        "mental rotation test online",
+        "3d mental rotation game 60 seconds",
+        "shepard and metzler spatial challenge"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Spatial Visualization & 3D Manipulation",
+      "bestFor": "Architects, mechanical engineers, surgeons, pilots, and 3D animators",
+      "privacy": "100% Client-Side RAM",
+      "timeRequired": "60 Seconds",
+      "cost": "Free Forever",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Paradigm",
+          "value": "Shepard & Metzler 3D Block Pairs"
+        },
+        {
+          "label": "Angular Disparity",
+          "value": "45°, 90°, 135°, 180°"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Displays two 3D multi-cube objects side by side. One object is rotated in 3D space by an angle between 45° and 180°. The player must mentally rotate the shape to verify whether it matches the target or is a mirrored distractor.",
+      "whoShouldUseIt": "Engineers, surgeons, CAD modelers, pilots, and students preparing for dental/medical spatial perception tests.",
+      "whenToUseIt": "Play before 3D CAD modeling, architectural drawing, or studying organic chemistry stereochemistry.",
+      "whyItIsUseful": "Mental rotation speed is one of the purest measures of the visuospatial sketchpad. Reaction time increases linearly with angular disparity, reflecting genuine mental simulation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Isometric 3D Block Renderings",
+        "description": "Features complex 10-cube branched shapes rendered with consistent isometric lighting."
+      },
+      {
+        "title": "Calibrated Angular Disparities",
+        "description": "Tests rotation angles across 45°, 90°, 135°, and 180° to measure rotation rate in degrees per second."
+      },
+      {
+        "title": "Challenging Mirrored Enantiomers",
+        "description": "Includes non-superimposable mirror reflections that cannot match through physical rotation."
+      },
+      {
+        "title": "100% Client-Side Canvas Operations",
+        "description": "Generates shapes locally in browser state with zero server roundtrips or score logging."
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Start Challenge",
+          "instruction": "Click \"Start Mental Rotation\" to begin the 60-second trial."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Compare the Two Shapes",
+          "instruction": "Inspect the reference shape on the left and the rotated candidate on the right."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mentally Rotate to Align",
+          "instruction": "Visualize rotating the right object in your mind until its main limb matches the left shape."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Confirm Match or Mirror",
+          "instruction": "Select \"Same (Rotated)\" if they match, or \"Different (Mirrored)\" if they do not."
+        }
+      ]
+    },
+    "gameObjective": "Accurately identify whether paired 3D block figures are identical rotated objects or mirrored distractors within 60 seconds.",
+    "mechanics": [
+      {
+        "phase": "Shape Presentation",
+        "description": "Displays reference and comparison 3D block objects at a defined angular disparity.",
+        "scoringImpact": "Establishes spatial problem."
+      },
+      {
+        "phase": "Rotation Decision",
+        "description": "Player selects \"Same\" or \"Different\".",
+        "scoringImpact": "Correct: +125 points + latency bonus. Incorrect: -40 points."
+      },
+      {
+        "phase": "Disparity Analysis",
+        "description": "Logs rotation latency across 45° vs 180° trials to compute rotation speed.",
+        "scoringImpact": "Calculates degrees-per-second mental velocity."
+      }
+    ],
+    "controls": [
+      {
+        "action": "Shapes are Same",
+        "keyOrGesture": "Left Arrow Key or \"Same\" Button"
+      },
+      {
+        "action": "Shapes are Different",
+        "keyOrGesture": "Right Arrow Key or \"Different\" Button"
+      }
+    ],
+    "sessionStructure": "60-second timed sprint with randomized angular disparity block pairs",
+    "difficultyProgression": {
+      "stagesOrLevels": "Progresses from simple 45° planar rotations to compound 180° dual-axis 3D rotations",
+      "adaptationTrigger": "High accuracy introduces complex asymmetric block branches with higher cube counts."
+    },
+    "scoringMethodology": {
+      "formulaDescription": "Score = (Correct Matches * 125) + Latency Bonus - (Errors * 40)",
+      "penalties": "-40 points per incorrect spatial judgment.",
+      "benchmarkTiers": [
+        {
+          "tierName": "Planar Thinker",
+          "scoreThreshold": "< 1,100 points",
+          "description": "Reliable on 2D rotations; slower mental simulation on deep 3D axis shifts."
+        },
+        {
+          "tierName": "Spatial Navigator",
+          "scoreThreshold": "1,100 – 2,200 points",
+          "description": "Fast, accurate mental rotation across 90° and 135° 3D angles."
+        },
+        {
+          "tierName": "Master Topologist",
+          "scoreThreshold": "> 2,200 points",
+          "description": "Exceptional 3D visualization rotating complex figures at over 60 degrees per second."
+        }
+      ]
+    },
+    "skillsExercised": [
+      {
+        "skillName": "3D Spatial Visualization",
+        "description": "Forming and retaining a coherent 3D mental model of multi-component geometric objects."
+      },
+      {
+        "skillName": "Continuous Mental Rotation",
+        "description": "Simulating smooth rotational trajectory transformations within the visuospatial sketchpad."
+      },
+      {
+        "skillName": "Enantiomer Discrimination",
+        "description": "Distinguishing between rotational invariance and chiral mirror inversion."
+      }
+    ],
+    "educationalBackground": "Roger Shepard and Jacqueline Metzler (1971) published the seminal mental rotation study in Science, showing that reaction time is a strictly linear function of the angle of rotation between shapes. This provided the first definitive empirical proof that mental images are analog representations subjected to physical-like mental physics.",
+    "gameplayTips": [
+      {
+        "tipTitle": "Pick One Distinct Feature",
+        "explanation": "Do not try to rotate the whole object at once. Focus on one distinct elbow bend or protruding arm."
+      },
+      {
+        "tipTitle": "Track the Hand Rule",
+        "explanation": "Notice whether a branch bends to the \"right\" or \"left\" relative to the main trunk."
+      },
+      {
+        "tipTitle": "Verify with a Second Landmark",
+        "explanation": "Once one branch aligns, quickly glance at the opposite end to ensure it wasn't mirrored."
+      }
+    ],
+    "performanceInterpretation": "Mental rotation speed is typically expressed in degrees rotated per second. Professional 3D artists and surgeons often achieve rates above 50°/s.",
+    "faqs": [
+      {
+        "question": "Why does a 180-degree rotation take longer than a 45-degree rotation?",
+        "directAnswer": "Your brain physically simulates the trajectory of rotation step-by-step. A 180° rotation requires traversing twice as much angular distance through working memory as a 90° rotation, directly increasing response time."
+      },
+      {
+        "question": "Can mental rotation ability be trained?",
+        "directAnswer": "Yes. Extensive cognitive research demonstrates that spatial visualization and mental rotation speed show marked improvement with regular practice and feedback."
+      },
+      {
+        "question": "Are my scores or rotation rates uploaded anywhere?",
+        "directAnswer": "No. All 3D rendering and timing measurements occur 100% locally in browser memory with complete privacy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Designed for recreational cognitive exercise and educational insight; not a formal dental or medical spatial aptitude score.",
+      "Perspective rendering on 2D flat screens requires visual depth cues; high ambient glare may reduce contrast."
+    ],
+    "relatedEntityIds": [
+      "paper-folding",
+      "pathfinding",
+      "pattern-challenge"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

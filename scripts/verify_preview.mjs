@@ -1,6 +1,7 @@
 /**
  * Verifies a deployed PREVIEW of the Astro site against astro/deploy/vercel.astro.json and the redirect map.
  * Read-only HTTP GET/HEAD requests, redirects NOT followed. Usage: node scripts/verify_preview.mjs https://<preview-host> [--sample N]
+ * Optional env VERCEL_BYPASS_SECRET (Protection Bypass for Automation) lets it pass Vercel Authentication; it is only sent as a header, never printed.
  * Exit code 1 if any check fails. Prints the exact observed Location headers so query-string behaviour is visible.
  */
 import fs from 'node:fs';
@@ -15,7 +16,7 @@ const map = JSON.parse(fs.readFileSync(root + 'astro/registry/redirect-map.gener
 const games = JSON.parse(fs.readFileSync(root + 'astro/registry/game-registry.generated.json', 'utf8')).games.map((g) => g.id);
 
 const fails = []; let n = 0;
-const get = (p, method = 'GET') => fetch(base + p, { method, redirect: 'manual', headers: { 'user-agent': 'quickforma-preview-verify' } });
+const get = (p, method = 'GET') => fetch(base + p, { method, redirect: 'manual', headers: { 'user-agent': 'quickforma-preview-verify', ...(process.env.VERCEL_BYPASS_SECRET ? { 'x-vercel-protection-bypass': process.env.VERCEL_BYPASS_SECRET } : {}) } });
 const check = (ok, msg) => { n++; if (!ok) { fails.push(msg); console.log('FAIL', msg); } };
 const locPath = (r) => { const l = r.headers.get('location') || ''; try { const u = new URL(l, base); return u.pathname + u.search; } catch { return l; } };
 

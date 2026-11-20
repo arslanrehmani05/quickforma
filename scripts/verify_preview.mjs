@@ -26,7 +26,7 @@ if (SAMPLE) plain = plain.filter((_, i) => i % Math.ceil(plain.length / SAMPLE) 
 for (const r of plain) { const res = await get(r.from, 'HEAD'); check(res.status === 301 && locPath(res).split('?')[0] === r.to, `${r.from}: expected 301 -> ${r.to}, got ${res.status} -> ${res.headers.get('location')}`); }
 // 2. Legacy game query URLs (observe whether ?game= is carried over)
 const observed = [];
-for (const id of SAMPLE ? games.slice(0, 5) : games) { const res = await get(`/mind?game=${id}`, 'HEAD'); const lp = locPath(res); observed.push(lp); check(res.status === 301 && lp.split('?')[0] === `/mind/${id}`, `/mind?game=${id}: expected 301 -> /mind/${id}, got ${res.status} -> ${lp}`); }
+for (const id of SAMPLE ? games.slice(0, 5) : games) { const res = await get(`/mind?game=${id}`, 'HEAD'); const lp = locPath(res); observed.push(lp); check(res.status === 301 && lp === `/mind/${id}`, `/mind?game=${id}: expected 301 -> /mind/${id} exactly (no query), got ${res.status} -> ${lp}`); }
 console.log('observed game redirect Location (first 3):', observed.slice(0, 3), '| query carried over:', observed.some((l) => l.includes('?')));
 check((await get('/mind?game=does-not-exist', 'HEAD')).status === 200, '/mind?game=<unknown> should serve the /mind hub (200)');
 // 3. Studio deep links serve the Studio page, not a 404, and are not redirected

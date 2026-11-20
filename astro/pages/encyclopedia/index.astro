@@ -27,11 +27,11 @@ const letterCounts = Object.fromEntries([...index.entriesByLetter].map(([k, v]) 
     </div>
 
     <section class="space-y-4 max-w-6xl mx-auto" aria-labelledby="cats-h">
-      <h2 id="cats-h" class="text-xl font-extrabold text-slate-900 tracking-tight">Browse by category <span class="text-sm font-mono text-slate-400">({index.entries.length} concepts)</span></h2>
+      <h2 id="cats-h" class="text-xl font-extrabold text-slate-900 tracking-tight">Browse by category <span class="text-sm font-mono text-slate-500">({index.entries.length} concepts)</span></h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
         {index.categories.map((c) => (
           <a href={categoryUrl(c.slug)} class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-indigo-200 hover:shadow-xs transition-all group">
-            <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{c.name} <span class="text-xs font-mono text-slate-400">({c.count})</span></h3>
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{c.name} <span class="text-xs font-mono text-slate-500">({c.count})</span></h3>
             {c.description && <p class="text-xs text-slate-500 line-clamp-2 mt-1">{c.description}</p>}
           </a>
         ))}
@@ -46,7 +46,7 @@ const letterCounts = Object.fromEntries([...index.entriesByLetter].map(([k, v]) 
     <section class="space-y-4 max-w-6xl mx-auto" aria-labelledby="az-h">
       <h2 id="az-h" class="text-xl font-extrabold text-slate-900 tracking-tight">A–Z index</h2>
       <nav aria-label="Alphabet" class="flex flex-wrap gap-1.5 text-sm">
-        {LETTERS.map((l) => letterCounts[l] ? <a href={letterUrl(l)} class="px-2.5 py-1 rounded-lg border bg-white border-slate-200 text-slate-700 hover:bg-slate-50 font-semibold">{l === 'other' ? '#' : l.toUpperCase()} <span class="text-[10px] text-slate-400">{letterCounts[l]}</span></a> : null)}
+        {LETTERS.map((l) => letterCounts[l] ? <a href={letterUrl(l)} class="px-2.5 py-1 rounded-lg border bg-white border-slate-200 text-slate-700 hover:bg-slate-50 font-semibold">{l === 'other' ? '#' : l.toUpperCase()} <span class="text-[10px] text-slate-500">{letterCounts[l]}</span></a> : null)}
       </nav>
     </section>
   </div>

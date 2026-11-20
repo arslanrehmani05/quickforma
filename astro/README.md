@@ -51,3 +51,11 @@ Key files: `astro/lib/encyclopedia/` (source, validation, indexes, Portable Text
   sitemap index as `/sitemap.xml` in the build output only; `public/sitemap.xml` is never modified.
 - `node scripts/astro_sitemap_diff.mjs [dist]` compares the Astro sitemap with the current one.
 - `astro/DEFECT-REPORT-generator-records.md`: the 10 broken generator records, for the content owner.
+
+## Production-readiness rehearsal (Stage 70-80, nothing applied)
+- `astro/deploy/CUTOVER-RUNBOOK.md` (cutover, objective rollback triggers, rollback, token sequence), `ENV-INVENTORY.md`, `GIT-PREVIEW-PROCEDURE.md`.
+- `astro/INDEXING-GATE-REPORT.md`, `astro/ACCESSIBILITY-REPORT.md`, `astro/DEFECT-REPORT-generator-records.md`.
+- `node scripts/audit_redirects.mjs` (520 rules x 1,115 legacy URLs: no chains, loops or shadowed pages), `node scripts/verify_preview.mjs <url>`.
+- Publishing pipeline: `.github/workflows/encyclopedia-rebuild.yml` (decide) + `encyclopedia-deploy.yml` (trigger); logic in `scripts/lib/deploy_guard.mjs` (tests: `tests/astro/deployGuard.test.ts`).
+- `bash scripts/dev/rehearse_build_failures.sh` rehearses outage, stale-cache, corrupt-cache and repeat builds.
+- Behaviour parity: `scripts/dev/browser/smoke_actions.mjs` (buttons, file upload, clipboard, download, print, keyboard, timers, canvas for 511 tools + 32 games).

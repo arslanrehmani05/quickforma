@@ -39,7 +39,7 @@ const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro
     <section class="space-y-4" aria-labelledby="more-games-h">
       <h2 id="more-games-h" class="text-xl font-extrabold text-slate-900 tracking-tight">More Mind Suite challenges</h2>
       <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-sm">
-        {more.map((g) => <li><a href={`/mind/${g.id}`} class="text-slate-700 hover:text-indigo-600 hover:underline font-semibold">{g.title}</a><span class="text-xs text-slate-400"> — {g.badge}</span></li>)}
+        {more.map((g) => <li><a href={`/mind/${g.id}`} class="text-slate-700 hover:text-indigo-600 hover:underline font-semibold">{g.title}</a><span class="text-xs text-slate-500"> — {g.badge}</span></li>)}
         <li><a href="/mind" class="text-indigo-600 hover:underline font-semibold">All 32 challenges</a></li>
       </ul>
     </section>

@@ -30,8 +30,9 @@ const out = {
     { source: '/ledger', destination: '/encyclopedia', statusCode: 301 },
     { source: '/ledger/:path*', destination: '/encyclopedia', statusCode: 301 },
     { source: '/category/:path*', destination: '/encyclopedia', statusCode: 301 },
-    // /mind?game=<id> -> /mind/<id>. One query-aware rule, limited to the real game ids (an unknown id falls through to the /mind hub).
-    { source: '/mind', has: [{ type: 'query', key: 'game', value: `(?<game>${gameIds.join('|')})` }], destination: '/mind/:game', statusCode: 301 },
+    // /mind?game=<id> -> /mind/<id>. The trailing `?game=` in the destination overrides the passed-through parameter so the final URL is clean
+    // (verified on a real Vercel preview: without it Vercel appends ?game=<id> to the destination). One query-aware rule, limited to the real game ids (an unknown id falls through to the /mind hub).
+    { source: '/mind', has: [{ type: 'query', key: 'game', value: `(?<game>${gameIds.join('|')})` }], destination: '/mind/:game?game=', statusCode: 301 },
   ],
   // Studio deep links (/studio/structure/..., /studio/vision) are client-side routes of the single Studio page.
   rewrites: [{ source: '/studio/:path+', destination: '/studio' }],

@@ -2606,7 +2606,7 @@
           "value": "(?<game>change-detection|codebreaker|dual-n-back|evidence-update|focus-challenge|go-no-go|logic-challenge|logic-grid|math-sprint|matrix-reasoning|mental-arithmetic-strategies|mental-rotation|nonogram-logic|number-comparison|number-sense|paper-folding|pathfinding|pattern-challenge|peg-solitaire|planning-constraints|probability-challenge|probability-lab|rule-discovery|sequence-ordering|sequence-recall|spatial-sequence|stroop-challenge|sustained-attention|tactical-planner|task-switch|tower-of-hanoi|visual-search)"
         }
       ],
-      "destination": "/mind/:game",
+      "destination": "/mind/:game?game=",
       "statusCode": 301
     }
   ],

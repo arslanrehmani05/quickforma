@@ -25,7 +25,7 @@ export const EntryBody: React.FC<{ entry: EncyclopediaEntry; tools: LinkedTool[]
           <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">{entry.title}</h1>
           {entry.synonyms.length > 0 && (
             <div className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500 pt-1">
-              <span className="font-semibold text-slate-400">Also known as:</span>
+              <span className="font-semibold text-slate-500">Also known as:</span>
               {entry.synonyms.map((s, i) => <span key={i} className="bg-slate-100 px-2 py-0.5 rounded text-slate-600 font-medium">{s}</span>)}
             </div>
           )}
@@ -46,7 +46,7 @@ export const EntryBody: React.FC<{ entry: EncyclopediaEntry; tools: LinkedTool[]
         )}
         {toc.length > 1 && (
           <nav aria-label="On this page" className="text-xs">
-            <p className="font-bold text-slate-400 uppercase tracking-wider mb-2">On this page</p>
+            <p className="font-bold text-slate-500 uppercase tracking-wider mb-2">On this page</p>
             <ul className="flex flex-wrap gap-x-4 gap-y-1">{toc.map((t) => <li key={t.id}><a href={`#${t.id}`} className="text-indigo-600 hover:underline font-semibold">{t.label}</a></li>)}</ul>
           </nav>
         )}
@@ -100,7 +100,7 @@ export const EntryBody: React.FC<{ entry: EncyclopediaEntry; tools: LinkedTool[]
                     <h4 className="text-xs font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{t.name}</h4>
                     <p className="text-[11px] text-slate-500 line-clamp-1">{t.description}</p>
                   </div>
-                  <ChevronRight className="w-4 h-4 text-slate-400 group-hover:text-indigo-600 shrink-0" />
+                  <ChevronRight className="w-4 h-4 text-slate-500 group-hover:text-indigo-600 shrink-0" />
                 </a>
               ))}
             </div>

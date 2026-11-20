@@ -104,6 +104,9 @@ async function loadFromSanity(): Promise<{ rawCategories: any[]; manifest: { _id
     for (const f of fs.readdirSync(path.join(CACHE_DIR, 'docs'))) if (!live.has(f)) fs.rmSync(path.join(CACHE_DIR, 'docs', f), { force: true });
   } catch { /* no cache yet */ }
   STORE_DIR = path.join(CACHE_DIR, 'docs');
+  // Categories are cached too so an emergency stale build (ENCYCLOPEDIA_ALLOW_STALE=1) keeps its category pages.
+  fs.mkdirSync(CACHE_DIR, { recursive: true });
+  fs.writeFileSync(path.join(CACHE_DIR, 'categories.json'), JSON.stringify(rawCategories));
   return { rawCategories, manifest, network: need.length, cached, source: `sanity:${PROJECT_ID}/${DATASET}${token ? ' (token)' : ' (public)'}` };
 }
 
@@ -141,7 +144,9 @@ export async function buildEncyclopediaData(): Promise<EncyclopediaData> {
       if (!files.length) throw new Error('Sanity unreachable and no cache available: refusing to build an empty Encyclopedia');
       STORE_DIR = path.join(CACHE_DIR, 'docs');
       const manifest = files.map((f) => { const c = JSON.parse(fs.readFileSync(path.join(STORE_DIR, f), 'utf8')); return { _id: c.doc._id as string, _rev: c._rev as string }; });
-      loaded = { rawCategories: [], manifest, network: 0, cached: manifest.length, source: 'stale-cache' };
+      let cachedCats: any[] = [];
+      try { cachedCats = JSON.parse(fs.readFileSync(path.join(CACHE_DIR, 'categories.json'), 'utf8')); } catch { console.warn('[encyclopedia] no cached categories: category pages will be missing from this stale build'); }
+      loaded = { rawCategories: cachedCats, manifest, network: 0, cached: manifest.length, source: 'stale-cache' };
     } else throw e;
   }
 

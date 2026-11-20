@@ -1,13 +1,16 @@
-# Publishing pipeline: rebuild the site only when the published Encyclopedia has actually changed.
+# Publishing pipeline, step 1 of 2: decide whether the live site needs a rebuild (read-only, public data, no credentials).
 #
-# Every 15 minutes this checks (read-only, public data) whether Sanity's published documents differ from what the
-# live site was built from. If they do, it triggers a Vercel deploy hook. No Sanity change is required.
+# Every 15 minutes: compare Sanity's published documents with what the live site was built from (scripts/encyclopedia_sync_check.mjs).
+# The decision logic (scripts/lib/deploy_guard.mjs) triggers a deploy ONLY when: the live manifest is readable, something changed,
+# the change burst has been quiet for QUIET_MINUTES (batching; max wait MAX_WAIT_MINUTES), the last trigger is older than
+# COOLDOWN_MINUTES (no build loops when a build is slow or failing) and fewer than MAX_DEPLOYS_PER_DAY triggers happened in 24 h.
+# A trigger is a dispatch of encyclopedia-deploy.yml (step 2), so its run list IS the trigger history (1 API call, no state to store).
 #
-# ACTIVATION (not active until this file is on the repository's default branch and the secret exists):
+# ACTIVATION (NOT active until this file is on the repository's default branch; nothing here has been enabled):
 #   1. Vercel project -> Settings -> Git -> Deploy Hooks: create a hook for the production branch.
-#   2. GitHub repository -> Settings -> Secrets and variables -> Actions: add VERCEL_DEPLOY_HOOK_URL with that URL.
-#   3. Optional repository variable LIVE_SITE_URL (defaults to https://www.quickforma.com).
-# The hook URL is a secret (anyone holding it can trigger a build): never commit it.
+#   2. GitHub repository -> Settings -> Secrets and variables -> Actions: add VERCEL_DEPLOY_HOOK_URL with that URL (never commit it).
+#   3. Optional repository variables: LIVE_SITE_URL (default https://www.quickforma.com), QUIET_MINUTES, MAX_WAIT_MINUTES,
+#      COOLDOWN_MINUTES, MAX_DEPLOYS_PER_DAY (defaults 10 / 60 / 30 / 24).
 name: encyclopedia-rebuild
 
 on:
@@ -16,14 +19,19 @@ on:
   workflow_dispatch:
     inputs:
       force:
-        description: 'Trigger a rebuild even if nothing changed'
+        description: 'Trigger a rebuild even if nothing changed (still respects the daily ceiling)'
         type: boolean
         default: false
 
-# one check at a time; a newer run supersedes a queued one
+# one check at a time; a newer run never cancels a running one
 concurrency:
   group: encyclopedia-rebuild
   cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: write   # dispatch encyclopedia-deploy.yml and read its run history
+  issues: write    # open ONE alert issue on failure / ceiling (deduplicated)
 
 jobs:
   check-and-trigger:
@@ -34,21 +42,34 @@ jobs:
         with:
           sparse-checkout: |
             scripts/encyclopedia_sync_check.mjs
+            scripts/lib/deploy_guard.mjs
             astro/lib/encyclopedia/manifest-hash.mjs
           sparse-checkout-cone-mode: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Has the published Encyclopedia changed?
+      - name: Decide
         id: check
         env:
           LIVE_SITE_URL: ${{ vars.LIVE_SITE_URL }}
-        run: node scripts/encyclopedia_sync_check.mjs --github-output
-      - name: Trigger a deploy
-        if: steps.check.outputs.changed == 'true' || inputs.force == true
+          QUIET_MINUTES: ${{ vars.QUIET_MINUTES }}
+          MAX_WAIT_MINUTES: ${{ vars.MAX_WAIT_MINUTES }}
+          COOLDOWN_MINUTES: ${{ vars.COOLDOWN_MINUTES }}
+          MAX_DEPLOYS_PER_DAY: ${{ vars.MAX_DEPLOYS_PER_DAY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/encyclopedia_sync_check.mjs --github-output ${{ inputs.force == true && '--force' || '' }}
+      - name: Dispatch the deploy workflow
+        if: steps.check.outputs.action == 'trigger'
         env:
-          HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run encyclopedia-deploy.yml --repo "$GITHUB_REPOSITORY" -f reason="${{ steps.check.outputs.sanity_hash }}"
+      - name: Alert (deduplicated issue)
+        if: failure() || steps.check.outputs.alert == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REASON: ${{ steps.check.outputs.reason || 'the check itself failed' }}
         run: |
-          if [ -z "$HOOK" ]; then echo "VERCEL_DEPLOY_HOOK_URL is not set"; exit 1; fi
-          curl --fail --silent --show-error -X POST "$HOOK" > /dev/null
-          echo "Deploy triggered (Sanity hash ${{ steps.check.outputs.sanity_hash }})"
+          title="Encyclopedia publishing pipeline needs attention"
+          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "\"$title\" in:title" --json number --jq '.[0].number')
+          body="$(date -u +%FT%TZ): $REASON. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          if [ -n "$existing" ]; then gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" --body "$body"; else gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" --body "$body"; fi

@@ -34,7 +34,7 @@ describe('vercel.astro.json (candidate)', () => {
     expect(q[0].has[0]).toMatchObject({ type: 'query', key: 'game' });
     const ids = /\(\?<game>(.+)\)/.exec(q[0].has[0].value)![1].split('|');
     expect(ids.sort()).toEqual([...games].sort());
-    expect(q[0].destination).toBe('/mind/:game');
+    expect(q[0].destination).toBe('/mind/:game?game='); // trailing ?game= strips the passed-through parameter (verified on Vercel)
   });
   it('never redirects away a URL that the Astro build serves, and every destination exists', () => {
     if (!hasBuild) return;
@@ -60,5 +60,18 @@ describe('build output hygiene', () => {
     // Output built before the integration existed may still contain it; the check is meaningful for current builds.
     const f = path.join(dist, '_redirects');
     if (fs.existsSync(f)) expect(fs.readFileSync(f, 'utf8')).not.toMatch(/\/\*\s+\/index\.html\s+200/);
+  });
+});
+
+describe('redirect audit (scripts/audit_redirects.mjs)', () => {
+  it('finds no duplicates, loops, chains, shadowed pages or dead destinations, and every legacy URL resolves in at most one hop', async () => {
+    if (!hasBuild) return;
+    const { spawnSync } = await import('node:child_process');
+    const r = spawnSync('node', [path.join(root, 'scripts/audit_redirects.mjs'), '--json'], { encoding: 'utf8' });
+    const out = JSON.parse(r.stdout);
+    expect(out.details, JSON.stringify(out.details?.slice(0, 5))).toEqual([]);
+    expect(out).toMatchObject({ chains: 0, loops: 0, shadowed: 0, dead: 0, bad: 0 });
+    expect(out.inventory).toBeGreaterThan(1000);
+    expect(r.status).toBe(0);
   });
 });

@@ -8,7 +8,7 @@ const nums = Array.from({ length: totalPages }, (_, i) => i + 1).filter((n) => n
     {page > 1 && <a href={urlFor(page - 1)} rel="prev" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold">‹ Previous</a>}
     {nums.map((n, i) => (
       <>
-        {i > 0 && nums[i - 1] !== n - 1 && <span class="text-slate-400">…</span>}
+        {i > 0 && nums[i - 1] !== n - 1 && <span class="text-slate-500">…</span>}
         {n === page ? <span aria-current="page" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white font-bold">{n}</span> : <a href={urlFor(n)} class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold">{n}</a>}
       </>
     ))}

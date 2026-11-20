@@ -32,3 +32,19 @@ and must be written, not invented by a script). Do not hand-edit values without 
 1. `npx vitest run tests/astro/seoDataAll.test.ts`: the test pins the known list; once fixed, empty `KNOWN_ADAPTER_FAILURES` and it must pass with zero failures.
 2. `npx vite-node scripts/astro_content_readiness.ts` should reclassify them from `hold-broken` to `ready` or `ready-fix-meta`.
 3. Build log has no `[seo] content record for "..." is incompatible` lines.
+
+## Per-record detail (for the content owner)
+| Record | `sectionsOrClauses` items (-> `keyIncludedSections`) | `jurisdictionNotes` present (-> `jurisdictionGuidance`) | `requiresLegalProfessionalReview` | Must be WRITTEN (no source field) |
+| --- | --- | --- | --- | --- |
+| invoice-generator | 2 | no | false | scenarioDescription, limitations, (optional) jurisdictionGuidance |
+| receipt-generator | 1 | no | false | scenarioDescription, limitations, (optional) jurisdictionGuidance |
+| bill-of-sale-generator | 4 | yes | false | scenarioDescription, limitations |
+| freelance-contract-generator | 4 | yes | false | scenarioDescription, limitations |
+| meeting-minutes-generator | 4 | yes | false | scenarioDescription, limitations |
+| rent-receipt-generator | 3 | yes | false | scenarioDescription, limitations |
+| promissory-note-generator | 4 | yes | false | scenarioDescription, limitations |
+| bill-of-lading-generator | 4 | yes | false | scenarioDescription, limitations |
+| lorem-ipsum-generator | 3 | yes | false | scenarioDescription, limitations |
+| purchase-order-generator | 1 | no | false | scenarioDescription, limitations, (optional) jurisdictionGuidance |
+
+The 23 valid generator records are the reference: `certificate-of-completion-generator.json` shows the exact shape. Counts above were read from `content/tools/generator/*.json` (read-only).

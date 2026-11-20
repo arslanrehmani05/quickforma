@@ -4,7 +4,9 @@
  *    estimate, transferred bytes (JS / CSS / total), request count, DOM node count.
  *  - Accessibility: built-in structural checks only (no remote code is downloaded or executed): html lang, title, one h1, heading order,
  *    landmarks, image alt, form-control labels, link/button names, duplicate ids, viewport zoom, tap-target size (< 24px), horizontal overflow.
- *    Colour contrast is NOT checked here (needs a real engine such as axe/Lighthouse, run it manually if wanted).
+ *    With AXE_PATH=/path/to/axe.min.js (a LOCAL copy, e.g. installed with npm outside the project) axe-core also runs (WCAG 2.0/2.1 A+AA and best-practice,
+ *    including colour contrast), and a keyboard pass presses Tab 25 times and reports focus stops without a visible focus indicator and keyboard traps.
+ *    Without AXE_PATH, colour contrast is NOT checked. Nothing is downloaded by this script.
  * Usage: AUDIT_URL=http://127.0.0.1:4399 node scripts/dev/browser/audit_pages.mjs out.json [extra paths...]
  */
 import fs from 'node:fs';
@@ -13,7 +15,8 @@ import { openPage } from './cdp.mjs';
 const BASE = process.env.AUDIT_URL || 'http://127.0.0.1:4399';
 const out = process.argv[2];
 
-const PAGES = ['/', '/business', '/developers', '/tools/roi-calculator', '/tools/mortgage-loan-calculator', '/tools/json-formatter-validator', '/tools/invoice-generator', '/tools/word-counter',
+const AXE = process.env.AXE_PATH ? fs.readFileSync(process.env.AXE_PATH, 'utf8') : null;
+const PAGES = process.env.AUDIT_PAGES ? process.env.AUDIT_PAGES.split(',') : ['/', '/business', '/developers', '/tools/roi-calculator', '/tools/mortgage-loan-calculator', '/tools/json-formatter-validator', '/tools/invoice-generator', '/tools/word-counter',
   '/mind', '/mind/math-sprint', '/mind/dual-n-back', '/encyclopedia', '/privacy', '/about', '/terms', ...process.argv.slice(3)];
 
 const A11Y = `(() => {
@@ -47,6 +50,19 @@ const INSTALL = `(() => { window.__m = { cls: 0, lcp: 0, fcp: 0, long: [] };
   new PerformanceObserver(l => { for (const e of l.getEntries()) if (e.name === 'first-contentful-paint') window.__m.fcp = e.startTime; }).observe({ type: 'paint', buffered: true });
   new PerformanceObserver(l => { for (const e of l.getEntries()) window.__m.long.push([e.startTime, e.duration]); }).observe({ type: 'longtask', buffered: true }); })()`;
 
+async function keyboardPass(p) {
+  await p.evalJs(`document.activeElement && document.activeElement.blur(); window.scrollTo(0,0); 0`);
+  const seen = []; let noIndicator = 0;
+  for (let i = 0; i < 25; i++) {
+    await p.send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+    await p.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Tab', code: 'Tab', windowsVirtualKeyCode: 9 });
+    const f = await p.evalJs(`(() => { const e = document.activeElement; if (!e || e === document.body) return null; const cs = getComputedStyle(e); const ind = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) || (cs.boxShadow && cs.boxShadow !== 'none') || e.matches(':focus-visible') && false; return { id: e.tagName + '#' + (e.id || '') + '.' + (e.getAttribute('href') || e.getAttribute('name') || (e.innerText || '').slice(0, 20)), ind: !!ind }; })()`);
+    if (f) { seen.push(f.id); if (!f.ind) noIndicator++; }
+  }
+  const distinct = new Set(seen).size;
+  return { stops: distinct, noIndicator, trap: seen.length >= 10 && distinct <= 2 };
+}
+
 const rows = [];
 await p.send('Page.addScriptToEvaluateOnNewDocument', { source: INSTALL }); // observers exist before any page script runs
 for (const path of PAGES) {
@@ -65,8 +81,16 @@ for (const path of PAGES) {
   off();
   const m = await p.evalJs(`(() => { const x = window.__m; const tbt = x.long.reduce((s, [st, d]) => s + Math.max(0, d - 50), 0); return { fcp: Math.round(x.fcp), lcp: Math.round(x.lcp), cls: +x.cls.toFixed(3), tbt: Math.round(tbt), dom: document.getElementsByTagName('*').length }; })()`);
   const ax = await p.evalJs(A11Y);
-  rows.push({ path, ...m, bytes, a11y: ax });
-  console.log(path.padEnd(34), `FCP ${m.fcp} LCP ${m.lcp} CLS ${m.cls} TBT ${m.tbt} DOM ${m.dom}`, `| JS ${(bytes.js / 1024).toFixed(0)}KB total ${(bytes.total / 1024).toFixed(0)}KB`, `| a11y: ${ax.length ? ax.map((v) => `${v.id}(${v.nodes})`).join(' ') : 'clean'}`);
+  let axe = null, kb = null;
+  if (AXE) {
+    await p.send('Emulation.setCPUThrottlingRate', { rate: 1 }); // axe is heavy on large pages; throttling only matters for the timing metrics above
+    await p.evalJs(AXE);
+    axe = await p.evalJs(`axe.run(document, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'best-practice'] } }).then((r) => r.violations.map((v) => ({ id: v.id, impact: v.impact, nodes: v.nodes.length, sample: v.nodes[0] && v.nodes[0].target.join(' ').slice(0, 90) })))`);
+    kb = await keyboardPass(p);
+    await p.send('Emulation.setCPUThrottlingRate', { rate: 4 });
+  }
+  rows.push({ path, ...m, bytes, a11y: ax, axe, keyboard: kb });
+  console.log(path.padEnd(34), `FCP ${m.fcp} LCP ${m.lcp} CLS ${m.cls} TBT ${m.tbt} DOM ${m.dom}`, `| JS ${(bytes.js / 1024).toFixed(0)}KB total ${(bytes.total / 1024).toFixed(0)}KB`, `| a11y: ${ax.length ? ax.map((v) => `${v.id}(${v.nodes})`).join(' ') : 'clean'}`, axe ? `| axe: ${axe.length ? axe.map((v) => `${v.id}(${v.impact},${v.nodes})`).join(' ') : 'clean'}` : '', kb ? `| kbd: stops ${kb.stops}, noFocusStyle ${kb.noIndicator}, trap ${kb.trap}` : '');
 }
 fs.writeFileSync(out, JSON.stringify(rows, null, 2));
 await p.close();

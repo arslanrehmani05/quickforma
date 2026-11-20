@@ -1,0 +1,20 @@
+---
+// "Related guides" on tool pages: static links to Encyclopedia articles, chosen at build time
+// (replaces the legacy browser-side Sanity fetch).
+import { BookOpen } from 'lucide-react';
+const { guides } = Astro.props;
+---
+{guides.length > 0 && (
+  <section class="space-y-6 max-w-5xl mx-auto" aria-labelledby="related-guides-h">
+    <div class="flex items-center gap-2 border-b border-slate-200 pb-3"><BookOpen className="w-5 h-5 text-indigo-600" /><h2 id="related-guides-h" class="text-xl sm:text-2xl font-bold text-slate-900">Related Guides &amp; Concepts</h2></div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+      {guides.map((g) => (
+        <a href={`/encyclopedia/${g.slug}`} class="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs hover:shadow-md hover:border-indigo-200 transition-all group block">
+          <span class="text-[10px] font-bold text-indigo-600 uppercase tracking-wider">{g.categories?.[0]?.name ?? 'Encyclopedia'}</span>
+          <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-600 transition-colors mt-1">{g.title}</h3>
+          <p class="text-xs text-slate-600 line-clamp-2 mt-1 leading-relaxed">{g.shortDefinition}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+)}

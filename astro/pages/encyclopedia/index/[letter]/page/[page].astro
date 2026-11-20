@@ -1,0 +1,14 @@
+---
+import LetterView from '../../../../../components/encyclopedia/LetterView.astro';
+import { getEncyclopedia, paginate, LETTER_PAGE_SIZE } from '../../../../../lib/encyclopedia';
+export async function getStaticPaths() {
+  const { index } = await getEncyclopedia();
+  return [...index.entriesByLetter].flatMap(([letter, list]) => paginate(list, LETTER_PAGE_SIZE).slice(1).map((_, i) => ({ params: { letter, page: String(i + 2) } })));
+}
+const { letter, page } = Astro.params as { letter: string; page: string };
+const { index } = await getEncyclopedia();
+const all = index.entriesByLetter.get(letter) ?? [];
+const pages = paginate(all, LETTER_PAGE_SIZE);
+const counts = Object.fromEntries([...index.entriesByLetter].map(([k, v]) => [k, v.length]));
+---
+<LetterView letter={letter} entries={pages[Number(page) - 1]} total={all.length} page={Number(page)} totalPages={pages.length} counts={counts} />

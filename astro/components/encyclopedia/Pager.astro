@@ -1,0 +1,17 @@
+---
+// Numbered pagination with real links; page 1 lives at the base URL.
+const { page, totalPages, urlFor, label = 'Pagination' } = Astro.props;
+const nums = Array.from({ length: totalPages }, (_, i) => i + 1).filter((n) => n === 1 || n === totalPages || Math.abs(n - page) <= 2);
+---
+{totalPages > 1 && (
+  <nav aria-label={label} class="flex flex-wrap items-center justify-center gap-2 text-sm pt-6">
+    {page > 1 && <a href={urlFor(page - 1)} rel="prev" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold">‹ Previous</a>}
+    {nums.map((n, i) => (
+      <>
+        {i > 0 && nums[i - 1] !== n - 1 && <span class="text-slate-400">…</span>}
+        {n === page ? <span aria-current="page" class="px-3 py-1.5 rounded-xl bg-indigo-600 text-white font-bold">{n}</span> : <a href={urlFor(n)} class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold">{n}</a>}
+      </>
+    ))}
+    {page < totalPages && <a href={urlFor(page + 1)} rel="next" class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold">Next ›</a>}
+  </nav>
+)}

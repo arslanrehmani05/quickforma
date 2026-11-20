@@ -53,9 +53,9 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
     expect(bad).toEqual([]);
   });
 
-  it('titles and descriptions are unique across the site', () => {
+  it('titles and descriptions are unique across tool, game, hub and legal pages (Encyclopedia duplicates are editorial data and are reported by the build, see astro/PUBLISHING.md)', () => {
     const titles = new Map<string, string[]>(); const descs = new Map<string, string[]>();
-    for (const p of indexable) {
+    for (const p of indexable.filter((x) => !x.url.startsWith('/encyclopedia'))) {
       const t = p.html.match(/<title>([^<]*)<\/title>/)![1]; const d = p.html.match(/<meta name="description" content="([^"]*)"/)![1];
       titles.set(t, [...(titles.get(t) ?? []), p.url]); descs.set(d, [...(descs.get(d) ?? []), p.url]);
     }
@@ -71,16 +71,17 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
     expect(bad).toEqual([]);
   });
 
-  it('the 404 page is noindex; with the default gate mode (report) no other page has a robots meta', () => {
+  it('robots meta: the 404 page is noindex; A-Z index pages are noindex,follow; with the default gate mode (report) no other page has one', () => {
     for (const p of pages) {
       const robots = /<meta name="robots" content="([^"]*)"/.exec(p.html)?.[1];
-      expect(robots, p.url).toBe(p.url === '/404' ? 'noindex' : undefined);
+      const expected = p.url === '/404' ? 'noindex' : p.url.startsWith('/encyclopedia/index/') ? 'noindex, follow' : undefined;
+      expect(robots, p.url).toBe(expected);
     }
   });
 
-  it('internal links resolve to built pages (only /encyclopedia is allowed to be missing until it is migrated)', () => {
+  it('internal links resolve to built pages', () => {
     const known = new Set(pages.map((p) => p.url));
-    const ALLOWED_MISSING = new Set(['/encyclopedia']);
+    const ALLOWED_MISSING = new Set<string>();
     const dangling = new Map<string, number>();
     for (const p of pages) {
       for (const m of stripScripts(p.html.slice(p.html.indexOf('<body'))).matchAll(/<a [^>]*href="([^"]+)"/g)) {

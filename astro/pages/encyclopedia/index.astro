@@ -1,0 +1,71 @@
+---
+/** Encyclopedia hub: categories, latest articles, A-Z index, and a lazy-loaded search. Bounded size at any scale. */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EntryCardLink from '../../components/encyclopedia/EntryCardLink.astro';
+import { BookOpen } from 'lucide-react';
+import { getEncyclopedia, categoryUrl, letterUrl, LETTERS } from '../../lib/encyclopedia';
+const { index } = await getEncyclopedia();
+const SITE = 'https://www.quickforma.com';
+const title = 'Business & Technical Encyclopedia | QuickForma Knowledge Base';
+const description = 'Free comprehensive business, financial, operational, and technical encyclopedia. Explore definitions, formulas, worked examples, and decision frameworks.';
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'QuickForma Encyclopedia', description, url: `${SITE}/encyclopedia` },
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: index.latest.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.title, url: `${SITE}/encyclopedia/${e.slug}` })) },
+];
+const letterCounts = Object.fromEntries([...index.entriesByLetter].map(([k, v]) => [k, v.length]));
+---
+<BaseLayout title={title} description={description} canonicalPath="/encyclopedia" jsonLd={jsonLd} current="encyclopedia">
+  <div class="space-y-12 py-4">
+    <div class="text-center space-y-4 max-w-4xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider"><BookOpen className="w-3.5 h-3.5" />QuickForma Encyclopedia</div>
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Business, Finance &amp; Tech <span class="text-indigo-600">Knowledge Base</span></h1>
+      <p class="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto">Authoritative definitions, mathematical formulas, worked scenarios, and operational decision frameworks.</p>
+      <div class="pt-4 max-w-2xl mx-auto relative">
+        <input type="search" data-enc-search aria-label="Search concepts" placeholder="Search concepts (e.g. Gross Margin, Accounts Payable, EOQ)..." class="w-full pl-4 pr-4 py-3.5 bg-white border border-slate-200 rounded-2xl shadow-xs text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:border-transparent transition-all font-medium" />
+        <div data-enc-results class="mt-2 text-left bg-white border border-slate-200 rounded-2xl shadow-xs divide-y divide-slate-100" hidden></div>
+      </div>
+    </div>
+
+    <section class="space-y-4 max-w-6xl mx-auto" aria-labelledby="cats-h">
+      <h2 id="cats-h" class="text-xl font-extrabold text-slate-900 tracking-tight">Browse by category <span class="text-sm font-mono text-slate-400">({index.entries.length} concepts)</span></h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {index.categories.map((c) => (
+          <a href={categoryUrl(c.slug)} class="p-4 rounded-2xl bg-white border border-slate-200 hover:border-indigo-200 hover:shadow-xs transition-all group">
+            <h3 class="text-sm font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{c.name} <span class="text-xs font-mono text-slate-400">({c.count})</span></h3>
+            {c.description && <p class="text-xs text-slate-500 line-clamp-2 mt-1">{c.description}</p>}
+          </a>
+        ))}
+      </div>
+    </section>
+
+    <section class="space-y-4 max-w-6xl mx-auto" aria-labelledby="latest-h">
+      <h2 id="latest-h" class="text-xl font-extrabold text-slate-900 tracking-tight">Latest concepts</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">{index.latest.map((e) => <EntryCardLink entry={e} />)}</div>
+    </section>
+
+    <section class="space-y-4 max-w-6xl mx-auto" aria-labelledby="az-h">
+      <h2 id="az-h" class="text-xl font-extrabold text-slate-900 tracking-tight">A–Z index</h2>
+      <nav aria-label="Alphabet" class="flex flex-wrap gap-1.5 text-sm">
+        {LETTERS.map((l) => letterCounts[l] ? <a href={letterUrl(l)} class="px-2.5 py-1 rounded-lg border bg-white border-slate-200 text-slate-700 hover:bg-slate-50 font-semibold">{l === 'other' ? '#' : l.toUpperCase()} <span class="text-[10px] text-slate-400">{letterCounts[l]}</span></a> : null)}
+      </nav>
+    </section>
+  </div>
+  <script is:inline>
+    (function () {
+      var input = document.querySelector('[data-enc-search]'), box = document.querySelector('[data-enc-results]'), rows = null, loading = false;
+      if (!input) return;
+      function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+      function render() {
+        var q = input.value.trim().toLowerCase();
+        if (!q || !rows) { box.hidden = true; return; }
+        var hits = rows.filter(function (r) { return r[1].toLowerCase().indexOf(q) !== -1 || r[3].toLowerCase().indexOf(q) !== -1; }).slice(0, 12);
+        box.hidden = false;
+        box.innerHTML = hits.length ? hits.map(function (r) { return '<a href="/encyclopedia/' + r[0] + '" class="block p-3 hover:bg-slate-50"><span class="text-sm font-bold text-slate-900">' + esc(r[1]) + '</span> <span class="text-[10px] uppercase font-bold text-indigo-600">' + esc(r[2]) + '</span><span class="block text-xs text-slate-500 line-clamp-1">' + esc(r[3]) + '</span></a>'; }).join('') : '<p class="p-4 text-xs text-slate-500">No concepts found.</p>';
+      }
+      input.addEventListener('input', function () {
+        if (!rows && !loading) { loading = true; fetch('/encyclopedia/search-index.json').then(function (r) { return r.json(); }).then(function (d) { rows = d; render(); }).catch(function () { rows = []; }); }
+        render();
+      });
+    })();
+  </script>
+</BaseLayout>

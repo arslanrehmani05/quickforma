@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../Breadcrumbs.astro';
+import EntryCardLink from './EntryCardLink.astro';
+import Pager from './Pager.astro';
+import ToolCardLink from '../ToolCardLink.astro';
+import { BookOpen } from 'lucide-react';
+import { categoryUrl } from '../../lib/encyclopedia';
+import { robotsForCategory } from '../../registry/readiness';
+const { category, entries, total, page, totalPages, tools } = Astro.props;
+const SITE = 'https://www.quickforma.com';
+const title = (page > 1 ? `${category.name} Concepts — Page ${page}` : `${category.name} Concepts`) + ' | QuickForma Encyclopedia';
+const description = category.seoDescription || category.description || `Explore ${category.name} concepts, formulas, worked examples, and QuickForma tools.`;
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${category.name} Concepts`, description, url: `${SITE}${categoryUrl(category.slug, page)}` },
+  { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: SITE }, { '@type': 'ListItem', position: 2, name: 'Encyclopedia', item: `${SITE}/encyclopedia` },
+    { '@type': 'ListItem', position: 3, name: category.name, item: `${SITE}${categoryUrl(category.slug)}` } ] },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={categoryUrl(category.slug, page)} jsonLd={jsonLd} current="encyclopedia" robots={robotsForCategory(total)}>
+  <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Encyclopedia', href: '/encyclopedia' }, { name: category.name }]} />
+  <div class="space-y-10 py-4 max-w-6xl mx-auto">
+    <div class="bg-white border border-slate-200 rounded-3xl p-8 shadow-xs space-y-4">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-bold uppercase tracking-wider"><BookOpen className="w-3.5 h-3.5" />Encyclopedia Category</div>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">{category.name}</h1>
+      {category.description && <p class="text-slate-600 text-sm sm:text-base max-w-3xl leading-relaxed">{category.description}</p>}
+    </div>
+    <div class="space-y-6">
+      <h2 class="text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">Concepts in {category.name} <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 border border-slate-200">{total} {total === 1 ? 'Concept' : 'Concepts'}</span></h2>
+      {entries.length > 0 ? (
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">{entries.map((e) => <EntryCardLink entry={e} categoryLabel={category.name} />)}</div>
+      ) : (
+        <div class="p-12 text-center bg-white rounded-2xl border border-slate-200 space-y-2"><h3 class="text-sm font-bold text-slate-900">No entries published yet</h3><p class="text-xs text-slate-500 max-w-sm mx-auto">Entries for {category.name} will appear here as soon as they are published.</p></div>
+      )}
+      <Pager page={page} totalPages={totalPages} urlFor={(n) => categoryUrl(category.slug, n)} label={`${category.name} pages`} />
+    </div>
+    {tools.length > 0 && (
+      <div class="space-y-6 pt-6 border-t border-slate-200">
+        <h2 class="text-xl font-extrabold text-slate-900 tracking-tight">QuickForma Calculators for {category.name}</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">{tools.map((t) => <ToolCardLink tool={t} />)}</div>
+      </div>
+    )}
+  </div>
+</BaseLayout>

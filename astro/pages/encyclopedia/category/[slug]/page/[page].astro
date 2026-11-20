@@ -1,0 +1,17 @@
+---
+import CategoryView from '../../../../../components/encyclopedia/CategoryView.astro';
+import { getEncyclopedia, paginate, CATEGORY_PAGE_SIZE } from '../../../../../lib/encyclopedia';
+import { toolsForCategory } from '../../../../../lib/encyclopedia/tools';
+
+export async function getStaticPaths() {
+  const { index } = await getEncyclopedia();
+  return index.categories.flatMap((c) => paginate(index.entriesByCategory.get(c.slug) ?? [], CATEGORY_PAGE_SIZE).slice(1).map((_, i) => ({ params: { slug: c.slug, page: String(i + 2) } })));
+}
+const { slug, page } = Astro.params as { slug: string; page: string };
+const { index } = await getEncyclopedia();
+const category = index.categories.find((c) => c.slug === slug)!;
+const all = index.entriesByCategory.get(slug) ?? [];
+const pages = paginate(all, CATEGORY_PAGE_SIZE);
+const n = Number(page);
+---
+<CategoryView category={category} entries={pages[n - 1]} total={all.length} page={n} totalPages={pages.length} tools={toolsForCategory(slug)} />

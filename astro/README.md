@@ -36,3 +36,9 @@ Start Chrome with remote debugging (flags in `scripts/dev/browser/cdp.mjs`), ser
 legacy production build, then:
 - `node scripts/dev/browser/smoke_tools.mjs out.json` (all 511 tools, parity with legacy + hydration; `LIMIT=40` for a sample)
 - `node scripts/dev/browser/smoke_pages.mjs` (hubs, legal, search, filter, redirect, all 32 games)
+
+## Encyclopedia and publishing (Stage 40-50)
+Published Sanity articles are rendered at build time (no browser-side fetching). See `astro/PUBLISHING.md` for the data flow, the
+scheduled-rebuild pipeline, measured scale (up to 20,000 articles), failure behaviour and the activation checklist.
+Key files: `astro/lib/encyclopedia/` (source, validation, indexes, Portable Text), `astro/pages/encyclopedia/`, `astro/pages/sitemaps/`,
+`scripts/encyclopedia_sync_check.mjs`, `.github/workflows/encyclopedia-rebuild.yml`, `scripts/dev/encyclopedia_fixture.mjs`.

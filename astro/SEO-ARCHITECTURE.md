@@ -56,6 +56,14 @@ until the Encyclopedia is migrated (Sanity stage). The script prints the compari
 WebApplication, BreadcrumbList (real URLs; the legacy hash-fragment URLs are gone), HowTo, FAQPage (all answers also present in
 the HTML as native `<details>`), CollectionPage and ItemList for hubs and the Mind Suite, WebSite on the homepage.
 
-## 7. Known open items
+## 7. Encyclopedia (Stage 40-50)
+Articles: `/encyclopedia/<slug>` with unique title/description (from Sanity), self canonical, DefinedTerm + BreadcrumbList + FAQPage
+JSON-LD and the full body in the initial HTML. Categories: `/encyclopedia/category/<slug>` (60 per page, further pages at `/page/<n>`).
+A-Z index pages are navigational and always `noindex, follow`. Previous slugs are redirect stubs. Tool pages link to guides chosen at
+build time (direct matches first, then a rotation so every article receives tool links). Category pages with fewer than 3 articles
+are `noindex, follow` only when the gate is enforced (all 21 are thin today). Sitemaps: `/sitemaps/index-candidate.xml` ->
+`core-candidate.xml` + `encyclopedia/<n>.xml` (5,000 URLs per file, real `lastmod` from Sanity `_updatedAt`).
+
+## 8. Known open items
 Related Sanity guides, share buttons and the Encyclopedia (Sanity stages); metadata-length review for hubs and tools (needs the
 owner's decision on `meta-overrides`); numeric verification of worked examples (not part of this gate).

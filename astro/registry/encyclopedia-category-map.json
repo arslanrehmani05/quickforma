@@ -1,0 +1,19 @@
+{
+  "_comment": "Editorial mapping from a TOOL category id to Encyclopedia category slugs (eCategory), used to link tool pages to relevant guides. The legacy mapping targeted old blog category slugs that no longer exist, so it rarely matched. Edit freely; unknown slugs are ignored.",
+  "finance": ["finance-investing", "accounting-bookkeeping", "economics", "personal-finance", "tax-compliance"],
+  "ecommerce": ["retail-ecommerce", "marketing-sales"],
+  "marketing": ["marketing-sales", "retail-ecommerce"],
+  "hr": ["career-work-freelancing", "business-management", "tax-compliance"],
+  "operations": ["operations-supply-chain", "business-management"],
+  "real-estate": ["finance-investing", "legal-contracts"],
+  "documents": ["legal-contracts", "business-management"],
+  "academic": ["education-academic", "mathematics-stem"],
+  "math-stats": ["mathematics-stem", "statistics-data", "data-science-and-analytics"],
+  "science": ["science-engineering", "mathematics-stem"],
+  "developer": ["technology-digital", "ai-engineering", "data-science-and-analytics"],
+  "productivity": ["time-productivity", "career-work-freelancing"],
+  "converters": ["conversions-measurement"],
+  "writing": ["education-academic", "time-productivity"],
+  "health": ["science-engineering"],
+  "content": ["marketing-sales", "technology-digital"]
+}

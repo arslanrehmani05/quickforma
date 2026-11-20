@@ -28,3 +28,11 @@ export const metaFor = (id: string, catalog: { metaTitle: string; metaDescriptio
   const o = (metaOverrides as Record<string, { title: string; description: string }>)[id];
   return o ? { title: o.title, description: o.description } : { title: catalog.metaTitle, description: catalog.metaDescription };
 };
+
+/**
+ * Encyclopedia category pages with fewer than THIN_CATEGORY_MIN published articles are thin. Under the gate
+ * (enforce) they are noindex,follow; in the default "report" mode nothing changes.
+ */
+export const THIN_CATEGORY_MIN = 3;
+export const robotsForCategory = (articleCount: number): string | undefined =>
+  GATE_MODE === 'enforce' && articleCount < THIN_CATEGORY_MIN ? 'noindex, follow' : undefined;

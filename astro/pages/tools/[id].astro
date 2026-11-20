@@ -10,6 +10,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ToolSeoSections from '../../components/ToolSeoSections.astro';
+import ToolRelatedGuides from '../../components/encyclopedia/ToolRelatedGuides.astro';
+import { getEncyclopedia } from '../../lib/encyclopedia';
 import { toolIdsToBuild, getRegistryEntry, getCatalogTool, hubPath, hubName } from '../../registry/tools';
 import { TOOLS_CATALOG } from '../../../src/data/toolsCatalog';
 import { safeToolSeoData } from '../../registry/seo';
@@ -44,6 +46,8 @@ const sameHub = TOOLS_CATALOG.filter((t) => t.verticals.includes(vertical));
 // Reserved slots (6 category + 2 hub) guarantee every tool inbound links, including tools in very small categories.
 const relatedToolIds = [...new Set([...(seoBase.relatedToolIds ?? []), ...rotate(sameCategory, 6), ...rotate(sameHub, 2)])].filter((x) => x !== id).slice(0, 12);
 const seo = { ...seoBase, relatedToolIds };
+const { index: encyclopedia } = await getEncyclopedia();
+const guides = encyclopedia.guidesForTool(id, tool.category);
 const canonicalPath = `/tools/${id}`;
 const SITE = 'https://www.quickforma.com';
 
@@ -87,5 +91,6 @@ if (seo.howToUse?.steps?.length) {
       <ToolIsland />
     </div>
     <ToolSeoSections seo={seo} toolId={id} toolName={tool.name} category={tool.category} />
+    <ToolRelatedGuides guides={guides} />
   </div>
 </BaseLayout>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../Breadcrumbs.astro';
+import Pager from './Pager.astro';
+import { letterUrl, LETTERS } from '../../lib/encyclopedia';
+const { letter, entries, total, page, totalPages, counts } = Astro.props;
+const label = letter === 'other' ? '0-9 & symbols' : letter.toUpperCase();
+const title = `Encyclopedia concepts: ${label}${page > 1 ? ` — Page ${page}` : ''} | QuickForma`;
+---
+<!-- Navigational A-Z index: always noindex,follow (the same articles are reachable from categories and the hub). -->
+<BaseLayout title={title} description={`Alphabetical index of QuickForma Encyclopedia concepts starting with ${label}.`} canonicalPath={letterUrl(letter, page)} current="encyclopedia" robots="noindex, follow">
+  <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Encyclopedia', href: '/encyclopedia' }, { name: `Index ${label}` }]} />
+  <div class="max-w-4xl mx-auto py-4 space-y-8">
+    <h1 class="text-3xl font-extrabold text-slate-900 tracking-tight">Encyclopedia index: {label} <span class="text-sm font-mono text-slate-400">({total})</span></h1>
+    <nav aria-label="Alphabet" class="flex flex-wrap gap-1.5 text-sm">
+      {LETTERS.map((l) => counts[l] ? <a href={letterUrl(l)} class:list={['px-2.5 py-1 rounded-lg border font-semibold', l === letter ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white border-slate-200 text-slate-700 hover:bg-slate-50']}>{l === 'other' ? '#' : l.toUpperCase()}</a> : <span class="px-2.5 py-1 rounded-lg border border-slate-100 text-slate-300">{l === 'other' ? '#' : l.toUpperCase()}</span>)}
+    </nav>
+    <ul class="divide-y divide-slate-100 bg-white border border-slate-200 rounded-2xl">
+      {entries.map((e) => <li class="p-4"><a href={`/encyclopedia/${e.slug}`} class="font-bold text-slate-900 hover:text-indigo-600">{e.title}</a><p class="text-xs text-slate-500 mt-1 line-clamp-2">{e.shortDefinition}</p></li>)}
+    </ul>
+    <Pager page={page} totalPages={totalPages} urlFor={(n) => letterUrl(letter, n)} label={`Index ${label} pages`} />
+  </div>
+</BaseLayout>

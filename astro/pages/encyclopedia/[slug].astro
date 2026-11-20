@@ -1,0 +1,60 @@
+---
+/**
+ * One page per published Encyclopedia article at /encyclopedia/<slug> (existing URLs preserved), plus an instant
+ * redirect stub at every previousSlug (legacy behaviour was a client-side replaceState; real 301s belong to the
+ * host config at cutover and are listed in the redirect map).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { EntryBody } from '../../components/encyclopedia/EntryBody';
+import { getEncyclopedia, getEntryFull } from '../../lib/encyclopedia';
+import { stripMarkdownFormatting } from '../../lib/encyclopedia/portable';
+import { getCatalogTool } from '../../registry/tools';
+
+export async function getStaticPaths() {
+  const { index } = await getEncyclopedia();
+  return [
+    ...index.entries.map((e) => ({ params: { slug: e.slug }, props: { kind: 'entry' as const, target: e.slug } })),
+    ...index.redirects.map((r) => ({ params: { slug: r.from.replace('/encyclopedia/', '') }, props: { kind: 'redirect' as const, target: r.to.replace('/encyclopedia/', '') } })),
+  ];
+}
+
+const { slug } = Astro.params as { slug: string };
+const { kind, target } = Astro.props as { kind: 'entry' | 'redirect'; target: string };
+const { index } = await getEncyclopedia();
+const meta = index.bySlug.get(target)!;
+const entry = kind === 'redirect' ? (meta as any) : getEntryFull(meta);
+const SITE = 'https://www.quickforma.com';
+const url = `/encyclopedia/${entry.slug}`;
+---
+{kind === 'redirect' ? (
+  <BaseLayout title={`${entry.title} | QuickForma Encyclopedia`} description={entry.shortDefinition} canonicalPath={url} refreshTo={url} chrome={false}>
+    <p style="font-family:sans-serif;padding:2rem">This page has moved to <a href={url}>{entry.title}</a>.</p>
+  </BaseLayout>
+) : (() => {
+  const cats = entry.categories.length ? entry.categories : entry.category ? [entry.category] : [];
+  const tools = entry.relatedTools.map((id) => getCatalogTool(id)).filter(Boolean).map((t: any) => ({ id: t.id, name: t.name, description: t.description }));
+  const title = entry.seoTitle || `${entry.title} - Definition, Formula & Example | QuickForma Encyclopedia`;
+  const description = entry.metaDescription || entry.shortDefinition || `Learn what ${entry.title} means, how it works, formula, worked example, and related tools.`;
+  const sections = [
+    entry.simpleExplanation.length && { id: 'what-is', label: 'What it is' }, entry.howItWorks.length && { id: 'how-it-works', label: 'How it works' },
+    entry.formulaMethod.length && { id: 'formula', label: 'Formula' }, entry.workedExample.length && { id: 'worked-example', label: 'Worked example' },
+    entry.interpretation.length && { id: 'interpretation', label: 'Interpretation' }, entry.realWorldApplications.length && { id: 'applications', label: 'Applications' },
+    entry.commonMistakes.length && { id: 'common-mistakes', label: 'Common mistakes' }, entry.faqs.length && { id: 'faq', label: 'FAQ' },
+  ].filter(Boolean) as { id: string; label: string }[];
+  const jsonLd: unknown[] = [
+    { '@context': 'https://schema.org', '@type': 'DefinedTerm', name: entry.title, description: entry.shortDefinition, url: `${SITE}${url}`, inDefinedTermSet: `${SITE}/encyclopedia` },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE }, { '@type': 'ListItem', position: 2, name: 'Encyclopedia', item: `${SITE}/encyclopedia` },
+      ...(cats[0] ? [{ '@type': 'ListItem', position: 3, name: cats[0].name, item: `${SITE}/encyclopedia/category/${cats[0].slug}` }] : []),
+      { '@type': 'ListItem', position: cats[0] ? 4 : 3, name: entry.title, item: `${SITE}${url}` },
+    ] },
+  ];
+  if (entry.faqs.length) jsonLd.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: entry.faqs.slice(0, 25).map((f) => ({ '@type': 'Question', name: stripMarkdownFormatting(f.question), acceptedAnswer: { '@type': 'Answer', text: stripMarkdownFormatting(f.answer) } })) });
+  return (
+    <BaseLayout title={title} description={description} canonicalPath={url} jsonLd={jsonLd} current="encyclopedia" ogType="article">
+      <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Encyclopedia', href: '/encyclopedia' }, ...(cats[0] ? [{ name: cats[0].name, href: `/encyclopedia/category/${cats[0].slug}` }] : []), { name: entry.title }]} />
+      <EntryBody entry={entry} tools={tools} toc={sections} />
+    </BaseLayout>
+  );
+})()}

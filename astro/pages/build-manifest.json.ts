@@ -1,0 +1,8 @@
+// Deterministic fingerprint of what this build contains. scripts/encyclopedia_sync_check.mjs compares it with the
+// current Sanity state to decide whether a rebuild is needed. No timestamps: identical input => identical file.
+import { getEncyclopedia } from '../lib/encyclopedia';
+export async function GET() {
+  const { data } = await getEncyclopedia();
+  const body = { schema: 1, encyclopedia: { hash: data.report.manifestHash, articles: data.entries.length, categories: data.categories.length, redirects: data.report.redirects } };
+  return new Response(JSON.stringify(body), { headers: { 'Content-Type': 'application/json' } });
+}

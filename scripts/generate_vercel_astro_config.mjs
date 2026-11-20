@@ -37,6 +37,8 @@ const out = {
   // Studio deep links (/studio/structure/..., /studio/vision) are client-side routes of the single Studio page.
   rewrites: [{ source: '/studio/:path+', destination: '/studio' }],
   headers: [
+    // Studio (and its deep links): never indexed, never cached by shared caches
+    { source: '/studio/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, nofollow, noarchive' }, { key: 'Cache-Control', value: 'private, no-store' }] },
     { source: '/_astro/(.*)', headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }] },
     { source: '/sw.js', headers: [{ key: 'Cache-Control', value: 'public, max-age=0, must-revalidate' }] },
     {

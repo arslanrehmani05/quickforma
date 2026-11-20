@@ -205,6 +205,8 @@ Reading the flags: "stale/other year" means a year other than 2026 appears in th
 ## 5. The 15 pages that need manual metadata
 Why manual: for 13 the record SEO text is missing or out of bounds, and for several the current built description is boilerplate ("Free online X. ... Fast, private, client-side execution.") or contains raw markup (an HTML entity, and LaTeX source such as `$SS = Z \times \sigma_{LT}$` in safety-stock-calculator). **That raw LaTeX inside a meta description is a content defect independent of this migration.**
 
+**Claim check from numeric verification (Stage 90–100):** the live description of salary-hourly-converter says it converts to "hourly, weekly, and monthly" rates, but the tool only shows hourly and annual figures; the draft below says what the tool does. Other descriptions were not claim-checked against their tools.
+
 | Tool | Current title | Current description | Record title / description lengths |
 | --- | --- | --- | --- |
 | break-even-calculator | Break-Even Point Calculator — QuickForma (40) | Find your break-even point in units and revenue instantly. (58) | 70 / 162 |
@@ -228,7 +230,7 @@ Why manual: for 13 the record SEO text is missing or out of bounds, and for seve
 | --- | --- | --- | --- | --- |
 | break-even-calculator | (keep current) | - | Find your break-even point in units and revenue from fixed costs, price and variable cost. Runs in your browser; nothing is uploaded. | ok (133) |
 | roi-calculator | (keep current) | - | Calculate return on investment as a percentage and as an annualized return. Runs in your browser; nothing is uploaded. | ok (118) |
-| salary-hourly-converter | (keep current) | - | Convert annual salary to hourly, weekly and monthly pay rates. Runs in your browser; nothing is uploaded. | ok (105) |
+| salary-hourly-converter | (keep current) | - | Convert an annual salary to an hourly rate, or an hourly rate to an annual salary, based on 2,080 hours a year. Runs in your browser. | ok (133) |
 | discount-calculator | (keep current) | - | Calculate sale prices and total savings from percentage discounts. Runs in your browser; nothing is uploaded. | ok (109) |
 | cpm-ad-cost-calculator | (keep current) | - | Calculate CPM, total advertising budget and required impressions. Runs in your browser; nothing is uploaded. | ok (108) |
 | customer-ltv-calculator | (keep current) | - | Calculate customer lifetime value (LTV) and average customer worth. Runs in your browser; nothing is uploaded. | ok (110) |

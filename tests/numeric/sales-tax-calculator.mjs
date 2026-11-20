@@ -1,0 +1,3 @@
+const c = (name, a, r) => ({ name, inputs: { 'Pre-Tax Amount': a, 'Sales Tax Rate': r }, expect: [{ near: 'Total Including Tax', value: a * (1 + r / 100), tol: 0.01 }, { near: 'Sales Tax Added:', value: a * r / 100, tol: 0.01 }] });
+export default { id: 'sales-tax-calculator', tier: 'A1', sources: ['tax = amount x rate; total = amount + tax (arithmetic definition). Known answer: $250 at 7.5% = $18.75 tax, $268.75 total'],
+  cases: [{ name: 'known answer 250 @ 7.5%', inputs: { 'Pre-Tax Amount': 250, 'Sales Tax Rate': 7.5 }, expect: [{ near: 'Total Including Tax', value: 268.75, tol: 0.01 }] }, c('19.99 @ 8.875% (NYC combined rate)', 19.99, 8.875), c('1,249.00 @ 10.25%', 1249, 10.25), c('zero rate', 80, 0), c('large 125,000 @ 6%', 125000, 6)] };

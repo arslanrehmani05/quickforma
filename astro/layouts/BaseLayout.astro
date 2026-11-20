@@ -20,12 +20,13 @@ interface Props {
   jsonLd?: unknown[];
   current?: string; // active nav key
   chrome?: boolean; // false = no site header/footer (e.g. /studio)
+  analytics?: boolean; // false = no GA4 / Clarity (the Studio: editors' sessions must not be recorded)
   noindex?: boolean; // e.g. the 404 page
   refreshTo?: string; // instant redirect stub (meta refresh) for retired URLs; the canonical should point at the target
   robots?: string; // explicit robots meta value (content-readiness gate), e.g. "noindex, follow"
 }
 
-const { title, description, canonicalPath, ogType = 'website', jsonLd = [], current = '', chrome = true, noindex = false, robots, refreshTo } = Astro.props;
+const { title, description, canonicalPath, ogType = 'website', jsonLd = [], current = '', chrome = true, analytics = true, noindex = false, robots, refreshTo } = Astro.props;
 const SITE = 'https://www.quickforma.com';
 const canonical = canonicalPath === '/' ? SITE : `${SITE}${canonicalPath}`;
 const shareImg = `${SITE}/branding/Logo%20PNG.png`;
@@ -33,6 +34,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
 <!doctype html>
 <html lang="en">
   <head>
+    {analytics && (<>
     <!-- Google tag (gtag.js) -->
     <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-YF1E8G3EDE"></script>
     <script is:inline>
@@ -50,6 +52,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
           y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
       })(window, document, "clarity", "script", "xx23wojkqo");
     </script>
+    </>)}
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="manifest" href="/site.webmanifest" />

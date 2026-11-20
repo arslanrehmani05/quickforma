@@ -1,0 +1,3 @@
+export default { id: 'debt-service-coverage-ratio-real-estate', tier: 'A1', sources: ['DSCR = net operating income / annual debt service (standard commercial underwriting definition)'],
+  cases: [{ name: 'default 95,000 / 72,000 = 1.32', inputs: {}, expect: [{ near: 'ACTUAL PROPERTY DSCR', value: 95000 / 72000, tol: 0.01 }, { near: 'ANNUAL CASH FLOW BUFFER', value: 23000, tol: 1 }, { near: 'MAX SUPPORTED DEBT SERVICE', value: 95000 / 1.25, tol: 1 }] },
+    { name: 'INPUT DEFECT: NOI 120,000 / DS 80,000 = 1.50', note: 'KNOWN DEFECT: inputs cannot be edited', inputs: { 'Annual Net Operating Income': 120000, 'Annual Debt Service': 80000 }, expect: [{ near: 'ACTUAL PROPERTY DSCR', value: 1.5, tol: 0.01 }] }] };

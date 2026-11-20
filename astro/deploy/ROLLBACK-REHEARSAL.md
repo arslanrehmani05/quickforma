@@ -22,8 +22,15 @@ Observable marker: `GET /mind?game=math-sprint` on the project's stable producti
 4. Production deployments of the throw-away project carry no `x-robots-tag: noindex` (previews do). That project is login-protected, so it is not indexable, but it shows that "noindex on previews" must not be relied on for production-environment deployments.
 5. On the Hobby plan Vercel limits rollbacks to the previous production deployment; the real project's plan must be checked (see launch blockers).
 
-## What was NOT rehearsed (cannot be, without a custom domain)
-- **Moving `www.quickforma.com` between two projects** (the cutover and rollback mechanism chosen in `CUTOVER-RUNBOOK.md`). The rehearsal proved deployment-level rollback inside one project. Cross-project domain moves need a domain that can be attached to two projects; a disposable subdomain would be needed. Until that is rehearsed, treat the cross-project timing as unknown.
-- Behaviour of Google and browsers after a rollback of 301 redirects.
-- Rolling back a deployment that was built from Git.
-Proposed closure: with explicit approval, attach a disposable subdomain to the throw-away project and a second throw-away project, and repeat the move and the move back.
+## Cross-project domain move (Stage 90–100, disposable `*.vercel.app` name, no DNS)
+Two throw-away projects (`quickforma-astro-preview` serving the real build, `quickforma-rehearsal-b` serving a trivial page) and the free name `quickforma-rehearsal-qf.vercel.app`.
+Mechanism: `vercel domains add <domain> <project> --force` (script: `scripts/dev/rehearse_domain_move.sh`). `vercel alias set` also worked but only pins one deployment ("won't follow future production deployments"), so it is not the cutover mechanism.
+| Step | Result |
+| --- | --- |
+| Assign the domain to project A (real site) | new target visible after **11 s** |
+| **Move the domain to project B** (a different project) | visible after **10 s** |
+| **Move it back to project A** (the rollback) | visible after **6 s** |
+| End state (project API, read-only) | the domain is a verified domain of project A; project B no longer holds it |
+First attempt note: a plain `alias set` to a deployment of another project succeeds but leaves the domain pinned, and Vercel prints the `domains add` command as the way to make it follow the project.
+Still **not** rehearsed (needs a registered custom domain, so not possible without DNS work): certificate issuance and DNS verification on a real custom domain, apex-to-www redirect behaviour, and Google/browser behaviour after a rollback of 301 redirects.
+The two disposable projects, the domain and the earlier deployments are kept; nothing was deleted.

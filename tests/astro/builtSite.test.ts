@@ -71,10 +71,10 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
     expect(bad).toEqual([]);
   });
 
-  it('robots meta: the 404 page is noindex; A-Z index pages are noindex,follow; with the default gate mode (report) no other page has one', () => {
+  it('robots meta: the 404 page is noindex; /studio is noindex,nofollow,noarchive; A-Z index pages are noindex,follow; with the default gate mode (report) no other page has one', () => {
     for (const p of pages) {
       const robots = /<meta name="robots" content="([^"]*)"/.exec(p.html)?.[1];
-      const expected = p.url === '/404' ? 'noindex' : p.url.startsWith('/encyclopedia/index/') ? 'noindex, follow' : undefined;
+      const expected = p.url === '/404' ? 'noindex' : p.url === '/studio' ? 'noindex, nofollow, noarchive' : p.url.startsWith('/encyclopedia/index/') ? 'noindex, follow' : undefined;
       expect(robots, p.url).toBe(expected);
     }
   });

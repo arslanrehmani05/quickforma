@@ -1,0 +1,7 @@
+import { fedTax, STD_DED_2024_SINGLE, ficaSS, ficaMedicare } from './_ref.mjs';
+const c = (name, gross, state, pre, note) => { const fed = fedTax(Math.max(0, gross - pre - STD_DED_2024_SINGLE)); const fica = ficaSS(gross, 2024) + ficaMedicare(gross); const stateTax = Math.max(0, gross - pre) * state / 100;
+  return { name, note, inputs: { 'Gross Annual Salary': gross, 'State Income Tax Rate': state, 'Annual Pre-Tax Deductions': pre }, expect: [{ near: 'Federal Tax (yr):', value: fed, tol: 1 }, { near: 'State Tax (yr):', value: stateTax, tol: 1 }, { near: 'FICA (SS & Medicare):', value: fica, tol: 1 }] }; };
+export default { id: 'take-home-pay-paycheck-calculator', tier: 'A1', sources: ['IRS Rev. Proc. 2023-34 (tax year 2024 Single: brackets 10/12/22/24/32/35/37%, standard deduction $14,600); SSA wage base $168,600 (2024); the tool states "simplified 2024 brackets for Single"'],
+  cases: [c('60,000 / 0% state (taxable in the 12% bracket: passes)', 60000, 0, 0), c('85,000 / 4,500 / 4,000 (default): 22% bracket', 85000, 4.5, 4000, 'KNOWN DEFECT: component base for the 22% bracket is 5,394 instead of 5,426 (-$32)'),
+    c('120,000: 24% bracket', 120000, 5, 0, 'KNOWN DEFECT: component base for the 24% bracket is 14,678 instead of 17,168.50 (-$2,490)'), c('150,000 with 10,000 pre-tax', 150000, 0, 10000, 'KNOWN DEFECT: same bracket error'),
+    c('250,000: 32%/35% brackets', 250000, 0, 0, 'KNOWN DEFECT: no brackets above 24% (fed tax understated)'), c('30,000: 12% bracket', 30000, 3, 0)] };

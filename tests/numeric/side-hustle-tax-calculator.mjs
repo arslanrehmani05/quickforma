@@ -1,0 +1,4 @@
+import { seTax } from './_ref.mjs';
+export default { id: 'side-hustle-tax-calculator', tier: 'A1', sources: ['IRS Schedule SE: SE tax = 15.3% on 92.35% of net earnings, Social Security part (12.4%) only up to the wage base (2026: $184,500), no SE tax under $400 net'],
+  cases: [{ name: 'default 36,000 - 6,500 net 29,500: SE tax 4,168', inputs: {}, expect: [{ near: 'SELF-EMPLOYMENT TAX (15.3%)', value: seTax(29500, 2026), tol: 1 }] },
+    { name: 'INPUT DEFECT + CAP: 250,000 net, SE tax with the wage-base cap', note: 'KNOWN DEFECTS: inputs cannot be edited; and the component applies 15.3% to all earnings (no Social Security cap), overstating SE tax at high income', inputs: { 'Gross 1099 Revenue': 250000, 'Deductible Business Expenses': 0 }, expect: [{ near: 'SELF-EMPLOYMENT TAX (15.3%)', value: seTax(250000, 2026), tol: 1 }] }] };

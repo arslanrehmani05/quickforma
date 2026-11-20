@@ -65,3 +65,7 @@ Key files: `astro/lib/encyclopedia/` (source, validation, indexes, Portable Text
 `astro/METADATA-REVIEW.md`, `astro/NUMERIC-VERIFICATION-PLAN.md`, `astro/ACCESSIBILITY-CODEMOD-PROPOSAL.md`, `astro/INDEXING-GATE-REPORT.md` (section 6).
 Tools: `bash scripts/push_manifest.sh`, `node scripts/dev/simulate_publishing_day.mjs`, `bash scripts/dev/rehearse_rollback.sh`, `node scripts/astro_worked_example_check.mjs`,
 `npx vite-node scripts/astro_metadata_review.ts`, `npx vite-node scripts/astro_numeric_tiering.ts`.
+
+## Stage 90–100 additions
+`astro/INPUT-DEFECT-REPORT.md` (critical, live defect), `astro/NUMERIC-VERIFICATION-REPORT.md`, `astro/registry/numeric-verification.json`, `tests/numeric/` (reference cases),
+`scripts/dev/browser/verify_numeric.mjs`, `scripts/dev/browser/scan_input_sticks.mjs`, `scripts/dev/rehearse_domain_move.sh`. Studio protections: `astro/pages/studio/index.astro`, `astro/layouts/BaseLayout.astro` (`analytics` prop), header rule in `astro/deploy/vercel.astro.json`.

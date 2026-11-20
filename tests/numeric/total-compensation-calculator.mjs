@@ -1,0 +1,3 @@
+const c = (name, b, bo, eq, h, k, p) => ({ name, inputs: { 'Base Annual Salary': b, 'Annual Bonus': bo, 'Annual Equity': eq, 'Employer Health Subsidy': h, 'Employer 401(k) Match': k, 'Annual Wellness': p }, expect: [{ near: 'ALL-IN TOTAL COMPENSATION', value: b + bo + eq + h + k + p, tol: 1 }] });
+export default { id: 'total-compensation-calculator', tier: 'A1', sources: ['Total compensation = base + bonus + equity + employer-paid benefits (arithmetic definition)'],
+  cases: [c('default', 115000, 15000, 12000, 8400, 4600, 2400), c('no extras', 70000, 0, 0, 0, 0, 0), c('executive', 310000, 120000, 400000, 14000, 23000, 6000)] };

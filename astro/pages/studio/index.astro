@@ -2,11 +2,13 @@
 /**
  * Studio mount test (Stage 10-20). The EXISTING StudioPage (and sanity.config.ts) are imported unchanged
  * and rendered client-side only. No crawler/analytics exclusions yet (deferred to the final stage).
- * LIMITATION: deep links such as /studio/structure/... need a host rewrite to this page; not configured yet.
+ * Deep links such as /studio/structure/... are rewritten to this page by the host (astro/deploy/vercel.astro.json).
+ * Protections (Stage 90-100): noindex,nofollow,noarchive meta + X-Robots-Tag header, and NO GA4/Clarity (editors' sessions must not be recorded).
+ * The Studio itself (sanity.config.ts, src/pages/StudioPage.tsx) is not modified.
  */
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import StudioIsland from '../../islands/StudioIsland';
 ---
-<BaseLayout title="QuickForma Publishing CMS" description="QuickForma Studio" canonicalPath="/studio" chrome={false}>
+<BaseLayout title="QuickForma Publishing CMS" description="QuickForma Studio" canonicalPath="/studio" chrome={false} analytics={false} robots="noindex, nofollow, noarchive">
   <StudioIsland client:only="react" />
 </BaseLayout>

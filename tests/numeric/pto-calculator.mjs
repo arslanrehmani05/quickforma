@@ -1,0 +1,4 @@
+const per = { 'Bi-Weekly': 26, 'Semi-Monthly': 24, 'Monthly': 12 };
+const c = (name, rate, sched, bal, used) => { const n = Math.round((per[sched] / 12) * 6); return { name, inputs: { 'Accrual Rate': rate, 'Pay Period Schedule': sched === 'Monthly' ? 'Monthly (12' : sched, 'Current PTO Balance': bal, 'Planned PTO Hours': used }, expect: [{ near: 'mo)', value: bal + n * rate - used, tol: 0.06 }, { near: 'Annual Accrual Total', value: rate * per[sched], tol: 0.06 }] }; };
+export default { id: 'pto-calculator', tier: 'A1', sources: ['Accrual = hours per period x periods; periods per year: bi-weekly 26, semi-monthly 24, monthly 12 (payroll convention). Projection over 6 months'],
+  cases: [c('default-like 3.33 bi-weekly', 3.33, 'Bi-Weekly', 16, 8), c('4.62 bi-weekly, no use', 4.62, 'Bi-Weekly', 10, 0), c('3.5 semi-monthly', 3.5, 'Semi-Monthly', 20, 10), c('7 monthly', 7, 'Monthly', 0, 0), c('overdrawn balance', 2, 'Bi-Weekly', 0, 40)] };

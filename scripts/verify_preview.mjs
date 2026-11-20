@@ -31,6 +31,15 @@ console.log('observed game redirect Location (first 3):', observed.slice(0, 3), 
 check((await get('/mind?game=does-not-exist', 'HEAD')).status === 200, '/mind?game=<unknown> should serve the /mind hub (200)');
 // 3. Studio deep links serve the Studio page, not a 404, and are not redirected
 for (const p of ['/studio', '/studio/structure', '/studio/structure/encyclopediaEntry', '/studio/vision']) { const res = await get(p); const t = res.status === 200 ? await res.text() : ''; check(res.status === 200 && /Studio/i.test(t), `${p}: expected 200 Studio page, got ${res.status}`); }
+// 3b. Studio protections: noindex header + meta, no analytics scripts
+for (const p of ['/studio', '/studio/structure']) { const res = await get(p); const t = await res.text(); const xr = res.headers.get('x-robots-tag') || '';
+  check(/noindex/.test(xr), `${p}: X-Robots-Tag should contain noindex, got "${xr}"`);
+  if (p === '/studio') { check(/<meta name="robots" content="noindex, nofollow, noarchive"/.test(t), '/studio: robots meta missing'); check(!/googletagmanager|clarity\.ms/.test(t), '/studio: must not load GA4 or Clarity'); }
+  check(/no-store/.test(res.headers.get('cache-control') || ''), `${p}: cache-control should be no-store`); }
+// 3c. Crawler user agents must get the same pages (no 403/429/challenge). Real bot IP verification is not possible from here.
+const BOTS = { Googlebot: 'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', Bingbot: 'Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)', GPTBot: 'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; GPTBot/1.1; +https://openai.com/gptbot)' };
+const SAMPLE_URLS = ['/', '/business', '/developers', '/students', '/mind', '/mind/math-sprint', '/encyclopedia', '/privacy', '/tools/roi-calculator', '/tools/word-counter', '/tools/mortgage-loan-calculator', '/tools/payroll-tax-estimator', '/tools/gpa-calculator', '/tools/password-generator', '/robots.txt', '/sitemap.xml'];
+for (const [name, ua] of Object.entries(BOTS)) for (const u of SAMPLE_URLS) { const r = await fetch(base + u, { redirect: 'manual', headers: { 'user-agent': ua, ...(process.env.VERCEL_BYPASS_SECRET ? { 'x-vercel-protection-bypass': process.env.VERCEL_BYPASS_SECRET } : {}) } }); await r.arrayBuffer(); check(r.status === 200, `${name} ${u}: expected 200, got ${r.status}`); }
 // 4. Real 404 (not the old SPA soft-404), trailing slash redirect, canonical pages
 const nf = await get('/this-page-does-not-exist-xyz'); check(nf.status === 404, `unknown URL should be 404, got ${nf.status}`);
 const ts = await get('/tools/roi-calculator/', 'HEAD'); check([301, 308].includes(ts.status) && locPath(ts) === '/tools/roi-calculator', `trailing slash: got ${ts.status} -> ${ts.headers.get('location')}`);

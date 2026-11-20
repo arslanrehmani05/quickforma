@@ -1,0 +1,1056 @@
+{
+ "note": "Tools whose typed input is overwritten (scripts/dev/browser/scan_input_sticks.mjs); identical on the live production site for the 25 sampled tools",
+ "count": 150,
+ "tools": [
+  {
+   "id": "quarter-to-semester-gpa-calculator",
+   "stuckInputs": 1,
+   "inputs": 2,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "sat-act-concordance-calculator",
+   "stuckInputs": 1,
+   "inputs": 1,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "transfer-credit-gpa-calculator",
+   "stuckInputs": 2,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "roas-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "inventory-turns-days-sales-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "break-even-revenue-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "shipping-container-load-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "minimum-advertised-price-map-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "chargeback-fee-loss-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "klarna-afterpay-fee-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "square-pos-processing-fee-calculator",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "kickstarter-indiegogo-fee-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "amazon-storage-fee-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "cross-border-currency-conversion-fee",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "product-packaging-dimensional-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "print-on-demand-pod-margin-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "inventory-shrinkage-loss-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "affiliate-commission-payout-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "retail-markdown-clearance-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "warehouse-storage-cbm-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "supplier-volume-discount-break-even",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "re-stocking-fee-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "ecommerce-customer-retention-revenue",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "omnichannel-channel-margin-compare",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "amazon-repricing-margin-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "ecommerce-refund-loss-recovery-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "order-cancellation-rate-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "multi-channel-inventory-allocation",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "shopify-pos-fee-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "etsy-listing-renewal-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "woocommerce-profit-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "first-pass-yield-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "cycle-time-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "overall-labor-effectiveness-ole",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "kanban-card-quantity-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "bill-of-materials-cost-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "mean-time-between-failures-mtbf",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "changeover-time-smed-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "work-in-process-wip-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "manufacturing-overhead-allocation",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "standard-cost-variance-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "tpm-planned-maintenance-scheduler",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "process-capability-cp-cpk-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "defect-density-ppm-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "line-balancing-efficiency-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "batch-size-economic-production",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "warehouse-bin-utilization-calculator",
+   "stuckInputs": 8,
+   "inputs": 8,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "supplier-on-time-in-full-otif",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "yield-loss-percentage-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "scrap-rate-percentage-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "labor-efficiency-variance-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "lean-5s-audit-score-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "value-stream-mapping-lead-time",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "production-throughput-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "maintenance-labor-cost-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "spare-parts-inventory-safety-stock",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "warehouse-forklift-fleet-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "cross-docking-cost-savings-calculator",
+   "stuckInputs": 4,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "packaging-tare-weight-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "factory-floor-space-productivity",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "energy-consumption-cost-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "manufacturing-labor-rate-burden",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "manufacturing-takt-vs-cycle-time",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "industrial-electricity-peak-demand-cost",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "work-center-capacity-planner",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "changeover-downtime-cost-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "manufacturing-yield-variance-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "sqc-x-bar-r-control-chart",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "niosh-lifting-equation-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "overdue-maintenance-risk-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "scrap-recycling-salvage-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "gross-rent-multiplier-grm",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "debt-service-coverage-ratio-real-estate",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "real-estate-appreciation-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "order-picking-route-time-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "mortgage-refinance-break-even-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "brrrr-strategy-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "property-management-fee-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "tenant-turnover-cost-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "equipment-replacement-capital-expenditure",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "commercial-real-estate-lease-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "price-to-rent-ratio-calculator",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "real-estate-commission-split-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "title-insurance-closing-cost-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "vacancy-rate-loss-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "seller-net-sheet-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "real-estate-equity-multiple-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "property-cap-rate-sensitivity-calculator",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "vacation-rental-short-term-occupancy",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "real-estate-debt-yield-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "real-estate-irr-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "home-equity-line-of-credit-heloc",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "cost-per-click-cpc-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "house-flipping-profit-calculator",
+   "stuckInputs": 4,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "email-marketing-roi-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "conversion-rate-optimization-cro",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "influencer-marketing-roi-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "cost-per-lead-cpl-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "customer-churn-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "marketing-qualified-lead-mql-conversion",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "material-requirements-planning-mrp",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "content-marketing-roi-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "social-media-engagement-rate-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "net-promoter-score-nps-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "pay-per-click-ppc-budget-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "affiliate-marketing-commission-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "app-store-conversion-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "customer-retention-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "viral-k-factor-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "cost-per-acquisition-target-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "expansion-mrr-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "podcast-ad-cpm-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "hourly-to-salary-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "severance-pay-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "fmla-leave-hours-calculator",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "overtime-pay-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "full-time-equivalent-fte-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "commission-payout-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "relocation-cost-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "event-sponsorship-roi-calculator",
+   "stuckInputs": 6,
+   "inputs": 6,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "pto-payout-upon-termination",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "stock-option-exercise-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "401k-employer-match-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "lead-scoring-threshold-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "annual-bonus-tax-withholding-calculator",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "training-roi-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "shift-differential-pay-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "glassdoor-salary-benchmark-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "employee-retention-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "employee-absence-rate-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "internal-pay-equity-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "roth-ira-growth-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "inflation-purchasing-power-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "fire-financial-independence-calculator",
+   "stuckInputs": 4,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "college-savings-529-calculator",
+   "stuckInputs": 3,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "life-insurance-needs-calculator",
+   "stuckInputs": 5,
+   "inputs": 5,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "remote-work-stipend-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "subscription-cost-analyzer",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "side-hustle-tax-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "saas-quick-ratio-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "burn-multiple-calculator",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "gross-margin-return-on-investment-gmroi",
+   "stuckInputs": 1,
+   "inputs": 3,
+   "readiness": "ready",
+   "numericTier": "B"
+  },
+  {
+   "id": "accounts-payable-turnover-ratio",
+   "stuckInputs": 2,
+   "inputs": 2,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "accounts-receivable-aging-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "customer-acquisition-payback-months",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B"
+  },
+  {
+   "id": "compound-annual-growth-rate-cagr",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "working-capital-cycle-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "simple-savings-goal-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  },
+  {
+   "id": "hsa-triple-tax-advantage-calculator",
+   "stuckInputs": 4,
+   "inputs": 4,
+   "readiness": "ready",
+   "numericTier": "A"
+  },
+  {
+   "id": "credit-card-minimum-payment-calculator",
+   "stuckInputs": 3,
+   "inputs": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A"
+  }
+ ]
+}

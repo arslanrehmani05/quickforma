@@ -1,0 +1,4 @@
+const RATE = [0.01, 0.03, 0.10, 0.25, 0.50];
+const c = (name, v) => ({ name, inputs: { 'Current (0-30 d)': v[0], '31-60 Days': v[1], '61-90 Days': v[2], '91-120 Days': v[3], '120+ Days': v[4] }, expect: [{ near: 'REQUIRED ALLOWANCE', value: v.reduce((s, x, i) => s + x * RATE[i], 0), tol: 1 }, { near: 'NET REALIZABLE AR', nth: 1, value: v.reduce((s, x, i) => s + x * (1 - RATE[i]), 0), tol: 1 }] });
+export default { id: 'bad-debt-allowance-calculator', tier: 'A2', sources: ['Aging-of-receivables method: allowance = sum(bucket x loss rate). ARITHMETIC ONLY: the 1/3/10/25/50% loss rates are fixed illustrative percentages shown on the page, not company-specific historical rates (US GAAP ASC 326 requires an entity\'s own expected credit losses)'],
+  cases: [c('default', [120000, 45000, 18000, 9000, 6000]), c('all current', [250000, 0, 0, 0, 0]), c('stressed', [40000, 30000, 25000, 20000, 35000])] };

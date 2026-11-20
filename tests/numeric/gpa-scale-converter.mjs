@@ -1,0 +1,5 @@
+// Standard practice: on 4.0 and 4.33 scales the letters A- (3.67), B+ (3.33), B (3.0) ... carry the SAME points; only A+ differs (4.33). So a 3.67 average (A-) is 3.67 on a 4.33 scale too.
+export default { id: 'gpa-scale-converter', tier: 'A1', sources: ['Letter-grade point values of the common 4.0 and 4.33 scales (A- 3.67, B+ 3.33, B 3.0 on both; A+ 4.0 vs 4.33)'],
+  cases: [{ name: 'default 3.6 GPA: unweighted 4.0 equivalent is unchanged', inputs: {}, expect: [{ near: 'Unweighted 4.0 Equivalent', value: 3.6, tol: 0.01 }] },
+    { name: 'A- average (3.67) converts to 3.67 on the 4.33 scale', note: 'KNOWN DEFECT (methodology): the component multiplies by 4.33/4.0 (proportional), giving 3.98, i.e. an A- student appears as an A student', inputs: { 'Your Current GPA': 3.67 }, expect: [{ near: '4.33 Scale', nth: 1, value: 3.67, tol: 0.02 }] },
+    { name: 'B average (3.0) converts to 3.0 on the 4.33 scale', note: 'KNOWN DEFECT (methodology): proportional scaling gives 3.25', inputs: { 'Your Current GPA': 3.0 }, expect: [{ near: '4.33 Scale', nth: 1, value: 3.0, tol: 0.02 }] }] };

@@ -1,0 +1,3 @@
+export default { id: 'real-estate-debt-yield-calculator', tier: 'A1', sources: ['Debt yield = NOI / loan amount (CMBS underwriting definition)'],
+  cases: [{ name: 'default 240,000 / 2,500,000 = 9.60%', inputs: {}, expect: [{ near: 'PROPERTY DEBT YIELD', value: 9.6, tol: 0.01 }, { near: 'MAX SUPPORTED LOAN', value: 240000 / 0.095, tol: 1 }] },
+    { name: 'INPUT DEFECT: NOI 300,000 / loan 3,000,000 = 10%', note: 'KNOWN DEFECT: inputs cannot be edited', inputs: { 'Annual Net Operating Income': 300000, 'Requested Loan Amount': 3000000 }, expect: [{ near: 'PROPERTY DEBT YIELD', value: 10, tol: 0.01 }] }] };

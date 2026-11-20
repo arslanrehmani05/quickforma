@@ -1,0 +1,4 @@
+// DEFAULT-STATE formula check only: the inputs of this tool cannot be edited (see scripts/dev/browser/scan_input_sticks.mjs; onChange receives the event, not the value).
+export default { id: 'overtime-pay-calculator', tier: 'A1', sources: ['US DOL Fact Sheet #23: overtime = 1.5 x regular rate for hours over 40. Default 24/h, 52 h: 40x24 + 12x36 = 1,392'],
+  cases: [{ name: 'default: 40 x 24 + 12 x 36 = 1,392', inputs: {}, expect: [{ near: 'TOTAL WEEKLY GROSS PAY', value: 40 * 24 + 12 * 36, tol: 0.01 }] },
+    { name: 'INPUT DEFECT: setting the wage to 12 must give 570 for 45 h (DOL-style)', note: 'KNOWN DEFECT: typing any value resets the wage to 1 and hours to 0 (event object used as a value)', inputs: { 'Regular Hourly Base Wage': 12, 'Total Weekly Hours Worked': 45 }, expect: [{ near: 'TOTAL WEEKLY GROSS PAY', value: 570, tol: 0.01 }] }] };

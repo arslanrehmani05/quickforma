@@ -42,3 +42,19 @@ Alternative if the lead wants them validated first: treat `ready-fix-meta` as he
 ## 5. Activation (when approved)
 Set `ASTRO_INDEX_GATE=enforce` in the new project's environment, rebuild, verify the count with
 `grep -l 'name="robots" content="noindex' dist-astro -r | wc -l` (expect 382, or 483 under the alternative) and re-run `tests/astro/readiness.test.ts`.
+
+## 6. Final report after the Stage 80–90 review (policy retained, gate still NOT active)
+| Group | Pages | Policy | Gate condition to leave `noindex` / become indexable | Evidence file |
+| --- | --- | --- | --- | --- |
+| Structurally ready tools | 61 | indexable **only after accuracy verification** | `status: verified` in the numeric-verification register (tier A1 first, 25 tools across the 162 candidates) | `NUMERIC-VERIFICATION-PLAN.md` |
+| Ready content, metadata out of bounds | 101 | indexable after metadata review **and** accuracy verification | 57 of the 86 proposals have no automated flag; 29 flagged (28 large title changes, 2 claim wording, 1 stale year, overlapping); 15 need written metadata (drafts provided, bounds-checked) | `METADATA-REVIEW.md` |
+| Generic-template tools | 339 | `noindex, follow` | real dedicated content | readiness JSON |
+| Broken generator records | 10 | `noindex, follow` until corrected | records fixed, then re-tiered | `DEFECT-REPORT-generator-records.md` |
+| Games, hubs, legal, home, Mind hub, Encyclopedia hub | 46 | indexable | none (structural) | |
+| Encyclopedia articles | 22 | indexable | fix the KPI/EOQ duplicate title | |
+| Encyclopedia categories (21) and A–Z pages (12) | 33 | `noindex, follow` | categories with 3 or more articles | |
+
+Two decisions are required, because the gate as built has no "pending accuracy" state: `ready` tools are indexable when the gate is enforced.
+1. **Launch set**: either (a) "verified only" (the gate gets a verified allow-list and every unverified tool is `noindex` at launch; today that is 0 of the 162, so the launch index would hold the 32 games, hubs, Encyclopedia and verified tools as waves complete), or (b) "ready, with disclosures" (61 + 101 indexable at launch with visible estimate-only disclaimers, accepting the accuracy risk). Recommendation: (a) for tier A1 and A2 (50 tools), (b) for the rest, which is the smallest change that keeps the high-harm tools out.
+2. **Metadata**: apply the 57 unflagged overrides after cutover (never in the same release), decide the brand-suffix rule once (it would push 34 of 86 titles over 70 characters).
+Implementation note (not done): extend `robotsFor` in `astro/registry/readiness.ts` to read `astro/registry/numeric-verification.json`; test the gate counts with `tests/astro/readiness.test.ts`.

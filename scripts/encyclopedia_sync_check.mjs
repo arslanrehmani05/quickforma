@@ -21,7 +21,9 @@ const arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > -1 
 const LIVE = (arg('live', process.env.LIVE_SITE_URL || 'https://www.quickforma.com')).replace(/\/$/, '');
 const PROJECT = process.env.SANITY_PROJECT_ID || '60xo4tvv';
 const DATASET = process.env.SANITY_DATASET || 'production';
-const API = `https://${PROJECT}.apicdn.sanity.io/v2026-01-01/data/query/${DATASET}`;
+// SANITY_API_ORIGIN / GITHUB_API_URL exist so the pipeline can be tested against local mock servers (tests/astro/publishPipeline.test.ts)
+const API = `${(process.env.SANITY_API_ORIGIN || `https://${PROJECT}.apicdn.sanity.io`).replace(/\/$/, '')}/v2026-01-01/data/query/${DATASET}`;
+const RETRY_BASE_MS = +(process.env.SYNC_RETRY_BASE_MS || 500);
 const PAGE = 1000;
 
 async function get(url, tries = 4) {
@@ -31,7 +33,7 @@ async function get(url, tries = 4) {
       const r = await fetch(url, { headers: { 'user-agent': 'quickforma-sync-check' } });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       return await r.json();
-    } catch (e) { last = e; await new Promise((res) => setTimeout(res, 500 * 2 ** i)); }
+    } catch (e) { last = e; await new Promise((res) => setTimeout(res, RETRY_BASE_MS * 2 ** i)); }
   }
   throw last;
 }
@@ -68,7 +70,7 @@ if (changed && liveNewest) {
 let hist = { triggers24h: 0, lastTriggerMin: null }, historyKnown = false;
 if (process.env.GITHUB_TOKEN && process.env.GITHUB_REPOSITORY) {
   try {
-    const gh = (p) => fetch('https://api.github.com' + p, { headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'quickforma-sync-check' } }).then((r) => { if (!r.ok) throw new Error(`GitHub HTTP ${r.status}`); return r.json(); });
+    const gh = (p) => fetch((process.env.GITHUB_API_URL || 'https://api.github.com') + p, { headers: { authorization: `Bearer ${process.env.GITHUB_TOKEN}`, accept: 'application/vnd.github+json', 'user-agent': 'quickforma-sync-check' } }).then((r) => { if (!r.ok) throw new Error(`GitHub HTTP ${r.status}`); return r.json(); });
     hist = await triggerHistory(gh, process.env.GITHUB_REPOSITORY, 'encyclopedia-deploy.yml'); historyKnown = true;
   } catch (e) { console.error(`trigger history unavailable (${e.message}); failing safe`); }
 }

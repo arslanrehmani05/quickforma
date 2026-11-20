@@ -60,10 +60,10 @@ instantly restore rankings either.
 
 ## 5. Rollback procedure
 1. Decide by the table above; record the trigger and time.
-2. In Vercel, move `www.quickforma.com` back to the old project (it still serves its last good production deployment; verify that deployment is "Current" and Ready before the cutover starts). Typical effect: minutes.
+2. In Vercel, move `www.quickforma.com` back to the old project (same-project rollback timing measured: about 20 s; cross-project domain move timing is NOT yet rehearsed, see `ROLLBACK-REHEARSAL.md`) (it still serves its last good production deployment; verify that deployment is "Current" and Ready before the cutover starts). Typical effect: minutes.
 3. Verify: `<prod>` serves the legacy SPA (`curl -s <prod> | grep -c 'id="root"'` = 1), tools load, Studio loads.
 4. Re-submit the **old** sitemap in GSC if the index sitemap was submitted; revert `robots.txt` to the previous `Sitemap:` line (it is part of the old deployment, so it returns with the alias).
-5. Leave the new project and the failing deployment intact for diagnosis. Do not delete anything.
+5. Leave the new project and the failing deployment intact for diagnosis. Do not delete anything. If the rollback was done *inside* a project (`vercel rollback`), note that Vercel then pauses auto-assignment of new deployments to the domain: the way forward is to promote a Ready **production** deployment, not to push (rehearsed, 27 s).
 6. Write the incident note: trigger, evidence, fix, new rehearsal date.
 What a rollback cannot undo: Google may already have recrawled some URLs and cached 301s for the legacy aliases (browsers cache 301s too). Existing public
 URLs (`/tools/<id>`, hubs, `/encyclopedia/*`) are unchanged by the migration, so only alias URLs are affected; keep the window short.

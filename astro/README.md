@@ -59,3 +59,9 @@ Key files: `astro/lib/encyclopedia/` (source, validation, indexes, Portable Text
 - Publishing pipeline: `.github/workflows/encyclopedia-rebuild.yml` (decide) + `encyclopedia-deploy.yml` (trigger); logic in `scripts/lib/deploy_guard.mjs` (tests: `tests/astro/deployGuard.test.ts`).
 - `bash scripts/dev/rehearse_build_failures.sh` rehearses outage, stale-cache, corrupt-cache and repeat builds.
 - Behaviour parity: `scripts/dev/browser/smoke_actions.mjs` (buttons, file upload, clipboard, download, print, keyboard, timers, canvas for 511 tools + 32 games).
+
+## Final readiness documents (Stage 80–90, nothing applied)
+`astro/deploy/GO-NO-GO-CHECKLIST.md` (verdict and blockers), `ROLLBACK-REHEARSAL.md`, `GIT-PREVIEW-PROCEDURE.md` (push impact), `astro/SECURITY-REMEDIATION-PLAN.md`,
+`astro/METADATA-REVIEW.md`, `astro/NUMERIC-VERIFICATION-PLAN.md`, `astro/ACCESSIBILITY-CODEMOD-PROPOSAL.md`, `astro/INDEXING-GATE-REPORT.md` (section 6).
+Tools: `bash scripts/push_manifest.sh`, `node scripts/dev/simulate_publishing_day.mjs`, `bash scripts/dev/rehearse_rollback.sh`, `node scripts/astro_worked_example_check.mjs`,
+`npx vite-node scripts/astro_metadata_review.ts`, `npx vite-node scripts/astro_numeric_tiering.ts`.

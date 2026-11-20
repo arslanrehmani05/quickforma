@@ -93,3 +93,20 @@ A previous slug can never shadow a live slug or be claimed twice. Renamed articl
 Unique `seoTitle` and `metaDescription` per article; never reuse another article's SEO text (a live example exists today: the KPI article has
 the EOQ title). Do not change a published slug without adding the old one to `previousSlugs`. A category needs at least 3 published
 articles to be indexable under the indexing gate (`THIN_CATEGORY_MIN`); today every category has fewer, so they would be noindex,follow in enforce mode.
+
+## Hardening and simulation results (Stage 70–80 and 80–90)
+The pipeline is now two workflows: `encyclopedia-rebuild.yml` (decides, every 15 minutes) and `encyclopedia-deploy.yml` (calls the hook; its run list is the trigger history).
+Decision logic is `scripts/lib/deploy_guard.mjs`: never trigger on an unreadable live site, batch bursts (10-minute quiet window, 60-minute maximum wait), 30-minute cooldown, 24-per-day ceiling,
+fail-safe when GitHub history is unavailable, one deduplicated alert issue.
+**Tested locally** (`tests/astro/publishPipeline.test.ts`, 25 tests, real scripts and real workflow shell steps against mock Sanity, live site, GitHub API and a dummy deploy hook):
+no-change polls, duplicate-event prevention, burst batching with starvation guard, cooldown, daily ceiling, unreadable live manifest, GitHub API failure, Sanity outage (job fails),
+hook retries (2 failures then success; 4 retries then failure), missing secret, deduplicated alert (create versus comment), concurrency and activation configuration, and a simulated publishing day:
+| Publishes/day | Deploys | Median publish-to-live | Worst case | Alerts |
+| --- | --- | --- | --- | --- |
+| 5 | 5 | 25 min | 29 min | 0 |
+| 10 | 9 | 23 min | 28 min | 0 |
+| 20 | 16 | 24 min | 52 min | 0 |
+| 50 | 25 (24 in any 24 h) | 27 min | 284 min | 18 |
+| 100 | 25 (24 in any 24 h) | 33 min | 354 min | 23 |
+(`node scripts/dev/simulate_publishing_day.mjs`; 15-minute polls, 5-minute builds, defaults.) At 5 to 20 publishes a day the pipeline stays far below the Hobby 100-deployments/day limit.
+**Not tested (needs GitHub itself):** the cron schedule, GitHub's concurrency queueing, `gh workflow run` dispatch and permissions, and the real issue creation. These need a run on a test branch (not authorized yet).

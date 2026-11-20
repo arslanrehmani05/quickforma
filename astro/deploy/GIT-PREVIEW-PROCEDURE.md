@@ -6,7 +6,7 @@ finish inside the build limits), which a prebuilt-output preview cannot prove.
 ## 1. What would be pushed
 | Item | Value |
 | --- | --- |
-| Branch | `astro-migration` (already on `origin` at `44dd82f`, Stage 20–30) |
+| Branch | `astro-migration` (on `origin` at `44dd82f`, Stage 20–30; confirmed by `git ls-remote` and by the existing preview deployment) |
 | Local commits not yet on `origin` | 5 at the time of writing, `2bee3c5`..HEAD: Stage 30–40, 40–50, 50–60, 60–70 and 70–80 work. `git rev-list --count origin/astro-migration..HEAD` |
 | Range to review | `git log --oneline origin/astro-migration..HEAD` and `git diff --stat origin/astro-migration..HEAD` (about 65 files, about 14.6k generated/registry lines before Stage 70–80) |
 | Relative to `main` | `git diff --stat main..astro-migration`: 371 files. Most come from backup commit `ea62ea6` (content records, `src/engine/content`, `src/types/content`, tests) that `main` does not contain, plus `astro/`, `scripts/`, `tests/astro/`, `.github/workflows/` |
@@ -18,11 +18,19 @@ Before pushing, the exact commit list, `git diff --stat` and a secret scan (belo
 `git diff origin/astro-migration..HEAD | grep -nE "(sk[A-Za-z0-9]{30,}|hooks\.vercel\.com/|BEGIN (RSA|PRIVATE)|token *[:=] *['\"][A-Za-z0-9_-]{20,})"` must print nothing; `git ls-files | grep -E "(^|/)\.env"` must list only `.env.example`.
 Workflows contain secret NAMES only (`secrets.VERCEL_DEPLOY_HOOK_URL`), never values.
 
-## 3. Side effect to approve explicitly: the existing project will build the pushed branch too
-If the existing Vercel project `quickforma` is connected to this repository, **every pushed branch triggers a preview build there with its legacy settings**
-(`npm run build` = sitemap script + `tsc` + `vite build`), using its preview-scope environment variables. This is harmless to production (previews do not
-touch the production alias) but it consumes build minutes and runs legacy code on the branch. Options: accept it; or, before pushing, set an "Ignored Build
-Step" / branch filter in that project (a settings change that needs its own approval).  Whether the repository is already connected to that project, and whether earlier pushes of this branch built there, was not checked (no repository or project settings were read).
+## 3. What a push would trigger (read-only inspection of the existing Vercel project, Stage 80–90)
+Method: Vercel REST API read-only GET requests for the project `quickforma` (no write, no setting changed; environment variable VALUES were never read, only names and scopes).
+| Fact | Finding |
+| --- | --- |
+| Git integration | GitHub, repository `arslanrehmani05/quickforma`, production branch **`main`**, no deploy hooks, no "ignored build step" command, fork protection on |
+| Build settings | framework `vite`, Node 24.x, default install/build (the legacy `npm run build` = sitemap script + `tsc` + `vite build`), output default |
+| Effect of pushing `astro-migration` | **A preview deployment is created in the existing project, built with the legacy settings.** This has already happened twice: previews for `c485b21` (2026-11-19) and `44dd82f` (2026-11-20), both finished READY, so the legacy build succeeds on this branch. Preview URL pattern `quickforma-git-astro-migration-arslan-rehmanis-projects.vercel.app` |
+| Effect on production | **None.** Production is `main` at `86c831d`, aliased to www.quickforma.com. A push to another branch never changes the production alias |
+| Preview access | protected: deployment protection "all except custom domains" applies, so preview URLs need a Vercel login |
+| Environment variables a preview build receives | names (values not read): `VITE_SANITY_TOKEN`, `VITE_SANITY_API_VERSION`, `VITE_SANITY_DATASET`, `VITE_SANITY_PROJECT_ID` are scoped to **preview and production**; `GEMINI_API_KEY` to production only. **So every preview build of this branch bakes the Sanity token into its bundle too** (behind the login wall, but present). See `SECURITY-REMEDIATION-PLAN.md` |
+| Other side effects | build minutes consumed by a legacy build of Astro-era code; PR comments are on (`onPullRequest: true`), so opening a pull request would add a bot comment; `onCommit` comments are off |
+| Does the new Astro project need the existing one? | No. A new project imports the same repository independently. The existing project would still also build the branch unless an ignored-build-step or branch rule is set (a settings change that needs its own approval) |
+Exact consequence of pushing the 7 local commits now: one more legacy-settings preview deployment for `astro-migration` in `quickforma`, no production change, no DNS change, no new credential exposure beyond the token already baked into preview builds. Re-run `bash scripts/push_manifest.sh` immediately before pushing; at the time of writing it reports 7 commits (`2bee3c5`..`b533e49`), 83 files, 15,387 insertions, **no change to `vercel.json`, `sanity.config.ts`, `sanity.cli.ts`, `src/`, `public/`, `package.json`, `package-lock.json` or `content/` in this range**, and a clean secret scan. The Stage 80–90 work will add one more commit.
 
 ## 4. The Vercel project for the Git preview
 Create a **new** project (do not edit `quickforma`), import the same repository, then set:

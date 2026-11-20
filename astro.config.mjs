@@ -4,6 +4,7 @@
 // (./dist-astro) so the two builds never overwrite each other. public/ is shared (read-only copy).
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
+import postbuild from './astro/integrations/postbuild.mjs';
 
 export default defineConfig({
   site: 'https://www.quickforma.com',
@@ -12,6 +13,6 @@ export default defineConfig({
   // Existing production URLs have no trailing slash (e.g. /tools/roi-calculator).
   trailingSlash: 'never',
   build: { format: 'directory' },
-  integrations: [react()],
+  integrations: [react(), postbuild()],
   devToolbar: { enabled: false },
 });

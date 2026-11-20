@@ -28,6 +28,7 @@ export async function openPage(port = 9333) {
   const sleep = (ms) => new Promise(r => setTimeout(r, ms));
   const goto = async (url, wait = 2500) => { logs.length = exceptions.length = netFails.length = requests.length = 0; const loaded = new Promise(r => { const l = (d) => { if (d.method === 'Page.loadEventFired') { listeners.splice(listeners.indexOf(l), 1); r(); } }; listeners.push(l); }); await send('Page.navigate', { url }); await Promise.race([loaded, sleep(20000)]); await sleep(wait); };
   const close = async () => { try { await fetch(`http://127.0.0.1:${port}/json/close/${t.id}`); } catch {} ws.close(); };
-  return { send, evalJs, goto, sleep, close, logs, exceptions, netFails, requests };
+  const onEvent = (fn) => { listeners.push(fn); return () => listeners.splice(listeners.indexOf(fn), 1); };
+  return { send, evalJs, goto, sleep, close, onEvent, logs, exceptions, netFails, requests };
 }
 export const SET_INPUT = `window.__setInput = (el, v) => { const d = Object.getOwnPropertyDescriptor(Object.getPrototypeOf(el), 'value'); d.set.call(el, String(v)); el.dispatchEvent(new Event('input', { bubbles: true })); el.dispatchEvent(new Event('change', { bubbles: true })); };`;

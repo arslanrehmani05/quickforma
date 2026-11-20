@@ -42,3 +42,12 @@ Published Sanity articles are rendered at build time (no browser-side fetching).
 scheduled-rebuild pipeline, measured scale (up to 20,000 articles), failure behaviour and the activation checklist.
 Key files: `astro/lib/encyclopedia/` (source, validation, indexes, Portable Text), `astro/pages/encyclopedia/`, `astro/pages/sitemaps/`,
 `scripts/encyclopedia_sync_check.mjs`, `.github/workflows/encyclopedia-rebuild.yml`, `scripts/dev/encyclopedia_fixture.mjs`.
+
+## Cutover preparation (Stage 50-60, nothing applied)
+- `node scripts/generate_vercel_astro_config.mjs` writes `astro/deploy/vercel.astro.json`: 520 permanent (301) redirects from the redirect map
+  (bare tool slugs, `/developer`, leaked hub URLs, `/blog`, `/ledger`, `/category/*`, one query-aware `/mind?game=<id>` rule), the `/studio/:path+`
+  rewrite for Studio deep links, cache headers, `trailingSlash: false`, and NO SPA catch-all. The live `vercel.json` is untouched; at cutover copy this file over it.
+- `astro/integrations/postbuild.mjs` removes the Netlify `_redirects` from the Astro output. `ASTRO_SWAP_SITEMAP=1` (off by default) publishes the
+  sitemap index as `/sitemap.xml` in the build output only; `public/sitemap.xml` is never modified.
+- `node scripts/astro_sitemap_diff.mjs [dist]` compares the Astro sitemap with the current one.
+- `astro/DEFECT-REPORT-generator-records.md`: the 10 broken generator records, for the content owner.

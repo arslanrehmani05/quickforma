@@ -1,0 +1,2674 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/developer",
+      "destination": "/developers",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/science",
+      "destination": "/science",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/developers",
+      "destination": "/developers",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog",
+      "destination": "/encyclopedia",
+      "statusCode": 301
+    },
+    {
+      "source": "/freelance-hourly-rate-calculator",
+      "destination": "/tools/freelance-hourly-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/break-even-calculator",
+      "destination": "/tools/break-even-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/payroll-tax-estimator",
+      "destination": "/tools/payroll-tax-estimator",
+      "statusCode": 301
+    },
+    {
+      "source": "/roi-calculator",
+      "destination": "/tools/roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/mortgage-loan-calculator",
+      "destination": "/tools/mortgage-loan-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/markup-margin-calculator",
+      "destination": "/tools/markup-margin-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/salary-hourly-converter",
+      "destination": "/tools/salary-hourly-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/sales-tax-calculator",
+      "destination": "/tools/sales-tax-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/discount-calculator",
+      "destination": "/tools/discount-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/compound-interest-calculator",
+      "destination": "/tools/compound-interest-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/loan-payoff-calculator",
+      "destination": "/tools/loan-payoff-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cpm-ad-cost-calculator",
+      "destination": "/tools/cpm-ad-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/customer-ltv-calculator",
+      "destination": "/tools/customer-ltv-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/invoice-generator",
+      "destination": "/tools/invoice-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/receipt-generator",
+      "destination": "/tools/receipt-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/nda-template-generator",
+      "destination": "/tools/nda-template-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bill-of-sale-generator",
+      "destination": "/tools/bill-of-sale-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/freelance-contract-generator",
+      "destination": "/tools/freelance-contract-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/meeting-minutes-generator",
+      "destination": "/tools/meeting-minutes-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/rent-receipt-generator",
+      "destination": "/tools/rent-receipt-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/promissory-note-generator",
+      "destination": "/tools/promissory-note-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bill-of-lading-generator",
+      "destination": "/tools/bill-of-lading-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/unit-converter",
+      "destination": "/tools/unit-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/currency-converter",
+      "destination": "/tools/currency-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/date-difference-calculator",
+      "destination": "/tools/date-difference-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/time-zone-converter",
+      "destination": "/tools/time-zone-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/pdf-page-counter",
+      "destination": "/tools/pdf-page-counter",
+      "statusCode": 301
+    },
+    {
+      "source": "/aspect-ratio-calculator",
+      "destination": "/tools/aspect-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/color-picker-converter",
+      "destination": "/tools/color-picker-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/image-resizer-converter",
+      "destination": "/tools/image-resizer-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/json-formatter-validator",
+      "destination": "/tools/json-formatter-validator",
+      "statusCode": 301
+    },
+    {
+      "source": "/base64-encoder-decoder",
+      "destination": "/tools/base64-encoder-decoder",
+      "statusCode": 301
+    },
+    {
+      "source": "/hash-generator",
+      "destination": "/tools/hash-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/url-encoder-decoder",
+      "destination": "/tools/url-encoder-decoder",
+      "statusCode": 301
+    },
+    {
+      "source": "/css-glassmorphism-generator",
+      "destination": "/tools/css-glassmorphism-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/barcode-generator",
+      "destination": "/tools/barcode-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/qr-code-generator",
+      "destination": "/tools/qr-code-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/password-generator",
+      "destination": "/tools/password-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/word-counter",
+      "destination": "/tools/word-counter",
+      "statusCode": 301
+    },
+    {
+      "source": "/case-converter",
+      "destination": "/tools/case-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/text-diff-checker",
+      "destination": "/tools/text-diff-checker",
+      "statusCode": 301
+    },
+    {
+      "source": "/lorem-ipsum-generator",
+      "destination": "/tools/lorem-ipsum-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/business-name-generator",
+      "destination": "/tools/business-name-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/slug-generator",
+      "destination": "/tools/slug-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pomodoro-timer",
+      "destination": "/tools/pomodoro-timer",
+      "statusCode": 301
+    },
+    {
+      "source": "/uuid-generator",
+      "destination": "/tools/uuid-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/jwt-decoder",
+      "destination": "/tools/jwt-decoder",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-fee-calculator",
+      "destination": "/tools/shopify-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/stripe-fee-calculator",
+      "destination": "/tools/stripe-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/eoq-calculator",
+      "destination": "/tools/eoq-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/reorder-point-calculator",
+      "destination": "/tools/reorder-point-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/oee-calculator",
+      "destination": "/tools/oee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pto-calculator",
+      "destination": "/tools/pto-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/utm-builder",
+      "destination": "/tools/utm-builder",
+      "statusCode": 301
+    },
+    {
+      "source": "/paypal-fee-calculator",
+      "destination": "/tools/paypal-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/etsy-fee-calculator",
+      "destination": "/tools/etsy-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/volumetric-weight-calculator",
+      "destination": "/tools/volumetric-weight-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/depreciation-calculator",
+      "destination": "/tools/depreciation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gpa-calculator",
+      "destination": "/tools/gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/final-grade-calculator",
+      "destination": "/tools/final-grade-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/percentage-calculator",
+      "destination": "/tools/percentage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/fraction-calculator",
+      "destination": "/tools/fraction-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cumulative-gpa-calculator",
+      "destination": "/tools/cumulative-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/weighted-grade-calculator",
+      "destination": "/tools/weighted-grade-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/target-gpa-planner-calculator",
+      "destination": "/tools/target-gpa-planner-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/attendance-calculator",
+      "destination": "/tools/attendance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/marks-percentage-converter",
+      "destination": "/tools/marks-percentage-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/ratio-proportion-calculator",
+      "destination": "/tools/ratio-proportion-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/average-calculator",
+      "destination": "/tools/average-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/scientific-notation-calculator",
+      "destination": "/tools/scientific-notation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/exponent-logarithm-calculator",
+      "destination": "/tools/exponent-logarithm-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/linear-equation-calculator",
+      "destination": "/tools/linear-equation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/quadratic-formula-calculator",
+      "destination": "/tools/quadratic-formula-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/distance-midpoint-calculator",
+      "destination": "/tools/distance-midpoint-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sequence-series-calculator",
+      "destination": "/tools/sequence-series-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pythagorean-theorem-calculator",
+      "destination": "/tools/pythagorean-theorem-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/triangle-area-solver",
+      "destination": "/tools/triangle-area-solver",
+      "statusCode": 301
+    },
+    {
+      "source": "/circle-calculator",
+      "destination": "/tools/circle-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/geometry-area-volume-calculator",
+      "destination": "/tools/geometry-area-volume-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/trigonometry-calculator",
+      "destination": "/tools/trigonometry-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/law-of-sines-cosines-calculator",
+      "destination": "/tools/law-of-sines-cosines-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/derivative-limit-calculator",
+      "destination": "/tools/derivative-limit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/descriptive-statistics-calculator",
+      "destination": "/tools/descriptive-statistics-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/z-score-calculator",
+      "destination": "/tools/z-score-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/probability-calculator",
+      "destination": "/tools/probability-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/permutation-combination-calculator",
+      "destination": "/tools/permutation-combination-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/probability-distributions-calculator",
+      "destination": "/tools/probability-distributions-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/confidence-interval-calculator",
+      "destination": "/tools/confidence-interval-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/hypothesis-test-calculator",
+      "destination": "/tools/hypothesis-test-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/molar-mass-calculator",
+      "destination": "/tools/molar-mass-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/moles-molarity-calculator",
+      "destination": "/tools/moles-molarity-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/dilution-calculator",
+      "destination": "/tools/dilution-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ph-poh-calculator",
+      "destination": "/tools/ph-poh-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/stoichiometry-percent-yield-calculator",
+      "destination": "/tools/stoichiometry-percent-yield-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gas-laws-calculator",
+      "destination": "/tools/gas-laws-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/significant-figures-calculator",
+      "destination": "/tools/significant-figures-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/kinematics-motion-calculator",
+      "destination": "/tools/kinematics-motion-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/force-friction-momentum-calculator",
+      "destination": "/tools/force-friction-momentum-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/work-energy-power-calculator",
+      "destination": "/tools/work-energy-power-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ohms-law-electrical-calculator",
+      "destination": "/tools/ohms-law-electrical-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/wave-frequency-speed-calculator",
+      "destination": "/tools/wave-frequency-speed-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/reading-presentation-time-calculator",
+      "destination": "/tools/reading-presentation-time-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/essay-page-count-calculator",
+      "destination": "/tools/essay-page-count-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/academic-readability-analyzer",
+      "destination": "/tools/academic-readability-analyzer",
+      "statusCode": 301
+    },
+    {
+      "source": "/citation-formatter",
+      "destination": "/tools/citation-formatter",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-schedule-time-calculator",
+      "destination": "/tools/study-schedule-time-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-assignment-countdown",
+      "destination": "/tools/exam-assignment-countdown",
+      "statusCode": 301
+    },
+    {
+      "source": "/student-budget-planner",
+      "destination": "/tools/student-budget-planner",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-per-credit-hour-calculator",
+      "destination": "/tools/cost-per-credit-hour-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/student-loan-payoff-calculator",
+      "destination": "/tools/student-loan-payoff-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/roommate-rent-split-calculator",
+      "destination": "/tools/roommate-rent-split-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gpa-scale-converter",
+      "destination": "/tools/gpa-scale-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/marks-to-gpa-converter",
+      "destination": "/tools/marks-to-gpa-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/cash-flow-runway-calculator",
+      "destination": "/tools/cash-flow-runway-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ebitda-calculator",
+      "destination": "/tools/ebitda-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/working-capital-calculator",
+      "destination": "/tools/working-capital-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/npv-irr-calculator",
+      "destination": "/tools/npv-irr-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cash-conversion-cycle-calculator",
+      "destination": "/tools/cash-conversion-cycle-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-of-goods-sold-calculator",
+      "destination": "/tools/cost-of-goods-sold-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/saas-net-retention-rate-calculator",
+      "destination": "/tools/saas-net-retention-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/purchase-order-generator",
+      "destination": "/tools/purchase-order-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/quote-generator",
+      "destination": "/tools/quote-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/packing-slip-generator",
+      "destination": "/tools/packing-slip-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/regex-tester",
+      "destination": "/tools/regex-tester",
+      "statusCode": 301
+    },
+    {
+      "source": "/subnet-calculator",
+      "destination": "/tools/subnet-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/meta-tag-generator",
+      "destination": "/tools/meta-tag-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/schema-markup-generator",
+      "destination": "/tools/schema-markup-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-serp-preview-tool",
+      "destination": "/tools/google-serp-preview-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/high-school-gpa-calculator",
+      "destination": "/tools/high-school-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/college-gpa-calculator",
+      "destination": "/tools/college-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/semester-grade-calculator",
+      "destination": "/tools/semester-grade-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/prime-factorization-calculator",
+      "destination": "/tools/prime-factorization-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/base-converter",
+      "destination": "/tools/base-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/linear-regression-calculator",
+      "destination": "/tools/linear-regression-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/standard-deviation-calculator",
+      "destination": "/tools/standard-deviation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sample-size-calculator",
+      "destination": "/tools/sample-size-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/density-mass-volume-calculator",
+      "destination": "/tools/density-mass-volume-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/projectile-motion-calculator",
+      "destination": "/tools/projectile-motion-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ebay-final-value-fee-calculator",
+      "destination": "/tools/ebay-final-value-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/tiktok-shop-fee-calculator",
+      "destination": "/tools/tiktok-shop-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-per-acquisition-cpa-calculator",
+      "destination": "/tools/cost-per-acquisition-cpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ecommerce-conversion-rate-calculator",
+      "destination": "/tools/ecommerce-conversion-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ecommerce-net-profit-margin-calculator",
+      "destination": "/tools/ecommerce-net-profit-margin-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/safety-stock-calculator",
+      "destination": "/tools/safety-stock-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/machine-downtime-cost-calculator",
+      "destination": "/tools/machine-downtime-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/capacity-utilization-calculator",
+      "destination": "/tools/capacity-utilization-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/takt-time-calculator",
+      "destination": "/tools/takt-time-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cap-rate-calculator",
+      "destination": "/tools/cap-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cash-on-cash-return-calculator",
+      "destination": "/tools/cash-on-cash-return-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/rental-property-roi-calculator",
+      "destination": "/tools/rental-property-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/amortization-schedule-extra-payments",
+      "destination": "/tools/amortization-schedule-extra-payments",
+      "statusCode": 301
+    },
+    {
+      "source": "/short-term-rental-airbnb-calculator",
+      "destination": "/tools/short-term-rental-airbnb-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/customer-acquisition-cost-cac",
+      "destination": "/tools/customer-acquisition-cost-cac",
+      "statusCode": 301
+    },
+    {
+      "source": "/return-on-ad-spend-roas",
+      "destination": "/tools/return-on-ad-spend-roas",
+      "statusCode": 301
+    },
+    {
+      "source": "/click-through-rate-ctr-calculator",
+      "destination": "/tools/click-through-rate-ctr-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ab-test-significance-calculator",
+      "destination": "/tools/ab-test-significance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/employee-turnover-cost-calculator",
+      "destination": "/tools/employee-turnover-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/total-compensation-calculator",
+      "destination": "/tools/total-compensation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/employee-cost-to-employer-calculator",
+      "destination": "/tools/employee-cost-to-employer-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/contractor-vs-employee-cost-calculator",
+      "destination": "/tools/contractor-vs-employee-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/emergency-fund-calculator",
+      "destination": "/tools/emergency-fund-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/debt-snowball-avalanche-calculator",
+      "destination": "/tools/debt-snowball-avalanche-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/net-worth-calculator",
+      "destination": "/tools/net-worth-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/contribution-margin-calculator",
+      "destination": "/tools/contribution-margin-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bibliography-generator",
+      "destination": "/tools/bibliography-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/amazon-fba-calculator",
+      "destination": "/tools/amazon-fba-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/take-home-pay-paycheck-calculator",
+      "destination": "/tools/take-home-pay-paycheck-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/time-card-hours-calculator",
+      "destination": "/tools/time-card-hours-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/budget-50-30-20-calculator",
+      "destination": "/tools/budget-50-30-20-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/car-loan-payment-calculator",
+      "destination": "/tools/car-loan-payment-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/retirement-nest-egg-calculator",
+      "destination": "/tools/retirement-nest-egg-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/personal-cash-flow-savings-rate",
+      "destination": "/tools/personal-cash-flow-savings-rate",
+      "statusCode": 301
+    },
+    {
+      "source": "/debt-to-income-dti-ratio-calculator",
+      "destination": "/tools/debt-to-income-dti-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/dscr-calculator",
+      "destination": "/tools/dscr-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cac-payback-calculator",
+      "destination": "/tools/cac-payback-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/wacc-calculator",
+      "destination": "/tools/wacc-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-cash-flow-calculator",
+      "destination": "/tools/free-cash-flow-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory-holding-cost-calculator",
+      "destination": "/tools/inventory-holding-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/payback-period-calculator",
+      "destination": "/tools/payback-period-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/saas-magic-number-calculator",
+      "destination": "/tools/saas-magic-number-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/churn-rate-impact-calculator",
+      "destination": "/tools/churn-rate-impact-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sba-7a-loan-calculator",
+      "destination": "/tools/sba-7a-loan-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/saas-rule-of-40-calculator",
+      "destination": "/tools/saas-rule-of-40-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/accounts-receivable-turnover-calculator",
+      "destination": "/tools/accounts-receivable-turnover-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/accounts-payable-turnover-calculator",
+      "destination": "/tools/accounts-payable-turnover-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/credit-card-processing-savings-calculator",
+      "destination": "/tools/credit-card-processing-savings-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/merchant-cash-advance-calculator",
+      "destination": "/tools/merchant-cash-advance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/startup-seed-runway-planner",
+      "destination": "/tools/startup-seed-runway-planner",
+      "statusCode": 301
+    },
+    {
+      "source": "/sales-commission-calculator",
+      "destination": "/tools/sales-commission-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/overhead-rate-calculator",
+      "destination": "/tools/overhead-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/quick-ratio-acid-test-calculator",
+      "destination": "/tools/quick-ratio-acid-test-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/retained-earnings-calculator",
+      "destination": "/tools/retained-earnings-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/altman-z-score-calculator",
+      "destination": "/tools/altman-z-score-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-benefit-analysis-calculator",
+      "destination": "/tools/cost-benefit-analysis-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gross-margin-standalone-calculator",
+      "destination": "/tools/gross-margin-standalone-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/credit-note-generator",
+      "destination": "/tools/credit-note-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/contractor-agreement-generator",
+      "destination": "/tools/contractor-agreement-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/offer-letter-generator",
+      "destination": "/tools/offer-letter-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/expense-report-generator",
+      "destination": "/tools/expense-report-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/consulting-proposal-generator",
+      "destination": "/tools/consulting-proposal-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bill-of-materials-generator",
+      "destination": "/tools/bill-of-materials-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sql-formatter",
+      "destination": "/tools/sql-formatter",
+      "statusCode": 301
+    },
+    {
+      "source": "/xml-json-converter",
+      "destination": "/tools/xml-json-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/yaml-json-converter",
+      "destination": "/tools/yaml-json-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/cron-expression-generator",
+      "destination": "/tools/cron-expression-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/unix-timestamp-converter",
+      "destination": "/tools/unix-timestamp-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/markdown-to-html-converter",
+      "destination": "/tools/markdown-to-html-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/chmod-calculator",
+      "destination": "/tools/chmod-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/keyword-density-analyzer",
+      "destination": "/tools/keyword-density-analyzer",
+      "statusCode": 301
+    },
+    {
+      "source": "/robots-txt-generator",
+      "destination": "/tools/robots-txt-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/headline-analyzer",
+      "destination": "/tools/headline-analyzer",
+      "statusCode": 301
+    },
+    {
+      "source": "/character-count-limit-tool",
+      "destination": "/tools/character-count-limit-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/duplicate-line-remover",
+      "destination": "/tools/duplicate-line-remover",
+      "statusCode": 301
+    },
+    {
+      "source": "/markdown-table-generator",
+      "destination": "/tools/markdown-table-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/email-subject-line-tester",
+      "destination": "/tools/email-subject-line-tester",
+      "statusCode": 301
+    },
+    {
+      "source": "/text-cleaner-sanitizer",
+      "destination": "/tools/text-cleaner-sanitizer",
+      "statusCode": 301
+    },
+    {
+      "source": "/camel-snake-kebab-converter",
+      "destination": "/tools/camel-snake-kebab-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/reading-ease-score-calculator",
+      "destination": "/tools/reading-ease-score-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/meta-description-length-tool",
+      "destination": "/tools/meta-description-length-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/quarter-to-semester-gpa-calculator",
+      "destination": "/tools/quarter-to-semester-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gpa-boost-calculator",
+      "destination": "/tools/gpa-boost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/grade-point-average-scale-converter",
+      "destination": "/tools/grade-point-average-scale-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/honors-ap-ib-gpa-calculator",
+      "destination": "/tools/honors-ap-ib-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/test-score-percentage-calculator",
+      "destination": "/tools/test-score-percentage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/curved-grade-calculator",
+      "destination": "/tools/curved-grade-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/assignment-weight-calculator",
+      "destination": "/tools/assignment-weight-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-hours-per-credit-calculator",
+      "destination": "/tools/study-hours-per-credit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sat-act-concordance-calculator",
+      "destination": "/tools/sat-act-concordance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/transfer-credit-gpa-calculator",
+      "destination": "/tools/transfer-credit-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/integral-calculus-calculator",
+      "destination": "/tools/integral-calculus-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/matrix-algebra-calculator",
+      "destination": "/tools/matrix-algebra-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/vector-math-calculator",
+      "destination": "/tools/vector-math-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/polynomial-roots-calculator",
+      "destination": "/tools/polynomial-roots-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/system-of-equations-solver",
+      "destination": "/tools/system-of-equations-solver",
+      "statusCode": 301
+    },
+    {
+      "source": "/slope-intercept-calculator",
+      "destination": "/tools/slope-intercept-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/percentage-change-standalone-calculator",
+      "destination": "/tools/percentage-change-standalone-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/chi-square-calculator",
+      "destination": "/tools/chi-square-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/anova-calculator",
+      "destination": "/tools/anova-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/variance-calculator",
+      "destination": "/tools/variance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/t-test-calculator",
+      "destination": "/tools/t-test-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/p-value-calculator",
+      "destination": "/tools/p-value-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/correlation-coefficient-calculator",
+      "destination": "/tools/correlation-coefficient-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/interquartile-range-calculator",
+      "destination": "/tools/interquartile-range-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/half-life-calculator",
+      "destination": "/tools/half-life-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/empirical-formula-calculator",
+      "destination": "/tools/empirical-formula-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/thermodynamics-gibbs-calculator",
+      "destination": "/tools/thermodynamics-gibbs-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/solution-concentration-converter",
+      "destination": "/tools/solution-concentration-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/gravitational-force-calculator",
+      "destination": "/tools/gravitational-force-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/centripetal-force-calculator",
+      "destination": "/tools/centripetal-force-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/heat-transfer-calorimetry-calculator",
+      "destination": "/tools/heat-transfer-calorimetry-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/spaced-repetition-scheduler",
+      "destination": "/tools/spaced-repetition-scheduler",
+      "statusCode": 301
+    },
+    {
+      "source": "/plagiarism-similarity-score-tool",
+      "destination": "/tools/plagiarism-similarity-score-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/homework-time-estimator",
+      "destination": "/tools/homework-time-estimator",
+      "statusCode": 301
+    },
+    {
+      "source": "/typing-speed-wpm-calculator",
+      "destination": "/tools/typing-speed-wpm-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/walmart-marketplace-fee-calculator",
+      "destination": "/tools/walmart-marketplace-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/google-shopping-roas-calculator",
+      "destination": "/tools/google-shopping-roas-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-bundle-pricing-calculator",
+      "destination": "/tools/product-bundle-pricing-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory-turnover-ratio-calculator",
+      "destination": "/tools/inventory-turnover-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-shipping-threshold-calculator",
+      "destination": "/tools/free-shipping-threshold-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/dropshipping-profit-margin-calculator",
+      "destination": "/tools/dropshipping-profit-margin-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/abandoned-cart-recovery-roi-calculator",
+      "destination": "/tools/abandoned-cart-recovery-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sku-profitability-analyzer",
+      "destination": "/tools/sku-profitability-analyzer",
+      "statusCode": 301
+    },
+    {
+      "source": "/fulfillment-cost-per-order-calculator",
+      "destination": "/tools/fulfillment-cost-per-order-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cap-table-calculator",
+      "destination": "/tools/cap-table-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/business-valuation-calculator",
+      "destination": "/tools/business-valuation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/lease-vs-buy-calculator",
+      "destination": "/tools/lease-vs-buy-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/invoice-factoring-calculator",
+      "destination": "/tools/invoice-factoring-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/operating-leverage-calculator",
+      "destination": "/tools/operating-leverage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/net-promoter-score-roi-calculator",
+      "destination": "/tools/net-promoter-score-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment-lease-calculator",
+      "destination": "/tools/equipment-lease-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/franchise-fee-roi-calculator",
+      "destination": "/tools/franchise-fee-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/deferred-revenue-calculator",
+      "destination": "/tools/deferred-revenue-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bad-debt-allowance-calculator",
+      "destination": "/tools/bad-debt-allowance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/revenue-per-employee-calculator",
+      "destination": "/tools/revenue-per-employee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/asset-turnover-ratio-calculator",
+      "destination": "/tools/asset-turnover-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/solvency-ratio-calculator",
+      "destination": "/tools/solvency-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/dupont-analysis-calculator",
+      "destination": "/tools/dupont-analysis-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/dividend-yield-payout-calculator",
+      "destination": "/tools/dividend-yield-payout-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/economic-value-added-calculator",
+      "destination": "/tools/economic-value-added-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/capital-budgeting-payback-calculator",
+      "destination": "/tools/capital-budgeting-payback-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/marginal-cost-revenue-calculator",
+      "destination": "/tools/marginal-cost-revenue-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/operating-cash-flow-to-sales-calculator",
+      "destination": "/tools/operating-cash-flow-to-sales-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/rule-of-thumb-valuation-calculator",
+      "destination": "/tools/rule-of-thumb-valuation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/operating-expense-ratio-calculator",
+      "destination": "/tools/operating-expense-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/roce-calculator",
+      "destination": "/tools/roce-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/statement-of-work-generator",
+      "destination": "/tools/statement-of-work-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/debit-note-generator",
+      "destination": "/tools/debit-note-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/service-level-agreement-generator",
+      "destination": "/tools/service-level-agreement-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/termination-letter-generator",
+      "destination": "/tools/termination-letter-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/subcontractor-agreement-generator",
+      "destination": "/tools/subcontractor-agreement-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/commercial-lease-summary-generator",
+      "destination": "/tools/commercial-lease-summary-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/certificate-of-completion-generator",
+      "destination": "/tools/certificate-of-completion-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/privacy-policy-template-generator",
+      "destination": "/tools/privacy-policy-template-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-of-service-generator",
+      "destination": "/tools/terms-of-service-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/incident-report-generator",
+      "destination": "/tools/incident-report-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/memorandum-of-understanding-generator",
+      "destination": "/tools/memorandum-of-understanding-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/html-entity-encoder",
+      "destination": "/tools/html-entity-encoder",
+      "statusCode": 301
+    },
+    {
+      "source": "/hmac-generator",
+      "destination": "/tools/hmac-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/css-minifier-unminifier",
+      "destination": "/tools/css-minifier-unminifier",
+      "statusCode": 301
+    },
+    {
+      "source": "/js-beautifier-minifier",
+      "destination": "/tools/js-beautifier-minifier",
+      "statusCode": 301
+    },
+    {
+      "source": "/dns-lookup-tool",
+      "destination": "/tools/dns-lookup-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/ip-range-calculator",
+      "destination": "/tools/ip-range-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/svg-path-formatter",
+      "destination": "/tools/svg-path-formatter",
+      "statusCode": 301
+    },
+    {
+      "source": "/http-header-generator",
+      "destination": "/tools/http-header-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap-xml-builder",
+      "destination": "/tools/sitemap-xml-builder",
+      "statusCode": 301
+    },
+    {
+      "source": "/text-to-speech-estimator",
+      "destination": "/tools/text-to-speech-estimator",
+      "statusCode": 301
+    },
+    {
+      "source": "/anchor-text-ratio-planner",
+      "destination": "/tools/anchor-text-ratio-planner",
+      "statusCode": 301
+    },
+    {
+      "source": "/canonical-tag-generator",
+      "destination": "/tools/canonical-tag-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/paragraph-counter-analyzer",
+      "destination": "/tools/paragraph-counter-analyzer",
+      "statusCode": 301
+    },
+    {
+      "source": "/slug-to-title-converter",
+      "destination": "/tools/slug-to-title-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/word-frequency-counter",
+      "destination": "/tools/word-frequency-counter",
+      "statusCode": 301
+    },
+    {
+      "source": "/lorem-markdown-generator",
+      "destination": "/tools/lorem-markdown-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/alt-text-accessibility-checker",
+      "destination": "/tools/alt-text-accessibility-checker",
+      "statusCode": 301
+    },
+    {
+      "source": "/law-school-gpa-calculator",
+      "destination": "/tools/law-school-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/medical-school-gpa-calculator",
+      "destination": "/tools/medical-school-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ncaa-core-gpa-calculator",
+      "destination": "/tools/ncaa-core-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/class-rank-percentile-calculator",
+      "destination": "/tools/class-rank-percentile-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pass-fail-gpa-impact-calculator",
+      "destination": "/tools/pass-fail-gpa-impact-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/graduate-school-gpa-calculator",
+      "destination": "/tools/graduate-school-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/academic-standing-calculator",
+      "destination": "/tools/academic-standing-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/high-school-credit-calculator",
+      "destination": "/tools/high-school-credit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/degree-completion-calculator",
+      "destination": "/tools/degree-completion-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/prerequisite-course-planner",
+      "destination": "/tools/prerequisite-course-planner",
+      "statusCode": 301
+    },
+    {
+      "source": "/ged-score-calculator",
+      "destination": "/tools/ged-score-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gre-score-percentile-calculator",
+      "destination": "/tools/gre-score-percentile-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gmat-score-calculator",
+      "destination": "/tools/gmat-score-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/toefl-ielts-score-converter",
+      "destination": "/tools/toefl-ielts-score-converter",
+      "statusCode": 301
+    },
+    {
+      "source": "/clep-credit-calculator",
+      "destination": "/tools/clep-credit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/academic-forgiveness-gpa-calculator",
+      "destination": "/tools/academic-forgiveness-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/stem-major-gpa-calculator",
+      "destination": "/tools/stem-major-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/business-major-gpa-calculator",
+      "destination": "/tools/business-major-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/nursing-school-gpa-calculator",
+      "destination": "/tools/nursing-school-gpa-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/complex-numbers-calculator",
+      "destination": "/tools/complex-numbers-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/factorial-calculator",
+      "destination": "/tools/factorial-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/logarithm-change-of-base-tool",
+      "destination": "/tools/logarithm-change-of-base-tool",
+      "statusCode": 301
+    },
+    {
+      "source": "/ellipse-hyperbola-calculator",
+      "destination": "/tools/ellipse-hyperbola-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/partial-fraction-calculator",
+      "destination": "/tools/partial-fraction-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/poisson-distribution-calculator",
+      "destination": "/tools/poisson-distribution-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/exponential-distribution-calculator",
+      "destination": "/tools/exponential-distribution-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bayes-theorem-calculator",
+      "destination": "/tools/bayes-theorem-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/buffer-solution-calculator",
+      "destination": "/tools/buffer-solution-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/boiling-point-elevation-calculator",
+      "destination": "/tools/boiling-point-elevation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/activation-energy-calculator",
+      "destination": "/tools/activation-energy-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/combustion-analysis-calculator",
+      "destination": "/tools/combustion-analysis-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/oxidation-number-calculator",
+      "destination": "/tools/oxidation-number-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/equilibrium-constant-calculator",
+      "destination": "/tools/equilibrium-constant-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrolysis-faraday-calculator",
+      "destination": "/tools/electrolysis-faraday-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/torque-rotational-motion-calculator",
+      "destination": "/tools/torque-rotational-motion-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pendulum-harmonic-motion-calculator",
+      "destination": "/tools/pendulum-harmonic-motion-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/doppler-effect-calculator",
+      "destination": "/tools/doppler-effect-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/refraction-snells-law-calculator",
+      "destination": "/tools/refraction-snells-law-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/capacitance-rc-circuit-calculator",
+      "destination": "/tools/capacitance-rc-circuit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/transformer-voltage-calculator",
+      "destination": "/tools/transformer-voltage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/fluid-buoyancy-archimedes-calculator",
+      "destination": "/tools/fluid-buoyancy-archimedes-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bernoullis-equation-calculator",
+      "destination": "/tools/bernoullis-equation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/special-relativity-time-dilation-calculator",
+      "destination": "/tools/special-relativity-time-dilation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cornell-notes-template-generator",
+      "destination": "/tools/cornell-notes-template-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/thesis-statement-generator",
+      "destination": "/tools/thesis-statement-generator",
+      "statusCode": 301
+    },
+    {
+      "source": "/study-group-expense-splitter",
+      "destination": "/tools/study-group-expense-splitter",
+      "statusCode": 301
+    },
+    {
+      "source": "/exam-prep-score-predictor",
+      "destination": "/tools/exam-prep-score-predictor",
+      "statusCode": 301
+    },
+    {
+      "source": "/mercari-seller-fee-calculator",
+      "destination": "/tools/mercari-seller-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/poshmark-fee-calculator",
+      "destination": "/tools/poshmark-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/return-rate-profit-impact-calculator",
+      "destination": "/tools/return-rate-profit-impact-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/roas-calculator",
+      "destination": "/tools/roas-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory-turns-days-sales-calculator",
+      "destination": "/tools/inventory-turns-days-sales-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/break-even-revenue-calculator",
+      "destination": "/tools/break-even-revenue-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/middle-school-grade-calculator",
+      "destination": "/tools/middle-school-grade-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/shipping-container-load-calculator",
+      "destination": "/tools/shipping-container-load-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/minimum-advertised-price-map-calculator",
+      "destination": "/tools/minimum-advertised-price-map-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/chargeback-fee-loss-calculator",
+      "destination": "/tools/chargeback-fee-loss-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/klarna-afterpay-fee-calculator",
+      "destination": "/tools/klarna-afterpay-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/square-pos-processing-fee-calculator",
+      "destination": "/tools/square-pos-processing-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/kickstarter-indiegogo-fee-calculator",
+      "destination": "/tools/kickstarter-indiegogo-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/amazon-storage-fee-calculator",
+      "destination": "/tools/amazon-storage-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cross-border-currency-conversion-fee",
+      "destination": "/tools/cross-border-currency-conversion-fee",
+      "statusCode": 301
+    },
+    {
+      "source": "/product-packaging-dimensional-calculator",
+      "destination": "/tools/product-packaging-dimensional-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/print-on-demand-pod-margin-calculator",
+      "destination": "/tools/print-on-demand-pod-margin-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/inventory-shrinkage-loss-calculator",
+      "destination": "/tools/inventory-shrinkage-loss-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/affiliate-commission-payout-calculator",
+      "destination": "/tools/affiliate-commission-payout-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/retail-markdown-clearance-calculator",
+      "destination": "/tools/retail-markdown-clearance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/warehouse-storage-cbm-calculator",
+      "destination": "/tools/warehouse-storage-cbm-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/supplier-volume-discount-break-even",
+      "destination": "/tools/supplier-volume-discount-break-even",
+      "statusCode": 301
+    },
+    {
+      "source": "/re-stocking-fee-calculator",
+      "destination": "/tools/re-stocking-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ecommerce-customer-retention-revenue",
+      "destination": "/tools/ecommerce-customer-retention-revenue",
+      "statusCode": 301
+    },
+    {
+      "source": "/omnichannel-channel-margin-compare",
+      "destination": "/tools/omnichannel-channel-margin-compare",
+      "statusCode": 301
+    },
+    {
+      "source": "/amazon-repricing-margin-calculator",
+      "destination": "/tools/amazon-repricing-margin-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/ecommerce-refund-loss-recovery-calculator",
+      "destination": "/tools/ecommerce-refund-loss-recovery-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/order-cancellation-rate-calculator",
+      "destination": "/tools/order-cancellation-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/multi-channel-inventory-allocation",
+      "destination": "/tools/multi-channel-inventory-allocation",
+      "statusCode": 301
+    },
+    {
+      "source": "/shopify-pos-fee-calculator",
+      "destination": "/tools/shopify-pos-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/etsy-listing-renewal-calculator",
+      "destination": "/tools/etsy-listing-renewal-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/woocommerce-profit-calculator",
+      "destination": "/tools/woocommerce-profit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-pass-yield-calculator",
+      "destination": "/tools/first-pass-yield-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cycle-time-calculator",
+      "destination": "/tools/cycle-time-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/overall-labor-effectiveness-ole",
+      "destination": "/tools/overall-labor-effectiveness-ole",
+      "statusCode": 301
+    },
+    {
+      "source": "/kanban-card-quantity-calculator",
+      "destination": "/tools/kanban-card-quantity-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bill-of-materials-cost-calculator",
+      "destination": "/tools/bill-of-materials-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/mean-time-between-failures-mtbf",
+      "destination": "/tools/mean-time-between-failures-mtbf",
+      "statusCode": 301
+    },
+    {
+      "source": "/changeover-time-smed-calculator",
+      "destination": "/tools/changeover-time-smed-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/work-in-process-wip-calculator",
+      "destination": "/tools/work-in-process-wip-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/scrap-rate-percentage-calculator",
+      "destination": "/tools/scrap-rate-percentage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/manufacturing-overhead-allocation",
+      "destination": "/tools/manufacturing-overhead-allocation",
+      "statusCode": 301
+    },
+    {
+      "source": "/standard-cost-variance-calculator",
+      "destination": "/tools/standard-cost-variance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/tpm-planned-maintenance-scheduler",
+      "destination": "/tools/tpm-planned-maintenance-scheduler",
+      "statusCode": 301
+    },
+    {
+      "source": "/process-capability-cp-cpk-calculator",
+      "destination": "/tools/process-capability-cp-cpk-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/defect-density-ppm-calculator",
+      "destination": "/tools/defect-density-ppm-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/line-balancing-efficiency-calculator",
+      "destination": "/tools/line-balancing-efficiency-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/batch-size-economic-production",
+      "destination": "/tools/batch-size-economic-production",
+      "statusCode": 301
+    },
+    {
+      "source": "/warehouse-bin-utilization-calculator",
+      "destination": "/tools/warehouse-bin-utilization-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/order-picking-route-time-calculator",
+      "destination": "/tools/order-picking-route-time-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/supplier-on-time-in-full-otif",
+      "destination": "/tools/supplier-on-time-in-full-otif",
+      "statusCode": 301
+    },
+    {
+      "source": "/yield-loss-percentage-calculator",
+      "destination": "/tools/yield-loss-percentage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/equipment-replacement-capital-expenditure",
+      "destination": "/tools/equipment-replacement-capital-expenditure",
+      "statusCode": 301
+    },
+    {
+      "source": "/labor-efficiency-variance-calculator",
+      "destination": "/tools/labor-efficiency-variance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/material-requirements-planning-mrp",
+      "destination": "/tools/material-requirements-planning-mrp",
+      "statusCode": 301
+    },
+    {
+      "source": "/lean-5s-audit-score-calculator",
+      "destination": "/tools/lean-5s-audit-score-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/value-stream-mapping-lead-time",
+      "destination": "/tools/value-stream-mapping-lead-time",
+      "statusCode": 301
+    },
+    {
+      "source": "/production-throughput-rate-calculator",
+      "destination": "/tools/production-throughput-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/maintenance-labor-cost-calculator",
+      "destination": "/tools/maintenance-labor-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/spare-parts-inventory-safety-stock",
+      "destination": "/tools/spare-parts-inventory-safety-stock",
+      "statusCode": 301
+    },
+    {
+      "source": "/warehouse-forklift-fleet-calculator",
+      "destination": "/tools/warehouse-forklift-fleet-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cross-docking-cost-savings-calculator",
+      "destination": "/tools/cross-docking-cost-savings-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/packaging-tare-weight-calculator",
+      "destination": "/tools/packaging-tare-weight-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/factory-floor-space-productivity",
+      "destination": "/tools/factory-floor-space-productivity",
+      "statusCode": 301
+    },
+    {
+      "source": "/energy-consumption-cost-calculator",
+      "destination": "/tools/energy-consumption-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/manufacturing-labor-rate-burden",
+      "destination": "/tools/manufacturing-labor-rate-burden",
+      "statusCode": 301
+    },
+    {
+      "source": "/manufacturing-takt-vs-cycle-time",
+      "destination": "/tools/manufacturing-takt-vs-cycle-time",
+      "statusCode": 301
+    },
+    {
+      "source": "/industrial-electricity-peak-demand-cost",
+      "destination": "/tools/industrial-electricity-peak-demand-cost",
+      "statusCode": 301
+    },
+    {
+      "source": "/work-center-capacity-planner",
+      "destination": "/tools/work-center-capacity-planner",
+      "statusCode": 301
+    },
+    {
+      "source": "/changeover-downtime-cost-calculator",
+      "destination": "/tools/changeover-downtime-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/manufacturing-yield-variance-calculator",
+      "destination": "/tools/manufacturing-yield-variance-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/sqc-x-bar-r-control-chart",
+      "destination": "/tools/sqc-x-bar-r-control-chart",
+      "statusCode": 301
+    },
+    {
+      "source": "/niosh-lifting-equation-calculator",
+      "destination": "/tools/niosh-lifting-equation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/overdue-maintenance-risk-calculator",
+      "destination": "/tools/overdue-maintenance-risk-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/scrap-recycling-salvage-calculator",
+      "destination": "/tools/scrap-recycling-salvage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gross-rent-multiplier-grm",
+      "destination": "/tools/gross-rent-multiplier-grm",
+      "statusCode": 301
+    },
+    {
+      "source": "/debt-service-coverage-ratio-real-estate",
+      "destination": "/tools/debt-service-coverage-ratio-real-estate",
+      "statusCode": 301
+    },
+    {
+      "source": "/real-estate-appreciation-calculator",
+      "destination": "/tools/real-estate-appreciation-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/mortgage-refinance-break-even-calculator",
+      "destination": "/tools/mortgage-refinance-break-even-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/house-flipping-profit-calculator",
+      "destination": "/tools/house-flipping-profit-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/brrrr-strategy-calculator",
+      "destination": "/tools/brrrr-strategy-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/property-management-fee-calculator",
+      "destination": "/tools/property-management-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/tenant-turnover-cost-calculator",
+      "destination": "/tools/tenant-turnover-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/commercial-real-estate-lease-calculator",
+      "destination": "/tools/commercial-real-estate-lease-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/home-equity-line-of-credit-heloc",
+      "destination": "/tools/home-equity-line-of-credit-heloc",
+      "statusCode": 301
+    },
+    {
+      "source": "/price-to-rent-ratio-calculator",
+      "destination": "/tools/price-to-rent-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/real-estate-commission-split-calculator",
+      "destination": "/tools/real-estate-commission-split-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/title-insurance-closing-cost-calculator",
+      "destination": "/tools/title-insurance-closing-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/vacancy-rate-loss-calculator",
+      "destination": "/tools/vacancy-rate-loss-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/seller-net-sheet-calculator",
+      "destination": "/tools/seller-net-sheet-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/real-estate-equity-multiple-calculator",
+      "destination": "/tools/real-estate-equity-multiple-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/property-cap-rate-sensitivity-calculator",
+      "destination": "/tools/property-cap-rate-sensitivity-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/vacation-rental-short-term-occupancy",
+      "destination": "/tools/vacation-rental-short-term-occupancy",
+      "statusCode": 301
+    },
+    {
+      "source": "/real-estate-debt-yield-calculator",
+      "destination": "/tools/real-estate-debt-yield-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/real-estate-irr-calculator",
+      "destination": "/tools/real-estate-irr-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-per-click-cpc-calculator",
+      "destination": "/tools/cost-per-click-cpc-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-per-lead-cpl-calculator",
+      "destination": "/tools/cost-per-lead-cpl-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/email-marketing-roi-calculator",
+      "destination": "/tools/email-marketing-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/viral-k-factor-calculator",
+      "destination": "/tools/viral-k-factor-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/conversion-rate-optimization-cro",
+      "destination": "/tools/conversion-rate-optimization-cro",
+      "statusCode": 301
+    },
+    {
+      "source": "/influencer-marketing-roi-calculator",
+      "destination": "/tools/influencer-marketing-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/customer-churn-rate-calculator",
+      "destination": "/tools/customer-churn-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/net-promoter-score-nps-calculator",
+      "destination": "/tools/net-promoter-score-nps-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/marketing-qualified-lead-mql-conversion",
+      "destination": "/tools/marketing-qualified-lead-mql-conversion",
+      "statusCode": 301
+    },
+    {
+      "source": "/content-marketing-roi-calculator",
+      "destination": "/tools/content-marketing-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/event-sponsorship-roi-calculator",
+      "destination": "/tools/event-sponsorship-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/social-media-engagement-rate-calculator",
+      "destination": "/tools/social-media-engagement-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pay-per-click-ppc-budget-calculator",
+      "destination": "/tools/pay-per-click-ppc-budget-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/customer-retention-rate-calculator",
+      "destination": "/tools/customer-retention-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/affiliate-marketing-commission-calculator",
+      "destination": "/tools/affiliate-marketing-commission-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/app-store-conversion-rate-calculator",
+      "destination": "/tools/app-store-conversion-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/cost-per-acquisition-target-calculator",
+      "destination": "/tools/cost-per-acquisition-target-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/podcast-ad-cpm-calculator",
+      "destination": "/tools/podcast-ad-cpm-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/lead-scoring-threshold-calculator",
+      "destination": "/tools/lead-scoring-threshold-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/expansion-mrr-rate-calculator",
+      "destination": "/tools/expansion-mrr-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/hourly-to-salary-calculator",
+      "destination": "/tools/hourly-to-salary-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/fmla-leave-hours-calculator",
+      "destination": "/tools/fmla-leave-hours-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/severance-pay-calculator",
+      "destination": "/tools/severance-pay-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/overtime-pay-calculator",
+      "destination": "/tools/overtime-pay-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/commission-payout-calculator",
+      "destination": "/tools/commission-payout-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/full-time-equivalent-fte-calculator",
+      "destination": "/tools/full-time-equivalent-fte-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/relocation-cost-calculator",
+      "destination": "/tools/relocation-cost-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/401k-employer-match-calculator",
+      "destination": "/tools/401k-employer-match-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/pto-payout-upon-termination",
+      "destination": "/tools/pto-payout-upon-termination",
+      "statusCode": 301
+    },
+    {
+      "source": "/employee-absence-rate-calculator",
+      "destination": "/tools/employee-absence-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/stock-option-exercise-calculator",
+      "destination": "/tools/stock-option-exercise-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/annual-bonus-tax-withholding-calculator",
+      "destination": "/tools/annual-bonus-tax-withholding-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/shift-differential-pay-calculator",
+      "destination": "/tools/shift-differential-pay-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/remote-work-stipend-calculator",
+      "destination": "/tools/remote-work-stipend-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/training-roi-calculator",
+      "destination": "/tools/training-roi-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/glassdoor-salary-benchmark-calculator",
+      "destination": "/tools/glassdoor-salary-benchmark-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/internal-pay-equity-calculator",
+      "destination": "/tools/internal-pay-equity-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/employee-retention-rate-calculator",
+      "destination": "/tools/employee-retention-rate-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/roth-ira-growth-calculator",
+      "destination": "/tools/roth-ira-growth-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/simple-savings-goal-calculator",
+      "destination": "/tools/simple-savings-goal-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/credit-card-minimum-payment-calculator",
+      "destination": "/tools/credit-card-minimum-payment-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/inflation-purchasing-power-calculator",
+      "destination": "/tools/inflation-purchasing-power-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/fire-financial-independence-calculator",
+      "destination": "/tools/fire-financial-independence-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/college-savings-529-calculator",
+      "destination": "/tools/college-savings-529-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/life-insurance-needs-calculator",
+      "destination": "/tools/life-insurance-needs-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/subscription-cost-analyzer",
+      "destination": "/tools/subscription-cost-analyzer",
+      "statusCode": 301
+    },
+    {
+      "source": "/hsa-triple-tax-advantage-calculator",
+      "destination": "/tools/hsa-triple-tax-advantage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/side-hustle-tax-calculator",
+      "destination": "/tools/side-hustle-tax-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/saas-quick-ratio-calculator",
+      "destination": "/tools/saas-quick-ratio-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/burn-multiple-calculator",
+      "destination": "/tools/burn-multiple-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/gross-margin-return-on-investment-gmroi",
+      "destination": "/tools/gross-margin-return-on-investment-gmroi",
+      "statusCode": 301
+    },
+    {
+      "source": "/accounts-payable-turnover-ratio",
+      "destination": "/tools/accounts-payable-turnover-ratio",
+      "statusCode": 301
+    },
+    {
+      "source": "/accounts-receivable-aging-calculator",
+      "destination": "/tools/accounts-receivable-aging-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/customer-acquisition-payback-months",
+      "destination": "/tools/customer-acquisition-payback-months",
+      "statusCode": 301
+    },
+    {
+      "source": "/compound-annual-growth-rate-cagr",
+      "destination": "/tools/compound-annual-growth-rate-cagr",
+      "statusCode": 301
+    },
+    {
+      "source": "/working-capital-cycle-calculator",
+      "destination": "/tools/working-capital-cycle-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "/encyclopedia",
+      "statusCode": 301
+    },
+    {
+      "source": "/ledger",
+      "destination": "/encyclopedia",
+      "statusCode": 301
+    },
+    {
+      "source": "/ledger/:path*",
+      "destination": "/encyclopedia",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/encyclopedia",
+      "statusCode": 301
+    },
+    {
+      "source": "/mind",
+      "has": [
+        {
+          "type": "query",
+          "key": "game",
+          "value": "(?<game>change-detection|codebreaker|dual-n-back|evidence-update|focus-challenge|go-no-go|logic-challenge|logic-grid|math-sprint|matrix-reasoning|mental-arithmetic-strategies|mental-rotation|nonogram-logic|number-comparison|number-sense|paper-folding|pathfinding|pattern-challenge|peg-solitaire|planning-constraints|probability-challenge|probability-lab|rule-discovery|sequence-ordering|sequence-recall|spatial-sequence|stroop-challenge|sustained-attention|tactical-planner|task-switch|tower-of-hanoi|visual-search)"
+        }
+      ],
+      "destination": "/mind/:game",
+      "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/studio/:path+",
+      "destination": "/studio"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/_astro/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
+      ]
+    },
+    {
+      "source": "/sitemaps/(.*)",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=86400"
+        }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "text/plain; charset=utf-8"
+        }
+      ]
+    }
+  ]
+}

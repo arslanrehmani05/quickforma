@@ -23,3 +23,16 @@ The legacy app is untouched and still builds with `npx vite build`; both share `
 ## Rules of this migration
 Sanity Studio files, `public/sitemap.xml`, `vercel.json` and the content records are not modified here.
 Tests: `tests/astro/` (registry, server-render of every tool and game, SEO data, built-site contract).
+
+## Content readiness, SEO gate and sitemap candidates (Stage 30-40)
+- `npx vite-node scripts/astro_content_readiness.ts` classifies all pages and writes `content-readiness.generated.json`,
+  `meta-overrides.proposed.generated.json` and the two `sitemap-candidate-*.generated.xml` files (`--check` verifies they are current).
+- `ASTRO_INDEX_GATE=enforce npm run astro:build` adds `noindex, follow` to held pages (default `report` changes nothing).
+- Use `ASTRO_OUT_DIR=./dist-astro-enforce` to build a second variant without overwriting `dist-astro/`.
+- Full rationale: `astro/SEO-ARCHITECTURE.md`.
+
+## Browser smoke tests (dev tool, needs Chrome; not run in CI)
+Start Chrome with remote debugging (flags in `scripts/dev/browser/cdp.mjs`), serve the Astro build (`npm run astro:preview`) and the
+legacy production build, then:
+- `node scripts/dev/browser/smoke_tools.mjs out.json` (all 511 tools, parity with legacy + hydration; `LIMIT=40` for a sample)
+- `node scripts/dev/browser/smoke_pages.mjs` (hubs, legal, search, filter, redirect, all 32 games)

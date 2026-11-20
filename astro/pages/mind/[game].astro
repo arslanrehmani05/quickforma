@@ -10,6 +10,7 @@ import { GameEducationalSection } from '../../../src/components/content/GameEduc
 import { MIND_GAMES_CATALOG } from '../../../src/data/mindGamesCatalog';
 import { getGeneratedGameSeoData } from '../../../src/engine/content/contentLoader';
 import { gameIdsToBuild, GAME_REGISTRY } from '../../registry/tools';
+import { robotsFor } from '../../registry/readiness';
 
 export function getStaticPaths() {
   return gameIdsToBuild().map((game) => ({ params: { game } }));
@@ -22,15 +23,25 @@ const title = generated?.seo?.title ?? `${meta.title} — QuickForma Mind Suite`
 const description = generated?.seo?.description ?? meta.description;
 
 const entry = GAME_REGISTRY.find((g) => g.id === game)!;
+// Internal linking: the next 6 games in catalog order (circular), so every game receives sibling links.
+const at = MIND_GAMES_CATALOG.findIndex((g) => g.id === game);
+const more = Array.from({ length: 6 }, (_, k) => MIND_GAMES_CATALOG[(at + 1 + k) % MIND_GAMES_CATALOG.length]);
 const islands = import.meta.glob('../../game-islands/*.astro');
 const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro`] as () => Promise<any>)();
 // JSON-LD (WebApplication, BreadcrumbList, FAQPage) comes from GameEducationalSection, now given the canonical path URL.
 ---
-<BaseLayout title={title} description={description} canonicalPath={`/mind/${game}`} current="mind">
+<BaseLayout title={title} description={description} canonicalPath={`/mind/${game}`} current="mind" robots={robotsFor('game', game)}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'QuickForma Mind', href: '/mind' }, { name: meta.title }]} />
   <div class="space-y-12 py-4 max-w-5xl mx-auto">
     {!entry.ownH1 && <h1 class="sr-only">{meta.title}</h1>}
     <div data-game-island={game}><GameIsland /></div>
     <GameEducationalSection gameId={game} canonicalUrl={`https://www.quickforma.com/mind/${game}`} />
+    <section class="space-y-4" aria-labelledby="more-games-h">
+      <h2 id="more-games-h" class="text-xl font-extrabold text-slate-900 tracking-tight">More Mind Suite challenges</h2>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-sm">
+        {more.map((g) => <li><a href={`/mind/${g.id}`} class="text-slate-700 hover:text-indigo-600 hover:underline font-semibold">{g.title}</a><span class="text-xs text-slate-400"> — {g.badge}</span></li>)}
+        <li><a href="/mind" class="text-indigo-600 hover:underline font-semibold">All 32 challenges</a></li>
+      </ul>
+    </section>
   </div>
 </BaseLayout>

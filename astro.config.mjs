@@ -8,7 +8,7 @@ import react from '@astrojs/react';
 export default defineConfig({
   site: 'https://www.quickforma.com',
   srcDir: './astro',
-  outDir: './dist-astro',
+  outDir: process.env.ASTRO_OUT_DIR || './dist-astro',
   // Existing production URLs have no trailing slash (e.g. /tools/roi-calculator).
   trailingSlash: 'never',
   build: { format: 'directory' },

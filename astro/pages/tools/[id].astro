@@ -11,7 +11,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ToolSeoSections from '../../components/ToolSeoSections.astro';
 import { toolIdsToBuild, getRegistryEntry, getCatalogTool, hubPath, hubName } from '../../registry/tools';
+import { TOOLS_CATALOG } from '../../../src/data/toolsCatalog';
 import { safeToolSeoData } from '../../registry/seo';
+import { robotsFor, metaFor } from '../../registry/readiness';
 
 export function getStaticPaths() {
   return toolIdsToBuild().map((id) => ({ params: { id } }));
@@ -26,8 +28,22 @@ const entry = getRegistryEntry(id)!;
 const islands = import.meta.glob('../../tool-islands/*.astro');
 const { default: ToolIsland } = await (islands[`../../tool-islands/${entry.id}.astro`] as () => Promise<any>)();
 
-const seo = safeToolSeoData(id);
 const vertical = tool.verticals[0];
+const seoBase = safeToolSeoData(id);
+const meta = metaFor(id, tool);
+
+// Internal linking: explicit related tools first, then a deterministic rotation through the same category, then through
+// the same hub for small categories, so every tool receives sibling links (the legacy fallback linked only the first
+// 6 tools of a category).
+const rotate = (list: { id: string }[], max: number) => {
+  const i = list.findIndex((t) => t.id === id);
+  return list.length > 1 ? Array.from({ length: Math.min(max, list.length - 1) }, (_, k) => list[(i + 1 + k) % list.length].id) : [];
+};
+const sameCategory = TOOLS_CATALOG.filter((t) => t.category === tool.category);
+const sameHub = TOOLS_CATALOG.filter((t) => t.verticals.includes(vertical));
+// Reserved slots (6 category + 2 hub) guarantee every tool inbound links, including tools in very small categories.
+const relatedToolIds = [...new Set([...(seoBase.relatedToolIds ?? []), ...rotate(sameCategory, 6), ...rotate(sameHub, 2)])].filter((x) => x !== id).slice(0, 12);
+const seo = { ...seoBase, relatedToolIds };
 const canonicalPath = `/tools/${id}`;
 const SITE = 'https://www.quickforma.com';
 
@@ -36,7 +52,7 @@ const webApp = {
   '@type': 'WebApplication',
   name: tool.name,
   url: `${SITE}${canonicalPath}`,
-  description: tool.metaDescription,
+  description: meta.description,
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'All',
   browserRequirements: 'Requires JavaScript',
@@ -61,7 +77,7 @@ if (seo.howToUse?.steps?.length) {
   });
 }
 ---
-<BaseLayout title={tool.metaTitle} description={tool.metaDescription} canonicalPath={canonicalPath} jsonLd={jsonLd} current={vertical}>
+<BaseLayout title={meta.title} description={meta.description} canonicalPath={canonicalPath} jsonLd={jsonLd} current={vertical} robots={robotsFor('tool', id)}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: hubName(vertical), href: hubPath(vertical) }, { name: tool.name }]} />
   {/* Most legacy tool components render their visible title as an <h2>, so the page-level <h1> is provided
       here (visually hidden). Tools that render their own <h1> (registry flag ownH1) get no second one. */}

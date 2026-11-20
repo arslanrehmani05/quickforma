@@ -71,10 +71,10 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
     expect(bad).toEqual([]);
   });
 
-  it('the 404 page is noindex and no other page is', () => {
+  it('the 404 page is noindex; with the default gate mode (report) no other page has a robots meta', () => {
     for (const p of pages) {
-      const noindex = /<meta name="robots" content="noindex"/.test(p.html);
-      expect(noindex, p.url).toBe(p.url === '/404');
+      const robots = /<meta name="robots" content="([^"]*)"/.exec(p.html)?.[1];
+      expect(robots, p.url).toBe(p.url === '/404' ? 'noindex' : undefined);
     }
   });
 
@@ -101,6 +101,24 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
       expect(html.match(/<header[\s\S]*?<\/header>/)![0]).not.toContain('<button');
       expect(html.match(/<footer[\s\S]*?<\/footer>/)![0]).not.toContain('<button');
     }
+  });
+
+  it('internal linking: no orphan pages; every tool has 5+ inbound links and 6+ outbound tool links; every game 3+ inbound', () => {
+    const inbound = new Map<string, Set<string>>();
+    const outTools = new Map<string, number>();
+    for (const p of pages) {
+      const targets = new Set<string>();
+      for (const m of stripScripts(p.html.slice(p.html.indexOf('<body'))).matchAll(/<a [^>]*href="([^"#?]+)/g)) {
+        const t = (m[1].replace(/\/$/, '') || '/');
+        if (t.startsWith('/') && t !== p.url) targets.add(t);
+      }
+      for (const t of targets) inbound.set(t, (inbound.get(t) ?? new Set()).add(p.url));
+      outTools.set(p.url, [...targets].filter((t) => t.startsWith('/tools/')).length);
+    }
+    const weakTools = pages.filter((p) => p.url.startsWith('/tools/') && ((inbound.get(p.url)?.size ?? 0) < 5 || (outTools.get(p.url) ?? 0) < 6)).map((p) => p.url);
+    expect(weakTools).toEqual([]);
+    const weakGames = pages.filter((p) => /^\/mind\/[^/]+$/.test(p.url) && (inbound.get(p.url)?.size ?? 0) < 3).map((p) => p.url);
+    expect(weakGames).toEqual([]);
   });
 
   it('homepage links to all 511 tools', () => {

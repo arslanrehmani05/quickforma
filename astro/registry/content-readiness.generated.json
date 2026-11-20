@@ -1,0 +1,6372 @@
+{
+  "standard": {
+    "minWords": 400,
+    "minFaqs": 3,
+    "requiredSections": [
+      "atAGlance",
+      "overview",
+      "keyFeatures",
+      "howToUse",
+      "workedExample",
+      "faqs"
+    ],
+    "metaTitle": {
+      "min": 20,
+      "max": 70
+    },
+    "metaDescription": {
+      "min": 70,
+      "max": 160
+    },
+    "genericMarkers": [
+      "Calculates complex academic formulas instantly with zero latency",
+      "provides exact, zero-API instant mathematical and analytical calculations"
+    ],
+    "numericAccuracy": "NOT VERIFIED by this gate: worked-example arithmetic is not recomputed (one known error found by manual audit)."
+  },
+  "counts": {
+    "tools": {
+      "ready": 61,
+      "ready-fix-meta": 101,
+      "hold-broken": 10,
+      "hold-generic": 339
+    },
+    "games": {
+      "ready": 32
+    }
+  },
+  "tools": [
+    {
+      "id": "freelance-hourly-rate-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1246,
+      "faqs": 4,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 97,
+      "reasons": []
+    },
+    {
+      "id": "break-even-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 755,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 58,
+      "reasons": [
+        "catalog metadata out of bounds: description 58 chars"
+      ]
+    },
+    {
+      "id": "payroll-tax-estimator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 959,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 63,
+      "reasons": [
+        "catalog metadata out of bounds: description 63 chars"
+      ]
+    },
+    {
+      "id": "roi-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 701,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 58,
+      "reasons": [
+        "catalog metadata out of bounds: description 58 chars"
+      ]
+    },
+    {
+      "id": "mortgage-loan-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 803,
+      "faqs": 3,
+      "metaTitleLen": 47,
+      "metaDescriptionLen": 84,
+      "reasons": []
+    },
+    {
+      "id": "markup-margin-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 935,
+      "faqs": 4,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 77,
+      "reasons": []
+    },
+    {
+      "id": "salary-hourly-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 855,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 63,
+      "reasons": [
+        "catalog metadata out of bounds: description 63 chars"
+      ]
+    },
+    {
+      "id": "sales-tax-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 635,
+      "faqs": 3,
+      "metaTitleLen": 33,
+      "metaDescriptionLen": 64,
+      "reasons": [
+        "catalog metadata out of bounds: description 64 chars"
+      ]
+    },
+    {
+      "id": "discount-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 616,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 66,
+      "reasons": [
+        "catalog metadata out of bounds: description 66 chars"
+      ]
+    },
+    {
+      "id": "compound-interest-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 875,
+      "faqs": 3,
+      "metaTitleLen": 41,
+      "metaDescriptionLen": 66,
+      "reasons": [
+        "catalog metadata out of bounds: description 66 chars"
+      ]
+    },
+    {
+      "id": "loan-payoff-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 888,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 79,
+      "reasons": []
+    },
+    {
+      "id": "cpm-ad-cost-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 750,
+      "faqs": 3,
+      "metaTitleLen": 37,
+      "metaDescriptionLen": 66,
+      "reasons": [
+        "catalog metadata out of bounds: description 66 chars"
+      ]
+    },
+    {
+      "id": "customer-ltv-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 720,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 67,
+      "reasons": [
+        "catalog metadata out of bounds: description 67 chars"
+      ]
+    },
+    {
+      "id": "invoice-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 39,
+      "metaDescriptionLen": 92,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "receipt-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 41,
+      "metaDescriptionLen": 70,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "nda-template-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1092,
+      "faqs": 4,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 74,
+      "reasons": []
+    },
+    {
+      "id": "bill-of-sale-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 71,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "freelance-contract-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 60,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "meeting-minutes-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 38,
+      "metaDescriptionLen": 61,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "rent-receipt-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 67,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "promissory-note-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 61,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "bill-of-lading-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 65,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "unit-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 747,
+      "faqs": 3,
+      "metaTitleLen": 33,
+      "metaDescriptionLen": 64,
+      "reasons": [
+        "catalog metadata out of bounds: description 64 chars"
+      ]
+    },
+    {
+      "id": "currency-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 788,
+      "faqs": 3,
+      "metaTitleLen": 36,
+      "metaDescriptionLen": 57,
+      "reasons": [
+        "catalog metadata out of bounds: description 57 chars"
+      ]
+    },
+    {
+      "id": "date-difference-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 759,
+      "faqs": 3,
+      "metaTitleLen": 42,
+      "metaDescriptionLen": 72,
+      "reasons": []
+    },
+    {
+      "id": "time-zone-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 847,
+      "faqs": 3,
+      "metaTitleLen": 32,
+      "metaDescriptionLen": 59,
+      "reasons": [
+        "catalog metadata out of bounds: description 59 chars"
+      ]
+    },
+    {
+      "id": "pdf-page-counter",
+      "tier": "ready",
+      "source": "generated",
+      "words": 765,
+      "faqs": 3,
+      "metaTitleLen": 41,
+      "metaDescriptionLen": 77,
+      "reasons": []
+    },
+    {
+      "id": "aspect-ratio-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 779,
+      "faqs": 3,
+      "metaTitleLen": 36,
+      "metaDescriptionLen": 81,
+      "reasons": []
+    },
+    {
+      "id": "color-picker-converter",
+      "tier": "ready",
+      "source": "generated",
+      "words": 745,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 73,
+      "reasons": []
+    },
+    {
+      "id": "image-resizer-converter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 80,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "json-formatter-validator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 784,
+      "faqs": 4,
+      "metaTitleLen": 39,
+      "metaDescriptionLen": 70,
+      "reasons": []
+    },
+    {
+      "id": "base64-encoder-decoder",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 466,
+      "faqs": 3,
+      "metaTitleLen": 37,
+      "metaDescriptionLen": 61,
+      "reasons": [
+        "catalog metadata out of bounds: description 61 chars"
+      ]
+    },
+    {
+      "id": "hash-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 527,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 78,
+      "reasons": []
+    },
+    {
+      "id": "url-encoder-decoder",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 516,
+      "faqs": 3,
+      "metaTitleLen": 34,
+      "metaDescriptionLen": 60,
+      "reasons": [
+        "catalog metadata out of bounds: description 60 chars"
+      ]
+    },
+    {
+      "id": "css-glassmorphism-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 536,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 66,
+      "reasons": [
+        "catalog metadata out of bounds: description 66 chars"
+      ]
+    },
+    {
+      "id": "barcode-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 528,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 71,
+      "reasons": []
+    },
+    {
+      "id": "qr-code-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 538,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 86,
+      "reasons": []
+    },
+    {
+      "id": "password-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 564,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 70,
+      "reasons": []
+    },
+    {
+      "id": "word-counter",
+      "tier": "ready",
+      "source": "generated",
+      "words": 755,
+      "faqs": 3,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 82,
+      "reasons": []
+    },
+    {
+      "id": "case-converter",
+      "tier": "ready",
+      "source": "generated",
+      "words": 465,
+      "faqs": 3,
+      "metaTitleLen": 32,
+      "metaDescriptionLen": 73,
+      "reasons": []
+    },
+    {
+      "id": "text-diff-checker",
+      "tier": "ready",
+      "source": "generated",
+      "words": 511,
+      "faqs": 3,
+      "metaTitleLen": 37,
+      "metaDescriptionLen": 72,
+      "reasons": []
+    },
+    {
+      "id": "lorem-ipsum-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 34,
+      "metaDescriptionLen": 77,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "business-name-generator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 36,
+      "metaDescriptionLen": 73,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "slug-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 535,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 68,
+      "reasons": [
+        "catalog metadata out of bounds: description 68 chars"
+      ]
+    },
+    {
+      "id": "pomodoro-timer",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 731,
+      "faqs": 4,
+      "metaTitleLen": 33,
+      "metaDescriptionLen": 65,
+      "reasons": [
+        "catalog metadata out of bounds: description 65 chars"
+      ]
+    },
+    {
+      "id": "uuid-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 482,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 83,
+      "reasons": []
+    },
+    {
+      "id": "jwt-decoder",
+      "tier": "ready",
+      "source": "generated",
+      "words": 566,
+      "faqs": 3,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 92,
+      "reasons": []
+    },
+    {
+      "id": "shopify-fee-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 969,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 87,
+      "reasons": []
+    },
+    {
+      "id": "stripe-fee-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 892,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 88,
+      "reasons": []
+    },
+    {
+      "id": "eoq-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 941,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 86,
+      "reasons": []
+    },
+    {
+      "id": "reorder-point-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 807,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 79,
+      "reasons": []
+    },
+    {
+      "id": "oee-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 916,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 88,
+      "reasons": []
+    },
+    {
+      "id": "pto-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1092,
+      "faqs": 4,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 80,
+      "reasons": []
+    },
+    {
+      "id": "utm-builder",
+      "tier": "ready",
+      "source": "generated",
+      "words": 677,
+      "faqs": 4,
+      "metaTitleLen": 37,
+      "metaDescriptionLen": 74,
+      "reasons": []
+    },
+    {
+      "id": "paypal-fee-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 844,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 95,
+      "reasons": []
+    },
+    {
+      "id": "etsy-fee-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1056,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 62,
+      "reasons": [
+        "catalog metadata out of bounds: description 62 chars"
+      ]
+    },
+    {
+      "id": "volumetric-weight-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 878,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 85,
+      "reasons": []
+    },
+    {
+      "id": "depreciation-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1039,
+      "faqs": 4,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 94,
+      "reasons": []
+    },
+    {
+      "id": "gpa-calculator",
+      "tier": "ready",
+      "source": "handwritten",
+      "words": 691,
+      "faqs": 5,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 149,
+      "reasons": []
+    },
+    {
+      "id": "final-grade-calculator",
+      "tier": "ready",
+      "source": "handwritten",
+      "words": 687,
+      "faqs": 5,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 128,
+      "reasons": []
+    },
+    {
+      "id": "percentage-calculator",
+      "tier": "ready",
+      "source": "handwritten",
+      "words": 572,
+      "faqs": 5,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 134,
+      "reasons": []
+    },
+    {
+      "id": "fraction-calculator",
+      "tier": "ready-fix-meta",
+      "source": "handwritten",
+      "words": 506,
+      "faqs": 5,
+      "metaTitleLen": 74,
+      "metaDescriptionLen": 140,
+      "reasons": [
+        "catalog metadata out of bounds: title 74 chars"
+      ]
+    },
+    {
+      "id": "cumulative-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 38,
+      "metaDescriptionLen": 87,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "weighted-grade-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 38,
+      "metaDescriptionLen": 83,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "target-gpa-planner-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 86,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "attendance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 99,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "marks-percentage-converter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 41,
+      "metaDescriptionLen": 88,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ratio-proportion-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 42,
+      "metaDescriptionLen": 75,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "average-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 31,
+      "metaDescriptionLen": 68,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "scientific-notation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 74,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "exponent-logarithm-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 77,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "linear-equation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 70,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "quadratic-formula-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 41,
+      "metaDescriptionLen": 92,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "distance-midpoint-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 70,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sequence-series-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 41,
+      "metaDescriptionLen": 73,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "pythagorean-theorem-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 67,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "triangle-area-solver",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 37,
+      "metaDescriptionLen": 62,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "circle-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 63,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "geometry-area-volume-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 78,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "trigonometry-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 58,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "law-of-sines-cosines-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 76,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "derivative-limit-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 42,
+      "metaDescriptionLen": 83,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "descriptive-statistics-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 79,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "z-score-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 79,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "probability-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 74,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "permutation-combination-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 61,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "probability-distributions-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 54,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "confidence-interval-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 68,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "hypothesis-test-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 83,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "molar-mass-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 76,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "moles-molarity-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 63,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "dilution-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 74,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ph-poh-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 32,
+      "metaDescriptionLen": 50,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "stoichiometry-percent-yield-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 62,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gas-laws-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 57,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "significant-figures-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 62,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "kinematics-motion-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 56,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "force-friction-momentum-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 70,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "work-energy-power-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 73,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ohms-law-electrical-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 66,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "wave-frequency-speed-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 47,
+      "metaDescriptionLen": 63,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "reading-presentation-time-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 72,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "essay-page-count-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 79,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "academic-readability-analyzer",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 42,
+      "metaDescriptionLen": 58,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "citation-formatter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 79,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "study-schedule-time-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 69,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "exam-assignment-countdown",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 80,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "student-budget-planner",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 60,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cost-per-credit-hour-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 77,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "student-loan-payoff-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 89,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "roommate-rent-split-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 83,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gpa-scale-converter",
+      "tier": "ready-fix-meta",
+      "source": "handwritten",
+      "words": 990,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 65,
+      "reasons": [
+        "catalog metadata out of bounds: description 65 chars"
+      ]
+    },
+    {
+      "id": "marks-to-gpa-converter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 35,
+      "metaDescriptionLen": 68,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cash-flow-runway-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 998,
+      "faqs": 4,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 173,
+      "reasons": [
+        "catalog metadata out of bounds: description 173 chars"
+      ]
+    },
+    {
+      "id": "ebitda-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 969,
+      "faqs": 4,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 157,
+      "reasons": []
+    },
+    {
+      "id": "working-capital-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1022,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "catalog metadata out of bounds: description 171 chars"
+      ]
+    },
+    {
+      "id": "npv-irr-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 180,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cash-conversion-cycle-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1044,
+      "faqs": 4,
+      "metaTitleLen": 47,
+      "metaDescriptionLen": 168,
+      "reasons": [
+        "catalog metadata out of bounds: description 168 chars"
+      ]
+    },
+    {
+      "id": "cost-of-goods-sold-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1082,
+      "faqs": 4,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 168,
+      "reasons": [
+        "catalog metadata out of bounds: description 168 chars"
+      ]
+    },
+    {
+      "id": "saas-net-retention-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 180,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "purchase-order-generator",
+      "tier": "hold-broken",
+      "source": "generated",
+      "words": 0,
+      "faqs": 0,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 185,
+      "reasons": [
+        "content record is incompatible with the content adapter"
+      ]
+    },
+    {
+      "id": "quote-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 852,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 187,
+      "reasons": [
+        "catalog metadata out of bounds: description 187 chars"
+      ]
+    },
+    {
+      "id": "packing-slip-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 818,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 173,
+      "reasons": [
+        "catalog metadata out of bounds: description 173 chars"
+      ]
+    },
+    {
+      "id": "regex-tester",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 697,
+      "faqs": 4,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 197,
+      "reasons": [
+        "catalog metadata out of bounds: description 197 chars"
+      ]
+    },
+    {
+      "id": "subnet-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 846,
+      "faqs": 4,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 195,
+      "reasons": [
+        "catalog metadata out of bounds: description 195 chars"
+      ]
+    },
+    {
+      "id": "meta-tag-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 819,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 181,
+      "reasons": [
+        "catalog metadata out of bounds: description 181 chars"
+      ]
+    },
+    {
+      "id": "schema-markup-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 772,
+      "faqs": 3,
+      "metaTitleLen": 66,
+      "metaDescriptionLen": 191,
+      "reasons": [
+        "catalog metadata out of bounds: description 191 chars"
+      ]
+    },
+    {
+      "id": "google-serp-preview-tool",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 754,
+      "faqs": 4,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "catalog metadata out of bounds: description 193 chars"
+      ]
+    },
+    {
+      "id": "high-school-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 186,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "college-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 168,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "semester-grade-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "prime-factorization-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "base-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 702,
+      "faqs": 4,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 201,
+      "reasons": [
+        "catalog metadata out of bounds: description 201 chars"
+      ]
+    },
+    {
+      "id": "linear-regression-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 226,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "standard-deviation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sample-size-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 199,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "density-mass-volume-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 229,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "projectile-motion-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 213,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ebay-final-value-fee-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1226,
+      "faqs": 5,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 191,
+      "reasons": [
+        "catalog metadata out of bounds: description 191 chars"
+      ]
+    },
+    {
+      "id": "tiktok-shop-fee-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1217,
+      "faqs": 5,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 197,
+      "reasons": [
+        "catalog metadata out of bounds: description 197 chars"
+      ]
+    },
+    {
+      "id": "cost-per-acquisition-cpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 190,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ecommerce-conversion-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ecommerce-net-profit-margin-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1024,
+      "faqs": 4,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "catalog metadata out of bounds: description 189 chars"
+      ]
+    },
+    {
+      "id": "safety-stock-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 891,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 220,
+      "reasons": [
+        "catalog metadata out of bounds: description 220 chars"
+      ]
+    },
+    {
+      "id": "machine-downtime-cost-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 968,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "catalog metadata out of bounds: description 189 chars"
+      ]
+    },
+    {
+      "id": "capacity-utilization-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1012,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 190,
+      "reasons": [
+        "catalog metadata out of bounds: description 190 chars"
+      ]
+    },
+    {
+      "id": "takt-time-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1036,
+      "faqs": 4,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 213,
+      "reasons": [
+        "catalog metadata out of bounds: description 213 chars"
+      ]
+    },
+    {
+      "id": "cap-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 67,
+      "metaDescriptionLen": 218,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cash-on-cash-return-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 205,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "rental-property-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 195,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "amortization-schedule-extra-payments",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 206,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "short-term-rental-airbnb-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "customer-acquisition-cost-cac",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1050,
+      "faqs": 4,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 199,
+      "reasons": [
+        "catalog metadata out of bounds: description 199 chars"
+      ]
+    },
+    {
+      "id": "return-on-ad-spend-roas",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1082,
+      "faqs": 4,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "catalog metadata out of bounds: description 193 chars"
+      ]
+    },
+    {
+      "id": "click-through-rate-ctr-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1009,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 211,
+      "reasons": [
+        "catalog metadata out of bounds: description 211 chars"
+      ]
+    },
+    {
+      "id": "ab-test-significance-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1136,
+      "faqs": 4,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 187,
+      "reasons": [
+        "catalog metadata out of bounds: description 187 chars"
+      ]
+    },
+    {
+      "id": "employee-turnover-cost-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1073,
+      "faqs": 4,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 216,
+      "reasons": [
+        "catalog metadata out of bounds: description 216 chars"
+      ]
+    },
+    {
+      "id": "total-compensation-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1046,
+      "faqs": 4,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 205,
+      "reasons": [
+        "catalog metadata out of bounds: description 205 chars"
+      ]
+    },
+    {
+      "id": "employee-cost-to-employer-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1157,
+      "faqs": 4,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 210,
+      "reasons": [
+        "catalog metadata out of bounds: description 210 chars"
+      ]
+    },
+    {
+      "id": "contractor-vs-employee-cost-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1128,
+      "faqs": 4,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 190,
+      "reasons": [
+        "catalog metadata out of bounds: description 190 chars"
+      ]
+    },
+    {
+      "id": "emergency-fund-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 191,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "debt-snowball-avalanche-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1083,
+      "faqs": 5,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 196,
+      "reasons": [
+        "catalog metadata out of bounds: description 196 chars"
+      ]
+    },
+    {
+      "id": "net-worth-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 64,
+      "metaDescriptionLen": 202,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "contribution-margin-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 980,
+      "faqs": 4,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 155,
+      "reasons": []
+    },
+    {
+      "id": "bibliography-generator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 197,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "amazon-fba-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 199,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "take-home-pay-paycheck-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1065,
+      "faqs": 4,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 202,
+      "reasons": [
+        "catalog metadata out of bounds: description 202 chars"
+      ]
+    },
+    {
+      "id": "time-card-hours-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1187,
+      "faqs": 4,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 184,
+      "reasons": [
+        "catalog metadata out of bounds: description 184 chars"
+      ]
+    },
+    {
+      "id": "budget-50-30-20-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 191,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "car-loan-payment-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 188,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "retirement-nest-egg-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "personal-cash-flow-savings-rate",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 206,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "debt-to-income-dti-ratio-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1093,
+      "faqs": 5,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 205,
+      "reasons": [
+        "catalog metadata out of bounds: description 205 chars"
+      ]
+    },
+    {
+      "id": "dscr-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 164,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cac-payback-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 786,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 174,
+      "reasons": [
+        "catalog metadata out of bounds: description 174 chars"
+      ]
+    },
+    {
+      "id": "wacc-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "free-cash-flow-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 990,
+      "faqs": 4,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 166,
+      "reasons": [
+        "catalog metadata out of bounds: description 166 chars"
+      ]
+    },
+    {
+      "id": "inventory-holding-cost-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1092,
+      "faqs": 5,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 172,
+      "reasons": [
+        "catalog metadata out of bounds: description 172 chars"
+      ]
+    },
+    {
+      "id": "payback-period-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 172,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "saas-magic-number-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "churn-rate-impact-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sba-7a-loan-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1187,
+      "faqs": 5,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "catalog metadata out of bounds: description 175 chars"
+      ]
+    },
+    {
+      "id": "saas-rule-of-40-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 166,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "accounts-receivable-turnover-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 164,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "accounts-payable-turnover-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 164,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "credit-card-processing-savings-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 178,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "merchant-cash-advance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 181,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "startup-seed-runway-planner",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 969,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "catalog metadata out of bounds: description 175 chars"
+      ]
+    },
+    {
+      "id": "sales-commission-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1068,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 174,
+      "reasons": [
+        "catalog metadata out of bounds: description 174 chars"
+      ]
+    },
+    {
+      "id": "overhead-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "quick-ratio-acid-test-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 159,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "retained-earnings-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 167,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "altman-z-score-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cost-benefit-analysis-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gross-margin-standalone-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 919,
+      "faqs": 4,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 165,
+      "reasons": [
+        "catalog metadata out of bounds: description 165 chars"
+      ]
+    },
+    {
+      "id": "credit-note-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 892,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "catalog metadata out of bounds: description 182 chars"
+      ]
+    },
+    {
+      "id": "contractor-agreement-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 919,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "catalog metadata out of bounds: description 182 chars"
+      ]
+    },
+    {
+      "id": "offer-letter-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 861,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 177,
+      "reasons": [
+        "catalog metadata out of bounds: description 177 chars"
+      ]
+    },
+    {
+      "id": "expense-report-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 823,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 184,
+      "reasons": [
+        "catalog metadata out of bounds: description 184 chars"
+      ]
+    },
+    {
+      "id": "consulting-proposal-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 818,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "catalog metadata out of bounds: description 182 chars"
+      ]
+    },
+    {
+      "id": "bill-of-materials-generator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 190,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sql-formatter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 734,
+      "faqs": 4,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 181,
+      "reasons": [
+        "catalog metadata out of bounds: description 181 chars"
+      ]
+    },
+    {
+      "id": "xml-json-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 720,
+      "faqs": 4,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 168,
+      "reasons": [
+        "catalog metadata out of bounds: description 168 chars"
+      ]
+    },
+    {
+      "id": "yaml-json-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 724,
+      "faqs": 4,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 170,
+      "reasons": [
+        "catalog metadata out of bounds: description 170 chars"
+      ]
+    },
+    {
+      "id": "cron-expression-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 767,
+      "faqs": 4,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 191,
+      "reasons": [
+        "catalog metadata out of bounds: description 191 chars"
+      ]
+    },
+    {
+      "id": "unix-timestamp-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 724,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "catalog metadata out of bounds: description 182 chars"
+      ]
+    },
+    {
+      "id": "markdown-to-html-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 711,
+      "faqs": 4,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 168,
+      "reasons": [
+        "catalog metadata out of bounds: description 168 chars"
+      ]
+    },
+    {
+      "id": "chmod-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 835,
+      "faqs": 4,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "catalog metadata out of bounds: description 194 chars"
+      ]
+    },
+    {
+      "id": "keyword-density-analyzer",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 167,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "robots-txt-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 714,
+      "faqs": 4,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 178,
+      "reasons": [
+        "catalog metadata out of bounds: description 178 chars"
+      ]
+    },
+    {
+      "id": "headline-analyzer",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "character-count-limit-tool",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 185,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "duplicate-line-remover",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 709,
+      "faqs": 4,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 170,
+      "reasons": [
+        "catalog metadata out of bounds: description 170 chars"
+      ]
+    },
+    {
+      "id": "markdown-table-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 751,
+      "faqs": 3,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 155,
+      "reasons": []
+    },
+    {
+      "id": "email-subject-line-tester",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "text-cleaner-sanitizer",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 713,
+      "faqs": 4,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 197,
+      "reasons": [
+        "catalog metadata out of bounds: description 197 chars"
+      ]
+    },
+    {
+      "id": "camel-snake-kebab-converter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 714,
+      "faqs": 4,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "catalog metadata out of bounds: description 179 chars"
+      ]
+    },
+    {
+      "id": "reading-ease-score-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 166,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "meta-description-length-tool",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "quarter-to-semester-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gpa-boost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "grade-point-average-scale-converter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "honors-ap-ib-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 208,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "test-score-percentage-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "curved-grade-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 220,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "assignment-weight-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 198,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "study-hours-per-credit-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sat-act-concordance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 192,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "transfer-credit-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 195,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "integral-calculus-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 200,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "matrix-algebra-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 206,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "vector-math-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 233,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "polynomial-roots-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 185,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "system-of-equations-solver",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "slope-intercept-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 198,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "percentage-change-standalone-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 188,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "chi-square-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 199,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "anova-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 186,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "variance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 203,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "t-test-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 186,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "p-value-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 68,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "correlation-coefficient-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "interquartile-range-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 212,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "half-life-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 206,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "empirical-formula-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 187,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "thermodynamics-gibbs-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 64,
+      "metaDescriptionLen": 184,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "solution-concentration-converter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gravitational-force-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 186,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "centripetal-force-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 201,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "heat-transfer-calorimetry-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 217,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "spaced-repetition-scheduler",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "plagiarism-similarity-score-tool",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "homework-time-estimator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 210,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "typing-speed-wpm-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "walmart-marketplace-fee-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1118,
+      "faqs": 5,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "catalog metadata out of bounds: description 182 chars"
+      ]
+    },
+    {
+      "id": "google-shopping-roas-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 184,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "product-bundle-pricing-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1140,
+      "faqs": 5,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 190,
+      "reasons": [
+        "catalog metadata out of bounds: description 190 chars"
+      ]
+    },
+    {
+      "id": "inventory-turnover-ratio-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1085,
+      "faqs": 5,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 201,
+      "reasons": [
+        "catalog metadata out of bounds: description 201 chars"
+      ]
+    },
+    {
+      "id": "free-shipping-threshold-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 181,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "dropshipping-profit-margin-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1119,
+      "faqs": 4,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 196,
+      "reasons": [
+        "catalog metadata out of bounds: description 196 chars"
+      ]
+    },
+    {
+      "id": "abandoned-cart-recovery-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 183,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sku-profitability-analyzer",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1122,
+      "faqs": 5,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 188,
+      "reasons": [
+        "catalog metadata out of bounds: description 188 chars"
+      ]
+    },
+    {
+      "id": "fulfillment-cost-per-order-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 194,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cap-table-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "business-valuation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 170,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "lease-vs-buy-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "invoice-factoring-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 165,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "operating-leverage-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 968,
+      "faqs": 4,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "catalog metadata out of bounds: description 175 chars"
+      ]
+    },
+    {
+      "id": "net-promoter-score-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "equipment-lease-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "franchise-fee-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 172,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "deferred-revenue-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 173,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "bad-debt-allowance-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1128,
+      "faqs": 5,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 153,
+      "reasons": []
+    },
+    {
+      "id": "revenue-per-employee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "asset-turnover-ratio-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "solvency-ratio-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 166,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "dupont-analysis-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "dividend-yield-payout-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 154,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "economic-value-added-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 176,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "capital-budgeting-payback-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 170,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "marginal-cost-revenue-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1066,
+      "faqs": 4,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "catalog metadata out of bounds: description 179 chars"
+      ]
+    },
+    {
+      "id": "operating-cash-flow-to-sales-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 901,
+      "faqs": 4,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 159,
+      "reasons": []
+    },
+    {
+      "id": "rule-of-thumb-valuation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 181,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "operating-expense-ratio-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 159,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "roce-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 160,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "statement-of-work-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 861,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "catalog metadata out of bounds: description 179 chars"
+      ]
+    },
+    {
+      "id": "debit-note-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 890,
+      "faqs": 3,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 167,
+      "reasons": [
+        "catalog metadata out of bounds: description 167 chars"
+      ]
+    },
+    {
+      "id": "service-level-agreement-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 881,
+      "faqs": 3,
+      "metaTitleLen": 43,
+      "metaDescriptionLen": 173,
+      "reasons": [
+        "catalog metadata out of bounds: description 173 chars"
+      ]
+    },
+    {
+      "id": "termination-letter-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 939,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 189,
+      "reasons": [
+        "catalog metadata out of bounds: description 189 chars"
+      ]
+    },
+    {
+      "id": "subcontractor-agreement-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 882,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "catalog metadata out of bounds: description 193 chars"
+      ]
+    },
+    {
+      "id": "commercial-lease-summary-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 918,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 182,
+      "reasons": [
+        "catalog metadata out of bounds: description 182 chars"
+      ]
+    },
+    {
+      "id": "certificate-of-completion-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 825,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 190,
+      "reasons": [
+        "catalog metadata out of bounds: description 190 chars"
+      ]
+    },
+    {
+      "id": "privacy-policy-template-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 890,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 183,
+      "reasons": [
+        "catalog metadata out of bounds: description 183 chars"
+      ]
+    },
+    {
+      "id": "terms-of-service-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 895,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 193,
+      "reasons": [
+        "catalog metadata out of bounds: description 193 chars"
+      ]
+    },
+    {
+      "id": "incident-report-generator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 902,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 150,
+      "reasons": []
+    },
+    {
+      "id": "memorandum-of-understanding-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 870,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 173,
+      "reasons": [
+        "catalog metadata out of bounds: description 173 chars"
+      ]
+    },
+    {
+      "id": "html-entity-encoder",
+      "tier": "ready",
+      "source": "generated",
+      "words": 721,
+      "faqs": 4,
+      "metaTitleLen": 42,
+      "metaDescriptionLen": 160,
+      "reasons": []
+    },
+    {
+      "id": "hmac-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 750,
+      "faqs": 4,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 172,
+      "reasons": [
+        "catalog metadata out of bounds: description 172 chars"
+      ]
+    },
+    {
+      "id": "css-minifier-unminifier",
+      "tier": "ready",
+      "source": "generated",
+      "words": 694,
+      "faqs": 4,
+      "metaTitleLen": 42,
+      "metaDescriptionLen": 157,
+      "reasons": []
+    },
+    {
+      "id": "js-beautifier-minifier",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 733,
+      "faqs": 4,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "catalog metadata out of bounds: description 169 chars"
+      ]
+    },
+    {
+      "id": "dns-lookup-tool",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 748,
+      "faqs": 4,
+      "metaTitleLen": 40,
+      "metaDescriptionLen": 166,
+      "reasons": [
+        "catalog metadata out of bounds: description 166 chars"
+      ]
+    },
+    {
+      "id": "ip-range-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 777,
+      "faqs": 4,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 176,
+      "reasons": [
+        "catalog metadata out of bounds: description 176 chars"
+      ]
+    },
+    {
+      "id": "svg-path-formatter",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 769,
+      "faqs": 4,
+      "metaTitleLen": 46,
+      "metaDescriptionLen": 165,
+      "reasons": [
+        "catalog metadata out of bounds: description 165 chars"
+      ]
+    },
+    {
+      "id": "http-header-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 750,
+      "faqs": 4,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 184,
+      "reasons": [
+        "catalog metadata out of bounds: description 184 chars"
+      ]
+    },
+    {
+      "id": "sitemap-xml-builder",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 744,
+      "faqs": 4,
+      "metaTitleLen": 44,
+      "metaDescriptionLen": 178,
+      "reasons": [
+        "catalog metadata out of bounds: description 178 chars"
+      ]
+    },
+    {
+      "id": "text-to-speech-estimator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "anchor-text-ratio-planner",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "canonical-tag-generator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 176,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "paragraph-counter-analyzer",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 178,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "slug-to-title-converter",
+      "tier": "ready",
+      "source": "generated",
+      "words": 810,
+      "faqs": 4,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 118,
+      "reasons": []
+    },
+    {
+      "id": "word-frequency-counter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 160,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "lorem-markdown-generator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 757,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 191,
+      "reasons": [
+        "catalog metadata out of bounds: description 191 chars"
+      ]
+    },
+    {
+      "id": "alt-text-accessibility-checker",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 176,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "law-school-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 155,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "medical-school-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ncaa-core-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "class-rank-percentile-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "pass-fail-gpa-impact-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 165,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "graduate-school-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 157,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "academic-standing-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "high-school-credit-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 167,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "degree-completion-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 66,
+      "metaDescriptionLen": 183,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "prerequisite-course-planner",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ged-score-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 66,
+      "metaDescriptionLen": 183,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gre-score-percentile-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 159,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gmat-score-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "toefl-ielts-score-converter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 155,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "clep-credit-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "academic-forgiveness-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 165,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "stem-major-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "business-major-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "nursing-school-gpa-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 159,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "complex-numbers-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "factorial-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "logarithm-change-of-base-tool",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 149,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ellipse-hyperbola-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "partial-fraction-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 151,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "poisson-distribution-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 155,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "exponential-distribution-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "bayes-theorem-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "buffer-solution-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 153,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "boiling-point-elevation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 177,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "activation-energy-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 167,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "combustion-analysis-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 151,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "oxidation-number-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 151,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "equilibrium-constant-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "electrolysis-faraday-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 159,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "torque-rotational-motion-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "pendulum-harmonic-motion-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "doppler-effect-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "refraction-snells-law-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "capacitance-rc-circuit-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 161,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "transformer-voltage-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 64,
+      "metaDescriptionLen": 179,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "fluid-buoyancy-archimedes-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 165,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "bernoullis-equation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 169,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "special-relativity-time-dilation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 151,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cornell-notes-template-generator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "thesis-statement-generator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 155,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "study-group-expense-splitter",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 171,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "exam-prep-score-predictor",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 167,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "mercari-seller-fee-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1035,
+      "faqs": 5,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 163,
+      "reasons": [
+        "catalog metadata out of bounds: description 163 chars"
+      ]
+    },
+    {
+      "id": "poshmark-fee-calculator",
+      "tier": "ready-fix-meta",
+      "source": "generated",
+      "words": 1045,
+      "faqs": 5,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 175,
+      "reasons": [
+        "catalog metadata out of bounds: description 175 chars"
+      ]
+    },
+    {
+      "id": "return-rate-profit-impact-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1177,
+      "faqs": 5,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 157,
+      "reasons": []
+    },
+    {
+      "id": "roas-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 321,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "inventory-turns-days-sales-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1068,
+      "faqs": 5,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 113,
+      "reasons": []
+    },
+    {
+      "id": "break-even-revenue-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "middle-school-grade-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "shipping-container-load-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "minimum-advertised-price-map-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "chargeback-fee-loss-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1214,
+      "faqs": 5,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": []
+    },
+    {
+      "id": "klarna-afterpay-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "square-pos-processing-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "kickstarter-indiegogo-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "amazon-storage-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cross-border-currency-conversion-fee",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1166,
+      "faqs": 5,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": []
+    },
+    {
+      "id": "product-packaging-dimensional-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 47,
+      "metaDescriptionLen": 97,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "print-on-demand-pod-margin-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1175,
+      "faqs": 5,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": []
+    },
+    {
+      "id": "inventory-shrinkage-loss-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "affiliate-commission-payout-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "retail-markdown-clearance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "warehouse-storage-cbm-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1130,
+      "faqs": 5,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": []
+    },
+    {
+      "id": "supplier-volume-discount-break-even",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1226,
+      "faqs": 5,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": []
+    },
+    {
+      "id": "re-stocking-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "ecommerce-customer-retention-revenue",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "omnichannel-channel-margin-compare",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1189,
+      "faqs": 5,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 111,
+      "reasons": []
+    },
+    {
+      "id": "amazon-repricing-margin-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1234,
+      "faqs": 5,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 115,
+      "reasons": []
+    },
+    {
+      "id": "ecommerce-refund-loss-recovery-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "order-cancellation-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "multi-channel-inventory-allocation",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "shopify-pos-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "etsy-listing-renewal-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "woocommerce-profit-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1146,
+      "faqs": 5,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": []
+    },
+    {
+      "id": "first-pass-yield-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cycle-time-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 112,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "overall-labor-effectiveness-ole",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "kanban-card-quantity-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "bill-of-materials-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "mean-time-between-failures-mtbf",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "changeover-time-smed-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "work-in-process-wip-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "scrap-rate-percentage-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "manufacturing-overhead-allocation",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "standard-cost-variance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "tpm-planned-maintenance-scheduler",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "process-capability-cp-cpk-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "defect-density-ppm-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "line-balancing-efficiency-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "batch-size-economic-production",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "warehouse-bin-utilization-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "order-picking-route-time-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "supplier-on-time-in-full-otif",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 345,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "yield-loss-percentage-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "equipment-replacement-capital-expenditure",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "labor-efficiency-variance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "material-requirements-planning-mrp",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "lean-5s-audit-score-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "value-stream-mapping-lead-time",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "production-throughput-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "maintenance-labor-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "spare-parts-inventory-safety-stock",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "warehouse-forklift-fleet-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cross-docking-cost-savings-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 99,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "packaging-tare-weight-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "factory-floor-space-productivity",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "energy-consumption-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "manufacturing-labor-rate-burden",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "manufacturing-takt-vs-cycle-time",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "industrial-electricity-peak-demand-cost",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 115,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "work-center-capacity-planner",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 111,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "changeover-downtime-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 112,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "manufacturing-yield-variance-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 112,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "sqc-x-bar-r-control-chart",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 345,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 113,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "niosh-lifting-equation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "overdue-maintenance-risk-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 111,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "scrap-recycling-salvage-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "gross-rent-multiplier-grm",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 112,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "debt-service-coverage-ratio-real-estate",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1026,
+      "faqs": 5,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": []
+    },
+    {
+      "id": "real-estate-appreciation-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "mortgage-refinance-break-even-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1073,
+      "faqs": 5,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": []
+    },
+    {
+      "id": "house-flipping-profit-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "brrrr-strategy-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 112,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "property-management-fee-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "tenant-turnover-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "commercial-real-estate-lease-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "home-equity-line-of-credit-heloc",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 345,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "price-to-rent-ratio-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "real-estate-commission-split-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "title-insurance-closing-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "vacancy-rate-loss-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "seller-net-sheet-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "real-estate-equity-multiple-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "property-cap-rate-sensitivity-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 113,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "vacation-rental-short-term-occupancy",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 115,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "real-estate-debt-yield-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1073,
+      "faqs": 5,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": []
+    },
+    {
+      "id": "real-estate-irr-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 111,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cost-per-click-cpc-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 99,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cost-per-lead-cpl-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "email-marketing-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "viral-k-factor-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 112,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "conversion-rate-optimization-cro",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 45,
+      "metaDescriptionLen": 95,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "influencer-marketing-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "customer-churn-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "net-promoter-score-nps-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "marketing-qualified-lead-mql-conversion",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 49,
+      "metaDescriptionLen": 99,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "content-marketing-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "event-sponsorship-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "social-media-engagement-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 98,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "pay-per-click-ppc-budget-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 345,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "customer-retention-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "affiliate-marketing-commission-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "app-store-conversion-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "cost-per-acquisition-target-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 47,
+      "metaDescriptionLen": 97,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "podcast-ad-cpm-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "lead-scoring-threshold-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "expansion-mrr-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "hourly-to-salary-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "fmla-leave-hours-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 110,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "severance-pay-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1117,
+      "faqs": 4,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 111,
+      "reasons": []
+    },
+    {
+      "id": "overtime-pay-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1128,
+      "faqs": 4,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 113,
+      "reasons": []
+    },
+    {
+      "id": "commission-payout-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "full-time-equivalent-fte-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "relocation-cost-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 111,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "401k-employer-match-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "pto-payout-upon-termination",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "employee-absence-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "stock-option-exercise-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "annual-bonus-tax-withholding-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1098,
+      "faqs": 5,
+      "metaTitleLen": 50,
+      "metaDescriptionLen": 100,
+      "reasons": []
+    },
+    {
+      "id": "shift-differential-pay-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "remote-work-stipend-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "training-roi-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 64,
+      "metaDescriptionLen": 114,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "glassdoor-salary-benchmark-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "internal-pay-equity-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "employee-retention-rate-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 110,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "roth-ira-growth-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "simple-savings-goal-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 109,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "credit-card-minimum-payment-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "inflation-purchasing-power-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "fire-financial-independence-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 104,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "college-savings-529-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 108,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "life-insurance-needs-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "subscription-cost-analyzer",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 327,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 110,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "hsa-triple-tax-advantage-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1117,
+      "faqs": 5,
+      "metaTitleLen": 55,
+      "metaDescriptionLen": 105,
+      "reasons": []
+    },
+    {
+      "id": "side-hustle-tax-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1147,
+      "faqs": 5,
+      "metaTitleLen": 53,
+      "metaDescriptionLen": 103,
+      "reasons": []
+    },
+    {
+      "id": "saas-quick-ratio-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "burn-multiple-calculator",
+      "tier": "ready",
+      "source": "generated",
+      "words": 960,
+      "faqs": 4,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 110,
+      "reasons": []
+    },
+    {
+      "id": "gross-margin-return-on-investment-gmroi",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1088,
+      "faqs": 5,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": []
+    },
+    {
+      "id": "accounts-payable-turnover-ratio",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 51,
+      "metaDescriptionLen": 101,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "accounts-receivable-aging-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 107,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "customer-acquisition-payback-months",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 48,
+      "metaDescriptionLen": 98,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "compound-annual-growth-rate-cagr",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 339,
+      "faqs": 3,
+      "metaTitleLen": 52,
+      "metaDescriptionLen": 102,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    },
+    {
+      "id": "working-capital-cycle-calculator",
+      "tier": "hold-generic",
+      "source": "generic",
+      "words": 333,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 106,
+      "reasons": [
+        "no dedicated content: generic template"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "math-sprint",
+      "tier": "ready",
+      "source": "generated",
+      "words": 681,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 157,
+      "reasons": []
+    },
+    {
+      "id": "number-sense",
+      "tier": "ready",
+      "source": "generated",
+      "words": 701,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 139,
+      "reasons": []
+    },
+    {
+      "id": "pattern-challenge",
+      "tier": "ready",
+      "source": "generated",
+      "words": 678,
+      "faqs": 3,
+      "metaTitleLen": 61,
+      "metaDescriptionLen": 151,
+      "reasons": []
+    },
+    {
+      "id": "logic-challenge",
+      "tier": "ready",
+      "source": "generated",
+      "words": 687,
+      "faqs": 3,
+      "metaTitleLen": 54,
+      "metaDescriptionLen": 143,
+      "reasons": []
+    },
+    {
+      "id": "probability-challenge",
+      "tier": "ready",
+      "source": "generated",
+      "words": 669,
+      "faqs": 3,
+      "metaTitleLen": 57,
+      "metaDescriptionLen": 140,
+      "reasons": []
+    },
+    {
+      "id": "focus-challenge",
+      "tier": "ready",
+      "source": "generated",
+      "words": 691,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 143,
+      "reasons": []
+    },
+    {
+      "id": "dual-n-back",
+      "tier": "ready",
+      "source": "generated",
+      "words": 666,
+      "faqs": 3,
+      "metaTitleLen": 66,
+      "metaDescriptionLen": 141,
+      "reasons": []
+    },
+    {
+      "id": "spatial-sequence",
+      "tier": "ready",
+      "source": "generated",
+      "words": 625,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 169,
+      "reasons": []
+    },
+    {
+      "id": "sequence-recall",
+      "tier": "ready",
+      "source": "generated",
+      "words": 686,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 139,
+      "reasons": []
+    },
+    {
+      "id": "change-detection",
+      "tier": "ready",
+      "source": "generated",
+      "words": 673,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 146,
+      "reasons": []
+    },
+    {
+      "id": "stroop-challenge",
+      "tier": "ready",
+      "source": "generated",
+      "words": 1060,
+      "faqs": 4,
+      "metaTitleLen": 66,
+      "metaDescriptionLen": 174,
+      "reasons": []
+    },
+    {
+      "id": "go-no-go",
+      "tier": "ready",
+      "source": "generated",
+      "words": 635,
+      "faqs": 3,
+      "metaTitleLen": 70,
+      "metaDescriptionLen": 146,
+      "reasons": []
+    },
+    {
+      "id": "sustained-attention",
+      "tier": "ready",
+      "source": "generated",
+      "words": 669,
+      "faqs": 3,
+      "metaTitleLen": 66,
+      "metaDescriptionLen": 146,
+      "reasons": []
+    },
+    {
+      "id": "visual-search",
+      "tier": "ready",
+      "source": "generated",
+      "words": 642,
+      "faqs": 3,
+      "metaTitleLen": 64,
+      "metaDescriptionLen": 152,
+      "reasons": []
+    },
+    {
+      "id": "task-switch",
+      "tier": "ready",
+      "source": "generated",
+      "words": 717,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 137,
+      "reasons": []
+    },
+    {
+      "id": "mental-rotation",
+      "tier": "ready",
+      "source": "generated",
+      "words": 712,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 138,
+      "reasons": []
+    },
+    {
+      "id": "paper-folding",
+      "tier": "ready",
+      "source": "generated",
+      "words": 711,
+      "faqs": 3,
+      "metaTitleLen": 56,
+      "metaDescriptionLen": 137,
+      "reasons": []
+    },
+    {
+      "id": "pathfinding",
+      "tier": "ready",
+      "source": "generated",
+      "words": 716,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 131,
+      "reasons": []
+    },
+    {
+      "id": "matrix-reasoning",
+      "tier": "ready",
+      "source": "generated",
+      "words": 711,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 147,
+      "reasons": []
+    },
+    {
+      "id": "rule-discovery",
+      "tier": "ready",
+      "source": "generated",
+      "words": 789,
+      "faqs": 3,
+      "metaTitleLen": 67,
+      "metaDescriptionLen": 134,
+      "reasons": []
+    },
+    {
+      "id": "logic-grid",
+      "tier": "ready",
+      "source": "generated",
+      "words": 730,
+      "faqs": 3,
+      "metaTitleLen": 65,
+      "metaDescriptionLen": 156,
+      "reasons": []
+    },
+    {
+      "id": "codebreaker",
+      "tier": "ready",
+      "source": "generated",
+      "words": 736,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 131,
+      "reasons": []
+    },
+    {
+      "id": "sequence-ordering",
+      "tier": "ready",
+      "source": "generated",
+      "words": 706,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 132,
+      "reasons": []
+    },
+    {
+      "id": "tower-of-hanoi",
+      "tier": "ready",
+      "source": "generated",
+      "words": 743,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 142,
+      "reasons": []
+    },
+    {
+      "id": "peg-solitaire",
+      "tier": "ready",
+      "source": "generated",
+      "words": 696,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 136,
+      "reasons": []
+    },
+    {
+      "id": "tactical-planner",
+      "tier": "ready",
+      "source": "generated",
+      "words": 754,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 132,
+      "reasons": []
+    },
+    {
+      "id": "nonogram-logic",
+      "tier": "ready",
+      "source": "generated",
+      "words": 748,
+      "faqs": 3,
+      "metaTitleLen": 62,
+      "metaDescriptionLen": 134,
+      "reasons": []
+    },
+    {
+      "id": "planning-constraints",
+      "tier": "ready",
+      "source": "generated",
+      "words": 665,
+      "faqs": 3,
+      "metaTitleLen": 63,
+      "metaDescriptionLen": 139,
+      "reasons": []
+    },
+    {
+      "id": "number-comparison",
+      "tier": "ready",
+      "source": "generated",
+      "words": 698,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 141,
+      "reasons": []
+    },
+    {
+      "id": "probability-lab",
+      "tier": "ready",
+      "source": "generated",
+      "words": 696,
+      "faqs": 3,
+      "metaTitleLen": 58,
+      "metaDescriptionLen": 128,
+      "reasons": []
+    },
+    {
+      "id": "evidence-update",
+      "tier": "ready",
+      "source": "generated",
+      "words": 789,
+      "faqs": 3,
+      "metaTitleLen": 60,
+      "metaDescriptionLen": 135,
+      "reasons": []
+    },
+    {
+      "id": "mental-arithmetic-strategies",
+      "tier": "ready",
+      "source": "generated",
+      "words": 756,
+      "faqs": 3,
+      "metaTitleLen": 59,
+      "metaDescriptionLen": 149,
+      "reasons": []
+    }
+  ]
+}

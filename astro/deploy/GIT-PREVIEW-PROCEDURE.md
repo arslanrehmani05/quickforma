@@ -50,3 +50,13 @@ memory on Vercel's machines, deployment completion, and the post-build hook (`_r
 
 ## 6. Not part of this rehearsal
 Domain changes, DNS, production environment variables, the deploy-hook workflow, Sanity token changes.
+
+## 7. Clean-room rehearsal already done locally (commit `19f9410`, Node 24.18, npm 11, macOS laptop)
+`git archive HEAD` into an empty folder, then `npm ci` and `CI=1 NODE_ENV=production npm run astro:build`:
+| Measure | Result |
+| --- | --- |
+| Install from lockfile | 1,495 packages, 84 s, exit 0 |
+| Build | 614 pages, 80 s in Astro (89 s wall), peak memory 2.2 GB, exit 0 |
+| Output | 511 tool pages, `_redirects` removed, `/build-manifest.json` byte-identical to the build from the working tree |
+| Warnings | the 10 known `[seo]` record warnings only; npm 11 prints "6 packages have install scripts not yet covered by allowScripts" (esbuild, sharp, fsevents); the build succeeded anyway, but Vercel's npm version may behave differently, so check the Vercel install log |
+This proves the committed files are self-sufficient (no reliance on untracked or generated local files). It does not prove Vercel's machine, network or limits.

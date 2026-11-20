@@ -1,0 +1,65 @@
+---
+/**
+ * Tool directory grouped by category, rendered as real links in the static HTML.
+ *  variant "cards": full cards (hub pages)   |   variant "links": compact link list (homepage, all 511 tools)
+ * Includes a no-framework filter input (tiny inline script) and in-page jump links.
+ */
+import ToolCardLink from './ToolCardLink.astro';
+import { CANONICAL_CATEGORIES } from '../../src/data/categories';
+const { tools, variant = 'cards', placeholder = 'Filter tools…', idPrefix = 'dir' } = Astro.props;
+const groups = CANONICAL_CATEGORIES
+  .map((c) => ({ id: c.id as string, name: c.name, tools: tools.filter((t: any) => t.category === c.id) }))
+  .filter((g) => g.tools.length > 0);
+const searchText = (t: any) => `${t.name} ${t.description} ${t.keywords.join(' ')}`.toLowerCase();
+---
+<div data-directory={idPrefix} class="space-y-8">
+  <div class="space-y-4">
+    <div class="relative w-full max-w-xl mx-auto">
+      <svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
+      <input type="search" data-filter-input aria-label={placeholder} placeholder={placeholder} class="w-full bg-white border border-slate-200 rounded-2xl pl-10 pr-4 py-3 text-xs sm:text-sm text-slate-900 placeholder-slate-400 outline-none focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10 transition-all font-sans shadow-xs" />
+    </div>
+    <nav aria-label="Jump to category" class="flex flex-wrap items-center justify-center gap-2 text-xs">
+      {groups.map((g) => (
+        <a href={`#${idPrefix}-${g.id}`} class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-50 font-semibold">{g.name} <span class="text-slate-400">({g.tools.length})</span></a>
+      ))}
+    </nav>
+    <p data-filter-status class="text-center text-xs text-slate-500" aria-live="polite"></p>
+  </div>
+
+  {groups.map((g) => (
+    <section data-group id={`${idPrefix}-${g.id}`} class="space-y-4 scroll-mt-24" aria-labelledby={`${idPrefix}-${g.id}-h`}>
+      <h2 id={`${idPrefix}-${g.id}-h`} class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2">{g.name} <span class="text-sm font-mono text-slate-400">({g.tools.length})</span></h2>
+      {variant === 'cards' ? (
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          {g.tools.map((t: any) => <div data-item data-q={searchText(t)}><ToolCardLink tool={t} /></div>)}
+        </div>
+      ) : (
+        <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1.5 text-sm">
+          {g.tools.map((t: any) => <li data-item data-q={searchText(t)}><a href={`/tools/${t.id}`} class="text-slate-700 hover:text-indigo-600 hover:underline">{t.name}</a></li>)}
+        </ul>
+      )}
+    </section>
+  ))}
+</div>
+
+<script is:inline>
+  (function () {
+    document.querySelectorAll('[data-directory]').forEach(function (root) {
+      var input = root.querySelector('[data-filter-input]');
+      var status = root.querySelector('[data-filter-status]');
+      if (!input) return;
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase(), shown = 0;
+        root.querySelectorAll('[data-group]').forEach(function (g) {
+          var any = false;
+          g.querySelectorAll('[data-item]').forEach(function (i) {
+            var ok = !q || i.getAttribute('data-q').indexOf(q) !== -1;
+            i.hidden = !ok; if (ok) { any = true; shown++; }
+          });
+          g.hidden = !any;
+        });
+        status.textContent = q ? 'Showing ' + shown + ' matching tools' : '';
+      });
+    });
+  })();
+</script>

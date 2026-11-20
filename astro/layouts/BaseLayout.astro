@@ -20,9 +20,10 @@ interface Props {
   jsonLd?: unknown[];
   current?: string; // active nav key
   chrome?: boolean; // false = no site header/footer (e.g. /studio)
+  noindex?: boolean; // e.g. the 404 page
 }
 
-const { title, description, canonicalPath, ogType = 'website', jsonLd = [], current = '', chrome = true } = Astro.props;
+const { title, description, canonicalPath, ogType = 'website', jsonLd = [], current = '', chrome = true, noindex = false } = Astro.props;
 const SITE = 'https://www.quickforma.com';
 const canonical = canonicalPath === '/' ? SITE : `${SITE}${canonicalPath}`;
 const shareImg = `${SITE}/branding/Logo%20PNG.png`;
@@ -60,6 +61,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
 
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -89,6 +91,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
     ) : (
       <slot />
     )}
+    {chrome && <script>import '../scripts/search';</script>}
     <script is:inline>
       if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
         window.addEventListener('load', () => {

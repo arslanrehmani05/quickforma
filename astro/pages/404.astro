@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { VERTICALS } from '../../src/data/toolsCatalog';
+---
+<BaseLayout title="Page not found | QuickForma" description="The page you requested could not be found." canonicalPath="/404" noindex>
+  <div class="max-w-2xl mx-auto py-16 text-center space-y-6">
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900">Page not found</h1>
+    <p class="text-slate-600 text-sm">We couldn't find that page. Try one of the hubs below or search all tools.</p>
+    <ul class="flex flex-wrap justify-center gap-2 text-sm">
+      <li><a class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold" href="/">All tools</a></li>
+      {VERTICALS.map((v) => <li><a class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold" href={`/${v.id}`}>{v.name}</a></li>)}
+      <li><a class="px-3 py-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 font-semibold" href="/mind">Mind games</a></li>
+    </ul>
+  </div>
+</BaseLayout>

@@ -11,6 +11,8 @@ export interface RegistryEntry {
   id: string;
   component: string;
   file: string;
+  /** The component renders its own <h1>; the page shell must not add a second one. */
+  ownH1?: boolean;
 }
 
 export const TOOL_REGISTRY: RegistryEntry[] = registry.tools as RegistryEntry[];
@@ -36,5 +38,14 @@ export const hubCounts = (): Record<string, number> => {
   return counts;
 };
 
-/** Stage 10-20 pilot games (the full 32-game set is Stage 60-70%). */
-export const PILOT_GAME_IDS = ['math-sprint'];
+
+/**
+ * Which tool pages to generate. Default = ALL registry tools. Set ASTRO_PILOT_ONLY=1 for a fast
+ * three-page build while developing.
+ */
+export const toolIdsToBuild = (): string[] =>
+  process.env.ASTRO_PILOT_ONLY === '1' ? PILOT_TOOL_IDS : TOOL_REGISTRY.map((t) => t.id);
+
+import gameRegistry from './game-registry.generated.json';
+export const GAME_REGISTRY: RegistryEntry[] = gameRegistry.games as RegistryEntry[];
+export const gameIdsToBuild = (): string[] => GAME_REGISTRY.map((g) => g.id);

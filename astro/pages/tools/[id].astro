@@ -1,6 +1,6 @@
 ---
 /**
- * Tool page template. Generates static HTML for each tool in PILOT_TOOL_IDS (Stage 10-20).
+ * Tool page template. Generates static HTML for every registry tool (ASTRO_PILOT_ONLY=1 limits to 3 for dev).
  *
  *  - Page-specific title, description, canonical, Open Graph and JSON-LD are in the initial HTML.
  *  - The calculator itself is the existing React component, rendered to HTML at build time and
@@ -10,11 +10,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import ToolSeoSections from '../../components/ToolSeoSections.astro';
-import { PILOT_TOOL_IDS, getRegistryEntry, getCatalogTool, hubPath, hubName } from '../../registry/tools';
-import { getToolSeoDataWithFallback } from '../../../src/engine/content/contentLoader';
+import { toolIdsToBuild, getRegistryEntry, getCatalogTool, hubPath, hubName } from '../../registry/tools';
+import { safeToolSeoData } from '../../registry/seo';
 
 export function getStaticPaths() {
-  return PILOT_TOOL_IDS.map((id) => ({ params: { id } }));
+  return toolIdsToBuild().map((id) => ({ params: { id } }));
 }
 
 const { id } = Astro.params as { id: string };
@@ -26,7 +26,7 @@ const entry = getRegistryEntry(id)!;
 const islands = import.meta.glob('../../tool-islands/*.astro');
 const { default: ToolIsland } = await (islands[`../../tool-islands/${entry.id}.astro`] as () => Promise<any>)();
 
-const seo = getToolSeoDataWithFallback(id);
+const seo = safeToolSeoData(id);
 const vertical = tool.verticals[0];
 const canonicalPath = `/tools/${id}`;
 const SITE = 'https://www.quickforma.com';
@@ -63,9 +63,9 @@ if (seo.howToUse?.steps?.length) {
 ---
 <BaseLayout title={tool.metaTitle} description={tool.metaDescription} canonicalPath={canonicalPath} jsonLd={jsonLd} current={vertical}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: hubName(vertical), href: hubPath(vertical) }, { name: tool.name }]} />
-  {/* Transitional: the legacy tool components render their own visible title as an <h2>. The page-level
-      <h1> is provided here (visually hidden) until the heading policy is settled in the next stage. */}
-  <h1 class="sr-only">{tool.name}</h1>
+  {/* Most legacy tool components render their visible title as an <h2>, so the page-level <h1> is provided
+      here (visually hidden). Tools that render their own <h1> (registry flag ownH1) get no second one. */}
+  {!entry.ownH1 && <h1 class="sr-only">{tool.name}</h1>}
   <div class="space-y-12">
     <div data-tool-island={id}>
       <ToolIsland />

@@ -1,5 +1,55 @@
 {
-  "_comment": "Hydration policy per tool. default applies unless overridden. load = SSR + hydrate immediately; visible = SSR + hydrate when scrolled into view; only = no SSR, client render only.",
+  "_comment": "Hydration policy. Tools: default/overrides. Games: gamesDefault/gameOverrides. load = SSR + hydrate immediately; visible = SSR + hydrate when scrolled into view; only = no SSR, client render only. toolsWithOwnH1 / gamesWithOwnH1: components that render their own <h1> (measured by tests/astro/ssrSmoke.test.ts); the page shell adds a hidden <h1> only for the others.",
   "default": "load",
-  "overrides": {}
+  "overrides": {
+    "unix-timestamp-converter": "only",
+    "meta-description-length-tool": "only"
+  },
+  "gamesDefault": "load",
+  "gameOverrides": {},
+  "toolsWithOwnH1": [
+    "bill-of-lading-generator",
+    "bill-of-sale-generator",
+    "freelance-contract-generator",
+    "invoice-generator",
+    "meeting-minutes-generator",
+    "nda-template-generator",
+    "promissory-note-generator",
+    "receipt-generator",
+    "rent-receipt-generator"
+  ],
+  "gamesWithOwnH1": [
+    "change-detection",
+    "codebreaker",
+    "dual-n-back",
+    "evidence-update",
+    "focus-challenge",
+    "go-no-go",
+    "logic-challenge",
+    "logic-grid",
+    "math-sprint",
+    "matrix-reasoning",
+    "mental-arithmetic-strategies",
+    "mental-rotation",
+    "nonogram-logic",
+    "number-comparison",
+    "number-sense",
+    "paper-folding",
+    "pathfinding",
+    "pattern-challenge",
+    "peg-solitaire",
+    "planning-constraints",
+    "probability-challenge",
+    "rule-discovery",
+    "sequence-ordering",
+    "sequence-recall",
+    "spatial-sequence",
+    "stroop-challenge",
+    "sustained-attention",
+    "tactical-planner",
+    "task-switch",
+    "tower-of-hanoi",
+    "visual-search"
+  ],
+  "_notes": "overrides: unix-timestamp-converter and meta-description-length-tool were measured throwing React hydration errors (#418/#423/#425) in a real-browser smoke test of all 511 pages (render depends on the current time/browser), so they render client-only."
 }

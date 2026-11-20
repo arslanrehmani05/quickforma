@@ -21,9 +21,11 @@ import { GameSeoData } from '../../types/content/index';
 
 interface GameEducationalSectionProps {
   gameId: string;
+  /** Optional canonical URL for this game's JSON-LD. Defaults to the legacy /mind?game=<id> URL. */
+  canonicalUrl?: string;
 }
 
-export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ gameId }) => {
+export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ gameId, canonicalUrl }) => {
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
   const generatedData = getGeneratedGameSeoData(gameId);
   const catalogMeta = MIND_GAMES_CATALOG.find((g) => g.id === gameId);
@@ -35,7 +37,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
 
   const name = generatedData?.name || catalogMeta?.title || 'Cognitive Challenge';
   const category = generatedData?.category || catalogMeta?.category || 'Cognitive';
-  const currentUrl = `https://www.quickforma.com/mind?game=${gameId}`;
+  const currentUrl = canonicalUrl ?? `https://www.quickforma.com/mind?game=${gameId}`;
 
   // Build fallback data if pending generation
   const activeData: GameSeoData = generatedData || {

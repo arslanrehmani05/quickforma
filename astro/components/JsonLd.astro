@@ -1,5 +1,7 @@
 ---
-// Renders one JSON-LD block into the initial HTML.
+// Renders one JSON-LD block into the initial HTML. "<" is escaped so no data value can ever close the
+// <script> element or open an HTML comment.
 const { data } = Astro.props;
+const json = JSON.stringify(data).replace(/</g, '\\u003c');
 ---
-<script type="application/ld+json" set:html={JSON.stringify(data)} />
+<script type="application/ld+json" set:html={json} />

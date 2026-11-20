@@ -1,0 +1,51 @@
+---
+/**
+ * Mind Suite hub: 32 games as real links to /mind/<id>, grouped by category.
+ * Legacy URLs of the form /mind?game=<id> are redirected (client-side here; a real 301 belongs in the
+ * host config at cutover).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GameCardLink from '../../components/GameCardLink.astro';
+import { MIND_GAMES_CATALOG } from '../../../src/data/mindGamesCatalog';
+import { MIND_TITLE, MIND_DESCRIPTION } from '../../registry/hubs';
+
+const CATS = [
+  { id: 'memory', label: 'Memory' }, { id: 'attention', label: 'Attention' }, { id: 'reasoning', label: 'Reasoning' },
+  { id: 'spatial', label: 'Spatial' }, { id: 'planning', label: 'Planning' }, { id: 'numerical', label: 'Numerical' }, { id: 'arithmetic', label: 'Arithmetic' },
+];
+const groups = CATS.map((c) => ({ ...c, games: MIND_GAMES_CATALOG.filter((g) => g.category === c.id) })).filter((g) => g.games.length);
+const SITE = 'https://www.quickforma.com';
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'QuickForma Mind Suite', description: MIND_DESCRIPTION, url: `${SITE}/mind` },
+  { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: MIND_GAMES_CATALOG.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.title, url: `${SITE}/mind/${g.id}` })) },
+];
+---
+<BaseLayout title={MIND_TITLE} description={MIND_DESCRIPTION} canonicalPath="/mind" jsonLd={jsonLd} current="mind">
+  <div class="space-y-10 py-4 max-w-6xl mx-auto">
+    <div class="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-6 text-center">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">QuickForma Mind Suite · 32 Cognitive Challenges</div>
+      <div class="space-y-3 max-w-3xl mx-auto">
+        <h1 class="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight">QuickForma Mind Suite</h1>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">32 client-side cognitive challenges exercising calculation speed, working memory, inhibitory control, spatial transformation, deductive logic, and strategic planning.</p>
+      </div>
+    </div>
+    <nav aria-label="Jump to category" class="flex flex-wrap items-center gap-2">
+      {groups.map((g) => <a href={`#mind-${g.id}`} class="px-4 py-2 rounded-2xl font-bold text-xs bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">{g.label} <span class="text-[10px] px-1.5 rounded-full bg-slate-100 text-slate-500">{g.games.length}</span></a>)}
+    </nav>
+    {groups.map((g) => (
+      <section id={`mind-${g.id}`} class="space-y-4 scroll-mt-24" aria-labelledby={`mind-${g.id}-h`}>
+        <h2 id={`mind-${g.id}-h`} class="text-xl font-extrabold text-slate-900 tracking-tight">{g.label} Challenges ({g.games.length})</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          {g.games.map((game) => <GameCardLink game={game} />)}
+        </div>
+      </section>
+    ))}
+  </div>
+  <script is:inline>
+    // Legacy URL support: /mind?game=<id>  ->  /mind/<id>
+    (function () {
+      var id = new URLSearchParams(window.location.search).get('game');
+      if (id && /^[a-z0-9-]+$/.test(id)) window.location.replace('/mind/' + id);
+    })();
+  </script>
+</BaseLayout>

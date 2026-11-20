@@ -1,0 +1,2740 @@
+{
+  "count": 547,
+  "redirects": [
+    {
+      "from": "/developer",
+      "to": "/developers",
+      "note": "legacy alias of the Developer hub"
+    },
+    {
+      "from": "/tools/science",
+      "to": "/science",
+      "note": "hub id that leaked into the legacy sitemap as a tool URL"
+    },
+    {
+      "from": "/tools/developers",
+      "to": "/developers",
+      "note": "hub id that leaked into the legacy sitemap as a tool URL"
+    },
+    {
+      "from": "/blog",
+      "to": "/encyclopedia",
+      "note": "legacy blog/ledger URLs map to the Encyclopedia index (also /blog/*, /ledger, /ledger/*, /category/*)"
+    },
+    {
+      "from": "/freelance-hourly-rate-calculator",
+      "to": "/tools/freelance-hourly-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/break-even-calculator",
+      "to": "/tools/break-even-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/payroll-tax-estimator",
+      "to": "/tools/payroll-tax-estimator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/roi-calculator",
+      "to": "/tools/roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/mortgage-loan-calculator",
+      "to": "/tools/mortgage-loan-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/markup-margin-calculator",
+      "to": "/tools/markup-margin-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/salary-hourly-converter",
+      "to": "/tools/salary-hourly-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sales-tax-calculator",
+      "to": "/tools/sales-tax-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/discount-calculator",
+      "to": "/tools/discount-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/compound-interest-calculator",
+      "to": "/tools/compound-interest-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/loan-payoff-calculator",
+      "to": "/tools/loan-payoff-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cpm-ad-cost-calculator",
+      "to": "/tools/cpm-ad-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/customer-ltv-calculator",
+      "to": "/tools/customer-ltv-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/invoice-generator",
+      "to": "/tools/invoice-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/receipt-generator",
+      "to": "/tools/receipt-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/nda-template-generator",
+      "to": "/tools/nda-template-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bill-of-sale-generator",
+      "to": "/tools/bill-of-sale-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/freelance-contract-generator",
+      "to": "/tools/freelance-contract-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/meeting-minutes-generator",
+      "to": "/tools/meeting-minutes-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/rent-receipt-generator",
+      "to": "/tools/rent-receipt-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/promissory-note-generator",
+      "to": "/tools/promissory-note-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bill-of-lading-generator",
+      "to": "/tools/bill-of-lading-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/unit-converter",
+      "to": "/tools/unit-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/currency-converter",
+      "to": "/tools/currency-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/date-difference-calculator",
+      "to": "/tools/date-difference-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/time-zone-converter",
+      "to": "/tools/time-zone-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pdf-page-counter",
+      "to": "/tools/pdf-page-counter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/aspect-ratio-calculator",
+      "to": "/tools/aspect-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/color-picker-converter",
+      "to": "/tools/color-picker-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/image-resizer-converter",
+      "to": "/tools/image-resizer-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/json-formatter-validator",
+      "to": "/tools/json-formatter-validator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/base64-encoder-decoder",
+      "to": "/tools/base64-encoder-decoder",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/hash-generator",
+      "to": "/tools/hash-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/url-encoder-decoder",
+      "to": "/tools/url-encoder-decoder",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/css-glassmorphism-generator",
+      "to": "/tools/css-glassmorphism-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/barcode-generator",
+      "to": "/tools/barcode-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/qr-code-generator",
+      "to": "/tools/qr-code-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/password-generator",
+      "to": "/tools/password-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/word-counter",
+      "to": "/tools/word-counter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/case-converter",
+      "to": "/tools/case-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/text-diff-checker",
+      "to": "/tools/text-diff-checker",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/lorem-ipsum-generator",
+      "to": "/tools/lorem-ipsum-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/business-name-generator",
+      "to": "/tools/business-name-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/slug-generator",
+      "to": "/tools/slug-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pomodoro-timer",
+      "to": "/tools/pomodoro-timer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/uuid-generator",
+      "to": "/tools/uuid-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/jwt-decoder",
+      "to": "/tools/jwt-decoder",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/shopify-fee-calculator",
+      "to": "/tools/shopify-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/stripe-fee-calculator",
+      "to": "/tools/stripe-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/eoq-calculator",
+      "to": "/tools/eoq-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/reorder-point-calculator",
+      "to": "/tools/reorder-point-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/oee-calculator",
+      "to": "/tools/oee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pto-calculator",
+      "to": "/tools/pto-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/utm-builder",
+      "to": "/tools/utm-builder",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/paypal-fee-calculator",
+      "to": "/tools/paypal-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/etsy-fee-calculator",
+      "to": "/tools/etsy-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/volumetric-weight-calculator",
+      "to": "/tools/volumetric-weight-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/depreciation-calculator",
+      "to": "/tools/depreciation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gpa-calculator",
+      "to": "/tools/gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/final-grade-calculator",
+      "to": "/tools/final-grade-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/percentage-calculator",
+      "to": "/tools/percentage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/fraction-calculator",
+      "to": "/tools/fraction-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cumulative-gpa-calculator",
+      "to": "/tools/cumulative-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/weighted-grade-calculator",
+      "to": "/tools/weighted-grade-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/target-gpa-planner-calculator",
+      "to": "/tools/target-gpa-planner-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/attendance-calculator",
+      "to": "/tools/attendance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/marks-percentage-converter",
+      "to": "/tools/marks-percentage-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ratio-proportion-calculator",
+      "to": "/tools/ratio-proportion-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/average-calculator",
+      "to": "/tools/average-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/scientific-notation-calculator",
+      "to": "/tools/scientific-notation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/exponent-logarithm-calculator",
+      "to": "/tools/exponent-logarithm-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/linear-equation-calculator",
+      "to": "/tools/linear-equation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/quadratic-formula-calculator",
+      "to": "/tools/quadratic-formula-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/distance-midpoint-calculator",
+      "to": "/tools/distance-midpoint-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sequence-series-calculator",
+      "to": "/tools/sequence-series-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pythagorean-theorem-calculator",
+      "to": "/tools/pythagorean-theorem-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/triangle-area-solver",
+      "to": "/tools/triangle-area-solver",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/circle-calculator",
+      "to": "/tools/circle-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/geometry-area-volume-calculator",
+      "to": "/tools/geometry-area-volume-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/trigonometry-calculator",
+      "to": "/tools/trigonometry-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/law-of-sines-cosines-calculator",
+      "to": "/tools/law-of-sines-cosines-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/derivative-limit-calculator",
+      "to": "/tools/derivative-limit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/descriptive-statistics-calculator",
+      "to": "/tools/descriptive-statistics-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/z-score-calculator",
+      "to": "/tools/z-score-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/probability-calculator",
+      "to": "/tools/probability-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/permutation-combination-calculator",
+      "to": "/tools/permutation-combination-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/probability-distributions-calculator",
+      "to": "/tools/probability-distributions-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/confidence-interval-calculator",
+      "to": "/tools/confidence-interval-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/hypothesis-test-calculator",
+      "to": "/tools/hypothesis-test-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/molar-mass-calculator",
+      "to": "/tools/molar-mass-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/moles-molarity-calculator",
+      "to": "/tools/moles-molarity-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/dilution-calculator",
+      "to": "/tools/dilution-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ph-poh-calculator",
+      "to": "/tools/ph-poh-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/stoichiometry-percent-yield-calculator",
+      "to": "/tools/stoichiometry-percent-yield-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gas-laws-calculator",
+      "to": "/tools/gas-laws-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/significant-figures-calculator",
+      "to": "/tools/significant-figures-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/kinematics-motion-calculator",
+      "to": "/tools/kinematics-motion-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/force-friction-momentum-calculator",
+      "to": "/tools/force-friction-momentum-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/work-energy-power-calculator",
+      "to": "/tools/work-energy-power-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ohms-law-electrical-calculator",
+      "to": "/tools/ohms-law-electrical-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/wave-frequency-speed-calculator",
+      "to": "/tools/wave-frequency-speed-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/reading-presentation-time-calculator",
+      "to": "/tools/reading-presentation-time-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/essay-page-count-calculator",
+      "to": "/tools/essay-page-count-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/academic-readability-analyzer",
+      "to": "/tools/academic-readability-analyzer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/citation-formatter",
+      "to": "/tools/citation-formatter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/study-schedule-time-calculator",
+      "to": "/tools/study-schedule-time-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/exam-assignment-countdown",
+      "to": "/tools/exam-assignment-countdown",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/student-budget-planner",
+      "to": "/tools/student-budget-planner",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-per-credit-hour-calculator",
+      "to": "/tools/cost-per-credit-hour-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/student-loan-payoff-calculator",
+      "to": "/tools/student-loan-payoff-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/roommate-rent-split-calculator",
+      "to": "/tools/roommate-rent-split-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gpa-scale-converter",
+      "to": "/tools/gpa-scale-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/marks-to-gpa-converter",
+      "to": "/tools/marks-to-gpa-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cash-flow-runway-calculator",
+      "to": "/tools/cash-flow-runway-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ebitda-calculator",
+      "to": "/tools/ebitda-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/working-capital-calculator",
+      "to": "/tools/working-capital-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/npv-irr-calculator",
+      "to": "/tools/npv-irr-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cash-conversion-cycle-calculator",
+      "to": "/tools/cash-conversion-cycle-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-of-goods-sold-calculator",
+      "to": "/tools/cost-of-goods-sold-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/saas-net-retention-rate-calculator",
+      "to": "/tools/saas-net-retention-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/purchase-order-generator",
+      "to": "/tools/purchase-order-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/quote-generator",
+      "to": "/tools/quote-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/packing-slip-generator",
+      "to": "/tools/packing-slip-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/regex-tester",
+      "to": "/tools/regex-tester",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/subnet-calculator",
+      "to": "/tools/subnet-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/meta-tag-generator",
+      "to": "/tools/meta-tag-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/schema-markup-generator",
+      "to": "/tools/schema-markup-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/google-serp-preview-tool",
+      "to": "/tools/google-serp-preview-tool",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/high-school-gpa-calculator",
+      "to": "/tools/high-school-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/college-gpa-calculator",
+      "to": "/tools/college-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/semester-grade-calculator",
+      "to": "/tools/semester-grade-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/prime-factorization-calculator",
+      "to": "/tools/prime-factorization-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/base-converter",
+      "to": "/tools/base-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/linear-regression-calculator",
+      "to": "/tools/linear-regression-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/standard-deviation-calculator",
+      "to": "/tools/standard-deviation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sample-size-calculator",
+      "to": "/tools/sample-size-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/density-mass-volume-calculator",
+      "to": "/tools/density-mass-volume-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/projectile-motion-calculator",
+      "to": "/tools/projectile-motion-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ebay-final-value-fee-calculator",
+      "to": "/tools/ebay-final-value-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/tiktok-shop-fee-calculator",
+      "to": "/tools/tiktok-shop-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-per-acquisition-cpa-calculator",
+      "to": "/tools/cost-per-acquisition-cpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ecommerce-conversion-rate-calculator",
+      "to": "/tools/ecommerce-conversion-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ecommerce-net-profit-margin-calculator",
+      "to": "/tools/ecommerce-net-profit-margin-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/safety-stock-calculator",
+      "to": "/tools/safety-stock-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/machine-downtime-cost-calculator",
+      "to": "/tools/machine-downtime-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/capacity-utilization-calculator",
+      "to": "/tools/capacity-utilization-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/takt-time-calculator",
+      "to": "/tools/takt-time-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cap-rate-calculator",
+      "to": "/tools/cap-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cash-on-cash-return-calculator",
+      "to": "/tools/cash-on-cash-return-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/rental-property-roi-calculator",
+      "to": "/tools/rental-property-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/amortization-schedule-extra-payments",
+      "to": "/tools/amortization-schedule-extra-payments",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/short-term-rental-airbnb-calculator",
+      "to": "/tools/short-term-rental-airbnb-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/customer-acquisition-cost-cac",
+      "to": "/tools/customer-acquisition-cost-cac",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/return-on-ad-spend-roas",
+      "to": "/tools/return-on-ad-spend-roas",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/click-through-rate-ctr-calculator",
+      "to": "/tools/click-through-rate-ctr-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ab-test-significance-calculator",
+      "to": "/tools/ab-test-significance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/employee-turnover-cost-calculator",
+      "to": "/tools/employee-turnover-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/total-compensation-calculator",
+      "to": "/tools/total-compensation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/employee-cost-to-employer-calculator",
+      "to": "/tools/employee-cost-to-employer-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/contractor-vs-employee-cost-calculator",
+      "to": "/tools/contractor-vs-employee-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/emergency-fund-calculator",
+      "to": "/tools/emergency-fund-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/debt-snowball-avalanche-calculator",
+      "to": "/tools/debt-snowball-avalanche-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/net-worth-calculator",
+      "to": "/tools/net-worth-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/contribution-margin-calculator",
+      "to": "/tools/contribution-margin-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bibliography-generator",
+      "to": "/tools/bibliography-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/amazon-fba-calculator",
+      "to": "/tools/amazon-fba-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/take-home-pay-paycheck-calculator",
+      "to": "/tools/take-home-pay-paycheck-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/time-card-hours-calculator",
+      "to": "/tools/time-card-hours-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/budget-50-30-20-calculator",
+      "to": "/tools/budget-50-30-20-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/car-loan-payment-calculator",
+      "to": "/tools/car-loan-payment-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/retirement-nest-egg-calculator",
+      "to": "/tools/retirement-nest-egg-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/personal-cash-flow-savings-rate",
+      "to": "/tools/personal-cash-flow-savings-rate",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/debt-to-income-dti-ratio-calculator",
+      "to": "/tools/debt-to-income-dti-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/dscr-calculator",
+      "to": "/tools/dscr-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cac-payback-calculator",
+      "to": "/tools/cac-payback-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/wacc-calculator",
+      "to": "/tools/wacc-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/free-cash-flow-calculator",
+      "to": "/tools/free-cash-flow-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/inventory-holding-cost-calculator",
+      "to": "/tools/inventory-holding-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/payback-period-calculator",
+      "to": "/tools/payback-period-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/saas-magic-number-calculator",
+      "to": "/tools/saas-magic-number-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/churn-rate-impact-calculator",
+      "to": "/tools/churn-rate-impact-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sba-7a-loan-calculator",
+      "to": "/tools/sba-7a-loan-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/saas-rule-of-40-calculator",
+      "to": "/tools/saas-rule-of-40-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/accounts-receivable-turnover-calculator",
+      "to": "/tools/accounts-receivable-turnover-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/accounts-payable-turnover-calculator",
+      "to": "/tools/accounts-payable-turnover-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/credit-card-processing-savings-calculator",
+      "to": "/tools/credit-card-processing-savings-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/merchant-cash-advance-calculator",
+      "to": "/tools/merchant-cash-advance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/startup-seed-runway-planner",
+      "to": "/tools/startup-seed-runway-planner",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sales-commission-calculator",
+      "to": "/tools/sales-commission-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/overhead-rate-calculator",
+      "to": "/tools/overhead-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/quick-ratio-acid-test-calculator",
+      "to": "/tools/quick-ratio-acid-test-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/retained-earnings-calculator",
+      "to": "/tools/retained-earnings-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/altman-z-score-calculator",
+      "to": "/tools/altman-z-score-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-benefit-analysis-calculator",
+      "to": "/tools/cost-benefit-analysis-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gross-margin-standalone-calculator",
+      "to": "/tools/gross-margin-standalone-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/credit-note-generator",
+      "to": "/tools/credit-note-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/contractor-agreement-generator",
+      "to": "/tools/contractor-agreement-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/offer-letter-generator",
+      "to": "/tools/offer-letter-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/expense-report-generator",
+      "to": "/tools/expense-report-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/consulting-proposal-generator",
+      "to": "/tools/consulting-proposal-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bill-of-materials-generator",
+      "to": "/tools/bill-of-materials-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sql-formatter",
+      "to": "/tools/sql-formatter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/xml-json-converter",
+      "to": "/tools/xml-json-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/yaml-json-converter",
+      "to": "/tools/yaml-json-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cron-expression-generator",
+      "to": "/tools/cron-expression-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/unix-timestamp-converter",
+      "to": "/tools/unix-timestamp-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/markdown-to-html-converter",
+      "to": "/tools/markdown-to-html-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/chmod-calculator",
+      "to": "/tools/chmod-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/keyword-density-analyzer",
+      "to": "/tools/keyword-density-analyzer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/robots-txt-generator",
+      "to": "/tools/robots-txt-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/headline-analyzer",
+      "to": "/tools/headline-analyzer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/character-count-limit-tool",
+      "to": "/tools/character-count-limit-tool",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/duplicate-line-remover",
+      "to": "/tools/duplicate-line-remover",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/markdown-table-generator",
+      "to": "/tools/markdown-table-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/email-subject-line-tester",
+      "to": "/tools/email-subject-line-tester",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/text-cleaner-sanitizer",
+      "to": "/tools/text-cleaner-sanitizer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/camel-snake-kebab-converter",
+      "to": "/tools/camel-snake-kebab-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/reading-ease-score-calculator",
+      "to": "/tools/reading-ease-score-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/meta-description-length-tool",
+      "to": "/tools/meta-description-length-tool",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/quarter-to-semester-gpa-calculator",
+      "to": "/tools/quarter-to-semester-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gpa-boost-calculator",
+      "to": "/tools/gpa-boost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/grade-point-average-scale-converter",
+      "to": "/tools/grade-point-average-scale-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/honors-ap-ib-gpa-calculator",
+      "to": "/tools/honors-ap-ib-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/test-score-percentage-calculator",
+      "to": "/tools/test-score-percentage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/curved-grade-calculator",
+      "to": "/tools/curved-grade-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/assignment-weight-calculator",
+      "to": "/tools/assignment-weight-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/study-hours-per-credit-calculator",
+      "to": "/tools/study-hours-per-credit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sat-act-concordance-calculator",
+      "to": "/tools/sat-act-concordance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/transfer-credit-gpa-calculator",
+      "to": "/tools/transfer-credit-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/integral-calculus-calculator",
+      "to": "/tools/integral-calculus-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/matrix-algebra-calculator",
+      "to": "/tools/matrix-algebra-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/vector-math-calculator",
+      "to": "/tools/vector-math-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/polynomial-roots-calculator",
+      "to": "/tools/polynomial-roots-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/system-of-equations-solver",
+      "to": "/tools/system-of-equations-solver",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/slope-intercept-calculator",
+      "to": "/tools/slope-intercept-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/percentage-change-standalone-calculator",
+      "to": "/tools/percentage-change-standalone-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/chi-square-calculator",
+      "to": "/tools/chi-square-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/anova-calculator",
+      "to": "/tools/anova-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/variance-calculator",
+      "to": "/tools/variance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/t-test-calculator",
+      "to": "/tools/t-test-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/p-value-calculator",
+      "to": "/tools/p-value-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/correlation-coefficient-calculator",
+      "to": "/tools/correlation-coefficient-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/interquartile-range-calculator",
+      "to": "/tools/interquartile-range-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/half-life-calculator",
+      "to": "/tools/half-life-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/empirical-formula-calculator",
+      "to": "/tools/empirical-formula-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/thermodynamics-gibbs-calculator",
+      "to": "/tools/thermodynamics-gibbs-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/solution-concentration-converter",
+      "to": "/tools/solution-concentration-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gravitational-force-calculator",
+      "to": "/tools/gravitational-force-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/centripetal-force-calculator",
+      "to": "/tools/centripetal-force-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/heat-transfer-calorimetry-calculator",
+      "to": "/tools/heat-transfer-calorimetry-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/spaced-repetition-scheduler",
+      "to": "/tools/spaced-repetition-scheduler",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/plagiarism-similarity-score-tool",
+      "to": "/tools/plagiarism-similarity-score-tool",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/homework-time-estimator",
+      "to": "/tools/homework-time-estimator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/typing-speed-wpm-calculator",
+      "to": "/tools/typing-speed-wpm-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/walmart-marketplace-fee-calculator",
+      "to": "/tools/walmart-marketplace-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/google-shopping-roas-calculator",
+      "to": "/tools/google-shopping-roas-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/product-bundle-pricing-calculator",
+      "to": "/tools/product-bundle-pricing-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/inventory-turnover-ratio-calculator",
+      "to": "/tools/inventory-turnover-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/free-shipping-threshold-calculator",
+      "to": "/tools/free-shipping-threshold-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/dropshipping-profit-margin-calculator",
+      "to": "/tools/dropshipping-profit-margin-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/abandoned-cart-recovery-roi-calculator",
+      "to": "/tools/abandoned-cart-recovery-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sku-profitability-analyzer",
+      "to": "/tools/sku-profitability-analyzer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/fulfillment-cost-per-order-calculator",
+      "to": "/tools/fulfillment-cost-per-order-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cap-table-calculator",
+      "to": "/tools/cap-table-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/business-valuation-calculator",
+      "to": "/tools/business-valuation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/lease-vs-buy-calculator",
+      "to": "/tools/lease-vs-buy-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/invoice-factoring-calculator",
+      "to": "/tools/invoice-factoring-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/operating-leverage-calculator",
+      "to": "/tools/operating-leverage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/net-promoter-score-roi-calculator",
+      "to": "/tools/net-promoter-score-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/equipment-lease-calculator",
+      "to": "/tools/equipment-lease-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/franchise-fee-roi-calculator",
+      "to": "/tools/franchise-fee-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/deferred-revenue-calculator",
+      "to": "/tools/deferred-revenue-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bad-debt-allowance-calculator",
+      "to": "/tools/bad-debt-allowance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/revenue-per-employee-calculator",
+      "to": "/tools/revenue-per-employee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/asset-turnover-ratio-calculator",
+      "to": "/tools/asset-turnover-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/solvency-ratio-calculator",
+      "to": "/tools/solvency-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/dupont-analysis-calculator",
+      "to": "/tools/dupont-analysis-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/dividend-yield-payout-calculator",
+      "to": "/tools/dividend-yield-payout-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/economic-value-added-calculator",
+      "to": "/tools/economic-value-added-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/capital-budgeting-payback-calculator",
+      "to": "/tools/capital-budgeting-payback-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/marginal-cost-revenue-calculator",
+      "to": "/tools/marginal-cost-revenue-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/operating-cash-flow-to-sales-calculator",
+      "to": "/tools/operating-cash-flow-to-sales-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/rule-of-thumb-valuation-calculator",
+      "to": "/tools/rule-of-thumb-valuation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/operating-expense-ratio-calculator",
+      "to": "/tools/operating-expense-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/roce-calculator",
+      "to": "/tools/roce-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/statement-of-work-generator",
+      "to": "/tools/statement-of-work-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/debit-note-generator",
+      "to": "/tools/debit-note-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/service-level-agreement-generator",
+      "to": "/tools/service-level-agreement-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/termination-letter-generator",
+      "to": "/tools/termination-letter-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/subcontractor-agreement-generator",
+      "to": "/tools/subcontractor-agreement-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/commercial-lease-summary-generator",
+      "to": "/tools/commercial-lease-summary-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/certificate-of-completion-generator",
+      "to": "/tools/certificate-of-completion-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/privacy-policy-template-generator",
+      "to": "/tools/privacy-policy-template-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/terms-of-service-generator",
+      "to": "/tools/terms-of-service-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/incident-report-generator",
+      "to": "/tools/incident-report-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/memorandum-of-understanding-generator",
+      "to": "/tools/memorandum-of-understanding-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/html-entity-encoder",
+      "to": "/tools/html-entity-encoder",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/hmac-generator",
+      "to": "/tools/hmac-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/css-minifier-unminifier",
+      "to": "/tools/css-minifier-unminifier",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/js-beautifier-minifier",
+      "to": "/tools/js-beautifier-minifier",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/dns-lookup-tool",
+      "to": "/tools/dns-lookup-tool",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ip-range-calculator",
+      "to": "/tools/ip-range-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/svg-path-formatter",
+      "to": "/tools/svg-path-formatter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/http-header-generator",
+      "to": "/tools/http-header-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sitemap-xml-builder",
+      "to": "/tools/sitemap-xml-builder",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/text-to-speech-estimator",
+      "to": "/tools/text-to-speech-estimator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/anchor-text-ratio-planner",
+      "to": "/tools/anchor-text-ratio-planner",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/canonical-tag-generator",
+      "to": "/tools/canonical-tag-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/paragraph-counter-analyzer",
+      "to": "/tools/paragraph-counter-analyzer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/slug-to-title-converter",
+      "to": "/tools/slug-to-title-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/word-frequency-counter",
+      "to": "/tools/word-frequency-counter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/lorem-markdown-generator",
+      "to": "/tools/lorem-markdown-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/alt-text-accessibility-checker",
+      "to": "/tools/alt-text-accessibility-checker",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/law-school-gpa-calculator",
+      "to": "/tools/law-school-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/medical-school-gpa-calculator",
+      "to": "/tools/medical-school-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ncaa-core-gpa-calculator",
+      "to": "/tools/ncaa-core-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/class-rank-percentile-calculator",
+      "to": "/tools/class-rank-percentile-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pass-fail-gpa-impact-calculator",
+      "to": "/tools/pass-fail-gpa-impact-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/graduate-school-gpa-calculator",
+      "to": "/tools/graduate-school-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/academic-standing-calculator",
+      "to": "/tools/academic-standing-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/high-school-credit-calculator",
+      "to": "/tools/high-school-credit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/degree-completion-calculator",
+      "to": "/tools/degree-completion-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/prerequisite-course-planner",
+      "to": "/tools/prerequisite-course-planner",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ged-score-calculator",
+      "to": "/tools/ged-score-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gre-score-percentile-calculator",
+      "to": "/tools/gre-score-percentile-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gmat-score-calculator",
+      "to": "/tools/gmat-score-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/toefl-ielts-score-converter",
+      "to": "/tools/toefl-ielts-score-converter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/clep-credit-calculator",
+      "to": "/tools/clep-credit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/academic-forgiveness-gpa-calculator",
+      "to": "/tools/academic-forgiveness-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/stem-major-gpa-calculator",
+      "to": "/tools/stem-major-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/business-major-gpa-calculator",
+      "to": "/tools/business-major-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/nursing-school-gpa-calculator",
+      "to": "/tools/nursing-school-gpa-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/complex-numbers-calculator",
+      "to": "/tools/complex-numbers-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/factorial-calculator",
+      "to": "/tools/factorial-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/logarithm-change-of-base-tool",
+      "to": "/tools/logarithm-change-of-base-tool",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ellipse-hyperbola-calculator",
+      "to": "/tools/ellipse-hyperbola-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/partial-fraction-calculator",
+      "to": "/tools/partial-fraction-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/poisson-distribution-calculator",
+      "to": "/tools/poisson-distribution-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/exponential-distribution-calculator",
+      "to": "/tools/exponential-distribution-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bayes-theorem-calculator",
+      "to": "/tools/bayes-theorem-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/buffer-solution-calculator",
+      "to": "/tools/buffer-solution-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/boiling-point-elevation-calculator",
+      "to": "/tools/boiling-point-elevation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/activation-energy-calculator",
+      "to": "/tools/activation-energy-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/combustion-analysis-calculator",
+      "to": "/tools/combustion-analysis-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/oxidation-number-calculator",
+      "to": "/tools/oxidation-number-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/equilibrium-constant-calculator",
+      "to": "/tools/equilibrium-constant-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/electrolysis-faraday-calculator",
+      "to": "/tools/electrolysis-faraday-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/torque-rotational-motion-calculator",
+      "to": "/tools/torque-rotational-motion-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pendulum-harmonic-motion-calculator",
+      "to": "/tools/pendulum-harmonic-motion-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/doppler-effect-calculator",
+      "to": "/tools/doppler-effect-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/refraction-snells-law-calculator",
+      "to": "/tools/refraction-snells-law-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/capacitance-rc-circuit-calculator",
+      "to": "/tools/capacitance-rc-circuit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/transformer-voltage-calculator",
+      "to": "/tools/transformer-voltage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/fluid-buoyancy-archimedes-calculator",
+      "to": "/tools/fluid-buoyancy-archimedes-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bernoullis-equation-calculator",
+      "to": "/tools/bernoullis-equation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/special-relativity-time-dilation-calculator",
+      "to": "/tools/special-relativity-time-dilation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cornell-notes-template-generator",
+      "to": "/tools/cornell-notes-template-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/thesis-statement-generator",
+      "to": "/tools/thesis-statement-generator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/study-group-expense-splitter",
+      "to": "/tools/study-group-expense-splitter",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/exam-prep-score-predictor",
+      "to": "/tools/exam-prep-score-predictor",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/mercari-seller-fee-calculator",
+      "to": "/tools/mercari-seller-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/poshmark-fee-calculator",
+      "to": "/tools/poshmark-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/return-rate-profit-impact-calculator",
+      "to": "/tools/return-rate-profit-impact-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/roas-calculator",
+      "to": "/tools/roas-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/inventory-turns-days-sales-calculator",
+      "to": "/tools/inventory-turns-days-sales-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/break-even-revenue-calculator",
+      "to": "/tools/break-even-revenue-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/middle-school-grade-calculator",
+      "to": "/tools/middle-school-grade-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/shipping-container-load-calculator",
+      "to": "/tools/shipping-container-load-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/minimum-advertised-price-map-calculator",
+      "to": "/tools/minimum-advertised-price-map-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/chargeback-fee-loss-calculator",
+      "to": "/tools/chargeback-fee-loss-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/klarna-afterpay-fee-calculator",
+      "to": "/tools/klarna-afterpay-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/square-pos-processing-fee-calculator",
+      "to": "/tools/square-pos-processing-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/kickstarter-indiegogo-fee-calculator",
+      "to": "/tools/kickstarter-indiegogo-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/amazon-storage-fee-calculator",
+      "to": "/tools/amazon-storage-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cross-border-currency-conversion-fee",
+      "to": "/tools/cross-border-currency-conversion-fee",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/product-packaging-dimensional-calculator",
+      "to": "/tools/product-packaging-dimensional-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/print-on-demand-pod-margin-calculator",
+      "to": "/tools/print-on-demand-pod-margin-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/inventory-shrinkage-loss-calculator",
+      "to": "/tools/inventory-shrinkage-loss-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/affiliate-commission-payout-calculator",
+      "to": "/tools/affiliate-commission-payout-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/retail-markdown-clearance-calculator",
+      "to": "/tools/retail-markdown-clearance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/warehouse-storage-cbm-calculator",
+      "to": "/tools/warehouse-storage-cbm-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/supplier-volume-discount-break-even",
+      "to": "/tools/supplier-volume-discount-break-even",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/re-stocking-fee-calculator",
+      "to": "/tools/re-stocking-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ecommerce-customer-retention-revenue",
+      "to": "/tools/ecommerce-customer-retention-revenue",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/omnichannel-channel-margin-compare",
+      "to": "/tools/omnichannel-channel-margin-compare",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/amazon-repricing-margin-calculator",
+      "to": "/tools/amazon-repricing-margin-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/ecommerce-refund-loss-recovery-calculator",
+      "to": "/tools/ecommerce-refund-loss-recovery-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/order-cancellation-rate-calculator",
+      "to": "/tools/order-cancellation-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/multi-channel-inventory-allocation",
+      "to": "/tools/multi-channel-inventory-allocation",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/shopify-pos-fee-calculator",
+      "to": "/tools/shopify-pos-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/etsy-listing-renewal-calculator",
+      "to": "/tools/etsy-listing-renewal-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/woocommerce-profit-calculator",
+      "to": "/tools/woocommerce-profit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/first-pass-yield-calculator",
+      "to": "/tools/first-pass-yield-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cycle-time-calculator",
+      "to": "/tools/cycle-time-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/overall-labor-effectiveness-ole",
+      "to": "/tools/overall-labor-effectiveness-ole",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/kanban-card-quantity-calculator",
+      "to": "/tools/kanban-card-quantity-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/bill-of-materials-cost-calculator",
+      "to": "/tools/bill-of-materials-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/mean-time-between-failures-mtbf",
+      "to": "/tools/mean-time-between-failures-mtbf",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/changeover-time-smed-calculator",
+      "to": "/tools/changeover-time-smed-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/work-in-process-wip-calculator",
+      "to": "/tools/work-in-process-wip-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/scrap-rate-percentage-calculator",
+      "to": "/tools/scrap-rate-percentage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/manufacturing-overhead-allocation",
+      "to": "/tools/manufacturing-overhead-allocation",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/standard-cost-variance-calculator",
+      "to": "/tools/standard-cost-variance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/tpm-planned-maintenance-scheduler",
+      "to": "/tools/tpm-planned-maintenance-scheduler",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/process-capability-cp-cpk-calculator",
+      "to": "/tools/process-capability-cp-cpk-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/defect-density-ppm-calculator",
+      "to": "/tools/defect-density-ppm-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/line-balancing-efficiency-calculator",
+      "to": "/tools/line-balancing-efficiency-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/batch-size-economic-production",
+      "to": "/tools/batch-size-economic-production",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/warehouse-bin-utilization-calculator",
+      "to": "/tools/warehouse-bin-utilization-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/order-picking-route-time-calculator",
+      "to": "/tools/order-picking-route-time-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/supplier-on-time-in-full-otif",
+      "to": "/tools/supplier-on-time-in-full-otif",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/yield-loss-percentage-calculator",
+      "to": "/tools/yield-loss-percentage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/equipment-replacement-capital-expenditure",
+      "to": "/tools/equipment-replacement-capital-expenditure",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/labor-efficiency-variance-calculator",
+      "to": "/tools/labor-efficiency-variance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/material-requirements-planning-mrp",
+      "to": "/tools/material-requirements-planning-mrp",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/lean-5s-audit-score-calculator",
+      "to": "/tools/lean-5s-audit-score-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/value-stream-mapping-lead-time",
+      "to": "/tools/value-stream-mapping-lead-time",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/production-throughput-rate-calculator",
+      "to": "/tools/production-throughput-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/maintenance-labor-cost-calculator",
+      "to": "/tools/maintenance-labor-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/spare-parts-inventory-safety-stock",
+      "to": "/tools/spare-parts-inventory-safety-stock",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/warehouse-forklift-fleet-calculator",
+      "to": "/tools/warehouse-forklift-fleet-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cross-docking-cost-savings-calculator",
+      "to": "/tools/cross-docking-cost-savings-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/packaging-tare-weight-calculator",
+      "to": "/tools/packaging-tare-weight-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/factory-floor-space-productivity",
+      "to": "/tools/factory-floor-space-productivity",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/energy-consumption-cost-calculator",
+      "to": "/tools/energy-consumption-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/manufacturing-labor-rate-burden",
+      "to": "/tools/manufacturing-labor-rate-burden",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/manufacturing-takt-vs-cycle-time",
+      "to": "/tools/manufacturing-takt-vs-cycle-time",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/industrial-electricity-peak-demand-cost",
+      "to": "/tools/industrial-electricity-peak-demand-cost",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/work-center-capacity-planner",
+      "to": "/tools/work-center-capacity-planner",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/changeover-downtime-cost-calculator",
+      "to": "/tools/changeover-downtime-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/manufacturing-yield-variance-calculator",
+      "to": "/tools/manufacturing-yield-variance-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/sqc-x-bar-r-control-chart",
+      "to": "/tools/sqc-x-bar-r-control-chart",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/niosh-lifting-equation-calculator",
+      "to": "/tools/niosh-lifting-equation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/overdue-maintenance-risk-calculator",
+      "to": "/tools/overdue-maintenance-risk-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/scrap-recycling-salvage-calculator",
+      "to": "/tools/scrap-recycling-salvage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gross-rent-multiplier-grm",
+      "to": "/tools/gross-rent-multiplier-grm",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/debt-service-coverage-ratio-real-estate",
+      "to": "/tools/debt-service-coverage-ratio-real-estate",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/real-estate-appreciation-calculator",
+      "to": "/tools/real-estate-appreciation-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/mortgage-refinance-break-even-calculator",
+      "to": "/tools/mortgage-refinance-break-even-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/house-flipping-profit-calculator",
+      "to": "/tools/house-flipping-profit-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/brrrr-strategy-calculator",
+      "to": "/tools/brrrr-strategy-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/property-management-fee-calculator",
+      "to": "/tools/property-management-fee-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/tenant-turnover-cost-calculator",
+      "to": "/tools/tenant-turnover-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/commercial-real-estate-lease-calculator",
+      "to": "/tools/commercial-real-estate-lease-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/home-equity-line-of-credit-heloc",
+      "to": "/tools/home-equity-line-of-credit-heloc",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/price-to-rent-ratio-calculator",
+      "to": "/tools/price-to-rent-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/real-estate-commission-split-calculator",
+      "to": "/tools/real-estate-commission-split-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/title-insurance-closing-cost-calculator",
+      "to": "/tools/title-insurance-closing-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/vacancy-rate-loss-calculator",
+      "to": "/tools/vacancy-rate-loss-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/seller-net-sheet-calculator",
+      "to": "/tools/seller-net-sheet-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/real-estate-equity-multiple-calculator",
+      "to": "/tools/real-estate-equity-multiple-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/property-cap-rate-sensitivity-calculator",
+      "to": "/tools/property-cap-rate-sensitivity-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/vacation-rental-short-term-occupancy",
+      "to": "/tools/vacation-rental-short-term-occupancy",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/real-estate-debt-yield-calculator",
+      "to": "/tools/real-estate-debt-yield-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/real-estate-irr-calculator",
+      "to": "/tools/real-estate-irr-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-per-click-cpc-calculator",
+      "to": "/tools/cost-per-click-cpc-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-per-lead-cpl-calculator",
+      "to": "/tools/cost-per-lead-cpl-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/email-marketing-roi-calculator",
+      "to": "/tools/email-marketing-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/viral-k-factor-calculator",
+      "to": "/tools/viral-k-factor-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/conversion-rate-optimization-cro",
+      "to": "/tools/conversion-rate-optimization-cro",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/influencer-marketing-roi-calculator",
+      "to": "/tools/influencer-marketing-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/customer-churn-rate-calculator",
+      "to": "/tools/customer-churn-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/net-promoter-score-nps-calculator",
+      "to": "/tools/net-promoter-score-nps-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/marketing-qualified-lead-mql-conversion",
+      "to": "/tools/marketing-qualified-lead-mql-conversion",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/content-marketing-roi-calculator",
+      "to": "/tools/content-marketing-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/event-sponsorship-roi-calculator",
+      "to": "/tools/event-sponsorship-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/social-media-engagement-rate-calculator",
+      "to": "/tools/social-media-engagement-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pay-per-click-ppc-budget-calculator",
+      "to": "/tools/pay-per-click-ppc-budget-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/customer-retention-rate-calculator",
+      "to": "/tools/customer-retention-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/affiliate-marketing-commission-calculator",
+      "to": "/tools/affiliate-marketing-commission-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/app-store-conversion-rate-calculator",
+      "to": "/tools/app-store-conversion-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/cost-per-acquisition-target-calculator",
+      "to": "/tools/cost-per-acquisition-target-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/podcast-ad-cpm-calculator",
+      "to": "/tools/podcast-ad-cpm-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/lead-scoring-threshold-calculator",
+      "to": "/tools/lead-scoring-threshold-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/expansion-mrr-rate-calculator",
+      "to": "/tools/expansion-mrr-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/hourly-to-salary-calculator",
+      "to": "/tools/hourly-to-salary-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/fmla-leave-hours-calculator",
+      "to": "/tools/fmla-leave-hours-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/severance-pay-calculator",
+      "to": "/tools/severance-pay-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/overtime-pay-calculator",
+      "to": "/tools/overtime-pay-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/commission-payout-calculator",
+      "to": "/tools/commission-payout-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/full-time-equivalent-fte-calculator",
+      "to": "/tools/full-time-equivalent-fte-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/relocation-cost-calculator",
+      "to": "/tools/relocation-cost-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/401k-employer-match-calculator",
+      "to": "/tools/401k-employer-match-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/pto-payout-upon-termination",
+      "to": "/tools/pto-payout-upon-termination",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/employee-absence-rate-calculator",
+      "to": "/tools/employee-absence-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/stock-option-exercise-calculator",
+      "to": "/tools/stock-option-exercise-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/annual-bonus-tax-withholding-calculator",
+      "to": "/tools/annual-bonus-tax-withholding-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/shift-differential-pay-calculator",
+      "to": "/tools/shift-differential-pay-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/remote-work-stipend-calculator",
+      "to": "/tools/remote-work-stipend-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/training-roi-calculator",
+      "to": "/tools/training-roi-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/glassdoor-salary-benchmark-calculator",
+      "to": "/tools/glassdoor-salary-benchmark-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/internal-pay-equity-calculator",
+      "to": "/tools/internal-pay-equity-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/employee-retention-rate-calculator",
+      "to": "/tools/employee-retention-rate-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/roth-ira-growth-calculator",
+      "to": "/tools/roth-ira-growth-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/simple-savings-goal-calculator",
+      "to": "/tools/simple-savings-goal-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/credit-card-minimum-payment-calculator",
+      "to": "/tools/credit-card-minimum-payment-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/inflation-purchasing-power-calculator",
+      "to": "/tools/inflation-purchasing-power-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/fire-financial-independence-calculator",
+      "to": "/tools/fire-financial-independence-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/college-savings-529-calculator",
+      "to": "/tools/college-savings-529-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/life-insurance-needs-calculator",
+      "to": "/tools/life-insurance-needs-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/subscription-cost-analyzer",
+      "to": "/tools/subscription-cost-analyzer",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/hsa-triple-tax-advantage-calculator",
+      "to": "/tools/hsa-triple-tax-advantage-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/side-hustle-tax-calculator",
+      "to": "/tools/side-hustle-tax-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/saas-quick-ratio-calculator",
+      "to": "/tools/saas-quick-ratio-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/burn-multiple-calculator",
+      "to": "/tools/burn-multiple-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/gross-margin-return-on-investment-gmroi",
+      "to": "/tools/gross-margin-return-on-investment-gmroi",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/accounts-payable-turnover-ratio",
+      "to": "/tools/accounts-payable-turnover-ratio",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/accounts-receivable-aging-calculator",
+      "to": "/tools/accounts-receivable-aging-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/customer-acquisition-payback-months",
+      "to": "/tools/customer-acquisition-payback-months",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/compound-annual-growth-rate-cagr",
+      "to": "/tools/compound-annual-growth-rate-cagr",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/working-capital-cycle-calculator",
+      "to": "/tools/working-capital-cycle-calculator",
+      "note": "bare tool slug accepted by the legacy router"
+    },
+    {
+      "from": "/mind?game=math-sprint",
+      "to": "/mind/math-sprint",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=number-sense",
+      "to": "/mind/number-sense",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=pattern-challenge",
+      "to": "/mind/pattern-challenge",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=logic-challenge",
+      "to": "/mind/logic-challenge",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=probability-challenge",
+      "to": "/mind/probability-challenge",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=focus-challenge",
+      "to": "/mind/focus-challenge",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=dual-n-back",
+      "to": "/mind/dual-n-back",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=spatial-sequence",
+      "to": "/mind/spatial-sequence",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=sequence-recall",
+      "to": "/mind/sequence-recall",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=change-detection",
+      "to": "/mind/change-detection",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=stroop-challenge",
+      "to": "/mind/stroop-challenge",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=go-no-go",
+      "to": "/mind/go-no-go",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=sustained-attention",
+      "to": "/mind/sustained-attention",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=visual-search",
+      "to": "/mind/visual-search",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=task-switch",
+      "to": "/mind/task-switch",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=mental-rotation",
+      "to": "/mind/mental-rotation",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=paper-folding",
+      "to": "/mind/paper-folding",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=pathfinding",
+      "to": "/mind/pathfinding",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=matrix-reasoning",
+      "to": "/mind/matrix-reasoning",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=rule-discovery",
+      "to": "/mind/rule-discovery",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=logic-grid",
+      "to": "/mind/logic-grid",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=codebreaker",
+      "to": "/mind/codebreaker",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=sequence-ordering",
+      "to": "/mind/sequence-ordering",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=tower-of-hanoi",
+      "to": "/mind/tower-of-hanoi",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=peg-solitaire",
+      "to": "/mind/peg-solitaire",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=tactical-planner",
+      "to": "/mind/tactical-planner",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=nonogram-logic",
+      "to": "/mind/nonogram-logic",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=planning-constraints",
+      "to": "/mind/planning-constraints",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=number-comparison",
+      "to": "/mind/number-comparison",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=probability-lab",
+      "to": "/mind/probability-lab",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=evidence-update",
+      "to": "/mind/evidence-update",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    },
+    {
+      "from": "/mind?game=mental-arithmetic-strategies",
+      "to": "/mind/mental-arithmetic-strategies",
+      "note": "legacy game query URL (needs a query-aware redirect rule)"
+    }
+  ]
+}

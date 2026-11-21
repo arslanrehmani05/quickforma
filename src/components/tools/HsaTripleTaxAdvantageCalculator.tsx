@@ -4,30 +4,41 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { hsaContributionLimit, hsaAnnualTaxSavings, type HsaCoverage } from "../../utils/calculators/hsa";
 
 export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
-  const [annualHsaContribution, setAnnualHsaContribution] = useState<number>(4150); // 2024 single limit
+  const [annualHsaContribution, setAnnualHsaContribution] = useState<number>(4400); // 2026 self-only limit (IRS Rev. Proc. 2025-19)
+  const [coverage, setCoverage] = useState<HsaCoverage>('self');
+  const [age55, setAge55] = useState<boolean>(false);
+  const [viaPayroll, setViaPayroll] = useState<boolean>(true); // FICA savings only apply to payroll (cafeteria plan) contributions
   const [marginalTaxBracketPercent, setMarginalTaxBracketPercent] = useState<number>(24); // 24% bracket
   const [investmentYears, setInvestmentYears] = useState<number>(20);
   const [annualGrowthRatePercent, setAnnualGrowthRatePercent] = useState<number>(7.5);
 
   const handleReset = () => {
-    setAnnualHsaContribution(4150);
+    setAnnualHsaContribution(4400);
+    setCoverage('self');
+    setAge55(false);
+    setViaPayroll(true);
     setMarginalTaxBracketPercent(24);
     setInvestmentYears(20);
     setAnnualGrowthRatePercent(7.5);
   };
 
-  // 1. Upfront tax savings: Contribution * (Marginal rate + 7.65% FICA exemption)
-  const annualTaxSavings = annualHsaContribution * ((marginalTaxBracketPercent + 7.65) / 100);
+  // Limit for the coverage type and age (2026), applied as a ceiling on what the projection uses.
+  const hsaLimit = hsaContributionLimit(coverage, age55);
+  const contribution = Math.min(annualHsaContribution, hsaLimit);
+  const limitNotice = annualHsaContribution > hsaLimit ? `The 2026 HSA limit for your situation is $${hsaLimit.toLocaleString()}. The projection uses $${hsaLimit.toLocaleString()}.` : null;
+  // 1. Upfront tax savings: income tax at the marginal rate, plus 7.65% FICA only for payroll contributions
+  const annualTaxSavings = hsaAnnualTaxSavings(contribution, marginalTaxBracketPercent, viaPayroll);
   const totalTaxSavingsOverYears = annualTaxSavings * investmentYears;
 
   // 2. Compound growth inside HSA
   const r = annualGrowthRatePercent / 100;
   const futureHsaBalance = r > 0
-    ? annualHsaContribution * ((Math.pow(1 + r, investmentYears) - 1) / r)
-    : annualHsaContribution * investmentYears;
-  const totalCashContributed = annualHsaContribution * investmentYears;
+    ? contribution * ((Math.pow(1 + r, investmentYears) - 1) / r)
+    : contribution * investmentYears;
+  const totalCashContributed = contribution * investmentYears;
   const taxFreeInvestmentGains = Math.max(0, futureHsaBalance - totalCashContributed);
 
   return (
@@ -42,11 +53,11 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           <InputField
             label="Annual HSA Contribution ($)"
             value={annualHsaContribution}
-            onChange={(val) => setAnnualHsaContribution(Math.min(8300, Math.max(100, Number(val) || 0)))}
+            onChange={(e) => setAnnualHsaContribution(Math.max(0, Number(e.target.value) || 0))}
             type="number"
-            min={100}
-            max={8300}
+            min={0}
             prefix="$"
+            helpText={`2026 limit for you: $${hsaLimit.toLocaleString()}`}
           />
           <InputField
             label="Marginal Income Tax Bracket (%)"
@@ -75,6 +86,25 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           />
         </div>
 
+        <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4 items-end">
+          <div className="space-y-1.5 w-full">
+            <label htmlFor="hsa-coverage" className="block text-xs font-semibold text-slate-700">HDHP Coverage</label>
+            <select id="hsa-coverage" value={coverage} onChange={(e) => setCoverage(e.target.value as HsaCoverage)} className="w-full bg-white border border-slate-200 rounded-xl px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:ring-4 focus:border-indigo-600 focus:ring-indigo-600/10 transition-all font-sans">
+              <option value="self">Self-only</option>
+              <option value="family">Family</option>
+            </select>
+          </div>
+          <label className="flex items-center gap-2 text-xs font-semibold text-slate-700 pb-3">
+            <input type="checkbox" checked={age55} onChange={(e) => setAge55(e.target.checked)} className="h-4 w-4 rounded border-slate-300 text-indigo-600" />
+            Age 55 or older (+$1,000 catch-up)
+          </label>
+          <label className="flex items-center gap-2 text-xs font-semibold text-slate-700 pb-3">
+            <input type="checkbox" checked={viaPayroll} onChange={(e) => setViaPayroll(e.target.checked)} className="h-4 w-4 rounded border-slate-300 text-indigo-600" />
+            Contributed through payroll (saves 7.65% FICA)
+          </label>
+        </div>
+        {limitNotice && <p role="status" className="mt-3 text-xs text-amber-700 font-medium">{limitNotice}</p>}
+
         <div className="mt-4 flex justify-end">
           <ResetButton onReset={handleReset} />
         </div>
@@ -89,7 +119,7 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           <ResultCard
             title="Annual Tax Saved Upfront"
             value={`$${annualTaxSavings.toFixed(0)}/yr`}
-            subtitle="Income tax + 7.65% FICA savings"
+            subtitle={viaPayroll ? "Income tax + 7.65% FICA savings" : "Income tax savings (no FICA outside payroll)"}
             variant="indigo"
           />
           <ResultCard

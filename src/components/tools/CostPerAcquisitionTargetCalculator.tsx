@@ -34,7 +34,7 @@ export const CostPerAcquisitionTargetCalculator: React.FC = () => {
           <InputField
             label="Customer Lifetime Value (LTV $)"
             value={customerLtv}
-            onChange={(val) => setCustomerLtv(Math.max(10, Number(val) || 0))}
+            onValueChange={(val) => setCustomerLtv(Math.max(10, Number(val) || 0))}
             type="number"
             min={10}
             prefix="$"
@@ -42,7 +42,7 @@ export const CostPerAcquisitionTargetCalculator: React.FC = () => {
           <InputField
             label="Target LTV : CAC Multiple"
             value={targetLtvToCacRatio}
-            onChange={(val) => setTargetLtvToCacRatio(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTargetLtvToCacRatio(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.1}
@@ -51,7 +51,7 @@ export const CostPerAcquisitionTargetCalculator: React.FC = () => {
           <InputField
             label="Fixed Operating Overhead (%)"
             value={operatingOverheadMarginPercent}
-            onChange={(val) => setOperatingOverheadMarginPercent(Math.min(90, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setOperatingOverheadMarginPercent(Math.min(90, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             suffix="%"

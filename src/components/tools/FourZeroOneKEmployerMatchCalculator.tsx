@@ -36,7 +36,7 @@ export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
           <InputField
             label="Employee Annual Salary ($)"
             value={employeeAnnualSalary}
-            onChange={(val) => setEmployeeAnnualSalary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setEmployeeAnnualSalary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -44,7 +44,7 @@ export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
           <InputField
             label="Employee Contribution Rate (%)"
             value={employeeContributionPercent}
-            onChange={(val) => setEmployeeContributionPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setEmployeeContributionPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -53,7 +53,7 @@ export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
           <InputField
             label="Company Match Rate (%)"
             value={employerMatchPercentage}
-            onChange={(val) => setEmployerMatchPercentage(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setEmployerMatchPercentage(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             suffix="%"
@@ -61,7 +61,7 @@ export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
           <InputField
             label="Company Match Cap (% of Salary)"
             value={employerMatchCapPercent}
-            onChange={(val) => setEmployerMatchCapPercent(Math.min(25, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setEmployerMatchCapPercent(Math.min(25, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             suffix="%"

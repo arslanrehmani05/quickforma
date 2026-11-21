@@ -37,7 +37,7 @@ export const RelocationCostCalculator: React.FC = () => {
           <InputField
             label="Moving Van & Freight ($)"
             value={movingVanFreightCost}
-            onChange={(val) => setMovingVanFreightCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMovingVanFreightCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -45,7 +45,7 @@ export const RelocationCostCalculator: React.FC = () => {
           <InputField
             label="Temporary Housing (30-60 Days) ($)"
             value={temporaryHousingCost}
-            onChange={(val) => setTemporaryHousingCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTemporaryHousingCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -53,7 +53,7 @@ export const RelocationCostCalculator: React.FC = () => {
           <InputField
             label="Travel & Airfare ($)"
             value={travelAirfareCost}
-            onChange={(val) => setTravelAirfareCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTravelAirfareCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -61,7 +61,7 @@ export const RelocationCostCalculator: React.FC = () => {
           <InputField
             label="Settling-In Allowance ($)"
             value={miscellaneousSettlingInAllowance}
-            onChange={(val) => setMiscellaneousSettlingInAllowance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMiscellaneousSettlingInAllowance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -69,7 +69,7 @@ export const RelocationCostCalculator: React.FC = () => {
           <InputField
             label="Tax Gross-Up Rate (%)"
             value={taxGrossUpPercentage}
-            onChange={(val) => setTaxGrossUpPercentage(Math.min(60, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setTaxGrossUpPercentage(Math.min(60, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             suffix="%"

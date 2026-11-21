@@ -33,7 +33,7 @@ export const GlassdoorSalaryBenchmarkCalculator: React.FC = () => {
           <InputField
             label="Candidate / Offered Salary ($)"
             value={offeredSalary}
-            onChange={(val) => setOfferedSalary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setOfferedSalary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -41,7 +41,7 @@ export const GlassdoorSalaryBenchmarkCalculator: React.FC = () => {
           <InputField
             label="Market 25th Percentile ($)"
             value={marketP25Salary}
-            onChange={(val) => setMarketP25Salary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setMarketP25Salary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -49,7 +49,7 @@ export const GlassdoorSalaryBenchmarkCalculator: React.FC = () => {
           <InputField
             label="Market Median / 50th ($)"
             value={marketP50MedianSalary}
-            onChange={(val) => setMarketP50MedianSalary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setMarketP50MedianSalary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -57,7 +57,7 @@ export const GlassdoorSalaryBenchmarkCalculator: React.FC = () => {
           <InputField
             label="Market 75th Percentile ($)"
             value={marketP75Salary}
-            onChange={(val) => setMarketP75Salary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setMarketP75Salary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"

@@ -41,7 +41,7 @@ export const CycleTimeCalculator: React.FC = () => {
           <InputField
             label="Shift Length (Hours)"
             value={shiftHours}
-            onChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -49,7 +49,7 @@ export const CycleTimeCalculator: React.FC = () => {
           <InputField
             label="Planned Breaks & Setup (Minutes)"
             value={plannedDowntimeMinutes}
-            onChange={(val) => setPlannedDowntimeMinutes(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPlannedDowntimeMinutes(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="mins"
@@ -57,21 +57,21 @@ export const CycleTimeCalculator: React.FC = () => {
           <InputField
             label="Actual Units Produced in Shift"
             value={unitsProduced}
-            onChange={(val) => setUnitsProduced(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setUnitsProduced(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Customer Demand Target (Units)"
             value={customerDemandUnits}
-            onChange={(val) => setCustomerDemandUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCustomerDemandUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Work-in-Process (WIP Units on Line)"
             value={wipUnits}
-            onChange={(val) => setWipUnits(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setWipUnits(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

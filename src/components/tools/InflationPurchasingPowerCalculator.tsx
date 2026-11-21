@@ -36,7 +36,7 @@ export const InflationPurchasingPowerCalculator: React.FC = () => {
           <InputField
             label="Initial Cash Amount ($)"
             value={startingCashAmount}
-            onChange={(val) => setStartingCashAmount(Math.max(10, Number(val) || 0))}
+            onValueChange={(val) => setStartingCashAmount(Math.max(10, Number(val) || 0))}
             type="number"
             min={10}
             prefix="$"
@@ -44,7 +44,7 @@ export const InflationPurchasingPowerCalculator: React.FC = () => {
           <InputField
             label="Annual Inflation Rate (CPI %)"
             value={annualInflationRate}
-            onChange={(val) => setAnnualInflationRate(Math.min(25, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualInflationRate(Math.min(25, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             step={0.1}
@@ -53,7 +53,7 @@ export const InflationPurchasingPowerCalculator: React.FC = () => {
           <InputField
             label="Time Horizon (Years)"
             value={yearsElapsed}
-            onChange={(val) => setYearsElapsed(Math.min(60, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setYearsElapsed(Math.min(60, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={60}

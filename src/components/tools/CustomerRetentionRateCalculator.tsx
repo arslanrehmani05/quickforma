@@ -34,21 +34,21 @@ export const CustomerRetentionRateCalculator: React.FC = () => {
           <InputField
             label="Customers at Start of Period (S)"
             value={customersAtStart}
-            onChange={(val) => setCustomersAtStart(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCustomersAtStart(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="New Customers Acquired (N)"
             value={customersAcquired}
-            onChange={(val) => setCustomersAcquired(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCustomersAcquired(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Customers at End of Period (E)"
             value={customersAtEnd}
-            onChange={(val) => setCustomersAtEnd(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCustomersAtEnd(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

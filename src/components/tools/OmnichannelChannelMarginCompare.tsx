@@ -48,7 +48,7 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
           <InputField
             label="Retail List Price ($)"
             value={retailPrice}
-            onChange={(val) => setRetailPrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setRetailPrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -56,7 +56,7 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
           <InputField
             label="Manufacturing COGS ($)"
             value={cogs}
-            onChange={(val) => setCogs(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCogs(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -64,7 +64,7 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
           <InputField
             label="DTC Pick, Pack & Shipping ($)"
             value={dtcPickPackShipping}
-            onChange={(val) => setDtcPickPackShipping(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDtcPickPackShipping(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -72,7 +72,7 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
           <InputField
             label="Amazon FBA Fulfillment Fee ($)"
             value={fbaFee}
-            onChange={(val) => setFbaFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFbaFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -80,7 +80,7 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
           <InputField
             label="Wholesale Discount from MSRP (%)"
             value={wholesaleDiscountPercent}
-            onChange={(val) => setWholesaleDiscountPercent(Math.min(90, Math.max(10, Number(val) || 0)))}
+            onValueChange={(val) => setWholesaleDiscountPercent(Math.min(90, Math.max(10, Number(val) || 0)))}
             type="number"
             min={10}
             max={90}

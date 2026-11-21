@@ -39,7 +39,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
           <InputField
             label="Retail Sale Price ($)"
             value={sellingPrice}
-            onChange={(val) => setSellingPrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setSellingPrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -47,7 +47,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
           <InputField
             label="Shipping Charged to Buyer ($)"
             value={shippingCharged}
-            onChange={(val) => setShippingCharged(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setShippingCharged(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -55,7 +55,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
           <InputField
             label="POD Item Base Cost ($)"
             value={podBaseCost}
-            onChange={(val) => setPodBaseCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPodBaseCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -63,7 +63,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
           <InputField
             label="POD Fulfillment Shipping Cost ($)"
             value={podShippingCost}
-            onChange={(val) => setPodShippingCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPodShippingCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
           <InputField
             label="Etsy / Shopify Platform & Gateway Fee (%)"
             value={platformFeePercent}
-            onChange={(val) => setPlatformFeePercent(Math.min(50, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setPlatformFeePercent(Math.min(50, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={50}

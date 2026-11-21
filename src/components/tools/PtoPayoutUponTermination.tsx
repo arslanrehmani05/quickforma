@@ -35,7 +35,7 @@ export const PtoPayoutUponTermination: React.FC = () => {
           <InputField
             label="Employee Hourly Wage ($)"
             value={hourlyWage}
-            onChange={(val) => setHourlyWage(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setHourlyWage(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.5}
@@ -44,14 +44,14 @@ export const PtoPayoutUponTermination: React.FC = () => {
           <InputField
             label="Unused Accrued PTO (Hours)"
             value={unusedPtoHours}
-            onChange={(val) => setUnusedPtoHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUnusedPtoHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="State Supplemental Income Tax (%)"
             value={stateTaxRatePercent}
-            onChange={(val) => setStateTaxRatePercent(Math.min(15, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setStateTaxRatePercent(Math.min(15, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             step={0.1}

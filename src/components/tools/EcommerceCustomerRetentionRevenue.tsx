@@ -41,14 +41,14 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
           <InputField
             label="Total Active Customer Base"
             value={totalCustomers}
-            onChange={(val) => setTotalCustomers(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalCustomers(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Current Repeat Rate (%)"
             value={currentRepeatRate}
-            onChange={(val) => setCurrentRepeatRate(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setCurrentRepeatRate(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -57,7 +57,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
           <InputField
             label="Target Repeat Rate (%)"
             value={targetRepeatRate}
-            onChange={(val) => setTargetRepeatRate(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setTargetRepeatRate(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -66,7 +66,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
           <InputField
             label="Average Order Value ($)"
             value={averageOrderValue}
-            onChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -74,7 +74,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
           <InputField
             label="Repeat Orders / Year"
             value={repeatOrdersPerYear}
-            onChange={(val) => setRepeatOrdersPerYear(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setRepeatOrdersPerYear(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.1}

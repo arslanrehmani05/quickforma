@@ -33,7 +33,7 @@ export const BurnMultipleCalculator: React.FC = () => {
           <InputField
             label="Net Cash Burn in Period ($)"
             value={netCashBurnPeriod}
-            onChange={(val) => setNetCashBurnPeriod(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setNetCashBurnPeriod(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -41,7 +41,7 @@ export const BurnMultipleCalculator: React.FC = () => {
           <InputField
             label="Net New ARR Added in Period ($)"
             value={netNewArrAdded}
-            onChange={(val) => setNetNewArrAdded(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setNetNewArrAdded(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

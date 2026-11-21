@@ -40,7 +40,7 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
           <InputField
             label="After Repair Value (ARV $)"
             value={arv}
-            onChange={(val) => setArv(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setArv(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -48,7 +48,7 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
           <InputField
             label="Estimated Rehab & Repair Costs ($)"
             value={rehabCost}
-            onChange={(val) => setRehabCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRehabCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -56,7 +56,7 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
           <InputField
             label="Actual Agreed Purchase Price ($)"
             value={actualPurchasePrice}
-            onChange={(val) => setActualPurchasePrice(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setActualPurchasePrice(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -64,7 +64,7 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
           <InputField
             label="Holding & Hard Money Financing ($)"
             value={holdingAndFinanceCosts}
-            onChange={(val) => setHoldingAndFinanceCosts(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHoldingAndFinanceCosts(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -72,7 +72,7 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
           <InputField
             label="Selling Realtor & Closing Fees (%)"
             value={realtorSellingFeesPercent}
-            onChange={(val) => setRealtorSellingFeesPercent(Math.min(15, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setRealtorSellingFeesPercent(Math.min(15, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={15}

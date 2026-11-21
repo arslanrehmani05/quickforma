@@ -77,7 +77,7 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
           <InputField
             label="Length (in)"
             value={lengthInches}
-            onChange={(val) => setLengthInches(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setLengthInches(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             suffix="in"
@@ -85,7 +85,7 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
           <InputField
             label="Width (in)"
             value={widthInches}
-            onChange={(val) => setWidthInches(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setWidthInches(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             suffix="in"
@@ -93,7 +93,7 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
           <InputField
             label="Height (in)"
             value={heightInches}
-            onChange={(val) => setHeightInches(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setHeightInches(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             suffix="in"
@@ -101,7 +101,7 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
           <InputField
             label="Units in FBA"
             value={unitsStored}
-            onChange={(val) => setUnitsStored(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setUnitsStored(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

@@ -41,14 +41,14 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
           <InputField
             label="Daily Pallet Moves Required"
             value={dailyPalletMoves}
-            onChange={(val) => setDailyPalletMoves(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setDailyPalletMoves(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Cycle Time per Move (Minutes)"
             value={minutesPerMove}
-            onChange={(val) => setMinutesPerMove(Math.max(0.5, Number(val) || 0))}
+            onValueChange={(val) => setMinutesPerMove(Math.max(0.5, Number(val) || 0))}
             type="number"
             min={0.5}
             step={0.1}
@@ -57,7 +57,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
           <InputField
             label="Hours per Shift"
             value={shiftHours}
-            onChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -65,7 +65,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
           <InputField
             label="Operating Shifts per Day"
             value={operatingShiftsPerDay}
-            onChange={(val) => setOperatingShiftsPerDay(Math.min(3, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setOperatingShiftsPerDay(Math.min(3, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={3}
@@ -73,7 +73,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
           <InputField
             label="Target Fleet Utilization (%)"
             value={targetUtilizationPercent}
-            onChange={(val) => setTargetUtilizationPercent(Math.min(95, Math.max(20, Number(val) || 0)))}
+            onValueChange={(val) => setTargetUtilizationPercent(Math.min(95, Math.max(20, Number(val) || 0)))}
             type="number"
             min={20}
             max={95}
@@ -82,7 +82,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
           <InputField
             label="Monthly Lease & Service ($/truck)"
             value={monthlyCostPerForklift}
-            onChange={(val) => setMonthlyCostPerForklift(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyCostPerForklift(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

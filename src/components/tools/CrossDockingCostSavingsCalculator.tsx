@@ -38,14 +38,14 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
           <InputField
             label="Annual Pallets Transshipped"
             value={annualPallets}
-            onChange={(val) => setAnnualPallets(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualPallets(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Traditional Putaway & Picking Fee ($/pallet)"
             value={traditionalPutawayCost}
-            onChange={(val) => setTraditionalPutawayCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTraditionalPutawayCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -53,7 +53,7 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
           <InputField
             label="Average Warehousing Storage Rent ($/pallet)"
             value={traditionalStorageCost}
-            onChange={(val) => setTraditionalStorageCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTraditionalStorageCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -61,7 +61,7 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
           <InputField
             label="Cross-Dock Rapid Transfer Fee ($/pallet)"
             value={crossDockFeePerPallet}
-            onChange={(val) => setCrossDockFeePerPallet(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCrossDockFeePerPallet(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -69,7 +69,7 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
           <InputField
             label="Transit Lead Time Days Saved"
             value={transitDaysSaved}
-            onChange={(val) => setTransitDaysSaved(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTransitDaysSaved(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="days"

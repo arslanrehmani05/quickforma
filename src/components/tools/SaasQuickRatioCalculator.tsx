@@ -36,7 +36,7 @@ export const SaasQuickRatioCalculator: React.FC = () => {
           <InputField
             label="New Customer MRR ($)"
             value={newMrr}
-            onChange={(val) => setNewMrr(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setNewMrr(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -44,7 +44,7 @@ export const SaasQuickRatioCalculator: React.FC = () => {
           <InputField
             label="Expansion / Upsell MRR ($)"
             value={expansionMrr}
-            onChange={(val) => setExpansionMrr(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setExpansionMrr(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -52,7 +52,7 @@ export const SaasQuickRatioCalculator: React.FC = () => {
           <InputField
             label="Churned / Canceled MRR ($)"
             value={churnedMrr}
-            onChange={(val) => setChurnedMrr(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setChurnedMrr(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -60,7 +60,7 @@ export const SaasQuickRatioCalculator: React.FC = () => {
           <InputField
             label="Contraction / Downgrade MRR ($)"
             value={contractionMrr}
-            onChange={(val) => setContractionMrr(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setContractionMrr(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

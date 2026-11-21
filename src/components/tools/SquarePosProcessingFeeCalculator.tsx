@@ -60,7 +60,7 @@ export const SquarePosProcessingFeeCalculator: React.FC = () => {
           <InputField
             label="Average Ticket / Order Size ($)"
             value={ticketSize}
-            onChange={(val) => setTicketSize(Math.max(0.5, Number(val) || 0))}
+            onValueChange={(val) => setTicketSize(Math.max(0.5, Number(val) || 0))}
             type="number"
             min={0.5}
             prefix="$"
@@ -68,7 +68,7 @@ export const SquarePosProcessingFeeCalculator: React.FC = () => {
           <InputField
             label="Total Monthly Sales ($)"
             value={monthlySales}
-            onChange={(val) => setMonthlySales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlySales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

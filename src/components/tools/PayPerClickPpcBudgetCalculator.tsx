@@ -36,7 +36,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <InputField
             label="Monthly Revenue Target ($)"
             value={revenueTarget}
-            onChange={(val) => setRevenueTarget(Math.max(100, Number(val) || 0))}
+            onValueChange={(val) => setRevenueTarget(Math.max(100, Number(val) || 0))}
             type="number"
             min={100}
             prefix="$"
@@ -44,7 +44,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <InputField
             label="Average Order / Deal ($)"
             value={averageOrderValue}
-            onChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -52,7 +52,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <InputField
             label="Landing Page Conversion Rate (%)"
             value={conversionRatePercent}
-            onChange={(val) => setConversionRatePercent(Math.min(100, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setConversionRatePercent(Math.min(100, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}
@@ -61,7 +61,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <InputField
             label="Estimated Average CPC ($)"
             value={averageCpc}
-            onChange={(val) => setAverageCpc(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setAverageCpc(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"

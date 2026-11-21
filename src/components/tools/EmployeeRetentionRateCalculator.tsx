@@ -33,14 +33,14 @@ export const EmployeeRetentionRateCalculator: React.FC = () => {
           <InputField
             label="Headcount at Start of Year"
             value={headcountAtStart}
-            onChange={(val) => setHeadcountAtStart(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setHeadcountAtStart(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Original Employees Retained at End"
             value={employeesRemainingFromStart}
-            onChange={(val) => setEmployeesRemainingFromStart(Math.min(headcountAtStart, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setEmployeesRemainingFromStart(Math.min(headcountAtStart, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={headcountAtStart}
@@ -48,7 +48,7 @@ export const EmployeeRetentionRateCalculator: React.FC = () => {
           <InputField
             label="Average Turnover Replacement Cost ($)"
             value={averageReplacementCostPerEmployee}
-            onChange={(val) => setAverageReplacementCostPerEmployee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAverageReplacementCostPerEmployee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

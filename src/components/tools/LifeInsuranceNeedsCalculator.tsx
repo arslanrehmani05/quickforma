@@ -39,7 +39,7 @@ export const LifeInsuranceNeedsCalculator: React.FC = () => {
           <InputField
             label="Total Debts + Mortgage (D+M) ($)"
             value={outstandingDebtsAndMortgage}
-            onChange={(val) => setOutstandingDebtsAndMortgage(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOutstandingDebtsAndMortgage(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -47,7 +47,7 @@ export const LifeInsuranceNeedsCalculator: React.FC = () => {
           <InputField
             label="Annual Income to Replace ($)"
             value={annualIncomeToReplace}
-            onChange={(val) => setAnnualIncomeToReplace(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAnnualIncomeToReplace(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -55,7 +55,7 @@ export const LifeInsuranceNeedsCalculator: React.FC = () => {
           <InputField
             label="Years of Income Support"
             value={yearsOfIncomeReplacement}
-            onChange={(val) => setYearsOfIncomeReplacement(Math.min(30, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setYearsOfIncomeReplacement(Math.min(30, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={30}
@@ -63,7 +63,7 @@ export const LifeInsuranceNeedsCalculator: React.FC = () => {
           <InputField
             label="Kids College / Education (E) ($)"
             value={childrenCollegeFundNeeds}
-            onChange={(val) => setChildrenCollegeFundNeeds(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setChildrenCollegeFundNeeds(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const LifeInsuranceNeedsCalculator: React.FC = () => {
           <InputField
             label="Existing Savings & Insurance ($)"
             value={existingSavingsAndInsurance}
-            onChange={(val) => setExistingSavingsAndInsurance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setExistingSavingsAndInsurance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

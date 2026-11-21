@@ -49,7 +49,7 @@ export const OverallLaborEffectivenessOle: React.FC = () => {
           <InputField
             label="Scheduled Paid Labor Hours"
             value={scheduledHours}
-            onChange={(val) => setScheduledHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setScheduledHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -57,7 +57,7 @@ export const OverallLaborEffectivenessOle: React.FC = () => {
           <InputField
             label="Actual Direct Productive Hours"
             value={actualProductiveHours}
-            onChange={(val) => setActualProductiveHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setActualProductiveHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"
@@ -65,7 +65,7 @@ export const OverallLaborEffectivenessOle: React.FC = () => {
           <InputField
             label="Standard Earned Output Hours"
             value={standardHoursEarned}
-            onChange={(val) => setStandardHoursEarned(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setStandardHoursEarned(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"
@@ -73,21 +73,21 @@ export const OverallLaborEffectivenessOle: React.FC = () => {
           <InputField
             label="Total Finished Units Produced"
             value={totalUnitsProduced}
-            onChange={(val) => setTotalUnitsProduced(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalUnitsProduced(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Good Defect-Free Units"
             value={goodUnitsProduced}
-            onChange={(val) => setGoodUnitsProduced(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setGoodUnitsProduced(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Fully Loaded Hourly Wage ($)"
             value={hourlyWageCost}
-            onChange={(val) => setHourlyWageCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHourlyWageCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

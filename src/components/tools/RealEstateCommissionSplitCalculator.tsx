@@ -38,7 +38,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
           <InputField
             label="Property Sale Price ($)"
             value={homeSalePrice}
-            onChange={(val) => setHomeSalePrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setHomeSalePrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -46,7 +46,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
           <InputField
             label="Total Commission Rate (%)"
             value={totalCommissionPercent}
-            onChange={(val) => setTotalCommissionPercent(Math.min(15, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setTotalCommissionPercent(Math.min(15, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={15}
@@ -56,7 +56,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
           <InputField
             label="Your Side Share (Listing/Buyer %)"
             value={sideSharePercent}
-            onChange={(val) => setSideSharePercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setSideSharePercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -65,7 +65,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
           <InputField
             label="Agent Split Share (%)"
             value={agentSplitPercent}
-            onChange={(val) => setAgentSplitPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setAgentSplitPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -74,7 +74,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
           <InputField
             label="Broker Desk / Transaction Fee ($)"
             value={deskAndFranchiseFee}
-            onChange={(val) => setDeskAndFranchiseFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDeskAndFranchiseFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

@@ -33,7 +33,7 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
           <InputField
             label="Current Monthly P&I Payment ($)"
             value={currentMonthlyPayment}
-            onChange={(val) => setCurrentMonthlyPayment(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCurrentMonthlyPayment(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -41,7 +41,7 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
           <InputField
             label="New Refinanced Monthly Payment ($)"
             value={newMonthlyPayment}
-            onChange={(val) => setNewMonthlyPayment(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setNewMonthlyPayment(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -49,7 +49,7 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
           <InputField
             label="Total Refinance Closing Costs ($)"
             value={totalClosingCosts}
-            onChange={(val) => setTotalClosingCosts(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalClosingCosts(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

@@ -38,7 +38,7 @@ export const RothIraGrowthCalculator: React.FC = () => {
           <InputField
             label="Current Roth IRA Balance ($)"
             value={currentBalance}
-            onChange={(val) => setCurrentBalance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCurrentBalance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -46,7 +46,7 @@ export const RothIraGrowthCalculator: React.FC = () => {
           <InputField
             label="Annual Contribution ($/yr)"
             value={annualContribution}
-            onChange={(val) => setAnnualContribution(Math.min(8000, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualContribution(Math.min(8000, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={8000}
@@ -55,7 +55,7 @@ export const RothIraGrowthCalculator: React.FC = () => {
           <InputField
             label="Expected Annual Return (%)"
             value={expectedAnnualReturnPercent}
-            onChange={(val) => setExpectedAnnualReturnPercent(Math.min(25, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setExpectedAnnualReturnPercent(Math.min(25, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             step={0.5}
@@ -64,7 +64,7 @@ export const RothIraGrowthCalculator: React.FC = () => {
           <InputField
             label="Investment Horizon (Years)"
             value={investmentHorizonYears}
-            onChange={(val) => setInvestmentHorizonYears(Math.min(50, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setInvestmentHorizonYears(Math.min(50, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={50}

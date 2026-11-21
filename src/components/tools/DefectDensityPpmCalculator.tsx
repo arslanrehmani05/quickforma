@@ -43,21 +43,21 @@ export const DefectDensityPpmCalculator: React.FC = () => {
           <InputField
             label="Total Defects Identified"
             value={totalDefectsFound}
-            onChange={(val) => setTotalDefectsFound(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalDefectsFound(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Total Production Units Inspected"
             value={unitsProduced}
-            onChange={(val) => setUnitsProduced(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setUnitsProduced(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Defect Opportunities per Unit"
             value={opportunitiesPerUnit}
-            onChange={(val) => setOpportunitiesPerUnit(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setOpportunitiesPerUnit(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

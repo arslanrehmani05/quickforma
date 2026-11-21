@@ -33,7 +33,7 @@ export const PriceToRentRatioCalculator: React.FC = () => {
           <InputField
             label="Median Home Purchase Price ($)"
             value={medianHomePrice}
-            onChange={(val) => setMedianHomePrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMedianHomePrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -41,7 +41,7 @@ export const PriceToRentRatioCalculator: React.FC = () => {
           <InputField
             label="Equivalent Monthly Rent ($)"
             value={monthlyMarketRent}
-            onChange={(val) => setMonthlyMarketRent(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyMarketRent(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

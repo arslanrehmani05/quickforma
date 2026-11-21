@@ -39,7 +39,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
           <InputField
             label="Machine Motor Rating (kW)"
             value={motorPowerKw}
-            onChange={(val) => setMotorPowerKw(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setMotorPowerKw(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             suffix="kW"
@@ -47,7 +47,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
           <InputField
             label="Daily Operating Hours"
             value={dailyRunHours}
-            onChange={(val) => setDailyRunHours(Math.min(24, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setDailyRunHours(Math.min(24, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={24}
@@ -56,7 +56,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
           <InputField
             label="Operating Days per Month"
             value={operatingDaysPerMonth}
-            onChange={(val) => setOperatingDaysPerMonth(Math.min(31, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setOperatingDaysPerMonth(Math.min(31, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={31}
@@ -65,7 +65,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
           <InputField
             label="Commercial Electric Rate ($/kWh)"
             value={electricityRateKwh}
-            onChange={(val) => setElectricityRateKwh(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setElectricityRateKwh(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.01}
@@ -74,7 +74,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
           <InputField
             label="Average Motor Load Factor (%)"
             value={motorLoadFactorPercent}
-            onChange={(val) => setMotorLoadFactorPercent(Math.min(100, Math.max(10, Number(val) || 0)))}
+            onValueChange={(val) => setMotorLoadFactorPercent(Math.min(100, Math.max(10, Number(val) || 0)))}
             type="number"
             min={10}
             max={100}

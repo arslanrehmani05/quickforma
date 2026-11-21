@@ -35,7 +35,7 @@ export const EmailMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Gross Campaign Sales Revenue ($)"
             value={campaignRevenue}
-            onChange={(val) => setCampaignRevenue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCampaignRevenue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -43,7 +43,7 @@ export const EmailMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Total Campaign Cost (ESP + Copy $)"
             value={totalEspSoftwareAndCopyCost}
-            onChange={(val) => setTotalEspSoftwareAndCopyCost(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalEspSoftwareAndCopyCost(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -51,14 +51,14 @@ export const EmailMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Total Subscribers Sent"
             value={totalSubscribersSent}
-            onChange={(val) => setTotalSubscribersSent(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalSubscribersSent(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total Clicks Generated"
             value={clicksGenerated}
-            onChange={(val) => setClicksGenerated(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setClicksGenerated(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

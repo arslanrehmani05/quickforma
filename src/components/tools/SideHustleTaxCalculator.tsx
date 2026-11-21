@@ -42,7 +42,7 @@ export const SideHustleTaxCalculator: React.FC = () => {
           <InputField
             label="Gross 1099 Revenue ($)"
             value={gross1099Income}
-            onChange={(val) => setGross1099Income(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setGross1099Income(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -50,7 +50,7 @@ export const SideHustleTaxCalculator: React.FC = () => {
           <InputField
             label="Deductible Business Expenses ($)"
             value={deductibleBusinessExpenses}
-            onChange={(val) => setDeductibleBusinessExpenses(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDeductibleBusinessExpenses(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -58,7 +58,7 @@ export const SideHustleTaxCalculator: React.FC = () => {
           <InputField
             label="Regular Federal Tax Bracket (%)"
             value={regularW2MarginalTaxRate}
-            onChange={(val) => setRegularW2MarginalTaxRate(Math.min(45, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setRegularW2MarginalTaxRate(Math.min(45, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             suffix="%"
@@ -66,7 +66,7 @@ export const SideHustleTaxCalculator: React.FC = () => {
           <InputField
             label="State Income Tax Rate (%)"
             value={stateIncomeTaxRate}
-            onChange={(val) => setStateIncomeTaxRate(Math.min(15, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setStateIncomeTaxRate(Math.min(15, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             step={0.5}

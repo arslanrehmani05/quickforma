@@ -36,28 +36,28 @@ export const MarketingQualifiedLeadMqlConversion: React.FC = () => {
           <InputField
             label="Total MQLs Generated"
             value={mqlCount}
-            onChange={(val) => setMqlCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMqlCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="SQLs Accepted by Sales"
             value={sqlCount}
-            onChange={(val) => setSqlCount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSqlCount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Closed-Won Deals"
             value={dealsWon}
-            onChange={(val) => setDealsWon(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDealsWon(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Average Deal Value ($)"
             value={averageDealValue}
-            onChange={(val) => setAverageDealValue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAverageDealValue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

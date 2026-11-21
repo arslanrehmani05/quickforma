@@ -31,7 +31,7 @@ export const WorkingCapitalCycleCalculator: React.FC = () => {
           <InputField
             label="Days Inventory Outstanding (DIO)"
             value={daysInventoryOutstandingDio}
-            onChange={(val) => setDaysInventoryOutstandingDio(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDaysInventoryOutstandingDio(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="days"
@@ -39,7 +39,7 @@ export const WorkingCapitalCycleCalculator: React.FC = () => {
           <InputField
             label="Days Sales Outstanding (DSO)"
             value={daysSalesOutstandingDso}
-            onChange={(val) => setDaysSalesOutstandingDso(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDaysSalesOutstandingDso(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="days"
@@ -47,7 +47,7 @@ export const WorkingCapitalCycleCalculator: React.FC = () => {
           <InputField
             label="Days Payable Outstanding (DPO)"
             value={daysPayableOutstandingDpo}
-            onChange={(val) => setDaysPayableOutstandingDpo(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDaysPayableOutstandingDpo(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="days"

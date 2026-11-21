@@ -33,21 +33,21 @@ export const EmployeeAbsenceRateCalculator: React.FC = () => {
           <InputField
             label="Total Scheduled Work Days"
             value={totalWorkDaysInPeriod}
-            onChange={(val) => setTotalWorkDaysInPeriod(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalWorkDaysInPeriod(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total Days Lost to Absence (D)"
             value={totalDaysLostToAbsence}
-            onChange={(val) => setTotalDaysLostToAbsence(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalDaysLostToAbsence(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Separate Absence Instances/Spells (S)"
             value={numberOfAbsenceSpells}
-            onChange={(val) => setNumberOfAbsenceSpells(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setNumberOfAbsenceSpells(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

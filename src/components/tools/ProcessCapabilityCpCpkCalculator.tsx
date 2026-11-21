@@ -48,28 +48,28 @@ export const ProcessCapabilityCpCpkCalculator: React.FC = () => {
           <InputField
             label="Upper Specification Limit (USL)"
             value={usl}
-            onChange={(val) => setUsl(Number(val) || 0)}
+            onValueChange={(val) => setUsl(Number(val) || 0)}
             type="number"
             step={0.01}
           />
           <InputField
             label="Lower Specification Limit (LSL)"
             value={lsl}
-            onChange={(val) => setLsl(Number(val) || 0)}
+            onValueChange={(val) => setLsl(Number(val) || 0)}
             type="number"
             step={0.01}
           />
           <InputField
             label="Process Mean (x̄)"
             value={mean}
-            onChange={(val) => setMean(Number(val) || 0)}
+            onValueChange={(val) => setMean(Number(val) || 0)}
             type="number"
             step={0.01}
           />
           <InputField
             label="Process Standard Deviation (σ)"
             value={stdDev}
-            onChange={(val) => setStdDev(Math.max(0.0001, Number(val) || 0))}
+            onValueChange={(val) => setStdDev(Math.max(0.0001, Number(val) || 0))}
             type="number"
             min={0.0001}
             step={0.001}

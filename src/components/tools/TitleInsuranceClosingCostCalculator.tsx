@@ -38,7 +38,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           <InputField
             label="Property Purchase Price ($)"
             value={purchasePrice}
-            onChange={(val) => setPurchasePrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPurchasePrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -46,7 +46,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           <InputField
             label="Mortgage Loan Amount ($)"
             value={loanAmount}
-            onChange={(val) => setLoanAmount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLoanAmount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -54,7 +54,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           <InputField
             label="Owner's Policy Rate ($/$1,000)"
             value={ownersRatePerThousand}
-            onChange={(val) => setOwnersRatePerThousand(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOwnersRatePerThousand(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.25}
@@ -63,7 +63,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           <InputField
             label="Lender's Simultaneous Issue Fee ($)"
             value={lendersSimultaneousRate}
-            onChange={(val) => setLendersSimultaneousRate(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLendersSimultaneousRate(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           <InputField
             label="Escrow & Settlement Closing Fee ($)"
             value={settlementClosingFee}
-            onChange={(val) => setSettlementClosingFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSettlementClosingFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -79,7 +79,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           <InputField
             label="Title Search & Abstract Examination ($)"
             value={titleSearchAndExamFee}
-            onChange={(val) => setTitleSearchAndExamFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTitleSearchAndExamFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

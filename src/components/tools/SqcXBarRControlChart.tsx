@@ -64,14 +64,14 @@ export const SqcXBarRControlChart: React.FC = () => {
           <InputField
             label="Grand Process Mean (X̄̄)"
             value={grandMeanXBarBar}
-            onChange={(val) => setGrandMeanXBarBar(Number(val) || 0)}
+            onValueChange={(val) => setGrandMeanXBarBar(Number(val) || 0)}
             type="number"
             step={0.01}
           />
           <InputField
             label="Average Subgroup Range (R̄)"
             value={averageRangeRBar}
-            onChange={(val) => setAverageRangeRBar(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setAverageRangeRBar(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.01}
@@ -79,7 +79,7 @@ export const SqcXBarRControlChart: React.FC = () => {
           <InputField
             label="Latest Sample Subgroup Mean"
             value={latestSampleXBar}
-            onChange={(val) => setLatestSampleXBar(Number(val) || 0)}
+            onValueChange={(val) => setLatestSampleXBar(Number(val) || 0)}
             type="number"
             step={0.01}
           />

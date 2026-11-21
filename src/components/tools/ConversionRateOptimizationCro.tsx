@@ -39,14 +39,14 @@ export const ConversionRateOptimizationCro: React.FC = () => {
           <InputField
             label="Monthly Unique Website Visitors"
             value={monthlyVisitors}
-            onChange={(val) => setMonthlyVisitors(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyVisitors(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Order Value ($)"
             value={averageOrderValue}
-            onChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -54,7 +54,7 @@ export const ConversionRateOptimizationCro: React.FC = () => {
           <InputField
             label="Current Baseline Conversion Rate (%)"
             value={baselineConversionRate}
-            onChange={(val) => setBaselineConversionRate(Math.min(100, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setBaselineConversionRate(Math.min(100, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}
@@ -64,7 +64,7 @@ export const ConversionRateOptimizationCro: React.FC = () => {
           <InputField
             label="Improved Target Conversion Rate (%)"
             value={targetConversionRate}
-            onChange={(val) => setTargetConversionRate(Math.min(100, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setTargetConversionRate(Math.min(100, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}

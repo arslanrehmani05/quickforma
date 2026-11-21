@@ -48,21 +48,21 @@ export const WarehouseBinUtilizationCalculator: React.FC = () => {
           <div className="space-y-3 bg-slate-50 p-3 rounded-lg border border-slate-200">
             <h4 className="text-xs font-bold text-slate-700 uppercase">Bin / Shelf Dimensions</h4>
             <div className="grid grid-cols-3 gap-2">
-              <InputField label="Length (in)" value={binLengthInches} onChange={(v) => setBinLengthInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
-              <InputField label="Width (in)" value={binWidthInches} onChange={(v) => setBinWidthInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
-              <InputField label="Height (in)" value={binHeightInches} onChange={(v) => setBinHeightInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
+              <InputField label="Length (in)" value={binLengthInches} onValueChange={(v) => setBinLengthInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
+              <InputField label="Width (in)" value={binWidthInches} onValueChange={(v) => setBinWidthInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
+              <InputField label="Height (in)" value={binHeightInches} onValueChange={(v) => setBinHeightInches(Math.max(1, Number(v) || 0))} type="number" min={1} />
             </div>
-            <InputField label="Total Bins in Warehouse" value={totalBinsCount} onChange={(v) => setTotalBinsCount(Math.max(1, Number(v) || 0))} type="number" min={1} />
+            <InputField label="Total Bins in Warehouse" value={totalBinsCount} onValueChange={(v) => setTotalBinsCount(Math.max(1, Number(v) || 0))} type="number" min={1} />
           </div>
 
           <div className="space-y-3 bg-slate-50 p-3 rounded-lg border border-slate-200">
             <h4 className="text-xs font-bold text-slate-700 uppercase">Stored Carton Dimensions</h4>
             <div className="grid grid-cols-3 gap-2">
-              <InputField label="Length (in)" value={cartonLength} onChange={(v) => setCartonLength(Math.max(1, Number(v) || 0))} type="number" min={1} />
-              <InputField label="Width (in)" value={cartonWidth} onChange={(v) => setCartonWidth(Math.max(1, Number(v) || 0))} type="number" min={1} />
-              <InputField label="Height (in)" value={cartonHeight} onChange={(v) => setCartonHeight(Math.max(1, Number(v) || 0))} type="number" min={1} />
+              <InputField label="Length (in)" value={cartonLength} onValueChange={(v) => setCartonLength(Math.max(1, Number(v) || 0))} type="number" min={1} />
+              <InputField label="Width (in)" value={cartonWidth} onValueChange={(v) => setCartonWidth(Math.max(1, Number(v) || 0))} type="number" min={1} />
+              <InputField label="Height (in)" value={cartonHeight} onValueChange={(v) => setCartonHeight(Math.max(1, Number(v) || 0))} type="number" min={1} />
             </div>
-            <InputField label="Cartons Stored per Bin" value={cartonsPerBin} onChange={(v) => setCartonsPerBin(Math.max(1, Number(v) || 0))} type="number" min={1} />
+            <InputField label="Cartons Stored per Bin" value={cartonsPerBin} onValueChange={(v) => setCartonsPerBin(Math.max(1, Number(v) || 0))} type="number" min={1} />
           </div>
         </div>
 

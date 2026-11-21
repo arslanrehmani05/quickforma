@@ -33,21 +33,21 @@ export const FullTimeEquivalentFteCalculator: React.FC = () => {
           <InputField
             label="Full-Time Employees (40 hrs/wk)"
             value={fullTimeEmployees}
-            onChange={(val) => setFullTimeEmployees(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFullTimeEmployees(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Cumulative Part-Time Weekly Hours"
             value={totalPartTimeWeeklyHours}
-            onChange={(val) => setTotalPartTimeWeeklyHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalPartTimeWeeklyHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Standard FTE Hours per Week"
             value={standardFullTimeHoursPerWeek}
-            onChange={(val) => setStandardFullTimeHoursPerWeek(Math.max(20, Number(val) || 0))}
+            onValueChange={(val) => setStandardFullTimeHoursPerWeek(Math.max(20, Number(val) || 0))}
             type="number"
             min={20}
           />

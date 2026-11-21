@@ -42,7 +42,7 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           <InputField
             label="Sponsorship / Space Fee ($)"
             value={sponsorshipFee}
-            onChange={(val) => setSponsorshipFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSponsorshipFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -50,7 +50,7 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           <InputField
             label="Booth, Collateral & Travel ($)"
             value={boothTravelTravelCost}
-            onChange={(val) => setBoothTravelCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBoothTravelCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -58,14 +58,14 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           <InputField
             label="Badge Scans / Business Cards"
             value={badgeScansCollected}
-            onChange={(val) => setBadgeScansCollected(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBadgeScansCollected(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Opportunity Qualification Rate (%)"
             value={qualifiedOpportunityRate}
-            onChange={(val) => setQualifiedOpportunityRate(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setQualifiedOpportunityRate(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -74,7 +74,7 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           <InputField
             label="Qualified Opportunity Win Rate (%)"
             value={dealCloseRate}
-            onChange={(val) => setDealCloseRate(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setDealCloseRate(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -83,7 +83,7 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           <InputField
             label="Average Deal Gross Margin ($)"
             value={averageDealMargin}
-            onChange={(val) => setAverageDealMargin(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAverageDealMargin(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

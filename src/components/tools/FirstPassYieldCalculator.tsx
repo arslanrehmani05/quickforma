@@ -44,28 +44,28 @@ export const FirstPassYieldCalculator: React.FC = () => {
           <InputField
             label="Total Production Units Entered"
             value={unitsEntered}
-            onChange={(val) => setUnitsEntered(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setUnitsEntered(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Units Scrapped / Destroyed"
             value={unitsScrapped}
-            onChange={(val) => setUnitsScrapped(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUnitsScrapped(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Units Requiring Rework / Repair"
             value={unitsReworked}
-            onChange={(val) => setUnitsReworked(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUnitsReworked(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Unit Manufacturing Cost ($)"
             value={unitCost}
-            onChange={(val) => setUnitCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUnitCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -73,7 +73,7 @@ export const FirstPassYieldCalculator: React.FC = () => {
           <InputField
             label="Labor Cost per Reworked Unit ($)"
             value={reworkLaborCost}
-            onChange={(val) => setReworkLaborCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setReworkLaborCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

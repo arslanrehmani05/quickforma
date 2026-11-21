@@ -36,7 +36,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
           <InputField
             label="Manufacturer Suggested Retail (MSRP) ($)"
             value={msrp}
-            onChange={(val) => setMsrp(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setMsrp(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -44,7 +44,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
           <InputField
             label="Wholesale Dealer Cost ($)"
             value={wholesaleCost}
-            onChange={(val) => setWholesaleCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setWholesaleCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -52,7 +52,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
           <InputField
             label="Max Allowed MAP Discount from MSRP (%)"
             value={mapDiscountPercent}
-            onChange={(val) => setMapDiscountPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setMapDiscountPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -61,7 +61,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
           <InputField
             label="Current Reseller Listed Price ($)"
             value={currentListedPrice}
-            onChange={(val) => setCurrentListedPrice(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCurrentListedPrice(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

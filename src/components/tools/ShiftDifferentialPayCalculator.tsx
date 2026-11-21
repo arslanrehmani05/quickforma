@@ -37,7 +37,7 @@ export const ShiftDifferentialPayCalculator: React.FC = () => {
           <InputField
             label="Base Day Hourly Wage ($)"
             value={baseHourlyWage}
-            onChange={(val) => setBaseHourlyWage(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setBaseHourlyWage(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.5}
@@ -46,7 +46,7 @@ export const ShiftDifferentialPayCalculator: React.FC = () => {
           <InputField
             label="Shift Differential Premium ($/hr)"
             value={differentialHourlyPremium}
-            onChange={(val) => setDifferentialHourlyPremium(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDifferentialHourlyPremium(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.25}
@@ -55,14 +55,14 @@ export const ShiftDifferentialPayCalculator: React.FC = () => {
           <InputField
             label="Night / Weekend Shift Hours"
             value={nightWeekendHoursWorked}
-            onChange={(val) => setNightWeekendHoursWorked(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setNightWeekendHoursWorked(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Standard Day Shift Hours"
             value={regularDayHoursWorked}
-            onChange={(val) => setRegularDayHoursWorked(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRegularDayHoursWorked(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

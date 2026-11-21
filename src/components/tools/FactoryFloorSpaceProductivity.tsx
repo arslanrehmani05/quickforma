@@ -36,7 +36,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
           <InputField
             label="Total Factory Usable Area (Sq Ft)"
             value={floorAreaSqFt}
-            onChange={(val) => setFloorAreaSqFt(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setFloorAreaSqFt(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="sq ft"
@@ -44,7 +44,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
           <InputField
             label="Annual Plant Sales Revenue ($)"
             value={annualRevenue}
-            onChange={(val) => setAnnualRevenue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualRevenue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -52,14 +52,14 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
           <InputField
             label="Annual Finished Units Output"
             value={annualUnitsProduced}
-            onChange={(val) => setAnnualUnitsProduced(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualUnitsProduced(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Lease & Facility Overhead ($/sq ft/yr)"
             value={rentAndFacilityCostSqFt}
-            onChange={(val) => setRentAndFacilityCostSqFt(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRentAndFacilityCostSqFt(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

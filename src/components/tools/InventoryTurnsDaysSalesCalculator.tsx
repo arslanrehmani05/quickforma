@@ -40,7 +40,7 @@ export const InventoryTurnsDaysSalesCalculator: React.FC = () => {
           <InputField
             label="Cost of Goods Sold (COGS) ($)"
             value={cogs}
-            onChange={(val) => setCogs(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCogs(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -48,7 +48,7 @@ export const InventoryTurnsDaysSalesCalculator: React.FC = () => {
           <InputField
             label="Analysis Period (Days)"
             value={periodDays}
-            onChange={(val) => setPeriodDays(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPeriodDays(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="days"
@@ -56,7 +56,7 @@ export const InventoryTurnsDaysSalesCalculator: React.FC = () => {
           <InputField
             label="Beginning Inventory Valuation ($)"
             value={beginningInventory}
-            onChange={(val) => setBeginningInventory(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBeginningInventory(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -64,7 +64,7 @@ export const InventoryTurnsDaysSalesCalculator: React.FC = () => {
           <InputField
             label="Ending Inventory Valuation ($)"
             value={endingInventory}
-            onChange={(val) => setEndingInventory(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setEndingInventory(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

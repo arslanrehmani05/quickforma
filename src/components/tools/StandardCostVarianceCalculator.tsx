@@ -37,7 +37,7 @@ export const StandardCostVarianceCalculator: React.FC = () => {
           <InputField
             label="Standard Budgeted Price per Unit ($)"
             value={standardPrice}
-            onChange={(val) => setStandardPrice(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setStandardPrice(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -45,7 +45,7 @@ export const StandardCostVarianceCalculator: React.FC = () => {
           <InputField
             label="Actual Price Paid per Unit ($)"
             value={actualPricePaid}
-            onChange={(val) => setActualPricePaid(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setActualPricePaid(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -53,14 +53,14 @@ export const StandardCostVarianceCalculator: React.FC = () => {
           <InputField
             label="Standard Allowed Quantity"
             value={standardQuantity}
-            onChange={(val) => setStandardQuantity(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStandardQuantity(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Actual Quantity Used"
             value={actualQuantityUsed}
-            onChange={(val) => setActualQuantityUsed(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setActualQuantityUsed(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

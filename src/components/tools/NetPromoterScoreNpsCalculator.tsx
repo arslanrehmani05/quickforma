@@ -42,21 +42,21 @@ export const NetPromoterScoreNpsCalculator: React.FC = () => {
           <InputField
             label="Promoters (Score 9–10)"
             value={promotersCount}
-            onChange={(val) => setPromotersCount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPromotersCount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Passives (Score 7–8)"
             value={passivesCount}
-            onChange={(val) => setPassivesCount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPassivesCount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Detractors (Score 0–6)"
             value={detractorsCount}
-            onChange={(val) => setDetractorsCount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDetractorsCount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

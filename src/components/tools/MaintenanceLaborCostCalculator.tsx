@@ -40,7 +40,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
           <InputField
             label="Preventive Maintenance (PM) Hours"
             value={preventiveHours}
-            onChange={(val) => setPreventiveHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPreventiveHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"
@@ -48,7 +48,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
           <InputField
             label="Corrective Breakdown (CM) Hours"
             value={correctiveHours}
-            onChange={(val) => setCorrectiveHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCorrectiveHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"
@@ -56,7 +56,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
           <InputField
             label="Emergency Overtime Breakdown Hours"
             value={emergencyOvertimeHours}
-            onChange={(val) => setEmergencyOvertimeHours(Math.min(correctiveHours, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setEmergencyOvertimeHours(Math.min(correctiveHours, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             suffix="hrs"
@@ -64,7 +64,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
           <InputField
             label="Standard Technician Rate ($/hr)"
             value={technicianHourlyRate}
-            onChange={(val) => setTechnicianHourlyRate(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTechnicianHourlyRate(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -72,7 +72,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
           <InputField
             label="Overtime Premium Rate ($/hr)"
             value={overtimeHourlyRate}
-            onChange={(val) => setOvertimeHourlyRate(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOvertimeHourlyRate(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

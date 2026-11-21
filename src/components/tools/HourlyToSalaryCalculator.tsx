@@ -33,7 +33,7 @@ export const HourlyToSalaryCalculator: React.FC = () => {
           <InputField
             label="Hourly Pay Rate ($)"
             value={hourlyRate}
-            onChange={(val) => setHourlyRate(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setHourlyRate(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.5}
@@ -42,7 +42,7 @@ export const HourlyToSalaryCalculator: React.FC = () => {
           <InputField
             label="Standard Hours Worked per Week"
             value={hoursPerWeek}
-            onChange={(val) => setHoursPerWeek(Math.min(80, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setHoursPerWeek(Math.min(80, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={80}
@@ -50,7 +50,7 @@ export const HourlyToSalaryCalculator: React.FC = () => {
           <InputField
             label="Paid Weeks per Year"
             value={paidWeeksPerYear}
-            onChange={(val) => setPaidWeeksPerYear(Math.min(52, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setPaidWeeksPerYear(Math.min(52, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={52}

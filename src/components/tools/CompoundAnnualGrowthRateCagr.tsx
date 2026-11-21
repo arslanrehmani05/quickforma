@@ -35,7 +35,7 @@ export const CompoundAnnualGrowthRateCagr: React.FC = () => {
           <InputField
             label="Initial / Beginning Value ($)"
             value={beginningValue}
-            onChange={(val) => setBeginningValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setBeginningValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -43,7 +43,7 @@ export const CompoundAnnualGrowthRateCagr: React.FC = () => {
           <InputField
             label="Final / Ending Value ($)"
             value={endingValue}
-            onChange={(val) => setEndingValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setEndingValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -51,7 +51,7 @@ export const CompoundAnnualGrowthRateCagr: React.FC = () => {
           <InputField
             label="Time Elapsed (Years)"
             value={numberOfYears}
-            onChange={(val) => setNumberOfYears(Math.min(50, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setNumberOfYears(Math.min(50, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             step={0.5}

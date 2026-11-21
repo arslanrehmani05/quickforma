@@ -38,7 +38,7 @@ export const ChangeoverTimeSmedCalculator: React.FC = () => {
           <InputField
             label="Current Changeover Time (Minutes)"
             value={currentChangeoverMinutes}
-            onChange={(val) => setCurrentChangeoverMinutes(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCurrentChangeoverMinutes(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="mins"
@@ -46,7 +46,7 @@ export const ChangeoverTimeSmedCalculator: React.FC = () => {
           <InputField
             label="Target SMED Time (Minutes)"
             value={targetSmedMinutes}
-            onChange={(val) => setTargetSmedMinutes(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTargetSmedMinutes(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="mins"
@@ -54,14 +54,14 @@ export const ChangeoverTimeSmedCalculator: React.FC = () => {
           <InputField
             label="Tooling Setups per Week"
             value={changeoversPerWeek}
-            onChange={(val) => setChangeoversPerWeek(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setChangeoversPerWeek(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Machine Hourly Downtime Rate ($)"
             value={hourlyMachineRate}
-            onChange={(val) => setHourlyMachineRate(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHourlyMachineRate(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -69,7 +69,7 @@ export const ChangeoverTimeSmedCalculator: React.FC = () => {
           <InputField
             label="Production Rate (Units / Hour)"
             value={unitsProducedPerHour}
-            onChange={(val) => setUnitsProducedPerHour(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUnitsProducedPerHour(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

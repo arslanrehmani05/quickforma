@@ -32,7 +32,7 @@ export const LeadScoringThresholdCalculator: React.FC = () => {
           <InputField
             label="Firmographic / Demographic Score (0-40)"
             value={demographicFitScore}
-            onChange={(val) => setDemographicFitScore(Math.min(40, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setDemographicFitScore(Math.min(40, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={40}
@@ -40,7 +40,7 @@ export const LeadScoringThresholdCalculator: React.FC = () => {
           <InputField
             label="Digital Engagement Score (0-60)"
             value={behavioralEngagementScore}
-            onChange={(val) => setBehavioralEngagementScore(Math.min(60, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setBehavioralEngagementScore(Math.min(60, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={60}
@@ -48,7 +48,7 @@ export const LeadScoringThresholdCalculator: React.FC = () => {
           <InputField
             label="Sales Ready Handoff Cutoff"
             value={salesHandoffThreshold}
-            onChange={(val) => setSalesHandoffThreshold(Math.min(100, Math.max(10, Number(val) || 0)))}
+            onValueChange={(val) => setSalesHandoffThreshold(Math.min(100, Math.max(10, Number(val) || 0)))}
             type="number"
             min={10}
             max={100}

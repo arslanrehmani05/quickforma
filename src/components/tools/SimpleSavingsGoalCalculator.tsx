@@ -41,7 +41,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           <InputField
             label="Total Savings Goal ($)"
             value={savingsTarget}
-            onChange={(val) => setSavingsTarget(Math.max(100, Number(val) || 0))}
+            onValueChange={(val) => setSavingsTarget(Math.max(100, Number(val) || 0))}
             type="number"
             min={100}
             prefix="$"
@@ -49,7 +49,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           <InputField
             label="Current Savings Already Set Aside ($)"
             value={currentSavings}
-            onChange={(val) => setCurrentSavings(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCurrentSavings(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -57,7 +57,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           <InputField
             label="Target Timeline (Months)"
             value={targetTimeMonths}
-            onChange={(val) => setTargetTimeMonths(Math.min(240, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setTargetTimeMonths(Math.min(240, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={240}
@@ -65,7 +65,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           <InputField
             label="High-Yield Savings APY (%)"
             value={apyInterestPercent}
-            onChange={(val) => setApyInterestPercent(Math.min(15, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setApyInterestPercent(Math.min(15, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             step={0.1}

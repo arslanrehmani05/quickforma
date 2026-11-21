@@ -32,7 +32,7 @@ export const FmlaLeaveHoursCalculator: React.FC = () => {
           <InputField
             label="Employee Scheduled Weekly Hours"
             value={weeklyScheduledHours}
-            onChange={(val) => setWeeklyScheduledHours(Math.min(80, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setWeeklyScheduledHours(Math.min(80, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={80}
@@ -40,7 +40,7 @@ export const FmlaLeaveHoursCalculator: React.FC = () => {
           <InputField
             label="FMLA Leave Hours Used to Date"
             value={hoursUsedToDate}
-            onChange={(val) => setHoursUsedToDate(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHoursUsedToDate(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

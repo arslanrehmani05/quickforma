@@ -38,7 +38,7 @@ export const CommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Quota Attainment (%)"
             value={quotaAttainmentPercent}
-            onChange={(val) => setQuotaAttainmentPercent(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setQuotaAttainmentPercent(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="%"
@@ -46,7 +46,7 @@ export const CommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Base Target Commission at 100% ($)"
             value={onTargetEarningsOteCommission}
-            onChange={(val) => setOnTargetEarningsOteCommission(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setOnTargetEarningsOteCommission(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -54,7 +54,7 @@ export const CommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Accelerator Multiplier (>100% Quota)"
             value={acceleratorMultiplier}
-            onChange={(val) => setAcceleratorMultiplier(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAcceleratorMultiplier(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.1}

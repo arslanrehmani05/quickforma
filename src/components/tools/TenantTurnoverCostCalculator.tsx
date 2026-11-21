@@ -37,7 +37,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
           <InputField
             label="Monthly Contract Rent ($)"
             value={monthlyRent}
-            onChange={(val) => setMonthlyRent(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyRent(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -45,7 +45,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
           <InputField
             label="Vacancy Downtime (Weeks)"
             value={vacancyDurationWeeks}
-            onChange={(val) => setVacancyDurationWeeks(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setVacancyDurationWeeks(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.5}
@@ -54,7 +54,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
           <InputField
             label="Cleaning, Painting & Repairs ($)"
             value={cleaningAndPaintCost}
-            onChange={(val) => setCleaningAndPaintCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCleaningAndPaintCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -62,7 +62,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
           <InputField
             label="Leasing Commission to Agent ($)"
             value={leasingBrokerCommission}
-            onChange={(val) => setLeasingBrokerCommission(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLeasingBrokerCommission(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -70,7 +70,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
           <InputField
             label="Marketing & Background Checks ($)"
             value={advertisingAndScreeningCost}
-            onChange={(val) => setAdvertisingAndScreeningCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAdvertisingAndScreeningCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

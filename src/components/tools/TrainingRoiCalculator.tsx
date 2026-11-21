@@ -36,7 +36,7 @@ export const TrainingRoiCalculator: React.FC = () => {
           <InputField
             label="Tuition / Course Fee ($)"
             value={trainingCourseCost}
-            onChange={(val) => setTrainingCourseCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTrainingCourseCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -44,14 +44,14 @@ export const TrainingRoiCalculator: React.FC = () => {
           <InputField
             label="Training Duration (Hours)"
             value={employeeHoursSpentInTraining}
-            onChange={(val) => setEmployeeHoursSpentInTraining(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setEmployeeHoursSpentInTraining(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Employee Hourly Wage Burden ($)"
             value={employeeHourlyCost}
-            onChange={(val) => setEmployeeHourlyCost(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setEmployeeHourlyCost(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -59,7 +59,7 @@ export const TrainingRoiCalculator: React.FC = () => {
           <InputField
             label="Annual Value / Output Lift ($)"
             value={annualProductivityBenefit}
-            onChange={(val) => setAnnualProductivityBenefit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAnnualProductivityBenefit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

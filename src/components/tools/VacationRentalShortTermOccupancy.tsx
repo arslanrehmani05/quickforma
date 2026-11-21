@@ -42,7 +42,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
           <InputField
             label="Average Daily Nightly Rate (ADR $)"
             value={adr}
-            onChange={(val) => setAdr(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAdr(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -50,7 +50,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
           <InputField
             label="Annual Occupancy Rate (%)"
             value={occupancyRatePercent}
-            onChange={(val) => setOccupancyRatePercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setOccupancyRatePercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -59,7 +59,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
           <InputField
             label="Platform Host Commission (%)"
             value={platformCommissionPercent}
-            onChange={(val) => setPlatformCommissionPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setPlatformCommissionPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={25}
@@ -68,7 +68,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
           <InputField
             label="Cleaning Fee Charged ($/stay)"
             value={cleaningFeePerStay}
-            onChange={(val) => setCleaningFeePerStay(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCleaningFeePerStay(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -76,7 +76,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
           <InputField
             label="Average Guest Stay Duration (Nights)"
             value={avgStayNights}
-            onChange={(val) => setAvgStayNights(Math.max(1, Number(val) || 1))}
+            onValueChange={(val) => setAvgStayNights(Math.max(1, Number(val) || 1))}
             type="number"
             min={1}
             step={0.5}

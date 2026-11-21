@@ -56,7 +56,7 @@ export const ShopifyPosFeeCalculator: React.FC = () => {
           <InputField
             label="Monthly Retail POS Sales ($)"
             value={monthlyRetailSales}
-            onChange={(val) => setMonthlyRetailSales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyRetailSales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -64,7 +64,7 @@ export const ShopifyPosFeeCalculator: React.FC = () => {
           <InputField
             label="Average Ticket / Receipt ($)"
             value={avgTicketSize}
-            onChange={(val) => setAvgTicketSize(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAvgTicketSize(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -72,7 +72,7 @@ export const ShopifyPosFeeCalculator: React.FC = () => {
           <InputField
             label="POS Pro Locations ($89/location/mo)"
             value={posProCount}
-            onChange={(val) => setPosProCount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPosProCount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

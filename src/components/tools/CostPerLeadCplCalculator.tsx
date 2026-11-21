@@ -37,7 +37,7 @@ export const CostPerLeadCplCalculator: React.FC = () => {
           <InputField
             label="Total Campaign Budget Spend ($)"
             value={campaignSpend}
-            onChange={(val) => setCampaignSpend(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCampaignSpend(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -45,14 +45,14 @@ export const CostPerLeadCplCalculator: React.FC = () => {
           <InputField
             label="Total Qualified Leads Generated"
             value={leadsGenerated}
-            onChange={(val) => setLeadsGenerated(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setLeadsGenerated(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Sales Lead-to-Close Rate (%)"
             value={closeRatePercent}
-            onChange={(val) => setCloseRatePercent(Math.min(100, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setCloseRatePercent(Math.min(100, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}
@@ -62,7 +62,7 @@ export const CostPerLeadCplCalculator: React.FC = () => {
           <InputField
             label="Average Contract / Deal Value ($)"
             value={averageDealValue}
-            onChange={(val) => setAverageDealValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageDealValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

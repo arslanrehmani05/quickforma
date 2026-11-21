@@ -36,14 +36,14 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
           <InputField
             label="Total Pallet Positions"
             value={palletCount}
-            onChange={(val) => setPalletCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPalletCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Volume Per Pallet (CBM / m³)"
             value={palletCbm}
-            onChange={(val) => setPalletCbm(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setPalletCbm(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             suffix="m³"
@@ -51,7 +51,7 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
           <InputField
             label="Monthly Storage Rate per CBM ($)"
             value={monthlyStorageRatePerCbm}
-            onChange={(val) => setMonthlyStorageRatePerCbm(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyStorageRatePerCbm(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -59,7 +59,7 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
           <InputField
             label="Inbound / Outbound Handling Fee per Pallet ($)"
             value={handlingFeePerPallet}
-            onChange={(val) => setHandlingFeePerPallet(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHandlingFeePerPallet(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

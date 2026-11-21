@@ -39,35 +39,35 @@ export const MaterialRequirementsPlanningMrp: React.FC = () => {
           <InputField
             label="Gross Production Demand (Units)"
             value={grossRequirements}
-            onChange={(val) => setGrossRequirements(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setGrossRequirements(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Current On-Hand Warehouse Stock"
             value={onHandInventory}
-            onChange={(val) => setOnHandInventory(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOnHandInventory(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Scheduled Inbound Receipts (Open POs)"
             value={scheduledReceipts}
-            onChange={(val) => setScheduledReceipts(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setScheduledReceipts(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Required Safety Stock Buffer"
             value={safetyStockRequired}
-            onChange={(val) => setSafetyStockRequired(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSafetyStockRequired(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Supplier Lead Time (Weeks)"
             value={supplierLeadTimeWeeks}
-            onChange={(val) => setSupplierLeadTimeWeeks(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setSupplierLeadTimeWeeks(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="wks"

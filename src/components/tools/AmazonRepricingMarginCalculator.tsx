@@ -43,7 +43,7 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
           <InputField
             label="Landed Product Cost ($)"
             value={landedCost}
-            onChange={(val) => setLandedCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLandedCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -51,7 +51,7 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
           <InputField
             label="Amazon FBA Pick & Pack Fee ($)"
             value={fbaPickPackFee}
-            onChange={(val) => setFbaPickPackFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFbaPickPackFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -59,7 +59,7 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
           <InputField
             label="Inbound Shipping to FBA ($/unit)"
             value={inboundFreight}
-            onChange={(val) => setInboundFreight(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setInboundFreight(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -67,7 +67,7 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
           <InputField
             label="Target Minimum Net Profit ($/unit)"
             value={minTargetProfitDollars}
-            onChange={(val) => setMinTargetProfitDollars(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMinTargetProfitDollars(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -75,7 +75,7 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
           <InputField
             label="Amazon Category Referral Fee (%)"
             value={referralFeePercent}
-            onChange={(val) => setReferralFeePercent(Math.min(45, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setReferralFeePercent(Math.min(45, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={45}

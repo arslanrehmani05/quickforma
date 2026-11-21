@@ -37,35 +37,35 @@ export const SocialMediaEngagementRateCalculator: React.FC = () => {
           <InputField
             label="Total Account Followers"
             value={totalFollowers}
-            onChange={(val) => setTotalFollowers(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalFollowers(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Number of Posts Sampled"
             value={postsSampled}
-            onChange={(val) => setPostsSampled(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPostsSampled(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Cumulative Likes Across Posts"
             value={totalLikes}
-            onChange={(val) => setTotalLikes(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalLikes(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Cumulative Comments"
             value={totalComments}
-            onChange={(val) => setTotalComments(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalComments(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Cumulative Shares & Saves"
             value={totalSharesSaves}
-            onChange={(val) => setTotalSharesSaves(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalSharesSaves(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

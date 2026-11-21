@@ -34,7 +34,7 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
           <InputField
             label="Total Fixed Costs ($)"
             value={fixedCosts}
-            onChange={(val) => setFixedCosts(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFixedCosts(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -42,7 +42,7 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
           <InputField
             label="Contribution Margin Ratio (%)"
             value={contributionMarginRatio}
-            onChange={(val) => setContributionMarginRatio(Math.min(99.9, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setContributionMarginRatio(Math.min(99.9, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}
@@ -51,7 +51,7 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
           <InputField
             label="Projected Revenue ($)"
             value={expectedRevenue}
-            onChange={(val) => setExpectedRevenue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setExpectedRevenue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

@@ -38,14 +38,14 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
           <InputField
             label="Tooling Changeovers per Month"
             value={changeoversPerMonth}
-            onChange={(val) => setChangeoversPerMonth(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setChangeoversPerMonth(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Changeover Time (Hours)"
             value={hoursPerChangeover}
-            onChange={(val) => setHoursPerChangeover(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setHoursPerChangeover(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.1}
@@ -54,14 +54,14 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
           <InputField
             label="Changeover Setup Crew Size"
             value={crewSize}
-            onChange={(val) => setCrewSize(Math.max(1, Number(val) || 1))}
+            onValueChange={(val) => setCrewSize(Math.max(1, Number(val) || 1))}
             type="number"
             min={1}
           />
           <InputField
             label="Technician Hourly Wage ($/hr)"
             value={crewWagePerHour}
-            onChange={(val) => setCrewWagePerHour(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCrewWagePerHour(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -69,7 +69,7 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
           <InputField
             label="Lost Machine Contribution Margin ($/hr)"
             value={lostMarginPerHourDowntime}
-            onChange={(val) => setLostMarginPerHourDowntime(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLostMarginPerHourDowntime(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

@@ -39,7 +39,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
           <InputField
             label="Total Gross Pallet Weight (kg)"
             value={grossWeightPerPalletKg}
-            onChange={(val) => setGrossWeightPerPalletKg(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setGrossWeightPerPalletKg(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="kg"
@@ -47,7 +47,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
           <InputField
             label="Wooden Pallet Tare Weight (kg)"
             value={palletWoodWeightKg}
-            onChange={(val) => setPalletWoodWeightKg(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPalletWoodWeightKg(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="kg"
@@ -55,7 +55,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
           <InputField
             label="Boxes, Straps & Wrap Tare (kg)"
             value={cartonsTareWeightKg}
-            onChange={(val) => setCartonsTareWeightKg(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCartonsTareWeightKg(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="kg"
@@ -63,7 +63,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
           <InputField
             label="Freight Shipping Rate ($/kg)"
             value={freightRatePerKg}
-            onChange={(val) => setFreightRatePerKg(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFreightRatePerKg(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
           <InputField
             label="Annual Pallets Shipped"
             value={annualPalletsShipped}
-            onChange={(val) => setAnnualPalletsShipped(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualPalletsShipped(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

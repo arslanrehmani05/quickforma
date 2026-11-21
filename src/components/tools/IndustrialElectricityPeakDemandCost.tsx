@@ -36,7 +36,7 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
           <InputField
             label="Recorded Peak 15-Min Demand (kW)"
             value={peakDemandKw}
-            onChange={(val) => setPeakDemandKw(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPeakDemandKw(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="kW"
@@ -44,7 +44,7 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
           <InputField
             label="Utility Peak Demand Tariff ($/kW/month)"
             value={demandChargeRatePerKw}
-            onChange={(val) => setDemandChargeRatePerKw(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDemandChargeRatePerKw(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -52,7 +52,7 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
           <InputField
             label="Total Monthly Energy Consumed (kWh)"
             value={monthlyEnergyKwh}
-            onChange={(val) => setMonthlyEnergyKwh(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyEnergyKwh(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="kWh"
@@ -60,7 +60,7 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
           <InputField
             label="Base Energy Charge Rate ($/kWh)"
             value={energyConsumptionRateKwh}
-            onChange={(val) => setEnergyConsumptionRateKwh(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setEnergyConsumptionRateKwh(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.005}

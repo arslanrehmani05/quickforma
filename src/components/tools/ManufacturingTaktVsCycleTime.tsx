@@ -37,7 +37,7 @@ export const ManufacturingTaktVsCycleTime: React.FC = () => {
           <InputField
             label="Shift Length (Minutes)"
             value={shiftMinutes}
-            onChange={(val) => setShiftMinutes(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setShiftMinutes(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="mins"
@@ -45,7 +45,7 @@ export const ManufacturingTaktVsCycleTime: React.FC = () => {
           <InputField
             label="Planned Breaks & Meetings (Minutes)"
             value={plannedBreaksMinutes}
-            onChange={(val) => setPlannedBreaksMinutes(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPlannedBreaksMinutes(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="mins"
@@ -53,14 +53,14 @@ export const ManufacturingTaktVsCycleTime: React.FC = () => {
           <InputField
             label="Customer Demand Target (Units/Shift)"
             value={customerDemandUnits}
-            onChange={(val) => setCustomerDemandUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCustomerDemandUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Actual Machine Cycle Time (Seconds/Unit)"
             value={actualCycleTimeSeconds}
-            onChange={(val) => setActualCycleTimeSeconds(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setActualCycleTimeSeconds(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.5}

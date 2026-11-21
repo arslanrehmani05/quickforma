@@ -34,7 +34,7 @@ export const ValueStreamMappingLeadTime: React.FC = () => {
           <InputField
             label="Total Value-Added Touch Time (Minutes)"
             value={valueAddMinutes}
-            onChange={(val) => setValueAddMinutes(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setValueAddMinutes(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="mins"
@@ -42,7 +42,7 @@ export const ValueStreamMappingLeadTime: React.FC = () => {
           <InputField
             label="Total Non-Value-Added Queue Delay (Days)"
             value={queueTimeDays}
-            onChange={(val) => setQueueTimeDays(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setQueueTimeDays(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.5}
@@ -51,7 +51,7 @@ export const ValueStreamMappingLeadTime: React.FC = () => {
           <InputField
             label="Operating Plant Hours per Day"
             value={operatingHoursPerDay}
-            onChange={(val) => setOperatingHoursPerDay(Math.min(24, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setOperatingHoursPerDay(Math.min(24, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={24}

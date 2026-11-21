@@ -107,6 +107,7 @@ export const SeverancePayCalculator: React.FC = () => {
           />
         </div>
       </div>
+      <p className="text-xs text-slate-500 mt-2">Severance is set by your contract, employer policy or agreement; there is no general federal formula, and the weeks-per-year figure here is an input. Tax withholding on severance and state rules vary. Educational estimate, not legal or tax advice.</p>
     </div>
   );
 };

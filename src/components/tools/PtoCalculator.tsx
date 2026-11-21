@@ -126,6 +126,7 @@ export const PtoCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <p className="text-xs text-slate-500 mt-2">Accrual, carry-over and payout of unused PTO are set by employer policy and by state law (some states treat accrued PTO as earned wages). Enter your own accrual rate. Educational estimate, not legal advice.</p>
     </div>
   );
 };

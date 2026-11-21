@@ -77,6 +77,7 @@ export const FmlaLeaveHoursCalculator: React.FC = () => {
           />
         </div>
       </div>
+      <p className="text-xs text-slate-500 mt-2">Federal FMLA rule (12 workweeks of job-protected leave in a 12-month period for eligible employees). Many states and employers provide additional or paid leave with different rules. Educational estimate, not legal advice.</p>
     </div>
   );
 };

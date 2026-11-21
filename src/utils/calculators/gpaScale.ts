@@ -75,9 +75,10 @@ export function convertGpaScale(inputs: GpaScaleInputs): GpaScaleOutputs {
   // Derive unweighted 4.0 baseline
   let unweighted4_0 = clampedGpa;
   if (scale === 4.33) {
-    // 4.33 scale represents 4.0 unweighted with an A+ bonus (4.33).
-    // In standard US university unweighted evaluation, A and A+ both max at 4.0 unweighted.
-    unweighted4_0 = Math.min(4.0, (clampedGpa / 4.33) * 4.0);
+    // On the 4.33 scale the letter grades carry the SAME points as on the 4.0 scale (A 4.0, A- 3.67, B+ 3.33, B 3.0 ...);
+    // only A+ differs (4.33 here, 4.0 on the 4.0 scale). So a GPA up to 4.0 is unchanged and anything above caps at 4.0.
+    // (The previous proportional rescaling x4.0/4.33 turned a 3.67 A- average into 3.38.)
+    unweighted4_0 = Math.min(4.0, clampedGpa);
   } else if (scale === 5.0) {
     // 5.0 represents a weighted high school scale (AP/IB/Honors +1.0 bump).
     // Proportional normalization maps 5.0 -> 4.0 unweighted baseline.
@@ -89,10 +90,11 @@ export function convertGpaScale(inputs: GpaScaleInputs): GpaScaleOutputs {
   // Find letter grade and percentage range from academic curve table
   const matchedGrade = US_GRADE_TABLE.find(entry => unweighted4_0 >= entry.minGpa4) || US_GRADE_TABLE[US_GRADE_TABLE.length - 1];
 
-  // Arithmetic conversions for all 3 scales
+  // Conversions. 4.0 <-> 4.33: identity (an A- average is 3.67 on both; an A+ bonus cannot be inferred from an average, so a 4.0 average stays 4.0).
+  // The 5.0 weighted scale is an APPROXIMATION by proportion (weighting depends on which courses were honors/AP, which an average cannot reveal).
   const ratio = clampedGpa / scale;
-  const scale4_33 = Math.round(ratio * 4.33 * 100) / 100;
-  const scale5_0 = Math.round(ratio * 5.0 * 100) / 100;
+  const scale4_33 = scale === 5.0 ? unweighted4_0 : Math.round(clampedGpa * 100) / 100;
+  const scale5_0 = scale === 5.0 ? Math.round(clampedGpa * 100) / 100 : Math.round((unweighted4_0 / 4.0) * 5.0 * 100) / 100;
   const proportionalPercentage = Math.round(ratio * 100 * 10) / 10;
 
   const notes: string[] = [
@@ -100,6 +102,12 @@ export function convertGpaScale(inputs: GpaScaleInputs): GpaScaleOutputs {
     'Note: US universities and credential evaluators (such as WES) evaluate international transcripts on a course-by-course credit basis rather than a single aggregate conversion formula.'
   ];
 
+  if (scale === 4.33) {
+    notes.push('On the 4.33 scale only an A+ (4.33) differs from the 4.0 scale; every other letter grade has the same points, so GPAs up to 4.0 convert unchanged and the unweighted 4.0 value is capped at 4.0.');
+  }
+  if (scale !== 5.0) {
+    notes.push('A 4.0 or 4.33 average cannot show how many A+ grades it contains or which courses were weighted, so the 4.33 and 5.0 figures are conversions of the average, not recalculations from your transcript.');
+  }
   if (scale === 5.0) {
     notes.push('5.0 scales in US secondary schools reflect weighted course difficulty (Honors/AP). Unweighted college admissions recalculations generally unweight grades back to a 4.0 baseline.');
   }

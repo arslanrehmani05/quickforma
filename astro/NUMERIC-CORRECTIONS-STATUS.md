@@ -1,0 +1,41 @@
+# Numeric corrections: status of the six approved fixes (Stage 90–100 follow-up)
+
+**Branch `fix/numeric-corrections` (local, from production `86c831d`), one independent commit per tool, each with an independent reference, a primary source, boundary tests and a documented before/after (`docs/numeric-corrections/` on that branch). Not pushed, merged or deployed. No tool has a reviewer sign-off.**
+
+| # | Tool | Commit | Source (primary) | Tests | Result in the browser (combined build) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | take-home-pay-paycheck-calculator | `96a61be` | IRS Rev. Proc. 2025-32 Table 3 + section 4.14; IRS Pub 15 (2026); IRC 3101(b)(2) | 10 unit tests: every IRS bracket boundary +/- $1, 32% bracket, 2024 regression values, FICA cap, pre-tax treatment, net reconciliation | 7/7 cases |
+| 2 | loan-payoff-calculator | `414f7ca` | standard amortization formula; reference = month-by-month simulation | 11 tests incl. 0% interest, never repaid, zero balance, NaN | 7/7 |
+| 3 | gpa-scale-converter | `26f2531` + `058e6c2` | registrar pages: Arizona State, Iowa, Acadia (A+ 4.33), Nebraska, Illinois (A+ 4.00), Rice | 24 tests (12 grade points both directions, A- case, cap, notes) | 3/3 |
+| 4 | sba-7a-loan-calculator | `9952912` | **SBA Information Notice 5000-881797 (FY2027, effective 2026-10-01)** read in full; 5000-872051 (FY2026, expired 10/1/26); sba.gov 7(a) terms (85%/75% guaranty, maximum rates) | 9 tests, every tier and boundary by hand | 3/3 |
+| 5 | payroll-tax-estimator | `8ade9be` | IRS Rev. Proc. 2025-32 Tables 1-3 and section 4.14; IRS Pub 15 (2026) | 15 tests: IRS table values at every boundary for all three filing statuses, wage base, Additional Medicare, 2024 kept | 5/5 |
+| 6 | employee-cost-to-employer-calculator | `6b497db` | IRS Pub 15 (2026): $184,500 wage base | 6 tests | 4/4 |
+| - | salary-hourly-converter, debt payoff (descriptions) | `3c6cc89` | n/a (content) | catalog tests 15 pass | n/a |
+
+**Browser results on the combined build** (hotfix + numeric branches merged in a throwaway worktree, production-style Vite build, real browser): **89 of 90 reference cases pass (was 70 of 90).** The one failure is `side-hustle-tax-calculator` with no Social Security wage-base cap: a known defect that is **not** among the six approved fixes (see below).
+Combined test suite: 18 files, 182 tests pass; `tsc` clean. The two branches merge with no conflicts.
+
+## Before / after highlights
+- take-home pay, $120,000 salary: federal tax 15,848 (wrong) -> 18,338.50 (correct 2024) -> under 2026 rules per the tests; the old tool had no brackets above 24%.
+- loan payoff at 0%: "Payment Too Low" -> 38 months. GPA 3.67 to the 4.33 scale: 3.97 -> 3.67. SBA fee on a $500,000 loan: $15,000 -> $11,250 (75% guaranteed x 3%).
+- payroll, $60,000 single: standard deduction $14,600 -> $16,100, federal tax $5,216 -> $5,020, net paycheck $4,182.83 -> $4,199.17 a month. Employer Social Security at a $175,000 salary: +$396.80.
+
+## SBA: what is resolved and what is not
+**Resolved from the SBA's own FY2027 notice:** fee basis (guaranteed portion), tiers by gross loan amount (2% / 3% / 3.5% to $1M of guaranteed then 3.75%), short-maturity 0.25%, guaranty "up to" 85% / 75% (sba.gov).
+**Unresolved (documented, not modelled):** fee waivers and reductions (veteran Express, manufacturers and other FY2027 relief: reported by secondary sources, not read in the notice), the actual per-loan guaranty percentage, Working Capital Pilot / Export loans, the 90-day rule, whether the fee is financed, and the October 1 expiry of the schedule. An SBA specialist must review before any sign-off.
+
+## Remaining unresolved formula questions
+1. **Employer cost:** SUTA wage base is an assumed $10,000 for every state; real bases differ widely. Needs a state table with sources, or an input.
+2. **GPA converter:** the 5.0 weighted <-> 4.0 unweighted conversion is an approximation (proportional) that an average cannot support; A+ value is institution-specific.
+3. **Payroll / take-home:** annualised-bracket estimate, not Publication 15-T percentage-method withholding; Single-only take-home; pre-tax items assumed not to reduce FICA. A CPA must confirm the intended method.
+4. **side-hustle-tax-calculator (not in the approved six):** applies 15.3% to all earnings with no Social Security wage-base cap and no $400 minimum, overstating SE tax at high income (250,000 net: $35,324 shown vs $29,573 per Schedule SE). Proposed as a seventh fix.
+5. **Other tools with 2024 constants** may exist (the HSA default contribution is the 2024 limit of $4,150; 2026 self-only is $4,400 per secondary sources). A search for hard-coded year-specific constants across all tools has not been done.
+
+## Product defects (content), logged
+| Tool | Type of fix | Status |
+| --- | --- | --- |
+| salary-hourly-converter: description claimed weekly/monthly (and daily) rates the tool does not show | content correction | **done** (`3c6cc89`); optional functional enhancement documented |
+| debt-snowball-avalanche-calculator: claimed a snowball vs avalanche comparison, models one combined balance | content correction now + **functional change required** to deliver the promise | content **done**; functional specification in `docs/numeric-corrections/product-defects-salary-hourly-and-debt-snowball.md` |
+
+## Reviewer package
+`astro/REVIEWER-PACKAGE.md`: qualifications (US CPA/EA; SBA 7(a) specialist; registrar/credential evaluator), representative outputs generated from the corrected engines, a per-tool checklist and open questions. **No reviewer has been named and no sign-off is claimed.**

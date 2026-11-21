@@ -2,7 +2,7 @@
  * Numeric verification runner (Stage 90-100). For every tests/numeric/<tool-id>.mjs case file it drives the REAL tool in the Astro build
  * (inputs set by visible label text, selects by option text), reads the number that follows an output label, and compares it with an
  * INDEPENDENT reference value (computed in the case file from the cited formula/source, never from the component's code).
- * Usage: ASTRO_URL=http://127.0.0.1:4399 node scripts/dev/browser/verify_numeric.mjs [toolId ...] [--json out.json]
+ * Usage: ASTRO_URL=http://127.0.0.1:4399 [LEGACY=1] node scripts/dev/browser/verify_numeric.mjs [toolId ...] [--json out.json]
  * Case file (ESM default export): { id, tier, sources: [...], cases: [{ name, inputs: {label: value|optionText}, expect: [{ near, value, tol }] , note? }] }
  */
 import fs from 'node:fs';
@@ -10,7 +10,9 @@ import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { openPage } from './cdp.mjs';
 
+const LEGACY = process.env.LEGACY === '1'; // target a legacy (production-style Vite SPA) build instead of the Astro build
 const A = process.env.ASTRO_URL || 'http://127.0.0.1:4399';
+const ROOT_SEL = LEGACY ? "main .space-y-12 > *:first-child" : '[data-tool-island]';
 const root = fileURLToPath(new URL('../../../', import.meta.url));
 const dir = path.join(root, 'tests/numeric');
 const ji = process.argv.indexOf('--json');
@@ -18,7 +20,7 @@ const want = process.argv.slice(2).filter((a, i, arr) => !a.startsWith('--') && 
 const files = fs.readdirSync(dir).filter((f) => f.endsWith('.mjs') && !f.startsWith('_') && (!want.length || want.includes(f.replace('.mjs', ''))));
 
 const BROWSER = `(() => {
-  const root = document.querySelector('[data-tool-island]');
+  const root = document.querySelector(${JSON.stringify(ROOT_SEL)});
   const norm = (s) => (s || '').replace(/\\s+/g, ' ').trim().toLowerCase();
   window.__qf = {
     controlFor(labelText) {
@@ -53,7 +55,7 @@ for (const f of files) {
   const tool = { id: spec.id, tier: spec.tier, sources: spec.sources, cases: [], passed: 0, failed: 0 };
   for (const c of spec.cases) {
     await p.goto(`${A}/tools/${spec.id}`, 500);
-    for (let i = 0; i < 20; i++) { if (await p.evalJs(`!!document.querySelector('[data-tool-island]') && document.querySelector('[data-tool-island]').innerText.length > 30`)) break; await p.sleep(250); }
+    for (let i = 0; i < 20; i++) { if (await p.evalJs(`!!document.querySelector(${JSON.stringify(ROOT_SEL)}) && document.querySelector(${JSON.stringify(ROOT_SEL)}).innerText.length > 30`)) break; await p.sleep(250); }
     await p.evalJs(BROWSER);
     const log = [];
     for (const [label, value] of Object.entries(c.inputs)) { const r = await p.evalJs(`__qf.set(${JSON.stringify(label)}, ${JSON.stringify(value)})`); if (r !== 'ok') log.push(r); await p.sleep(40); }

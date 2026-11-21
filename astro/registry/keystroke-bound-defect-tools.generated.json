@@ -1,0 +1,1193 @@
+{
+ "note": "Tools where a value INSIDE an input range cannot be typed (a bound is applied on the first keystroke). Detected on the hotfix build by scripts/dev/browser/verify_typing_inrange.mjs; independent of the event-object bug.",
+ "count": 62,
+ "tools": [
+  {
+   "id": "z-score-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.001",
+     "max": "",
+     "typed": 0,
+     "got": "1"
+    }
+   ]
+  },
+  {
+   "id": "hypothesis-test-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "1"
+    }
+   ]
+  },
+  {
+   "id": "confidence-interval-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "1"
+    }
+   ]
+  },
+  {
+   "id": "moles-molarity-calculator",
+   "failingInputs": 2,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "1"
+    },
+    {
+     "input": 2,
+     "min": "0.001",
+     "max": "",
+     "typed": 0,
+     "got": "1"
+    }
+   ]
+  },
+  {
+   "id": "stoichiometry-percent-yield-calculator",
+   "failingInputs": 1,
+   "inputsTested": 2,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "1"
+    }
+   ]
+  },
+  {
+   "id": "work-energy-power-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "1.2"
+    }
+   ]
+  },
+  {
+   "id": "sat-act-concordance-calculator",
+   "failingInputs": 1,
+   "inputsTested": 1,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "400",
+     "max": "1600",
+     "typed": 1000,
+     "got": "1600"
+    }
+   ]
+  },
+  {
+   "id": "t-test-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.001",
+     "max": "",
+     "typed": 0,
+     "got": "0.001"
+    }
+   ]
+  },
+  {
+   "id": "half-life-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.0001",
+     "max": "",
+     "typed": 0,
+     "got": "0.0001"
+    }
+   ]
+  },
+  {
+   "id": "solution-concentration-converter",
+   "failingInputs": 3,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    },
+    {
+     "input": 2,
+     "min": "0.001",
+     "max": "",
+     "typed": 0,
+     "got": "0.001"
+    }
+   ]
+  },
+  {
+   "id": "thermodynamics-gibbs-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 2,
+     "min": "-273.15",
+     "max": "",
+     "typed": -409.7,
+     "got": "0409.7"
+    }
+   ]
+  },
+  {
+   "id": "centripetal-force-calculator",
+   "failingInputs": 2,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    },
+    {
+     "input": 2,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "gravitational-force-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.001",
+     "max": "",
+     "typed": 0,
+     "got": "0.001"
+    }
+   ]
+  },
+  {
+   "id": "heat-transfer-calorimetry-calculator",
+   "failingInputs": 3,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "C",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.001",
+     "max": "",
+     "typed": 0,
+     "got": "0.001"
+    },
+    {
+     "input": 2,
+     "min": "-273.15",
+     "max": "",
+     "typed": -409.7,
+     "got": "0409.7"
+    }
+   ]
+  },
+  {
+   "id": "dividend-yield-payout-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": false,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "minimum-advertised-price-map-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "shipping-container-load-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "square-pos-processing-fee-calculator",
+   "failingInputs": 1,
+   "inputsTested": 2,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.5",
+     "max": "",
+     "typed": 0.8,
+     "got": "0.58"
+    }
+   ]
+  },
+  {
+   "id": "cross-border-currency-conversion-fee",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "ready",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.0001",
+     "max": "",
+     "typed": 0,
+     "got": "0.0001"
+    }
+   ]
+  },
+  {
+   "id": "amazon-storage-fee-calculator",
+   "failingInputs": 3,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    },
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "product-packaging-dimensional-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "warehouse-storage-cbm-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "ready",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "retail-markdown-clearance-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "re-stocking-fee-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "supplier-volume-discount-break-even",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "ready",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    },
+    {
+     "input": 2,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "kanban-card-quantity-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "standard-cost-variance-calculator",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    },
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "process-capability-cp-cpk-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.0001",
+     "max": "",
+     "typed": 0,
+     "got": "0.0001"
+    }
+   ]
+  },
+  {
+   "id": "batch-size-economic-production",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "12001",
+     "max": "",
+     "typed": 18001.5,
+     "got": "2.580015"
+    },
+    {
+     "input": 3,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "order-picking-route-time-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.5",
+     "max": "",
+     "typed": 0.8,
+     "got": "0.58"
+    }
+   ]
+  },
+  {
+   "id": "spare-parts-inventory-safety-stock",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "warehouse-forklift-fleet-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.5",
+     "max": "",
+     "typed": 0.8,
+     "got": "0.58"
+    }
+   ]
+  },
+  {
+   "id": "energy-consumption-cost-calculator",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    },
+    {
+     "input": 3,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "industrial-electricity-peak-demand-cost",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "manufacturing-takt-vs-cycle-time",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "changeover-downtime-cost-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "sqc-x-bar-r-control-chart",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "niosh-lifting-equation-calculator",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "105"
+    },
+    {
+     "input": 3,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "105"
+    }
+   ]
+  },
+  {
+   "id": "scrap-recycling-salvage-calculator",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    },
+    {
+     "input": 2,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "brrrr-strategy-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "50",
+     "max": "90",
+     "typed": 70,
+     "got": "90"
+    }
+   ]
+  },
+  {
+   "id": "home-equity-line-of-credit-heloc",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "50",
+     "max": "95",
+     "typed": 72.5,
+     "got": "95"
+    }
+   ]
+  },
+  {
+   "id": "real-estate-debt-yield-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "ready",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "5",
+     "max": "25",
+     "typed": 15,
+     "got": "25"
+    }
+   ]
+  },
+  {
+   "id": "pay-per-click-ppc-budget-calculator",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "100",
+     "max": "",
+     "typed": 150,
+     "got": "10050"
+    },
+    {
+     "input": 3,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "cost-per-acquisition-target-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "105"
+    }
+   ]
+  },
+  {
+   "id": "lead-scoring-threshold-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "10",
+     "max": "100",
+     "typed": 55,
+     "got": "100"
+    }
+   ]
+  },
+  {
+   "id": "podcast-ad-cpm-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "B",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "100",
+     "max": "",
+     "typed": 150,
+     "got": "10050"
+    }
+   ]
+  },
+  {
+   "id": "severance-pay-calculator",
+   "failingInputs": 2,
+   "inputsTested": 4,
+   "readiness": "ready",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    },
+    {
+     "input": 2,
+     "min": "0.5",
+     "max": "",
+     "typed": 0.8,
+     "got": "0.58"
+    }
+   ]
+  },
+  {
+   "id": "full-time-equivalent-fte-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "20",
+     "max": "",
+     "typed": 30,
+     "got": "200"
+    }
+   ]
+  },
+  {
+   "id": "401k-employer-match-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "1000",
+     "max": "",
+     "typed": 1500,
+     "got": "1000500"
+    }
+   ]
+  },
+  {
+   "id": "stock-option-exercise-calculator",
+   "failingInputs": 2,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    },
+    {
+     "input": 2,
+     "min": "0.01",
+     "max": "",
+     "typed": 0,
+     "got": "0.01"
+    }
+   ]
+  },
+  {
+   "id": "annual-bonus-tax-withholding-calculator",
+   "failingInputs": 1,
+   "inputsTested": 2,
+   "readiness": "ready",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "100",
+     "max": "",
+     "typed": 150,
+     "got": "10050"
+    }
+   ]
+  },
+  {
+   "id": "glassdoor-salary-benchmark-calculator",
+   "failingInputs": 4,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "1000",
+     "max": "",
+     "typed": 1500,
+     "got": "1000500"
+    },
+    {
+     "input": 1,
+     "min": "1000",
+     "max": "",
+     "typed": 1500,
+     "got": "1000500"
+    }
+   ]
+  },
+  {
+   "id": "employee-retention-rate-calculator",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 1,
+     "min": "0",
+     "max": "150",
+     "typed": 75,
+     "got": "1.5"
+    }
+   ]
+  },
+  {
+   "id": "internal-pay-equity-calculator",
+   "failingInputs": 4,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "1000",
+     "max": "",
+     "typed": 1500,
+     "got": "1000500"
+    },
+    {
+     "input": 1,
+     "min": "1000",
+     "max": "",
+     "typed": 1500,
+     "got": "1000500"
+    }
+   ]
+  },
+  {
+   "id": "simple-savings-goal-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "100",
+     "max": "",
+     "typed": 150,
+     "got": "10050"
+    }
+   ]
+  },
+  {
+   "id": "inflation-purchasing-power-calculator",
+   "failingInputs": 2,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "105"
+    },
+    {
+     "input": 1,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "roth-ira-growth-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "credit-card-minimum-payment-calculator",
+   "failingInputs": 2,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "105"
+    },
+    {
+     "input": 2,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "105"
+    }
+   ]
+  },
+  {
+   "id": "fire-financial-independence-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "1000",
+     "max": "",
+     "typed": 1500,
+     "got": "1000500"
+    }
+   ]
+  },
+  {
+   "id": "college-savings-529-calculator",
+   "failingInputs": 1,
+   "inputsTested": 4,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 3,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  },
+  {
+   "id": "hsa-triple-tax-advantage-calculator",
+   "failingInputs": 3,
+   "inputsTested": 4,
+   "readiness": "ready",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 0,
+     "min": "100",
+     "max": "8300",
+     "typed": 4200,
+     "got": "8300"
+    },
+    {
+     "input": 1,
+     "min": "10",
+     "max": "",
+     "typed": 15,
+     "got": "45"
+    }
+   ]
+  },
+  {
+   "id": "compound-annual-growth-rate-cagr",
+   "failingInputs": 1,
+   "inputsTested": 3,
+   "readiness": "hold-generic",
+   "numericTier": "A",
+   "alsoInEventBugList": true,
+   "examples": [
+    {
+     "input": 2,
+     "min": "0.1",
+     "max": "",
+     "typed": 0.2,
+     "got": "0.12"
+    }
+   ]
+  }
+ ]
+}

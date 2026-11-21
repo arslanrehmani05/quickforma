@@ -69,3 +69,7 @@ Tools: `bash scripts/push_manifest.sh`, `node scripts/dev/simulate_publishing_da
 ## Stage 90–100 additions
 `astro/INPUT-DEFECT-REPORT.md` (critical, live defect), `astro/NUMERIC-VERIFICATION-REPORT.md`, `astro/registry/numeric-verification.json`, `tests/numeric/` (reference cases),
 `scripts/dev/browser/verify_numeric.mjs`, `scripts/dev/browser/scan_input_sticks.mjs`, `scripts/dev/rehearse_domain_move.sh`. Studio protections: `astro/pages/studio/index.astro`, `astro/layouts/BaseLayout.astro` (`analytics` prop), header rule in `astro/deploy/vercel.astro.json`.
+
+## Stage 90–100 follow-up (fix branches are LOCAL and separate from this branch)
+`astro/INPUT-DEFECT-FIX-REPORT.md`, `astro/NUMERIC-CORRECTIONS-STATUS.md`, `astro/REVIEWER-PACKAGE.md`, `scripts/verify_token_remediation.mjs`, `astro/registry/keystroke-bound-defect-tools.generated.json`.
+Local branches (git worktrees next to this repository, all based on production `86c831d`): `hotfix/input-onvaluechange`, `fix/numeric-corrections`. Nothing is pushed or merged.

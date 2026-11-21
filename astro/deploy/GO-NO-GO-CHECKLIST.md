@@ -1,4 +1,4 @@
-# Production go / no-go checklist (Stage 80–90). Current verdict: NO-GO
+# Production go / no-go checklist (updated after Stage 90–100 follow-up). Current verdict: NO-GO
 
 Status values: MET (evidence), PARTIAL, NOT MET, UNKNOWN. A release needs every "blocker" row MET. Nothing here is a schedule: no date forces a release.
 
@@ -15,12 +15,16 @@ Status values: MET (evidence), PARTIAL, NOT MET, UNKNOWN. A release needs every 
 | 8 | Studio, GA4, Clarity and crawler restrictions tested | **PARTIAL (implemented and tested locally; to be verified on a Git build)** | Studio is now `noindex, nofollow, noarchive` (meta + `X-Robots-Tag` + `Cache-Control: private, no-store`) and carries no GA4/Clarity; GA4/Clarity remain on every other page (tests). `verify_preview.mjs` now checks these plus Googlebot/Bingbot/GPTBot user-agent fetches of 16 URLs. No `Disallow` (it would stop crawlers from seeing the noindex). Studio code unchanged. Original finding: | GA4 and Clarity are present on Astro pages (tests). **Studio is crawlable** (`robots.txt` has no disallow and the page has no noindex meta) **and loads GA4 and Clarity**, the same as the legacy site today; Clarity could record editors' Studio sessions. Crawler (Googlebot/Bingbot user-agent) fetches on a deployed build not yet run | Claude | code change authorization (small: noindex + no analytics on `/studio`, `X-Robots-Tag` header, `Disallow: /studio`) |
 | 9 | Final production go/no-go review | **NOT MET** | after 1–8 | Technical lead | |
 
-## A2. New blockers found in Stage 90–100
-| # | Blocker | Status | Evidence | Owner |
+## A2. Product-quality blockers (Stage 90–100 and follow-up). Verdict stays NO-GO
+| # | Blocker | Status | Evidence / what is missing | Owner |
 | --- | --- | --- | --- | --- |
-| 10 | **150 tools (29%) overwrite what the visitor types**; 19 of the 61 "ready" tools. A live production defect | **NOT MET** | `INPUT-DEFECT-REPORT.md`, `astro/registry/input-defect-tools.generated.json` | Owner + Claude (fix needs approval; hotfix candidate for `main`) |
-| 11 | Numeric accuracy: of the 25 highest-stakes tools, 0 verified, 6 with wrong or stale numbers, 8 unusable, 2 partial, 9 pending reviewer sign-off | **NOT MET** | `NUMERIC-VERIFICATION-REPORT.md`, `astro/registry/numeric-verification.json` | Owner + qualified reviewer |
-| 12 | "ready" must include "works": add the typed-value check to the release checklist and the readiness gate | NOT MET | | Claude |
+| 10 | Typed input overwritten in 150 tools (event-object bug), live in production | **FIX PREPARED, not shipped** | branch `hotfix/input-onvaluechange` (`02a729b`, from production `86c831d`): 600 handlers in 147 files; guard test; real-typing before/after (150/150 broken -> fixed; 0/52 controls regress). `INPUT-DEFECT-FIX-REPORT.md`. Needs approval to push (blocked by the token) and a production deploy approval | Owner |
+| 10b | **Second defect: a bound applied on the first keystroke** (150 -> `150` becomes `10050`): 62 tools / 89 inputs, 14 of them not affected by the event bug | **NOT FIXED** | `astro/registry/keystroke-bound-defect-tools.generated.json`; proposed InputField draft-while-focused fix; needs approval | Owner |
+| 11 | Six numeric defects (take-home, loan payoff, GPA scale, SBA fee, payroll year, employer SS base) | **FIXES PREPARED, not shipped, not signed off** | branch `fix/numeric-corrections`: 6 independent commits, primary sources, 89/90 browser cases on the combined build. `NUMERIC-CORRECTIONS-STATUS.md` | Claude + reviewers |
+| 11b | Numeric reviewer sign-off | **NOT MET** | no reviewer appointed; `REVIEWER-PACKAGE.md` ready; 0 of 25 tools signed off | Owner |
+| 11c | Further numeric defects found: side-hustle SE tax cap (not in the approved six), SUTA wage base assumption, 2024-era constants elsewhere, debt snowball functional gap | **OPEN** | status report section "Remaining unresolved" | Owner |
+| 12 | "ready" must include "works" (typed values stick, in-range values typeable) | **NOT MET** | detectors exist (`scan_input_sticks.mjs`, `verify_typing_inrange.mjs`); not yet part of the gate | Claude |
+| 13 | **Sanity token still public** (baseline: 1 token-shaped literal in 15 live JS files; variable still in Production and Preview) | **NOT MET** | `scripts/verify_token_remediation.mjs` baseline run; waiting for the owner's role report and actions | **Owner** |
 
 ## B. Engineering evidence already in place (all MET)
 Tests 250/250 and `tsc` clean (re-run after each change); 511 tools and 32 games behaviour parity, 0 real differences; redirect audit; reproducible clean-room build; failure and recovery rehearsal (outage, stale cache, corrupted cache, repeat build identical); publishing pipeline simulation (25 tests); no secret in the repository or its history; protected files unchanged.

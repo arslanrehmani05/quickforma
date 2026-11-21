@@ -4,6 +4,7 @@ import { calculateEnergyPower } from '../../utils/science/physicsEngine';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { DraftInput } from '../ui/DraftInput';
 
 export const WorkEnergyPowerCalculator: React.FC = () => {
   const [mass, setMass] = useState<number>(50);
@@ -33,7 +34,7 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Mass ($m$ in kg)</label>
-            <input
+            <DraftInput
               type="number"
               value={mass}
               onChange={(e) => setMass(parseFloat(e.target.value) || 0)}
@@ -43,7 +44,7 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Velocity ($v$ in m/s)</label>
-            <input
+            <DraftInput
               type="number"
               value={velocity}
               onChange={(e) => setVelocity(parseFloat(e.target.value) || 0)}
@@ -53,7 +54,7 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Height ($h$ in m)</label>
-            <input
+            <DraftInput
               type="number"
               value={height}
               onChange={(e) => setHeight(parseFloat(e.target.value) || 0)}
@@ -63,7 +64,7 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Time ($t$ in s)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.1"
               value={time}

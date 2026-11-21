@@ -3,6 +3,7 @@ import { Sparkles, BarChart3 } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { DraftInput } from '../ui/DraftInput';
 
 export const HypothesisTestCalculator: React.FC = () => {
   const [sampleMean, setSampleMean] = useState<number>(104);
@@ -51,7 +52,7 @@ export const HypothesisTestCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Mean (x̄)</label>
-            <input
+            <DraftInput
               type="number"
               value={sampleMean}
               onChange={(e) => setSampleMean(parseFloat(e.target.value) || 0)}
@@ -61,7 +62,7 @@ export const HypothesisTestCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Hypothesized Mean ($\mu_0$)</label>
-            <input
+            <DraftInput
               type="number"
               value={hypothesizedMean}
               onChange={(e) => setHypothesizedMean(parseFloat(e.target.value) || 0)}
@@ -71,7 +72,7 @@ export const HypothesisTestCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.01"
               value={stdDev}
@@ -82,7 +83,7 @@ export const HypothesisTestCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
-            <input
+            <DraftInput
               type="number"
               min="1"
               value={sampleSize}

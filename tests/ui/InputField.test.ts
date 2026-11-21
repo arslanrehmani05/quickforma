@@ -1,45 +1,37 @@
-// InputField must give handlers the TYPED VALUE through onValueChange and keep onChange as a native ChangeEvent handler.
-// InputField is a hook-free function component, so it is called directly and the rendered <input>'s props are inspected (no DOM needed).
-import { describe, it, expect, vi } from 'vitest';
+// InputField structure (server render; event behaviour is covered by tests/ui/inputDraft.test.ts and by the real-typing browser scripts).
+import { describe, it, expect } from 'vitest';
 import React from 'react';
+import { renderToStaticMarkup } from 'react-dom/server';
 import { InputField } from '../../src/components/ui/InputField';
 
-const findInput = (node: any): any => {
-  if (!node || typeof node !== 'object') return null;
-  if (node.type === 'input') return node;
-  const kids = node.props?.children; const list = Array.isArray(kids) ? kids : [kids];
-  for (const k of list) { const r = findInput(k); if (r) return r; }
-  return null;
-};
-const render = (props: any) => findInput((InputField as any)(props));
-const evt = (value: string) => ({ target: { value }, currentTarget: { value } });
+const html = (props: any) => renderToStaticMarkup(React.createElement(InputField, props));
 
-describe('InputField value callback', () => {
-  it('onValueChange receives the typed text, not the event', () => {
-    const onValueChange = vi.fn(); const input = render({ label: 'Wage', type: 'number', value: 24, onValueChange });
-    input.props.onChange(evt('12.5'));
-    expect(onValueChange).toHaveBeenCalledWith('12.5');
-    expect(Number(onValueChange.mock.calls[0][0])).toBe(12.5);
+describe('InputField markup', () => {
+  it('associates the label with the input and derives the id from the label', () => {
+    const h = html({ label: 'Home Price', type: 'number', value: 350000, onValueChange: () => {} });
+    expect(h).toContain('for="input-home-price"'); expect(h).toContain('id="input-home-price"'); expect(h).toContain('value="350000"');
   });
-  it('typing, decimals and clearing are all delivered (empty string when cleared)', () => {
-    const got: string[] = []; const input = render({ label: 'Rate', value: '', onValueChange: (v: string) => got.push(v) });
-    for (const v of ['1', '12', '12.', '12.5', '']) input.props.onChange(evt(v));
-    expect(got).toEqual(['1', '12', '12.', '12.5', '']);
+  it('controlled fields show the tool value initially (no draft yet) and render no notice', () => {
+    const h = html({ label: 'Rate', type: 'number', value: 6.5, min: 0, max: 20, onValueChange: () => {} });
+    expect(h).toContain('value="6.5"'); expect(h).toContain('min="0"'); expect(h).toContain('max="20"'); expect(h).not.toContain('role="status"'); expect(h).not.toContain('aria-invalid');
   });
-  it('onChange keeps its native meaning: it receives the ChangeEvent', () => {
-    const onChange = vi.fn(); const input = render({ label: 'x', value: 1, onChange }); const e = evt('7');
-    input.props.onChange(e); expect(onChange).toHaveBeenCalledWith(e);
+  it('help text and explicit errors still render; an explicit error wins over notices', () => {
+    expect(html({ label: 'A', value: 1, onValueChange: () => {}, helpText: 'Hint' })).toContain('Hint');
+    const h = html({ label: 'A', value: 1, onValueChange: () => {}, error: 'Required' }); expect(h).toContain('Required'); expect(h).toContain('aria-invalid="true"');
   });
-  it('both callbacks can be used together', () => {
-    const onChange = vi.fn(), onValueChange = vi.fn(); const input = render({ label: 'x', value: 1, onChange, onValueChange });
-    input.props.onChange(evt('3')); expect(onChange).toHaveBeenCalledTimes(1); expect(onValueChange).toHaveBeenCalledWith('3');
+  it('uncontrolled usage (no value or no handler) is unchanged', () => {
+    expect(html({ label: 'Name', defaultValue: 'x' })).toContain('value="x"');
+    expect(html({ label: 'Name', value: 'fixed', readOnly: true })).toContain('value="fixed"');
   });
-  it('without any handler no onChange is attached (uncontrolled usage unchanged)', () => { expect(render({ label: 'x', defaultValue: '1' }).props.onChange).toBeUndefined(); });
-  it('regression for the bug: a handler that does Number(event) gets NaN (documents why onChange must not be used as a value)', () => {
-    expect(Number(evt('12'))).toBeNaN();
+  it('prefix and suffix still render', () => { const h = html({ label: 'A', value: 1, onValueChange: () => {}, prefix: '$', suffix: '%' }); expect(h).toContain('$'); expect(h).toContain('%'); });
+});
+
+import { DraftInput } from '../../src/components/ui/DraftInput';
+describe('DraftInput markup (raw-input replacement)', () => {
+  const dhtml = (props: any) => renderToStaticMarkup(React.createElement(DraftInput, props));
+  it('renders a native input with the same props and className, marked as draft-enabled when controlled', () => {
+    const h = dhtml({ type: 'number', value: 5, onChange: () => {}, min: '0.001', className: 'w-full x' });
+    expect(h).toContain('<input'); expect(h).toContain('value="5"'); expect(h).toContain('min="0.001"'); expect(h).toContain('class="w-full x"'); expect(h).toContain('data-draft="true"'); expect(h).not.toContain('role="status"');
   });
-  it('still renders the label association and id', () => {
-    const el: any = (InputField as any)({ label: 'Home Price', value: 1, onValueChange: () => {} }); const input = findInput(el);
-    expect(input.props.id).toBe('input-home-price');
-  });
+  it('without a value or handler it behaves like a plain input', () => { const h = dhtml({ type: 'text', defaultValue: 'a' }); expect(h).toContain('value="a"'); expect(h).not.toContain('data-draft'); });
 });

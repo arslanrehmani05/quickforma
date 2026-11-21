@@ -44,3 +44,28 @@ The tool applied 15.3% to everything. The correction follows Schedule SE line by
 
 ## Reviewer package
 `astro/REVIEWER-PACKAGE.md`: qualifications (US CPA/EA; SBA 7(a) specialist; registrar/credential evaluator), representative outputs generated from the corrected engines, a per-tool checklist and open questions. **No reviewer has been named and no sign-off is claimed.**
+
+
+---
+
+# Update 2026-11-21: audit corrections (approved) on `fix/numeric-corrections`, head `e56e125`, all local, nothing pushed
+
+| Finding | Tool | Commit | Primary source read | Tests | Status |
+| --- | --- | --- | --- | --- | --- |
+| 3 | roth-ira-growth-calculator | `9c3cd1d` | IRS IR-2025-111 / Notice 2025-67; Pub 590-A Worksheet 2-2 | 22 | corrected |
+| 7 | ebay-final-value-fee-calculator | `063abf9` | eBay selling-fees page (undated, read 2026-11-21) | 9 | corrected; Top Rated 10% toggle unconfirmed |
+| 4 | stock-option-exercise-calculator | `6610dc6` | IRS Rev. Proc. 2025-32; Form 6251 instructions | 14 | corrected (2026 only) |
+| 5 | hsa-triple-tax-advantage-calculator | `4f0ecf8` | IRS Rev. Proc. 2025-19 (read in full): $4,400 / $8,750 | 6 | corrected |
+| 6 | annual-bonus-tax-withholding-calculator | `5acee87` | IRS Pub 15 (2026): 22% / 37% over $1M; SS base $184,500; Form 8959 | 10 | corrected; content record still cites 168,600 (content owner) |
+| 10 | sba-7a-loan-calculator | `eb396d4` | FRED DPRIME (Federal Reserve): prime 7.00% on 2026-11-09 | n/a (default) | default made a dated, editable assumption |
+| 15 | law-school-gpa-calculator | `7e3d82e` | LSAC conversion table on LawHub: A+ 4.33 confirmed | n/a | mapping verified, "official" removed |
+| 20 | overtime, FMLA, severance, PTO | `e56e125` | n/a | n/a | federal-only notes added; state rules not modelled |
+
+Not corrected, with the reason:
+- 8 etsy-fee-calculator: etsy.com/legal/fees returned 403; secondary sources agree with the current values. Unverified.
+- 9 SUTA wage bases: DOL and EY tables were not retrievable as text. Sample state figures seen in secondary summaries (MN 44,000; AK 54,200; WA 78,200; AZ 8,000; CT 20,400) show the 10,000 assumption is wrong for many states; no state table added because I cannot cite a primary source per state. The assumption stays visible and editable.
+- 11 mortgage defaults: illustrative examples. Freddie Mac PMMS (30-year) was 7.28% on 2026-11-19; the default is 6.5%. Not a calculation defect; not changed.
+- 12 other platform fees: Stripe 2.9% + 30 cents matches Stripe's page (undated). PayPal page blocked (403). Others not yet read.
+- 14, 16, 17, 18 academic tools: need a credential evaluator or the issuing bodies' tables; unverified.
+- 19 content records repeating 2024 figures: content owner after the fixes ship (not altered, per the content-ownership restriction).
+Full suite on the branch: 22 files, 252 tests pass; `tsc` clean. Per-tool register of all 194 dependent tools: `NUMERIC-AUDIT-REGISTER.md` (20 resolved, 30 triaged but unverified, 144 not yet reviewed).

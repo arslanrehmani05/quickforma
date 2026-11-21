@@ -1549,16 +1549,16 @@ export const PAYROLL_TAX_ESTIMATOR_SEO: ToolSeoData = {
   },
   overview: {
     heading: "Quick Overview",
-    whatItDoes: "Calculates US Federal payroll tax withholdings—including Social Security (6.2% up to the $168,600 wage base limit), Medicare (1.45% plus 0.9% Additional Medicare), and progressive 2024 Federal Income Tax brackets after the standard deduction.",
+    whatItDoes: "Calculates US Federal payroll tax withholdings—including Social Security (6.2% up to the $184,500 wage base limit), Medicare (1.45% plus 0.9% Additional Medicare), and progressive 2026 Federal Income Tax brackets after the standard deduction.",
     whoShouldUseIt: "W-2 salaried and hourly employees, business owners running payroll, and HR specialists estimating paycheck deductions.",
     whenToUseIt: "Use this estimator when evaluating job offers, verifying paystub withholdings, planning budget take-home pay, or updating Form W-4 elections.",
-    whyItIsUseful: "Many simple online calculators approximate federal tax as a flat 12%, causing major estimation errors. This calculator implements progressive 2024 IRS tax brackets (10% to 37%), official standard deductions ($14,600 Single / $29,200 Married), and Social Security wage base caps."
+    whyItIsUseful: "Many simple online calculators approximate federal tax as a flat 12%, causing major estimation errors. This calculator implements progressive 2026 IRS tax brackets (10% to 37%), official standard deductions ($16,100 Single / $32,200 Married), and Social Security wage base caps."
   },
   keyFeatures: {
     heading: "Key Payroll Features",
     features: [
-      { title: "2024 IRS Progressive Brackets", description: "Models 10%, 12%, 22%, 24%, 32%, 35%, and 37% federal income tax brackets from IRS Rev. Proc. 2023-34." },
-      { title: "FICA Social Security Cap", description: "Accurately caps 6.2% Social Security tax at the official 2024 wage base limit of $168,600." },
+      { title: "2026 IRS Progressive Brackets", description: "Models 10%, 12%, 22%, 24%, 32%, 35%, and 37% federal income tax brackets from IRS Rev. Proc. 2025-32." },
+      { title: "FICA Social Security Cap", description: "Accurately caps 6.2% Social Security tax at the official 2026 wage base limit of $184,500." },
       { title: "Medicare & Surtax Calculation", description: "Includes standard 1.45% Medicare plus the 0.9% Additional Medicare Tax on high earners." },
       { title: "Multiple Pay Frequencies", description: "Supports monthly, semi-monthly, bi-weekly, weekly, and annual paycheck calculations." },
       { title: "100% Client-Side Privacy", description: "Salary numbers are calculated locally in your browser with zero server storage." },
@@ -1576,36 +1576,36 @@ export const PAYROLL_TAX_ESTIMATOR_SEO: ToolSeoData = {
   },
   workedExample: {
     heading: "Worked Real-World Example",
-    title: "Scenario: $5,000 Monthly Gross Pay (Single Filer, 2024 Tax Year)",
+    title: "Scenario: $5,000 Monthly Gross Pay (Single Filer, 2026 Tax Year)",
     scenarioDescription: "A single employee earns $5,000 per month ($60,000 annualized). They want to know their net paycheck after mandatory federal withholdings.",
     sampleInputs: [
       { label: "Gross Pay Per Period", value: "$5,000.00" },
       { label: "Pay Frequency", value: "Monthly (12 periods/yr)" },
       { label: "Filing Status", value: "Single" },
-      { label: "Tax Year", value: "2024" }
+      { label: "Tax Year", value: "2026" }
     ],
     stepsExplanation: [
       "Annualized Gross Pay = $5,000 × 12 = $60,000.00",
       "Social Security (6.2%) = $60,000 × 0.062 = $3,720.00/yr ÷ 12 = $310.00 / month",
       "Medicare (1.45%) = $60,000 × 0.0145 = $870.00/yr ÷ 12 = $72.50 / month",
-      "Standard Deduction (2024 Single) = $14,600.00; Taxable Income = $60,000 - $14,600 = $45,400.00",
-      "Federal Income Tax: 10% on first $11,600 ($1,160) + 12% on remaining $33,800 ($4,056) = $5,216.00/yr ÷ 12 = $434.67 / month",
-      "Total Monthly Withholding = $310.00 (SS) + $72.50 (Med) + $434.67 (Fed) = $817.17 / month",
-      "Net Paycheck = $5,000.00 - $817.17 = $4,182.83 / month"
+      "Standard Deduction (2026 Single) = $16,100.00; Taxable Income = $60,000 - $16,100 = $43,900.00",
+      "Federal Income Tax: 10% on first $12,400 ($1,240) + 12% on remaining $31,500 ($3,780) = $5,020.00/yr ÷ 12 = $418.33 / month",
+      "Total Monthly Withholding = $310.00 (SS) + $72.50 (Med) + $418.33 (Fed) = $800.83 / month",
+      "Net Paycheck = $5,000.00 - $800.83 = $4,199.17 / month"
     ],
-    finalOutput: { label: "Estimated Net Monthly Paycheck", value: "$4,182.83" },
-    summary: "On a $5,000 monthly gross salary, mandatory federal taxes total $817.17/mo (effective total rate: 16.3%), leaving an estimated net paycheck of $4,182.83."
+    finalOutput: { label: "Estimated Net Monthly Paycheck", value: "$4,199.17" },
+    summary: "On a $5,000 monthly gross salary, mandatory federal taxes total $800.83/mo (effective total rate: 16.0%), leaving an estimated net paycheck of $4,199.17."
   },
   howItWorks: {
-    heading: "How It Works (2024 IRS Methodology)",
+    heading: "How It Works (2026 IRS Methodology)",
     type: "math",
-    explanation: "This tool calculates federal payroll taxes using official 2024 IRS tax parameters. Gross pay is annualized, reduced by the applicable standard deduction, and passed through marginal tax brackets. FICA taxes (Social Security and Medicare) are applied to gross wages subject to the $168,600 Social Security cap.",
+    explanation: "This tool calculates federal payroll taxes using official 2026 IRS tax parameters. Gross pay is annualized, reduced by the applicable standard deduction, and passed through marginal tax brackets. FICA taxes (Social Security and Medicare) are applied to gross wages subject to the $184,500 Social Security cap.",
     formulaText: "Net Pay = Gross Pay - [Social Security (6.2%, max $168.6k) + Medicare (1.45%) + Progressive Federal Income Tax(Gross - Standard Deduction)]",
     variables: [
       { symbol: "Gross Pay", description: "Total wages earned during the pay period before deductions" },
-      { symbol: "Social Security", description: "6.2% FICA tax capped at $168,600 of annual earnings ($10,453.20 maximum for 2024)" },
+      { symbol: "Social Security", description: "6.2% FICA tax capped at $184,500 of annual earnings ($11,439.00 maximum for 2026)" },
       { symbol: "Medicare", description: "1.45% FICA tax on all wages, plus 0.9% Additional Medicare on wages exceeding $200k/$250k" },
-      { symbol: "Standard Deduction", description: "2024 baseline tax-free income: $14,600 (Single), $29,200 (Married), $21,900 (HoH)" }
+      { symbol: "Standard Deduction", description: "2026 baseline tax-free income: $16,100 (Single), $32,200 (Married), $24,150 (HoH)" }
     ]
   },
   interpretResults: {
@@ -1626,7 +1626,7 @@ export const PAYROLL_TAX_ESTIMATOR_SEO: ToolSeoData = {
     heading: "Common Payroll Estimator Mistakes",
     mistakes: [
       { mistake: "Assuming Flat Tax Rates", whyItHappens: "Assuming federal tax is flat (e.g. 15% or 20%) ignores the standard deduction and progressive brackets, distorting lower-income estimates.", howToAvoid: "Use progressive bracket calculations that factor in the standard deduction." },
-      { mistake: "Continuing Social Security Past the Cap", whyItHappens: "High earners continue having 6.2% deducted even after surpassing $168,600 in annual earnings.", howToAvoid: "Ensure payroll software stops deducting Social Security tax once the annual wage base limit is reached." }
+      { mistake: "Continuing Social Security Past the Cap", whyItHappens: "High earners continue having 6.2% deducted even after surpassing $184,500 in annual earnings.", howToAvoid: "Ensure payroll software stops deducting Social Security tax once the annual wage base limit is reached." }
     ]
   },
   industryUseCases: {
@@ -1639,10 +1639,10 @@ export const PAYROLL_TAX_ESTIMATOR_SEO: ToolSeoData = {
   faqs: {
     heading: "Frequently Asked Questions",
     faqs: [
-      { question: "What is FICA tax?", answer: "FICA stands for the Federal Insurance Contributions Act. It consists of a 6.2% Social Security tax (capped at $168,600 in 2024) and a 1.45% Medicare tax (uncapped)." },
+      { question: "What is FICA tax?", answer: "FICA stands for the Federal Insurance Contributions Act. It consists of a 6.2% Social Security tax (capped at $184,500 in 2026) and a 1.45% Medicare tax (uncapped)." },
       { question: "Does this calculator include state income taxes?", answer: "No. This tool models US Federal Income Tax and federal FICA taxes. State income tax varies by state (from 0% in TX/FL to 13.3% in CA) and must be calculated separately based on your location." },
-      { question: "What is the 2024 Social Security wage base limit?", answer: "For 2024, the Social Security wage cap is $168,600. Earnings above this amount are exempt from the 6.2% Social Security tax, capping annual employee contributions at $10,453.20." },
-      { question: "How does the standard deduction affect my paycheck?", answer: "The IRS standard deduction ($14,600 for Single, $29,200 for Married in 2024) is subtracted from your annualized gross pay before applying federal income tax brackets, meaning your first dollars of income are tax-free." }
+      { question: "What is the 2026 Social Security wage base limit?", answer: "For 2026, the Social Security wage cap is $184,500. Earnings above this amount are exempt from the 6.2% Social Security tax, capping annual employee contributions at $11,439.00." },
+      { question: "How does the standard deduction affect my paycheck?", answer: "The IRS standard deduction ($16,100 for Single, $32,200 for Married in 2026) is subtracted from your annualized gross pay before applying federal income tax brackets, meaning your first dollars of income are tax-free." }
     ]
   },
   relatedQuestions: {

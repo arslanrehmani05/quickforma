@@ -4,8 +4,8 @@ import {
   calculatePayrollTax, 
   FilingStatus, 
   PayFrequency,
-  STANDARD_DEDUCTION_2024,
-  FICA_2024 
+  TAX_PARAMS,
+  CURRENT_TAX_YEAR
 } from '../../utils/calculators/payrollTax';
 
 export const PayrollTaxEstimator: React.FC = () => {
@@ -52,13 +52,13 @@ export const PayrollTaxEstimator: React.FC = () => {
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900">US Federal Payroll & Net Pay Estimator</h2>
               <p className="text-slate-600 text-xs sm:text-sm">
-                Estimate 2024 FICA (Social Security & Medicare) and progressive Federal Income Tax withholding.
+                Estimate {CURRENT_TAX_YEAR} FICA (Social Security & Medicare) and progressive Federal Income Tax withholding.
               </p>
             </div>
           </div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold self-start sm:self-center">
             <Calendar className="w-3.5 h-3.5 text-indigo-600" />
-            <span>2024 Tax Year (IRS Rules)</span>
+            <span>{CURRENT_TAX_YEAR} Tax Year (IRS Rules)</span>
           </div>
         </div>
 
@@ -112,8 +112,8 @@ export const PayrollTaxEstimator: React.FC = () => {
             {/* Standard Deduction Info Pill */}
             <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-600 space-y-1">
               <div className="flex justify-between font-medium">
-                <span>2024 Standard Deduction:</span>
-                <span className="font-bold text-slate-900">${STANDARD_DEDUCTION_2024[filingStatus].toLocaleString()}</span>
+                <span>{CURRENT_TAX_YEAR} Standard Deduction:</span>
+                <span className="font-bold text-slate-900">${TAX_PARAMS[CURRENT_TAX_YEAR].deduction[filingStatus].toLocaleString()}</span>
               </div>
               <div className="flex justify-between font-medium">
                 <span>Annualized Gross Pay:</span>
@@ -143,7 +143,7 @@ export const PayrollTaxEstimator: React.FC = () => {
               </div>
               {socialSecurityCapReached && (
                 <div className="text-[10px] text-amber-400 bg-amber-950/40 px-2 py-0.5 rounded border border-amber-800/40">
-                  * 2024 Wage base cap ($168,600) reached. 6.2% SS tax is capped at $10,453.20/yr.
+                  * {CURRENT_TAX_YEAR} Wage base cap (${TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE.toLocaleString()}) reached. 6.2% SS tax is capped at ${(TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE * 0.062).toLocaleString(undefined, { minimumFractionDigits: 2 })}/yr.
                 </div>
               )}
 
@@ -184,7 +184,7 @@ export const PayrollTaxEstimator: React.FC = () => {
           <span>IRS Federal Withholding Scope & Assumptions</span>
         </div>
         <p className="leading-relaxed">
-          This calculator models <strong>US Federal Income Tax withholding</strong> and <strong>FICA payroll taxes</strong> (Social Security and Medicare) under <strong>Tax Year 2024</strong> IRS regulations (IRS Rev. Proc. 2023-34 and Notice 2023-75).
+          This calculator models <strong>US Federal Income Tax withholding</strong> and <strong>FICA payroll taxes</strong> (Social Security and Medicare) under <strong>Tax Year {CURRENT_TAX_YEAR}</strong> IRS rules (IRS Rev. Proc. 2025-32 rate tables and standard deduction; Social Security wage base ${TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE.toLocaleString()} per IRS Publication 15).
         </p>
         <p className="leading-relaxed text-slate-500">
           * <strong>Exclusions:</strong> Does not include state income taxes (which vary from 0% in TX/FL/WA to over 13% in CA), local municipal taxes, or voluntary pre-tax payroll deductions (e.g., 401(k), HSA, FSA, or employer-sponsored health insurance). Actual paystub withholding may vary based on Form W-4 elections.

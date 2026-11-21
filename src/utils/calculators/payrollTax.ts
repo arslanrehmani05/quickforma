@@ -1,7 +1,10 @@
 /**
  * US Federal Payroll & FICA Tax Calculation Engine
  * 
- * Based on authoritative IRS parameters for Tax Year 2024:
+ * Parameter sets (calculatePayrollTax takes an optional taxYear, default CURRENT_TAX_YEAR = 2026):
+ * Tax Year 2026 (current): IRS Rev. Proc. 2025-32 (rate tables Tables 1-3, standard deduction $16,100 / $32,200 / $24,150),
+ *   Social Security wage base $184,500 (IRS Publication 15 (2026); SSA), Medicare 1.45%, Additional Medicare Tax 0.9% over $200,000 / $250,000 (IRC 3101(b)(2)).
+ * Tax Year 2024 (historical, kept for reference and regression tests):
  * - IRS Revenue Procedure 2023-34 (2024 Tax Brackets & Standard Deductions)
  * - SSA / IRS Notice 2023-75 (2024 Social Security Wage Base Cap: $168,600)
  * 
@@ -16,8 +19,13 @@
 export type FilingStatus = 'single' | 'married' | 'head_of_household';
 export type PayFrequency = 'annual' | 'monthly' | 'semimonthly' | 'biweekly' | 'weekly';
 
+export type TaxYear = 2024 | 2026;
+export const CURRENT_TAX_YEAR: TaxYear = 2026;
+
 export interface PayrollTaxInputs {
   grossPayPerPeriod: number;
+  /** Tax year whose rules apply (default CURRENT_TAX_YEAR). */
+  taxYear?: TaxYear;
   payFrequency: PayFrequency;
   filingStatus: FilingStatus;
 }
@@ -64,7 +72,7 @@ export const STANDARD_DEDUCTION_2024: Record<FilingStatus, number> = {
 };
 
 // 2024 Federal Income Tax Brackets (IRS Rev. Proc. 2023-34)
-interface TaxBracket {
+export interface TaxBracket {
   upTo: number;
   rate: number;
 }
@@ -99,6 +107,60 @@ export const FEDERAL_BRACKETS_2024: Record<FilingStatus, TaxBracket[]> = {
   ],
 };
 
+// ---- Tax Year 2026 (IRS Rev. Proc. 2025-32; SSA/IRS Pub 15 for the wage base) ----
+export const FICA_2026 = {
+  SOCIAL_SECURITY_RATE: 0.062,
+  SOCIAL_SECURITY_WAGE_BASE: 184500,
+  MEDICARE_RATE: 0.0145,
+  ADDITIONAL_MEDICARE_RATE: 0.009,
+  ADDITIONAL_MEDICARE_THRESHOLD_SINGLE: 200000,
+  ADDITIONAL_MEDICARE_THRESHOLD_MARRIED: 250000,
+  ADDITIONAL_MEDICARE_THRESHOLD_HOH: 200000,
+};
+
+// Rev. Proc. 2025-32 section 4.14: single $16,100; married filing jointly $32,200; head of household $24,150
+export const STANDARD_DEDUCTION_2026: Record<FilingStatus, number> = {
+  single: 16100,
+  married: 32200,
+  head_of_household: 24150,
+};
+
+// Rev. Proc. 2025-32 section 3.01 Tables 3 (unmarried), 1 (joint), 2 (head of household): upper limit of each bracket
+export const FEDERAL_BRACKETS_2026: Record<FilingStatus, TaxBracket[]> = {
+  single: [
+    { upTo: 12400, rate: 0.10 },
+    { upTo: 50400, rate: 0.12 },
+    { upTo: 105700, rate: 0.22 },
+    { upTo: 201775, rate: 0.24 },
+    { upTo: 256225, rate: 0.32 },
+    { upTo: 640600, rate: 0.35 },
+    { upTo: Infinity, rate: 0.37 },
+  ],
+  married: [
+    { upTo: 24800, rate: 0.10 },
+    { upTo: 100800, rate: 0.12 },
+    { upTo: 211400, rate: 0.22 },
+    { upTo: 403550, rate: 0.24 },
+    { upTo: 512450, rate: 0.32 },
+    { upTo: 768700, rate: 0.35 },
+    { upTo: Infinity, rate: 0.37 },
+  ],
+  head_of_household: [
+    { upTo: 17700, rate: 0.10 },
+    { upTo: 67450, rate: 0.12 },
+    { upTo: 105700, rate: 0.22 },
+    { upTo: 201750, rate: 0.24 },
+    { upTo: 256200, rate: 0.32 },
+    { upTo: 640600, rate: 0.35 },
+    { upTo: Infinity, rate: 0.37 },
+  ],
+};
+
+export const TAX_PARAMS = {
+  2024: { fica: FICA_2024, deduction: STANDARD_DEDUCTION_2024, brackets: FEDERAL_BRACKETS_2024 },
+  2026: { fica: FICA_2026, deduction: STANDARD_DEDUCTION_2026, brackets: FEDERAL_BRACKETS_2026 },
+} as const;
+
 export const PERIODS_PER_YEAR: Record<PayFrequency, number> = {
   annual: 1,
   monthly: 12,
@@ -108,6 +170,7 @@ export const PERIODS_PER_YEAR: Record<PayFrequency, number> = {
 };
 
 export function calculatePayrollTax(inputs: PayrollTaxInputs): PayrollTaxOutputs {
+  const P = TAX_PARAMS[inputs.taxYear ?? CURRENT_TAX_YEAR] ?? TAX_PARAMS[CURRENT_TAX_YEAR];
   const grossPayPeriod = Math.max(0, Number(inputs.grossPayPerPeriod) || 0);
   const payFrequency = inputs.payFrequency || 'monthly';
   const filingStatus = inputs.filingStatus || 'single';
@@ -139,30 +202,30 @@ export function calculatePayrollTax(inputs: PayrollTaxInputs): PayrollTaxOutputs
     };
   }
 
-  // 1. Social Security (6.2% up to $168,600 wage base)
-  const taxableSocialSecurity = Math.min(annualGrossPay, FICA_2024.SOCIAL_SECURITY_WAGE_BASE);
-  const annualSocialSecurity = taxableSocialSecurity * FICA_2024.SOCIAL_SECURITY_RATE;
+  // 1. Social Security (6.2% up to the wage base)
+  const taxableSocialSecurity = Math.min(annualGrossPay, P.fica.SOCIAL_SECURITY_WAGE_BASE);
+  const annualSocialSecurity = taxableSocialSecurity * P.fica.SOCIAL_SECURITY_RATE;
   const socialSecurityPeriod = annualSocialSecurity / periods;
-  const socialSecurityCapReached = annualGrossPay > FICA_2024.SOCIAL_SECURITY_WAGE_BASE;
+  const socialSecurityCapReached = annualGrossPay > P.fica.SOCIAL_SECURITY_WAGE_BASE;
 
   // 2. Medicare (1.45% all wages + 0.9% additional over threshold)
   const addlThreshold = filingStatus === 'married' 
-    ? FICA_2024.ADDITIONAL_MEDICARE_THRESHOLD_MARRIED 
-    : FICA_2024.ADDITIONAL_MEDICARE_THRESHOLD_SINGLE;
+    ? P.fica.ADDITIONAL_MEDICARE_THRESHOLD_MARRIED 
+    : P.fica.ADDITIONAL_MEDICARE_THRESHOLD_SINGLE;
 
-  const baseAnnualMedicare = annualGrossPay * FICA_2024.MEDICARE_RATE;
-  const addlAnnualMedicare = Math.max(0, annualGrossPay - addlThreshold) * FICA_2024.ADDITIONAL_MEDICARE_RATE;
+  const baseAnnualMedicare = annualGrossPay * P.fica.MEDICARE_RATE;
+  const addlAnnualMedicare = Math.max(0, annualGrossPay - addlThreshold) * P.fica.ADDITIONAL_MEDICARE_RATE;
   const annualMedicare = baseAnnualMedicare + addlAnnualMedicare;
 
   const medicarePeriod = baseAnnualMedicare / periods;
   const additionalMedicarePeriod = addlAnnualMedicare / periods;
   const totalFicaPeriod = socialSecurityPeriod + medicarePeriod + additionalMedicarePeriod;
 
-  // 3. Federal Income Tax (Progressive marginal brackets after 2024 standard deduction)
-  const standardDeduction = STANDARD_DEDUCTION_2024[filingStatus];
+  // 3. Federal Income Tax (Progressive marginal brackets after the standard deduction)
+  const standardDeduction = P.deduction[filingStatus];
   const annualTaxableIncome = Math.max(0, annualGrossPay - standardDeduction);
 
-  const brackets = FEDERAL_BRACKETS_2024[filingStatus];
+  const brackets = P.brackets[filingStatus];
   let annualFederalTax = 0;
   let prevLimit = 0;
   let marginalBracketPercent = 0;

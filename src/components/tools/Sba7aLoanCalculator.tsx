@@ -8,7 +8,7 @@ import { sbaUpfrontFee } from '../../utils/calculators/sbaFees';
 
 export const Sba7aLoanCalculator: React.FC = () => {
   const [loanAmount, setLoanAmount] = useState<number>(500000);
-  const [primeRate, setPrimeRate] = useState<number>(8.5);
+  const [primeRate, setPrimeRate] = useState<number>(7.0); // bank prime loan rate 7.00% on 2026-11-09 (FRED DPRIME, Federal Reserve H.15); an editable, dated assumption
   const [lenderSpread, setLenderSpread] = useState<number>(2.75);
   const [termYears, setTermYears] = useState<number>(10);
   const [packagingFees, setPackagingFees] = useState<number>(5000);
@@ -40,7 +40,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
           />
           <ResetButton onReset={() => {
             setLoanAmount(500000);
-            setPrimeRate(8.5);
+            setPrimeRate(7.0);
             setLenderSpread(2.75);
             setTermYears(10);
             setPackagingFees(5000);
@@ -51,7 +51,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
           <div className="space-y-4">
             <InputField label="SBA Loan Request Amount ($)" type="number" prefix="$" value={loanAmount} onChange={(e) => setLoanAmount(Number(e.target.value))} />
             <div className="grid grid-cols-2 gap-3">
-              <InputField label="Prime Rate (%)" type="number" suffix="%" value={primeRate} onChange={(e) => setPrimeRate(Number(e.target.value))} />
+              <InputField label="Prime Rate (%)" helpText="Default 7.00% = bank prime loan rate on 2026-11-09 (FRED). Enter the current rate." type="number" suffix="%" value={primeRate} onChange={(e) => setPrimeRate(Number(e.target.value))} />
               <InputField label="Lender Spread (%)" type="number" suffix="%" value={lenderSpread} onChange={(e) => setLenderSpread(Number(e.target.value))} />
             </div>
             <div className="grid grid-cols-2 gap-3">

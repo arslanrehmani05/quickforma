@@ -1472,13 +1472,13 @@ export const GPA_SCALE_CONVERTER_SEO: ToolSeoData = {
     ],
     stepsExplanation: [
       "Unweighted Baseline = 3.60 / 4.0 = 3.60 GPA",
-      "US Letter Grade Mapping: 3.60 falls in the A- interval (3.65 - 3.84 threshold boundary = A- / Very Good)",
-      "College Board Percentage Curve Interval: 90% – 92% (compared to crude linear ratio of 90.0%)",
-      "4.33 Scale Normalization = (3.60 ÷ 4.0) × 4.33 = 3.90",
-      "5.0 Scale Normalization = (3.60 ÷ 4.0) × 5.0 = 4.50"
+      "US Letter Grade Mapping: 3.60 falls in the B+ interval (3.25 - 3.64 = B+ / Good, Above Average)",
+      "College Board Percentage Curve Interval: 87% – 89% (compared to crude linear ratio of 90.0%)",
+      "4.33 Scale Conversion: letter grades below A+ carry the same points on the 4.0 and 4.33 scales, so 3.60 stays 3.60",
+      "5.0 Scale Estimate (proportional approximation) = (3.60 ÷ 4.0) × 5.0 = 4.50"
     ],
     finalOutput: { label: "Equivalent Grade & Range", value: "A- (90% – 92%)" },
-    summary: "A 3.60 GPA on a standard 4.0 scale corresponds to an A- letter grade (90%–92% academic curve range) and normalizes to a 3.90 on a 4.33 scale."
+    summary: "A 3.60 GPA on a standard 4.0 scale corresponds to a B+ letter grade (87%–89% academic curve range), is unchanged (3.60) on a 4.33 scale, and is estimated at 4.50 on a 5.0 weighted scale."
   },
   howItWorks: {
     heading: "How It Works (Academic Logic vs Mathematical Ratio)",

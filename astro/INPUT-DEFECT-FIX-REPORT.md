@@ -101,3 +101,34 @@ Fix at the source, once, in `InputField`: keep what the visitor is typing as loc
 
 ## How to ship (when separately approved)
 1. Review the diff (155 files; the codemod makes it mechanical). 2. Preview deployment of the hotfix branch built from production settings (it is a branch of `main`, so a Vercel preview is produced automatically if pushed; **pushing is blocked until the token is remediated**). 3. Run `verify_typing.mjs` and `verify_typing_inrange.mjs` on the preview. 4. Merge to `main` = production deploy (separate approval); rollback = revert commit or Vercel instant rollback (rehearsed).
+
+
+---
+
+# Update: second defect FIXED locally (draft-while-focused), commit `cd89994` on `hotfix/input-onvaluechange`
+
+## Behaviour (as approved)
+- While a field has focus it shows **exactly what the visitor typed** (the draft). Every change still reaches the tool, which keeps its own clamped value for calculations, so intermediate values are never rewritten (typing `150` into a minimum-100 field stays `150`).
+- On blur the draft is dropped and the field shows the value the tool actually uses. **If that differs from what was typed, a visible notice says so** (`role="status"`, announced to screen readers): "Minimum is 100. Using 100.", "Maximum is 300. Using 300.", "Enter a value. Using 100.", `"-" is not a number. Using 0.`, "Value adjusted. Using 1." No silent changes.
+- Empty fields can be empty while editing; decimals (`12.`, `.5`), leading minus and existing values are editable; a notice disappears as soon as the visitor types again.
+- Implemented once in `InputField` and (for tools that render raw inputs) in a new `DraftInput`; the logic is pure and unit-tested (`src/components/ui/inputDraft.ts`).
+
+## Coverage of the scenarios you listed
+| Required case | Unit test (pure logic) | Real browser scenario (real key events) |
+| --- | --- | --- |
+| Typing `150` into a field with minimum 100 | "REGRESSION: typing 150 into minimum 100 (old behaviour produced 10050)"; also 1500 into minimum 1000, fractional minimum 0.1, maximum | S1 |
+| Replacing an existing value | select-all then type; editing in place | S2 |
+| Clearing and re-entering | Backspace to empty shows an empty field, then a new value; empty on blur is announced | S3 |
+| Decimal and negative values where permitted | `12.`, `12.5`, `.5`; `-5` accepted where allowed, announced where not | S4, S5 |
+| Values below minimum and above maximum | typed text preserved while typing; notice after blur | S6, S7 |
+| Keyboard navigation | n/a | S8: Tab leaves the field and resolves it, Shift+Tab returns, ArrowUp steps the typed value |
+| Mobile input | n/a | S9: mobile device emulation with touch and `Input.insertText` (soft-keyboard style) |
+Unit tests: 21 (`tests/ui/inputDraft.test.ts`) + 7 markup tests; full production suite on the hotfix branch: **15 files, 142 tests pass; `tsc` clean.**
+
+## Results
+- **Scenario run on the build (real browser): 82 tools (the 62 affected + 20 controls), 233 inputs: 0 failures.** One flagged item (`employee-retention-rate-calculator`) is a test artefact: that input's `max` is the current value of another field, which my script had changed in an earlier step.
+- 2 tools showed the new notice explaining a bound that the HTML never declared (the tool enforces it in its handler), which is the intended "no silent change" behaviour.
+- **6 of the 62 tools render raw `<input>` elements** (z-score-calculator, moles-molarity-calculator, stoichiometry-percent-yield-calculator, confidence-interval-calculator, work-energy-power-calculator, hypothesis-test-calculator), which `InputField` cannot reach. They were converted to `DraftInput` (same props and class names) by a TypeScript-AST codemod: **19 inputs in 6 files**. Their visual appearance should be reviewed (the notice adds one line under the field when a value is adjusted).
+- **9 other tools still use raw number inputs** that are not draft-enabled (break-even-calculator, currency-converter, eoq-calculator, cumulative-gpa-calculator, sequence-series-calculator, force-friction-momentum-calculator, volumetric-weight-calculator, student-budget-planner, law-of-sines-cosines-calculator). They did not show the bound defect, so they were left unchanged; they keep native behaviour (for example a leading 0 after clearing).
+- **Full 511-tool bound-aware regression scan on the new build: 0 tools (0 inputs) where a value inside the input's own range cannot be typed** (it was 62 tools / 89 inputs before the fix, 465 tools with number inputs tested). Raw results: `astro/registry/input-inrange-scan-hotfix.generated.json`.
+- Combined with the numeric branch in a throwaway merge: 20 test files, **221 tests pass**; real-browser numeric cases **92 of 92 pass**.

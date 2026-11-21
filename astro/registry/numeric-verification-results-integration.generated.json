@@ -1652,16 +1652,17 @@
   "id": "side-hustle-tax-calculator",
   "tier": "A1",
   "sources": [
-   "IRS Schedule SE: SE tax = 15.3% on 92.35% of net earnings, Social Security part (12.4%) only up to the wage base (2026: $184,500), no SE tax under $400 net"
+   "IRS Schedule SE (Form 1040) 2026: 92.35%; 12.4% on the smaller of SE earnings or ($184,500 minus Social Security wages from other employment); 2.9% Medicare; $400 minimum",
+   "IRS Form 8959 Part II: Additional Medicare Tax 0.9% (shown separately)"
   ],
   "cases": [
    {
-    "name": "default 36,000 - 6,500 net 29,500: SE tax 4,168",
+    "name": "default 36,000 - 6,500 net 29,500: SE tax 4,168.22",
     "ok": true,
     "setupErrors": [],
     "checks": [
      {
-      "near": "SELF-EMPLOYMENT TAX (15.3%)",
+      "near": "SELF-EMPLOYMENT TAX",
       "expected": 4168.2172,
       "got": 4168,
       "tol": 1,
@@ -1671,24 +1672,54 @@
     "textContains": []
    },
    {
-    "name": "INPUT DEFECT + CAP: 250,000 net, SE tax with the wage-base cap",
-    "ok": false,
+    "name": "250,000 net, no other wages: 29,573.375 (was 35,324 with a flat 15.3%)",
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
-      "near": "SELF-EMPLOYMENT TAX (15.3%)",
+      "near": "SELF-EMPLOYMENT TAX",
       "expected": 29573.375,
-      "got": 35324,
+      "got": 29573,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
-    "note": "KNOWN DEFECTS: inputs cannot be edited; and the component applies 15.3% to all earnings (no Social Security cap), overstating SE tax at high income"
+    "note": "reference reproduced two ways in tests/calculators/selfEmploymentTax.test.ts"
+   },
+   {
+    "name": "100,000 net with 100,000 of W-2 Social Security wages: 13,156.15",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "SELF-EMPLOYMENT TAX",
+      "expected": 13156.15,
+      "got": 13156,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "W-2 wages at the base: only Medicare on 50,000 net = 1,339.08",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "SELF-EMPLOYMENT TAX",
+      "expected": 1339.075,
+      "got": 1339,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 4,
+  "failed": 0
  },
  {
   "id": "take-home-pay-paycheck-calculator",

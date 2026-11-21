@@ -73,3 +73,7 @@ Tools: `bash scripts/push_manifest.sh`, `node scripts/dev/simulate_publishing_da
 ## Stage 90–100 follow-up (fix branches are LOCAL and separate from this branch)
 `astro/INPUT-DEFECT-FIX-REPORT.md`, `astro/NUMERIC-CORRECTIONS-STATUS.md`, `astro/REVIEWER-PACKAGE.md`, `scripts/verify_token_remediation.mjs`, `astro/registry/keystroke-bound-defect-tools.generated.json`.
 Local branches (git worktrees next to this repository, all based on production `86c831d`): `hotfix/input-onvaluechange`, `fix/numeric-corrections`. Nothing is pushed or merged.
+
+## Stage follow-up 2 (still local, nothing pushed)
+`astro/NUMERIC-AUDIT-511.md` (read-only audit of all 511 tools), `astro/DEBT-CALCULATOR-SPEC.md` (specification only), `scripts/audit_regulatory_classes.ts`, `scripts/audit_constants.mjs`,
+`astro/registry/numeric-audit-*.generated.json`. Local branches: `hotfix/input-onvaluechange` (both input fixes) and `fix/numeric-corrections` (seven numeric corrections), separate from this branch.

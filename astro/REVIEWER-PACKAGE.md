@@ -6,7 +6,7 @@ This package is what a qualified reviewer needs to judge the rules, formulas and
 ## 1. Reviewer roles and qualifications
 | Reviewer | Qualification to look for | Tools | What they must decide |
 | --- | --- | --- | --- |
-| **US tax and payroll professional** | CPA or IRS Enrolled Agent with payroll and individual-income-tax experience; can read IRS Rev. Procs and Publication 15 | payroll-tax-estimator, take-home-pay-paycheck-calculator, employee-cost-to-employer-calculator (and later: severance, bonus, side-hustle, HSA, overtime) | Is an annualised-bracket estimate acceptable for the stated purpose or must it follow Publication 15-T percentage-method withholding? Are the Single/Joint/Head-of-household tables, standard deductions, FICA and Additional Medicare rules applied correctly? Is the pre-tax treatment (FICA base unchanged) acceptable? Is the SUTA 10,000 wage-base assumption acceptable or must a state table be added? What disclaimers are required? |
+| **US tax and payroll professional** | CPA or IRS Enrolled Agent with payroll and individual-income-tax experience; can read IRS Rev. Procs and Publication 15 | payroll-tax-estimator, take-home-pay-paycheck-calculator, employee-cost-to-employer-calculator, **side-hustle-tax-calculator** (and later: severance, bonus, side-hustle, HSA, overtime) | Is an annualised-bracket estimate acceptable for the stated purpose or must it follow Publication 15-T percentage-method withholding? Are the Single/Joint/Head-of-household tables, standard deductions, FICA and Additional Medicare rules applied correctly? Is the pre-tax treatment (FICA base unchanged) acceptable? Is the SUTA 10,000 wage-base assumption acceptable or must a state table be added? What disclaimers are required? |
 | **SBA 7(a) lending specialist** | Lender-side SBA loan officer or packager with current SOP 50 10 knowledge | sba-7a-loan-calculator | Is the fee on the guaranteed portion with the FY2027 tiers presented correctly? Should the guaranty percentage be an input? Which fee waivers (veteran Express, manufacturers, other FY2027 relief) must be modelled? Is financing of the fee and packaging charges a realistic default? Who maintains the schedule each October 1? |
 | **Academic registrar or credential evaluator** | Registrar, admissions or credential-evaluation experience (for example a NACES-member evaluator) | gpa-scale-converter (and gpa-calculator, final-grade-calculator) | Are 4.0 <-> 4.33 conversions (identity below A+) acceptable? Should the 5.0 weighted estimate be kept, shown as a range, or removed? Should the tool ask which scale the institution uses for A+? Is the percentage/letter table acceptable or misleading? |
 | **Finance professional** (optional, for the loan-payoff and debt tools) | Lending or personal-finance background | loan-payoff-calculator, debt tools | Payment-timing and compounding assumptions; wording of "payment too low" |
@@ -17,6 +17,7 @@ This package is what a qualified reviewer needs to judge the rules, formulas and
 - This document, the per-tool notes (`docs/numeric-corrections/*.md`), and the case files (`tests/numeric/*.mjs` in the migration branch; `tests/calculators/*.test.ts` in the fix branch).
 - Primary sources already read: IRS Rev. Proc. 2025-32 (tables 1–3, section 4.14), IRS Publication 15 (2026), SBA Information Notices 5000-881797 (FY2027) and 5000-872051 (FY2026, expired), sba.gov 7(a) terms and conditions, and six university registrar pages for the GPA scale (listed in the GPA note). Dates checked: 2026-11-21.
 - The live tool pages for interactive checking after the fixes are deployed to a preview (not yet possible: nothing is pushed).
+- Status of every tool in the register: **`pending_external_review`**. Automated tests establish computational consistency; they do not establish that the underlying tax or financial rules are legally correct.
 
 ## 3. Representative outputs of the corrected engines (generated from the fix branch)
 ### Payroll tax estimator (2026 rules, annual gross, Single / Married filing jointly / Head of household)
@@ -71,6 +72,19 @@ This package is what a qualified reviewer needs to judge the rules, formulas and
 | $2,000,000.00 | $1,500,000.00 | $53,750.00 |
 
 
+
+### Self-employment tax (Schedule SE 2026; Additional Medicare Tax shown separately)
+| Net profit | Other W-2 Social Security wages | Social Security | Medicare | **SE tax** | Additional Medicare Tax (Form 8959) |
+| --- | --- | --- | --- | --- | --- |
+| $29,500.00 | $0.00 | $3,378.16 | $790.05 | **$4,168.22** | $0.00 |
+| $100,000.00 | $0.00 | $11,451.40 | $2,678.15 | **$14,129.55** | $0.00 |
+| $100,000.00 | $100,000.00 | $10,478.00 | $2,678.15 | **$13,156.15** | $0.00 |
+| $200,000.00 | $0.00 | $22,878.00 | $5,356.30 | **$28,234.30** | $0.00 |
+| $250,000.00 | $0.00 | $22,878.00 | $6,695.38 | **$29,573.38** | $277.88 |
+| $250,000.00 | $150,000.00 | $4,278.00 | $6,695.38 | **$10,973.38** | $1,627.87 |
+| $50,000.00 | $184,500.00 | $0.00 | $1,339.08 | **$1,339.08** | $276.08 |
+
+
 ## 4. Review checklist per tool (the reviewer fills this in; empty means unsigned)
 | Tool | Rules/tables correct? | Method acceptable? | Disclaimers adequate? | Verdict (sign off / changes / reject) | Name, credential, date |
 | --- | --- | --- | --- | --- | --- |
@@ -80,6 +94,7 @@ This package is what a qualified reviewer needs to judge the rules, formulas and
 | sba-7a-loan-calculator | | | | | |
 | gpa-scale-converter | | | | | |
 | loan-payoff-calculator | | | | | |
+| side-hustle-tax-calculator | | | | | |
 Sign-offs are recorded in `astro/registry/numeric-verification.json` (`signedOffBy`); a tool is not indexable until its entry is filled in by a named reviewer.
 
 ## 5. Open questions that the reviewers must answer (collected from the correction notes)

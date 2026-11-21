@@ -26,7 +26,7 @@ describe('numeric verification register', () => {
   it('has one row per case file and every row has a status and sources', () => {
     const files = fs.readdirSync(dir).filter((f) => f.endsWith('.mjs') && !f.startsWith('_')).map((f) => f.replace('.mjs', '')).sort();
     expect(reg.rows.map((r: any) => r.id).sort()).toEqual(files);
-    for (const r of reg.rows) { expect(r.status).not.toBe('unreviewed'); expect(r.sources?.length).toBeGreaterThan(0); expect(r.signedOffBy).toBeNull(); }
+    for (const r of reg.rows) { expect(r.status).not.toBe('unreviewed'); expect(r.sources?.length).toBeGreaterThan(0); expect(r.signedOffBy).toBeNull(); expect(r.reviewStatus).toBe('pending_external_review'); }
   });
   it('no tool is marked verified without a recorded reviewer sign-off policy: summary counts add up', () => {
     const s = reg.summary; expect(s['verified-pending-signoff'] + s.partial + s.defect + s.stale + s['input-broken']).toBe(s.tools);

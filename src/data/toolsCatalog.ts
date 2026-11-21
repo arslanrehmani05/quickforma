@@ -163,7 +163,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Salary to Hourly Converter",
     "category": "hr",
     "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Convert annual salary into equivalent hourly, daily, weekly, and monthly rates.",
+    "description": "Convert an annual salary to an hourly rate, or an hourly rate to an annual salary, based on 2,080 hours a year.",
     "iconName": "Scale",
     "keywords": [
       "salary to hourly",
@@ -172,7 +172,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "annual income rate"
     ],
     "metaTitle": "Salary to Hourly Rate Converter \u2014 QuickForma",
-    "metaDescription": "Convert annual salary to hourly, weekly, and monthly pay rates.",
+    "metaDescription": "Convert an annual salary to an hourly rate, or an hourly rate to an annual salary, based on 2,080 hours a year.",
     "subcategory": "hr:wages-salary",
     "subcategoryLabel": "Wages & Salary Conversion"
   },
@@ -3650,7 +3650,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Credit Card & Debt Acceleration Payoff",
     "category": "finance",
     "categoryLabel": "Business Finance & Accounting",
-    "description": "Compares Debt Snowball (lowest balance first) vs Debt Avalanche (highest interest first) payoff schedules.",
+    "description": "Estimate payoff time and interest saved when you add extra monthly payments to combined debt at an average APR.",
     "iconName": "CreditCard",
     "badge": "New",
     "keywords": [
@@ -3660,7 +3660,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Credit Card & Debt Acceleration Payoff \u2014 QuickForma",
-    "metaDescription": "Free online Credit Card & Debt Acceleration Payoff. Compares Debt Snowball (lowest balance first) vs Debt Avalanche (highest interest first) payoff schedules. Fast, private, client-side execution.",
+    "metaDescription": "Estimate how extra monthly payments shorten your payoff time and cut total interest on combined debt at an average APR. Free and private.",
     "subcategory": "finance:loans-debt",
     "subcategoryLabel": "Loans, Debt & Payoff"
   },

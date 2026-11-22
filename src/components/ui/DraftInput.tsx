@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useId, useState } from 'react';
 import { EMPTY_DRAFT, onBlurResolve, onTyped, shownValue, type DraftState } from './inputDraft';
 
 export interface DraftInputProps extends React.InputHTMLAttributes<HTMLInputElement> {
@@ -14,7 +14,9 @@ export interface DraftInputProps extends React.InputHTMLAttributes<HTMLInputElem
 export const DraftInput: React.FC<DraftInputProps> = ({ value, onChange, onBlur, id, noticeClassName = 'block text-xs text-amber-700 font-medium mt-1', ...props }) => {
   const [state, setState] = useState<DraftState>(EMPTY_DRAFT);
   const controlled = value !== undefined && Boolean(onChange);
-  const noticeId = id ? `${id}-notice` : undefined;
+  const generatedId = useId();
+  // The notice must be programmatically tied to the input even when the tool gave the raw input no id (found by the visual regression run).
+  const noticeId = `${id || generatedId}-notice`;
   const notice = controlled ? state.notice : null;
   return (
     <>

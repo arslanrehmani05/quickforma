@@ -132,3 +132,8 @@ Unit tests: 21 (`tests/ui/inputDraft.test.ts`) + 7 markup tests; full production
 - **9 other tools still use raw number inputs** that are not draft-enabled (break-even-calculator, currency-converter, eoq-calculator, cumulative-gpa-calculator, sequence-series-calculator, force-friction-momentum-calculator, volumetric-weight-calculator, student-budget-planner, law-of-sines-cosines-calculator). They did not show the bound defect, so they were left unchanged; they keep native behaviour (for example a leading 0 after clearing).
 - **Full 511-tool bound-aware regression scan on the new build: 0 tools (0 inputs) where a value inside the input's own range cannot be typed** (it was 62 tools / 89 inputs before the fix, 465 tools with number inputs tested). Raw results: `astro/registry/input-inrange-scan-hotfix.generated.json`.
 - Combined with the numeric branch in a throwaway merge: 20 test files, **221 tests pass**; real-browser numeric cases **92 of 92 pass**.
+
+
+---
+# Update 2026-11-22: DraftInput regression evidence, hotfix head `aab44f5`
+Six converted tools compared with production at 1280x900 and 390x844 (touch): pixel-identical at rest in 12/12 pairs; 144/144 layout, style, overflow, notice-placement, accessibility-tree and keyboard checks pass. The run found one real defect (the notice was not linked with `aria-describedby` for inputs without an id), fixed in `DraftInput` with a generated id. Real screen-reader speech was not tested. Full report and screenshots: `docs/draftinput-visual-regression/` on the hotfix branch.

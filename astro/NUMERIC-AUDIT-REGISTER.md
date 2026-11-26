@@ -5,27 +5,27 @@ No status below means signed off: every tool stays `pending_external_review`. "r
 
 | Status | Tools | Share |
 | --- | --- | --- |
-| unreviewed | 144 | 74.2% |
+| unreviewed | 137 | 70.6% |
 | unverified_needs_reviewer | 17 | 8.8% |
+| corrected_pending_review | 13 | 6.7% |
 | unverified_source_blocked | 13 | 6.7% |
-| corrected_pending_review | 12 | 6.2% |
+| reviewed_consistent | 9 | 4.6% |
 | relabelled | 5 | 2.6% |
-| reviewed_consistent | 3 | 1.5% |
 
-Total 194. Resolved against a source (corrected, relabelled or consistent): 20 (10.3%). Triaged but unverified (source blocked or needs a reviewer): 30. Not yet reviewed: 144 (74.2%).
+Total 194. Resolved against a source (corrected, relabelled or consistent): 27 (13.9%). Triaged but unverified (source blocked or needs a reviewer): 30. Not yet reviewed: 137 (70.6%).
 
 ## By rule class (a tool can be in several)
 
 | Class | Tools | Corrected / relabelled / consistent | Unverified | Unreviewed |
 | --- | --- | --- | --- | --- |
-| P1 payroll and income tax | 26 | 11 | 1 | 14 |
-| P10 financial benchmarks | 39 | 5 | 0 | 34 |
-| P2 lending and mortgage | 25 | 4 | 0 | 21 |
+| P1 payroll and income tax | 26 | 12 | 1 | 13 |
+| P10 financial benchmarks | 39 | 9 | 0 | 30 |
+| P2 lending and mortgage | 25 | 11 | 0 | 14 |
 | P3 academic grading | 44 | 3 | 17 | 24 |
 | P4 wage-hour and labor rules | 30 | 7 | 5 | 18 |
 | P5 platform and marketplace fees | 25 | 2 | 11 | 12 |
 | P6 shipping, customs and trade | 16 | 0 | 0 | 16 |
-| P7 real estate and housing | 39 | 1 | 6 | 32 |
+| P7 real estate and housing | 39 | 3 | 6 | 30 |
 | P8 estate, gift and insurance | 16 | 1 | 0 | 15 |
 | P9 health and safety formulas | 2 | 0 | 0 | 2 |
 
@@ -48,16 +48,21 @@ Total 194. Resolved against a source (corrected, relabelled or consistent): 20 (
 | college-gpa-calculator | unverified_needs_reviewer | 18 | weighting conventions are school-specific |
 | ebay-final-value-fee-calculator | corrected_pending_review | 7 | eBay fees page read 2026-11-21 (undated) |
 | tiktok-shop-fee-calculator | unverified_source_blocked | 12 | vendor fee page not retrieved (403/blocked) or not yet read; add source URL and as-of date |
+| amortization-schedule-extra-payments | reviewed_consistent |  | formula read: standard definition or annuity maths, no external rule; lender-specific terms are user inputs |
 | employee-cost-to-employer-calculator | corrected_pending_review | 1 | SS base 2026; SUTA wage base remains an editable assumption (finding 9) |
 | contractor-vs-employee-cost-calculator | unverified_source_blocked | 9 | SUTA wage base: DOL document blocked; sample state figures only from secondary sources |
 | take-home-pay-paycheck-calculator | corrected_pending_review | 1 | 2026 brackets, standard deduction and SS base (Rev. Proc. 2025-32, Pub 15) |
+| car-loan-payment-calculator | corrected_pending_review |  | negative trade-in equity now rolled into the amount financed (fix/numeric-corrections 9249310); state trade-in tax credit not modelled |
+| dscr-calculator | reviewed_consistent |  | formula read: standard definition or annuity maths, no external rule; lender-specific terms are user inputs |
 | sba-7a-loan-calculator | corrected_pending_review | 10 | SBA fee notices; prime default 7.00% (FRED DPRIME 2026-11-09) |
+| merchant-cash-advance-calculator | reviewed_consistent |  | formula read: simple annualised cost of the factor rate, not a regulated APR; wording should say estimated cost |
 | quarter-to-semester-gpa-calculator | unverified_needs_reviewer | 18 | weighting conventions are school-specific |
 | grade-point-average-scale-converter | unverified_needs_reviewer | 14 | heuristic international conversions: needs a credential evaluator |
 | honors-ap-ib-gpa-calculator | unverified_needs_reviewer | 18 | weighting conventions are school-specific |
 | sat-act-concordance-calculator | unverified_needs_reviewer | 17 | uses the 2018 concordance; check for newer official tables |
 | transfer-credit-gpa-calculator | unverified_needs_reviewer | 18 | weighting conventions are school-specific |
 | walmart-marketplace-fee-calculator | unverified_source_blocked | 12 | vendor fee page not retrieved (403/blocked) or not yet read; add source URL and as-of date |
+| invoice-factoring-calculator | reviewed_consistent |  | formula read: standard definition or annuity maths, no external rule; lender-specific terms are user inputs |
 | law-school-gpa-calculator | relabelled | 15 | mapping matches the LSAC table (LawHub, read 2026-11-21); the word official removed |
 | medical-school-gpa-calculator | unverified_needs_reviewer | 18 | weighting conventions are school-specific |
 | ncaa-core-gpa-calculator | unverified_needs_reviewer | 18 | weighting conventions are school-specific |
@@ -75,11 +80,13 @@ Total 194. Resolved against a source (corrected, relabelled or consistent): 20 (
 | etsy-listing-renewal-calculator | unverified_source_blocked | 12 | vendor fee page not retrieved (403/blocked) or not yet read; add source URL and as-of date |
 | woocommerce-profit-calculator | unverified_source_blocked | 12 | vendor fee page not retrieved (403/blocked) or not yet read; add source URL and as-of date |
 | mortgage-refinance-break-even-calculator | reviewed_consistent | 11 | defaults are illustrative examples (Freddie Mac PMMS 7.28% on 2026-11-19 differs from the 6.5% default); not a calculation error |
+| home-equity-line-of-credit-heloc | reviewed_consistent |  | formula read: standard definition or annuity maths, no external rule; lender-specific terms are user inputs |
 | fmla-leave-hours-calculator | relabelled | 20 | federal-only jurisdiction notes added; state rules not modelled |
 | severance-pay-calculator | relabelled | 20 | federal-only jurisdiction notes added; state rules not modelled |
 | overtime-pay-calculator | relabelled | 20 | federal-only jurisdiction notes added; state rules not modelled |
 | stock-option-exercise-calculator | corrected_pending_review | 4 | Rev. Proc. 2025-32; Form 6251 instructions |
 | annual-bonus-tax-withholding-calculator | corrected_pending_review | 6 | Pub 15 (2026): 22%/37%, SS base; Form 8959 instructions |
 | roth-ira-growth-calculator | corrected_pending_review | 3 | IR-2025-111; Pub 590-A Worksheet 2-2 |
+| credit-card-minimum-payment-calculator | reviewed_consistent |  | formula read: standard definition or annuity maths, no external rule; lender-specific terms are user inputs |
 | hsa-triple-tax-advantage-calculator | corrected_pending_review | 5 | Rev. Proc. 2025-19 (read in full) |
 | side-hustle-tax-calculator | corrected_pending_review | 2 | Schedule SE 2026 and Form 8959 |

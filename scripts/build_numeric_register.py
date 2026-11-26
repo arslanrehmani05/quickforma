@@ -40,6 +40,10 @@ mark(['gpa-calculator', 'honors-ap-ib-gpa-calculator', 'high-school-gpa-calculat
       'stem-major-gpa-calculator', 'business-major-gpa-calculator', 'nursing-school-gpa-calculator'], 'unverified_needs_reviewer', 18, 'weighting conventions are school-specific')
 mark(['fmla-leave-hours-calculator', 'overtime-pay-calculator', 'severance-pay-calculator', 'pto-calculator'], 'relabelled', 20, 'federal-only jurisdiction notes added; state rules not modelled')
 
+mark(['car-loan-payment-calculator'], 'corrected_pending_review', None, 'negative trade-in equity now rolled into the amount financed (fix/numeric-corrections 9249310); state trade-in tax credit not modelled')
+mark(['dscr-calculator', 'home-equity-line-of-credit-heloc', 'invoice-factoring-calculator', 'amortization-schedule-extra-payments', 'credit-card-minimum-payment-calculator'], 'reviewed_consistent', None, 'formula read: standard definition or annuity maths, no external rule; lender-specific terms are user inputs')
+mark(['merchant-cash-advance-calculator'], 'reviewed_consistent', None, 'formula read: simple annualised cost of the factor rate, not a regulated APR; wording should say estimated cost')
+
 register = []
 for r in rows:
     e = S.get(r['id'], {'status': 'unreviewed', 'finding': None, 'note': ''})

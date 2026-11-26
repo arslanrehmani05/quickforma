@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { autoLoanPrincipal } from "../../utils/calculators/autoLoan";
 
 export const CarLoanPaymentCalculator: React.FC = () => {
   const [vehiclePrice, setVehiclePrice] = useState<number>(35000);
@@ -14,10 +15,8 @@ export const CarLoanPaymentCalculator: React.FC = () => {
   const [interestRate, setInterestRate] = useState<number>(5.9);
   const [loanTermMonths, setLoanTermMonths] = useState<number>(60);
 
-  const netTradeIn = Math.max(0, (tradeInValue || 0) - (tradeInOwed || 0));
-  const taxableAmount = Math.max(0, (vehiclePrice || 0) - (tradeInValue || 0));
-  const salesTax = taxableAmount * ((salesTaxRate || 0) / 100);
-  const loanPrincipal = Math.max(0, (vehiclePrice || 0) + salesTax - (downPayment || 0) - netTradeIn);
+  // Amount financed (negative trade-in equity is rolled into the loan). See src/utils/calculators/autoLoan.ts.
+  const { salesTax, principal: loanPrincipal } = autoLoanPrincipal({ price: vehiclePrice, downPayment, tradeInValue, tradeInOwed, salesTaxRatePercent: salesTaxRate });
 
   const monthlyRate = (interestRate || 0) / 100 / 12;
   const monthlyPayment = monthlyRate > 0 && loanTermMonths > 0

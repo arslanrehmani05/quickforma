@@ -68,3 +68,20 @@ Domain changes, DNS, production environment variables, the deploy-hook workflow,
 | Output | 511 tool pages, `_redirects` removed, `/build-manifest.json` byte-identical to the build from the working tree |
 | Warnings | the 10 known `[seo]` record warnings only; npm 11 prints "6 packages have install scripts not yet covered by allowScripts" (esbuild, sharp, fsevents); the build succeeded anyway, but Vercel's npm version may behave differently, so check the Vercel install log |
 This proves the committed files are self-sufficient (no reliance on untracked or generated local files). It does not prove Vercel's machine, network or limits.
+
+
+---
+# RESULT (2026-11-28): Git-based preview build EXECUTED and passed (owner approved the push and the new project)
+
+What was pushed (normal pushes, no force, `main` untouched at `86c831d`): `astro-migration` (to `2e69fc3`), `hotfix/input-onvaluechange` (`aab44f5`), `fix/numeric-corrections` (`9249310`), and a throw-away branch `astro-preview` (`astro-migration` plus a candidate `vercel.json` carrying the build settings, plus two empty trigger commits; not for merge). Note: pushing `hotfix/input-onvaluechange` as one pack failed repeatedly with "remote end hung up unexpectedly" (the same error seen in earlier stages); pushing its four commits one at a time succeeded. The cause was not found; astro-migration and fix/numeric-corrections pushed in one go.
+New Vercel project `quickforma-astro-git` (GitHub-connected to `arslanrehmani05/quickforma`, Node 24.x, deployment protection on). The existing `quickforma` project and production were not changed.
+
+| Pass criterion | Result |
+| --- | --- |
+| 1. Ready; duration | **Ready** in 1 m 51 s (second build 1 m 56 s). 1,495 packages installed from the lockfile in 55 s. Limit 45 min |
+| 2. Log lines | `[quickforma-postbuild] removed legacy _redirects`; `[encyclopedia] sanity:60xo4tvv/production (public): 22 articles, 21 categories, 0 excluded`; `614 page(s) built`; exactly the 10 known `[seo] ... incompatible` generator records. The sitemap swap line did not appear because `ASTRO_SWAP_SITEMAP=1` was not set (not needed for the rehearsal) |
+| 3. verify_preview.mjs | **618 / 618 checks passed** (redirect map, game redirects, bot user agents, headers, `x-robots-tag: noindex` on the preview) |
+| 4. Sitemap | index resolves, 565 entries |
+| 5. Determinism | `/build-manifest.json` is byte-identical between two builds of the same tree (sha256 prefix `55d153f4d8860819`) |
+| Extra: secrets | 23 deployed JavaScript files (0.2 MB) across 7 pages and the HTML: **0** Sanity-token-shaped or Google-key-shaped literals |
+Side effects to know about: a temporary protection-bypass secret was created on the new throw-away project for the verification; its value appeared once in the assistant's own console output through a parsing error, so it was **revoked** immediately after the run and the local copy deleted. A `.env.local` (Vercel OIDC token for the CLI link) exists in a scratchpad folder outside the repository. The existing `quickforma` project also builds pushed branches as legacy-settings previews (login-protected).

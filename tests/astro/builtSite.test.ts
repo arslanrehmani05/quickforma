@@ -23,6 +23,8 @@ const urlOf = (file: string) => {
   return '/' + rel.replace(/\/index\.html$/, '').replace(/\.html$/, '');
 };
 const NOT_INDEXED = new Set(['/404', '/studio']);
+// Live pages on the Vite site (and in its sitemap) that stay real pages here; same content as the hub, canonical points at the hub.
+const ALIASES = new Map([['/tools/science', '/science'], ['/tools/developers', '/developers']]);
 const stripScripts = (html: string) => html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
 
 describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
@@ -31,7 +33,8 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
   const indexable = pages.filter((p) => !NOT_INDEXED.has(p.url));
 
   it('has the expected page counts', () => {
-    expect(pages.filter((p) => p.url.startsWith('/tools/'))).toHaveLength(511);
+    expect(pages.filter((p) => p.url.startsWith('/tools/') && !ALIASES.has(p.url))).toHaveLength(511);
+    for (const a of ALIASES.keys()) expect(pages.some((p) => p.url === a), a).toBe(true);
     expect(pages.filter((p) => /^\/mind\/[^/]+$/.test(p.url))).toHaveLength(32);
     expect(pages.some((p) => p.url === '/mind')).toBe(true);
     for (const hub of ['business', 'ecommerce', 'marketing', 'operations', 'students', 'science', 'developers', 'privacy', 'terms', 'about', 'contact']) {
@@ -44,7 +47,8 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
       expect(p.html, p.url).toMatch(/<title>[^<]{5,}<\/title>/);
       expect(p.html, p.url).toMatch(/<meta name="description" content="[^"]{20,}"/);
       const canon = [...p.html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map((m) => m[1]);
-      expect(canon, p.url).toEqual([p.url === '/' ? 'https://www.quickforma.com' : `https://www.quickforma.com${p.url}`]);
+      const own = ALIASES.get(p.url) ?? p.url;
+      expect(canon, p.url).toEqual([own === '/' ? 'https://www.quickforma.com' : `https://www.quickforma.com${own}`]);
     }
   });
 
@@ -55,7 +59,7 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
 
   it('titles and descriptions are unique across tool, game, hub and legal pages (Encyclopedia duplicates are editorial data and are reported by the build, see astro/PUBLISHING.md)', () => {
     const titles = new Map<string, string[]>(); const descs = new Map<string, string[]>();
-    for (const p of indexable.filter((x) => !x.url.startsWith('/encyclopedia'))) {
+    for (const p of indexable.filter((x) => !x.url.startsWith('/encyclopedia') && !ALIASES.has(x.url))) {
       const t = p.html.match(/<title>([^<]*)<\/title>/)![1]; const d = p.html.match(/<meta name="description" content="([^"]*)"/)![1];
       titles.set(t, [...(titles.get(t) ?? []), p.url]); descs.set(d, [...(descs.get(d) ?? []), p.url]);
     }
@@ -116,7 +120,7 @@ describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
       for (const t of targets) inbound.set(t, (inbound.get(t) ?? new Set()).add(p.url));
       outTools.set(p.url, [...targets].filter((t) => t.startsWith('/tools/')).length);
     }
-    const weakTools = pages.filter((p) => p.url.startsWith('/tools/') && ((inbound.get(p.url)?.size ?? 0) < 5 || (outTools.get(p.url) ?? 0) < 6)).map((p) => p.url);
+    const weakTools = pages.filter((p) => p.url.startsWith('/tools/') && !ALIASES.has(p.url) && ((inbound.get(p.url)?.size ?? 0) < 5 || (outTools.get(p.url) ?? 0) < 6)).map((p) => p.url);
     expect(weakTools).toEqual([]);
     const weakGames = pages.filter((p) => /^\/mind\/[^/]+$/.test(p.url) && (inbound.get(p.url)?.size ?? 0) < 3).map((p) => p.url);
     expect(weakGames).toEqual([]);

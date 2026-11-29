@@ -85,3 +85,19 @@ New Vercel project `quickforma-astro-git` (GitHub-connected to `arslanrehmani05/
 | 5. Determinism | `/build-manifest.json` is byte-identical between two builds of the same tree (sha256 prefix `55d153f4d8860819`) |
 | Extra: secrets | 23 deployed JavaScript files (0.2 MB) across 7 pages and the HTML: **0** Sanity-token-shaped or Google-key-shaped literals |
 Side effects to know about: a temporary protection-bypass secret was created on the new throw-away project for the verification; its value appeared once in the assistant's own console output through a parsing error, so it was **revoked** immediately after the run and the local copy deleted. A `.env.local` (Vercel OIDC token for the CLI link) exists in a scratchpad folder outside the repository. The existing `quickforma` project also builds pushed branches as legacy-settings previews (login-protected).
+
+---
+# RESULT 2 (2026-11-29): Git-based preview of the MERGED branch (`integration/astro-merged` at `52f5874` plus the follow-up commits)
+
+Built from the throw-away branch `astro-preview-int` (= `integration/astro-merged` + the candidate `vercel.json`; not for merge) in project `quickforma-astro-git`.
+
+| Pass criterion | Result |
+| --- | --- |
+| 1. Ready; duration | **Ready**, 2 m 3 s (second build 2 m 14 s) |
+| 2. Log lines | Sanity 22 articles / 21 categories, 0 excluded; exactly the 10 known `[seo] ... incompatible` generator records |
+| 3. `verify_preview.mjs` | **618 / 618 checks passed** (`x-robots-tag: noindex` on the preview) |
+| 4. Sitemap | 565 entries |
+| 5. Determinism | `/build-manifest.json` identical across two builds (sha256 prefix `55d153f4d8860819`, same as the pre-merge build) |
+| Extra: secrets | 36 deployed JavaScript files (226 KB) from 7 pages: 0 secret-shaped literals |
+
+A temporary protection-bypass secret was created for the verification, kept only in a private file (never printed this time), then **revoked** (0 automation secrets remain) and the file deleted.

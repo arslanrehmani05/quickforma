@@ -32,5 +32,5 @@ export const LEGAL: LegalDef[] = [
   { slug: 'contact', title: 'Contact | QuickForma', description: 'Contact the QuickForma team with questions, feedback or tool requests.' },
 ];
 
-export const MIND_TITLE = 'QuickForma Mind Suite — 32 Free Cognitive Challenges';
-export const MIND_DESCRIPTION = '32 free client-side cognitive challenges that train calculation speed, working memory, attention, spatial reasoning, logic and planning. No sign-up, nothing uploaded.';
+export const MIND_TITLE = 'QuickForma Mind — Mental Math Challenge'; // identical to the Vite site's rendered title
+export const MIND_DESCRIPTION = 'Train your mental math speed and accuracy with QuickForma Mind 60-second arithmetic sprints.'; // identical to the Vite site

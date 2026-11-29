@@ -1,0 +1,15 @@
+---
+/**
+ * Legacy alias URL /tools/science: it was a live page on the Vite site and is listed in its sitemap, so it stays a real page (no redirect).
+ * Same content as /science; the canonical points at /science so search engines consolidate the two.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HubView from '../../components/HubView.astro';
+import { HUBS } from '../../registry/hubs';
+import { getVerticalTools } from '../../../src/data/toolsCatalog';
+const hub = HUBS.find((h) => h.id === 'science')!;
+const tools = getVerticalTools(hub.id as any);
+---
+<BaseLayout title={"Free Science, Engineering & STEM Calculators | QuickForma"} description={"Free client-side STEM calculators for physics, chemistry, thermodynamics, structural engineering, electrical formulas, and unit conversions."} canonicalPath="/science" current={hub.navKey}>
+  <HubView hub={hub} tools={tools} />
+</BaseLayout>

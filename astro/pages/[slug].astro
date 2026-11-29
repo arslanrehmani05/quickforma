@@ -7,8 +7,7 @@
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import ToolDirectory from '../components/ToolDirectory.astro';
-import TrustBadgesStatic from '../components/TrustBadgesStatic.astro';
+import HubView from '../components/HubView.astro';
 import { HUBS, LEGAL } from '../registry/hubs';
 import { getVerticalTools } from '../../src/data/toolsCatalog';
 import { PrivacyPolicy } from '../../src/components/legal/PrivacyPolicy';
@@ -38,21 +37,7 @@ const jsonLd = hub
   : [];
 ---
 <BaseLayout title={title} description={description} canonicalPath={`/${slug}`} jsonLd={jsonLd} current={hub ? hub.navKey : ''}>
-  {hub && (
-    <div class="space-y-12 py-4">
-      <section class="text-center space-y-4 max-w-4xl mx-auto px-4 pt-2">
-        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold">
-          <span>{hub.badgePrefix}{tools.length}{hub.badgeSuffix}</span>
-        </div>
-        <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">{hub.h1}</h1>
-        <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">{hub.intro}</p>
-        <TrustBadgesStatic />
-      </section>
-      <section class="max-w-5xl mx-auto">
-        <ToolDirectory tools={tools} variant="cards" placeholder={`Search ${tools.length} tools in this hub…`} idPrefix="hub" />
-      </section>
-    </div>
-  )}
+  {hub && <HubView hub={hub} tools={tools} />}
   {legal && (
     <div class="max-w-4xl mx-auto py-4">
       <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: legal.title.replace(' | QuickForma', '') }]} />

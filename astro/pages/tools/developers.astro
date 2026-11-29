@@ -1,0 +1,15 @@
+---
+/**
+ * Legacy alias URL /tools/developers: it was a live page on the Vite site and is listed in its sitemap, so it stays a real page (no redirect).
+ * Same content as /developers; the canonical points at /developers so search engines consolidate the two.
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HubView from '../../components/HubView.astro';
+import { HUBS } from '../../registry/hubs';
+import { getVerticalTools } from '../../../src/data/toolsCatalog';
+const hub = HUBS.find((h) => h.id === 'developers')!;
+const tools = getVerticalTools(hub.id as any);
+---
+<BaseLayout title={"Free Developer Tools & Code Utilities | QuickForma"} description={"Free client-side developer utilities for formatting JSON, testing regex, encoding hashes, decoding JWTs, calculating subnets, and converting data with 100% browser privacy."} canonicalPath="/developers" current={hub.navKey}>
+  <HubView hub={hub} tools={tools} />
+</BaseLayout>

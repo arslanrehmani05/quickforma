@@ -14,9 +14,47 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SideHustleTaxCalculator.tsx",
-        "fingerprintSha256": "b79f9420ededb1511c5642a6e3e56e865e49663f8c6cf18272c8ef574eae8d72",
-        "charCount": 4730,
+        "fingerprintSha256": "6ee833cec5b0d4a2df3aeadb8b4c999493f46c1f131b841e59670bf27221cf05",
+        "charCount": 5918,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/selfEmploymentTax.ts",
+        "fingerprintSha256": "c69a4df4522fb74f5f069a53a9e9498b717739d8bab6dd291faaafd2c79831dd",
+        "charCount": 3587,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-29T11:35:20.603Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-29T11:35:20.603Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Numeric correction (see docs/numeric-corrections): figures, worked example and wording updated to match the corrected calculator.",
+        "modifiedFiles": [
+          "src/components/tools/SideHustleTaxCalculator.tsx",
+          "src/utils/calculators/selfEmploymentTax.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "atAGlance",
+          "calculationMethodology",
+          "faqs",
+          "formula",
+          "howToUse",
+          "keyFeatures",
+          "summaryDirectAnswer"
+        ],
+        "preservedSections": [
+          "seo",
+          "overview",
+          "purposeAndUseCases",
+          "workedExample",
+          "interpretResults",
+          "commonMistakes"
+        ],
+        "sectionEvidences": []
       }
     ],
     "editorialReview": {
@@ -52,7 +90,7 @@
       "Quarterly Estimated Taxes",
       "Deductible Business Expenses"
     ],
-    "summaryDirectAnswer": "The Side Hustle Tax Calculator computes comprehensive 1099 tax liability: Net Schedule C Profit = Gross 1099 - Expenses; Taxable SE Earnings = Net Profit * 0.9235; Self-Employment Tax = Taxable Earnings * 15.3%; Federal Income Tax = (Net Profit - SE Tax / 2) * Marginal Rate%; State Tax = Adjusted Net * State Rate%; Total Tax = SE Tax + Federal + State.",
+    "summaryDirectAnswer": "The Side Hustle Tax Calculator estimates 1099 tax for 2026 following Schedule SE: Net Profit = Gross 1099 - Expenses; SE Earnings = Net Profit * 0.9235; Self-Employment Tax = 12.4% of the SE earnings that fit under the $184,500 Social Security wage base (after subtracting Social Security wages from your regular job) + 2.9% Medicare on all SE earnings, owed only if SE earnings are $400 or more; Additional Medicare Tax = 0.9% on combined Medicare wages and SE earnings above $200,000; Income Tax = (Net Profit - half of SE tax) * (Federal% + State%). Total Tax = SE Tax + Additional Medicare + Income Tax.",
     "seo": {
       "title": "Side Hustle Tax Calculator | 1099 Self-Employment & Quarterly Tax",
       "description": "Calculate 1099 side hustle taxes, 15.3% self-employment FICA obligations, Schedule C deductions, and net take-home earnings on secondary income.",
@@ -81,7 +119,7 @@
       "customMetrics": [
         {
           "label": "SE Tax Engine",
-          "value": "Statutory 15.3% FICA applied to 92.35% of net profit"
+          "value": "15.3% on 92.35% of net profit, with the 12.4% Social Security part stopping at the $184,500 wage base"
         },
         {
           "label": "Above-the-Line Adjustment",
@@ -103,7 +141,7 @@
       },
       {
         "title": "Statutory 92.35% SE Tax Adjustment",
-        "description": "Implements the IRS formula applying 15.3% FICA to only 92.35% of net business profit.",
+        "description": "Applies the Schedule SE formula: 92.35% of net profit is subject to 12.4% Social Security (up to the 2026 wage base, reduced by wages from your regular job) and 2.9% Medicare, plus the 0.9% Additional Medicare Tax above $200,000.",
         "iconName": "Percent"
       },
       {
@@ -135,7 +173,7 @@
           "stepNumber": 3,
           "title": "Enter Marginal Tax Rates",
           "instruction": "Specify your marginal federal income tax bracket from your primary W-2 employment.",
-          "tip": "Because side hustle profits stack on top of W-2 wages, they are taxed at your highest marginal rate."
+          "tip": "Because side hustle profits stack on top of W-2 wages, they are taxed at your highest marginal rate. Also enter the Social Security wages from your regular job (W-2 box 3): they use up the $184,500 wage base first, so a high W-2 salary lowers the Social Security part of your SE tax."
         },
         {
           "stepNumber": 4,
@@ -146,10 +184,10 @@
       ]
     },
     "purposeAndUseCases": "The Side Hustle Tax Calculator assists freelancers and dual-income professionals in understanding self-employment tax obligations. It provides accurate estimates of federal, state, and FICA liabilities on Schedule C profits, helping solopreneurs avoid unexpected year-end tax bills and IRS penalties.",
-    "calculationMethodology": "Net Schedule C Profit = Gross 1099 Income - Deductible Business Expenses. Taxable SE Earnings = Net Profit * 0.9235. Self-Employment Tax = Taxable SE Earnings * 15.3%. Adjusted Net for Income Tax = Net Profit - (SE Tax / 2). Federal Income Tax = Adjusted Net * (Federal Rate / 100). State Income Tax = Adjusted Net * (State Rate / 100). Total Tax Liability = SE Tax + Federal Tax + State Tax. Net Take-Home = Net Profit - Total Tax.",
+    "calculationMethodology": "Net Schedule C Profit = Gross 1099 Income - Deductible Business Expenses. SE Earnings = Net Profit * 0.9235; no SE tax is owed if SE earnings are under $400. Social Security = 12.4% * the smaller of SE Earnings and ($184,500 - Social Security wages from other employment, not below 0). Medicare = 2.9% * SE Earnings (no limit). Self-Employment Tax = Social Security + Medicare. Additional Medicare Tax (Form 8959) = 0.9% * the part of SE earnings above ($200,000 - Medicare wages, not below 0); it is not part of Schedule SE tax and is not deductible. Adjusted Net for Income Tax = Net Profit - (SE Tax / 2). Federal and State Income Tax = Adjusted Net * rate. Total Tax = SE Tax + Additional Medicare + Federal + State. Net Take-Home = Net Profit - Total Tax.",
     "formula": {
-      "equationText": "Total Tax = SE Tax (15.3% on 92.35% profit) + (Net Profit - SE Tax / 2) * (Fed% + State%)",
-      "latexExpression": "\\text{Total Tax} = (0.9235 \\times \\text{Profit} \\times 0.153) + \\left(\\text{Profit} - \\frac{\\text{SE Tax}}{2}\\right) \\times (r_{\\text{fed}} + r_{\\text{state}})",
+      "equationText": "SE Tax = 12.4% * min(0.9235 * Profit, 184,500 - W2 SS wages) + 2.9% * 0.9235 * Profit (0 if SE earnings < $400); Total Tax = SE Tax + Additional Medicare + (Profit - SE Tax / 2) * (Fed% + State%)",
+      "latexExpression": "\\text{SE Tax} = 0.124\\,\\min(E,\\,184500 - W) + 0.029\\,E,\\quad E = 0.9235\\times\\text{Profit}",
       "variables": [
         {
           "symbol": "Profit",
@@ -244,14 +282,15 @@
       "actionableGuidance": "Maximize legitimate Schedule C business deductions: mileage, home office square footage, mobile phone bills, and continuing education directly reduce net profit dollar-for-dollar, shielding earnings from both income and self-employment taxes."
     },
     "assumptionsAndLimitations": [
-      "Self-employment tax applies at statutory 15.3% on 92.35% of net business earnings.",
-      "Calculates 50% above-the-line deduction for self-employment tax against taxable income.",
-      "Assumes standard Schedule C sole proprietorship or single-member LLC tax reporting."
+      "Self-employment tax follows Schedule SE (2026): 12.4% Social Security on SE earnings up to the $184,500 wage base (less Social Security wages from your regular job) plus 2.9% Medicare on all SE earnings, on 92.35% of net profit, and none below $400 of SE earnings.",
+      "Deducts half of the self-employment tax (not the Additional Medicare Tax) from income before the income-tax rates are applied.",
+      "Assumes standard Schedule C sole proprietorship or single-member LLC tax reporting.",
+      "The Additional Medicare Tax uses the Single threshold of $200,000; joint ($250,000) and separate ($125,000) filers, a spouse's wages, net operating losses and farm optional methods are not modelled. Federal and state income tax use one marginal rate on all adjusted profit (no standard deduction, bracket progression or QBI deduction)."
     ],
     "faqs": [
       {
-        "question": "Why do I have to pay 15.3% Self-Employment tax on side hustle income?",
-        "directAnswer": "When working as a W-2 employee, you pay 7.65% FICA and your employer matches 7.65%. As an independent contractor, you are both employer and employee, making you responsible for the full 15.3% combined tax."
+        "question": "Why do I have to pay Self-Employment tax on side hustle income?",
+        "directAnswer": "When working as a W-2 employee, you pay 7.65% FICA and your employer matches 7.65%. As an independent contractor, you are both employer and employee, making you responsible for the full 15.3% combined rate (12.4% Social Security, which stops at the annual wage base, and 2.9% Medicare, which does not)."
       },
       {
         "question": "When do I have to pay estimated quarterly taxes on side hustle income?",

@@ -14,9 +14,48 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AnnualBonusTaxWithholdingCalculator.tsx",
-        "fingerprintSha256": "62fe19a6f678106d427807540536c37462c1fc21a314f08d369cf7434f0121c2",
-        "charCount": 3628,
+        "fingerprintSha256": "0eab58d5534b4157b3e5b02f24fac0e47046b49b93d6e8e964190109e2bc4bad",
+        "charCount": 4821,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/bonusWithholding.ts",
+        "fingerprintSha256": "d37e38a1cb67cd169b927d4b0a70132cd81fd77098cb173366b16c5d9d29eddf",
+        "charCount": 2998,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-29T11:32:10.088Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-29T11:32:10.088Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Numeric correction (see docs/numeric-corrections): figures, worked example and wording updated to match the corrected calculator.",
+        "modifiedFiles": [
+          "src/components/tools/AnnualBonusTaxWithholdingCalculator.tsx",
+          "src/utils/calculators/bonusWithholding.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "atAGlance",
+          "calculationMethodology",
+          "faqs",
+          "formula",
+          "howToUse",
+          "interpretResults",
+          "keyFeatures",
+          "limitationsAndDisclaimers",
+          "overview",
+          "summaryDirectAnswer"
+        ],
+        "preservedSections": [
+          "seo",
+          "purposeAndUseCases",
+          "workedExample",
+          "commonMistakes"
+        ],
+        "sectionEvidences": []
       }
     ],
     "editorialReview": {
@@ -52,7 +91,7 @@
       "State Supplemental Withholding",
       "Net Take-Home Pay"
     ],
-    "summaryDirectAnswer": "The Annual Bonus Tax Withholding Calculator estimates net lump-sum bonus payouts under IRS supplemental wage rules: Federal Supplemental Withholding = Gross Bonus * 22%; Social Security = Gross Bonus * 6.2%; Medicare = Gross Bonus * 1.45%; State Withholding = Gross Bonus * State Rate%; Total Deductions = Federal + FICA + State; Net Take-Home = Gross Bonus - Total Deductions.",
+    "summaryDirectAnswer": "The Annual Bonus Tax Withholding Calculator estimates the tax withheld from a bonus (2026 rules) and the net payout: Federal Withholding = 22% of supplemental wages up to $1,000,000 paid in the calendar year, and 37% on the part above $1,000,000; Social Security = 6.2% of the bonus, stopping once your year-to-date wages reach the $184,500 wage base; Medicare = 1.45%; Additional Medicare = 0.9% of the part of your wages above $200,000; State Withholding = Bonus * State Rate%; Net Bonus = Bonus - all withholdings. Withholding is not the final tax: that is settled on Form 1040.",
     "seo": {
       "title": "Annual Bonus Tax Withholding Calculator | IRS Supplemental Rates",
       "description": "Calculate take-home bonus pay, IRS statutory 22% federal supplemental wage withholding, FICA payroll taxes, and state withholding deductions.",
@@ -81,29 +120,29 @@
       "customMetrics": [
         {
           "label": "Withholding Rule",
-          "value": "IRS statutory flat 22% supplemental wage withholding method"
+          "value": "IRS flat supplemental withholding: 22%, and 37% above $1 million (2026)"
         },
         {
           "label": "Payroll Deductions",
-          "value": "Integrated Social Security (6.2%) and Medicare (1.45%) FICA taxes"
+          "value": "Social Security (6.2%, capped at the $184,500 wage base), Medicare (1.45%) and Additional Medicare (0.9% above $200,000)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Calculates net take-home cash from annual incentive bonuses, factoring in the IRS statutory flat 22% supplemental wage withholding rate, 7.65% FICA taxes, and customizable state supplemental rates.",
+      "whatItDoes": "Calculates net take-home cash from annual incentive bonuses, factoring in the IRS flat supplemental withholding rate (22%, or 37% on supplemental wages above $1 million in the year), Social Security up to its 2026 wage base, Medicare, the 0.9% Additional Medicare Tax, and a state supplemental rate you enter.",
       "whoShouldUseIt": "Corporate employees receiving annual bonuses, sales reps earning performance commissions, payroll administrators explaining stub deductions, and accountants forecasting year-end tax liabilities.",
       "whenToUseIt": "When budgeting for an upcoming annual bonus payout, allocating lump-sum funds toward debt paydown or investments, or evaluating withholding impacts on annual tax filings.",
       "whyItIsUseful": "Employees are routinely shocked when a $15,000 bonus yields under $10,000 in net pay; statutory supplemental tax withholding rules differ fundamentally from standard biweekly payroll brackets."
     },
     "keyFeatures": [
       {
-        "title": "IRS Flat 22% Method Implementation",
+        "title": "IRS Flat 22% and 37% Supplemental Withholding",
         "description": "Implements the official IRS percentage method for supplemental wage distributions.",
         "iconName": "Percent"
       },
       {
         "title": "FICA Payroll Tax Integration",
-        "description": "Accurately computes both Social Security (6.2%) and Medicare (1.45%) deductions.",
+        "description": "Computes Social Security (6.2%, stopping at the $184,500 2026 wage base), Medicare (1.45%) and the 0.9% Additional Medicare Tax from your year-to-date wages.",
         "iconName": "Shield"
       },
       {
@@ -135,7 +174,7 @@
           "stepNumber": 3,
           "title": "Review Tax Deduction Breakdown",
           "instruction": "Examine the itemized federal, FICA (Social Security and Medicare), and state tax deductions.",
-          "tip": "If year-to-date earnings exceed the Social Security wage base, the 6.2% tax will not apply."
+          "tip": "Enter the wages already paid this year (before this bonus). Once they reach the $184,500 Social Security wage base the 6.2% no longer applies; above $200,000 the employer also withholds 0.9% Additional Medicare Tax. Enter earlier bonuses too, because the 37% rate applies only to supplemental wages above $1 million in the calendar year."
         },
         {
           "stepNumber": 4,
@@ -146,10 +185,10 @@
       ]
     },
     "purposeAndUseCases": "The Annual Bonus Tax Withholding Calculator provides transparency into supplemental wage deductions. It enables corporate professionals and compensation managers to project exact net deposit amounts from incentive awards and prevent misunderstandings regarding payroll tax withholding rules.",
-    "calculationMethodology": "Federal Supplemental Withholding = Gross Bonus * 22%. Social Security = Gross Bonus * 6.2%. Medicare = Gross Bonus * 1.45%. State Withholding = Gross Bonus * (State Rate / 100). Total Tax Withholdings = Federal + Social Security + Medicare + State. Net Take-Home Bonus = Gross Bonus - Total Tax Withholdings. Effective Bonus Tax Rate = (Total Withholdings / Gross Bonus) * 100.",
+    "calculationMethodology": "Federal = 22% * (bonus not above the $1,000,000 supplemental threshold) + 37% * (bonus above it), using the supplemental wages already paid this year. Social Security = 6.2% * the part of the bonus that falls under the $184,500 wage base given your year-to-date wages. Medicare = 1.45% * Bonus. Additional Medicare = 0.9% * the part of the bonus that lifts your year-to-date wages above $200,000. State = Bonus * (State Rate / 100). Total Withholding = sum of all of these. Net Bonus = Bonus - Total Withholding. Effective Rate = Total Withholding / Bonus * 100.",
     "formula": {
-      "equationText": "Net Bonus = Gross Bonus - (Fed 22% + SS 6.2% + Medicare 1.45% + State Rate%)",
-      "latexExpression": "\\text{Net Bonus} = \\text{Gross} \\times [1 - (0.22 + 0.062 + 0.0145 + r_{\\text{state}})]",
+      "equationText": "Net Bonus = Bonus - [Fed (22% to $1M, 37% above) + SS (6.2% to the $184,500 base) + Medicare 1.45% + Additional Medicare (0.9% above $200,000) + State Rate%]",
+      "latexExpression": "\\text{Net} = B - \\left[0.22\\,B_{\\le 1\\text{M}} + 0.37\\,B_{> 1\\text{M}} + 0.062\\,B_{\\text{SS}} + 0.0145\\,B + 0.009\\,B_{>200\\text{k}} + r_{\\text{state}}B\\right]",
       "variables": [
         {
           "symbol": "Gross",
@@ -223,17 +262,17 @@
     "interpretResults": {
       "typicalIndustryRanges": "Total bonus tax withholding typically ranges between 30% and 42% depending on state taxation. In income-tax-free states (Texas, Florida), total withholding is roughly 29.65% (22% Fed + 7.65% FICA). In high-tax states (California, New York), it routinely reaches 38% to 42%.",
       "goodVsBadBenchmarks": "Withholding is purely statutory. If your normal marginal tax bracket is higher than 22% (e.g., 24%, 32%, 35%), the 22% federal flat withholding will under-withhold, creating a tax bill at filing. If your bracket is 10% or 12%, you will receive a refund.",
-      "actionableGuidance": "If your regular income places you in the 32%+ federal tax bracket, request additional voluntary withholding on your bonus or increase fourth-quarter estimated tax payments to prevent IRS underpayment penalties."
+      "actionableGuidance": "If your regular income places you in the 32% or higher federal bracket (2026), request additional voluntary withholding on your bonus or increase fourth-quarter estimated tax payments to prevent IRS underpayment penalties."
     },
     "assumptionsAndLimitations": [
-      "Supplemental bonus is processed separately using the IRS statutory flat 22% rate method (up to $1M).",
+      "The bonus is paid separately and withheld with the IRS flat (percentage) method: 22% on supplemental wages up to $1 million in the calendar year and a mandatory 37% on the excess. The aggregate method is not modelled.",
       "Social Security tax applies assuming cumulative year-to-date wages have not exceeded the annual wage base limit.",
       "Excludes voluntary pre-tax deductions such as 401(k) contributions, HSA allocations, or employer health premiums."
     ],
     "faqs": [
       {
         "question": "Why are bonuses taxed at a higher rate than regular paychecks?",
-        "directAnswer": "Bonuses are not actually taxed at a higher final rate—they are taxed as ordinary income on Form 1040. However, the IRS mandates a statutory flat 22% federal withholding rate on supplemental wages, which with FICA makes initial withholding look high."
+        "directAnswer": "Bonuses are not actually taxed at a higher final rate—they are taxed as ordinary income on Form 1040. However, the IRS mandates a statutory flat 22% federal withholding rate on supplemental wages, which together with FICA (and state tax) makes the initial withholding look high."
       },
       {
         "question": "What is the aggregate method vs. percentage method for bonus withholding?",
@@ -241,7 +280,7 @@
       },
       {
         "question": "What happens to bonus tax withholding if I maxed out Social Security?",
-        "directAnswer": "Once your cumulative annual earnings exceed the Social Security wage cap ($168,600 in 2024), employers stop withholding the 6.2% Social Security tax, increasing your net take-home bonus pay by 6.2%."
+        "directAnswer": "Once your cumulative wages for the year reach the Social Security wage base ($184,500 for 2026), employers stop withholding the 6.2% Social Security tax, so the part of a bonus above the base is not reduced by it. If only part of the bonus falls under the base, only that part is taxed at 6.2%."
       },
       {
         "question": "Will I get any of my bonus tax withholding back in a tax refund?",
@@ -253,8 +292,8 @@
       }
     ],
     "limitationsAndDisclaimers": [
-      "This calculator uses the federal flat 22% supplemental rate for bonuses under $1 million; bonuses exceeding $1 million are subject to a mandatory 37% rate.",
-      "Does not calculate the 0.9% Additional Medicare Tax applied to individual earnings exceeding $200,000 ($250,000 for married couples).",
+      "Uses the 2026 federal flat supplemental rates: 22%, and 37% on supplemental wages above $1 million in the year (enter earlier bonuses so the threshold is applied correctly). The aggregate withholding method and your W-4 are not modelled.",
+      "Additional Medicare Tax is withheld at 0.9% on wages above $200,000 in the calendar year whatever your filing status. Your actual liability uses $250,000 for married filing jointly and $125,000 for married filing separately, and is settled on Form 1040, so withholding can differ from the tax you finally owe.",
       "Calculations do not account for elective 401(k) retirement deferrals or employer benefit deductions."
     ],
     "relatedEntityIds": [

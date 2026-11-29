@@ -14,9 +14,48 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TakeHomePayCalculator.tsx",
-        "fingerprintSha256": "13e59980dfb77289cc7e9f4ab9e48e28e780e5018d74c54b5421e55d33747feb",
-        "charCount": 6746,
+        "fingerprintSha256": "89b80690a56c933a033d1956dca62566f642c8f1433ef604393d7fcb39c50775",
+        "charCount": 5777,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/takeHomePay.ts",
+        "fingerprintSha256": "657e390935e54e7fbfd7c4979cef2216d15ad9f2ef398b205170296568685844",
+        "charCount": 2616,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-29T11:34:16.485Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-29T11:34:16.485Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Numeric correction (see docs/numeric-corrections): figures, worked example and wording updated to match the corrected calculator.",
+        "modifiedFiles": [
+          "src/components/tools/TakeHomePayCalculator.tsx",
+          "src/utils/calculators/takeHomePay.ts"
+        ],
+        "adaptedSections": [
+          "atAGlance",
+          "calculationMethodology",
+          "faqs",
+          "keyFeatures",
+          "limitationsAndDisclaimers",
+          "workedExample"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "overview",
+          "howToUse",
+          "purposeAndUseCases",
+          "formula",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes"
+        ],
+        "sectionEvidences": []
       }
     ],
     "editorialReview": {
@@ -102,7 +141,7 @@
       },
       {
         "title": "Comprehensive Tax Deduction Engine",
-        "description": "Models progressive federal tax brackets, mandatory FICA payroll contributions (7.65%), and state tax rates.",
+        "description": "Models the 2026 progressive federal brackets for a Single filer, mandatory FICA payroll contributions (7.65%, with the Social Security wage base and the 0.9% Additional Medicare Tax above $200,000), and a state rate you enter.",
         "benefit": "Provides a realistic, granular view of statutory paycheck withholdings."
       },
       {
@@ -145,7 +184,7 @@
       ]
     },
     "purposeAndUseCases": "Enables workers, HR professionals, and financial planners to forecast net deposited paycheck amounts, evaluate the take-home impact of pre-tax retirement elections, and plan household living expenses against actual net income.",
-    "calculationMethodology": "Solves Taxable Income = Gross Salary - Pre-Tax Deductions. Models estimated Federal Tax using standard single brackets with standard deduction. Computes FICA SS = min(Gross Salary, $168,600) * 0.062 and FICA Medicare = Gross Salary * 0.0145. Solves State Tax = Taxable Income * (State Rate / 100). Subtracts total taxes from Taxable Income to determine Annual Net Pay. Divides Annual Net Pay by periods per year for Paycheck Net Pay.",
+    "calculationMethodology": "Solves Taxable Income = Gross Salary - Pre-Tax Deductions. Models estimated Federal Tax for a Single filer using the 2026 brackets (IRS Rev. Proc. 2025-32) on taxable income after the $16,100 standard deduction (pre-tax deductions come off first). Computes FICA SS = min(Gross Salary, $184,500) * 0.062 (the 2026 wage base), FICA Medicare = Gross Salary * 0.0145, plus a 0.9% Additional Medicare Tax on wages above $200,000. Solves State Tax = Taxable Income * (State Rate / 100). Subtracts total taxes from Taxable Income to determine Annual Net Pay. Divides Annual Net Pay by periods per year for Paycheck Net Pay.",
     "formula": {
       "equationText": "Net Paycheck = (Gross Salary - Pre-Tax - Federal Tax - FICA (7.65%) - State Tax) / Pay Periods per Year",
       "latexExpression": "P_{\\text{net}} = \\frac{S - D_{\\text{pre}} - T_{\\text{fed}} - T_{\\text{FICA}} - T_{\\text{state}}}{N_{\\text{periods}}}",
@@ -215,27 +254,27 @@
         {
           "stepIndex": 2,
           "label": "Compute Statutory Payroll Taxes (Annual)",
-          "calculation": "FICA SS ($5,270) + FICA Med ($1,232.50) + Est. Fed Tax ($9,450) + State Tax ($3,645)",
-          "result": "$19,597.50 Total Annual Taxes"
+          "calculation": "FICA SS ($5,270) + FICA Med ($1,232.50) + Est. Fed Tax ($8,990) + State Tax ($3,645)",
+          "result": "$19,137.50 Total Annual Taxes"
         },
         {
           "stepIndex": 3,
           "label": "Solve Total Annual Take-Home Pay",
-          "calculation": "$81,000 Taxable Income - $19,597.50 Total Taxes",
-          "result": "$61,402.50 Annual Net Income"
+          "calculation": "$81,000 Taxable Income - $19,137.50 Total Taxes",
+          "result": "$61,862.50 Annual Net Income"
         },
         {
           "stepIndex": 4,
           "label": "Calculate Biweekly Paycheck Net Deposit",
-          "calculation": "$61,402.50 Annual Net / 26 Pay Periods",
-          "result": "$2,361.63 Net per Paycheck"
+          "calculation": "$61,862.50 Annual Net / 26 Pay Periods",
+          "result": "$2,379.33 Net per Paycheck"
         }
       ],
       "finalResult": {
         "label": "Net Paycheck Take-Home Pay",
-        "value": "$2,361.63 / biweekly ($61,402.50 annual net)"
+        "value": "$2,379.33 / biweekly ($61,862.50 annual net)"
       },
-      "interpretation": "On an $85,000 gross salary with $4,000 in pre-tax savings, the employee takes home $2,361.63 every two weeks. Total taxes consume 23.06% of gross earnings, resulting in an effective net take-home realization rate of 72.24%."
+      "interpretation": "On an $85,000 gross salary with $4,000 in pre-tax savings, the employee takes home $2,379.33 every two weeks. Total taxes consume 22.51% of gross earnings, resulting in an effective net take-home realization rate of 72.78%."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Effective tax rates typically range from 18% to 26% for US median earners ($50k–$90k), and 28% to 38% for higher income brackets ($120k–$250k), depending on state tax laws.",
@@ -262,12 +301,13 @@
       },
       {
         "question": "What is the Social Security wage limit cap?",
-        "directAnswer": "The IRS caps Social Security tax withholding at an annual wage threshold ($168,600). Earnings above this threshold are exempt from the 6.2% Social Security tax for the remainder of that calendar year."
+        "directAnswer": "The IRS caps Social Security tax withholding at an annual wage threshold ($184,500 for 2026). Earnings above this threshold are exempt from the 6.2% Social Security tax for the remainder of that calendar year."
       }
     ],
     "limitationsAndDisclaimers": [
       "This calculation is an estimate for budgeting purposes and does not replace official IRS Form W-4 withholding calculations or professional tax advice.",
-      "Local city payroll taxes (such as NYC or Philadelphia) are not modeled and may reduce net pay further."
+      "Local city payroll taxes (such as NYC or Philadelphia) are not modeled and may reduce net pay further.",
+      "Federal tax is estimated for a Single filer with the standard deduction only: filing status, dependants, credits, itemised deductions and the W-4 are not modelled. The state tax is a flat percentage you enter. Figures use the 2026 IRS parameters (Rev. Proc. 2025-32, Publication 15 (2026))."
     ],
     "relatedEntityIds": [
       "employee-cost-to-employer-calculator",

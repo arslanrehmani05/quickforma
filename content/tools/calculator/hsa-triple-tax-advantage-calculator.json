@@ -14,9 +14,47 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
-        "fingerprintSha256": "a8ff30c1e9edd5da9c5471d0865dfe29602304649e17171bb13edec35d6ac815",
-        "charCount": 4549,
+        "fingerprintSha256": "d1a3876bf72e37ac4f7a12bf5ac3e82ba7eba6ed504218897cb7a728fc056c51",
+        "charCount": 7042,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/hsa.ts",
+        "fingerprintSha256": "b68c557b41c030decb3d3379d7a9aa2dd767702e2b3aafc1a36c34c3c169b9cb",
+        "charCount": 1709,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-29T11:31:31.387Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-29T11:31:31.387Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Numeric correction (see docs/numeric-corrections): figures, worked example and wording updated to match the corrected calculator.",
+        "modifiedFiles": [
+          "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
+          "src/utils/calculators/hsa.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "atAGlance",
+          "howToUse",
+          "interpretResults",
+          "workedExample"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "overview",
+          "keyFeatures",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "commonMistakes",
+          "faqs"
+        ],
+        "sectionEvidences": []
       }
     ],
     "editorialReview": {
@@ -122,14 +160,14 @@
         {
           "stepNumber": 1,
           "title": "Enter Annual Contribution",
-          "instruction": "Input your planned annual HSA deposit (up to statutory single or family IRS caps).",
-          "tip": "Individuals age 55 or older can contribute an additional $1,000 catch-up contribution per year."
+          "instruction": "Choose self-only or family coverage and tick the age 55 box if it applies; the calculator then shows your 2026 limit (self-only $4,400, family $8,750, plus $1,000 catch-up) next to the contribution field.",
+          "tip": "The $1,000 catch-up for account holders aged 55 or older is set by statute and is not indexed. Employer contributions count toward the limit."
         },
         {
           "stepNumber": 2,
           "title": "Specify Marginal Tax Bracket",
           "instruction": "Enter your top marginal federal income tax bracket (typically 22%, 24%, or 32%).",
-          "tip": "Combine with state tax if you reside in one of the 48 states recognizing HSA deductions (excluding CA & NJ)."
+          "tip": "The 7.65% FICA saving applies only when you contribute through payroll (a cafeteria plan). Contributions made directly and deducted on your return save income tax only; untick the payroll option to see that case. State tax treatment varies and is not modelled."
         },
         {
           "stepNumber": 3,
@@ -173,12 +211,12 @@
     },
     "workedExample": {
       "title": "20-Year Long-Term HSA Retirement Wealth Accumulation",
-      "scenarioDescription": "A professional contributes $4,150 annually to an HSA via payroll deduction in the 24% marginal tax bracket over 20 years at a 7.5% annual return.",
+      "scenarioDescription": "A professional contributes $4,400 annually to an HSA through a payroll (cafeteria plan) deduction, self-only coverage, in the 24% federal marginal bracket over 20 years at a 7.5% annual return.",
       "inputs": [
         {
           "name": "annualHsaContribution",
           "label": "Annual Contribution",
-          "sampleValue": "$4,150",
+          "sampleValue": "$4,400",
           "unit": "USD"
         },
         {
@@ -204,49 +242,50 @@
         {
           "stepIndex": 1,
           "label": "Calculate Annual Upfront Tax Savings (Income + FICA)",
-          "calculation": "$4,150 * (24.0% federal + 7.65% FICA) = $4,150 * 31.65%",
-          "result": "$1,313.48 / year saved"
+          "calculation": "$4,400 * (24.0% federal + 7.65% FICA) = $4,400 * 31.65%",
+          "result": "$1,392.60 / year saved"
         },
         {
           "stepIndex": 2,
           "label": "Calculate Total 20-Year Upfront Tax Savings",
-          "calculation": "$1,313.48 * 20 years",
-          "result": "$26,269.50 Cumulative Tax Shield"
+          "calculation": "$1,392.60 * 20 years",
+          "result": "$27,852.00 Cumulative Tax Shield"
         },
         {
           "stepIndex": 3,
           "label": "Calculate Total Out-of-Pocket Cash Contributed",
-          "calculation": "$4,150 * 20 years",
-          "result": "$83,000.00 Total Cash Contributed"
+          "calculation": "$4,400 * 20 years",
+          "result": "$88,000.00 Total Cash Contributed"
         },
         {
           "stepIndex": 4,
           "label": "Compute Future Invested HSA Portfolio Balance",
-          "calculation": "$4,150 * [ ((1 + 0.075)^20 - 1) / 0.075 ] = $4,150 * 43.3047",
-          "result": "$179,714.50 Future HSA Balance"
+          "calculation": "$4,400 * [ ((1 + 0.075)^20 - 1) / 0.075 ] = $4,400 * 43.3047",
+          "result": "$190,540.60 Future HSA Balance"
         },
         {
           "stepIndex": 5,
           "label": "Determine Tax-Free Compounded Gains",
-          "calculation": "$179,714.50 future balance - $83,000 contributed capital",
-          "result": "$96,714.50 Tax-Free Investment Growth"
+          "calculation": "$190,540.60 future balance - $88,000 contributed capital",
+          "result": "$102,540.60 Tax-Free Investment Growth"
         }
       ],
       "finalResult": {
         "label": "Projected Wealth & Combined Tax Shield",
-        "value": "$179,714.50 Portfolio Balance ($96,714.50 growth + $26,269.50 upfront tax savings)"
+        "value": "$190,540.60 Portfolio Balance ($102,540.60 growth + $27,852.00 upfront tax savings)"
       },
-      "interpretation": "Over 20 years, contributing $4,150 annually accumulates $179,714.50 tax-free. In addition to $96,714.50 in completely untaxed investment growth, the contributor saved $26,269.50 in upfront taxes, producing an extraordinary risk-adjusted return on healthcare capital."
+      "interpretation": "Over 20 years, contributing $4,400 annually accumulates $190,540.60 tax-free (a projection at an assumed 7.5% return, not a guarantee). Of that, $102,540.60 is untaxed investment growth, and the contributor also saved $27,852.00 in upfront taxes, producing an extraordinary risk-adjusted return on healthcare capital."
     },
     "interpretResults": {
-      "typicalIndustryRanges": "A maxed single HSA ($4,150) generates $1,200 to $1,500 in upfront tax savings annually. Over 20 years at 7.5% returns, it compounds into $175,000 to $185,000. Family plans ($8,300) double these numbers, surpassing $360,000 in tax-free wealth.",
+      "typicalIndustryRanges": "For 2026 the IRS limit (Rev. Proc. 2025-19) is $4,400 for self-only coverage and $8,750 for family coverage, plus a $1,000 catch-up from age 55. Contributing the self-only maximum through payroll in the 24% bracket saves about $1,393 a year (income tax plus 7.65% FICA). Over 20 years at an assumed 7.5% return it projects to about $190,500; the family maximum projects to about $378,900. Returns are assumptions, not guarantees.",
       "goodVsBadBenchmarks": "Using an HSA as a checking account to pay immediate $50 copays loses all compounding advantage. Treating the HSA as a pure investment vehicle—paying out-of-pocket and letting contributions compound—maximizes financial leverage.",
       "actionableGuidance": "If cash flow permits, invest 100% of your HSA balance in low-cost total stock market or S&P 500 index funds. Maintain a small cash buffer only if required by your HSA custodian."
     },
     "assumptionsAndLimitations": [
-      "Contributions are made via employer Section 125 payroll deduction, exempting both federal income tax and 7.65% FICA.",
+      "Contributions are made through an employer cafeteria plan (payroll), which avoids both federal income tax and 7.65% FICA. If you contribute directly instead, switch off the payroll option: only income tax is saved.",
       "Withdrawals are utilized for qualified medical expenses, ensuring 100% tax-free distributions.",
-      "Investment returns compound annually and dividends are automatically reinvested tax-free."
+      "Investment returns compound annually and dividends are automatically reinvested tax-free.",
+      "The limits used are the 2026 figures from IRS Rev. Proc. 2025-19 ($4,400 self-only, $8,750 family, $1,000 catch-up at 55+). Not modelled: partial-year eligibility and the last-month rule, Medicare enrolment, a spouse catch-up on a family plan, and state income tax."
     ],
     "faqs": [
       {

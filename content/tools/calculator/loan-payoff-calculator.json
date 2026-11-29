@@ -7,22 +7,61 @@
     "generationId": "gen_tool_calculator_loan-payoff-calculator",
     "recordKey": "content/tools/calculator/loan-payoff-calculator.json",
     "generatedAt": "2026-11-18T04:44:14.867Z",
-    "model": "gemini-2.5-pro",
+    "model": "antigravity-gemini",
     "provider": "antigravity_agent",
     "isDevelopmentMock": false,
     "validationStatus": "valid",
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/LoanPayoffCalculator.tsx",
-        "fingerprintSha256": "994105d0f835dc4ee9a35c9635141a303c50976d05cd13ebf9b8c66d7b1b4871",
-        "charCount": 2371,
+        "fingerprintSha256": "cceef88aec2240a9b026747633d09c6e219333d3593a941e4e62f471dc7a6e1c",
+        "charCount": 2366,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/loanPayoff.ts",
+        "fingerprintSha256": "41bef1de9e2c75c05d21dc64e94ab47a27218f68b210164ff2db1af50738fa7f",
+        "charCount": 842,
+        "role": "secondary_utility"
       },
       {
         "filePath": "src/components/templates/SimpleCalculatorTemplate.tsx",
         "fingerprintSha256": "bb1ee1837703f8f61aee8b48d58fbb04f1cac3e086a3371e8ea7d415df201fcd",
         "charCount": 795,
         "role": "template_dependency"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-29T11:32:44.225Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-29T11:32:44.225Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Numeric correction (see docs/numeric-corrections): figures, worked example and wording updated to match the corrected calculator.",
+        "modifiedFiles": [
+          "src/components/tools/LoanPayoffCalculator.tsx",
+          "src/utils/calculators/loanPayoff.ts",
+          "src/components/templates/SimpleCalculatorTemplate.tsx"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "atAGlance",
+          "calculationMethodology",
+          "formula",
+          "interpretResults",
+          "summaryDirectAnswer",
+          "workedExample"
+        ],
+        "preservedSections": [
+          "seo",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "commonMistakes",
+          "faqs"
+        ],
+        "sectionEvidences": []
       }
     ]
   },
@@ -50,7 +89,7 @@
       "Total Interest Paid",
       "Accelerated Debt Paydown"
     ],
-    "summaryDirectAnswer": "The Loan Payoff Calculator computes the exact number of months and total interest required to completely extinguish a credit card balance or personal loan debt. Using logarithmic loan amortization, it evaluates how monthly payment amounts accelerate payoff. A $15,000 balance at 12% APR with a $400 monthly payment takes 48 months to eliminate, incurring $3,923.47 in total interest.",
+    "summaryDirectAnswer": "The Loan Payoff Calculator computes the exact number of months and total interest required to completely extinguish a credit card balance or personal loan debt. Using logarithmic loan amortization, it evaluates how monthly payment amounts accelerate payoff. A $15,000 balance at 12% APR with a $400 monthly payment takes 48 months to eliminate (47 full payments and a smaller final one), incurring $3,894.35 in total interest. A 0% balance is simply the balance divided by the payment.",
     "seo": {
       "title": "Loan Payoff Calculator - Calculate Debt Free Date & Interest Saved",
       "description": "Free loan payoff calculator. Calculate months required to pay off credit card or personal loan debt, total interest paid, and the impact of increasing monthly payments.",
@@ -135,9 +174,9 @@
       ]
     },
     "purposeAndUseCases": "Provides actionable debt reduction analysis. Crucial for comparing minimum payment traps against aggressive payoff strategies and optimizing company working capital.",
-    "calculationMethodology": "The monthly interest rate is computed as r = (APR / 100) / 12. Monthly interest accrual equals Balance × r. If Monthly Payment ≤ Balance × r, the loan will never be paid off (negative amortization). When Monthly Payment > Balance × r, the number of months is calculated using the natural logarithmic formula: n = -ln(1 - (Balance × r / Monthly Payment)) / ln(1 + r). Total payments equal n × Monthly Payment, and total interest paid equals Total Payments minus Original Balance.",
+    "calculationMethodology": "The monthly interest rate is r = (APR / 100) / 12. Monthly interest accrual equals Balance × r. If Monthly Payment ≤ Balance × r, the loan is never paid off (the balance does not fall). Otherwise the number of months is n = ln(M / (M − Balance × r)) / ln(1 + r), which equals −ln(1 − Balance × r / M) / ln(1 + r). At a 0% rate this reduces to n = Balance / M. The tool rounds n up to whole months. Total payments are approximately n × M (the final payment is smaller than M), and total interest equals total payments minus the original balance.",
     "formula": {
-      "equationText": "Months = -ln(1 - (Balance * (APR / 1200) / Monthly Payment)) / ln(1 + (APR / 1200))",
+      "equationText": "Months = -ln(1 - (Balance * (APR / 1200) / Monthly Payment)) / ln(1 + (APR / 1200)); at 0% APR: Months = Balance / Monthly Payment",
       "latexExpression": "n = -\\frac{\\ln\\left(1 - \\frac{P \\cdot r}{M}\\right)}{\\ln(1 + r)}, \\quad r = \\frac{\\text{APR}}{1200}",
       "variables": [
         {
@@ -207,14 +246,14 @@
         {
           "stepNumber": 5,
           "description": "Round up to whole payment cycles and calculate total interest",
-          "intermediateResult": "48 months (4.0 years). Total Paid: $18,923.47. Total Interest: $3,923.47"
+          "intermediateResult": "48 months (4.0 years). Total Paid: $18,894.35. Total Interest: $3,894.35"
         }
       ],
       "finalResult": {
         "label": "Payoff Timeline & Interest Cost",
-        "value": "48 Months (4.0 Years) | Total Interest: $3,923.47"
+        "value": "48 Months (4.0 Years) | Total Interest: $3,894.35"
       },
-      "interpretation": "With a disciplined $400/month contribution, the loan is fully retired in 4.0 years. Total finance charges equal $3,923.47, representing 26.16% of the original loan balance."
+      "interpretation": "With a disciplined $400/month contribution, the loan is fully retired in 4.0 years. Total finance charges equal $3,894.35, representing 25.96% of the original loan balance."
     },
     "interpretResults": {
       "rangesOrBenchmarks": [
@@ -234,13 +273,14 @@
           "description": "Majority of each payment goes toward finance charges; severe long-term interest costs."
         }
       ],
-      "actionableGuidance": "Increasing your monthly payment by even 10%–20% dramatically shortens the repayment timeline. In the example above, increasing the payment from $400 to $500 drops the payoff time from 48 months to 36 months, saving over $1,100 in interest."
+      "actionableGuidance": "Increasing your monthly payment by even 10%–20% dramatically shortens the repayment timeline. In the example above, increasing the payment from $400 to $500 drops the payoff time from 48 months to 36 months and cuts total interest from $3,894.35 to $2,923.09, saving about $971."
     },
     "assumptionsAndLimitations": [
       "Assumes a fixed monthly payment amount maintained consistently without interruption.",
       "Assumes a fixed Annual Percentage Rate (APR); does not model variable rate credit cards or rate step-ups.",
       "Assumes no further debt purchases, cash advances, or balance transfers are added to the card balance.",
-      "Excludes late payment fees, annual maintenance fees, or loan origination charges."
+      "Excludes late payment fees, annual maintenance fees, or loan origination charges.",
+      "Assumes payments are made at the end of each month with interest compounding monthly. A 0% rate is handled directly (Balance ÷ Payment), and a zero balance shows no payoff time needed."
     ],
     "faqs": [
       {

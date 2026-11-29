@@ -14,9 +14,47 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EmployeeCostToEmployerCalculator.tsx",
-        "fingerprintSha256": "bd28d7f4eb2a11a4ae329213cd376a80364e52693863bb54b4bcf17be1f90c94",
-        "charCount": 5319,
+        "fingerprintSha256": "bf9a7173c016a56e1893ddea81aeab34b43a2c0b64c536620e46335511ea03dc",
+        "charCount": 4823,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/employerCost.ts",
+        "fingerprintSha256": "7529c15574ac4bbf5f3a1926b4744c85f56e117d8e021f845b3a2243cd234644",
+        "charCount": 2196,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-29T11:33:45.901Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-29T11:33:45.901Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Numeric correction (see docs/numeric-corrections): figures, worked example and wording updated to match the corrected calculator.",
+        "modifiedFiles": [
+          "src/components/tools/EmployeeCostToEmployerCalculator.tsx",
+          "src/utils/calculators/employerCost.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "atAGlance",
+          "calculationMethodology",
+          "keyFeatures",
+          "workedExample"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "overview",
+          "howToUse",
+          "purposeAndUseCases",
+          "formula",
+          "interpretResults",
+          "commonMistakes",
+          "faqs"
+        ],
+        "sectionEvidences": []
       }
     ],
     "editorialReview": {
@@ -97,7 +135,7 @@
     "keyFeatures": [
       {
         "title": "Statutory US Payroll Tax Engine",
-        "description": "Implements standard US federal rules: Social Security (6.2% up to wage base), Medicare (1.45%), and Federal Unemployment (FUTA 0.6% on first $7,000).",
+        "description": "Implements standard US federal rules: Social Security (6.2% up to the $184,500 wage base for 2026), Medicare (1.45%), and Federal Unemployment (FUTA 0.6% on first $7,000).",
         "benefit": "Ensures legal tax compliance when forecasting workforce payroll obligations."
       },
       {
@@ -145,7 +183,7 @@
       ]
     },
     "purposeAndUseCases": "Enables business owners, corporate controllers, and operations directors to accurately budget headcount expansion, establish profitable client billing billing rates, and calculate the true fully burdened cost of employment.",
-    "calculationMethodology": "Calculates FICA Social Security = min(Salary, $168,600) * 0.062. Calculates FICA Medicare = Salary * 0.0145. Solves FUTA = min(Salary, $7,000) * 0.006. Calculates SUTA = min(Salary, $9,000) * (SUTA Rate / 100). Computes Workers Comp = Salary * (Workers Comp Rate / 100). Solves 401(k) Match = Salary * (Match % / 100). Sums Total Employer Cost = Salary + FICA SS + FICA Med + FUTA + SUTA + Workers Comp + Health + 401k. Solves Burden % = ((Total Cost - Salary) / Salary) * 100.",
+    "calculationMethodology": "Calculates FICA Social Security = min(Salary, $184,500) * 0.062. Calculates FICA Medicare = Salary * 0.0145. Solves FUTA = min(Salary, $7,000) * 0.006. Calculates SUTA = min(Salary, $10,000) * (SUTA Rate / 100). Computes Workers Comp = Salary * (Workers Comp Rate / 100). Solves 401(k) Match = Salary * (Match % / 100). Sums Total Employer Cost = Salary + FICA SS + FICA Med + FUTA + SUTA + Workers Comp + Health + 401k. Solves Burden % = ((Total Cost - Salary) / Salary) * 100.",
     "formula": {
       "equationText": "Total Cost = Salary + FICA (7.65%) + FUTA (0.6%) + SUTA + Workers Comp + Healthcare + 401(k) Match",
       "latexExpression": "C_{\\text{total}} = S + T_{\\text{FICA}} + T_{\\text{FUTA}} + T_{\\text{SUTA}} + C_{\\text{WC}} + C_{\\text{health}} + M_{401k}",
@@ -178,7 +216,7 @@
     },
     "workedExample": {
       "title": "Full-Time Operations Manager True Employer Cost",
-      "scenarioDescription": "A growing regional distribution business hires an operations manager at an $80,000 base salary. The company state SUTA rate is 3.2% (taxable base $9,000), workers comp rate is 1.2%, annual employer health contribution is $7,500, and 401(k) match is 4.0%.",
+      "scenarioDescription": "A growing regional distribution business hires an operations manager at an $80,000 base salary. The company state SUTA rate is 3.2% (taxable base assumed at $10,000), workers comp rate is 1.2%, annual employer health contribution is $7,500, and 401(k) match is 4.0%.",
       "inputs": [
         {
           "name": "baseSalary",
@@ -215,8 +253,8 @@
         {
           "stepIndex": 1,
           "label": "Calculate Mandatory Employer Payroll Taxes",
-          "calculation": "$4,960 (FICA SS 6.2%) + $1,160 (FICA Med 1.45%) + $42 (FUTA 0.6% on $7k) + $288 (SUTA 3.2% on $9k)",
-          "result": "$6,450 Mandatory Payroll Taxes"
+          "calculation": "$4,960 (FICA SS 6.2%) + $1,160 (FICA Med 1.45%) + $42 (FUTA 0.6% on $7k) + $320 (SUTA 3.2% on an assumed $10k)",
+          "result": "$6,482 Mandatory Payroll Taxes"
         },
         {
           "stepIndex": 2,
@@ -227,21 +265,21 @@
         {
           "stepIndex": 3,
           "label": "Compute True Total Annual Cost to Employer",
-          "calculation": "$80,000 Base Salary + $6,450 Taxes + $11,660 Benefits",
-          "result": "$98,110 Total Cost to Employer"
+          "calculation": "$80,000 Base Salary + $6,482 Taxes + $11,660 Benefits",
+          "result": "$98,142 Total Cost to Employer"
         },
         {
           "stepIndex": 4,
           "label": "Determine Net Labor Burden Rate",
-          "calculation": "(($98,110 - $80,000) / $80,000) * 100",
-          "result": "22.64% Labor Burden Rate"
+          "calculation": "(($98,142 - $80,000) / $80,000) * 100",
+          "result": "22.68% Labor Burden Rate"
         }
       ],
       "finalResult": {
         "label": "True Cost to Employer",
-        "value": "$98,110 / year ($18,110 / 22.64% burden above salary)"
+        "value": "$98,142 / year ($18,142 / 22.68% burden above salary)"
       },
-      "interpretation": "Employing this operations manager requires a true corporate financial commitment of $98,110 per year ($8,175.83 per month). Budgeting only the $80,000 base salary would result in an $18,110 annual cash deficit across mandatory taxes and healthcare obligations."
+      "interpretation": "Employing this operations manager requires a true corporate financial commitment of $98,142 per year ($8,178.50 per month). Budgeting only the $80,000 base salary would result in an $18,142 annual cash deficit across mandatory taxes and healthcare obligations."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Standard labor burden rates range between 20% and 30% for small businesses with basic benefits, and 30% to 45% for enterprises offering comprehensive medical and retirement packages.",
@@ -249,9 +287,10 @@
       "actionableGuidance": "When quoting client consulting or agency contracts, multiply employee base hourly rates by at least 1.30x to cover overhead before adding your desired corporate gross profit margin."
     },
     "assumptionsAndLimitations": [
-      "Models US statutory tax caps based on federal parameters (Social Security wage cap $168,600, FUTA wage base $7,000).",
-      "Assumes a representative state unemployment wage cap of $9,000; state wage bases vary by state jurisdiction.",
-      "Does not model local municipal payroll taxes (e.g., NYC, Philadelphia, San Francisco local transit taxes)."
+      "Models US statutory tax caps based on federal parameters (2026 Social Security wage base $184,500 per IRS Publication 15 (2026), FUTA wage base $7,000).",
+      "The state unemployment (SUTA) taxable wage base is an unverified assumption of $10,000. Real state wage bases range from roughly $7,000 to over $70,000 and rates depend on each employer's experience rating, so SUTA is likely understated in states with a higher base. Check your state's notice for the actual base and rate.",
+      "Does not model local municipal payroll taxes (e.g., NYC, Philadelphia, San Francisco local transit taxes).",
+      "FUTA is taken at the 0.6% net rate (full state credit); employers in credit-reduction states pay more. State-specific payroll taxes (such as paid family leave) and the employee-only 0.9% Additional Medicare Tax are not modelled."
     ],
     "faqs": [
       {

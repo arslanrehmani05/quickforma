@@ -4,29 +4,33 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { calculateSelfEmploymentTax } from '../../utils/calculators/selfEmploymentTax';
 
 export const SideHustleTaxCalculator: React.FC = () => {
   const [gross1099Income, setGross1099Income] = useState<number>(36000);
   const [deductibleBusinessExpenses, setDeductibleBusinessExpenses] = useState<number>(6500);
   const [regularW2MarginalTaxRate, setRegularW2MarginalTaxRate] = useState<number>(22); // 22% bracket
   const [stateIncomeTaxRate, setStateIncomeTaxRate] = useState<number>(5.0);
+  const [otherSocialSecurityWages, setOtherSocialSecurityWages] = useState<number>(0);
 
   const handleReset = () => {
     setGross1099Income(36000);
     setDeductibleBusinessExpenses(6500);
     setRegularW2MarginalTaxRate(22);
     setStateIncomeTaxRate(5.0);
+    setOtherSocialSecurityWages(0);
   };
 
   const netScheduleCProfit = Math.max(0, gross1099Income - deductibleBusinessExpenses);
-  // Self-Employment (SE) tax is 15.3% on 92.35% of net profit
-  const taxableSeEarnings = netScheduleCProfit * 0.9235;
-  const selfEmploymentTax = taxableSeEarnings * 0.153;
-  // Deduct half of SE tax from income tax
-  const adjustedNetForIncomeTax = Math.max(0, netScheduleCProfit - (selfEmploymentTax / 2));
+  // Schedule SE (2026): 92.35% of net profit; 12.4% Social Security only up to the wage base ($184,500) LESS Social Security wages already earned
+  // at a regular job; 2.9% Medicare with no limit; Additional Medicare Tax (Form 8959) on high combined income. See utils/calculators/selfEmploymentTax.ts
+  const se = calculateSelfEmploymentTax({ netProfit: netScheduleCProfit, otherSocialSecurityWages });
+  const selfEmploymentTax = se.seTax;
+  // Deduct half of SE tax (Schedule 1 line 15) from income tax; the Additional Medicare Tax is not deductible
+  const adjustedNetForIncomeTax = Math.max(0, netScheduleCProfit - se.deductibleHalf);
   const federalIncomeTax = adjustedNetForIncomeTax * (regularW2MarginalTaxRate / 100);
   const stateIncomeTax = adjustedNetForIncomeTax * (stateIncomeTaxRate / 100);
-  const totalTaxLiability = selfEmploymentTax + federalIncomeTax + stateIncomeTax;
+  const totalTaxLiability = selfEmploymentTax + se.additionalMedicareTax + federalIncomeTax + stateIncomeTax;
   const netTakeHomeAfterTaxes = netScheduleCProfit - totalTaxLiability;
   const effectiveTaxRate = netScheduleCProfit > 0 ? (totalTaxLiability / netScheduleCProfit) * 100 : 0;
 
@@ -34,7 +38,7 @@ export const SideHustleTaxCalculator: React.FC = () => {
     <div className="max-w-4xl mx-auto space-y-6">
       <ToolHeader
         title="Self-Employment Schedule C Side Hustle Tax Estimator"
-        description="Estimate 1099 freelance taxes, 15.3% Self-Employment (SE) FICA taxes, business expense write-offs, and net earnings."
+        description="Estimate 1099 freelance taxes, Schedule SE self-employment tax (Social Security and Medicare, 2026 rules), business expense write-offs, and net earnings."
       />
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
@@ -72,6 +76,15 @@ export const SideHustleTaxCalculator: React.FC = () => {
             step={0.5}
             suffix="%"
           />
+          <InputField
+            label="Social Security Wages From Your Regular Job ($)"
+            value={otherSocialSecurityWages}
+            onValueChange={(val) => setOtherSocialSecurityWages(Math.max(0, Number(val) || 0))}
+            type="number"
+            min={0}
+            prefix="$"
+            helpText="W-2 box 3. These use up the $184,500 Social Security limit first."
+          />
         </div>
 
         <div className="mt-4 flex justify-end">
@@ -86,9 +99,9 @@ export const SideHustleTaxCalculator: React.FC = () => {
             variant="light"
           />
           <ResultCard
-            title="Self-Employment Tax (15.3%)"
+            title="Self-Employment Tax"
             value={`$${selfEmploymentTax.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-            subtitle="Social Security & Medicare FICA"
+            subtitle={se.additionalMedicareTax > 0 ? `Schedule SE + $${se.additionalMedicareTax.toLocaleString(undefined, { maximumFractionDigits: 0 })} Additional Medicare Tax` : "Social Security & Medicare (Schedule SE)"}
             variant="light"
           />
           <ResultCard

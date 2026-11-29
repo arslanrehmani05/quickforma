@@ -68,7 +68,7 @@ export const LawSchoolGpaCalculator: React.FC = () => {
           <ToolHeader
             icon={Scale}
             title="LSAC Law School Admission GPA Converter"
-            description="Calculate your official Law School Admission Council (LSAC) cumulative GPA with A+ weighting (4.33 scale) and course adjustments."
+            description="Estimate your LSAC-style cumulative GPA using the conversion table LSAC publishes (A+ = 4.33). Your actual LSAC GPA is calculated by LSAC from your transcripts."
           />
           <ResetButton onReset={() => {
             setCourses([
@@ -84,7 +84,7 @@ export const LawSchoolGpaCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <ResultCard
             variant="light"
-            title="Official LSAC GPA"
+            title="Estimated LSAC GPA"
             value={lsacGpa}
             subtitle="Includes A+ = 4.33 boost"
           />

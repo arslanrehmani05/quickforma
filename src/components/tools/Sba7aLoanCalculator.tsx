@@ -4,27 +4,19 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { sbaUpfrontFee } from '../../utils/calculators/sbaFees';
 
 export const Sba7aLoanCalculator: React.FC = () => {
   const [loanAmount, setLoanAmount] = useState<number>(500000);
-  const [primeRate, setPrimeRate] = useState<number>(8.5);
+  const [primeRate, setPrimeRate] = useState<number>(7.0); // bank prime loan rate 7.00% on 2026-11-09 (FRED DPRIME, Federal Reserve H.15); an editable, dated assumption
   const [lenderSpread, setLenderSpread] = useState<number>(2.75);
   const [termYears, setTermYears] = useState<number>(10);
   const [packagingFees, setPackagingFees] = useState<number>(5000);
 
   const interestRate = (primeRate || 0) + (lenderSpread || 0);
 
-  // SBA Guaranty Fee calculation
-  let guarantyFee = 0;
-  if (loanAmount <= 150000) {
-    guarantyFee = 0;
-  } else if (loanAmount <= 700000) {
-    guarantyFee = loanAmount * 0.03;
-  } else if (loanAmount <= 1000000) {
-    guarantyFee = loanAmount * 0.035;
-  } else {
-    guarantyFee = loanAmount * 0.0375;
-  }
+  // SBA upfront guaranty fee: percentage of the GUARANTEED portion (FY2027 schedule, see utils/calculators/sbaFees.ts)
+  const { fee: guarantyFee } = sbaUpfrontFee(loanAmount, termYears);
 
   const totalFinanced = (loanAmount || 0) + guarantyFee + (packagingFees || 0);
   const months = (termYears || 10) * 12;
@@ -44,11 +36,11 @@ export const Sba7aLoanCalculator: React.FC = () => {
           <ToolHeader
             icon={Building2}
             title="SBA 7(a) Small Business Loan Calculator"
-            description="Calculate monthly amortization payments, official SBA guaranty fees, interest rate caps, and total cost of borrowing."
+            description="Calculate monthly amortization payments, the estimated SBA upfront guaranty fee (FY2027 schedule, on the guaranteed portion), and total cost of borrowing. Fee waivers are not modelled; confirm with your lender."
           />
           <ResetButton onReset={() => {
             setLoanAmount(500000);
-            setPrimeRate(8.5);
+            setPrimeRate(7.0);
             setLenderSpread(2.75);
             setTermYears(10);
             setPackagingFees(5000);
@@ -59,7 +51,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
           <div className="space-y-4">
             <InputField label="SBA Loan Request Amount ($)" type="number" prefix="$" value={loanAmount} onChange={(e) => setLoanAmount(Number(e.target.value))} />
             <div className="grid grid-cols-2 gap-3">
-              <InputField label="Prime Rate (%)" type="number" suffix="%" value={primeRate} onChange={(e) => setPrimeRate(Number(e.target.value))} />
+              <InputField label="Prime Rate (%)" helpText="Default 7.00% = bank prime loan rate on 2026-11-09 (FRED). Enter the current rate." type="number" suffix="%" value={primeRate} onChange={(e) => setPrimeRate(Number(e.target.value))} />
               <InputField label="Lender Spread (%)" type="number" suffix="%" value={lenderSpread} onChange={(e) => setLenderSpread(Number(e.target.value))} />
             </div>
             <div className="grid grid-cols-2 gap-3">
@@ -81,7 +73,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
 
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
-                    <span className="text-slate-400">SBA Guaranty Fee:</span>
+                    <span className="text-slate-400">SBA Guaranty Fee (est.):</span>
                     <p className="text-white font-bold text-sm mt-0.5">${guarantyFee.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">

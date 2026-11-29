@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { calculateTakeHome } from '../../utils/calculators/takeHomePay';
 
 export const TakeHomePayCalculator: React.FC = () => {
   const [grossSalary, setGrossSalary] = useState<number>(85000);
@@ -11,36 +12,10 @@ export const TakeHomePayCalculator: React.FC = () => {
   const [stateTaxRate, setStateTaxRate] = useState<number>(4.5);
   const [preTaxDeductions, setPreTaxDeductions] = useState<number>(4000);
 
-  const periodsPerYear = {
-    weekly: 52,
-    biweekly: 26,
-    semimonthly: 24,
-    monthly: 12,
-  }[payFrequency];
-
-  // Federal income tax simplified 2024 brackets for Single
-  const taxableFederal = Math.max(0, (grossSalary || 0) - (preTaxDeductions || 0) - 14600); // Standard deduction
-  let fedTax = 0;
-  if (taxableFederal > 100525) {
-    fedTax = 1740 + 3654 + 9284 + (taxableFederal - 100525) * 0.24;
-  } else if (taxableFederal > 47150) {
-    fedTax = 1740 + 3654 + (taxableFederal - 47150) * 0.22;
-  } else if (taxableFederal > 11600) {
-    fedTax = 1160 + (taxableFederal - 11600) * 0.12;
-  } else {
-    fedTax = taxableFederal * 0.10;
-  }
-
-  // FICA
-  const socialSecurityTax = Math.min((grossSalary || 0), 168600) * 0.062;
-  const medicareTax = (grossSalary || 0) * 0.0145;
-  const stateTax = Math.max(0, (grossSalary || 0) - (preTaxDeductions || 0)) * ((stateTaxRate || 0) / 100);
-
-  const totalTaxes = fedTax + socialSecurityTax + medicareTax + stateTax;
-  const annualNetTakeHome = Math.max(0, (grossSalary || 0) - (preTaxDeductions || 0) - totalTaxes);
-  const netPerPaycheck = annualNetTakeHome / periodsPerYear;
-  const grossPerPaycheck = (grossSalary || 0) / periodsPerYear;
-  const effectiveTaxRate = grossSalary > 0 ? (totalTaxes / grossSalary) * 100 : 0;
+  const {
+    federalTax: fedTax, socialSecurityTax, medicareTax, stateTax, annualNetTakeHome,
+    netPerPaycheck, grossPerPaycheck, effectiveTaxRate,
+  } = calculateTakeHome({ grossSalary, payFrequency, stateTaxRate, preTaxDeductions });
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

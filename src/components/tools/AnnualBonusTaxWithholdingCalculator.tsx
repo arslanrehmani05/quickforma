@@ -4,24 +4,30 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { bonusWithholding } from "../../utils/calculators/bonusWithholding";
 
 export const AnnualBonusTaxWithholdingCalculator: React.FC = () => {
   const [grossBonusAmount, setGrossBonusAmount] = useState<number>(15000);
   const [stateSupplementalTaxRate, setStateSupplementalTaxRate] = useState<number>(6.0); // 6% state
+  const [ytdWages, setYtdWages] = useState<number>(0); // wages already paid this year (drives the Social Security cap)
+  const [ytdSupplemental, setYtdSupplemental] = useState<number>(0); // earlier bonuses this year (drives the $1 million rule)
 
   const handleReset = () => {
     setGrossBonusAmount(15000);
     setStateSupplementalTaxRate(6.0);
+    setYtdWages(0);
+    setYtdSupplemental(0);
   };
 
-  // Statutory IRS flat supplemental wage withholding rate is 22% for bonuses under $1 million
-  const federalSupplementalWithholding = grossBonusAmount * 0.22;
-  const socialSecurityTax = grossBonusAmount * 0.062; // 6.2%
-  const medicareTax = grossBonusAmount * 0.0145; // 1.45%
-  const stateWithholding = grossBonusAmount * (stateSupplementalTaxRate / 100);
-  const totalTaxWithholdings = federalSupplementalWithholding + socialSecurityTax + medicareTax + stateWithholding;
-  const netTakeHomeBonus = grossBonusAmount - totalTaxWithholdings;
-  const effectiveBonusTaxRate = grossBonusAmount > 0 ? (totalTaxWithholdings / grossBonusAmount) * 100 : 0;
+  // 2026 withholding (IRS Pub 15 (2026)): 22% flat on supplemental wages, 37% on the part above $1,000,000 for the year; Social Security stops at the $184,500 wage base;
+  // Additional Medicare 0.9% on wages above $200,000. See src/utils/calculators/bonusWithholding.ts.
+  const w = bonusWithholding({ bonus: grossBonusAmount, stateRatePercent: stateSupplementalTaxRate, ytdWages, ytdSupplemental });
+  const federalSupplementalWithholding = w.federal;
+  const socialSecurityTax = w.socialSecurity;
+  const medicareTax = w.medicare + w.additionalMedicare;
+  const stateWithholding = w.state;
+  const netTakeHomeBonus = w.net;
+  const effectiveBonusTaxRate = w.effectiveRatePercent;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -49,6 +55,24 @@ export const AnnualBonusTaxWithholdingCalculator: React.FC = () => {
             step={0.1}
             suffix="%"
           />
+          <InputField
+            label="Wages Already Paid This Year ($)"
+            value={ytdWages}
+            onValueChange={(val) => setYtdWages(Math.max(0, Number(val) || 0))}
+            type="number"
+            min={0}
+            prefix="$"
+            helpText="Before this bonus. Social Security stops at $184,500 of wages."
+          />
+          <InputField
+            label="Bonuses Already Paid This Year ($)"
+            value={ytdSupplemental}
+            onValueChange={(val) => setYtdSupplemental(Math.max(0, Number(val) || 0))}
+            type="number"
+            min={0}
+            prefix="$"
+            helpText="Supplemental wages above $1,000,000 are withheld at 37%."
+          />
         </div>
 
         <div className="mt-4 flex justify-end">
@@ -63,7 +87,7 @@ export const AnnualBonusTaxWithholdingCalculator: React.FC = () => {
             variant="light"
           />
           <ResultCard
-            title="Federal Tax (Flat 22%)"
+            title={w.federal37 > 0 ? "Federal Tax (22% / 37%)" : "Federal Tax (Flat 22%)"}
             value={`-$${federalSupplementalWithholding.toLocaleString()}`}
             subtitle="IRS supplemental statutory deduction"
             variant="light"
@@ -71,7 +95,7 @@ export const AnnualBonusTaxWithholdingCalculator: React.FC = () => {
           <ResultCard
             title="FICA & State Taxes"
             value={`-$${(socialSecurityTax + medicareTax + stateWithholding).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-            subtitle="7.65% FICA + state deduction"
+            subtitle="Social Security (to $184,500), Medicare + state"
             variant="light"
           />
           <ResultCard

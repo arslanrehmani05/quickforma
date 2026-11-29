@@ -4,16 +4,14 @@ import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
 import { SimpleCalculatorTemplate } from '../templates/SimpleCalculatorTemplate';
+import { monthsToPayoff } from '../../utils/calculators/loanPayoff';
 
 export const LoanPayoffCalculator: React.FC = () => {
   const [balance, setBalance] = useState<number>(15000);
   const [interestRate, setInterestRate] = useState<number>(12);
   const [monthlyPayment, setMonthlyPayment] = useState<number>(400);
 
-  const monthlyRate = ((interestRate || 0) / 100) / 12;
-  const numMonths = monthlyRate > 0 && monthlyPayment > balance * monthlyRate
-    ? Math.log(monthlyPayment / (monthlyPayment - balance * monthlyRate)) / Math.log(1 + monthlyRate)
-    : 0;
+  const numMonths = monthsToPayoff(balance, interestRate, monthlyPayment); // null = never repaid (payment too low)
 
   return (
     <SimpleCalculatorTemplate
@@ -60,8 +58,8 @@ export const LoanPayoffCalculator: React.FC = () => {
         <ResultCard
           variant="indigo"
           title="Payoff Timeline"
-          value={numMonths > 0 ? `${Math.ceil(numMonths)} Months` : 'Payment Too Low'}
-          subtitle={numMonths > 0 ? `Estimated ${(numMonths / 12).toFixed(1)} years to complete debt payoff.` : 'Increase payment above monthly interest.'}
+          value={numMonths === null ? 'Payment Too Low' : `${Math.ceil(numMonths)} Months`}
+          subtitle={numMonths === null ? 'Increase payment above monthly interest.' : numMonths === 0 ? 'No balance to pay off.' : `Estimated ${(numMonths / 12).toFixed(1)} years to complete debt payoff.`}
         />
       }
     />

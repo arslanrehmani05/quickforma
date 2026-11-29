@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { calculateEmployerCost } from '../../utils/calculators/employerCost';
 
 export const EmployeeCostToEmployerCalculator: React.FC = () => {
   const [baseSalary, setBaseSalary] = useState<number>(80000);
@@ -13,24 +14,9 @@ export const EmployeeCostToEmployerCalculator: React.FC = () => {
   const [retirementMatchPercent, setRetirementMatchPercent] = useState<number>(4.0);
 
   const salary = baseSalary || 0;
-  // Statutory Employer Taxes (US):
-  // Social Security: 6.2% up to wage base
-  const ficaSs = Math.min(salary, 168600) * 0.062;
-  // Medicare: 1.45% uncapped
-  const ficaMed = salary * 0.0145;
-  // FUTA: 0.6% on first $7,000
-  const futa = Math.min(salary, 7000) * 0.006;
-  // SUTA: e.g. 3.2% on state wage base (~$10,000 avg)
-  const suta = Math.min(salary, 10000) * ((sutaRate || 0) / 100);
-  // Workers comp
-  const workersComp = salary * ((workersCompRate || 0) / 100);
-
-  const totalPayrollTaxes = ficaSs + ficaMed + futa + suta + workersComp;
-  const retirementCost = salary * ((retirementMatchPercent || 0) / 100);
-  const totalBenefits = (healthBenefitAnnual || 0) + retirementCost;
-
-  const totalBurdenedCost = salary + totalPayrollTaxes + totalBenefits;
-  const burdenMultiplier = salary > 0 ? totalBurdenedCost / salary : 1;
+  const {
+    totalPayrollTaxes, totalBenefits, totalBurdenedCost, burdenMultiplier,
+  } = calculateEmployerCost({ baseSalary, sutaRatePercent: sutaRate, workersCompRatePercent: workersCompRate, healthBenefitAnnual: healthBenefitAnnual, retirementMatchPercent });
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

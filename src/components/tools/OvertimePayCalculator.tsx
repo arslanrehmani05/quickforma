@@ -101,6 +101,7 @@ export const OvertimePayCalculator: React.FC = () => {
           />
         </div>
       </div>
+      <p className="text-xs text-slate-500 mt-2">Federal FLSA rule (overtime after 40 hours in a workweek). Some states add daily overtime or double time (for example California) and some workers are exempt. Change the threshold and multiplier to match your state or contract. Educational estimate, not legal advice.</p>
     </div>
   );
 };

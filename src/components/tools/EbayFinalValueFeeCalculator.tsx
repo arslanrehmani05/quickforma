@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { ebayFinalValueFee } from "../../utils/calculators/ebayFees";
 
 export const EbayFinalValueFeeCalculator: React.FC = () => {
   const [itemPrice, setItemPrice] = useState<number>(85);
@@ -14,11 +15,11 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
   const [isTopRated, setIsTopRated] = useState<boolean>(true); // 10% discount on FVF
 
   const totalOrderPaid = (itemPrice || 0) + (shippingCharged || 0);
-  // Standard eBay FVF: 13.25% up to $7,500 + $0.30 per order
-  const baseFvfRate = 0.1325;
-  let finalValueFee = (totalOrderPaid * baseFvfRate) + 0.30;
+  // eBay US "most categories" schedule as read on eBay's fee page 2026-11-21: 13.6% up to $7,500 + 2.35% above, plus $0.30 (order <= $10) or $0.40 (order > $10).
+  // See src/utils/calculators/ebayFees.ts for the source, date and what is not modelled (category exceptions, surcharges).
+  let finalValueFee = ebayFinalValueFee(totalOrderPaid).total;
   if (isTopRated) {
-    finalValueFee *= 0.90; // 10% top-rated plus discount
+    finalValueFee *= 0.90; // optional 10% discount: NOT confirmed on eBay's fee page; kept as an explicit user toggle
   }
 
   const promotedFee = totalOrderPaid * ((promotedRate || 0) / 100);
@@ -66,7 +67,7 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
                 onChange={(e) => setIsTopRated(e.target.checked)}
                 className="w-4 h-4 rounded text-indigo-600 accent-indigo-600"
               />
-              <label htmlFor="topRatedCheck" className="text-xs font-semibold text-slate-700">Top Rated Plus Seller (10% discount on FVF)</label>
+              <label htmlFor="topRatedCheck" className="text-xs font-semibold text-slate-700">Top Rated Plus Seller (10% discount on FVF, unconfirmed: turn off to match eBay's published fees)</label>
             </div>
           </div>
 

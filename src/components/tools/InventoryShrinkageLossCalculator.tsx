@@ -37,7 +37,7 @@ export const InventoryShrinkageLossCalculator: React.FC = () => {
           <InputField
             label="Book Inventory Balance ($)"
             value={recordedBookInventory}
-            onChange={(val) => setRecordedBookInventory(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRecordedBookInventory(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -45,7 +45,7 @@ export const InventoryShrinkageLossCalculator: React.FC = () => {
           <InputField
             label="Physical Count Inventory ($)"
             value={actualPhysicalInventory}
-            onChange={(val) => setActualPhysicalInventory(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setActualPhysicalInventory(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -53,7 +53,7 @@ export const InventoryShrinkageLossCalculator: React.FC = () => {
           <InputField
             label="Total Annual Sales Revenue ($)"
             value={totalAnnualSales}
-            onChange={(val) => setTotalAnnualSales(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalAnnualSales(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

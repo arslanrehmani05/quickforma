@@ -44,14 +44,14 @@ export const KanbanCardQuantityCalculator: React.FC = () => {
           <InputField
             label="Average Daily Demand (units/day)"
             value={dailyDemandUnits}
-            onChange={(val) => setDailyDemandUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setDailyDemandUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Replenishment Lead Time (Days)"
             value={replenishmentLeadTimeDays}
-            onChange={(val) => setReplenishmentLeadTimeDays(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setReplenishmentLeadTimeDays(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.1}
@@ -60,7 +60,7 @@ export const KanbanCardQuantityCalculator: React.FC = () => {
           <InputField
             label="Safety Stock Buffer Factor (%)"
             value={safetyStockPercent}
-            onChange={(val) => setSafetyStockPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setSafetyStockPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -69,7 +69,7 @@ export const KanbanCardQuantityCalculator: React.FC = () => {
           <InputField
             label="Units Per Container / Bin (Capacity)"
             value={containerCapacity}
-            onChange={(val) => setContainerCapacity(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setContainerCapacity(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

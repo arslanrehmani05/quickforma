@@ -40,7 +40,7 @@ export const Lean5sAuditScoreCalculator: React.FC = () => {
           <InputField
             label="1. Sort (Seiri) [1-5]"
             value={sortScore}
-            onChange={(val) => setSortScore(Math.min(5, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setSortScore(Math.min(5, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={5}
@@ -48,7 +48,7 @@ export const Lean5sAuditScoreCalculator: React.FC = () => {
           <InputField
             label="2. Set In Order [1-5]"
             value={setInOrderScore}
-            onChange={(val) => setSetInOrderScore(Math.min(5, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setSetInOrderScore(Math.min(5, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={5}
@@ -56,7 +56,7 @@ export const Lean5sAuditScoreCalculator: React.FC = () => {
           <InputField
             label="3. Shine (Seiso) [1-5]"
             value={shineScore}
-            onChange={(val) => setShineScore(Math.min(5, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setShineScore(Math.min(5, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={5}
@@ -64,7 +64,7 @@ export const Lean5sAuditScoreCalculator: React.FC = () => {
           <InputField
             label="4. Standardize [1-5]"
             value={standardizeScore}
-            onChange={(val) => setStandardizeScore(Math.min(5, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setStandardizeScore(Math.min(5, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={5}
@@ -72,7 +72,7 @@ export const Lean5sAuditScoreCalculator: React.FC = () => {
           <InputField
             label="5. Sustain [1-5]"
             value={sustainScore}
-            onChange={(val) => setSustainScore(Math.min(5, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setSustainScore(Math.min(5, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={5}

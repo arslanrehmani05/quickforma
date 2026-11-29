@@ -35,7 +35,7 @@ export const AnnualBonusTaxWithholdingCalculator: React.FC = () => {
           <InputField
             label="Gross Bonus Award ($)"
             value={grossBonusAmount}
-            onChange={(val) => setGrossBonusAmount(Math.max(100, Number(val) || 0))}
+            onValueChange={(val) => setGrossBonusAmount(Math.max(100, Number(val) || 0))}
             type="number"
             min={100}
             prefix="$"
@@ -43,7 +43,7 @@ export const AnnualBonusTaxWithholdingCalculator: React.FC = () => {
           <InputField
             label="State Supplemental Tax Rate (%)"
             value={stateSupplementalTaxRate}
-            onChange={(val) => setStateSupplementalTaxRate(Math.min(15, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setStateSupplementalTaxRate(Math.min(15, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             step={0.1}

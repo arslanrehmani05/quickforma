@@ -47,7 +47,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
           <InputField
             label="Raw Material Costs ($)"
             value={rawMaterialsCost}
-            onChange={(val) => setRawMaterialsCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRawMaterialsCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -55,7 +55,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
           <InputField
             label="Hardware & Components ($)"
             value={fastenersHardwareCost}
-            onChange={(val) => setFastenersHardwareCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFastenersHardwareCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -63,7 +63,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
           <InputField
             label="Packaging & Labeling ($)"
             value={packagingCost}
-            onChange={(val) => setPackagingCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPackagingCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
           <InputField
             label="Assembly Labor Time (Hours)"
             value={assemblyLaborHours}
-            onChange={(val) => setAssemblyLaborHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAssemblyLaborHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.05}
@@ -80,7 +80,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
           <InputField
             label="Shop Labor Rate ($/hour)"
             value={laborHourlyRate}
-            onChange={(val) => setLaborHourlyRate(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLaborHourlyRate(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -88,7 +88,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
           <InputField
             label="Factory Overhead Absorption (%)"
             value={overheadPercent}
-            onChange={(val) => setOverheadPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setOverheadPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}

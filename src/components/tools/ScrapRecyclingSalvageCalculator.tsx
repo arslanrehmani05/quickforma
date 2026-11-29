@@ -36,7 +36,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
           <InputField
             label="Scrap Material Generated (lbs)"
             value={scrapWeightLbs}
-            onChange={(val) => setScrapWeightLbs(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setScrapWeightLbs(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="lbs"
@@ -44,7 +44,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
           <InputField
             label="Recycler Buyback Rate ($/lb)"
             value={scrapPricePerLb}
-            onChange={(val) => setScrapPricePerLb(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setScrapPricePerLb(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.01}
@@ -53,7 +53,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
           <InputField
             label="Virgin Raw Material Cost ($/lb)"
             value={virginMaterialCostPerLb}
-            onChange={(val) => setVirginMaterialCostPerLb(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setVirginMaterialCostPerLb(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.01}
@@ -62,7 +62,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
           <InputField
             label="Recycler Hauling & Container Fee ($)"
             value={haulingAndBinFee}
-            onChange={(val) => setHaulingAndBinFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHaulingAndBinFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

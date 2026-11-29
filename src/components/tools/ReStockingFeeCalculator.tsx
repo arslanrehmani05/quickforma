@@ -50,7 +50,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
           <InputField
             label="Original Item Retail Price ($)"
             value={itemPrice}
-            onChange={(val) => setItemPrice(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setItemPrice(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -58,7 +58,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
           <InputField
             label="Restocking Fee Policy (%)"
             value={restockingFeePercent}
-            onChange={(val) => setRestockingFeePercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setRestockingFeePercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -67,7 +67,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
           <InputField
             label="Return Shipping Label Cost ($)"
             value={returnShippingCost}
-            onChange={(val) => setReturnShippingCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setReturnShippingCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -75,7 +75,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
           <InputField
             label="Inspection, Testing & Repackaging Labor ($)"
             value={inspectionLaborCost}
-            onChange={(val) => setInspectionLaborCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setInspectionLaborCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

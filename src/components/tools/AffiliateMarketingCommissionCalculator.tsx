@@ -37,7 +37,7 @@ export const AffiliateMarketingCommissionCalculator: React.FC = () => {
           <InputField
             label="Affiliate Gross Sales ($)"
             value={monthlyReferredSales}
-            onChange={(val) => setMonthlyReferredSales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyReferredSales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -45,7 +45,7 @@ export const AffiliateMarketingCommissionCalculator: React.FC = () => {
           <InputField
             label="Commission Tier Rate (%)"
             value={affiliateCommissionRate}
-            onChange={(val) => setAffiliateCommissionRate(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setAffiliateCommissionRate(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -54,7 +54,7 @@ export const AffiliateMarketingCommissionCalculator: React.FC = () => {
           <InputField
             label="Network / Tracking Fee (%)"
             value={networkSaaSPlatformFee}
-            onChange={(val) => setNetworkSaaSPlatformFee(Math.min(25, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setNetworkSaaSPlatformFee(Math.min(25, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             suffix="%"
@@ -62,7 +62,7 @@ export const AffiliateMarketingCommissionCalculator: React.FC = () => {
           <InputField
             label="Product Gross Margin (%)"
             value={productGrossMarginPercent}
-            onChange={(val) => setProductGrossMarginPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setProductGrossMarginPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}

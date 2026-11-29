@@ -43,14 +43,14 @@ export const OrderPickingRouteTimeCalculator: React.FC = () => {
           <InputField
             label="Pick Lines Completed per Shift"
             value={picksPerShift}
-            onChange={(val) => setPicksPerShift(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPicksPerShift(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Walk Distance per Pick (Feet)"
             value={avgWalkDistancePerPickFeet}
-            onChange={(val) => setAvgWalkDistancePerPickFeet(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAvgWalkDistancePerPickFeet(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="ft"
@@ -58,7 +58,7 @@ export const OrderPickingRouteTimeCalculator: React.FC = () => {
           <InputField
             label="Walking Speed (mph)"
             value={walkingSpeedMph}
-            onChange={(val) => setWalkingSpeedMph(Math.max(0.5, Number(val) || 0))}
+            onValueChange={(val) => setWalkingSpeedMph(Math.max(0.5, Number(val) || 0))}
             type="number"
             min={0.5}
             step={0.1}
@@ -67,7 +67,7 @@ export const OrderPickingRouteTimeCalculator: React.FC = () => {
           <InputField
             label="Physical Pick & Scan Time (Seconds)"
             value={itemScanTimeSeconds}
-            onChange={(val) => setItemScanTimeSeconds(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setItemScanTimeSeconds(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="sec"
@@ -75,7 +75,7 @@ export const OrderPickingRouteTimeCalculator: React.FC = () => {
           <InputField
             label="Picker Hourly Wage ($)"
             value={hourlyWage}
-            onChange={(val) => setHourlyWage(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHourlyWage(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

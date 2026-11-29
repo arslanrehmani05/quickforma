@@ -53,7 +53,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
           <InputField
             label="Rentable Floor Space (Sq Ft)"
             value={rentableSqFt}
-            onChange={(val) => setRentableSqFt(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setRentableSqFt(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="sq ft"
@@ -61,7 +61,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
           <InputField
             label="Base Rent Rate ($/sq ft/year)"
             value={baseRentPerSqFtAnnual}
-            onChange={(val) => setBaseRentPerSqFtAnnual(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBaseRentPerSqFtAnnual(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -69,7 +69,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
           <InputField
             label="CAM Operating Expenses ($/sq ft/yr)"
             value={camCostPerSqFtAnnual}
-            onChange={(val) => setCamCostPerSqFtAnnual(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCamCostPerSqFtAnnual(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -77,7 +77,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
           <InputField
             label="Property Taxes Pass-Through ($/sq ft/yr)"
             value={propertyTaxPerSqFtAnnual}
-            onChange={(val) => setPropertyTaxPerSqFtAnnual(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPropertyTaxPerSqFtAnnual(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -85,7 +85,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
           <InputField
             label="Building Insurance ($/sq ft/yr)"
             value={insurancePerSqFtAnnual}
-            onChange={(val) => setInsurancePerSqFtAnnual(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setInsurancePerSqFtAnnual(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

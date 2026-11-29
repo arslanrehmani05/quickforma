@@ -33,7 +33,7 @@ export const DebtServiceCoverageRatioRealEstate: React.FC = () => {
           <InputField
             label="Annual Net Operating Income (NOI $)"
             value={netOperatingIncome}
-            onChange={(val) => setNetOperatingIncome(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setNetOperatingIncome(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -41,7 +41,7 @@ export const DebtServiceCoverageRatioRealEstate: React.FC = () => {
           <InputField
             label="Annual Debt Service (P&I $)"
             value={annualDebtService}
-            onChange={(val) => setAnnualDebtService(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualDebtService(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -49,7 +49,7 @@ export const DebtServiceCoverageRatioRealEstate: React.FC = () => {
           <InputField
             label="Lender Minimum DSCR Requirement"
             value={lenderMinimumDscr}
-            onChange={(val) => setLenderMinimumDscr(Math.max(1.0, Number(val) || 1.0))}
+            onValueChange={(val) => setLenderMinimumDscr(Math.max(1.0, Number(val) || 1.0))}
             type="number"
             min={1.0}
             step={0.05}

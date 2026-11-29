@@ -61,7 +61,7 @@ export const RealEstateIrrCalculator: React.FC = () => {
           <InputField
             label="Initial Cash Equity Invested ($)"
             value={initialInvestment}
-            onChange={(val) => setInitialInvestment(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setInitialInvestment(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -69,35 +69,35 @@ export const RealEstateIrrCalculator: React.FC = () => {
           <InputField
             label="Year 1 Cash Flow ($)"
             value={year1CashFlow}
-            onChange={(val) => setYear1CashFlow(Number(val) || 0)}
+            onValueChange={(val) => setYear1CashFlow(Number(val) || 0)}
             type="number"
             prefix="$"
           />
           <InputField
             label="Year 2 Cash Flow ($)"
             value={year2CashFlow}
-            onChange={(val) => setYear2CashFlow(Number(val) || 0)}
+            onValueChange={(val) => setYear2CashFlow(Number(val) || 0)}
             type="number"
             prefix="$"
           />
           <InputField
             label="Year 3 Cash Flow ($)"
             value={year3CashFlow}
-            onChange={(val) => setYear3CashFlow(Number(val) || 0)}
+            onValueChange={(val) => setYear3CashFlow(Number(val) || 0)}
             type="number"
             prefix="$"
           />
           <InputField
             label="Year 4 Cash Flow ($)"
             value={year4CashFlow}
-            onChange={(val) => setYear4CashFlow(Number(val) || 0)}
+            onValueChange={(val) => setYear4CashFlow(Number(val) || 0)}
             type="number"
             prefix="$"
           />
           <InputField
             label="Year 5 Cash Flow + Exit Sale ($)"
             value={year5CashFlowAndSale}
-            onChange={(val) => setYear5CashFlowAndSale(Number(val) || 0)}
+            onValueChange={(val) => setYear5CashFlowAndSale(Number(val) || 0)}
             type="number"
             prefix="$"
           />

@@ -39,7 +39,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
           <InputField
             label="Base Hourly Wage ($/hour)"
             value={baseHourlyWage}
-            onChange={(val) => setBaseHourlyWage(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setBaseHourlyWage(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -47,7 +47,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
           <InputField
             label="Payroll Taxes (FICA, FUTA, SUTA %)"
             value={payrollTaxesPercent}
-            onChange={(val) => setPayrollTaxesPercent(Math.min(30, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setPayrollTaxesPercent(Math.min(30, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={30}
@@ -56,7 +56,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
           <InputField
             label="Health, Dental & 401(k) Benefits (%)"
             value={healthAndBenefitsPercent}
-            onChange={(val) => setHealthAndBenefitsPercent(Math.min(50, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setHealthAndBenefitsPercent(Math.min(50, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={50}
@@ -65,7 +65,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
           <InputField
             label="Paid Time Off & Holidays Factor (%)"
             value={paidTimeOffPercent}
-            onChange={(val) => setPaidTimeOffPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setPaidTimeOffPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={25}
@@ -74,7 +74,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
           <InputField
             label="Workers' Comp Insurance Premium (%)"
             value={workersCompPercent}
-            onChange={(val) => setWorkersCompPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setWorkersCompPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={25}

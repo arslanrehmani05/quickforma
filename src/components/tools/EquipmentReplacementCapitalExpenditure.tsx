@@ -40,7 +40,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
           <InputField
             label="New Equipment Purchase Price ($)"
             value={newEquipmentCost}
-            onChange={(val) => setNewEquipmentCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setNewEquipmentCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -48,7 +48,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
           <InputField
             label="Old Asset Trade-In / Salvage ($)"
             value={oldEquipmentTradeInValue}
-            onChange={(val) => setOldEquipmentTradeInValue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOldEquipmentTradeInValue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -56,7 +56,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
           <InputField
             label="Old Machine Annual Repair ($)"
             value={oldMachineAnnualMaintenance}
-            onChange={(val) => setOldMachineAnnualMaintenance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOldMachineAnnualMaintenance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -64,7 +64,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
           <InputField
             label="New Machine Annual Service ($)"
             value={newMachineAnnualMaintenance}
-            onChange={(val) => setNewMachineAnnualMaintenance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setNewMachineAnnualMaintenance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -72,7 +72,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
           <InputField
             label="Annual Labor / Energy Savings ($)"
             value={annualEnergyAndLaborSavings}
-            onChange={(val) => setAnnualEnergyAndLaborSavings(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAnnualEnergyAndLaborSavings(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

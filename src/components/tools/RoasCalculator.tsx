@@ -39,7 +39,7 @@ export const RoasCalculator: React.FC = () => {
           <InputField
             label="Direct Ad Spend ($)"
             value={adSpend}
-            onChange={(val) => setAdSpend(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAdSpend(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -47,7 +47,7 @@ export const RoasCalculator: React.FC = () => {
           <InputField
             label="Revenue Generated from Ads ($)"
             value={adRevenue}
-            onChange={(val) => setAdRevenue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAdRevenue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -55,7 +55,7 @@ export const RoasCalculator: React.FC = () => {
           <InputField
             label="Product Gross Margin (%)"
             value={grossMarginPct}
-            onChange={(val) => setGrossMarginPct(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setGrossMarginPct(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -64,7 +64,7 @@ export const RoasCalculator: React.FC = () => {
           <InputField
             label="Additional Marketing / Agency Fees ($)"
             value={otherMarketingSpend}
-            onChange={(val) => setOtherMarketingSpend(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOtherMarketingSpend(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

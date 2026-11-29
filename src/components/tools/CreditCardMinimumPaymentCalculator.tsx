@@ -49,7 +49,7 @@ export const CreditCardMinimumPaymentCalculator: React.FC = () => {
           <InputField
             label="Current Card Balance ($)"
             value={currentBalance}
-            onChange={(val) => setCurrentBalance(Math.max(10, Number(val) || 0))}
+            onValueChange={(val) => setCurrentBalance(Math.max(10, Number(val) || 0))}
             type="number"
             min={10}
             prefix="$"
@@ -57,7 +57,7 @@ export const CreditCardMinimumPaymentCalculator: React.FC = () => {
           <InputField
             label="Card APR Interest (%)"
             value={aprPercent}
-            onChange={(val) => setAprPercent(Math.min(40, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setAprPercent(Math.min(40, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             step={0.1}
@@ -66,7 +66,7 @@ export const CreditCardMinimumPaymentCalculator: React.FC = () => {
           <InputField
             label="Monthly Payment Budget ($)"
             value={fixedMonthlyPayment}
-            onChange={(val) => setFixedMonthlyPayment(Math.max(10, Number(val) || 0))}
+            onValueChange={(val) => setFixedMonthlyPayment(Math.max(10, Number(val) || 0))}
             type="number"
             min={10}
             prefix="$"

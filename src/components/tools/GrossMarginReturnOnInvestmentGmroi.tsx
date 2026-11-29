@@ -34,7 +34,7 @@ export const GrossMarginReturnOnInvestmentGmroi: React.FC = () => {
           <InputField
             label="Annual Gross Sales ($)"
             value={annualGrossSales}
-            onChange={(val) => setAnnualGrossSales(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualGrossSales(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -42,7 +42,7 @@ export const GrossMarginReturnOnInvestmentGmroi: React.FC = () => {
           <InputField
             label="Gross Margin Dollars ($)"
             value={grossProfitDollar}
-            onChange={(val) => setGrossProfitDollar(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setGrossProfitDollar(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -50,7 +50,7 @@ export const GrossMarginReturnOnInvestmentGmroi: React.FC = () => {
           <InputField
             label="Average Inventory at Cost ($)"
             value={averageInventoryAtCost}
-            onChange={(val) => setAverageInventoryAtCost(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageInventoryAtCost(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

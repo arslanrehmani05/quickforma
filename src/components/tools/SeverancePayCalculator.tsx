@@ -38,7 +38,7 @@ export const SeverancePayCalculator: React.FC = () => {
           <InputField
             label="Weekly Base Pay ($)"
             value={weeklyBaseSalary}
-            onChange={(val) => setWeeklyBaseSalary(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setWeeklyBaseSalary(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -46,7 +46,7 @@ export const SeverancePayCalculator: React.FC = () => {
           <InputField
             label="Completed Years of Service"
             value={yearsOfService}
-            onChange={(val) => setYearsOfService(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setYearsOfService(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.5}
@@ -54,7 +54,7 @@ export const SeverancePayCalculator: React.FC = () => {
           <InputField
             label="Severance Policy (Weeks / Year)"
             value={weeksPerYearOfService}
-            onChange={(val) => setWeeksPerYearOfService(Math.max(0.5, Number(val) || 0))}
+            onValueChange={(val) => setWeeksPerYearOfService(Math.max(0.5, Number(val) || 0))}
             type="number"
             min={0.5}
             step={0.5}
@@ -62,14 +62,14 @@ export const SeverancePayCalculator: React.FC = () => {
           <InputField
             label="COBRA Health Subsidy (Months)"
             value={healthcareContinuationMonths}
-            onChange={(val) => setHealthcareContinuationMonths(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHealthcareContinuationMonths(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Monthly Employer Health Premium ($)"
             value={monthlyHealthcareCost}
-            onChange={(val) => setMonthlyHealthcareCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyHealthcareCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

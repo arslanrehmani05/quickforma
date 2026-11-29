@@ -36,14 +36,14 @@ export const ManufacturingYieldVarianceCalculator: React.FC = () => {
           <InputField
             label="Raw Material Input Units Started"
             value={actualInputUnits}
-            onChange={(val) => setActualInputUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setActualInputUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Standard Expected Yield (%)"
             value={standardYieldPercent}
-            onChange={(val) => setStandardYieldPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setStandardYieldPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -52,14 +52,14 @@ export const ManufacturingYieldVarianceCalculator: React.FC = () => {
           <InputField
             label="Actual Finished Good Output (Units)"
             value={actualGoodOutputUnits}
-            onChange={(val) => setActualGoodOutputUnits(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setActualGoodOutputUnits(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Standard Unit Cost ($/unit)"
             value={standardCostPerUnit}
-            onChange={(val) => setStandardCostPerUnit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setStandardCostPerUnit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

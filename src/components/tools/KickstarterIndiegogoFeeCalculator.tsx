@@ -54,7 +54,7 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
           <InputField
             label="Total Pledges Raised ($)"
             value={fundsRaised}
-            onChange={(val) => setFundsRaised(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFundsRaised(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -62,14 +62,14 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
           <InputField
             label="Total Backer Count"
             value={backerCount}
-            onChange={(val) => setBackerCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setBackerCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Fulfillment & Production Costs ($)"
             value={estimatedCosts}
-            onChange={(val) => setEstimatedCosts(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setEstimatedCosts(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

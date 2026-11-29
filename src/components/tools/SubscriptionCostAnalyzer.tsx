@@ -35,7 +35,7 @@ export const SubscriptionCostAnalyzer: React.FC = () => {
           <InputField
             label="Streaming / Media ($/mo)"
             value={streamingEntertainmentMonthly}
-            onChange={(val) => setStreamingEntertainmentMonthly(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setStreamingEntertainmentMonthly(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -43,7 +43,7 @@ export const SubscriptionCostAnalyzer: React.FC = () => {
           <InputField
             label="Software & SaaS ($/mo)"
             value={softwareSaaSCloudMonthly}
-            onChange={(val) => setSoftwareSaaSCloudMonthly(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSoftwareSaaSCloudMonthly(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -51,7 +51,7 @@ export const SubscriptionCostAnalyzer: React.FC = () => {
           <InputField
             label="Gym & Fitness ($/mo)"
             value={fitnessGymMonthly}
-            onChange={(val) => setFitnessGymMonthly(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFitnessGymMonthly(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -59,7 +59,7 @@ export const SubscriptionCostAnalyzer: React.FC = () => {
           <InputField
             label="Other Subscriptions ($/mo)"
             value={miscellaneousServicesMonthly}
-            onChange={(val) => setMiscellaneousServicesMonthly(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMiscellaneousServicesMonthly(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

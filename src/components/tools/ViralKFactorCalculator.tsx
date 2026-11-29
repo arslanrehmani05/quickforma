@@ -35,14 +35,14 @@ export const ViralKFactorCalculator: React.FC = () => {
           <InputField
             label="Current Active User Base"
             value={currentUsers}
-            onChange={(val) => setCurrentUsers(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCurrentUsers(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Invites Sent per User (i)"
             value={invitesSentPerUser}
-            onChange={(val) => setInvitesSentPerUser(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setInvitesSentPerUser(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.1}
@@ -50,7 +50,7 @@ export const ViralKFactorCalculator: React.FC = () => {
           <InputField
             label="Invite Acceptance Rate (%)"
             value={inviteConversionPercent}
-            onChange={(val) => setInviteConversionPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setInviteConversionPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}

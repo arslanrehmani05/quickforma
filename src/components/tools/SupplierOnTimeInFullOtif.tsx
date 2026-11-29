@@ -48,35 +48,35 @@ export const SupplierOnTimeInFullOtif: React.FC = () => {
           <InputField
             label="Total Purchase Order Lines"
             value={totalOrderLines}
-            onChange={(val) => setTotalOrderLines(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalOrderLines(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Lines Delivered On-Time"
             value={linesOnTime}
-            onChange={(val) => setLinesOnTime(Math.min(totalOrderLines, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setLinesOnTime(Math.min(totalOrderLines, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
           />
           <InputField
             label="Lines Delivered In-Full"
             value={linesInFull}
-            onChange={(val) => setLinesInFull(Math.min(totalOrderLines, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setLinesInFull(Math.min(totalOrderLines, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
           />
           <InputField
             label="Lines BOTH On-Time AND In-Full"
             value={linesBothOtif}
-            onChange={(val) => setLinesBothOtif(Math.min(linesOnTime, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setLinesBothOtif(Math.min(linesOnTime, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
           />
           <InputField
             label="Total Shipment Invoice Value ($)"
             value={totalOrderValue}
-            onChange={(val) => setTotalOrderValue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalOrderValue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -84,7 +84,7 @@ export const SupplierOnTimeInFullOtif: React.FC = () => {
           <InputField
             label="Retailer Defect Fine (%)"
             value={retailerPenaltyRatePercent}
-            onChange={(val) => setRetailerPenaltyRatePercent(Math.min(20, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setRetailerPenaltyRatePercent(Math.min(20, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={20}

@@ -33,7 +33,7 @@ export const CustomerAcquisitionPaybackMonths: React.FC = () => {
           <InputField
             label="Customer Acquisition Cost (CAC $) "
             value={customerAcquisitionCostCac}
-            onChange={(val) => setCustomerAcquisitionCostCac(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCustomerAcquisitionCostCac(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -41,7 +41,7 @@ export const CustomerAcquisitionPaybackMonths: React.FC = () => {
           <InputField
             label="Average Monthly Revenue (ARPU $)"
             value={averageMonthlyRevenuePerUserArpu}
-            onChange={(val) => setAverageMonthlyRevenuePerUserArpu(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageMonthlyRevenuePerUserArpu(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -49,7 +49,7 @@ export const CustomerAcquisitionPaybackMonths: React.FC = () => {
           <InputField
             label="Product Gross Margin (%)"
             value={grossMarginPercent}
-            onChange={(val) => setGrossMarginPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setGrossMarginPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}

@@ -46,7 +46,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
           <InputField
             label="Property Appraised Value ($)"
             value={propertyAppraisedValue}
-            onChange={(val) => setPropertyAppraisedValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPropertyAppraisedValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -54,7 +54,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
           <InputField
             label="Existing First Mortgage Balance ($)"
             value={firstMortgageBalance}
-            onChange={(val) => setFirstMortgageBalance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFirstMortgageBalance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -62,7 +62,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
           <InputField
             label="Lender Max Combined LTV (CLTV %)"
             value={maxCltvPercent}
-            onChange={(val) => setMaxCltvPercent(Math.min(95, Math.max(50, Number(val) || 0)))}
+            onValueChange={(val) => setMaxCltvPercent(Math.min(95, Math.max(50, Number(val) || 0)))}
             type="number"
             min={50}
             max={95}
@@ -71,7 +71,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
           <InputField
             label="Desired Borrowed Draw Amount ($)"
             value={drawnAmount}
-            onChange={(val) => setDrawnAmount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDrawnAmount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -79,7 +79,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
           <InputField
             label="Variable HELOC Interest Rate (%)"
             value={helocInterestRatePercent}
-            onChange={(val) => setHelocInterestRatePercent(Math.min(25, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setHelocInterestRatePercent(Math.min(25, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={25}

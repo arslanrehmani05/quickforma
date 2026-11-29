@@ -57,7 +57,7 @@ export const NioshLiftingEquationCalculator: React.FC = () => {
           <InputField
             label="Actual Lifted Load Weight (lbs)"
             value={actualLoadLbs}
-            onChange={(val) => setActualLoadLbs(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setActualLoadLbs(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="lbs"
@@ -65,7 +65,7 @@ export const NioshLiftingEquationCalculator: React.FC = () => {
           <InputField
             label="Horizontal Reach from Body (Inches)"
             value={horizontalDistanceInches}
-            onChange={(val) => setHorizontalDistanceInches(Math.max(10, Number(val) || 0))}
+            onValueChange={(val) => setHorizontalDistanceInches(Math.max(10, Number(val) || 0))}
             type="number"
             min={10}
             suffix="in"
@@ -73,7 +73,7 @@ export const NioshLiftingEquationCalculator: React.FC = () => {
           <InputField
             label="Vertical Height at Origin (Inches)"
             value={verticalOriginInches}
-            onChange={(val) => setVerticalOriginInches(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setVerticalOriginInches(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="in"
@@ -81,7 +81,7 @@ export const NioshLiftingEquationCalculator: React.FC = () => {
           <InputField
             label="Vertical Travel Distance (Inches)"
             value={verticalTravelInches}
-            onChange={(val) => setVerticalTravelInches(Math.max(10, Number(val) || 0))}
+            onValueChange={(val) => setVerticalTravelInches(Math.max(10, Number(val) || 0))}
             type="number"
             min={10}
             suffix="in"
@@ -89,7 +89,7 @@ export const NioshLiftingEquationCalculator: React.FC = () => {
           <InputField
             label="Torso Twist Angle (Degrees)"
             value={asymmetryAngleDeg}
-            onChange={(val) => setAsymmetryAngleDeg(Math.min(135, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setAsymmetryAngleDeg(Math.min(135, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={135}

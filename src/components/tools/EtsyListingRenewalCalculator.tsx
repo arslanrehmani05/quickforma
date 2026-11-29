@@ -37,21 +37,21 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
           <InputField
             label="Total Active Shop Listings"
             value={activeListings}
-            onChange={(val) => setActiveListings(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setActiveListings(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Monthly Items Sold (Auto-Renewals)"
             value={monthlySalesUnits}
-            onChange={(val) => setMonthlySalesUnits(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlySalesUnits(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Estimated Monthly Gross Sales ($)"
             value={monthlyGrossRevenue}
-            onChange={(val) => setMonthlyGrossRevenue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyGrossRevenue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

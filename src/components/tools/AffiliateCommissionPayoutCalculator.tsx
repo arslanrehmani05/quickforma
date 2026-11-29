@@ -37,7 +37,7 @@ export const AffiliateCommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Affiliate-Tracked Gross Revenue ($)"
             value={affiliateSales}
-            onChange={(val) => setAffiliateSales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAffiliateSales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -45,7 +45,7 @@ export const AffiliateCommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Affiliate Commission Rate (%)"
             value={commissionRate}
-            onChange={(val) => setCommissionRate(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setCommissionRate(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -54,7 +54,7 @@ export const AffiliateCommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Network Fee Override (% of Commission)"
             value={networkOverridePercent}
-            onChange={(val) => setNetworkOverridePercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setNetworkOverridePercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -63,7 +63,7 @@ export const AffiliateCommissionPayoutCalculator: React.FC = () => {
           <InputField
             label="Return / Cancellation Rate (%)"
             value={returnCancellationRate}
-            onChange={(val) => setReturnCancellationRate(Math.min(50, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setReturnCancellationRate(Math.min(50, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={50}

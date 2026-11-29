@@ -46,7 +46,7 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
           <InputField
             label="Annual Living Expenses ($)"
             value={annualLivingExpenses}
-            onChange={(val) => setAnnualLivingExpenses(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setAnnualLivingExpenses(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -54,7 +54,7 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
           <InputField
             label="Safe Withdrawal Rate (SWR %)"
             value={safeWithdrawalRatePercent}
-            onChange={(val) => setSafeWithdrawalRatePercent(Math.min(10, Math.max(2, Number(val) || 0)))}
+            onValueChange={(val) => setSafeWithdrawalRatePercent(Math.min(10, Math.max(2, Number(val) || 0)))}
             type="number"
             min={2}
             step={0.25}
@@ -63,7 +63,7 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
           <InputField
             label="Current Invested Portfolio ($)"
             value={currentInvestedNetWorth}
-            onChange={(val) => setCurrentInvestedNetWorth(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCurrentInvestedNetWorth(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
           <InputField
             label="Annual New Savings Added ($)"
             value={annualSavingsAmount}
-            onChange={(val) => setAnnualSavingsAmount(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAnnualSavingsAmount(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -79,7 +79,7 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
           <InputField
             label="Expected Real Portfolio Return (%)"
             value={investmentReturnPercent}
-            onChange={(val) => setInvestmentReturnPercent(Math.min(20, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setInvestmentReturnPercent(Math.min(20, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             step={0.5}

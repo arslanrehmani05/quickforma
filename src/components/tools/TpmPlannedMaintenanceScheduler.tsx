@@ -41,7 +41,7 @@ export const TpmPlannedMaintenanceScheduler: React.FC = () => {
           <InputField
             label="Weekly Machine Running Hours"
             value={weeklyOperatingHours}
-            onChange={(val) => setWeeklyOperatingHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setWeeklyOperatingHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs/wk"
@@ -49,7 +49,7 @@ export const TpmPlannedMaintenanceScheduler: React.FC = () => {
           <InputField
             label="Lubrication & Oil Interval (Hours)"
             value={lubricationIntervalHours}
-            onChange={(val) => setLubricationIntervalHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setLubricationIntervalHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -57,7 +57,7 @@ export const TpmPlannedMaintenanceScheduler: React.FC = () => {
           <InputField
             label="Filter & Seal Inspection (Hours)"
             value={filterInspectionIntervalHours}
-            onChange={(val) => setFilterInspectionIntervalHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setFilterInspectionIntervalHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -65,7 +65,7 @@ export const TpmPlannedMaintenanceScheduler: React.FC = () => {
           <InputField
             label="Major Overhaul Cycle (Hours)"
             value={majorOverhaulIntervalHours}
-            onChange={(val) => setMajorOverhaulIntervalHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMajorOverhaulIntervalHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -73,7 +73,7 @@ export const TpmPlannedMaintenanceScheduler: React.FC = () => {
           <InputField
             label="Operating Weeks per Year"
             value={operatingWeeksPerYear}
-            onChange={(val) => setOperatingWeeksPerYear(Math.min(52, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setOperatingWeeksPerYear(Math.min(52, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={52}

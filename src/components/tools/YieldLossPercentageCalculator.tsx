@@ -34,7 +34,7 @@ export const YieldLossPercentageCalculator: React.FC = () => {
           <InputField
             label="Starting Batch Input (kg / lbs / L)"
             value={startingMassKg}
-            onChange={(val) => setStartingMassKg(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStartingMassKg(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="kg"
@@ -42,7 +42,7 @@ export const YieldLossPercentageCalculator: React.FC = () => {
           <InputField
             label="Usable Finished Output (kg / lbs / L)"
             value={usableFinishedMassKg}
-            onChange={(val) => setUsableFinishedMassKg(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUsableFinishedMassKg(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="kg"
@@ -50,7 +50,7 @@ export const YieldLossPercentageCalculator: React.FC = () => {
           <InputField
             label="Raw Material Cost per Input Unit ($)"
             value={rawMaterialCostPerKg}
-            onChange={(val) => setRawMaterialCostPerKg(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRawMaterialCostPerKg(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

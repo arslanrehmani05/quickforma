@@ -38,7 +38,7 @@ export const CostPerClickCpcCalculator: React.FC = () => {
           <InputField
             label="Total Advertising Spend ($)"
             value={adSpend}
-            onChange={(val) => setAdSpend(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAdSpend(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -46,14 +46,14 @@ export const CostPerClickCpcCalculator: React.FC = () => {
           <InputField
             label="Total Paid Clicks Generated"
             value={totalClicks}
-            onChange={(val) => setTotalClicks(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalClicks(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Landing Page Conversion Rate (%)"
             value={clickToCustomerConversionPercent}
-            onChange={(val) => setClickToCustomerConversionPercent(Math.min(100, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setClickToCustomerConversionPercent(Math.min(100, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}
@@ -63,7 +63,7 @@ export const CostPerClickCpcCalculator: React.FC = () => {
           <InputField
             label="Average Order / Customer Value ($)"
             value={averageCustomerValue}
-            onChange={(val) => setAverageCustomerValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageCustomerValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

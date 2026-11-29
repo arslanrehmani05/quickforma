@@ -43,21 +43,21 @@ export const BatchSizeEconomicProduction: React.FC = () => {
           <InputField
             label="Annual Customer Demand (Units/Year)"
             value={annualDemand}
-            onChange={(val) => setAnnualDemand(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualDemand(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Annual Production Run Capacity (Units/Year)"
             value={productionRunRate}
-            onChange={(val) => setProductionRunRate(Math.max(annualDemand + 1, Number(val) || 0))}
+            onValueChange={(val) => setProductionRunRate(Math.max(annualDemand + 1, Number(val) || 0))}
             type="number"
             min={annualDemand + 1}
           />
           <InputField
             label="Machine Setup / Changeover Cost ($/run)"
             value={setupCostPerRun}
-            onChange={(val) => setSetupCostPerRun(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setSetupCostPerRun(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -65,7 +65,7 @@ export const BatchSizeEconomicProduction: React.FC = () => {
           <InputField
             label="Annual Holding Cost per Unit ($/unit/year)"
             value={annualHoldingCostPerUnit}
-            onChange={(val) => setAnnualHoldingCostPerUnit(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualHoldingCostPerUnit(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             prefix="$"

@@ -4,6 +4,7 @@ import { calculateConfidenceInterval } from '../../utils/math/statisticsEngine';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { DraftInput } from '../ui/DraftInput';
 
 export const ConfidenceIntervalCalculator: React.FC = () => {
   const [sampleMean, setSampleMean] = useState<number>(100);
@@ -37,7 +38,7 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Mean (x̄)</label>
-            <input
+            <DraftInput
               type="number"
               value={sampleMean}
               onChange={(e) => setSampleMean(parseFloat(e.target.value) || 0)}
@@ -47,7 +48,7 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$ or $\sigma$)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.01"
               value={stdDev}
@@ -58,7 +59,7 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
-            <input
+            <DraftInput
               type="number"
               min="1"
               value={sampleSize}

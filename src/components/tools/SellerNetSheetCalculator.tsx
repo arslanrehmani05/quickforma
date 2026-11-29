@@ -37,7 +37,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
           <InputField
             label="Agreed Contract Sale Price ($)"
             value={salePrice}
-            onChange={(val) => setSalePrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setSalePrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -45,7 +45,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
           <InputField
             label="Existing Mortgage Payoff Balance ($)"
             value={existingMortgageBalance}
-            onChange={(val) => setExistingMortgageBalance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setExistingMortgageBalance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -53,7 +53,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
           <InputField
             label="Total Realtor Broker Commission (%)"
             value={brokerCommissionPercent}
-            onChange={(val) => setBrokerCommissionPercent(Math.min(10, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setBrokerCommissionPercent(Math.min(10, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={10}
@@ -63,7 +63,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
           <InputField
             label="Title, Escrow & Transfer Taxes ($)"
             value={sellerClosingFees}
-            onChange={(val) => setSellerClosingFees(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSellerClosingFees(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -71,7 +71,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
           <InputField
             label="Buyer Concessions / Repair Credits ($)"
             value={buyerConcessionsRepairs}
-            onChange={(val) => setBuyerConcessionsRepairs(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBuyerConcessionsRepairs(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

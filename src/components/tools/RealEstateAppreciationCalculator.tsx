@@ -37,7 +37,7 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
           <InputField
             label="Purchase Price ($)"
             value={purchasePrice}
-            onChange={(val) => setPurchasePrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPurchasePrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -45,7 +45,7 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
           <InputField
             label="Down Payment (%)"
             value={downPaymentPercent}
-            onChange={(val) => setDownPaymentPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setDownPaymentPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -54,7 +54,7 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
           <InputField
             label="Annual Appreciation Rate (%)"
             value={annualAppreciationPercent}
-            onChange={(val) => setAnnualAppreciationPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualAppreciationPercent(Math.min(25, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={25}
@@ -64,7 +64,7 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
           <InputField
             label="Holding Period (Years)"
             value={holdingYears}
-            onChange={(val) => setHoldingYears(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setHoldingYears(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="yrs"

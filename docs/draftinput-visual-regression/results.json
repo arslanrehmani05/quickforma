@@ -1,0 +1,728 @@
+{
+ "generated": "2026-11-22T09:07:46.113Z",
+ "baselineDir": "production build of 86c831d (legacy SPA)",
+ "hotfixDir": "build of hotfix/input-onvaluechange",
+ "results": [
+  {
+   "id": "z-score-calculator",
+   "viewport": "desktop",
+   "trigger": {
+    "idx": 2,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "d142f7fab687008a"
+   },
+   "hotfix": {
+    "restHash": "d142f7fab687008a"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 3,
+   "draftEnabledInputs": 3,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 4,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r2:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "z-score-calculator",
+   "viewport": "mobile",
+   "trigger": {
+    "idx": 2,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "ea300181aef18799"
+   },
+   "hotfix": {
+    "restHash": "ea300181aef18799"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 3,
+   "draftEnabledInputs": 3,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 4,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r2:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "moles-molarity-calculator",
+   "viewport": "desktop",
+   "trigger": {
+    "idx": 1,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "4709cde7169e3cf6"
+   },
+   "hotfix": {
+    "restHash": "4709cde7169e3cf6"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 3,
+   "draftEnabledInputs": 3,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 3,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r1:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "moles-molarity-calculator",
+   "viewport": "mobile",
+   "trigger": {
+    "idx": 1,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "42881863f826c66b"
+   },
+   "hotfix": {
+    "restHash": "42881863f826c66b"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 3,
+   "draftEnabledInputs": 3,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 20,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 3,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r1:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "stoichiometry-percent-yield-calculator",
+   "viewport": "desktop",
+   "trigger": {
+    "idx": 1,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "d41007c8409334a0"
+   },
+   "hotfix": {
+    "restHash": "d41007c8409334a0"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 2,
+   "draftEnabledInputs": 2,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 4,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r1:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "stoichiometry-percent-yield-calculator",
+   "viewport": "mobile",
+   "trigger": {
+    "idx": 1,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "8fc2bc8af40f4e89"
+   },
+   "hotfix": {
+    "restHash": "8fc2bc8af40f4e89"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 2,
+   "draftEnabledInputs": 2,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 4,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r1:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "confidence-interval-calculator",
+   "viewport": "desktop",
+   "trigger": {
+    "idx": 1,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "9b0aa393fba3249f"
+   },
+   "hotfix": {
+    "restHash": "9b0aa393fba3249f"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 3,
+   "draftEnabledInputs": 3,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 20,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 3,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r1:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "confidence-interval-calculator",
+   "viewport": "mobile",
+   "trigger": {
+    "idx": 1,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "e3f0a0aa41809e11"
+   },
+   "hotfix": {
+    "restHash": "e3f0a0aa41809e11"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 3,
+   "draftEnabledInputs": 3,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 20,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 3,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r1:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "work-energy-power-calculator",
+   "viewport": "desktop",
+   "trigger": {
+    "idx": 3,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "2dab9daab4866a71"
+   },
+   "hotfix": {
+    "restHash": "2dab9daab4866a71"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 4,
+   "draftEnabledInputs": 4,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 5,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r3:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "work-energy-power-calculator",
+   "viewport": "mobile",
+   "trigger": {
+    "idx": 3,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "50f529a797833737"
+   },
+   "hotfix": {
+    "restHash": "50f529a797833737"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 4,
+   "draftEnabledInputs": 4,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 5,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r3:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "hypothesis-test-calculator",
+   "viewport": "desktop",
+   "trigger": {
+    "idx": 2,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "ab6d81cf96ec8809"
+   },
+   "hotfix": {
+    "restHash": "ab6d81cf96ec8809"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 4,
+   "draftEnabledInputs": 4,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 0,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 4,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r2:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  },
+  {
+   "id": "hypothesis-test-calculator",
+   "viewport": "mobile",
+   "trigger": {
+    "idx": 2,
+    "label": "",
+    "how": "cleared the field",
+    "val": ""
+   },
+   "baseline": {
+    "restHash": "964a7e75ce3bf621"
+   },
+   "hotfix": {
+    "restHash": "964a7e75ce3bf621"
+   },
+   "checks": {
+    "R1_rest_layout_identical": true,
+    "R1_computed_style_and_classes_identical": true,
+    "R1_screenshot_pixels_identical_at_rest": true,
+    "R2_no_horizontal_overflow": true,
+    "R3_notice_in_viewport_no_overlap_only_downward_shift": true,
+    "R4_input_roles_and_names_identical": true,
+    "R4_notice_is_live_region_polite": true,
+    "R4_input_invalid_and_described_by_notice": true,
+    "R5_tab_sequence_identical": true,
+    "R5_shift_tab_sequence_identical": true,
+    "R5_focus_ring_identical": true,
+    "R5_notice_not_focusable": true
+   },
+   "rectDiffs": [],
+   "inputs": 4,
+   "draftEnabledInputs": 4,
+   "baselineDraftEnabled": 0,
+   "notice": [
+    "Enter a value. Using 1."
+   ],
+   "baselineNoticeCount": 0,
+   "maxShiftDown": 20,
+   "minShift": 0,
+   "maxShiftX": 0,
+   "noticeHeight": 16,
+   "afterRootHeightDelta": 20,
+   "attemptsTried": 4,
+   "typedWhileFocused": "",
+   "shownAfterBlur": "1",
+   "baselineShownAfterBlur": "1",
+   "axStatus": [
+    {
+     "text": "Enter a value. Using 1.",
+     "live": "polite",
+     "atomic": true,
+     "relevant": "additions text"
+    }
+   ],
+   "invalid": {
+    "ariaInvalid": "true",
+    "describedby": ":r2:-notice",
+    "describedText": "Enter a value. Using 1."
+   }
+  }
+ ],
+ "issues": []
+}

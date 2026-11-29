@@ -1,7 +1,14 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { EMPTY_DRAFT, composeChange, onBlurResolve, onTyped, shownValue, type DraftState } from './inputDraft';
 
 export interface InputFieldProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'prefix'> {
   label?: string;
+  /**
+   * Value callback: called with the input's current text (`event.target.value`) on every change.
+   * Use this instead of `onChange` when the handler needs the typed value. `onChange` keeps its native meaning
+   * (it receives the React ChangeEvent); treating that event as a value (`Number(val)`) produces NaN.
+   */
+  onValueChange?: (value: string) => void;
   helpText?: string;
   error?: string;
   prefix?: React.ReactNode;
@@ -20,9 +27,23 @@ export const InputField: React.FC<InputFieldProps> = ({
   id,
   type = 'text',
   disabled,
+  onChange,
+  onValueChange,
+  onBlur,
+  value,
   ...props
 }) => {
+  // Draft-while-focused (see inputDraft.ts): while the visitor is typing, show exactly what they typed; the tool still receives every change and keeps its own
+  // (possibly clamped) value. On blur the field shows the value the tool uses and, if it differs from what was typed, says so instead of changing silently.
+  const [state, setState] = useState<DraftState>(EMPTY_DRAFT);
+  const controlled = value !== undefined && Boolean(onChange || onValueChange);
+  const handleChange = composeChange<React.ChangeEvent<HTMLInputElement>>(
+    onChange as ((e: React.ChangeEvent<HTMLInputElement>) => void) | undefined,
+    onValueChange,
+  );
   const inputId = id || (label ? `input-${label.toLowerCase().replace(/\s+/g, '-')}` : undefined);
+  const noticeId = inputId ? `${inputId}-notice` : undefined;
+  const notice = !error && controlled ? state.notice : null;
 
   return (
     <div className="space-y-1.5 w-full">
@@ -43,6 +64,19 @@ export const InputField: React.FC<InputFieldProps> = ({
           id={inputId}
           type={type}
           disabled={disabled}
+          value={controlled ? shownValue(state, value) : value}
+          onChange={
+            handleChange && controlled
+              ? (e) => { setState(onTyped(e.target.value)); handleChange(e); }
+              : handleChange
+          }
+          onBlur={(e) => {
+            if (controlled) setState((s) => onBlurResolve(s, { parentValue: value, min: props.min, max: props.max }));
+            onBlur?.(e);
+          }}
+          data-draft={controlled ? 'true' : undefined}
+          aria-invalid={error || notice ? true : undefined}
+          aria-describedby={notice && noticeId ? noticeId : undefined}
           className={`w-full bg-white border ${
             error ? 'border-rose-400 focus:border-rose-600 focus:ring-rose-600/10' : 'border-slate-200 focus:border-indigo-600 focus:ring-indigo-600/10'
           } rounded-xl px-3.5 py-2.5 text-sm text-slate-900 outline-none focus:ring-4 transition-all ${
@@ -62,6 +96,8 @@ export const InputField: React.FC<InputFieldProps> = ({
 
       {error ? (
         <p className="text-xs text-rose-600 font-medium">{error}</p>
+      ) : notice ? (
+        <p id={noticeId} role="status" aria-live="polite" className="text-xs text-amber-700 font-medium">{notice}</p>
       ) : helpText ? (
         <p className="text-xs text-slate-500">{helpText}</p>
       ) : null}

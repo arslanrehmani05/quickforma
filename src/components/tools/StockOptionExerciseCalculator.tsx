@@ -35,14 +35,14 @@ export const StockOptionExerciseCalculator: React.FC = () => {
           <InputField
             label="Vested Options to Exercise"
             value={vestedOptionsCount}
-            onChange={(val) => setVestedOptionsCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setVestedOptionsCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Option Grant Strike Price ($)"
             value={strikePrice}
-            onChange={(val) => setStrikePrice(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setStrikePrice(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.1}
@@ -51,7 +51,7 @@ export const StockOptionExerciseCalculator: React.FC = () => {
           <InputField
             label="Current 409A / FMV ($)"
             value={fairMarketValueFmv}
-            onChange={(val) => setFairMarketValueFmv(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setFairMarketValueFmv(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             step={0.5}

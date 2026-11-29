@@ -35,14 +35,14 @@ export const ProductionThroughputRateCalculator: React.FC = () => {
           <InputField
             label="Good Units Produced in Shift"
             value={goodUnitsProduced}
-            onChange={(val) => setGoodUnitsProduced(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setGoodUnitsProduced(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total Scheduled Shift Length (Hours)"
             value={shiftHours}
-            onChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -50,7 +50,7 @@ export const ProductionThroughputRateCalculator: React.FC = () => {
           <InputField
             label="Total Unplanned Downtime (Hours)"
             value={downtimeHours}
-            onChange={(val) => setDowntimeHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDowntimeHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.25}

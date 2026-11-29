@@ -33,7 +33,7 @@ export const GrossRentMultiplierGrm: React.FC = () => {
           <InputField
             label="Property Asking / Purchase Price ($)"
             value={propertyPrice}
-            onChange={(val) => setPropertyPrice(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setPropertyPrice(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -41,7 +41,7 @@ export const GrossRentMultiplierGrm: React.FC = () => {
           <InputField
             label="Total Monthly Scheduled Rent ($)"
             value={monthlyGrossRent}
-            onChange={(val) => setMonthlyGrossRent(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyGrossRent(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -49,7 +49,7 @@ export const GrossRentMultiplierGrm: React.FC = () => {
           <InputField
             label="Neighborhood Benchmark GRM"
             value={targetMarketGrm}
-            onChange={(val) => setTargetMarketGrm(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTargetMarketGrm(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.1}

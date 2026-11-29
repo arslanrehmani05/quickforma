@@ -34,14 +34,14 @@ export const PodcastAdCpmCalculator: React.FC = () => {
           <InputField
             label="Average Downloads per Episode (30-day)"
             value={episodeDownloads}
-            onChange={(val) => setEpisodeDownloads(Math.max(100, Number(val) || 0))}
+            onValueChange={(val) => setEpisodeDownloads(Math.max(100, Number(val) || 0))}
             type="number"
             min={100}
           />
           <InputField
             label="Agreed Spot CPM ($ per 1,000 DLs)"
             value={cpmRate}
-            onChange={(val) => setCpmRate(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCpmRate(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -49,7 +49,7 @@ export const PodcastAdCpmCalculator: React.FC = () => {
           <InputField
             label="Number of Episodes Booked"
             value={episodesPurchased}
-            onChange={(val) => setEpisodesPurchased(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setEpisodesPurchased(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

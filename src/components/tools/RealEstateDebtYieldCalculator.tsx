@@ -34,7 +34,7 @@ export const RealEstateDebtYieldCalculator: React.FC = () => {
           <InputField
             label="Annual Net Operating Income (NOI $)"
             value={netOperatingIncome}
-            onChange={(val) => setNetOperatingIncome(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setNetOperatingIncome(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -42,7 +42,7 @@ export const RealEstateDebtYieldCalculator: React.FC = () => {
           <InputField
             label="Requested Loan Amount ($)"
             value={loanAmount}
-            onChange={(val) => setLoanAmount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setLoanAmount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -50,7 +50,7 @@ export const RealEstateDebtYieldCalculator: React.FC = () => {
           <InputField
             label="Lender Minimum Debt Yield (%)"
             value={lenderMinimumDebtYieldPercent}
-            onChange={(val) => setLenderMinimumDebtYieldPercent(Math.min(25, Math.max(5, Number(val) || 0)))}
+            onValueChange={(val) => setLenderMinimumDebtYieldPercent(Math.min(25, Math.max(5, Number(val) || 0)))}
             type="number"
             min={5}
             max={25}

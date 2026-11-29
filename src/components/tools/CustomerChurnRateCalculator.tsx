@@ -37,21 +37,21 @@ export const CustomerChurnRateCalculator: React.FC = () => {
           <InputField
             label="Active Customers at Start of Month"
             value={startingCustomers}
-            onChange={(val) => setStartingCustomers(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStartingCustomers(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Customers Cancelled / Lost in Month"
             value={cancelledCustomersMonthly}
-            onChange={(val) => setCancelledCustomersMonthly(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCancelledCustomersMonthly(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Average Monthly Revenue per User (ARPU $)"
             value={averageMonthlyRevenuePerUser}
-            onChange={(val) => setAverageMonthlyRevenuePerUser(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageMonthlyRevenuePerUser(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

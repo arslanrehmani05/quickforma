@@ -63,7 +63,7 @@ export const ShippingContainerLoadCalculator: React.FC = () => {
           <InputField
             label="Length (cm)"
             value={cartonLength}
-            onChange={(val) => setCartonLength(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCartonLength(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="cm"
@@ -71,7 +71,7 @@ export const ShippingContainerLoadCalculator: React.FC = () => {
           <InputField
             label="Width (cm)"
             value={cartonWidth}
-            onChange={(val) => setCartonWidth(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCartonWidth(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="cm"
@@ -79,7 +79,7 @@ export const ShippingContainerLoadCalculator: React.FC = () => {
           <InputField
             label="Height (cm)"
             value={cartonHeight}
-            onChange={(val) => setCartonHeight(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setCartonHeight(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="cm"
@@ -87,7 +87,7 @@ export const ShippingContainerLoadCalculator: React.FC = () => {
           <InputField
             label="Gross Weight (kg)"
             value={cartonWeight}
-            onChange={(val) => setCartonWeight(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setCartonWeight(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             suffix="kg"
@@ -97,7 +97,7 @@ export const ShippingContainerLoadCalculator: React.FC = () => {
         <InputField
           label="Total Cargo Cartons to Ship"
           value={totalCartons}
-          onChange={(val) => setTotalCartons(Math.max(1, Number(val) || 0))}
+          onValueChange={(val) => setTotalCartons(Math.max(1, Number(val) || 0))}
           type="number"
           min={1}
         />

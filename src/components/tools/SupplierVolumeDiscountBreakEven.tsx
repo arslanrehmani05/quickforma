@@ -47,7 +47,7 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
           <InputField
             label="Standard Price per Unit ($)"
             value={standardPrice}
-            onChange={(val) => setStandardPrice(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setStandardPrice(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -55,14 +55,14 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
           <InputField
             label="Standard Order Quantity (Units)"
             value={standardMoq}
-            onChange={(val) => setStandardMoq(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStandardMoq(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Tier Discount Price per Unit ($)"
             value={discountedPrice}
-            onChange={(val) => setDiscountedPrice(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setDiscountedPrice(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -70,21 +70,21 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
           <InputField
             label="Bulk Tier Quantity (MoQ Units)"
             value={discountMoq}
-            onChange={(val) => setDiscountMoq(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setDiscountMoq(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Annual Demand (Units / Year)"
             value={annualDemandUnits}
-            onChange={(val) => setAnnualDemandUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAnnualDemandUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Annual Inventory Holding Cost (%)"
             value={annualHoldingCostPercent}
-            onChange={(val) => setAnnualHoldingCostPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualHoldingCostPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}

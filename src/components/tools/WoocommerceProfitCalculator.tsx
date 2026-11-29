@@ -45,7 +45,7 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           <InputField
             label="Monthly Gross Sales ($)"
             value={monthlyRevenue}
-            onChange={(val) => setMonthlyRevenue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyRevenue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -53,7 +53,7 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           <InputField
             label="Cost of Goods Sold (COGS %)"
             value={cogsPercent}
-            onChange={(val) => setCogsPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setCogsPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -62,7 +62,7 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           <InputField
             label="Average Order Value ($)"
             value={averageOrderValue}
-            onChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -70,7 +70,7 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           <InputField
             label="Hosting, Server & Plugins ($/mo)"
             value={hostingAndPluginsMonthly}
-            onChange={(val) => setHostingAndPluginsMonthly(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHostingAndPluginsMonthly(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -78,7 +78,7 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           <InputField
             label="Gateway Percentage Fee (%)"
             value={paymentFeePercent}
-            onChange={(val) => setPaymentFeePercent(Math.min(10, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setPaymentFeePercent(Math.min(10, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={10}
@@ -87,7 +87,7 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           <InputField
             label="Gateway Fixed Fee per Order ($)"
             value={paymentFeeFixed}
-            onChange={(val) => setPaymentFeeFixed(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPaymentFeeFixed(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

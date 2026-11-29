@@ -36,7 +36,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
           <InputField
             label="Initial Invested Capital ($)"
             value={initialEquityInvested}
-            onChange={(val) => setInitialEquityInvested(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setInitialEquityInvested(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -44,7 +44,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
           <InputField
             label="Holding Period (Years)"
             value={holdingPeriodYears}
-            onChange={(val) => setHoldingPeriodYears(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setHoldingPeriodYears(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="yrs"
@@ -52,7 +52,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
           <InputField
             label="Total Cumulative Rental Cash Flow Distributions ($)"
             value={cumulativeOperatingDistributions}
-            onChange={(val) => setCumulativeOperatingDistributions(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCumulativeOperatingDistributions(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -60,7 +60,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
           <InputField
             label="Capital & Profit Returned at Sale Exit ($)"
             value={capitalReturnedOnExit}
-            onChange={(val) => setCapitalReturnedOnExit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCapitalReturnedOnExit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

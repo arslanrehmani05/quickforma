@@ -38,14 +38,14 @@ export const WorkInProcessWipCalculator: React.FC = () => {
           <InputField
             label="Total WIP Units on Shop Floor"
             value={wipUnits}
-            onChange={(val) => setWipUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setWipUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Raw Material Content per Unit ($)"
             value={rawMaterialPerUnit}
-            onChange={(val) => setRawMaterialPerUnit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRawMaterialPerUnit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -53,7 +53,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
           <InputField
             label="Total Labor & Overhead Standard ($)"
             value={fullLaborOverheadPerUnit}
-            onChange={(val) => setFullLaborOverheadPerUnit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFullLaborOverheadPerUnit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -61,7 +61,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
           <InputField
             label="Average Stage of Completion (%)"
             value={stageCompletionPercent}
-            onChange={(val) => setStageCompletionPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setStageCompletionPercent(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}
@@ -70,7 +70,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
           <InputField
             label="Annual Inventory Carrying Cost (%)"
             value={holdingCostPercentAnnual}
-            onChange={(val) => setHoldingCostPercentAnnual(Math.min(100, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setHoldingCostPercentAnnual(Math.min(100, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={100}

@@ -34,7 +34,7 @@ export const RemoteWorkStipendCalculator: React.FC = () => {
           <InputField
             label="One-Time Setup / Ergonomic Desk ($)"
             value={oneTimeDeskErgoAllowance}
-            onChange={(val) => setOneTimeDeskErgoAllowance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setOneTimeDeskErgoAllowance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -42,7 +42,7 @@ export const RemoteWorkStipendCalculator: React.FC = () => {
           <InputField
             label="Monthly Home Internet Subsidy ($)"
             value={monthlyInternetSubsidy}
-            onChange={(val) => setMonthlyInternetSubsidy(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyInternetSubsidy(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -50,7 +50,7 @@ export const RemoteWorkStipendCalculator: React.FC = () => {
           <InputField
             label="Monthly Mobile Phone Plan ($)"
             value={monthlyCellPhoneReimbursement}
-            onChange={(val) => setMonthlyCellPhoneReimbursement(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyCellPhoneReimbursement(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -58,7 +58,7 @@ export const RemoteWorkStipendCalculator: React.FC = () => {
           <InputField
             label="Annual Co-working / Wellness ($)"
             value={annualWellnessStipend}
-            onChange={(val) => setAnnualWellnessStipend(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAnnualWellnessStipend(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

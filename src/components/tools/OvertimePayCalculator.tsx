@@ -38,7 +38,7 @@ export const OvertimePayCalculator: React.FC = () => {
           <InputField
             label="Regular Hourly Base Wage ($)"
             value={regularHourlyWage}
-            onChange={(val) => setRegularHourlyWage(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setRegularHourlyWage(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.5}
@@ -47,7 +47,7 @@ export const OvertimePayCalculator: React.FC = () => {
           <InputField
             label="Total Weekly Hours Worked"
             value={totalHoursWorked}
-            onChange={(val) => setTotalHoursWorked(Math.min(120, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setTotalHoursWorked(Math.min(120, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={120}
@@ -55,14 +55,14 @@ export const OvertimePayCalculator: React.FC = () => {
           <InputField
             label="FLSA OT Threshold (Hours)"
             value={overtimeThresholdHours}
-            onChange={(val) => setOvertimeThresholdHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setOvertimeThresholdHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Overtime Premium Multiplier"
             value={overtimeRateMultiplier}
-            onChange={(val) => setOvertimeRateMultiplier(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setOvertimeRateMultiplier(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             step={0.5}

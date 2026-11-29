@@ -38,7 +38,7 @@ export const MeanTimeBetweenFailuresMtbf: React.FC = () => {
           <InputField
             label="Total Planned Operating Hours"
             value={totalOperatingHours}
-            onChange={(val) => setTotalOperatingHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalOperatingHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -46,14 +46,14 @@ export const MeanTimeBetweenFailuresMtbf: React.FC = () => {
           <InputField
             label="Number of Breakdowns / Failures"
             value={failureCount}
-            onChange={(val) => setFailureCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setFailureCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total Unplanned Downtime (Hours)"
             value={totalDowntimeHours}
-            onChange={(val) => setTotalDowntimeHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalDowntimeHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"

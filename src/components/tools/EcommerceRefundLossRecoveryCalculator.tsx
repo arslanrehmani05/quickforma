@@ -38,14 +38,14 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
           <InputField
             label="Monthly Total Orders"
             value={monthlyOrders}
-            onChange={(val) => setMonthlyOrders(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyOrders(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Customer Return Rate (%)"
             value={returnRatePercent}
-            onChange={(val) => setReturnRatePercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setReturnRatePercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}
@@ -54,7 +54,7 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
           <InputField
             label="Average Order Value ($)"
             value={averageOrderValue}
-            onChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -62,7 +62,7 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
           <InputField
             label="Reverse Shipping & Labor ($/return)"
             value={returnShippingAndLabor}
-            onChange={(val) => setReturnShippingAndLabor(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setReturnShippingAndLabor(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -70,7 +70,7 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
           <InputField
             label="Secondary / Refurbished Resale Rate (%)"
             value={secondaryRecoveryPercent}
-            onChange={(val) => setSecondaryRecoveryPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setSecondaryRecoveryPercent(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}

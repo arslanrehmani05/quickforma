@@ -39,7 +39,7 @@ export const LineBalancingEfficiencyCalculator: React.FC = () => {
           <InputField
             label="Total Work Element Task Times (Seconds)"
             value={totalTaskTimeSeconds}
-            onChange={(val) => setTotalTaskTimeSeconds(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalTaskTimeSeconds(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="sec"
@@ -47,14 +47,14 @@ export const LineBalancingEfficiencyCalculator: React.FC = () => {
           <InputField
             label="Number of Active Workstations"
             value={workstationCount}
-            onChange={(val) => setWorkstationCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setWorkstationCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Bottleneck Station Cycle Time (Seconds)"
             value={bottleneckCycleTimeSeconds}
-            onChange={(val) => setBottleneckCycleTimeSeconds(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setBottleneckCycleTimeSeconds(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="sec"
@@ -62,7 +62,7 @@ export const LineBalancingEfficiencyCalculator: React.FC = () => {
           <InputField
             label="Required Customer Takt Time (Seconds)"
             value={taktTimeSeconds}
-            onChange={(val) => setTaktTimeSeconds(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTaktTimeSeconds(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="sec"

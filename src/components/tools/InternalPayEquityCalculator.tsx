@@ -34,7 +34,7 @@ export const InternalPayEquityCalculator: React.FC = () => {
           <InputField
             label="Employee Current Salary ($)"
             value={employeeSalary}
-            onChange={(val) => setEmployeeSalary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setEmployeeSalary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -42,7 +42,7 @@ export const InternalPayEquityCalculator: React.FC = () => {
           <InputField
             label="Cohort Peer Average Salary ($)"
             value={cohortAverageSalary}
-            onChange={(val) => setCohortAverageSalary(Math.max(1000, Number(val) || 0))}
+            onValueChange={(val) => setCohortAverageSalary(Math.max(1000, Number(val) || 0))}
             type="number"
             min={1000}
             prefix="$"
@@ -50,7 +50,7 @@ export const InternalPayEquityCalculator: React.FC = () => {
           <InputField
             label="Employee Tenure (Years)"
             value={tenureYears}
-            onChange={(val) => setTenureYears(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setTenureYears(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.5}
@@ -58,7 +58,7 @@ export const InternalPayEquityCalculator: React.FC = () => {
           <InputField
             label="Cohort Average Tenure (Years)"
             value={cohortAverageTenure}
-            onChange={(val) => setCohortAverageTenure(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setCohortAverageTenure(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.5}

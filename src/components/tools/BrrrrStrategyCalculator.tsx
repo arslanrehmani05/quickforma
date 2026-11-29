@@ -46,7 +46,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
           <InputField
             label="Buy Price ($)"
             value={purchasePrice}
-            onChange={(val) => setPurchasePrice(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPurchasePrice(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -54,7 +54,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
           <InputField
             label="Rehab & Repair Costs ($)"
             value={rehabCost}
-            onChange={(val) => setRehabCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setRehabCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -62,7 +62,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
           <InputField
             label="Appraised ARV ($)"
             value={arvAfterRepair}
-            onChange={(val) => setArvAfterRepair(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setArvAfterRepair(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -70,7 +70,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
           <InputField
             label="Refinance Loan-to-Value (LTV %)"
             value={refinanceLtvPercent}
-            onChange={(val) => setRefinanceLtvPercent(Math.min(90, Math.max(50, Number(val) || 0)))}
+            onValueChange={(val) => setRefinanceLtvPercent(Math.min(90, Math.max(50, Number(val) || 0)))}
             type="number"
             min={50}
             max={90}
@@ -79,7 +79,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
           <InputField
             label="Monthly Rent Received ($)"
             value={monthlyRent}
-            onChange={(val) => setMonthlyRent(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyRent(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -87,7 +87,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
           <InputField
             label="New Monthly P&I Mortgage ($)"
             value={monthlyMortgagePandI}
-            onChange={(val) => setMonthlyMortgagePandI(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyMortgagePandI(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

@@ -49,21 +49,21 @@ export const ChargebackFeeLossCalculator: React.FC = () => {
           <InputField
             label="Monthly Completed Orders"
             value={monthlyOrders}
-            onChange={(val) => setMonthlyOrders(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyOrders(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Monthly Chargebacks Received"
             value={monthlyChargebacks}
-            onChange={(val) => setMonthlyChargebacks(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyChargebacks(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Average Order Value ($)"
             value={avgOrderValue}
-            onChange={(val) => setAvgOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAvgOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -71,7 +71,7 @@ export const ChargebackFeeLossCalculator: React.FC = () => {
           <InputField
             label="Processor Dispute Fee ($)"
             value={bankFeePerDispute}
-            onChange={(val) => setBankFeePerDispute(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBankFeePerDispute(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -79,7 +79,7 @@ export const ChargebackFeeLossCalculator: React.FC = () => {
           <InputField
             label="Product Cost of Goods (COGS %)"
             value={cogsPercentage}
-            onChange={(val) => setCogsPercentage(Math.min(100, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setCogsPercentage(Math.min(100, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={100}

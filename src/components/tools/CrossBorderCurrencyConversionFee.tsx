@@ -37,7 +37,7 @@ export const CrossBorderCurrencyConversionFee: React.FC = () => {
           <InputField
             label="Transaction Amount in Foreign Currency"
             value={transactionAmount}
-            onChange={(val) => setTransactionAmount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTransactionAmount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="€"
@@ -45,7 +45,7 @@ export const CrossBorderCurrencyConversionFee: React.FC = () => {
           <InputField
             label="Mid-Market Interbank Exchange Rate"
             value={interbankRate}
-            onChange={(val) => setInterbankRate(Math.max(0.0001, Number(val) || 0))}
+            onValueChange={(val) => setInterbankRate(Math.max(0.0001, Number(val) || 0))}
             type="number"
             min={0.0001}
             step={0.001}
@@ -53,7 +53,7 @@ export const CrossBorderCurrencyConversionFee: React.FC = () => {
           <InputField
             label="Processor FX Conversion Spread Markup (%)"
             value={fxMarkupPercent}
-            onChange={(val) => setFxMarkupPercent(Math.min(15, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setFxMarkupPercent(Math.min(15, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={15}
@@ -62,7 +62,7 @@ export const CrossBorderCurrencyConversionFee: React.FC = () => {
           <InputField
             label="International Cross-Border Card Surcharge (%)"
             value={crossBorderFlatFee}
-            onChange={(val) => setCrossBorderFlatFee(Math.min(10, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setCrossBorderFlatFee(Math.min(10, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={10}

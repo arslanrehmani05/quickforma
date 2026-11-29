@@ -32,21 +32,21 @@ export const AppStoreConversionRateCalculator: React.FC = () => {
           <InputField
             label="Total Search & Browse Impressions"
             value={storeImpressions}
-            onChange={(val) => setStoreImpressions(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStoreImpressions(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Product Page Views (Listing Taps)"
             value={productPageViews}
-            onChange={(val) => setProductPageViews(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setProductPageViews(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total App Downloads / Installs"
             value={appInstalls}
-            onChange={(val) => setAppInstalls(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAppInstalls(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

@@ -62,7 +62,7 @@ export const KlarnaAfterpayFeeCalculator: React.FC = () => {
           <InputField
             label="Average Order Value ($)"
             value={orderValue}
-            onChange={(val) => setOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -70,7 +70,7 @@ export const KlarnaAfterpayFeeCalculator: React.FC = () => {
           <InputField
             label="Product Cost / COGS ($)"
             value={productCost}
-            onChange={(val) => setProductCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setProductCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -78,7 +78,7 @@ export const KlarnaAfterpayFeeCalculator: React.FC = () => {
           <InputField
             label="Estimated Monthly BNPL Volume ($)"
             value={monthlyVolume}
-            onChange={(val) => setMonthlyVolume(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyVolume(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

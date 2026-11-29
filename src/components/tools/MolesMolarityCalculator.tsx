@@ -4,6 +4,7 @@ import { calculateMolesMolarity } from '../../utils/science/chemistryEngine';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { DraftInput } from '../ui/DraftInput';
 
 export const MolesMolarityCalculator: React.FC = () => {
   const [mass, setMass] = useState<number>(58.44); // e.g. NaCl mass
@@ -36,7 +37,7 @@ export const MolesMolarityCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Solute Mass ($m$ in grams)</label>
-            <input
+            <DraftInput
               type="number"
               value={mass}
               onChange={(e) => setMass(parseFloat(e.target.value) || 0)}
@@ -46,7 +47,7 @@ export const MolesMolarityCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Molar Mass ($M$ in g/mol)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.01"
               value={molarMass}
@@ -57,7 +58,7 @@ export const MolesMolarityCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Solution Volume ($V$ in Liters)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.001"
               value={volume}

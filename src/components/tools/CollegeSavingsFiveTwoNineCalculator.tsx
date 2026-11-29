@@ -40,7 +40,7 @@ export const CollegeSavingsFiveTwoNineCalculator: React.FC = () => {
           <InputField
             label="Current 529 Account Balance ($)"
             value={currentAccountBalance}
-            onChange={(val) => setCurrentAccountBalance(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCurrentAccountBalance(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -48,7 +48,7 @@ export const CollegeSavingsFiveTwoNineCalculator: React.FC = () => {
           <InputField
             label="Monthly Deposit ($/mo)"
             value={monthlyContribution}
-            onChange={(val) => setMonthlyContribution(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyContribution(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -56,7 +56,7 @@ export const CollegeSavingsFiveTwoNineCalculator: React.FC = () => {
           <InputField
             label="Years Until College Enrollment"
             value={yearsUntilCollege}
-            onChange={(val) => setYearsUntilCollege(Math.min(25, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setYearsUntilCollege(Math.min(25, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={25}
@@ -64,7 +64,7 @@ export const CollegeSavingsFiveTwoNineCalculator: React.FC = () => {
           <InputField
             label="Expected Annual Return (%)"
             value={annualInvestmentReturnPercent}
-            onChange={(val) => setAnnualInvestmentReturnPercent(Math.min(20, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualInvestmentReturnPercent(Math.min(20, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             step={0.5}

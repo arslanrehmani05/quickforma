@@ -36,7 +36,7 @@ export const PropertyCapRateSensitivityCalculator: React.FC = () => {
           <InputField
             label="Annual Net Operating Income (NOI $)"
             value={netOperatingIncome}
-            onChange={(val) => setNetOperatingIncome(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setNetOperatingIncome(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -44,7 +44,7 @@ export const PropertyCapRateSensitivityCalculator: React.FC = () => {
           <InputField
             label="Baseline Capitalization Rate (%)"
             value={baselineCapRatePercent}
-            onChange={(val) => setBaselineCapRatePercent(Math.min(20, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setBaselineCapRatePercent(Math.min(20, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={20}

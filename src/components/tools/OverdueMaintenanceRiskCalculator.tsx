@@ -59,7 +59,7 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
           <InputField
             label="Operating Hours Past Due"
             value={hoursOverdue}
-            onChange={(val) => setHoursOverdue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setHoursOverdue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"
@@ -67,7 +67,7 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
           <InputField
             label="Standard Service Interval"
             value={standardServiceIntervalHours}
-            onChange={(val) => setStandardServiceIntervalHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStandardServiceIntervalHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -75,7 +75,7 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
           <InputField
             label="Daily Plant Downtime Loss ($)"
             value={dailyDowntimeCost}
-            onChange={(val) => setDailyDowntimeCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDailyDowntimeCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -83,7 +83,7 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
           <InputField
             label="Catastrophic Rebuild Cost ($)"
             value={catastrophicRepairCost}
-            onChange={(val) => setCatastrophicRepairCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCatastrophicRepairCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

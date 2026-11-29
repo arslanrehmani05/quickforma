@@ -41,21 +41,21 @@ export const ScrapRatePercentageCalculator: React.FC = () => {
           <InputField
             label="Total Production Units Started"
             value={totalUnitsStarted}
-            onChange={(val) => setTotalUnitsStarted(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalUnitsStarted(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total Scrapped / Discarded Units"
             value={scrappedUnits}
-            onChange={(val) => setScrappedUnits(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setScrappedUnits(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Raw Material Cost per Unit ($)"
             value={materialCostPerUnit}
-            onChange={(val) => setMaterialCostPerUnit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setMaterialCostPerUnit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -63,7 +63,7 @@ export const ScrapRatePercentageCalculator: React.FC = () => {
           <InputField
             label="Waste Disposal / Hazmat Fee per Unit ($)"
             value={disposalFeePerUnit}
-            onChange={(val) => setDisposalFeePerUnit(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDisposalFeePerUnit(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

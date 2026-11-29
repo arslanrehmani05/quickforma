@@ -3,6 +3,7 @@ import { Sparkles, FlaskConical } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { DraftInput } from '../ui/DraftInput';
 
 export const StoichiometryPercentYieldCalculator: React.FC = () => {
   const [actualYield, setActualYield] = useState<number>(42.5);
@@ -31,7 +32,7 @@ export const StoichiometryPercentYieldCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Actual Yield (grams)</label>
-            <input
+            <DraftInput
               type="number"
               min="0"
               value={actualYield}
@@ -42,7 +43,7 @@ export const StoichiometryPercentYieldCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Theoretical Yield (grams)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.01"
               value={theoreticalYield}

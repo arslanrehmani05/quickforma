@@ -4,6 +4,7 @@ import { calculateZScore } from '../../utils/math/statisticsEngine';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { DraftInput } from '../ui/DraftInput';
 
 export const ZScoreCalculator: React.FC = () => {
   const [valX, setValX] = useState<number>(85);
@@ -36,7 +37,7 @@ export const ZScoreCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Raw Score (X)</label>
-            <input
+            <DraftInput
               type="number"
               value={valX}
               onChange={(e) => setValX(parseFloat(e.target.value) || 0)}
@@ -46,7 +47,7 @@ export const ZScoreCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Mean ($\mu$)</label>
-            <input
+            <DraftInput
               type="number"
               value={mean}
               onChange={(e) => setMean(parseFloat(e.target.value) || 0)}
@@ -56,7 +57,7 @@ export const ZScoreCalculator: React.FC = () => {
 
           <div>
             <label className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Dev ($\sigma$)</label>
-            <input
+            <DraftInput
               type="number"
               min="0.001"
               value={stdDev}

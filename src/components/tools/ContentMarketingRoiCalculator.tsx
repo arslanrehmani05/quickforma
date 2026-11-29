@@ -39,7 +39,7 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Creation & Writing Cost ($)"
             value={contentCreationCost}
-            onChange={(val) => setContentCreationCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setContentCreationCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -47,7 +47,7 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Distribution / SEO Spend ($)"
             value={contentDistributionCost}
-            onChange={(val) => setDistributionCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setDistributionCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -55,14 +55,14 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Attributed Organic Leads"
             value={leadsGenerated}
-            onChange={(val) => setLeadsGenerated(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLeadsGenerated(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Lead-to-Customer Close Rate (%)"
             value={leadCloseRate}
-            onChange={(val) => setLeadCloseRate(Math.min(100, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setLeadCloseRate(Math.min(100, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             max={100}
@@ -71,7 +71,7 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Average Customer LTV ($)"
             value={averageCustomerLtv}
-            onChange={(val) => setAverageCustomerLtv(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAverageCustomerLtv(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

@@ -34,7 +34,7 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
           <InputField
             label="Standard Labor Rate ($/hour)"
             value={standardRatePerHour}
-            onChange={(val) => setStandardRatePerHour(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setStandardRatePerHour(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -42,7 +42,7 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
           <InputField
             label="Standard Hours Allowed for Output"
             value={standardHoursAllowed}
-            onChange={(val) => setStandardHoursAllowed(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStandardHoursAllowed(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -50,7 +50,7 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
           <InputField
             label="Actual Direct Labor Hours Worked"
             value={actualHoursWorked}
-            onChange={(val) => setActualHoursWorked(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setActualHoursWorked(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"

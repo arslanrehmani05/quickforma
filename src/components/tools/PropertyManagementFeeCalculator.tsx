@@ -37,7 +37,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
           <InputField
             label="Monthly Rent Collected ($)"
             value={monthlyRent}
-            onChange={(val) => setMonthlyRent(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyRent(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -45,7 +45,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
           <InputField
             label="Ongoing Management Fee (%)"
             value={managementFeePercent}
-            onChange={(val) => setManagementFeePercent(Math.min(25, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setManagementFeePercent(Math.min(25, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={25}
@@ -55,7 +55,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
           <InputField
             label="Tenant Placement / Leasing Fee ($/yr)"
             value={tenantPlacementFee}
-            onChange={(val) => setTenantPlacementFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTenantPlacementFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -63,7 +63,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
           <InputField
             label="Maintenance Contractor Surcharges ($/yr)"
             value={annualMaintenanceMarkup}
-            onChange={(val) => setAnnualMaintenanceMarkup(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAnnualMaintenanceMarkup(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

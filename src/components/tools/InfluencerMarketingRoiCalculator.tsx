@@ -38,7 +38,7 @@ export const InfluencerMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Influencer Sponsorship Fee ($)"
             value={sponsorshipFee}
-            onChange={(val) => setSponsorshipFee(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSponsorshipFee(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -46,21 +46,21 @@ export const InfluencerMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Influencer Follower Count"
             value={followerCount}
-            onChange={(val) => setFollowerCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setFollowerCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Total Likes + Comments + Shares"
             value={totalLikesAndComments}
-            onChange={(val) => setTotalLikesAndComments(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalLikesAndComments(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Trackable Promo Code Revenue ($)"
             value={attributedSalesRevenue}
-            onChange={(val) => setAttributedSalesRevenue(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAttributedSalesRevenue(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -68,7 +68,7 @@ export const InfluencerMarketingRoiCalculator: React.FC = () => {
           <InputField
             label="Gifted Product / Shipping Cost ($)"
             value={freeProductCost}
-            onChange={(val) => setFreeProductCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setFreeProductCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

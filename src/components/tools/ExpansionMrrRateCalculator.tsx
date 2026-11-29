@@ -32,7 +32,7 @@ export const ExpansionMrrRateCalculator: React.FC = () => {
           <InputField
             label="Beginning of Month MRR ($)"
             value={startingBeginningMrr}
-            onChange={(val) => setStartingBeginningMrr(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setStartingBeginningMrr(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -40,7 +40,7 @@ export const ExpansionMrrRateCalculator: React.FC = () => {
           <InputField
             label="Seat Upgrades / Plan Expansion ($)"
             value={expansionUpgradeMrr}
-            onChange={(val) => setExpansionUpgradeMrr(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setExpansionUpgradeMrr(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -48,7 +48,7 @@ export const ExpansionMrrRateCalculator: React.FC = () => {
           <InputField
             label="Add-On / Cross-Sell MRR ($)"
             value={crossSellAddonMrr}
-            onChange={(val) => setCrossSellAddonMrr(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCrossSellAddonMrr(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

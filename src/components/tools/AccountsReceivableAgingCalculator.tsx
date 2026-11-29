@@ -40,7 +40,7 @@ export const AccountsReceivableAgingCalculator: React.FC = () => {
           <InputField
             label="Current (0–30 Days) ($)"
             value={currentBucket0to30}
-            onChange={(val) => setCurrentBucket0to30(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCurrentBucket0to30(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -48,7 +48,7 @@ export const AccountsReceivableAgingCalculator: React.FC = () => {
           <InputField
             label="Past Due (31–60 Days) ($)"
             value={pastDue31to60}
-            onChange={(val) => setPastDue31to60(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPastDue31to60(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -56,7 +56,7 @@ export const AccountsReceivableAgingCalculator: React.FC = () => {
           <InputField
             label="Past Due (61–90 Days) ($)"
             value={pastDue61to90}
-            onChange={(val) => setPastDue61to90(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPastDue61to90(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -64,7 +64,7 @@ export const AccountsReceivableAgingCalculator: React.FC = () => {
           <InputField
             label="Severely Delinquent (90+ Days) ($)"
             value={pastDue90Plus}
-            onChange={(val) => setPastDue90Plus(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setPastDue90Plus(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

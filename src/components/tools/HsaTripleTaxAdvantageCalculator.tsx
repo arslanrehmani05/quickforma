@@ -42,7 +42,7 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           <InputField
             label="Annual HSA Contribution ($)"
             value={annualHsaContribution}
-            onChange={(val) => setAnnualHsaContribution(Math.min(8300, Math.max(100, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualHsaContribution(Math.min(8300, Math.max(100, Number(val) || 0)))}
             type="number"
             min={100}
             max={8300}
@@ -51,7 +51,7 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           <InputField
             label="Marginal Income Tax Bracket (%)"
             value={marginalTaxBracketPercent}
-            onChange={(val) => setMarginalTaxBracketPercent(Math.min(45, Math.max(10, Number(val) || 0)))}
+            onValueChange={(val) => setMarginalTaxBracketPercent(Math.min(45, Math.max(10, Number(val) || 0)))}
             type="number"
             min={10}
             suffix="%"
@@ -59,7 +59,7 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           <InputField
             label="Investment Time Horizon (Years)"
             value={investmentYears}
-            onChange={(val) => setInvestmentYears(Math.min(40, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setInvestmentYears(Math.min(40, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={40}
@@ -67,7 +67,7 @@ export const HsaTripleTaxAdvantageCalculator: React.FC = () => {
           <InputField
             label="Expected Investment Growth (%)"
             value={annualGrowthRatePercent}
-            onChange={(val) => setAnnualGrowthRatePercent(Math.min(20, Math.max(0.1, Number(val) || 0)))}
+            onValueChange={(val) => setAnnualGrowthRatePercent(Math.min(20, Math.max(0.1, Number(val) || 0)))}
             type="number"
             min={0.1}
             step={0.5}

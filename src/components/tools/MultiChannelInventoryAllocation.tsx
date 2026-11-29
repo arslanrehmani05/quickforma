@@ -44,35 +44,35 @@ export const MultiChannelInventoryAllocation: React.FC = () => {
           <InputField
             label="Total Available Finished Stock (Units)"
             value={totalStock}
-            onChange={(val) => setTotalStock(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalStock(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Amazon FBA Daily Sales (units/day)"
             value={amazonDailySales}
-            onChange={(val) => setAmazonDailySales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setAmazonDailySales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Shopify DTC Daily Sales (units/day)"
             value={shopifyDailySales}
-            onChange={(val) => setShopifyDailySales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setShopifyDailySales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="B2B Wholesale Daily Sales (units/day)"
             value={wholesaleDailySales}
-            onChange={(val) => setWholesaleDailySales(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setWholesaleDailySales(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Target Days of Supply Buffer"
             value={targetDaysBuffer}
-            onChange={(val) => setTargetDaysBuffer(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTargetDaysBuffer(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="days"

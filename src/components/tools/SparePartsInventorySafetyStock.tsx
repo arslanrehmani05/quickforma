@@ -53,14 +53,14 @@ export const SparePartsInventorySafetyStock: React.FC = () => {
           <InputField
             label="Monthly Part Consumption"
             value={monthlyUsageParts}
-            onChange={(val) => setMonthlyUsageParts(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyUsageParts(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Supplier Lead Time (Months)"
             value={leadTimeMonths}
-            onChange={(val) => setLeadTimeMonths(Math.max(0.1, Number(val) || 0))}
+            onValueChange={(val) => setLeadTimeMonths(Math.max(0.1, Number(val) || 0))}
             type="number"
             min={0.1}
             step={0.1}
@@ -68,7 +68,7 @@ export const SparePartsInventorySafetyStock: React.FC = () => {
           <InputField
             label="Lead Time Std Deviation (Months)"
             value={leadTimeStdDev}
-            onChange={(val) => setLeadTimeStdDev(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setLeadTimeStdDev(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             step={0.1}
@@ -76,7 +76,7 @@ export const SparePartsInventorySafetyStock: React.FC = () => {
           <InputField
             label="Spare Part Unit Cost ($)"
             value={unitCost}
-            onChange={(val) => setUnitCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUnitCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

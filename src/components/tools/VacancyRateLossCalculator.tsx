@@ -36,14 +36,14 @@ export const VacancyRateLossCalculator: React.FC = () => {
           <InputField
             label="Total Rental Units in Property"
             value={totalUnits}
-            onChange={(val) => setTotalUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Market Rent per Unit ($/mo)"
             value={monthlyRentPerUnit}
-            onChange={(val) => setMonthlyRentPerUnit(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMonthlyRentPerUnit(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -51,7 +51,7 @@ export const VacancyRateLossCalculator: React.FC = () => {
           <InputField
             label="Average Unoccupied Days per Unit / Year"
             value={unoccupiedDaysPerYear}
-            onChange={(val) => setUnoccupiedDaysPerYear(Math.min(365, Math.max(0, Number(val) || 0)))}
+            onValueChange={(val) => setUnoccupiedDaysPerYear(Math.min(365, Math.max(0, Number(val) || 0)))}
             type="number"
             min={0}
             max={365}
@@ -60,7 +60,7 @@ export const VacancyRateLossCalculator: React.FC = () => {
           <InputField
             label="Annual Uncollected Bad Debt & Defaults ($)"
             value={uncollectedBadDebt}
-            onChange={(val) => setUncollectedBadDebt(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setUncollectedBadDebt(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"

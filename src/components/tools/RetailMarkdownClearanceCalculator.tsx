@@ -36,7 +36,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
           <InputField
             label="Original Retail Price ($)"
             value={originalPrice}
-            onChange={(val) => setOriginalPrice(Math.max(0.01, Number(val) || 0))}
+            onValueChange={(val) => setOriginalPrice(Math.max(0.01, Number(val) || 0))}
             type="number"
             min={0.01}
             prefix="$"
@@ -44,7 +44,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
           <InputField
             label="Unit Cost of Goods (COGS) ($)"
             value={costOfGoods}
-            onChange={(val) => setCostOfGoods(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setCostOfGoods(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -52,7 +52,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
           <InputField
             label="Clearance Markdown Discount (%)"
             value={markdownPercent}
-            onChange={(val) => setMarkdownPercent(Math.min(99, Math.max(1, Number(val) || 0)))}
+            onValueChange={(val) => setMarkdownPercent(Math.min(99, Math.max(1, Number(val) || 0)))}
             type="number"
             min={1}
             max={99}
@@ -61,7 +61,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
           <InputField
             label="Clearance Inventory Quantity"
             value={clearanceUnits}
-            onChange={(val) => setClearanceUnits(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setClearanceUnits(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />

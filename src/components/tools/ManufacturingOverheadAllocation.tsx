@@ -51,7 +51,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
           <InputField
             label="Total Annual Factory Overhead Pool ($)"
             value={totalOverheadPool}
-            onChange={(val) => setTotalOverheadPool(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setTotalOverheadPool(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -59,7 +59,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
           <InputField
             label="Total Estimated Factory Driver Hours"
             value={totalEstimatedBaseHours}
-            onChange={(val) => setTotalEstimatedBaseHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalEstimatedBaseHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -67,7 +67,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
           <InputField
             label="Job Direct Materials ($)"
             value={jobDirectMaterialCost}
-            onChange={(val) => setJobDirectMaterialCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setJobDirectMaterialCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -75,7 +75,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
           <InputField
             label="Job Direct Labor ($)"
             value={jobDirectLaborCost}
-            onChange={(val) => setJobDirectLaborCost(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setJobDirectLaborCost(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             prefix="$"
@@ -83,7 +83,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
           <InputField
             label="Job Driver Hours Used"
             value={jobActualBaseHours}
-            onChange={(val) => setJobActualBaseHours(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setJobActualBaseHours(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"

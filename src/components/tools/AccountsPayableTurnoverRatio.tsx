@@ -31,7 +31,7 @@ export const AccountsPayableTurnoverRatio: React.FC = () => {
           <InputField
             label="Annual Total Inventory / Supplier Purchases ($)"
             value={totalSupplierPurchasesCost}
-            onChange={(val) => setTotalSupplierPurchasesCost(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalSupplierPurchasesCost(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -39,7 +39,7 @@ export const AccountsPayableTurnoverRatio: React.FC = () => {
           <InputField
             label="Average Accounts Payable (AP) Balance ($)"
             value={averageAccountsPayableBalance}
-            onChange={(val) => setAverageAccountsPayableBalance(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAverageAccountsPayableBalance(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"

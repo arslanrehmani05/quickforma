@@ -40,14 +40,14 @@ export const WorkCenterCapacityPlanner: React.FC = () => {
           <InputField
             label="Identical Machines in Work Center"
             value={machineCount}
-            onChange={(val) => setMachineCount(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setMachineCount(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Shifts per Day"
             value={shiftsPerDay}
-            onChange={(val) => setShiftsPerDay(Math.min(3, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setShiftsPerDay(Math.min(3, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={3}
@@ -55,7 +55,7 @@ export const WorkCenterCapacityPlanner: React.FC = () => {
           <InputField
             label="Shift Length (Hours)"
             value={shiftHours}
-            onChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setShiftHours(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             suffix="hrs"
@@ -63,7 +63,7 @@ export const WorkCenterCapacityPlanner: React.FC = () => {
           <InputField
             label="Operating Days per Week"
             value={daysPerWeek}
-            onChange={(val) => setDaysPerWeek(Math.min(7, Math.max(1, Number(val) || 1)))}
+            onValueChange={(val) => setDaysPerWeek(Math.min(7, Math.max(1, Number(val) || 1)))}
             type="number"
             min={1}
             max={7}
@@ -72,7 +72,7 @@ export const WorkCenterCapacityPlanner: React.FC = () => {
           <InputField
             label="OEE Machine Efficiency (%)"
             value={oeeUtilizationPercent}
-            onChange={(val) => setOeeUtilizationPercent(Math.min(100, Math.max(10, Number(val) || 0)))}
+            onValueChange={(val) => setOeeUtilizationPercent(Math.min(100, Math.max(10, Number(val) || 0)))}
             type="number"
             min={10}
             max={100}
@@ -81,7 +81,7 @@ export const WorkCenterCapacityPlanner: React.FC = () => {
           <InputField
             label="Scheduled Job Workload (Hours/Wk)"
             value={scheduledJobHoursRequired}
-            onChange={(val) => setScheduledJobHoursRequired(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setScheduledJobHoursRequired(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
             suffix="hrs"

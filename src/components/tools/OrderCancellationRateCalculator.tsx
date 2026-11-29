@@ -39,14 +39,14 @@ export const OrderCancellationRateCalculator: React.FC = () => {
           <InputField
             label="Total Orders Received"
             value={totalOrdersPlaced}
-            onChange={(val) => setTotalOrdersPlaced(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setTotalOrdersPlaced(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
           />
           <InputField
             label="Average Order Value ($)"
             value={avgOrderValue}
-            onChange={(val) => setAvgOrderValue(Math.max(1, Number(val) || 0))}
+            onValueChange={(val) => setAvgOrderValue(Math.max(1, Number(val) || 0))}
             type="number"
             min={1}
             prefix="$"
@@ -54,14 +54,14 @@ export const OrderCancellationRateCalculator: React.FC = () => {
           <InputField
             label="Seller-Initiated Cancellations (Out-of-Stock)"
             value={sellerCancelled}
-            onChange={(val) => setSellerCancelled(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setSellerCancelled(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />
           <InputField
             label="Buyer-Requested Cancellations"
             value={buyerCancelled}
-            onChange={(val) => setBuyerCancelled(Math.max(0, Number(val) || 0))}
+            onValueChange={(val) => setBuyerCancelled(Math.max(0, Number(val) || 0))}
             type="number"
             min={0}
           />

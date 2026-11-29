@@ -26,8 +26,8 @@
   },
   "counts": {
     "tools": {
-      "ready": 61,
-      "ready-fix-meta": 101,
+      "ready": 63,
+      "ready-fix-meta": 99,
       "hold-broken": 10,
       "hold-generic": 339
     },
@@ -104,15 +104,13 @@
     },
     {
       "id": "salary-hourly-converter",
-      "tier": "ready-fix-meta",
+      "tier": "ready",
       "source": "generated",
       "words": 855,
       "faqs": 3,
       "metaTitleLen": 44,
-      "metaDescriptionLen": 63,
-      "reasons": [
-        "catalog metadata out of bounds: description 63 chars"
-      ]
+      "metaDescriptionLen": 111,
+      "reasons": []
     },
     {
       "id": "sales-tax-calculator",
@@ -1308,7 +1306,7 @@
       "id": "gpa-scale-converter",
       "tier": "ready-fix-meta",
       "source": "handwritten",
-      "words": 990,
+      "words": 1009,
       "faqs": 3,
       "metaTitleLen": 55,
       "metaDescriptionLen": 65,
@@ -1904,15 +1902,13 @@
     },
     {
       "id": "debt-snowball-avalanche-calculator",
-      "tier": "ready-fix-meta",
+      "tier": "ready",
       "source": "generated",
       "words": 1083,
       "faqs": 5,
       "metaTitleLen": 51,
-      "metaDescriptionLen": 196,
-      "reasons": [
-        "catalog metadata out of bounds: description 196 chars"
-      ]
+      "metaDescriptionLen": 137,
+      "reasons": []
     },
     {
       "id": "net-worth-calculator",

@@ -18,7 +18,13 @@ Local branch `integration/astro-merged` (worktree `quickforma-integration`), cut
 | `verify_numeric` (26 tool case files, real browser) | all pass |
 | `scan_input_sticks` (511 tools, real typing) | 510 pass, **1 fails** (below); 46 tools have no inputs |
 
-## Open items
-- **Failing test: CIS adaptation audit.** 8 tools were modified by the numeric corrections, so their content records now carry an out-of-date source fingerprint and old figures: loan-payoff, ebay-final-value-fee, employee-cost-to-employer, take-home-pay-paycheck, sba-7a-loan, annual-bonus-tax-withholding, hsa-triple-tax-advantage, side-hustle-tax. The test is right to fail. The content records were not touched (standing restriction); they need the adaptation pass, which also removes the stale 2024 figures.
-- **transfer-credit-gpa-calculator: a decimal point cannot be typed** (typing 3.4 gives 4). The file is identical on all three branches and on production, so this is pre-existing and not caused by the merge. Not fixed.
-- Not re-run on the merged tree: the DraftInput visual regression (DraftInput itself is unchanged since it was proven) and the Git-based Vercel build (needs a push).
+## Follow-up (same day, after owner approval)
+- **Content adaptation done for 9 records** (the 8 flagged plus `payroll-tax-estimator`): HSA, bonus withholding, loan payoff, eBay, employee cost, take-home pay, SBA 7(a), side hustle, payroll. Worked-example figures were recomputed from the same engines the pages use (HSA 190,540.60 / 1,392.60; employee cost 98,142; take-home 2,379.33 per paycheck; SBA 6,751.01 a month on 516,250; payroll 4,199.17 net; eBay 41.66 net; loan payoff interest 3,894.35). Two older figures in the loan-payoff record were wrong even before the corrections (total interest 3,923.47 and the 500-a-month saving "over 1,100"; the right values are 3,894.35 and about 971). The CIS adaptation audit now reports 0 adaptation required.
+- **The drift detector missed `payroll-tax-estimator`**: its record still said 2024 (including the SEO title and keywords) while the audit reported it up to date. Fixed by hand. Other records may be stale in the same way; the detector only sees files it links to an entity.
+- **transfer-credit-gpa-calculator**: credits and GPA fields now use `DraftInput`; the real-typing scan shows 0 sticking inputs on it.
+- Re-test after both: tsc clean, vitest 523 passed / 9 skipped / 0 failed, verify_tool_templates 511/511, Astro build 614 pages, numeric browser verification all pass, input scan clean on the four touched tools.
+
+## Still open
+- Not re-run on the merged tree: the DraftInput visual regression (DraftInput itself unchanged) and a full 511-tool typing scan after the latest edits.
+- Record text for overtime, severance and PTO tools was not changed for the federal-only notes added to their pages (limitations sections not updated).
+- Content records for tools with no dedicated record still use the generic template (339 tools).

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { DraftInput } from '../ui/DraftInput';
 import { GraduationCap, School, Plus, Trash2 } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -81,7 +82,7 @@ export const TransferCreditGpaCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">Credits:</span>
-                    <input
+                    <DraftInput
                       type="number"
                       min={1}
                       max={200}
@@ -94,7 +95,7 @@ export const TransferCreditGpaCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">GPA:</span>
-                    <input
+                    <DraftInput
                       type="number"
                       min={0}
                       max={4.0}

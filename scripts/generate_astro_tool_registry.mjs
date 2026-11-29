@@ -109,10 +109,9 @@ write('astro/registry/game-registry.generated.json', JSON.stringify({ generatedF
 
 // Legacy URL aliases that the old client-side router accepted. NOT applied anywhere yet: this is the reviewed
 // input for real 301 redirects in the host configuration at cutover (vercel.json is not touched in this stage).
+// /tools/science and /tools/developers are NOT redirected: they were live pages on the Vite site (and in its sitemap), so they stay real pages (astro/pages/tools/).
 const redirects = [
   { from: '/developer', to: '/developers', note: 'legacy alias of the Developer hub' },
-  { from: '/tools/science', to: '/science', note: 'hub id that leaked into the legacy sitemap as a tool URL' },
-  { from: '/tools/developers', to: '/developers', note: 'hub id that leaked into the legacy sitemap as a tool URL' },
   { from: '/blog', to: '/encyclopedia', note: 'legacy blog/ledger URLs map to the Encyclopedia index (also /blog/*, /ledger, /ledger/*, /category/*)' },
   ...toolEntries.map((e) => ({ from: `/${e.id}`, to: `/tools/${e.id}`, note: 'bare tool slug accepted by the legacy router' })),
   ...gameEntries.map((e) => ({ from: `/mind?game=${e.id}`, to: `/mind/${e.id}`, note: 'legacy game query URL (needs a query-aware redirect rule)' })),

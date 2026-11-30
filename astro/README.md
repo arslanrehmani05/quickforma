@@ -1,4 +1,6 @@
-# QuickForma Astro site (migration in progress)
+# QuickForma Astro site (live since 2026-11-29)
+
+> The migration is finished: this is the production site. See `MIGRATION-CLOSEOUT.md` for the final state, rollback and backlog. Commands: `npm run dev`, `npm run build` (the production build Vercel runs), `npm run preview`, `npm run typecheck`, `npx vitest run`. The old SPA scripts are kept as `dev:legacy`, `build:legacy`, `preview:legacy` until `src/App.tsx` is decoupled from the tool registry.
 
 Static-first Astro site that will replace the legacy Vite SPA (`index.html`, `src/main.tsx`, `src/App.tsx`).
 The legacy app is untouched and still builds with `npx vite build`; both share `src/` components and `public/`.
@@ -18,7 +20,7 @@ The legacy app is untouched and still builds with `npx vite build`; both share `
 - `npm run astro:registry` regenerates the registries and wrappers and verifies all 511 tools and 32 games.
 - `npm run astro:build` regenerates then builds all pages to `dist-astro/` (`ASTRO_PILOT_ONLY=1` builds 3 tools for quick iteration).
 - `npm run astro:dev` / `npm run astro:preview`.
-- Do NOT use `npm run build` for this site: it rewrites the protected `public/sitemap.xml`.
+- `npm run build` is the production build (sitemap generation, sitemap guard, Astro build). The tracked `public/sitemap.xml` is regenerated at every deploy.
 
 ## Rules of this migration
 Sanity Studio files, `public/sitemap.xml`, `vercel.json` and the content records are not modified here.

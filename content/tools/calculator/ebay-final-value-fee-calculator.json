@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EbayFinalValueFeeCalculator.tsx",
-        "fingerprintSha256": "e70e561223a7ea66d5603a0cb88c113c9b65f4b8be13b02646dd0f362c70e973",
-        "charCount": 5862,
+        "fingerprintSha256": "173c0ddea74ba66241d8da2baa7b2e3454dddb5d6dfd4d8753307bbf795eef5f",
+        "charCount": 6580,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-29T11:33:20.821Z",
+    "lastAdaptedAt": "2026-11-30T03:40:41.502Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:33:20.821Z",
@@ -54,6 +54,35 @@
         "preservedSections": [
           "seo",
           "commonMistakes"
+        ],
+        "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T03:40:41.502Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/EbayFinalValueFeeCalculator.tsx",
+          "src/utils/calculators/ebayFees.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "howToUse",
+          "keyFeatures",
+          "workedExample"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "interpretResults",
+          "commonMistakes",
+          "faqs"
         ],
         "sectionEvidences": []
       }
@@ -141,7 +170,7 @@
       },
       {
         "title": "Top Rated Seller Plus Discount",
-        "description": "Optionally applies a 10% reduction to the fee for Top Rated listings. This discount is an assumption of the tool: the eBay fee page read on 2026-11-21 does not state one, so switch it off for a conservative estimate.",
+        "description": "Optionally assumes a 10% reduction of the fee for Top Rated listings. eBay's fee page read on 2026-11-21 does not state such a discount, so the option is off by default and the default result matches the published fees.",
         "benefit": "Quantifies the monetary value of maintaining top-tier eBay seller performance status."
       },
       {
@@ -161,7 +190,7 @@
           "stepNumber": 1,
           "title": "Input Listing Price & Shipping Charged",
           "instruction": "Enter your retail item sale price and the shipping amount charged to the buyer at checkout.",
-          "tip": "If offering free shipping, enter $0.00 in the shipping charged field."
+          "tip": "If offering free shipping, enter $0.00 in the shipping charged field. If eBay collects sales tax on the order, enter it in the sales tax field: the fee is charged on item + shipping + that tax."
         },
         {
           "stepNumber": 2,
@@ -229,7 +258,7 @@
     },
     "workedExample": {
       "title": "Top Rated Plus Electronics Sale with Promoted Listings",
-      "scenarioDescription": "A Top Rated seller lists a vintage camera on eBay for $85.00 with $10.00 standard shipping charged. The item wholesale cost was $30.00, actual carrier shipping costs $8.50, and the seller applied a 3.0% Promoted Listings Standard ad campaign.",
+      "scenarioDescription": "A seller lists a vintage camera on eBay for $85.00 with $10.00 standard shipping charged. The item wholesale cost was $30.00, actual carrier shipping costs $8.50, and the seller applied a 3.0% Promoted Listings Standard ad campaign. No sales tax is entered and no Top Rated discount is assumed.",
       "inputs": [
         {
           "name": "itemPrice",
@@ -263,9 +292,9 @@
         },
         {
           "name": "isTopRated",
-          "label": "Top Rated Plus Status",
-          "sampleValue": "Active",
-          "unit": "10% FVF Rebate"
+          "label": "Assumed Top Rated discount",
+          "sampleValue": "Off",
+          "unit": "default (unconfirmed)"
         }
       ],
       "steps": [
@@ -277,9 +306,9 @@
         },
         {
           "stepIndex": 2,
-          "label": "Compute Base Final Value Fee with 10% Top Rated Discount",
-          "calculation": "($95.00 * 0.136 + $0.40) * 0.90 = ($12.92 + $0.40) * 0.90 = $13.32 * 0.90",
-          "result": "$11.99 Final Value Fee"
+          "label": "Compute Final Value Fee (percentage plus per-order fee)",
+          "calculation": "$95.00 * 0.136 + $0.40 = $12.92 + $0.40",
+          "result": "$13.32 Final Value Fee"
         },
         {
           "stepIndex": 3,
@@ -290,15 +319,15 @@
         {
           "stepIndex": 4,
           "label": "Calculate Net Profit and Margin",
-          "calculation": "$95.00 - ($30.00 COGS + $8.50 postage + $11.99 FVF + $2.85 ads) = $95.00 - $53.34",
-          "result": "$41.66 Net Take-Home Profit"
+          "calculation": "$95.00 - ($30.00 COGS + $8.50 postage + $13.32 FVF + $2.85 ads) = $95.00 - $54.67",
+          "result": "$40.33 Net Take-Home Profit"
         }
       ],
       "finalResult": {
         "label": "Net Take-Home Seller Profit",
-        "value": "$41.66 Net Profit (43.85% Margin)"
+        "value": "$40.33 Net Profit (42.45% Margin)"
       },
-      "interpretation": "The seller keeps a 43.85% net margin after advertising and marketplace fees. If the 10% Top Rated reduction is applied (an assumption, not confirmed on eBay's fee page), it lowers the fee by $1.33 per unit; without it the fee is $13.32 and net profit is $40.33."
+      "interpretation": "The seller keeps a 42.45% net margin after advertising and marketplace fees. The calculator can optionally assume a 10% Top Rated reduction of the fee (an unconfirmed assumption, off by default); with it the fee is $11.99 and net profit $41.66. If eBay collects sales tax on the order, enter it: eBay charges its fee on the sale total including that tax, so the fee rises while the tax itself is not your revenue."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Collectibles and vintage resale yield 35% to 55% net margins; standard retail arbitrage produces 18% to 30%; commodity consumer electronics operate on thinner 8% to 15% margins.",
@@ -308,7 +337,7 @@
     "assumptionsAndLimitations": [
       "Uses the eBay US \"most categories\" schedule as read on 2026-11-21 (13.6% to $7,500, 2.35% above, $0.30 or $0.40 per order). eBay's page shows no effective date, so check it against your own seller statement.",
       "Does not model category exceptions (for example Books, Movies and Music 15.3%; Jewelry and Watches 15% to $5,000 then 9%; Women's Bags and Handbags 15% to $2,000 then 9%; Athletic Shoes 8% at $150 or more; Coins 13.25%; NFTs 5%), performance surcharges (below-standard +6%, item-not-as-described +5%), or sales tax collected on the order.",
-      "Excludes eBay Store subscription fees and the lower fee rates some Store tiers receive, and international or cross-border fees. The optional 10% Top Rated discount is not confirmed by the fee page read on 2026-11-21."
+      "Excludes eBay Store subscription fees and the lower fee rates some Store tiers receive, and international or cross-border fees. The optional 10% Top Rated discount is not confirmed by the fee page read on 2026-11-21 and is off by default."
     ],
     "faqs": [
       {

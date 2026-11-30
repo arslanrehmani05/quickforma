@@ -6,14 +6,14 @@ import { RelatedGuideItem } from '../types/seo';
 export const projectId = (typeof import.meta !== 'undefined' && import.meta.env?.VITE_SANITY_PROJECT_ID) || '60xo4tvv';
 export const dataset = (typeof import.meta !== 'undefined' && import.meta.env?.VITE_SANITY_DATASET) || 'production';
 export const apiVersion = (typeof import.meta !== 'undefined' && import.meta.env?.VITE_SANITY_API_VERSION) || '2026-01-01';
-export const token = (typeof import.meta !== 'undefined' && import.meta.env?.VITE_SANITY_TOKEN) || '';
+// No token is read here on purpose: a VITE_-prefixed variable is copied into the public JavaScript bundle (this caused the 2026-11 token exposure).
+// Public content needs no token; any server-side token belongs in a non-VITE variable read by Node code only.
 
 export const sanityClient = createClient({
   projectId,
   dataset,
   apiVersion,
-  token: token || undefined,
-  useCdn: token ? false : true, // Disable CDN when using authenticated token
+  useCdn: true,
 });
 
 const builder = imageUrlBuilder(sanityClient);

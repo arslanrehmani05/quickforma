@@ -60,7 +60,7 @@ QuickForma targets **businesses, business owners, freelancers, e-commerce operat
 ## ⚡ Non-Negotiable Core Principles
 
 1. **Zero-API Cost Architecture**: Every tool must execute 100% locally inside the user's web browser using client-side JavaScript/React logic. No external LLM or AI API calls.
-2. **Automated Verification Pipeline**: `npm run build` runs `python3 scripts/verify_tool_templates.py` to audit 100% template compliance before Vite bundling.
+2. **Automated Verification Pipeline**: `npm run verify` (`python3 scripts/verify_tool_templates.py`) audits that every catalog tool is registered; CI (`.github/workflows/ci.yml`) runs the type check, the production build (`npm run build`: sitemap, sitemap guard, Astro build), this audit and the full test suite on every pull request and push to `main`. The site is Astro 5 + React islands (live since 2026-11-29); the old Vite SPA scripts survive only as `*:legacy`.
 
 ---
 

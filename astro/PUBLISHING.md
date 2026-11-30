@@ -76,7 +76,7 @@ A previous slug can never shadow a live slug or be claimed twice. Renamed articl
   the Astro site** (remove `VITE_SANITY_TOKEN` from Vercel, redeploy, then revoke it in Sanity). Nothing here changes Sanity or Vercel settings.
 * The only secret in the pipeline is the Vercel deploy-hook URL (a GitHub Actions secret).
 
-## Activation checklist (nothing below has been done)
+## Activation checklist (status 2026-11-30: NOT yet done; the Astro site is live, but the GitHub secret VERCEL_DEPLOY_HOOK_URL has not been created and the real GitHub workflow test has not been run)
 1. Create a Vercel deploy hook for the production branch; store its URL as the GitHub secret `VERCEL_DEPLOY_HOOK_URL`.
 2. Merge the workflow to the default branch (GitHub only runs scheduled workflows from the default branch).
 3. Optionally set the repository variable `LIVE_SITE_URL`.

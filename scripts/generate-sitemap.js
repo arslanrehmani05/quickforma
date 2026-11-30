@@ -37,7 +37,7 @@ async function fetchSanityArticles() {
   const projectId = process.env.VITE_SANITY_PROJECT_ID || envVars.VITE_SANITY_PROJECT_ID || '60xo4tvv';
   const dataset = process.env.VITE_SANITY_DATASET || envVars.VITE_SANITY_DATASET || 'production';
   const apiVersion = process.env.VITE_SANITY_API_VERSION || envVars.VITE_SANITY_API_VERSION || '2026-01-01';
-  const token = process.env.VITE_SANITY_TOKEN || envVars.VITE_SANITY_TOKEN || '';
+  const token = process.env.SANITY_READ_TOKEN || envVars.SANITY_READ_TOKEN || '' // server-side only; never a VITE_ variable;
 
   const groq = `*[_type in ["encyclopedia", "eCategory"] && defined(slug.current) && !(_id in path("drafts.**"))]{_type, "slug": slug.current, _updatedAt, publishedAt}`;
   const url = `https://${projectId}.api.sanity.io/v${apiVersion}/data/query/${dataset}?query=${encodeURIComponent(groq)}`;

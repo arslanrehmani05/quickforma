@@ -27,10 +27,11 @@ jobs:
       - name: Call the Vercel deploy hook (4 retries with backoff)
         env:
           HOOK: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+          REASON: ${{ inputs.reason }}
         run: |
           if [ -z "$HOOK" ]; then echo "VERCEL_DEPLOY_HOOK_URL is not set"; exit 1; fi
           curl --fail --silent --show-error --retry 4 --retry-delay 5 --retry-all-errors --max-time 30 -X POST "$HOOK" > /dev/null
-          echo "Deploy triggered (reason: ${{ inputs.reason }})"
+          echo "Deploy triggered (reason: $REASON)"
       - name: Alert (deduplicated issue)
         if: failure()
         env:

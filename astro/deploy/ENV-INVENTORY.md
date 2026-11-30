@@ -1,3 +1,5 @@
+> **Production state, 2026-11-30:** the live project is `quickforma` (one project; the temporary Astro projects were deleted). Its project settings are framework Astro, install `npm ci`, build `npm run build:sitemap && node scripts/check-sitemap.mjs && npm run astro:build` (identical to `npm run build`), output `dist-astro`, Node 24.x; `package.json` now also declares `engines.node >= 24`. `ASTRO_INDEX_GATE` and `ASTRO_SWAP_SITEMAP` are **not set**, so the live `/sitemap.xml` is the 565-URL generator output and no page is held by the gate. The table below is the original cutover plan; where it says `ASTRO_SWAP_SITEMAP=1` at cutover, that step was deliberately not taken. `VERCEL_DEPLOY_HOOK_URL` (a GitHub Actions secret, not a Vercel variable) has not been created yet; see PUBLISHING.md.
+
 # Environment variable inventory (names only; no values appear here or in the repository)
 
 Audited by reading every `process.env.*` / `import.meta.env.*` in `astro/`, `astro.config.mjs`, `scripts/`, `.github/`, `sanity.config.ts`, `src/lib/sanity.ts`

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "roce-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_roce-calculator",
+    "recordKey": "content/tools/calculator/roce-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.163Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RoceCalculator.tsx",
+        "fingerprintSha256": "9febf54dc3fa47c88a045f3361761ce08f4445be5663225aafd45d5e89359fc4",
+        "charCount": 4147,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "roce-calculator",
+    "name": "Return on Capital Employed (ROCE) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_roce-calculator",
+    "recordKey": "content/tools/calculator/roce-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Return on capital employed (ROCE): EBIT divided by total assets minus current liabilities",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ROCE",
+      "return on capital employed",
+      "EBIT",
+      "capital employed",
+      "operating profit",
+      "current liabilities",
+      "capital efficiency"
+    ],
+    "summaryDirectAnswer": "Enter operating profit (EBIT), total assets and current liabilities, and the calculator returns capital employed and ROCE. ROCE = EBIT ÷ (total assets − current liabilities). With EBIT of 450,000 and capital employed of 2,500,000 the ROCE is 18.0%.",
+    "seo": {
+      "title": "ROCE Calculator | Return on Capital Employed",
+      "description": "Calculate return on capital employed (ROCE) from EBIT, total assets and current liabilities and compare it with benchmarks. Free.",
+      "keywords": [
+        "ROCE calculator",
+        "return on capital employed",
+        "ROCE formula",
+        "capital employed calculator",
+        "how to calculate ROCE"
+      ],
+      "targetQueries": [
+        "how to calculate ROCE",
+        "what is a good ROCE",
+        "ROCE vs ROE"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Investors and managers judging how well capital generates operating profit",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "ROCE %, capital employed, quality benchmark"
+        },
+        {
+          "label": "Input",
+          "value": "EBIT, total assets, current liabilities"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates capital employed and divides operating profit by it.",
+      "whoShouldUseIt": "Investors, analysts, CFOs and finance students.",
+      "whenToUseIt": "Comparing companies, evaluating investments or tracking efficiency.",
+      "whyItIsUseful": "ROCE shows the return the whole business earns on the funds invested, regardless of how they are financed."
+    },
+    "keyFeatures": [
+      {
+        "title": "ROCE percentage",
+        "description": "Operating profit as a share of capital employed.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Capital employed shown",
+        "description": "Assets minus short-term debts.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Quality benchmark",
+        "description": "A plain label for the result.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter EBIT",
+          "instruction": "Type earnings before interest and tax.",
+          "tip": "Use operating profit."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter total assets",
+          "instruction": "Type total assets from the balance sheet.",
+          "tip": "Use the same date as liabilities."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter current liabilities",
+          "instruction": "Type short-term obligations.",
+          "tip": "Capital employed excludes them."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read ROCE",
+          "instruction": "Compare with the cost of capital and peers.",
+          "tip": "ROCE above WACC creates value."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the operating return on the capital used in a business.",
+    "calculationMethodology": "Capital employed = total assets − current liabilities. ROCE = EBIT ÷ capital employed × 100. 20% or more is labelled superb, 12% to 20% healthy and below 12% sub-par.",
+    "formula": {
+      "equationText": "ROCE = EBIT ÷ (Total assets − Current liabilities) × 100",
+      "latexExpression": "ROCE = \\frac{EBIT}{TA - CL}",
+      "variables": [
+        {
+          "symbol": "EBIT",
+          "name": "Operating profit",
+          "description": "Earnings before interest and tax",
+          "unit": "currency"
+        },
+        {
+          "symbol": "TA",
+          "name": "Total assets",
+          "description": "All assets",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CL",
+          "name": "Current liabilities",
+          "description": "Due within a year",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "EBIT of 450,000",
+      "scenarioDescription": "A company has EBIT of 450,000, total assets of 3,200,000 and current liabilities of 700,000.",
+      "inputs": [
+        {
+          "name": "ebit",
+          "label": "Operating profit (EBIT)",
+          "sampleValue": "450,000",
+          "unit": ""
+        },
+        {
+          "name": "totalAssets",
+          "label": "Total assets",
+          "sampleValue": "3,200,000",
+          "unit": ""
+        },
+        {
+          "name": "currentLiabilities",
+          "label": "Current liabilities",
+          "sampleValue": "700,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Capital employed",
+          "calculation": "3,200,000 − 700,000",
+          "result": "2,500,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide EBIT",
+          "calculation": "450,000 ÷ 2,500,000",
+          "result": "0.18"
+        },
+        {
+          "stepIndex": 3,
+          "label": "ROCE",
+          "calculation": "0.18 × 100",
+          "result": "18.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Benchmark",
+          "calculation": "18% is between 12% and 20%",
+          "result": "Healthy commercial return"
+        }
+      ],
+      "finalResult": {
+        "label": "ROCE",
+        "value": "18.0% (healthy)"
+      },
+      "interpretation": "The company earns 18 of operating profit for every 100 of capital employed, comfortably above typical costs of capital."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "ROCE above about 15% is often considered strong, though capital-intensive industries are lower.",
+      "goodVsBadBenchmarks": "ROCE should exceed the cost of capital.",
+      "actionableGuidance": "Raise EBIT or reduce unproductive capital to lift ROCE."
+    },
+    "assumptionsAndLimitations": [
+      "Uses book values.",
+      "Single-period snapshot; averages may be better.",
+      "Industry differences matter.",
+      "EBIT excludes interest and tax."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate ROCE?",
+        "directAnswer": "Divide EBIT by total assets minus current liabilities."
+      },
+      {
+        "question": "What is a good ROCE?",
+        "directAnswer": "Typically above 15%, but compare with the cost of capital and peers."
+      },
+      {
+        "question": "How is ROCE different from ROE?",
+        "directAnswer": "ROCE uses all capital and EBIT; ROE uses equity and net income."
+      },
+      {
+        "question": "What is capital employed?",
+        "directAnswer": "Total assets less current liabilities."
+      },
+      {
+        "question": "Can ROCE be negative?",
+        "directAnswer": "Yes, if EBIT is negative."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "wacc-calculator",
+      "economic-value-added-calculator",
+      "asset-turnover-ratio-calculator",
+      "dupont-analysis-calculator",
+      "solvency-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

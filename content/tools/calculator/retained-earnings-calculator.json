@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "retained-earnings-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_retained-earnings-calculator",
+    "recordKey": "content/tools/calculator/retained-earnings-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.174Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RetainedEarningsCalculator.tsx",
+        "fingerprintSha256": "c4935a1a8dfadaefbc01539dc61f41967d4f8fd91380792d9b8684ffe0ea7bd6",
+        "charCount": 4348,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "retained-earnings-calculator",
+    "name": "Beginning vs Ending Retained Earnings Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_retained-earnings-calculator",
+    "recordKey": "content/tools/calculator/retained-earnings-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Ending retained earnings, dividend payout ratio and plowback ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "retained earnings",
+      "net income",
+      "dividends",
+      "plowback ratio",
+      "payout ratio",
+      "equity",
+      "stock dividend"
+    ],
+    "summaryDirectAnswer": "Enter beginning retained earnings, net income, cash dividends and stock dividends, and the calculator returns the ending retained earnings, the plowback ratio and the dividend payout ratio. 450,000 plus 180,000 of income less 50,000 of dividends leaves 580,000, a plowback of 72.2%.",
+    "seo": {
+      "title": "Retained Earnings Calculator | Plowback Ratio",
+      "description": "Calculate ending retained earnings and the plowback and dividend payout ratios from net income and dividends. Free and private.",
+      "keywords": [
+        "retained earnings calculator",
+        "retained earnings formula",
+        "plowback ratio",
+        "dividend payout ratio",
+        "ending retained earnings"
+      ],
+      "targetQueries": [
+        "how to calculate retained earnings",
+        "retained earnings formula",
+        "plowback ratio formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Accountants and owners preparing the statement of retained earnings",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Ending retained earnings, plowback ratio, payout ratio, net addition to equity"
+        },
+        {
+          "label": "Input",
+          "value": "Beginning retained earnings, net income, cash and stock dividends"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds net income to beginning retained earnings and subtracts all dividends.",
+      "whoShouldUseIt": "Accountants, bookkeepers, owners and students.",
+      "whenToUseIt": "At period-end when preparing financial statements.",
+      "whyItIsUseful": "Retained earnings show how much profit is reinvested rather than paid out."
+    },
+    "keyFeatures": [
+      {
+        "title": "Ending balance",
+        "description": "The retained earnings balance after income and dividends.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Plowback ratio",
+        "description": "Share of income reinvested.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Payout ratio",
+        "description": "Share of income paid as dividends.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter beginning retained earnings",
+          "instruction": "Type the balance at the start of the period.",
+          "tip": "From last period's balance sheet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter net income",
+          "instruction": "Type net income or loss for the period.",
+          "tip": "Use a negative number for a loss."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter dividends",
+          "instruction": "Type cash and stock dividends declared.",
+          "tip": "Both reduce retained earnings."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "See ending retained earnings and the ratios.",
+          "tip": "Check against the balance sheet."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tracks accumulated profit kept in the business.",
+    "calculationMethodology": "Total dividends = cash + stock dividends. Ending retained earnings = beginning + net income − total dividends. Payout ratio = dividends ÷ net income × 100 and plowback ratio = (net income − dividends) ÷ net income × 100, when net income is positive.",
+    "formula": {
+      "equationText": "Ending RE = Beginning RE + Net income − Dividends",
+      "latexExpression": "RE_{end} = RE_{beg} + NI - D",
+      "variables": [
+        {
+          "symbol": "RE",
+          "name": "Retained earnings",
+          "description": "Accumulated profit kept",
+          "unit": "currency"
+        },
+        {
+          "symbol": "NI",
+          "name": "Net income",
+          "description": "Profit for the period",
+          "unit": "currency"
+        },
+        {
+          "symbol": "D",
+          "name": "Dividends",
+          "description": "Cash plus stock dividends",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 180,000 profit year",
+      "scenarioDescription": "A company starts with 450,000 of retained earnings, earns 180,000, and declares 40,000 of cash and 10,000 of stock dividends.",
+      "inputs": [
+        {
+          "name": "begRetainedEarnings",
+          "label": "Beginning retained earnings",
+          "sampleValue": "450,000",
+          "unit": ""
+        },
+        {
+          "name": "netIncome",
+          "label": "Net income",
+          "sampleValue": "180,000",
+          "unit": ""
+        },
+        {
+          "name": "cashDividends",
+          "label": "Cash dividends",
+          "sampleValue": "40,000",
+          "unit": ""
+        },
+        {
+          "name": "stockDividends",
+          "label": "Stock dividends",
+          "sampleValue": "10,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total dividends",
+          "calculation": "40,000 + 10,000",
+          "result": "50,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Ending retained earnings",
+          "calculation": "450,000 + 180,000 − 50,000",
+          "result": "580,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Dividend payout ratio",
+          "calculation": "50,000 ÷ 180,000",
+          "result": "27.8%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Plowback ratio",
+          "calculation": "130,000 ÷ 180,000",
+          "result": "72.2%"
+        }
+      ],
+      "finalResult": {
+        "label": "Ending retained earnings",
+        "value": "580,000 (plowback 72.2%; payout 27.8%)"
+      },
+      "interpretation": "The company reinvests about 72% of earnings and pays out about 28%, increasing retained earnings by 130,000."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Mature companies often pay out more of their earnings; growth companies retain most.",
+      "goodVsBadBenchmarks": "A plowback ratio near 100% means little is paid out.",
+      "actionableGuidance": "Compare plowback with the returns earned on reinvested funds."
+    },
+    "assumptionsAndLimitations": [
+      "Does not include prior-period adjustments.",
+      "Ratios are shown only when net income is positive.",
+      "Stock dividends are treated as reducing retained earnings.",
+      "Check local accounting standards."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate retained earnings?",
+        "directAnswer": "Beginning retained earnings plus net income minus dividends."
+      },
+      {
+        "question": "What is the plowback ratio?",
+        "directAnswer": "The share of net income retained in the business."
+      },
+      {
+        "question": "Do stock dividends reduce retained earnings?",
+        "directAnswer": "Yes, they transfer retained earnings to paid-in capital."
+      },
+      {
+        "question": "Can retained earnings be negative?",
+        "directAnswer": "Yes, that is an accumulated deficit."
+      },
+      {
+        "question": "Where is it reported?",
+        "directAnswer": "In the equity section of the balance sheet."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "dividend-yield-payout-calculator",
+      "dupont-analysis-calculator",
+      "roce-calculator",
+      "business-valuation-calculator",
+      "solvency-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "operating-expense-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_operating-expense-ratio-calculator",
+    "recordKey": "content/tools/calculator/operating-expense-ratio-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.189Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OperatingExpenseRatioCalculator.tsx",
+        "fingerprintSha256": "918849ce56e4cbf19b72cbbff66422d00f4e968173d3aac483d45cd79b9f1b76",
+        "charCount": 5965,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "operating-expense-ratio-calculator",
+    "name": "Operating Expense Ratio (OER) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_operating-expense-ratio-calculator",
+    "recordKey": "content/tools/calculator/operating-expense-ratio-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Operating expense ratio (OER) and net operating income of an income property",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "operating expense ratio",
+      "OER",
+      "net operating income",
+      "NOI",
+      "gross operating income",
+      "property management",
+      "rental property expenses"
+    ],
+    "summaryDirectAnswer": "Enter gross operating income and the main operating expenses, and the calculator returns the operating expense ratio and the net operating income. OER = operating expenses ÷ gross operating income. With 360,000 of income and 144,000 of expenses the OER is 40.0% and NOI is 216,000.",
+    "seo": {
+      "title": "Operating Expense Ratio Calculator | OER & NOI",
+      "description": "Calculate the operating expense ratio and net operating income of a rental property from income and expenses. Free and private.",
+      "keywords": [
+        "operating expense ratio calculator",
+        "OER calculator",
+        "rental property operating expenses",
+        "NOI calculator",
+        "expense ratio real estate"
+      ],
+      "targetQueries": [
+        "how to calculate operating expense ratio",
+        "what is a good OER",
+        "operating expense ratio formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Landlords and investors checking how much of income goes to running a property",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "OER %, NOI, total operating expenses, efficiency grade"
+        },
+        {
+          "label": "Input",
+          "value": "Gross operating income, management fee, repairs, property taxes, insurance, utilities and other"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds up operating expenses, divides by gross income and subtracts to find NOI.",
+      "whoShouldUseIt": "Real estate investors, landlords, property managers and appraisers.",
+      "whenToUseIt": "Underwriting a purchase or reviewing a property's performance.",
+      "whyItIsUseful": "A high OER means less income reaches the owner; comparing it with similar properties flags overspending."
+    },
+    "keyFeatures": [
+      {
+        "title": "OER and NOI",
+        "description": "Efficiency and income in one view.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Itemized expenses",
+        "description": "Management, repairs, taxes, insurance and utilities.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Efficiency grade",
+        "description": "A plain rating of the ratio.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter gross operating income",
+          "instruction": "Type rental and other income after vacancy.",
+          "tip": "Use annual figures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter each expense",
+          "instruction": "Type management, repairs, taxes, insurance and utilities and other.",
+          "tip": "Exclude mortgage payments and depreciation."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read OER and NOI",
+          "instruction": "The ratio shows the share of income spent on operations.",
+          "tip": "NOI is income before debt service."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare",
+          "instruction": "Compare the OER with similar properties.",
+          "tip": "Investigate any expense far above average."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how efficiently a property is operated.",
+    "calculationMethodology": "Total operating expenses = management + repairs + property taxes + insurance + utilities and other. OER = total expenses ÷ gross operating income × 100. NOI = gross operating income − total operating expenses.",
+    "formula": {
+      "equationText": "OER = Operating expenses ÷ Gross operating income × 100",
+      "latexExpression": "OER = \\frac{OpEx}{GOI} \\times 100",
+      "variables": [
+        {
+          "symbol": "OpEx",
+          "name": "Operating expenses",
+          "description": "Annual cost of running the property",
+          "unit": "currency"
+        },
+        {
+          "symbol": "GOI",
+          "name": "Gross operating income",
+          "description": "Annual income",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "360,000 of income",
+      "scenarioDescription": "A property earns 360,000 of gross operating income. Costs are 28,000 management, 32,000 repairs, 42,000 taxes, 18,000 insurance and 24,000 utilities and other.",
+      "inputs": [
+        {
+          "name": "grossOperatingIncome",
+          "label": "Gross operating income",
+          "sampleValue": "360,000",
+          "unit": ""
+        },
+        {
+          "name": "propertyManagementFee",
+          "label": "Management",
+          "sampleValue": "28,000",
+          "unit": ""
+        },
+        {
+          "name": "repairsMaintenance",
+          "label": "Repairs and maintenance",
+          "sampleValue": "32,000",
+          "unit": ""
+        },
+        {
+          "name": "propertyTaxes",
+          "label": "Property taxes",
+          "sampleValue": "42,000",
+          "unit": ""
+        },
+        {
+          "name": "insuranceCost",
+          "label": "Insurance",
+          "sampleValue": "18,000",
+          "unit": ""
+        },
+        {
+          "name": "utilitiesOther",
+          "label": "Utilities and other",
+          "sampleValue": "24,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total expenses",
+          "calculation": "28,000 + 32,000 + 42,000 + 18,000 + 24,000",
+          "result": "144,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "OER",
+          "calculation": "144,000 ÷ 360,000",
+          "result": "40.0%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "NOI",
+          "calculation": "360,000 − 144,000",
+          "result": "216,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "NOI margin",
+          "calculation": "216,000 ÷ 360,000",
+          "result": "60.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Operating expense ratio",
+        "value": "40.0% (NOI 216,000)"
+      },
+      "interpretation": "Forty cents of every dollar of income goes to operating costs, within the typical 35% to 50% range for rental properties."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Residential rental properties often run OERs of 35% to 50%.",
+      "goodVsBadBenchmarks": "An OER far above peers suggests overspending or underpriced rent.",
+      "actionableGuidance": "Review the largest expense lines for savings."
+    },
+    "assumptionsAndLimitations": [
+      "Excludes mortgage payments, depreciation and capital expenditures.",
+      "Vacancy should already be reflected in income.",
+      "Uses annual figures.",
+      "Benchmarks vary by property type and market."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate OER?",
+        "directAnswer": "Divide total operating expenses by gross operating income."
+      },
+      {
+        "question": "What is a good OER?",
+        "directAnswer": "Often 35% to 50% for residential rentals."
+      },
+      {
+        "question": "Does OER include the mortgage?",
+        "directAnswer": "No, mortgage payments are excluded from operating expenses."
+      },
+      {
+        "question": "What is NOI?",
+        "directAnswer": "Income minus operating expenses, before debt service."
+      },
+      {
+        "question": "How can I lower my OER?",
+        "directAnswer": "Reduce costs or raise income."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "dscr-calculator",
+      "cash-on-cash-return-calculator",
+      "gross-rent-multiplier-grm",
+      "rental-property-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

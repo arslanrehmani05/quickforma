@@ -1,0 +1,256 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "asset-turnover-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_asset-turnover-ratio-calculator",
+    "recordKey": "content/tools/calculator/asset-turnover-ratio-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.157Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AssetTurnoverRatioCalculator.tsx",
+        "fingerprintSha256": "19108a81a1e3c9c319fb4bc06c1f194a192070f079bb01d2491b17304b30755b",
+        "charCount": 4782,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "asset-turnover-ratio-calculator",
+    "name": "Total Asset Turnover Ratio Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_asset-turnover-ratio-calculator",
+    "recordKey": "content/tools/calculator/asset-turnover-ratio-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Total asset turnover ratio and capital intensity",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "asset turnover",
+      "total assets",
+      "net sales",
+      "capital intensity",
+      "asset efficiency",
+      "average total assets"
+    ],
+    "summaryDirectAnswer": "Enter net sales and beginning and ending total assets, and the calculator returns the asset turnover ratio, the average total assets and the capital intensity. Asset turnover = net sales ÷ average total assets. With 3,500,000 of sales and average assets of 1,750,000 the turnover is 2.00 and each 1 of sales needs 0.50 of assets.",
+    "seo": {
+      "title": "Asset Turnover Ratio Calculator | Efficiency",
+      "description": "Calculate asset turnover and capital intensity from net sales and total assets to see how efficiently assets generate revenue. Free.",
+      "keywords": [
+        "asset turnover ratio calculator",
+        "total asset turnover",
+        "capital intensity",
+        "asset efficiency ratio",
+        "how to calculate asset turnover"
+      ],
+      "targetQueries": [
+        "how to calculate asset turnover ratio",
+        "what is a good asset turnover ratio",
+        "capital intensity ratio"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Analysts and owners comparing how efficiently assets produce sales",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Asset turnover, average total assets, capital intensity, business model type"
+        },
+        {
+          "label": "Input",
+          "value": "Net sales, beginning and ending total assets"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides net sales by the average of opening and closing total assets, and inverts it for capital intensity.",
+      "whoShouldUseIt": "Financial analysts, business owners, students and investors.",
+      "whenToUseIt": "Comparing companies in the same industry or tracking efficiency over time.",
+      "whyItIsUseful": "It shows how many dollars of sales each dollar of assets produces."
+    },
+    "keyFeatures": [
+      {
+        "title": "Asset turnover",
+        "description": "Sales per unit of average assets.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Capital intensity",
+        "description": "Assets needed for each 1 of sales.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Model type",
+        "description": "Indicates a retail-like or capital-heavy profile.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter net sales",
+          "instruction": "Type net sales revenue for the period.",
+          "tip": "Use sales after returns and discounts."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter beginning assets",
+          "instruction": "Type total assets at the start of the period.",
+          "tip": "From the opening balance sheet."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter ending assets",
+          "instruction": "Type total assets at the end.",
+          "tip": "From the closing balance sheet."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ratio",
+          "instruction": "Compare with industry peers.",
+          "tip": "A higher ratio means more efficient use of assets."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures asset efficiency in generating revenue.",
+    "calculationMethodology": "Average total assets = (beginning + ending) ÷ 2. Asset turnover = net sales ÷ average total assets. Capital intensity = 1 ÷ asset turnover. A turnover of 2.0 or more is labelled high velocity, 1.0 to 2.0 standard commercial and below 1.0 capital-intensive.",
+    "formula": {
+      "equationText": "Asset turnover = Net sales ÷ Average total assets",
+      "latexExpression": "ATR = \\frac{S}{(A_b + A_e)/2}",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Net sales",
+          "description": "Revenue for the period",
+          "unit": "currency"
+        },
+        {
+          "symbol": "A",
+          "name": "Total assets",
+          "description": "Beginning and ending",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "3.5 million of sales",
+      "scenarioDescription": "A company has net sales of 3,500,000 and total assets of 1,600,000 at the start and 1,900,000 at the end of the year.",
+      "inputs": [
+        {
+          "name": "netSalesRevenue",
+          "label": "Net sales revenue",
+          "sampleValue": "3,500,000",
+          "unit": ""
+        },
+        {
+          "name": "beginningTotalAssets",
+          "label": "Beginning total assets",
+          "sampleValue": "1,600,000",
+          "unit": ""
+        },
+        {
+          "name": "endingTotalAssets",
+          "label": "Ending total assets",
+          "sampleValue": "1,900,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Average total assets",
+          "calculation": "(1,600,000 + 1,900,000) ÷ 2",
+          "result": "1,750,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Asset turnover",
+          "calculation": "3,500,000 ÷ 1,750,000",
+          "result": "2.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Capital intensity",
+          "calculation": "1 ÷ 2.00",
+          "result": "0.50"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Business model",
+          "calculation": "2.00 is at least 2.0",
+          "result": "High velocity"
+        }
+      ],
+      "finalResult": {
+        "label": "Asset turnover",
+        "value": "2.00 (each 1 of assets generates 2 of sales)"
+      },
+      "interpretation": "The company produces 2 of sales for every 1 of assets, typical of retail or distribution businesses."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Retail and grocery often exceed 2.0; utilities and heavy manufacturing are often below 1.0.",
+      "goodVsBadBenchmarks": "Compare only within the same industry.",
+      "actionableGuidance": "Increase sales from existing assets or reduce idle assets."
+    },
+    "assumptionsAndLimitations": [
+      "Industry differences dominate comparisons.",
+      "Averages mask seasonal asset swings.",
+      "Book value of assets may differ from market value.",
+      "Does not reflect profitability."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate asset turnover?",
+        "directAnswer": "Divide net sales by average total assets."
+      },
+      {
+        "question": "What is a good asset turnover ratio?",
+        "directAnswer": "It depends on the industry; higher is generally more efficient."
+      },
+      {
+        "question": "What is capital intensity?",
+        "directAnswer": "The inverse of asset turnover: assets needed per unit of sales."
+      },
+      {
+        "question": "Is a low ratio bad?",
+        "directAnswer": "Not necessarily; capital-heavy industries have low ratios."
+      },
+      {
+        "question": "Why use average assets?",
+        "directAnswer": "To smooth changes during the period."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "roce-calculator",
+      "dupont-analysis-calculator",
+      "inventory-turnover-ratio-calculator",
+      "revenue-per-employee-calculator",
+      "solvency-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

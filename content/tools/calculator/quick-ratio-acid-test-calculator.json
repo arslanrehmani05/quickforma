@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "quick-ratio-acid-test-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_quick-ratio-acid-test-calculator",
+    "recordKey": "content/tools/calculator/quick-ratio-acid-test-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.150Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/QuickRatioCalculator.tsx",
+        "fingerprintSha256": "7a673521e39721c20f42ef0b37fa9a3e3b1b24fcc25daaa40525325a45a3f04b",
+        "charCount": 5170,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "quick-ratio-acid-test-calculator",
+    "name": "Acid-Test / Quick Ratio Liquidity Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_quick-ratio-acid-test-calculator",
+    "recordKey": "content/tools/calculator/quick-ratio-acid-test-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Quick ratio (acid-test): liquid assets divided by current liabilities, compared with the current ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "quick ratio",
+      "acid-test ratio",
+      "current ratio",
+      "liquidity",
+      "quick assets",
+      "current liabilities",
+      "inventory"
+    ],
+    "summaryDirectAnswer": "Enter cash, marketable securities, accounts receivable, current liabilities and inventory, and the calculator returns the quick ratio, the current ratio and the liquidity surplus. Quick ratio = (cash + securities + receivables) ÷ current liabilities. 350,000 of quick assets against 220,000 of liabilities gives 1.59.",
+    "seo": {
+      "title": "Quick Ratio Calculator | Acid-Test Ratio",
+      "description": "Calculate the quick (acid-test) ratio and current ratio to check short-term liquidity from cash, receivables and liabilities. Free.",
+      "keywords": [
+        "quick ratio calculator",
+        "acid test ratio",
+        "quick ratio formula",
+        "liquidity ratio calculator",
+        "current ratio"
+      ],
+      "targetQueries": [
+        "how to calculate quick ratio",
+        "what is a good quick ratio",
+        "quick ratio vs current ratio"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Owners, lenders and analysts judging short-term solvency",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Quick ratio, current ratio, liquidity surplus"
+        },
+        {
+          "label": "Input",
+          "value": "Cash, marketable securities, accounts receivable, inventory, current liabilities"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the most liquid assets, excludes inventory and divides by current liabilities to test whether short-term bills can be paid.",
+      "whoShouldUseIt": "Business owners, lenders, investors and accountants.",
+      "whenToUseIt": "Reviewing liquidity, applying for credit or comparing companies.",
+      "whyItIsUseful": "Inventory can be slow to sell, so the quick ratio is a stricter test than the current ratio."
+    },
+    "keyFeatures": [
+      {
+        "title": "Quick and current ratio",
+        "description": "Two liquidity tests side by side.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Inventory excluded",
+        "description": "Quick assets ignore inventory.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Liquidity surplus",
+        "description": "Quick assets minus current liabilities.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter liquid assets",
+          "instruction": "Type cash, marketable securities and accounts receivable.",
+          "tip": "Use balance sheet figures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter current liabilities",
+          "instruction": "Type obligations due within a year.",
+          "tip": "Include short-term debt and payables."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter inventory",
+          "instruction": "Type inventory to see the current ratio too.",
+          "tip": "It does not count in the quick ratio."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ratios",
+          "instruction": "A quick ratio of at least 1.0 means liquid assets cover current liabilities.",
+          "tip": "Compare with your industry."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether a business can meet short-term obligations without selling inventory.",
+    "calculationMethodology": "Quick assets = cash + marketable securities + accounts receivable. Quick ratio = quick assets ÷ current liabilities. Current ratio = (quick assets + inventory) ÷ current liabilities. Liquidity surplus = quick assets − current liabilities.",
+    "formula": {
+      "equationText": "Quick ratio = (Cash + Securities + Receivables) ÷ Current liabilities",
+      "latexExpression": "QR = \\frac{C + S + AR}{CL}",
+      "variables": [
+        {
+          "symbol": "C, S, AR",
+          "name": "Quick assets",
+          "description": "Cash, securities and receivables",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CL",
+          "name": "Current liabilities",
+          "description": "Due within a year",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "350,000 of quick assets",
+      "scenarioDescription": "A company holds 120,000 in cash, 45,000 in securities, 185,000 in receivables and 160,000 in inventory. Current liabilities are 220,000.",
+      "inputs": [
+        {
+          "name": "cash",
+          "label": "Cash",
+          "sampleValue": "120,000",
+          "unit": ""
+        },
+        {
+          "name": "securities",
+          "label": "Marketable securities",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "accountsReceivable",
+          "label": "Accounts receivable",
+          "sampleValue": "185,000",
+          "unit": ""
+        },
+        {
+          "name": "inventory",
+          "label": "Inventory",
+          "sampleValue": "160,000",
+          "unit": ""
+        },
+        {
+          "name": "currentLiabilities",
+          "label": "Current liabilities",
+          "sampleValue": "220,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Quick assets",
+          "calculation": "120,000 + 45,000 + 185,000",
+          "result": "350,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quick ratio",
+          "calculation": "350,000 ÷ 220,000",
+          "result": "1.59"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Current ratio",
+          "calculation": "(350,000 + 160,000) ÷ 220,000",
+          "result": "2.32"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Liquidity surplus",
+          "calculation": "350,000 − 220,000",
+          "result": "130,000"
+        }
+      ],
+      "finalResult": {
+        "label": "Quick ratio",
+        "value": "1.59 (current ratio 2.32; surplus 130,000)"
+      },
+      "interpretation": "The business can cover its short-term liabilities about 1.6 times without selling any inventory, a comfortable position."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A quick ratio of 1.0 or higher is commonly viewed as healthy; very high ratios may mean idle cash.",
+      "goodVsBadBenchmarks": "Industries with fast inventory turnover can operate with lower ratios.",
+      "actionableGuidance": "Improve collections and manage short-term debt if the ratio falls below 1.0."
+    },
+    "assumptionsAndLimitations": [
+      "Receivables may not all be collectible.",
+      "It is a snapshot at one date.",
+      "Industry norms differ.",
+      "It ignores the timing of cash inflows and outflows."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate the quick ratio?",
+        "directAnswer": "Divide cash, securities and receivables by current liabilities."
+      },
+      {
+        "question": "What is a good quick ratio?",
+        "directAnswer": "At least 1.0 is a common guideline."
+      },
+      {
+        "question": "Why exclude inventory?",
+        "directAnswer": "Inventory may take time to sell and may sell below book value."
+      },
+      {
+        "question": "What is the difference from the current ratio?",
+        "directAnswer": "The current ratio includes inventory."
+      },
+      {
+        "question": "Can the ratio be too high?",
+        "directAnswer": "Yes, it can indicate idle cash that could be invested."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "saas-quick-ratio-calculator",
+      "solvency-ratio-calculator",
+      "working-capital-cycle-calculator",
+      "accounts-receivable-turnover-calculator",
+      "altman-z-score-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "social-media-engagement-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_social-media-engagement-rate-calculator",
+    "recordKey": "content/tools/calculator/social-media-engagement-rate-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.529Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SocialMediaEngagementRateCalculator.tsx",
+        "fingerprintSha256": "1f54c46e66eecc3294055eaacbfa7a67324c90af5d7b778db6dd9d5a881ad64c",
+        "charCount": 3899,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "social-media-engagement-rate-calculator",
+    "name": "Social Media Engagement Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_social-media-engagement-rate-calculator",
+    "recordKey": "content/tools/calculator/social-media-engagement-rate-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Social media engagement rate by followers from likes, comments, shares and the number of posts",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "engagement rate",
+      "followers",
+      "likes",
+      "comments",
+      "shares",
+      "interactions per post",
+      "social media metrics"
+    ],
+    "summaryDirectAnswer": "Enter your followers, the total likes, comments and shares or saves across a sample of posts, and the number of posts, and the calculator returns the engagement rate by followers. 2,530 interactions across 10 posts is 253 per post, which is 0.56% of 45,000 followers.",
+    "seo": {
+      "title": "Social Media Engagement Rate Calculator",
+      "description": "Calculate your engagement rate per post by followers from likes, comments and shares across a sample of posts. Free and private.",
+      "keywords": [
+        "engagement rate calculator",
+        "social media engagement rate",
+        "Instagram engagement rate",
+        "how to calculate engagement rate",
+        "engagement by followers"
+      ],
+      "targetQueries": [
+        "how to calculate engagement rate",
+        "what is a good engagement rate",
+        "engagement rate formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Social media",
+      "bestFor": "Creators, social media managers and brands benchmarking performance",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Engagement rate by followers, total interactions, interactions per post"
+        },
+        {
+          "label": "Input",
+          "value": "Followers, likes, comments, shares and saves, number of posts sampled"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds all interactions, averages them per post and divides by follower count.",
+      "whoShouldUseIt": "Social media managers, influencers, agencies and marketers.",
+      "whenToUseIt": "When benchmarking accounts, reporting results or choosing influencers.",
+      "whyItIsUseful": "Engagement is a better signal of audience quality than follower count."
+    },
+    "keyFeatures": [
+      {
+        "title": "Per-post average",
+        "description": "Average interactions across your sampled posts.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Engagement by followers",
+        "description": "Interactions as a share of followers.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "All interaction types",
+        "description": "Likes, comments, shares and saves.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your followers",
+          "instruction": "Type the current follower count.",
+          "tip": "Use the number at the time of posting."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the interactions",
+          "instruction": "Type the total likes, comments and shares or saves.",
+          "tip": "Sum across the sampled posts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the number of posts",
+          "instruction": "Type how many posts the totals cover.",
+          "tip": "Use at least 10 posts for stability."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rate",
+          "instruction": "The engagement rate is the average interactions per post divided by followers.",
+          "tip": "Compare with accounts of similar size."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how actively an audience interacts with content.",
+    "calculationMethodology": "Total interactions = likes + comments + shares and saves. Interactions per post = total ÷ posts. Engagement rate by followers = interactions per post ÷ followers × 100.",
+    "formula": {
+      "equationText": "ER = (Interactions ÷ Posts) ÷ Followers × 100",
+      "latexExpression": "ER = \\frac{I/p}{F} \\times 100",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Interactions",
+          "description": "Likes + comments + shares",
+          "unit": "count"
+        },
+        {
+          "symbol": "p",
+          "name": "Posts",
+          "description": "Posts sampled",
+          "unit": "count"
+        },
+        {
+          "symbol": "F",
+          "name": "Followers",
+          "description": "Audience size",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "10 posts, 45,000 followers",
+      "scenarioDescription": "Ten posts together earned 1,800 likes, 320 comments and 410 shares and saves. The account has 45,000 followers.",
+      "inputs": [
+        {
+          "name": "totalFollowers",
+          "label": "Total followers",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "totalLikes",
+          "label": "Total likes",
+          "sampleValue": "1,800",
+          "unit": ""
+        },
+        {
+          "name": "totalComments",
+          "label": "Total comments",
+          "sampleValue": "320",
+          "unit": ""
+        },
+        {
+          "name": "totalSharesSaves",
+          "label": "Shares and saves",
+          "sampleValue": "410",
+          "unit": ""
+        },
+        {
+          "name": "postsSampled",
+          "label": "Posts sampled",
+          "sampleValue": "10",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total interactions",
+          "calculation": "1,800 + 320 + 410",
+          "result": "2,530"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Interactions per post",
+          "calculation": "2,530 ÷ 10",
+          "result": "253"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Divide by followers",
+          "calculation": "253 ÷ 45,000",
+          "result": "0.005622"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Engagement rate",
+          "calculation": "0.005622 × 100",
+          "result": "0.56%"
+        }
+      ],
+      "finalResult": {
+        "label": "Engagement rate",
+        "value": "0.56% by followers"
+      },
+      "interpretation": "The account gets about 253 interactions per post, 0.56% of its followers. Larger accounts usually have lower rates than smaller ones."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical engagement rates range from under 1% for large accounts to several percent for small ones, depending on platform.",
+      "goodVsBadBenchmarks": "Compare with accounts of similar size in your niche.",
+      "actionableGuidance": "Post more of the content types that earn comments and shares."
+    },
+    "assumptionsAndLimitations": [
+      "Uses followers as the base, not reach or impressions.",
+      "Platforms define interactions differently.",
+      "A small sample can be unrepresentative.",
+      "Paid and organic posts should be separated."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate engagement rate?",
+        "directAnswer": "Divide the average interactions per post by followers and multiply by 100."
+      },
+      {
+        "question": "What is a good engagement rate?",
+        "directAnswer": "Often 1% to 5%, varying by platform and account size."
+      },
+      {
+        "question": "Should I use reach instead of followers?",
+        "directAnswer": "Engagement by reach is another valid measure; this tool uses followers."
+      },
+      {
+        "question": "What counts as an interaction?",
+        "directAnswer": "Likes, comments, shares and saves."
+      },
+      {
+        "question": "How many posts should I sample?",
+        "directAnswer": "At least 10 for a stable average."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "influencer-marketing-roi-calculator",
+      "content-marketing-roi-calculator",
+      "viral-k-factor-calculator",
+      "email-marketing-roi-calculator",
+      "ecommerce-conversion-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

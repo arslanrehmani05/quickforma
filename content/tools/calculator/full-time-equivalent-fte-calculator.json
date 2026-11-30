@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "full-time-equivalent-fte-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_full-time-equivalent-fte-calculator",
+    "recordKey": "content/tools/calculator/full-time-equivalent-fte-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.532Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FullTimeEquivalentFteCalculator.tsx",
+        "fingerprintSha256": "f3ff7a1a452e37756a9fa955993e820f7580570f3e9f0cdb366168506002f7b0",
+        "charCount": 3399,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "full-time-equivalent-fte-calculator",
+    "name": "Part-Time Hours to Full-Time Equivalent FTE",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_full-time-equivalent-fte-calculator",
+    "recordKey": "content/tools/calculator/full-time-equivalent-fte-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Full-time equivalent (FTE) headcount from full-time employees and part-time weekly hours",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "FTE",
+      "full-time equivalent",
+      "part-time hours",
+      "ACA employer mandate",
+      "headcount",
+      "50 FTE threshold",
+      "workforce capacity"
+    ],
+    "summaryDirectAnswer": "Enter your full-time employees, the combined weekly hours of part-time staff and your standard full-time week, and the calculator returns total FTEs and whether you reach the 50-FTE threshold for large employers under the ACA. 18 full-time employees plus 360 part-time hours a week at a 40-hour standard make 27 FTEs.",
+    "seo": {
+      "title": "FTE Calculator | Full-Time Equivalent Headcount",
+      "description": "Calculate full-time equivalents from full-time staff and part-time hours, and check the 50 FTE ACA employer threshold. Free.",
+      "keywords": [
+        "FTE calculator",
+        "full time equivalent calculator",
+        "how to calculate FTE",
+        "ACA 50 FTE",
+        "part time to FTE"
+      ],
+      "targetQueries": [
+        "how to calculate FTE",
+        "how many part-time employees equal one FTE",
+        "ACA 50 FTE rule"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and compliance",
+      "bestFor": "Employers counting headcount for staffing, budgeting and ACA thresholds",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Part-time FTE, total FTE, large-employer status"
+        },
+        {
+          "label": "Input",
+          "value": "Full-time employees, total weekly part-time hours, standard full-time hours per week"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts total part-time hours into full-time equivalents and adds them to full-time employees.",
+      "whoShouldUseIt": "HR managers, small-business owners, finance and compliance teams.",
+      "whenToUseIt": "Planning staffing, filing reports or checking eligibility thresholds.",
+      "whyItIsUseful": "FTE translates a mixed workforce into one capacity number."
+    },
+    "keyFeatures": [
+      {
+        "title": "Part-time to FTE",
+        "description": "Weekly hours divided by the full-time standard.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total FTE",
+        "description": "Full-time employees plus part-time FTEs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "ACA threshold check",
+        "description": "Flags whether you reach 50 FTEs.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter full-time employees",
+          "instruction": "Type the number of full-time staff.",
+          "tip": "Use the headcount at the time of measurement."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter part-time hours",
+          "instruction": "Type the total weekly hours worked by all part-time staff.",
+          "tip": "Add the hours of everyone part-time."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set the full-time standard",
+          "instruction": "Type hours per week that count as full-time, such as 40 or 30.",
+          "tip": "The ACA uses 30 hours per week for full-time status."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the FTE total",
+          "instruction": "See total FTEs and the threshold status.",
+          "tip": "Confirm the official counting method with an adviser."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Counts workforce capacity in full-time equivalents.",
+    "calculationMethodology": "Part-time FTE = total part-time weekly hours ÷ standard full-time hours per week. Total FTE = full-time employees + part-time FTE. The 50-FTE flag is shown when the total is 50 or more.",
+    "formula": {
+      "equationText": "FTE = Full-time employees + Part-time hours ÷ Full-time hours",
+      "latexExpression": "FTE = N_{ft} + \\frac{H_{pt}}{H_{std}}",
+      "variables": [
+        {
+          "symbol": "Nft",
+          "name": "Full-time employees",
+          "description": "Headcount",
+          "unit": "count"
+        },
+        {
+          "symbol": "Hpt",
+          "name": "Part-time hours",
+          "description": "Total weekly hours",
+          "unit": "hours"
+        },
+        {
+          "symbol": "Hstd",
+          "name": "Standard hours",
+          "description": "Hours per full-time week",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "18 full-time and 360 part-time hours",
+      "scenarioDescription": "A company has 18 full-time employees and its part-time staff work 360 hours in total each week. A full-time week is 40 hours.",
+      "inputs": [
+        {
+          "name": "fullTimeEmployees",
+          "label": "Full-time employees",
+          "sampleValue": "18",
+          "unit": ""
+        },
+        {
+          "name": "totalPartTimeWeeklyHours",
+          "label": "Part-time weekly hours",
+          "sampleValue": "360",
+          "unit": "hours"
+        },
+        {
+          "name": "standardFullTimeHoursPerWeek",
+          "label": "Standard full-time hours",
+          "sampleValue": "40",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Part-time FTE",
+          "calculation": "360 ÷ 40",
+          "result": "9"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total FTE",
+          "calculation": "18 + 9",
+          "result": "27"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compare with 50",
+          "calculation": "27 < 50",
+          "result": "Below the ACA threshold"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Using a 30-hour standard",
+          "calculation": "360 ÷ 30 = 12; 18 + 12",
+          "result": "30 FTE"
+        }
+      ],
+      "finalResult": {
+        "label": "Total FTE",
+        "value": "27 (below the 50-FTE ACA threshold)"
+      },
+      "interpretation": "The workforce has the capacity of 27 full-time employees. Using the ACA 30-hour definition the total would be 30, still under 50."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The ACA applicable-large-employer threshold is 50 full-time equivalent employees.",
+      "goodVsBadBenchmarks": "Part-time hours are often counted monthly under the ACA; confirm the rules.",
+      "actionableGuidance": "Review FTE monthly if you are near a regulatory threshold."
+    },
+    "assumptionsAndLimitations": [
+      "The official ACA method counts monthly hours and has detailed rules.",
+      "Seasonal workers and special categories are not modelled.",
+      "Uses weekly hours as entered.",
+      "Not legal advice."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate FTE?",
+        "directAnswer": "Divide total part-time hours by the full-time hours standard and add full-time employees."
+      },
+      {
+        "question": "What is the 50-FTE threshold?",
+        "directAnswer": "Under the ACA, employers with 50 or more full-time equivalent employees are applicable large employers."
+      },
+      {
+        "question": "How many hours is full-time?",
+        "directAnswer": "Often 40 hours; the ACA uses 30 hours per week."
+      },
+      {
+        "question": "Do part-time employees count?",
+        "directAnswer": "Yes, through their hours converted to FTEs."
+      },
+      {
+        "question": "Is FTE the same as headcount?",
+        "directAnswer": "No, headcount counts people; FTE counts capacity."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company.",
+      "ACA counting rules are detailed; consult a qualified adviser for compliance."
+    ],
+    "relatedEntityIds": [
+      "employee-absence-rate-calculator",
+      "employee-retention-rate-calculator",
+      "shift-differential-pay-calculator",
+      "revenue-per-employee-calculator",
+      "commission-payout-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

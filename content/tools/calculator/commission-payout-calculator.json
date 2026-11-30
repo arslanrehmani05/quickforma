@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "commission-payout-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_commission-payout-calculator",
+    "recordKey": "content/tools/calculator/commission-payout-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.530Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CommissionPayoutCalculator.tsx",
+        "fingerprintSha256": "e4ab06211c213b9bf4dc2a975fd0cc8f53fa45e00ca93ed4647a88c58cbd3331",
+        "charCount": 3810,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "commission-payout-calculator",
+    "name": "Sales Rep Commission Split & Bonus Tier Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_commission-payout-calculator",
+    "recordKey": "content/tools/calculator/commission-payout-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Sales commission payout with a quota accelerator above 100% attainment",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "commission",
+      "quota attainment",
+      "accelerator",
+      "on-target commission",
+      "sales compensation",
+      "payout",
+      "OTE"
+    ],
+    "summaryDirectAnswer": "Enter quota attainment, target commission at 100% and the accelerator multiplier for results above quota, and the calculator returns the base payout, the accelerator bonus and the total. At 115% attainment with a 10,000 target and a 1.5× accelerator the payout is 12,250: 10,000 base plus 2,250 accelerator.",
+    "seo": {
+      "title": "Commission Payout Calculator | Quota Accelerators",
+      "description": "Calculate sales commission with a quota accelerator above 100% attainment: base payout, bonus and total payout. Free and private.",
+      "keywords": [
+        "commission calculator",
+        "sales commission calculator",
+        "quota accelerator",
+        "commission payout",
+        "sales compensation calculator"
+      ],
+      "targetQueries": [
+        "how to calculate sales commission with accelerator",
+        "commission above quota",
+        "accelerator multiplier example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Sales and HR",
+      "bestFor": "Sales reps, managers and finance teams modelling commission plans",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Base commission, accelerator bonus, total payout"
+        },
+        {
+          "label": "Input",
+          "value": "Quota attainment %, target commission at 100%, accelerator multiplier"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Pays commission in proportion to quota attainment up to 100% and applies a higher multiplier to attainment above 100%.",
+      "whoShouldUseIt": "Sales representatives, sales managers, finance and HR teams.",
+      "whenToUseIt": "Designing or checking a commission plan, or forecasting earnings.",
+      "whyItIsUseful": "Accelerators reward overperformance; the calculator shows exactly how much extra they pay."
+    },
+    "keyFeatures": [
+      {
+        "title": "Base and accelerated tiers",
+        "description": "Separate payout for up to and above quota.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Accelerator bonus",
+        "description": "The extra earned above 100%.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total payout",
+        "description": "Combined commission for the period.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter quota attainment",
+          "instruction": "Type your attainment as a percentage of quota.",
+          "tip": "For example 115 for 115%."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter target commission",
+          "instruction": "Type the commission earned at exactly 100% of quota.",
+          "tip": "Use the figure from your plan document."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the accelerator",
+          "instruction": "Type the multiplier applied above 100%.",
+          "tip": "Use 1 if there is no accelerator."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the payout",
+          "instruction": "Base, accelerator and total payout are shown.",
+          "tip": "Check against your plan's caps and rules."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Models a tiered commission plan with an accelerator.",
+    "calculationMethodology": "Base commission = min(attainment, 100%) × target commission. Accelerated commission = max(attainment − 100%, 0) × target commission × accelerator multiplier. Total payout = base + accelerated.",
+    "formula": {
+      "equationText": "Payout = min(A, 1) × T + max(A − 1, 0) × T × m",
+      "latexExpression": "P = \\min(A,1)T + \\max(A-1,0)\\,T\\,m",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Attainment",
+          "description": "Quota attainment as a fraction",
+          "unit": ""
+        },
+        {
+          "symbol": "T",
+          "name": "Target commission",
+          "description": "Commission at 100% of quota",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Accelerator",
+          "description": "Multiplier above quota",
+          "unit": "×"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "115% attainment",
+      "scenarioDescription": "A rep attains 115% of quota. Target commission is 10,000 and the accelerator is 1.5× above 100%.",
+      "inputs": [
+        {
+          "name": "quotaAttainmentPercent",
+          "label": "Quota attainment",
+          "sampleValue": "115",
+          "unit": "%"
+        },
+        {
+          "name": "onTargetEarningsOteCommission",
+          "label": "Target commission at 100%",
+          "sampleValue": "10,000",
+          "unit": ""
+        },
+        {
+          "name": "acceleratorMultiplier",
+          "label": "Accelerator multiplier",
+          "sampleValue": "1.5",
+          "unit": "×"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Base commission",
+          "calculation": "min(115%, 100%) × 10,000",
+          "result": "10,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Attainment above quota",
+          "calculation": "115% − 100%",
+          "result": "15%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Accelerated commission",
+          "calculation": "0.15 × 10,000 × 1.5",
+          "result": "2,250"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total payout",
+          "calculation": "10,000 + 2,250",
+          "result": "12,250"
+        }
+      ],
+      "finalResult": {
+        "label": "Total commission",
+        "value": "12,250 (base 10,000 plus 2,250 accelerator)"
+      },
+      "interpretation": "Without the accelerator the 15% over quota would pay 1,500; the 1.5× multiplier adds 750 more."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Accelerators commonly range from 1.25× to 3× above quota, depending on the plan.",
+      "goodVsBadBenchmarks": "Many plans also cap total payout or apply different tiers.",
+      "actionableGuidance": "Check your plan document for tiers, caps, clawbacks and payment timing."
+    },
+    "assumptionsAndLimitations": [
+      "Models a single accelerator tier above 100%.",
+      "No cap or multiple tiers are modelled.",
+      "Does not include base salary.",
+      "The plan document governs actual payouts."
+    ],
+    "faqs": [
+      {
+        "question": "What is a commission accelerator?",
+        "directAnswer": "A higher commission rate applied to sales above quota."
+      },
+      {
+        "question": "How is commission above quota calculated?",
+        "directAnswer": "Multiply the attainment above 100% by the target commission and the accelerator."
+      },
+      {
+        "question": "What if I am below quota?",
+        "directAnswer": "You earn target commission in proportion to attainment."
+      },
+      {
+        "question": "Is OTE the same as target commission?",
+        "directAnswer": "OTE includes base salary; target commission is the variable part."
+      },
+      {
+        "question": "Are there payout caps?",
+        "directAnswer": "Some plans cap payouts; this tool does not."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company.",
+      "Actual commission is governed by your employment agreement and plan documents."
+    ],
+    "relatedEntityIds": [
+      "shift-differential-pay-calculator",
+      "salary-hourly-converter",
+      "affiliate-commission-payout-calculator",
+      "internal-pay-equity-calculator",
+      "glassdoor-salary-benchmark-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

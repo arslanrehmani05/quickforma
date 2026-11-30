@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ecommerce-conversion-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ecommerce-conversion-rate-calculator",
+    "recordKey": "content/tools/calculator/ecommerce-conversion-rate-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.525Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EcommerceConversionRateCalculator.tsx",
+        "fingerprintSha256": "d60589d576caa326ceb4fc7acabcc248416ef1776f660a36b7768d0a037500c3",
+        "charCount": 4350,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "ecommerce-conversion-rate-calculator",
+    "name": "Store Visitor to Purchase Conversion Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ecommerce-conversion-rate-calculator",
+    "recordKey": "content/tools/calculator/ecommerce-conversion-rate-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Ecommerce conversion rate, revenue per visitor and the value of a half-point improvement",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "conversion rate",
+      "ecommerce conversion",
+      "revenue per visitor",
+      "AOV",
+      "orders",
+      "sessions",
+      "conversion optimization"
+    ],
+    "summaryDirectAnswer": "Enter visitors, orders and average order value, and the calculator returns your conversion rate, gross revenue, revenue per visitor and the extra revenue from a 0.5-point lift. 875 orders from 35,000 visitors is a 2.50% conversion rate; at a 68 AOV that is 59,500 of revenue, 1.70 per visitor, and +0.5 points is worth 11,900.",
+    "seo": {
+      "title": "Ecommerce Conversion Rate Calculator | RPV",
+      "description": "Calculate your store conversion rate and revenue per visitor, and see what a 0.5 point improvement is worth. Free and private.",
+      "keywords": [
+        "ecommerce conversion rate calculator",
+        "conversion rate calculator",
+        "revenue per visitor",
+        "how to calculate conversion rate",
+        "AOV"
+      ],
+      "targetQueries": [
+        "how to calculate ecommerce conversion rate",
+        "what is a good conversion rate",
+        "revenue per visitor formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce",
+      "bestFor": "Store owners measuring and improving how well visitors become buyers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Conversion rate, gross revenue, revenue per visitor, revenue lift from +0.5 points"
+        },
+        {
+          "label": "Input",
+          "value": "Visitors or sessions, completed orders, average order value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides orders by visitors for the conversion rate and multiplies by order value to show revenue and revenue per visitor, then estimates the effect of improving conversion by half a point.",
+      "whoShouldUseIt": "Ecommerce owners, marketers and CRO specialists.",
+      "whenToUseIt": "Monthly reviews, after a site change, or when prioritizing optimization.",
+      "whyItIsUseful": "Small conversion gains on large traffic add up to large revenue."
+    },
+    "keyFeatures": [
+      {
+        "title": "Conversion rate",
+        "description": "Orders as a percentage of visitors.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Revenue per visitor",
+        "description": "Average revenue each visit generates.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Lift scenario",
+        "description": "The revenue effect of +0.5 percentage points.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter visitors",
+          "instruction": "Type total sessions or visitors in the period.",
+          "tip": "Use the same period as the orders."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter orders",
+          "instruction": "Type completed orders in the period.",
+          "tip": "Exclude cancelled orders."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter AOV",
+          "instruction": "Type the average order value.",
+          "tip": "Revenue divided by orders."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the funnel",
+          "instruction": "See conversion, RPV and the value of a half-point gain.",
+          "tip": "Focus tests on high-traffic pages."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures store effectiveness and sizes the prize from improving it.",
+    "calculationMethodology": "Conversion rate = orders ÷ visitors × 100. Revenue = orders × AOV. Revenue per visitor = revenue ÷ visitors. The lift scenario adds 0.5 percentage points: improved orders = visitors × (rate + 0.5) ÷ 100, and lift = improved revenue − current revenue.",
+    "formula": {
+      "equationText": "Conversion rate = Orders ÷ Visitors × 100     RPV = Revenue ÷ Visitors",
+      "latexExpression": "CR = \\frac{O}{V} \\times 100",
+      "variables": [
+        {
+          "symbol": "O",
+          "name": "Orders",
+          "description": "Completed orders",
+          "unit": "count"
+        },
+        {
+          "symbol": "V",
+          "name": "Visitors",
+          "description": "Sessions or visitors",
+          "unit": "count"
+        },
+        {
+          "symbol": "AOV",
+          "name": "Average order value",
+          "description": "Revenue per order",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "35,000 visitors",
+      "scenarioDescription": "A store had 35,000 visitors and 875 orders at an average order value of 68.",
+      "inputs": [
+        {
+          "name": "visitors",
+          "label": "Store visitors",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "orders",
+          "label": "Completed orders",
+          "sampleValue": "875",
+          "unit": ""
+        },
+        {
+          "name": "aov",
+          "label": "Average order value",
+          "sampleValue": "68",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Conversion rate",
+          "calculation": "875 ÷ 35,000 × 100",
+          "result": "2.50%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Gross revenue",
+          "calculation": "875 × 68",
+          "result": "59,500"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Revenue per visitor",
+          "calculation": "59,500 ÷ 35,000",
+          "result": "1.70"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Value of +0.5 points",
+          "calculation": "35,000 × 3.0% = 1,050 orders; × 68 = 71,400; − 59,500",
+          "result": "+11,900"
+        }
+      ],
+      "finalResult": {
+        "label": "Conversion rate",
+        "value": "2.50% (revenue 59,500; RPV 1.70; +0.5 points adds 11,900)"
+      },
+      "interpretation": "Moving from 2.5% to 3.0% is a 20% relative increase in orders and revenue with the same traffic."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many ecommerce stores convert between 1% and 4% of visits, varying by industry and device.",
+      "goodVsBadBenchmarks": "Compare with your own trend and similar stores.",
+      "actionableGuidance": "Test checkout friction, page speed, product pages and trust signals."
+    },
+    "assumptionsAndLimitations": [
+      "Definitions of a visitor or session differ between analytics tools.",
+      "Assumes the same AOV after improvement.",
+      "Revenue is gross, not profit.",
+      "Seasonality affects conversion."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate conversion rate?",
+        "directAnswer": "Divide orders by visitors and multiply by 100."
+      },
+      {
+        "question": "What is revenue per visitor?",
+        "directAnswer": "Total revenue divided by visitors."
+      },
+      {
+        "question": "What is a good ecommerce conversion rate?",
+        "directAnswer": "Often 1% to 4%, depending on the niche."
+      },
+      {
+        "question": "How can I increase conversion?",
+        "directAnswer": "Reduce friction, improve product pages and speed, and build trust."
+      },
+      {
+        "question": "Should I use sessions or users?",
+        "directAnswer": "Pick one and use it consistently."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "roas-calculator",
+      "cost-per-click-cpc-calculator",
+      "abandoned-cart-recovery-roi-calculator",
+      "conversion-rate-optimization-cro",
+      "cost-per-acquisition-cpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

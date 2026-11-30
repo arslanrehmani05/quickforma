@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "saas-rule-of-40-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_saas-rule-of-40-calculator",
+    "recordKey": "content/tools/calculator/saas-rule-of-40-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.533Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SaasRuleOf40Calculator.tsx",
+        "fingerprintSha256": "279c34185c501e30fdee736d9b562a8df4ba0e99e55e2bb47fac968caa4af38f",
+        "charCount": 3860,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "saas-rule-of-40-calculator",
+    "name": "SaaS Rule of 40 Benchmark Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_saas-rule-of-40-calculator",
+    "recordKey": "content/tools/calculator/saas-rule-of-40-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "SaaS Rule of 40: revenue growth rate plus profit margin",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Rule of 40",
+      "SaaS metrics",
+      "revenue growth",
+      "profit margin",
+      "free cash flow margin",
+      "EBITDA margin",
+      "valuation multiple"
+    ],
+    "summaryDirectAnswer": "Enter your year-over-year revenue growth rate and your profit margin (free cash flow or EBITDA), and the calculator adds them to give the Rule of 40 score. A score of 40% or higher is considered healthy for a SaaS business. 32% growth plus a 14% margin scores 46%, which meets the benchmark.",
+    "seo": {
+      "title": "SaaS Rule of 40 Calculator | Growth Plus Margin",
+      "description": "Calculate your SaaS Rule of 40 score from revenue growth and profit margin and see how you compare with the 40% benchmark. Free.",
+      "keywords": [
+        "rule of 40 calculator",
+        "SaaS rule of 40",
+        "rule of 40 score",
+        "growth plus margin",
+        "SaaS benchmarks"
+      ],
+      "targetQueries": [
+        "what is the rule of 40",
+        "how to calculate rule of 40",
+        "what is a good rule of 40 score"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS metrics",
+      "bestFor": "SaaS founders, CFOs and investors balancing growth and profitability",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Rule of 40 score and benchmark tier"
+        },
+        {
+          "label": "Input",
+          "value": "Year-over-year revenue growth %, profit margin %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds growth and profit margin to produce a single score of balance between growth and profitability.",
+      "whoShouldUseIt": "SaaS founders, finance teams, investors and board members.",
+      "whenToUseIt": "In board reporting, fundraising and strategic planning.",
+      "whyItIsUseful": "It shows that fast growth can offset low profit and vice versa, up to a combined score of 40%."
+    },
+    "keyFeatures": [
+      {
+        "title": "One simple score",
+        "description": "Revenue growth plus profit margin in a single number.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Benchmark tier",
+        "description": "Elite, healthy, lagging or distressed.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Flexible margin",
+        "description": "Use free cash flow or EBITDA margin.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter revenue growth",
+          "instruction": "Type the year-over-year growth rate as a percentage.",
+          "tip": "Use the same period for margin."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter profit margin",
+          "instruction": "Type free cash flow or EBITDA margin as a percentage.",
+          "tip": "It can be negative if you burn cash."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the score",
+          "instruction": "The two numbers are added.",
+          "tip": "Use the same margin definition every time."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the tier",
+          "instruction": "A score of 40 or more meets the benchmark.",
+          "tip": "Track the score each quarter."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Benchmarks the trade-off between growth and profitability.",
+    "calculationMethodology": "Rule of 40 score = revenue growth rate % + profit margin %. Tiers: 50 or more elite, 40 to 50 healthy, 20 to 40 lagging, below 20 distressed.",
+    "formula": {
+      "equationText": "Rule of 40 = Growth % + Profit margin %",
+      "latexExpression": "R_{40} = g + m",
+      "variables": [
+        {
+          "symbol": "g",
+          "name": "Growth",
+          "description": "Year-over-year revenue growth",
+          "unit": "%"
+        },
+        {
+          "symbol": "m",
+          "name": "Margin",
+          "description": "Free cash flow or EBITDA margin",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "32% growth and 14% margin",
+      "scenarioDescription": "A SaaS company grew revenue 32% year over year and earns a 14% free cash flow margin.",
+      "inputs": [
+        {
+          "name": "growthRate",
+          "label": "Revenue growth rate",
+          "sampleValue": "32",
+          "unit": "%"
+        },
+        {
+          "name": "profitMargin",
+          "label": "Profit margin",
+          "sampleValue": "14",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Growth component",
+          "calculation": "year-over-year revenue growth",
+          "result": "32%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Margin component",
+          "calculation": "free cash flow margin",
+          "result": "14%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Score",
+          "calculation": "32 + 14",
+          "result": "46%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Benchmark",
+          "calculation": "46 is at least 40 and below 50",
+          "result": "Healthy: meets the Rule of 40"
+        }
+      ],
+      "finalResult": {
+        "label": "Rule of 40 score",
+        "value": "46% (healthy)"
+      },
+      "interpretation": "The company balances strong growth and positive margin and is above the 40% benchmark. A drop in growth to 20% with the same margin would score 34%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Public SaaS companies have ranged widely; scores above 40% are generally rewarded with higher valuation multiples.",
+      "goodVsBadBenchmarks": "Early-stage companies often fall below 40% while investing for growth.",
+      "actionableGuidance": "Decide whether to push growth or margin based on where your score is weakest."
+    },
+    "assumptionsAndLimitations": [
+      "The rule is a rule of thumb.",
+      "Companies use different definitions of margin.",
+      "Less informative for very early-stage companies.",
+      "Does not reflect retention or unit economics."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Rule of 40?",
+        "directAnswer": "A SaaS benchmark: revenue growth rate plus profit margin should be at least 40%."
+      },
+      {
+        "question": "Which margin should I use?",
+        "directAnswer": "Free cash flow margin or EBITDA margin, but be consistent."
+      },
+      {
+        "question": "Can the margin be negative?",
+        "directAnswer": "Yes, if the company burns cash; growth must then be higher."
+      },
+      {
+        "question": "Is Rule of 40 only for SaaS?",
+        "directAnswer": "It was developed for SaaS but used for other recurring-revenue businesses."
+      },
+      {
+        "question": "What is a good score?",
+        "directAnswer": "40% or more is generally considered healthy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "saas-magic-number-calculator",
+      "saas-quick-ratio-calculator",
+      "saas-net-retention-rate-calculator",
+      "customer-churn-rate-calculator",
+      "business-valuation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

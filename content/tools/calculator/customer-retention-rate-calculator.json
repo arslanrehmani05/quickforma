@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "customer-retention-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_customer-retention-rate-calculator",
+    "recordKey": "content/tools/calculator/customer-retention-rate-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.518Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CustomerRetentionRateCalculator.tsx",
+        "fingerprintSha256": "cf90042c4831b0666c41f58bdec2e41d9aa4932b0ace835a58cb2ee0578d9c64",
+        "charCount": 3511,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "customer-retention-rate-calculator",
+    "name": "Cohort Customer Retention Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_customer-retention-rate-calculator",
+    "recordKey": "content/tools/calculator/customer-retention-rate-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:customer-retention",
+    "pillar": "marketing",
+    "primaryTopic": "Customer retention rate and churn from customers at start, new customers acquired and customers at end",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "customer retention rate",
+      "retention",
+      "churn rate",
+      "customers acquired",
+      "cohort",
+      "implied lifetime",
+      "CRR formula"
+    ],
+    "summaryDirectAnswer": "Enter the customers at the start of a period, the new customers acquired and the customers at the end, and the calculator returns the retention rate and the churn rate. Retention = (end − new) ÷ start × 100. With 1,200 at the start, 350 acquired and 1,380 at the end, you kept 1,030 customers: 85.83% retention and 14.17% churn.",
+    "seo": {
+      "title": "Customer Retention Rate Calculator | CRR",
+      "description": "Calculate customer retention and churn rate from customers at start, end and acquired during the period. Free and private.",
+      "keywords": [
+        "customer retention rate calculator",
+        "retention rate formula",
+        "CRR calculator",
+        "how to calculate customer retention",
+        "churn from retention"
+      ],
+      "targetQueries": [
+        "how to calculate customer retention rate",
+        "retention rate formula",
+        "what is a good retention rate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Businesses measuring how many customers stay from one period to the next",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Retention rate, churn rate, retained and lost customers"
+        },
+        {
+          "label": "Input",
+          "value": "Customers at start (S), customers acquired (N), customers at end (E)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Removes new customers from the end count to find how many original customers remain, then divides by the starting count.",
+      "whoShouldUseIt": "Marketers, customer-success teams, SaaS and ecommerce owners.",
+      "whenToUseIt": "At the end of any period, such as a quarter or year.",
+      "whyItIsUseful": "Keeping customers is cheaper than acquiring new ones; retention shows how well you do it."
+    },
+    "keyFeatures": [
+      {
+        "title": "Retention and churn together",
+        "description": "Two sides of the same measurement.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Retained customers",
+        "description": "The count of original customers who stayed.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Lifetime estimate",
+        "description": "Implied average lifetime from churn.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter customers at start",
+          "instruction": "Type the number of customers at the start of the period.",
+          "tip": "Use the same period for all inputs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter customers acquired",
+          "instruction": "Type new customers gained during the period.",
+          "tip": "Do not count reactivations unless intended."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter customers at end",
+          "instruction": "Type total customers at the end of the period.",
+          "tip": "Includes the new customers."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read retention and churn",
+          "instruction": "Retention plus churn equals 100%.",
+          "tip": "Track the number every period."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the share of customers kept over a period.",
+    "calculationMethodology": "Retained customers = customers at end − customers acquired. Retention rate = retained ÷ customers at start × 100. Churned = start − retained, and churn rate = churned ÷ start × 100.",
+    "formula": {
+      "equationText": "Retention = (E − N) ÷ S × 100",
+      "latexExpression": "CRR = \\frac{E - N}{S} \\times 100",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Customers at start",
+          "description": "Start of period",
+          "unit": "customers"
+        },
+        {
+          "symbol": "N",
+          "name": "Customers acquired",
+          "description": "New during the period",
+          "unit": "customers"
+        },
+        {
+          "symbol": "E",
+          "name": "Customers at end",
+          "description": "End of period",
+          "unit": "customers"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "1,200 customers, 350 new",
+      "scenarioDescription": "A company starts the year with 1,200 customers, wins 350 new ones and ends with 1,380.",
+      "inputs": [
+        {
+          "name": "customersAtStart",
+          "label": "Customers at start (S)",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "customersAcquired",
+          "label": "New customers acquired (N)",
+          "sampleValue": "350",
+          "unit": ""
+        },
+        {
+          "name": "customersAtEnd",
+          "label": "Customers at end (E)",
+          "sampleValue": "1,380",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Retained customers",
+          "calculation": "1,380 − 350",
+          "result": "1,030"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Retention rate",
+          "calculation": "1,030 ÷ 1,200 × 100",
+          "result": "85.83%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Churned customers",
+          "calculation": "1,200 − 1,030",
+          "result": "170"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Churn rate",
+          "calculation": "170 ÷ 1,200 × 100",
+          "result": "14.17%"
+        }
+      ],
+      "finalResult": {
+        "label": "Customer retention rate",
+        "value": "85.83% (churn 14.17%)"
+      },
+      "interpretation": "The company kept about 86 of every 100 original customers. Growth from 1,200 to 1,380 came from acquisition outpacing a 14% loss."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Retention above 80% to 90% is common in healthy subscription businesses, and lower for consumer products.",
+      "goodVsBadBenchmarks": "Compare with your industry and with your own history.",
+      "actionableGuidance": "Improve onboarding, support and loyalty programs where customers leave."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes new customers are all still active at the end.",
+      "Does not weight customers by revenue.",
+      "Period length affects the percentage.",
+      "Customers acquired and lost within the period are not seen in the result."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate customer retention rate?",
+        "directAnswer": "Subtract new customers from the ending count, divide by the starting count and multiply by 100."
+      },
+      {
+        "question": "How are retention and churn related?",
+        "directAnswer": "Retention and churn rates add up to 100% of the starting customers."
+      },
+      {
+        "question": "What is a good retention rate?",
+        "directAnswer": "It depends on the industry; 80% to 90% or more is common for subscriptions."
+      },
+      {
+        "question": "Why subtract new customers?",
+        "directAnswer": "Because only the customers you started with count as retained."
+      },
+      {
+        "question": "Can retention exceed 100%?",
+        "directAnswer": "Not by this customer-count formula."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "customer-churn-rate-calculator",
+      "employee-retention-rate-calculator",
+      "ecommerce-customer-retention-revenue",
+      "saas-net-retention-rate-calculator",
+      "net-promoter-score-nps-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

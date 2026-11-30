@@ -41,8 +41,8 @@ export const PermutationCombinationCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Total Objects ($n$)</label>
-            <input
+            <label htmlFor="permutation-combination-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Objects ($n$)</label>
+            <input id="permutation-combination-calculator-field-1"
               type="number"
               min="0"
               value={valN}
@@ -52,8 +52,8 @@ export const PermutationCombinationCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($r$)</label>
-            <input
+            <label htmlFor="permutation-combination-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($r$)</label>
+            <input id="permutation-combination-calculator-field-2"
               type="number"
               min="0"
               max={valN}

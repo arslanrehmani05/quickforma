@@ -39,8 +39,8 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Commercial Lease Structure</label>
-          <select
+          <label htmlFor="commercial-real-estate-lease-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Commercial Lease Structure</label>
+          <select id="commercial-real-estate-lease-calculator-field-1"
             value={leaseType}
             onChange={(e) => setLeaseType(e.target.value)}
             className="w-full text-sm border border-slate-300 rounded-lg p-2.5 bg-white text-slate-800 focus:outline-indigo-500 font-medium"

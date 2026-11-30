@@ -14,9 +14,36 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TextDiffChecker.tsx",
-        "fingerprintSha256": "72d8f014c85017209452abf81981706a59a63e03859b35af481bc02188682252",
-        "charCount": 3115,
+        "fingerprintSha256": "661f46001e28544ccd7f9b7bed51d87d6c5183ca23fea5233462cd9afc29c09d",
+        "charCount": 3249,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-30T04:56:17.307Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-30T04:56:17.307Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/TextDiffChecker.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
       }
     ]
   },

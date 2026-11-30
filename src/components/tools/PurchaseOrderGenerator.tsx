@@ -86,7 +86,7 @@ export const PurchaseOrderGenerator: React.FC = () => {
             {items.map((item) => (
               <div key={item.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-6">
-                  <input
+                  <input aria-label="Description"
                     type="text"
                     value={item.description}
                     onChange={(e) => updateItem(item.id, "description", e.target.value)}
@@ -95,7 +95,7 @@ export const PurchaseOrderGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Qty"
                     type="number"
                     min="1"
                     value={item.quantity}
@@ -105,7 +105,7 @@ export const PurchaseOrderGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <input
+                  <input aria-label="Unit Price"
                     type="number"
                     min="0"
                     value={item.unitPrice}
@@ -115,7 +115,7 @@ export const PurchaseOrderGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-1 text-center">
-                  <button onClick={() => removeItem(item.id)} className="text-slate-400 hover:text-rose-500">
+                  <button aria-label="Remove item" title="Remove item" onClick={() => removeItem(item.id)} className="text-slate-400 hover:text-rose-500">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

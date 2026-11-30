@@ -81,7 +81,7 @@ export const KeywordDensityAnalyzer: React.FC = () => {
           </span>
         </div>
 
-        <textarea
+        <textarea aria-label="Paste article, blog post, or page copy to analyze keyword density"
           rows={6}
           value={content}
           onChange={(e) => setContent(e.target.value)}

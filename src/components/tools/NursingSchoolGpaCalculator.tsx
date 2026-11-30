@@ -38,8 +38,8 @@ export const NursingSchoolGpaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           <div className="p-3 bg-slate-50 rounded-2xl border border-slate-200 space-y-1">
-            <label className="text-xs font-bold text-slate-700">Anatomy & Physiology I (4 cr)</label>
-            <select
+            <label htmlFor="nursing-school-gpa-calculator-field-1" className="text-xs font-bold text-slate-700">Anatomy & Physiology I (4 cr)</label>
+            <select id="nursing-school-gpa-calculator-field-1"
               value={ap1Grade}
               onChange={(e) => setAp1Grade(Number(e.target.value))}
               className="w-full px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl text-xs font-bold text-indigo-600"
@@ -52,8 +52,8 @@ export const NursingSchoolGpaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-2xl border border-slate-200 space-y-1">
-            <label className="text-xs font-bold text-slate-700">Anatomy & Physiology II (4 cr)</label>
-            <select
+            <label htmlFor="nursing-school-gpa-calculator-field-2" className="text-xs font-bold text-slate-700">Anatomy & Physiology II (4 cr)</label>
+            <select id="nursing-school-gpa-calculator-field-2"
               value={ap2Grade}
               onChange={(e) => setAp2Grade(Number(e.target.value))}
               className="w-full px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl text-xs font-bold text-indigo-600"
@@ -66,8 +66,8 @@ export const NursingSchoolGpaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-2xl border border-slate-200 space-y-1">
-            <label className="text-xs font-bold text-slate-700">Microbiology with Lab (4 cr)</label>
-            <select
+            <label htmlFor="nursing-school-gpa-calculator-field-3" className="text-xs font-bold text-slate-700">Microbiology with Lab (4 cr)</label>
+            <select id="nursing-school-gpa-calculator-field-3"
               value={microGrade}
               onChange={(e) => setMicroGrade(Number(e.target.value))}
               className="w-full px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl text-xs font-bold text-indigo-600"
@@ -80,8 +80,8 @@ export const NursingSchoolGpaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-2xl border border-slate-200 space-y-1">
-            <label className="text-xs font-bold text-slate-700">General Chemistry (4 cr)</label>
-            <select
+            <label htmlFor="nursing-school-gpa-calculator-field-4" className="text-xs font-bold text-slate-700">General Chemistry (4 cr)</label>
+            <select id="nursing-school-gpa-calculator-field-4"
               value={chemGrade}
               onChange={(e) => setChemGrade(Number(e.target.value))}
               className="w-full px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl text-xs font-bold text-indigo-600"
@@ -94,8 +94,8 @@ export const NursingSchoolGpaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-2xl border border-slate-200 space-y-1">
-            <label className="text-xs font-bold text-slate-700">Statistics (3 cr)</label>
-            <select
+            <label htmlFor="nursing-school-gpa-calculator-field-5" className="text-xs font-bold text-slate-700">Statistics (3 cr)</label>
+            <select id="nursing-school-gpa-calculator-field-5"
               value={statsGrade}
               onChange={(e) => setStatsGrade(Number(e.target.value))}
               className="w-full px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl text-xs font-bold text-indigo-600"
@@ -108,8 +108,8 @@ export const NursingSchoolGpaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-2xl border border-slate-200 space-y-1">
-            <label className="text-xs font-bold text-slate-700">Lifespan Development (3 cr)</label>
-            <select
+            <label htmlFor="nursing-school-gpa-calculator-field-6" className="text-xs font-bold text-slate-700">Lifespan Development (3 cr)</label>
+            <select id="nursing-school-gpa-calculator-field-6"
               value={psychGrade}
               onChange={(e) => setPsychGrade(Number(e.target.value))}
               className="w-full px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl text-xs font-bold text-indigo-600"

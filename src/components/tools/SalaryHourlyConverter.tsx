@@ -41,10 +41,10 @@ export const SalaryHourlyConverter: React.FC = () => {
               </button>
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">
+              <label htmlFor="salary-hourly-converter-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">
                 {mode === 'salaryToHourly' ? 'Annual Salary ($)' : 'Hourly Rate ($)'}
               </label>
-              <input
+              <input id="salary-hourly-converter-field-1"
                 type="number"
                 min="0"
                 value={amount}

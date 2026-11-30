@@ -47,10 +47,10 @@ export const ScientificNotationCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label htmlFor="scientific-notation-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
             Standard Decimal Number
           </label>
-          <input
+          <input id="scientific-notation-calculator-field-1"
             type="text"
             value={standardInput}
             onChange={(e) => setStandardInput(e.target.value)}

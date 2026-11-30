@@ -62,10 +62,10 @@ export const EquipmentLeaseCalculator: React.FC = () => {
             onChange={(e) => setLeaseRateFactor(Number(e.target.value))}
           />
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="equipment-lease-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               End of Lease Buyout
             </label>
-            <select
+            <select id="equipment-lease-calculator-field-1"
               value={buyoutOption}
               onChange={(e) => setBuyoutOption(e.target.value as any)}
               className="w-full text-xs font-semibold px-2 py-2 rounded-xl border border-slate-200 bg-white"

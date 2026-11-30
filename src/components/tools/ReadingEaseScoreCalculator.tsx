@@ -73,10 +73,10 @@ export const ReadingEaseScoreCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+          <label htmlFor="reading-ease-score-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
             Article, Copy, or Technical Text
           </label>
-          <textarea
+          <textarea id="reading-ease-score-calculator-field-1"
             rows={6}
             value={text}
             onChange={(e) => setText(e.target.value)}

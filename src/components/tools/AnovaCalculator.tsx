@@ -61,10 +61,10 @@ export const AnovaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="anova-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Sample Group 1
             </label>
-            <textarea
+            <textarea id="anova-calculator-field-1"
               rows={3}
               value={group1Text}
               onChange={(e) => setGroup1Text(e.target.value)}
@@ -74,10 +74,10 @@ export const AnovaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="anova-calculator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Sample Group 2
             </label>
-            <textarea
+            <textarea id="anova-calculator-field-2"
               rows={3}
               value={group2Text}
               onChange={(e) => setGroup2Text(e.target.value)}
@@ -87,10 +87,10 @@ export const AnovaCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="anova-calculator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Sample Group 3
             </label>
-            <textarea
+            <textarea id="anova-calculator-field-3"
               rows={3}
               value={group3Text}
               onChange={(e) => setGroup3Text(e.target.value)}

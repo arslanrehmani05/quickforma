@@ -83,7 +83,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
             {tasks.map((t) => (
               <div key={t.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-4">
-                  <input
+                  <input aria-label="Subject"
                     type="text"
                     value={t.subject}
                     onChange={(e) => updateTask(t.id, "subject", e.target.value)}
@@ -91,7 +91,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Pages"
                     type="number"
                     min={0}
                     placeholder="Pages"
@@ -102,7 +102,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                   <span className="text-[10px] text-slate-400 block text-center">Pages (3m)</span>
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Problems"
                     type="number"
                     min={0}
                     placeholder="Problems"
@@ -113,7 +113,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                   <span className="text-[10px] text-slate-400 block text-center">Problems (6m)</span>
                 </div>
                 <div className="col-span-3">
-                  <input
+                  <input aria-label="Words"
                     type="number"
                     min={0}
                     placeholder="Words"
@@ -124,7 +124,7 @@ export const HomeworkTimeEstimator: React.FC = () => {
                   <span className="text-[10px] text-slate-400 block text-center">Words written</span>
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeTask(t.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove task" title="Remove task" onClick={() => removeTask(t.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

@@ -31,8 +31,8 @@ export const OxidationNumberCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-600 mb-1">Select Compound / Polyatomic Ion</label>
-          <select
+          <label htmlFor="oxidation-number-calculator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Select Compound / Polyatomic Ion</label>
+          <select id="oxidation-number-calculator-field-1"
             value={selectedMolecule}
             onChange={(e) => setSelectedMolecule(e.target.value)}
             className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-indigo-600"

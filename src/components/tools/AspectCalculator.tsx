@@ -31,8 +31,8 @@ export const AspectCalculator: React.FC = () => {
             <span className="text-xs font-bold  text-slate-700 block">Original Dimensions</span>
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-600 text-xs mb-1">Width (px)</label>
-                <input
+                <label htmlFor="aspect-calculator-field-1" className="block text-slate-600 text-xs mb-1">Width (px)</label>
+                <input id="aspect-calculator-field-1"
                   type="number"
                   min="1"
                   value={width}
@@ -41,8 +41,8 @@ export const AspectCalculator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-slate-600 text-xs mb-1">Height (px)</label>
-                <input
+                <label htmlFor="aspect-calculator-field-2" className="block text-slate-600 text-xs mb-1">Height (px)</label>
+                <input id="aspect-calculator-field-2"
                   type="number"
                   min="1"
                   value={height}
@@ -54,7 +54,7 @@ export const AspectCalculator: React.FC = () => {
 
             <span className="text-xs font-bold  text-slate-700 block pt-2">New Target Width</span>
             <div>
-              <input
+              <input aria-label="New width"
                 type="number"
                 min="1"
                 value={newWidth}

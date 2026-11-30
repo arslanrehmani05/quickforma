@@ -46,8 +46,8 @@ export const TimeZoneConverter: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Local Time</label>
-              <input
+              <label htmlFor="time-zone-converter-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Local Time</label>
+              <input id="time-zone-converter-field-1"
                 type="time"
                 value={time}
                 onChange={(e) => setTime(e.target.value)}
@@ -56,8 +56,8 @@ export const TimeZoneConverter: React.FC = () => {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">From Zone</label>
-                <select
+                <label htmlFor="time-zone-converter-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">From Zone</label>
+                <select id="time-zone-converter-field-2"
                   value={fromZone}
                   onChange={(e) => setFromZone(e.target.value)}
                   className="w-full px-3 py-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 text-xs font-bold outline-none"
@@ -66,8 +66,8 @@ export const TimeZoneConverter: React.FC = () => {
                 </select>
               </div>
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">To Zone</label>
-                <select
+                <label htmlFor="time-zone-converter-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">To Zone</label>
+                <select id="time-zone-converter-field-3"
                   value={toZone}
                   onChange={(e) => setToZone(e.target.value)}
                   className="w-full px-3 py-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 text-xs font-bold outline-none"

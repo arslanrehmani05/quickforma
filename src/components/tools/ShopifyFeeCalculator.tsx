@@ -46,10 +46,10 @@ export const ShopifyFeeCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="shopify-fee-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Monthly Sales Revenue ($)
             </label>
-            <input
+            <input id="shopify-fee-calculator-field-1"
               type="number"
               value={revenue}
               onChange={(e) => setRevenue(Number(e.target.value))}
@@ -58,10 +58,10 @@ export const ShopifyFeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="shopify-fee-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Monthly Orders Count
             </label>
-            <input
+            <input id="shopify-fee-calculator-field-2"
               type="number"
               value={orders}
               onChange={(e) => setOrders(Number(e.target.value))}

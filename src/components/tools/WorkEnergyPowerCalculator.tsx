@@ -33,8 +33,8 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Mass ($m$ in kg)</label>
-            <DraftInput
+            <label htmlFor="work-energy-power-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Mass ($m$ in kg)</label>
+            <DraftInput id="work-energy-power-calculator-field-1"
               type="number"
               value={mass}
               onChange={(e) => setMass(parseFloat(e.target.value) || 0)}
@@ -43,8 +43,8 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Velocity ($v$ in m/s)</label>
-            <DraftInput
+            <label htmlFor="work-energy-power-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Velocity ($v$ in m/s)</label>
+            <DraftInput id="work-energy-power-calculator-field-2"
               type="number"
               value={velocity}
               onChange={(e) => setVelocity(parseFloat(e.target.value) || 0)}
@@ -53,8 +53,8 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Height ($h$ in m)</label>
-            <DraftInput
+            <label htmlFor="work-energy-power-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Height ($h$ in m)</label>
+            <DraftInput id="work-energy-power-calculator-field-3"
               type="number"
               value={height}
               onChange={(e) => setHeight(parseFloat(e.target.value) || 0)}
@@ -63,8 +63,8 @@ export const WorkEnergyPowerCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Time ($t$ in s)</label>
-            <DraftInput
+            <label htmlFor="work-energy-power-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">Time ($t$ in s)</label>
+            <DraftInput id="work-energy-power-calculator-field-4"
               type="number"
               min="0.1"
               value={time}

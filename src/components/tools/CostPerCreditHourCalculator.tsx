@@ -36,8 +36,8 @@ export const CostPerCreditHourCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Total Tuition & Fees ($)</label>
-            <input
+            <label htmlFor="cost-per-credit-hour-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Tuition & Fees ($)</label>
+            <input id="cost-per-credit-hour-calculator-field-1"
               type="number"
               min="0"
               value={tuitionFees}
@@ -47,8 +47,8 @@ export const CostPerCreditHourCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Enrolled Credit Hours</label>
-            <input
+            <label htmlFor="cost-per-credit-hour-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Enrolled Credit Hours</label>
+            <input id="cost-per-credit-hour-calculator-field-2"
               type="number"
               min="1"
               value={totalCredits}
@@ -58,8 +58,8 @@ export const CostPerCreditHourCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Weeks in Semester</label>
-            <input
+            <label htmlFor="cost-per-credit-hour-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Weeks in Semester</label>
+            <input id="cost-per-credit-hour-calculator-field-3"
               type="number"
               min="1"
               value={weeksInSemester}
@@ -69,8 +69,8 @@ export const CostPerCreditHourCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Class Sessions per Week</label>
-            <input
+            <label htmlFor="cost-per-credit-hour-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">Class Sessions per Week</label>
+            <input id="cost-per-credit-hour-calculator-field-4"
               type="number"
               min="1"
               value={sessionsPerWeek}

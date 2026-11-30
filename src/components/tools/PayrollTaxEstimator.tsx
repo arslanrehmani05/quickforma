@@ -67,10 +67,10 @@ export const PayrollTaxEstimator: React.FC = () => {
           {/* Inputs Column */}
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold mb-1.5">
+              <label htmlFor="payroll-tax-estimator-field-1" className="block text-slate-700 text-xs font-semibold mb-1.5">
                 Gross Pay Per Period ($)
               </label>
-              <input
+              <input id="payroll-tax-estimator-field-1"
                 type="number"
                 min="0"
                 step="50"
@@ -82,8 +82,8 @@ export const PayrollTaxEstimator: React.FC = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold mb-1.5">Pay Frequency</label>
-                <select
+                <label htmlFor="payroll-tax-estimator-field-2" className="block text-slate-700 text-xs font-semibold mb-1.5">Pay Frequency</label>
+                <select id="payroll-tax-estimator-field-2"
                   value={payPeriod}
                   onChange={(e) => setPayPeriod(e.target.value as PayFrequency)}
                   className="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs focus:outline-none focus:border-indigo-600 shadow-xs font-medium"
@@ -97,8 +97,8 @@ export const PayrollTaxEstimator: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-slate-700 text-xs font-semibold mb-1.5">Filing Status</label>
-                <select
+                <label htmlFor="payroll-tax-estimator-field-3" className="block text-slate-700 text-xs font-semibold mb-1.5">Filing Status</label>
+                <select id="payroll-tax-estimator-field-3"
                   value={filingStatus}
                   onChange={(e) => setFilingStatus(e.target.value as FilingStatus)}
                   className="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs focus:outline-none focus:border-indigo-600 shadow-xs font-medium"

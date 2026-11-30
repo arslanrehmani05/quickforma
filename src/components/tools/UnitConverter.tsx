@@ -63,13 +63,13 @@ export const UnitConverter: React.FC = () => {
             <div>
               <label className="block text-slate-700 text-xs font-semibold  mb-2">Input Value & Unit</label>
               <div className="flex gap-2">
-                <input
+                <input aria-label="Value"
                   type="number"
                   value={val}
                   onChange={(e) => setVal(Number(e.target.value))}
                   className="flex-1 px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/20 shadow-xs"
                 />
-                <select
+                <select aria-label="Unit from"
                   value={unitFrom}
                   onChange={(e) => setUnitFrom(e.target.value)}
                   className="px-3 py-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-800 text-xs font-bold outline-none"

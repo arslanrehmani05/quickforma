@@ -35,10 +35,10 @@ export const QuadraticFormulaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="quadratic-formula-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Coefficient $a$ ($x^2$)
             </label>
-            <input
+            <input id="quadratic-formula-calculator-field-1"
               type="number"
               value={valA}
               onChange={(e) => setValA(parseFloat(e.target.value) || 0)}
@@ -47,10 +47,10 @@ export const QuadraticFormulaCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="quadratic-formula-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Coefficient $b$ ($x$)
             </label>
-            <input
+            <input id="quadratic-formula-calculator-field-2"
               type="number"
               value={valB}
               onChange={(e) => setValB(parseFloat(e.target.value) || 0)}
@@ -59,10 +59,10 @@ export const QuadraticFormulaCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="quadratic-formula-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Constant $c$
             </label>
-            <input
+            <input id="quadratic-formula-calculator-field-3"
               type="number"
               value={valC}
               onChange={(e) => setValC(parseFloat(e.target.value) || 0)}

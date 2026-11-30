@@ -59,8 +59,8 @@ ${summarySection}
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
           <div className="space-y-1">
-            <label className="text-xs font-bold text-slate-700 uppercase">Cues & Questions (30%)</label>
-            <textarea
+            <label htmlFor="cornell-notes-template-generator-field-1" className="text-xs font-bold text-slate-700 uppercase">Cues & Questions (30%)</label>
+            <textarea id="cornell-notes-template-generator-field-1"
               rows={8}
               value={cuesQuestions}
               onChange={(e) => setCuesQuestions(e.target.value)}
@@ -68,8 +68,8 @@ ${summarySection}
             />
           </div>
           <div className="md:col-span-2 space-y-1">
-            <label className="text-xs font-bold text-slate-700 uppercase">Lecture Notes (70%)</label>
-            <textarea
+            <label htmlFor="cornell-notes-template-generator-field-2" className="text-xs font-bold text-slate-700 uppercase">Lecture Notes (70%)</label>
+            <textarea id="cornell-notes-template-generator-field-2"
               rows={8}
               value={mainNotes}
               onChange={(e) => setMainNotes(e.target.value)}
@@ -79,8 +79,8 @@ ${summarySection}
         </div>
 
         <div className="space-y-1">
-          <label className="text-xs font-bold text-slate-700 uppercase">Bottom Summary Review</label>
-          <textarea
+          <label htmlFor="cornell-notes-template-generator-field-3" className="text-xs font-bold text-slate-700 uppercase">Bottom Summary Review</label>
+          <textarea id="cornell-notes-template-generator-field-3"
             rows={3}
             value={summarySection}
             onChange={(e) => setSummarySection(e.target.value)}

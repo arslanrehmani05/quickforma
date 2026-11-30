@@ -48,8 +48,8 @@ export const GoogleSerpPreviewTool: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Meta Description</label>
-            <textarea
+            <label htmlFor="google-serp-preview-tool-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Meta Description</label>
+            <textarea id="google-serp-preview-tool-field-1"
               rows={3}
               value={description}
               onChange={(e) => setDescription(e.target.value)}

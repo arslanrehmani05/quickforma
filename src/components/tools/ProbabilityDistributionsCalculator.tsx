@@ -36,8 +36,8 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Number of Trials ($n$)</label>
-            <input
+            <label htmlFor="probability-distributions-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Number of Trials ($n$)</label>
+            <input id="probability-distributions-calculator-field-1"
               type="number"
               min="1"
               value={trialsN}
@@ -47,8 +47,8 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Successes ($k$)</label>
-            <input
+            <label htmlFor="probability-distributions-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Successes ($k$)</label>
+            <input id="probability-distributions-calculator-field-2"
               type="number"
               min="0"
               max={trialsN}
@@ -59,8 +59,8 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Success ($p$)</label>
-            <input
+            <label htmlFor="probability-distributions-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Success ($p$)</label>
+            <input id="probability-distributions-calculator-field-3"
               type="number"
               step="0.05"
               min="0"

@@ -34,8 +34,8 @@ export const VolumetricWeightCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Length (cm)</label>
-            <input
+            <label htmlFor="volumetric-weight-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">Length (cm)</label>
+            <input id="volumetric-weight-calculator-field-1"
               type="number"
               value={lengthCm}
               onChange={(e) => setLengthCm(Number(e.target.value))}
@@ -44,8 +44,8 @@ export const VolumetricWeightCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Width (cm)</label>
-            <input
+            <label htmlFor="volumetric-weight-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">Width (cm)</label>
+            <input id="volumetric-weight-calculator-field-2"
               type="number"
               value={widthCm}
               onChange={(e) => setWidthCm(Number(e.target.value))}
@@ -54,8 +54,8 @@ export const VolumetricWeightCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Height (cm)</label>
-            <input
+            <label htmlFor="volumetric-weight-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">Height (cm)</label>
+            <input id="volumetric-weight-calculator-field-3"
               type="number"
               value={heightCm}
               onChange={(e) => setHeightCm(Number(e.target.value))}
@@ -64,8 +64,8 @@ export const VolumetricWeightCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Actual Scale Weight (kg)</label>
-            <input
+            <label htmlFor="volumetric-weight-calculator-field-4" className="block text-xs font-semibold text-zinc-700 mb-1.5">Actual Scale Weight (kg)</label>
+            <input id="volumetric-weight-calculator-field-4"
               type="number"
               value={actualWeightKg}
               onChange={(e) => setActualWeightKg(Number(e.target.value))}
@@ -76,8 +76,8 @@ export const VolumetricWeightCalculator: React.FC = () => {
 
         {/* Carrier Divisor */}
         <div>
-          <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Carrier DIM Factor / Divisor</label>
-          <select
+          <label htmlFor="volumetric-weight-calculator-field-5" className="block text-xs font-semibold text-zinc-700 mb-1.5">Carrier DIM Factor / Divisor</label>
+          <select id="volumetric-weight-calculator-field-5"
             value={dimFactor}
             onChange={(e) => setDimFactor(Number(e.target.value))}
             className="w-full p-2.5 bg-white border border-zinc-200 rounded-lg outline-none focus:ring-2 focus:ring-black text-sm text-zinc-900 font-semibold cursor-pointer"

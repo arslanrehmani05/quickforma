@@ -51,20 +51,20 @@ Dean of Professional Studies, ${issuingEntity}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Recipient / Student Full Name</label>
-            <input type="text" value={recipientName} onChange={(e) => setRecipientName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="certificate-of-completion-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Recipient / Student Full Name</label>
+            <input id="certificate-of-completion-generator-field-1" type="text" value={recipientName} onChange={(e) => setRecipientName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Issuing Organization</label>
-            <input type="text" value={issuingEntity} onChange={(e) => setIssuingEntity(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="certificate-of-completion-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Issuing Organization</label>
+            <input id="certificate-of-completion-generator-field-2" type="text" value={issuingEntity} onChange={(e) => setIssuingEntity(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Course / Deliverable Title</label>
-            <input type="text" value={courseOrProjectTitle} onChange={(e) => setCourseOrProjectTitle(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="certificate-of-completion-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Course / Deliverable Title</label>
+            <input id="certificate-of-completion-generator-field-3" type="text" value={courseOrProjectTitle} onChange={(e) => setCourseOrProjectTitle(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Credential Serial ID</label>
-            <input type="text" value={credentialId} onChange={(e) => setCredentialId(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="certificate-of-completion-generator-field-4" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Credential Serial ID</label>
+            <input id="certificate-of-completion-generator-field-4" type="text" value={credentialId} onChange={(e) => setCredentialId(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
         </div>
 
@@ -73,7 +73,7 @@ Dean of Professional Studies, ${issuingEntity}
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Official Certificate Text</span>
             <CopyButton textToCopy={formattedCert} variant="ghost" />
           </div>
-          <textarea readOnly rows={10} value={formattedCert} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted cert" readOnly rows={10} value={formattedCert} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

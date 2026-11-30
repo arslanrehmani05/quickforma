@@ -35,10 +35,10 @@ export const LinearEquationCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="linear-equation-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Coefficient $a$
             </label>
-            <input
+            <input id="linear-equation-calculator-field-1"
               type="number"
               value={valA}
               onChange={(e) => setValA(parseFloat(e.target.value) || 0)}
@@ -47,10 +47,10 @@ export const LinearEquationCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="linear-equation-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Constant $b$
             </label>
-            <input
+            <input id="linear-equation-calculator-field-2"
               type="number"
               value={valB}
               onChange={(e) => setValB(parseFloat(e.target.value) || 0)}
@@ -59,10 +59,10 @@ export const LinearEquationCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="linear-equation-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Constant $c$
             </label>
-            <input
+            <input id="linear-equation-calculator-field-3"
               type="number"
               value={valC}
               onChange={(e) => setValC(parseFloat(e.target.value) || 0)}

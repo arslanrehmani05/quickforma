@@ -66,8 +66,8 @@ export const SlugToTitleConverter: React.FC = () => {
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Casing Grammar Style</label>
-            <select
+            <label htmlFor="slug-to-title-converter-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Casing Grammar Style</label>
+            <select id="slug-to-title-converter-field-1"
               value={casingStyle}
               onChange={(e) => setCasingStyle(e.target.value as any)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium focus:ring-2 focus:ring-indigo-500"

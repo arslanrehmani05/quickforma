@@ -92,8 +92,8 @@ export const JsBeautifierMinifier: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">JavaScript Input</label>
-            <textarea
+            <label htmlFor="js-beautifier-minifier-field-1" className="text-xs font-bold text-slate-700 uppercase tracking-wider">JavaScript Input</label>
+            <textarea id="js-beautifier-minifier-field-1"
               rows={10}
               value={jsInput}
               onChange={(e) => setJsInput(e.target.value)}
@@ -108,7 +108,7 @@ export const JsBeautifierMinifier: React.FC = () => {
               </label>
               <CopyButton textToCopy={outputJs} />
             </div>
-            <textarea
+            <textarea aria-label="Output js"
               rows={10}
               readOnly
               value={outputJs}

@@ -32,8 +32,8 @@ export const ReadingPresentationTimeCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Total Document / Speech Word Count</label>
-          <input
+          <label htmlFor="reading-presentation-time-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Document / Speech Word Count</label>
+          <input id="reading-presentation-time-calculator-field-1"
             type="number"
             min="0"
             value={wordCount}

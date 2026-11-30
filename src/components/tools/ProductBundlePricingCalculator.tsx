@@ -75,7 +75,7 @@ export const ProductBundlePricingCalculator: React.FC = () => {
             {items.map((item) => (
               <div key={item.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-5">
-                  <input
+                  <input aria-label="Name"
                     type="text"
                     value={item.name}
                     onChange={(e) => updateItem(item.id, "name", e.target.value)}
@@ -85,7 +85,7 @@ export const ProductBundlePricingCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">MSRP:</span>
-                    <input
+                    <input aria-label="MSRP"
                       type="number"
                       min={0}
                       step="0.01"
@@ -98,7 +98,7 @@ export const ProductBundlePricingCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">COGS:</span>
-                    <input
+                    <input aria-label="COGS"
                       type="number"
                       min={0}
                       step="0.01"
@@ -109,7 +109,7 @@ export const ProductBundlePricingCalculator: React.FC = () => {
                   </div>
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeItem(item.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove item" title="Remove item" onClick={() => removeItem(item.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>
@@ -119,10 +119,10 @@ export const ProductBundlePricingCalculator: React.FC = () => {
         </div>
 
         <div className="pt-2">
-          <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+          <label htmlFor="product-bundle-pricing-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
             Bundle Offer Discount (%)
           </label>
-          <input
+          <input id="product-bundle-pricing-calculator-field-1"
             type="number"
             min={0}
             max={75}

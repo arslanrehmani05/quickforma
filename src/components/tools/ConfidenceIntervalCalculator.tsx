@@ -37,8 +37,8 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Mean (x̄)</label>
-            <DraftInput
+            <label htmlFor="confidence-interval-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Mean (x̄)</label>
+            <DraftInput id="confidence-interval-calculator-field-1"
               type="number"
               value={sampleMean}
               onChange={(e) => setSampleMean(parseFloat(e.target.value) || 0)}
@@ -47,8 +47,8 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$ or $\sigma$)</label>
-            <DraftInput
+            <label htmlFor="confidence-interval-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$ or $\sigma$)</label>
+            <DraftInput id="confidence-interval-calculator-field-2"
               type="number"
               min="0.01"
               value={stdDev}
@@ -58,8 +58,8 @@ export const ConfidenceIntervalCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
-            <DraftInput
+            <label htmlFor="confidence-interval-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
+            <DraftInput id="confidence-interval-calculator-field-3"
               type="number"
               min="1"
               value={sampleSize}

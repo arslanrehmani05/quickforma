@@ -26,10 +26,10 @@ export const CssGlassmorphismGenerator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-6">
             <div>
-              <label className="flex justify-between text-xs font-semibold text-slate-700 uppercase mb-2">
+              <label htmlFor="css-glassmorphism-generator-field-1" className="flex justify-between text-xs font-semibold text-slate-700 uppercase mb-2">
                 <span>Blur Intensity ({blur}px)</span>
               </label>
-              <input
+              <input id="css-glassmorphism-generator-field-1"
                 type="range"
                 min="0"
                 max="40"
@@ -39,10 +39,10 @@ export const CssGlassmorphismGenerator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="flex justify-between text-xs font-semibold text-slate-700 uppercase mb-2">
+              <label htmlFor="css-glassmorphism-generator-field-2" className="flex justify-between text-xs font-semibold text-slate-700 uppercase mb-2">
                 <span>Background Opacity ({opacity}%)</span>
               </label>
-              <input
+              <input id="css-glassmorphism-generator-field-2"
                 type="range"
                 min="0"
                 max="100"
@@ -52,10 +52,10 @@ export const CssGlassmorphismGenerator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="flex justify-between text-xs font-semibold text-slate-700 uppercase mb-2">
+              <label htmlFor="css-glassmorphism-generator-field-3" className="flex justify-between text-xs font-semibold text-slate-700 uppercase mb-2">
                 <span>Border Opacity ({borderOpacity}%)</span>
               </label>
-              <input
+              <input id="css-glassmorphism-generator-field-3"
                 type="range"
                 min="0"
                 max="100"

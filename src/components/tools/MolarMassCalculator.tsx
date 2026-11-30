@@ -32,8 +32,8 @@ export const MolarMassCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Chemical Formula</label>
-          <input
+          <label htmlFor="molar-mass-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Chemical Formula</label>
+          <input id="molar-mass-calculator-field-1"
             type="text"
             value={formula}
             onChange={(e) => setFormula(e.target.value)}

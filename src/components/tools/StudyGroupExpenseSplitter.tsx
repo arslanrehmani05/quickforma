@@ -86,7 +86,7 @@ export const StudyGroupExpenseSplitter: React.FC = () => {
           <div className="space-y-2">
             {expenses.map((item, idx) => (
               <div key={idx} className="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl text-xs">
-                <input
+                <input aria-label={`Description, row ${idx + 1}`}
                   type="text"
                   value={item.description}
                   onChange={(e) => {
@@ -98,7 +98,7 @@ export const StudyGroupExpenseSplitter: React.FC = () => {
                 />
                 <div className="flex items-center gap-1">
                   <span className="text-slate-400 font-bold">$</span>
-                  <input
+                  <input aria-label={`Amount, row ${idx + 1}`}
                     type="number"
                     value={item.amount}
                     onChange={(e) => {
@@ -109,7 +109,7 @@ export const StudyGroupExpenseSplitter: React.FC = () => {
                     className="w-20 px-2.5 py-1.5 bg-white border border-slate-200 rounded-xl font-bold text-indigo-600"
                   />
                 </div>
-                <button
+                <button aria-label="Remove row" title="Remove row"
                   type="button"
                   onClick={() => setExpenses(expenses.filter((_, i) => i !== idx))}
                   className="p-1.5 text-slate-400 hover:text-red-500"

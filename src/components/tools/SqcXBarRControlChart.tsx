@@ -47,8 +47,8 @@ export const SqcXBarRControlChart: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Subgroup Sample Size (n)</label>
-          <select
+          <label htmlFor="sqc-xbar-rcontrol-chart-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Subgroup Sample Size (n)</label>
+          <select id="sqc-xbar-rcontrol-chart-field-1"
             value={subgroupSize}
             onChange={(e) => setSubgroupSize(Number(e.target.value))}
             className="w-full text-sm border border-slate-300 rounded-lg p-2.5 bg-white text-slate-800 focus:outline-indigo-500 font-medium"

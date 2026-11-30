@@ -97,8 +97,8 @@ export const HttpHeaderGenerator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Target Web Server / Platform</label>
-            <select
+            <label htmlFor="http-header-generator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Target Web Server / Platform</label>
+            <select id="http-header-generator-field-1"
               value={serverType}
               onChange={(e) => setServerType(e.target.value as any)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium focus:ring-2 focus:ring-indigo-500"
@@ -110,8 +110,8 @@ export const HttpHeaderGenerator: React.FC = () => {
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">X-Frame-Options (Clickjacking)</label>
-            <select
+            <label htmlFor="http-header-generator-field-2" className="block text-xs font-semibold text-slate-600 mb-1">X-Frame-Options (Clickjacking)</label>
+            <select id="http-header-generator-field-2"
               value={xFrameOptions}
               onChange={(e) => setXFrameOptions(e.target.value as any)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium"
@@ -121,8 +121,8 @@ export const HttpHeaderGenerator: React.FC = () => {
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Referrer Policy</label>
-            <select
+            <label htmlFor="http-header-generator-field-3" className="block text-xs font-semibold text-slate-600 mb-1">Referrer Policy</label>
+            <select id="http-header-generator-field-3"
               value={referrerPolicy}
               onChange={(e) => setReferrerPolicy(e.target.value)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium"

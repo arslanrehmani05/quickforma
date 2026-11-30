@@ -54,7 +54,7 @@ export const WordCounter: React.FC = () => {
             </div>
           </div>
 
-          <textarea
+          <textarea aria-label="Type or paste your text content here"
             rows={8}
             value={text}
             onChange={(e) => setText(e.target.value)}

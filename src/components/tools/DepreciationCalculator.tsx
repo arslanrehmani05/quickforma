@@ -48,8 +48,8 @@ export const DepreciationCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Asset Purchase Cost ($)</label>
-            <input
+            <label htmlFor="depreciation-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">Asset Purchase Cost ($)</label>
+            <input id="depreciation-calculator-field-1"
               type="number"
               value={initialCost}
               onChange={(e) => setInitialCost(Number(e.target.value))}
@@ -58,8 +58,8 @@ export const DepreciationCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Estimated Salvage Value ($)</label>
-            <input
+            <label htmlFor="depreciation-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">Estimated Salvage Value ($)</label>
+            <input id="depreciation-calculator-field-2"
               type="number"
               value={salvageValue}
               onChange={(e) => setSalvageValue(Number(e.target.value))}
@@ -68,8 +68,8 @@ export const DepreciationCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Useful Asset Life (Years)</label>
-            <input
+            <label htmlFor="depreciation-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">Useful Asset Life (Years)</label>
+            <input id="depreciation-calculator-field-3"
               type="number"
               value={usefulLifeYears}
               onChange={(e) => setUsefulLifeYears(Number(e.target.value))}

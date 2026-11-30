@@ -48,8 +48,8 @@ export const LoremIpsumGenerator: React.FC = () => {
 
         <div className="space-y-4">
           <div className="flex items-center gap-4">
-            <label className="text-slate-700 text-xs font-semibold ">Paragraphs:</label>
-            <input
+            <label htmlFor="lorem-ipsum-generator-field-1" className="text-slate-700 text-xs font-semibold ">Paragraphs:</label>
+            <input id="lorem-ipsum-generator-field-1"
               type="number"
               min="1"
               max="10"
@@ -67,7 +67,7 @@ export const LoremIpsumGenerator: React.FC = () => {
                 <span>{copied ? 'Copied' : 'Copy'}</span>
               </button>
             </div>
-            <textarea
+            <textarea aria-label="Output"
               rows={8}
               readOnly
               value={output}

@@ -47,10 +47,10 @@ export const VarianceCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+          <label htmlFor="variance-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
             Dataset Numbers (comma or space separated)
           </label>
-          <textarea
+          <textarea id="variance-calculator-field-1"
             rows={3}
             value={dataText}
             onChange={(e) => setDataText(e.target.value)}

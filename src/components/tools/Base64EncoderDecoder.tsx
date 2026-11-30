@@ -53,7 +53,7 @@ export const Base64EncoderDecoder: React.FC = () => {
             </button>
           </div>
 
-          <textarea
+          <textarea aria-label="Type or paste text"
             rows={4}
             value={input}
             onChange={(e) => setInput(e.target.value)}

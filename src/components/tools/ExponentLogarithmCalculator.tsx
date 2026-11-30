@@ -42,10 +42,10 @@ export const ExponentLogarithmCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="exponent-logarithm-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Value $x$
             </label>
-            <input
+            <input id="exponent-logarithm-calculator-field-1"
               type="number"
               value={inputX}
               onChange={(e) => setInputX(parseFloat(e.target.value) || 0)}
@@ -54,10 +54,10 @@ export const ExponentLogarithmCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="exponent-logarithm-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Base $b$
             </label>
-            <input
+            <input id="exponent-logarithm-calculator-field-2"
               type="number"
               value={baseVal}
               onChange={(e) => setBaseVal(parseFloat(e.target.value) || 0)}

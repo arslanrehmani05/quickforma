@@ -97,14 +97,14 @@ export const WeightedGradeCalculator: React.FC = () => {
           </div>
 
           <div className="space-y-2.5">
-            {categories.map((cat) => (
+            {categories.map((cat, qfRow) => (
               <div
                 key={cat.id}
                 className="grid grid-cols-12 gap-2 items-center bg-slate-50/60 p-3 rounded-2xl border border-slate-200/60"
               >
                 <div className="col-span-5 sm:col-span-6">
-                  <label className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Category Name</label>
-                  <input
+                  <label htmlFor={`weighted-grade-calculator-field-1-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Category Name</label>
+                  <input id={`weighted-grade-calculator-field-1-${qfRow}`}
                     type="text"
                     value={cat.name}
                     onChange={(e) => updateCategory(cat.id, 'name', e.target.value)}
@@ -112,8 +112,8 @@ export const WeightedGradeCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3 sm:col-span-2">
-                  <label className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Weight (%)</label>
-                  <input
+                  <label htmlFor={`weighted-grade-calculator-field-2-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Weight (%)</label>
+                  <input id={`weighted-grade-calculator-field-2-${qfRow}`}
                     type="number"
                     min="0"
                     max="100"
@@ -123,8 +123,8 @@ export const WeightedGradeCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <label className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Score (%)</label>
-                  <input
+                  <label htmlFor={`weighted-grade-calculator-field-3-${qfRow}`} className="block text-[10px] uppercase font-bold text-slate-400 mb-0.5">Score (%)</label>
+                  <input id={`weighted-grade-calculator-field-3-${qfRow}`}
                     type="number"
                     min="0"
                     max="100"
@@ -134,7 +134,7 @@ export const WeightedGradeCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-1 text-right pt-3">
-                  <button
+                  <button aria-label="Remove category" title="Remove category"
                     onClick={() => removeCategory(cat.id)}
                     disabled={categories.length <= 1}
                     className="p-1 text-slate-400 hover:text-rose-600 disabled:opacity-30 rounded-lg transition-colors"

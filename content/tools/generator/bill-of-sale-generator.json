@@ -14,9 +14,36 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BillOfSaleGenerator.tsx",
-        "fingerprintSha256": "6d0ae6852cc00ecd64346e19e92bcafc97b96b6c89d2c8325d740766ad6cf82a",
-        "charCount": 4380,
+        "fingerprintSha256": "3d8087cc3c6d5c80acb037cb1218c7ff3221bb8f271272fdb7ad889858495f53",
+        "charCount": 4688,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-30T04:56:16.561Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-30T04:56:16.561Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BillOfSaleGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
       }
     ]
   },

@@ -40,10 +40,10 @@ export const PaypalFeeCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="paypal-fee-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Payment Amount ($)
             </label>
-            <input
+            <input id="paypal-fee-calculator-field-1"
               type="number"
               value={amount}
               onChange={(e) => setAmount(Number(e.target.value))}

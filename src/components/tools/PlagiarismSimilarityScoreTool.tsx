@@ -60,10 +60,10 @@ export const PlagiarismSimilarityScoreTool: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="plagiarism-similarity-score-tool-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Original Reference Source
             </label>
-            <textarea
+            <textarea id="plagiarism-similarity-score-tool-field-1"
               rows={4}
               value={originalText}
               onChange={(e) => setOriginalText(e.target.value)}
@@ -74,10 +74,10 @@ export const PlagiarismSimilarityScoreTool: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="plagiarism-similarity-score-tool-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Comparison / Suspect Draft
             </label>
-            <textarea
+            <textarea id="plagiarism-similarity-score-tool-field-2"
               rows={4}
               value={suspectText}
               onChange={(e) => setSuspectText(e.target.value)}

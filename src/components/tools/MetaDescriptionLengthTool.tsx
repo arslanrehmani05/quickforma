@@ -55,7 +55,7 @@ export const MetaDescriptionLengthTool: React.FC = () => {
                 {titlePx} px / {titleLimitPx} px max ({titleChars} chars)
               </span>
             </div>
-            <input
+            <input aria-label="Title"
               type="text"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
@@ -77,7 +77,7 @@ export const MetaDescriptionLengthTool: React.FC = () => {
                 {descPx} px / {descLimitPx} px max ({descChars} chars)
               </span>
             </div>
-            <textarea
+            <textarea aria-label="Meta Description"
               rows={3}
               value={metaDesc}
               onChange={(e) => setMetaDesc(e.target.value)}

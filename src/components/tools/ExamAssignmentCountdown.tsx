@@ -46,8 +46,8 @@ export const ExamAssignmentCountdown: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Exam / Deadline Date</label>
-            <input
+            <label htmlFor="exam-assignment-countdown-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Exam / Deadline Date</label>
+            <input id="exam-assignment-countdown-field-1"
               type="date"
               value={examDate}
               onChange={(e) => setExamDate(e.target.value)}
@@ -56,8 +56,8 @@ export const ExamAssignmentCountdown: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Target Preparation Hours Needed</label>
-            <input
+            <label htmlFor="exam-assignment-countdown-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Target Preparation Hours Needed</label>
+            <input id="exam-assignment-countdown-field-2"
               type="number"
               min="1"
               value={targetStudyHours}

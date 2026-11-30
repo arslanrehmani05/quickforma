@@ -90,7 +90,7 @@ export const PasswordGenerator: React.FC = () => {
               <label className="text-xs font-semibold text-slate-700 uppercase">Password Length ({length} characters)</label>
               <span className="text-xs font-mono font-bold text-slate-500">{entropy} Bits Entropy</span>
             </div>
-            <input
+            <input aria-label="Length"
               type="range"
               min="8"
               max="64"

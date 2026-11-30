@@ -14,9 +14,36 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BarcodeGenerator.tsx",
-        "fingerprintSha256": "0b2e2ea702800fd33ce8f1a1311267ebad8601e2174948d2a42e8d4d5092fb23",
-        "charCount": 3361,
+        "fingerprintSha256": "e86ab4ba36c5b43c3446e9a4d59247041d44eaaafe04b0636ba66831f7816624",
+        "charCount": 3428,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-30T04:56:17.142Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-30T04:56:17.142Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BarcodeGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
       }
     ]
   },

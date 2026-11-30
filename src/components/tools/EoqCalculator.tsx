@@ -33,10 +33,10 @@ export const EoqCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="eoq-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Annual Product Demand (Units / Year)
             </label>
-            <input
+            <input id="eoq-calculator-field-1"
               type="number"
               value={annualDemand}
               onChange={(e) => setAnnualDemand(Number(e.target.value))}
@@ -45,10 +45,10 @@ export const EoqCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="eoq-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Fixed Ordering / Setup Cost per Order ($)
             </label>
-            <input
+            <input id="eoq-calculator-field-2"
               type="number"
               value={orderCost}
               onChange={(e) => setOrderCost(Number(e.target.value))}
@@ -57,10 +57,10 @@ export const EoqCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="eoq-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Holding Cost per Unit / Year ($)
             </label>
-            <input
+            <input id="eoq-calculator-field-3"
               type="number"
               value={holdingCost}
               onChange={(e) => setHoldingCost(Number(e.target.value))}

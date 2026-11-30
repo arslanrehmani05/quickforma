@@ -42,8 +42,8 @@ export const ProbabilityCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event A $P(A)$ (0 to 1)</label>
-            <input
+            <label htmlFor="probability-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event A $P(A)$ (0 to 1)</label>
+            <input id="probability-calculator-field-1"
               type="number"
               step="0.05"
               min="0"
@@ -55,8 +55,8 @@ export const ProbabilityCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event B $P(B)$ (0 to 1)</label>
-            <input
+            <label htmlFor="probability-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event B $P(B)$ (0 to 1)</label>
+            <input id="probability-calculator-field-2"
               type="number"
               step="0.05"
               min="0"

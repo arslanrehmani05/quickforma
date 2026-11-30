@@ -81,10 +81,10 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 p-4 bg-slate-50 rounded-2xl border border-slate-200">
           <div className="sm:col-span-1">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="honors-ap-ib-gpa-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               District Weight Policy
             </label>
-            <select
+            <select id="honors-ap-ib-gpa-calculator-field-1"
               value={weightPolicy}
               onChange={(e) => setWeightPolicy(e.target.value as any)}
               className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white"
@@ -98,10 +98,10 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
           {weightPolicy === "custom" && (
             <>
               <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                <label htmlFor="honors-ap-ib-gpa-calculator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
                   Honors Added Weight
                 </label>
-                <input
+                <input id="honors-ap-ib-gpa-calculator-field-2"
                   type="number"
                   step="0.1"
                   min="0"
@@ -112,10 +112,10 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                <label htmlFor="honors-ap-ib-gpa-calculator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
                   AP / IB Added Weight
                 </label>
-                <input
+                <input id="honors-ap-ib-gpa-calculator-field-3"
                   type="number"
                   step="0.1"
                   min="0"
@@ -147,7 +147,7 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
             {courses.map((c) => (
               <div key={c.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-5">
-                  <input
+                  <input aria-label="Name"
                     type="text"
                     value={c.name}
                     onChange={(e) => updateCourse(c.id, "name", e.target.value)}
@@ -155,7 +155,7 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <select
+                  <select aria-label="Type"
                     value={c.type}
                     onChange={(e) => updateCourse(c.id, "type", e.target.value as any)}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
@@ -166,7 +166,7 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
                   </select>
                 </div>
                 <div className="col-span-2">
-                  <select
+                  <select aria-label="Grade"
                     value={c.grade}
                     onChange={(e) => updateCourse(c.id, "grade", e.target.value as any)}
                     className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
@@ -179,7 +179,7 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
                   </select>
                 </div>
                 <div className="col-span-1">
-                  <input
+                  <input aria-label="Credits"
                     type="number"
                     min="0.5"
                     step="0.5"
@@ -189,7 +189,7 @@ export const HonorsApIbGpaCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeCourse(c.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove course" title="Remove course" onClick={() => removeCourse(c.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

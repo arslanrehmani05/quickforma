@@ -94,8 +94,8 @@ export const InvoiceGenerator: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">Currency</label>
-                <select
+                <label htmlFor="invoice-generator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Currency</label>
+                <select id="invoice-generator-field-1"
                   value={data.currency}
                   onChange={(e) => setData({ ...data, currency: e.target.value })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm text-slate-900 outline-none focus:border-indigo-600 focus:ring-2 focus:ring-indigo-600/20"
@@ -110,8 +110,8 @@ export const InvoiceGenerator: React.FC = () => {
                 </select>
               </div>
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">Invoice Number</label>
-                <input
+                <label htmlFor="invoice-generator-field-2" className="block text-xs font-semibold text-slate-600 mb-1">Invoice Number</label>
+                <input id="invoice-generator-field-2"
                   type="text"
                   value={data.invoiceNumber}
                   onChange={(e) => setData({ ...data, invoiceNumber: e.target.value })}
@@ -122,8 +122,8 @@ export const InvoiceGenerator: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">Invoice Date</label>
-                <input
+                <label htmlFor="invoice-generator-field-3" className="block text-xs font-semibold text-slate-600 mb-1">Invoice Date</label>
+                <input id="invoice-generator-field-3"
                   type="date"
                   value={data.date}
                   onChange={(e) => setData({ ...data, date: e.target.value })}
@@ -131,8 +131,8 @@ export const InvoiceGenerator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">Due Date</label>
-                <input
+                <label htmlFor="invoice-generator-field-4" className="block text-xs font-semibold text-slate-600 mb-1">Due Date</label>
+                <input id="invoice-generator-field-4"
                   type="date"
                   value={data.dueDate}
                   onChange={(e) => setData({ ...data, dueDate: e.target.value })}
@@ -147,21 +147,21 @@ export const InvoiceGenerator: React.FC = () => {
               {/* Sender Details */}
               <div className="space-y-2">
                 <span className="text-xs font-bold text-slate-800">Your Business (Sender)</span>
-                <input
+                <input aria-label="Business Name"
                   type="text"
                   placeholder="Business Name"
                   value={data.senderName}
                   onChange={(e) => setData({ ...data, senderName: e.target.value })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                 />
-                <input
+                <input aria-label="Business Email"
                   type="email"
                   placeholder="Business Email"
                   value={data.senderEmail}
                   onChange={(e) => setData({ ...data, senderEmail: e.target.value })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                 />
-                <textarea
+                <textarea aria-label="Business Address"
                   placeholder="Business Address"
                   rows={2}
                   value={data.senderAddress}
@@ -173,21 +173,21 @@ export const InvoiceGenerator: React.FC = () => {
               {/* Client Details */}
               <div className="space-y-2">
                 <span className="text-xs font-bold text-slate-800">Client Details (Recipient)</span>
-                <input
+                <input aria-label="Client Name / Company"
                   type="text"
                   placeholder="Client Name / Company"
                   value={data.clientName}
                   onChange={(e) => setData({ ...data, clientName: e.target.value })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                 />
-                <input
+                <input aria-label="Client Email"
                   type="email"
                   placeholder="Client Email"
                   value={data.clientEmail}
                   onChange={(e) => setData({ ...data, clientEmail: e.target.value })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                 />
-                <textarea
+                <textarea aria-label="Client Address"
                   placeholder="Client Address"
                   rows={2}
                   value={data.clientAddress}
@@ -212,15 +212,15 @@ export const InvoiceGenerator: React.FC = () => {
 
             <div className="space-y-3">
               {data.items.map((item) => (
-                <div key={item.id} className="flex gap-2 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                  <input
+                <div key={item.id} className="flex flex-wrap sm:flex-nowrap gap-2 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
+                  <input aria-label="Description"
                     type="text"
                     placeholder="Description"
                     value={item.description}
                     onChange={(e) => updateItem(item.id, 'description', e.target.value)}
-                    className="flex-1 bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
+                    className="w-full sm:w-auto sm:flex-1 min-w-0 bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                   />
-                  <input
+                  <input aria-label="Qty"
                     type="number"
                     min="1"
                     placeholder="Qty"
@@ -228,7 +228,7 @@ export const InvoiceGenerator: React.FC = () => {
                     onChange={(e) => updateItem(item.id, 'quantity', Number(e.target.value))}
                     className="w-16 bg-white border border-slate-300 rounded-xl px-2 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600 text-center"
                   />
-                  <input
+                  <input aria-label="Rate"
                     type="number"
                     min="0"
                     placeholder="Rate"
@@ -236,7 +236,7 @@ export const InvoiceGenerator: React.FC = () => {
                     onChange={(e) => updateItem(item.id, 'rate', Number(e.target.value))}
                     className="w-20 bg-white border border-slate-300 rounded-xl px-2 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600 text-right"
                   />
-                  <button
+                  <button aria-label="Remove item" title="Remove item"
                     onClick={() => removeItem(item.id)}
                     className="p-1.5 text-slate-400 hover:text-rose-600 rounded-lg hover:bg-rose-50 transition-colors"
                   >
@@ -249,8 +249,8 @@ export const InvoiceGenerator: React.FC = () => {
             {/* Tax & Discounts */}
             <div className="grid grid-cols-2 gap-4 pt-2">
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">Discount Rate (%)</label>
-                <input
+                <label htmlFor="invoice-generator-field-5" className="block text-xs font-semibold text-slate-600 mb-1">Discount Rate (%)</label>
+                <input id="invoice-generator-field-5"
                   type="number"
                   min="0"
                   max="100"
@@ -260,8 +260,8 @@ export const InvoiceGenerator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-xs font-semibold text-slate-600 mb-1">Tax Rate (%)</label>
-                <input
+                <label htmlFor="invoice-generator-field-6" className="block text-xs font-semibold text-slate-600 mb-1">Tax Rate (%)</label>
+                <input id="invoice-generator-field-6"
                   type="number"
                   min="0"
                   max="100"

@@ -70,7 +70,7 @@ export const StudentBudgetPlanner: React.FC = () => {
                 className="grid grid-cols-12 gap-2 items-center bg-slate-50/60 p-2.5 rounded-2xl border border-slate-200/60"
               >
                 <div className="col-span-5 sm:col-span-6">
-                  <input
+                  <input aria-label="Name"
                     type="text"
                     value={item.name}
                     onChange={(e) => updateItem(item.id, 'name', e.target.value)}
@@ -78,7 +78,7 @@ export const StudentBudgetPlanner: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <select
+                  <select aria-label="Type"
                     value={item.type}
                     onChange={(e) => updateItem(item.id, 'type', e.target.value as any)}
                     className="w-full bg-white border border-slate-200 rounded-xl px-2 py-1.5 text-xs sm:text-sm text-slate-900 outline-none focus:border-indigo-600"
@@ -88,7 +88,7 @@ export const StudentBudgetPlanner: React.FC = () => {
                   </select>
                 </div>
                 <div className="col-span-3 sm:col-span-2">
-                  <input
+                  <input aria-label="Amount"
                     type="number"
                     min="0"
                     value={item.amount}
@@ -97,7 +97,7 @@ export const StudentBudgetPlanner: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-1 text-right">
-                  <button
+                  <button aria-label="Remove item" title="Remove item"
                     onClick={() => removeItem(item.id)}
                     disabled={items.length <= 1}
                     className="p-1 text-slate-400 hover:text-rose-600 disabled:opacity-30 rounded-lg transition-colors"

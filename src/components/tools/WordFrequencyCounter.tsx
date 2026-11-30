@@ -68,8 +68,8 @@ export const WordFrequencyCounter: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Text to Analyze</label>
-          <textarea
+          <label htmlFor="word-frequency-counter-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Text to Analyze</label>
+          <textarea id="word-frequency-counter-field-1"
             rows={5}
             value={inputText}
             onChange={(e) => setInputText(e.target.value)}

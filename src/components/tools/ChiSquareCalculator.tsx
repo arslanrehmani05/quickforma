@@ -80,7 +80,7 @@ export const ChiSquareCalculator: React.FC = () => {
             {rows.map((r) => (
               <div key={r.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-5">
-                  <input
+                  <input aria-label="Category"
                     type="text"
                     value={r.category}
                     onChange={(e) => updateRow(r.id, "category", e.target.value)}
@@ -90,7 +90,7 @@ export const ChiSquareCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">Obs:</span>
-                    <input
+                    <input aria-label="Obs"
                       type="number"
                       min={0}
                       value={r.observed}
@@ -102,7 +102,7 @@ export const ChiSquareCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">Exp:</span>
-                    <input
+                    <input aria-label="Exp"
                       type="number"
                       min={0.1}
                       step="0.1"
@@ -113,7 +113,7 @@ export const ChiSquareCalculator: React.FC = () => {
                   </div>
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeRow(r.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove row" title="Remove row" onClick={() => removeRow(r.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

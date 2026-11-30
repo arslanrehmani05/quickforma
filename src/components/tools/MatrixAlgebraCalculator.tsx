@@ -58,10 +58,10 @@ export const MatrixAlgebraCalculator: React.FC = () => {
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-800">Matrix A</h3>
             <div className="grid grid-cols-2 gap-2">
-              <input type="number" value={a11} onChange={(e) => setA11(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
-              <input type="number" value={a12} onChange={(e) => setA12(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
-              <input type="number" value={a21} onChange={(e) => setA21(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
-              <input type="number" value={a22} onChange={(e) => setA22(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="A11" type="number" value={a11} onChange={(e) => setA11(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="A12" type="number" value={a12} onChange={(e) => setA12(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="A21" type="number" value={a21} onChange={(e) => setA21(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="A22" type="number" value={a22} onChange={(e) => setA22(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
             </div>
             <p className="text-xs text-slate-500 text-center font-mono">
               det(A) = ({a11} × {a22}) - ({a12} × {a21}) = {detA}
@@ -71,10 +71,10 @@ export const MatrixAlgebraCalculator: React.FC = () => {
           <div className="p-4 bg-slate-50 rounded-2xl border border-slate-200 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-800">Matrix B</h3>
             <div className="grid grid-cols-2 gap-2">
-              <input type="number" value={b11} onChange={(e) => setB11(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
-              <input type="number" value={b12} onChange={(e) => setB12(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
-              <input type="number" value={b21} onChange={(e) => setB21(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
-              <input type="number" value={b22} onChange={(e) => setB22(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="B11" type="number" value={b11} onChange={(e) => setB11(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="B12" type="number" value={b12} onChange={(e) => setB12(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="B21" type="number" value={b21} onChange={(e) => setB21(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
+              <input aria-label="B22" type="number" value={b22} onChange={(e) => setB22(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
             </div>
             <p className="text-xs text-slate-500 text-center font-mono">det(B) = {b11 * b22 - b12 * b21}</p>
           </div>

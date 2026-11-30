@@ -65,8 +65,8 @@ export const BarcodeGenerator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Barcode Text / Numbers</label>
-              <input
+              <label htmlFor="barcode-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Barcode Text / Numbers</label>
+              <input id="barcode-generator-field-1"
                 type="text"
                 value={text}
                 onChange={(e) => setText(e.target.value)}

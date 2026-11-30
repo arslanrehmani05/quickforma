@@ -69,10 +69,10 @@ export const SequenceSeriesCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="sequence-series-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               First Term ($a_1$)
             </label>
-            <input
+            <input id="sequence-series-calculator-field-1"
               type="number"
               value={firstTerm}
               onChange={(e) => setFirstTerm(parseFloat(e.target.value) || 0)}
@@ -81,10 +81,10 @@ export const SequenceSeriesCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="sequence-series-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               {seqType === 'arithmetic' ? 'Common Difference (d)' : 'Common Ratio (r)'}
             </label>
-            <input
+            <input id="sequence-series-calculator-field-2"
               type="number"
               value={commonDiffRatio}
               onChange={(e) => setCommonDiffRatio(parseFloat(e.target.value) || 0)}
@@ -93,10 +93,10 @@ export const SequenceSeriesCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="sequence-series-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Number of Terms ($n$)
             </label>
-            <input
+            <input id="sequence-series-calculator-field-3"
               type="number"
               min="1"
               value={nTerms}

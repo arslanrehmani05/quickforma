@@ -31,8 +31,8 @@ export const GpaScaleConverter: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Your Current GPA</label>
-            <input
+            <label htmlFor="gpa-scale-converter-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Your Current GPA</label>
+            <input id="gpa-scale-converter-field-1"
               type="number"
               step="0.01"
               min="0"

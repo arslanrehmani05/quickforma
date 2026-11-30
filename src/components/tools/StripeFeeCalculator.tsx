@@ -42,10 +42,10 @@ export const StripeFeeCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="stripe-fee-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Target Invoice / Payment Amount ($)
             </label>
-            <input
+            <input id="stripe-fee-calculator-field-1"
               type="number"
               value={amount}
               onChange={(e) => setAmount(Number(e.target.value))}

@@ -66,8 +66,8 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
           {/* Inputs Column */}
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-1">Target Annual Take-Home ($)</label>
-              <input
+              <label htmlFor="freelance-hourly-rate-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-1">Target Annual Take-Home ($)</label>
+              <input id="freelance-hourly-rate-calculator-field-1"
                 type="number"
                 value={targetSalary}
                 onChange={(e) => setTargetSalary(Number(e.target.value))}
@@ -76,8 +76,8 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
             </div>
 
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-1">Annual Business Overhead Expenses ($)</label>
-              <input
+              <label htmlFor="freelance-hourly-rate-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-1">Annual Business Overhead Expenses ($)</label>
+              <input id="freelance-hourly-rate-calculator-field-2"
                 type="number"
                 value={expenses}
                 onChange={(e) => setExpenses(Number(e.target.value))}
@@ -87,8 +87,8 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-1">Tax Buffer (%)</label>
-                <input
+                <label htmlFor="freelance-hourly-rate-calculator-field-3" className="block text-slate-700 text-xs font-semibold  mb-1">Tax Buffer (%)</label>
+                <input id="freelance-hourly-rate-calculator-field-3"
                   type="number"
                   value={taxRate}
                   onChange={(e) => setTaxRate(Number(e.target.value))}
@@ -96,8 +96,8 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-1">Vacation (Weeks)</label>
-                <input
+                <label htmlFor="freelance-hourly-rate-calculator-field-4" className="block text-slate-700 text-xs font-semibold  mb-1">Vacation (Weeks)</label>
+                <input id="freelance-hourly-rate-calculator-field-4"
                   type="number"
                   value={vacationWeeks}
                   onChange={(e) => setVacationWeeks(Number(e.target.value))}
@@ -108,8 +108,8 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-1">Hours / Week</label>
-                <input
+                <label htmlFor="freelance-hourly-rate-calculator-field-5" className="block text-slate-700 text-xs font-semibold  mb-1">Hours / Week</label>
+                <input id="freelance-hourly-rate-calculator-field-5"
                   type="number"
                   value={workHoursPerWeek}
                   onChange={(e) => setWorkHoursPerWeek(Number(e.target.value))}
@@ -117,8 +117,8 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-1">Unbillable Admin (%)</label>
-                <input
+                <label htmlFor="freelance-hourly-rate-calculator-field-6" className="block text-slate-700 text-xs font-semibold  mb-1">Unbillable Admin (%)</label>
+                <input id="freelance-hourly-rate-calculator-field-6"
                   type="number"
                   value={unbillablePercent}
                   onChange={(e) => setUnbillablePercent(Number(e.target.value))}

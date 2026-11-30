@@ -134,8 +134,8 @@ Name/Title: __________________________
 
         <div className="space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Collaboration Purpose & Scope</label>
-            <textarea
+            <label htmlFor="memorandum-of-understanding-generator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Collaboration Purpose & Scope</label>
+            <textarea id="memorandum-of-understanding-generator-field-1"
               rows={2}
               value={collaborationObjective}
               onChange={(e) => setCollaborationObjective(e.target.value)}
@@ -144,8 +144,8 @@ Name/Title: __________________________
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1">{partyAName} Responsibilities</label>
-              <textarea
+              <label htmlFor="memorandum-of-understanding-generator-field-2" className="block text-xs font-semibold text-slate-700 mb-1">{partyAName} Responsibilities</label>
+              <textarea id="memorandum-of-understanding-generator-field-2"
                 rows={3}
                 value={partyARole}
                 onChange={(e) => setPartyARole(e.target.value)}
@@ -153,8 +153,8 @@ Name/Title: __________________________
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1">{partyBName} Responsibilities</label>
-              <textarea
+              <label htmlFor="memorandum-of-understanding-generator-field-3" className="block text-xs font-semibold text-slate-700 mb-1">{partyBName} Responsibilities</label>
+              <textarea id="memorandum-of-understanding-generator-field-3"
                 rows={3}
                 value={partyBRole}
                 onChange={(e) => setPartyBRole(e.target.value)}

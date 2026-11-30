@@ -203,7 +203,7 @@ export const FinalGradeCalculator: React.FC = () => {
               <div className="space-y-3">
                 {components.map((c) => (
                   <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                    <input
+                    <input aria-label="Component Name (e.g. Midterm Exam)"
                       type="text"
                       placeholder="Component Name (e.g. Midterm Exam)"
                       value={c.name}
@@ -212,7 +212,7 @@ export const FinalGradeCalculator: React.FC = () => {
                     />
 
                     <div className="col-span-3 sm:col-span-3 flex items-center gap-1 bg-white px-2.5 py-1.5 rounded-xl border border-slate-300">
-                      <input
+                      <input aria-label="Weight"
                         type="number"
                         min="0"
                         max="100"
@@ -225,7 +225,7 @@ export const FinalGradeCalculator: React.FC = () => {
                     </div>
 
                     <div className="col-span-3 sm:col-span-2 flex items-center gap-1 bg-white px-2.5 py-1.5 rounded-xl border border-slate-300">
-                      <input
+                      <input aria-label="Score"
                         type="number"
                         min="0"
                         max="100"
@@ -237,7 +237,7 @@ export const FinalGradeCalculator: React.FC = () => {
                       <span className="text-xs text-slate-400 font-bold">%</span>
                     </div>
 
-                    <button
+                    <button aria-label="Remove component" title="Remove component"
                       onClick={() => removeComponent(c.id, 'current')}
                       disabled={components.length <= 1}
                       className="col-span-1 p-2 text-slate-400 hover:text-rose-600 disabled:opacity-30 flex justify-center"
@@ -296,7 +296,7 @@ export const FinalGradeCalculator: React.FC = () => {
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
               <label className="block text-slate-700 text-xs font-semibold ">Target Final Course Grade Goal</label>
               <div className="flex items-center gap-2 max-w-xs">
-                <input
+                <input aria-label="Target grade"
                   type="number"
                   min="0"
                   max="100"
@@ -317,7 +317,7 @@ export const FinalGradeCalculator: React.FC = () => {
               <div className="space-y-3">
                 {components.map((c) => (
                   <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                    <input
+                    <input aria-label="Component Name"
                       type="text"
                       placeholder="Component Name"
                       value={c.name}
@@ -326,7 +326,7 @@ export const FinalGradeCalculator: React.FC = () => {
                     />
 
                     <div className="col-span-3 sm:col-span-3 flex items-center gap-1 bg-white px-2.5 py-1.5 rounded-xl border border-slate-300">
-                      <input
+                      <input aria-label="Weight"
                         type="number"
                         min="0"
                         max="100"
@@ -339,7 +339,7 @@ export const FinalGradeCalculator: React.FC = () => {
                     </div>
 
                     <div className="col-span-3 sm:col-span-2 flex items-center gap-1 bg-white px-2.5 py-1.5 rounded-xl border border-slate-300">
-                      <input
+                      <input aria-label="Score"
                         type="number"
                         min="0"
                         max="100"
@@ -351,7 +351,7 @@ export const FinalGradeCalculator: React.FC = () => {
                       <span className="text-xs text-slate-400 font-bold">%</span>
                     </div>
 
-                    <button
+                    <button aria-label="Remove component" title="Remove component"
                       onClick={() => removeComponent(c.id, 'needed')}
                       disabled={components.length <= 1}
                       className="col-span-1 p-2 text-slate-400 hover:text-rose-600 disabled:opacity-30 flex justify-center"
@@ -440,7 +440,7 @@ export const FinalGradeCalculator: React.FC = () => {
               <div className="space-y-3">
                 {whatIfComponents.map((c) => (
                   <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                    <input
+                    <input aria-label="Component Name"
                       type="text"
                       placeholder="Component Name"
                       value={c.name}
@@ -449,7 +449,7 @@ export const FinalGradeCalculator: React.FC = () => {
                     />
 
                     <div className="col-span-2 sm:col-span-2 flex items-center gap-1 bg-white px-2 py-1.5 rounded-xl border border-slate-300">
-                      <input
+                      <input aria-label="Wt"
                         type="number"
                         min="0"
                         max="100"
@@ -464,7 +464,7 @@ export const FinalGradeCalculator: React.FC = () => {
                     <div className="col-span-5 sm:col-span-5 grid grid-cols-2 gap-1.5">
                       <div>
                         <span className="text-[10px] text-slate-400 font-bold block uppercase">Current</span>
-                        <input
+                        <input aria-label="Current"
                           type="number"
                           min="0"
                           max="100"
@@ -476,7 +476,7 @@ export const FinalGradeCalculator: React.FC = () => {
 
                       <div>
                         <span className="text-[10px] text-indigo-600 font-bold block uppercase">What-If</span>
-                        <input
+                        <input aria-label="What-If"
                           type="number"
                           min="0"
                           max="100"
@@ -487,7 +487,7 @@ export const FinalGradeCalculator: React.FC = () => {
                       </div>
                     </div>
 
-                    <button
+                    <button aria-label="Remove component" title="Remove component"
                       onClick={() => removeComponent(c.id, 'whatif')}
                       disabled={whatIfComponents.length <= 1}
                       className="col-span-1 p-2 text-slate-400 hover:text-rose-600 disabled:opacity-30 flex justify-center"

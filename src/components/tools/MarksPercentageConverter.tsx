@@ -32,10 +32,10 @@ export const MarksPercentageConverter: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="marks-percentage-converter-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Marks Scored / Obtained
             </label>
-            <input
+            <input id="marks-percentage-converter-field-1"
               type="number"
               min="0"
               value={marks}
@@ -45,10 +45,10 @@ export const MarksPercentageConverter: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="marks-percentage-converter-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Total / Maximum Marks
             </label>
-            <input
+            <input id="marks-percentage-converter-field-2"
               type="number"
               min="1"
               value={maxMarks}

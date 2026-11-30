@@ -52,10 +52,10 @@ export const StudyHoursPerCreditCalculator: React.FC = () => {
             onChange={(e) => setCreditHours(Math.max(1, Number(e.target.value)))}
           />
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="study-hours-per-credit-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Study Ratio (Hrs : Credit)
             </label>
-            <select
+            <select id="study-hours-per-credit-calculator-field-1"
               value={studyRatio}
               onChange={(e) => setStudyRatio(Number(e.target.value))}
               className="w-full text-sm font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white"

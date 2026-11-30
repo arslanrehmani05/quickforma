@@ -75,7 +75,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
             {skus.map((s) => (
               <div key={s.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-4">
-                  <input
+                  <input aria-label="SKU"
                     type="text"
                     value={s.sku}
                     onChange={(e) => updateSku(s.id, "sku", e.target.value)}
@@ -83,7 +83,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Units"
                     type="number"
                     min={0}
                     placeholder="Units"
@@ -94,7 +94,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                   <span className="text-[10px] text-slate-400 block text-center">Units Sold</span>
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Price"
                     type="number"
                     min={0}
                     step="0.01"
@@ -106,7 +106,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                   <span className="text-[10px] text-slate-400 block text-center">Price ($)</span>
                 </div>
                 <div className="col-span-3">
-                  <input
+                  <input aria-label="COGS"
                     type="number"
                     min={0}
                     step="0.01"
@@ -118,7 +118,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
                   <span className="text-[10px] text-slate-400 block text-center">Unit COGS ($)</span>
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeSku(s.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove sku" title="Remove sku" onClick={() => removeSku(s.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

@@ -99,8 +99,8 @@ export const TextCleanerSanitizer: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold text-slate-700">Raw Source Text ({inputText.length} chars)</label>
-            <textarea
+            <label htmlFor="text-cleaner-sanitizer-field-1" className="text-xs font-semibold text-slate-700">Raw Source Text ({inputText.length} chars)</label>
+            <textarea id="text-cleaner-sanitizer-field-1"
               rows={10}
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
@@ -113,7 +113,7 @@ export const TextCleanerSanitizer: React.FC = () => {
               <label className="text-xs font-semibold text-slate-700">Sanitized Output ({outputText.length} chars)</label>
               <CopyButton textToCopy={outputText} variant="ghost" />
             </div>
-            <textarea
+            <textarea aria-label="Output text"
               readOnly
               rows={10}
               value={outputText}

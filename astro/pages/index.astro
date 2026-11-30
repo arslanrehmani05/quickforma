@@ -16,47 +16,64 @@ const total = TOOLS_CATALOG.length;
 const title = 'QuickForma | Free Client-Side Utility Tools & Business Calculators'; // kept identical to the Vite site's rendered home title
 const description =
   '500+ free online business, financial, and developer tools. Instant invoice generator, ROI calculators, tax estimators, GPA converters, word counter, and unit converters. 100% private, client-side.';
+const quick = [
+  { label: 'Invoice generator', href: '/tools/invoice-generator' },
+  { label: 'Payroll tax', href: '/tools/payroll-tax-estimator' },
+  { label: 'GPA calculator', href: '/tools/gpa-calculator' },
+  { label: 'JSON formatter', href: '/tools/json-formatter-validator' },
+  { label: 'QR code', href: '/tools/qr-code-generator' },
+  { label: 'ROI calculator', href: '/tools/roi-calculator' },
+];
 const jsonLd = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: 'QuickForma', url: 'https://www.quickforma.com' }];
 ---
 <BaseLayout title={title} description={description} canonicalPath="/" jsonLd={jsonLd} current="home">
-  <div class="space-y-12 py-4">
-    <section class="text-center space-y-4 max-w-4xl mx-auto px-4 pt-2">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold">
-        <span>Universal Tool Platform • {total} Free Utilities</span>
-      </div>
-      <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight">Instant Utilities for Business, Students &amp; Developers</h1>
-      <p class="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+  <div class="space-y-10 sm:space-y-12 py-2 sm:py-4">
+    <section class="text-center space-y-4 max-w-4xl mx-auto px-1 sm:px-4 pt-2" aria-labelledby="home-h1">
+      <p class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold">Universal Tool Platform • {total} Free Utilities</p>
+      <h1 id="home-h1" class="text-[1.75rem] leading-[1.15] sm:text-5xl font-extrabold text-slate-900 tracking-tight text-balance">Instant Utilities for Business, Students &amp; Developers</h1>
+      <p class="text-slate-600 text-[15px] sm:text-base max-w-2xl mx-auto leading-relaxed">
         Zero sign-ups, zero email paywalls, and zero server uploads. Every invoice generator, GPA calculator, code formatter, and financial estimator executes 100% locally in browser RAM.
       </p>
       <TrustBadgesStatic />
     </section>
 
-    <section class="space-y-6 max-w-5xl mx-auto" aria-labelledby="hubs-heading">
-      <h2 id="hubs-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">Browse by Hub</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    <section aria-label="Search tools" class="max-w-2xl mx-auto w-full space-y-3 -mt-2">
+      <a href="#all-tools" data-search-trigger aria-label={`Search all ${total} tools`} class="flex items-center gap-3 w-full h-14 px-5 rounded-2xl bg-white border border-slate-300 shadow-sm hover:border-indigo-400 hover:shadow-md text-slate-500 transition">
+        <svg viewBox="0 0 24 24" class="w-5 h-5 shrink-0 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+        <span class="flex-1 truncate text-[15px]">Search {total} tools: invoice, GPA, JSON…</span>
+        <kbd class="hidden sm:inline px-1.5 py-0.5 rounded bg-slate-50 border border-slate-200 text-[10px] font-mono text-slate-500">⌘K</kbd>
+      </a>
+      <ul class="flex flex-wrap justify-center gap-2 text-xs" aria-label="Popular searches">
+        {quick.map((q) => (<li><a href={q.href} class="inline-flex items-center min-h-11 sm:min-h-9 px-3.5 rounded-xl bg-white border border-slate-200 text-slate-700 font-semibold hover:border-indigo-300 hover:text-indigo-700 transition-colors">{q.label}</a></li>))}
+      </ul>
+    </section>
+
+    <section class="space-y-5 max-w-5xl mx-auto" aria-labelledby="hubs-heading">
+      <h2 id="hubs-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">Browse by hub</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
         {VERTICALS.map((v) => (
-          <a href={hubPath(v.id)} class="p-6 rounded-2xl bg-white border border-slate-200/90 hover:border-indigo-600 transition-all shadow-sm hover:shadow-md space-y-2 group">
-            <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">{v.name} <span class="text-xs font-mono text-slate-500">({counts[v.id]})</span></h3>
-            <p class="text-xs text-slate-600 leading-relaxed">{v.description}</p>
+          <a href={hubPath(v.id)} class="group p-4 sm:p-6 rounded-2xl bg-white border border-slate-200/90 hover:border-indigo-500 hover:shadow-md transition-all space-y-1.5">
+            <h3 class="flex items-baseline justify-between gap-3 text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors"><span>{v.name}</span> <span class="text-xs font-medium text-slate-500">{counts[v.id]} tools</span></h3>
+            <p class="text-sm text-slate-600 leading-relaxed line-clamp-2">{v.description}</p>
           </a>
         ))}
-        <a href="/mind" class="p-6 rounded-2xl bg-white border border-slate-200/90 hover:border-indigo-600 transition-all shadow-sm hover:shadow-md space-y-2 group">
-          <h3 class="text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors">QuickForma Mind <span class="text-xs font-mono text-slate-500">(32 games)</span></h3>
-          <p class="text-xs text-slate-600 leading-relaxed">Cognitive challenges: calculation speed, working memory, attention, spatial reasoning, logic &amp; planning</p>
+        <a href="/mind" class="group p-4 sm:p-6 rounded-2xl bg-white border border-slate-200/90 hover:border-indigo-500 hover:shadow-md transition-all space-y-1.5">
+          <h3 class="flex items-baseline justify-between gap-3 text-base font-bold text-slate-900 group-hover:text-indigo-600 transition-colors"><span>QuickForma Mind</span> <span class="text-xs font-medium text-slate-500">32 games</span></h3>
+          <p class="text-sm text-slate-600 leading-relaxed line-clamp-2">Cognitive challenges: calculation speed, working memory, attention, spatial reasoning, logic &amp; planning</p>
         </a>
       </div>
     </section>
 
-    <section class="space-y-6 max-w-5xl mx-auto" aria-labelledby="popular-heading">
-      <h2 id="popular-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">Popular Tools</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    <section class="space-y-5 max-w-5xl mx-auto" aria-labelledby="popular-heading">
+      <h2 id="popular-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">Popular tools</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-5">
         {popular.map((tool) => <ToolCardLink tool={tool} />)}
       </div>
     </section>
 
-    <section id="all-tools" class="space-y-6 max-w-5xl mx-auto scroll-mt-24" aria-labelledby="all-heading">
-      <h2 id="all-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">All {total} Tools</h2>
-      <ToolDirectory tools={TOOLS_CATALOG} variant="links" placeholder={`Search all ${total} tools (e.g. invoice, GPA, JSON, fraction, Stripe)...`} idPrefix="all" />
+    <section id="all-tools" class="space-y-6 max-w-5xl mx-auto scroll-mt-20" aria-labelledby="all-heading">
+      <h2 id="all-heading" class="text-xl sm:text-2xl font-bold text-slate-900 text-center">All {total} tools</h2>
+      <ToolDirectory tools={TOOLS_CATALOG} variant="links" idPrefix="all" showFilter={false} collapsible />
     </section>
   </div>
 </BaseLayout>

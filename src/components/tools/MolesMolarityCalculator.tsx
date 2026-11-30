@@ -36,8 +36,8 @@ export const MolesMolarityCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Solute Mass ($m$ in grams)</label>
-            <DraftInput
+            <label htmlFor="moles-molarity-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Solute Mass ($m$ in grams)</label>
+            <DraftInput id="moles-molarity-calculator-field-1"
               type="number"
               value={mass}
               onChange={(e) => setMass(parseFloat(e.target.value) || 0)}
@@ -46,8 +46,8 @@ export const MolesMolarityCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Molar Mass ($M$ in g/mol)</label>
-            <DraftInput
+            <label htmlFor="moles-molarity-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Molar Mass ($M$ in g/mol)</label>
+            <DraftInput id="moles-molarity-calculator-field-2"
               type="number"
               min="0.01"
               value={molarMass}
@@ -57,8 +57,8 @@ export const MolesMolarityCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Solution Volume ($V$ in Liters)</label>
-            <DraftInput
+            <label htmlFor="moles-molarity-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Solution Volume ($V$ in Liters)</label>
+            <DraftInput id="moles-molarity-calculator-field-3"
               type="number"
               min="0.001"
               value={volume}

@@ -49,10 +49,10 @@ export const PValueCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="pvalue-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Distribution Type
             </label>
-            <select
+            <select id="pvalue-calculator-field-1"
               value={testType}
               onChange={(e) => setTestType(e.target.value as any)}
               className="w-full text-sm font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white"

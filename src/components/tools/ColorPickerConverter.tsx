@@ -34,8 +34,8 @@ export const ColorPickerConverter: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Select Color</label>
-              <input
+              <label htmlFor="color-picker-converter-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Select Color</label>
+              <input id="color-picker-converter-field-1"
                 type="color"
                 value={hex}
                 onChange={(e) => setHex(e.target.value)}
@@ -43,8 +43,8 @@ export const ColorPickerConverter: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">HEX Value</label>
-              <input
+              <label htmlFor="color-picker-converter-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">HEX Value</label>
+              <input id="color-picker-converter-field-2"
                 type="text"
                 value={hex}
                 onChange={(e) => setHex(e.target.value)}

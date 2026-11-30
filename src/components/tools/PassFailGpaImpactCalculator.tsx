@@ -69,8 +69,8 @@ export const PassFailGpaImpactCalculator: React.FC = () => {
             min={1}
           />
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Expected Course Letter Grade</label>
-            <select
+            <label htmlFor="pass-fail-gpa-impact-calculator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Expected Course Letter Grade</label>
+            <select id="pass-fail-gpa-impact-calculator-field-1"
               value={projectedGrade}
               onChange={(e) => setProjectedGrade(Number(e.target.value))}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-indigo-600"

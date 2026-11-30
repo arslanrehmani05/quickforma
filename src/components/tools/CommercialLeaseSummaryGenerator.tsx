@@ -63,16 +63,16 @@ CRITICAL DATES & OPTIONS:
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Rentable Area (RSF)</label>
-            <input type="number" value={rentableSqFt} onChange={(e) => setRentableSqFt(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="commercial-lease-summary-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Rentable Area (RSF)</label>
+            <input id="commercial-lease-summary-generator-field-1" type="number" value={rentableSqFt} onChange={(e) => setRentableSqFt(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Base Rent ($ / RSF / Yr)</label>
-            <input type="number" step="0.5" value={baseRentPerSqFt} onChange={(e) => setBaseRentPerSqFt(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="commercial-lease-summary-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Base Rent ($ / RSF / Yr)</label>
+            <input id="commercial-lease-summary-generator-field-2" type="number" step="0.5" value={baseRentPerSqFt} onChange={(e) => setBaseRentPerSqFt(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Lease Structure</label>
-            <select value={leaseType} onChange={(e) => setLeaseType(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            <label htmlFor="commercial-lease-summary-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Lease Structure</label>
+            <select id="commercial-lease-summary-generator-field-3" value={leaseType} onChange={(e) => setLeaseType(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white">
               <option value="NNN (Triple Net)">NNN (Triple Net)</option>
               <option value="Full Service Gross">Full Service Gross (FSG)</option>
               <option value="Modified Gross">Modified Gross</option>
@@ -85,7 +85,7 @@ CRITICAL DATES & OPTIONS:
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Commercial Lease Abstract</span>
             <CopyButton textToCopy={formattedAbstract} variant="ghost" />
           </div>
-          <textarea readOnly rows={10} value={formattedAbstract} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted abstract" readOnly rows={10} value={formattedAbstract} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

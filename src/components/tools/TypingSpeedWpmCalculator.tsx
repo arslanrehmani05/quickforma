@@ -82,10 +82,10 @@ export const TypingSpeedWpmCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+          <label htmlFor="typing-speed-wpm-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
             Type the Text Here
           </label>
-          <textarea
+          <textarea id="typing-speed-wpm-calculator-field-1"
             rows={3}
             value={userInput}
             onChange={handleInputChange}

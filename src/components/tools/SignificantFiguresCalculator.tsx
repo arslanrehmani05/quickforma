@@ -49,8 +49,8 @@ export const SignificantFiguresCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Enter Number</label>
-          <input
+          <label htmlFor="significant-figures-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Enter Number</label>
+          <input id="significant-figures-calculator-field-1"
             type="text"
             value={numInput}
             onChange={(e) => setNumInput(e.target.value)}

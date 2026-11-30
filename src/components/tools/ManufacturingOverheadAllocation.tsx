@@ -36,8 +36,8 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Cost Driver Allocation Base</label>
-          <select
+          <label htmlFor="manufacturing-overhead-allocation-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Cost Driver Allocation Base</label>
+          <select id="manufacturing-overhead-allocation-field-1"
             value={allocationBase}
             onChange={(e) => setAllocationBase(e.target.value)}
             className="w-full text-sm border border-slate-300 rounded-lg p-2.5 bg-white text-slate-800 focus:outline-indigo-500 font-medium"

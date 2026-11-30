@@ -76,7 +76,7 @@ export const AssignmentWeightCalculator: React.FC = () => {
             {categories.map((c) => (
               <div key={c.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-5">
-                  <input
+                  <input aria-label="Name"
                     type="text"
                     value={c.name}
                     onChange={(e) => updateCategory(c.id, "name", e.target.value)}
@@ -86,7 +86,7 @@ export const AssignmentWeightCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">Weight:</span>
-                    <input
+                    <input aria-label="Weight"
                       type="number"
                       min={1}
                       max={100}
@@ -100,7 +100,7 @@ export const AssignmentWeightCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">Score:</span>
-                    <input
+                    <input aria-label="Score"
                       type="number"
                       min={0}
                       max={100}
@@ -112,7 +112,7 @@ export const AssignmentWeightCalculator: React.FC = () => {
                   </div>
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeCategory(c.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove category" title="Remove category" onClick={() => removeCategory(c.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>
@@ -129,10 +129,10 @@ export const AssignmentWeightCalculator: React.FC = () => {
         )}
 
         <div className="pt-2">
-          <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+          <label htmlFor="assignment-weight-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
             Target Desired Final Course Grade (%)
           </label>
-          <input
+          <input id="assignment-weight-calculator-field-1"
             type="number"
             min={50}
             max={100}

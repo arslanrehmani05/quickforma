@@ -240,11 +240,11 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
 
             {/* Primary & Secondary Results */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <div className="p-5 rounded-2xl bg-indigo-600 text-white md:col-span-1 flex flex-col justify-center text-center shadow-sm">
+              <div className="p-5 rounded-2xl bg-indigo-600 text-white md:col-span-1 flex flex-col justify-center text-center shadow-sm min-w-0">
                 <span className="text-xs font-bold text-indigo-200 uppercase tracking-wider mb-1">
                   {example.primaryResult.label}
                 </span>
-                <span className="text-3xl font-extrabold tracking-tight">
+                <span className="text-3xl font-extrabold tracking-tight max-w-full [overflow-wrap:anywhere]">
                   {example.primaryResult.value}
                 </span>
               </div>

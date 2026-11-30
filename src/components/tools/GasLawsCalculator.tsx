@@ -36,8 +36,8 @@ export const GasLawsCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Pressure ($P$ in atm)</label>
-            <input
+            <label htmlFor="gas-laws-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Pressure ($P$ in atm)</label>
+            <input id="gas-laws-calculator-field-1"
               type="number"
               value={pressure}
               onChange={(e) => setPressure(parseFloat(e.target.value) || 0)}
@@ -46,8 +46,8 @@ export const GasLawsCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Volume ($V$ in Liters)</label>
-            <input
+            <label htmlFor="gas-laws-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Volume ($V$ in Liters)</label>
+            <input id="gas-laws-calculator-field-2"
               type="number"
               value={volume}
               onChange={(e) => setVolume(parseFloat(e.target.value) || 0)}
@@ -56,8 +56,8 @@ export const GasLawsCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Moles ($n$ in mol)</label>
-            <input
+            <label htmlFor="gas-laws-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Moles ($n$ in mol)</label>
+            <input id="gas-laws-calculator-field-3"
               type="number"
               value={moles}
               onChange={(e) => setMoles(parseFloat(e.target.value) || 0)}

@@ -45,8 +45,8 @@ export const BusinessNameGenerator: React.FC = () => {
 
         <div className="space-y-6">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Industry Keyword</label>
-            <input
+            <label htmlFor="business-name-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Industry Keyword</label>
+            <input id="business-name-generator-field-1"
               type="text"
               value={keyword}
               onChange={(e) => setKeyword(e.target.value)}

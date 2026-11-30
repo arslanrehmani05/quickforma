@@ -26,8 +26,8 @@ export const CpmAdCostCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Total Campaign Cost ($)</label>
-              <input
+              <label htmlFor="cpm-ad-cost-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Total Campaign Cost ($)</label>
+              <input id="cpm-ad-cost-calculator-field-1"
                 type="number"
                 min="0"
                 value={cost}
@@ -36,8 +36,8 @@ export const CpmAdCostCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Total Ad Impressions</label>
-              <input
+              <label htmlFor="cpm-ad-cost-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Total Ad Impressions</label>
+              <input id="cpm-ad-cost-calculator-field-2"
                 type="number"
                 min="0"
                 value={impressions}

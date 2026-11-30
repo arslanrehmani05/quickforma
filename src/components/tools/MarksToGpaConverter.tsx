@@ -31,8 +31,8 @@ export const MarksToGpaConverter: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Marks Scored</label>
-            <input
+            <label htmlFor="marks-to-gpa-converter-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Marks Scored</label>
+            <input id="marks-to-gpa-converter-field-1"
               type="number"
               min="0"
               value={marks}
@@ -42,8 +42,8 @@ export const MarksToGpaConverter: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Total Maximum Marks</label>
-            <input
+            <label htmlFor="marks-to-gpa-converter-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Maximum Marks</label>
+            <input id="marks-to-gpa-converter-field-2"
               type="number"
               min="1"
               value={totalMarks}

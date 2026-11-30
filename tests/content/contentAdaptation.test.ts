@@ -160,9 +160,13 @@ describe('CIS Content Adaptation Engine (Prompt 8)', () => {
       // Copy production record to temp workspace
       const targetDir = path.join(tempDir, 'content', 'tools', 'calculator');
       fs.mkdirSync(targetDir, { recursive: true });
+      // The isolated workspace tests the adaptation logic from a clean provenance: the real record accumulates history entries
+      // (fingerprint syncs, adaptations) over time, and these assertions must not depend on how many it already has.
+      const clean = JSON.parse(JSON.stringify(existingRecord));
+      if (clean.provenance) clean.provenance.adaptationHistory = [];
       fs.writeFileSync(
         path.join(tempDir, fixtureKey),
-        JSON.stringify(existingRecord, null, 2),
+        JSON.stringify(clean, null, 2),
         'utf8'
       );
     });

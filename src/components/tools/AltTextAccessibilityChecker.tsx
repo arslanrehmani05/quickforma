@@ -42,8 +42,8 @@ export const AltTextAccessibilityChecker: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="sm:col-span-2">
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Image Alt Text to Audit</label>
-            <input
+            <label htmlFor="alt-text-accessibility-checker-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Image Alt Text to Audit</label>
+            <input id="alt-text-accessibility-checker-field-1"
               type="text"
               value={altText}
               onChange={(e) => setAltText(e.target.value)}
@@ -52,8 +52,8 @@ export const AltTextAccessibilityChecker: React.FC = () => {
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Context Classification</label>
-            <select
+            <label htmlFor="alt-text-accessibility-checker-field-2" className="block text-xs font-semibold text-slate-600 mb-1">Context Classification</label>
+            <select id="alt-text-accessibility-checker-field-2"
               value={imageType}
               onChange={(e) => setImageType(e.target.value as any)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium"

@@ -57,20 +57,20 @@ Subcontractor: ___________________________     Date: _______________
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Prime Contractor Name</label>
-            <input type="text" value={primeContractor} onChange={(e) => setPrimeContractor(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="subcontractor-agreement-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Prime Contractor Name</label>
+            <input id="subcontractor-agreement-generator-field-1" type="text" value={primeContractor} onChange={(e) => setPrimeContractor(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Subcontractor Business Name</label>
-            <input type="text" value={subcontractorName} onChange={(e) => setSubcontractorName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="subcontractor-agreement-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Subcontractor Business Name</label>
+            <input id="subcontractor-agreement-generator-field-2" type="text" value={subcontractorName} onChange={(e) => setSubcontractorName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Subcontract Sum ($)</label>
-            <input type="number" value={compensationRate} onChange={(e) => setCompensationRate(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="subcontractor-agreement-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Subcontract Sum ($)</label>
+            <input id="subcontractor-agreement-generator-field-3" type="number" value={compensationRate} onChange={(e) => setCompensationRate(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Retainage Withholding (%)</label>
-            <input type="number" value={retainagePct} onChange={(e) => setRetainagePct(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="subcontractor-agreement-generator-field-4" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Retainage Withholding (%)</label>
+            <input id="subcontractor-agreement-generator-field-4" type="number" value={retainagePct} onChange={(e) => setRetainagePct(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
         </div>
 
@@ -79,7 +79,7 @@ Subcontractor: ___________________________     Date: _______________
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Subcontract Document</span>
             <CopyButton textToCopy={formattedAgreement} variant="ghost" />
           </div>
-          <textarea readOnly rows={10} value={formattedAgreement} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted agreement" readOnly rows={10} value={formattedAgreement} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

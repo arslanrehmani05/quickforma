@@ -78,7 +78,7 @@ export const HtmlEntityEncoder: React.FC = () => {
           {mode === "encode" && (
             <div className="flex items-center gap-2">
               <span className="text-xs font-bold text-slate-600 uppercase">Format:</span>
-              <select
+              <select aria-label="Format"
                 value={encodeMode}
                 onChange={(e) => setEncodeMode(e.target.value as any)}
                 className="px-3 py-1.5 text-xs font-semibold bg-white border border-slate-200 rounded-xl"
@@ -93,10 +93,10 @@ export const HtmlEntityEncoder: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">
+            <label htmlFor="html-entity-encoder-field-1" className="text-xs font-bold text-slate-700 uppercase tracking-wider">
               {mode === "encode" ? "Raw HTML / Text Input" : "Encoded Entity Text Input"}
             </label>
-            <textarea
+            <textarea id="html-entity-encoder-field-1"
               rows={8}
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
@@ -112,7 +112,7 @@ export const HtmlEntityEncoder: React.FC = () => {
               </label>
               <CopyButton textToCopy={outputText} />
             </div>
-            <textarea
+            <textarea aria-label="Output text"
               rows={8}
               readOnly
               value={outputText}

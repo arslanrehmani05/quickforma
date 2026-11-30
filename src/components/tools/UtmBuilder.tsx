@@ -43,10 +43,10 @@ export const UtmBuilder: React.FC = () => {
         {/* Inputs */}
         <div className="space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="utm-builder-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Target Website URL *
             </label>
-            <input
+            <input id="utm-builder-field-1"
               type="text"
               value={baseUrl}
               onChange={(e) => setBaseUrl(e.target.value)}
@@ -57,10 +57,10 @@ export const UtmBuilder: React.FC = () => {
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+              <label htmlFor="utm-builder-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">
                 UTM Source * (e.g. google, newsletter)
               </label>
-              <input
+              <input id="utm-builder-field-2"
                 type="text"
                 value={source}
                 onChange={(e) => setSource(e.target.value)}
@@ -69,10 +69,10 @@ export const UtmBuilder: React.FC = () => {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+              <label htmlFor="utm-builder-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">
                 UTM Medium * (e.g. cpc, email, banner)
               </label>
-              <input
+              <input id="utm-builder-field-3"
                 type="text"
                 value={medium}
                 onChange={(e) => setMedium(e.target.value)}
@@ -81,10 +81,10 @@ export const UtmBuilder: React.FC = () => {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+              <label htmlFor="utm-builder-field-4" className="block text-xs font-semibold text-zinc-700 mb-1.5">
                 UTM Campaign * (e.g. summer_sale)
               </label>
-              <input
+              <input id="utm-builder-field-4"
                 type="text"
                 value={campaign}
                 onChange={(e) => setCampaign(e.target.value)}
@@ -93,10 +93,10 @@ export const UtmBuilder: React.FC = () => {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+              <label htmlFor="utm-builder-field-5" className="block text-xs font-semibold text-zinc-700 mb-1.5">
                 UTM Term (Keywords)
               </label>
-              <input
+              <input id="utm-builder-field-5"
                 type="text"
                 value={term}
                 onChange={(e) => setTerm(e.target.value)}
@@ -106,10 +106,10 @@ export const UtmBuilder: React.FC = () => {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+              <label htmlFor="utm-builder-field-6" className="block text-xs font-semibold text-zinc-700 mb-1.5">
                 UTM Content (Ad Variant)
               </label>
-              <input
+              <input id="utm-builder-field-6"
                 type="text"
                 value={content}
                 onChange={(e) => setContent(e.target.value)}
@@ -127,7 +127,7 @@ export const UtmBuilder: React.FC = () => {
               <span className="text-xs font-bold text-zinc-900 ">Generated Campaign URL</span>
               <CopyButton textToCopy={finalUrl} />
             </div>
-            <textarea
+            <textarea aria-label="Final URL"
               readOnly
               value={finalUrl}
               rows={3}

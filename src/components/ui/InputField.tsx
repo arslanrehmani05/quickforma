@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useId, useState } from 'react';
 import { EMPTY_DRAFT, composeChange, onBlurResolve, onTyped, shownValue, type DraftState } from './inputDraft';
 
 export interface InputFieldProps extends Omit<React.InputHTMLAttributes<HTMLInputElement>, 'prefix'> {
@@ -41,7 +41,9 @@ export const InputField: React.FC<InputFieldProps> = ({
     onChange as ((e: React.ChangeEvent<HTMLInputElement>) => void) | undefined,
     onValueChange,
   );
-  const inputId = id || (label ? `input-${label.toLowerCase().replace(/\s+/g, '-')}` : undefined);
+  // Two fields with the same label on one page (for example two "Length (in)" fields) must not share an id: the second one would lose its label.
+  const uid = useId().replace(/:/g, '');
+  const inputId = id || (label ? `input-${label.toLowerCase().replace(/\s+/g, '-')}-${uid}` : undefined);
   const noticeId = inputId ? `${inputId}-notice` : undefined;
   const notice = !error && controlled ? state.notice : null;
 

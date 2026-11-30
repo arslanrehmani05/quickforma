@@ -36,8 +36,8 @@ export const StudentLoanPayoffCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Loan Balance ($)</label>
-            <input
+            <label htmlFor="student-loan-payoff-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Loan Balance ($)</label>
+            <input id="student-loan-payoff-calculator-field-1"
               type="number"
               value={balance}
               onChange={(e) => setBalance(parseFloat(e.target.value) || 0)}
@@ -46,8 +46,8 @@ export const StudentLoanPayoffCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Interest Rate (%)</label>
-            <input
+            <label htmlFor="student-loan-payoff-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Interest Rate (%)</label>
+            <input id="student-loan-payoff-calculator-field-2"
               type="number"
               step="0.1"
               value={interestRate}
@@ -57,8 +57,8 @@ export const StudentLoanPayoffCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Base Monthly Payment ($)</label>
-            <input
+            <label htmlFor="student-loan-payoff-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Base Monthly Payment ($)</label>
+            <input id="student-loan-payoff-calculator-field-3"
               type="number"
               value={monthlyPayment}
               onChange={(e) => setMonthlyPayment(parseFloat(e.target.value) || 0)}
@@ -67,8 +67,8 @@ export const StudentLoanPayoffCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Extra Monthly Payment ($)</label>
-            <input
+            <label htmlFor="student-loan-payoff-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">Extra Monthly Payment ($)</label>
+            <input id="student-loan-payoff-calculator-field-4"
               type="number"
               value={extraPayment}
               onChange={(e) => setExtraPayment(parseFloat(e.target.value) || 0)}

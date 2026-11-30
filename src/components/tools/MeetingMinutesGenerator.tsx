@@ -23,16 +23,16 @@ export const MeetingMinutesGenerator: React.FC = () => {
 
         <div className="grid grid-cols-1 gap-4 mb-6">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Meeting Title</label>
-            <input type="text" value={meetingTitle} onChange={(e) => setMeetingTitle(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="meeting-minutes-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Meeting Title</label>
+            <input id="meeting-minutes-generator-field-1" type="text" value={meetingTitle} onChange={(e) => setMeetingTitle(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Attendees</label>
-            <input type="text" value={attendees} onChange={(e) => setAttendees(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="meeting-minutes-generator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Attendees</label>
+            <input id="meeting-minutes-generator-field-2" type="text" value={attendees} onChange={(e) => setAttendees(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Key Decisions & Action Items</label>
-            <textarea rows={4} value={keyDecisions} onChange={(e) => setKeyDecisions(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 resize-none shadow-xs" />
+            <label htmlFor="meeting-minutes-generator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Key Decisions & Action Items</label>
+            <textarea id="meeting-minutes-generator-field-3" rows={4} value={keyDecisions} onChange={(e) => setKeyDecisions(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 resize-none shadow-xs" />
           </div>
         </div>
 

@@ -37,8 +37,8 @@ export const CurrencyConverter: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Amount ($)</label>
-              <input
+              <label htmlFor="currency-converter-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Amount ($)</label>
+              <input id="currency-converter-field-1"
                 type="number"
                 min="0"
                 value={amount}
@@ -48,8 +48,8 @@ export const CurrencyConverter: React.FC = () => {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">From</label>
-                <select
+                <label htmlFor="currency-converter-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">From</label>
+                <select id="currency-converter-field-2"
                   value={from}
                   onChange={(e) => setFrom(e.target.value)}
                   className="w-full px-3 py-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 text-xs font-bold outline-none"
@@ -58,8 +58,8 @@ export const CurrencyConverter: React.FC = () => {
                 </select>
               </div>
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">To</label>
-                <select
+                <label htmlFor="currency-converter-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">To</label>
+                <select id="currency-converter-field-3"
                   value={to}
                   onChange={(e) => setTo(e.target.value)}
                   className="w-full px-3 py-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 text-xs font-bold outline-none"

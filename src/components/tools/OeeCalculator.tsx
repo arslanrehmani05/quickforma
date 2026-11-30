@@ -42,10 +42,10 @@ export const OeeCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="oee-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Planned Shift Time (Hours)
             </label>
-            <input
+            <input id="oee-calculator-field-1"
               type="number"
               value={plannedTimeHours}
               onChange={(e) => setPlannedTimeHours(Number(e.target.value))}
@@ -54,10 +54,10 @@ export const OeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="oee-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Unplanned Downtime (Hours)
             </label>
-            <input
+            <input id="oee-calculator-field-2"
               type="number"
               value={downtimeHours}
               onChange={(e) => setDowntimeHours(Number(e.target.value))}
@@ -66,10 +66,10 @@ export const OeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="oee-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Target Ideal Cycle Time (Sec / Unit)
             </label>
-            <input
+            <input id="oee-calculator-field-3"
               type="number"
               value={idealCycleTimeSec}
               onChange={(e) => setIdealCycleTimeSec(Number(e.target.value))}
@@ -78,10 +78,10 @@ export const OeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="oee-calculator-field-4" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Total Units Produced
             </label>
-            <input
+            <input id="oee-calculator-field-4"
               type="number"
               value={totalUnitsProduced}
               onChange={(e) => setTotalUnitsProduced(Number(e.target.value))}
@@ -90,10 +90,10 @@ export const OeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="oee-calculator-field-5" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Defective / Rejected Units
             </label>
-            <input
+            <input id="oee-calculator-field-5"
               type="number"
               value={defectiveUnits}
               onChange={(e) => setDefectiveUnits(Number(e.target.value))}

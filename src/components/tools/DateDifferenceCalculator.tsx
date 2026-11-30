@@ -27,8 +27,8 @@ export const DateDifferenceCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Start Date</label>
-              <input
+              <label htmlFor="date-difference-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Start Date</label>
+              <input id="date-difference-calculator-field-1"
                 type="date"
                 value={startDate}
                 onChange={(e) => setStartDate(e.target.value)}
@@ -36,8 +36,8 @@ export const DateDifferenceCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">End Date</label>
-              <input
+              <label htmlFor="date-difference-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">End Date</label>
+              <input id="date-difference-calculator-field-2"
                 type="date"
                 value={endDate}
                 onChange={(e) => setEndDate(e.target.value)}

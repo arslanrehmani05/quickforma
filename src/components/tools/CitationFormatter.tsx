@@ -72,8 +72,8 @@ export const CitationFormatter: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Author Last Name</label>
-            <input
+            <label htmlFor="citation-formatter-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Author Last Name</label>
+            <input id="citation-formatter-field-1"
               type="text"
               value={authorLastName}
               onChange={(e) => setAuthorLastName(e.target.value)}
@@ -82,8 +82,8 @@ export const CitationFormatter: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Author First Name</label>
-            <input
+            <label htmlFor="citation-formatter-field-2" className="block text-xs font-semibold text-slate-700 mb-1">Author First Name</label>
+            <input id="citation-formatter-field-2"
               type="text"
               value={authorFirstName}
               onChange={(e) => setAuthorFirstName(e.target.value)}
@@ -92,8 +92,8 @@ export const CitationFormatter: React.FC = () => {
           </div>
 
           <div className="sm:col-span-2">
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Article / Book Title</label>
-            <input
+            <label htmlFor="citation-formatter-field-3" className="block text-xs font-semibold text-slate-700 mb-1">Article / Book Title</label>
+            <input id="citation-formatter-field-3"
               type="text"
               value={title}
               onChange={(e) => setTitle(e.target.value)}
@@ -102,8 +102,8 @@ export const CitationFormatter: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Journal / Book / Website Name</label>
-            <input
+            <label htmlFor="citation-formatter-field-4" className="block text-xs font-semibold text-slate-700 mb-1">Journal / Book / Website Name</label>
+            <input id="citation-formatter-field-4"
               type="text"
               value={containerTitle}
               onChange={(e) => setContainerTitle(e.target.value)}
@@ -112,8 +112,8 @@ export const CitationFormatter: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">Publication Year</label>
-            <input
+            <label htmlFor="citation-formatter-field-5" className="block text-xs font-semibold text-slate-700 mb-1">Publication Year</label>
+            <input id="citation-formatter-field-5"
               type="text"
               value={year}
               onChange={(e) => setYear(e.target.value)}

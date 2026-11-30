@@ -40,9 +40,9 @@ export const SvgPathFormatter: React.FC = () => {
         </div>
 
         <div className="flex flex-wrap items-center justify-between gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             <span className="text-xs font-bold text-slate-700 uppercase">Coordinate Precision:</span>
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-2">
               {[0, 1, 2, 3].map((dec) => (
                 <button
                   key={dec}
@@ -62,8 +62,8 @@ export const SvgPathFormatter: React.FC = () => {
         </div>
 
         <div className="space-y-2">
-          <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">Raw SVG Path 'd' Coordinates</label>
-          <textarea
+          <label htmlFor="svg-path-formatter-field-1" className="text-xs font-bold text-slate-700 uppercase tracking-wider">Raw SVG Path 'd' Coordinates</label>
+          <textarea id="svg-path-formatter-field-1"
             rows={3}
             value={inputPath}
             onChange={(e) => setInputPath(e.target.value)}

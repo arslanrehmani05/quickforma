@@ -66,8 +66,8 @@ export const ImageResizerConverter: React.FC = () => {
               <div className="space-y-4">
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-slate-700 text-xs font-semibold mb-1">Target Width (px)</label>
-                    <input
+                    <label htmlFor="image-resizer-converter-field-1" className="block text-slate-700 text-xs font-semibold mb-1">Target Width (px)</label>
+                    <input id="image-resizer-converter-field-1"
                       type="number"
                       value={width}
                       onChange={(e) => setWidth(Number(e.target.value))}
@@ -75,8 +75,8 @@ export const ImageResizerConverter: React.FC = () => {
                     />
                   </div>
                   <div>
-                    <label className="block text-slate-700 text-xs font-semibold mb-1">Target Height (px)</label>
-                    <input
+                    <label htmlFor="image-resizer-converter-field-2" className="block text-slate-700 text-xs font-semibold mb-1">Target Height (px)</label>
+                    <input id="image-resizer-converter-field-2"
                       type="number"
                       value={height}
                       onChange={(e) => setHeight(Number(e.target.value))}

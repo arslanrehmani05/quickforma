@@ -52,8 +52,8 @@ export const SampleSizeCalculator: React.FC = () => {
             />
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1.5">Confidence Level</label>
-                <select
+                <label htmlFor="sample-size-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Confidence Level</label>
+                <select id="sample-size-calculator-field-1"
                   value={confidenceLevel}
                   onChange={(e) => setConfidenceLevel(Number(e.target.value))}
                   className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold bg-white"

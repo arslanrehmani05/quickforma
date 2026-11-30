@@ -71,8 +71,8 @@ export const SqlFormatter: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold text-slate-700">Raw SQL Input</label>
-            <textarea
+            <label htmlFor="sql-formatter-field-1" className="text-xs font-semibold text-slate-700">Raw SQL Input</label>
+            <textarea id="sql-formatter-field-1"
               rows={12}
               value={inputSql}
               onChange={(e) => setInputSql(e.target.value)}
@@ -86,7 +86,7 @@ export const SqlFormatter: React.FC = () => {
               <label className="text-xs font-semibold text-slate-700">Formatted SQL Query</label>
               <CopyButton textToCopy={outputSql} variant="ghost" />
             </div>
-            <textarea
+            <textarea aria-label="Output sql"
               readOnly
               rows={12}
               value={outputSql}

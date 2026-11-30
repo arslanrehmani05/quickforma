@@ -35,8 +35,8 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Voltage ($V$ in Volts)</label>
-            <input
+            <label htmlFor="ohms-law-electrical-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Voltage ($V$ in Volts)</label>
+            <input id="ohms-law-electrical-calculator-field-1"
               type="number"
               value={voltage}
               onChange={(e) => setVoltage(parseFloat(e.target.value) || 0)}
@@ -45,8 +45,8 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Current ($I$ in Amperes)</label>
-            <input
+            <label htmlFor="ohms-law-electrical-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Current ($I$ in Amperes)</label>
+            <input id="ohms-law-electrical-calculator-field-2"
               type="number"
               value={current}
               onChange={(e) => setCurrent(parseFloat(e.target.value) || 0)}
@@ -55,8 +55,8 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Resistance ($R$ in Ohms $\Omega$)</label>
-            <input
+            <label htmlFor="ohms-law-electrical-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Resistance ($R$ in Ohms $\Omega$)</label>
+            <input id="ohms-law-electrical-calculator-field-3"
               type="number"
               value={resistance}
               onChange={(e) => setResistance(parseFloat(e.target.value) || 0)}

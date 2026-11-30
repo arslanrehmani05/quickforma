@@ -117,7 +117,7 @@ export const LawSchoolGpaCalculator: React.FC = () => {
           <div className="space-y-2">
             {courses.map((course, idx) => (
               <div key={idx} className="flex flex-wrap sm:flex-nowrap items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl text-xs">
-                <input
+                <input aria-label={`Course title, row ${idx + 1}`}
                   type="text"
                   value={course.name}
                   onChange={(e) => {
@@ -128,7 +128,7 @@ export const LawSchoolGpaCalculator: React.FC = () => {
                   className="flex-1 px-3 py-1.5 bg-white border border-slate-200 rounded-xl font-medium focus:ring-2 focus:ring-indigo-500"
                   placeholder="Course title..."
                 />
-                <select
+                <select aria-label={`Grade, row ${idx + 1}`}
                   value={course.grade}
                   onChange={(e) => {
                     const next = [...courses];
@@ -142,7 +142,7 @@ export const LawSchoolGpaCalculator: React.FC = () => {
                   ))}
                 </select>
                 <div className="flex items-center gap-1">
-                  <input
+                  <input aria-label={`Credits, row ${idx + 1}`}
                     type="number"
                     min={0.5}
                     max={6}
@@ -157,7 +157,7 @@ export const LawSchoolGpaCalculator: React.FC = () => {
                   />
                   <span className="text-slate-500 text-[11px]">cr</span>
                 </div>
-                <button
+                <button aria-label={`Remove course, row ${idx + 1}`} title="Remove course"
                   type="button"
                   onClick={() => removeCourse(idx)}
                   className="p-1.5 text-slate-400 hover:text-red-500 transition-colors"

@@ -31,8 +31,8 @@ export const StoichiometryPercentYieldCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Actual Yield (grams)</label>
-            <DraftInput
+            <label htmlFor="stoichiometry-percent-yield-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Actual Yield (grams)</label>
+            <DraftInput id="stoichiometry-percent-yield-calculator-field-1"
               type="number"
               min="0"
               value={actualYield}
@@ -42,8 +42,8 @@ export const StoichiometryPercentYieldCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Theoretical Yield (grams)</label>
-            <DraftInput
+            <label htmlFor="stoichiometry-percent-yield-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Theoretical Yield (grams)</label>
+            <DraftInput id="stoichiometry-percent-yield-calculator-field-2"
               type="number"
               min="0.01"
               value={theoreticalYield}

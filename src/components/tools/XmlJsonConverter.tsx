@@ -125,8 +125,8 @@ export const XmlJsonConverter: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold text-slate-700">{mode === "xmlToJson" ? "XML Source" : "JSON Source"}</label>
-            <textarea
+            <label htmlFor="xml-json-converter-field-1" className="text-xs font-semibold text-slate-700">{mode === "xmlToJson" ? "XML Source" : "JSON Source"}</label>
+            <textarea id="xml-json-converter-field-1"
               rows={12}
               value={inputData}
               onChange={(e) => setInputData(e.target.value)}
@@ -139,7 +139,7 @@ export const XmlJsonConverter: React.FC = () => {
               <label className="text-xs font-semibold text-slate-700">{mode === "xmlToJson" ? "Converted JSON" : "Converted XML"}</label>
               <CopyButton textToCopy={outputData} variant="ghost" />
             </div>
-            <textarea
+            <textarea aria-label="Output data"
               readOnly
               rows={12}
               value={outputData}

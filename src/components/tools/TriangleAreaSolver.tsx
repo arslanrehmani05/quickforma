@@ -30,8 +30,8 @@ export const TriangleAreaSolver: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Base (b)</label>
-            <input
+            <label htmlFor="triangle-area-solver-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Base (b)</label>
+            <input id="triangle-area-solver-field-1"
               type="number"
               min="0"
               value={base}
@@ -41,8 +41,8 @@ export const TriangleAreaSolver: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Height (h)</label>
-            <input
+            <label htmlFor="triangle-area-solver-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Height (h)</label>
+            <input id="triangle-area-solver-field-2"
               type="number"
               min="0"
               value={height}

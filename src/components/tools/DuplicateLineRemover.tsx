@@ -78,8 +78,8 @@ export const DuplicateLineRemover: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold text-slate-700">Input Raw Lines ({originalCount})</label>
-            <textarea
+            <label htmlFor="duplicate-line-remover-field-1" className="text-xs font-semibold text-slate-700">Input Raw Lines ({originalCount})</label>
+            <textarea id="duplicate-line-remover-field-1"
               rows={12}
               value={inputText}
               onChange={(e) => setInputText(e.target.value)}
@@ -92,7 +92,7 @@ export const DuplicateLineRemover: React.FC = () => {
               <label className="text-xs font-semibold text-slate-700">Cleaned Unique Lines ({outputLines.length})</label>
               <CopyButton textToCopy={cleanedText} variant="ghost" />
             </div>
-            <textarea
+            <textarea aria-label="Cleaned text"
               readOnly
               rows={12}
               value={cleanedText}

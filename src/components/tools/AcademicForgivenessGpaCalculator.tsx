@@ -66,8 +66,8 @@ export const AcademicForgivenessGpaCalculator: React.FC = () => {
             min={1}
           />
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Original Prior Grade</label>
-            <select
+            <label htmlFor="academic-forgiveness-gpa-calculator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Original Prior Grade</label>
+            <select id="academic-forgiveness-gpa-calculator-field-1"
               value={originalGradePoints}
               onChange={(e) => setOriginalGradePoints(Number(e.target.value))}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-red-600"
@@ -79,8 +79,8 @@ export const AcademicForgivenessGpaCalculator: React.FC = () => {
             </select>
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">New Retake Grade</label>
-            <select
+            <label htmlFor="academic-forgiveness-gpa-calculator-field-2" className="block text-xs font-semibold text-slate-600 mb-1">New Retake Grade</label>
+            <select id="academic-forgiveness-gpa-calculator-field-2"
               value={newGradePoints}
               onChange={(e) => setNewGradePoints(Number(e.target.value))}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-emerald-600"

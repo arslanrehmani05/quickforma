@@ -65,8 +65,8 @@ export const MetaTagGenerator: React.FC = () => {
             <InputField label="Canonical Website URL" value={canonical} onChange={(e) => setCanonical(e.target.value)} />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Meta Description ({description.length} chars / recommended 140–160)</label>
-            <textarea
+            <label htmlFor="meta-tag-generator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Meta Description ({description.length} chars / recommended 140–160)</label>
+            <textarea id="meta-tag-generator-field-1"
               rows={3}
               value={description}
               onChange={(e) => setDescription(e.target.value)}

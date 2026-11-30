@@ -28,8 +28,8 @@ export const MarkupMarginCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Item Cost ($)</label>
-              <input
+              <label htmlFor="markup-margin-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Item Cost ($)</label>
+              <input id="markup-margin-calculator-field-1"
                 type="number"
                 min="0"
                 value={cost}
@@ -38,8 +38,8 @@ export const MarkupMarginCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Selling Price / Revenue ($)</label>
-              <input
+              <label htmlFor="markup-margin-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Selling Price / Revenue ($)</label>
+              <input id="markup-margin-calculator-field-2"
                 type="number"
                 min="0"
                 value={revenue}

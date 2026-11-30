@@ -32,8 +32,8 @@ export const PhPohCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Enter pH Value (0 to 14)</label>
-          <input
+          <label htmlFor="ph-poh-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Enter pH Value (0 to 14)</label>
+          <input id="ph-poh-calculator-field-1"
             type="number"
             step="0.1"
             min="0"

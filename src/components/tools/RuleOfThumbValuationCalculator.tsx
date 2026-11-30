@@ -48,10 +48,10 @@ export const RuleOfThumbValuationCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="rule-of-thumb-valuation-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Industry Vertical Benchmark
             </label>
-            <select
+            <select id="rule-of-thumb-valuation-calculator-field-1"
               value={industryType}
               onChange={(e) => setIndustryType(e.target.value)}
               className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white"

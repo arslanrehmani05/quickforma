@@ -29,8 +29,8 @@ export const AcademicReadabilityAnalyzer: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Paste Academic Essay / Abstract Text</label>
-          <textarea
+          <label htmlFor="academic-readability-analyzer-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Paste Academic Essay / Abstract Text</label>
+          <textarea id="academic-readability-analyzer-field-1"
             rows={5}
             value={inputText}
             onChange={(e) => setInputText(e.target.value)}

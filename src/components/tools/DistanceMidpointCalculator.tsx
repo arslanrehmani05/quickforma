@@ -44,14 +44,14 @@ export const DistanceMidpointCalculator: React.FC = () => {
           <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
             <div className="text-xs font-bold text-slate-900">Point 1 $(x_1, y_1)$</div>
             <div className="grid grid-cols-2 gap-2">
-              <input
+              <input aria-label="x1"
                 type="number"
                 value={x1}
                 onChange={(e) => setX1(parseFloat(e.target.value) || 0)}
                 placeholder="x1"
                 className="bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-mono text-center outline-none focus:border-indigo-600"
               />
-              <input
+              <input aria-label="y1"
                 type="number"
                 value={y1}
                 onChange={(e) => setY1(parseFloat(e.target.value) || 0)}
@@ -64,14 +64,14 @@ export const DistanceMidpointCalculator: React.FC = () => {
           <div className="bg-slate-50 p-4 rounded-2xl border border-slate-200 space-y-3">
             <div className="text-xs font-bold text-slate-900">Point 2 $(x_2, y_2)$</div>
             <div className="grid grid-cols-2 gap-2">
-              <input
+              <input aria-label="x2"
                 type="number"
                 value={x2}
                 onChange={(e) => setX2(parseFloat(e.target.value) || 0)}
                 placeholder="x2"
                 className="bg-white border border-slate-300 rounded-xl px-3 py-2 text-sm font-mono text-center outline-none focus:border-indigo-600"
               />
-              <input
+              <input aria-label="y2"
                 type="number"
                 value={y2}
                 onChange={(e) => setY2(parseFloat(e.target.value) || 0)}

@@ -61,10 +61,10 @@ export const CurvedGradeCalculator: React.FC = () => {
           />
 
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="curved-grade-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Curving Methodology
             </label>
-            <select
+            <select id="curved-grade-calculator-field-1"
               value={curveMethod}
               onChange={(e) => setCurveMethod(e.target.value as any)}
               className="w-full text-sm font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white"

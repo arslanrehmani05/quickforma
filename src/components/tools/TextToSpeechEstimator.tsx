@@ -42,10 +42,10 @@ export const TextToSpeechEstimator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">
+            <label htmlFor="text-to-speech-estimator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">
               Narration Pace: <strong className="text-indigo-600">{speakingRateWpm} WPM</strong>
             </label>
-            <input
+            <input id="text-to-speech-estimator-field-1"
               type="range"
               min={100}
               max={220}
@@ -71,8 +71,8 @@ export const TextToSpeechEstimator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Voiceover Script Text</label>
-          <textarea
+          <label htmlFor="text-to-speech-estimator-field-2" className="block text-xs font-semibold text-slate-700 mb-1">Voiceover Script Text</label>
+          <textarea id="text-to-speech-estimator-field-2"
             rows={5}
             value={scriptText}
             onChange={(e) => setScriptText(e.target.value)}

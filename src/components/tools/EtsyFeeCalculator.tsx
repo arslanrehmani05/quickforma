@@ -42,8 +42,8 @@ export const EtsyFeeCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Item Listing Price ($)</label>
-            <input
+            <label htmlFor="etsy-fee-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">Item Listing Price ($)</label>
+            <input id="etsy-fee-calculator-field-1"
               type="number"
               value={listingPrice}
               onChange={(e) => setListingPrice(Number(e.target.value))}
@@ -52,8 +52,8 @@ export const EtsyFeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Shipping Charged ($)</label>
-            <input
+            <label htmlFor="etsy-fee-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">Shipping Charged ($)</label>
+            <input id="etsy-fee-calculator-field-2"
               type="number"
               value={shippingCharged}
               onChange={(e) => setShippingCharged(Number(e.target.value))}
@@ -62,8 +62,8 @@ export const EtsyFeeCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">Item Cost of Goods / COGS ($)</label>
-            <input
+            <label htmlFor="etsy-fee-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">Item Cost of Goods / COGS ($)</label>
+            <input id="etsy-fee-calculator-field-3"
               type="number"
               value={itemCost}
               onChange={(e) => setItemCost(Number(e.target.value))}

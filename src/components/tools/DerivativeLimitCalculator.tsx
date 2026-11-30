@@ -38,8 +38,8 @@ export const DerivativeLimitCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Coefficient $a$</label>
-            <input
+            <label htmlFor="derivative-limit-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Coefficient $a$</label>
+            <input id="derivative-limit-calculator-field-1"
               type="number"
               value={coefficient}
               onChange={(e) => setCoefficient(parseFloat(e.target.value) || 0)}
@@ -48,8 +48,8 @@ export const DerivativeLimitCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Power $n$ ($x^n$)</label>
-            <input
+            <label htmlFor="derivative-limit-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Power $n$ ($x^n$)</label>
+            <input id="derivative-limit-calculator-field-2"
               type="number"
               value={power}
               onChange={(e) => setPower(parseFloat(e.target.value) || 0)}
@@ -58,8 +58,8 @@ export const DerivativeLimitCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Evaluate Slope at $x = $</label>
-            <input
+            <label htmlFor="derivative-limit-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Evaluate Slope at $x = $</label>
+            <input id="derivative-limit-calculator-field-3"
               type="number"
               value={evalX}
               onChange={(e) => setEvalX(parseFloat(e.target.value) || 0)}

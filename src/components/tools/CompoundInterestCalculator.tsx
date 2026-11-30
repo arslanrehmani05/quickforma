@@ -28,8 +28,8 @@ export const CompoundInterestCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Initial Principal Deposit ($)</label>
-              <input
+              <label htmlFor="compound-interest-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Initial Principal Deposit ($)</label>
+              <input id="compound-interest-calculator-field-1"
                 type="number"
                 min="0"
                 value={principal}
@@ -38,8 +38,8 @@ export const CompoundInterestCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Annual Interest Rate (%)</label>
-              <input
+              <label htmlFor="compound-interest-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Annual Interest Rate (%)</label>
+              <input id="compound-interest-calculator-field-2"
                 type="number"
                 step="0.1"
                 min="0"
@@ -49,8 +49,8 @@ export const CompoundInterestCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Investment Horizon (Years)</label>
-              <input
+              <label htmlFor="compound-interest-calculator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Investment Horizon (Years)</label>
+              <input id="compound-interest-calculator-field-3"
                 type="number"
                 min="1"
                 max="50"

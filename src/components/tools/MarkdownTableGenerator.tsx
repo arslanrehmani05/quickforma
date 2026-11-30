@@ -111,19 +111,19 @@ export const MarkdownTableGenerator: React.FC = () => {
                   <th key={colIdx} className="p-2 min-w-[140px]">
                     <div className="space-y-1.5">
                       <div className="flex items-center gap-1">
-                        <input
+                        <input aria-label={`Column ${colIdx + 1} header`}
                           type="text"
                           value={h}
                           onChange={(e) => updateHeader(colIdx, e.target.value)}
                           className="w-full px-2 py-1 bg-white border border-slate-200 rounded text-xs font-bold"
                         />
                         {headers.length > 1 && (
-                          <button onClick={() => removeColumn(colIdx)} className="text-slate-400 hover:text-rose-600">
+                          <button aria-label={`Remove column ${colIdx + 1}`} title="Remove column" onClick={() => removeColumn(colIdx)} className="text-slate-400 hover:text-rose-600">
                             <Trash2 className="w-3.5 h-3.5" />
                           </button>
                         )}
                       </div>
-                      <select
+                      <select aria-label={`Column ${colIdx + 1} alignment`}
                         value={alignments[colIdx]}
                         onChange={(e) => updateAlignment(colIdx, e.target.value as any)}
                         className="text-[10px] w-full bg-white border border-slate-200 rounded px-1.5 py-0.5"
@@ -143,7 +143,7 @@ export const MarkdownTableGenerator: React.FC = () => {
                 <tr key={rowIdx}>
                   {row.map((cell, colIdx) => (
                     <td key={colIdx} className="p-2">
-                      <input
+                      <input aria-label={`Row ${rowIdx + 1}, column ${colIdx + 1}`}
                         type="text"
                         value={cell}
                         onChange={(e) => updateCell(rowIdx, colIdx, e.target.value)}
@@ -153,7 +153,7 @@ export const MarkdownTableGenerator: React.FC = () => {
                   ))}
                   <td className="p-2 text-center">
                     {rows.length > 1 && (
-                      <button onClick={() => removeRow(rowIdx)} className="text-slate-400 hover:text-rose-600">
+                      <button aria-label={`Remove row ${rowIdx + 1}`} title="Remove row" onClick={() => removeRow(rowIdx)} className="text-slate-400 hover:text-rose-600">
                         <Trash2 className="w-3.5 h-3.5" />
                       </button>
                     )}

@@ -39,8 +39,8 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Crowdfunding Platform</label>
-          <select
+          <label htmlFor="kickstarter-indiegogo-fee-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Crowdfunding Platform</label>
+          <select id="kickstarter-indiegogo-fee-calculator-field-1"
             value={platform}
             onChange={(e) => setPlatform(e.target.value)}
             className="w-full text-sm border border-slate-300 rounded-lg p-2.5 bg-white text-slate-800 focus:outline-indigo-500 font-medium"

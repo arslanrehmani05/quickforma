@@ -34,10 +34,10 @@ export const TargetGpaPlannerCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="target-gpa-planner-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Current Cumulative GPA
             </label>
-            <input
+            <input id="target-gpa-planner-calculator-field-1"
               type="number"
               step="0.01"
               min="0"
@@ -49,10 +49,10 @@ export const TargetGpaPlannerCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="target-gpa-planner-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Completed Credit Hours
             </label>
-            <input
+            <input id="target-gpa-planner-calculator-field-2"
               type="number"
               min="0"
               value={completedCredits}
@@ -62,10 +62,10 @@ export const TargetGpaPlannerCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="target-gpa-planner-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Target Desired GPA
             </label>
-            <input
+            <input id="target-gpa-planner-calculator-field-3"
               type="number"
               step="0.01"
               min="0"
@@ -77,10 +77,10 @@ export const TargetGpaPlannerCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="target-gpa-planner-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Remaining Credit Hours to Graduate
             </label>
-            <input
+            <input id="target-gpa-planner-calculator-field-4"
               type="number"
               min="1"
               value={remainingCredits}

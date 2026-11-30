@@ -50,8 +50,8 @@ export const RoommateRentSplitCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Total Monthly Rent ($)</label>
-          <input
+          <label htmlFor="roommate-rent-split-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Monthly Rent ($)</label>
+          <input id="roommate-rent-split-calculator-field-1"
             type="number"
             min="0"
             value={totalRent}
@@ -78,7 +78,7 @@ export const RoommateRentSplitCalculator: React.FC = () => {
                 className="grid grid-cols-12 gap-2 items-center bg-slate-50/60 p-2.5 rounded-2xl border border-slate-200/60"
               >
                 <div className="col-span-5">
-                  <input
+                  <input aria-label="Name"
                     type="text"
                     value={r.name}
                     onChange={(e) => updateRoommate(r.id, 'name', e.target.value)}
@@ -86,7 +86,7 @@ export const RoommateRentSplitCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <input
+                  <input aria-label="Sq Ft"
                     type="number"
                     min="10"
                     placeholder="Sq Ft"
@@ -107,7 +107,7 @@ export const RoommateRentSplitCalculator: React.FC = () => {
                   </label>
                 </div>
                 <div className="col-span-1 text-right">
-                  <button
+                  <button aria-label="Remove roommate" title="Remove roommate"
                     onClick={() => removeRoommate(r.id)}
                     disabled={roommates.length <= 1}
                     className="p-1 text-slate-400 hover:text-rose-600 disabled:opacity-30 rounded-lg transition-colors"

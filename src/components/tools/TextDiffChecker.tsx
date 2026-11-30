@@ -26,8 +26,8 @@ export const TextDiffChecker: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Original Text</label>
-            <textarea
+            <label htmlFor="text-diff-checker-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Original Text</label>
+            <textarea id="text-diff-checker-field-1"
               rows={6}
               value={text1}
               onChange={(e) => setText1(e.target.value)}
@@ -35,8 +35,8 @@ export const TextDiffChecker: React.FC = () => {
             />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Modified Text</label>
-            <textarea
+            <label htmlFor="text-diff-checker-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Modified Text</label>
+            <textarea id="text-diff-checker-field-2"
               rows={6}
               value={text2}
               onChange={(e) => setText2(e.target.value)}

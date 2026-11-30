@@ -58,20 +58,20 @@ ${companyName}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Employee Name</label>
-            <input type="text" value={employeeName} onChange={(e) => setEmployeeName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="termination-letter-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Employee Name</label>
+            <input id="termination-letter-generator-field-1" type="text" value={employeeName} onChange={(e) => setEmployeeName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Company Legal Name</label>
-            <input type="text" value={companyName} onChange={(e) => setCompanyName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="termination-letter-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Company Legal Name</label>
+            <input id="termination-letter-generator-field-2" type="text" value={companyName} onChange={(e) => setCompanyName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Effective Separation Date</label>
-            <input type="date" value={terminationDate} onChange={(e) => setTerminationDate(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="termination-letter-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Effective Separation Date</label>
+            <input id="termination-letter-generator-field-3" type="date" value={terminationDate} onChange={(e) => setTerminationDate(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Separation Category</label>
-            <select value={terminationType} onChange={(e) => setTerminationType(e.target.value as any)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white">
+            <label htmlFor="termination-letter-generator-field-4" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Separation Category</label>
+            <select id="termination-letter-generator-field-4" value={terminationType} onChange={(e) => setTerminationType(e.target.value as any)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white">
               <option value="without_cause">Without Cause / Layoff / Restructure</option>
               <option value="with_cause">For Cause / Disciplinary Breach</option>
             </select>
@@ -83,7 +83,7 @@ ${companyName}
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Official Separation Letter</span>
             <CopyButton textToCopy={formattedLetter} variant="ghost" />
           </div>
-          <textarea readOnly rows={10} value={formattedLetter} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted letter" readOnly rows={10} value={formattedLetter} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

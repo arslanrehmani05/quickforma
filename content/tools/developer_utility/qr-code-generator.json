@@ -14,9 +14,36 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/QRCodeGenerator.tsx",
-        "fingerprintSha256": "8753b0b20066daf8ad6880cf2741cfb03676ea204c6b3d0431d3ee71ac612b73",
-        "charCount": 5539,
+        "fingerprintSha256": "bbd47db894d558769e6c15bc94df8e3af19494327efb83c4f35c7577891b87be",
+        "charCount": 5604,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-11-30T04:56:17.170Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-11-30T04:56:17.170Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/QRCodeGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
       }
     ]
   },

@@ -35,8 +35,8 @@ export const SlugGenerator: React.FC = () => {
 
         <div className="space-y-4">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Headline / Article Title</label>
-            <input
+            <label htmlFor="slug-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Headline / Article Title</label>
+            <input id="slug-generator-field-1"
               type="text"
               value={headline}
               onChange={(e) => setHeadline(e.target.value)}

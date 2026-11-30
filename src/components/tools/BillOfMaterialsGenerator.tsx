@@ -81,7 +81,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
             {parts.map((p) => (
               <div key={p.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-3">
-                  <input
+                  <input aria-label="Part #"
                     type="text"
                     value={p.partNumber}
                     onChange={(e) => updatePart(p.id, "partNumber", e.target.value)}
@@ -90,7 +90,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-4">
-                  <input
+                  <input aria-label="Description"
                     type="text"
                     value={p.partName}
                     onChange={(e) => updatePart(p.id, "partName", e.target.value)}
@@ -99,7 +99,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Quantity per unit"
                     type="number"
                     min="1"
                     value={p.qtyPerUnit}
@@ -108,7 +108,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Unit cost"
                     type="number"
                     step="0.01"
                     value={p.unitCost}
@@ -117,7 +117,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removePart(p.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove part" title="Remove part" onClick={() => removePart(p.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

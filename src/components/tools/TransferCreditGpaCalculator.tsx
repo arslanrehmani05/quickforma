@@ -72,7 +72,7 @@ export const TransferCreditGpaCalculator: React.FC = () => {
             {institutions.map((inst) => (
               <div key={inst.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-5">
-                  <input
+                  <input aria-label="Name"
                     type="text"
                     value={inst.name}
                     onChange={(e) => updateInstitution(inst.id, "name", e.target.value)}
@@ -82,7 +82,7 @@ export const TransferCreditGpaCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">Credits:</span>
-                    <DraftInput
+                    <DraftInput aria-label="Credits"
                       type="number"
                       min={1}
                       max={200}
@@ -95,7 +95,7 @@ export const TransferCreditGpaCalculator: React.FC = () => {
                 <div className="col-span-3">
                   <div className="flex items-center gap-1">
                     <span className="text-[11px] text-slate-500">GPA:</span>
-                    <DraftInput
+                    <DraftInput aria-label="GPA"
                       type="number"
                       min={0}
                       max={4.0}
@@ -107,7 +107,7 @@ export const TransferCreditGpaCalculator: React.FC = () => {
                   </div>
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeInstitution(inst.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove institution" title="Remove institution" onClick={() => removeInstitution(inst.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

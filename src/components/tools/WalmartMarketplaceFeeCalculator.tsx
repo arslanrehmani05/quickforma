@@ -93,10 +93,10 @@ export const WalmartMarketplaceFeeCalculator: React.FC = () => {
             onChange={(e) => setItemCost(Math.max(0, Number(e.target.value)))}
           />
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="walmart-marketplace-fee-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Referral Category
             </label>
-            <select
+            <select id="walmart-marketplace-fee-calculator-field-1"
               value={category}
               onChange={(e) => setCategory(e.target.value)}
               className="w-full text-xs font-semibold px-2 py-2 rounded-xl border border-slate-200 bg-white"

@@ -83,8 +83,8 @@ export const HmacGenerator: React.FC = () => {
           />
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="block text-xs font-semibold text-slate-600 mb-1">Hash Algorithm</label>
-              <select
+              <label htmlFor="hmac-generator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Hash Algorithm</label>
+              <select id="hmac-generator-field-1"
                 value={hashAlgorithm}
                 onChange={(e) => setHashAlgorithm(e.target.value as any)}
                 className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium focus:ring-2 focus:ring-indigo-500"
@@ -95,8 +95,8 @@ export const HmacGenerator: React.FC = () => {
               </select>
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-600 mb-1">Encoding</label>
-              <select
+              <label htmlFor="hmac-generator-field-2" className="block text-xs font-semibold text-slate-600 mb-1">Encoding</label>
+              <select id="hmac-generator-field-2"
                 value={outputEncoding}
                 onChange={(e) => setOutputEncoding(e.target.value as any)}
                 className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-medium focus:ring-2 focus:ring-indigo-500"
@@ -109,8 +109,8 @@ export const HmacGenerator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Message Payload / Request Body</label>
-          <textarea
+          <label htmlFor="hmac-generator-field-3" className="block text-xs font-semibold text-slate-700 mb-1">Message Payload / Request Body</label>
+          <textarea id="hmac-generator-field-3"
             rows={4}
             value={messagePayload}
             onChange={(e) => setMessagePayload(e.target.value)}

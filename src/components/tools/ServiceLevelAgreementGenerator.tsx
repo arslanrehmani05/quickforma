@@ -52,20 +52,20 @@ Downtime caused by Customer's upstream internet service providers, unauthorized 
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Provider Legal Name</label>
-            <input type="text" value={providerName} onChange={(e) => setProviderName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="service-level-agreement-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Provider Legal Name</label>
+            <input id="service-level-agreement-generator-field-1" type="text" value={providerName} onChange={(e) => setProviderName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Client Legal Name</label>
-            <input type="text" value={clientName} onChange={(e) => setClientName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="service-level-agreement-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Client Legal Name</label>
+            <input id="service-level-agreement-generator-field-2" type="text" value={clientName} onChange={(e) => setClientName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Uptime Target (%)</label>
-            <input type="number" step="0.01" value={uptimeTargetPct} onChange={(e) => setUptimeTargetPct(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="service-level-agreement-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Uptime Target (%)</label>
+            <input id="service-level-agreement-generator-field-3" type="number" step="0.01" value={uptimeTargetPct} onChange={(e) => setUptimeTargetPct(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">P1 Outage Response (Hours)</label>
-            <input type="number" value={p1ResponseTimeHours} onChange={(e) => setP1ResponseTimeHours(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="service-level-agreement-generator-field-4" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">P1 Outage Response (Hours)</label>
+            <input id="service-level-agreement-generator-field-4" type="number" value={p1ResponseTimeHours} onChange={(e) => setP1ResponseTimeHours(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
         </div>
 
@@ -74,7 +74,7 @@ Downtime caused by Customer's upstream internet service providers, unauthorized 
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Generated SLA Contract Terms</span>
             <CopyButton textToCopy={formattedSla} variant="ghost" />
           </div>
-          <textarea readOnly rows={10} value={formattedSla} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted sla" readOnly rows={10} value={formattedSla} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

@@ -49,8 +49,8 @@ export const EllipseHyperbolaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Conic Section Type</label>
-            <select
+            <label htmlFor="ellipse-hyperbola-calculator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Conic Section Type</label>
+            <select id="ellipse-hyperbola-calculator-field-1"
               value={conicType}
               onChange={(e) => setConicType(e.target.value as any)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl font-bold text-indigo-600"

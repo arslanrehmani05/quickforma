@@ -40,8 +40,8 @@ export const TrigonometryCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Angle ($\theta$)</label>
-            <input
+            <label htmlFor="trigonometry-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Angle ($\theta$)</label>
+            <input id="trigonometry-calculator-field-1"
               type="number"
               value={angle}
               onChange={(e) => setAngle(parseFloat(e.target.value) || 0)}

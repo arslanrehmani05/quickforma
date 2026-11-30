@@ -39,8 +39,8 @@ Finally, client-side tools provide exceptional operational resilience. Once cach
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Source Text Content</label>
-          <textarea
+          <label htmlFor="paragraph-counter-analyzer-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Source Text Content</label>
+          <textarea id="paragraph-counter-analyzer-field-1"
             rows={7}
             value={textContent}
             onChange={(e) => setTextContent(e.target.value)}

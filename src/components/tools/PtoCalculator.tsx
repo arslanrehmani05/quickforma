@@ -40,10 +40,10 @@ export const PtoCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="pto-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Accrual Rate (Hours / Pay Period)
             </label>
-            <input
+            <input id="pto-calculator-field-1"
               type="number"
               value={accrualRate}
               onChange={(e) => setAccrualRate(Number(e.target.value))}
@@ -52,10 +52,10 @@ export const PtoCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="pto-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Pay Period Schedule
             </label>
-            <select
+            <select id="pto-calculator-field-2"
               value={payPeriod}
               onChange={(e) => setPayPeriod(e.target.value as any)}
               className="w-full p-2.5 bg-white border border-zinc-200 rounded-lg outline-none focus:ring-2 focus:ring-black text-sm text-zinc-900 font-semibold cursor-pointer"
@@ -67,10 +67,10 @@ export const PtoCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="pto-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Current PTO Balance (Hours)
             </label>
-            <input
+            <input id="pto-calculator-field-3"
               type="number"
               value={startingBalance}
               onChange={(e) => setStartingBalance(Number(e.target.value))}
@@ -79,10 +79,10 @@ export const PtoCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="pto-calculator-field-4" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Planned PTO Hours to Take
             </label>
-            <input
+            <input id="pto-calculator-field-4"
               type="number"
               value={ptoUsed}
               onChange={(e) => setPtoUsed(Number(e.target.value))}
@@ -91,10 +91,10 @@ export const PtoCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="pto-calculator-field-5" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Projection Horizon ({monthsAhead} Months)
             </label>
-            <input
+            <input id="pto-calculator-field-5"
               type="range"
               min="1"
               max="12"

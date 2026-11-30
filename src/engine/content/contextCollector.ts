@@ -102,6 +102,9 @@ export function resolveComponentFilePath(entityId: string, entityKind: EntityKin
   return null;
 }
 
+/** Shared helpers that only format numbers for display. They are not grounding material for the educational content. */
+const DISPLAY_ONLY_UTILS = /utils\/formatNumber(\.ts)?$/;
+
 /**
  * Resolves secondary utility, template, or shared calculation files imported in the component.
  */
@@ -115,6 +118,7 @@ export function resolveDependencyFilePaths(primarySource: string, componentPath:
   let match: RegExpExecArray | null;
   while ((match = utilRegex.exec(primarySource)) !== null) {
     const relPath = match[1];
+    if (DISPLAY_ONLY_UTILS.test(relPath)) continue; // on-screen number formatting is not calculation logic: it must not make every tool's content look stale
     const candidate = path.resolve(dirName, relPath.endsWith('.ts') ? relPath : `${relPath}.ts`);
     if (fs.existsSync(candidate)) {
       resolvedPaths.add(candidate);

@@ -5,6 +5,8 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { calculateEmployerCost } from '../../utils/calculators/employerCost';
+import { CURRENT_TAX_YEAR, type TaxYear } from '../../utils/calculators/payrollTax';
+import { TaxYearSelect } from '../ui/TaxYearSelect';
 
 export const EmployeeCostToEmployerCalculator: React.FC = () => {
   const [baseSalary, setBaseSalary] = useState<number>(80000);
@@ -12,11 +14,12 @@ export const EmployeeCostToEmployerCalculator: React.FC = () => {
   const [workersCompRate, setWorkersCompRate] = useState<number>(1.2); // %
   const [healthBenefitAnnual, setHealthBenefitAnnual] = useState<number>(7500);
   const [retirementMatchPercent, setRetirementMatchPercent] = useState<number>(4.0);
+  const [taxYear, setTaxYear] = useState<TaxYear>(CURRENT_TAX_YEAR);
 
   const salary = baseSalary || 0;
   const {
     totalPayrollTaxes, totalBenefits, totalBurdenedCost, burdenMultiplier,
-  } = calculateEmployerCost({ baseSalary, sutaRatePercent: sutaRate, workersCompRatePercent: workersCompRate, healthBenefitAnnual: healthBenefitAnnual, retirementMatchPercent });
+  } = calculateEmployerCost({ baseSalary, sutaRatePercent: sutaRate, workersCompRatePercent: workersCompRate, healthBenefitAnnual: healthBenefitAnnual, retirementMatchPercent, taxYear });
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -33,11 +36,13 @@ export const EmployeeCostToEmployerCalculator: React.FC = () => {
             setWorkersCompRate(1.2);
             setHealthBenefitAnnual(7500);
             setRetirementMatchPercent(4.0);
+            setTaxYear(CURRENT_TAX_YEAR);
           }} />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
           <div className="space-y-4">
+            <TaxYearSelect value={taxYear} onChange={setTaxYear} />
             <InputField label="Employee Base Annual Salary ($)" type="number" prefix="$" value={baseSalary} onChange={(e) => setBaseSalary(Number(e.target.value))} />
             <div className="grid grid-cols-2 gap-3">
               <InputField label="State Unemployment (SUTA %)" type="number" suffix="%" value={sutaRate} onChange={(e) => setSutaRate(Number(e.target.value))} />

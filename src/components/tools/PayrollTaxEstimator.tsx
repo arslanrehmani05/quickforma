@@ -1,11 +1,14 @@
 import React, { useState, useMemo } from 'react';
+import { TaxYearSelect } from '../ui/TaxYearSelect';
 import { DollarSign, ShieldAlert, Info, Calendar } from 'lucide-react';
 import { 
   calculatePayrollTax, 
   FilingStatus, 
   PayFrequency,
   TAX_PARAMS,
-  CURRENT_TAX_YEAR
+  CURRENT_TAX_YEAR,
+  TAX_YEAR_SOURCES,
+  type TaxYear
 } from '../../utils/calculators/payrollTax';
 import { fmt } from '../../utils/formatNumber';
 
@@ -13,14 +16,16 @@ export const PayrollTaxEstimator: React.FC = () => {
   const [grossPay, setGrossPay] = useState<number>(5000);
   const [payPeriod, setPayPeriod] = useState<PayFrequency>('monthly');
   const [filingStatus, setFilingStatus] = useState<FilingStatus>('single');
+  const [taxYear, setTaxYear] = useState<TaxYear>(CURRENT_TAX_YEAR);
 
   const result = useMemo(() => {
     return calculatePayrollTax({
       grossPayPerPeriod: grossPay,
       payFrequency: payPeriod,
       filingStatus,
+      taxYear,
     });
-  }, [grossPay, payPeriod, filingStatus]);
+  }, [grossPay, payPeriod, filingStatus, taxYear]);
 
   const {
     netPayPeriod,
@@ -53,14 +58,11 @@ export const PayrollTaxEstimator: React.FC = () => {
             <div>
               <h2 className="text-xl sm:text-2xl font-bold text-slate-900">US Federal Payroll & Net Pay Estimator</h2>
               <p className="text-slate-600 text-xs sm:text-sm">
-                Estimate {CURRENT_TAX_YEAR} FICA (Social Security & Medicare) and progressive Federal Income Tax withholding.
+                Estimate {taxYear} FICA (Social Security & Medicare) and progressive Federal Income Tax withholding.
               </p>
             </div>
           </div>
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold self-start sm:self-center">
-            <Calendar className="w-3.5 h-3.5 text-indigo-600" />
-            <span>{CURRENT_TAX_YEAR} Tax Year (IRS Rules)</span>
-          </div>
+          <TaxYearSelect value={taxYear} onChange={setTaxYear} />
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -113,8 +115,8 @@ export const PayrollTaxEstimator: React.FC = () => {
             {/* Standard Deduction Info Pill */}
             <div className="p-3.5 bg-slate-50 border border-slate-200 rounded-xl text-xs text-slate-600 space-y-1">
               <div className="flex justify-between font-medium">
-                <span>{CURRENT_TAX_YEAR} Standard Deduction:</span>
-                <span className="font-bold text-slate-900">${TAX_PARAMS[CURRENT_TAX_YEAR].deduction[filingStatus].toLocaleString()}</span>
+                <span>{taxYear} Standard Deduction:</span>
+                <span className="font-bold text-slate-900">${TAX_PARAMS[taxYear].deduction[filingStatus].toLocaleString()}</span>
               </div>
               <div className="flex justify-between font-medium">
                 <span>Annualized Gross Pay:</span>
@@ -144,7 +146,7 @@ export const PayrollTaxEstimator: React.FC = () => {
               </div>
               {socialSecurityCapReached && (
                 <div className="text-[10px] text-amber-400 bg-amber-950/40 px-2 py-0.5 rounded border border-amber-800/40">
-                  * {CURRENT_TAX_YEAR} Wage base cap (${TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE.toLocaleString()}) reached. 6.2% SS tax is capped at ${(TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE * 0.062).toLocaleString(undefined, { minimumFractionDigits: 2 })}/yr.
+                  * {taxYear} Wage base cap (${TAX_PARAMS[taxYear].fica.SOCIAL_SECURITY_WAGE_BASE.toLocaleString()}) reached. 6.2% SS tax is capped at ${(TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE * 0.062).toLocaleString(undefined, { minimumFractionDigits: 2 })}/yr.
                 </div>
               )}
 
@@ -185,7 +187,7 @@ export const PayrollTaxEstimator: React.FC = () => {
           <span>IRS Federal Withholding Scope & Assumptions</span>
         </div>
         <p className="leading-relaxed">
-          This calculator models <strong>US Federal Income Tax withholding</strong> and <strong>FICA payroll taxes</strong> (Social Security and Medicare) under <strong>Tax Year {CURRENT_TAX_YEAR}</strong> IRS rules (IRS Rev. Proc. 2025-32 rate tables and standard deduction; Social Security wage base ${TAX_PARAMS[CURRENT_TAX_YEAR].fica.SOCIAL_SECURITY_WAGE_BASE.toLocaleString()} per IRS Publication 15).
+          This calculator models <strong>US Federal Income Tax withholding</strong> and <strong>FICA payroll taxes</strong> (Social Security and Medicare) under <strong>Tax Year {taxYear}</strong> IRS rules ({TAX_YEAR_SOURCES[taxYear]}; Social Security wage base ${TAX_PARAMS[taxYear].fica.SOCIAL_SECURITY_WAGE_BASE.toLocaleString()}).
         </p>
         <p className="leading-relaxed text-slate-500">
           * <strong>Exclusions:</strong> Does not include state income taxes (which vary from 0% in TX/FL/WA to over 13% in CA), local municipal taxes, or voluntary pre-tax payroll deductions (e.g., 401(k), HSA, FSA, or employer-sponsored health insurance). Actual paystub withholding may vary based on Form W-4 elections.

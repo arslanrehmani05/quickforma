@@ -2,6 +2,7 @@
  * US Federal Payroll & FICA Tax Calculation Engine
  * 
  * Parameter sets (calculatePayrollTax takes an optional taxYear, default CURRENT_TAX_YEAR = 2026):
+ * Tax Year 2027 (selectable): IRS Rev. Proc. 2026-35 (Tables 1-3, standard deduction $33,200 / $16,600 / $24,925), Social Security wage base $192,300 (SSA, announced October 14, 2026).
  * Tax Year 2026 (current): IRS Rev. Proc. 2025-32 (rate tables Tables 1-3, standard deduction $16,100 / $32,200 / $24,150),
  *   Social Security wage base $184,500 (IRS Publication 15 (2026); SSA), Medicare 1.45%, Additional Medicare Tax 0.9% over $200,000 / $250,000 (IRC 3101(b)(2)).
  * Tax Year 2024 (historical, kept for reference and regression tests):
@@ -19,7 +20,7 @@
 export type FilingStatus = 'single' | 'married' | 'head_of_household';
 export type PayFrequency = 'annual' | 'monthly' | 'semimonthly' | 'biweekly' | 'weekly';
 
-export type TaxYear = 2024 | 2026;
+export type TaxYear = 2024 | 2026 | 2027;
 export const CURRENT_TAX_YEAR: TaxYear = 2026;
 
 export interface PayrollTaxInputs {
@@ -156,10 +157,71 @@ export const FEDERAL_BRACKETS_2026: Record<FilingStatus, TaxBracket[]> = {
   ],
 };
 
+// ---- Tax Year 2027 (IRS Rev. Proc. 2026-35, announced November 2026; SSA wage base announced October 14, 2026) ----
+export const FICA_2027 = {
+  SOCIAL_SECURITY_RATE: 0.062,
+  SOCIAL_SECURITY_WAGE_BASE: 192300, // SSA contribution and benefit base for 2027
+  MEDICARE_RATE: 0.0145,
+  ADDITIONAL_MEDICARE_RATE: 0.009,
+  ADDITIONAL_MEDICARE_THRESHOLD_SINGLE: 200000, // statutory, not indexed (IRC 3101(b)(2))
+  ADDITIONAL_MEDICARE_THRESHOLD_MARRIED: 250000,
+  ADDITIONAL_MEDICARE_THRESHOLD_HOH: 200000,
+};
+
+// Rev. Proc. 2026-35 section 3.15: unmarried $16,600; married filing jointly $33,200; head of household $24,925
+export const STANDARD_DEDUCTION_2027: Record<FilingStatus, number> = {
+  single: 16600,
+  married: 33200,
+  head_of_household: 24925,
+};
+
+// Rev. Proc. 2026-35 section 3.01 Tables 3 (unmarried), 1 (joint), 2 (head of household): upper limit of each bracket.
+// Cross-checked against the printed cumulative tax at every boundary (for example single: 1,280 + 12% x (52,025 - 12,800) = 5,987).
+export const FEDERAL_BRACKETS_2027: Record<FilingStatus, TaxBracket[]> = {
+  single: [
+    { upTo: 12800, rate: 0.10 },
+    { upTo: 52025, rate: 0.12 },
+    { upTo: 109125, rate: 0.22 },
+    { upTo: 208325, rate: 0.24 },
+    { upTo: 264550, rate: 0.32 },
+    { upTo: 661375, rate: 0.35 },
+    { upTo: Infinity, rate: 0.37 },
+  ],
+  married: [
+    { upTo: 25600, rate: 0.10 },
+    { upTo: 104050, rate: 0.12 },
+    { upTo: 218250, rate: 0.22 },
+    { upTo: 416650, rate: 0.24 },
+    { upTo: 529100, rate: 0.32 },
+    { upTo: 793650, rate: 0.35 },
+    { upTo: Infinity, rate: 0.37 },
+  ],
+  head_of_household: [
+    { upTo: 18250, rate: 0.10 },
+    { upTo: 69650, rate: 0.12 },
+    { upTo: 109100, rate: 0.22 },
+    { upTo: 208300, rate: 0.24 },
+    { upTo: 264550, rate: 0.32 },
+    { upTo: 661350, rate: 0.35 },
+    { upTo: Infinity, rate: 0.37 },
+  ],
+};
+
 export const TAX_PARAMS = {
   2024: { fica: FICA_2024, deduction: STANDARD_DEDUCTION_2024, brackets: FEDERAL_BRACKETS_2024 },
   2026: { fica: FICA_2026, deduction: STANDARD_DEDUCTION_2026, brackets: FEDERAL_BRACKETS_2026 },
+  2027: { fica: FICA_2027, deduction: STANDARD_DEDUCTION_2027, brackets: FEDERAL_BRACKETS_2027 },
 } as const;
+
+/** Where each year's figures come from, for the page text. */
+export const TAX_YEAR_SOURCES: Record<number, string> = {
+  2024: 'IRS Rev. Proc. 2023-34 rate tables and standard deduction; Social Security wage base per SSA',
+  2026: 'IRS Rev. Proc. 2025-32 rate tables and standard deduction; Social Security wage base per IRS Publication 15 (2026)',
+  2027: 'IRS Rev. Proc. 2026-35 rate tables and standard deduction; Social Security wage base per the SSA announcement of October 14, 2026',
+};
+
+/** Years the tools let a visitor choose. The default stays CURRENT_TAX_YEAR (2026) until January 1, 2027; switch the constant then. */
+export const SELECTABLE_TAX_YEARS: readonly TaxYear[] = [2026, 2027];
 
 export const PERIODS_PER_YEAR: Record<PayFrequency, number> = {
   annual: 1,

@@ -1215,9 +1215,39 @@
      }
     ],
     "textContains": []
+   },
+   {
+    "name": "2027 rules: 5,000 monthly",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Annualized Net Take-Home:",
+      "expected": 50458,
+      "got": 50458,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "2027 rules: 250,000 annual (2027 SS cap + additional Medicare)",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Annualized Net Take-Home:",
+      "expected": 183621.4,
+      "got": 183621,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
    }
   ],
-  "passed": 5,
+  "passed": 7,
   "failed": 0
  },
  {

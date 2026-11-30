@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "refraction-snells-law-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_refraction-snells-law-calculator",
+    "recordKey": "content/tools/calculator/refraction-snells-law-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.199Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RefractionSnellsLawCalculator.tsx",
+        "fingerprintSha256": "24dd927b7724ee7e9373b2fdc9e47ebabcdcdc2fc79de88be0ae0b53f31d98fe",
+        "charCount": 3602,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "refraction-snells-law-calculator",
+    "name": "Snell's Law of Refraction & Critical Angle",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_refraction-snells-law-calculator",
+    "recordKey": "content/tools/calculator/refraction-snells-law-calculator.json",
+    "category": "science",
+    "subcategory": "science:physics-waves-fields",
+    "pillar": "science",
+    "primaryTopic": "Snell's law of refraction: the refracted angle between two media and the critical angle",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Snell's law",
+      "refraction",
+      "refractive index",
+      "incident angle",
+      "critical angle",
+      "total internal reflection",
+      "light"
+    ],
+    "summaryDirectAnswer": "Enter the refractive index of each medium and the angle of incidence, and the calculator returns the refracted angle and the critical angle when light goes into a less dense medium. n₁ sin θ₁ = n₂ sin θ₂. Light in air (1.0003) meeting water (1.333) at 30° bends to 22.04°.",
+    "seo": {
+      "title": "Snell's Law Calculator | Refraction & Critical Angle",
+      "description": "Calculate the refracted angle with Snell's law and the critical angle for total internal reflection between two media. Free.",
+      "keywords": [
+        "Snell's law calculator",
+        "refraction calculator",
+        "critical angle calculator",
+        "total internal reflection",
+        "refractive index calculator"
+      ],
+      "targetQueries": [
+        "how to use Snell's law",
+        "critical angle formula",
+        "when does total internal reflection occur"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and optics hobbyists",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Refracted angle, critical angle, total internal reflection check"
+        },
+        {
+          "label": "Input",
+          "value": "Refractive indices n₁ and n₂, incident angle θ₁"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies Snell's law to find the angle of the refracted ray and flags total internal reflection.",
+      "whoShouldUseIt": "Physics students, teachers and optics and photonics learners.",
+      "whenToUseIt": "Light entering water or glass, fibre optics or lens design problems.",
+      "whyItIsUseful": "It explains how light bends and why fibre optics and prisms work."
+    },
+    "keyFeatures": [
+      {
+        "title": "Refracted angle",
+        "description": "The angle of the ray in the second medium.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Critical angle",
+        "description": "The angle beyond which light reflects totally.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total internal reflection",
+        "description": "Flagged when no refracted ray exists.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the indices",
+          "instruction": "Type the refractive index of each medium.",
+          "tip": "Air is about 1.0003 and water about 1.333."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the incident angle",
+          "instruction": "Type the angle between the ray and the normal in degrees.",
+          "tip": "Measure from the normal, not the surface."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the refracted angle",
+          "instruction": "The ray bends toward the normal in a denser medium.",
+          "tip": "Away from it in a less dense medium."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the critical angle",
+          "instruction": "It exists only when n₁ is greater than n₂.",
+          "tip": "Beyond it the light is totally reflected."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts how light bends at an interface.",
+    "calculationMethodology": "sin θ₂ = n₁ sin θ₁ ÷ n₂. If this exceeds 1 there is total internal reflection and no refracted ray. The critical angle is θc = arcsin(n₂ ÷ n₁) when n₁ is greater than n₂.",
+    "formula": {
+      "equationText": "n₁ sin θ₁ = n₂ sin θ₂",
+      "latexExpression": "n_1\\sin\\theta_1 = n_2\\sin\\theta_2",
+      "variables": [
+        {
+          "symbol": "n₁, n₂",
+          "name": "Refractive indices",
+          "description": "Of the two media",
+          "unit": ""
+        },
+        {
+          "symbol": "θ₁",
+          "name": "Incident angle",
+          "description": "From the normal",
+          "unit": "degrees"
+        },
+        {
+          "symbol": "θ₂",
+          "name": "Refracted angle",
+          "description": "From the normal",
+          "unit": "degrees"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Air to water at 30°",
+      "scenarioDescription": "A light ray in air strikes the surface of water at 30° from the normal.",
+      "inputs": [
+        {
+          "name": "indexN1",
+          "label": "Medium 1 index (n₁)",
+          "sampleValue": "1.0003",
+          "unit": ""
+        },
+        {
+          "name": "indexN2",
+          "label": "Medium 2 index (n₂)",
+          "sampleValue": "1.333",
+          "unit": ""
+        },
+        {
+          "name": "incidentAngleDeg",
+          "label": "Incident angle",
+          "sampleValue": "30",
+          "unit": "degrees"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sine of the incident angle",
+          "calculation": "sin 30°",
+          "result": "0.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Sine of the refracted angle",
+          "calculation": "1.0003 × 0.5 ÷ 1.333",
+          "result": "0.3752"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Refracted angle",
+          "calculation": "arcsin(0.3752)",
+          "result": "22.04°"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Critical angle for water to air",
+          "calculation": "arcsin(1.0003 ÷ 1.333)",
+          "result": "48.6° (light from water beyond this reflects totally)"
+        }
+      ],
+      "finalResult": {
+        "label": "Refracted angle",
+        "value": "22.04° (bends toward the normal)"
+      },
+      "interpretation": "Light slows in water and bends toward the normal. Going the other way, light inside water striking the surface at more than about 48.6° cannot escape."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Refractive indices: air about 1.0, water 1.33, glass about 1.5, diamond about 2.4.",
+      "goodVsBadBenchmarks": "A larger index means light travels more slowly and bends more.",
+      "actionableGuidance": "Measure angles from the normal to the surface."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a sharp flat interface.",
+      "Wavelength dependence (dispersion) is ignored.",
+      "Polarization and reflection amounts are not computed.",
+      "Angles are in degrees."
+    ],
+    "faqs": [
+      {
+        "question": "What is Snell's law?",
+        "directAnswer": "n₁ sin θ₁ = n₂ sin θ₂, relating the angles of a ray in two media."
+      },
+      {
+        "question": "What is the critical angle?",
+        "directAnswer": "The incident angle beyond which total internal reflection occurs."
+      },
+      {
+        "question": "When does total internal reflection occur?",
+        "directAnswer": "When light moves into a medium with a lower index at an angle above the critical angle."
+      },
+      {
+        "question": "Does light bend toward or away from the normal?",
+        "directAnswer": "Toward it in a denser medium and away from it in a less dense one."
+      },
+      {
+        "question": "What is the refractive index?",
+        "directAnswer": "The ratio of the speed of light in vacuum to its speed in the medium."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "wave-frequency-speed-calculator",
+      "trigonometry-calculator",
+      "doppler-effect-calculator",
+      "capacitance-rc-circuit-calculator",
+      "ohms-law-electrical-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

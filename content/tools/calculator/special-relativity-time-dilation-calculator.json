@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "special-relativity-time-dilation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_special-relativity-time-dilation-calculator",
+    "recordKey": "content/tools/calculator/special-relativity-time-dilation-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.209Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SpecialRelativityTimeDilationCalculator.tsx",
+        "fingerprintSha256": "712894f92bac6a1014286ef86dea84c4e434ab46687f3f87b3893a36eec8cff3",
+        "charCount": 3535,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "special-relativity-time-dilation-calculator",
+    "name": "Lorentz Factor & Time Dilation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_special-relativity-time-dilation-calculator",
+    "recordKey": "content/tools/calculator/special-relativity-time-dilation-calculator.json",
+    "category": "science",
+    "subcategory": "science:physics-waves-fields",
+    "pillar": "science",
+    "primaryTopic": "Time dilation and length contraction in special relativity using the Lorentz factor",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "time dilation",
+      "Lorentz factor",
+      "special relativity",
+      "proper time",
+      "length contraction",
+      "speed of light",
+      "relativistic velocity"
+    ],
+    "summaryDirectAnswer": "Enter a speed as a fraction of the speed of light and the time that passes on the moving clock, and the calculator returns the Lorentz factor, the time that passes for a stationary observer and the length contraction. γ = 1 ÷ √(1 − v²/c²). At 0.80c, γ is 1.667, so 5 years on the spacecraft is 8.33 years on Earth and lengths shrink by 40.0%.",
+    "seo": {
+      "title": "Time Dilation Calculator | Special Relativity",
+      "description": "Calculate the Lorentz factor, time dilation and length contraction for a speed given as a fraction of light speed. Free and private.",
+      "keywords": [
+        "time dilation calculator",
+        "Lorentz factor calculator",
+        "special relativity calculator",
+        "length contraction calculator",
+        "relativistic time"
+      ],
+      "targetQueries": [
+        "how to calculate time dilation",
+        "Lorentz factor formula",
+        "time dilation at 0.8c"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and curious readers exploring relativity",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Lorentz factor, Earth-elapsed time, length contraction %"
+        },
+        {
+          "label": "Input",
+          "value": "Velocity as a fraction of c, proper time on the moving clock (years)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes γ from the velocity and applies it to the proper time and to lengths along the direction of motion.",
+      "whoShouldUseIt": "Physics students, teachers and science writers.",
+      "whenToUseIt": "Exploring relativistic travel, the twin paradox or particle lifetimes.",
+      "whyItIsUseful": "At speeds near light speed time and space behave differently from everyday intuition."
+    },
+    "keyFeatures": [
+      {
+        "title": "Lorentz factor",
+        "description": "The relativistic scaling factor γ.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Time dilation",
+        "description": "Time for the stationary observer.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Length contraction",
+        "description": "Shortening along the direction of motion.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the velocity",
+          "instruction": "Type the speed as a fraction of the speed of light, such as 0.8.",
+          "tip": "It must be below 1."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the proper time",
+          "instruction": "Type the time measured on the moving clock, in years.",
+          "tip": "This is the time experienced aboard."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the Lorentz factor",
+          "instruction": "γ grows as speed approaches the speed of light.",
+          "tip": "At 0.99c, γ is about 7.1."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the dilated time",
+          "instruction": "The stationary observer measures γ times the proper time.",
+          "tip": "Length contraction is 1 − 1/γ."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Illustrates the effects of special relativity at high speed.",
+    "calculationMethodology": "β = v ÷ c, limited to 0.99999. γ = 1 ÷ √(1 − β²). Dilated time = γ × proper time. Length contraction % = (1 − 1 ÷ γ) × 100.",
+    "formula": {
+      "equationText": "γ = 1 ÷ √(1 − v²/c²)     Δt = γ Δt₀",
+      "latexExpression": "\\gamma = \\frac{1}{\\sqrt{1 - v^2/c^2}}, \\quad \\Delta t = \\gamma \\Delta t_0",
+      "variables": [
+        {
+          "symbol": "γ",
+          "name": "Lorentz factor",
+          "description": "Relativistic scaling factor",
+          "unit": ""
+        },
+        {
+          "symbol": "β",
+          "name": "Speed fraction",
+          "description": "v ÷ c",
+          "unit": ""
+        },
+        {
+          "symbol": "Δt₀",
+          "name": "Proper time",
+          "description": "Time on the moving clock",
+          "unit": "years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "5 years at 0.80c",
+      "scenarioDescription": "A spacecraft travels at 0.80 times the speed of light. Five years pass on board.",
+      "inputs": [
+        {
+          "name": "velocityFractionC",
+          "label": "Velocity as fraction of c",
+          "sampleValue": "0.80",
+          "unit": "c"
+        },
+        {
+          "name": "properTimeYears",
+          "label": "Proper time on the spacecraft",
+          "sampleValue": "5.0",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Square of the speed fraction",
+          "calculation": "0.80²",
+          "result": "0.64"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Lorentz factor",
+          "calculation": "1 ÷ √(1 − 0.64) = 1 ÷ 0.6",
+          "result": "1.6667"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Earth-elapsed time",
+          "calculation": "1.6667 × 5",
+          "result": "8.33 years"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Length contraction",
+          "calculation": "(1 − 1 ÷ 1.6667) × 100",
+          "result": "40.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Earth-elapsed time",
+        "value": "8.33 years (γ = 1.667; length contraction 40.0%)"
+      },
+      "interpretation": "For every five years aboard, about 8.3 years pass on Earth, and distances along the direction of travel appear 40% shorter to the traveller."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "γ is 1 at rest, 1.15 at 0.5c, 1.67 at 0.8c, 2.29 at 0.9c and 7.09 at 0.99c.",
+      "goodVsBadBenchmarks": "Relativistic effects are tiny at everyday speeds.",
+      "actionableGuidance": "Remember that velocity is relative and time dilation is symmetric between inertial observers."
+    },
+    "assumptionsAndLimitations": [
+      "Speeds are limited to below c (maximum 0.99999c).",
+      "Only special relativity (no gravity or acceleration).",
+      "The twin paradox needs acceleration analysis.",
+      "Results are idealized."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Lorentz factor?",
+        "directAnswer": "γ = 1 ÷ √(1 − v²/c²), the factor by which time dilates and length contracts."
+      },
+      {
+        "question": "What is proper time?",
+        "directAnswer": "Time measured by a clock moving with the observer."
+      },
+      {
+        "question": "Does time really slow down?",
+        "directAnswer": "Yes, this has been confirmed with atomic clocks and particle lifetimes."
+      },
+      {
+        "question": "Can anything exceed the speed of light?",
+        "directAnswer": "Not for objects with mass, according to relativity."
+      },
+      {
+        "question": "What is length contraction?",
+        "directAnswer": "Objects appear shorter along the direction of motion to a stationary observer."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "doppler-effect-calculator",
+      "wave-frequency-speed-calculator",
+      "kinematics-motion-calculator",
+      "work-energy-power-calculator",
+      "gravitational-force-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "fluid-buoyancy-archimedes-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_fluid-buoyancy-archimedes-calculator",
+    "recordKey": "content/tools/calculator/fluid-buoyancy-archimedes-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.223Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FluidBuoyancyArchimedesCalculator.tsx",
+        "fingerprintSha256": "c61577f76581a2bf71c2880348ccc7a98b514cc13b0666686efcb09c329d6c0b",
+        "charCount": 3544,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "fluid-buoyancy-archimedes-calculator",
+    "name": "Archimedes' Principle & Buoyant Force Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_fluid-buoyancy-archimedes-calculator",
+    "recordKey": "content/tools/calculator/fluid-buoyancy-archimedes-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Archimedes' principle: buoyant force, submerged fraction and whether an object floats",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "buoyancy",
+      "Archimedes' principle",
+      "buoyant force",
+      "displaced volume",
+      "density",
+      "floating",
+      "submerged fraction"
+    ],
+    "summaryDirectAnswer": "Enter the object volume, the object density and the fluid density, and the calculator returns the weight, the buoyant force, the submerged volume and whether the object floats. A 0.05 m³ block of wood at 750 kg/m³ in fresh water weighs 367.75 N, floats with 75% submerged, and is held up by an equal buoyant force of 367.75 N.",
+    "seo": {
+      "title": "Buoyancy Calculator | Archimedes Principle",
+      "description": "Calculate buoyant force, submerged volume and whether an object floats from volume and the densities of object and fluid. Free.",
+      "keywords": [
+        "buoyancy calculator",
+        "Archimedes principle calculator",
+        "buoyant force",
+        "will it float calculator",
+        "submerged volume"
+      ],
+      "targetQueries": [
+        "how to calculate buoyant force",
+        "how much of a floating object is submerged",
+        "does it float or sink"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and boat or float designers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Object mass, weight, submerged fraction, buoyant force, net force, floating status"
+        },
+        {
+          "label": "Input",
+          "value": "Object volume (m³), object density (kg/m³), fluid density (kg/m³)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares the object's density with the fluid's to find how much sinks and the upward force that results.",
+      "whoShouldUseIt": "Physics students, teachers, boat builders and hobbyists.",
+      "whenToUseIt": "Checking whether something floats, or how deep it sits.",
+      "whyItIsUseful": "Floating depends on density, not size: Archimedes' principle gives the exact upward force."
+    },
+    "keyFeatures": [
+      {
+        "title": "Floating or sinking",
+        "description": "Decided by comparing densities.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Buoyant force",
+        "description": "Weight of the displaced fluid.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Submerged fraction",
+        "description": "How much of a floating object is underwater.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the object volume",
+          "instruction": "Type the volume in cubic meters.",
+          "tip": "1 liter is 0.001 m³."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the object density",
+          "instruction": "Type the density in kg/m³.",
+          "tip": "Wood is about 500 to 800 kg/m³."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the fluid density",
+          "instruction": "Type the fluid density in kg/m³.",
+          "tip": "Fresh water is about 1,000."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "See weight, buoyant force and whether the object floats.",
+          "tip": "A sinking object has a negative net force."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Determines buoyancy and flotation for any object and fluid.",
+    "calculationMethodology": "Mass = volume × object density. Weight = mass × g (g = 9.80665 m/s²). Submerged ratio = object density ÷ fluid density, at most 1. Displaced volume = volume × submerged ratio. Buoyant force = displaced volume × fluid density × g. Net force = buoyant force − weight. The object floats if its density does not exceed the fluid's.",
+    "formula": {
+      "equationText": "Fb = ρ_fluid × V_displaced × g",
+      "latexExpression": "F_b = \\rho_f V_d g",
+      "variables": [
+        {
+          "symbol": "ρ_f",
+          "name": "Fluid density",
+          "description": "Density of the fluid",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "V_d",
+          "name": "Displaced volume",
+          "description": "Volume of fluid pushed aside",
+          "unit": "m³"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravity",
+          "description": "9.80665",
+          "unit": "m/s²"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A wooden block in water",
+      "scenarioDescription": "A 0.05 m³ block of wood with a density of 750 kg/m³ is placed in fresh water (1,000 kg/m³).",
+      "inputs": [
+        {
+          "name": "objectVolumeM3",
+          "label": "Object volume",
+          "sampleValue": "0.05",
+          "unit": "m³"
+        },
+        {
+          "name": "objectDensityKgM3",
+          "label": "Object density",
+          "sampleValue": "750",
+          "unit": "kg/m³"
+        },
+        {
+          "name": "fluidDensityKgM3",
+          "label": "Fluid density",
+          "sampleValue": "1,000",
+          "unit": "kg/m³"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Mass and weight",
+          "calculation": "0.05 × 750 = 37.5 kg; × 9.80665",
+          "result": "367.75 N"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Submerged fraction",
+          "calculation": "750 ÷ 1,000",
+          "result": "75%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Displaced volume and buoyant force",
+          "calculation": "0.0375 × 1,000 × 9.80665",
+          "result": "367.75 N"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net force",
+          "calculation": "367.75 − 367.75",
+          "result": "0 N (floating in equilibrium)"
+        }
+      ],
+      "finalResult": {
+        "label": "Buoyant force",
+        "value": "367.75 N with 75% submerged: the block floats"
+      },
+      "interpretation": "A floating object displaces exactly its own weight of fluid. Wood at 750 kg/m³ sits three quarters submerged in water."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Fresh water is about 1,000 kg/m³, sea water about 1,025 and mercury about 13,600.",
+      "goodVsBadBenchmarks": "Objects less dense than the fluid float; denser ones sink.",
+      "actionableGuidance": "Use the fluid's actual density for the temperature and salinity."
+    },
+    "assumptionsAndLimitations": [
+      "Uniform object density assumed.",
+      "Hollow shapes are treated by average density.",
+      "Static equilibrium only.",
+      "Surface tension and stability are ignored."
+    ],
+    "faqs": [
+      {
+        "question": "What is Archimedes' principle?",
+        "directAnswer": "The buoyant force equals the weight of the fluid displaced."
+      },
+      {
+        "question": "Why does wood float?",
+        "directAnswer": "Its density is lower than water's."
+      },
+      {
+        "question": "How much of a floating object is submerged?",
+        "directAnswer": "The ratio of its density to the fluid's density."
+      },
+      {
+        "question": "Why do steel ships float?",
+        "directAnswer": "Their average density, including the hollow interior, is below water's."
+      },
+      {
+        "question": "Does salt water float objects better?",
+        "directAnswer": "Yes, because it is denser."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "density-mass-volume-calculator",
+      "bernoullis-equation-calculator",
+      "gravitational-force-calculator",
+      "work-energy-power-calculator",
+      "force-friction-momentum-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -47,6 +47,15 @@ describe('vercel.astro.json (candidate)', () => {
     for (const id of games) expect(exists('/mind/' + id)).toBe(true);
     expect(exists('/studio')).toBe(true);
   });
+  it('every page gets the baseline security headers (no content sniffing, safe referrer policy, same-site framing only, unused browser features off)', () => {
+    const rule = cfg.headers.find((x: any) => x.source === '/(.*)');
+    expect(rule, 'site-wide header rule').toBeTruthy();
+    const map = Object.fromEntries(rule.headers.map((x: any) => [x.key, x.value]));
+    expect(map['X-Content-Type-Options']).toBe('nosniff');
+    expect(map['Referrer-Policy']).toBe('strict-origin-when-cross-origin');
+    expect(map['X-Frame-Options']).toBe('SAMEORIGIN');
+    for (const f of ['camera', 'microphone', 'geolocation', 'payment']) expect(map['Permissions-Policy']).toContain(`${f}=()`);
+  });
   it('caches hashed assets immutably and never caches the service worker', () => {
     const h = (s: string) => cfg.headers.find((x: any) => x.source === s).headers;
     expect(h('/_astro/(.*)')[0].value).toContain('immutable');

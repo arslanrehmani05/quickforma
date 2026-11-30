@@ -38,7 +38,7 @@ export const AboutUs: React.FC = () => {
         <Heart className="w-10 h-10 text-indigo-200 mx-auto mb-4" />
         <h2 className="text-2xl font-bold text-white mb-3">100% Free Forever</h2>
         <p className="text-indigo-100 max-w-xl mx-auto text-sm sm:text-base leading-relaxed">
-          QuickForma is supported by non-intrusive banner advertising. We promise to never put basic utilities behind email paywalls or mandatory subscriptions.
+          QuickForma is free to use today. If we add non-intrusive advertising in the future to support it, we will say so on our Privacy page first. We promise to never put basic utilities behind email paywalls or mandatory subscriptions.
         </p>
       </div>
     </div>

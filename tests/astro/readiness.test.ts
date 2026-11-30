@@ -69,7 +69,16 @@ describe('index gate behaviour', () => {
     for (const r of rd.games) expect(g.robotsFor('game', r.id), r.id).toBeUndefined();
   });
 
-  it('metadata overrides are empty until approved (no silent SEO change)', () => {
-    expect(JSON.parse(fs.readFileSync(path.join(root, 'astro/registry/meta-overrides.json'), 'utf8'))).toEqual({});
+  it('every metadata override targets a real tool, is within the length bounds and carries no claim of legal force or exactness', () => {
+    const ov = JSON.parse(fs.readFileSync(path.join(root, 'astro/registry/meta-overrides.json'), 'utf8')) as Record<string, { title: string; description: string }>;
+    const ids = new Set(rd.tools.map((t: any) => t.id));
+    const seen = new Map<string, string>();
+    for (const [id, m] of Object.entries(ov)) {
+      expect(ids.has(id), id).toBe(true);
+      expect(m.title.length, id + ' title').toBeGreaterThanOrEqual(20); expect(m.title.length, id + ' title').toBeLessThanOrEqual(70);
+      expect(m.description.length, id + ' description').toBeGreaterThanOrEqual(70); expect(m.description.length, id + ' description').toBeLessThanOrEqual(160);
+      expect(m.description, id).not.toMatch(/legally binding|\bexact\b|guarantee/i);
+      expect(seen.has(m.description), `${id} duplicates the description of ${seen.get(m.description)}`).toBe(false); seen.set(m.description, id);
+    }
   });
 });

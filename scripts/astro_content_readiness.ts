@@ -37,6 +37,7 @@ import { RAW_TOOL_SEO_DATA_MAP } from '../src/data/sampleToolSeoData';
 import { TOOLS_CATALOG } from '../src/data/toolsCatalog';
 import { MIND_GAMES_CATALOG } from '../src/data/mindGamesCatalog';
 import { HUBS, LEGAL } from '../astro/registry/hubs';
+import metaOverrides from '../astro/registry/meta-overrides.json';
 
 const root = process.cwd();
 const checkOnly = process.argv.includes('--check');
@@ -87,8 +88,9 @@ const toolRows: PageRow[] = TOOLS_CATALOG.map((t) => {
     adapterOk = false;
   }
   const mock = generated && getRecordProvenance(t.id)?.isDevelopmentMock === true;
-  const titleLen = t.metaTitle.length;
-  const descLen = t.metaDescription.length;
+  const served = (metaOverrides as Record<string, { title: string; description: string }>)[t.id] ?? { title: t.metaTitle, description: t.metaDescription }; // what the page serves (astro/registry/readiness.ts metaFor)
+  const titleLen = served.title.length;
+  const descLen = served.description.length;
 
   let tier = 'ready';
   if (source === 'generic') { tier = 'hold-generic'; reasons.push('no dedicated content: generic template'); }

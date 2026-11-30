@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "student-loan-payoff-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_student-loan-payoff-calculator",
+    "recordKey": "content/tools/calculator/student-loan-payoff-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.614Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StudentLoanPayoffCalculator.tsx",
+        "fingerprintSha256": "a59582cac76582891200d457860abdc71356f89a71aba3fd00bd4391c2a3f4df",
+        "charCount": 5647,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/finance/studentFinanceEngine.ts",
+        "fingerprintSha256": "e91a0dc8e7e258c5fb88146bfde0cf4a6f336c28b0b7e381c7259d73685740fa",
+        "charCount": 5205,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "student-loan-payoff-calculator",
+    "name": "Student Loan Payoff Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_student-loan-payoff-calculator",
+    "recordKey": "content/tools/calculator/student-loan-payoff-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Student loan payoff time, total interest and the savings from extra monthly payments",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "student loan",
+      "payoff time",
+      "extra payment",
+      "interest saved",
+      "loan balance",
+      "interest rate",
+      "monthly payment"
+    ],
+    "summaryDirectAnswer": "Enter a loan balance, interest rate, regular monthly payment and an extra monthly payment, and the calculator returns the time to pay off, the total interest and the months and interest saved by paying extra. A 32,000 loan at 5.8% with 350 a month plus 100 extra is paid off in 88 months with 7,305 of interest, saving 33 months and 3,031.",
+    "seo": {
+      "title": "Student Loan Payoff Calculator | Extra Payments",
+      "description": "See how long your student loan takes to pay off and how much interest an extra monthly payment saves. Free and private.",
+      "keywords": [
+        "student loan payoff calculator",
+        "extra payment calculator",
+        "student loan interest calculator",
+        "pay off student loans faster",
+        "loan payoff time"
+      ],
+      "targetQueries": [
+        "how long to pay off student loans",
+        "how much interest do I save with extra payments",
+        "student loan payoff calculator with extra payment"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Student finance",
+      "bestFor": "Borrowers deciding whether extra payments are worth it",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Months to payoff, total interest, months saved, interest saved"
+        },
+        {
+          "label": "Input",
+          "value": "Balance, interest rate, monthly payment, extra monthly payment"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Simulates the loan month by month with and without the extra payment and compares the results.",
+      "whoShouldUseIt": "Students, graduates and anyone with an installment loan.",
+      "whenToUseIt": "When setting a repayment plan or deciding how to use spare cash.",
+      "whyItIsUseful": "Extra principal reduces interest for every remaining month, so small amounts can save thousands."
+    },
+    "keyFeatures": [
+      {
+        "title": "With and without extra",
+        "description": "Both schedules are compared.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Interest saved",
+        "description": "The money saved by paying extra.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Time saved",
+        "description": "Months removed from the loan.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter balance and rate",
+          "instruction": "Type the loan balance and annual interest rate.",
+          "tip": "Use the figures on your loan statement."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your regular payment",
+          "instruction": "Type the required monthly payment.",
+          "tip": "It must exceed the monthly interest."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the extra payment",
+          "instruction": "Type any extra amount you can add each month.",
+          "tip": "Try several amounts."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the savings",
+          "instruction": "Compare payoff time and interest with and without the extra.",
+          "tip": "Check that extra payments go to principal."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the payoff timeline and the value of paying more than the minimum.",
+    "calculationMethodology": "Each month interest = balance × (rate ÷ 12) is added and the payment is subtracted. The schedule runs until the balance reaches zero (maximum 600 months) once with the base payment and once with base plus extra. Savings are the differences in months and interest.",
+    "formula": {
+      "equationText": "Balance₍ₜ₊₁₎ = Balance₍ₜ₎ × (1 + r) − Payment",
+      "latexExpression": "B_{t+1} = B_t(1 + r) - P",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Balance",
+          "description": "Loan balance",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly rate",
+          "description": "APR ÷ 12",
+          "unit": ""
+        },
+        {
+          "symbol": "P",
+          "name": "Payment",
+          "description": "Monthly payment",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "32,000 at 5.8%",
+      "scenarioDescription": "A borrower owes 32,000 at 5.8%, pays 350 a month and adds 100 extra.",
+      "inputs": [
+        {
+          "name": "balance",
+          "label": "Loan balance",
+          "sampleValue": "32,000",
+          "unit": ""
+        },
+        {
+          "name": "interestRate",
+          "label": "Interest rate",
+          "sampleValue": "5.8",
+          "unit": "%"
+        },
+        {
+          "name": "monthlyPayment",
+          "label": "Base monthly payment",
+          "sampleValue": "350",
+          "unit": ""
+        },
+        {
+          "name": "extraPayment",
+          "label": "Extra monthly payment",
+          "sampleValue": "100",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Without extra",
+          "calculation": "350 a month",
+          "result": "121 months; interest 10,336"
+        },
+        {
+          "stepIndex": 2,
+          "label": "With extra",
+          "calculation": "450 a month",
+          "result": "88 months; interest 7,305"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Months saved",
+          "calculation": "121 − 88",
+          "result": "33"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Interest saved",
+          "calculation": "10,336 − 7,305",
+          "result": "3,031"
+        }
+      ],
+      "finalResult": {
+        "label": "Payoff with extra",
+        "value": "88 months; saves 33 months and 3,031 of interest"
+      },
+      "interpretation": "Adding 100 a month cuts more than two years from the loan, because each extra payment reduces the balance on which interest accrues."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Federal and private student loan rates vary widely; use your loan's actual rate.",
+      "goodVsBadBenchmarks": "Pay the highest-rate loan first when you have several.",
+      "actionableGuidance": "Confirm with your servicer that extra payments are applied to principal."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a fixed rate and constant payments.",
+      "Does not model deferment, forbearance or forgiveness.",
+      "Payments must exceed monthly interest.",
+      "Servicer calculations may differ slightly."
+    ],
+    "faqs": [
+      {
+        "question": "How long will it take to pay off my student loan?",
+        "directAnswer": "Enter your balance, rate and payment to see the number of months."
+      },
+      {
+        "question": "Do extra payments really help?",
+        "directAnswer": "Yes, they reduce principal so less interest accrues."
+      },
+      {
+        "question": "Should I pay extra or invest?",
+        "directAnswer": "Compare your loan rate with your expected after-tax return."
+      },
+      {
+        "question": "Why does the calculator show an error?",
+        "directAnswer": "The payment does not cover the monthly interest."
+      },
+      {
+        "question": "Are federal loans different?",
+        "directAnswer": "They may offer income-driven plans and forgiveness not modelled here."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "amortization-schedule-extra-payments",
+      "credit-card-minimum-payment-calculator",
+      "debt-snowball-avalanche-calculator",
+      "student-budget-planner",
+      "cost-per-credit-hour-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

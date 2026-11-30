@@ -1,0 +1,276 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "college-savings-529-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_college-savings-529-calculator",
+    "recordKey": "content/tools/calculator/college-savings-529-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.626Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CollegeSavingsFiveTwoNineCalculator.tsx",
+        "fingerprintSha256": "ba16469a7f531b82c32147ca065050ee0fde1300250233c633c7f836f3c41574",
+        "charCount": 4550,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "college-savings-529-calculator",
+    "name": "529 College Savings Plan Future Growth Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_college-savings-529-calculator",
+    "recordKey": "content/tools/calculator/college-savings-529-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Projected 529 college savings balance, contributions and growth from monthly deposits",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "529 plan",
+      "college savings",
+      "monthly contribution",
+      "tax-free growth",
+      "projected balance",
+      "years until college",
+      "tuition"
+    ],
+    "summaryDirectAnswer": "Enter your current balance, monthly deposit, years until college and expected return, and the calculator projects the 529 balance, your contributions and the investment growth. 12,000 plus 450 a month for 12 years at 7% grows to about 128,841, of which 52,041 is growth.",
+    "seo": {
+      "title": "529 College Savings Calculator | Projected Balance",
+      "description": "Project your 529 plan balance from current savings, monthly deposits, years and return, with growth and yearly budget. Free.",
+      "keywords": [
+        "529 calculator",
+        "college savings calculator",
+        "529 plan growth",
+        "how much will my 529 be worth",
+        "college fund calculator"
+      ],
+      "targetQueries": [
+        "how much will my 529 be worth",
+        "how much to save monthly for college",
+        "529 plan calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education savings",
+      "bestFor": "Parents and grandparents saving for tuition",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Projected college fund, cash contributions, growth, annual budget over four years"
+        },
+        {
+          "label": "Input",
+          "value": "Current balance, monthly deposit, years until college, expected annual return"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compounds the current balance and monthly deposits at the expected return to the enrollment date.",
+      "whoShouldUseIt": "Parents, grandparents and relatives saving for education.",
+      "whenToUseIt": "Opening a plan, setting contributions or reviewing progress.",
+      "whyItIsUseful": "Seeing the compounding effect shows the value of starting early."
+    },
+    "keyFeatures": [
+      {
+        "title": "Projected balance",
+        "description": "The fund at college enrollment.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Growth separated",
+        "description": "How much comes from returns rather than deposits.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Yearly budget",
+        "description": "The balance spread over four years.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the current balance",
+          "instruction": "Type what the plan holds now.",
+          "tip": "Use the latest statement."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the monthly deposit",
+          "instruction": "Type the amount you will add each month.",
+          "tip": "Include relatives' regular gifts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter years and return",
+          "instruction": "Type the years until college and a cautious annual return.",
+          "tip": "Use a lower return for the final years."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the projection",
+          "instruction": "See the total fund, contributions and growth.",
+          "tip": "Compare with the expected cost of college."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates how much a 529 plan could be worth at enrollment.",
+    "calculationMethodology": "Monthly rate = return ÷ 12; months = years × 12. Future value = balance × (1 + r)^n + deposit × ((1 + r)^n − 1) ÷ r. Contributions = balance + deposit × months. Growth = future value − contributions. Yearly budget = future value ÷ 4.",
+    "formula": {
+      "equationText": "FV = B(1 + r)^n + D × ((1 + r)^n − 1) ÷ r",
+      "latexExpression": "FV = B(1+r)^n + D\\frac{(1+r)^n - 1}{r}",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Balance",
+          "description": "Current balance",
+          "unit": "currency"
+        },
+        {
+          "symbol": "D",
+          "name": "Deposit",
+          "description": "Monthly contribution",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly return",
+          "description": "Annual return ÷ 12",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Months",
+          "description": "Years × 12",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "12 years of 450 a month",
+      "scenarioDescription": "A plan holds 12,000, receives 450 a month for 12 years and earns 7% a year.",
+      "inputs": [
+        {
+          "name": "currentAccountBalance",
+          "label": "Current balance",
+          "sampleValue": "12,000",
+          "unit": ""
+        },
+        {
+          "name": "monthlyContribution",
+          "label": "Monthly deposit",
+          "sampleValue": "450",
+          "unit": ""
+        },
+        {
+          "name": "yearsUntilCollege",
+          "label": "Years until college",
+          "sampleValue": "12",
+          "unit": "years"
+        },
+        {
+          "name": "annualInvestmentReturnPercent",
+          "label": "Expected return",
+          "sampleValue": "7",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Months and rate",
+          "calculation": "12 × 12; 7% ÷ 12",
+          "result": "144 months; 0.5833% a month"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Growth of the balance and deposits",
+          "calculation": "12,000 × 1.005833^144 + 450 × annuity factor",
+          "result": "128,841"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cash contributed",
+          "calculation": "12,000 + 450 × 144",
+          "result": "76,800"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Investment growth",
+          "calculation": "128,841 − 76,800",
+          "result": "52,041"
+        }
+      ],
+      "finalResult": {
+        "label": "Projected college fund",
+        "value": "128,841 (52,041 growth; about 32,210 a year over four years)"
+      },
+      "interpretation": "About 40% of the final balance comes from investment growth. The yearly budget is a rough guide to covering tuition for four years."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "College costs vary widely by institution; compare the projection with the current published cost inflated for your timeline.",
+      "goodVsBadBenchmarks": "Starting early matters more than the exact return assumed.",
+      "actionableGuidance": "Review contributions yearly and shift to lower-risk investments as enrollment nears."
+    },
+    "assumptionsAndLimitations": [
+      "Constant return and deposits are assumed.",
+      "State tax benefits and fees are not modelled.",
+      "Qualified-expense rules apply to tax-free withdrawals.",
+      "Past returns do not predict future ones."
+    ],
+    "faqs": [
+      {
+        "question": "How much will my 529 be worth?",
+        "directAnswer": "Enter your balance, deposits, years and return for an estimate."
+      },
+      {
+        "question": "How much should I save each month?",
+        "directAnswer": "Work back from the expected cost of college divided by months until enrollment."
+      },
+      {
+        "question": "Are 529 withdrawals tax-free?",
+        "directAnswer": "In the US they are federally tax-free for qualified education expenses."
+      },
+      {
+        "question": "What return should I assume?",
+        "directAnswer": "A cautious long-term figure, lower as college approaches."
+      },
+      {
+        "question": "What if I do not need all the money?",
+        "directAnswer": "Rules allow changing the beneficiary or other uses; check current rules."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "Tax treatment of 529 plans depends on current law and your state."
+    ],
+    "relatedEntityIds": [
+      "simple-savings-goal-calculator",
+      "student-loan-payoff-calculator",
+      "retirement-nest-egg-calculator",
+      "compound-annual-growth-rate-cagr",
+      "cost-per-credit-hour-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

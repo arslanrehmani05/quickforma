@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "vacancy-rate-loss-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_vacancy-rate-loss-calculator",
+    "recordKey": "content/tools/calculator/vacancy-rate-loss-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.634Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/VacancyRateLossCalculator.tsx",
+        "fingerprintSha256": "de6765da40ff9559ebb11023dc3e3efa6fa1cbffc43d776165c665d524ec5ecf",
+        "charCount": 4783,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "vacancy-rate-loss-calculator",
+    "name": "Annual Vacancy Allowance & Income Loss Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_vacancy-rate-loss-calculator",
+    "recordKey": "content/tools/calculator/vacancy-rate-loss-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Vacancy loss, bad debt and effective gross income for a rental property",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "vacancy rate",
+      "vacancy loss",
+      "gross potential rent",
+      "effective gross income",
+      "bad debt",
+      "economic vacancy",
+      "rental income"
+    ],
+    "summaryDirectAnswer": "Enter the number of units, the monthly rent per unit, the average vacant days per unit and any uncollected rent, and the calculator returns vacancy loss, the economic vacancy rate and effective gross income. 16 units at 1,850 with 24 vacant days each and 2,400 of bad debt lose 25,756, an economic vacancy of 7.25%.",
+    "seo": {
+      "title": "Vacancy Rate Calculator | Rental Income Loss",
+      "description": "Calculate vacancy loss, economic vacancy rate and effective gross income from units, rent, vacant days and bad debt. Free.",
+      "keywords": [
+        "vacancy rate calculator",
+        "vacancy loss calculator",
+        "effective gross income",
+        "economic vacancy rate",
+        "rental vacancy"
+      ],
+      "targetQueries": [
+        "how to calculate vacancy rate",
+        "how much vacancy to underwrite",
+        "effective gross income formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Landlords and investors underwriting rental income realistically",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross potential rent, vacancy loss, total economic loss, effective gross income, economic vacancy rate"
+        },
+        {
+          "label": "Input",
+          "value": "Units, monthly rent per unit, vacant days per unit per year, uncollected bad debt"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts empty days into lost rent, adds bad debt and subtracts the total from potential rent.",
+      "whoShouldUseIt": "Landlords, property managers, investors and lenders.",
+      "whenToUseIt": "Underwriting a purchase or budgeting for a year.",
+      "whyItIsUseful": "Gross rent is never fully collected; vacancy and bad debt reduce what you really earn."
+    },
+    "keyFeatures": [
+      {
+        "title": "Vacancy in dollars",
+        "description": "Rent lost to empty days.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Economic vacancy rate",
+        "description": "Total loss as a share of potential rent.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Effective gross income",
+        "description": "Realistic income after losses.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter units and rent",
+          "instruction": "Type the number of units and average monthly rent.",
+          "tip": "Use market rents."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter vacant days",
+          "instruction": "Type the average days each unit sits empty in a year.",
+          "tip": "Include turnover time."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter bad debt",
+          "instruction": "Type uncollected rent and write-offs for the year.",
+          "tip": "Use history if available."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the loss",
+          "instruction": "See the vacancy loss, economic vacancy rate and effective income.",
+          "tip": "Compare with local market vacancy."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates realistic rental income after vacancy and bad debt.",
+    "calculationMethodology": "Gross potential rent = units × monthly rent × 12. Vacancy loss = gross potential rent ÷ 365 × vacant days. Total loss = vacancy loss + bad debt. Effective gross income = gross potential rent − total loss. Economic vacancy rate = total loss ÷ gross potential rent × 100.",
+    "formula": {
+      "equationText": "EGI = Gross potential rent − Vacancy loss − Bad debt",
+      "latexExpression": "EGI = GPR - V - B",
+      "variables": [
+        {
+          "symbol": "GPR",
+          "name": "Gross potential rent",
+          "description": "Rent at full occupancy",
+          "unit": "currency per year"
+        },
+        {
+          "symbol": "V",
+          "name": "Vacancy loss",
+          "description": "Rent lost to empty days",
+          "unit": "currency"
+        },
+        {
+          "symbol": "B",
+          "name": "Bad debt",
+          "description": "Uncollected rent",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 16-unit building",
+      "scenarioDescription": "A building has 16 units renting at 1,850. Each unit is vacant 24 days a year on average, and 2,400 of rent was never collected.",
+      "inputs": [
+        {
+          "name": "totalUnits",
+          "label": "Total units",
+          "sampleValue": "16",
+          "unit": ""
+        },
+        {
+          "name": "monthlyRentPerUnit",
+          "label": "Rent per unit",
+          "sampleValue": "1,850",
+          "unit": "per month"
+        },
+        {
+          "name": "unoccupiedDaysPerYear",
+          "label": "Vacant days per unit",
+          "sampleValue": "24",
+          "unit": "days"
+        },
+        {
+          "name": "uncollectedBadDebt",
+          "label": "Uncollected bad debt",
+          "sampleValue": "2,400",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Gross potential rent",
+          "calculation": "16 × 1,850 × 12",
+          "result": "355,200"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Vacancy loss",
+          "calculation": "355,200 ÷ 365 × 24",
+          "result": "23,356"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total loss",
+          "calculation": "23,356 + 2,400",
+          "result": "25,756"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Effective gross income",
+          "calculation": "355,200 − 25,756",
+          "result": "329,444"
+        }
+      ],
+      "finalResult": {
+        "label": "Economic vacancy rate",
+        "value": "7.25% (effective gross income 329,444)"
+      },
+      "interpretation": "The building keeps about 93% of potential rent. Underwriting with 5% to 8% total vacancy and credit loss is common for apartments."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many lenders underwrite 5% to 10% vacancy, depending on property type and market.",
+      "goodVsBadBenchmarks": "Actual vacancy history is better than a rule of thumb.",
+      "actionableGuidance": "Reduce turnover time and screen tenants to lower both vacancy and bad debt."
+    },
+    "assumptionsAndLimitations": [
+      "Vacant days are averaged across units.",
+      "Concessions and free rent are not included.",
+      "Uses annual figures.",
+      "Market vacancy may differ from your property."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate vacancy loss?",
+        "directAnswer": "Divide annual potential rent by 365 and multiply by the vacant days."
+      },
+      {
+        "question": "What is economic vacancy?",
+        "directAnswer": "Total lost income, including bad debt, as a share of potential rent."
+      },
+      {
+        "question": "What is effective gross income?",
+        "directAnswer": "Potential rent minus vacancy and credit losses."
+      },
+      {
+        "question": "How much vacancy should I assume?",
+        "directAnswer": "Use local history, often 5% to 10%."
+      },
+      {
+        "question": "How can I lower vacancy?",
+        "directAnswer": "Price correctly, turn units quickly and retain good tenants."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "operating-expense-ratio-calculator",
+      "tenant-turnover-cost-calculator",
+      "dscr-calculator",
+      "gross-rent-multiplier-grm"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

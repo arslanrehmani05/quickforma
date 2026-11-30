@@ -1,0 +1,288 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "life-insurance-needs-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_life-insurance-needs-calculator",
+    "recordKey": "content/tools/calculator/life-insurance-needs-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.638Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LifeInsuranceNeedsCalculator.tsx",
+        "fingerprintSha256": "feb3c71ea792238fd5fc0398fbdc9fbea2ec3544d60998d2f5875c5e5c3db0e0",
+        "charCount": 4477,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "life-insurance-needs-calculator",
+    "name": "DIME Method Life Insurance Coverage Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_life-insurance-needs-calculator",
+    "recordKey": "content/tools/calculator/life-insurance-needs-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Life insurance coverage needed using the DIME method: debt, income, mortgage and education",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "life insurance",
+      "DIME method",
+      "coverage needed",
+      "income replacement",
+      "term life",
+      "mortgage",
+      "education fund"
+    ],
+    "summaryDirectAnswer": "Enter your debts, annual income to replace and years of replacement, any separate mortgage, college funding needs and existing savings and insurance, and the calculator returns the term life coverage to consider using the DIME method. 380,000 of debt, 95,000 of income for 10 years and 150,000 of education, less 120,000 of existing assets, points to 1,360,000.",
+    "seo": {
+      "title": "Life Insurance Calculator | DIME Method",
+      "description": "Estimate how much term life insurance you need with the DIME method: debt, income, mortgage and education, less existing assets. Free.",
+      "keywords": [
+        "life insurance calculator",
+        "DIME method",
+        "how much life insurance do I need",
+        "term life insurance needs",
+        "income replacement calculator"
+      ],
+      "targetQueries": [
+        "how much life insurance do I need",
+        "what is the DIME method",
+        "income replacement life insurance"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Insurance",
+      "bestFor": "Families estimating a sensible level of term life cover",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross needs, existing asset offset, recommended coverage"
+        },
+        {
+          "label": "Input",
+          "value": "Debts, annual income, years to replace, mortgage, education needs, existing savings and insurance"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds debt, replacement income, mortgage and education needs, then subtracts what you already have.",
+      "whoShouldUseIt": "Parents, partners and anyone with dependents.",
+      "whenToUseIt": "Buying a policy, after a major life change or when reviewing cover.",
+      "whyItIsUseful": "It turns the question \"how much is enough?\" into a transparent sum."
+    },
+    "keyFeatures": [
+      {
+        "title": "DIME method",
+        "description": "Debt, income, mortgage and education.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Existing assets offset",
+        "description": "Savings and current cover reduce what you need.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Clear breakdown",
+        "description": "See gross needs and net coverage.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter debts and mortgage",
+          "instruction": "Type outstanding debts and any separate mortgage balance.",
+          "tip": "Avoid counting the mortgage twice."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter income to replace",
+          "instruction": "Type annual income and the years your family would need it.",
+          "tip": "Typical ranges are 5 to 15 years."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter education needs",
+          "instruction": "Type the estimated cost of funding children's education.",
+          "tip": "Use today's costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Subtract existing assets",
+          "instruction": "Type savings and existing insurance.",
+          "tip": "Read the recommended coverage."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the death benefit needed to protect dependents.",
+    "calculationMethodology": "Income replacement = annual income × years. Gross needs = debts + mortgage + income replacement + education. Recommended coverage = gross needs − existing savings and insurance (not below zero).",
+    "formula": {
+      "equationText": "Coverage = Debt + Income × Years + Mortgage + Education − Existing assets",
+      "latexExpression": "C = D + I\\,n + M + E - A",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Debts",
+          "description": "Outstanding debt",
+          "unit": "currency"
+        },
+        {
+          "symbol": "I",
+          "name": "Income",
+          "description": "Annual income to replace",
+          "unit": "currency"
+        },
+        {
+          "symbol": "n",
+          "name": "Years",
+          "description": "Years of replacement",
+          "unit": "years"
+        },
+        {
+          "symbol": "E",
+          "name": "Education",
+          "description": "Education funding",
+          "unit": "currency"
+        },
+        {
+          "symbol": "A",
+          "name": "Assets",
+          "description": "Existing savings and insurance",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A family of four",
+      "scenarioDescription": "A parent has 380,000 of debts including the mortgage, earns 95,000 and wants 10 years of replacement, 150,000 for education, and holds 120,000 of savings and insurance.",
+      "inputs": [
+        {
+          "name": "outstandingDebtsAndMortgage",
+          "label": "Debts and mortgage",
+          "sampleValue": "380,000",
+          "unit": ""
+        },
+        {
+          "name": "annualIncomeToReplace",
+          "label": "Annual income to replace",
+          "sampleValue": "95,000",
+          "unit": ""
+        },
+        {
+          "name": "yearsOfIncomeReplacement",
+          "label": "Years of replacement",
+          "sampleValue": "10",
+          "unit": "years"
+        },
+        {
+          "name": "childrenCollegeFundNeeds",
+          "label": "Education needs",
+          "sampleValue": "150,000",
+          "unit": ""
+        },
+        {
+          "name": "existingSavingsAndInsurance",
+          "label": "Existing assets",
+          "sampleValue": "120,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Income replacement",
+          "calculation": "95,000 × 10",
+          "result": "950,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Gross needs",
+          "calculation": "380,000 + 0 + 950,000 + 150,000",
+          "result": "1,480,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Less existing assets",
+          "calculation": "1,480,000 − 120,000",
+          "result": "1,360,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Roughly in income terms",
+          "calculation": "1,360,000 ÷ 95,000",
+          "result": "about 14 times income"
+        }
+      ],
+      "finalResult": {
+        "label": "Recommended term life coverage",
+        "value": "1,360,000"
+      },
+      "interpretation": "The result is about 14 times annual income, within the commonly quoted 10 to 15 times guideline. Policies are often rounded to a standard amount."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Rules of thumb range from 10 to 15 times annual income, depending on dependents and debts.",
+      "goodVsBadBenchmarks": "Needs fall as debts are paid and children grow up.",
+      "actionableGuidance": "Compare quotes for term policies and review the amount every few years."
+    },
+    "assumptionsAndLimitations": [
+      "A planning estimate, not advice.",
+      "Does not account for inflation or investment returns on the benefit.",
+      "Spouse income and benefits are not modelled.",
+      "Final needs depend on your family's circumstances."
+    ],
+    "faqs": [
+      {
+        "question": "What is the DIME method?",
+        "directAnswer": "A way to size cover: Debt, Income, Mortgage and Education."
+      },
+      {
+        "question": "How many years of income should I cover?",
+        "directAnswer": "Often until children are independent or a partner can adjust, commonly 10 years or more."
+      },
+      {
+        "question": "Should I buy term or whole life?",
+        "directAnswer": "Many people choose term for pure protection; consult an adviser."
+      },
+      {
+        "question": "Do I include existing cover?",
+        "directAnswer": "Yes, subtract it from the total."
+      },
+      {
+        "question": "How often should I review?",
+        "directAnswer": "Review it after major life events and at least every few years."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "This is a planning estimate and not an offer of insurance."
+    ],
+    "relatedEntityIds": [
+      "net-worth-calculator",
+      "emergency-fund-calculator",
+      "retirement-nest-egg-calculator",
+      "college-savings-529-calculator",
+      "personal-cash-flow-savings-rate"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

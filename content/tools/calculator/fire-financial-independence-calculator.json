@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "fire-financial-independence-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_fire-financial-independence-calculator",
+    "recordKey": "content/tools/calculator/fire-financial-independence-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.624Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FireFinancialIndependenceCalculator.tsx",
+        "fingerprintSha256": "6c68de98a2c2909a9844902211c65a72a94b4aa8e26a9c1d3656e3ebe62b2e33",
+        "charCount": 4962,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "fire-financial-independence-calculator",
+    "name": "FIRE Number & Safe Withdrawal Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_fire-financial-independence-calculator",
+    "recordKey": "content/tools/calculator/fire-financial-independence-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "FIRE number, progress and estimated years to financial independence from expenses, savings and returns",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "FIRE",
+      "financial independence",
+      "FIRE number",
+      "safe withdrawal rate",
+      "4% rule",
+      "savings rate",
+      "retire early"
+    ],
+    "summaryDirectAnswer": "Enter annual living expenses, a safe withdrawal rate, your invested portfolio, yearly savings and expected return, and the calculator returns your FIRE number, your progress and the years to reach it. Expenses of 65,000 at a 4% withdrawal rate need a 1,625,000 portfolio; from 320,000 with 35,000 saved a year at 7% that takes about 15 years.",
+    "seo": {
+      "title": "FIRE Calculator | Financial Independence Number",
+      "description": "Calculate your FIRE number, progress and years to financial independence from expenses, savings and returns. Free and private.",
+      "keywords": [
+        "FIRE calculator",
+        "financial independence calculator",
+        "FIRE number",
+        "how much do I need to retire early",
+        "25x expenses"
+      ],
+      "targetQueries": [
+        "how to calculate my FIRE number",
+        "how long until financial independence",
+        "4% rule FIRE"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retirement",
+      "bestFor": "People planning to reach financial independence or retire early",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "FIRE number, progress %, wealth remaining, years to FIRE"
+        },
+        {
+          "label": "Input",
+          "value": "Annual expenses, withdrawal rate, invested portfolio, annual savings, expected return"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides expenses by the withdrawal rate for the target portfolio and simulates yearly growth plus savings to estimate the years to reach it.",
+      "whoShouldUseIt": "Savers pursuing early retirement and anyone planning retirement income.",
+      "whenToUseIt": "Setting a target, or checking whether your saving rate is enough.",
+      "whyItIsUseful": "It converts a lifestyle into a number and a timeline."
+    },
+    "keyFeatures": [
+      {
+        "title": "FIRE number",
+        "description": "The portfolio needed to fund your expenses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Progress",
+        "description": "Your portfolio as a percentage of the target.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Years to FIRE",
+        "description": "Estimated time at your savings and return.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter annual expenses",
+          "instruction": "Type what you expect to spend each year in retirement.",
+          "tip": "Be realistic and include healthcare."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the withdrawal rate",
+          "instruction": "Type the safe withdrawal rate; 4% is common.",
+          "tip": "Use a lower rate for longer retirements."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter your portfolio and savings",
+          "instruction": "Type your current invested assets and yearly savings.",
+          "tip": "Include only investable assets."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the return",
+          "instruction": "Type the expected real (after-inflation) return.",
+          "tip": "Use a cautious figure."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sizes the portfolio and time needed for financial independence.",
+    "calculationMethodology": "FIRE number = annual expenses ÷ withdrawal rate. Progress = portfolio ÷ FIRE number. Remaining = FIRE number − portfolio. Years to FIRE: each year the portfolio is multiplied by (1 + return) and the annual savings are added until it reaches the FIRE number (maximum 60 years).",
+    "formula": {
+      "equationText": "FIRE number = Expenses ÷ Withdrawal rate",
+      "latexExpression": "N = \\frac{E}{w}",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Annual expenses",
+          "description": "Yearly spending",
+          "unit": "currency"
+        },
+        {
+          "symbol": "w",
+          "name": "Withdrawal rate",
+          "description": "Safe withdrawal rate",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "65,000 of expenses",
+      "scenarioDescription": "Someone spends 65,000 a year, uses a 4% withdrawal rate, has 320,000 invested, saves 35,000 a year and expects 7% real returns.",
+      "inputs": [
+        {
+          "name": "annualLivingExpenses",
+          "label": "Annual living expenses",
+          "sampleValue": "65,000",
+          "unit": ""
+        },
+        {
+          "name": "safeWithdrawalRatePercent",
+          "label": "Safe withdrawal rate",
+          "sampleValue": "4",
+          "unit": "%"
+        },
+        {
+          "name": "currentInvestedNetWorth",
+          "label": "Current invested portfolio",
+          "sampleValue": "320,000",
+          "unit": ""
+        },
+        {
+          "name": "annualSavingsAmount",
+          "label": "Annual savings",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "investmentReturnPercent",
+          "label": "Expected return",
+          "sampleValue": "7",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "FIRE number",
+          "calculation": "65,000 ÷ 0.04",
+          "result": "1,625,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Progress",
+          "calculation": "320,000 ÷ 1,625,000",
+          "result": "19.7%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Remaining",
+          "calculation": "1,625,000 − 320,000",
+          "result": "1,305,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Years to FIRE",
+          "calculation": "portfolio × 1.07 + 35,000 each year",
+          "result": "15 years"
+        }
+      ],
+      "finalResult": {
+        "label": "FIRE number",
+        "value": "1,625,000 (19.7% reached; about 15 years to go)"
+      },
+      "interpretation": "The target is 25 times annual expenses. Reducing expenses lowers both the target and the time, which is why spending matters as much as saving."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The 4% rule corresponds to 25× expenses; 3% to 3.5% requires about 29× to 33×.",
+      "goodVsBadBenchmarks": "Savings rate is the biggest lever on time to FIRE.",
+      "actionableGuidance": "Test a lower return and a lower withdrawal rate to build in a margin."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes constant real returns and savings.",
+      "Ignores taxes, Social Security and sequence-of-returns risk.",
+      "The 4% rule is a guideline, not a guarantee.",
+      "Years are estimated in whole years."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate your FIRE number?",
+        "directAnswer": "Divide annual expenses by your withdrawal rate; at 4% multiply by 25."
+      },
+      {
+        "question": "Is the 4% rule safe?",
+        "directAnswer": "It is a guideline that worked historically for 30-year retirements; longer retirements may need less."
+      },
+      {
+        "question": "How can I reach FIRE faster?",
+        "directAnswer": "Increase savings, reduce expenses or raise returns."
+      },
+      {
+        "question": "Should I use real or nominal returns?",
+        "directAnswer": "Real (after inflation) keeps everything in today's money."
+      },
+      {
+        "question": "Does it include Social Security?",
+        "directAnswer": "No, Social Security and pensions are not included in the calculation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "retirement-nest-egg-calculator",
+      "roth-ira-growth-calculator",
+      "personal-cash-flow-savings-rate",
+      "inflation-purchasing-power-calculator",
+      "simple-savings-goal-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

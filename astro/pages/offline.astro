@@ -1,0 +1,14 @@
+---
+/**
+ * Offline fallback shown by the service worker when a page that was never opened before is requested without a connection.
+ * Not indexable and not linked from the site.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="You are offline | QuickForma" description="You are offline. Pages you have opened before still work." canonicalPath="/offline" noindex analytics={false}>
+  <div class="max-w-xl mx-auto py-16 text-center space-y-4">
+    <h1 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">You are offline</h1>
+    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">This page has not been opened on this device yet, so it is not available without a connection. Tools you have already opened keep working offline, because they run in your browser.</p>
+    <p class="pt-2"><a href="/" class="inline-flex items-center justify-center px-5 py-3 rounded-xl bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700">Go to the home page</a></p>
+  </div>
+</BaseLayout>

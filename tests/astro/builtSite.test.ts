@@ -22,7 +22,7 @@ const urlOf = (file: string) => {
   if (rel === 'index.html') return '/';
   return '/' + rel.replace(/\/index\.html$/, '').replace(/\.html$/, '');
 };
-const NOT_INDEXED = new Set(['/404', '/studio']);
+const NOT_INDEXED = new Set(['/404', '/studio', '/offline']); // /offline is the service worker's offline fallback: not indexable, not linked
 // Live pages on the Vite site (and in its sitemap) that stay real pages here; same content as the hub, canonical points at the hub.
 const ALIASES = new Map([['/tools/science', '/science'], ['/tools/developers', '/developers']]);
 const stripScripts = (html: string) => html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
@@ -79,7 +79,7 @@ describe.skipIf(!built && !process.env.CI)('Built site: every page meets the SEO
   it('robots meta: the 404 page is noindex; /studio is noindex,nofollow,noarchive; A-Z index pages are noindex,follow; with the default gate mode (report) no other page has one', () => {
     for (const p of pages) {
       const robots = /<meta name="robots" content="([^"]*)"/.exec(p.html)?.[1];
-      const expected = p.url === '/404' ? 'noindex' : p.url === '/studio' ? 'noindex, nofollow, noarchive' : p.url.startsWith('/encyclopedia/index/') ? 'noindex, follow' : undefined;
+      const expected = p.url === '/404' || p.url === '/offline' ? 'noindex' : p.url === '/studio' ? 'noindex, nofollow, noarchive' : p.url.startsWith('/encyclopedia/index/') ? 'noindex, follow' : undefined;
       expect(robots, p.url).toBe(expected);
     }
   });

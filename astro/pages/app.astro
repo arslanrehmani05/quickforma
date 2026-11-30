@@ -1,0 +1,97 @@
+---
+/**
+ * /app: how to install QuickForma on a phone, tablet or computer. The site is a progressive web app; there is no store download.
+ * Platform order is set by astro/scripts/install.ts (html[data-platform]); every platform's steps stay in the HTML.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+const benefits = [
+  { t: 'Opens like an app', d: 'A QuickForma icon on your home screen or desktop. It opens full screen, without the browser bar.' },
+  { t: 'Works offline', d: 'Tools you have opened before keep working without a connection, because they run on your device.' },
+  { t: 'One-tap shortcuts', d: 'On Android and desktop, press and hold the icon for Search, Business, Students, Developers and Mind.' },
+  { t: 'Free and small', d: 'No store, no account, no subscription. It uses a few megabytes and updates itself.' },
+  { t: 'Still private', d: 'Nothing you type is uploaded. Calculations stay on your device, exactly as on the website.' },
+];
+const faqs = [
+  { q: 'Is this a different app from the website?', a: 'No. It is the same QuickForma website, saved to your device so it opens like an app. You do not need an app store.' },
+  { q: 'I do not see an Install button. What do I do?', a: 'On iPhone and iPad the button never appears: use Share, then Add to Home Screen in Safari. On Android and desktop, open the page in Chrome or Edge. The button is also hidden once the app is installed, and in private browsing windows.' },
+  { q: 'How do I remove it?', a: 'Press and hold the icon and choose Remove or Uninstall. On a computer, open the app, then use the menu in its window.' },
+  { q: 'Will it use my mobile data?', a: 'Only the pages you open do, the same as in the browser. Pages you opened before can be shown without any data.' },
+];
+---
+<BaseLayout title="Install the QuickForma app: free, works offline | QuickForma" description="Add QuickForma to your phone, tablet or computer in a few taps. Free, no app store, works offline, and nothing you enter is uploaded." canonicalPath="/app" current="app">
+  <div class="max-w-3xl mx-auto space-y-10 py-2">
+    <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'Install the app' }]} />
+
+    <section class="space-y-4">
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight">Install QuickForma on your device</h1>
+      <p class="text-slate-600 text-base leading-relaxed max-w-2xl">Add all 511 tools to your home screen or desktop. It takes a few taps, costs nothing and needs no app store.</p>
+      <div class="flex flex-wrap items-center gap-3 pt-1">
+        <a href="#steps" data-install class="inline-flex items-center justify-center gap-2 min-h-12 px-6 rounded-xl bg-indigo-600 text-white text-sm font-semibold shadow-sm hover:bg-indigo-700 active:scale-[0.98] transition">
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 11 5 5 5-5" /><path d="M5 21h14" /></svg>
+          Install app
+        </a>
+        <a href="#steps" class="qf-hide-when-installable text-sm font-semibold text-indigo-700 hover:underline min-h-12 inline-flex items-center">Show me how</a>
+      </div>
+      <p class="qf-installed-note hidden text-sm font-semibold text-emerald-700">QuickForma is installed on this device.</p>
+    </section>
+
+    <section aria-labelledby="benefits-h" class="space-y-4">
+      <h2 id="benefits-h" class="text-xl sm:text-2xl font-bold text-slate-900">What you get</h2>
+      <ul class="grid sm:grid-cols-2 gap-3">
+        {benefits.map((b) => (
+          <li class="rounded-2xl bg-white border border-slate-200 p-4">
+            <p class="font-semibold text-slate-900 text-sm">{b.t}</p>
+            <p class="text-slate-600 text-sm leading-relaxed mt-1">{b.d}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="steps" class="space-y-4 scroll-mt-24" aria-labelledby="steps-h">
+      <h2 id="steps-h" class="text-xl sm:text-2xl font-bold text-slate-900">How to install</h2>
+      <div class="flex flex-col gap-4" data-steps>
+        <article data-plat="ios" class="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
+          <h3 class="text-base font-bold text-slate-900">iPhone and iPad (Safari)</h3>
+          <ol class="space-y-2.5 text-sm text-slate-700 leading-relaxed list-decimal pl-5 marker:font-semibold marker:text-indigo-600">
+            <li>Open <strong>quickforma.com</strong> in Safari.</li>
+            <li>Tap the <strong>Share</strong> button, the square with an arrow pointing up. It is in the bottom bar on iPhone and the top bar on iPad.</li>
+            <li>Scroll down and tap <strong>Add to Home Screen</strong>.</li>
+            <li>Tap <strong>Add</strong>. The QuickForma icon appears on your home screen.</li>
+          </ol>
+          <p class="text-xs text-slate-500">Chrome and Edge on iPhone work the same way from iOS 16.4: Share, then Add to Home Screen.</p>
+        </article>
+        <article data-plat="android" class="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
+          <h3 class="text-base font-bold text-slate-900">Android (Chrome)</h3>
+          <ol class="space-y-2.5 text-sm text-slate-700 leading-relaxed list-decimal pl-5 marker:font-semibold marker:text-indigo-600">
+            <li>Open <strong>quickforma.com</strong> in Chrome.</li>
+            <li>Tap <strong>Install app</strong> above. Or open the <strong>⋮ menu</strong> and tap <strong>Install app</strong> (some phones say <strong>Add to Home screen</strong>).</li>
+            <li>Tap <strong>Install</strong>. The icon appears on your home screen and in your app list.</li>
+          </ol>
+          <p class="text-xs text-slate-500">Samsung Internet: open the menu, tap Add page to, then Home screen.</p>
+        </article>
+        <article data-plat="desktop" class="rounded-2xl bg-white border border-slate-200 p-5 space-y-3">
+          <h3 class="text-base font-bold text-slate-900">Computer (Chrome or Edge)</h3>
+          <ol class="space-y-2.5 text-sm text-slate-700 leading-relaxed list-decimal pl-5 marker:font-semibold marker:text-indigo-600">
+            <li>Open <strong>quickforma.com</strong>.</li>
+            <li>Click <strong>Install app</strong> above, or the install icon at the right end of the address bar.</li>
+            <li>Click <strong>Install</strong>. QuickForma opens in its own window and appears in your apps.</li>
+          </ol>
+          <p class="text-xs text-slate-500">Safari on Mac (macOS Sonoma or later): File, then Add to Dock. Firefox on a computer cannot install websites; use a bookmark.</p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="faq-h" class="space-y-3">
+      <h2 id="faq-h" class="text-xl sm:text-2xl font-bold text-slate-900">Questions</h2>
+      <div class="space-y-2">
+        {faqs.map((f) => (
+          <details class="group rounded-2xl bg-white border border-slate-200 px-4 py-1">
+            <summary class="cursor-pointer list-none py-3 text-sm font-semibold text-slate-900 flex items-center justify-between gap-3 min-h-11">{f.q}<span class="text-slate-400 group-open:rotate-45 transition-transform text-lg leading-none" aria-hidden="true">+</span></summary>
+            <p class="pb-3 text-sm text-slate-600 leading-relaxed">{f.a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

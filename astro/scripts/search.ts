@@ -83,6 +83,8 @@ document.addEventListener('click', (e) => {
   const t = (e.target as HTMLElement).closest('[data-search-trigger]');
   if (t) { e.preventDefault(); void open(); }
 });
+// /?search=1 (the app shortcut "Search tools") opens the search straight away
+if (new URLSearchParams(location.search).get('search') === '1') void open();
 document.addEventListener('keydown', (e) => {
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); overlay && !overlay.hidden ? close() : void open(); }
 });

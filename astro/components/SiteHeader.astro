@@ -1,87 +1,142 @@
 ---
 /**
- * Site header with REAL anchor links (the legacy Navbar used onClick buttons).
- * Classes mirror src/components/layout/Navbar.tsx to preserve the visual identity.
- * The mobile menu uses a native <details> element (no JavaScript).
- * The Cmd+K search modal is NOT migrated yet (Stage 20-30); a link to the tool list is provided meanwhile.
+ * Site header. Real anchor links everywhere, no framework.
+ *  - Desktop (lg and up): logo, "Tools" menu (all seven hubs with counts), Mind, Encyclopedia, search, "Get the app".
+ *  - Phone and tablet: logo, search, menu. The menu is a full-height drawer: search, hubs, explore links, install card, company links.
+ * The menu and the Tools panel are native <details> elements; a few lines of script close them on outside click, Escape and link click.
  */
-interface Props {
-  current?: string;
-}
+import { TOOLS_CATALOG, VERTICALS } from '../../src/data/toolsCatalog';
+import { hubCounts, hubPath } from '../registry/tools';
+interface Props { current?: string }
 const { current = '' } = Astro.props;
-
-const nav = [
-  { key: 'home', href: '/', label: 'All Tools' },
-  { key: 'business', href: '/business', label: 'Business' },
-  { key: 'ecommerce', href: '/ecommerce', label: 'Ecommerce' },
-  { key: 'operations', href: '/operations', label: 'Operations' },
-  { key: 'marketing', href: '/marketing', label: 'Marketing' },
-  { key: 'students', href: '/students', label: 'Students' },
-  { key: 'science', href: '/science', label: 'Science & STEM' },
-  { key: 'developers', href: '/developers', label: 'Developers' },
-  { key: 'encyclopedia', href: '/encyclopedia', label: 'Encyclopedia' },
-  { key: 'mind', href: '/mind', label: 'Mind' },
-];
-const drawer = [
-  { href: '/', label: 'All Utility Tools', cls: 'text-slate-700 hover:bg-slate-100' },
-  { href: '/business', label: 'Business Hub', cls: 'text-indigo-600 font-bold bg-indigo-50/60 hover:bg-indigo-50' },
-  { href: '/ecommerce', label: 'Ecommerce & Retail Hub', cls: 'text-emerald-700 font-bold bg-emerald-50/60 hover:bg-emerald-50' },
-  { href: '/operations', label: 'Operations & Manufacturing Hub', cls: 'text-amber-700 font-bold bg-amber-50/60 hover:bg-amber-50' },
-  { href: '/marketing', label: 'Marketing & Growth Hub', cls: 'text-rose-700 font-bold bg-rose-50/60 hover:bg-rose-50' },
-  { href: '/students', label: 'Students Hub', cls: 'text-indigo-600 font-bold bg-indigo-50/60 hover:bg-indigo-50' },
-  { href: '/science', label: 'Science & STEM Hub', cls: 'text-cyan-700 font-bold bg-cyan-50/60 hover:bg-cyan-50' },
-  { href: '/developers', label: 'Developer Hub', cls: 'text-indigo-600 font-bold bg-indigo-50/60 hover:bg-indigo-50' },
-  { href: '/encyclopedia', label: 'Encyclopedia Knowledge Base', cls: 'text-slate-700 hover:bg-slate-100' },
-  { href: '/mind', label: 'QuickForma Mind', cls: 'text-slate-700 hover:bg-slate-100' },
-  { href: '/privacy', label: 'Privacy Policy', cls: 'text-slate-700 hover:bg-slate-100' },
-  { href: '/terms', label: 'Terms of Service', cls: 'text-slate-700 hover:bg-slate-100' },
-  { href: '/about', label: 'About Us', cls: 'text-slate-700 hover:bg-slate-100' },
-  { href: '/contact', label: 'Contact', cls: 'text-slate-700 hover:bg-slate-100' },
-];
-const active = 'bg-indigo-600 text-white shadow-xs';
-const idle = 'text-slate-600 hover:text-slate-900 hover:bg-slate-100';
+const counts = hubCounts() as Record<string, number>;
+const total = TOOLS_CATALOG.length; // unique tools (a tool can belong to more than one hub, so the hub counts do not add up to this)
+const dot: Record<string, string> = { business: 'bg-indigo-500', ecommerce: 'bg-emerald-500', marketing: 'bg-rose-500', operations: 'bg-amber-500', students: 'bg-violet-500', science: 'bg-cyan-500', developers: 'bg-slate-500' };
+const hubs = VERTICALS.map((v: any) => ({ id: v.id as string, name: v.name as string, description: v.description as string, count: counts[v.id] ?? 0, href: hubPath(v.id) as string }));
+const toolsActive = hubs.some((h) => h.id === current);
+const link = 'px-3 py-2 rounded-lg text-sm font-semibold transition-colors';
+const on = 'bg-indigo-50 text-indigo-700';
+const off = 'text-slate-600 hover:text-slate-900 hover:bg-slate-100';
 ---
-<header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200 shadow-sm">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-    <a href="/" class="flex items-center gap-3 text-left group transition-transform active:scale-95" aria-label="QuickForma Homepage">
-      <div class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white font-bold shadow-md shadow-indigo-600/25 group-hover:bg-indigo-700 transition-all">
-        <svg viewBox="0 0 512 512" class="w-5 h-5 fill-current" aria-hidden="true">
-          <path d="M 288 80 L 144 288 L 256 288 L 224 432 L 368 224 L 256 224 Z" />
-        </svg>
-      </div>
-      <span class="text-xl font-extrabold text-slate-900 tracking-tight font-sans">QuickForma</span>
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200" style="padding-top: env(safe-area-inset-top)">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center gap-2 sm:gap-3">
+    <a href="/" class="flex items-center gap-2.5 shrink-0 active:scale-95 transition-transform" aria-label="QuickForma home">
+      <span class="w-9 h-9 rounded-xl bg-indigo-600 flex items-center justify-center text-white shadow-md shadow-indigo-600/25">
+        <svg viewBox="0 0 512 512" class="w-5 h-5 fill-current" aria-hidden="true"><path d="M 288 80 L 144 288 L 256 288 L 224 432 L 368 224 L 256 224 Z" /></svg>
+      </span>
+      <span class="text-xl font-extrabold text-slate-900 tracking-tight">QuickForma</span>
     </a>
 
-    <div class="flex items-center gap-3">
-      <a href="/#all-tools" data-search-trigger aria-label="Search all tools" class="flex items-center gap-3 bg-slate-100/80 hover:bg-slate-200/80 border border-slate-200 px-3.5 py-1.5 rounded-xl text-xs text-slate-600 hover:text-slate-900 transition-all">
-        <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-slate-500" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
-        <span class="hidden sm:inline">Search tools...</span>
-        <kbd class="hidden sm:inline px-1.5 py-0.5 bg-white border border-slate-200 text-[10px] font-mono text-slate-500 rounded shadow-xs">⌘K</kbd>
+    <nav class="hidden lg:flex items-center gap-1 ml-4" aria-label="Primary">
+      <details class="relative" data-menu>
+        <summary class:list={['list-none [&::-webkit-details-marker]:hidden cursor-pointer select-none flex items-center gap-1.5', link, toolsActive || current === 'home' ? on : off]}>
+          Tools
+          <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 opacity-70" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        </summary>
+        <div class="absolute left-0 top-full mt-2 w-[42rem] rounded-2xl bg-white border border-slate-200 shadow-xl p-3">
+          <ul class="grid grid-cols-2 gap-1">
+            {hubs.map((h) => (
+              <li>
+                <a href={h.href} class:list={['flex items-start gap-3 rounded-xl p-3 hover:bg-slate-50', current === h.id && 'bg-indigo-50/60']} aria-current={current === h.id ? 'page' : undefined}>
+                  <span class:list={['mt-1.5 w-2 h-2 rounded-full shrink-0', dot[h.id] ?? 'bg-slate-400']} aria-hidden="true"></span>
+                  <span class="min-w-0">
+                    <span class="block text-sm font-semibold text-slate-900">{h.name} <span class="font-normal text-slate-500">· {h.count}</span></span>
+                    <span class="block text-xs text-slate-500 leading-snug mt-0.5 line-clamp-1">{h.description}</span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+          <a href="/#all-tools" class="mt-2 flex items-center justify-between rounded-xl bg-slate-50 hover:bg-slate-100 px-4 py-3 text-sm font-semibold text-slate-900">
+            <span>Browse all {total} tools</span>
+            <svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-500" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+          </a>
+        </div>
+      </details>
+      <a href="/mind" class:list={[link, current === 'mind' ? on : off]} aria-current={current === 'mind' ? 'page' : undefined}>Mind games</a>
+      <a href="/encyclopedia" class:list={[link, current === 'encyclopedia' ? on : off]} aria-current={current === 'encyclopedia' ? 'page' : undefined}>Encyclopedia</a>
+    </nav>
+
+    <div class="ml-auto flex items-center gap-2">
+      <a href="/#all-tools" data-search-trigger aria-label={`Search all ${total} tools`} class="flex items-center justify-center lg:justify-start gap-2.5 h-11 w-11 lg:w-64 rounded-xl border border-slate-200 bg-slate-50 hover:bg-slate-100 text-sm text-slate-500 lg:px-3.5 transition-colors">
+        <svg viewBox="0 0 24 24" class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+        <span class="hidden lg:inline truncate">Search {total} tools</span>
+        <kbd class="hidden lg:inline ml-auto px-1.5 py-0.5 rounded bg-white border border-slate-200 text-[10px] font-mono text-slate-500">⌘K</kbd>
+      </a>
+      <a href="/app" data-install class="hidden lg:inline-flex items-center gap-2 h-11 px-4 rounded-xl bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-700 transition-colors">
+        <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 11 5 5 5-5" /><path d="M5 21h14" /></svg>
+        Get the app
       </a>
 
-      <nav class="hidden xl:flex items-center gap-1 border-l border-slate-200 pl-3 text-xs" aria-label="Primary">
-        {nav.map((item) => (
-          <a href={item.href} class:list={['px-2.5 py-1.5 rounded-lg transition-colors font-semibold', current === item.key ? active : idle]} aria-current={current === item.key ? 'page' : undefined}>
-            {item.label}
-          </a>
-        ))}
-      </nav>
-
-      <div class="hidden sm:flex items-center gap-1.5 text-xs font-semibold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200">
-        <svg viewBox="0 0 24 24" class="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /></svg>
-        <span>100% Private</span>
-      </div>
-
-      <details class="xl:hidden relative group">
-        <summary class="list-none cursor-pointer p-2 text-slate-600 hover:text-slate-900" aria-label="Open menu">
-          <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12" /><line x1="4" x2="20" y1="6" y2="6" /><line x1="4" x2="20" y1="18" y2="18" /></svg>
+      <details class="lg:hidden group" data-menu data-drawer>
+        <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer select-none h-11 w-11 flex items-center justify-center rounded-xl text-slate-700 hover:bg-slate-100" aria-label="Menu">
+          <svg viewBox="0 0 24 24" class="w-6 h-6 group-open:hidden" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" /></svg>
+          <svg viewBox="0 0 24 24" class="w-6 h-6 hidden group-open:block" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12" /><path d="M18 6 6 18" /></svg>
         </summary>
-        <div class="fixed left-0 right-0 top-16 bg-white border-b border-slate-200 px-4 py-4 space-y-2 text-sm font-semibold shadow-lg max-h-[80vh] overflow-y-auto">
-          {drawer.map((d) => (
-            <a href={d.href} class:list={['block w-full text-left px-3 py-2 rounded-lg', d.cls]}>{d.label}</a>
-          ))}
+        <div class="absolute inset-x-0 top-full bg-white overflow-y-auto overscroll-contain border-t border-slate-200 shadow-xl" style="height: calc(100dvh - 4rem - env(safe-area-inset-top))">
+          <div class="max-w-lg mx-auto px-4 pt-4 pb-[max(2rem,env(safe-area-inset-bottom))] space-y-6">
+            <a href="/#all-tools" data-search-trigger class="flex items-center gap-3 h-12 px-4 rounded-xl border border-slate-200 bg-slate-50 text-sm text-slate-500">
+              <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg>
+              Search {total} tools
+            </a>
+
+            <nav aria-label="Tool hubs" class="space-y-1">
+              <p class="px-2 pb-1 text-xs font-semibold text-slate-500">Tool hubs</p>
+              <ul>
+                {hubs.map((h) => (
+                  <li>
+                    <a href={h.href} class:list={['flex items-center gap-3 min-h-12 px-2 rounded-xl hover:bg-slate-50 active:bg-slate-100', current === h.id && 'bg-indigo-50']} aria-current={current === h.id ? 'page' : undefined}>
+                      <span class:list={['w-2.5 h-2.5 rounded-full shrink-0', dot[h.id] ?? 'bg-slate-400']} aria-hidden="true"></span>
+                      <span class="flex-1 text-[15px] font-semibold text-slate-900">{h.name}</span>
+                      <span class="text-sm text-slate-500">{h.count}</span>
+                      <svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+
+            <nav aria-label="Explore" class="space-y-1">
+              <p class="px-2 pb-1 text-xs font-semibold text-slate-500">Explore</p>
+              <ul>
+                <li><a href="/mind" class:list={['flex items-center justify-between min-h-12 px-2 rounded-xl hover:bg-slate-50 text-[15px] font-semibold text-slate-900', current === 'mind' && 'bg-indigo-50']}>Mind games <span class="text-sm font-normal text-slate-500">32</span></a></li>
+                <li><a href="/encyclopedia" class:list={['flex items-center justify-between min-h-12 px-2 rounded-xl hover:bg-slate-50 text-[15px] font-semibold text-slate-900', current === 'encyclopedia' && 'bg-indigo-50']}>Encyclopedia <span class="text-sm font-normal text-slate-500">Guides and definitions</span></a></li>
+              </ul>
+            </nav>
+
+            <a href="/app" data-install class="flex items-center gap-4 rounded-2xl bg-indigo-50 border border-indigo-100 p-4">
+              <span class="w-11 h-11 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0">
+                <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12" /><path d="m7 11 5 5 5-5" /><path d="M5 21h14" /></svg>
+              </span>
+              <span class="min-w-0">
+                <span class="block text-[15px] font-bold text-slate-900">Install the free app</span>
+                <span class="block text-sm text-slate-600 leading-snug">Opens from your home screen. Works offline.</span>
+              </span>
+            </a>
+
+            <nav aria-label="Company" class="flex flex-wrap gap-x-5 gap-y-1 px-2 text-sm text-slate-600">
+              <a class="min-h-11 inline-flex items-center hover:text-indigo-700" href="/about">About</a>
+              <a class="min-h-11 inline-flex items-center hover:text-indigo-700" href="/contact">Contact</a>
+              <a class="min-h-11 inline-flex items-center hover:text-indigo-700" href="/privacy">Privacy</a>
+              <a class="min-h-11 inline-flex items-center hover:text-indigo-700" href="/terms">Terms</a>
+            </nav>
+          </div>
         </div>
       </details>
     </div>
   </div>
 </header>
+
+<script is:inline>
+  (function () {
+    var menus = document.querySelectorAll('header details[data-menu]');
+    function closeAll(except) { menus.forEach(function (m) { if (m !== except) m.removeAttribute('open'); }); }
+    document.addEventListener('click', function (e) {
+      var inside = e.target.closest && e.target.closest('details[data-menu]');
+      if (!inside) { closeAll(null); return; }
+      if (e.target.closest('a')) { setTimeout(function () { closeAll(null); }, 0); }
+    });
+    menus.forEach(function (m) { m.addEventListener('toggle', function () { if (m.open) closeAll(m); document.documentElement.style.overflow = document.querySelector('header details[data-drawer][open]') ? 'hidden' : ''; }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeAll(null); });
+  })();
+</script>

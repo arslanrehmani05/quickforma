@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "app-store-conversion-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_app-store-conversion-rate-calculator",
+    "recordKey": "content/tools/calculator/app-store-conversion-rate-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.904Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AppStoreConversionRateCalculator.tsx",
+        "fingerprintSha256": "9f229a257c3bab5673610fbe625fddb98e654227ee1f5c1e3ed91915dcb78780",
+        "charCount": 3127,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "app-store-conversion-rate-calculator",
+    "name": "ASO App Store Impression to Install Rate",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_app-store-conversion-rate-calculator",
+    "recordKey": "content/tools/calculator/app-store-conversion-rate-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:funnel-conversion",
+    "pillar": "marketing",
+    "primaryTopic": "App Store conversion funnel: impression to page view, page view to install and overall impression to install",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "app store conversion",
+      "ASO",
+      "impressions",
+      "product page views",
+      "installs",
+      "conversion rate",
+      "tap-through rate"
+    ],
+    "summaryDirectAnswer": "Enter store impressions, product page views and installs, and the calculator returns the tap-through rate, the page view to install rate and the overall conversion. 65,000 impressions, 14,500 page views and 3,800 installs give 22.31% impression to view, 26.21% view to install and 5.85% overall.",
+    "seo": {
+      "title": "App Store Conversion Rate Calculator | ASO",
+      "description": "Calculate impression to page view, page view to install and overall app store conversion rates to find ASO bottlenecks. Free.",
+      "keywords": [
+        "app store conversion rate calculator",
+        "ASO conversion rate",
+        "app install rate",
+        "impression to install",
+        "app store optimization"
+      ],
+      "targetQueries": [
+        "how to calculate app store conversion rate",
+        "what is a good app install conversion rate",
+        "ASO funnel metrics"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Mobile growth",
+      "bestFor": "App marketers and developers optimizing store listings",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Impression-to-view rate, view-to-install rate, overall impression-to-install rate"
+        },
+        {
+          "label": "Input",
+          "value": "Store impressions, product page views, installs"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits the funnel into two stages and an overall rate so you can see where users drop off.",
+      "whoShouldUseIt": "App marketers, ASO specialists and developers.",
+      "whenToUseIt": "After a listing change or when diagnosing low installs.",
+      "whyItIsUseful": "Low taps point to the icon and title; low installs after the page view point to screenshots, description and ratings."
+    },
+    "keyFeatures": [
+      {
+        "title": "Two-stage funnel",
+        "description": "Impression to view, then view to install.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Overall rate",
+        "description": "End-to-end conversion.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Bottleneck diagnosis",
+        "description": "See which stage underperforms.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter impressions",
+          "instruction": "Type how many times your listing was shown.",
+          "tip": "Take it from App Store Connect or Google Play Console."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter page views",
+          "instruction": "Type the product page views.",
+          "tip": "Use the same period."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter installs",
+          "instruction": "Type the installs in the period.",
+          "tip": "Use first-time downloads."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rates",
+          "instruction": "Compare each stage with category benchmarks.",
+          "tip": "Improve the weaker stage first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds where app store visitors drop off.",
+    "calculationMethodology": "Impression-to-view = page views ÷ impressions × 100. View-to-install = installs ÷ page views × 100. Overall = installs ÷ impressions × 100.",
+    "formula": {
+      "equationText": "Overall = (Views ÷ Impressions) × (Installs ÷ Views)",
+      "latexExpression": "CR = \\frac{V}{I} \\times \\frac{N}{V}",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Impressions",
+          "description": "Listing impressions",
+          "unit": "count"
+        },
+        {
+          "symbol": "V",
+          "name": "Page views",
+          "description": "Product page views",
+          "unit": "count"
+        },
+        {
+          "symbol": "N",
+          "name": "Installs",
+          "description": "App installs",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "65,000 impressions",
+      "scenarioDescription": "An app listing had 65,000 impressions, 14,500 product page views and 3,800 installs in a month.",
+      "inputs": [
+        {
+          "name": "storeImpressions",
+          "label": "Store impressions",
+          "sampleValue": "65,000",
+          "unit": ""
+        },
+        {
+          "name": "productPageViews",
+          "label": "Product page views",
+          "sampleValue": "14,500",
+          "unit": ""
+        },
+        {
+          "name": "appInstalls",
+          "label": "App installs",
+          "sampleValue": "3,800",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Impression to view",
+          "calculation": "14,500 ÷ 65,000",
+          "result": "22.31%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "View to install",
+          "calculation": "3,800 ÷ 14,500",
+          "result": "26.21%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Overall",
+          "calculation": "3,800 ÷ 65,000",
+          "result": "5.85%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "22.31% × 26.21%",
+          "result": "5.85%"
+        }
+      ],
+      "finalResult": {
+        "label": "Overall conversion",
+        "value": "5.85% (22.31% tap-through, 26.21% install rate)"
+      },
+      "interpretation": "About one in four visitors to the page installs. Improving the icon and title raises the first stage, and screenshots and ratings raise the second."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Page-view-to-install rates of 25% to 35% are common, varying by category.",
+      "goodVsBadBenchmarks": "Compare with your category average in the store console.",
+      "actionableGuidance": "A/B test icons, screenshots and descriptions."
+    },
+    "assumptionsAndLimitations": [
+      "Definitions of impressions differ by store.",
+      "Search and browse traffic convert differently.",
+      "Does not include install quality or retention.",
+      "Benchmarks vary widely by category."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate app store conversion rate?",
+        "directAnswer": "Divide installs by impressions, or by page views for the second stage."
+      },
+      {
+        "question": "What is a good conversion rate?",
+        "directAnswer": "Around 25% to 35% from page view to install, depending on category."
+      },
+      {
+        "question": "What is tap-through rate?",
+        "directAnswer": "The share of impressions that lead to a page view."
+      },
+      {
+        "question": "How can I improve conversion?",
+        "directAnswer": "Optimize icon, title, screenshots and ratings."
+      },
+      {
+        "question": "Does it count updates?",
+        "directAnswer": "Use first-time installs only."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "viral-k-factor-calculator",
+      "ecommerce-conversion-rate-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "cost-per-click-cpc-calculator",
+      "customer-churn-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

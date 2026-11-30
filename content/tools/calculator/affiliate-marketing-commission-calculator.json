@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "affiliate-marketing-commission-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_affiliate-marketing-commission-calculator",
+    "recordKey": "content/tools/calculator/affiliate-marketing-commission-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.911Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AffiliateMarketingCommissionCalculator.tsx",
+        "fingerprintSha256": "95eab11c98a3dd4be2532376b09ff3cae83337f6a52b5b2e35c4d9af999b27c9",
+        "charCount": 4391,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "affiliate-marketing-commission-calculator",
+    "name": "Affiliate Partner Payout & Net Profit",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_affiliate-marketing-commission-calculator",
+    "recordKey": "content/tools/calculator/affiliate-marketing-commission-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:funnel-conversion",
+    "pillar": "marketing",
+    "primaryTopic": "Affiliate program cost and net margin from referred sales, commission rate, network fee and gross margin",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "affiliate marketing",
+      "commission rate",
+      "referred sales",
+      "network fee",
+      "gross margin",
+      "net contribution",
+      "affiliate payout"
+    ],
+    "summaryDirectAnswer": "Enter monthly referred sales, the commission rate, the network fee and your gross margin, and the calculator returns the payout, the total program cost and the net profit. 45,000 of referred sales at 15% commission and 2.5% network fee cost 7,875; at a 65% margin the program contributes 21,375, a 47.5% net margin.",
+    "seo": {
+      "title": "Affiliate Commission Calculator | Program Margin",
+      "description": "Calculate affiliate payouts, network fees and the net profit margin of an affiliate program from referred sales. Free and private.",
+      "keywords": [
+        "affiliate commission calculator",
+        "affiliate program margin",
+        "affiliate payout calculator",
+        "affiliate marketing profit",
+        "commission rate calculator"
+      ],
+      "targetQueries": [
+        "how to calculate affiliate commission",
+        "is my affiliate program profitable",
+        "affiliate commission rate vs margin"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Merchants setting commission rates and checking affiliate profitability",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Affiliate payout, network fee, total program cost, net profit, net margin"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly referred sales, commission %, network fee %, gross margin %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the payout and fee on referred sales and subtracts them from the gross profit those sales produce.",
+      "whoShouldUseIt": "Ecommerce merchants, affiliate managers and brand owners.",
+      "whenToUseIt": "Setting commission tiers or reviewing an affiliate program.",
+      "whyItIsUseful": "A commission rate must fit within your gross margin or the program loses money."
+    },
+    "keyFeatures": [
+      {
+        "title": "Payout and fees",
+        "description": "Commission and network fee in currency.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net profit",
+        "description": "Gross profit minus program costs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net margin",
+        "description": "Profit as a share of referred sales.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter referred sales",
+          "instruction": "Type monthly sales attributed to affiliates.",
+          "tip": "Use net sales after refunds."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the commission rate",
+          "instruction": "Type the percentage paid to affiliates.",
+          "tip": "Tiered rates can use an average."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the network fee",
+          "instruction": "Type the platform fee as a percentage of sales.",
+          "tip": "Use zero for a direct program."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter gross margin",
+          "instruction": "Type your product gross margin.",
+          "tip": "Read the net profit and margin."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether an affiliate program is profitable.",
+    "calculationMethodology": "Affiliate payout = referred sales × commission rate. Network fee = referred sales × network fee %. Program cost = payout + fee. Gross profit = referred sales × gross margin. Net contribution = gross profit − program cost. Net margin = net contribution ÷ referred sales.",
+    "formula": {
+      "equationText": "Net = Sales × (Margin − Commission − Network fee)",
+      "latexExpression": "N = S(m - c - f)",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Referred sales",
+          "description": "Sales from affiliates",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Gross margin",
+          "description": "Product margin",
+          "unit": "%"
+        },
+        {
+          "symbol": "c",
+          "name": "Commission",
+          "description": "Affiliate rate",
+          "unit": "%"
+        },
+        {
+          "symbol": "f",
+          "name": "Network fee",
+          "description": "Platform fee",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "45,000 in referred sales",
+      "scenarioDescription": "Affiliates refer 45,000 of sales a month. The commission is 15%, the network fee 2.5% and the product gross margin 65%.",
+      "inputs": [
+        {
+          "name": "monthlyReferredSales",
+          "label": "Monthly referred sales",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "affiliateCommissionRate",
+          "label": "Commission rate",
+          "sampleValue": "15",
+          "unit": "%"
+        },
+        {
+          "name": "networkSaaSPlatformFee",
+          "label": "Network fee",
+          "sampleValue": "2.5",
+          "unit": "%"
+        },
+        {
+          "name": "productGrossMarginPercent",
+          "label": "Gross margin",
+          "sampleValue": "65",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Affiliate payout",
+          "calculation": "45,000 × 15%",
+          "result": "6,750"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Network fee",
+          "calculation": "45,000 × 2.5%",
+          "result": "1,125"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Gross profit",
+          "calculation": "45,000 × 65%",
+          "result": "29,250"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net contribution",
+          "calculation": "29,250 − 7,875",
+          "result": "21,375 (47.5% of sales)"
+        }
+      ],
+      "finalResult": {
+        "label": "Net contribution",
+        "value": "21,375 a month (47.5% net margin)"
+      },
+      "interpretation": "After paying affiliates and the network the program still earns nearly half of referred sales, so there is room to raise commission to attract better partners."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Affiliate commissions commonly range from 5% to 30% depending on margins.",
+      "goodVsBadBenchmarks": "Commission plus fees must be well below gross margin.",
+      "actionableGuidance": "Pay more for high-performing affiliates and monitor refund rates."
+    },
+    "assumptionsAndLimitations": [
+      "Does not model refunds or cancellations.",
+      "Assumes a flat commission.",
+      "Gross margin excludes other marketing.",
+      "Network fees vary by platform."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate affiliate commission?",
+        "directAnswer": "Multiply referred sales by the commission rate."
+      },
+      {
+        "question": "What commission rate is reasonable?",
+        "directAnswer": "It must fit within your gross margin; many brands pay 5% to 30%."
+      },
+      {
+        "question": "Do affiliates reduce my margin?",
+        "directAnswer": "Yes, but only on sales they bring."
+      },
+      {
+        "question": "What are network fees?",
+        "directAnswer": "Fees charged by the affiliate platform, often a percentage."
+      },
+      {
+        "question": "Should I count refunds?",
+        "directAnswer": "Yes, use the affiliate payout calculator for refund adjustments."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "affiliate-commission-payout-calculator",
+      "roas-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "influencer-marketing-roi-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "abandoned-cart-recovery-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_abandoned-cart-recovery-roi-calculator",
+    "recordKey": "content/tools/calculator/abandoned-cart-recovery-roi-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.891Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AbandonedCartRecoveryRoiCalculator.tsx",
+        "fingerprintSha256": "04c80d8e31d48550022093690d1d0137628f640ef04f65ddc8e945668de923f3",
+        "charCount": 5951,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "abandoned-cart-recovery-roi-calculator",
+    "name": "Cart Abandonment Email Recovery Revenue",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_abandoned-cart-recovery-roi-calculator",
+    "recordKey": "content/tools/calculator/abandoned-cart-recovery-roi-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Revenue and ROI of abandoned cart recovery emails or texts",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "abandoned cart",
+      "cart recovery",
+      "recovery email",
+      "cart abandonment rate",
+      "recovered revenue",
+      "email ROI",
+      "ecommerce"
+    ],
+    "summaryDirectAnswer": "Enter monthly checkouts started, your abandonment rate, average order value, the recovery rate of your flow and the tool cost, and the calculator returns the orders and revenue you recover and the return on the tool. 1,200 checkouts with 70% abandonment gives 840 abandoned carts; an 8.5% recovery rate saves 71.4 orders worth 5,355 a month, 35.7 times the 150 tool cost.",
+    "seo": {
+      "title": "Abandoned Cart Recovery ROI Calculator",
+      "description": "Estimate the orders, revenue and ROI from abandoned cart emails or SMS using checkouts, abandonment rate and recovery rate. Free.",
+      "keywords": [
+        "abandoned cart calculator",
+        "cart recovery ROI",
+        "abandoned cart email revenue",
+        "cart abandonment rate",
+        "recovered revenue calculator"
+      ],
+      "targetQueries": [
+        "how much revenue can abandoned cart emails recover",
+        "abandoned cart recovery rate",
+        "is cart recovery software worth it"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce",
+      "bestFor": "Store owners deciding whether to invest in cart recovery flows",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Abandoned checkouts, recovered orders, recovered revenue, net revenue, ROI multiple"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly checkouts, abandonment %, AOV, recovery rate %, monthly tool cost"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies your abandonment and recovery rates to monthly checkouts, values the recovered orders and compares the revenue with the tool cost.",
+      "whoShouldUseIt": "Ecommerce owners, email marketers and agencies.",
+      "whenToUseIt": "Evaluating an email or SMS platform or a recovery flow.",
+      "whyItIsUseful": "Most shoppers who start checkout do not finish; recovering a small share is cheap revenue."
+    },
+    "keyFeatures": [
+      {
+        "title": "Recovered orders and revenue",
+        "description": "What the flow wins back each month.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "ROI multiple",
+        "description": "Revenue returned per unit of tool cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net revenue",
+        "description": "Recovered revenue after tool cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter checkouts started",
+          "instruction": "Type the monthly number of checkouts initiated.",
+          "tip": "Use your analytics data."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the abandonment rate",
+          "instruction": "Type the share of checkouts not completed.",
+          "tip": "Around 70% is a common benchmark."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter AOV and recovery rate",
+          "instruction": "Type the average order and the share of abandoned carts you recover.",
+          "tip": "Flows often recover 5% to 10%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the tool cost",
+          "instruction": "Type the monthly cost of the email or SMS tool.",
+          "tip": "Include per-message fees."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sizes the revenue opportunity from recovering lost checkouts.",
+    "calculationMethodology": "Abandoned checkouts = checkouts × abandonment rate. Recovered orders = abandoned × recovery rate. Recovered revenue = recovered orders × AOV. Net revenue = recovered revenue − tool cost. ROI multiple = recovered revenue ÷ tool cost.",
+    "formula": {
+      "equationText": "Recovered revenue = Checkouts × Abandonment × Recovery × AOV",
+      "latexExpression": "R = C \\cdot a \\cdot r \\cdot AOV",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Checkouts",
+          "description": "Monthly checkouts started",
+          "unit": "count"
+        },
+        {
+          "symbol": "a",
+          "name": "Abandonment",
+          "description": "Share abandoned",
+          "unit": "%"
+        },
+        {
+          "symbol": "r",
+          "name": "Recovery rate",
+          "description": "Share recovered",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "1,200 checkouts a month",
+      "scenarioDescription": "A store starts 1,200 checkouts a month, 70% are abandoned, the average order is 75 and the recovery flow wins back 8.5%. The tool costs 150 a month.",
+      "inputs": [
+        {
+          "name": "monthlyCheckoutsInitiated",
+          "label": "Monthly checkouts",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "cartAbandonmentRatePct",
+          "label": "Abandonment rate",
+          "sampleValue": "70",
+          "unit": "%"
+        },
+        {
+          "name": "averageOrderValue",
+          "label": "Average order",
+          "sampleValue": "75",
+          "unit": ""
+        },
+        {
+          "name": "recoveryEmailSuccessRatePct",
+          "label": "Recovery rate",
+          "sampleValue": "8.5",
+          "unit": "%"
+        },
+        {
+          "name": "smsEmailSoftwareMonthlyCost",
+          "label": "Tool cost",
+          "sampleValue": "150",
+          "unit": "per month"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Abandoned checkouts",
+          "calculation": "1,200 × 70%",
+          "result": "840"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Recovered orders",
+          "calculation": "840 × 8.5%",
+          "result": "71.4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Recovered revenue",
+          "calculation": "71.4 × 75",
+          "result": "5,355"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net revenue and ROI",
+          "calculation": "5,355 − 150; 5,355 ÷ 150",
+          "result": "5,205; 35.7×"
+        }
+      ],
+      "finalResult": {
+        "label": "Recovered revenue",
+        "value": "5,355 a month (net 5,205; 35.7× the tool cost)"
+      },
+      "interpretation": "A small recovery rate returns 35 times the tool cost. Revenue is gross, so subtract product costs for true profit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical abandonment is about 70%, and recovery flows commonly win back 5% to 10%.",
+      "goodVsBadBenchmarks": "Compare your flow with those ranges.",
+      "actionableGuidance": "Test timing, subject lines and incentives in your sequence."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue is gross, not profit.",
+      "Some recovered orders would have been completed anyway.",
+      "Rates vary by industry and audience.",
+      "Monthly figures are averages."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate recovered cart revenue?",
+        "directAnswer": "Multiply abandoned checkouts by the recovery rate and the average order value."
+      },
+      {
+        "question": "What is a good recovery rate?",
+        "directAnswer": "Recovery flows often win back about 5% to 10% of abandoned carts."
+      },
+      {
+        "question": "What is a typical abandonment rate?",
+        "directAnswer": "Industry averages are around 70% of started checkouts."
+      },
+      {
+        "question": "Do discounts help?",
+        "directAnswer": "They can, but reduce margin."
+      },
+      {
+        "question": "Is the revenue incremental?",
+        "directAnswer": "Not all of it; some shoppers would have returned."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "ecommerce-conversion-rate-calculator",
+      "email-marketing-roi-calculator",
+      "roas-calculator",
+      "free-shipping-threshold-calculator",
+      "customer-retention-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

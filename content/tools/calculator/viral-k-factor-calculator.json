@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "viral-k-factor-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_viral-k-factor-calculator",
+    "recordKey": "content/tools/calculator/viral-k-factor-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.898Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ViralKFactorCalculator.tsx",
+        "fingerprintSha256": "c6a1d7fb445e115a0c375e32b8220d5ff8aad25d41ffd683fc4b35cebf11154a",
+        "charCount": 4124,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "viral-k-factor-calculator",
+    "name": "Viral Coefficient K-Factor & Referral Loop Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_viral-k-factor-calculator",
+    "recordKey": "content/tools/calculator/viral-k-factor-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:funnel-conversion",
+    "pillar": "marketing",
+    "primaryTopic": "Viral coefficient (K-factor): invites per user times invite conversion rate, and the resulting viral multiplier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "K-factor",
+      "viral coefficient",
+      "invites per user",
+      "invite conversion",
+      "viral growth",
+      "viral cycle",
+      "organic growth"
+    ],
+    "summaryDirectAnswer": "Enter your user base, the invites each user sends and the invite acceptance rate, and the calculator returns the K-factor, the new users from one viral cycle and the lifetime multiplier. K = invites × conversion rate. 4.2 invites at 18% acceptance gives K = 0.756: 5,000 users bring 3,780 new users in one cycle and the viral multiplier is 4.10.",
+    "seo": {
+      "title": "Viral K-Factor Calculator | Viral Coefficient",
+      "description": "Calculate your viral coefficient from invites per user and conversion rate, new users per cycle and viral multiplier. Free and private.",
+      "keywords": [
+        "k-factor calculator",
+        "viral coefficient calculator",
+        "viral growth formula",
+        "viral loop",
+        "referral growth calculator"
+      ],
+      "targetQueries": [
+        "how to calculate viral coefficient",
+        "what is a good k factor",
+        "k factor formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Growth",
+      "bestFor": "Product and growth teams evaluating referral or invite loops",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "K-factor, new users in one cycle, viral multiplier, growth state"
+        },
+        {
+          "label": "Input",
+          "value": "Current users, invites sent per user, invite conversion %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies invites per user by the share that convert and applies the result to your user base.",
+      "whoShouldUseIt": "Growth marketers, product managers and founders.",
+      "whenToUseIt": "Designing referral programs or forecasting organic growth.",
+      "whyItIsUseful": "A K-factor above 1 means growth feeds on itself; below 1 you still gain a viral boost."
+    },
+    "keyFeatures": [
+      {
+        "title": "K-factor",
+        "description": "The viral coefficient in one number.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cycle 1 users",
+        "description": "New users from one round of invites.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Viral multiplier",
+        "description": "Total users per original user when K is below 1.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your user base",
+          "instruction": "Type the active users who can send invites.",
+          "tip": "Use users who are actually active."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter invites per user",
+          "instruction": "Type the average invites each user sends.",
+          "tip": "Count real invites, not shares."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the conversion rate",
+          "instruction": "Type the share of invites that become users.",
+          "tip": "Use a measured acceptance rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read K and the multiplier",
+          "instruction": "K above 1 is exponential growth; below 1 it tapers.",
+          "tip": "Improve either invites or conversion."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies how much a product grows through user referrals.",
+    "calculationMethodology": "K = invites per user × conversion rate. New users in cycle 1 = users × K. When K is below 1 the viral multiplier is 1 ÷ (1 − K), the total users generated from one original user across all cycles. When K is 1 or more growth is exponential.",
+    "formula": {
+      "equationText": "K = i × c     Multiplier = 1 ÷ (1 − K)",
+      "latexExpression": "K = i \\cdot c",
+      "variables": [
+        {
+          "symbol": "i",
+          "name": "Invites per user",
+          "description": "Average invites sent",
+          "unit": "count"
+        },
+        {
+          "symbol": "c",
+          "name": "Conversion rate",
+          "description": "Invites accepted",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "4.2 invites at 18%",
+      "scenarioDescription": "An app has 5,000 users who send 4.2 invites each, and 18% of invites convert.",
+      "inputs": [
+        {
+          "name": "currentUsers",
+          "label": "Current users",
+          "sampleValue": "5,000",
+          "unit": ""
+        },
+        {
+          "name": "invitesSentPerUser",
+          "label": "Invites per user",
+          "sampleValue": "4.2",
+          "unit": ""
+        },
+        {
+          "name": "inviteConversionPercent",
+          "label": "Invite conversion",
+          "sampleValue": "18",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "K-factor",
+          "calculation": "4.2 × 0.18",
+          "result": "0.756"
+        },
+        {
+          "stepIndex": 2,
+          "label": "New users in one cycle",
+          "calculation": "5,000 × 0.756",
+          "result": "3,780"
+        },
+        {
+          "stepIndex": 3,
+          "label": "State",
+          "calculation": "0.756 is below 1",
+          "result": "Decaying (not self-sustaining)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Viral multiplier",
+          "calculation": "1 ÷ (1 − 0.756)",
+          "result": "4.10"
+        }
+      ],
+      "finalResult": {
+        "label": "K-factor",
+        "value": "0.756 (3,780 new users per cycle; multiplier 4.10)"
+      },
+      "interpretation": "Each user brings 0.756 new users, so viral sharing multiplies paid growth by about four but will not sustain growth alone. Raising conversion to 24% would push K above 1."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Most products have K well below 1; K above 1 is rare and usually temporary.",
+      "goodVsBadBenchmarks": "Even K of 0.3 to 0.7 meaningfully reduces acquisition cost.",
+      "actionableGuidance": "Increase either the number of invites or the acceptance rate."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores the time per viral cycle.",
+      "Assumes constant behavior across cycles.",
+      "Invite conversion measurement varies.",
+      "K is not retention or revenue."
+    ],
+    "faqs": [
+      {
+        "question": "What is the K-factor?",
+        "directAnswer": "The average number of new users each existing user brings in."
+      },
+      {
+        "question": "What is a good K-factor?",
+        "directAnswer": "Above 1 is exponential; 0.3 to 0.7 is still valuable."
+      },
+      {
+        "question": "How do I calculate it?",
+        "directAnswer": "Multiply invites per user by the invite conversion rate."
+      },
+      {
+        "question": "What is the viral multiplier?",
+        "directAnswer": "1 ÷ (1 − K) for K below 1."
+      },
+      {
+        "question": "Does cycle time matter?",
+        "directAnswer": "Yes, faster cycles speed up growth."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "customer-acquisition-payback-months",
+      "cost-per-acquisition-cpa-calculator",
+      "app-store-conversion-rate-calculator",
+      "customer-churn-rate-calculator",
+      "social-media-engagement-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

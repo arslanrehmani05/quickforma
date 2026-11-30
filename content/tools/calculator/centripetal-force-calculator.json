@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "centripetal-force-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_centripetal-force-calculator",
+    "recordKey": "content/tools/calculator/centripetal-force-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.148Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CentripetalForceCalculator.tsx",
+        "fingerprintSha256": "84fafa97e635595046a8a72d53c93dceff15691a959b81a446410f8d8dcba721",
+        "charCount": 4552,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "centripetal-force-calculator",
+    "name": "Circular Motion & Centripetal Acceleration Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_centripetal-force-calculator",
+    "recordKey": "content/tools/calculator/centripetal-force-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Centripetal force, radial acceleration, g-force and angular velocity for circular motion",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "centripetal force",
+      "centripetal acceleration",
+      "circular motion",
+      "radius",
+      "angular velocity",
+      "g-force",
+      "v²/r"
+    ],
+    "summaryDirectAnswer": "Enter mass, speed and the radius of the curve, and the calculator returns the centripetal acceleration, the inward force, the lateral g-force and the angular velocity. A 1,200 kg car taking a 50 m radius curve at 20 m/s needs 9,600 N of inward force (8 m/s², 0.82 g).",
+    "seo": {
+      "title": "Centripetal Force Calculator | Circular Motion",
+      "description": "Calculate centripetal force, acceleration, g-force and angular velocity from mass, speed and radius. Free and private.",
+      "keywords": [
+        "centripetal force calculator",
+        "centripetal acceleration",
+        "circular motion calculator",
+        "v squared over r",
+        "g-force in a turn"
+      ],
+      "targetQueries": [
+        "how to calculate centripetal force",
+        "centripetal acceleration formula",
+        "force on a car in a curve"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and engineers analyzing turning vehicles and rotating objects",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Centripetal force, acceleration, g-force, angular velocity"
+        },
+        {
+          "label": "Input",
+          "value": "Mass (kg), speed (m/s), radius (m)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a = v² ÷ r and F = m × a to find the force toward the center of a circular path.",
+      "whoShouldUseIt": "Physics students, driving-safety analysts and engineers.",
+      "whenToUseIt": "For objects moving in a circle: vehicles on bends, satellites, centrifuges, rides.",
+      "whyItIsUseful": "It shows how speed and radius drive the force needed to hold a turn."
+    },
+    "keyFeatures": [
+      {
+        "title": "Inward force",
+        "description": "The centripetal force in newtons.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lateral g-force",
+        "description": "Acceleration as a multiple of gravity.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Angular velocity",
+        "description": "Rotation rate in radians per second.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the mass",
+          "instruction": "Type the object's mass in kilograms.",
+          "tip": "Mass affects force but not acceleration."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the speed",
+          "instruction": "Type the speed in meters per second.",
+          "tip": "Divide km/h by 3.6."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the radius",
+          "instruction": "Type the radius of the circular path in meters.",
+          "tip": "Smaller radius means a sharper turn."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Force, acceleration, g-force and angular velocity are shown.",
+          "tip": "The force is provided by friction, tension or gravity."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates what is needed to keep an object moving in a circle.",
+    "calculationMethodology": "Centripetal acceleration a = v² ÷ r. Force F = m × a. G-force = a ÷ 9.80665. Angular velocity ω = v ÷ r in rad/s.",
+    "formula": {
+      "equationText": "a = v² ÷ r     F = m v² ÷ r     ω = v ÷ r",
+      "latexExpression": "F_c = \\frac{m v^2}{r}",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "description": "Object mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "name": "Speed",
+          "description": "Linear speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "r",
+          "name": "Radius",
+          "description": "Radius of the path",
+          "unit": "m"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A car in a curve",
+      "scenarioDescription": "A 1,200 kg car takes a curve of radius 50 m at 20 m/s (72 km/h).",
+      "inputs": [
+        {
+          "name": "massKg",
+          "label": "Object mass",
+          "sampleValue": "1,200",
+          "unit": "kg"
+        },
+        {
+          "name": "velocityMps",
+          "label": "Linear velocity",
+          "sampleValue": "20",
+          "unit": "m/s"
+        },
+        {
+          "name": "radiusMeters",
+          "label": "Curvature radius",
+          "sampleValue": "50",
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Centripetal acceleration",
+          "calculation": "20² ÷ 50",
+          "result": "8 m/s²"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Centripetal force",
+          "calculation": "1,200 × 8",
+          "result": "9,600 N"
+        },
+        {
+          "stepIndex": 3,
+          "label": "G-force",
+          "calculation": "8 ÷ 9.80665",
+          "result": "0.82 g"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Angular velocity",
+          "calculation": "20 ÷ 50",
+          "result": "0.4 rad/s"
+        }
+      ],
+      "finalResult": {
+        "label": "Centripetal force",
+        "value": "9,600 N (8 m/s², 0.82 g)"
+      },
+      "interpretation": "Tire friction must supply 9,600 N. If the maximum friction force is lower, the car slides outward. Doubling speed quadruples the required force."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Passenger cars can sustain about 0.8 to 1 g of lateral acceleration on dry roads at the limit.",
+      "goodVsBadBenchmarks": "A force requirement above available friction means the vehicle cannot hold the curve.",
+      "actionableGuidance": "Reduce speed or increase the radius to lower the required force."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes uniform circular motion at constant speed.",
+      "Does not model banking, tire grip or road conditions.",
+      "Mass has a minimum of 0.01 kg and radius a minimum of 0.1 m.",
+      "The inward force is a requirement, not a specific force type."
+    ],
+    "faqs": [
+      {
+        "question": "What is centripetal force?",
+        "directAnswer": "The inward force that keeps an object moving in a circle."
+      },
+      {
+        "question": "What is the formula?",
+        "directAnswer": "Centripetal force is F = m × v² ÷ r, mass times speed squared over radius."
+      },
+      {
+        "question": "Why does speed matter so much?",
+        "directAnswer": "The force grows with the square of speed."
+      },
+      {
+        "question": "Is centripetal force a new type of force?",
+        "directAnswer": "No, it is supplied by friction, tension, gravity or other forces."
+      },
+      {
+        "question": "What is a g-force?",
+        "directAnswer": "The acceleration divided by 9.80665 m/s²."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "kinematics-motion-calculator",
+      "force-friction-momentum-calculator",
+      "gravitational-force-calculator",
+      "torque-rotational-motion-calculator",
+      "work-energy-power-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

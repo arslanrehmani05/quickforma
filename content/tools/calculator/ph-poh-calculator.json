@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ph-poh-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ph-poh-calculator",
+    "recordKey": "content/tools/calculator/ph-poh-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.139Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PhPohCalculator.tsx",
+        "fingerprintSha256": "1c23583f76aeb930db3f16bfa41efef0505954bd8f658c237eca74eebc6d453b",
+        "charCount": 3814,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/chemistryEngine.ts",
+        "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
+        "charCount": 7025,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "ph-poh-calculator",
+    "name": "pH & pOH Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ph-poh-calculator",
+    "recordKey": "content/tools/calculator/ph-poh-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "pH, pOH, hydrogen ion concentration and whether a solution is acidic, neutral or basic",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "pH",
+      "pOH",
+      "hydrogen ion concentration",
+      "hydroxide concentration",
+      "acidic",
+      "basic",
+      "neutral",
+      "logarithmic scale"
+    ],
+    "summaryDirectAnswer": "Enter a pH from 0 to 14 and the calculator returns the pOH, the hydrogen and hydroxide ion concentrations and whether the solution is acidic, neutral or basic. A pH of 3.5 gives a pOH of 10.5, [H⁺] of 3.16e-04 M and [OH⁻] of 3.16e-11 M: an acidic solution.",
+    "seo": {
+      "title": "pH and pOH Calculator | Acid or Base",
+      "description": "Convert pH to pOH and to H⁺ and OH⁻ concentrations and see whether a solution is acidic, neutral or basic. Free and private.",
+      "keywords": [
+        "pH calculator",
+        "pOH calculator",
+        "pH to H+ concentration",
+        "acid base calculator",
+        "pH and pOH"
+      ],
+      "targetQueries": [
+        "how to calculate pOH from pH",
+        "pH to hydrogen ion concentration",
+        "is pH 3.5 acidic"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students converting between pH, pOH and ion concentrations",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "pH, pOH, [H⁺], [OH⁻], acid or base classification"
+        },
+        {
+          "label": "Input",
+          "value": "A pH value from 0 to 14"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses pH + pOH = 14 and the logarithmic definitions to give concentrations of H⁺ and OH⁻ ions.",
+      "whoShouldUseIt": "Chemistry students and lab workers.",
+      "whenToUseIt": "When converting between pH and ion concentrations or classifying a solution.",
+      "whyItIsUseful": "The pH scale is logarithmic, so each unit is a tenfold change in concentration."
+    },
+    "keyFeatures": [
+      {
+        "title": "pH to pOH",
+        "description": "pOH = 14 − pH at 25 °C.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Ion concentrations",
+        "description": "[H⁺] and [OH⁻] in moles per liter.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Classification",
+        "description": "Acidic, neutral or basic.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the pH",
+          "instruction": "Type a pH value between 0 and 14.",
+          "tip": "Use a measured or given value."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the pOH",
+          "instruction": "pOH is 14 minus the pH.",
+          "tip": "They always sum to 14 at 25 °C."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the concentrations",
+          "instruction": "[H⁺] = 10^(−pH) and [OH⁻] = 10^(−pOH).",
+          "tip": "Each pH unit is a factor of ten."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the type",
+          "instruction": "Below 7 is acidic, above 7 is basic.",
+          "tip": "About 7 is neutral."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts between pH and ion concentrations.",
+    "calculationMethodology": "pOH = 14 − pH. [H⁺] = 10^(−pH) mol/L. [OH⁻] = 10^(−pOH) mol/L. The solution is acidic if pH < 6.95, basic if pH > 7.05 and neutral otherwise. Assumes 25 °C where Kw = 1.0 × 10⁻¹⁴.",
+    "formula": {
+      "equationText": "pH = −log₁₀[H⁺]     pH + pOH = 14",
+      "latexExpression": "pH = -\\log_{10}[H^+], \\quad pH + pOH = 14",
+      "variables": [
+        {
+          "symbol": "[H⁺]",
+          "name": "Hydrogen ion concentration",
+          "description": "Moles per liter",
+          "unit": "mol/L"
+        },
+        {
+          "symbol": "[OH⁻]",
+          "name": "Hydroxide concentration",
+          "description": "Moles per liter",
+          "unit": "mol/L"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A solution at pH 3.5",
+      "scenarioDescription": "A solution measures pH 3.5 at 25 °C.",
+      "inputs": [
+        {
+          "name": "phInput",
+          "label": "pH value",
+          "sampleValue": "3.5",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "pOH",
+          "calculation": "14 − 3.5",
+          "result": "10.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Hydrogen ion concentration",
+          "calculation": "10^(−3.5)",
+          "result": "3.16e-04 mol/L"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Hydroxide concentration",
+          "calculation": "10^(−10.5)",
+          "result": "3.16e-11 mol/L"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Classification",
+          "calculation": "3.5 is below 7",
+          "result": "Acidic"
+        }
+      ],
+      "finalResult": {
+        "label": "pOH and concentrations",
+        "value": "pOH 10.5; [H⁺] 3.16e-04 M; [OH⁻] 3.16e-11 M; acidic"
+      },
+      "interpretation": "The solution has about 3,000 times more hydrogen ions than neutral water (10⁻⁷ M)."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lemon juice is around pH 2, pure water 7, baking soda solution about 8.3 and bleach about 12.5.",
+      "goodVsBadBenchmarks": "Each pH unit is a tenfold change in acidity.",
+      "actionableGuidance": "Use a calibrated meter for real measurements and remember temperature affects the scale."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes 25 °C where pH + pOH = 14.",
+      "Input is limited to pH values from 0 to 14.",
+      "Does not calculate pH from acid or base concentration and Ka.",
+      "Concentrated solutions may deviate from ideal behaviour."
+    ],
+    "faqs": [
+      {
+        "question": "What is pH?",
+        "directAnswer": "The negative base-10 logarithm of the hydrogen ion concentration."
+      },
+      {
+        "question": "How do I convert pH to pOH?",
+        "directAnswer": "Subtract the pH from 14 to get the pOH at 25 °C."
+      },
+      {
+        "question": "What pH is neutral?",
+        "directAnswer": "A pH of 7 is neutral at 25 °C, where H⁺ equals OH⁻."
+      },
+      {
+        "question": "How do I get [H⁺] from pH?",
+        "directAnswer": "Calculate 10 to the power of negative pH."
+      },
+      {
+        "question": "Is pH always between 0 and 14?",
+        "directAnswer": "Not strictly, but this scale covers most common solutions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "dilution-calculator",
+      "buffer-solution-calculator",
+      "moles-molarity-calculator",
+      "equilibrium-constant-calculator",
+      "solution-concentration-converter"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

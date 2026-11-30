@@ -1,0 +1,282 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "gas-laws-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_gas-laws-calculator",
+    "recordKey": "content/tools/calculator/gas-laws-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.144Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GasLawsCalculator.tsx",
+        "fingerprintSha256": "cc34aef22c763c36fc5279c3a84dd526c05cf194002bee0a62b4f52051b61864",
+        "charCount": 3864,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/chemistryEngine.ts",
+        "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
+        "charCount": 7025,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "gas-laws-calculator",
+    "name": "Gas Laws Calculator (PV = nRT)",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_gas-laws-calculator",
+    "recordKey": "content/tools/calculator/gas-laws-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Ideal gas law PV = nRT: solving for temperature from pressure, volume and moles",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ideal gas law",
+      "PV = nRT",
+      "pressure",
+      "volume",
+      "moles",
+      "temperature",
+      "gas constant",
+      "STP"
+    ],
+    "summaryDirectAnswer": "Enter pressure in atmospheres, volume in liters and moles, and the calculator solves the ideal gas law for the temperature. T = PV ÷ nR with R = 0.08206 L·atm/(mol·K). One mole of gas at 1 atm occupying 22.414 L is at 273.14 K, about 0 °C.",
+    "seo": {
+      "title": "Ideal Gas Law Calculator | PV = nRT",
+      "description": "Solve the ideal gas law for temperature from pressure, volume and moles using PV = nRT. Free and private.",
+      "keywords": [
+        "ideal gas law calculator",
+        "PV=nRT calculator",
+        "gas law calculator",
+        "temperature from pressure volume moles",
+        "gas constant"
+      ],
+      "targetQueries": [
+        "how to use PV = nRT",
+        "ideal gas law example",
+        "molar volume at STP"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students applying the ideal gas law",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Temperature in kelvin"
+        },
+        {
+          "label": "Input",
+          "value": "Pressure (atm), volume (L), moles (mol)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Rearranges PV = nRT to find the temperature of a gas from its pressure, volume and amount.",
+      "whoShouldUseIt": "Chemistry and physics students and teachers.",
+      "whenToUseIt": "Gas problems at known pressure, volume and amount.",
+      "whyItIsUseful": "The ideal gas law relates all four properties of a gas in one equation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Temperature in kelvin",
+        "description": "Result in the absolute temperature scale.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Standard units",
+        "description": "Atmospheres, liters and moles.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Uses R = 0.08206",
+        "description": "The common value of the gas constant.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the pressure",
+          "instruction": "Type the gas pressure in atmospheres.",
+          "tip": "Convert from kPa by dividing by 101.325."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the volume",
+          "instruction": "Type the volume in liters.",
+          "tip": "1000 mL equals 1 L."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the moles",
+          "instruction": "Type the amount of gas in moles.",
+          "tip": "Use mass ÷ molar mass if needed."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the temperature",
+          "instruction": "The temperature is shown in kelvin.",
+          "tip": "Subtract 273.15 for Celsius."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the temperature of an ideal gas.",
+    "calculationMethodology": "T = P × V ÷ (n × R) with R = 0.08206 L·atm·mol⁻¹·K⁻¹. The result is rounded to two decimals. The model treats the gas as ideal.",
+    "formula": {
+      "equationText": "PV = nRT     T = PV ÷ nR",
+      "latexExpression": "PV = nRT",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Pressure",
+          "description": "Gas pressure",
+          "unit": "atm"
+        },
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "description": "Gas volume",
+          "unit": "L"
+        },
+        {
+          "symbol": "n",
+          "name": "Moles",
+          "description": "Amount of gas",
+          "unit": "mol"
+        },
+        {
+          "symbol": "R",
+          "name": "Gas constant",
+          "description": "0.08206",
+          "unit": "L·atm/(mol·K)"
+        },
+        {
+          "symbol": "T",
+          "name": "Temperature",
+          "description": "Absolute temperature",
+          "unit": "K"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "One mole at 1 atm and 22.414 L",
+      "scenarioDescription": "One mole of an ideal gas occupies 22.414 L at 1 atm.",
+      "inputs": [
+        {
+          "name": "pressure",
+          "label": "Pressure",
+          "sampleValue": "1.0",
+          "unit": "atm"
+        },
+        {
+          "name": "volume",
+          "label": "Volume",
+          "sampleValue": "22.414",
+          "unit": "L"
+        },
+        {
+          "name": "moles",
+          "label": "Moles",
+          "sampleValue": "1.0",
+          "unit": "mol"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Multiply pressure and volume",
+          "calculation": "1.0 × 22.414",
+          "result": "22.414"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Multiply moles and R",
+          "calculation": "1.0 × 0.08206",
+          "result": "0.08206"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Divide",
+          "calculation": "22.414 ÷ 0.08206",
+          "result": "273.14 K"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Convert to Celsius",
+          "calculation": "273.14 − 273.15",
+          "result": "about 0 °C"
+        }
+      ],
+      "finalResult": {
+        "label": "Temperature",
+        "value": "273.14 K (about 0 °C)"
+      },
+      "interpretation": "These are standard temperature and pressure conditions. The small difference from 273.15 K comes from the rounded gas constant."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Real gases deviate from ideal behaviour at high pressure and low temperature.",
+      "goodVsBadBenchmarks": "At STP one mole of ideal gas occupies about 22.4 L.",
+      "actionableGuidance": "Convert units before entering values."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes ideal gas behaviour.",
+      "R is rounded to 0.08206.",
+      "Pressure must be in atmospheres and volume in liters.",
+      "Solves for temperature only."
+    ],
+    "faqs": [
+      {
+        "question": "What is the ideal gas law?",
+        "directAnswer": "PV = nRT, relating pressure, volume, amount and temperature of a gas."
+      },
+      {
+        "question": "What is the value of R?",
+        "directAnswer": "0.08206 L·atm/(mol·K) is used here."
+      },
+      {
+        "question": "Why kelvin?",
+        "directAnswer": "Gas laws use absolute temperature."
+      },
+      {
+        "question": "What is STP?",
+        "directAnswer": "Standard temperature and pressure: 0 °C and 1 atm."
+      },
+      {
+        "question": "When does the law fail?",
+        "directAnswer": "For real gases at high pressure or low temperature."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "moles-molarity-calculator",
+      "molar-mass-calculator",
+      "thermodynamics-gibbs-calculator",
+      "heat-transfer-calorimetry-calculator",
+      "significant-figures-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

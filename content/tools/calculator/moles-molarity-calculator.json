@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "moles-molarity-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_moles-molarity-calculator",
+    "recordKey": "content/tools/calculator/moles-molarity-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.141Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MolesMolarityCalculator.tsx",
+        "fingerprintSha256": "0135ec361333b96ac31137b86491d10fb30c906f92d5a4f4c94c154a1f6ca13f",
+        "charCount": 4545,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/chemistryEngine.ts",
+        "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
+        "charCount": 7025,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "moles-molarity-calculator",
+    "name": "Moles & Molarity Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_moles-molarity-calculator",
+    "recordKey": "content/tools/calculator/moles-molarity-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Moles and molarity of a solution from solute mass, molar mass and volume",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "moles",
+      "molarity",
+      "molar mass",
+      "solute",
+      "solution volume",
+      "mol/L",
+      "concentration"
+    ],
+    "summaryDirectAnswer": "Enter the mass of solute, its molar mass and the solution volume in liters, and the calculator returns the amount in moles and the molarity. Moles = mass ÷ molar mass and molarity = moles ÷ volume. 58.44 g of NaCl (molar mass 58.44 g/mol) is 1.0000 mol, and in 1 L that is a 1.0000 M solution.",
+    "seo": {
+      "title": "Moles & Molarity Calculator | Solution Concentration",
+      "description": "Calculate moles and molarity from mass, molar mass and volume of a solution. Free, private and instant.",
+      "keywords": [
+        "molarity calculator",
+        "moles calculator",
+        "how to calculate molarity",
+        "moles from grams",
+        "solution concentration"
+      ],
+      "targetQueries": [
+        "how to calculate molarity",
+        "grams to moles",
+        "molarity formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students and lab staff preparing solutions",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Moles (n) and molarity (M)"
+        },
+        {
+          "label": "Input",
+          "value": "Solute mass (g), molar mass (g/mol), solution volume (L)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts grams of solute to moles and then divides by volume in liters to give molarity.",
+      "whoShouldUseIt": "Chemistry students, teachers and laboratory technicians.",
+      "whenToUseIt": "When preparing a solution of a given concentration or interpreting a recipe.",
+      "whyItIsUseful": "Concentration in moles per liter is the standard unit for reactions in solution."
+    },
+    "keyFeatures": [
+      {
+        "title": "Grams to moles",
+        "description": "Uses the molar mass you provide.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Molarity from volume",
+        "description": "Moles divided by liters.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Four-decimal results",
+        "description": "Precise values for lab work.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the solute mass",
+          "instruction": "Type the grams of solute.",
+          "tip": "Weigh accurately."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the molar mass",
+          "instruction": "Type the molar mass in g/mol.",
+          "tip": "Use the molar mass calculator if needed."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the volume",
+          "instruction": "Type the final solution volume in liters.",
+          "tip": "Use the final volume, not the solvent volume added."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read moles and molarity",
+          "instruction": "Both values appear to four decimals.",
+          "tip": "Check units: mol and mol/L."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Links the mass you weigh to the concentration of a solution.",
+    "calculationMethodology": "Moles n = mass ÷ molar mass. Molarity M = n ÷ volume in liters. Results are rounded to four decimals; molarity is zero when volume or moles is zero.",
+    "formula": {
+      "equationText": "n = m ÷ M_w     M = n ÷ V",
+      "latexExpression": "n = \\frac{m}{M_w}, \\quad c = \\frac{n}{V}",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Mass of solute",
+          "description": "Grams weighed",
+          "unit": "g"
+        },
+        {
+          "symbol": "Mw",
+          "name": "Molar mass",
+          "description": "Grams per mole",
+          "unit": "g/mol"
+        },
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "description": "Solution volume",
+          "unit": "L"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A sodium chloride solution",
+      "scenarioDescription": "A technician dissolves 58.44 g of NaCl (molar mass 58.44 g/mol) to make 1 L of solution. A smaller batch uses 5.844 g in 0.5 L.",
+      "inputs": [
+        {
+          "name": "mass",
+          "label": "Solute mass",
+          "sampleValue": "58.44",
+          "unit": "g"
+        },
+        {
+          "name": "molarMass",
+          "label": "Molar mass",
+          "sampleValue": "58.44",
+          "unit": "g/mol"
+        },
+        {
+          "name": "volume",
+          "label": "Solution volume",
+          "sampleValue": "1.0",
+          "unit": "L"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Moles",
+          "calculation": "58.44 ÷ 58.44",
+          "result": "1.0000 mol"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Molarity",
+          "calculation": "1.0000 ÷ 1.0",
+          "result": "1.0000 M"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Smaller batch: moles",
+          "calculation": "5.844 ÷ 58.44",
+          "result": "0.1000 mol"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Smaller batch: molarity",
+          "calculation": "0.1000 ÷ 0.5",
+          "result": "0.2000 M"
+        }
+      ],
+      "finalResult": {
+        "label": "Molarity",
+        "value": "1.0000 M (58.44 g NaCl in 1 L)"
+      },
+      "interpretation": "One mole of NaCl in one liter makes a 1 M solution. Dissolving a tenth of the mass in half the volume gives a 0.2 M solution."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lab solutions typically range from millimolar to a few molar.",
+      "goodVsBadBenchmarks": "Check solubility limits before preparing concentrated solutions.",
+      "actionableGuidance": "Dissolve the solute in less solvent and then fill to the final volume mark."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes the solute fully dissolves.",
+      "Volume must be the final solution volume.",
+      "Ignores temperature effects on volume.",
+      "Ionic dissociation is not considered."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate molarity?",
+        "directAnswer": "Divide moles of solute by liters of solution."
+      },
+      {
+        "question": "How do I convert grams to moles?",
+        "directAnswer": "Divide the mass by the molar mass."
+      },
+      {
+        "question": "Is molarity the same as molality?",
+        "directAnswer": "No, molality uses kilograms of solvent."
+      },
+      {
+        "question": "What is a 1 M solution?",
+        "directAnswer": "One mole of solute per liter of solution."
+      },
+      {
+        "question": "Why use the final volume?",
+        "directAnswer": "Molarity refers to the total solution volume, not the solvent alone."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "molar-mass-calculator",
+      "dilution-calculator",
+      "solution-concentration-converter",
+      "ph-poh-calculator",
+      "stoichiometry-percent-yield-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

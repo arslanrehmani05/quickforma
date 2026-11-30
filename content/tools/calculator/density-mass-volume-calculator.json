@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "density-mass-volume-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_density-mass-volume-calculator",
+    "recordKey": "content/tools/calculator/density-mass-volume-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.133Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DensityMassVolumeCalculator.tsx",
+        "fingerprintSha256": "de1a5fba05f94280622ce341714b63e9fd9db3e5c93f3bf76bb8f7eb3e710941",
+        "charCount": 3973,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "density-mass-volume-calculator",
+    "name": "Density, Mass & Volume Chemistry Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_density-mass-volume-calculator",
+    "recordKey": "content/tools/calculator/density-mass-volume-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Density, mass and volume: solving for any one of the three",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "density",
+      "mass",
+      "volume",
+      "g/cm³",
+      "specific gravity",
+      "ρ = m/V",
+      "material identification"
+    ],
+    "summaryDirectAnswer": "Choose whether to solve for density, mass or volume, enter the other two values, and the calculator gives the answer. Density = mass ÷ volume. A 250 g sample occupying 50 cm³ has a density of 5.000 g/cm³; a 193 g sample in 10 cm³ gives 19.300 g/cm³, which matches gold.",
+    "seo": {
+      "title": "Density Calculator | Mass, Volume & Density",
+      "description": "Solve for density, mass or volume with ρ = m ÷ V. Enter any two values and get the third in g, cm³ and g/cm³. Free.",
+      "keywords": [
+        "density calculator",
+        "mass volume density calculator",
+        "density formula",
+        "how to calculate density",
+        "find mass from density"
+      ],
+      "targetQueries": [
+        "how to calculate density",
+        "density formula mass volume",
+        "find the mass from density and volume"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry and physics",
+      "bestFor": "Students and lab workers identifying materials or converting between mass and volume",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Density in g/cm³, mass in grams or volume in cm³ depending on the mode"
+        },
+        {
+          "label": "Input",
+          "value": "Any two of mass, volume and density"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies ρ = m ÷ V, rearranged to solve for the quantity you choose.",
+      "whoShouldUseIt": "Chemistry and physics students, engineers and hobbyists.",
+      "whenToUseIt": "Identifying an unknown material, converting volume to mass, or checking measurements.",
+      "whyItIsUseful": "Density links the two things you can measure: how heavy and how big."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three solving modes",
+        "description": "Solve for density, mass or volume.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Common units",
+        "description": "Grams, cubic centimeters and g/cm³.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Three-decimal results",
+        "description": "Results are shown to three decimal places.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose what to solve for",
+          "instruction": "Select density, mass or volume.",
+          "tip": "Pick the one you do not know."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the known values",
+          "instruction": "Type the other two quantities.",
+          "tip": "Use grams and cm³ (1 mL equals 1 cm³)."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the result",
+          "instruction": "The solved value is displayed to three decimals.",
+          "tip": "Check that the units match."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare with references",
+          "instruction": "Compare the density with a table of materials.",
+          "tip": "Water is 1.000 g/cm³."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves the density relationship in any direction.",
+    "calculationMethodology": "Density = mass ÷ volume (volume must be above zero). Mass = density × volume. Volume = mass ÷ density (density must be above zero). Units are grams, cm³ and g/cm³.",
+    "formula": {
+      "equationText": "ρ = m ÷ V     m = ρ × V     V = m ÷ ρ",
+      "latexExpression": "\\rho = \\frac{m}{V}",
+      "variables": [
+        {
+          "symbol": "ρ",
+          "name": "Density",
+          "description": "Mass per unit volume",
+          "unit": "g/cm³"
+        },
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "description": "Amount of matter",
+          "unit": "g"
+        },
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "description": "Space occupied",
+          "unit": "cm³"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Identifying a metal sample",
+      "scenarioDescription": "A sample weighs 193 g and displaces 10 cm³ of water.",
+      "inputs": [
+        {
+          "name": "mass",
+          "label": "Mass (grams)",
+          "sampleValue": "193",
+          "unit": "g"
+        },
+        {
+          "name": "volume",
+          "label": "Volume (cm³)",
+          "sampleValue": "10",
+          "unit": "cm³"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Formula",
+          "calculation": "ρ = m ÷ V",
+          "result": "ρ = 193 ÷ 10"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Density",
+          "calculation": "193 ÷ 10",
+          "result": "19.300 g/cm³"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Default example",
+          "calculation": "250 g ÷ 50 cm³",
+          "result": "5.000 g/cm³"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Reverse: mass at 5 g/cm³ and 50 cm³",
+          "calculation": "5 × 50",
+          "result": "250 g"
+        }
+      ],
+      "finalResult": {
+        "label": "Density",
+        "value": "19.300 g/cm³"
+      },
+      "interpretation": "A density near 19.3 g/cm³ matches gold, though other tests are needed to be sure. The default 250 g in 50 cm³ gives 5.000 g/cm³."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Water is about 1 g/cm³, aluminum about 2.7, iron about 7.9 and gold about 19.3.",
+      "goodVsBadBenchmarks": "Objects with density below 1 g/cm³ float in water.",
+      "actionableGuidance": "Measure volume carefully, since errors in volume change density directly."
+    },
+    "assumptionsAndLimitations": [
+      "Units are fixed to g, cm³ and g/cm³.",
+      "Volume and density must be above zero for the relevant modes.",
+      "Density varies with temperature and pressure.",
+      "Mixtures and hollow objects give an average density."
+    ],
+    "faqs": [
+      {
+        "question": "What is the formula for density?",
+        "directAnswer": "Density equals mass divided by volume."
+      },
+      {
+        "question": "How do I find mass from density?",
+        "directAnswer": "Multiply density by volume."
+      },
+      {
+        "question": "What is 1 mL in cm³?",
+        "directAnswer": "One milliliter is exactly equal to one cubic centimeter."
+      },
+      {
+        "question": "Why does density change with temperature?",
+        "directAnswer": "Most materials expand when heated, increasing volume and lowering density."
+      },
+      {
+        "question": "Will an object with density 0.9 float in water?",
+        "directAnswer": "Yes, because water's density is 1.0 g/cm³."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "moles-molarity-calculator",
+      "fluid-buoyancy-archimedes-calculator",
+      "molar-mass-calculator",
+      "solution-concentration-converter",
+      "significant-figures-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

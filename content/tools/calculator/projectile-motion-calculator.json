@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "projectile-motion-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_projectile-motion-calculator",
+    "recordKey": "content/tools/calculator/projectile-motion-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.147Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ProjectileMotionCalculator.tsx",
+        "fingerprintSha256": "8f16fbfda4f932680e0858811e7268ff1050d820668a87ae48fcc991581b546f",
+        "charCount": 4088,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "projectile-motion-calculator",
+    "name": "2D Trajectory, Range & Max Height Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_projectile-motion-calculator",
+    "recordKey": "content/tools/calculator/projectile-motion-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Projectile motion: range, maximum height and time of flight from launch speed, angle and height",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "projectile motion",
+      "range",
+      "maximum height",
+      "time of flight",
+      "launch angle",
+      "trajectory",
+      "initial velocity"
+    ],
+    "summaryDirectAnswer": "Enter a launch speed, launch angle and starting height, and the calculator returns the horizontal range, the maximum height, the time of flight and the velocity components. A 25 m/s launch at 45° from the ground travels 63.73 m, peaks at 15.93 m and stays airborne for 3.61 s.",
+    "seo": {
+      "title": "Projectile Motion Calculator | Range & Height",
+      "description": "Calculate range, maximum height and flight time of a projectile from speed, angle and initial height. Free and private.",
+      "keywords": [
+        "projectile motion calculator",
+        "range calculator",
+        "maximum height calculator",
+        "time of flight calculator",
+        "trajectory calculator"
+      ],
+      "targetQueries": [
+        "how to calculate projectile range",
+        "maximum height of a projectile",
+        "what angle gives maximum range"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and anyone analyzing a thrown or launched object",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Range, peak height, flight time, initial vx and vy"
+        },
+        {
+          "label": "Input",
+          "value": "Launch velocity (m/s), launch angle (degrees), initial height (m)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits the launch velocity into horizontal and vertical components and applies constant gravity to find the flight.",
+      "whoShouldUseIt": "Physics students, teachers, sports coaches and game developers.",
+      "whenToUseIt": "For ballistic motion with negligible air resistance.",
+      "whyItIsUseful": "It shows how angle and speed shape a trajectory."
+    },
+    "keyFeatures": [
+      {
+        "title": "Range and peak height",
+        "description": "Horizontal distance and highest point.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Time of flight",
+        "description": "Total time in the air.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Initial height supported",
+        "description": "Launches from above ground are handled.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the launch speed",
+          "instruction": "Type the initial speed in m/s.",
+          "tip": "Use SI units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the launch angle",
+          "instruction": "Type the angle above horizontal in degrees.",
+          "tip": "45° gives maximum range from ground level."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the initial height",
+          "instruction": "Type the height above the landing level in meters.",
+          "tip": "Use 0 for launches from the ground."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the trajectory",
+          "instruction": "Range, peak height and time of flight appear.",
+          "tip": "Air resistance is ignored."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts where and when a launched object lands.",
+    "calculationMethodology": "Components: vx = v cos θ and vy = v sin θ. Time of flight = (vy + √(vy² + 2g h₀)) ÷ g. Range = vx × time of flight. Maximum height = h₀ + vy² ÷ 2g. Gravity g = 9.80665 m/s².",
+    "formula": {
+      "equationText": "R = vx × t     H = h₀ + vy² ÷ 2g     t = (vy + √(vy² + 2gh₀)) ÷ g",
+      "latexExpression": "t = \\frac{v_y + \\sqrt{v_y^2 + 2gh_0}}{g}",
+      "variables": [
+        {
+          "symbol": "v",
+          "name": "Launch speed",
+          "description": "Initial speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "θ",
+          "name": "Angle",
+          "description": "Launch angle above horizontal",
+          "unit": "degrees"
+        },
+        {
+          "symbol": "h₀",
+          "name": "Initial height",
+          "description": "Starting height",
+          "unit": "m"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravity",
+          "description": "9.80665",
+          "unit": "m/s²"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 25 m/s launch at 45°",
+      "scenarioDescription": "A ball is launched at 25 m/s at 45° from ground level.",
+      "inputs": [
+        {
+          "name": "velocity",
+          "label": "Launch velocity",
+          "sampleValue": "25",
+          "unit": "m/s"
+        },
+        {
+          "name": "angleDeg",
+          "label": "Launch angle",
+          "sampleValue": "45",
+          "unit": "degrees"
+        },
+        {
+          "name": "initialHeight",
+          "label": "Initial height",
+          "sampleValue": "0",
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Velocity components",
+          "calculation": "25 × cos 45° and 25 × sin 45°",
+          "result": "17.7 and 17.7 m/s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Time of flight",
+          "calculation": "2 × 17.678 ÷ 9.80665",
+          "result": "3.61 s"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Range",
+          "calculation": "17.678 × 3.605",
+          "result": "63.73 m"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Maximum height",
+          "calculation": "17.678² ÷ (2 × 9.80665)",
+          "result": "15.93 m"
+        }
+      ],
+      "finalResult": {
+        "label": "Range",
+        "value": "63.73 m (peak 15.93 m, flight time 3.61 s)"
+      },
+      "interpretation": "At 45° the horizontal and vertical components are equal, which maximizes range from level ground. Launching from a height adds flight time and range."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Range from level ground is v² sin 2θ ÷ g, maximal at 45°.",
+      "goodVsBadBenchmarks": "Complementary angles (such as 30° and 60°) give the same range from level ground.",
+      "actionableGuidance": "For real projectiles account for air resistance and spin."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores air resistance and wind.",
+      "Assumes constant gravity and a flat landing level.",
+      "Angle is measured above the horizontal.",
+      "Results are rounded for display."
+    ],
+    "faqs": [
+      {
+        "question": "What angle gives maximum range?",
+        "directAnswer": "45° from level ground without air resistance."
+      },
+      {
+        "question": "How is time of flight calculated?",
+        "directAnswer": "From the vertical component, gravity and initial height."
+      },
+      {
+        "question": "Does mass matter?",
+        "directAnswer": "Not without air resistance."
+      },
+      {
+        "question": "Why is the range the same at 30° and 60°?",
+        "directAnswer": "Complementary angles give the same range on level ground."
+      },
+      {
+        "question": "How does initial height change the result?",
+        "directAnswer": "It increases flight time and range."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "kinematics-motion-calculator",
+      "force-friction-momentum-calculator",
+      "centripetal-force-calculator",
+      "work-energy-power-calculator",
+      "gravitational-force-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

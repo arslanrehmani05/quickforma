@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "kinematics-motion-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_kinematics-motion-calculator",
+    "recordKey": "content/tools/calculator/kinematics-motion-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.145Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/KinematicsMotionCalculator.tsx",
+        "fingerprintSha256": "7f0c4e084f988f8540057138bd8a72bec1e27afe0fd763e60ab8491bee644988",
+        "charCount": 4386,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/physicsEngine.ts",
+        "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
+        "charCount": 5129,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "kinematics-motion-calculator",
+    "name": "Kinematics & SUVAT Motion Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_kinematics-motion-calculator",
+    "recordKey": "content/tools/calculator/kinematics-motion-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "SUVAT kinematics for constant acceleration: final velocity and displacement",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "kinematics",
+      "SUVAT",
+      "initial velocity",
+      "acceleration",
+      "displacement",
+      "final velocity",
+      "constant acceleration"
+    ],
+    "summaryDirectAnswer": "Enter initial velocity, acceleration and time, and the calculator returns the final velocity and the displacement using the SUVAT equations for constant acceleration. v = u + at and s = ut + ½at². An object dropped from rest (u = 0) with a = 9.8 m/s² for 5 s reaches 49 m/s and falls 122.5 m.",
+    "seo": {
+      "title": "Kinematics Calculator | SUVAT Equations",
+      "description": "Solve constant-acceleration motion with SUVAT: find final velocity and displacement from u, a and t. Free and private.",
+      "keywords": [
+        "kinematics calculator",
+        "SUVAT calculator",
+        "constant acceleration calculator",
+        "final velocity calculator",
+        "displacement calculator"
+      ],
+      "targetQueries": [
+        "how to use SUVAT equations",
+        "final velocity from acceleration and time",
+        "distance fallen in 5 seconds"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students solving constant-acceleration problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Final velocity v and displacement s"
+        },
+        {
+          "label": "Input",
+          "value": "Initial velocity u (m/s), acceleration a (m/s²), time t (s)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies v = u + at and s = ut + ½at² to find the final velocity and displacement.",
+      "whoShouldUseIt": "Physics students and teachers.",
+      "whenToUseIt": "Straight-line motion with constant acceleration: falling objects, braking cars, accelerating vehicles.",
+      "whyItIsUseful": "SUVAT equations are the foundation of introductory mechanics."
+    },
+    "keyFeatures": [
+      {
+        "title": "Final velocity",
+        "description": "Speed at the end of the time interval.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Displacement",
+        "description": "Distance travelled in a straight line.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "SI units",
+        "description": "Meters, seconds and m/s².",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter initial velocity",
+          "instruction": "Type u in meters per second.",
+          "tip": "Use 0 for an object starting from rest."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter acceleration",
+          "instruction": "Type the acceleration a in meters per second squared.",
+          "tip": "Use 9.8 for free fall; use a negative value for slowing down."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter time",
+          "instruction": "Type the elapsed time t in seconds, above zero.",
+          "tip": "Time must be positive."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Final velocity and displacement appear.",
+          "tip": "Check that the direction of positive is consistent."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves straight-line motion with constant acceleration.",
+    "calculationMethodology": "v = u + at. s = ut + ½at². With u, a and t given the calculator solves for v and s. All quantities are in SI units and the acceleration is assumed constant.",
+    "formula": {
+      "equationText": "v = u + at     s = ut + ½at²     v² = u² + 2as",
+      "latexExpression": "v = u + at, \\quad s = ut + \\tfrac{1}{2}at^2",
+      "variables": [
+        {
+          "symbol": "u",
+          "name": "Initial velocity",
+          "description": "Starting velocity",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v",
+          "name": "Final velocity",
+          "description": "Velocity at time t",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "a",
+          "name": "Acceleration",
+          "description": "Constant acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "s",
+          "name": "Displacement",
+          "description": "Distance travelled",
+          "unit": "m"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "description": "Elapsed time",
+          "unit": "s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A dropped object",
+      "scenarioDescription": "An object is dropped from rest and falls for 5 seconds, ignoring air resistance (a = 9.8 m/s²).",
+      "inputs": [
+        {
+          "name": "initVel",
+          "label": "Initial velocity (u)",
+          "sampleValue": "0",
+          "unit": "m/s"
+        },
+        {
+          "name": "accel",
+          "label": "Acceleration (a)",
+          "sampleValue": "9.8",
+          "unit": "m/s²"
+        },
+        {
+          "name": "time",
+          "label": "Elapsed time (t)",
+          "sampleValue": "5",
+          "unit": "s"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Final velocity",
+          "calculation": "0 + 9.8 × 5",
+          "result": "49 m/s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Distance term",
+          "calculation": "½ × 9.8 × 5²",
+          "result": "122.5 m"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Initial velocity term",
+          "calculation": "0 × 5",
+          "result": "0 m"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Displacement",
+          "calculation": "0 + 122.5",
+          "result": "122.5 m"
+        }
+      ],
+      "finalResult": {
+        "label": "Final velocity and displacement",
+        "value": "v = 49 m/s; s = 122.5 m"
+      },
+      "interpretation": "After five seconds the object travels 122.5 meters and reaches 49 m/s (about 176 km/h). Air resistance would reduce both in practice."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Free-fall acceleration near Earth's surface is about 9.8 m/s².",
+      "goodVsBadBenchmarks": "Displacement grows with the square of time under constant acceleration.",
+      "actionableGuidance": "Keep a sign convention and check units."
+    },
+    "assumptionsAndLimitations": [
+      "Acceleration must be constant.",
+      "Straight-line (1D) motion only.",
+      "Ignores air resistance.",
+      "This tool solves from u, a and t."
+    ],
+    "faqs": [
+      {
+        "question": "What are the SUVAT equations?",
+        "directAnswer": "Equations for constant acceleration linking displacement, initial and final velocity, acceleration and time."
+      },
+      {
+        "question": "What is a for free fall?",
+        "directAnswer": "Near Earth's surface it is about 9.8 m/s² directed downward."
+      },
+      {
+        "question": "Can acceleration be negative?",
+        "directAnswer": "Yes, it means slowing down in the positive direction."
+      },
+      {
+        "question": "How far does an object fall in 5 s?",
+        "directAnswer": "About 122.5 m from rest, ignoring air resistance."
+      },
+      {
+        "question": "Do the equations work for varying acceleration?",
+        "directAnswer": "No, only for constant acceleration."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "projectile-motion-calculator",
+      "force-friction-momentum-calculator",
+      "work-energy-power-calculator",
+      "centripetal-force-calculator",
+      "gravitational-force-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

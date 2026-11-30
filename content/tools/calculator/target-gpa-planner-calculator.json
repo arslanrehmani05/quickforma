@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "target-gpa-planner-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_target-gpa-planner-calculator",
+    "recordKey": "content/tools/calculator/target-gpa-planner-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.458Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TargetGpaPlannerCalculator.tsx",
+        "fingerprintSha256": "c3482167a39d2da717f68b4dbcabd08e2a07e3c5af1858f0c9c90f0e25776e77",
+        "charCount": 6831,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/gradeEngine.ts",
+        "fingerprintSha256": "58c0b602055472d2f5ce59f2ccb5935e394fc08f9ab6ad6073cef1532777751d",
+        "charCount": 8514,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "target-gpa-planner-calculator",
+    "name": "Target GPA & Course Planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_target-gpa-planner-calculator",
+    "recordKey": "content/tools/calculator/target-gpa-planner-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "The GPA you must average over your remaining credits to reach a target cumulative GPA",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "target GPA",
+      "required GPA",
+      "remaining credits",
+      "cumulative GPA",
+      "graduation GPA",
+      "quality points",
+      "feasibility"
+    ],
+    "summaryDirectAnswer": "Enter your current GPA, completed credits, target GPA and remaining credits, and the calculator returns the average GPA you need from now on, and whether it is achievable on a 4.0 scale. From a 2.95 over 45 credits to a 3.30 over 60 more credits you need a 3.56 average.",
+    "seo": {
+      "title": "Target GPA Planner | Required Future GPA",
+      "description": "Find the GPA you need over your remaining credits to reach a target cumulative GPA, and whether it is possible. Free and private.",
+      "keywords": [
+        "target GPA calculator",
+        "GPA planner",
+        "what GPA do I need",
+        "raise my GPA calculator",
+        "required GPA calculator"
+      ],
+      "targetQueries": [
+        "what GPA do I need to reach 3.5",
+        "how to raise my GPA",
+        "can I still reach my target GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students planning to hit a graduation, scholarship or admission GPA",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Required average GPA on remaining credits, feasibility message"
+        },
+        {
+          "label": "Input",
+          "value": "Current GPA, completed credits, target GPA, remaining credits, scale maximum"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Works out the total quality points needed for your target, subtracts those already earned and divides by the remaining credits.",
+      "whoShouldUseIt": "College and graduate students, and those on scholarship or probation.",
+      "whenToUseIt": "Mid-degree to set goals, or when a target looks out of reach.",
+      "whyItIsUseful": "It tells you whether the goal is realistic and how strong your remaining grades must be."
+    },
+    "keyFeatures": [
+      {
+        "title": "Required average GPA",
+        "description": "The GPA you need over remaining credits.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Feasibility check",
+        "description": "Flags goals above the scale maximum as impossible.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Adjustable scale",
+        "description": "Set a maximum other than 4.0.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your current GPA",
+          "instruction": "Type your cumulative GPA so far.",
+          "tip": "Use the transcript value."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter completed credits",
+          "instruction": "Type the credits already counted.",
+          "tip": "Include all graded credits."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the target and remaining credits",
+          "instruction": "Type the GPA you want and the credits left to take.",
+          "tip": "Use credits you will actually take."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the requirement",
+          "instruction": "If the required GPA exceeds the scale maximum, the goal is not achievable.",
+          "tip": "Adjust the target or extend your credits."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows what future grades are required to reach a GPA goal.",
+    "calculationMethodology": "Total credits = completed + remaining. Points needed = target × total credits. Points earned = current GPA × completed credits. Required GPA = (points needed − points earned) ÷ remaining credits. If it exceeds the maximum on the scale the target is impossible.",
+    "formula": {
+      "equationText": "Required GPA = (Target × Total credits − Current × Completed) ÷ Remaining credits",
+      "latexExpression": "G_{req} = \\frac{G_t (C_c + C_r) - G_c C_c}{C_r}",
+      "variables": [
+        {
+          "symbol": "Gc",
+          "name": "Current GPA",
+          "description": "GPA so far",
+          "unit": ""
+        },
+        {
+          "symbol": "Cc",
+          "name": "Completed credits",
+          "description": "Credits earned",
+          "unit": "credits"
+        },
+        {
+          "symbol": "Gt",
+          "name": "Target GPA",
+          "description": "Goal",
+          "unit": ""
+        },
+        {
+          "symbol": "Cr",
+          "name": "Remaining credits",
+          "description": "Credits left",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "From 2.95 to 3.30",
+      "scenarioDescription": "A student has a 2.95 GPA over 45 credits, wants a 3.30 by graduation and has 60 credits left.",
+      "inputs": [
+        {
+          "name": "currentGpa",
+          "label": "Current cumulative GPA",
+          "sampleValue": "2.95",
+          "unit": ""
+        },
+        {
+          "name": "completedCredits",
+          "label": "Completed credit hours",
+          "sampleValue": "45",
+          "unit": "credits"
+        },
+        {
+          "name": "targetGpa",
+          "label": "Target GPA",
+          "sampleValue": "3.30",
+          "unit": ""
+        },
+        {
+          "name": "remainingCredits",
+          "label": "Remaining credit hours",
+          "sampleValue": "60",
+          "unit": "credits"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total points needed",
+          "calculation": "3.30 × (45 + 60)",
+          "result": "346.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Points already earned",
+          "calculation": "2.95 × 45",
+          "result": "132.75"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Points still needed",
+          "calculation": "346.5 − 132.75",
+          "result": "213.75"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Required GPA",
+          "calculation": "213.75 ÷ 60",
+          "result": "3.56"
+        }
+      ],
+      "finalResult": {
+        "label": "Required average GPA",
+        "value": "3.56 over the remaining 60 credits (achievable on a 4.0 scale)"
+      },
+      "interpretation": "The student needs roughly an A- average for the rest of the degree. A 3.30 target would be impossible if the required GPA were above 4.0."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The required GPA is a ratio: the fewer credits left, the harder it is to move a high GPA.",
+      "goodVsBadBenchmarks": "A required GPA above about 3.7 is hard to sustain.",
+      "actionableGuidance": "If the requirement is too high, pick a lower target or plan extra credits."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all remaining credits count towards GPA.",
+      "Does not model repeated-course replacement.",
+      "Uses a single average for all remaining credits.",
+      "GPA scale depends on your institution."
+    ],
+    "faqs": [
+      {
+        "question": "How do I find the GPA I need?",
+        "directAnswer": "Divide the quality points you still need by the remaining credits."
+      },
+      {
+        "question": "Why is my target impossible?",
+        "directAnswer": "The required average exceeds the highest GPA on your scale."
+      },
+      {
+        "question": "Does it matter how many credits remain?",
+        "directAnswer": "Yes, more credits remaining make it easier to move your GPA."
+      },
+      {
+        "question": "Can I use a 4.3 scale?",
+        "directAnswer": "Set the scale maximum to match your institution."
+      },
+      {
+        "question": "Should I aim above the requirement?",
+        "directAnswer": "Yes, build in a margin for a weak semester."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "gpa-calculator",
+      "college-gpa-calculator",
+      "gpa-boost-calculator",
+      "semester-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

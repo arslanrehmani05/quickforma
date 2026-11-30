@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "curved-grade-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_curved-grade-calculator",
+    "recordKey": "content/tools/calculator/curved-grade-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.464Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CurvedGradeCalculator.tsx",
+        "fingerprintSha256": "01f1973bd700afd8faeb258971138afdad0a395f6a16770c97f842d151f76eec",
+        "charCount": 5524,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "curved-grade-calculator",
+    "name": "Standard Bell Curve & Root Grade Curve Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_curved-grade-calculator",
+    "recordKey": "content/tools/calculator/curved-grade-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Curved test scores using a square-root curve, a flat point addition or a top-score scaling",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "grading curve",
+      "curved grade",
+      "square root curve",
+      "flat curve",
+      "raw score",
+      "top score",
+      "curve boost"
+    ],
+    "summaryDirectAnswer": "Enter a raw test score and choose a curve method, and the calculator returns the curved grade and the boost. A raw 64 becomes 80 with a square-root curve (10 × √score), 74 with +10 points, and 75.3 if the highest score in the class was 85 and is scaled to 100.",
+    "seo": {
+      "title": "Curved Grade Calculator | Test Curve Methods",
+      "description": "Calculate a curved grade with a square-root curve, flat points or top-score scaling and see the boost. Free and private.",
+      "keywords": [
+        "curved grade calculator",
+        "grade curve calculator",
+        "square root curve",
+        "how to curve a test",
+        "curve calculator"
+      ],
+      "targetQueries": [
+        "how to calculate a curved grade",
+        "square root curve formula",
+        "how to curve grades"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students and teachers working out a curved score",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Curved grade, curve boost, formula used"
+        },
+        {
+          "label": "Input",
+          "value": "Raw score and the curve method with its parameter"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies one of three common curves to a raw percentage score and shows the resulting grade and increase.",
+      "whoShouldUseIt": "Students, teachers and teaching assistants.",
+      "whenToUseIt": "After a hard exam when scores are adjusted.",
+      "whyItIsUseful": "Different curves help different students. Seeing them side by side shows which one your instructor uses."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three curve methods",
+        "description": "Square root, flat points and top-score scaling.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Boost shown",
+        "description": "See the points added by the curve.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Explained formula",
+        "description": "The formula for the chosen method is displayed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the raw score",
+          "instruction": "Type your score as a percentage from 0 to 100.",
+          "tip": "Use the score before any curve."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the method",
+          "instruction": "Pick square root, linear points or top-score benchmark.",
+          "tip": "Your instructor decides which applies."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set the parameter",
+          "instruction": "For linear enter the points; for top score enter the highest score in the class.",
+          "tip": "Leave the parameter at default for the square root curve."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the curved grade",
+          "instruction": "The curved score and boost are shown, capped at 100.",
+          "tip": "Curves are not guaranteed; your teacher decides."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows what a curve could do to a raw score.",
+    "calculationMethodology": "Square root: curved = 10 × √raw. Linear: curved = raw + points. Top-score: curved = raw × (100 ÷ highest score). All results are capped between 0 and 100. Boost = curved − raw.",
+    "formula": {
+      "equationText": "Square root: 10 × √raw     Linear: raw + p     Top score: raw × 100 ÷ top",
+      "latexExpression": "C = 10\\sqrt{R}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Raw score",
+          "description": "Percentage before the curve",
+          "unit": "%"
+        },
+        {
+          "symbol": "p",
+          "name": "Points",
+          "description": "Flat points added",
+          "unit": "points"
+        },
+        {
+          "symbol": "top",
+          "name": "Highest score",
+          "description": "Best raw score in class",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A raw score of 64",
+      "scenarioDescription": "A student scores 64% on a hard exam. The highest score in the class is 85%.",
+      "inputs": [
+        {
+          "name": "rawScore",
+          "label": "Raw test score",
+          "sampleValue": "64",
+          "unit": "%"
+        },
+        {
+          "name": "linearPoints",
+          "label": "Flat points added",
+          "sampleValue": "10",
+          "unit": "points"
+        },
+        {
+          "name": "targetHigh",
+          "label": "Highest raw score in class",
+          "sampleValue": "85",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Square root curve",
+          "calculation": "10 × √64",
+          "result": "80 (boost +16)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Linear curve",
+          "calculation": "64 + 10",
+          "result": "74 (boost +10)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Top-score scaling multiplier",
+          "calculation": "100 ÷ 85",
+          "result": "1.176×"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Top-score scaling",
+          "calculation": "64 × 1.176",
+          "result": "75.3 (boost +11.3)"
+        }
+      ],
+      "finalResult": {
+        "label": "Curved grade",
+        "value": "80 (square root), 74 (+10 points), 75.3 (top-score)"
+      },
+      "interpretation": "The square-root curve helps low scores most, going from 64 to 80. The top-score method helps most when the best score was low."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Curves usually add 5 to 15 points to a low score.",
+      "goodVsBadBenchmarks": "A square-root curve changes little near 100.",
+      "actionableGuidance": "Ask your instructor which curve they use."
+    },
+    "assumptionsAndLimitations": [
+      "Curves are at the instructor's discretion.",
+      "Results are capped at 100%.",
+      "Class-ranking (percentile) curves are not modelled.",
+      "Assumes the raw score is a percentage."
+    ],
+    "faqs": [
+      {
+        "question": "How does a square root curve work?",
+        "directAnswer": "The curved score is 10 times the square root of the raw percentage."
+      },
+      {
+        "question": "What is a linear curve?",
+        "directAnswer": "A fixed number of points added to every score."
+      },
+      {
+        "question": "What is top-score scaling?",
+        "directAnswer": "Scores are multiplied so the best raw score becomes 100%."
+      },
+      {
+        "question": "Will my teacher curve my grade?",
+        "directAnswer": "Only if they decide to; this tool is an estimate."
+      },
+      {
+        "question": "Can a curved grade exceed 100?",
+        "directAnswer": "Not here; results are capped at 100."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "test-score-percentage-calculator",
+      "marks-percentage-converter",
+      "weighted-grade-calculator",
+      "final-grade-calculator",
+      "class-rank-percentile-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,256 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "marks-percentage-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_marks-percentage-converter",
+    "recordKey": "content/tools/calculator/marks-percentage-converter.json",
+    "generatedAt": "2026-11-30T15:53:15.467Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MarksPercentageConverter.tsx",
+        "fingerprintSha256": "0d7e1e38949448d0873f8dd3fa7ad137ca85610bc5b926d97338ab8f823d252b",
+        "charCount": 4766,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/gradeEngine.ts",
+        "fingerprintSha256": "58c0b602055472d2f5ce59f2ccb5935e394fc08f9ab6ad6073cef1532777751d",
+        "charCount": 8514,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "marks-percentage-converter",
+    "name": "Marks & Percentage Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_marks-percentage-converter",
+    "recordKey": "content/tools/calculator/marks-percentage-converter.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Converting marks out of any maximum into a percentage, letter grade and grade point",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "marks",
+      "percentage",
+      "maximum marks",
+      "letter grade",
+      "grade point",
+      "convert marks to percentage"
+    ],
+    "summaryDirectAnswer": "Enter the marks you scored and the maximum marks, and the calculator returns the percentage, the letter grade and the grade point equivalent. 85 out of 100 is 85.0%, a B (3.0); 42 out of 50 is 84.0%, also a B.",
+    "seo": {
+      "title": "Marks to Percentage Converter | Letter Grade",
+      "description": "Convert marks to a percentage, letter grade and grade point on a 4.0 scale, for any total marks. Free and private.",
+      "keywords": [
+        "marks to percentage",
+        "marks percentage calculator",
+        "convert marks to grade",
+        "percentage calculator for marks",
+        "marks to letter grade"
+      ],
+      "targetQueries": [
+        "how to convert marks to percentage",
+        "what grade is 42 out of 50",
+        "marks to grade point"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students converting a raw mark to a percentage and grade",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Percentage, letter grade, grade point"
+        },
+        {
+          "label": "Input",
+          "value": "Marks scored and maximum marks"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides marks obtained by the maximum marks and maps the percentage to a letter grade and grade point.",
+      "whoShouldUseIt": "Students and parents, especially where marks are out of values like 20, 50 or 75.",
+      "whenToUseIt": "When a result is given as a raw mark.",
+      "whyItIsUseful": "A mark out of 37 or 75 is hard to compare; a percentage and grade are clear."
+    },
+    "keyFeatures": [
+      {
+        "title": "Any maximum",
+        "description": "Works for tests out of 20, 50, 100 or any other total.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Letter grade",
+        "description": "A standard letter grade from A to F.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Grade point",
+        "description": "The equivalent on a 4.0 scale.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter marks scored",
+          "instruction": "Type the marks you obtained.",
+          "tip": "Use decimals if needed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter maximum marks",
+          "instruction": "Type the total possible marks.",
+          "tip": "It must be above zero."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the percentage",
+          "instruction": "The percentage is rounded to one decimal.",
+          "tip": "Compare it with your grading scale."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the grade",
+          "instruction": "The letter grade and grade point are shown.",
+          "tip": "Your school may use a different scale."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts raw marks to a comparable percentage and grade.",
+    "calculationMethodology": "Percentage = marks ÷ maximum × 100, rounded to one decimal. Grades: 93+ A (4.0), 90+ A- (3.7), 87+ B+ (3.3), 83+ B (3.0), 80+ B- (2.7), 77+ C+ (2.3), 73+ C (2.0), 70+ C- (1.7), 67+ D+ (1.3), 63+ D (1.0), 60+ D- (0.7), otherwise F (0.0).",
+    "formula": {
+      "equationText": "Percentage = Marks ÷ Maximum × 100",
+      "latexExpression": "\\% = \\frac{M}{M_{max}} \\times 100",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": "Marks scored",
+          "description": "Marks obtained",
+          "unit": "marks"
+        },
+        {
+          "symbol": "Mmax",
+          "name": "Maximum marks",
+          "description": "Total possible",
+          "unit": "marks"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "42 out of 50",
+      "scenarioDescription": "A student scores 42 out of 50 and another scores 85 out of 100.",
+      "inputs": [
+        {
+          "name": "marks",
+          "label": "Marks scored",
+          "sampleValue": "42",
+          "unit": ""
+        },
+        {
+          "name": "maxMarks",
+          "label": "Maximum marks",
+          "sampleValue": "50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Divide",
+          "calculation": "42 ÷ 50",
+          "result": "0.84"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentage",
+          "calculation": "0.84 × 100",
+          "result": "84.0%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Letter grade",
+          "calculation": "84% is in the 83 to 86.9 band",
+          "result": "B (3.0)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Second example",
+          "calculation": "85 ÷ 100 × 100",
+          "result": "85.0%, also a B (3.0)"
+        }
+      ],
+      "finalResult": {
+        "label": "Result",
+        "value": "84.0%, grade B, grade point 3.0"
+      },
+      "interpretation": "A mark of 42/50 and one of 85/100 are the same grade even though the totals differ."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Grade bands differ between countries and schools.",
+      "goodVsBadBenchmarks": "Check your school's scale before relying on the letter.",
+      "actionableGuidance": "Use the percentage for comparison and the letter grade as a guide."
+    },
+    "assumptionsAndLimitations": [
+      "Uses one standard grading scale.",
+      "Marks above the maximum give a percentage over 100.",
+      "Rounding is to one decimal.",
+      "Your school's official scale prevails."
+    ],
+    "faqs": [
+      {
+        "question": "How do I convert marks to percentage?",
+        "directAnswer": "Divide the marks scored by the maximum marks and multiply by 100."
+      },
+      {
+        "question": "What is 42 out of 50 in percent?",
+        "directAnswer": "42 out of 50 is 84 percent, which is a B on the standard scale."
+      },
+      {
+        "question": "What letter grade is 85%?",
+        "directAnswer": "A B on the standard scale used here."
+      },
+      {
+        "question": "What if the maximum is not 100?",
+        "directAnswer": "The calculator scales it to a percentage."
+      },
+      {
+        "question": "Can I convert to GPA?",
+        "directAnswer": "The grade point shown is on a 4.0 scale."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "test-score-percentage-calculator",
+      "marks-to-gpa-converter",
+      "curved-grade-calculator",
+      "weighted-grade-calculator",
+      "percentage-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

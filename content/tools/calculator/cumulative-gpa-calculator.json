@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cumulative-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cumulative-gpa-calculator",
+    "recordKey": "content/tools/calculator/cumulative-gpa-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.424Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CumulativeGpaCalculator.tsx",
+        "fingerprintSha256": "095906842dab7c8f3139d3eca3abc1eb53046a7763a3cd63980cce643a92f9a2",
+        "charCount": 10078,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/gradeEngine.ts",
+        "fingerprintSha256": "58c0b602055472d2f5ce59f2ccb5935e394fc08f9ab6ad6073cef1532777751d",
+        "charCount": 8514,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "cumulative-gpa-calculator",
+    "name": "Cumulative GPA Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cumulative-gpa-calculator",
+    "recordKey": "content/tools/calculator/cumulative-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Cumulative GPA after adding a new semester to your prior GPA and credits",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cumulative GPA",
+      "semester GPA",
+      "credit hours",
+      "quality points",
+      "grade points",
+      "prior GPA",
+      "GPA change"
+    ],
+    "summaryDirectAnswer": "Enter your prior cumulative GPA and credits and add this semester's courses with credits and grades, and the calculator returns your new cumulative GPA. A prior 3.20 over 45 credits plus a semester of 4, 4 and 3 credit courses graded A, B+ and A- gives a semester GPA of 3.66 and a cumulative GPA of 3.29.",
+    "seo": {
+      "title": "Cumulative GPA Calculator | Add a New Semester",
+      "description": "Calculate your new cumulative GPA by adding this semester's courses to your prior GPA and credit hours. Free and private.",
+      "keywords": [
+        "cumulative GPA calculator",
+        "overall GPA calculator",
+        "how to calculate cumulative GPA",
+        "GPA calculator with previous credits",
+        "semester GPA"
+      ],
+      "targetQueries": [
+        "how to calculate cumulative GPA",
+        "how will this semester change my GPA",
+        "GPA with prior credits"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "College students projecting their overall GPA after a semester",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "New cumulative GPA, semester GPA, total credits, GPA change"
+        },
+        {
+          "label": "Input",
+          "value": "Prior GPA, prior credits, and courses with credits and letter grades"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts this semester's letter grades to points, weights them by credits, and merges them with your prior quality points to give a new cumulative GPA.",
+      "whoShouldUseIt": "College students, advisors and anyone tracking academic standing.",
+      "whenToUseIt": "Before grades post to see the effect of a target result, or after to confirm your new GPA.",
+      "whyItIsUseful": "Your cumulative GPA is credit-weighted, so a heavier semester moves it more than a light one."
+    },
+    "keyFeatures": [
+      {
+        "title": "Prior history included",
+        "description": "Your earlier GPA and credits carry the right weight.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Course-level entry",
+        "description": "Enter each course with credits and a letter grade.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "GPA change shown",
+        "description": "See how much the semester moves your average.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your prior GPA",
+          "instruction": "Type your cumulative GPA before this semester.",
+          "tip": "Use the figure from your transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter prior credits",
+          "instruction": "Type the credit hours already completed.",
+          "tip": "Count only credits included in your GPA."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add this semester's courses",
+          "instruction": "Enter credits and a letter grade for each course.",
+          "tip": "Add or remove rows as needed."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the new GPA",
+          "instruction": "The cumulative GPA, semester GPA and total credits are shown.",
+          "tip": "Try different grades to see what is needed."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how a semester's results change your overall GPA.",
+    "calculationMethodology": "Each letter grade is converted to grade points on the standard 4.0 scale (A 4.0, A- 3.7, B+ 3.3 and so on). Semester GPA = Σ(points × credits) ÷ Σcredits. Cumulative GPA = (prior GPA × prior credits + semester points) ÷ (prior credits + semester credits), rounded to two decimals.",
+    "formula": {
+      "equationText": "Cumulative GPA = (Prior GPA × Prior credits + Σ(points × credits)) ÷ Total credits",
+      "latexExpression": "GPA_{cum} = \\frac{GPA_p C_p + \\sum g_i c_i}{C_p + \\sum c_i}",
+      "variables": [
+        {
+          "symbol": "GPAp, Cp",
+          "name": "Prior GPA and credits",
+          "description": "From your transcript",
+          "unit": ""
+        },
+        {
+          "symbol": "gᵢ",
+          "name": "Grade points",
+          "description": "Points for course i",
+          "unit": ""
+        },
+        {
+          "symbol": "cᵢ",
+          "name": "Credits",
+          "description": "Credit hours of course i",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 3.20 GPA over 45 credits",
+      "scenarioDescription": "A student has a 3.20 GPA over 45 credits and takes Physics I (4 credits, A), Organic Chemistry (4 credits, B+) and Psychology 101 (3 credits, A-).",
+      "inputs": [
+        {
+          "name": "priorGpa",
+          "label": "Prior cumulative GPA",
+          "sampleValue": "3.20",
+          "unit": ""
+        },
+        {
+          "name": "priorCredits",
+          "label": "Prior completed credits",
+          "sampleValue": "45",
+          "unit": "credits"
+        },
+        {
+          "name": "courses",
+          "label": "New semester courses",
+          "sampleValue": "4 cr A; 4 cr B+; 3 cr A-",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Semester points",
+          "calculation": "4 × 4.0 + 4 × 3.3 + 3 × 3.7",
+          "result": "40.3"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Semester GPA",
+          "calculation": "40.3 ÷ 11",
+          "result": "3.66"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Prior points",
+          "calculation": "3.20 × 45",
+          "result": "144.0"
+        },
+        {
+          "stepIndex": 4,
+          "label": "New cumulative GPA",
+          "calculation": "(144.0 + 40.3) ÷ 56",
+          "result": "3.29"
+        }
+      ],
+      "finalResult": {
+        "label": "New cumulative GPA",
+        "value": "3.29 (up 0.09; 56 total credits)"
+      },
+      "interpretation": "A semester GPA of 3.66 lifts the 3.20 average by 0.09 because 11 new credits are weighed against 45 earlier ones."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "On a 4.0 scale, 3.0 is a B average and 3.5 or more is often needed for honors.",
+      "goodVsBadBenchmarks": "With many prior credits, one semester moves your GPA only slightly.",
+      "actionableGuidance": "Use the target GPA planner to find what you need to reach a goal."
+    },
+    "assumptionsAndLimitations": [
+      "Uses the standard 4.0 scale; your school may use plus/minus or weighting differently.",
+      "Repeated courses and forgiveness policies are not handled.",
+      "Pass/fail courses should be left out.",
+      "The result is rounded to two decimals."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate cumulative GPA?",
+        "directAnswer": "Add all quality points (grade points × credits) and divide by total credits."
+      },
+      {
+        "question": "Does every course count equally?",
+        "directAnswer": "No, courses with more credits count more."
+      },
+      {
+        "question": "How many credits move GPA most?",
+        "directAnswer": "The more prior credits you have, the less one semester changes the average."
+      },
+      {
+        "question": "Do plus and minus grades count?",
+        "directAnswer": "Yes on the scale used here, for example A- is 3.7."
+      },
+      {
+        "question": "Can I use it for a weighted GPA?",
+        "directAnswer": "This tool uses the standard 4.0 scale; weighted GPAs need a weighted scale."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "gpa-calculator",
+      "target-gpa-planner-calculator",
+      "college-gpa-calculator",
+      "semester-grade-calculator",
+      "weighted-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

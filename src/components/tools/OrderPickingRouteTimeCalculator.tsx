@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const OrderPickingRouteTimeCalculator: React.FC = () => {
   const [picksPerShift, setPicksPerShift] = useState<number>(450);
@@ -108,8 +109,8 @@ export const OrderPickingRouteTimeCalculator: React.FC = () => {
         />
         <ResultCard
           title="Cost per Pick Line"
-          value={`$${(dailyLaborCost / picksPerShift).toFixed(2)}`}
-          subtitle={`$${dailyLaborCost.toFixed(2)} labor/shift`}
+          value={`$${fmt((dailyLaborCost / picksPerShift))}`}
+          subtitle={`$${fmt(dailyLaborCost)} labor/shift`}
           variant="light"
         />
       </div>

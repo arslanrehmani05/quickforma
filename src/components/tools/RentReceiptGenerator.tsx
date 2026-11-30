@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { FileText, Printer } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { Button } from '../ui/Button';
+import { fmt } from '../../utils/formatNumber';
 
 export const RentReceiptGenerator: React.FC = () => {
   const [landlordName, setLandlordName] = useState('Robert California');
@@ -58,7 +59,7 @@ export const RentReceiptGenerator: React.FC = () => {
         </div>
         <div className="pt-4 border-t border-slate-200 flex justify-between items-center text-sm font-bold text-slate-900">
           <span>Amount Paid:</span>
-          <span className="text-indigo-600 text-xl">${(rentAmount || 0).toFixed(2)}</span>
+          <span className="text-indigo-600 text-xl">${fmt((rentAmount || 0))}</span>
         </div>
       </div>
     </div>

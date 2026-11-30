@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const EtsyListingRenewalCalculator: React.FC = () => {
   const [activeListings, setActiveListings] = useState<number>(150);
@@ -66,13 +67,13 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Listing Fees"
-          value={`$${totalMonthlyListingFees.toFixed(2)}`}
+          value={`$${fmt(totalMonthlyListingFees)}`}
           subtitle="Fixed catalog cost"
           variant="indigo"
         />
         <ResultCard
           title="Annualized Listing Fees"
-          value={`$${annualizedListingCost.toFixed(2)}`}
+          value={`$${fmt(annualizedListingCost)}`}
           subtitle="12-month overhead"
           variant="light"
         />
@@ -84,7 +85,7 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
         />
         <ResultCard
           title="Sales Auto-Renewals"
-          value={`$${autoRenewalSaleFeeMonthly.toFixed(2)}`}
+          value={`$${fmt(autoRenewalSaleFeeMonthly)}`}
           subtitle={`${monthlySalesUnits} sales x $0.20`}
           variant="light"
         />
@@ -93,7 +94,7 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Etsy Fee Optimization</h4>
         <p className="text-slate-600">
-          Etsy charges $0.20 when creating/renewing every 4 months ($${listingExpirationFeeMonthly.toFixed(2)}/mo) plus an additional $0.20 each time a quantity item sells ($${autoRenewalSaleFeeMonthly.toFixed(2)}/mo). Retiring non-performing listings with 0 views saves $0.60 per item annually.
+          Etsy charges $0.20 when creating/renewing every 4 months ($${fmt(listingExpirationFeeMonthly)}/mo) plus an additional $0.20 each time a quantity item sells ($${fmt(autoRenewalSaleFeeMonthly)}/mo). Retiring non-performing listings with 0 views saves $0.60 per item annually.
         </p>
       </div>
     </div>

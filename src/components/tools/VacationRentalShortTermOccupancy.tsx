@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const VacationRentalShortTermOccupancy: React.FC = () => {
   const [adr, setAdr] = useState<number>(245); // Average Daily Rate ($/night)
@@ -92,7 +93,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="RevPAN (Nightly Yield)"
-          value={`$${revPan.toFixed(2)}/night`}
+          value={`$${fmt(revPan)}/night`}
           subtitle="Revenue / available night"
           variant="indigo"
         />
@@ -119,7 +120,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Short-Term Rental Performance</h4>
         <p className="text-slate-600">
-          Booking {bookedNights} nights at an ADR of ${adr} produces a RevPAN of <strong className="text-slate-800">${revPan.toFixed(2)} per night</strong> across all 365 calendar days. After deducting ${platformFees.toLocaleString()} in booking host commissions, your property nets <strong className="text-slate-800">${netOwnerNightlyPayout.toLocaleString()} in room revenue</strong> annually.
+          Booking {bookedNights} nights at an ADR of ${adr} produces a RevPAN of <strong className="text-slate-800">${fmt(revPan)} per night</strong> across all 365 calendar days. After deducting ${platformFees.toLocaleString()} in booking host commissions, your property nets <strong className="text-slate-800">${netOwnerNightlyPayout.toLocaleString()} in room revenue</strong> annually.
         </p>
       </div>
     </div>

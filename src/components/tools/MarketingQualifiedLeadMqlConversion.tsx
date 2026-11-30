@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const MarketingQualifiedLeadMqlConversion: React.FC = () => {
   const [mqlCount, setMqlCount] = useState<number>(500);
@@ -89,7 +90,7 @@ export const MarketingQualifiedLeadMqlConversion: React.FC = () => {
           />
           <ResultCard
             title="Economic Value per MQL"
-            value={`$${valuePerMql.toFixed(2)}`}
+            value={`$${fmt(valuePerMql)}`}
             subtitle="Attributed pipeline yield"
             variant="indigo"
           />

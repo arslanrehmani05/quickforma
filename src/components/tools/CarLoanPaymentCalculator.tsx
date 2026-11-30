@@ -5,6 +5,7 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { autoLoanPrincipal } from "../../utils/calculators/autoLoan";
+import { fmt } from '../../utils/formatNumber';
 
 export const CarLoanPaymentCalculator: React.FC = () => {
   const [vehiclePrice, setVehiclePrice] = useState<number>(35000);
@@ -111,7 +112,7 @@ export const CarLoanPaymentCalculator: React.FC = () => {
               <div className="space-y-4">
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Monthly Auto Payment</div>
-                  <div className="text-4xl font-extrabold text-white">${monthlyPayment.toFixed(2)}</div>
+                  <div className="text-4xl font-extrabold text-white">${fmt(monthlyPayment)}</div>
                   <div className="text-xs text-slate-300 mt-1">
                     for {loanTermMonths} months @ {interestRate}% APR
                   </div>

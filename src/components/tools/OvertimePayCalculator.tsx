@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const OvertimePayCalculator: React.FC = () => {
   const [regularHourlyWage, setRegularHourlyWage] = useState<number>(24.00);
@@ -77,25 +78,25 @@ export const OvertimePayCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Regular Base Earnings"
-            value={`$${regularGrossPay.toFixed(2)}`}
+            value={`$${fmt(regularGrossPay)}`}
             subtitle={`${regularHours} hrs @ $${regularHourlyWage.toFixed(2)}/hr`}
             variant="light"
           />
           <ResultCard
             title="Overtime Premium Pay"
-            value={`$${overtimeGrossPay.toFixed(2)}`}
+            value={`$${fmt(overtimeGrossPay)}`}
             subtitle={`${overtimeHours} OT hrs @ $${overtimeHourlyRate.toFixed(2)}/hr`}
             variant="indigo"
           />
           <ResultCard
             title="Total Weekly Gross Pay"
-            value={`$${totalWeeklyGross.toFixed(2)}`}
+            value={`$${fmt(totalWeeklyGross)}`}
             subtitle="Combined regular + overtime"
             variant="indigo"
           />
           <ResultCard
             title="Blended Effective Rate"
-            value={`$${blendedHourlyRate.toFixed(2)}/hr`}
+            value={`$${fmt(blendedHourlyRate)}/hr`}
             subtitle="Effective wage across all 52 hours"
             variant="light"
           />

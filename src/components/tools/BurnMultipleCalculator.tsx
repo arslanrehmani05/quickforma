@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const BurnMultipleCalculator: React.FC = () => {
   const [netCashBurnPeriod, setNetCashBurnPeriod] = useState<number>(350000);
@@ -56,7 +57,7 @@ export const BurnMultipleCalculator: React.FC = () => {
           <ResultCard
             title="Burn Multiple"
             value={`${burnMultiple.toFixed(2)}x`}
-            subtitle={`$${burnMultiple.toFixed(2)} burned per $1 of ARR created`}
+            subtitle={`$${fmt(burnMultiple)} burned per $1 of ARR created`}
             variant="light"
           />
           <ResultCard
@@ -67,7 +68,7 @@ export const BurnMultipleCalculator: React.FC = () => {
           />
           <ResultCard
             title="Capital Productivity"
-            value={`$${(netNewArrAdded / netCashBurnPeriod).toFixed(2)} ARR / $ burned`}
+            value={`$${fmt((netNewArrAdded / netCashBurnPeriod))} ARR / $ burned`}
             subtitle="New recurring revenue yield per dollar"
             variant="light"
           />

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ShopifyPosFeeCalculator: React.FC = () => {
   const [monthlyRetailSales, setMonthlyRetailSales] = useState<number>(35000);
@@ -113,7 +114,7 @@ export const ShopifyPosFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Plan Upgrade Optimization</h4>
         <p className="text-slate-600">
-          Upgrading from Basic (2.7%) to Shopify Plan (2.5%) saves <strong className="text-slate-800">0.20%</strong> ($${(monthlyRetailSales * 0.002).toFixed(2)}/mo). On ${monthlyRetailSales.toLocaleString()} in retail volume, upgrading covers the higher base plan cost entirely through card rate savings.
+          Upgrading from Basic (2.7%) to Shopify Plan (2.5%) saves <strong className="text-slate-800">0.20%</strong> ($${fmt((monthlyRetailSales * 0.002))}/mo). On ${monthlyRetailSales.toLocaleString()} in retail volume, upgrading covers the higher base plan cost entirely through card rate savings.
         </p>
       </div>
     </div>

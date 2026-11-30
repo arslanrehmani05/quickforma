@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const RemoteWorkStipendCalculator: React.FC = () => {
   const [oneTimeDeskErgoAllowance, setOneTimeDeskErgoAllowance] = useState<number>(750);
@@ -72,7 +73,7 @@ export const RemoteWorkStipendCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Monthly Recurring Allowance"
-            value={`$${monthlyRecurringAllowance.toFixed(2)}/mo`}
+            value={`$${fmt(monthlyRecurringAllowance)}/mo`}
             subtitle="Internet + mobile stipend"
             variant="light"
           />

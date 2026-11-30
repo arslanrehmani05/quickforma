@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const TenantTurnoverCostCalculator: React.FC = () => {
   const [monthlyRent, setMonthlyRent] = useState<number>(2400);
@@ -103,7 +104,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Retention Breakeven"
-          value={`$${(totalTurnoverFinancialLoss / 12).toFixed(2)}/mo`}
+          value={`$${fmt((totalTurnoverFinancialLoss / 12))}/mo`}
           subtitle="Concession buffer to renew"
           variant="light"
         />

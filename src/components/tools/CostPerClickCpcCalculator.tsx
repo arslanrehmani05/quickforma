@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CostPerClickCpcCalculator: React.FC = () => {
   const [adSpend, setAdSpend] = useState<number>(3500);
@@ -78,13 +79,13 @@ export const CostPerClickCpcCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Cost Per Click (CPC)"
-          value={`$${cpc.toFixed(2)}`}
+          value={`$${fmt(cpc)}`}
           subtitle="Ad spend / clicks"
           variant="indigo"
         />
         <ResultCard
           title="Customer CPA"
-          value={`$${costPerAcquisition.toFixed(2)}`}
+          value={`$${fmt(costPerAcquisition)}`}
           subtitle={`${Math.round(customersAcquired)} customers won`}
           variant="light"
         />
@@ -96,7 +97,7 @@ export const CostPerClickCpcCalculator: React.FC = () => {
         />
         <ResultCard
           title="Max Breakeven CPC"
-          value={`$${maxBreakevenCpc.toFixed(2)}`}
+          value={`$${fmt(maxBreakevenCpc)}`}
           subtitle="Ceiling bidding threshold"
           variant="light"
         />
@@ -105,7 +106,7 @@ export const CostPerClickCpcCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Bidding Strategy Guidance</h4>
         <p className="text-slate-600">
-          Your current CPC of <strong className="text-slate-800">${cpc.toFixed(2)}</strong> generates a profitable ROAS of <strong className="text-slate-800">{roas.toFixed(2)}x</strong>. The highest CPC you can bid before losing money on direct sales is <strong className="text-slate-800">${maxBreakevenCpc.toFixed(2)}</strong>.
+          Your current CPC of <strong className="text-slate-800">${fmt(cpc)}</strong> generates a profitable ROAS of <strong className="text-slate-800">{roas.toFixed(2)}x</strong>. The highest CPC you can bid before losing money on direct sales is <strong className="text-slate-800">${fmt(maxBreakevenCpc)}</strong>.
         </p>
       </div>
     </div>

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ContributionMarginCalculator: React.FC = () => {
   const [revenue, setRevenue] = useState<number>(50000);
@@ -78,7 +79,7 @@ export const ContributionMarginCalculator: React.FC = () => {
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Contribution Margin Ratio</div>
                   <div className="text-4xl font-extrabold text-white">{cmRatio.toFixed(1)}%</div>
                   <div className="text-xs text-indigo-200 mt-1">
-                    ${(cmRatio / 100).toFixed(2)} of every revenue dollar covers fixed costs and profit
+                    ${fmt((cmRatio / 100))} of every revenue dollar covers fixed costs and profit
                   </div>
                 </div>
 

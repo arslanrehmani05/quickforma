@@ -27,7 +27,7 @@ export function ModePillsBar<T extends string = string>({
             key={opt.id}
             type="button"
             onClick={() => onSelectMode(opt.id)}
-            className={`px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all shrink-0 ${
+            className={`px-4 py-2 min-h-11 sm:min-h-0 inline-flex items-center rounded-xl text-xs font-semibold whitespace-nowrap transition-all shrink-0 ${
               isActive
                 ? 'bg-indigo-600 text-white shadow-md shadow-indigo-600/20 scale-[1.02]'
                 : 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/60'

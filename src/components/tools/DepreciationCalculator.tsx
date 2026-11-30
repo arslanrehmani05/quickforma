@@ -6,6 +6,7 @@ import { ToolSeoWrapper } from '../seo/ToolSeoWrapper';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const DepreciationCalculator: React.FC = () => {
   const [initialCost, setInitialCost] = useState<number>(10000);
@@ -81,19 +82,19 @@ export const DepreciationCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-zinc-100">
           <div className="p-4 bg-black text-white rounded-xl space-y-1 shadow-sm">
             <span className="text-xs font-semibold text-zinc-300">Annual Expense Deduction</span>
-            <div className="text-2xl font-extrabold">${annualDepreciation.toFixed(2)} / yr</div>
-            <span className="text-[11px] text-zinc-400 font-mono">${monthlyDepreciation.toFixed(2)} / month</span>
+            <div className="text-2xl font-extrabold">${fmt(annualDepreciation)} / yr</div>
+            <span className="text-[11px] text-zinc-400 font-mono">${fmt(monthlyDepreciation)} / month</span>
           </div>
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Total Depreciable Base</span>
-            <div className="text-xl font-bold text-zinc-900">${depreciableBase.toFixed(2)}</div>
+            <div className="text-xl font-bold text-zinc-900">${fmt(depreciableBase)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">Cost minus salvage value</span>
           </div>
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Ending Book Value</span>
-            <div className="text-xl font-bold text-zinc-900">${salvageValue.toFixed(2)}</div>
+            <div className="text-xl font-bold text-zinc-900">${fmt(salvageValue)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">At year {usefulLifeYears}</span>
           </div>
         </div>
@@ -115,9 +116,9 @@ export const DepreciationCalculator: React.FC = () => {
                 {schedule.map((row) => (
                   <tr key={row.year} className="hover:bg-zinc-50">
                     <td className="p-2.5 font-bold text-zinc-900">Year {row.year}</td>
-                    <td className="p-2.5 text-zinc-700">${row.annualDepreciation.toFixed(2)}</td>
-                    <td className="p-2.5 text-zinc-700">${row.accumulatedDepreciation.toFixed(2)}</td>
-                    <td className="p-2.5 font-bold text-zinc-900">${row.bookValue.toFixed(2)}</td>
+                    <td className="p-2.5 text-zinc-700">${fmt(row.annualDepreciation)}</td>
+                    <td className="p-2.5 text-zinc-700">${fmt(row.accumulatedDepreciation)}</td>
+                    <td className="p-2.5 font-bold text-zinc-900">${fmt(row.bookValue)}</td>
                   </tr>
                 ))}
               </tbody>

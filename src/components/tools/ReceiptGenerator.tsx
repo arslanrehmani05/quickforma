@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { FileText, Printer } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { Button } from '../ui/Button';
+import { fmt } from '../../utils/formatNumber';
 
 export const ReceiptGenerator: React.FC = () => {
   const [businessName, setBusinessName] = useState('Apex Services LLC');
@@ -60,7 +61,7 @@ export const ReceiptGenerator: React.FC = () => {
         </div>
         <div className="pt-4 border-t border-slate-200 flex justify-between items-center text-sm font-bold text-slate-900">
           <span>Total Paid:</span>
-          <span className="text-indigo-600 text-xl">${(amount || 0).toFixed(2)}</span>
+          <span className="text-indigo-600 text-xl">${fmt((amount || 0))}</span>
         </div>
       </div>
     </div>

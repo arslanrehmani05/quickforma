@@ -3,6 +3,7 @@ import { Percent } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const MarkupMarginCalculator: React.FC = () => {
   const [cost, setCost] = useState<number>(40);
@@ -62,7 +63,7 @@ export const MarkupMarginCalculator: React.FC = () => {
             </div>
             <div className="flex justify-between text-xs text-indigo-100">
               <span>Gross Profit Amount:</span>
-              <span className="font-bold text-white">${profit.toFixed(2)}</span>
+              <span className="font-bold text-white">${fmt(profit)}</span>
             </div>
           </div>
         </div>

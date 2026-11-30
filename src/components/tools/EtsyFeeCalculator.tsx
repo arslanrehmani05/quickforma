@@ -6,6 +6,7 @@ import { ToolSeoWrapper } from '../seo/ToolSeoWrapper';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const EtsyFeeCalculator: React.FC = () => {
   const [listingPrice, setListingPrice] = useState<number>(45);
@@ -88,19 +89,19 @@ export const EtsyFeeCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-zinc-100">
           <div className="p-4 bg-black text-white rounded-xl space-y-1 shadow-sm">
             <span className="text-xs font-semibold text-zinc-300">Net Profit</span>
-            <div className="text-2xl font-extrabold">${netProfit.toFixed(2)}</div>
+            <div className="text-2xl font-extrabold">${fmt(netProfit)}</div>
             <span className="text-[11px] text-zinc-400 font-mono">{marginPct.toFixed(1)}% profit margin</span>
           </div>
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Total Etsy Fees</span>
-            <div className="text-xl font-bold text-zinc-900">${totalEtsyFees.toFixed(2)}</div>
+            <div className="text-xl font-bold text-zinc-900">${fmt(totalEtsyFees)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">6.5% txn + 3% payment + $0.45</span>
           </div>
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Gross Revenue</span>
-            <div className="text-xl font-bold text-zinc-900">${totalChargeable.toFixed(2)}</div>
+            <div className="text-xl font-bold text-zinc-900">${fmt(totalChargeable)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">Price + shipping</span>
           </div>
         </div>

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const DropshippingProfitMarginCalculator: React.FC = () => {
   const [retailPrice, setRetailPrice] = useState<number>(49.99);
@@ -87,7 +88,7 @@ export const DropshippingProfitMarginCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Profit / Order</span>
               <p className={`text-4xl font-extrabold mt-1 ${netProfit >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
-                ${netProfit.toFixed(2)}
+                ${fmt(netProfit)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">In your pocket</span>
             </div>
@@ -100,8 +101,8 @@ export const DropshippingProfitMarginCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Expenses</span>
-              <p className="text-4xl font-extrabold text-amber-300 mt-1">${totalExpenses.toFixed(2)}</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Supplier + Ads + Gateway (${gatewayFee.toFixed(2)})</span>
+              <p className="text-4xl font-extrabold text-amber-300 mt-1">${fmt(totalExpenses)}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Supplier + Ads + Gateway (${fmt(gatewayFee)})</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CustomerAcquisitionPaybackMonths: React.FC = () => {
   const [customerAcquisitionCostCac, setCustomerAcquisitionCostCac] = useState<number>(3600);
@@ -70,7 +71,7 @@ export const CustomerAcquisitionPaybackMonths: React.FC = () => {
           />
           <ResultCard
             title="Monthly Gross Contribution"
-            value={`$${monthlyGrossMarginContribution.toFixed(2)}/mo`}
+            value={`$${fmt(monthlyGrossMarginContribution)}/mo`}
             subtitle="Gross profit per user per month"
             variant="light"
           />

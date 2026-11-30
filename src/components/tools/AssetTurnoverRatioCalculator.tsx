@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const AssetTurnoverRatioCalculator: React.FC = () => {
   const [netSalesRevenue, setNetSalesRevenue] = useState<number>(3500000);
@@ -78,7 +79,7 @@ export const AssetTurnoverRatioCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Capital Intensity</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${capitalIntensity.toFixed(2)}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${fmt(capitalIntensity)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Assets required per $1 revenue</span>
             </div>
 

@@ -3,6 +3,7 @@ import { TrendingUp, HelpCircle } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const BreakEvenPointCalculator: React.FC = () => {
   const [fixedCosts, setFixedCosts] = useState<number>(5000);
@@ -67,7 +68,7 @@ export const BreakEvenPointCalculator: React.FC = () => {
                 {breakEvenUnits.toLocaleString()} <span className="text-base text-indigo-200 font-normal">units</span>
               </div>
               <p className="text-indigo-100 text-xs leading-relaxed">
-                Profit margin per unit sold: <strong className="text-white">${marginPerUnit.toFixed(2)}</strong>
+                Profit margin per unit sold: <strong className="text-white">${fmt(marginPerUnit)}</strong>
               </p>
             </div>
             <div className="pt-6 border-t border-indigo-500/80 flex justify-between text-xs text-indigo-100">

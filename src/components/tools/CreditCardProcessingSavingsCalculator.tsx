@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CreditCardProcessingSavingsCalculator: React.FC = () => {
   const [monthlyVolume, setMonthlyVolume] = useState<number>(75000);
@@ -64,18 +65,18 @@ export const CreditCardProcessingSavingsCalculator: React.FC = () => {
                     +${annualSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
-                    Monthly savings: <span className="font-bold text-white">+${monthlySavings.toFixed(2)}/mo</span>
+                    Monthly savings: <span className="font-bold text-white">+${fmt(monthlySavings)}/mo</span>
                   </div>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Current Flat Rate Fees:</span>
-                    <p className="text-rose-300 font-bold text-sm mt-0.5">${currentFlatFees.toFixed(2)}/mo</p>
+                    <p className="text-rose-300 font-bold text-sm mt-0.5">${fmt(currentFlatFees)}/mo</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Interchange Plus Fees:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${proposedICFees.toFixed(2)}/mo</p>
+                    <p className="text-white font-bold text-sm mt-0.5">${fmt(proposedICFees)}/mo</p>
                   </div>
                 </div>
               </div>

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const PayPerClickPpcBudgetCalculator: React.FC = () => {
   const [revenueTarget, setRevenueTarget] = useState<number>(50000);
@@ -93,7 +94,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           />
           <ResultCard
             title="Cost per Acquisition (CPA)"
-            value={`$${(ordersRequired > 0 ? totalMonthlyBudget / ordersRequired : 0).toFixed(2)}`}
+            value={`$${fmt((ordersRequired > 0 ? totalMonthlyBudget / ordersRequired : 0))}`}
             subtitle="Ad spend per paying customer"
             variant="light"
           />

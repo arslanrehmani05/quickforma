@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CostPerAcquisitionTargetCalculator: React.FC = () => {
   const [customerLtv, setCustomerLtv] = useState<number>(1800);
@@ -65,19 +66,19 @@ export const CostPerAcquisitionTargetCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Target Allowable CAC"
-            value={`$${targetAllowableCac.toFixed(2)}`}
+            value={`$${fmt(targetAllowableCac)}`}
             subtitle={`At ${targetLtvToCacRatio}:1 efficiency standard`}
             variant="indigo"
           />
           <ResultCard
             title="Absolute Breakeven Ceiling"
-            value={`$${grossMarginAfterOverhead.toFixed(2)}`}
+            value={`$${fmt(grossMarginAfterOverhead)}`}
             subtitle="Maximum CAC before net loss"
             variant="light"
           />
           <ResultCard
             title="Capital Buffer per Acquired User"
-            value={`$${safetyBuffer.toFixed(2)}`}
+            value={`$${fmt(safetyBuffer)}`}
             subtitle="Retained cash buffer after CAC & overhead"
             variant="light"
           />

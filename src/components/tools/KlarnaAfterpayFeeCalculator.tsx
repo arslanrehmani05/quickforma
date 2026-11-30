@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const KlarnaAfterpayFeeCalculator: React.FC = () => {
   const [provider, setProvider] = useState<string>("klarna");
@@ -93,19 +94,19 @@ export const KlarnaAfterpayFeeCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Fee Per Order"
-          value={`$${feePerOrder.toFixed(2)}`}
+          value={`$${fmt(feePerOrder)}`}
           subtitle={`${effectiveFeePercent.toFixed(2)}% effective`}
           variant="indigo"
         />
         <ResultCard
           title="Net Payout Received"
-          value={`$${netPayout.toFixed(2)}`}
+          value={`$${fmt(netPayout)}`}
           subtitle="Deposit into bank"
           variant="light"
         />
         <ResultCard
           title="Net Profit Per Unit"
-          value={`$${netProfitPerOrder.toFixed(2)}`}
+          value={`$${fmt(netProfitPerOrder)}`}
           subtitle={`${netMarginPercent.toFixed(1)}% margin`}
           variant="light"
         />

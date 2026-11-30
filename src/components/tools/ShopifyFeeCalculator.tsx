@@ -7,6 +7,7 @@ import { SHOPIFY_FEE_SEO } from '../../data/sampleToolSeoData';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const ShopifyFeeCalculator: React.FC = () => {
   const [revenue, setRevenue] = useState<number>(5000);
@@ -110,19 +111,19 @@ export const ShopifyFeeCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-zinc-100">
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Total Shopify Fees</span>
-            <div className="text-xl font-extrabold text-black">${totalFees.toFixed(2)}</div>
+            <div className="text-xl font-extrabold text-black">${fmt(totalFees)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">{effectiveFeePercentage.toFixed(2)}% of sales</span>
           </div>
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Net Take-Home Revenue</span>
-            <div className="text-xl font-extrabold text-black">${netRevenue.toFixed(2)}</div>
+            <div className="text-xl font-extrabold text-black">${fmt(netRevenue)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">After all transaction fees</span>
           </div>
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Processing Fee Breakdown</span>
-            <div className="text-sm font-bold text-zinc-900">${processingFee.toFixed(2)} Card Fees</div>
+            <div className="text-sm font-bold text-zinc-900">${fmt(processingFee)} Card Fees</div>
             <span className="text-[11px] text-zinc-500 font-mono">${monthlyPlanFee}/mo plan fee</span>
           </div>
         </div>

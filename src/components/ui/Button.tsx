@@ -17,7 +17,7 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyle =
-    'inline-flex items-center justify-center gap-2 font-bold transition-all outline-none rounded-xl disabled:opacity-50 disabled:cursor-not-allowed';
+    'inline-flex items-center justify-center gap-2 font-bold transition-all outline-none rounded-xl disabled:opacity-50 disabled:cursor-not-allowed min-h-11 sm:min-h-0' // 44 px touch target on phones;
 
   const variantStyles = {
     primary: 'bg-indigo-600 text-white hover:bg-indigo-700 active:scale-[0.98] shadow-md shadow-indigo-600/20',

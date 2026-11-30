@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const MercariSellerFeeCalculator: React.FC = () => {
   const [salePrice, setSalePrice] = useState<number>(45.0);
@@ -69,19 +70,19 @@ export const MercariSellerFeeCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Net Take-Home Profit"
-            value={`$${netEarnings.toFixed(2)}`}
+            value={`$${fmt(netEarnings)}`}
             subtitle={`Net margin: ${netMarginPct}%`}
           />
           <ResultCard
             variant="light"
             title="Mercari Payout Balance"
-            value={`$${(grossProceeds - directDepositFee).toFixed(2)}`}
+            value={`$${fmt((grossProceeds - directDepositFee))}`}
             subtitle="Before subtracting original product cost"
           />
           <ResultCard
             variant="light"
             title="Total Selling Overhead"
-            value={`$${(shippingPaidBySeller + directDepositFee).toFixed(2)}`}
+            value={`$${fmt((shippingPaidBySeller + directDepositFee))}`}
             subtitle="Prepaid shipping + bank transfer"
           />
         </div>

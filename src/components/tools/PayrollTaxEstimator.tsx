@@ -7,6 +7,7 @@ import {
   TAX_PARAMS,
   CURRENT_TAX_YEAR
 } from '../../utils/calculators/payrollTax';
+import { fmt } from '../../utils/formatNumber';
 
 export const PayrollTaxEstimator: React.FC = () => {
   const [grossPay, setGrossPay] = useState<number>(5000);
@@ -129,7 +130,7 @@ export const PayrollTaxEstimator: React.FC = () => {
                 Estimated Net Paycheck ({payPeriod})
               </span>
               <div className="my-2 text-4xl sm:text-5xl font-extrabold text-white tracking-tight font-mono">
-                ${netPayPeriod.toFixed(2)}
+                ${fmt(netPayPeriod)}
               </div>
               <div className="text-xs text-slate-400">
                 Annualized Net Take-Home: ${Math.round(annualNetPay).toLocaleString()}
@@ -139,7 +140,7 @@ export const PayrollTaxEstimator: React.FC = () => {
             <div className="pt-4 border-t border-slate-800 space-y-2 text-xs">
               <div className="flex justify-between text-slate-300">
                 <span>Social Security (6.2%):</span>
-                <span className="font-bold text-white font-mono">${socialSecurityPeriod.toFixed(2)}</span>
+                <span className="font-bold text-white font-mono">${fmt(socialSecurityPeriod)}</span>
               </div>
               {socialSecurityCapReached && (
                 <div className="text-[10px] text-amber-400 bg-amber-950/40 px-2 py-0.5 rounded border border-amber-800/40">
@@ -149,17 +150,17 @@ export const PayrollTaxEstimator: React.FC = () => {
 
               <div className="flex justify-between text-slate-300">
                 <span>Medicare ({medicarePeriod > 0 ? '1.45%' : '0%'}):</span>
-                <span className="font-bold text-white font-mono">${(medicarePeriod + additionalMedicarePeriod).toFixed(2)}</span>
+                <span className="font-bold text-white font-mono">${fmt((medicarePeriod + additionalMedicarePeriod))}</span>
               </div>
 
               <div className="flex justify-between text-slate-300">
                 <span>Federal Income Tax ({marginalBracketPercent}% bracket):</span>
-                <span className="font-bold text-white font-mono">${federalIncomeTaxPeriod.toFixed(2)}</span>
+                <span className="font-bold text-white font-mono">${fmt(federalIncomeTaxPeriod)}</span>
               </div>
 
               <div className="flex justify-between text-indigo-300 border-t border-slate-800 pt-2 font-semibold">
                 <span>Total Federal Withholding:</span>
-                <span className="font-bold text-indigo-300 font-mono">${totalWithholdingPeriod.toFixed(2)}</span>
+                <span className="font-bold text-indigo-300 font-mono">${fmt(totalWithholdingPeriod)}</span>
               </div>
             </div>
 

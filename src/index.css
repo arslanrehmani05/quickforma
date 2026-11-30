@@ -145,3 +145,13 @@ div:has(> button[data-testid*="task"]) {
 
 
 
+
+
+/* Phones: iOS Safari zooms the whole page when a focused field has a font size below 16px. Keep fields at 16px on small screens (tool fields are 12 to 14px on desktop). */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}

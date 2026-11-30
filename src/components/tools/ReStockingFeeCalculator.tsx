@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ReStockingFeeCalculator: React.FC = () => {
   const [itemPrice, setItemPrice] = useState<number>(180.00);
@@ -90,19 +91,19 @@ export const ReStockingFeeCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Customer Net Refund"
-          value={`$${customerRefundAmount.toFixed(2)}`}
+          value={`$${fmt(customerRefundAmount)}`}
           subtitle="Issued back to card"
           variant="indigo"
         />
         <ResultCard
           title="Restocking Fee Retained"
-          value={`$${restockingFeeAmount.toFixed(2)}`}
+          value={`$${fmt(restockingFeeAmount)}`}
           subtitle={`${restockingFeePercent}% policy deduction`}
           variant="light"
         />
         <ResultCard
           title="Reverse Logistics Cost"
-          value={`-$${merchantHandlingExpense.toFixed(2)}`}
+          value={`-$${fmt(merchantHandlingExpense)}`}
           subtitle="Shipping + inspection"
           variant="light"
         />
@@ -117,7 +118,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Return Policy Impact</h4>
         <p className="text-slate-600">
-          Deducting a {restockingFeePercent}% restocking fee ($${restockingFeeAmount.toFixed(2)}) allows your business to offset <strong className="text-slate-800">${merchantHandlingExpense.toFixed(2)}</strong> in actual reverse logistics expenses, leaving a net outcome of <strong className="text-slate-800">${netMerchantRecovery.toFixed(2)}</strong> while returning <strong className="text-slate-800">${customerRefundAmount.toFixed(2)}</strong> to the customer.
+          Deducting a {restockingFeePercent}% restocking fee ($${fmt(restockingFeeAmount)}) allows your business to offset <strong className="text-slate-800">${fmt(merchantHandlingExpense)}</strong> in actual reverse logistics expenses, leaving a net outcome of <strong className="text-slate-800">${fmt(netMerchantRecovery)}</strong> while returning <strong className="text-slate-800">${fmt(customerRefundAmount)}</strong> to the customer.
         </p>
       </div>
     </div>

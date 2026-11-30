@@ -3,6 +3,7 @@ import { DollarSign } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const CustomerLtvCalculator: React.FC = () => {
   const [avgPurchaseValue, setAvgPurchaseValue] = useState<number>(85);
@@ -64,7 +65,7 @@ export const CustomerLtvCalculator: React.FC = () => {
               <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">${ltv.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</div>
             </div>
             <div className="pt-4 border-t border-indigo-500/80 text-xs text-indigo-100">
-              <span>Annual Value: ${((avgPurchaseValue || 0) * (purchaseFrequencyYear || 0)).toFixed(2)}/yr</span>
+              <span>Annual Value: ${fmt(((avgPurchaseValue || 0) * (purchaseFrequencyYear || 0)))}/yr</span>
             </div>
           </div>
         </div>

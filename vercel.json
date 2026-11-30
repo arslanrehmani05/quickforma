@@ -1,9 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "framework": null,
-  "installCommand": "npm ci",
-  "buildCommand": "npm run build:sitemap && node scripts/check-sitemap.mjs && npm run astro:build",
-  "outputDirectory": "dist-astro",
   "trailingSlash": false,
   "redirects": [
     {

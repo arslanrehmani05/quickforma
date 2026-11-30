@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "manufacturing-takt-vs-cycle-time",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_manufacturing-takt-vs-cycle-time",
+    "recordKey": "content/tools/calculator/manufacturing-takt-vs-cycle-time.json",
+    "generatedAt": "2026-11-30T17:24:02.028Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ManufacturingTaktVsCycleTime.tsx",
+        "fingerprintSha256": "c78551acec16dea986f9934ec7f69f1ded99cad1cf158eb778beac2969240835",
+        "charCount": 5004,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "manufacturing-takt-vs-cycle-time",
+    "name": "Takt Time vs Cycle Time Line Efficiency Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_manufacturing-takt-vs-cycle-time",
+    "recordKey": "content/tools/calculator/manufacturing-takt-vs-cycle-time.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Takt time versus actual cycle time: whether a line can meet shift demand",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "takt time",
+      "cycle time",
+      "customer demand",
+      "net available time",
+      "line pacing",
+      "output gap",
+      "lean manufacturing"
+    ],
+    "summaryDirectAnswer": "Enter shift minutes, planned breaks, the customer demand per shift and the actual cycle time, and the calculator returns the takt time, the maximum shift output and the gap to demand. 430 net minutes for 520 units gives a 49.6 s takt; a 45 s cycle time can make 573 units, a surplus of 53.",
+    "seo": {
+      "title": "Takt Time vs Cycle Time Calculator",
+      "description": "Calculate takt time, maximum shift output and output gap to see whether your cycle time meets customer demand. Free and private.",
+      "keywords": [
+        "takt time calculator",
+        "takt time vs cycle time",
+        "takt time formula",
+        "production pace calculator",
+        "lean takt time"
+      ],
+      "targetQueries": [
+        "how to calculate takt time",
+        "takt time vs cycle time",
+        "can my line meet demand"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Lean teams and supervisors checking whether a line can meet demand",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Takt time, status, max shift output, output gap, pacing ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Shift minutes, planned breaks, customer demand per shift, actual cycle time"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides net available time by demand for takt time and compares it with the line's actual cycle time.",
+      "whoShouldUseIt": "Production supervisors, industrial engineers and lean practitioners.",
+      "whenToUseIt": "When demand changes or you introduce a new shift pattern.",
+      "whyItIsUseful": "Takt time is the pace customers require; cycle time is the pace you deliver."
+    },
+    "keyFeatures": [
+      {
+        "title": "Takt time",
+        "description": "Required seconds per unit.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Maximum output",
+        "description": "Units your cycle time can make in the shift.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Output gap",
+        "description": "Shortfall or surplus against demand.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter shift length and breaks",
+          "instruction": "Type the shift minutes and planned breaks.",
+          "tip": "Subtract all planned stops."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter customer demand",
+          "instruction": "Type the units demanded per shift.",
+          "tip": "Use realistic demand."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the cycle time",
+          "instruction": "Type the actual cycle time in seconds per unit.",
+          "tip": "Use a measured average."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the verdict",
+          "instruction": "If cycle time is at or below takt, the demand can be met.",
+          "tip": "A positive gap means a shortfall."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether a line's pace satisfies customer demand.",
+    "calculationMethodology": "Net available seconds = (shift minutes − planned breaks) × 60. Takt time = net seconds ÷ demand. Maximum output = floor(net seconds ÷ cycle time). Output gap = demand − maximum output. Pacing ratio = cycle time ÷ takt time × 100.",
+    "formula": {
+      "equationText": "Takt = Net available time ÷ Demand",
+      "latexExpression": "T_{takt} = \\frac{T_{net}}{D}",
+      "variables": [
+        {
+          "symbol": "Tnet",
+          "name": "Net available time",
+          "description": "Shift minus breaks",
+          "unit": "s"
+        },
+        {
+          "symbol": "D",
+          "name": "Demand",
+          "description": "Units per shift",
+          "unit": "units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 480-minute shift",
+      "scenarioDescription": "A shift is 480 minutes with 50 minutes of breaks. Demand is 520 units and the line's cycle time is 45 seconds per unit.",
+      "inputs": [
+        {
+          "name": "shiftMinutes",
+          "label": "Shift minutes",
+          "sampleValue": "480",
+          "unit": "minutes"
+        },
+        {
+          "name": "plannedBreaksMinutes",
+          "label": "Planned breaks",
+          "sampleValue": "50",
+          "unit": "minutes"
+        },
+        {
+          "name": "customerDemandUnits",
+          "label": "Customer demand",
+          "sampleValue": "520",
+          "unit": "units"
+        },
+        {
+          "name": "actualCycleTimeSeconds",
+          "label": "Actual cycle time",
+          "sampleValue": "45",
+          "unit": "s"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net available time",
+          "calculation": "(480 − 50) × 60",
+          "result": "25,800 s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Takt time",
+          "calculation": "25,800 ÷ 520",
+          "result": "49.62 s"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Maximum output",
+          "calculation": "25,800 ÷ 45",
+          "result": "573 units"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Gap and pacing",
+          "calculation": "520 − 573; 45 ÷ 49.62",
+          "result": "-53 (surplus of 53); 90.7% of takt"
+        }
+      ],
+      "finalResult": {
+        "label": "Takt time",
+        "value": "49.62 s against a 45 s cycle time (can make 573; surplus of 53)"
+      },
+      "interpretation": "The line is faster than required, producing 53 more units than demand. The surplus can absorb small stoppages or be used to reduce overtime."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A cycle time at or below takt means demand can be met without overtime.",
+      "goodVsBadBenchmarks": "Running much faster than takt risks overproduction.",
+      "actionableGuidance": "If cycle time exceeds takt, find bottlenecks or add capacity."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes no unplanned stops.",
+      "Uses average cycle time.",
+      "Demand is assumed constant across the shift.",
+      "Maximum output is rounded down."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate takt time?",
+        "directAnswer": "Divide net available production time by customer demand."
+      },
+      {
+        "question": "What is the difference between takt and cycle time?",
+        "directAnswer": "Takt is the required pace; cycle time is the actual pace."
+      },
+      {
+        "question": "What if cycle time is longer than takt?",
+        "directAnswer": "The line cannot meet demand without extra time or capacity."
+      },
+      {
+        "question": "Should I count breaks?",
+        "directAnswer": "Subtract planned breaks from available time."
+      },
+      {
+        "question": "Is faster than takt good?",
+        "directAnswer": "Not necessarily; it may cause overproduction."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "cycle-time-calculator",
+      "line-balancing-efficiency-calculator",
+      "work-center-capacity-planner",
+      "overall-labor-effectiveness-ole",
+      "production-throughput-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

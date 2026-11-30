@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "defect-density-ppm-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_defect-density-ppm-calculator",
+    "recordKey": "content/tools/calculator/defect-density-ppm-calculator.json",
+    "generatedAt": "2026-11-30T17:24:02.024Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DefectDensityPpmCalculator.tsx",
+        "fingerprintSha256": "6db680fd24209251afdd4e9c7bc3d8aee485d639afaa71ded168cc7891af9a98",
+        "charCount": 4378,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "defect-density-ppm-calculator",
+    "name": "Parts Per Million (PPM) Quality Defect Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_defect-density-ppm-calculator",
+    "recordKey": "content/tools/calculator/defect-density-ppm-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "Defects per million opportunities (DPMO), parts per million (PPM), yield and approximate sigma level",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "DPMO",
+      "PPM",
+      "defects per million opportunities",
+      "sigma level",
+      "Six Sigma",
+      "defect rate",
+      "opportunities per unit"
+    ],
+    "summaryDirectAnswer": "Enter the defects found, the units produced and the defect opportunities per unit, and the calculator returns DPMO, PPM, yield and the approximate sigma level. 14 defects across 25,000 units with 8 opportunities each is 70 DPMO, 560 PPM and about 5.0 sigma.",
+    "seo": {
+      "title": "DPMO & PPM Calculator | Sigma Level",
+      "description": "Calculate defects per million opportunities, PPM, yield and sigma level from defects, units and opportunities per unit. Free.",
+      "keywords": [
+        "DPMO calculator",
+        "PPM calculator",
+        "defects per million opportunities",
+        "sigma level calculator",
+        "Six Sigma calculator"
+      ],
+      "targetQueries": [
+        "how to calculate DPMO",
+        "DPMO to sigma level",
+        "PPM vs DPMO"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing quality",
+      "bestFor": "Quality engineers and Six Sigma practitioners",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "DPMO, PPM, yield %, sigma level"
+        },
+        {
+          "label": "Input",
+          "value": "Defects found, units produced, opportunities per unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Scales defects to a million opportunities and units, and maps DPMO to an approximate sigma level with the usual 1.5 sigma shift.",
+      "whoShouldUseIt": "Six Sigma teams, quality engineers and production managers.",
+      "whenToUseIt": "Reporting quality, comparing processes or setting improvement targets.",
+      "whyItIsUseful": "DPMO lets you compare processes of different complexity on a common scale."
+    },
+    "keyFeatures": [
+      {
+        "title": "DPMO and PPM",
+        "description": "Defect rates per million opportunities and per million units.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Sigma level",
+        "description": "Approximate sigma from DPMO.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Yield",
+        "description": "Percentage of units without defects.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter defects found",
+          "instruction": "Type the total defects counted.",
+          "tip": "Count defects, not just defective units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter units produced",
+          "instruction": "Type the number of units inspected.",
+          "tip": "Use the same sample."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter opportunities per unit",
+          "instruction": "Type how many ways a unit can be defective.",
+          "tip": "For example solder joints or inspection points."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read DPMO and sigma",
+          "instruction": "Lower DPMO means a higher sigma level.",
+          "tip": "Six Sigma is 3.4 DPMO."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Expresses defect performance on the Six Sigma scale.",
+    "calculationMethodology": "Total opportunities = units × opportunities per unit. DPMO = defects ÷ total opportunities × 1,000,000. PPM = defects ÷ units × 1,000,000. Yield = (units − defects) ÷ units × 100. Sigma level (with a 1.5 sigma shift): DPMO ≤ 3.4 is 6.0σ, ≤ 233 is 5.0σ, ≤ 6,210 is 4.0σ, ≤ 66,807 is 3.0σ.",
+    "formula": {
+      "equationText": "DPMO = Defects ÷ (Units × Opportunities) × 1,000,000",
+      "latexExpression": "DPMO = \\frac{D}{U \\times O} \\times 10^6",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Defects",
+          "description": "Total defects",
+          "unit": "count"
+        },
+        {
+          "symbol": "U",
+          "name": "Units",
+          "description": "Units produced",
+          "unit": "count"
+        },
+        {
+          "symbol": "O",
+          "name": "Opportunities",
+          "description": "Defect opportunities per unit",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "14 defects in 25,000 units",
+      "scenarioDescription": "An inspection finds 14 defects in 25,000 units, each with 8 defect opportunities.",
+      "inputs": [
+        {
+          "name": "totalDefectsFound",
+          "label": "Defects found",
+          "sampleValue": "14",
+          "unit": ""
+        },
+        {
+          "name": "unitsProduced",
+          "label": "Units produced",
+          "sampleValue": "25,000",
+          "unit": ""
+        },
+        {
+          "name": "opportunitiesPerUnit",
+          "label": "Opportunities per unit",
+          "sampleValue": "8",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total opportunities",
+          "calculation": "25,000 × 8",
+          "result": "200,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "DPMO",
+          "calculation": "14 ÷ 200,000 × 1,000,000",
+          "result": "70"
+        },
+        {
+          "stepIndex": 3,
+          "label": "PPM on a unit basis",
+          "calculation": "14 ÷ 25,000 × 1,000,000",
+          "result": "560"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Yield and sigma",
+          "calculation": "(25,000 − 14) ÷ 25,000; DPMO of 70 is at most 233",
+          "result": "99.944%; about 5.0σ"
+        }
+      ],
+      "finalResult": {
+        "label": "DPMO",
+        "value": "70 (PPM 560; about 5.0 sigma)"
+      },
+      "interpretation": "The process produces 70 defects per million opportunities, between 4.0 and 5.0 sigma on the table used here. Reaching Six Sigma needs fewer than 3.4."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "6σ is 3.4 DPMO; 5σ about 233; 4σ about 6,210; 3σ about 66,807.",
+      "goodVsBadBenchmarks": "Average industrial processes often run between 3σ and 4σ.",
+      "actionableGuidance": "Define opportunities consistently so DPMO is comparable over time."
+    },
+    "assumptionsAndLimitations": [
+      "Sigma levels assume a 1.5 sigma shift.",
+      "The number of opportunities is a judgment.",
+      "Counts defects, not defective units.",
+      "Approximate sigma bands are coarse."
+    ],
+    "faqs": [
+      {
+        "question": "What is DPMO?",
+        "directAnswer": "Defects per million opportunities, a standard Six Sigma metric."
+      },
+      {
+        "question": "How is DPMO different from PPM?",
+        "directAnswer": "DPMO accounts for the number of opportunities per unit; PPM is per unit."
+      },
+      {
+        "question": "What is Six Sigma in DPMO?",
+        "directAnswer": "Six Sigma quality corresponds to 3.4 defects per million opportunities."
+      },
+      {
+        "question": "What counts as an opportunity?",
+        "directAnswer": "Any characteristic that could be defective."
+      },
+      {
+        "question": "Why a 1.5 sigma shift?",
+        "directAnswer": "It is a convention that assumes long-term process drift."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "process-capability-cp-cpk-calculator",
+      "first-pass-yield-calculator",
+      "scrap-rate-percentage-calculator",
+      "yield-loss-percentage-calculator",
+      "sqc-x-bar-r-control-chart"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

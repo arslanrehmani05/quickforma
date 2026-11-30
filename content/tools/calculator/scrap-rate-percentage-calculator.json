@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "scrap-rate-percentage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_scrap-rate-percentage-calculator",
+    "recordKey": "content/tools/calculator/scrap-rate-percentage-calculator.json",
+    "generatedAt": "2026-11-30T17:24:02.021Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ScrapRatePercentageCalculator.tsx",
+        "fingerprintSha256": "b3eae46226a11dda473b612f7576f7f4c30ee9c9108a723bf5ff5e51c4d27c58",
+        "charCount": 4780,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "scrap-rate-percentage-calculator",
+    "name": "Material Defect Scrap Rate & Cost Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_scrap-rate-percentage-calculator",
+    "recordKey": "content/tools/calculator/scrap-rate-percentage-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "Scrap rate percentage, material loss and the scrap cost carried by each good unit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "scrap rate",
+      "scrap cost",
+      "material loss",
+      "disposal fee",
+      "good units",
+      "yield",
+      "manufacturing waste"
+    ],
+    "summaryDirectAnswer": "Enter units started, units scrapped, material cost per unit and disposal fee per unit, and the calculator returns the scrap rate, the good units shipped, the total scrap loss and the scrap cost carried by each good unit. 240 of 8,000 units scrapped is a 3.0% scrap rate costing 9,420, or 1.21 per good unit.",
+    "seo": {
+      "title": "Scrap Rate Calculator | Scrap Percentage & Cost",
+      "description": "Calculate scrap rate, total scrap cost and the scrap cost per good unit from units started, scrapped, material and disposal costs. Free.",
+      "keywords": [
+        "scrap rate calculator",
+        "scrap percentage",
+        "cost of scrap",
+        "manufacturing scrap rate",
+        "scrap loss calculator"
+      ],
+      "targetQueries": [
+        "how to calculate scrap rate",
+        "what is a good scrap rate",
+        "cost of scrap per unit"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing quality",
+      "bestFor": "Production and cost managers quantifying waste",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Scrap rate %, good units, material loss, disposal fees, total loss, scrap cost per good unit, quality tier"
+        },
+        {
+          "label": "Input",
+          "value": "Units started, units scrapped, material cost per unit, disposal fee per unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides scrapped units by units started and values the lost material and disposal costs.",
+      "whoShouldUseIt": "Plant managers, cost accountants and quality engineers.",
+      "whenToUseIt": "Reviewing waste, setting targets or justifying process improvements.",
+      "whyItIsUseful": "Scrap is lost material and labor that must be recovered from good units."
+    },
+    "keyFeatures": [
+      {
+        "title": "Scrap rate",
+        "description": "Scrapped units as a percentage of units started.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total scrap loss",
+        "description": "Material plus disposal costs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cost per good unit",
+        "description": "The burden scrap adds to each good unit.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter units started",
+          "instruction": "Type the units that entered production.",
+          "tip": "Use the same period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter scrapped units",
+          "instruction": "Type the units scrapped.",
+          "tip": "Do not include rework."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter material and disposal costs",
+          "instruction": "Type material cost per unit and disposal fee per unit.",
+          "tip": "Add labor if you want a fuller cost."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rate and cost",
+          "instruction": "See the scrap rate and the cost per good unit.",
+          "tip": "Compare with your target."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures scrap as a rate and as a cost.",
+    "calculationMethodology": "Scrap rate = scrapped ÷ units started × 100. Good units = started − scrapped. Material loss = scrapped × material cost. Disposal fees = scrapped × disposal fee. Total scrap loss = material loss + disposal fees. Scrap cost per good unit = total loss ÷ good units.",
+    "formula": {
+      "equationText": "Scrap rate = Scrapped ÷ Started × 100",
+      "latexExpression": "SR = \\frac{S}{N} \\times 100",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Scrapped units",
+          "description": "Units scrapped",
+          "unit": "count"
+        },
+        {
+          "symbol": "N",
+          "name": "Units started",
+          "description": "Units entering production",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "8,000 units started",
+      "scenarioDescription": "A line starts 8,000 units and scraps 240. Material costs 38.00 per unit and disposal 1.25 per unit.",
+      "inputs": [
+        {
+          "name": "totalUnitsStarted",
+          "label": "Units started",
+          "sampleValue": "8,000",
+          "unit": ""
+        },
+        {
+          "name": "scrappedUnits",
+          "label": "Scrapped units",
+          "sampleValue": "240",
+          "unit": ""
+        },
+        {
+          "name": "materialCostPerUnit",
+          "label": "Material cost per unit",
+          "sampleValue": "38.00",
+          "unit": ""
+        },
+        {
+          "name": "disposalFeePerUnit",
+          "label": "Disposal fee per unit",
+          "sampleValue": "1.25",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Scrap rate",
+          "calculation": "240 ÷ 8,000",
+          "result": "3.0%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Material loss and disposal",
+          "calculation": "240 × 38 = 9,120; 240 × 1.25 = 300",
+          "result": "9,120; 300"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total scrap loss",
+          "calculation": "9,120 + 300",
+          "result": "9,420"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost per good unit",
+          "calculation": "9,420 ÷ 7,760",
+          "result": "1.21"
+        }
+      ],
+      "finalResult": {
+        "label": "Scrap rate",
+        "value": "3.0% (loss 9,420; 1.21 per good unit)"
+      },
+      "interpretation": "A 3% scrap rate costs more than nine thousand and adds about 1.21 to every good unit. Halving scrap would save roughly half of that."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Scrap rates of 2% to 4% are common in standard manufacturing; below 0.5% is world-class.",
+      "goodVsBadBenchmarks": "Above 5% usually indicates a process problem.",
+      "actionableGuidance": "Identify the top scrap causes and fix them at the source."
+    },
+    "assumptionsAndLimitations": [
+      "Does not include labor or machine time lost.",
+      "Assumes uniform unit cost.",
+      "Rework is not counted as scrap.",
+      "Benchmarks differ by industry."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate scrap rate?",
+        "directAnswer": "Divide scrapped units by units started and multiply by 100."
+      },
+      {
+        "question": "What is a good scrap rate?",
+        "directAnswer": "Under 2% is good in many industries; under 0.5% is excellent."
+      },
+      {
+        "question": "What does scrap cost?",
+        "directAnswer": "Material, disposal and the labor and machine time already invested."
+      },
+      {
+        "question": "Is scrap the same as rework?",
+        "directAnswer": "No, scrap is discarded; rework is fixed."
+      },
+      {
+        "question": "How can I reduce scrap?",
+        "directAnswer": "Control process variation and train operators."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "first-pass-yield-calculator",
+      "yield-loss-percentage-calculator",
+      "defect-density-ppm-calculator",
+      "scrap-recycling-salvage-calculator",
+      "standard-cost-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

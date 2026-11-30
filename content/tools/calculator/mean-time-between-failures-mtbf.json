@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "mean-time-between-failures-mtbf",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_mean-time-between-failures-mtbf",
+    "recordKey": "content/tools/calculator/mean-time-between-failures-mtbf.json",
+    "generatedAt": "2026-11-30T17:24:02.019Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MeanTimeBetweenFailuresMtbf.tsx",
+        "fingerprintSha256": "0c8a19a1177c3d609f79d7c8cc1f86cb19d0c126bce3bb478191f8c934085ed9",
+        "charCount": 4378,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "mean-time-between-failures-mtbf",
+    "name": "MTBF & MTTR Equipment Reliability Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_mean-time-between-failures-mtbf",
+    "recordKey": "content/tools/calculator/mean-time-between-failures-mtbf.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "Mean time between failures (MTBF), mean time to repair (MTTR), availability and failure rate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "MTBF",
+      "MTTR",
+      "availability",
+      "failure rate",
+      "reliability",
+      "uptime",
+      "maintenance"
+    ],
+    "summaryDirectAnswer": "Enter total operating hours, the number of failures and the total downtime, and the calculator returns MTBF, MTTR, inherent availability and the failure rate. 2,400 hours with 6 failures and 28 hours of downtime gives an MTBF of 395.3 hours, an MTTR of 4.67 hours and 98.83% availability.",
+    "seo": {
+      "title": "MTBF Calculator | Mean Time Between Failures",
+      "description": "Calculate MTBF, MTTR, availability and failure rate from operating hours, failures and downtime. Free and private.",
+      "keywords": [
+        "MTBF calculator",
+        "mean time between failures",
+        "MTTR calculator",
+        "equipment availability",
+        "failure rate calculator"
+      ],
+      "targetQueries": [
+        "how to calculate MTBF",
+        "MTBF and MTTR formula",
+        "availability from MTBF and MTTR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Reliability and maintenance",
+      "bestFor": "Maintenance and reliability engineers tracking equipment performance",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "MTBF, MTTR, availability %, failure rate per 1,000 hours"
+        },
+        {
+          "label": "Input",
+          "value": "Total operating hours, number of failures, total downtime hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides uptime by the number of failures for MTBF, downtime by failures for MTTR, and combines them into availability.",
+      "whoShouldUseIt": "Reliability engineers, maintenance managers and plant operators.",
+      "whenToUseIt": "Reviewing equipment, planning maintenance or comparing machines.",
+      "whyItIsUseful": "MTBF and MTTR show how often equipment fails and how fast it is repaired."
+    },
+    "keyFeatures": [
+      {
+        "title": "MTBF and MTTR",
+        "description": "Time between failures and time to repair.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Availability",
+        "description": "The share of time equipment is available.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Failure rate",
+        "description": "Failures per thousand hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter operating hours",
+          "instruction": "Type total scheduled operating hours.",
+          "tip": "Use the same period for all inputs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the number of failures",
+          "instruction": "Type the count of failures in the period.",
+          "tip": "Count each stoppage that required repair."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the downtime",
+          "instruction": "Type total hours the equipment was down for repairs.",
+          "tip": "Include waiting for parts."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Higher MTBF and lower MTTR improve availability.",
+          "tip": "Use failure rate for reliability planning."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures equipment reliability and maintainability.",
+    "calculationMethodology": "Uptime = operating hours − downtime. MTBF = uptime ÷ failures. MTTR = downtime ÷ failures. Availability = MTBF ÷ (MTBF + MTTR) × 100. Failure rate λ = 1 ÷ MTBF, shown per 1,000 hours.",
+    "formula": {
+      "equationText": "MTBF = Uptime ÷ Failures     A = MTBF ÷ (MTBF + MTTR)",
+      "latexExpression": "A = \\frac{MTBF}{MTBF + MTTR}",
+      "variables": [
+        {
+          "symbol": "MTBF",
+          "name": "Mean time between failures",
+          "description": "Average uptime per failure",
+          "unit": "hours"
+        },
+        {
+          "symbol": "MTTR",
+          "name": "Mean time to repair",
+          "description": "Average repair time",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "2,400 operating hours",
+      "scenarioDescription": "A machine ran for 2,400 hours with 6 failures and 28 hours of total downtime.",
+      "inputs": [
+        {
+          "name": "totalOperatingHours",
+          "label": "Total operating hours",
+          "sampleValue": "2,400",
+          "unit": "hours"
+        },
+        {
+          "name": "failureCount",
+          "label": "Failures",
+          "sampleValue": "6",
+          "unit": ""
+        },
+        {
+          "name": "totalDowntimeHours",
+          "label": "Total downtime",
+          "sampleValue": "28",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Uptime",
+          "calculation": "2,400 − 28",
+          "result": "2,372 h"
+        },
+        {
+          "stepIndex": 2,
+          "label": "MTBF",
+          "calculation": "2,372 ÷ 6",
+          "result": "395.3 h"
+        },
+        {
+          "stepIndex": 3,
+          "label": "MTTR",
+          "calculation": "28 ÷ 6",
+          "result": "4.67 h"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Availability and failure rate",
+          "calculation": "395.3 ÷ (395.3 + 4.67); 1 ÷ MTBF × 1,000",
+          "result": "98.83%; 2.53 per 1,000 h"
+        }
+      ],
+      "finalResult": {
+        "label": "MTBF",
+        "value": "395.3 hours (MTTR 4.67 h; availability 98.83%)"
+      },
+      "interpretation": "The machine runs about 395 hours between failures and takes under five hours to fix, giving high inherent availability. Cutting repair time raises availability further."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Acceptable MTBF depends on the equipment; compare with the manufacturer and your history.",
+      "goodVsBadBenchmarks": "Availability above 95% is typical for well-maintained equipment.",
+      "actionableGuidance": "Use failure data to target the causes of the most frequent or longest failures."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant failure rate.",
+      "Uses averages; wear-out is not modelled.",
+      "Inherent availability ignores planned maintenance.",
+      "Small failure counts give uncertain estimates."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate MTBF?",
+        "directAnswer": "Divide operating time (uptime) by the number of failures."
+      },
+      {
+        "question": "What is MTTR?",
+        "directAnswer": "The average time to repair a failure."
+      },
+      {
+        "question": "How is availability calculated?",
+        "directAnswer": "MTBF divided by the sum of MTBF and MTTR."
+      },
+      {
+        "question": "What is the failure rate?",
+        "directAnswer": "The reciprocal of MTBF, failures per unit time."
+      },
+      {
+        "question": "Does MTBF predict when a machine will fail?",
+        "directAnswer": "No, it is an average over many failures."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "overdue-maintenance-risk-calculator",
+      "tpm-planned-maintenance-scheduler",
+      "maintenance-labor-cost-calculator",
+      "overall-labor-effectiveness-ole",
+      "spare-parts-inventory-safety-stock"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

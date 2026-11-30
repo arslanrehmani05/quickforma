@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "kanban-card-quantity-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_kanban-card-quantity-calculator",
+    "recordKey": "content/tools/calculator/kanban-card-quantity-calculator.json",
+    "generatedAt": "2026-11-30T17:24:02.017Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/KanbanCardQuantityCalculator.tsx",
+        "fingerprintSha256": "e23f05e45ad415ca2d3e72d725fa35ea6c95b1b446095b142503b779c48e50ae",
+        "charCount": 4769,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "kanban-card-quantity-calculator",
+    "name": "Kanban Container & Safety Card Quantity Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_kanban-card-quantity-calculator",
+    "recordKey": "content/tools/calculator/kanban-card-quantity-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "Number of kanban cards or containers from daily demand, lead time, safety stock and container size",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "kanban",
+      "kanban cards",
+      "container capacity",
+      "replenishment lead time",
+      "safety stock",
+      "pull system",
+      "lean inventory"
+    ],
+    "summaryDirectAnswer": "Enter daily demand, replenishment lead time, a safety stock percentage and container capacity, and the calculator returns the number of kanban cards needed. K = D × L × (1 + safety %) ÷ C, rounded up. With 180 units a day, a 3.5-day lead time, 20% safety stock and 50-unit containers you need 16 cards.",
+    "seo": {
+      "title": "Kanban Card Calculator | Number of Cards",
+      "description": "Calculate the number of kanban cards or bins needed from daily demand, lead time, safety stock and container size. Free.",
+      "keywords": [
+        "kanban calculator",
+        "kanban card quantity",
+        "number of kanban cards",
+        "kanban formula",
+        "pull system inventory"
+      ],
+      "targetQueries": [
+        "how to calculate the number of kanban cards",
+        "kanban formula",
+        "kanban safety stock"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Lean practitioners sizing a pull system between two processes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Lead time demand, safety stock, total WIP, cards required, circuit capacity"
+        },
+        {
+          "label": "Input",
+          "value": "Daily demand, lead time (days), safety stock %, container capacity"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the inventory needed to cover demand during replenishment plus safety stock, and divides by container size.",
+      "whoShouldUseIt": "Lean coaches, production planners and supply chain engineers.",
+      "whenToUseIt": "Setting up or resizing a kanban loop.",
+      "whyItIsUseful": "Too few cards cause stock-outs; too many hide waste."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cards required",
+        "description": "The number of cards or bins, rounded up.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lead time demand",
+        "description": "Units consumed while waiting for replenishment.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Circuit capacity",
+        "description": "Total units the loop can hold.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter daily demand",
+          "instruction": "Type average units consumed per day.",
+          "tip": "Use realistic averages."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the replenishment lead time",
+          "instruction": "Type days from card signal to receipt.",
+          "tip": "Include transport and queue time."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter safety stock",
+          "instruction": "Type a safety percentage for variability.",
+          "tip": "Reduce it as the process stabilizes."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter container capacity",
+          "instruction": "Type units per container.",
+          "tip": "Round the card count up."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sizes a kanban loop to prevent stock-outs while limiting inventory.",
+    "calculationMethodology": "Lead time demand = daily demand × lead time. Safety stock = lead time demand × safety %. Total WIP = lead time demand + safety stock. Cards = total WIP ÷ container capacity, rounded up. Circuit capacity = cards × container capacity.",
+    "formula": {
+      "equationText": "K = D × L × (1 + S) ÷ C",
+      "latexExpression": "K = \\frac{D\\,L\\,(1+S)}{C}",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Daily demand",
+          "description": "Units per day",
+          "unit": "units"
+        },
+        {
+          "symbol": "L",
+          "name": "Lead time",
+          "description": "Replenishment days",
+          "unit": "days"
+        },
+        {
+          "symbol": "S",
+          "name": "Safety factor",
+          "description": "Safety stock share",
+          "unit": "%"
+        },
+        {
+          "symbol": "C",
+          "name": "Container capacity",
+          "description": "Units per container",
+          "unit": "units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "180 units a day",
+      "scenarioDescription": "A process consumes 180 units a day. Replenishment takes 3.5 days, safety stock is 20% and each container holds 50 units.",
+      "inputs": [
+        {
+          "name": "dailyDemandUnits",
+          "label": "Daily demand",
+          "sampleValue": "180",
+          "unit": "units"
+        },
+        {
+          "name": "replenishmentLeadTimeDays",
+          "label": "Lead time",
+          "sampleValue": "3.5",
+          "unit": "days"
+        },
+        {
+          "name": "safetyStockPercent",
+          "label": "Safety stock",
+          "sampleValue": "20",
+          "unit": "%"
+        },
+        {
+          "name": "containerCapacity",
+          "label": "Container capacity",
+          "sampleValue": "50",
+          "unit": "units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Lead time demand",
+          "calculation": "180 × 3.5",
+          "result": "630"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Safety stock",
+          "calculation": "630 × 20%",
+          "result": "126"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total WIP",
+          "calculation": "630 + 126",
+          "result": "756"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cards",
+          "calculation": "756 ÷ 50 = 15.12, rounded up",
+          "result": "16 (capacity 800 units)"
+        }
+      ],
+      "finalResult": {
+        "label": "Kanban cards",
+        "value": "16 cards for a circuit capacity of 800 units"
+      },
+      "interpretation": "Rounding 15.12 up to 16 builds in a small extra buffer. As lead time or variability falls, cards can be removed to expose problems and reduce inventory."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Safety factors of 10% to 30% are common at the start of a kanban system.",
+      "goodVsBadBenchmarks": "Fewer cards means less inventory but needs a stable process.",
+      "actionableGuidance": "Review demand and lead time regularly and adjust the card count."
+    },
+    "assumptionsAndLimitations": [
+      "Uses average demand and lead time.",
+      "Safety stock is a flat percentage.",
+      "Does not model demand spikes.",
+      "Rounding up may add slack."
+    ],
+    "faqs": [
+      {
+        "question": "What is the kanban formula?",
+        "directAnswer": "K = demand × lead time × (1 + safety factor) ÷ container capacity."
+      },
+      {
+        "question": "Why round up?",
+        "directAnswer": "You cannot have a fraction of a card."
+      },
+      {
+        "question": "How much safety stock?",
+        "directAnswer": "Start with 10% to 30% and reduce as the process stabilizes."
+      },
+      {
+        "question": "What is a kanban card?",
+        "directAnswer": "A signal to replenish a container of parts."
+      },
+      {
+        "question": "How do I reduce cards?",
+        "directAnswer": "Shorten lead time and reduce variability."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "cycle-time-calculator",
+      "spare-parts-inventory-safety-stock",
+      "work-in-process-wip-calculator",
+      "material-requirements-planning-mrp",
+      "batch-size-economic-production"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

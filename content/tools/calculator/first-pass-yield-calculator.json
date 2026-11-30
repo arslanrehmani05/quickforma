@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "first-pass-yield-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_first-pass-yield-calculator",
+    "recordKey": "content/tools/calculator/first-pass-yield-calculator.json",
+    "generatedAt": "2026-11-30T17:24:01.994Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FirstPassYieldCalculator.tsx",
+        "fingerprintSha256": "d219096f78830cc4335dd36be06900306d540985d5d05f95537774a74c1fd1b4",
+        "charCount": 5105,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "first-pass-yield-calculator",
+    "name": "First Pass Yield (FPY) & Scrap Loss Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_first-pass-yield-calculator",
+    "recordKey": "content/tools/calculator/first-pass-yield-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "First pass yield (FPY), final yield and the cost of scrap and rework",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "first pass yield",
+      "FPY",
+      "rework",
+      "scrap",
+      "final yield",
+      "cost of poor quality",
+      "good units"
+    ],
+    "summaryDirectAnswer": "Enter units started, units scrapped, units reworked, the unit cost and the rework labor cost, and the calculator returns the first pass yield, the final yield and the cost of poor quality. First pass yield counts only units that come out right the first time. 5,000 units with 125 scrapped and 275 reworked give an FPY of 92.0%, a final yield of 97.5% and 9,612.50 of scrap and rework cost.",
+    "seo": {
+      "title": "First Pass Yield Calculator | FPY & Scrap Cost",
+      "description": "Calculate first pass yield, final yield and the cost of scrap and rework from units started, scrapped and reworked. Free.",
+      "keywords": [
+        "first pass yield calculator",
+        "FPY calculator",
+        "rework and scrap cost",
+        "cost of poor quality",
+        "first time yield"
+      ],
+      "targetQueries": [
+        "how to calculate first pass yield",
+        "first pass yield vs final yield",
+        "cost of rework and scrap"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing quality",
+      "bestFor": "Quality and production managers measuring process capability and waste",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "FPY %, final yield %, scrap loss, rework cost, total cost of poor quality"
+        },
+        {
+          "label": "Input",
+          "value": "Units entered, units scrapped, units reworked, unit cost, rework labor cost per unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Counts units that pass without scrap or rework, compares with units that eventually ship, and puts a dollar value on the defects.",
+      "whoShouldUseIt": "Quality engineers, production managers, lean and Six Sigma teams.",
+      "whenToUseIt": "When measuring a process, comparing lines or justifying quality improvements.",
+      "whyItIsUseful": "Final yield hides rework. FPY shows how often the process gets it right the first time."
+    },
+    "keyFeatures": [
+      {
+        "title": "FPY and final yield",
+        "description": "First-time quality and eventual output.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cost of poor quality",
+        "description": "Scrap loss plus rework labor.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Gap shown",
+        "description": "The difference reveals hidden rework.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter units started",
+          "instruction": "Type the units entering the process.",
+          "tip": "Use the same period for all counts."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter scrap and rework",
+          "instruction": "Type units scrapped and units reworked.",
+          "tip": "Count each unit once."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the costs",
+          "instruction": "Type unit cost and the labor cost to rework one unit.",
+          "tip": "Use fully loaded costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the yields",
+          "instruction": "Compare FPY with final yield.",
+          "tip": "A large gap means costly rework."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures process quality and the cost of defects.",
+    "calculationMethodology": "FPY = (units entered − scrapped − reworked) ÷ units entered × 100. Final yield = (units entered − scrapped) ÷ units entered × 100. Scrap loss = scrapped × unit cost. Rework cost = reworked × rework labor cost. Total = scrap loss + rework cost.",
+    "formula": {
+      "equationText": "FPY = (Entered − Scrap − Rework) ÷ Entered × 100",
+      "latexExpression": "FPY = \\frac{N - S - R}{N}",
+      "variables": [
+        {
+          "symbol": "N",
+          "name": "Units entered",
+          "description": "Units started",
+          "unit": "count"
+        },
+        {
+          "symbol": "S",
+          "name": "Scrapped",
+          "description": "Units scrapped",
+          "unit": "count"
+        },
+        {
+          "symbol": "R",
+          "name": "Reworked",
+          "description": "Units reworked",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "5,000 units started",
+      "scenarioDescription": "A line starts 5,000 units. 125 are scrapped and 275 reworked. A unit costs 45 and rework costs 14.50 per unit.",
+      "inputs": [
+        {
+          "name": "unitsEntered",
+          "label": "Units entered",
+          "sampleValue": "5,000",
+          "unit": ""
+        },
+        {
+          "name": "unitsScrapped",
+          "label": "Units scrapped",
+          "sampleValue": "125",
+          "unit": ""
+        },
+        {
+          "name": "unitsReworked",
+          "label": "Units reworked",
+          "sampleValue": "275",
+          "unit": ""
+        },
+        {
+          "name": "unitCost",
+          "label": "Unit cost",
+          "sampleValue": "45.00",
+          "unit": ""
+        },
+        {
+          "name": "reworkLaborCost",
+          "label": "Rework labor cost",
+          "sampleValue": "14.50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Good first time",
+          "calculation": "5,000 − 125 − 275",
+          "result": "4,600"
+        },
+        {
+          "stepIndex": 2,
+          "label": "First pass yield",
+          "calculation": "4,600 ÷ 5,000",
+          "result": "92.0%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Final yield",
+          "calculation": "4,875 ÷ 5,000",
+          "result": "97.5%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost of poor quality",
+          "calculation": "125 × 45 + 275 × 14.50 = 5,625 + 3,987.50",
+          "result": "9,612.50"
+        }
+      ],
+      "finalResult": {
+        "label": "First pass yield",
+        "value": "92.0% (final yield 97.5%; cost of poor quality 9,612.50)"
+      },
+      "interpretation": "Only 92% of units are right the first time even though 97.5% eventually ship. The 5.5-point gap is rework that adds cost and delay."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "World-class processes often exceed 99% FPY; many plants run between 90% and 98%.",
+      "goodVsBadBenchmarks": "A large gap between FPY and final yield signals hidden rework.",
+      "actionableGuidance": "Find the top defect causes and fix them at the source."
+    },
+    "assumptionsAndLimitations": [
+      "Counts units, not defects per unit.",
+      "Single-step view; multi-stage rolled throughput yield is lower.",
+      "Rework cost uses an average.",
+      "Unit counts must not double-count."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate first pass yield?",
+        "directAnswer": "Divide units that pass without rework or scrap by units started."
+      },
+      {
+        "question": "What is the difference from final yield?",
+        "directAnswer": "Final yield includes units fixed by rework."
+      },
+      {
+        "question": "What is a good FPY?",
+        "directAnswer": "Over 95% is common for good processes; world-class is higher."
+      },
+      {
+        "question": "What is rolled throughput yield?",
+        "directAnswer": "The product of FPY across all process steps."
+      },
+      {
+        "question": "Why track rework?",
+        "directAnswer": "Rework adds hidden cost and capacity loss."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "scrap-rate-percentage-calculator",
+      "defect-density-ppm-calculator",
+      "yield-loss-percentage-calculator",
+      "process-capability-cp-cpk-calculator",
+      "standard-cost-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

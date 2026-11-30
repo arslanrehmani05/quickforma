@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "overall-labor-effectiveness-ole",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_overall-labor-effectiveness-ole",
+    "recordKey": "content/tools/calculator/overall-labor-effectiveness-ole.json",
+    "generatedAt": "2026-11-30T17:24:02.012Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OverallLaborEffectivenessOle.tsx",
+        "fingerprintSha256": "b5e39007ab120aed5fe3ea2626a15c40e20f53f7f0974e82e993e284f74a6428",
+        "charCount": 5726,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "overall-labor-effectiveness-ole",
+    "name": "Overall Labor Effectiveness (OLE) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_overall-labor-effectiveness-ole",
+    "recordKey": "content/tools/calculator/overall-labor-effectiveness-ole.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Overall labor effectiveness (OLE): availability, performance and quality of labor, and the cost of lost hours",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "OLE",
+      "overall labor effectiveness",
+      "availability",
+      "performance",
+      "quality",
+      "standard hours earned",
+      "labor waste"
+    ],
+    "summaryDirectAnswer": "Enter scheduled hours, productive hours, standard hours earned, good units, total units and the hourly wage, and the calculator returns availability, performance, quality, the OLE score and the cost of lost labor hours. With 400 scheduled and 360 productive hours, 335 standard hours earned and 4,200 good units of 4,400, OLE is 79.9% and about 80 hours (2,286) are lost.",
+    "seo": {
+      "title": "OLE Calculator | Overall Labor Effectiveness",
+      "description": "Calculate overall labor effectiveness from availability, performance and quality and see the cost of lost labor hours. Free and private.",
+      "keywords": [
+        "OLE calculator",
+        "overall labor effectiveness",
+        "labor productivity calculator",
+        "availability performance quality",
+        "labor efficiency"
+      ],
+      "targetQueries": [
+        "how to calculate overall labor effectiveness",
+        "OLE vs OEE",
+        "what is a good OLE"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Operations managers measuring how effectively labor hours turn into good output",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Availability, performance, quality, OLE %, lost hours, labor waste, rating"
+        },
+        {
+          "label": "Input",
+          "value": "Scheduled hours, productive hours, standard hours earned, good units, total units, hourly wage"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies the three OLE factors and values the labor hours not converted into good output.",
+      "whoShouldUseIt": "Plant managers, industrial engineers and continuous-improvement teams.",
+      "whenToUseIt": "Reviewing labor productivity or building a business case for improvement.",
+      "whyItIsUseful": "OLE is the labor equivalent of OEE and shows where labor time is lost."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three OLE factors",
+        "description": "Availability, performance and quality.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lost hours and cost",
+        "description": "Labor hours and wages not converted to good output.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Rating",
+        "description": "A plain label for the score.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter scheduled and productive hours",
+          "instruction": "Type paid hours scheduled and hours actually productive.",
+          "tip": "Availability is productive ÷ scheduled."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter standard hours earned",
+          "instruction": "Type the standard hours of work completed.",
+          "tip": "Performance is earned ÷ productive hours."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter good and total units",
+          "instruction": "Type units produced and units that were good.",
+          "tip": "Quality is good ÷ total."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the wage",
+          "instruction": "Type the fully loaded hourly wage.",
+          "tip": "Read OLE and labor waste."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies labor efficiency across availability, speed and quality.",
+    "calculationMethodology": "Availability = productive hours ÷ scheduled hours. Performance = standard hours earned ÷ productive hours. Quality = good units ÷ total units. OLE = availability × performance × quality × 100. Lost hours = scheduled hours × (1 − OLE). Labor waste = lost hours × hourly wage.",
+    "formula": {
+      "equationText": "OLE = Availability × Performance × Quality",
+      "latexExpression": "OLE = A \\times P \\times Q",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Availability",
+          "description": "Productive ÷ scheduled hours",
+          "unit": ""
+        },
+        {
+          "symbol": "P",
+          "name": "Performance",
+          "description": "Earned ÷ productive hours",
+          "unit": ""
+        },
+        {
+          "symbol": "Q",
+          "name": "Quality",
+          "description": "Good ÷ total units",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "400 scheduled hours",
+      "scenarioDescription": "A team has 400 scheduled hours, 360 productive hours, 335 standard hours earned and 4,200 good units out of 4,400. The loaded wage is 28.50.",
+      "inputs": [
+        {
+          "name": "scheduledHours",
+          "label": "Scheduled hours",
+          "sampleValue": "400",
+          "unit": ""
+        },
+        {
+          "name": "actualProductiveHours",
+          "label": "Productive hours",
+          "sampleValue": "360",
+          "unit": ""
+        },
+        {
+          "name": "standardHoursEarned",
+          "label": "Standard hours earned",
+          "sampleValue": "335",
+          "unit": ""
+        },
+        {
+          "name": "goodUnitsProduced",
+          "label": "Good units",
+          "sampleValue": "4,200",
+          "unit": ""
+        },
+        {
+          "name": "totalUnitsProduced",
+          "label": "Total units",
+          "sampleValue": "4,400",
+          "unit": ""
+        },
+        {
+          "name": "hourlyWageCost",
+          "label": "Hourly wage",
+          "sampleValue": "28.50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Availability",
+          "calculation": "360 ÷ 400",
+          "result": "90.0%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Performance",
+          "calculation": "335 ÷ 360",
+          "result": "93.1%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Quality",
+          "calculation": "4,200 ÷ 4,400",
+          "result": "95.5%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "OLE and waste",
+          "calculation": "90.0% × 93.1% × 95.5%; lost hours × 28.50",
+          "result": "79.9%; 80.2 h; 2,286"
+        }
+      ],
+      "finalResult": {
+        "label": "OLE",
+        "value": "79.9% (80 lost hours worth 2,286)"
+      },
+      "interpretation": "Roughly 80 of 400 scheduled hours are not converted to good output. Raising OLE by 5 points would recover about 20 hours."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "OLE of 85% or more is considered world-class labor performance; 70% to 80% is average.",
+      "goodVsBadBenchmarks": "Below 65% indicates substantial labor inefficiency.",
+      "actionableGuidance": "Attack the weakest factor first: idle time, slow pace or defects."
+    },
+    "assumptionsAndLimitations": [
+      "Depends on accurate standards.",
+      "A snapshot over one period.",
+      "Does not separate causes within each factor.",
+      "Wages should be fully loaded."
+    ],
+    "faqs": [
+      {
+        "question": "What is OLE?",
+        "directAnswer": "Overall labor effectiveness: availability × performance × quality of labor."
+      },
+      {
+        "question": "How is OLE different from OEE?",
+        "directAnswer": "OEE measures equipment; OLE measures labor."
+      },
+      {
+        "question": "What is a good OLE?",
+        "directAnswer": "85% or more is world-class."
+      },
+      {
+        "question": "What is standard hours earned?",
+        "directAnswer": "Standard time credited for the work completed."
+      },
+      {
+        "question": "How do I improve OLE?",
+        "directAnswer": "Reduce idle time, improve methods and cut defects."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "labor-efficiency-variance-calculator",
+      "first-pass-yield-calculator",
+      "cycle-time-calculator",
+      "revenue-per-employee-calculator",
+      "maintenance-labor-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

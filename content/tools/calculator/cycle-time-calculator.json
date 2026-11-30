@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cycle-time-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cycle-time-calculator",
+    "recordKey": "content/tools/calculator/cycle-time-calculator.json",
+    "generatedAt": "2026-11-30T17:24:02.003Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CycleTimeCalculator.tsx",
+        "fingerprintSha256": "17025867612354aced6efc1a7b6281308b6428ec8f4aad8ba4d4ace2d43b7a0e",
+        "charCount": 5057,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cycle-time-calculator",
+    "name": "Manufacturing Lead Time & Little's Law WIP Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cycle-time-calculator",
+    "recordKey": "content/tools/calculator/cycle-time-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Cycle time, takt time, throughput and Little's Law lead time for a production line",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cycle time",
+      "takt time",
+      "throughput",
+      "Little's Law",
+      "lead time",
+      "work in process",
+      "net operating time"
+    ],
+    "summaryDirectAnswer": "Enter shift hours, planned downtime, units produced, customer demand and work in process, and the calculator returns the actual cycle time, the takt time, the throughput per hour and the lead time by Little's Law. An 8-hour shift with 45 minutes of downtime has 26,100 seconds, so 550 units is a 47.45 s cycle time against a 43.50 s takt.",
+    "seo": {
+      "title": "Cycle Time Calculator | Takt, Throughput & Lead Time",
+      "description": "Calculate cycle time, takt time, throughput and Little's Law lead time from shift hours, downtime, output and demand. Free.",
+      "keywords": [
+        "cycle time calculator",
+        "takt time vs cycle time",
+        "throughput calculator",
+        "Little's law lead time",
+        "manufacturing lead time"
+      ],
+      "targetQueries": [
+        "how to calculate cycle time",
+        "cycle time vs takt time",
+        "Little's Law lead time formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Production planners and lean practitioners balancing pace and demand",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cycle time, takt time, throughput per hour, lead time, demand check"
+        },
+        {
+          "label": "Input",
+          "value": "Shift hours, planned downtime, units produced, customer demand, WIP units"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts the shift into net operating seconds, divides by output and by demand, and applies Little's Law for lead time.",
+      "whoShouldUseIt": "Production managers, industrial engineers and lean teams.",
+      "whenToUseIt": "Setting pace, diagnosing a bottleneck or predicting lead time.",
+      "whyItIsUseful": "Comparing actual cycle time with takt time shows whether the line can meet demand."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cycle time and takt time",
+        "description": "Actual pace against the required pace.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Throughput",
+        "description": "Units per hour of net operating time.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Lead time",
+        "description": "WIP divided by throughput.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter shift and downtime",
+          "instruction": "Type the shift length in hours and planned downtime in minutes.",
+          "tip": "Include breaks and changeovers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter output and demand",
+          "instruction": "Type units produced and the demand for the shift.",
+          "tip": "Use the same shift."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter work in process",
+          "instruction": "Type the units currently in the system.",
+          "tip": "Count all units between start and finish."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare cycle with takt",
+          "instruction": "If cycle time exceeds takt, the line cannot meet demand.",
+          "tip": "Look for the bottleneck."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Checks whether a line's pace matches customer demand and how long units take to flow through.",
+    "calculationMethodology": "Net operating seconds = shift hours × 3,600 − downtime minutes × 60. Cycle time = net seconds ÷ units produced. Takt time = net seconds ÷ demand. Throughput per hour = units ÷ (net seconds ÷ 3,600). Lead time (hours) = WIP ÷ throughput per hour.",
+    "formula": {
+      "equationText": "Takt = Net time ÷ Demand     Lead time = WIP ÷ Throughput",
+      "latexExpression": "T_{takt} = \\frac{T_{net}}{D}",
+      "variables": [
+        {
+          "symbol": "Tnet",
+          "name": "Net time",
+          "description": "Shift minus downtime",
+          "unit": "s"
+        },
+        {
+          "symbol": "D",
+          "name": "Demand",
+          "description": "Units required",
+          "unit": "units"
+        },
+        {
+          "symbol": "WIP",
+          "name": "Work in process",
+          "description": "Units in the system",
+          "unit": "units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "An 8-hour shift",
+      "scenarioDescription": "A line runs an 8-hour shift with 45 minutes of planned downtime, produces 550 units against demand of 600, and holds 120 units of WIP.",
+      "inputs": [
+        {
+          "name": "shiftHours",
+          "label": "Shift hours",
+          "sampleValue": "8",
+          "unit": "hours"
+        },
+        {
+          "name": "plannedDowntimeMinutes",
+          "label": "Planned downtime",
+          "sampleValue": "45",
+          "unit": "minutes"
+        },
+        {
+          "name": "unitsProduced",
+          "label": "Units produced",
+          "sampleValue": "550",
+          "unit": ""
+        },
+        {
+          "name": "customerDemandUnits",
+          "label": "Customer demand",
+          "sampleValue": "600",
+          "unit": ""
+        },
+        {
+          "name": "wipUnits",
+          "label": "Work in process",
+          "sampleValue": "120",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net operating time",
+          "calculation": "8 × 3,600 − 45 × 60",
+          "result": "26,100 s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Cycle time and takt time",
+          "calculation": "26,100 ÷ 550; 26,100 ÷ 600",
+          "result": "47.45 s; 43.50 s"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Throughput",
+          "calculation": "550 ÷ 7.25 h",
+          "result": "75.86 units per hour"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Lead time",
+          "calculation": "120 ÷ 75.86",
+          "result": "1.58 hours"
+        }
+      ],
+      "finalResult": {
+        "label": "Cycle time",
+        "value": "47.45 s per unit against a takt of 43.50 s (lead time 1.58 h)"
+      },
+      "interpretation": "The line is about four seconds per unit too slow to meet demand, so it falls 50 units short. Cutting cycle time to 43.5 s or adding capacity would close the gap."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Cycle time must be at or below takt time to meet demand.",
+      "goodVsBadBenchmarks": "Lower WIP shortens lead time at the same throughput.",
+      "actionableGuidance": "Find the slowest step and reduce it, or add parallel capacity."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes steady output through the shift.",
+      "Uses average values.",
+      "Does not model variation or breakdowns.",
+      "Little's Law assumes a stable system."
+    ],
+    "faqs": [
+      {
+        "question": "What is cycle time?",
+        "directAnswer": "The average time to produce one unit."
+      },
+      {
+        "question": "What is takt time?",
+        "directAnswer": "The pace needed to meet customer demand: available time divided by demand."
+      },
+      {
+        "question": "What is Little's Law?",
+        "directAnswer": "Lead time equals work in process divided by throughput."
+      },
+      {
+        "question": "What if cycle time is above takt?",
+        "directAnswer": "The line cannot meet demand at that pace."
+      },
+      {
+        "question": "How can I reduce lead time?",
+        "directAnswer": "Reduce WIP or raise throughput."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "manufacturing-takt-vs-cycle-time",
+      "line-balancing-efficiency-calculator",
+      "work-in-process-wip-calculator",
+      "production-throughput-rate-calculator",
+      "value-stream-mapping-lead-time"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

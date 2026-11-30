@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "variance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_variance-calculator",
+    "recordKey": "content/tools/calculator/variance-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.495Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/VarianceCalculator.tsx",
+        "fingerprintSha256": "2c1467f2fd72ac5beb8d0eb5008eb546c3771ad937a501464417641add8d9dbd",
+        "charCount": 5372,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "variance-calculator",
+    "name": "Sample & Population Variance Standalone Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_variance-calculator",
+    "recordKey": "content/tools/calculator/variance-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Sample and population variance and standard deviation of a data set, with sum of squares and coefficient of variation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "variance",
+      "sample variance",
+      "population variance",
+      "standard deviation",
+      "sum of squares",
+      "coefficient of variation",
+      "Bessel's correction"
+    ],
+    "summaryDirectAnswer": "Paste a list of numbers and the calculator returns the sample variance (dividing by n − 1), the population variance (dividing by n), both standard deviations, the sum of squares and the coefficient of variation. For 12, 15, 18, 20, 22, 25, 28 and 30 the mean is 21.25 and the sample variance is 39.07.",
+    "seo": {
+      "title": "Variance Calculator | Sample & Population",
+      "description": "Calculate sample and population variance, standard deviation, sum of squares and coefficient of variation for any list of numbers. Free.",
+      "keywords": [
+        "variance calculator",
+        "sample variance",
+        "population variance",
+        "how to calculate variance",
+        "coefficient of variation"
+      ],
+      "targetQueries": [
+        "how to calculate variance",
+        "sample vs population variance",
+        "variance formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and analysts who need the variance and spread of a data set",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Sample and population variance, standard deviations, sum of squares, coefficient of variation"
+        },
+        {
+          "label": "Input",
+          "value": "A list of numbers separated by commas or spaces"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Finds the mean of your numbers, adds up the squared distances from the mean, and divides by n − 1 for the sample variance or by n for the population variance. It also gives the standard deviations and the coefficient of variation.",
+      "whoShouldUseIt": "Statistics students, researchers, quality analysts and anyone comparing the consistency of data sets.",
+      "whenToUseIt": "When you need the variance itself, for example for an exam question, an ANOVA step or a measure of risk.",
+      "whyItIsUseful": "Variance quantifies spread in a single number, and the coefficient of variation lets you compare spread across data with different units or averages."
+    },
+    "keyFeatures": [
+      {
+        "title": "Sample and population versions",
+        "description": "Both variances are shown, so you can choose the right one.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Sum of squares included",
+        "description": "The intermediate sum of squared deviations is displayed for checking your work.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Coefficient of variation",
+        "description": "Standard deviation as a percentage of the mean, for comparing spread across data sets.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your numbers",
+          "instruction": "Type or paste the values separated by commas or spaces.",
+          "tip": "A spreadsheet column pastes directly."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose sample or population",
+          "instruction": "Use sample variance for a subset of a larger group and population variance when you have every value.",
+          "tip": "When unsure, use the sample variance."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the dispersion statistics",
+          "instruction": "Variance, standard deviation, sum of squares and the coefficient of variation are shown.",
+          "tip": "Variance is in squared units; the standard deviation is in the original units."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the count",
+          "instruction": "Make sure the number of values is what you intended.",
+          "tip": "Sample variance needs at least two values."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Variance measures how far values are spread around their mean. It is the basis of standard deviation, ANOVA, regression and portfolio risk.",
+    "calculationMethodology": "Mean = sum ÷ n. Sum of squares SS = Σ(x − mean)². Population variance = SS ÷ n. Sample variance = SS ÷ (n − 1), which corrects for estimating the mean from the sample. Standard deviation is the square root of the variance. Coefficient of variation = sample standard deviation ÷ mean × 100.",
+    "formula": {
+      "equationText": "s² = Σ(x − x̄)² ÷ (n − 1)     σ² = Σ(x − μ)² ÷ n",
+      "latexExpression": "s^2 = \\frac{\\sum (x_i - \\bar{x})^2}{n-1}, \\qquad \\sigma^2 = \\frac{\\sum (x_i - \\mu)^2}{n}",
+      "variables": [
+        {
+          "symbol": "xᵢ",
+          "name": "Each value",
+          "description": "One number in the data set",
+          "unit": "same as the data"
+        },
+        {
+          "symbol": "x̄ or μ",
+          "name": "Mean",
+          "description": "Sum of values ÷ n",
+          "unit": "same as the data"
+        },
+        {
+          "symbol": "n",
+          "name": "Count",
+          "description": "Number of values",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Eight values",
+      "scenarioDescription": "A data set contains 12, 15, 18, 20, 22, 25, 28 and 30.",
+      "inputs": [
+        {
+          "name": "values",
+          "label": "Numbers",
+          "sampleValue": "12, 15, 18, 20, 22, 25, 28, 30",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Mean",
+          "calculation": "(12 + 15 + 18 + 20 + 22 + 25 + 28 + 30) ÷ 8 = 170 ÷ 8",
+          "result": "21.25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Sum of squares",
+          "calculation": "sum of the eight squared deviations from 21.25",
+          "result": "273.50"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Variances",
+          "calculation": "273.5 ÷ 7 and 273.5 ÷ 8",
+          "result": "Sample 39.071; population 34.188"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Standard deviations and CV",
+          "calculation": "√39.071 and √34.188; 6.251 ÷ 21.25",
+          "result": "Sample 6.251; population 5.847; CV 29.4%"
+        }
+      ],
+      "finalResult": {
+        "label": "Sample variance",
+        "value": "39.071 (standard deviation 6.251; population variance 34.188)"
+      },
+      "interpretation": "A typical value sits about 6.3 from the mean of 21.25, which is roughly 29% of the mean. The population variance is smaller because it divides by 8 instead of 7."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no universal good or bad variance: it depends on the units and the scale of the data. Use the coefficient of variation to compare relative spread across data sets.",
+      "goodVsBadBenchmarks": "A coefficient of variation under about 15% is often considered low relative spread, and above 30% high, although what counts as high depends on the field.",
+      "actionableGuidance": "Report variance or standard deviation with the mean and the number of observations, and state whether you used the sample or population formula."
+    },
+    "assumptionsAndLimitations": [
+      "The calculation treats every number equally and ignores missing values.",
+      "Variance is sensitive to outliers because deviations are squared.",
+      "The coefficient of variation is not meaningful when the mean is close to zero.",
+      "Sample formulas assume your data is a random sample."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate variance?",
+        "directAnswer": "Find the mean, square each value's distance from the mean, add the squares and divide by n − 1 for a sample or n for a population."
+      },
+      {
+        "question": "What is the difference between variance and standard deviation?",
+        "directAnswer": "Standard deviation is the square root of variance. It is in the original units, so it is easier to interpret."
+      },
+      {
+        "question": "Why divide by n − 1 for a sample?",
+        "directAnswer": "A sample tends to understate the spread of the full population because its own mean is used. Dividing by n − 1 (Bessel's correction) compensates."
+      },
+      {
+        "question": "Can variance be negative?",
+        "directAnswer": "No. It is a sum of squares divided by a positive number, so it is zero or positive. Zero means all values are identical."
+      },
+      {
+        "question": "What is the coefficient of variation?",
+        "directAnswer": "The standard deviation divided by the mean, as a percentage. It shows relative spread and allows comparing data sets with different units."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "standard-deviation-calculator",
+      "z-score-calculator",
+      "descriptive-statistics-calculator",
+      "anova-calculator",
+      "interquartile-range-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

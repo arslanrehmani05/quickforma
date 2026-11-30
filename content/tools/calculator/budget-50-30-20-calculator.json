@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "budget-50-30-20-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_budget-50-30-20-calculator",
+    "recordKey": "content/tools/calculator/budget-50-30-20-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.466Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/Budget503020Calculator.tsx",
+        "fingerprintSha256": "ef396314d74d56a519731a753a7ce45aec459b2582900eda81ffd99f58e46049",
+        "charCount": 6474,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "budget-50-30-20-calculator",
+    "name": "50/30/20 Rule Needs, Wants & Savings Budget Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_budget-50-30-20-calculator",
+    "recordKey": "content/tools/calculator/budget-50-30-20-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "The 50/30/20 budget rule: splitting after-tax income into needs, wants and savings",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "50/30/20 rule",
+      "needs",
+      "wants",
+      "savings rate",
+      "take-home pay",
+      "net income",
+      "budget",
+      "debt repayment"
+    ],
+    "summaryDirectAnswer": "Enter your monthly take-home income and what you actually spend on needs, wants and savings, and the calculator compares it with the 50/30/20 rule: 50% of after-tax income for needs, 30% for wants and 20% for savings and extra debt repayment. On 6,000 a month the targets are 3,000, 1,800 and 1,200.",
+    "seo": {
+      "title": "50/30/20 Budget Calculator | Needs, Wants, Savings",
+      "description": "Split your monthly take-home pay into 50% needs, 30% wants and 20% savings and see where your spending is over or under. Free.",
+      "keywords": [
+        "50/30/20 budget calculator",
+        "50 30 20 rule",
+        "budget calculator",
+        "needs wants savings",
+        "how to budget"
+      ],
+      "targetQueries": [
+        "what is the 50/30/20 rule",
+        "50/30/20 budget example",
+        "how much should I save each month"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Budgeting",
+      "bestFor": "Anyone starting a simple budget or checking whether their spending is balanced",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Target needs, wants and savings; over/under for each; actual percentages"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly take-home income, actual needs, wants and savings spending"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides your after-tax monthly income into the three 50/30/20 buckets and compares each target with what you actually spend, showing the amount over or under and the percentage of income.",
+      "whoShouldUseIt": "Beginners building a first budget, households reviewing spending, and people who want a simple rule instead of a detailed plan.",
+      "whenToUseIt": "At the start of each month, after a change in income or rent, or when savings goals are not being met.",
+      "whyItIsUseful": "A simple framework is easier to follow than dozens of categories. The gap between target and actual shows exactly where to adjust."
+    },
+    "keyFeatures": [
+      {
+        "title": "Targets from your own income",
+        "description": "Needs, wants and savings targets are calculated from your take-home pay.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Over or under for each bucket",
+        "description": "See in dollars how far each category is from its target.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Actual percentages",
+        "description": "Your real split of income shown next to the 50/30/20 targets.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Nothing you enter is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter take-home income",
+          "instruction": "Type the money that lands in your account each month after tax and deductions.",
+          "tip": "Use average monthly income if your pay varies."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter needs spending",
+          "instruction": "Add rent or mortgage, groceries, utilities, basic transport, insurance and minimum debt payments.",
+          "tip": "If you are unsure whether something is a need, ask whether you could live without it for a month."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter wants and savings",
+          "instruction": "Enter dining out, travel, entertainment and subscriptions as wants, and savings plus extra debt payments as savings.",
+          "tip": "Minimum debt payments are a need; extra payments count as savings."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare with the targets",
+          "instruction": "The tool shows each target and whether you are under or over, and your savings rate.",
+          "tip": "Move money from over-spent buckets gradually instead of making a big cut at once."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The 50/30/20 rule gives a starting point for a budget. This calculator turns the rule into your own numbers and shows where your spending differs from it.",
+    "calculationMethodology": "Target needs = 50% of take-home income, target wants = 30% and target savings = 20%. For needs and wants the difference is target minus actual: positive means you are under the target. For savings the difference is actual minus target: positive means you are ahead. Percentages are actual spending divided by income.",
+    "formula": {
+      "equationText": "Needs = 0.50 × Income     Wants = 0.30 × Income     Savings = 0.20 × Income",
+      "latexExpression": "N = 0.5I,\\quad W = 0.3I,\\quad S = 0.2I",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Take-home income",
+          "description": "Monthly income after tax",
+          "unit": "currency per month"
+        },
+        {
+          "symbol": "N, W, S",
+          "name": "Targets",
+          "description": "Needs, wants and savings targets",
+          "unit": "currency per month"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 6,000 a month household",
+      "scenarioDescription": "A household takes home 6,000 a month. It spends 3,200 on needs, 1,600 on wants and saves 1,200.",
+      "inputs": [
+        {
+          "name": "income",
+          "label": "Monthly take-home income",
+          "sampleValue": "6,000",
+          "unit": "per month"
+        },
+        {
+          "name": "needs",
+          "label": "Actual needs spending",
+          "sampleValue": "3,200",
+          "unit": "per month"
+        },
+        {
+          "name": "wants",
+          "label": "Actual wants spending",
+          "sampleValue": "1,600",
+          "unit": "per month"
+        },
+        {
+          "name": "savings",
+          "label": "Actual savings and extra debt repayment",
+          "sampleValue": "1,200",
+          "unit": "per month"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Targets",
+          "calculation": "6,000 × 50%, 30%, 20%",
+          "result": "Needs 3,000; wants 1,800; savings 1,200"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Needs versus target",
+          "calculation": "3,000 − 3,200",
+          "result": "Over by 200"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Wants versus target",
+          "calculation": "1,800 − 1,600",
+          "result": "Under by 200"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Actual shares of income",
+          "calculation": "3,200 ÷ 6,000; 1,600 ÷ 6,000; 1,200 ÷ 6,000",
+          "result": "53.3% needs; 26.7% wants; 20.0% savings"
+        }
+      ],
+      "finalResult": {
+        "label": "Result",
+        "value": "Needs 200 over target, wants 200 under, savings exactly on target at 20.0%"
+      },
+      "interpretation": "The household reaches its 20% savings goal. Needs are slightly above 50% because of housing or bills, which is balanced by lower wants spending. That is a healthy pattern; the rule is a guide, not a requirement."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "In high-cost areas needs often exceed 50% and wants shrink. The rule is a benchmark, and many people adjust it to 60/20/20 or similar.",
+      "goodVsBadBenchmarks": "A savings rate of at least 20% is the usual target. Needs above 60% of take-home pay leave little room for saving.",
+      "actionableGuidance": "If needs are over target, look at the largest items first (housing, transport). If savings are short, automate a transfer on payday before spending on wants."
+    },
+    "assumptionsAndLimitations": [
+      "The rule is a guideline and does not fit every income level or location.",
+      "The split depends on how you classify spending, and categories can be arguable.",
+      "It uses after-tax income, not gross salary.",
+      "It does not plan for irregular expenses such as annual bills."
+    ],
+    "faqs": [
+      {
+        "question": "What is the 50/30/20 rule?",
+        "directAnswer": "A budgeting guideline that puts 50% of after-tax income toward needs, 30% toward wants and 20% toward savings and extra debt repayment."
+      },
+      {
+        "question": "Is it before or after tax?",
+        "directAnswer": "After tax. Use the money that actually reaches your bank account."
+      },
+      {
+        "question": "Where do debt payments go?",
+        "directAnswer": "Minimum payments are a need. Extra payments beyond the minimum count toward the 20% savings and debt bucket."
+      },
+      {
+        "question": "What if my needs are more than 50%?",
+        "directAnswer": "That is common where housing is expensive. Keep the 20% savings target if you can and reduce wants, or adjust the split to something like 60/20/20."
+      },
+      {
+        "question": "Does it work on a low income?",
+        "directAnswer": "It can be hard when basics take most of your income. In that case, aim for a smaller savings rate and raise it as your income grows."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "emergency-fund-calculator",
+      "personal-cash-flow-savings-rate",
+      "simple-savings-goal-calculator",
+      "student-budget-planner",
+      "net-worth-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

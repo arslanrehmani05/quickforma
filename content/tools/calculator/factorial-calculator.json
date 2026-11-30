@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "factorial-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_factorial-calculator",
+    "recordKey": "content/tools/calculator/factorial-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.503Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FactorialCalculator.tsx",
+        "fingerprintSha256": "7961c3ad0ad84d04887da9244c000fea2f43a090db809c2e405fb4decc46d37a",
+        "charCount": 3333,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "factorial-calculator",
+    "name": "Factorial $n!$ & Permutation Formula Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_factorial-calculator",
+    "recordKey": "content/tools/calculator/factorial-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Factorial n!, permutations nPr and combinations nCr",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "factorial",
+      "permutation",
+      "combination",
+      "nPr",
+      "nCr",
+      "n choose r",
+      "ordered arrangement"
+    ],
+    "summaryDirectAnswer": "Enter a set size n and a subset size r, and the calculator returns n!, the number of permutations (order matters) and the number of combinations (order does not matter). Permutations P(n, r) = n! ÷ (n − r)! and combinations C(n, r) = n! ÷ (r!(n − r)!). For n = 8 and r = 3: 8! = 40,320, P = 336 and C = 56.",
+    "seo": {
+      "title": "Factorial Calculator | n!, Permutations, Combinations",
+      "description": "Calculate n factorial, permutations (nPr) and combinations (nCr) exactly, with big-number precision up to n = 100. Free.",
+      "keywords": [
+        "factorial calculator",
+        "permutation calculator",
+        "combination calculator",
+        "nCr calculator",
+        "n choose r"
+      ],
+      "targetQueries": [
+        "how to calculate a factorial",
+        "permutation vs combination",
+        "nCr formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Combinatorics",
+      "bestFor": "Students and anyone counting arrangements or selections",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "n!, nPr and nCr"
+        },
+        {
+          "label": "Input",
+          "value": "Total set size n (up to 100) and subset size r"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the factorial of n and uses exact big-number arithmetic to give the permutations and combinations of choosing r items from n. Very large results are shown in scientific notation.",
+      "whoShouldUseIt": "Students in probability, statistics and discrete math, teachers, and puzzle or game designers.",
+      "whenToUseIt": "When counting arrangements, seating orders, lottery or card combinations, or checking a hand calculation.",
+      "whyItIsUseful": "Factorials grow very quickly and are easy to get wrong by hand. Exact arithmetic avoids rounding errors."
+    },
+    "keyFeatures": [
+      {
+        "title": "Exact big-number math",
+        "description": "Results are calculated exactly, without floating-point rounding.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Permutations and combinations side by side",
+        "description": "Choose whether order matters.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Handles large n",
+        "description": "Works up to n = 100.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter n",
+          "instruction": "Type the total number of items in the set.",
+          "tip": "n is a whole number from 0 to 100."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter r",
+          "instruction": "Type how many items you pick. It cannot be larger than n.",
+          "tip": "Leave r at 0 to see only n!."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read permutations and combinations",
+          "instruction": "Use permutations when order matters and combinations when it does not.",
+          "tip": "Combinations are always the same as or smaller than permutations."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the size of the result",
+          "instruction": "Very large values appear as a × 10^exponent.",
+          "tip": "Factorials exceed a trillion by n = 15."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Factorials count the ways to arrange items. Permutations and combinations build on them for counting problems in probability, statistics and computer science.",
+    "calculationMethodology": "n! is the product of all whole numbers from 1 to n, with 0! = 1. Permutations P(n, r) = n! ÷ (n − r)!. Combinations C(n, r) = P(n, r) ÷ r!. The tool uses exact BigInt arithmetic, limits n to 100 and caps r at n.",
+    "formula": {
+      "equationText": "n! = n × (n − 1) × … × 1     P(n, r) = n! ÷ (n − r)!     C(n, r) = n! ÷ (r!(n − r)!)",
+      "latexExpression": "P(n,r) = \\frac{n!}{(n-r)!}, \\qquad \\binom{n}{r} = \\frac{n!}{r!(n-r)!}",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Set size",
+          "description": "Total number of items",
+          "unit": "count"
+        },
+        {
+          "symbol": "r",
+          "name": "Subset size",
+          "description": "Items chosen",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Choosing 3 from 8",
+      "scenarioDescription": "A club has 8 members and needs to choose 3. We want the number of ordered arrangements and the number of unordered groups.",
+      "inputs": [
+        {
+          "name": "n",
+          "label": "Total set size (n)",
+          "sampleValue": "8",
+          "unit": ""
+        },
+        {
+          "name": "r",
+          "label": "Subset sample size (r)",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Factorial of 8",
+          "calculation": "8 × 7 × 6 × 5 × 4 × 3 × 2 × 1",
+          "result": "40,320"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Permutations",
+          "calculation": "8! ÷ 5! = 8 × 7 × 6",
+          "result": "336"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Combinations",
+          "calculation": "336 ÷ 3! = 336 ÷ 6",
+          "result": "56"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "each group of 3 can be arranged in 3! = 6 orders, and 56 × 6",
+          "result": "336"
+        }
+      ],
+      "finalResult": {
+        "label": "Result",
+        "value": "8! = 40,320; P(8, 3) = 336; C(8, 3) = 56"
+      },
+      "interpretation": "If the club assigns three different roles (order matters) there are 336 ways. If it just forms a committee of three (order does not matter) there are 56 groups. Each group corresponds to six orderings."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Factorials grow faster than exponentials: 10! is 3,628,800 and 20! is about 2.43 × 10^18. Combination counts are largest when r is near n ÷ 2.",
+      "goodVsBadBenchmarks": "C(n, r) = C(n, n − r), so choosing r items is the same as leaving out n − r items.",
+      "actionableGuidance": "Decide whether order matters before choosing between permutations and combinations: roles and rankings use permutations, groups and hands use combinations."
+    },
+    "assumptionsAndLimitations": [
+      "n is limited to 100 and must be a whole number; other values are rounded down or capped.",
+      "Results above 15 digits are shown in scientific notation with four significant digits.",
+      "It counts arrangements without repetition; problems that allow repeats need different formulas.",
+      "The tool does not handle negative numbers or non-integers (gamma function)."
+    ],
+    "faqs": [
+      {
+        "question": "What is a factorial?",
+        "directAnswer": "n! is the product of all positive integers up to n. For example 5! = 5 × 4 × 3 × 2 × 1 = 120, and 0! is defined as 1."
+      },
+      {
+        "question": "What is the difference between a permutation and a combination?",
+        "directAnswer": "In a permutation the order matters (first, second, third place). In a combination the order does not (a group of three people)."
+      },
+      {
+        "question": "How do I calculate nCr?",
+        "directAnswer": "Use n! ÷ (r! × (n − r)!). For C(8, 3): 40,320 ÷ (6 × 120) = 56."
+      },
+      {
+        "question": "Why is 0! equal to 1?",
+        "directAnswer": "It is defined that way so formulas such as C(n, 0) = 1 work, and there is exactly one way to arrange zero items."
+      },
+      {
+        "question": "How large can n be?",
+        "directAnswer": "This calculator accepts n up to 100. 100! has 158 digits and is shown in scientific notation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "permutation-combination-calculator",
+      "probability-calculator",
+      "prime-factorization-calculator",
+      "bayes-theorem-calculator",
+      "poisson-distribution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

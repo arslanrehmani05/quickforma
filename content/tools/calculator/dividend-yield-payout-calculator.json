@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "dividend-yield-payout-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_dividend-yield-payout-calculator",
+    "recordKey": "content/tools/calculator/dividend-yield-payout-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.498Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DividendYieldPayoutCalculator.tsx",
+        "fingerprintSha256": "04881558761bd2de4eae87d1ca8b9818a3d753a8db44613d3100e9511c7adb7b",
+        "charCount": 4746,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "dividend-yield-payout-calculator",
+    "name": "Dividend Yield & Payout Ratio Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_dividend-yield-payout-calculator",
+    "recordKey": "content/tools/calculator/dividend-yield-payout-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Dividend yield, payout ratio and retention ratio of a stock",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "dividend yield",
+      "payout ratio",
+      "retention ratio",
+      "dividend per share",
+      "earnings per share",
+      "EPS",
+      "dividend coverage"
+    ],
+    "summaryDirectAnswer": "Enter a share price, the annual dividend per share and earnings per share, and the calculator returns the dividend yield, the payout ratio and the retention ratio. Dividend yield = annual dividend ÷ share price: a 3.20 dividend on a 75.00 share is a 4.27% yield, and with EPS of 5.50 the payout ratio is 58.18%.",
+    "seo": {
+      "title": "Dividend Yield & Payout Ratio Calculator",
+      "description": "Calculate dividend yield, payout ratio and retention ratio from share price, annual dividend and EPS to judge a stock's income. Free.",
+      "keywords": [
+        "dividend yield calculator",
+        "payout ratio calculator",
+        "dividend yield formula",
+        "retention ratio",
+        "dividend coverage"
+      ],
+      "targetQueries": [
+        "how to calculate dividend yield",
+        "what is a good payout ratio",
+        "dividend yield vs payout ratio"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Investing",
+      "bestFor": "Income investors comparing dividend stocks and checking whether a dividend looks sustainable",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Dividend yield, payout ratio, retention ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Share price, annual dividend per share, diluted EPS"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the annual dividend by the share price for the yield, and by earnings per share for the payout ratio. The retention ratio is the share of earnings kept in the business.",
+      "whoShouldUseIt": "Dividend and income investors, students of equity valuation, and anyone screening stocks.",
+      "whenToUseIt": "When comparing dividend stocks, reviewing a holding after a price move, or checking if a dividend is covered by earnings.",
+      "whyItIsUseful": "Yield shows the income you receive for the price paid. The payout ratio shows whether the company can keep paying it from profit."
+    },
+    "keyFeatures": [
+      {
+        "title": "Yield and payout together",
+        "description": "Income for the price paid and the share of earnings paid out.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Retention ratio",
+        "description": "The share of earnings reinvested in the business.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Quick comparison",
+        "description": "Change the price or dividend to see how the numbers respond.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the share price",
+          "instruction": "Type the current price per share.",
+          "tip": "Yield rises when the price falls, so a high yield can be a warning."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the annual dividend per share",
+          "instruction": "Type the total dividends paid per share over a year.",
+          "tip": "Add up the last four quarterly dividends or use the declared annual rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter diluted EPS",
+          "instruction": "Type diluted earnings per share for the same year.",
+          "tip": "Use earnings from the latest annual report."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read yield and payout",
+          "instruction": "Check the yield for income and the payout ratio for sustainability.",
+          "tip": "A payout ratio above 100% means the dividend exceeds earnings."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Yield and payout ratio are the two most used measures when evaluating dividend stocks: one for income, the other for safety.",
+    "calculationMethodology": "Dividend yield = annual dividend per share ÷ share price × 100. Payout ratio = annual dividend per share ÷ diluted EPS × 100. Retention ratio = 100% − payout ratio (not below zero). A share price below 0.01 is treated as 0.01 and the payout ratio is zero when EPS is not positive.",
+    "formula": {
+      "equationText": "Yield = Dividend ÷ Price × 100     Payout = Dividend ÷ EPS × 100",
+      "latexExpression": "\\text{Yield} = \\frac{D}{P}, \\qquad \\text{Payout} = \\frac{D}{EPS}",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Annual dividend per share",
+          "description": "Dividends paid per share per year",
+          "unit": "currency"
+        },
+        {
+          "symbol": "P",
+          "name": "Share price",
+          "description": "Current price per share",
+          "unit": "currency"
+        },
+        {
+          "symbol": "EPS",
+          "name": "Earnings per share",
+          "description": "Diluted earnings per share",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 75.00 stock paying 3.20",
+      "scenarioDescription": "A stock trades at 75.00, pays 3.20 in dividends per share a year and earned 5.50 per share.",
+      "inputs": [
+        {
+          "name": "price",
+          "label": "Current share price",
+          "sampleValue": "75.00",
+          "unit": ""
+        },
+        {
+          "name": "dividend",
+          "label": "Annual dividend per share",
+          "sampleValue": "3.20",
+          "unit": ""
+        },
+        {
+          "name": "eps",
+          "label": "Diluted EPS",
+          "sampleValue": "5.50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Dividend yield",
+          "calculation": "3.20 ÷ 75.00 × 100",
+          "result": "4.27%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Payout ratio",
+          "calculation": "3.20 ÷ 5.50 × 100",
+          "result": "58.18%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Retention ratio",
+          "calculation": "100% − 58.18%",
+          "result": "41.82%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Annual income on 1,000 shares",
+          "calculation": "3.20 × 1,000",
+          "result": "3,200"
+        }
+      ],
+      "finalResult": {
+        "label": "Dividend yield",
+        "value": "4.27% (payout ratio 58.18%, retention 41.82%)"
+      },
+      "interpretation": "The company pays out a little more than half of its earnings and keeps about 42% to reinvest. The dividend is covered by earnings with room to spare, so the 4.27% yield looks supportable on these numbers."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Yields on established dividend stocks often fall between 2% and 5%, and payout ratios between 30% and 60% are common. Utilities and REITs have different norms, and REITs are required to pay out most income.",
+      "goodVsBadBenchmarks": "A payout ratio above 100% means the company is paying more than it earns and may need to cut. A very high yield can signal that the market doubts the dividend.",
+      "actionableGuidance": "Check yield together with payout ratio, earnings stability and free cash flow, and compare with companies in the same industry."
+    },
+    "assumptionsAndLimitations": [
+      "The yield is based on the current price and past or declared dividends; future dividends can change.",
+      "EPS can be affected by one-off items, so use normalized earnings where possible.",
+      "Payout ratio based on earnings can differ from one based on cash flow.",
+      "It does not include taxes on dividends or total return from price changes."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate dividend yield?",
+        "directAnswer": "Divide the annual dividend per share by the share price and multiply by 100. 3.20 ÷ 75.00 = 4.27%."
+      },
+      {
+        "question": "What is the payout ratio?",
+        "directAnswer": "The share of earnings paid out as dividends: annual dividend per share divided by earnings per share. Here 3.20 ÷ 5.50 = 58.18%."
+      },
+      {
+        "question": "What is a good dividend payout ratio?",
+        "directAnswer": "It depends on the industry. Many mature companies pay out 30% to 60% of earnings; sustained ratios over 100% are a warning sign."
+      },
+      {
+        "question": "Why would a very high yield be a warning?",
+        "directAnswer": "The yield rises when the price falls, so a very high yield may reflect expectations of a dividend cut."
+      },
+      {
+        "question": "What is the retention ratio?",
+        "directAnswer": "The share of earnings kept in the business. It is 100% minus the payout ratio."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "Dividends are not guaranteed and can be reduced or stopped."
+    ],
+    "relatedEntityIds": [
+      "roce-calculator",
+      "dupont-analysis-calculator",
+      "roth-ira-growth-calculator",
+      "compound-annual-growth-rate-cagr",
+      "wacc-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

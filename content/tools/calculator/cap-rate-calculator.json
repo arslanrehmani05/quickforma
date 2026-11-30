@@ -1,0 +1,283 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cap-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cap-rate-calculator",
+    "recordKey": "content/tools/calculator/cap-rate-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.492Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CapRateCalculator.tsx",
+        "fingerprintSha256": "fa0161e703ea5f358394dade685bdeaf83099a38f04f04dd8f64e0fe7de14f44",
+        "charCount": 5134,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cap-rate-calculator",
+    "name": "Real Estate Capitalization Rate & Net Operating Income",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cap-rate-calculator",
+    "recordKey": "content/tools/calculator/cap-rate-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "Capitalization rate (cap rate) and net operating income of a rental property",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cap rate",
+      "capitalization rate",
+      "net operating income",
+      "NOI",
+      "operating expenses",
+      "gross rent",
+      "vacancy",
+      "purchase price"
+    ],
+    "summaryDirectAnswer": "Enter a property's price, annual rent and yearly operating costs, and the calculator returns net operating income (NOI) and the cap rate, which is NOI divided by price. A 450,000 property earning 48,000 a year with 17,140 of operating costs has NOI of 30,860 and a cap rate of 6.86%.",
+    "seo": {
+      "title": "Cap Rate Calculator | Net Operating Income",
+      "description": "Calculate cap rate and net operating income for a rental property from price, rent, taxes, insurance, maintenance and vacancy. Free.",
+      "keywords": [
+        "cap rate calculator",
+        "capitalization rate",
+        "net operating income calculator",
+        "how to calculate cap rate",
+        "real estate cap rate"
+      ],
+      "targetQueries": [
+        "how to calculate cap rate",
+        "what is a good cap rate",
+        "NOI formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Rental property investors comparing properties by income yield",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cap rate, annual and monthly NOI, operating expense ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Purchase price, gross annual rent, property tax, insurance, maintenance, management, vacancy"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts operating expenses from gross rent to find net operating income, then divides by the property price to get the cap rate. The operating expense ratio shows how much of the rent goes to running costs.",
+      "whoShouldUseIt": "Real estate investors, landlords, agents and students of property investment.",
+      "whenToUseIt": "When comparing properties, checking an asking price against the income it produces, or reviewing an existing rental.",
+      "whyItIsUseful": "Cap rate lets you compare properties of different prices on income alone, before financing."
+    },
+    "keyFeatures": [
+      {
+        "title": "NOI built from each expense",
+        "description": "Property tax, insurance, maintenance, management and vacancy are listed separately.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cap rate as a percentage",
+        "description": "Annual NOI divided by price.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Operating expense ratio",
+        "description": "The share of rent consumed by operating costs.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the price",
+          "instruction": "Type the purchase price or current market value.",
+          "tip": "Use market value for a property you already own."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter gross annual rent",
+          "instruction": "Type the total yearly rent at full occupancy.",
+          "tip": "Multiply monthly rent by 12."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the yearly operating costs",
+          "instruction": "Add property tax, insurance, maintenance, management fees and vacancy loss.",
+          "tip": "Do not include mortgage payments: cap rate ignores financing."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read cap rate and NOI",
+          "instruction": "The cap rate, monthly NOI and operating expense ratio are shown.",
+          "tip": "Compare with similar properties in the same area."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Cap rate summarizes the annual return of a property as if bought with cash. It is used to value income properties and to compare them.",
+    "calculationMethodology": "Total operating expenses = property tax + insurance + maintenance + management + vacancy loss. NOI = gross annual rent − total operating expenses. Cap rate = NOI ÷ purchase price × 100. Operating expense ratio = operating expenses ÷ gross rent × 100. Mortgage payments, depreciation and income tax are not included.",
+    "formula": {
+      "equationText": "NOI = Gross rent − Operating expenses     Cap rate = NOI ÷ Price × 100",
+      "latexExpression": "\\text{Cap rate} = \\frac{NOI}{P} \\times 100",
+      "variables": [
+        {
+          "symbol": "NOI",
+          "name": "Net operating income",
+          "description": "Annual rent minus operating expenses",
+          "unit": "currency per year"
+        },
+        {
+          "symbol": "P",
+          "name": "Price",
+          "description": "Purchase price or market value",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 450,000 rental",
+      "scenarioDescription": "A property costs 450,000 and rents for 4,000 a month (48,000 a year). Yearly costs are 5,500 property tax, 1,800 insurance, 3,600 maintenance, 3,840 management and 2,400 vacancy.",
+      "inputs": [
+        {
+          "name": "price",
+          "label": "Purchase price",
+          "sampleValue": "450,000",
+          "unit": ""
+        },
+        {
+          "name": "rent",
+          "label": "Gross annual rent",
+          "sampleValue": "48,000",
+          "unit": ""
+        },
+        {
+          "name": "propertyTax",
+          "label": "Property tax",
+          "sampleValue": "5,500",
+          "unit": "per year"
+        },
+        {
+          "name": "insurance",
+          "label": "Insurance",
+          "sampleValue": "1,800",
+          "unit": "per year"
+        },
+        {
+          "name": "maintenance",
+          "label": "Maintenance",
+          "sampleValue": "3,600",
+          "unit": "per year"
+        },
+        {
+          "name": "management",
+          "label": "Management",
+          "sampleValue": "3,840",
+          "unit": "per year"
+        },
+        {
+          "name": "vacancy",
+          "label": "Vacancy",
+          "sampleValue": "2,400",
+          "unit": "per year"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Operating expenses",
+          "calculation": "5,500 + 1,800 + 3,600 + 3,840 + 2,400",
+          "result": "17,140"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net operating income",
+          "calculation": "48,000 − 17,140",
+          "result": "30,860 per year (2,571.67 per month)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cap rate",
+          "calculation": "30,860 ÷ 450,000 × 100",
+          "result": "6.86%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Operating expense ratio",
+          "calculation": "17,140 ÷ 48,000 × 100",
+          "result": "35.7%"
+        }
+      ],
+      "finalResult": {
+        "label": "Cap rate",
+        "value": "6.86% (NOI 30,860; expenses 35.7% of rent)"
+      },
+      "interpretation": "The property returns about 6.9% a year on its price before financing. To judge it, compare with similar properties nearby: a lower cap rate usually means lower risk or higher growth expectations, and a higher one means more income for the price, often with more risk."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Cap rates vary by market and property type. Many residential rentals trade somewhere between 4% and 10%, with lower rates in expensive, stable markets.",
+      "goodVsBadBenchmarks": "A higher cap rate means more income per dollar of price, but it may reflect a riskier location, older building or weaker tenant demand.",
+      "actionableGuidance": "Verify rent and expenses with real records, and stress test the result with higher vacancy and repair costs before relying on the cap rate."
+    },
+    "assumptionsAndLimitations": [
+      "Cap rate ignores financing, so it is not the return on your cash invested when you use a mortgage.",
+      "It is a single-year snapshot and does not include rent growth or price appreciation.",
+      "Expense inputs are estimates; actual costs vary.",
+      "Capital expenditures such as a new roof are not part of NOI unless you include them in maintenance."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate cap rate?",
+        "directAnswer": "Divide net operating income by the purchase price. NOI is rent minus operating expenses. With 30,860 of NOI on a 450,000 property: 30,860 ÷ 450,000 = 6.86%."
+      },
+      {
+        "question": "What is a good cap rate?",
+        "directAnswer": "It depends on the market and risk. Compare properties in the same area and type rather than using one number everywhere."
+      },
+      {
+        "question": "Does cap rate include the mortgage?",
+        "directAnswer": "No. It is calculated as if you paid all cash. Use a cash-on-cash return calculator to include financing."
+      },
+      {
+        "question": "What expenses are included in NOI?",
+        "directAnswer": "Property tax, insurance, maintenance, management and vacancy. Mortgage payments, depreciation and income taxes are excluded."
+      },
+      {
+        "question": "Can a high cap rate be a bad sign?",
+        "directAnswer": "It can be. A high cap rate may indicate higher risk, such as a weak location, older building or unstable tenants."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "Real estate values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "cash-on-cash-return-calculator",
+      "property-cap-rate-sensitivity-calculator",
+      "rental-property-roi-calculator",
+      "gross-rent-multiplier-grm",
+      "operating-expense-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

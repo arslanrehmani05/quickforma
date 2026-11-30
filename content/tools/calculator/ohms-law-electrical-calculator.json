@@ -1,0 +1,277 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ohms-law-electrical-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ohms-law-electrical-calculator",
+    "recordKey": "content/tools/calculator/ohms-law-electrical-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.511Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OhmsLawElectricalCalculator.tsx",
+        "fingerprintSha256": "8214d91652bc089412d84992ef28f2a30e00ba3dfe772d182e9eeba8086563a1",
+        "charCount": 4964,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/physicsEngine.ts",
+        "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
+        "charCount": 5129,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "ohms-law-electrical-calculator",
+    "name": "Ohm's Law & Circuit Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ohms-law-electrical-calculator",
+    "recordKey": "content/tools/calculator/ohms-law-electrical-calculator.json",
+    "category": "science",
+    "subcategory": "science:physics-waves-fields",
+    "pillar": "science",
+    "primaryTopic": "Ohm's law: voltage, current, resistance and power in a simple electrical circuit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Ohm's law",
+      "voltage",
+      "current",
+      "resistance",
+      "power",
+      "watts",
+      "amperes",
+      "ohms"
+    ],
+    "summaryDirectAnswer": "Enter any two of voltage (V), current (I) and resistance (R), leave the third at 0, and the calculator solves for it and also returns the power. Ohm's law is V = I × R and power is P = V × I. With 12 volts and 2 amperes the resistance is 6 ohms and the power is 24 watts.",
+    "seo": {
+      "title": "Ohm's Law Calculator | Voltage, Current, Resistance",
+      "description": "Solve for voltage, current or resistance from any two values using Ohm's law, and get power in watts. Free, runs in your browser.",
+      "keywords": [
+        "ohm's law calculator",
+        "voltage current resistance calculator",
+        "V = IR",
+        "electrical power calculator",
+        "watts volts amps"
+      ],
+      "targetQueries": [
+        "how to use Ohm's law",
+        "how to calculate resistance from voltage and current",
+        "volts amps watts formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Students and hobbyists working on simple DC circuits",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Voltage, current, resistance and power"
+        },
+        {
+          "label": "Input",
+          "value": "Any two of voltage (V), current (A) and resistance (Ω)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Solves Ohm's law for whichever of voltage, current or resistance you leave at zero, and calculates the electrical power from the voltage and current.",
+      "whoShouldUseIt": "Physics and electronics students, electricians in training, makers and hobbyists.",
+      "whenToUseIt": "When choosing a resistor, checking the current in a circuit, or working through a homework problem.",
+      "whyItIsUseful": "It removes rearrangement mistakes and gives the power at the same time, which tells you whether a component can handle the load."
+    },
+    "keyFeatures": [
+      {
+        "title": "Solves for the missing value",
+        "description": "Leave one of the three at 0 and the calculator finds it.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Power included",
+        "description": "Power in watts is shown with every solution.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Rounded to three decimals",
+        "description": "Results are rounded to three decimal places for readability.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose which value to find",
+          "instruction": "Decide whether you need voltage, current or resistance.",
+          "tip": "Leave that field at 0."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the other two values",
+          "instruction": "Type voltage in volts, current in amperes and resistance in ohms, using any two.",
+          "tip": "Convert milliamps to amps first: 250 mA is 0.25 A."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the solution",
+          "instruction": "The missing value and the power are shown.",
+          "tip": "If nothing is shown, check that exactly two values are above zero."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the power",
+          "instruction": "Compare the power in watts with the rating of your components.",
+          "tip": "Choose a resistor rated for at least twice the calculated power."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Ohm's law links voltage, current and resistance in a circuit. It is the starting point for circuit analysis and for selecting components.",
+    "calculationMethodology": "Ohm's law states V = I × R. If voltage and current are given, R = V ÷ I. If voltage and resistance are given, I = V ÷ R. If current and resistance are given, V = I × R. Power is P = V × I. Exactly two of the three values must be positive; results are rounded to three decimal places.",
+    "formula": {
+      "equationText": "V = I × R     I = V ÷ R     R = V ÷ I     P = V × I",
+      "latexExpression": "V = IR, \\qquad P = VI",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Voltage",
+          "description": "Electrical potential difference",
+          "unit": "volts (V)"
+        },
+        {
+          "symbol": "I",
+          "name": "Current",
+          "description": "Flow of charge",
+          "unit": "amperes (A)"
+        },
+        {
+          "symbol": "R",
+          "name": "Resistance",
+          "description": "Opposition to current",
+          "unit": "ohms (Ω)"
+        },
+        {
+          "symbol": "P",
+          "name": "Power",
+          "description": "Rate of energy use",
+          "unit": "watts (W)"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 12 volt supply drawing 2 amperes",
+      "scenarioDescription": "A 12 V supply drives a load that draws 2 A. We want the resistance of the load and the power it uses.",
+      "inputs": [
+        {
+          "name": "voltage",
+          "label": "Voltage (V)",
+          "sampleValue": "12",
+          "unit": "volts"
+        },
+        {
+          "name": "current",
+          "label": "Current (I)",
+          "sampleValue": "2",
+          "unit": "amperes"
+        },
+        {
+          "name": "resistance",
+          "label": "Resistance (R)",
+          "sampleValue": "0 (to solve)",
+          "unit": "ohms"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Choose the formula",
+          "calculation": "Voltage and current are known, so R = V ÷ I",
+          "result": "R = V ÷ I"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Resistance",
+          "calculation": "12 ÷ 2",
+          "result": "6 Ω"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Power",
+          "calculation": "12 × 2",
+          "result": "24 W"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "I × R = 2 × 6",
+          "result": "12 V, matching the supply"
+        }
+      ],
+      "finalResult": {
+        "label": "Resistance and power",
+        "value": "R = 6 Ω and P = 24 W"
+      },
+      "interpretation": "The load behaves as a 6 ohm resistor and uses 24 watts. A resistor in this circuit should be rated for more than 24 W, for example 50 W, to avoid overheating."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Household circuits, battery electronics and power systems span very different ranges, from milliamps in sensors to many amps in appliances. Always check the ratings of your components.",
+      "goodVsBadBenchmarks": "Doubling the voltage across a fixed resistance doubles the current and quadruples the power, because power equals V² ÷ R.",
+      "actionableGuidance": "Work in base units (volts, amperes, ohms) and keep a safety margin on component power ratings."
+    },
+    "assumptionsAndLimitations": [
+      "Ohm's law applies to ohmic (linear) resistances; diodes, LEDs and many semiconductors do not follow it.",
+      "Exactly two values must be positive and the third left at 0.",
+      "It treats the circuit as DC; AC circuits with reactance need impedance.",
+      "This is an educational tool and not a substitute for electrical safety standards."
+    ],
+    "faqs": [
+      {
+        "question": "What is Ohm's law?",
+        "directAnswer": "The voltage across a resistor equals the current through it times its resistance: V = I × R."
+      },
+      {
+        "question": "How do I calculate resistance from voltage and current?",
+        "directAnswer": "Divide the voltage by the current. 12 V ÷ 2 A = 6 Ω."
+      },
+      {
+        "question": "How do I calculate power?",
+        "directAnswer": "Multiply voltage by current: P = V × I. 12 V × 2 A = 24 W."
+      },
+      {
+        "question": "Why do I need to leave one value at zero?",
+        "directAnswer": "The calculator solves for the single unknown, so exactly two values must be entered."
+      },
+      {
+        "question": "Does Ohm's law work for LEDs?",
+        "directAnswer": "Not directly. An LED is not a linear resistor, but you can use Ohm's law for the series resistor that limits its current."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions.",
+      "Do not use this tool as the only check when working with mains voltage or other hazardous circuits."
+    ],
+    "relatedEntityIds": [
+      "capacitance-rc-circuit-calculator",
+      "transformer-voltage-calculator",
+      "work-energy-power-calculator",
+      "energy-consumption-cost-calculator",
+      "wave-frequency-speed-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

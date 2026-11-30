@@ -1,0 +1,290 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "car-loan-payment-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_car-loan-payment-calculator",
+    "recordKey": "content/tools/calculator/car-loan-payment-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.463Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CarLoanPaymentCalculator.tsx",
+        "fingerprintSha256": "a7a42526ca1cc0566a019f11220c9f2806c8f2a7fe5200f893672cd1948a2612",
+        "charCount": 6935,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/autoLoan.ts",
+        "fingerprintSha256": "2de4cf6b03ef30ecd90e3c9d6295a76bc00338605177c4b1a6da12782c04be05",
+        "charCount": 1239,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "car-loan-payment-calculator",
+    "name": "Auto Loan Monthly Payment & Trade-In Interest",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_car-loan-payment-calculator",
+    "recordKey": "content/tools/calculator/car-loan-payment-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:loans-debt",
+    "pillar": "finance",
+    "primaryTopic": "Monthly car loan payment, amount financed, sales tax, trade-in equity and total interest",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "auto loan",
+      "monthly payment",
+      "APR",
+      "loan term",
+      "down payment",
+      "trade-in equity",
+      "negative equity",
+      "sales tax",
+      "amount financed"
+    ],
+    "summaryDirectAnswer": "Enter the vehicle price, down payment, trade-in, sales tax rate, APR and term, and the calculator returns your monthly car payment, the amount financed, total interest and total cost. A 35,000 car with 5,000 down, a 4,000 trade-in (1,000 still owed), 6.5% tax and 5.9% APR over 60 months finances 29,015 and costs about 559.59 a month.",
+    "seo": {
+      "title": "Car Loan Payment Calculator | Monthly Auto Payment",
+      "description": "Calculate your monthly car payment with sales tax, down payment and trade-in equity, plus total interest and total cost. Free.",
+      "keywords": [
+        "car loan calculator",
+        "auto loan payment calculator",
+        "monthly car payment",
+        "trade-in car loan calculator",
+        "car payment with trade in"
+      ],
+      "targetQueries": [
+        "how to calculate a car payment",
+        "car loan calculator with trade-in",
+        "how much car can I afford"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Auto finance",
+      "bestFor": "Car buyers comparing price, down payment, rate and term before visiting a dealer",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Monthly payment, total financed, sales tax, total interest, total vehicle cost"
+        },
+        {
+          "label": "Input",
+          "value": "Price, down payment, trade-in value and balance owed, sales tax rate, APR, term in months"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Works out how much you will finance after tax, down payment and trade-in equity, then applies the standard loan formula to give a fixed monthly payment, the interest you will pay and the total out of pocket.",
+      "whoShouldUseIt": "People shopping for a new or used car, buyers trading in a vehicle, and anyone comparing a 48, 60 or 72-month loan.",
+      "whenToUseIt": "Before negotiating, when deciding between a bigger down payment and a longer term, or when you owe more on your trade-in than it is worth.",
+      "whyItIsUseful": "The sticker price is not the amount you finance. Tax, trade-in equity and interest change the real cost, and a longer term lowers the payment while raising the total interest."
+    },
+    "keyFeatures": [
+      {
+        "title": "Trade-in equity handled correctly",
+        "description": "Positive equity lowers the loan; negative equity (you owe more than the car is worth) is added to it.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Sales tax included",
+        "description": "Tax is charged on the price minus the trade-in value and added to the loan.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total interest and total cost",
+        "description": "See what the loan costs beyond the price of the car.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Nothing you enter leaves your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the price and down payment",
+          "instruction": "Type the vehicle price and the cash you will put down.",
+          "tip": "A larger down payment lowers the loan and the interest."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add your trade-in",
+          "instruction": "Enter the trade-in value and what you still owe on it. If you owe more than it is worth, the shortfall is added to the new loan.",
+          "tip": "Get a written trade-in offer first so the value is realistic."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set tax, rate and term",
+          "instruction": "Enter your sales tax rate, the APR you were quoted and the loan term in months.",
+          "tip": "Compare 48, 60 and 72 months: the payment falls with a longer term but interest rises."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the breakdown",
+          "instruction": "The monthly payment is shown with the amount financed, sales tax, total interest and total vehicle cost.",
+          "tip": "Check that the monthly payment fits comfortably in your budget, not just that it is approved."
+        }
+      ]
+    },
+    "purposeAndUseCases": "A car loan payment depends on four things: how much you finance, the rate, the term and how tax and trade-in are treated. This calculator lets you test those before you sign.",
+    "calculationMethodology": "Sales tax = (price − trade-in value) × tax rate. Trade-in equity = trade-in value − amount owed on it. Amount financed = price + sales tax − down payment − trade-in equity. The monthly payment uses the standard amortization formula with a monthly rate of APR ÷ 12: payment = P × r × (1 + r)^n ÷ ((1 + r)^n − 1). Total interest is the payments added up minus the amount financed.",
+    "formula": {
+      "equationText": "Payment = P × r × (1 + r)^n ÷ ((1 + r)^n − 1)",
+      "latexExpression": "M = P \\cdot \\frac{r(1+r)^n}{(1+r)^n - 1}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Amount financed",
+          "description": "Price + tax − down payment − trade-in equity",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly rate",
+          "description": "APR ÷ 12 ÷ 100",
+          "unit": "per month"
+        },
+        {
+          "symbol": "n",
+          "name": "Number of payments",
+          "description": "Loan term in months",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 35,000 car over 60 months",
+      "scenarioDescription": "A buyer purchases a 35,000 car with 5,000 down. Their trade-in is worth 4,000 and they still owe 1,000 on it. Sales tax is 6.5% and the loan is 5.9% APR over 60 months.",
+      "inputs": [
+        {
+          "name": "price",
+          "label": "Vehicle price",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "downPayment",
+          "label": "Cash down payment",
+          "sampleValue": "5,000",
+          "unit": ""
+        },
+        {
+          "name": "tradeIn",
+          "label": "Trade-in value / amount owed",
+          "sampleValue": "4,000 / 1,000",
+          "unit": ""
+        },
+        {
+          "name": "taxRate",
+          "label": "Sales tax rate",
+          "sampleValue": "6.5",
+          "unit": "%"
+        },
+        {
+          "name": "apr",
+          "label": "APR",
+          "sampleValue": "5.9",
+          "unit": "%"
+        },
+        {
+          "name": "term",
+          "label": "Loan term",
+          "sampleValue": "60",
+          "unit": "months"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sales tax on price minus trade-in",
+          "calculation": "(35,000 − 4,000) × 6.5%",
+          "result": "2,015"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Trade-in equity",
+          "calculation": "4,000 − 1,000",
+          "result": "3,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Amount financed",
+          "calculation": "35,000 + 2,015 − 5,000 − 3,000",
+          "result": "29,015"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly payment",
+          "calculation": "29,015 at 5.9% ÷ 12 over 60 months",
+          "result": "559.59 per month"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly payment",
+        "value": "559.59 for 60 months (financed 29,015; total interest 4,561; total vehicle cost 38,576)"
+      },
+      "interpretation": "Over five years the buyer pays 33,576 on the loan, of which 4,561 is interest, and 38,576 in total including the down payment. Extending the term to 72 months would lower the monthly payment but raise the total interest."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Common loan terms are 36 to 72 months, and some lenders offer longer. Rates depend on credit score, the vehicle and the lender, so compare several offers.",
+      "goodVsBadBenchmarks": "A shorter term and a lower rate both reduce total interest. Longer terms increase the chance of owing more than the car is worth (negative equity).",
+      "actionableGuidance": "Get pre-approved by a bank or credit union to have a rate to compare with the dealer, and decide your budget from the monthly payment plus insurance, fuel and maintenance."
+    },
+    "assumptionsAndLimitations": [
+      "Sales tax is charged on price minus trade-in value, which is the rule in many states but not all. Some states tax the full price.",
+      "Fees such as registration, documentation and add-ons are not included unless you add them to the price.",
+      "The payment assumes a fixed rate and equal monthly payments.",
+      "A real loan offer may differ slightly because of rounding and the day payments start."
+    ],
+    "faqs": [
+      {
+        "question": "How is a car payment calculated?",
+        "directAnswer": "The lender takes the amount financed, the monthly interest rate and the number of months and applies the amortization formula. Here 29,015 at 5.9% APR over 60 months gives about 559.59 a month."
+      },
+      {
+        "question": "How does a trade-in affect my loan?",
+        "directAnswer": "If your trade-in is worth more than you owe, the difference reduces the loan. If you owe more than it is worth, the shortfall (negative equity) is rolled into the new loan and increases it."
+      },
+      {
+        "question": "Is sales tax charged on the trade-in value?",
+        "directAnswer": "In many states you pay tax only on the price minus the trade-in, but some states tax the full price. Check your state rules."
+      },
+      {
+        "question": "Is a longer loan term better?",
+        "directAnswer": "It lowers the monthly payment but increases the total interest and the time you could owe more than the car is worth."
+      },
+      {
+        "question": "How much should I put down?",
+        "directAnswer": "A larger down payment reduces the loan, the interest and the risk of negative equity. Many guides suggest around 20% for a new car, but it depends on your budget."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "The lender's offer, fees and tax rules decide the actual payment."
+    ],
+    "relatedEntityIds": [
+      "simple-savings-goal-calculator",
+      "budget-50-30-20-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "amortization-schedule-extra-payments",
+      "lease-vs-buy-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

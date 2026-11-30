@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "prime-factorization-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_prime-factorization-calculator",
+    "recordKey": "content/tools/calculator/prime-factorization-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.500Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PrimeFactorizationCalculator.tsx",
+        "fingerprintSha256": "9978fa04aec83e2a32251cb522ad24d0af30b7007195910746a9b692e567dd66",
+        "charCount": 3942,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "prime-factorization-calculator",
+    "name": "Prime Factors, GCF & LCM Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_prime-factorization-calculator",
+    "recordKey": "content/tools/calculator/prime-factorization-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Prime factorization of a whole number and the list of all its positive divisors",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "prime factorization",
+      "prime number",
+      "composite number",
+      "divisor",
+      "factor",
+      "exponent",
+      "unique factorization"
+    ],
+    "summaryDirectAnswer": "Enter a whole number greater than 1 and the calculator returns its prime factorization and all of its positive divisors. Every integer above 1 is either prime or a unique product of primes: 360 = 2³ × 3² × 5, and it has 24 divisors.",
+    "seo": {
+      "title": "Prime Factorization Calculator | Factors & Divisors",
+      "description": "Break any whole number into its prime factors and list every divisor. See the exponent form, such as 360 = 2³ × 3² × 5. Free.",
+      "keywords": [
+        "prime factorization calculator",
+        "prime factors",
+        "factor tree",
+        "list of divisors",
+        "is it prime"
+      ],
+      "targetQueries": [
+        "prime factorization of 360",
+        "how to find prime factors",
+        "how to list all divisors of a number"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Number theory",
+      "bestFor": "Students learning factoring, and anyone simplifying fractions or finding divisors",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Prime factorization in exponent form and all positive divisors"
+        },
+        {
+          "label": "Input",
+          "value": "One whole number from 2 up to 100,000,000"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the number by 2 and then by successive odd numbers until only primes remain, and shows the result as a product of primes with exponents. It also lists every positive integer that divides the number exactly.",
+      "whoShouldUseIt": "Students in arithmetic and algebra, teachers, and anyone working with fractions, ratios or number puzzles.",
+      "whenToUseIt": "When simplifying fractions, finding common denominators, checking if a number is prime, or listing divisors.",
+      "whyItIsUseful": "It replaces trial and error with a quick answer and shows the factorization in compact exponent form."
+    },
+    "keyFeatures": [
+      {
+        "title": "Exponent form",
+        "description": "Repeated factors are shown as powers, for example 2³ instead of 2 × 2 × 2.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "All divisors listed",
+        "description": "See every positive whole number that divides evenly into your number.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Large numbers",
+        "description": "Works for integers up to 100,000,000.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter a whole number",
+          "instruction": "Type an integer greater than 1.",
+          "tip": "Decimals are rounded down to a whole number."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the prime factorization",
+          "instruction": "The result shows the primes and their exponents multiplied together.",
+          "tip": "A prime number has a single factor with exponent 1: itself."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the divisors",
+          "instruction": "The list shows every number that divides your input with no remainder.",
+          "tip": "The number of divisors is the product of (exponent + 1) for each prime."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use the result",
+          "instruction": "Use the primes to simplify fractions or to compare the factors of two numbers.",
+          "tip": "Check by multiplying the prime factors back together."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Prime factorization is the foundation for simplifying fractions, finding the greatest common divisor and least common multiple, and many puzzles in number theory.",
+    "calculationMethodology": "The calculator divides by 2 until the number is odd, then tests odd divisors d = 3, 5, 7, … while d × d is no larger than what remains, dividing out each as many times as it fits. Any remainder greater than 1 is itself prime. Divisors are found by testing every integer up to the square root and pairing each with its cofactor.",
+    "formula": {
+      "equationText": "n = p₁^a₁ × p₂^a₂ × … × pₖ^aₖ     Number of divisors = (a₁ + 1)(a₂ + 1)…(aₖ + 1)",
+      "latexExpression": "n = p_1^{a_1} p_2^{a_2} \\cdots p_k^{a_k}, \\quad d(n) = \\prod (a_i + 1)",
+      "variables": [
+        {
+          "symbol": "pᵢ",
+          "name": "Prime factor",
+          "description": "A prime that divides n",
+          "unit": ""
+        },
+        {
+          "symbol": "aᵢ",
+          "name": "Exponent",
+          "description": "How many times pᵢ divides n",
+          "unit": ""
+        },
+        {
+          "symbol": "d(n)",
+          "name": "Divisor count",
+          "description": "Number of positive divisors",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Factorizing 360",
+      "scenarioDescription": "A student wants the prime factors and all divisors of 360.",
+      "inputs": [
+        {
+          "name": "number",
+          "label": "Integer to factorize",
+          "sampleValue": "360",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Divide out 2s",
+          "calculation": "360 ÷ 2 = 180 ÷ 2 = 90 ÷ 2 = 45",
+          "result": "Three 2s: 2³"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide out 3s",
+          "calculation": "45 ÷ 3 = 15 ÷ 3 = 5",
+          "result": "Two 3s: 3²"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Remaining prime",
+          "calculation": "5 is prime",
+          "result": "5¹"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Divisors",
+          "calculation": "divisor count = (3 + 1)(2 + 1)(1 + 1) = 24",
+          "result": "1, 2, 3, 4, 5, 6, 8, 9, 10, 12, 15, 18, 20, 24, 30, 36, 40, 45, 60, 72, 90, 120, 180, 360"
+        }
+      ],
+      "finalResult": {
+        "label": "Prime factorization",
+        "value": "360 = 2³ × 3² × 5 (24 divisors)"
+      },
+      "interpretation": "Multiplying back gives 8 × 9 × 5 = 360. Because 360 has many small prime factors it has many divisors, which is why it was historically used for the degrees in a circle."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Prime numbers (2, 3, 5, 7, 11, …) have exactly two divisors: 1 and themselves. Numbers with many small prime factors have many divisors.",
+      "goodVsBadBenchmarks": "If the factorization shows only one prime with exponent 1, the number is prime. Otherwise it is composite.",
+      "actionableGuidance": "Use the prime factors to cancel common factors in a fraction, and use the divisor list to find all the ways to split a quantity evenly."
+    },
+    "assumptionsAndLimitations": [
+      "The input must be a whole number greater than 1, up to 100,000,000.",
+      "Decimals are rounded down to an integer.",
+      "The tool lists prime factors and divisors; it does not compute GCF or LCM of two numbers.",
+      "Very large numbers beyond the limit are not supported."
+    ],
+    "faqs": [
+      {
+        "question": "What is prime factorization?",
+        "directAnswer": "Writing a number as a product of prime numbers. Every integer greater than 1 has exactly one such factorization, apart from order."
+      },
+      {
+        "question": "How do I find the prime factors of a number?",
+        "directAnswer": "Divide by the smallest prime that fits, repeat with the quotient, and continue until you reach 1. For 360: 2, 2, 2, 3, 3, 5."
+      },
+      {
+        "question": "How do I know if a number is prime?",
+        "directAnswer": "It is prime if it has no divisors other than 1 and itself. The calculator shows a single prime factor in that case."
+      },
+      {
+        "question": "How many divisors does a number have?",
+        "directAnswer": "Add 1 to each exponent in the prime factorization and multiply. For 2³ × 3² × 5: 4 × 3 × 2 = 24."
+      },
+      {
+        "question": "Is 1 a prime number?",
+        "directAnswer": "No. A prime has exactly two distinct positive divisors, and 1 has only one."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "factorial-calculator",
+      "ratio-proportion-calculator",
+      "permutation-combination-calculator",
+      "scientific-notation-calculator",
+      "sequence-series-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

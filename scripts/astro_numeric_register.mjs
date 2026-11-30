@@ -1,5 +1,8 @@
 /**
- * Builds astro/registry/numeric-verification.json from the browser results (numeric-verification-results.generated.json) plus the reviewed findings below.
+ * Builds astro/registry/numeric-verification.json from the CURRENT browser results plus the reviewed findings below.
+ * Refresh the results first (needs the built site served on :4399 and Chrome on :9333, see scripts/dev/browser/cdp.mjs):
+ *   ASTRO_URL=http://127.0.0.1:4399 node scripts/dev/browser/verify_numeric.mjs --json astro/registry/numeric-verification-results.generated.json
+ * Then run this script. A tool whose earlier defect/stale/input-broken status has been corrected on main and whose reference cases all pass now reads verified-pending-signoff.
  * Status vocabulary: verified-pending-signoff (all reference cases pass, source reviewed, limitations listed; NOT an expert sign-off),
  * partial (only the default state could be checked), defect (a case fails because of a component or content error), stale (correct for an old tax year),
  * input-broken (typed input is overwritten, tool unusable; default-state arithmetic checked only).
@@ -32,9 +35,10 @@ const F = {
   'real-estate-debt-yield-calculator': ['input-broken', 'Typed input is overwritten. Default arithmetic correct.'],
   'annual-bonus-tax-withholding-calculator': ['input-broken', 'Typed input is overwritten. Default arithmetic correct. Not handled: 37% mandatory rate above 1,000,000; Social Security wage-base cap; Additional Medicare.'],
   'hsa-triple-tax-advantage-calculator': ['input-broken', 'Typed input is overwritten. Default arithmetic correct. Default contribution 4,150 is the 2024 limit (2026 self-only 4,400); FICA saving applies only to payroll-deducted contributions.'],
+  'ebay-final-value-fee-calculator': ['verified-pending-signoff', 'Fee schedule as read on eBay\'s selling-fees page 2026-11-21 (undated; re-check on a schedule). The assumed 10% Top Rated discount is unconfirmed and off by default. Category exceptions, surcharges, store fees and sales-tax rules by state are not modelled.'],
   'side-hustle-tax-calculator': ['input-broken', 'Typed input is overwritten. Default correct. SE tax applies 15.3% to all earnings (no Social Security wage-base cap, no 400 minimum); income tax uses one marginal rate on all profit.'],
 };
-// Corrections prepared on LOCAL branches (not pushed, not merged, not deployed) from production 86c831d. status above is the measured state of the migration/production code.
+// Ids whose defect/stale/input-broken status recorded below was corrected on main (see docs/numeric-corrections/ and astro/INPUT-DEFECT-FIX-REPORT.md).
 const FIX = {
   'payroll-tax-estimator': ['fix/numeric-corrections', '8ade9be'], 'take-home-pay-paycheck-calculator': ['fix/numeric-corrections', '96a61be'], 'loan-payoff-calculator': ['fix/numeric-corrections', '414f7ca'],
   'gpa-scale-converter': ['fix/numeric-corrections', '26f2531'], 'employee-cost-to-employer-calculator': ['fix/numeric-corrections', '6b497db'], 'sba-7a-loan-calculator': ['fix/numeric-corrections', '9952912'],
@@ -42,8 +46,11 @@ const FIX = {
   'mortgage-refinance-break-even-calculator': ['hotfix/input-onvaluechange', '02a729b'], 'real-estate-debt-yield-calculator': ['hotfix/input-onvaluechange', '02a729b'], 'annual-bonus-tax-withholding-calculator': ['hotfix/input-onvaluechange', '02a729b'],
   'hsa-triple-tax-advantage-calculator': ['hotfix/input-onvaluechange', '02a729b'], 'side-hustle-tax-calculator': ['fix/numeric-corrections', 'e90f87a'],
 };
-const rows = results.map((r) => ({ id: r.id, tier: r.tier, status: F[r.id]?.[0] ?? 'unreviewed', casesPassed: r.passed, casesTotal: r.cases.length, failedCases: r.cases.filter((c) => !c.ok).map((c) => c.name), findings: F[r.id]?.[1] ?? '', sources: r.sources, checkedOn: new Date().toISOString().slice(0, 10), signedOffBy: null, reviewStatus: 'pending_external_review', fixPrepared: FIX[r.id] ? { branch: FIX[r.id][0], commit: FIX[r.id][1], note: 'local branch only; not merged or deployed; browser verification on the integrated build pending; reviewer sign-off pending' } : null }));
+const RESOLVED = new Set(['defect', 'stale', 'input-broken']);
+const statusOf = (r) => { const f = F[r.id]; if (!f) return 'unreviewed'; return RESOLVED.has(f[0]) && FIX[r.id] && r.passed === r.cases.length ? 'verified-pending-signoff' : f[0]; };
+const noteOf = (r) => { const f = F[r.id]; if (!f) return ''; return RESOLVED.has(f[0]) && FIX[r.id] && r.passed === r.cases.length ? `Resolved on main (docs/numeric-corrections/${r.id}.md; all reference cases pass on the current build). Earlier finding, kept for history: ${f[1]}` : f[1]; };
+const rows = results.map((r) => ({ id: r.id, tier: r.tier, status: statusOf(r), casesPassed: r.passed, casesTotal: r.cases.length, failedCases: r.cases.filter((c) => !c.ok).map((c) => c.name), findings: noteOf(r), sources: r.sources, checkedOn: new Date().toISOString().slice(0, 10), signedOffBy: null, reviewStatus: 'pending_external_review', correctedOnMain: Boolean(FIX[r.id]) }));
 const count = (s) => rows.filter((r) => r.status === s).length;
-const out = { note: 'Generated by scripts/astro_numeric_register.mjs. "verified-pending-signoff" is NOT an expert sign-off: signedOffBy stays null until a qualified reviewer approves.', summary: { pendingExternalReview: rows.filter((r) => r.reviewStatus === 'pending_external_review').length, fixPreparedOnLocalBranch: rows.filter((r) => r.fixPrepared).length, tools: rows.length, 'verified-pending-signoff': count('verified-pending-signoff'), partial: count('partial'), defect: count('defect'), stale: count('stale'), 'input-broken': count('input-broken'), cases: `${rows.reduce((s, r) => s + r.casesPassed, 0)}/${rows.reduce((s, r) => s + r.casesTotal, 0)} pass` }, rows };
+const out = { note: 'Generated by scripts/astro_numeric_register.mjs. "verified-pending-signoff" is NOT an expert sign-off: signedOffBy stays null until a qualified reviewer approves.', summary: { pendingExternalReview: rows.filter((r) => r.reviewStatus === 'pending_external_review').length, correctedOnMain: rows.filter((r) => r.correctedOnMain).length, tools: rows.length, 'verified-pending-signoff': count('verified-pending-signoff'), partial: count('partial'), defect: count('defect'), stale: count('stale'), 'input-broken': count('input-broken'), cases: `${rows.reduce((s, r) => s + r.casesPassed, 0)}/${rows.reduce((s, r) => s + r.casesTotal, 0)} pass` }, rows };
 fs.writeFileSync('astro/registry/numeric-verification.json', JSON.stringify(out, null, 1) + '\n');
 console.log(out.summary);

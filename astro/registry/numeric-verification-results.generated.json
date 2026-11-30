@@ -23,23 +23,23 @@
    },
    {
     "name": "INPUT DEFECT: bonus 40,000, state 5% = net 27,540",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "NET TAKE-HOME BONUS",
       "expected": 26140,
-      "got": 70,
+      "got": 26140,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT: inputs cannot be edited. Also out of scope but unhandled: over $1M the federal rate must be 37% on the excess; SS wage-base cap not applied"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "bad-debt-allowance-calculator",
@@ -292,23 +292,23 @@
    },
    {
     "name": "INPUT DEFECT: NOI 120,000 / DS 80,000 = 1.50",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "ACTUAL PROPERTY DSCR",
       "expected": 1.5,
-      "got": 0,
+      "got": 1.5,
       "tol": 0.01,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT: inputs cannot be edited"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "debt-snowball-avalanche-calculator",
@@ -531,6 +531,62 @@
   "failed": 0
  },
  {
+  "id": "ebay-final-value-fee-calculator",
+  "tier": "A1",
+  "sources": [
+   "eBay US \"most categories\" final value fee as read on eBay's selling-fees page 2026-11-21 (undated): 13.6% of the sale total up to $7,500 + 2.35% above, plus $0.40 per order over $10 ($0.30 at $10 or less); the fee base includes sales tax eBay collects. The assumed Top Rated discount is unconfirmed and off by default."
+  ],
+  "cases": [
+   {
+    "name": "default: 85 + 10 shipping, cost 30, label 8.50, ads 3%, no tax, no discount",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Net Take-Home Profit",
+      "expected": 40.33,
+      "got": 40.33,
+      "tol": 0.01,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "sales tax 10 raises the fee base to 105 (revenue unchanged)",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Net Take-Home Profit",
+      "expected": 38.97,
+      "got": 38.97,
+      "tol": 0.01,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "order of 10 or less pays the 0.30 order fee",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Net Take-Home Profit",
+      "expected": 8.34,
+      "got": 8.34,
+      "tol": 0.01,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   }
+  ],
+  "passed": 3,
+  "failed": 0
+ },
+ {
   "id": "employee-cost-to-employer-calculator",
   "tier": "A1",
   "sources": [
@@ -570,19 +626,19 @@
    },
    {
     "name": "175,000 (between the 2024 and 2026 wage bases)",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "TOTAL TRUE COST TO EMPLOYER",
       "expected": 205349.5,
-      "got": 204953,
+      "got": 205350,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
-    "note": "STALE: the tool caps Social Security at the 2024 base of $168,600; 2026 base is $184,500 (understates by about $400)"
+    "note": "was STALE before the correction: the tool capped Social Security at the 2024 base of $168,600"
    },
    {
     "name": "60,000",
@@ -600,8 +656,8 @@
     "textContains": []
    }
   ],
-  "passed": 3,
-  "failed": 1
+  "passed": 4,
+  "failed": 0
  },
  {
   "id": "final-grade-calculator",
@@ -676,15 +732,15 @@
    },
    {
     "name": "A- average (3.67) converts to 3.67 on the 4.33 scale",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "4.33 Scale",
       "expected": 3.67,
-      "got": 3.97,
+      "got": 3.67,
       "tol": 0.02,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
@@ -692,23 +748,23 @@
    },
    {
     "name": "B average (3.0) converts to 3.0 on the 4.33 scale",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "4.33 Scale",
       "expected": 3,
-      "got": 3.25,
+      "got": 3,
       "tol": 0.02,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT (methodology): proportional scaling gives 3.25"
    }
   ],
-  "passed": 1,
-  "failed": 2
+  "passed": 3,
+  "failed": 0
  },
  {
   "id": "hsa-triple-tax-advantage-calculator",
@@ -718,21 +774,21 @@
   ],
   "cases": [
    {
-    "name": "default 4,150 @ 7.5% for 20 years",
+    "name": "default 4,400 (2026 self-only limit, Rev. Proc. 2025-19) @ 7.5% for 20 years",
     "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "FUTURE HSA WEALTH",
-      "expected": 179714.4275,
-      "got": 179714,
+      "expected": 190540.5979,
+      "got": 190541,
       "tol": 1,
       "ok": true
      },
      {
       "near": "ANNUAL TAX SAVED UPFRONT",
-      "expected": 1313.475,
-      "got": 1313,
+      "expected": 1392.6,
+      "got": 1393,
       "tol": 1,
       "ok": true
      }
@@ -741,23 +797,23 @@
    },
    {
     "name": "INPUT DEFECT: 4,400 @ 6% for 30 years",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "FUTURE HSA WEALTH",
       "expected": 347856.0193,
-      "got": 100,
+      "got": 347856,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT: inputs cannot be edited; the default contribution is the 2024 limit"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "loan-payoff-calculator",
@@ -837,15 +893,15 @@
    },
    {
     "name": "0% promotional loan: 15,000 @ 0% paying 400 = 38 months",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Payoff Timeline",
       "expected": 38,
-      "got": null,
+      "got": 38,
       "tol": 0,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
@@ -853,22 +909,22 @@
    },
    {
     "name": "0% interest, 1,200 paying 100 = 12 months",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Payoff Timeline",
       "expected": 12,
-      "got": null,
+      "got": 12,
       "tol": 0,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": []
    }
   ],
-  "passed": 5,
-  "failed": 2
+  "passed": 7,
+  "failed": 0
  },
  {
   "id": "mortgage-loan-calculator",
@@ -1017,23 +1073,23 @@
    },
    {
     "name": "INPUT DEFECT: payments 2,000 -> 1,800, costs 4,000 = 20 months",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "MONTHLY CASH SAVINGS",
       "expected": 200,
-      "got": 0,
+      "got": 200,
       "tol": 0.01,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT: inputs cannot be edited"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "overtime-pay-calculator",
@@ -1059,23 +1115,23 @@
    },
    {
     "name": "INPUT DEFECT: setting the wage to 12 must give 570 for 45 h (DOL-style)",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "TOTAL WEEKLY GROSS PAY",
       "expected": 570,
-      "got": 0,
+      "got": 570,
       "tol": 0.01,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT: typing any value resets the wage to 1 and hours to 0 (event object used as a value)"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "payroll-tax-estimator",
@@ -1086,100 +1142,83 @@
   ],
   "cases": [
    {
-    "name": "2024 rules: 5,000 monthly",
-    "ok": true,
-    "setupErrors": [],
-    "checks": [
-     {
-      "near": "Annualized Net Take-Home:",
-      "expected": 50194,
-      "got": 50194,
-      "tol": 1,
-      "ok": true
-     }
-    ],
-    "textContains": []
-   },
-   {
-    "name": "2024 rules: 2,500 bi-weekly (65,000/yr)",
-    "ok": true,
-    "setupErrors": [],
-    "checks": [
-     {
-      "near": "Annualized Net Take-Home:",
-      "expected": 53886.5,
-      "got": 53887,
-      "tol": 1,
-      "ok": true
-     }
-    ],
-    "textContains": []
-   },
-   {
-    "name": "2024 rules: 150,000 annual",
-    "ok": true,
-    "setupErrors": [],
-    "checks": [
-     {
-      "near": "Annualized Net Take-Home:",
-      "expected": 112986.5,
-      "got": 112987,
-      "tol": 1,
-      "ok": true
-     }
-    ],
-    "textContains": []
-   },
-   {
-    "name": "2024 rules: 250,000 annual (SS cap + additional Medicare)",
-    "ok": true,
-    "setupErrors": [],
-    "checks": [
-     {
-      "near": "Annualized Net Take-Home:",
-      "expected": 182457.3,
-      "got": 182457,
-      "tol": 1,
-      "ok": true
-     }
-    ],
-    "textContains": []
-   },
-   {
     "name": "2026 rules: 5,000 monthly",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Annualized Net Take-Home:",
       "expected": 50390,
-      "got": 50194,
+      "got": 50390,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
-    "textContains": [],
-    "note": "STALE: the tool applies tax year 2024 parameters; for 2026 the standard deduction is $16,100 and brackets changed"
+    "textContains": []
    },
    {
-    "name": "2026 rules: 250,000 annual",
-    "ok": false,
+    "name": "2026 rules: 2,500 bi-weekly (65,000/yr)",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Annualized Net Take-Home:",
+      "expected": 54407.5,
+      "got": 54408,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "2026 rules: 150,000 annual",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Annualized Net Take-Home:",
+      "expected": 113791,
+      "got": 113791,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "2026 rules: 250,000 annual (SS cap + additional Medicare)",
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Annualized Net Take-Home:",
       "expected": 183182,
-      "got": 182457,
+      "got": 183182,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
-    "textContains": [],
-    "note": "STALE: SS wage base 2026 is $184,500, not $168,600"
+    "textContains": []
+   },
+   {
+    "name": "2026 rules: 30,000 annual (12% bracket)",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Annualized Net Take-Home:",
+      "expected": 26285,
+      "got": 26285,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
    }
   ],
-  "passed": 4,
-  "failed": 2
+  "passed": 5,
+  "failed": 0
  },
  {
   "id": "pto-calculator",
@@ -1333,23 +1372,23 @@
    },
    {
     "name": "INPUT DEFECT: NOI 300,000 / loan 3,000,000 = 10%",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "PROPERTY DEBT YIELD",
       "expected": 10,
-      "got": 100,
+      "got": 10,
       "tol": 0.01,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT: inputs cannot be edited"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "salary-hourly-converter",
@@ -1555,18 +1594,18 @@
   "id": "sba-7a-loan-calculator",
   "tier": "A1",
   "sources": [
-   "SBA 7(a) FY2026 upfront guaranty fee schedule (SBA Information Notice 5000-872051 as reported by secondary sources; the sources disagree on the first tier; NOT confirmed against the SBA text): fee = percentage of the GUARANTEED portion"
+   "SBA Information Notice 5000-881797 (FY2027, effective Oct 1, 2026): fee = tier percentage x GUARANTEED portion; sba.gov: guaranty up to 85% (<= $150,000) / 75% (above)"
   ],
   "cases": [
    {
-    "name": "payment arithmetic given the tool's own fee (500k, 11.25%, 10y, fee 15,000, packaging 5,000)",
+    "name": "payment on loan + corrected fee 11,250 + packaging 5,000 (500k, 11.25%, 10y)",
     "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "MONTHLY PAYMENT (P&I)",
-      "expected": 7236.7852,
-      "got": 7236.79,
+      "expected": 7184.5969,
+      "got": 7184.6,
       "tol": 0.02,
       "ok": true
      }
@@ -1575,39 +1614,39 @@
    },
    {
     "name": "FEE RULE: 500,000 loan, 75% guaranteed, 3% fee on the guaranteed portion = 11,250",
-    "ok": false,
-    "setupErrors": [],
-    "checks": [
-     {
-      "near": "SBA Guaranty Fee:",
-      "expected": 11250,
-      "got": 15000,
-      "tol": 1,
-      "ok": false
-     }
-    ],
-    "textContains": [],
-    "note": "KNOWN DEFECT (high suspicion): the component applies 3% to the whole loan = 15,000"
-   },
-   {
-    "name": "small loan 100,000 (tool shows 0 fee)",
     "ok": true,
     "setupErrors": [],
     "checks": [
      {
-      "near": "SBA Guaranty Fee:",
-      "expected": 0,
-      "got": 0,
+      "near": "SBA Guaranty Fee",
+      "expected": 11250,
+      "got": 11250,
       "tol": 1,
       "ok": true
      }
     ],
     "textContains": [],
-    "note": "UNVERIFIED: FY2026 sources disagree on whether loans of 150,000 or less carry a fee"
+    "note": "was a defect: the component applied 3% to the whole loan = 15,000"
+   },
+   {
+    "name": "small loan 100,000: 85% guaranteed x 2% = 1,700",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "SBA Guaranty Fee",
+      "expected": 1700,
+      "got": 1700,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": [],
+    "note": "was 0 before the correction; SBA Information Notice 5000-881797"
    }
   ],
-  "passed": 2,
-  "failed": 1
+  "passed": 3,
+  "failed": 0
  },
  {
   "id": "severance-pay-calculator",
@@ -1647,38 +1686,39 @@
    },
    {
     "name": "INPUT DEFECT: inputs cannot be edited (event used as a value)",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "SEVERANCE DURATION",
       "expected": 6,
-      "got": 1,
+      "got": 6,
       "tol": 0.05,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
     "note": "KNOWN DEFECT; ALSO a 1-week minimum is forced in code (Math.max(1, years x weeks)), so 0 years of service would show 1 week"
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 2,
+  "failed": 0
  },
  {
   "id": "side-hustle-tax-calculator",
   "tier": "A1",
   "sources": [
-   "IRS Schedule SE: SE tax = 15.3% on 92.35% of net earnings, Social Security part (12.4%) only up to the wage base (2026: $184,500), no SE tax under $400 net"
+   "IRS Schedule SE (Form 1040) 2026: 92.35%; 12.4% on the smaller of SE earnings or ($184,500 minus Social Security wages from other employment); 2.9% Medicare; $400 minimum",
+   "IRS Form 8959 Part II: Additional Medicare Tax 0.9% (shown separately)"
   ],
   "cases": [
    {
-    "name": "default 36,000 - 6,500 net 29,500: SE tax 4,168",
+    "name": "default 36,000 - 6,500 net 29,500: SE tax 4,168.22",
     "ok": true,
     "setupErrors": [],
     "checks": [
      {
-      "near": "SELF-EMPLOYMENT TAX (15.3%)",
+      "near": "SELF-EMPLOYMENT TAX",
       "expected": 4168.2172,
       "got": 4168,
       "tol": 1,
@@ -1688,41 +1728,71 @@
     "textContains": []
    },
    {
-    "name": "INPUT DEFECT + CAP: 250,000 net, SE tax with the wage-base cap",
-    "ok": false,
+    "name": "250,000 net, no other wages: 29,573.375 (was 35,324 with a flat 15.3%)",
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
-      "near": "SELF-EMPLOYMENT TAX (15.3%)",
+      "near": "SELF-EMPLOYMENT TAX",
       "expected": 29573.375,
-      "got": 0,
+      "got": 29573,
       "tol": 1,
-      "ok": false
+      "ok": true
      }
     ],
     "textContains": [],
-    "note": "KNOWN DEFECTS: inputs cannot be edited; and the component applies 15.3% to all earnings (no Social Security cap), overstating SE tax at high income"
+    "note": "reference reproduced two ways in tests/calculators/selfEmploymentTax.test.ts"
+   },
+   {
+    "name": "100,000 net with 100,000 of W-2 Social Security wages: 13,156.15",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "SELF-EMPLOYMENT TAX",
+      "expected": 13156.15,
+      "got": 13156,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
+   },
+   {
+    "name": "W-2 wages at the base: only Medicare on 50,000 net = 1,339.08",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "SELF-EMPLOYMENT TAX",
+      "expected": 1339.075,
+      "got": 1339,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
    }
   ],
-  "passed": 1,
-  "failed": 1
+  "passed": 4,
+  "failed": 0
  },
  {
   "id": "take-home-pay-paycheck-calculator",
   "tier": "A1",
   "sources": [
-   "IRS Rev. Proc. 2023-34 (tax year 2024 Single: brackets 10/12/22/24/32/35/37%, standard deduction $14,600); SSA wage base $168,600 (2024); the tool states \"simplified 2024 brackets for Single\""
+   "IRS Rev. Proc. 2025-32 (tax year 2026 Single: Table 3 brackets, standard deduction $16,100); IRS Publication 15 (2026): Social Security 6.2% to $184,500, Medicare 1.45%; IRC 3101(b)(2): Additional Medicare 0.9% over $200,000"
   ],
   "cases": [
    {
-    "name": "60,000 / 0% state (taxable in the 12% bracket: passes)",
+    "name": "60,000 / 0% state",
     "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Federal Tax (yr):",
-      "expected": 5216,
-      "got": 5216,
+      "expected": 5020,
+      "got": 5020,
       "tol": 1,
       "ok": true
      },
@@ -1744,16 +1814,16 @@
     "textContains": []
    },
    {
-    "name": "85,000 / 4,500 / 4,000 (default): 22% bracket",
-    "ok": false,
+    "name": "85,000 / 4.5% / 4,000 pre-tax (default)",
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Federal Tax (yr):",
-      "expected": 9661,
-      "got": 9629,
+      "expected": 8990,
+      "got": 8990,
       "tol": 1,
-      "ok": false
+      "ok": true
      },
      {
       "near": "State Tax (yr):",
@@ -1770,20 +1840,19 @@
       "ok": true
      }
     ],
-    "textContains": [],
-    "note": "KNOWN DEFECT: component base for the 22% bracket is 5,394 instead of 5,426 (-$32)"
+    "textContains": []
    },
    {
-    "name": "120,000: 24% bracket",
-    "ok": false,
+    "name": "120,000: 22% bracket",
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Federal Tax (yr):",
-      "expected": 18338.5,
-      "got": 15848,
+      "expected": 17570,
+      "got": 17570,
       "tol": 1,
-      "ok": false
+      "ok": true
      },
      {
       "near": "State Tax (yr):",
@@ -1800,20 +1869,19 @@
       "ok": true
      }
     ],
-    "textContains": [],
-    "note": "KNOWN DEFECT: component base for the 24% bracket is 14,678 instead of 17,168.50 (-$2,490)"
+    "textContains": []
    },
    {
     "name": "150,000 with 10,000 pre-tax",
-    "ok": false,
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Federal Tax (yr):",
-      "expected": 23138.5,
-      "got": 20648,
+      "expected": 22334,
+      "got": 22334,
       "tol": 1,
-      "ok": false
+      "ok": true
      },
      {
       "near": "State Tax (yr):",
@@ -1830,20 +1898,19 @@
       "ok": true
      }
     ],
-    "textContains": [],
-    "note": "KNOWN DEFECT: same bracket error"
+    "textContains": []
    },
    {
-    "name": "250,000: 32%/35% brackets",
-    "ok": false,
+    "name": "250,000: 32% bracket, SS cap, additional Medicare",
+    "ok": true,
     "setupErrors": [],
     "checks": [
      {
       "near": "Federal Tax (yr):",
-      "expected": 53014.5,
-      "got": 47048,
+      "expected": 51304,
+      "got": 51304,
       "tol": 1,
-      "ok": false
+      "ok": true
      },
      {
       "near": "State Tax (yr):",
@@ -1854,14 +1921,13 @@
      },
      {
       "near": "FICA (SS & Medicare):",
-      "expected": 14078.2,
-      "got": 14078,
+      "expected": 15514,
+      "got": 15514,
       "tol": 1,
       "ok": true
      }
     ],
-    "textContains": [],
-    "note": "KNOWN DEFECT: no brackets above 24% (fed tax understated)"
+    "textContains": []
    },
    {
     "name": "30,000: 12% bracket",
@@ -1870,8 +1936,8 @@
     "checks": [
      {
       "near": "Federal Tax (yr):",
-      "expected": 1616,
-      "got": 1616,
+      "expected": 1420,
+      "got": 1420,
       "tol": 1,
       "ok": true
      },
@@ -1891,10 +1957,39 @@
      }
     ],
     "textContains": []
+   },
+   {
+    "name": "700,000: 37% bracket",
+    "ok": true,
+    "setupErrors": [],
+    "checks": [
+     {
+      "near": "Federal Tax (yr):",
+      "expected": 209000.25,
+      "got": 209000,
+      "tol": 1,
+      "ok": true
+     },
+     {
+      "near": "State Tax (yr):",
+      "expected": 0,
+      "got": 0,
+      "tol": 1,
+      "ok": true
+     },
+     {
+      "near": "FICA (SS & Medicare):",
+      "expected": 26089,
+      "got": 26089,
+      "tol": 1,
+      "ok": true
+     }
+    ],
+    "textContains": []
    }
   ],
-  "passed": 2,
-  "failed": 4
+  "passed": 7,
+  "failed": 0
  },
  {
   "id": "total-compensation-calculator",

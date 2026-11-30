@@ -27,7 +27,8 @@ const NOT_INDEXED = new Set(['/404', '/studio']);
 const ALIASES = new Map([['/tools/science', '/science'], ['/tools/developers', '/developers']]);
 const stripScripts = (html: string) => html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<style[\s\S]*?<\/style>/g, '');
 
-describe.skipIf(!built)('Built site: every page meets the SEO contract', () => {
+// In CI the build must exist: a missing dist-astro must fail, not skip the whole site contract.
+describe.skipIf(!built && !process.env.CI)('Built site: every page meets the SEO contract', () => {
   const files = built ? walk(dist) : [];
   const pages = files.map((f) => ({ url: urlOf(f), html: fs.readFileSync(f, 'utf8') }));
   const indexable = pages.filter((p) => !NOT_INDEXED.has(p.url));

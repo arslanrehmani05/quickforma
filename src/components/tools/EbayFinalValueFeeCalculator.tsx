@@ -12,12 +12,14 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
   const [itemCost, setItemCost] = useState<number>(30);
   const [actualShippingCost, setActualShippingCost] = useState<number>(8.5);
   const [promotedRate, setPromotedRate] = useState<number>(3); // 3%
-  const [isTopRated, setIsTopRated] = useState<boolean>(true); // 10% discount on FVF
+  const [salesTax, setSalesTax] = useState<number>(0); // sales tax eBay collects on the order: part of eBay's fee base, not seller revenue
+  const [isTopRated, setIsTopRated] = useState<boolean>(false); // assumed 10% discount: NOT confirmed on eBay's fee page, so it is off by default
 
   const totalOrderPaid = (itemPrice || 0) + (shippingCharged || 0);
   // eBay US "most categories" schedule as read on eBay's fee page 2026-11-21: 13.6% up to $7,500 + 2.35% above, plus $0.30 (order <= $10) or $0.40 (order > $10).
   // See src/utils/calculators/ebayFees.ts for the source, date and what is not modelled (category exceptions, surcharges).
-  let finalValueFee = ebayFinalValueFee(totalOrderPaid).total;
+  // eBay's fee base is the total amount of the sale: item + shipping + any sales tax eBay collects (source: ebayFees.ts).
+  let finalValueFee = ebayFinalValueFee(totalOrderPaid + Math.max(0, salesTax || 0)).total;
   if (isTopRated) {
     finalValueFee *= 0.90; // optional 10% discount: NOT confirmed on eBay's fee page; kept as an explicit user toggle
   }
@@ -44,7 +46,8 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
             setItemCost(30);
             setActualShippingCost(8.5);
             setPromotedRate(3);
-            setIsTopRated(true);
+            setSalesTax(0);
+            setIsTopRated(false);
           }} />
         </div>
 
@@ -58,6 +61,7 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
               <InputField label="Product Cost (COGS) ($)" type="number" prefix="$" value={itemCost} onChange={(e) => setItemCost(Number(e.target.value))} />
               <InputField label="Actual Shipping & Label ($)" type="number" prefix="$" value={actualShippingCost} onChange={(e) => setActualShippingCost(Number(e.target.value))} />
             </div>
+            <InputField label="Sales Tax Collected by eBay ($)" type="number" prefix="$" min={0} value={salesTax} onChange={(e) => setSalesTax(Number(e.target.value))} helpText="eBay charges its fee on the sale total including sales tax it collects. Enter 0 if unsure; the tax itself is not your revenue." />
             <InputField label="Promoted Listings Ad Rate (%)" type="number" suffix="%" value={promotedRate} onChange={(e) => setPromotedRate(Number(e.target.value))} />
             <div className="flex items-center gap-2 pt-1">
               <input
@@ -67,7 +71,7 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
                 onChange={(e) => setIsTopRated(e.target.checked)}
                 className="w-4 h-4 rounded text-indigo-600 accent-indigo-600"
               />
-              <label htmlFor="topRatedCheck" className="text-xs font-semibold text-slate-700">Top Rated Plus Seller (10% discount on FVF, unconfirmed: turn off to match eBay's published fees)</label>
+              <label htmlFor="topRatedCheck" className="text-xs font-semibold text-slate-700">Assume a 10% Top Rated discount on fees (unconfirmed: eBay's published fee page does not list it, so this is off by default)</label>
             </div>
           </div>
 

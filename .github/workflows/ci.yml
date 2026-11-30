@@ -1,0 +1,34 @@
+name: CI
+
+# Builds the real production site (the same command Vercel runs) and runs the type check and the full test suite against it.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CI: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # tests compare protected files against historical commits
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Type check
+        run: npm run typecheck
+      - name: Production build (npm run build = sitemap + sitemap guard + Astro build)
+        run: npm run build
+      - name: Tool registry audit
+        run: python3 scripts/verify_tool_templates.py
+      - name: Tests (built-site contracts run against dist-astro)
+        run: npx vitest run

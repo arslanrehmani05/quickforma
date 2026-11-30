@@ -4,12 +4,16 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "npm run astro:dev",
+    "dev:legacy": "vite",
+    "build": "npm run build:sitemap && node scripts/check-sitemap.mjs && npm run astro:build",
+    "build:legacy": "npm run build:sitemap && tsc && vite build",
     "build:sitemap": "node scripts/generate-sitemap.js",
+    "preview": "astro preview",
+    "preview:legacy": "vite preview",
+    "typecheck": "tsc --noEmit",
     "verify": "python3 scripts/verify_tool_templates.py",
-    "build": "npm run build:sitemap && tsc && vite build",
     "test": "vitest run",
-    "preview": "vite preview",
     "astro:dev": "node scripts/generate_astro_tool_registry.mjs && astro dev",
     "astro:build": "node scripts/generate_astro_tool_registry.mjs && astro build",
     "astro:preview": "astro preview",
@@ -38,5 +42,8 @@
     "typescript": "^5.2.2",
     "vite": "^5.1.4",
     "vitest": "^1.6.1"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }

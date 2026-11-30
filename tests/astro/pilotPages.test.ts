@@ -16,7 +16,7 @@ const pages: Record<string, string> = {
   '/mind/math-sprint': 'mind/math-sprint/index.html',
 };
 
-describe.skipIf(!built)('Astro pilot pages: SEO contract in the initial HTML', () => {
+describe.skipIf(!built && !process.env.CI)('Astro pilot pages: SEO contract in the initial HTML', () => {
   const html = (p: string) => fs.readFileSync(path.join(dist, pages[p]), 'utf8');
   for (const p of Object.keys(pages)) {
     it(`${p}: title, description, self-canonical, one h1, valid JSON-LD`, () => {

@@ -9,12 +9,12 @@ const built = fs.existsSync(path.join(dist, 'studio/index.html'));
 const cfg = JSON.parse(fs.readFileSync(path.join(root, 'astro/deploy/vercel.astro.json'), 'utf8'));
 
 describe('Studio protections', () => {
-  it.skipIf(!built)('the built Studio page is noindex,nofollow,noarchive and carries NO GA4 or Clarity', () => {
+  it.skipIf(!built && !process.env.CI)('the built Studio page is noindex,nofollow,noarchive and carries NO GA4 or Clarity', () => {
     const h = fs.readFileSync(path.join(dist, 'studio/index.html'), 'utf8');
     expect(h).toMatch(/<meta name="robots" content="noindex, nofollow, noarchive"/);
     expect(h).not.toMatch(/googletagmanager|G-YF1E8G3EDE|clarity\.ms|xx23wojkqo|dataLayer/);
   });
-  it.skipIf(!built)('every other page type keeps GA4 and Clarity (analytics not lost site-wide)', () => {
+  it.skipIf(!built && !process.env.CI)('every other page type keeps GA4 and Clarity (analytics not lost site-wide)', () => {
     for (const p of ['index.html', 'business/index.html', 'tools/roi-calculator/index.html', 'mind/math-sprint/index.html', 'encyclopedia/index.html', 'privacy/index.html']) {
       const h = fs.readFileSync(path.join(dist, p), 'utf8');
       expect(h, p).toMatch(/googletagmanager\.com\/gtag\/js\?id=G-YF1E8G3EDE/);

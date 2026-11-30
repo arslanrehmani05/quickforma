@@ -23,3 +23,9 @@ https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822 (re
 
 ## Tests
 `tests/calculators/ebayFees.test.ts`, 9: zero/invalid, $10.00 vs $10.01, default example, $7,500 vs $7,500.01, $10,000, previous schedule reproduced.
+
+## Update 2026-11-30: discount off by default, sales tax input
+- The assumed 10% Top Rated discount was on by default although eBay's fee page does not list it. It is now **off by default** (still available as an explicit, labelled option); the default result matches the published fee schedule. Default example: fee 13.32, net profit 40.33 (42.45% of buyer payment); with the assumed discount: fee 11.99, net 41.66.
+- eBay's fee base includes sales tax it collects. New input "Sales Tax Collected by eBay" (default 0) is added to the fee base only; it is not seller revenue.
+- Independent browser reference: `tests/numeric/ebay-final-value-fee-calculator.mjs` (default, sales tax 10, order of 10 or less).
+- Content record `ebay-final-value-fee-calculator` re-adapted to match.

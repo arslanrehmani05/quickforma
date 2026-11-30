@@ -1,3 +1,5 @@
+> **Status as of 2026-11-30 (post-launch):** the corrections and input fixes described here are merged to `main` and live. Browser verification on the launch build: all numeric reference cases pass (`astro/registry/numeric-verification.json`) and the real-typing scan found 0 failing inputs across 511 tools (1,521 inputs). This file is kept as the historical record of what was found and how it was fixed; it is no longer a list of open defects. External reviewer sign-off is still pending for every tier-A tool.
+
 # Input hotfix: result, coverage and remaining failures (Stage 90–100 follow-up)
 
 **Branch `hotfix/input-onvaluechange`, commit `02a729b`, based on the exact production commit `86c831d` (origin/main). Local only: not pushed, not merged, not deployed.** The migration branch is untouched.

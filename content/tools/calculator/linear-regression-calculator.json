@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "linear-regression-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_linear-regression-calculator",
+    "recordKey": "content/tools/calculator/linear-regression-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.601Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LinearRegressionCalculator.tsx",
+        "fingerprintSha256": "0341abf4c6c0f419ce7484b089592362a0fb2b900269c09b4809a5d718081361",
+        "charCount": 5202,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "linear-regression-calculator",
+    "name": "Simple Linear Regression & $R^2$ Line of Best Fit",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_linear-regression-calculator",
+    "recordKey": "content/tools/calculator/linear-regression-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Simple linear regression: line of best fit, slope, intercept, correlation and prediction",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "linear regression",
+      "least squares",
+      "line of best fit",
+      "slope",
+      "intercept",
+      "R-squared",
+      "prediction"
+    ],
+    "summaryDirectAnswer": "Enter (x, y) data points and the calculator fits the least-squares line y = mx + b and reports the slope, intercept, correlation r, R² and a prediction for any x. For five points from (1, 2.5) to (5, 8.2) the line is y = 1.45x + 0.95, R² = 0.9964 and the prediction at x = 6 is 9.65.",
+    "seo": {
+      "title": "Linear Regression Calculator | Line of Best Fit",
+      "description": "Fit a least-squares line to your data and get the slope, intercept, correlation, R² and a prediction for any x. Free and private.",
+      "keywords": [
+        "linear regression calculator",
+        "line of best fit calculator",
+        "least squares regression",
+        "regression equation",
+        "R squared"
+      ],
+      "targetQueries": [
+        "how to calculate a regression line",
+        "line of best fit from data points",
+        "how to predict y from x"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and analysts modelling a straight-line relationship and making predictions",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Slope, intercept, regression equation, r, R², predicted y"
+        },
+        {
+          "label": "Input",
+          "value": "Data points (one x, y pair per line) and an x value to predict"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Finds the straight line that minimizes the squared vertical distances to your points and uses it to predict y.",
+      "whoShouldUseIt": "Students, scientists, analysts and forecasters.",
+      "whenToUseIt": "When you want a trend line and a prediction from observed data.",
+      "whyItIsUseful": "It quantifies a trend and shows how well a straight line fits."
+    },
+    "keyFeatures": [
+      {
+        "title": "Regression line",
+        "description": "Slope and intercept from least squares.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Goodness of fit",
+        "description": "r and R² show how well the line fits.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Prediction",
+        "description": "Estimate y at any x.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your points",
+          "instruction": "Put one x, y pair on each line.",
+          "tip": "At least two distinct x values are needed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the equation",
+          "instruction": "The slope and intercept define y = mx + b.",
+          "tip": "The slope is the change in y per unit of x."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the fit",
+          "instruction": "R² near 1 means the line fits well.",
+          "tip": "Plot the points to check for curvature."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Predict",
+          "instruction": "Enter an x value to see the predicted y.",
+          "tip": "Avoid predicting far outside your data range."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Summarizes a trend with a line and makes predictions.",
+    "calculationMethodology": "With n points: slope = (nΣxy − ΣxΣy) ÷ (nΣx² − (Σx)²), intercept = (Σy − slope × Σx) ÷ n, r = (nΣxy − ΣxΣy) ÷ √((nΣx² − (Σx)²)(nΣy² − (Σy)²)), R² = r². Predicted y = slope × x + intercept.",
+    "formula": {
+      "equationText": "ŷ = mx + b     m = (nΣxy − ΣxΣy) ÷ (nΣx² − (Σx)²)",
+      "latexExpression": "m = \\frac{n\\sum xy - \\sum x \\sum y}{n\\sum x^2 - (\\sum x)^2}",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Slope",
+          "description": "Change in y per unit x",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Intercept",
+          "description": "Value of y at x = 0",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Points",
+          "description": "Number of data points",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Five data points",
+      "scenarioDescription": "Data: (1, 2.5), (2, 3.8), (3, 5.1), (4, 6.9), (5, 8.2). Predict y at x = 6.",
+      "inputs": [
+        {
+          "name": "points",
+          "label": "Coordinate points",
+          "sampleValue": "1, 2.5; 2, 3.8; 3, 5.1; 4, 6.9; 5, 8.2",
+          "unit": ""
+        },
+        {
+          "name": "predictX",
+          "label": "Predict at x",
+          "sampleValue": "6",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sums",
+          "calculation": "Σx, Σy, Σxy, Σx²",
+          "result": "15; 26.5; 94.0; 55"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Slope",
+          "calculation": "(5 × 94.0 − 15 × 26.5) ÷ (5 × 55 − 15²)",
+          "result": "1.45"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Intercept",
+          "calculation": "(26.5 − 1.45 × 15) ÷ 5",
+          "result": "0.95"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Prediction at x = 6",
+          "calculation": "1.45 × 6 + 0.95",
+          "result": "9.65"
+        }
+      ],
+      "finalResult": {
+        "label": "Regression line",
+        "value": "y = 1.45x + 0.95; r = 0.9982; R² = 0.9964; ŷ(6) = 9.65"
+      },
+      "interpretation": "Each extra unit of x adds about 1.45 to y, and the line explains 99.6% of the variation. The prediction at x = 6 is just outside the data (extrapolation), so treat it with caution."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "R² ranges from 0 to 1. Higher means a closer fit.",
+      "goodVsBadBenchmarks": "A high R² does not prove causation or that a line is the right model.",
+      "actionableGuidance": "Plot residuals and keep predictions within the range of observed x."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a straight-line relationship.",
+      "Sensitive to outliers.",
+      "Extrapolation can be unreliable.",
+      "Only one predictor variable."
+    ],
+    "faqs": [
+      {
+        "question": "What is a line of best fit?",
+        "directAnswer": "The line that minimizes the sum of squared vertical distances from the points."
+      },
+      {
+        "question": "What does R² mean?",
+        "directAnswer": "The share of variation in y explained by x."
+      },
+      {
+        "question": "How many points do I need?",
+        "directAnswer": "At least two, but more give a more reliable line."
+      },
+      {
+        "question": "Can I predict outside my data?",
+        "directAnswer": "You can, but extrapolation is less reliable."
+      },
+      {
+        "question": "What is the difference between r and R²?",
+        "directAnswer": "R² is r squared; r also gives direction."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "correlation-coefficient-calculator",
+      "slope-intercept-calculator",
+      "descriptive-statistics-calculator",
+      "standard-deviation-calculator",
+      "hypothesis-test-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

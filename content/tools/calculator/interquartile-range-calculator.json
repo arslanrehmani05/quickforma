@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "interquartile-range-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_interquartile-range-calculator",
+    "recordKey": "content/tools/calculator/interquartile-range-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.555Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InterquartileRangeCalculator.tsx",
+        "fingerprintSha256": "382f9e92ff90a48c11a54ff020ec74494e4ba1fd6b08cecbb229357e99cbea0e",
+        "charCount": 5476,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "interquartile-range-calculator",
+    "name": "IQR, Box Plot Quartiles & Outlier Detector",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_interquartile-range-calculator",
+    "recordKey": "content/tools/calculator/interquartile-range-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Interquartile range (IQR), quartiles, five-number summary and outlier fences",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "interquartile range",
+      "IQR",
+      "quartile",
+      "median",
+      "outlier",
+      "Tukey fences",
+      "five-number summary"
+    ],
+    "summaryDirectAnswer": "Paste a list of numbers and the calculator returns Q1, the median, Q3, the interquartile range and Tukey outlier fences. For 4, 8, 12, 15, 18, 21, 24, 28, 32 and 55, Q1 is 12.75, Q3 is 27, the IQR is 14.25 and 55 is flagged as an outlier.",
+    "seo": {
+      "title": "Interquartile Range Calculator | IQR & Outliers",
+      "description": "Find quartiles, the interquartile range and outliers for any data set using the 1.5 × IQR rule. Free and private.",
+      "keywords": [
+        "interquartile range calculator",
+        "IQR calculator",
+        "quartile calculator",
+        "outlier calculator",
+        "how to find IQR"
+      ],
+      "targetQueries": [
+        "how to calculate interquartile range",
+        "IQR outlier rule",
+        "find Q1 and Q3"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and analysts describing spread and finding outliers without being misled by extreme values",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Q1, median, Q3, IQR, outlier fences, detected outliers"
+        },
+        {
+          "label": "Input",
+          "value": "A list of at least four numbers"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sorts your numbers, finds the quartiles by linear interpolation, and applies the 1.5 × IQR rule to flag outliers.",
+      "whoShouldUseIt": "Statistics students, data analysts and anyone making box plots.",
+      "whenToUseIt": "When describing skewed data or checking for outliers before further analysis.",
+      "whyItIsUseful": "The IQR measures the spread of the middle 50% of the data and is not distorted by extreme values."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five-number summary",
+        "description": "Q1, median and Q3 from your data.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Outlier fences",
+        "description": "Lower and upper limits by the 1.5 × IQR rule.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Outliers listed",
+        "description": "Values outside the fences.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your numbers",
+          "instruction": "Type or paste at least four values.",
+          "tip": "Separate with commas or spaces."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the quartiles",
+          "instruction": "Q1 is the 25th percentile, Q3 the 75th.",
+          "tip": "The median is the middle value."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the IQR",
+          "instruction": "IQR = Q3 − Q1, the spread of the middle half.",
+          "tip": "Compare with the range to see the effect of extremes."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Look at the outliers",
+          "instruction": "Values beyond the fences are listed.",
+          "tip": "Verify outliers before removing them."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Summarizes spread robustly and identifies unusual values.",
+    "calculationMethodology": "The numbers are sorted. For percentile p, position = (n − 1) × p; the value is interpolated linearly between neighbouring ranked values. IQR = Q3 − Q1. Lower fence = Q1 − 1.5 × IQR and upper fence = Q3 + 1.5 × IQR. Values outside the fences are outliers. At least four values are needed.",
+    "formula": {
+      "equationText": "IQR = Q3 − Q1     Fences = Q1 − 1.5 × IQR and Q3 + 1.5 × IQR",
+      "latexExpression": "IQR = Q_3 - Q_1",
+      "variables": [
+        {
+          "symbol": "Q1",
+          "name": "First quartile",
+          "description": "25th percentile",
+          "unit": "same as data"
+        },
+        {
+          "symbol": "Q3",
+          "name": "Third quartile",
+          "description": "75th percentile",
+          "unit": "same as data"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Ten values with one large one",
+      "scenarioDescription": "A data set contains 4, 8, 12, 15, 18, 21, 24, 28, 32 and 55.",
+      "inputs": [
+        {
+          "name": "values",
+          "label": "Dataset",
+          "sampleValue": "4, 8, 12, 15, 18, 21, 24, 28, 32, 55",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Q1 (position 2.25)",
+          "calculation": "12 + 0.25 × (15 − 12)",
+          "result": "12.75"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Median and Q3 (positions 4.5 and 6.75)",
+          "calculation": "(18 + 21) ÷ 2; 24 + 0.75 × (28 − 24)",
+          "result": "Median 19.5; Q3 27"
+        },
+        {
+          "stepIndex": 3,
+          "label": "IQR",
+          "calculation": "27 − 12.75",
+          "result": "14.25"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Fences",
+          "calculation": "12.75 − 21.375 and 27 + 21.375",
+          "result": "−8.625 and 48.375"
+        }
+      ],
+      "finalResult": {
+        "label": "IQR",
+        "value": "14.25 (outlier: 55)"
+      },
+      "interpretation": "The middle half of the data spans 14.25. The value 55 is above the upper fence of 48.375, so it is flagged as an outlier."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no universal good IQR: it is in the same units as the data.",
+      "goodVsBadBenchmarks": "Roughly, values beyond 1.5 × IQR from the quartiles are mild outliers; beyond 3 × IQR are extreme.",
+      "actionableGuidance": "Investigate outliers for errors before excluding them."
+    },
+    "assumptionsAndLimitations": [
+      "Different software uses different quartile methods, so results may differ slightly.",
+      "The 1.5 × IQR rule is a convention.",
+      "Needs at least four values.",
+      "Small samples give unstable quartiles."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate the IQR?",
+        "directAnswer": "Subtract the first quartile from the third quartile."
+      },
+      {
+        "question": "What is the 1.5 × IQR rule?",
+        "directAnswer": "Values more than 1.5 IQRs below Q1 or above Q3 are treated as outliers."
+      },
+      {
+        "question": "Why use the IQR instead of the range?",
+        "directAnswer": "The range depends on the two extreme values; the IQR ignores them."
+      },
+      {
+        "question": "Why might my textbook answer differ?",
+        "directAnswer": "There are several quartile methods; this tool interpolates linearly."
+      },
+      {
+        "question": "Is an outlier always an error?",
+        "directAnswer": "No. It may be a genuine rare value, so investigate it."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "descriptive-statistics-calculator",
+      "standard-deviation-calculator",
+      "variance-calculator",
+      "z-score-calculator",
+      "average-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

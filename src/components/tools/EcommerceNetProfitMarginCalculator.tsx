@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const EcommerceNetProfitMarginCalculator: React.FC = () => {
   const [grossSales, setGrossSales] = useState<number>(75000);
@@ -75,7 +76,7 @@ export const EcommerceNetProfitMarginCalculator: React.FC = () => {
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Payment Processor Fees</span>
-                    <span className="text-base font-bold text-white">${paymentFees.toFixed(0)}</span>
+                    <span className="text-base font-bold text-white">${fmt(paymentFees, 0)}</span>
                   </div>
                 </div>
               </div>

@@ -93,7 +93,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           />
           <ResultCard
             title="Interest Earned (HYSA)"
-            value={`+$${Math.max(0, savingsTarget - (currentSavings + monthlyDepositRequired * targetTimeMonths)).toFixed(0)}`}
+            value={`+$${fmt(Math.max(0, savingsTarget - (currentSavings + monthlyDepositRequired * targetTimeMonths)), 0)}`}
             subtitle="Free APY cash contribution"
             variant="indigo"
           />

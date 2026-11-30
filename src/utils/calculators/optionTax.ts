@@ -1,4 +1,4 @@
-import { FEDERAL_BRACKETS_2026, STANDARD_DEDUCTION_2026, type FilingStatus, type TaxBracket } from './payrollTax';
+import { TAX_PARAMS, type FilingStatus, type TaxBracket } from './payrollTax';
 
 /**
  * Federal tax on exercising employee stock options, tax year 2026.
@@ -23,22 +23,35 @@ export const AMT_2026: AmtParams = {
   source: 'IRS Rev. Proc. 2025-32',
 };
 
-export function regularTax2026(taxableIncome: number, filingStatus: FilingStatus): number {
-  const brackets: TaxBracket[] = FEDERAL_BRACKETS_2026[filingStatus];
+/** 2027 (IRS Rev. Proc. 2026-35 section 3.11): exemption 144,700 joint / 93,000 unmarried (including head of household), phased out at 50 cents per dollar above 1,031,900 / 515,950; the 28% rate applies above 252,500 of taxable excess. */
+export const AMT_2027: AmtParams = {
+  exemption: { single: 93000, head_of_household: 93000, married: 144700 },
+  phaseOutStart: { single: 515950, head_of_household: 515950, married: 1031900 },
+  phaseOutRate: 0.5,
+  rate28Threshold: 252500,
+  source: 'IRS Rev. Proc. 2026-35',
+};
+export type OptionTaxYear = 2026 | 2027;
+export const SELECTABLE_OPTION_TAX_YEARS: readonly OptionTaxYear[] = [2026, 2027];
+const AMT_BY_YEAR: Record<OptionTaxYear, AmtParams> = { 2026: AMT_2026, 2027: AMT_2027 };
+
+export function regularTax(taxableIncome: number, filingStatus: FilingStatus, year: OptionTaxYear = 2026): number {
+  const brackets: TaxBracket[] = TAX_PARAMS[year].brackets[filingStatus];
   let tax = 0, lower = 0; const income = Math.max(0, Number(taxableIncome) || 0);
   for (const b of brackets) { if (income > lower) tax += (Math.min(income, b.upTo) - lower) * b.rate; lower = b.upTo; if (income <= b.upTo) break; }
   return tax;
 }
+export const regularTax2026 = (taxableIncome: number, filingStatus: FilingStatus): number => regularTax(taxableIncome, filingStatus, 2026);
 
-export interface OptionTaxInputs { filingStatus?: FilingStatus; /** All other ordinary income (wages etc.), before the standard deduction, excluding the option spread. */ otherOrdinaryIncome?: number; /** Bargain element: (FMV - strike) x shares. */ spread: number; optionType: 'iso' | 'nso' }
+export interface OptionTaxInputs { taxYear?: OptionTaxYear; filingStatus?: FilingStatus; /** All other ordinary income (wages etc.), before the standard deduction, excluding the option spread. */ otherOrdinaryIncome?: number; /** Bargain element: (FMV - strike) x shares. */ spread: number; optionType: 'iso' | 'nso' }
 export interface OptionTaxResult { optionType: 'iso' | 'nso'; spread: number; regularTaxWithoutSpread: number; regularTaxWithSpread: number; amti: number; exemption: number; tentativeMinimumTax: number; amt: number; extraTax: number; label: string }
 
 export function optionExerciseTax(i: OptionTaxInputs): OptionTaxResult {
-  const fs = i.filingStatus ?? 'single'; const P = AMT_2026; const std = STANDARD_DEDUCTION_2026[fs];
+  const year = i.taxYear ?? 2026; const fs = i.filingStatus ?? 'single'; const P = AMT_BY_YEAR[year]; const std = TAX_PARAMS[year].deduction[fs];
   const other = Math.max(0, Number(i.otherOrdinaryIncome) || 0); const spread = Math.max(0, Number(i.spread) || 0);
-  const regularTaxWithoutSpread = regularTax2026(other - std, fs);
+  const regularTaxWithoutSpread = regularTax(other - std, fs, year);
   if (i.optionType === 'nso') {
-    const regularTaxWithSpread = regularTax2026(other + spread - std, fs);
+    const regularTaxWithSpread = regularTax(other + spread - std, fs, year);
     return { optionType: 'nso', spread, regularTaxWithoutSpread, regularTaxWithSpread, amti: 0, exemption: 0, tentativeMinimumTax: 0, amt: 0, extraTax: regularTaxWithSpread - regularTaxWithoutSpread, label: 'Extra federal income tax (ordinary income)' };
   }
   // ISO: no regular-tax income at exercise; AMT adds the spread. Standard deduction is disallowed for AMT, so AMTI = other income + spread.

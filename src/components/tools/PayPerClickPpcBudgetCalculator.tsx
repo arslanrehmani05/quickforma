@@ -77,7 +77,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <ResultCard
             title="Required Monthly Ad Spend"
             value={`$${totalMonthlyBudget.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-            subtitle={`Daily budget: $${dailySpend.toFixed(0)}/day`}
+            subtitle={`Daily budget: $${fmt(dailySpend, 0)}/day`}
             variant="light"
           />
           <ResultCard
@@ -89,7 +89,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <ResultCard
             title="Projected ROAS"
             value={`${targetRoas.toFixed(2)}x`}
-            subtitle={`$${(targetRoas * 100).toFixed(0)}% return on spend`}
+            subtitle={`$${fmt((targetRoas * 100), 0)}% return on spend`}
             variant="light"
           />
           <ResultCard

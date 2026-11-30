@@ -9,7 +9,8 @@
 const ts = require('typescript'); const fs = require('node:fs'); const path = require('node:path');
 const write = process.argv.includes('--write'); const files = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 let total = 0; let touched = 0;
-const isFixed2 = (e) => e && ts.isCallExpression(e) && ts.isPropertyAccessExpression(e.expression) && e.expression.name.getText() === 'toFixed' && e.arguments.length === 1 && e.arguments[0].getText() === '2';
+const isFixed2 = (e) => e && ts.isCallExpression(e) && ts.isPropertyAccessExpression(e.expression) && e.expression.name.getText() === 'toFixed' && e.arguments.length === 1 && ['2', '0'].includes(e.arguments[0].getText());
+const fmtCall = (e) => { const d = e.arguments[0].getText(); return `fmt(${e.expression.expression.getText()}${d === '2' ? '' : ', ' + d})`; };
 for (const f of files) {
   const text = fs.readFileSync(f, 'utf8'); const sf = ts.createSourceFile(f, text, ts.ScriptTarget.Latest, true, ts.ScriptKind.TSX); const edits = [];
   const visit = (n) => {
@@ -17,11 +18,11 @@ for (const f of files) {
       const kids = n.children;
       for (let i = 0; i < kids.length - 1; i++) {
         const a = kids[i]; const b = kids[i + 1];
-        if (ts.isJsxText(a) && /\$$/.test(a.getText()) && ts.isJsxExpression(b) && isFixed2(b.expression)) edits.push([b.expression.getStart(), b.expression.getEnd(), `fmt(${b.expression.expression.expression.getText()})`]);
+        if (ts.isJsxText(a) && /\$$/.test(a.getText()) && ts.isJsxExpression(b) && isFixed2(b.expression)) edits.push([b.expression.getStart(), b.expression.getEnd(), fmtCall(b.expression)]);
       }
     }
     if (ts.isTemplateExpression(n) && /\$$/.test(n.head.text) && n.templateSpans.length && isFixed2(n.templateSpans[0].expression) && n.parent && (ts.isJsxExpression(n.parent))) {
-      const sp = n.templateSpans[0].expression; edits.push([sp.getStart(), sp.getEnd(), `fmt(${sp.expression.expression.getText()})`]);
+      const sp = n.templateSpans[0].expression; edits.push([sp.getStart(), sp.getEnd(), fmtCall(sp)]);
     }
     ts.forEachChild(n, visit);
   };

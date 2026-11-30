@@ -10,11 +10,16 @@
  */
 export const BONUS_2026 = { supplementalRate: 0.22, highSupplementalRate: 0.37, highSupplementalThreshold: 1_000_000, ssRate: 0.062, ssWageBase: 184_500, medicareRate: 0.0145, addlMedicareRate: 0.009, addlMedicareThreshold: 200_000 };
 
-export interface BonusInputs { bonus: number; stateRatePercent?: number; /** All wages paid so far this year, before this bonus (drives the Social Security cap and Additional Medicare). */ ytdWages?: number; /** Supplemental wages (earlier bonuses etc.) already paid this year (drives the $1 million rule). */ ytdSupplemental?: number }
+/** 2027: only the Social Security wage base changes (SSA, announced October 14, 2026: 192,300); the 22%/37% supplemental rates, the 1,000,000 threshold, 7.65% FICA rates and the 0.9% Additional Medicare threshold are statutory or unchanged. */
+export const BONUS_2027 = { ...BONUS_2026, ssWageBase: 192_300 };
+export type BonusYear = 2026 | 2027;
+export const SELECTABLE_BONUS_YEARS: readonly BonusYear[] = [2026, 2027];
+
+export interface BonusInputs { taxYear?: BonusYear; bonus: number; stateRatePercent?: number; /** All wages paid so far this year, before this bonus (drives the Social Security cap and Additional Medicare). */ ytdWages?: number; /** Supplemental wages (earlier bonuses etc.) already paid this year (drives the $1 million rule). */ ytdSupplemental?: number }
 export interface BonusResult { federal22: number; federal37: number; federal: number; socialSecurity: number; medicare: number; additionalMedicare: number; state: number; total: number; net: number; effectiveRatePercent: number }
 
 export function bonusWithholding(i: BonusInputs): BonusResult {
-  const C = BONUS_2026; const bonus = Math.max(0, Number(i.bonus) || 0); const ytd = Math.max(0, Number(i.ytdWages) || 0); const ytdSupp = Math.max(0, Number(i.ytdSupplemental) || 0);
+  const C = i.taxYear === 2027 ? BONUS_2027 : BONUS_2026; const bonus = Math.max(0, Number(i.bonus) || 0); const ytd = Math.max(0, Number(i.ytdWages) || 0); const ytdSupp = Math.max(0, Number(i.ytdSupplemental) || 0);
   const state = bonus * (Math.max(0, Number(i.stateRatePercent) || 0) / 100);
   const highPortion = Math.max(0, Math.min(bonus, ytdSupp + bonus - C.highSupplementalThreshold));
   const lowPortion = bonus - highPortion;

@@ -14,18 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AnnualBonusTaxWithholdingCalculator.tsx",
-        "fingerprintSha256": "0eab58d5534b4157b3e5b02f24fac0e47046b49b93d6e8e964190109e2bc4bad",
-        "charCount": 4821,
+        "fingerprintSha256": "1f7f32c18cce20653cacdd1e4b2f6d2be07b8bdfca4853af1fa7151d71839849",
+        "charCount": 5203,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/calculators/bonusWithholding.ts",
-        "fingerprintSha256": "d37e38a1cb67cd169b927d4b0a70132cd81fd77098cb173366b16c5d9d29eddf",
-        "charCount": 2998,
+        "fingerprintSha256": "68e94e10c9f5ec1fee7f56860f6328b1582bed382ccb9dda95296dd32f4a3d1b",
+        "charCount": 3476,
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-29T11:32:10.088Z",
+    "lastAdaptedAt": "2026-11-30T05:42:53.519Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:32:10.088Z",
@@ -54,6 +54,35 @@
           "purposeAndUseCases",
           "workedExample",
           "commonMistakes"
+        ],
+        "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T05:42:53.519Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/AnnualBonusTaxWithholdingCalculator.tsx",
+          "src/utils/calculators/bonusWithholding.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "keyFeatures"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "commonMistakes",
+          "faqs"
         ],
         "sectionEvidences": []
       }
@@ -154,6 +183,11 @@
         "title": "Effective Deduction Burden Analysis",
         "description": "Calculates the overall combined percentage deducted from gross incentive compensation.",
         "iconName": "PieChart"
+      },
+      {
+        "title": "Withholding on a bonus for 2026 or 2027",
+        "description": "Choose the 2026 or the 2027 rules. For 2027 only the Social Security wage base changes (to $192,300, announced by the SSA on October 14, 2026); the 22% flat rate, the 37% rate above $1,000,000 of supplemental wages and the Medicare rates are unchanged.",
+        "iconName": "Percent"
       }
     ],
     "howToUse": {
@@ -267,7 +301,8 @@
     "assumptionsAndLimitations": [
       "The bonus is paid separately and withheld with the IRS flat (percentage) method: 22% on supplemental wages up to $1 million in the calendar year and a mandatory 37% on the excess. The aggregate method is not modelled.",
       "Social Security tax applies assuming cumulative year-to-date wages have not exceeded the annual wage base limit.",
-      "Excludes voluntary pre-tax deductions such as 401(k) contributions, HSA allocations, or employer health premiums."
+      "Excludes voluntary pre-tax deductions such as 401(k) contributions, HSA allocations, or employer health premiums.",
+      "Tax year: 2026 is the default until January 1, 2027. The 2027 option uses the SSA wage base of $192,300; the supplemental wage rates and the $1,000,000 threshold are the same in both years."
     ],
     "faqs": [
       {

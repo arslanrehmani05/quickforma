@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const RentalPropertyRoiCalculator: React.FC = () => {
   const [purchasePrice, setPurchasePrice] = useState<number>(380000);
@@ -65,7 +66,7 @@ export const RentalPropertyRoiCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Net Monthly Cash Flow</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${monthlyCashFlow >= 0 ? "text-emerald-400" : "text-rose-400"} font-mono`}>
-                    ${monthlyCashFlow.toFixed(0)}/mo
+                    ${fmt(monthlyCashFlow, 0)}/mo
                   </div>
                   <p className="text-xs text-slate-400">
                     Annual Net Pre-Tax Cash Flow: <strong className="text-white">${annualCashFlow.toLocaleString()}/yr</strong>

@@ -1,3 +1,5 @@
+> **Superseded 2026-11-29:** the release was made on the owner's decision; see `astro/MIGRATION-CLOSEOUT.md` for the final state and the post-launch backlog (plan decision, reviewers, publishing test were deferred or waived by the owner).
+
 # Production go / no-go checklist (updated after Stage 90–100 follow-up). Current verdict: NO-GO
 
 Status values: MET (evidence), PARTIAL, NOT MET, UNKNOWN. A release needs every "blocker" row MET. Nothing here is a schedule: no date forces a release.

@@ -6,9 +6,13 @@
 
 ## Quick Reference Commands
 
-- **Development Server**: `npm run dev` (starts live HMR dev server at `http://localhost:5173`)
-- **Production Build**: `npm run build` (runs `verify_tool_templates.py`, `tsc` & `vite build`)
-- **Template Audit**: `npm run verify`
+The site runs on **Astro 5 + React islands** (live since 2026-11-29). Vercel builds `main` using the settings in the Vercel project (framework Astro) plus the routing rules in `vercel.json`.
+
+- **Development server**: `npm run astro:dev` (regenerates the tool registry, then `astro dev`)
+- **Production build (what Vercel runs)**: `npm run build:sitemap && node scripts/check-sitemap.mjs && npm run astro:build`, output `dist-astro`
+- **Tests / types**: `npx vitest run`, `npx tsc --noEmit`
+- **Template audit**: `npm run verify`
+- See `astro/MIGRATION-CLOSEOUT.md` for the final state, rollback and the post-migration backlog.
 
 ## Content Ownership Division
 - **Agent Ownership (On-Page pSEO)**: The AI agent manages 100% of On-Page pSEO content in `src/data/sampleToolSeoData.ts`.

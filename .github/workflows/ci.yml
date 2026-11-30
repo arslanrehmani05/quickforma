@@ -17,6 +17,8 @@ jobs:
       CI: 'true'
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # tests compare protected files against historical commits
       - uses: actions/setup-node@v4
         with:
           node-version: 24

@@ -1,0 +1,279 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cash-on-cash-return-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cash-on-cash-return-calculator",
+    "recordKey": "content/tools/calculator/cash-on-cash-return-calculator.json",
+    "generatedAt": "2026-11-30T15:39:57.945Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CashOnCashReturnCalculator.tsx",
+        "fingerprintSha256": "c5db3027ac513aaa0e6c7e39706df67da44399ac9db2b55408dda1e468f32a16",
+        "charCount": 5262,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cash-on-cash-return-calculator",
+    "name": "Cash-on-Cash Return & Initial Outlay Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cash-on-cash-return-calculator",
+    "recordKey": "content/tools/calculator/cash-on-cash-return-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Cash-on-cash return: annual pre-tax cash flow divided by the cash invested in a property",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cash-on-cash return",
+      "pre-tax cash flow",
+      "NOI",
+      "debt service",
+      "down payment",
+      "closing costs",
+      "rental property"
+    ],
+    "summaryDirectAnswer": "Enter your down payment, closing and renovation costs, annual rent, operating expenses and mortgage payments, and the calculator returns the cash-on-cash return. With 117,000 invested and 10,000 of annual cash flow the return is 8.55%.",
+    "seo": {
+      "title": "Cash-on-Cash Return Calculator | Rental Property",
+      "description": "Calculate cash-on-cash return on a rental property from cash invested, rent, expenses and mortgage payments. Free and private.",
+      "keywords": [
+        "cash on cash return calculator",
+        "cash on cash return formula",
+        "rental property return",
+        "real estate cash flow"
+      ],
+      "targetQueries": [
+        "how to calculate cash on cash return",
+        "what is a good cash on cash return"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Investors using a mortgage who want to know the return on their own cash",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cash-on-cash return, total cash invested, NOI, pre-tax cash flow"
+        },
+        {
+          "label": "Input",
+          "value": "Down payment, closing costs, repairs, rent, operating expenses, annual debt service"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds up the cash you put in, subtracts expenses and mortgage payments from rent, and divides the yearly cash left by the cash invested.",
+      "whoShouldUseIt": "Rental property investors and house flippers using financing.",
+      "whenToUseIt": "When comparing financed deals or testing different down payments.",
+      "whyItIsUseful": "Unlike cap rate it accounts for the mortgage, so it measures the return on the money you actually put in."
+    },
+    "keyFeatures": [
+      {
+        "title": "Total cash invested",
+        "description": "Down payment, closing costs and repairs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "NOI and cash flow",
+        "description": "Both steps shown separately.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Return as a percentage",
+        "description": "Annual cash flow over cash invested.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter cash invested",
+          "instruction": "Type down payment, closing costs and repairs.",
+          "tip": "Include every dollar you bring to the deal."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter rent and expenses",
+          "instruction": "Type annual rent and operating expenses.",
+          "tip": "Include vacancy and maintenance."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter debt service",
+          "instruction": "Type annual principal and interest.",
+          "tip": "Multiply the monthly payment by 12."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the return",
+          "instruction": "Compare it with other investments.",
+          "tip": "Test different down payments."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the yearly cash yield on the cash invested in a leveraged property.",
+    "calculationMethodology": "Total cash invested = down payment + closing costs + renovation. NOI = rent − operating expenses. Pre-tax cash flow = NOI − annual debt service. Cash-on-cash return = cash flow ÷ cash invested × 100.",
+    "formula": {
+      "equationText": "CoC = (NOI − Debt service) ÷ Cash invested × 100",
+      "latexExpression": "CoC = \\frac{NOI - DS}{C} \\times 100",
+      "variables": [
+        {
+          "symbol": "NOI",
+          "name": "Net operating income",
+          "description": "Rent minus operating expenses",
+          "unit": "currency per year"
+        },
+        {
+          "symbol": "DS",
+          "name": "Debt service",
+          "description": "Annual mortgage payments",
+          "unit": "currency per year"
+        },
+        {
+          "symbol": "C",
+          "name": "Cash invested",
+          "description": "Down payment plus closing and repairs",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A financed rental",
+      "scenarioDescription": "An investor puts in 90,000 down, 12,000 closing costs and 15,000 of repairs. The property earns 45,000 in rent with 14,000 of operating expenses and 21,000 of mortgage payments.",
+      "inputs": [
+        {
+          "name": "down",
+          "label": "Down payment",
+          "sampleValue": "90,000",
+          "unit": ""
+        },
+        {
+          "name": "closing",
+          "label": "Closing costs",
+          "sampleValue": "12,000",
+          "unit": ""
+        },
+        {
+          "name": "rehab",
+          "label": "Repairs",
+          "sampleValue": "15,000",
+          "unit": ""
+        },
+        {
+          "name": "rent",
+          "label": "Annual rent",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "opex",
+          "label": "Operating expenses",
+          "sampleValue": "14,000",
+          "unit": ""
+        },
+        {
+          "name": "ds",
+          "label": "Debt service",
+          "sampleValue": "21,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Cash invested",
+          "calculation": "90,000 + 12,000 + 15,000",
+          "result": "117,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "NOI",
+          "calculation": "45,000 − 14,000",
+          "result": "31,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Pre-tax cash flow",
+          "calculation": "31,000 − 21,000",
+          "result": "10,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cash-on-cash return",
+          "calculation": "10,000 ÷ 117,000",
+          "result": "8.55%"
+        }
+      ],
+      "finalResult": {
+        "label": "Cash-on-cash return",
+        "value": "8.55% (10,000 a year on 117,000)"
+      },
+      "interpretation": "The deal yields about 8.5% on the cash invested before tax, excluding appreciation and loan paydown."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many investors look for roughly 8% to 12%, though targets vary by market and risk.",
+      "goodVsBadBenchmarks": "Compare against alternatives such as a stock index or paying down the mortgage.",
+      "actionableGuidance": "Stress-test with higher vacancy and repair costs."
+    },
+    "assumptionsAndLimitations": [
+      "Pre-tax and ignores appreciation and loan paydown.",
+      "Based on one year of stabilized income.",
+      "Expense inputs are estimates.",
+      "Reserves for major repairs are not included unless entered."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate cash-on-cash return?",
+        "directAnswer": "Divide annual pre-tax cash flow by total cash invested."
+      },
+      {
+        "question": "What is a good cash-on-cash return?",
+        "directAnswer": "Often 8% to 12%, depending on market and risk."
+      },
+      {
+        "question": "How is it different from cap rate?",
+        "directAnswer": "Cap rate ignores financing; cash-on-cash includes mortgage payments."
+      },
+      {
+        "question": "Does it include appreciation?",
+        "directAnswer": "No. It measures only annual cash flow, so appreciation and loan paydown are excluded."
+      },
+      {
+        "question": "Should I include closing costs?",
+        "directAnswer": "Yes, they are part of the cash you invest."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "dscr-calculator",
+      "rental-property-roi-calculator",
+      "brrrr-strategy-calculator",
+      "real-estate-irr-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "gross-rent-multiplier-grm",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_gross-rent-multiplier-grm",
+    "recordKey": "content/tools/calculator/gross-rent-multiplier-grm.json",
+    "generatedAt": "2026-11-30T15:35:22.541Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GrossRentMultiplierGrm.tsx",
+        "fingerprintSha256": "a28196a0d1b1cb6e010cb95087a1f3a9450a871590361eb0bbf74964f477a513",
+        "charCount": 4263,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "gross-rent-multiplier-grm",
+    "name": "Gross Rent Multiplier & Property Valuation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_gross-rent-multiplier-grm",
+    "recordKey": "content/tools/calculator/gross-rent-multiplier-grm.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:commercial-underwriting",
+    "pillar": "real-estate",
+    "primaryTopic": "Gross rent multiplier (GRM): property price divided by annual gross rent, and a benchmark value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "gross rent multiplier",
+      "GRM",
+      "annual gross rent",
+      "valuation",
+      "benchmark",
+      "rental property"
+    ],
+    "summaryDirectAnswer": "Enter a property's price, monthly rent and the neighborhood benchmark GRM, and the calculator returns the property's GRM and the value implied by the benchmark. A 450,000 property earning 4,200 a month has a GRM of 8.93; at a benchmark of 8.5 it would be worth 428,400.",
+    "seo": {
+      "title": "Gross Rent Multiplier Calculator | GRM",
+      "description": "Calculate a rental property's gross rent multiplier and compare it with the local benchmark to see if the price looks high or low. Free.",
+      "keywords": [
+        "gross rent multiplier calculator",
+        "GRM calculator",
+        "GRM formula",
+        "rental property valuation"
+      ],
+      "targetQueries": [
+        "how to calculate gross rent multiplier",
+        "what is a good GRM"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Investors screening rental properties quickly",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "GRM, annual gross rent, benchmark value, valuation spread"
+        },
+        {
+          "label": "Input",
+          "value": "Price, monthly rent, benchmark GRM"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides price by annual gross rent for the GRM and multiplies rent by a benchmark GRM to estimate fair value.",
+      "whoShouldUseIt": "Rental investors, agents and appraisers.",
+      "whenToUseIt": "As a quick first filter before detailed analysis.",
+      "whyItIsUseful": "It compares properties on price relative to rent in seconds, though it ignores expenses."
+    },
+    "keyFeatures": [
+      {
+        "title": "GRM from price and rent",
+        "description": "Price divided by annual rent.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Benchmark value",
+        "description": "Value implied by a local benchmark GRM.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Spread shown",
+        "description": "How far the price is from the implied value.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the price",
+          "instruction": "Type the asking or purchase price.",
+          "tip": "Use the real price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter monthly rent",
+          "instruction": "Type total scheduled monthly rent.",
+          "tip": "Use market rent if vacant."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the benchmark",
+          "instruction": "Type the typical GRM for comparable properties.",
+          "tip": "Take it from recent comparable sales."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "A GRM above the benchmark suggests a higher price per rent dollar.",
+          "tip": "Follow up with a cap rate analysis."
+        }
+      ]
+    },
+    "purposeAndUseCases": "GRM is a rough valuation screen for income properties.",
+    "calculationMethodology": "Annual gross rent = monthly rent × 12. GRM = price ÷ annual gross rent. Benchmark value = annual gross rent × benchmark GRM. Valuation spread = benchmark value − price.",
+    "formula": {
+      "equationText": "GRM = Price ÷ Annual gross rent",
+      "latexExpression": "GRM = \\frac{P}{R_{annual}}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Price",
+          "description": "Purchase price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "R",
+          "name": "Annual gross rent",
+          "description": "Monthly rent × 12",
+          "unit": "currency per year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "450,000 at 4,200 a month",
+      "scenarioDescription": "A property is listed at 450,000 and rents for 4,200 a month. Similar properties sell at a GRM of 8.5.",
+      "inputs": [
+        {
+          "name": "price",
+          "label": "Asking price",
+          "sampleValue": "450,000",
+          "unit": ""
+        },
+        {
+          "name": "rent",
+          "label": "Monthly rent",
+          "sampleValue": "4,200",
+          "unit": ""
+        },
+        {
+          "name": "benchmark",
+          "label": "Benchmark GRM",
+          "sampleValue": "8.5",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Annual rent",
+          "calculation": "4,200 × 12",
+          "result": "50,400"
+        },
+        {
+          "stepIndex": 2,
+          "label": "GRM",
+          "calculation": "450,000 ÷ 50,400",
+          "result": "8.93"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Benchmark value",
+          "calculation": "50,400 × 8.5",
+          "result": "428,400"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Spread",
+          "calculation": "428,400 − 450,000",
+          "result": "−21,600"
+        }
+      ],
+      "finalResult": {
+        "label": "GRM",
+        "value": "8.93 against a benchmark of 8.5 (implied value 428,400)"
+      },
+      "interpretation": "The asking price is about 21,600 above the value implied by the benchmark, so the property looks expensive relative to its rent."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "GRMs of roughly 4 to 15 are common, with higher values in expensive markets.",
+      "goodVsBadBenchmarks": "A lower GRM means less price per dollar of rent, but a very low GRM can signal higher expenses or risk.",
+      "actionableGuidance": "Use GRM to shortlist properties, then analyze expenses with NOI and cap rate."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores operating expenses, vacancy and financing.",
+      "Benchmarks must come from truly comparable properties.",
+      "Uses gross rent only.",
+      "A screening tool, not an appraisal."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate GRM?",
+        "directAnswer": "Divide the price by annual gross rent."
+      },
+      {
+        "question": "What is a good GRM?",
+        "directAnswer": "Lower than comparable properties, all else equal."
+      },
+      {
+        "question": "GRM vs cap rate?",
+        "directAnswer": "GRM uses gross rent; cap rate uses NOI after expenses."
+      },
+      {
+        "question": "Why use a benchmark?",
+        "directAnswer": "GRM only means something compared with similar properties."
+      },
+      {
+        "question": "Should I buy based on GRM?",
+        "directAnswer": "No, use it as a first filter."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "price-to-rent-ratio-calculator",
+      "rental-property-roi-calculator",
+      "real-estate-appreciation-calculator",
+      "cash-on-cash-return-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

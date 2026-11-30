@@ -1,0 +1,261 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "dscr-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_dscr-calculator",
+    "recordKey": "content/tools/calculator/dscr-calculator.json",
+    "generatedAt": "2026-11-30T15:39:57.940Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DscrCalculator.tsx",
+        "fingerprintSha256": "8adf79dd6ba693a66df7905236fac0c81069711ab1d5acbc30f35d059c07d08c",
+        "charCount": 4478,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "dscr-calculator",
+    "name": "Debt Service Coverage Ratio (DSCR) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_dscr-calculator",
+    "recordKey": "content/tools/calculator/dscr-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:commercial-underwriting",
+    "pillar": "real-estate",
+    "primaryTopic": "Debt service coverage ratio (DSCR): net operating income divided by annual debt payments",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "DSCR",
+      "debt service coverage ratio",
+      "net operating income",
+      "debt service",
+      "loan underwriting",
+      "coverage"
+    ],
+    "summaryDirectAnswer": "Enter gross revenue, operating expenses and annual debt service, and the calculator returns net operating income, the DSCR and the largest debt service your income could support at a lender's minimum ratio. With NOI of 210,000 and debt service of 120,000 the DSCR is 1.75.",
+    "seo": {
+      "title": "DSCR Calculator | Debt Service Coverage Ratio",
+      "description": "Calculate DSCR from income, expenses and debt payments and see the maximum debt service at a target minimum ratio. Free.",
+      "keywords": [
+        "DSCR calculator",
+        "debt service coverage ratio",
+        "DSCR formula",
+        "DSCR loan",
+        "what is a good DSCR"
+      ],
+      "targetQueries": [
+        "how to calculate DSCR",
+        "what DSCR do banks require"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Property investors and business owners preparing for a loan application",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "NOI, DSCR, maximum allowable debt service, qualification tier"
+        },
+        {
+          "label": "Input",
+          "value": "Gross revenue, operating expenses, annual debt service, lender minimum DSCR"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates NOI, divides it by annual debt service and compares the ratio with common lender thresholds.",
+      "whoShouldUseIt": "Real estate investors, small business owners and loan officers.",
+      "whenToUseIt": "Before applying for a commercial or investor loan.",
+      "whyItIsUseful": "Lenders approve loans largely on DSCR; knowing it shows whether you will qualify."
+    },
+    "keyFeatures": [
+      {
+        "title": "DSCR and tier",
+        "description": "The ratio with a plain label of how lenders may view it.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Maximum debt service",
+        "description": "The highest annual payment that meets a minimum ratio.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "NOI shown",
+        "description": "Revenue minus operating expenses.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter revenue",
+          "instruction": "Type gross operating revenue or rent for the year.",
+          "tip": "Use actual or underwritten figures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter operating expenses",
+          "instruction": "Type operating costs, excluding loan payments.",
+          "tip": "Include taxes, insurance and maintenance."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter debt service",
+          "instruction": "Type the annual principal and interest.",
+          "tip": "Multiply the monthly payment by 12."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Set the target",
+          "instruction": "Enter the DSCR your lender requires.",
+          "tip": "Many ask for about 1.20 to 1.25."
+        }
+      ]
+    },
+    "purposeAndUseCases": "DSCR measures cash available to pay debt and sets how much debt a property or business can carry.",
+    "calculationMethodology": "NOI = revenue − operating expenses (not below zero). DSCR = NOI ÷ annual debt service. Maximum debt service = NOI ÷ target minimum DSCR. Tiers: 1.35 and above strong, 1.20 to 1.35 acceptable, 1.00 to 1.20 marginal, below 1.00 insufficient.",
+    "formula": {
+      "equationText": "DSCR = NOI ÷ Annual debt service",
+      "latexExpression": "DSCR = \\frac{NOI}{DS}",
+      "variables": [
+        {
+          "symbol": "NOI",
+          "name": "Net operating income",
+          "description": "Revenue minus operating expenses",
+          "unit": "currency per year"
+        },
+        {
+          "symbol": "DS",
+          "name": "Debt service",
+          "description": "Annual principal and interest",
+          "unit": "currency per year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "350,000 revenue",
+      "scenarioDescription": "A property has 350,000 of revenue, 140,000 of operating expenses and 120,000 of annual debt service. The lender wants at least 1.25.",
+      "inputs": [
+        {
+          "name": "revenue",
+          "label": "Gross revenue",
+          "sampleValue": "350,000",
+          "unit": ""
+        },
+        {
+          "name": "expenses",
+          "label": "Operating expenses",
+          "sampleValue": "140,000",
+          "unit": ""
+        },
+        {
+          "name": "debtService",
+          "label": "Annual debt service",
+          "sampleValue": "120,000",
+          "unit": ""
+        },
+        {
+          "name": "target",
+          "label": "Lender minimum DSCR",
+          "sampleValue": "1.25",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "NOI",
+          "calculation": "350,000 − 140,000",
+          "result": "210,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "DSCR",
+          "calculation": "210,000 ÷ 120,000",
+          "result": "1.75"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Maximum debt service",
+          "calculation": "210,000 ÷ 1.25",
+          "result": "168,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Tier",
+          "calculation": "1.75 is above 1.35",
+          "result": "Strong"
+        }
+      ],
+      "finalResult": {
+        "label": "DSCR",
+        "value": "1.75 (NOI 210,000; capacity 168,000 of debt service at 1.25)"
+      },
+      "interpretation": "The property earns 1.75 times its loan payments and could support about 48,000 more in annual debt service while still meeting a 1.25 requirement."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lenders commonly require 1.20 to 1.35 or more for commercial and investor loans, depending on property type and risk.",
+      "goodVsBadBenchmarks": "Below 1.00 the income does not cover the payments.",
+      "actionableGuidance": "If the ratio is low, raise income, cut expenses or reduce the loan amount."
+    },
+    "assumptionsAndLimitations": [
+      "Lender definitions of NOI and debt service vary.",
+      "It uses annual figures and ignores seasonality.",
+      "Taxes and capital expenditures may be treated differently by lenders.",
+      "This is not a loan offer or approval."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate DSCR?",
+        "directAnswer": "Divide net operating income by annual debt service."
+      },
+      {
+        "question": "What is a good DSCR?",
+        "directAnswer": "Lenders usually look for a DSCR of 1.25 or higher, though requirements vary."
+      },
+      {
+        "question": "What is DSCR 1.0?",
+        "directAnswer": "Income exactly covers the debt payments with nothing left over."
+      },
+      {
+        "question": "Does DSCR include taxes?",
+        "directAnswer": "Property taxes are an operating expense, but income tax is usually not."
+      },
+      {
+        "question": "Can I raise my DSCR?",
+        "directAnswer": "Increase NOI or lower the loan payment."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "cash-on-cash-return-calculator",
+      "operating-expense-ratio-calculator",
+      "commercial-real-estate-lease-calculator",
+      "solvency-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

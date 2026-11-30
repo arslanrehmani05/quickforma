@@ -1,0 +1,273 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "simple-savings-goal-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_simple-savings-goal-calculator",
+    "recordKey": "content/tools/calculator/simple-savings-goal-calculator.json",
+    "generatedAt": "2026-11-30T15:35:22.512Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SimpleSavingsGoalCalculator.tsx",
+        "fingerprintSha256": "4d9afbba02bcba33faf280a82c926605e91b6dd37bbbe82314a6563ad58b7e8a",
+        "charCount": 4379,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "simple-savings-goal-calculator",
+    "name": "Target Savings Goal & Monthly Deposit Required",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_simple-savings-goal-calculator",
+    "recordKey": "content/tools/calculator/simple-savings-goal-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Monthly deposit needed to reach a savings goal by a target date, including interest",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "savings goal",
+      "monthly deposit",
+      "APY",
+      "high-yield savings",
+      "future value",
+      "compound interest",
+      "target date"
+    ],
+    "summaryDirectAnswer": "Enter your savings goal, what you have saved, the months you have and your savings APY, and the calculator returns the monthly deposit that reaches the goal. For a 30,000 goal with 5,000 saved, 24 months and a 4.5% APY the required deposit is 978.70 a month.",
+    "seo": {
+      "title": "Savings Goal Calculator | Monthly Deposit Needed",
+      "description": "Find the monthly deposit needed to reach a savings goal by your deadline, with interest from a high-yield account. Free and private.",
+      "keywords": [
+        "savings goal calculator",
+        "how much to save per month",
+        "monthly savings calculator",
+        "savings target calculator"
+      ],
+      "targetQueries": [
+        "how much do I need to save each month to reach my goal",
+        "savings goal with interest calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Personal finance",
+      "bestFor": "Anyone saving for a deposit, trip, car or other dated goal",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Required monthly and weekly deposit, principal still needed, interest earned, progress"
+        },
+        {
+          "label": "Input",
+          "value": "Goal amount, current savings, months to goal, savings APY"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Grows your current savings at the APY for the months you have, then calculates the level monthly deposit that closes the remaining gap.",
+      "whoShouldUseIt": "Savers with a specific target and deadline, such as a house deposit, wedding or emergency fund.",
+      "whenToUseIt": "When setting a goal, after a change of deadline, or when comparing savings accounts.",
+      "whyItIsUseful": "It turns a goal and a date into a monthly number and shows how much of the goal interest can cover."
+    },
+    "keyFeatures": [
+      {
+        "title": "Deposit from goal and deadline",
+        "description": "Works out the monthly amount, with a weekly equivalent.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Interest included",
+        "description": "Shows how much of the goal comes from interest rather than deposits.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Progress shown",
+        "description": "Current savings as a share of the goal.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the goal",
+          "instruction": "Type the total you want to have saved.",
+          "tip": "Be specific: include costs such as fees."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter what you have",
+          "instruction": "Type the savings already set aside for this goal.",
+          "tip": "Do not count your emergency fund twice."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set deadline and APY",
+          "instruction": "Enter the months you have and your account's APY.",
+          "tip": "Use the guaranteed rate, not a hoped-for one."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the deposit",
+          "instruction": "The monthly deposit, weekly equivalent and progress appear.",
+          "tip": "Set up an automatic transfer for that amount."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Turns a vague savings wish into a monthly plan and shows how the interest rate and the deadline change the amount.",
+    "calculationMethodology": "Monthly rate r = APY ÷ 12. The current savings grow to FV = savings × (1 + r)^n. The remaining gap is goal − FV. The deposit is gap × r ÷ ((1 + r)^n − 1). With a 0% rate the gap is split evenly across the months.",
+    "formula": {
+      "equationText": "Deposit = (Goal − Savings × (1 + r)^n) × r ÷ ((1 + r)^n − 1)",
+      "latexExpression": "PMT = \\frac{(G - S(1+r)^n)\\,r}{(1+r)^n - 1}",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": "Goal",
+          "description": "Target amount",
+          "unit": "currency"
+        },
+        {
+          "symbol": "S",
+          "name": "Current savings",
+          "description": "Amount already saved",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly rate",
+          "description": "APY ÷ 12",
+          "unit": "per month"
+        },
+        {
+          "symbol": "n",
+          "name": "Months",
+          "description": "Time to the goal",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "30,000 in 24 months",
+      "scenarioDescription": "A saver wants 30,000 in 24 months, has 5,000 and earns a 4.5% APY.",
+      "inputs": [
+        {
+          "name": "goal",
+          "label": "Total savings goal",
+          "sampleValue": "30,000",
+          "unit": ""
+        },
+        {
+          "name": "saved",
+          "label": "Current savings",
+          "sampleValue": "5,000",
+          "unit": ""
+        },
+        {
+          "name": "months",
+          "label": "Target timeline",
+          "sampleValue": "24",
+          "unit": "months"
+        },
+        {
+          "name": "apy",
+          "label": "Savings APY",
+          "sampleValue": "4.5",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly rate",
+          "calculation": "4.5% ÷ 12",
+          "result": "0.375%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Growth of current savings",
+          "calculation": "5,000 × 1.00375^24",
+          "result": "5,469.95"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Remaining gap",
+          "calculation": "30,000 − 5,469.95",
+          "result": "24,530.05"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly deposit",
+          "calculation": "24,530.05 × 0.00375 ÷ (1.00375^24 − 1)",
+          "result": "978.70"
+        }
+      ],
+      "finalResult": {
+        "label": "Required monthly deposit",
+        "value": "978.70 a month (about 226.03 a week)"
+      },
+      "interpretation": "Over 24 months the saver deposits 23,489 on top of the 5,000. The interest covers the rest of the 30,000 goal."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "High-yield savings accounts have paid anywhere from near 0% to above 5% APY depending on interest-rate conditions. Check current offers.",
+      "goodVsBadBenchmarks": "If the required deposit is more than you can afford, extend the deadline or lower the goal rather than relying on a higher interest rate.",
+      "actionableGuidance": "Automate the deposit on payday and revisit the plan if your rate changes."
+    },
+    "assumptionsAndLimitations": [
+      "The APY is assumed constant, but variable rates change.",
+      "Deposits are assumed to be made at the end of each month.",
+      "Taxes on interest are not included.",
+      "Inflation is not included."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate monthly savings for a goal?",
+        "directAnswer": "Subtract the growth of what you have saved from the goal, then spread the gap over the months using the future-value-of-annuity formula."
+      },
+      {
+        "question": "Does the calculator include interest?",
+        "directAnswer": "Yes, at the APY you enter, compounded monthly."
+      },
+      {
+        "question": "What if my rate changes?",
+        "directAnswer": "Re-run the calculation with the new rate and the remaining months."
+      },
+      {
+        "question": "Why does the deposit fall as the APY rises?",
+        "directAnswer": "More of the goal is covered by interest, so smaller deposits are needed."
+      },
+      {
+        "question": "What is a realistic goal timeline?",
+        "directAnswer": "Pick a deadline for which the monthly amount fits comfortably in your budget."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "emergency-fund-calculator",
+      "budget-50-30-20-calculator",
+      "college-savings-529-calculator",
+      "retirement-nest-egg-calculator",
+      "compound-annual-growth-rate-cagr"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "credit-card-minimum-payment-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_credit-card-minimum-payment-calculator",
+    "recordKey": "content/tools/calculator/credit-card-minimum-payment-calculator.json",
+    "generatedAt": "2026-11-30T15:35:22.518Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CreditCardMinimumPaymentCalculator.tsx",
+        "fingerprintSha256": "c44ce85f1f9b143304430ed59455308d4fd506f1d549f3dccd068d4a1a9ca08e",
+        "charCount": 4068,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "credit-card-minimum-payment-calculator",
+    "name": "Credit Card Payoff & Interest Cost Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_credit-card-minimum-payment-calculator",
+    "recordKey": "content/tools/calculator/credit-card-minimum-payment-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:loans-debt",
+    "pillar": "finance",
+    "primaryTopic": "How long a credit card balance takes to pay off with a fixed monthly payment and how much interest it costs",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "credit card payoff",
+      "APR",
+      "monthly payment",
+      "interest cost",
+      "minimum payment",
+      "balance",
+      "debt-free date"
+    ],
+    "summaryDirectAnswer": "Enter a card balance, its APR and the fixed amount you pay each month, and the calculator shows how many months it takes to reach zero and the total interest. An 8,500 balance at 24.99% APR with 275 a month takes 51 months and costs about 5,269 in interest.",
+    "seo": {
+      "title": "Credit Card Payoff Calculator | Time & Interest",
+      "description": "See how long it takes to pay off a credit card and how much interest you will pay with a fixed monthly payment. Free and private.",
+      "keywords": [
+        "credit card payoff calculator",
+        "credit card interest calculator",
+        "how long to pay off credit card",
+        "minimum payment calculator"
+      ],
+      "targetQueries": [
+        "how long to pay off a credit card",
+        "how much interest will I pay on my credit card"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Debt",
+      "bestFor": "Cardholders who want to see the real cost of carrying a balance",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Months to payoff, total interest, total paid, first-month interest"
+        },
+        {
+          "label": "Input",
+          "value": "Balance, APR, fixed monthly payment"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Simulates paying a fixed amount each month, charging interest on the remaining balance, until it reaches zero or 30 years pass.",
+      "whoShouldUseIt": "Anyone carrying a credit card balance and deciding how much to pay.",
+      "whenToUseIt": "When planning to clear a balance or comparing a small and a larger payment.",
+      "whyItIsUseful": "Card interest compounds monthly, so small payments take years and cost thousands. Seeing the numbers shows what extra payments save."
+    },
+    "keyFeatures": [
+      {
+        "title": "Payoff time",
+        "description": "Months and years until the balance is zero.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total interest",
+        "description": "The full cost of borrowing on the card.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Warns when payment is too low",
+        "description": "If the payment does not cover monthly interest, the balance never falls.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the balance",
+          "instruction": "Type the current card balance.",
+          "tip": "Use the statement balance."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the APR",
+          "instruction": "Type the card's annual percentage rate.",
+          "tip": "It is on your statement."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter your monthly payment",
+          "instruction": "Type the fixed amount you will pay every month.",
+          "tip": "Try a higher amount to see the savings."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "Months to payoff, total interest and total paid are shown.",
+          "tip": "Stop adding new purchases while paying off the balance."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the true time and cost of paying a card off at a given payment, and how fast extra payments shorten it.",
+    "calculationMethodology": "Monthly rate = APR ÷ 12. Each month interest = balance × rate, and the payment minus interest reduces the balance. This repeats until the balance reaches zero (maximum 360 months). If the payment is not above the first month's interest the balance cannot fall and the result is \"never\".",
+    "formula": {
+      "equationText": "Interest each month = Balance × APR ÷ 12     New balance = Balance + Interest − Payment",
+      "latexExpression": "B_{t+1} = B_t(1 + r) - P",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Balance",
+          "description": "Amount owed",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly rate",
+          "description": "APR ÷ 12",
+          "unit": "per month"
+        },
+        {
+          "symbol": "P",
+          "name": "Payment",
+          "description": "Fixed monthly payment",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "8,500 at 24.99% APR",
+      "scenarioDescription": "A cardholder owes 8,500 at 24.99% APR and pays 275 a month.",
+      "inputs": [
+        {
+          "name": "balance",
+          "label": "Current balance",
+          "sampleValue": "8,500",
+          "unit": ""
+        },
+        {
+          "name": "apr",
+          "label": "Card APR",
+          "sampleValue": "24.99",
+          "unit": "%"
+        },
+        {
+          "name": "payment",
+          "label": "Monthly payment",
+          "sampleValue": "275",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly rate",
+          "calculation": "24.99% ÷ 12",
+          "result": "2.0825%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "First month interest",
+          "calculation": "8,500 × 0.020825",
+          "result": "177.01"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Check payment exceeds interest",
+          "calculation": "275 > 177.01",
+          "result": "The balance falls"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Repeat monthly until zero",
+          "calculation": "each month: interest on the remaining balance, payment 275",
+          "result": "51 months; interest 5,269"
+        }
+      ],
+      "finalResult": {
+        "label": "Debt-free in",
+        "value": "51 months (4.2 years); total interest 5,269; total paid 13,769"
+      },
+      "interpretation": "Interest adds 62% to the original balance. Raising the payment shortens the time sharply because less of each payment goes to interest."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Credit card APRs commonly range from the mid-teens to near 30% depending on the card and credit profile.",
+      "goodVsBadBenchmarks": "A payment barely above the monthly interest takes decades. Paying more than the minimum is the biggest lever.",
+      "actionableGuidance": "Pay as much as you can, target the highest APR card first, and consider a lower-rate balance transfer or loan if you qualify."
+    },
+    "assumptionsAndLimitations": [
+      "APR is assumed constant and no new purchases are added.",
+      "Fees, late charges and promotional rates are not modelled.",
+      "Real issuers calculate daily interest, so results differ slightly.",
+      "Payoff is capped at 360 months."
+    ],
+    "faqs": [
+      {
+        "question": "How long will it take to pay off my credit card?",
+        "directAnswer": "It depends on balance, APR and payment. Enter the three values to see the number of months."
+      },
+      {
+        "question": "How is credit card interest calculated?",
+        "directAnswer": "Typically the APR is divided into a daily or monthly rate and charged on the balance, so unpaid interest compounds."
+      },
+      {
+        "question": "Why does the calculator say Never?",
+        "directAnswer": "Your payment is not larger than the monthly interest, so the balance does not decrease."
+      },
+      {
+        "question": "Will paying a bit extra help?",
+        "directAnswer": "Yes. Extra payments go directly to principal and reduce all future interest."
+      },
+      {
+        "question": "Is the minimum payment enough?",
+        "directAnswer": "Minimum payments are designed to be small; they can take many years and cost far more in interest."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "debt-snowball-avalanche-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "budget-50-30-20-calculator",
+      "amortization-schedule-extra-payments",
+      "emergency-fund-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

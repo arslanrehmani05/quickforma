@@ -28,7 +28,7 @@ export const PythagoreanTheoremCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Pythagorean Theorem Calculator</h2>
             <p className="text-xs text-slate-500">
-              Solve right triangle side lengths using $a^2 + b^2 = c^2$, hypotenuse, perimeter, and area.
+              Solve right triangle side lengths using a² + b² = c², hypotenuse, perimeter, and area.
             </p>
           </div>
         </div>
@@ -36,7 +36,7 @@ export const PythagoreanTheoremCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
             <label htmlFor="pythagorean-theorem-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Leg $a$
+              Leg a
             </label>
             <input id="pythagorean-theorem-calculator-field-1"
               type="number"
@@ -49,7 +49,7 @@ export const PythagoreanTheoremCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="pythagorean-theorem-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Leg $b$
+              Leg b
             </label>
             <input id="pythagorean-theorem-calculator-field-2"
               type="number"

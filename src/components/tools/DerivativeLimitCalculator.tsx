@@ -38,7 +38,7 @@ export const DerivativeLimitCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="derivative-limit-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Coefficient $a$</label>
+            <label htmlFor="derivative-limit-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Coefficient a</label>
             <input id="derivative-limit-calculator-field-1"
               type="number"
               value={coefficient}
@@ -48,7 +48,7 @@ export const DerivativeLimitCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="derivative-limit-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Power $n$ ($x^n$)</label>
+            <label htmlFor="derivative-limit-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Power n (xⁿ)</label>
             <input id="derivative-limit-calculator-field-2"
               type="number"
               value={power}
@@ -58,7 +58,7 @@ export const DerivativeLimitCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="derivative-limit-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Evaluate Slope at $x = $</label>
+            <label htmlFor="derivative-limit-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Evaluate Slope at x = </label>
             <input id="derivative-limit-calculator-field-3"
               type="number"
               value={evalX}
@@ -78,11 +78,11 @@ export const DerivativeLimitCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Derivative $f'(x)$</div>
+            <div className="text-xs text-indigo-200 mb-1">Derivative f'(x)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.derivativeStr}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Tangent Slope $f'({evalX})$</div>
+            <div className="text-xs text-indigo-200 mb-1">Tangent Slope f'({evalX})</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.slopeAtX}</div>
           </div>
         </div>

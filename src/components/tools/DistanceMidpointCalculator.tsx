@@ -92,7 +92,7 @@ export const DistanceMidpointCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Distance ($d$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Distance (d)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{calculation.distance}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
@@ -100,7 +100,7 @@ export const DistanceMidpointCalculator: React.FC = () => {
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{calculation.midpoint}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Line Slope ($m$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Line Slope (m)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{calculation.slope}</div>
           </div>
         </div>

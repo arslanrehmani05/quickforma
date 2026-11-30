@@ -50,13 +50,13 @@ export const DescriptiveStatisticsCalculator: React.FC = () => {
         <div className="bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 p-6 sm:p-8 rounded-3xl text-white shadow-xl space-y-6">
           <div className="flex items-center justify-between border-b border-indigo-800/60 pb-3">
             <span className="text-xs font-semibold  text-indigo-300 flex items-center gap-1.5">
-              <Sparkles className="w-4 h-4 text-indigo-400" /> Statistical Summary ($N = {result.stats.count}$)
+              <Sparkles className="w-4 h-4 text-indigo-400" /> Statistical Summary (N = {result.stats.count})
             </span>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Mean ($\mu$)</div>
+              <div className="text-xs text-indigo-200 mb-1">Mean (μ)</div>
               <div className="text-2xl font-extrabold text-white font-mono">{result.stats.mean}</div>
             </div>
 
@@ -66,17 +66,17 @@ export const DescriptiveStatisticsCalculator: React.FC = () => {
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Sample Std Dev ($s$)</div>
+              <div className="text-xs text-indigo-200 mb-1">Sample Std Dev (s)</div>
               <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.stats.sampleStdDev}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Pop Std Dev ($\sigma$)</div>
+              <div className="text-xs text-indigo-200 mb-1">Pop Std Dev (σ)</div>
               <div className="text-2xl font-extrabold text-amber-300 font-mono">{result.stats.populationStdDev}</div>
             </div>
 
             <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-              <div className="text-xs text-indigo-200 mb-1">Sample Variance ($s^2$)</div>
+              <div className="text-xs text-indigo-200 mb-1">Sample Variance (s²)</div>
               <div className="text-lg font-bold text-white font-mono">{result.stats.sampleVariance}</div>
             </div>
 

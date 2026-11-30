@@ -28,14 +28,14 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Ohm's Law & Circuit Calculator</h2>
             <p className="text-xs text-slate-500">
-              Solve voltage ($V = IR$), electrical current ($I$), resistance ($R$), and power ($P = VI$).
+              Solve voltage (V = IR), electrical current (I), resistance (R), and power (P = VI).
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="ohms-law-electrical-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Voltage ($V$ in Volts)</label>
+            <label htmlFor="ohms-law-electrical-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Voltage (V in Volts)</label>
             <input id="ohms-law-electrical-calculator-field-1"
               type="number"
               value={voltage}
@@ -45,7 +45,7 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="ohms-law-electrical-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Current ($I$ in Amperes)</label>
+            <label htmlFor="ohms-law-electrical-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Current (I in Amperes)</label>
             <input id="ohms-law-electrical-calculator-field-2"
               type="number"
               value={current}
@@ -55,7 +55,7 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="ohms-law-electrical-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Resistance ($R$ in Ohms $\Omega$)</label>
+            <label htmlFor="ohms-law-electrical-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Resistance (R in Ohms Ω)</label>
             <input id="ohms-law-electrical-calculator-field-3"
               type="number"
               value={resistance}
@@ -75,19 +75,19 @@ export const OhmsLawElectricalCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Voltage ($V$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Voltage (V)</div>
             <div className="text-2xl font-extrabold text-white font-mono">{result.voltage} V</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Current ($I$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Current (I)</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{result.current} A</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Resistance ($R$)</div>
-            <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.resistance} $\Omega$</div>
+            <div className="text-xs text-indigo-200 mb-1">Resistance (R)</div>
+            <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.resistance} Ω</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Power ($P$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Power (P)</div>
             <div className="text-2xl font-extrabold text-amber-300 font-mono">{result.power_W} W</div>
           </div>
         </div>

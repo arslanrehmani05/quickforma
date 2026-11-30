@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "emergency-fund-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_emergency-fund-calculator",
+    "recordKey": "content/tools/calculator/emergency-fund-calculator.json",
+    "generatedAt": "2026-11-30T15:03:14.305Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EmergencyFundCalculator.tsx",
+        "fingerprintSha256": "850c5a16d0386277fed7fcc0a2f82b24008e391e371c9954cd64be5e9bdf7728",
+        "charCount": 6244,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "emergency-fund-calculator",
+    "name": "3-to-6 Month Household Expense Reserve Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_emergency-fund-calculator",
+    "recordKey": "content/tools/calculator/emergency-fund-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Emergency fund target: how many months of essential expenses to hold in savings and how far you are from the goal",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "emergency fund",
+      "essential expenses",
+      "months of coverage",
+      "savings gap",
+      "liquid savings",
+      "rainy day fund",
+      "runway"
+    ],
+    "summaryDirectAnswer": "Add up your essential monthly expenses, choose how many months of cover you want, and the calculator returns your emergency fund target, how many months your current savings already cover and the gap left to save. With 4,100 a month in essentials and a 6-month goal the target is 24,600; 14,000 in savings covers 3.4 months and leaves a gap of 10,600.",
+    "seo": {
+      "title": "Emergency Fund Calculator | How Much to Save",
+      "description": "Work out how big your emergency fund should be from your essential monthly expenses, how many months you already have, and the gap to save.",
+      "keywords": [
+        "emergency fund calculator",
+        "how much emergency fund do I need",
+        "rainy day fund calculator",
+        "months of expenses savings",
+        "emergency savings goal"
+      ],
+      "targetQueries": [
+        "how much should I have in an emergency fund",
+        "emergency fund 3 months vs 6 months",
+        "how to calculate emergency fund"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Personal finance",
+      "bestFor": "Anyone building or checking a cash safety net",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Emergency fund target, months covered, savings gap"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly essential expenses, months of cover wanted, current savings"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Totals your essential monthly expenses, multiplies them by the number of months you want covered, and compares the target with the savings you already hold.",
+      "whoShouldUseIt": "People starting to save, households reviewing their cushion after a life change, freelancers with irregular income, and anyone setting a savings goal.",
+      "whenToUseIt": "Before setting a savings goal, after a change in rent, family size or income, or when deciding between building cash and paying down debt.",
+      "whyItIsUseful": "It turns \"save some money\" into a number and a timeline. Using essential expenses, not total spending, keeps the target realistic: you are planning to cover the necessities if income stops."
+    },
+    "keyFeatures": [
+      {
+        "title": "Target from your own costs",
+        "description": "The goal is based on what you must pay each month, not a generic figure.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Months already covered",
+        "description": "See how long your current savings would last.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Gap to close",
+        "description": "The amount still to save, so you can set a monthly contribution.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Nothing you enter leaves your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List essential monthly expenses",
+          "instruction": "Enter the costs you could not skip: housing, utilities, food, transport, insurance and minimum debt payments.",
+          "tip": "Leave out dining out, subscriptions and travel. You would cut those first in an emergency."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the months of cover",
+          "instruction": "Pick how many months of essential expenses you want to hold. Three to six months is a common starting range.",
+          "tip": "Choose more if your income is irregular, you are the only earner or your job is hard to replace."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter your current savings",
+          "instruction": "Include only money you can reach quickly, such as a savings account, not investments you would have to sell at a loss.",
+          "tip": "Keep it separate from everyday spending money."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the gap",
+          "instruction": "The target, months covered and the remaining gap are shown. Divide the gap by the months you are willing to save to get a monthly contribution.",
+          "tip": "Automatic transfers on payday make it easier to keep going."
+        }
+      ]
+    },
+    "purposeAndUseCases": "An emergency fund pays for essentials during a job loss, medical bill, urgent repair or other shock, so you do not rely on high-interest debt. This calculator sets the goal and tracks your progress to it.",
+    "calculationMethodology": "Total essential monthly expenses are the sum of the monthly costs you enter. The target is total essential expenses × the desired number of months. Months covered is current savings ÷ total essential monthly expenses. The gap is the target minus current savings, and is zero when you have already reached the goal.",
+    "formula": {
+      "equationText": "Target = Monthly essentials × Months     Months covered = Savings ÷ Monthly essentials     Gap = Target − Savings",
+      "latexExpression": "\\text{Target} = E \\times m, \\quad \\text{Months covered} = \\frac{S}{E}, \\quad \\text{Gap} = E m - S",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Monthly essentials",
+          "description": "Total essential spending per month",
+          "unit": "currency per month"
+        },
+        {
+          "symbol": "m",
+          "name": "Months of cover",
+          "description": "How many months you want covered",
+          "unit": "months"
+        },
+        {
+          "symbol": "S",
+          "name": "Current savings",
+          "description": "Liquid savings available",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Aiming for six months of essentials",
+      "scenarioDescription": "A household's essential bills add up to 4,100 a month. They want six months of cover and have 14,000 in savings.",
+      "inputs": [
+        {
+          "name": "monthlyEssentials",
+          "label": "Monthly essential expenses",
+          "sampleValue": "2,200 + 700 + 350 + 450 + 400 = 4,100",
+          "unit": "per month"
+        },
+        {
+          "name": "months",
+          "label": "Months of cover",
+          "sampleValue": "6",
+          "unit": "months"
+        },
+        {
+          "name": "savings",
+          "label": "Current savings",
+          "sampleValue": "14,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total essentials",
+          "calculation": "2,200 + 700 + 350 + 450 + 400",
+          "result": "4,100 per month"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Target fund",
+          "calculation": "4,100 × 6",
+          "result": "24,600"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Months already covered",
+          "calculation": "14,000 ÷ 4,100",
+          "result": "3.4 months"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Gap to save",
+          "calculation": "24,600 − 14,000",
+          "result": "10,600"
+        }
+      ],
+      "finalResult": {
+        "label": "Emergency fund gap",
+        "value": "10,600 still to save (target 24,600; 3.4 months covered)"
+      },
+      "interpretation": "The household is more than halfway there. Saving 600 a month would close the 10,600 gap in about 18 months. Until then, they can cover roughly three and a half months of essentials."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many personal-finance guides suggest three to six months of essential expenses. Households with one income, variable pay, dependants or a specialised job often aim higher, and a stable dual-income household with other support may aim lower.",
+      "goodVsBadBenchmarks": "Under one month of cover is fragile. Three months is a common first milestone, and six months is a solid cushion for many households.",
+      "actionableGuidance": "Set the first milestone at one month of essentials, then build toward your full target. Keep the money in an easily accessible account and review the target when your costs change."
+    },
+    "assumptionsAndLimitations": [
+      "The target depends on how honestly you list essential expenses.",
+      "It assumes your essential costs stay the same during an emergency; they may rise, for example with medical costs.",
+      "It does not model interest earned on savings or inflation.",
+      "It does not include income from benefits, a partner or severance."
+    ],
+    "faqs": [
+      {
+        "question": "How much should I have in an emergency fund?",
+        "directAnswer": "A common guideline is three to six months of essential expenses. Multiply your monthly essentials by the number of months you choose: 4,100 × 6 = 24,600."
+      },
+      {
+        "question": "What counts as an essential expense?",
+        "directAnswer": "Costs you must keep paying: housing, utilities, groceries, transport, insurance, minimum debt payments and childcare. Leave out discretionary spending."
+      },
+      {
+        "question": "Should I build an emergency fund or pay off debt first?",
+        "directAnswer": "Many people build a small starter fund first, for example one month of essentials, then pay down high-interest debt while continuing to save, then build the full fund. The right order depends on your interest rates and job security."
+      },
+      {
+        "question": "Where should I keep it?",
+        "directAnswer": "In an account you can reach quickly without losing value, such as a savings account. Money in investments that can fall in value is less suitable for emergencies."
+      },
+      {
+        "question": "When should I recalculate?",
+        "directAnswer": "Whenever your essential costs, household size or income stability change, and at least once a year."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "simple-savings-goal-calculator",
+      "budget-50-30-20-calculator",
+      "personal-cash-flow-savings-rate",
+      "debt-snowball-avalanche-calculator",
+      "net-worth-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "average-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_average-calculator",
+    "recordKey": "content/tools/calculator/average-calculator.json",
+    "generatedAt": "2026-11-30T14:58:02.381Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AverageCalculator.tsx",
+        "fingerprintSha256": "0e932d1ce4c7e22a3e9095d77ae1197c6f647b00cc268405beef91a32aa016f2",
+        "charCount": 4018,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/statisticsEngine.ts",
+        "fingerprintSha256": "01c626fdbb553eca7ca4fa9ef7ad9a705668a5354f58102bd1afebea73435b1e",
+        "charCount": 6376,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "average-calculator",
+    "name": "Average Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_average-calculator",
+    "recordKey": "content/tools/calculator/average-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Arithmetic mean (average), sum, count and range of a list of numbers",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "average",
+      "arithmetic mean",
+      "sum",
+      "count",
+      "minimum",
+      "maximum",
+      "median",
+      "mode"
+    ],
+    "summaryDirectAnswer": "Enter your numbers and the calculator returns their average (the arithmetic mean), the total sum, how many numbers there are, and the smallest and largest value. The average is the sum divided by the count: for 85, 90, 78, 92, 88 and 95 the sum is 528, the count is 6 and the average is 88.",
+    "seo": {
+      "title": "Average Calculator | Mean, Sum & Range of Numbers",
+      "description": "Find the average (mean), sum, count, minimum and maximum of any list of numbers. Paste them in and get the answer instantly. Free.",
+      "keywords": [
+        "average calculator",
+        "mean calculator",
+        "how to calculate average",
+        "average of numbers",
+        "arithmetic mean"
+      ],
+      "targetQueries": [
+        "how to calculate the average of numbers",
+        "average calculator for a list of numbers",
+        "mean vs median"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Math",
+      "bestFor": "Students averaging grades or measurements, and anyone who needs a quick mean of a list of numbers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "A few seconds",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Average (mean), sum, count, minimum and maximum"
+        },
+        {
+          "label": "Input",
+          "value": "Numbers separated by commas, spaces or new lines"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Reads a list of numbers and reports their arithmetic mean, the total sum, the count, and the smallest and largest values.",
+      "whoShouldUseIt": "Students averaging test scores, teachers and tutors, shoppers comparing prices, and anyone summarizing a short list of measurements.",
+      "whenToUseIt": "Whenever you need one number that represents a list: average grade, average daily spend, average of several readings.",
+      "whyItIsUseful": "It removes the arithmetic slips that creep in when you add a long list by hand, and it shows the sum, count and range alongside the average so you can sanity-check the result."
+    },
+    "keyFeatures": [
+      {
+        "title": "Average with its working parts",
+        "description": "The sum and the count are shown beside the average, so you can see exactly how the result was formed.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Minimum and maximum",
+        "description": "See the smallest and largest value at a glance to spot a typo or an outlier.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Flexible input",
+        "description": "Separate numbers with commas, spaces or new lines, including a pasted spreadsheet column.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "The numbers stay in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the numbers",
+          "instruction": "Type or paste your numbers into the box, separated by commas, spaces or line breaks.",
+          "tip": "You can paste a whole column from a spreadsheet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the average",
+          "instruction": "The Average (Mean) is the main result. Beside it you see the total sum and the count.",
+          "tip": "Multiply the average by the count: it should give back the sum."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the range",
+          "instruction": "Min / Max shows the lowest and highest value. If one of them looks wrong, correct it and the results update.",
+          "tip": "A single typo such as 950 instead of 95 changes the average a lot."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Decide if the mean is the right summary",
+          "instruction": "For skewed data (a few very large or very small values) the median can describe the middle better than the mean.",
+          "tip": "Compare the average with the middle of the min/max range as a quick check."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The arithmetic mean is the most common way to summarize a list. This calculator is for averaging scores, prices, times and measurements, and for checking a result you worked out by hand.",
+    "calculationMethodology": "The calculator adds all the numbers to get the sum, counts them to get N, and divides: average = sum ÷ N. The smallest and largest values are found by comparing every number. Numbers can be separated by commas, spaces or line breaks; anything that is not a number is ignored.",
+    "formula": {
+      "equationText": "Average = (x₁ + x₂ + … + xₙ) ÷ n",
+      "latexExpression": "\\bar{x} = \\frac{x_1 + x_2 + \\cdots + x_n}{n}",
+      "variables": [
+        {
+          "symbol": "xᵢ",
+          "name": "Each number",
+          "description": "One value in your list",
+          "unit": "same as the data"
+        },
+        {
+          "symbol": "n",
+          "name": "Count",
+          "description": "How many numbers you entered",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Averaging six test scores",
+      "scenarioDescription": "A student scored 85, 90, 78, 92, 88 and 95 on six tests and wants the average.",
+      "inputs": [
+        {
+          "name": "numbers",
+          "label": "Numbers",
+          "sampleValue": "85, 90, 78, 92, 88, 95",
+          "unit": "points"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Add the scores",
+          "calculation": "85 + 90 + 78 + 92 + 88 + 95",
+          "result": "Sum = 528"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Count the scores",
+          "calculation": "Six numbers were entered",
+          "result": "N = 6"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Divide",
+          "calculation": "528 ÷ 6",
+          "result": "Average = 88"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Find the extremes",
+          "calculation": "Lowest 78, highest 95",
+          "result": "Min / Max = 78 / 95"
+        }
+      ],
+      "finalResult": {
+        "label": "Average score",
+        "value": "88 (sum 528, count 6, range 78 to 95)"
+      },
+      "interpretation": "The average of 88 sits near the middle of the 78 to 95 range. The median is 89, only one point higher, so the scores are fairly evenly spread and the mean is a fair summary."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no standard range for an average: it is in the same units as your data. Judge it against the range: an average close to the minimum or maximum suggests the data is skewed.",
+      "goodVsBadBenchmarks": "When the average and the median are close, the mean describes the list well. When they differ a lot, a few extreme values are pulling the average away from the typical value.",
+      "actionableGuidance": "State the count with the average (for example \"88 across 6 tests\"). If your numbers have different importance, such as course credits, use a weighted average instead of a plain mean."
+    },
+    "assumptionsAndLimitations": [
+      "Every number counts equally: this is a simple (unweighted) average. Use a weighted grade calculator when items have different weights.",
+      "The mean is sensitive to extreme values.",
+      "Values that are not numbers are ignored, so check the count matches what you intended."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate an average?",
+        "directAnswer": "Add all the numbers, then divide by how many numbers there are. For 85, 90, 78, 92, 88 and 95 the sum is 528 and 528 ÷ 6 = 88."
+      },
+      {
+        "question": "What is the difference between mean, median and mode?",
+        "directAnswer": "The mean is the sum divided by the count. The median is the middle value when the numbers are sorted (the average of the two middle values if the count is even). The mode is the value that appears most often."
+      },
+      {
+        "question": "Can I average negative numbers or decimals?",
+        "directAnswer": "Yes. Negative numbers and decimals are included in the sum like any other number."
+      },
+      {
+        "question": "Why does my average look wrong?",
+        "directAnswer": "Check the count and the Min / Max. A typo, an extra number or a pasted header changes the result. The average multiplied by the count must equal the sum."
+      },
+      {
+        "question": "When should I use a weighted average instead?",
+        "directAnswer": "Use a weighted average when some items matter more than others, such as exams that count for different percentages of a grade or courses with different credit hours."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General-purpose arithmetic tool. Check the inputs before relying on a result for grading or financial decisions.",
+      "Results are shown to a limited number of decimal places."
+    ],
+    "relatedEntityIds": [
+      "weighted-grade-calculator",
+      "standard-deviation-calculator",
+      "descriptive-statistics-calculator",
+      "percentage-change-standalone-calculator",
+      "cumulative-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

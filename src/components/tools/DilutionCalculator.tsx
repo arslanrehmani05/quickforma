@@ -28,14 +28,14 @@ export const DilutionCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Solution Dilution Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate required final volume ($V_2$) or concentration ($C_2$) using $C_1 V_1 = C_2 V_2$ and required solvent volume to add.
+              Calculate required final volume (V₂) or concentration (C₂) using C₁ V₁ = C₂ V₂ and required solvent volume to add.
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="dilution-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Concentration ($C_1$)</label>
+            <label htmlFor="dilution-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Concentration (C₁)</label>
             <input id="dilution-calculator-field-1"
               type="number"
               value={c1}
@@ -45,7 +45,7 @@ export const DilutionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="dilution-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Volume ($V_1$)</label>
+            <label htmlFor="dilution-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Volume (V₁)</label>
             <input id="dilution-calculator-field-2"
               type="number"
               value={v1}
@@ -55,7 +55,7 @@ export const DilutionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="dilution-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Target Concentration ($C_2$)</label>
+            <label htmlFor="dilution-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Target Concentration (C₂)</label>
             <input id="dilution-calculator-field-3"
               type="number"
               value={c2}
@@ -75,7 +75,7 @@ export const DilutionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Final Target Volume ($V_2$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Final Target Volume (V₂)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.missingValue}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">

@@ -29,14 +29,14 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Law of Sines & Cosines Calculator</h2>
             <p className="text-xs text-slate-500">
-              Solve non-right oblique triangles using Law of Cosines ($c^2 = a^2 + b^2 - 2ab \cos C$) and Law of Sines.
+              Solve non-right oblique triangles using Law of Cosines (c² = a² + b² - 2ab cos C) and Law of Sines.
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="law-of-sines-cosines-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Side $a$</label>
+            <label htmlFor="law-of-sines-cosines-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Side a</label>
             <input id="law-of-sines-cosines-calculator-field-1"
               type="number"
               value={sideA}
@@ -46,7 +46,7 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="law-of-sines-cosines-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Side $b$</label>
+            <label htmlFor="law-of-sines-cosines-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Side b</label>
             <input id="law-of-sines-cosines-calculator-field-2"
               type="number"
               value={sideB}
@@ -56,7 +56,7 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="law-of-sines-cosines-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Enclosed Angle $C$ (°)</label>
+            <label htmlFor="law-of-sines-cosines-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Enclosed Angle C (°)</label>
             <input id="law-of-sines-cosines-calculator-field-3"
               type="number"
               value={angleC}
@@ -76,15 +76,15 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Side $c$</div>
+            <div className="text-xs text-indigo-200 mb-1">Side c</div>
             <div className="text-2xl font-extrabold text-white font-mono">{result.sideC}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Angle $A$</div>
+            <div className="text-xs text-indigo-200 mb-1">Angle A</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{result.angleA}°</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Angle $B$</div>
+            <div className="text-xs text-indigo-200 mb-1">Angle B</div>
             <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.angleB}°</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">

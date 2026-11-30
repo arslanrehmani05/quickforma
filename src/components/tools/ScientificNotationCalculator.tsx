@@ -41,7 +41,7 @@ export const ScientificNotationCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Scientific Notation Calculator</h2>
             <p className="text-xs text-slate-500">
-              Convert numbers between standard decimal notation, scientific notation ($a \times 10^b$), and engineering notation.
+              Convert numbers between standard decimal notation, scientific notation (a × 10ᵇ), and engineering notation.
             </p>
           </div>
         </div>

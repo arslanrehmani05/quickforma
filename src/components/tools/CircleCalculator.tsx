@@ -26,13 +26,13 @@ export const CircleCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Circle & Geometry Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate diameter ($d = 2r$), circumference ($C = 2\pi r$), and area ($A = \pi r^2$) from radius.
+              Calculate diameter (d = 2r), circumference (C = 2πr), and area (A = πr²) from radius.
             </p>
           </div>
         </div>
 
         <div>
-          <label htmlFor="circle-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Radius ($r$)</label>
+          <label htmlFor="circle-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Radius (r)</label>
           <input id="circle-calculator-field-1"
             type="number"
             min="0"
@@ -52,15 +52,15 @@ export const CircleCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Diameter ($d$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Diameter (d)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.diameter}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Circumference ($C$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Circumference (C)</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.circumference}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Area ($A$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Area (A)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.area}</div>
           </div>
         </div>

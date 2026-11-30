@@ -35,14 +35,14 @@ export const ProbabilityCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Probability Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate single-event, joint intersection $P(A \cap B)$, union $P(A \cup B)$, and complement probabilities.
+              Calculate single-event, joint intersection P(A ∩ B), union P(A ∪ B), and complement probabilities.
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="probability-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event A $P(A)$ (0 to 1)</label>
+            <label htmlFor="probability-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event A P(A) (0 to 1)</label>
             <input id="probability-calculator-field-1"
               type="number"
               step="0.05"
@@ -55,7 +55,7 @@ export const ProbabilityCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="probability-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event B $P(B)$ (0 to 1)</label>
+            <label htmlFor="probability-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Event B P(B) (0 to 1)</label>
             <input id="probability-calculator-field-2"
               type="number"
               step="0.05"
@@ -78,15 +78,15 @@ export const ProbabilityCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Union $P(A \cup B)$</div>
+            <div className="text-xs text-indigo-200 mb-1">Union P(A ∪ B)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{calculation.pAorB}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Intersection $P(A \cap B)$</div>
+            <div className="text-xs text-indigo-200 mb-1">Intersection P(A ∩ B)</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{calculation.pAandB}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Complement $P(A')$</div>
+            <div className="text-xs text-indigo-200 mb-1">Complement P(A')</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{calculation.pAnot}</div>
           </div>
         </div>

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "net-worth-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_net-worth-calculator",
+    "recordKey": "content/tools/calculator/net-worth-calculator.json",
+    "generatedAt": "2026-11-30T15:03:14.315Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NetWorthCalculator.tsx",
+        "fingerprintSha256": "2e1462226ce90fe89f3c9e2ee96131d0454e1660d6048a56a107404fa0f885a1",
+        "charCount": 6067,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "net-worth-calculator",
+    "name": "Assets minus Liabilities Household Net Worth Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_net-worth-calculator",
+    "recordKey": "content/tools/calculator/net-worth-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Net worth: total assets minus total liabilities, with liquid net worth and the debt-to-asset ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "net worth",
+      "assets",
+      "liabilities",
+      "liquid net worth",
+      "debt-to-asset ratio",
+      "equity",
+      "balance sheet"
+    ],
+    "summaryDirectAnswer": "List what you own (assets) and what you owe (liabilities) and the calculator returns your net worth, your liquid net worth and your debt-to-asset ratio. Net worth = total assets − total liabilities. With assets of 743,000 and liabilities of 346,500, net worth is 396,500 and liabilities are 46.6% of assets.",
+    "seo": {
+      "title": "Net Worth Calculator | Assets Minus Liabilities",
+      "description": "Calculate your net worth from assets and debts, plus liquid net worth and debt-to-asset ratio. Free, private, runs in your browser.",
+      "keywords": [
+        "net worth calculator",
+        "how to calculate net worth",
+        "assets minus liabilities",
+        "personal balance sheet",
+        "liquid net worth"
+      ],
+      "targetQueries": [
+        "how to calculate your net worth",
+        "net worth formula",
+        "what is a good net worth by age"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Personal finance",
+      "bestFor": "Anyone taking stock of their overall financial position",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Net worth, liquid net worth, debt-to-asset ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Asset values and liabilities"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds up the value of your assets, adds up your debts, and subtracts one from the other. It also shows how much of your net worth is liquid and what share of your assets is financed by debt.",
+      "whoShouldUseIt": "Anyone setting financial goals, couples combining finances, people preparing for a loan application or retirement planning, and those tracking progress year to year.",
+      "whenToUseIt": "Once or twice a year to track progress, before a major purchase or a loan application, and after big events such as a home purchase, inheritance or debt payoff.",
+      "whyItIsUseful": "Income shows what you earn; net worth shows what you keep. Tracking it over time reveals whether your financial position is really improving."
+    },
+    "keyFeatures": [
+      {
+        "title": "Assets and liabilities in one place",
+        "description": "A simple personal balance sheet.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Liquid net worth",
+        "description": "See how much of your wealth is in cash and assets you can access quickly.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Debt-to-asset ratio",
+        "description": "See what share of your assets is covered by debt.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Nothing you enter is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List your assets",
+          "instruction": "Enter current values for cash, savings, investments, retirement accounts, property, vehicles and other valuables.",
+          "tip": "Use realistic market values, not what you paid."
+        },
+        {
+          "stepNumber": 2,
+          "title": "List your liabilities",
+          "instruction": "Enter what you owe: mortgage, car loans, student loans, credit cards and other debts.",
+          "tip": "Use the current balance, not the original loan amount."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read your net worth",
+          "instruction": "Net worth is total assets minus total liabilities. A negative result means you owe more than you own.",
+          "tip": "Negative net worth is common early in life, especially with student loans."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Track it over time",
+          "instruction": "Repeat on the same date each year and compare. Focus on the trend rather than any single number.",
+          "tip": "Keep a note of what you included so each comparison is consistent."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Net worth is the clearest single measure of financial position. It is used to set goals, measure progress, support a loan application and check whether debts are growing faster than assets.",
+    "calculationMethodology": "Net worth = total assets − total liabilities. Liquid net worth is the value of liquid assets (cash and assets that can quickly be turned into cash) minus total liabilities. The debt-to-asset ratio is total liabilities ÷ total assets × 100. Values are taken as you enter them, at a single point in time.",
+    "formula": {
+      "equationText": "Net worth = Total assets − Total liabilities     Debt-to-asset = Liabilities ÷ Assets × 100",
+      "latexExpression": "\\text{Net worth} = A - L, \\qquad \\text{Debt-to-asset} = \\frac{L}{A} \\times 100",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Total assets",
+          "description": "What you own",
+          "unit": "currency"
+        },
+        {
+          "symbol": "L",
+          "name": "Total liabilities",
+          "description": "What you owe",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A household balance sheet",
+      "scenarioDescription": "A household has total assets of 743,000 and total liabilities of 346,500. After subtracting debts from the assets it can reach quickly, its liquid net worth comes to 115,500.",
+      "inputs": [
+        {
+          "name": "totalAssets",
+          "label": "Total assets",
+          "sampleValue": "743,000",
+          "unit": ""
+        },
+        {
+          "name": "totalLiabilities",
+          "label": "Total liabilities",
+          "sampleValue": "346,500",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net worth",
+          "calculation": "743,000 − 346,500",
+          "result": "396,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Debt-to-asset ratio",
+          "calculation": "346,500 ÷ 743,000 × 100",
+          "result": "46.6%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Liquid net worth",
+          "calculation": "liquid assets − total liabilities, using the liquid assets entered",
+          "result": "115,500"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Read the balance",
+          "calculation": "Net worth is positive and about 53% of assets are not financed by debt",
+          "result": "Positive net worth of 396,500"
+        }
+      ],
+      "finalResult": {
+        "label": "Net worth",
+        "value": "396,500 (liquid net worth 115,500; debt-to-asset ratio 46.6%)"
+      },
+      "interpretation": "The household owns about 396,500 more than it owes. Because liquid net worth is much smaller than total net worth, most of the wealth is tied up in assets that are harder to sell quickly, such as property or retirement accounts. The debt-to-asset ratio of 46.6% shows that roughly half the asset value is financed by debt."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical net worth depends strongly on age, country and housing. It is normal to start low or negative early in adulthood and to grow with age. Compare yourself with your own earlier figures rather than with others.",
+      "goodVsBadBenchmarks": "A positive and rising net worth is the key sign of progress. A lower debt-to-asset ratio means less financial risk, and a ratio above 100% means liabilities exceed assets.",
+      "actionableGuidance": "Raise net worth by increasing savings and investments and paying down high-interest debt first. Keep enough liquid assets to cover emergencies."
+    },
+    "assumptionsAndLimitations": [
+      "Property and other asset values are estimates and can change.",
+      "It is a snapshot at a single date.",
+      "It does not account for taxes that may be due on selling assets.",
+      "Illiquid assets such as your home or retirement accounts may not be easy to convert to cash."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate net worth?",
+        "directAnswer": "Add up everything you own, add up everything you owe, and subtract. With 743,000 in assets and 346,500 in liabilities, net worth is 396,500."
+      },
+      {
+        "question": "What counts as an asset and what counts as a liability?",
+        "directAnswer": "Assets are things of value you own, such as cash, investments, property and vehicles. Liabilities are debts, such as mortgages, car loans, student loans and credit card balances."
+      },
+      {
+        "question": "What is liquid net worth?",
+        "directAnswer": "It is your net worth counting only assets you can quickly turn into cash, minus your liabilities. It shows how prepared you are for emergencies and opportunities."
+      },
+      {
+        "question": "Can net worth be negative?",
+        "directAnswer": "Yes. If you owe more than you own, net worth is negative. This is common for recent graduates and can be reversed by paying down debt and saving."
+      },
+      {
+        "question": "How often should I calculate it?",
+        "directAnswer": "Once or twice a year on the same date is enough to see a trend."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "emergency-fund-calculator",
+      "debt-snowball-avalanche-calculator",
+      "retirement-nest-egg-calculator",
+      "simple-savings-goal-calculator",
+      "debt-to-income-dti-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

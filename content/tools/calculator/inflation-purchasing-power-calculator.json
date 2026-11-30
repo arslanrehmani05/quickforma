@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "inflation-purchasing-power-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_inflation-purchasing-power-calculator",
+    "recordKey": "content/tools/calculator/inflation-purchasing-power-calculator.json",
+    "generatedAt": "2026-11-30T15:03:14.311Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InflationPurchasingPowerCalculator.tsx",
+        "fingerprintSha256": "b8914ba009943d502610763bd7285b686d0a59fe4a07233328fc1f9c88a4b75c",
+        "charCount": 3891,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "inflation-purchasing-power-calculator",
+    "name": "Inflation Purchasing Power Loss Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_inflation-purchasing-power-calculator",
+    "recordKey": "content/tools/calculator/inflation-purchasing-power-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "How inflation reduces purchasing power over time and what an amount today will be worth or need to be in the future",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "inflation",
+      "purchasing power",
+      "inflation rate",
+      "real value",
+      "nominal value",
+      "future cost",
+      "rule of 72"
+    ],
+    "summaryDirectAnswer": "Enter an amount, an assumed yearly inflation rate and a number of years. The calculator returns what that amount will buy in today's money, how much you would need in the future to buy the same things, and the percentage of purchasing power lost. At 3.2% inflation for 15 years, 50,000 has the buying power of about 31,173 in today's money, and you would need about 80,198 to buy what 50,000 buys now.",
+    "seo": {
+      "title": "Inflation Calculator | Purchasing Power Over Time",
+      "description": "See how inflation erodes purchasing power. Find what money will be worth in the future and how much you will need to keep up. Free.",
+      "keywords": [
+        "inflation calculator",
+        "purchasing power calculator",
+        "inflation adjusted value",
+        "future value of money with inflation",
+        "rule of 72 inflation"
+      ],
+      "targetQueries": [
+        "how does inflation affect purchasing power",
+        "what will 50000 be worth in 15 years",
+        "inflation calculator future cost"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Finance",
+      "bestFor": "Savers, retirees and planners checking what money will be worth later",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Real value in today's money, future dollars needed, purchasing power lost, years to halve"
+        },
+        {
+          "label": "Input",
+          "value": "Amount, yearly inflation rate, number of years"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a constant yearly inflation rate over a number of years to show the future buying power of an amount and the future amount needed to match today's buying power.",
+      "whoShouldUseIt": "Savers and retirees, people setting long-term goals, planners adjusting a budget for rising prices, and students learning about the time value of money.",
+      "whenToUseIt": "When planning retirement or a big purchase years away, comparing a savings rate with inflation, or checking whether a fixed amount will still be enough.",
+      "whyItIsUseful": "Money that sits still loses value because prices rise. Seeing the loss as a number makes the trade-off between saving and investing concrete."
+    },
+    "keyFeatures": [
+      {
+        "title": "Two views of the same loss",
+        "description": "See what your money will be worth in today's terms and what you will need in the future to buy the same things.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Purchasing power lost",
+        "description": "The percentage of buying power lost over the period.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Rule of 72",
+        "description": "Estimates how many years it takes for prices to double at the chosen rate.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the amount",
+          "instruction": "Type the sum in today's money, such as savings or the cost of something.",
+          "tip": "Use the same currency throughout."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the inflation rate",
+          "instruction": "Type the average yearly inflation rate you want to assume.",
+          "tip": "Test a range, for example 2%, 3% and 4%, because the future rate is uncertain."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the years",
+          "instruction": "Type how many years ahead you want to look.",
+          "tip": "Longer periods amplify small differences in the rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read both results",
+          "instruction": "The real value shows what the amount will buy in today's money. The future cost shows how much you will need then.",
+          "tip": "Compare the interest you earn on savings with the inflation rate to see your real return."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Inflation quietly reduces what each unit of money buys. This calculator quantifies that effect for savings goals, retirement planning, long-term contracts and salary negotiations.",
+    "calculationMethodology": "Future cost = amount × (1 + rate)^years. Real value in today's money = amount ÷ (1 + rate)^years. Purchasing power lost = real value ÷ amount − 1, shown as a percentage. The rule of 72 estimates the doubling time of prices as 72 ÷ the inflation rate in percent. A constant rate is assumed for the whole period.",
+    "formula": {
+      "equationText": "Future cost = Amount × (1 + i)^n     Real value = Amount ÷ (1 + i)^n",
+      "latexExpression": "F = P(1+i)^n, \\qquad R = \\frac{P}{(1+i)^n}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Amount",
+          "description": "Amount in today's money",
+          "unit": "currency"
+        },
+        {
+          "symbol": "i",
+          "name": "Inflation rate",
+          "description": "Assumed yearly inflation",
+          "unit": "per year"
+        },
+        {
+          "symbol": "n",
+          "name": "Years",
+          "description": "Length of the period",
+          "unit": "years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "50,000 over 15 years at 3.2% inflation",
+      "scenarioDescription": "A saver holds 50,000 in cash and wants to know what it will be worth in 15 years if prices rise 3.2% a year.",
+      "inputs": [
+        {
+          "name": "amount",
+          "label": "Amount",
+          "sampleValue": "50,000",
+          "unit": ""
+        },
+        {
+          "name": "inflationRate",
+          "label": "Inflation rate",
+          "sampleValue": "3.2",
+          "unit": "% per year"
+        },
+        {
+          "name": "years",
+          "label": "Years",
+          "sampleValue": "15",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Price growth factor",
+          "calculation": "1.032^15",
+          "result": "1.6040"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Future cost of the same goods",
+          "calculation": "50,000 × 1.6040",
+          "result": "80,198"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Real value in today's money",
+          "calculation": "50,000 ÷ 1.6040",
+          "result": "31,173"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Purchasing power lost and doubling time",
+          "calculation": "31,173 ÷ 50,000 − 1; 72 ÷ 3.2",
+          "result": "−37.7%; about 22.5 years for prices to double"
+        }
+      ],
+      "finalResult": {
+        "label": "Real value after 15 years",
+        "value": "31,173 in today's money (80,198 needed to match 50,000 today; 37.7% of purchasing power lost)"
+      },
+      "interpretation": "Cash that earns nothing loses more than a third of its buying power over 15 years at this inflation rate. To keep pace, the money would need to grow at least 3.2% a year, before tax. The rule of 72 gives a quick check: 72 ÷ 3.2 = 22.5 years to double prices."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Central banks in many economies target inflation of about 2% a year, though actual rates have varied from near zero to well above 5% in different periods and countries. Use the inflation rate for your own currency and a range of scenarios.",
+      "goodVsBadBenchmarks": "Your savings keep their buying power only if they earn more than inflation after tax. The gap between the two is your real return.",
+      "actionableGuidance": "Plan long-term goals in future money, not today's money, and rerun the calculation with higher and lower inflation to see how sensitive your plan is."
+    },
+    "assumptionsAndLimitations": [
+      "Inflation is assumed to be constant, but real inflation varies year to year.",
+      "Personal inflation differs from the national average because people buy different goods and services.",
+      "Taxes and investment returns are not included.",
+      "It is a planning estimate, not a forecast."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate the effect of inflation?",
+        "directAnswer": "Divide the amount by (1 + inflation rate) raised to the number of years to get its value in today's money. For 50,000 at 3.2% for 15 years: 50,000 ÷ 1.032^15 ≈ 31,173."
+      },
+      {
+        "question": "What is purchasing power?",
+        "directAnswer": "Purchasing power is the quantity of goods and services a unit of money can buy. When prices rise, each unit buys less."
+      },
+      {
+        "question": "How much will I need in the future to buy the same things?",
+        "directAnswer": "Multiply today's amount by (1 + inflation rate)^years. At 3.2% for 15 years, 50,000 becomes about 80,198."
+      },
+      {
+        "question": "What is the rule of 72 for inflation?",
+        "directAnswer": "Divide 72 by the inflation rate in percent to estimate the years it takes for prices to double. At 3.2% that is about 22.5 years."
+      },
+      {
+        "question": "Which inflation rate should I use?",
+        "directAnswer": "Use a rate for your own currency, for example the long-run average or your central bank's target, and test several. The calculator is a what-if tool, not a forecast."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "The inflation rate is your assumption; the calculator does not predict actual inflation."
+    ],
+    "relatedEntityIds": [
+      "compound-annual-growth-rate-cagr",
+      "retirement-nest-egg-calculator",
+      "simple-savings-goal-calculator",
+      "percentage-change-standalone-calculator",
+      "emergency-fund-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

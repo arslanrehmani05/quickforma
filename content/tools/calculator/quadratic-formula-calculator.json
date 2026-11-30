@@ -1,0 +1,270 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "quadratic-formula-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_quadratic-formula-calculator",
+    "recordKey": "content/tools/calculator/quadratic-formula-calculator.json",
+    "generatedAt": "2026-11-30T14:58:02.395Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/QuadraticFormulaCalculator.tsx",
+        "fingerprintSha256": "2c7fa77641486d39f29f130163fe52c2c1cf6d2676b3ddfe6ec9a268622f1e5b",
+        "charCount": 4767,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/mathEngine.ts",
+        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
+        "charCount": 8171,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "quadratic-formula-calculator",
+    "name": "Quadratic Formula Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_quadratic-formula-calculator",
+    "recordKey": "content/tools/calculator/quadratic-formula-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Solving quadratic equations ax² + bx + c = 0 with the quadratic formula and the discriminant",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "quadratic formula",
+      "quadratic equation",
+      "discriminant",
+      "roots",
+      "real roots",
+      "complex roots",
+      "coefficients",
+      "parabola"
+    ],
+    "summaryDirectAnswer": "Enter the coefficients a, b and c of ax² + bx + c = 0 and the calculator returns the two roots and the discriminant. The quadratic formula is x = (−b ± √(b² − 4ac)) ÷ 2a. For x² − 5x + 6 = 0 the discriminant is 1 and the roots are 3 and 2.",
+    "seo": {
+      "title": "Quadratic Formula Calculator | Roots & Discriminant",
+      "description": "Solve ax² + bx + c = 0 with the quadratic formula. Get both roots and the discriminant, including complex roots. Free, runs in your browser.",
+      "keywords": [
+        "quadratic formula calculator",
+        "quadratic equation solver",
+        "discriminant calculator",
+        "roots of quadratic equation",
+        "solve ax2+bx+c=0"
+      ],
+      "targetQueries": [
+        "how to use the quadratic formula",
+        "quadratic equation calculator with steps",
+        "what does the discriminant tell you"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Algebra",
+      "bestFor": "Algebra students and anyone solving a quadratic equation or checking factoring",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "A few seconds",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Both roots and the discriminant"
+        },
+        {
+          "label": "Input",
+          "value": "The coefficients a, b and c"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Solves any quadratic equation of the form ax² + bx + c = 0 by applying the quadratic formula, and shows the discriminant that decides what kind of roots the equation has.",
+      "whoShouldUseIt": "Students in algebra and precalculus, teachers preparing examples, and anyone who needs the roots of a parabola, for example when modeling projectile motion or break-even points.",
+      "whenToUseIt": "When an equation does not factor easily, when you want to confirm a factoring result, or when the roots may be irrational or complex.",
+      "whyItIsUseful": "The formula is easy to mis-key by hand, especially the signs. The calculator shows the discriminant as well, so you learn whether the roots are real and distinct, repeated or complex before reading them."
+    },
+    "keyFeatures": [
+      {
+        "title": "Both roots at once",
+        "description": "Returns x₁ and x₂ using the quadratic formula.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Discriminant shown",
+        "description": "The value b² − 4ac tells you what kind of roots to expect.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Handles non-factorable equations",
+        "description": "Works when the roots are irrational or complex, where factoring fails.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the equation in standard form",
+          "instruction": "Rearrange it as ax² + bx + c = 0, with everything on the left and zero on the right.",
+          "tip": "Keep the signs: x² − 5x + 6 = 0 has a = 1, b = −5 and c = 6."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the coefficients",
+          "instruction": "Type a (the number in front of x²), b (the number in front of x) and c (the constant).",
+          "tip": "If a term is missing, its coefficient is 0. The coefficient a must not be 0, or the equation is not quadratic."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the roots and the discriminant",
+          "instruction": "Root x₁ and Root x₂ are the solutions. The discriminant b² − 4ac shows whether they are real (positive), repeated (zero) or complex (negative).",
+          "tip": "Substitute a root back into the equation: the result should be zero."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Interpret the solution",
+          "instruction": "For a parabola, the roots are where it crosses the x-axis.",
+          "tip": "In a word problem, check which root makes sense, for example a negative time is usually rejected."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quadratic equations describe projectile paths, areas, profit curves and many other relationships. This calculator finds where such an expression equals zero, and checks hand-solved homework.",
+    "calculationMethodology": "The calculator computes the discriminant D = b² − 4ac. If D is positive there are two distinct real roots, x = (−b ± √D) ÷ 2a. If D is zero there is one repeated real root, x = −b ÷ 2a. If D is negative there are two complex conjugate roots, x = (−b ± i√|D|) ÷ 2a. The coefficient a must be non-zero.",
+    "formula": {
+      "equationText": "x = (−b ± √(b² − 4ac)) ÷ (2a)     D = b² − 4ac",
+      "latexExpression": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}, \\qquad \\Delta = b^2 - 4ac",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Quadratic coefficient",
+          "description": "Number multiplying x²; cannot be 0",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Linear coefficient",
+          "description": "Number multiplying x",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Constant",
+          "description": "The term without x",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Solving x² − 5x + 6 = 0",
+      "scenarioDescription": "A student wants the roots of x² − 5x + 6 = 0 and wants to check the answer against factoring.",
+      "inputs": [
+        {
+          "name": "a",
+          "label": "Coefficient a (x²)",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "b",
+          "label": "Coefficient b (x)",
+          "sampleValue": "−5",
+          "unit": ""
+        },
+        {
+          "name": "c",
+          "label": "Constant c",
+          "sampleValue": "6",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Discriminant",
+          "calculation": "(−5)² − 4 × 1 × 6 = 25 − 24",
+          "result": "D = 1"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Square root of the discriminant",
+          "calculation": "√1",
+          "result": "1"
+        },
+        {
+          "stepIndex": 3,
+          "label": "First root",
+          "calculation": "(5 + 1) ÷ 2",
+          "result": "x₁ = 3"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Second root",
+          "calculation": "(5 − 1) ÷ 2",
+          "result": "x₂ = 2"
+        }
+      ],
+      "finalResult": {
+        "label": "Roots",
+        "value": "x = 3 and x = 2 (discriminant 1)"
+      },
+      "interpretation": "The positive discriminant means two distinct real roots. Factoring confirms it: x² − 5x + 6 = (x − 2)(x − 3). The parabola crosses the x-axis at 2 and 3, and its lowest point is at x = 2.5."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A positive discriminant gives two different real roots, zero gives one repeated real root, and a negative discriminant gives two complex roots (no x-axis crossing).",
+      "goodVsBadBenchmarks": "A perfect-square discriminant (such as 1, 4 or 9 for whole-number coefficients) means the roots are rational and the equation factors neatly. Other positive values give irrational roots.",
+      "actionableGuidance": "Always substitute each root back into the original equation to confirm it gives zero, and in a word problem reject roots that do not make sense in context."
+    },
+    "assumptionsAndLimitations": [
+      "The equation must be quadratic: a cannot be 0.",
+      "Coefficients are real numbers.",
+      "Results are shown rounded for display, so irrational roots are approximations."
+    ],
+    "faqs": [
+      {
+        "question": "What is the quadratic formula?",
+        "directAnswer": "For ax² + bx + c = 0 the solutions are x = (−b ± √(b² − 4ac)) ÷ 2a. The ± gives the two roots."
+      },
+      {
+        "question": "What does the discriminant tell me?",
+        "directAnswer": "The discriminant b² − 4ac decides the type of roots: positive means two distinct real roots, zero means one repeated real root, negative means two complex roots."
+      },
+      {
+        "question": "What if a equals 0?",
+        "directAnswer": "Then the equation is linear, not quadratic, and the formula does not apply. Solve bx + c = 0 for x = −c ÷ b instead."
+      },
+      {
+        "question": "How do I put an equation in standard form?",
+        "directAnswer": "Move all terms to one side so the other side is zero, then order them as ax² + bx + c. For 2x² = 3x + 5, subtract 3x + 5 from both sides: 2x² − 3x − 5 = 0, so a = 2, b = −3, c = −5."
+      },
+      {
+        "question": "Can I check my answer?",
+        "directAnswer": "Yes. Substitute each root into ax² + bx + c; the result should be zero. For x = 3 in x² − 5x + 6: 9 − 15 + 6 = 0."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results by substitution before relying on them for graded work or engineering decisions.",
+      "Roots that are irrational are shown as rounded decimals."
+    ],
+    "relatedEntityIds": [
+      "linear-equation-calculator",
+      "polynomial-roots-calculator",
+      "system-of-equations-solver",
+      "pythagorean-theorem-calculator",
+      "slope-intercept-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

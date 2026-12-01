@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "saas-quick-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_saas-quick-ratio-calculator",
+    "recordKey": "content/tools/calculator/saas-quick-ratio-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.445Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SaasQuickRatioCalculator.tsx",
+        "fingerprintSha256": "ca64fcd6c9178f2e626dee20cf578ff209591ce6ba46fd20d733537ceb0b3a45",
+        "charCount": 3779,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "saas-quick-ratio-calculator",
+    "name": "SaaS Quick Ratio Growth vs Churn Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_saas-quick-ratio-calculator",
+    "recordKey": "content/tools/calculator/saas-quick-ratio-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "SaaS quick ratio: new and expansion MRR divided by churned and contraction MRR",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "SaaS quick ratio",
+      "new MRR",
+      "expansion MRR",
+      "churned MRR",
+      "contraction MRR",
+      "growth efficiency",
+      "net MRR growth"
+    ],
+    "summaryDirectAnswer": "Enter new, expansion, churned and contraction MRR, and the calculator returns the SaaS quick ratio and the net MRR growth. Quick ratio = (new + expansion) ÷ (churn + contraction). With 25,500 gained and 6,000 lost the ratio is 4.25, above the common benchmark of 4, and net MRR grows by 19,500.",
+    "seo": {
+      "title": "SaaS Quick Ratio Calculator | Growth Efficiency",
+      "description": "Calculate the SaaS quick ratio from new, expansion, churned and contraction MRR to judge growth efficiency. Free and private.",
+      "keywords": [
+        "SaaS quick ratio calculator",
+        "quick ratio formula SaaS",
+        "MRR quick ratio",
+        "growth efficiency",
+        "net MRR growth"
+      ],
+      "targetQueries": [
+        "how to calculate the SaaS quick ratio",
+        "what is a good SaaS quick ratio",
+        "quick ratio new vs churned MRR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS metrics",
+      "bestFor": "SaaS teams judging whether growth outpaces leakage",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Quick ratio, MRR gained, MRR lost, net MRR growth"
+        },
+        {
+          "label": "Input",
+          "value": "New MRR, expansion MRR, churned MRR, contraction MRR"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares revenue gained with revenue lost in a period.",
+      "whoShouldUseIt": "SaaS founders, finance teams and investors.",
+      "whenToUseIt": "Monthly or quarterly reviews of growth quality.",
+      "whyItIsUseful": "A ratio of 4 or more indicates growth that is not offset by churn."
+    },
+    "keyFeatures": [
+      {
+        "title": "Quick ratio",
+        "description": "Gains divided by losses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Gross gains and losses",
+        "description": "See both sides of the calculation.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net MRR growth",
+        "description": "The difference in dollars.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter new MRR",
+          "instruction": "Type MRR from new customers.",
+          "tip": "Use the period you are reviewing."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter expansion MRR",
+          "instruction": "Type upsells and add-ons.",
+          "tip": "Exclude price changes if separate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter churned and contraction MRR",
+          "instruction": "Type cancelled MRR and downgrades.",
+          "tip": "Both count as losses."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ratio",
+          "instruction": "Aim for 4 or higher.",
+          "tip": "Below 1 means shrinking MRR."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures growth quality in a subscription business.",
+    "calculationMethodology": "MRR gained = new + expansion. MRR lost = churned + contraction. Quick ratio = gained ÷ lost. Net MRR growth = gained − lost. A ratio of 4 is a widely used benchmark.",
+    "formula": {
+      "equationText": "Quick ratio = (New + Expansion) ÷ (Churn + Contraction)",
+      "latexExpression": "QR = \\frac{N + E}{C + D}",
+      "variables": [
+        {
+          "symbol": "N, E",
+          "name": "Gains",
+          "description": "New and expansion MRR",
+          "unit": "currency"
+        },
+        {
+          "symbol": "C, D",
+          "name": "Losses",
+          "description": "Churn and contraction MRR",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A growing SaaS",
+      "scenarioDescription": "A SaaS adds 18,000 of new MRR and 7,500 of expansion, and loses 4,200 to churn and 1,800 to contraction.",
+      "inputs": [
+        {
+          "name": "newMrr",
+          "label": "New MRR",
+          "sampleValue": "18,000",
+          "unit": ""
+        },
+        {
+          "name": "expansionMrr",
+          "label": "Expansion MRR",
+          "sampleValue": "7,500",
+          "unit": ""
+        },
+        {
+          "name": "churnedMrr",
+          "label": "Churned MRR",
+          "sampleValue": "4,200",
+          "unit": ""
+        },
+        {
+          "name": "contractionMrr",
+          "label": "Contraction MRR",
+          "sampleValue": "1,800",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "MRR gained",
+          "calculation": "18,000 + 7,500",
+          "result": "25,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "MRR lost",
+          "calculation": "4,200 + 1,800",
+          "result": "6,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Quick ratio",
+          "calculation": "25,500 ÷ 6,000",
+          "result": "4.25"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net MRR growth",
+          "calculation": "25,500 − 6,000",
+          "result": "19,500"
+        }
+      ],
+      "finalResult": {
+        "label": "Quick ratio",
+        "value": "4.25 (net MRR growth 19,500)"
+      },
+      "interpretation": "Growth is more than four times the losses, a sign of efficient growth. If churn doubled the ratio would drop to about 2.4."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A ratio of 4 or above is considered strong; below 1 means MRR is shrinking.",
+      "goodVsBadBenchmarks": "Early-stage companies often have ratios above 4; mature ones lower.",
+      "actionableGuidance": "Reduce churn and contraction if the ratio is below 4."
+    },
+    "assumptionsAndLimitations": [
+      "One period at a time.",
+      "Ignores cost of acquiring new MRR.",
+      "Ratio can be inflated by a small base.",
+      "Reactivations are not separated."
+    ],
+    "faqs": [
+      {
+        "question": "What is the SaaS quick ratio?",
+        "directAnswer": "MRR gained divided by MRR lost."
+      },
+      {
+        "question": "What is a good SaaS quick ratio?",
+        "directAnswer": "A SaaS quick ratio of 4 or higher is generally considered strong."
+      },
+      {
+        "question": "Is it the same as the accounting quick ratio?",
+        "directAnswer": "No, it is a growth metric, not a liquidity ratio."
+      },
+      {
+        "question": "What counts as contraction?",
+        "directAnswer": "Downgrades from existing customers."
+      },
+      {
+        "question": "How often should I measure it?",
+        "directAnswer": "Review it monthly or quarterly alongside net MRR growth."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "saas-net-retention-rate-calculator",
+      "saas-magic-number-calculator",
+      "saas-rule-of-40-calculator",
+      "customer-churn-rate-calculator",
+      "expansion-mrr-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

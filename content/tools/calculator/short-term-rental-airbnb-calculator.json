@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "short-term-rental-airbnb-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_short-term-rental-airbnb-calculator",
+    "recordKey": "content/tools/calculator/short-term-rental-airbnb-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.411Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ShortTermRentalAirbnbCalculator.tsx",
+        "fingerprintSha256": "0d9d602c0444a90c9aceb219c66a07f4d2c5b2690108081d75f654450a5b7351",
+        "charCount": 5378,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "short-term-rental-airbnb-calculator",
+    "name": "Airbnb Occupancy Rate & ADR Revenue Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_short-term-rental-airbnb-calculator",
+    "recordKey": "content/tools/calculator/short-term-rental-airbnb-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Short-term rental income from nightly rate, occupancy, cleaning fees, platform fee and fixed costs",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Airbnb",
+      "short-term rental",
+      "average daily rate",
+      "occupancy rate",
+      "platform fee",
+      "cleaning fee",
+      "net income"
+    ],
+    "summaryDirectAnswer": "Enter your nightly rate, occupancy, cleaning fee, stays per month, fixed costs and platform fee, and the calculator returns booked nights, gross bookings and net monthly cash flow. At 220 a night and 72% occupancy you book 22 nights worth 4,840; after fees and costs the net is 3,072.30 a month, or 36,868 a year.",
+    "seo": {
+      "title": "Airbnb Calculator | Short-Term Rental Income",
+      "description": "Estimate short-term rental income from nightly rate, occupancy, cleaning fees, host fee and fixed monthly expenses. Free and private.",
+      "keywords": [
+        "Airbnb calculator",
+        "short term rental calculator",
+        "Airbnb income calculator",
+        "occupancy rate calculator",
+        "vacation rental profit"
+      ],
+      "targetQueries": [
+        "how much can I make on Airbnb",
+        "Airbnb occupancy and ADR",
+        "short term rental profit"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Hosts and investors estimating Airbnb profitability",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Booked nights, gross bookings, host fee, net monthly and annual income"
+        },
+        {
+          "label": "Input",
+          "value": "ADR, occupancy %, cleaning fee, stays per month, fixed expenses, host fee %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts occupancy into booked nights, adds cleaning revenue, deducts the host fee and fixed costs, and treats cleaning fees as a pass-through.",
+      "whoShouldUseIt": "Airbnb hosts, property investors and managers.",
+      "whenToUseIt": "Evaluating a property or setting a nightly rate.",
+      "whyItIsUseful": "High nightly rates mean little without occupancy and costs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Occupancy to nights",
+        "description": "Booked nights from occupancy over a 30-day month.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Host fee included",
+        "description": "The platform percentage on gross bookings.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net and annual income",
+        "description": "Cash left after costs.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter ADR and occupancy",
+          "instruction": "Type the average nightly rate and occupancy percentage.",
+          "tip": "Use local comparable listings."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter cleaning and stays",
+          "instruction": "Type the cleaning fee and stays per month.",
+          "tip": "Each stay triggers one cleaning."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter fixed expenses",
+          "instruction": "Type utilities, Wi-Fi, insurance and supplies per month.",
+          "tip": "Include mortgage or rent separately if desired."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the net income",
+          "instruction": "Check the monthly and annual net.",
+          "tip": "Compare with a long-term rental."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the cash a short-term rental generates.",
+    "calculationMethodology": "Booked nights = round(30 × occupancy). Nightly revenue = nights × ADR. Cleaning revenue = stays × cleaning fee. Gross = nightly + cleaning. Host fee = gross × fee %. Net monthly = gross − host fee − fixed expenses − cleaning revenue (cleaning is treated as passed through to the cleaner). Annual = net × 12.",
+    "formula": {
+      "equationText": "Net = Gross − Host fee − Fixed costs − Cleaning pass-through",
+      "latexExpression": "N = G - fG - F - C",
+      "variables": [
+        {
+          "symbol": "ADR",
+          "name": "Average daily rate",
+          "description": "Nightly price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "occ",
+          "name": "Occupancy",
+          "description": "Share of nights booked",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 220 a night listing",
+      "scenarioDescription": "A listing earns 220 a night at 72% occupancy, with 6 stays a month, a 125 cleaning fee, 1,600 of fixed costs and a 3% host fee.",
+      "inputs": [
+        {
+          "name": "adr",
+          "label": "Average daily rate",
+          "sampleValue": "220",
+          "unit": ""
+        },
+        {
+          "name": "occupancyRate",
+          "label": "Occupancy",
+          "sampleValue": "72",
+          "unit": "%"
+        },
+        {
+          "name": "cleaningFeePerStay",
+          "label": "Cleaning fee per stay",
+          "sampleValue": "125",
+          "unit": ""
+        },
+        {
+          "name": "staysPerMonth",
+          "label": "Stays per month",
+          "sampleValue": "6",
+          "unit": ""
+        },
+        {
+          "name": "monthlyFixedExpenses",
+          "label": "Fixed expenses",
+          "sampleValue": "1,600",
+          "unit": ""
+        },
+        {
+          "name": "platformHostFeeRate",
+          "label": "Host fee",
+          "sampleValue": "3",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Booked nights",
+          "calculation": "round(30 × 72%)",
+          "result": "22"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Gross bookings",
+          "calculation": "22 × 220 + 6 × 125",
+          "result": "5,590"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Host fee",
+          "calculation": "5,590 × 3%",
+          "result": "167.70"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net monthly",
+          "calculation": "5,590 − 167.70 − 1,600 − 750",
+          "result": "3,072.30"
+        }
+      ],
+      "finalResult": {
+        "label": "Net monthly income",
+        "value": "3,072.30 (36,868 a year)"
+      },
+      "interpretation": "The net is before mortgage, rent and income tax. Each extra 5 points of occupancy adds about 330 a month in this example."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Occupancy varies widely by market and season.",
+      "goodVsBadBenchmarks": "Compare ADR and occupancy with similar listings.",
+      "actionableGuidance": "Test higher and lower occupancy to see the sensitivity."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a 30-day month.",
+      "Cleaning fee is treated as a pass-through.",
+      "Taxes and furnishing costs are not included.",
+      "Seasonality is not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How is Airbnb income calculated?",
+        "directAnswer": "Booked nights times the daily rate, plus cleaning fees, less platform fees and costs."
+      },
+      {
+        "question": "What is ADR?",
+        "directAnswer": "Average daily rate: revenue per booked night."
+      },
+      {
+        "question": "What is a good occupancy rate?",
+        "directAnswer": "It depends on the market; 60% to 80% is common in good markets."
+      },
+      {
+        "question": "Does the host fee vary?",
+        "directAnswer": "Fees depend on the platform and fee structure."
+      },
+      {
+        "question": "Are mortgage costs included?",
+        "directAnswer": "No, add them to fixed expenses if you want them counted."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "vacation-rental-short-term-occupancy",
+      "rental-property-roi-calculator",
+      "cap-rate-calculator",
+      "vacancy-rate-loss-calculator",
+      "cash-on-cash-return-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

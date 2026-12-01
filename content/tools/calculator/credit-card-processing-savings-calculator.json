@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "credit-card-processing-savings-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_credit-card-processing-savings-calculator",
+    "recordKey": "content/tools/calculator/credit-card-processing-savings-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.460Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CreditCardProcessingSavingsCalculator.tsx",
+        "fingerprintSha256": "d5d7090d61694eb0c817576a21b38d091fc7d652b5a7f8e4d05b6136e3b3f39b",
+        "charCount": 5218,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "credit-card-processing-savings-calculator",
+    "name": "Interchange Plus vs Flat Rate Savings Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_credit-card-processing-savings-calculator",
+    "recordKey": "content/tools/calculator/credit-card-processing-savings-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Savings from switching a flat-rate card processor to interchange-plus pricing",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "interchange plus",
+      "flat rate pricing",
+      "processing fees",
+      "card processing",
+      "processor markup",
+      "merchant savings",
+      "transaction fee"
+    ],
+    "summaryDirectAnswer": "Enter your monthly card volume and transactions, your current flat rate and the interchange-plus rates you were offered, and the calculator returns your monthly and annual savings. On 75,000 of volume and 1,200 transactions, flat 2.9% plus 0.30 costs 2,535 a month against 1,545 on interchange plus, saving 990 a month or 11,880 a year.",
+    "seo": {
+      "title": "Credit Card Processing Savings Calculator",
+      "description": "Compare flat-rate and interchange-plus card processing to see how much your business could save per month and per year. Free.",
+      "keywords": [
+        "credit card processing savings calculator",
+        "interchange plus vs flat rate",
+        "card processing fee comparison",
+        "merchant fees calculator",
+        "processing cost"
+      ],
+      "targetQueries": [
+        "interchange plus vs flat rate which is cheaper",
+        "how much can I save on card processing",
+        "credit card processing fee comparison"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payments",
+      "bestFor": "Merchants with enough volume to compare pricing models",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Current flat fees, interchange-plus fees, monthly savings, annual savings"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly volume, transactions, flat rate % and per-transaction fee, interchange %, markup %, per-transaction fee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes monthly processing cost under both pricing models and takes the difference.",
+      "whoShouldUseIt": "Retailers, restaurants, service businesses and ecommerce stores.",
+      "whenToUseIt": "Reviewing processor quotes or contract renewals.",
+      "whyItIsUseful": "Flat rates are simple but become expensive at higher volume."
+    },
+    "keyFeatures": [
+      {
+        "title": "Two pricing models",
+        "description": "Flat rate versus interchange plus.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Monthly and annual savings",
+        "description": "The difference over time.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Fee breakdown",
+        "description": "Percentage and per-transaction parts.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter volume and transactions",
+          "instruction": "Type monthly card volume and the number of transactions.",
+          "tip": "Use recent statements."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your flat rate",
+          "instruction": "Type the flat percentage and per-transaction fee.",
+          "tip": "From your current agreement."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the interchange-plus quote",
+          "instruction": "Type the average interchange, the processor markup and the per-transaction fee.",
+          "tip": "Ask the provider for a blended estimate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the savings",
+          "instruction": "Positive savings favor interchange plus.",
+          "tip": "Check monthly minimums and other fees."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies the cost difference between two processing pricing models.",
+    "calculationMethodology": "Flat fees = volume × flat % + transactions × flat per-transaction fee. Interchange-plus fees = volume × (interchange % + markup %) + transactions × per-transaction fee. Monthly savings = flat fees − interchange-plus fees (not below zero). Annual = monthly × 12.",
+    "formula": {
+      "equationText": "Savings = Flat fees − Interchange-plus fees",
+      "latexExpression": "S = F_{flat} - F_{IC}",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Volume",
+          "description": "Monthly card volume",
+          "unit": "currency"
+        },
+        {
+          "symbol": "N",
+          "name": "Transactions",
+          "description": "Monthly count",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "75,000 of monthly volume",
+      "scenarioDescription": "A shop processes 75,000 a month over 1,200 transactions at a flat 2.9% plus 0.30, and is offered 1.65% interchange plus 0.25% markup plus 0.10 per transaction.",
+      "inputs": [
+        {
+          "name": "monthlyVolume",
+          "label": "Monthly volume",
+          "sampleValue": "75,000",
+          "unit": ""
+        },
+        {
+          "name": "monthlyTransactions",
+          "label": "Transactions",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "flatRatePercent",
+          "label": "Flat rate",
+          "sampleValue": "2.9",
+          "unit": "%"
+        },
+        {
+          "name": "flatRatePerTx",
+          "label": "Flat fee per transaction",
+          "sampleValue": "0.30",
+          "unit": ""
+        },
+        {
+          "name": "interchangePercent",
+          "label": "Interchange",
+          "sampleValue": "1.65",
+          "unit": "%"
+        },
+        {
+          "name": "processorMarkupPercent",
+          "label": "Markup",
+          "sampleValue": "0.25",
+          "unit": "%"
+        },
+        {
+          "name": "interchangePerTx",
+          "label": "Fee per transaction",
+          "sampleValue": "0.10",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Flat-rate fees",
+          "calculation": "75,000 × 2.9% + 1,200 × 0.30",
+          "result": "2,535"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Interchange-plus fees",
+          "calculation": "75,000 × 1.90% + 1,200 × 0.10",
+          "result": "1,545"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Monthly savings",
+          "calculation": "2,535 − 1,545",
+          "result": "990"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Annual savings",
+          "calculation": "990 × 12",
+          "result": "11,880"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual savings",
+        "value": "11,880 (990 a month)"
+      },
+      "interpretation": "Interchange plus saves about 39% of the flat-rate cost at this volume. Check for statement or monthly minimum fees before switching."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Effective rates vary by card mix; average interchange is often 1.5% to 2.5%.",
+      "goodVsBadBenchmarks": "Interchange plus is usually cheaper at higher volume or lower average ticket.",
+      "actionableGuidance": "Ask for a full fee schedule before switching processors."
+    },
+    "assumptionsAndLimitations": [
+      "Uses blended average interchange.",
+      "Monthly or statement fees are not included.",
+      "Savings of zero are shown when the flat rate is cheaper.",
+      "Card mix and chargebacks vary."
+    ],
+    "faqs": [
+      {
+        "question": "What is interchange-plus pricing?",
+        "directAnswer": "Processors pass through the card network cost and add a fixed markup."
+      },
+      {
+        "question": "What is flat-rate pricing?",
+        "directAnswer": "A single percentage plus a fixed fee per transaction."
+      },
+      {
+        "question": "Which is cheaper?",
+        "directAnswer": "Interchange plus is often cheaper at higher volumes."
+      },
+      {
+        "question": "Do I need a minimum volume?",
+        "directAnswer": "Not strictly, but savings rise with volume."
+      },
+      {
+        "question": "What other fees should I check?",
+        "directAnswer": "Monthly fees, PCI fees, chargeback fees and early termination."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "square-pos-processing-fee-calculator",
+      "shopify-pos-fee-calculator",
+      "break-even-revenue-calculator",
+      "free-shipping-threshold-calculator",
+      "merchant-cash-advance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "working-capital-cycle-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_working-capital-cycle-calculator",
+    "recordKey": "content/tools/calculator/working-capital-cycle-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.523Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WorkingCapitalCycleCalculator.tsx",
+        "fingerprintSha256": "31ce793875a9ee6fd1e46d41ad8cdf6e866b6e8e48cd64581f38eff316efd9df",
+        "charCount": 3415,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "working-capital-cycle-calculator",
+    "name": "Operating Working Capital Cycle Days Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_working-capital-cycle-calculator",
+    "recordKey": "content/tools/calculator/working-capital-cycle-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Cash conversion cycle: days inventory, days sales and days payable outstanding combined",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cash conversion cycle",
+      "working capital cycle",
+      "DIO",
+      "DSO",
+      "DPO",
+      "operating cycle",
+      "working capital"
+    ],
+    "summaryDirectAnswer": "Enter days sales outstanding, days inventory outstanding and days payable outstanding, and the calculator returns the operating cycle and the cash conversion cycle. CCC = DIO + DSO − DPO. With 42 days of receivables, 55 days of inventory and 38 days of payables, the operating cycle is 97 days and the cash conversion cycle is 59 days.",
+    "seo": {
+      "title": "Cash Conversion Cycle Calculator | DIO DSO DPO",
+      "description": "Calculate the cash conversion cycle and operating cycle from days inventory, sales and payables outstanding. Free and private.",
+      "keywords": [
+        "cash conversion cycle calculator",
+        "working capital cycle",
+        "DIO DSO DPO",
+        "operating cycle calculator",
+        "CCC formula"
+      ],
+      "targetQueries": [
+        "how to calculate the cash conversion cycle",
+        "DSO plus DIO minus DPO",
+        "what is a good cash conversion cycle"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Finance teams measuring how long cash is tied up in operations",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Operating cycle, cash conversion cycle"
+        },
+        {
+          "label": "Input",
+          "value": "DSO, DIO, DPO in days"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the days cash is tied up in inventory and receivables and subtracts the days you take to pay suppliers.",
+      "whoShouldUseIt": "CFOs, controllers, small-business owners and analysts.",
+      "whenToUseIt": "Managing cash flow or financing needs.",
+      "whyItIsUseful": "A shorter cycle means less cash needed to run the business."
+    },
+    "keyFeatures": [
+      {
+        "title": "Operating cycle",
+        "description": "Days inventory plus days sales outstanding.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cash conversion cycle",
+        "description": "The cycle less days payable.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Simple inputs",
+        "description": "Three numbers of days.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter DSO",
+          "instruction": "Type days sales outstanding.",
+          "tip": "Use the accounts receivable turnover calculator if needed."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter DIO",
+          "instruction": "Type days inventory outstanding.",
+          "tip": "Inventory ÷ cost of goods sold × 365."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter DPO",
+          "instruction": "Type days payable outstanding.",
+          "tip": "Payables ÷ cost of goods sold × 365."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cycle",
+          "instruction": "A lower cash conversion cycle is better.",
+          "tip": "A negative cycle means suppliers fund operations."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the days between paying for inputs and collecting from customers.",
+    "calculationMethodology": "Operating cycle = DIO + DSO. Cash conversion cycle = DIO + DSO − DPO.",
+    "formula": {
+      "equationText": "CCC = DIO + DSO − DPO",
+      "latexExpression": "CCC = DIO + DSO - DPO",
+      "variables": [
+        {
+          "symbol": "DIO",
+          "name": "Days inventory",
+          "description": "Average days stock is held",
+          "unit": "days"
+        },
+        {
+          "symbol": "DSO",
+          "name": "Days sales",
+          "description": "Days to collect",
+          "unit": "days"
+        },
+        {
+          "symbol": "DPO",
+          "name": "Days payable",
+          "description": "Days to pay suppliers",
+          "unit": "days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A distributor",
+      "scenarioDescription": "A distributor holds inventory for 55 days, collects receivables in 42 days and pays suppliers in 38 days.",
+      "inputs": [
+        {
+          "name": "daysSalesOutstandingDso",
+          "label": "DSO",
+          "sampleValue": "42",
+          "unit": "days"
+        },
+        {
+          "name": "daysInventoryOutstandingDio",
+          "label": "DIO",
+          "sampleValue": "55",
+          "unit": "days"
+        },
+        {
+          "name": "daysPayableOutstandingDpo",
+          "label": "DPO",
+          "sampleValue": "38",
+          "unit": "days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Operating cycle",
+          "calculation": "55 + 42",
+          "result": "97 days"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Less days payable",
+          "calculation": "97 − 38",
+          "result": "59 days"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Interpretation",
+          "calculation": "cash is tied up for 59 days",
+          "result": "financing needed for about two months of operations"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Improvement idea",
+          "calculation": "cut DSO by 10 days",
+          "result": "cycle falls to 49 days"
+        }
+      ],
+      "finalResult": {
+        "label": "Cash conversion cycle",
+        "value": "59 days (operating cycle 97 days)"
+      },
+      "interpretation": "The business funds 59 days of operations before cash returns. Shortening collections or inventory frees cash directly."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Cycles vary by industry; retailers can be negative while manufacturers are long.",
+      "goodVsBadBenchmarks": "Compare with industry peers and your own history.",
+      "actionableGuidance": "Reduce DIO and DSO and negotiate longer supplier terms."
+    },
+    "assumptionsAndLimitations": [
+      "Uses averages.",
+      "Ignores seasonality.",
+      "Inputs must use consistent definitions.",
+      "Does not include other working capital items."
+    ],
+    "faqs": [
+      {
+        "question": "What is the cash conversion cycle?",
+        "directAnswer": "The days from paying for inventory to collecting cash from sales."
+      },
+      {
+        "question": "How do I calculate it?",
+        "directAnswer": "Add days inventory and days sales outstanding, then subtract days payable."
+      },
+      {
+        "question": "What is a good cycle?",
+        "directAnswer": "Shorter is better; negative is best."
+      },
+      {
+        "question": "How can I shorten it?",
+        "directAnswer": "Speed up collections, reduce inventory and stretch payables prudently."
+      },
+      {
+        "question": "What is the operating cycle?",
+        "directAnswer": "DIO plus DSO, before considering payables."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "accounts-receivable-turnover-calculator",
+      "accounts-payable-turnover-calculator",
+      "inventory-turnover-ratio-calculator",
+      "quick-ratio-acid-test-calculator",
+      "invoice-factoring-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

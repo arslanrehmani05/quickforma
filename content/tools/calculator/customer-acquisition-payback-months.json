@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "customer-acquisition-payback-months",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_customer-acquisition-payback-months",
+    "recordKey": "content/tools/calculator/customer-acquisition-payback-months.json",
+    "generatedAt": "2026-12-01T04:12:38.457Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CustomerAcquisitionPaybackMonths.tsx",
+        "fingerprintSha256": "87834987a16d3dcde1231171f86908aa883aa0ef236b975d9bb3424b958c1bd9",
+        "charCount": 3560,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "customer-acquisition-payback-months",
+    "name": "CAC Payback Period in Months Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_customer-acquisition-payback-months",
+    "recordKey": "content/tools/calculator/customer-acquisition-payback-months.json",
+    "category": "marketing",
+    "subcategory": "marketing:customer-retention",
+    "pillar": "marketing",
+    "primaryTopic": "CAC payback period: months of gross margin needed to recover the cost of acquiring a customer",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "CAC payback",
+      "customer acquisition cost",
+      "ARPU",
+      "gross margin",
+      "payback period",
+      "unit economics",
+      "months to recover CAC"
+    ],
+    "summaryDirectAnswer": "Enter your customer acquisition cost, average monthly revenue per user and gross margin, and the calculator returns the months needed to earn back the CAC. A CAC of 3,600 with 380 of ARPU at a 75% margin earns 285 a month, so payback takes 12.6 months, just over the 12-month benchmark.",
+    "seo": {
+      "title": "CAC Payback Calculator | Months to Recover CAC",
+      "description": "Calculate CAC payback in months from customer acquisition cost, ARPU and gross margin to check unit economics. Free and private.",
+      "keywords": [
+        "CAC payback calculator",
+        "customer acquisition payback",
+        "payback period SaaS",
+        "unit economics calculator",
+        "months to recover CAC"
+      ],
+      "targetQueries": [
+        "how to calculate CAC payback",
+        "what is a good CAC payback period",
+        "CAC payback formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS metrics",
+      "bestFor": "Subscription businesses judging how quickly new customers pay back",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "CAC payback months, monthly gross margin contribution, annual gross margin"
+        },
+        {
+          "label": "Input",
+          "value": "CAC, ARPU, gross margin %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides CAC by the gross margin earned per customer each month.",
+      "whoShouldUseIt": "SaaS founders, marketers and finance teams.",
+      "whenToUseIt": "Setting acquisition budgets or evaluating channels.",
+      "whyItIsUseful": "A shorter payback frees cash to reinvest in growth."
+    },
+    "keyFeatures": [
+      {
+        "title": "Payback in months",
+        "description": "Time to recover CAC from gross margin.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Gross margin basis",
+        "description": "Uses margin, not revenue.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annual return per user",
+        "description": "Gross margin over twelve months.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter CAC",
+          "instruction": "Type the average cost to acquire a customer.",
+          "tip": "Include sales and marketing costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter ARPU",
+          "instruction": "Type average monthly revenue per user.",
+          "tip": "Use net revenue."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter gross margin",
+          "instruction": "Type gross margin as a percentage.",
+          "tip": "Exclude sales and marketing costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the payback",
+          "instruction": "Compare with the 12-month benchmark.",
+          "tip": "Shorter is better."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how fast customer acquisition spend returns as gross profit.",
+    "calculationMethodology": "Monthly gross margin per customer = ARPU × gross margin %. CAC payback months = CAC ÷ monthly gross margin. Annual gross margin per user = monthly × 12. Payback of 12 months or less is labelled healthy.",
+    "formula": {
+      "equationText": "Payback = CAC ÷ (ARPU × Gross margin)",
+      "latexExpression": "P = \\frac{CAC}{ARPU \\cdot m}",
+      "variables": [
+        {
+          "symbol": "CAC",
+          "name": "Acquisition cost",
+          "description": "Cost per customer",
+          "unit": "currency"
+        },
+        {
+          "symbol": "ARPU",
+          "name": "Revenue per user",
+          "description": "Monthly",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Gross margin",
+          "description": "Percentage",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 3,600 CAC",
+      "scenarioDescription": "A company spends 3,600 to acquire a customer paying 380 a month with a 75% gross margin.",
+      "inputs": [
+        {
+          "name": "customerAcquisitionCostCac",
+          "label": "CAC",
+          "sampleValue": "3,600",
+          "unit": ""
+        },
+        {
+          "name": "averageMonthlyRevenuePerUserArpu",
+          "label": "ARPU",
+          "sampleValue": "380",
+          "unit": ""
+        },
+        {
+          "name": "grossMarginPercent",
+          "label": "Gross margin",
+          "sampleValue": "75",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly gross margin",
+          "calculation": "380 × 75%",
+          "result": "285"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Payback",
+          "calculation": "3,600 ÷ 285",
+          "result": "12.6 months"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Annual gross margin per user",
+          "calculation": "285 × 12",
+          "result": "3,420"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Benchmark check",
+          "calculation": "12.6 is above 12",
+          "result": "Slightly long payback"
+        }
+      ],
+      "finalResult": {
+        "label": "CAC payback",
+        "value": "12.6 months"
+      },
+      "interpretation": "Customers repay their acquisition cost after about a year and a half of margin, a little over the common 12-month target. Lowering CAC by 10% would bring it to 11.4 months."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "12 months or less is often the target for SaaS; enterprise sales may accept 18 to 24.",
+      "goodVsBadBenchmarks": "Payback must be shorter than average customer lifetime.",
+      "actionableGuidance": "Reduce CAC or raise ARPU or gross margin to shorten payback."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores churn during the payback period.",
+      "Uses average values.",
+      "Does not discount future cash.",
+      "Margin must exclude acquisition cost."
+    ],
+    "faqs": [
+      {
+        "question": "What is CAC payback?",
+        "directAnswer": "The months of gross margin needed to recover the cost of acquiring a customer."
+      },
+      {
+        "question": "What is a good CAC payback?",
+        "directAnswer": "Often 12 months or less for SaaS."
+      },
+      {
+        "question": "Why use gross margin?",
+        "directAnswer": "Revenue is not profit; margin reflects delivery costs."
+      },
+      {
+        "question": "How can I shorten it?",
+        "directAnswer": "Lower CAC, raise pricing or improve gross margin."
+      },
+      {
+        "question": "Does churn matter?",
+        "directAnswer": "Yes, customers who churn before payback never repay their CAC."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "cost-per-acquisition-cpa-calculator",
+      "saas-magic-number-calculator",
+      "customer-churn-rate-calculator",
+      "saas-quick-ratio-calculator",
+      "payback-period-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

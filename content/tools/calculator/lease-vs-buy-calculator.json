@@ -1,0 +1,287 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "lease-vs-buy-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_lease-vs-buy-calculator",
+    "recordKey": "content/tools/calculator/lease-vs-buy-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.477Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LeaseVsBuyCalculator.tsx",
+        "fingerprintSha256": "7255361b88529d278705c34e45a7176258d4079de467cacd763c0d10de3926c4",
+        "charCount": 6762,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "lease-vs-buy-calculator",
+    "name": "Commercial Lease vs Buy NPV Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_lease-vs-buy-calculator",
+    "recordKey": "content/tools/calculator/lease-vs-buy-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Commercial real estate lease versus buy comparison over ten years using discounted cash flows",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "lease vs buy",
+      "net present value",
+      "mortgage payment",
+      "appreciation",
+      "discount rate",
+      "commercial real estate",
+      "ownership cost"
+    ],
+    "summaryDirectAnswer": "Enter the purchase price, down payment, mortgage terms, taxes and insurance, monthly rent, appreciation and a discount rate, and the calculator compares the ten-year present cost of buying and leasing. For an 850,000 property the discounted cost of buying (net of half the terminal equity) is 407,615 against 442,865 for leasing, so leasing costs less on these inputs.",
+    "seo": {
+      "title": "Lease vs Buy Calculator | Commercial Property NPV",
+      "description": "Compare buying and leasing a commercial property with a ten-year discounted cash flow, including appreciation. Free and private.",
+      "keywords": [
+        "lease vs buy calculator",
+        "commercial real estate lease or buy",
+        "lease or buy building",
+        "rent vs buy NPV",
+        "buy vs lease analysis"
+      ],
+      "targetQueries": [
+        "should my business lease or buy its building",
+        "lease vs buy NPV",
+        "commercial mortgage vs rent"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Owners deciding whether to buy their premises or keep leasing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Mortgage payment, ten-year NPV of buying, ten-year NPV of leasing, decision"
+        },
+        {
+          "label": "Input",
+          "value": "Price, down payment %, mortgage rate, term, taxes and insurance, monthly rent, appreciation, discount rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Discounts the ten-year cash cost of each option and credits half of the property's discounted terminal value to buying.",
+      "whoShouldUseIt": "Business owners, CFOs and commercial real estate advisers.",
+      "whenToUseIt": "Moving premises or considering buying the building you lease.",
+      "whyItIsUseful": "Buying builds equity but ties up cash; discounting shows which option is cheaper in today's money."
+    },
+    "keyFeatures": [
+      {
+        "title": "Ten-year NPV for each",
+        "description": "Present cost of buying and leasing.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Mortgage calculated",
+        "description": "Monthly payment from price, rate and term.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Appreciation credit",
+        "description": "A conservative 50% of terminal value.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the purchase terms",
+          "instruction": "Type price, down payment percentage, mortgage rate and term.",
+          "tip": "Use quoted commercial loan terms."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter ownership costs",
+          "instruction": "Type annual property tax and insurance.",
+          "tip": "Include maintenance if you can."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the lease rent",
+          "instruction": "Type the monthly lease rent.",
+          "tip": "Use the rent for equivalent space."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter appreciation and discount rate",
+          "instruction": "Type your expected appreciation and cost of capital.",
+          "tip": "Read which option has the lower present cost."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Compares the economic cost of owning and renting commercial space.",
+    "calculationMethodology": "Down payment = price × down %. Mortgage payment from the standard amortization formula. Annual buy cash flow = 12 × payment + taxes and insurance. Ten-year NPV of buying = down payment + discounted buy cash flows. Lease NPV = discounted rent for ten years. Terminal value = price × (1 + appreciation)^10, discounted, and 50% of it offsets the cost of buying.",
+    "formula": {
+      "equationText": "NPV(buy) = Down + Σ CF_t ÷ (1 + r)^t − 50% × PV(terminal value)",
+      "latexExpression": "NPV_{buy} = D + \\sum \\frac{CF_t}{(1+r)^t} - 0.5\\,PV(V_{10})",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Discount rate",
+          "description": "Cost of capital",
+          "unit": "%"
+        },
+        {
+          "symbol": "g",
+          "name": "Appreciation",
+          "description": "Annual property growth",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "An 850,000 building",
+      "scenarioDescription": "A business can buy a building for 850,000 with 20% down, a 6.5% 20-year loan and 14,000 of annual taxes and insurance, or lease it for 5,500 a month. It expects 3% appreciation and uses an 8% discount rate.",
+      "inputs": [
+        {
+          "name": "purchasePrice",
+          "label": "Purchase price",
+          "sampleValue": "850,000",
+          "unit": ""
+        },
+        {
+          "name": "downPaymentPct",
+          "label": "Down payment",
+          "sampleValue": "20",
+          "unit": "%"
+        },
+        {
+          "name": "mortgageRatePct",
+          "label": "Mortgage rate",
+          "sampleValue": "6.5",
+          "unit": "%"
+        },
+        {
+          "name": "loanTermYears",
+          "label": "Loan term",
+          "sampleValue": "20",
+          "unit": "years"
+        },
+        {
+          "name": "annualPropertyTaxInsurance",
+          "label": "Taxes and insurance",
+          "sampleValue": "14,000",
+          "unit": "per year"
+        },
+        {
+          "name": "monthlyLeaseRent",
+          "label": "Monthly lease rent",
+          "sampleValue": "5,500",
+          "unit": ""
+        },
+        {
+          "name": "annualAppreciationPct",
+          "label": "Appreciation",
+          "sampleValue": "3.0",
+          "unit": "%"
+        },
+        {
+          "name": "discountRatePct",
+          "label": "Discount rate",
+          "sampleValue": "8.0",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Down payment and loan",
+          "calculation": "850,000 × 20%; 850,000 − 170,000",
+          "result": "170,000; 680,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Mortgage and annual buy cost",
+          "calculation": "amortization formula; × 12 + 14,000",
+          "result": "5,069.90 a month; 74,839 a year"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Ten-year NPV of buying, before equity credit",
+          "calculation": "down payment plus discounted costs",
+          "result": "672,174"
+        },
+        {
+          "stepIndex": 4,
+          "label": "NPV of leasing and of buying net of equity",
+          "calculation": "5,500 × 12 discounted; buying − 50% × terminal PV",
+          "result": "442,865; 407,615"
+        }
+      ],
+      "finalResult": {
+        "label": "Ten-year present cost",
+        "value": "Lease 442,865 versus buy (net) 407,615: leasing is cheaper"
+      },
+      "interpretation": "Under these assumptions leasing is cheaper in present-value terms because the ownership cost outweighs the conservative equity credit. Higher appreciation or a lower rate could change the answer."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The answer is sensitive to the discount rate, appreciation and interest rate.",
+      "goodVsBadBenchmarks": "Test several appreciation rates.",
+      "actionableGuidance": "Add maintenance and transaction costs for a fuller comparison."
+    },
+    "assumptionsAndLimitations": [
+      "Ten-year horizon only.",
+      "Only 50% of terminal equity is credited.",
+      "Taxes and depreciation benefits are not modelled.",
+      "Rent is assumed flat for ten years."
+    ],
+    "faqs": [
+      {
+        "question": "How do I decide whether to lease or buy?",
+        "directAnswer": "Compare the present cost of each over your planning horizon."
+      },
+      {
+        "question": "Why discount the cash flows?",
+        "directAnswer": "Future payments are worth less than payments today."
+      },
+      {
+        "question": "Why only half of the equity?",
+        "directAnswer": "It is a conservative allowance for selling costs and uncertainty."
+      },
+      {
+        "question": "Does it include tax benefits?",
+        "directAnswer": "No, depreciation and interest deductions are not modelled."
+      },
+      {
+        "question": "Which assumptions matter most?",
+        "directAnswer": "Discount rate, appreciation and the interest rate."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "equipment-lease-calculator",
+      "price-to-rent-ratio-calculator",
+      "commercial-real-estate-lease-calculator",
+      "real-estate-appreciation-calculator",
+      "npv-irr-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "franchise-fee-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_franchise-fee-roi-calculator",
+    "recordKey": "content/tools/calculator/franchise-fee-roi-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.490Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FranchiseFeeRoiCalculator.tsx",
+        "fingerprintSha256": "874b2141cb5718aeec3076f7fa62616067286107171e43eca9e0fc32cc4b2fc7",
+        "charCount": 6788,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "franchise-fee-roi-calculator",
+    "name": "Franchise Total Investment & Royalty ROI",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_franchise-fee-roi-calculator",
+    "recordKey": "content/tools/calculator/franchise-fee-roi-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Franchise economics: royalty and ad fund costs, net owner profit, payback and annual return on investment",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "franchise",
+      "royalty fee",
+      "ad fund",
+      "franchise fee",
+      "payback period",
+      "net profit",
+      "return on investment"
+    ],
+    "summaryDirectAnswer": "Enter the franchise fee, buildout cost, projected sales, royalty and ad fund percentages and the store margin before royalties, and the calculator returns the owner's profit, the payback period and the annual return. A 310,000 investment with 750,000 of sales leaves 82,500 a year after 52,500 of franchisor fees, a 3.8-year payback and a 26.6% annual ROI.",
+    "seo": {
+      "title": "Franchise ROI Calculator | Royalty & Payback",
+      "description": "Calculate franchisee profit, royalty and ad fund costs, payback period and annual ROI from your investment and projected sales. Free.",
+      "keywords": [
+        "franchise ROI calculator",
+        "franchise royalty calculator",
+        "franchise profit calculator",
+        "franchise payback period",
+        "franchise investment return"
+      ],
+      "targetQueries": [
+        "how to calculate franchise ROI",
+        "franchise royalty fee impact",
+        "franchise payback period"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Prospective franchisees evaluating a franchise opportunity",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Initial investment, franchisor fees, net owner profit, net margin, payback, annual ROI"
+        },
+        {
+          "label": "Input",
+          "value": "Franchise fee, buildout, projected sales, royalty %, ad fund %, margin before royalties"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts royalty and advertising fees from the store's pre-royalty profit and compares the result with the investment.",
+      "whoShouldUseIt": "Prospective franchisees, advisers and lenders.",
+      "whenToUseIt": "Evaluating a franchise disclosure document.",
+      "whyItIsUseful": "Royalties come off revenue, not profit, so they can consume much of a store's margin."
+    },
+    "keyFeatures": [
+      {
+        "title": "Franchisor fees",
+        "description": "Royalty and ad fund in currency.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net owner profit",
+        "description": "What is left after fees.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Payback and ROI",
+        "description": "Years to recover and yearly return.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the investment",
+          "instruction": "Type the franchise fee and buildout cost.",
+          "tip": "Include working capital."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter projected sales",
+          "instruction": "Type realistic annual sales.",
+          "tip": "Use figures from the franchise disclosure document."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter royalty and ad fund",
+          "instruction": "Type the percentages of sales.",
+          "tip": "They are charged on revenue."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the margin",
+          "instruction": "Type the operating margin before royalties.",
+          "tip": "Read profit, payback and ROI."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows whether a franchise investment pays back after franchisor fees.",
+    "calculationMethodology": "Initial investment = franchise fee + buildout. Royalty = sales × royalty %. Ad fund = sales × ad fund %. Pre-fee profit = sales × margin. Net profit = pre-fee profit − royalty − ad fund (not below zero). Payback years = investment ÷ net profit. ROI = net profit ÷ investment × 100.",
+    "formula": {
+      "equationText": "Net profit = Sales × (Margin − Royalty − Ad fund)",
+      "latexExpression": "\\Pi = S(m - r - a)",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Sales",
+          "description": "Annual sales",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Margin",
+          "description": "Before royalties",
+          "unit": "%"
+        },
+        {
+          "symbol": "r, a",
+          "name": "Royalty and ad fund",
+          "description": "Percent of sales",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 310,000 franchise",
+      "scenarioDescription": "A franchise costs 35,000 plus 275,000 of buildout. Sales are projected at 750,000, with a 5% royalty, 2% ad fund and an 18% margin before royalties.",
+      "inputs": [
+        {
+          "name": "initialFranchiseFee",
+          "label": "Franchise fee",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "buildoutEquipmentInvestment",
+          "label": "Buildout",
+          "sampleValue": "275,000",
+          "unit": ""
+        },
+        {
+          "name": "projectedAnnualSales",
+          "label": "Projected sales",
+          "sampleValue": "750,000",
+          "unit": ""
+        },
+        {
+          "name": "ongoingRoyaltyPct",
+          "label": "Royalty",
+          "sampleValue": "5.0",
+          "unit": "%"
+        },
+        {
+          "name": "nationalAdFundPct",
+          "label": "Ad fund",
+          "sampleValue": "2.0",
+          "unit": "%"
+        },
+        {
+          "name": "storeOperatingMarginPreRoyaltyPct",
+          "label": "Margin before royalties",
+          "sampleValue": "18.0",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Investment and fees",
+          "calculation": "35,000 + 275,000; 37,500 + 15,000",
+          "result": "310,000; 52,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Pre-fee profit",
+          "calculation": "750,000 × 18%",
+          "result": "135,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net owner profit",
+          "calculation": "135,000 − 52,500",
+          "result": "82,500 (11% margin)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Payback and ROI",
+          "calculation": "310,000 ÷ 82,500; 82,500 ÷ 310,000",
+          "result": "3.8 years; 26.6%"
+        }
+      ],
+      "finalResult": {
+        "label": "Payback period",
+        "value": "3.8 years (annual ROI 26.6%)"
+      },
+      "interpretation": "Royalties and the ad fund take 7% of sales, which is 39% of the store's pre-fee profit. The owner keeps 11% of sales."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Franchise royalties are commonly 4% to 8% of sales plus an ad fund of 1% to 3%.",
+      "goodVsBadBenchmarks": "Many investors look for payback within three to five years.",
+      "actionableGuidance": "Verify projected sales against existing franchisees' disclosures."
+    },
+    "assumptionsAndLimitations": [
+      "Sales are projections.",
+      "Owner salary is not deducted separately.",
+      "No taxes or financing costs modelled.",
+      "Fees may include other charges."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate franchise ROI?",
+        "directAnswer": "Divide annual net profit after fees by the total investment."
+      },
+      {
+        "question": "What is a franchise royalty?",
+        "directAnswer": "A percentage of sales paid to the franchisor."
+      },
+      {
+        "question": "What is the ad fund?",
+        "directAnswer": "A contribution to brand-wide marketing."
+      },
+      {
+        "question": "Are royalties charged on profit?",
+        "directAnswer": "Usually on gross sales, not profit."
+      },
+      {
+        "question": "What is a good payback?",
+        "directAnswer": "Often three to five years."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "payback-period-calculator",
+      "break-even-revenue-calculator",
+      "business-valuation-calculator",
+      "cash-on-cash-return-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

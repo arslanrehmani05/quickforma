@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "rule-of-thumb-valuation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_rule-of-thumb-valuation-calculator",
+    "recordKey": "content/tools/calculator/rule-of-thumb-valuation-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.513Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RuleOfThumbValuationCalculator.tsx",
+        "fingerprintSha256": "f32a93c848417a2ed292953fe513680e9214e56e6dc2799fe576780bf0b160ab",
+        "charCount": 5776,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "rule-of-thumb-valuation-calculator",
+    "name": "Small Business SDE Valuation Multiplier Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_rule-of-thumb-valuation-calculator",
+    "recordKey": "content/tools/calculator/rule-of-thumb-valuation-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Small business rule-of-thumb valuation: SDE multiple ranges by industry plus inventory",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "rule of thumb valuation",
+      "SDE multiple",
+      "seller discretionary earnings",
+      "asking price range",
+      "inventory at cost",
+      "small business",
+      "industry multiples"
+    ],
+    "summaryDirectAnswer": "Select an industry and enter seller's discretionary earnings and inventory, and the calculator returns a conservative, mid-market and premium asking-price range. For a B2B services business with 220,000 of SDE (2.0× to 3.5×) and 35,000 of inventory, the range is 475,000 to 805,000, with a mid-market value of 640,000.",
+    "seo": {
+      "title": "Rule of Thumb Valuation Calculator | SDE Range",
+      "description": "Estimate a small business asking price range from SDE and inventory using industry rule-of-thumb multiples. Free and private.",
+      "keywords": [
+        "rule of thumb business valuation",
+        "SDE multiple by industry",
+        "small business asking price",
+        "how much is my small business worth",
+        "business sale price estimate"
+      ],
+      "targetQueries": [
+        "what multiple is my small business worth",
+        "SDE multiple for a restaurant",
+        "how to price a small business for sale"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Small-business owners and buyers needing a quick asking-price range",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Conservative, mid-market and premium valuation"
+        },
+        {
+          "label": "Input",
+          "value": "Industry, annual SDE, inventory at cost, equipment value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies an industry SDE multiple range and adds inventory at cost.",
+      "whoShouldUseIt": "Small-business owners, brokers and buyers.",
+      "whenToUseIt": "Preparing to list or evaluating a listing.",
+      "whyItIsUseful": "Small businesses are often priced by SDE multiples that vary by sector."
+    },
+    "keyFeatures": [
+      {
+        "title": "Industry multiples",
+        "description": "Ecommerce, B2B services, trades, restaurants and medical practices.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Three price points",
+        "description": "Conservative, mid and premium.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Inventory included",
+        "description": "Stock at cost is added to the price.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose an industry",
+          "instruction": "Pick the closest industry.",
+          "tip": "Each has its own multiple range."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter SDE",
+          "instruction": "Type seller's discretionary earnings.",
+          "tip": "Normalize owner pay and one-offs."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter inventory and equipment",
+          "instruction": "Type inventory at cost and equipment value.",
+          "tip": "Inventory is added to the price."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the range",
+          "instruction": "Use the mid-market figure as a target.",
+          "tip": "Negotiate within the range."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives a quick asking-price range for small businesses.",
+    "calculationMethodology": "Low value = SDE × minimum multiple + inventory. Mid value = SDE × average of minimum and maximum + inventory. High value = SDE × maximum multiple + inventory. Multiples: ecommerce 2.5 to 4.0, B2B services 2.0 to 3.5, trades 2.8 to 4.5, restaurants 1.5 to 2.5, medical and dental 3.0 to 5.0.",
+    "formula": {
+      "equationText": "Value = SDE × Multiple + Inventory",
+      "latexExpression": "V = M \\cdot SDE + Inv",
+      "variables": [
+        {
+          "symbol": "SDE",
+          "name": "Seller's discretionary earnings",
+          "description": "Normalized owner earnings",
+          "unit": "currency"
+        },
+        {
+          "symbol": "M",
+          "name": "Multiple",
+          "description": "Industry range",
+          "unit": "×"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A B2B services firm",
+      "scenarioDescription": "A B2B professional services business has 220,000 of SDE and 35,000 of inventory.",
+      "inputs": [
+        {
+          "name": "industryType",
+          "label": "Industry",
+          "sampleValue": "B2B professional services (2.0× to 3.5×)",
+          "unit": ""
+        },
+        {
+          "name": "annualSde",
+          "label": "SDE",
+          "sampleValue": "220,000",
+          "unit": ""
+        },
+        {
+          "name": "inventoryAtCost",
+          "label": "Inventory at cost",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "equipmentValue",
+          "label": "Equipment value",
+          "sampleValue": "45,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Conservative",
+          "calculation": "220,000 × 2.0 + 35,000",
+          "result": "475,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Mid-market",
+          "calculation": "220,000 × 2.75 + 35,000",
+          "result": "640,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Premium",
+          "calculation": "220,000 × 3.5 + 35,000",
+          "result": "805,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Spread",
+          "calculation": "805,000 − 475,000",
+          "result": "330,000"
+        }
+      ],
+      "finalResult": {
+        "label": "Mid-market value",
+        "value": "640,000 (range 475,000 to 805,000)"
+      },
+      "interpretation": "The range is wide because buyers weigh growth, customer concentration and owner dependence. A buyer would typically start near the low end."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Multiples differ by industry; medical and dental practices command the highest of the five listed.",
+      "goodVsBadBenchmarks": "Verify with comparable sold listings.",
+      "actionableGuidance": "Improve earnings stability and reduce owner dependence to move toward the premium range."
+    },
+    "assumptionsAndLimitations": [
+      "Rules of thumb are rough.",
+      "Equipment value is shown but not added to the price.",
+      "Debt and working capital are not adjusted.",
+      "Not a formal appraisal."
+    ],
+    "faqs": [
+      {
+        "question": "What is a rule-of-thumb valuation?",
+        "directAnswer": "A quick estimate using an industry multiple of earnings."
+      },
+      {
+        "question": "What is SDE?",
+        "directAnswer": "Profit before owner pay, interest, taxes and one-time items."
+      },
+      {
+        "question": "Why is inventory added?",
+        "directAnswer": "It is usually sold in addition to the business at cost."
+      },
+      {
+        "question": "Which multiple should I use?",
+        "directAnswer": "Use the one for your industry and refine with comparables."
+      },
+      {
+        "question": "Is this an appraisal?",
+        "directAnswer": "No, it is a rule-of-thumb estimate and not a formal appraisal."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "business-valuation-calculator",
+      "franchise-fee-roi-calculator",
+      "economic-value-added-calculator",
+      "cap-table-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

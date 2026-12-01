@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "accounts-payable-turnover-ratio",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_accounts-payable-turnover-ratio",
+    "recordKey": "content/tools/calculator/accounts-payable-turnover-ratio.json",
+    "generatedAt": "2026-12-01T04:12:38.531Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AccountsPayableTurnoverRatio.tsx",
+        "fingerprintSha256": "7182a31ce141e0704940f7747d963b255d1fc3972e047fcb705deadd2db4f464",
+        "charCount": 3063,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "accounts-payable-turnover-ratio",
+    "name": "Accounts Payable Turnover & DPO Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_accounts-payable-turnover-ratio",
+    "recordKey": "content/tools/calculator/accounts-payable-turnover-ratio.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Accounts payable turnover ratio and days payable outstanding from annual purchases and average payables",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "accounts payable turnover",
+      "DPO",
+      "days payable outstanding",
+      "supplier purchases",
+      "average payables",
+      "payment terms",
+      "trade credit"
+    ],
+    "summaryDirectAnswer": "Enter annual supplier purchases and the average accounts payable balance, and the calculator returns the payables turnover ratio and the days payable outstanding. 1,450,000 of purchases on average payables of 185,000 gives a turnover of 7.84 and a DPO of 46.6 days.",
+    "seo": {
+      "title": "AP Turnover Ratio Calculator | DPO",
+      "description": "Calculate the accounts payable turnover ratio and days payable outstanding from purchases and average payables. Free and private.",
+      "keywords": [
+        "AP turnover ratio calculator",
+        "accounts payable turnover",
+        "DPO calculator",
+        "days payable outstanding formula",
+        "supplier payment days"
+      ],
+      "targetQueries": [
+        "how to calculate accounts payable turnover",
+        "DPO formula",
+        "what is a good DPO"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Finance teams checking how long they take to pay suppliers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "AP turnover ratio, days payable outstanding"
+        },
+        {
+          "label": "Input",
+          "value": "Annual purchases and average accounts payable"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides purchases by average payables and converts the ratio into days.",
+      "whoShouldUseIt": "Controllers, CFOs and procurement teams.",
+      "whenToUseIt": "Reviewing supplier terms and cash management.",
+      "whyItIsUseful": "DPO shows how much supplier credit you use."
+    },
+    "keyFeatures": [
+      {
+        "title": "Turnover ratio",
+        "description": "How many times payables are paid per year.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "DPO",
+        "description": "Average days to pay suppliers.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Simple inputs",
+        "description": "Only purchases and average payables are needed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter annual purchases",
+          "instruction": "Type total supplier purchases or COGS for the year.",
+          "tip": "Use a full year."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter average payables",
+          "instruction": "Type the average accounts payable balance.",
+          "tip": "Average opening and closing."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the turnover",
+          "instruction": "A lower ratio means slower payment.",
+          "tip": "Compare with supplier terms."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read DPO",
+          "instruction": "DPO is 365 divided by the turnover.",
+          "tip": "Compare with net-30 or net-60 terms."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how quickly a company pays its suppliers.",
+    "calculationMethodology": "Turnover = annual supplier purchases ÷ average accounts payable. DPO = 365 ÷ turnover.",
+    "formula": {
+      "equationText": "DPO = 365 ÷ (Purchases ÷ Average AP)",
+      "latexExpression": "DPO = \\frac{365 \\cdot AP}{P}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Purchases",
+          "description": "Annual supplier purchases",
+          "unit": "currency"
+        },
+        {
+          "symbol": "AP",
+          "name": "Average payables",
+          "description": "Average balance",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "1.45 million of purchases",
+      "scenarioDescription": "A company buys 1,450,000 of goods a year and carries an average of 185,000 in accounts payable.",
+      "inputs": [
+        {
+          "name": "totalSupplierPurchasesCost",
+          "label": "Annual purchases",
+          "sampleValue": "1,450,000",
+          "unit": ""
+        },
+        {
+          "name": "averageAccountsPayableBalance",
+          "label": "Average accounts payable",
+          "sampleValue": "185,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Turnover ratio",
+          "calculation": "1,450,000 ÷ 185,000",
+          "result": "7.84"
+        },
+        {
+          "stepIndex": 2,
+          "label": "DPO",
+          "calculation": "365 ÷ 7.84",
+          "result": "46.6 days"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Compare with terms",
+          "calculation": "46.6 days against net-45 terms",
+          "result": "about on terms"
+        },
+        {
+          "stepIndex": 4,
+          "label": "If paid in 30 days",
+          "calculation": "1,450,000 ÷ 12.17 = 119,178 of payables",
+          "result": "cash needs rise by about 66,000"
+        }
+      ],
+      "finalResult": {
+        "label": "Days payable outstanding",
+        "value": "46.6 days (turnover 7.84)"
+      },
+      "interpretation": "The company pays suppliers in about 47 days. Paying 17 days faster would require holding roughly 66,000 more cash."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "DPO of 30 to 60 days is common.",
+      "goodVsBadBenchmarks": "DPO well above terms risks supplier relationships.",
+      "actionableGuidance": "Align payment timing with terms and discounts."
+    },
+    "assumptionsAndLimitations": [
+      "Uses annual figures.",
+      "Average payables hide seasonality.",
+      "Purchases may differ from COGS.",
+      "Terms vary by supplier."
+    ],
+    "faqs": [
+      {
+        "question": "What is the AP turnover ratio?",
+        "directAnswer": "Annual purchases divided by average accounts payable."
+      },
+      {
+        "question": "How do I calculate DPO?",
+        "directAnswer": "Divide 365 by the AP turnover ratio."
+      },
+      {
+        "question": "Is a higher DPO better?",
+        "directAnswer": "Not necessarily; very high DPO can harm supplier relationships."
+      },
+      {
+        "question": "What should DPO be?",
+        "directAnswer": "Close to your supplier payment terms."
+      },
+      {
+        "question": "Does it differ from the other AP turnover page?",
+        "directAnswer": "This version uses annual purchases and an average payable balance directly."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "accounts-payable-turnover-calculator",
+      "working-capital-cycle-calculator",
+      "accounts-receivable-turnover-calculator",
+      "quick-ratio-acid-test-calculator",
+      "inventory-turnover-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

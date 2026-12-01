@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "invoice-factoring-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_invoice-factoring-calculator",
+    "recordKey": "content/tools/calculator/invoice-factoring-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.479Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InvoiceFactoringCalculator.tsx",
+        "fingerprintSha256": "00078ea226c9c2418c58041f4f71bd93285cceec976dab8a127ada51150666e1",
+        "charCount": 5421,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "invoice-factoring-calculator",
+    "name": "Invoice Factoring & Discount Rate Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_invoice-factoring-calculator",
+    "recordKey": "content/tools/calculator/invoice-factoring-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Invoice factoring cost: advance, factoring fee, rebate and effective APR for a single invoice",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "invoice factoring",
+      "advance rate",
+      "factoring fee",
+      "reserve",
+      "rebate",
+      "effective APR",
+      "accounts receivable financing"
+    ],
+    "summaryDirectAnswer": "Enter the invoice amount, the advance rate, the fee per 30 days and the days until the customer pays, and the calculator returns the immediate advance, the fee, the rebate and the effective APR. On a 50,000 invoice with an 85% advance and a 2.5% fee per 30 days paid in 45 days, you receive 42,500 now and 5,625 later, for a fee of 1,875 and an APR near 35.8%.",
+    "seo": {
+      "title": "Invoice Factoring Calculator | Fees & APR",
+      "description": "Calculate the advance, factoring fee, rebate and effective APR of selling an invoice to a factoring company. Free and private.",
+      "keywords": [
+        "invoice factoring calculator",
+        "factoring fee calculator",
+        "accounts receivable financing",
+        "factoring APR",
+        "advance rate"
+      ],
+      "targetQueries": [
+        "how much does invoice factoring cost",
+        "factoring fee example",
+        "invoice factoring APR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business financing",
+      "bestFor": "Businesses weighing cash now against the cost of factoring",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Advance, reserve, factoring fee, rebate, total cash received, effective APR"
+        },
+        {
+          "label": "Input",
+          "value": "Invoice amount, advance rate %, fee % per 30 days, days to payment"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits the invoice into advance and reserve, charges a fee that grows with time, and returns the remainder as a rebate.",
+      "whoShouldUseIt": "Small-business owners, contractors and finance managers.",
+      "whenToUseIt": "When cash is tied up in unpaid invoices.",
+      "whyItIsUseful": "Factoring speeds up cash but costs more the longer customers take to pay."
+    },
+    "keyFeatures": [
+      {
+        "title": "Advance and reserve",
+        "description": "Immediate cash and the amount held back.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Fee over time",
+        "description": "Fee scales with days outstanding.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Effective APR",
+        "description": "The annualized cost of the advance.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the invoice",
+          "instruction": "Type the invoice amount.",
+          "tip": "Use the face value."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the advance rate",
+          "instruction": "Type the percentage advanced upfront.",
+          "tip": "Typically 80% to 90%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the fee",
+          "instruction": "Type the fee percentage per 30 days.",
+          "tip": "Check whether it is per 30 days or flat."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter days to payment",
+          "instruction": "Type how long the customer takes to pay.",
+          "tip": "Longer terms cost more."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows what factoring an invoice really costs.",
+    "calculationMethodology": "Advance = invoice × advance rate. Reserve = invoice − advance. Fee = invoice × fee % × (days ÷ 30). Rebate = reserve − fee (not below zero). Total cash = advance + rebate. Effective APR = fee ÷ advance × (365 ÷ days) × 100.",
+    "formula": {
+      "equationText": "Fee = Invoice × fee % × (Days ÷ 30)",
+      "latexExpression": "F = I \\cdot f \\cdot \\frac{d}{30}",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Invoice",
+          "description": "Face value",
+          "unit": "currency"
+        },
+        {
+          "symbol": "f",
+          "name": "Fee rate",
+          "description": "Per 30 days",
+          "unit": "%"
+        },
+        {
+          "symbol": "d",
+          "name": "Days",
+          "description": "Until customer pays",
+          "unit": "days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 50,000 invoice",
+      "scenarioDescription": "A business factors a 50,000 invoice at an 85% advance and a 2.5% fee per 30 days. The customer pays in 45 days.",
+      "inputs": [
+        {
+          "name": "invoiceAmount",
+          "label": "Invoice amount",
+          "sampleValue": "50,000",
+          "unit": ""
+        },
+        {
+          "name": "advanceRatePct",
+          "label": "Advance rate",
+          "sampleValue": "85",
+          "unit": "%"
+        },
+        {
+          "name": "factoringFeePctPer30Days",
+          "label": "Fee per 30 days",
+          "sampleValue": "2.5",
+          "unit": "%"
+        },
+        {
+          "name": "daysToClientPayment",
+          "label": "Days to payment",
+          "sampleValue": "45",
+          "unit": "days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Advance and reserve",
+          "calculation": "50,000 × 85%; 50,000 − 42,500",
+          "result": "42,500; 7,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Factoring fee",
+          "calculation": "50,000 × 2.5% × 45 ÷ 30",
+          "result": "1,875"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Rebate and total cash",
+          "calculation": "7,500 − 1,875; 42,500 + 5,625",
+          "result": "5,625; 48,125"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Effective APR",
+          "calculation": "1,875 ÷ 42,500 × 365 ÷ 45",
+          "result": "35.8%"
+        }
+      ],
+      "finalResult": {
+        "label": "Effective APR",
+        "value": "35.8% (fee 1,875; total cash 48,125)"
+      },
+      "interpretation": "The business pays 3.75% of the invoice to get 85% of it immediately. The APR looks high because the fee covers a short period."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Factoring fees often range from 1% to 5% per month depending on risk and volume.",
+      "goodVsBadBenchmarks": "Compare the effective APR with lines of credit.",
+      "actionableGuidance": "Negotiate fees and check for hidden charges."
+    },
+    "assumptionsAndLimitations": [
+      "Fees vary by provider and may include other charges.",
+      "Assumes a single payment date.",
+      "APR is a simple annualization.",
+      "Late payments can raise cost."
+    ],
+    "faqs": [
+      {
+        "question": "How does invoice factoring work?",
+        "directAnswer": "A factor advances most of an invoice's value and pays the rest, less fees, when the customer pays."
+      },
+      {
+        "question": "What is an advance rate?",
+        "directAnswer": "The percentage of the invoice paid immediately."
+      },
+      {
+        "question": "What is the rebate?",
+        "directAnswer": "The reserve returned after the fee is deducted."
+      },
+      {
+        "question": "Is factoring expensive?",
+        "directAnswer": "It can be, particularly when customers pay slowly."
+      },
+      {
+        "question": "What are alternatives?",
+        "directAnswer": "Lines of credit or invoice discounting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "merchant-cash-advance-calculator",
+      "accounts-receivable-turnover-calculator",
+      "accounts-receivable-aging-calculator",
+      "working-capital-cycle-calculator",
+      "equipment-lease-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

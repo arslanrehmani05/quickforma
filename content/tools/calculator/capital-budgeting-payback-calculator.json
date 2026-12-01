@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "capital-budgeting-payback-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_capital-budgeting-payback-calculator",
+    "recordKey": "content/tools/calculator/capital-budgeting-payback-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.509Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CapitalBudgetingPaybackCalculator.tsx",
+        "fingerprintSha256": "8b52f87adf1523efa13762d98cdf8552bbef009c5b0838fc20f4a7aed35158c2",
+        "charCount": 5794,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "capital-budgeting-payback-calculator",
+    "name": "Capital Expenditure (CapEx) ROI Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_capital-budgeting-payback-calculator",
+    "recordKey": "content/tools/calculator/capital-budgeting-payback-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Capital budgeting: simple and discounted payback, lifetime cash and ROI for an asset purchase",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "capital budgeting",
+      "payback period",
+      "discounted payback",
+      "capex",
+      "useful life",
+      "lifetime ROI",
+      "hurdle rate"
+    ],
+    "summaryDirectAnswer": "Enter the capital outlay, the annual net cash inflow, a hurdle rate and the asset's useful life, and the calculator returns the simple and discounted payback, the lifetime cash and the ROI. A 250,000 asset returning 65,000 a year pays back in 3.85 years simply and 5.10 years discounted at 10%, with a 56% lifetime ROI over 6 years.",
+    "seo": {
+      "title": "Capital Budgeting Payback Calculator",
+      "description": "Calculate simple and discounted payback, lifetime cash flow and ROI for a capital expenditure over its useful life. Free and private.",
+      "keywords": [
+        "capital budgeting calculator",
+        "capex payback period",
+        "discounted payback calculator",
+        "asset payback",
+        "equipment ROI"
+      ],
+      "targetQueries": [
+        "how to calculate capex payback",
+        "discounted payback vs simple payback",
+        "is this equipment purchase worth it"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Owners and managers judging a large equipment or asset purchase",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Simple payback, discounted payback, lifetime cash, net profit, lifetime ROI"
+        },
+        {
+          "label": "Input",
+          "value": "Initial capex, annual cash inflow, discount rate, useful life"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes how quickly an asset repays its cost and whether it earns a profit over its life.",
+      "whoShouldUseIt": "Operations managers, small-business owners and finance teams.",
+      "whenToUseIt": "Evaluating machinery, vehicles or technology purchases.",
+      "whyItIsUseful": "A purchase that pays back within its useful life with margin to spare is more robust."
+    },
+    "keyFeatures": [
+      {
+        "title": "Two payback measures",
+        "description": "Simple and discounted.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lifetime view",
+        "description": "Total cash and net profit over the asset life.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Viability signal",
+        "description": "Compares payback with useful life.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the capital outlay",
+          "instruction": "Type the total cost of the asset.",
+          "tip": "Include installation."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter annual inflow",
+          "instruction": "Type the net cash the asset generates per year.",
+          "tip": "Use savings or added profit."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the hurdle rate and life",
+          "instruction": "Type the discount rate and useful life in years.",
+          "tip": "Use your required return."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "Payback should be well below useful life.",
+          "tip": "Check the lifetime ROI too."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Evaluates an asset purchase using payback and lifetime return.",
+    "calculationMethodology": "Simple payback = outlay ÷ annual inflow. Discounted payback adds each year's inflow ÷ (1 + r)^year until it reaches the outlay, interpolating inside the final year. Lifetime cash = inflow × useful life. Net profit = lifetime cash − outlay. ROI = net profit ÷ outlay × 100.",
+    "formula": {
+      "equationText": "Payback = Capex ÷ Annual inflow",
+      "latexExpression": "P = \\frac{I_0}{CF}",
+      "variables": [
+        {
+          "symbol": "I₀",
+          "name": "Outlay",
+          "description": "Capital expenditure",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CF",
+          "name": "Inflow",
+          "description": "Annual net cash",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Discount rate",
+          "description": "Hurdle rate",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 250,000 machine",
+      "scenarioDescription": "A machine costs 250,000, adds 65,000 a year in net cash, has a six-year life and is evaluated at a 10% hurdle rate.",
+      "inputs": [
+        {
+          "name": "initialInvestment",
+          "label": "Initial capex",
+          "sampleValue": "250,000",
+          "unit": ""
+        },
+        {
+          "name": "annualCashInflow",
+          "label": "Annual cash inflow",
+          "sampleValue": "65,000",
+          "unit": ""
+        },
+        {
+          "name": "discountRatePct",
+          "label": "Hurdle rate",
+          "sampleValue": "10",
+          "unit": "%"
+        },
+        {
+          "name": "assetUsefulLifeYears",
+          "label": "Useful life",
+          "sampleValue": "6",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Simple payback",
+          "calculation": "250,000 ÷ 65,000",
+          "result": "3.85 years"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Discounted payback",
+          "calculation": "discount each year's 65,000 at 10%",
+          "result": "5.10 years"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Lifetime cash",
+          "calculation": "65,000 × 6",
+          "result": "390,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net profit and ROI",
+          "calculation": "390,000 − 250,000; ÷ 250,000",
+          "result": "140,000; 56%"
+        }
+      ],
+      "finalResult": {
+        "label": "Payback",
+        "value": "3.85 years simple, 5.10 discounted (lifetime ROI 56%)"
+      },
+      "interpretation": "The machine repays its cost in under five years even after discounting, leaving about one year of positive return in the six-year life."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Payback should be comfortably shorter than useful life.",
+      "goodVsBadBenchmarks": "Discounted payback is more conservative than simple payback.",
+      "actionableGuidance": "Combine with NPV before approving the spend."
+    },
+    "assumptionsAndLimitations": [
+      "Constant annual inflows assumed.",
+      "Salvage value is ignored.",
+      "Taxes and maintenance changes not modelled.",
+      "Discounted payback searches up to twice the useful life."
+    ],
+    "faqs": [
+      {
+        "question": "What is capital budgeting?",
+        "directAnswer": "Evaluating long-term investments in assets."
+      },
+      {
+        "question": "What is discounted payback?",
+        "directAnswer": "Payback using the present value of each cash inflow."
+      },
+      {
+        "question": "Why is it longer than simple payback?",
+        "directAnswer": "Future cash is worth less in today's terms."
+      },
+      {
+        "question": "How do I judge the result?",
+        "directAnswer": "Compare payback with the asset's useful life."
+      },
+      {
+        "question": "Should I rely on payback alone?",
+        "directAnswer": "No, also check NPV or IRR."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "payback-period-calculator",
+      "npv-irr-calculator",
+      "equipment-replacement-capital-expenditure",
+      "cost-benefit-analysis-calculator",
+      "equipment-lease-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

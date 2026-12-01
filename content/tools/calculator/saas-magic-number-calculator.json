@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "saas-magic-number-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_saas-magic-number-calculator",
+    "recordKey": "content/tools/calculator/saas-magic-number-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.429Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SaasMagicNumberCalculator.tsx",
+        "fingerprintSha256": "7feafe471f42512d8be5cc9cbd793e94cb3418a5b56a97dd6889529a4d93c4fa",
+        "charCount": 4528,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "saas-magic-number-calculator",
+    "name": "SaaS Magic Number & Efficiency Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_saas-magic-number-calculator",
+    "recordKey": "content/tools/calculator/saas-magic-number-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "SaaS magic number: net new ARR divided by the prior quarter's sales and marketing spend",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "magic number",
+      "SaaS efficiency",
+      "net new ARR",
+      "sales and marketing spend",
+      "go-to-market efficiency",
+      "CAC payback",
+      "ARR"
+    ],
+    "summaryDirectAnswer": "Enter the current and prior quarter ending ARR and the prior quarter's sales and marketing spend, and the calculator returns the magic number and a go-to-market efficiency rating. Net new ARR of 450,000 on 450,000 of spend gives a magic number of 1.00, in the efficient range.",
+    "seo": {
+      "title": "SaaS Magic Number Calculator | GTM Efficiency",
+      "description": "Calculate the SaaS magic number from quarterly ARR and prior-quarter sales and marketing spend to judge go-to-market efficiency.",
+      "keywords": [
+        "SaaS magic number calculator",
+        "magic number formula",
+        "SaaS efficiency",
+        "sales efficiency",
+        "go to market efficiency"
+      ],
+      "targetQueries": [
+        "how to calculate the SaaS magic number",
+        "what is a good magic number",
+        "magic number vs CAC payback"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS metrics",
+      "bestFor": "SaaS finance and growth teams judging whether spend should rise",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Magic number, net new ARR, efficiency tier"
+        },
+        {
+          "label": "Input",
+          "value": "Current ARR, prior quarter ARR, prior quarter S&M spend"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the quarter's net new ARR by last quarter's sales and marketing spend.",
+      "whoShouldUseIt": "SaaS CFOs, investors and growth leaders.",
+      "whenToUseIt": "Deciding whether to invest more in sales and marketing.",
+      "whyItIsUseful": "A magic number above about 0.75 suggests that extra spend will convert to ARR efficiently."
+    },
+    "keyFeatures": [
+      {
+        "title": "Magic number",
+        "description": "Net new ARR per unit of S&M spend.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net new ARR",
+        "description": "The quarter-over-quarter change.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Efficiency rating",
+        "description": "Inefficient, efficient or hyper-efficient.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter current ARR",
+          "instruction": "Type ARR at the end of the current quarter.",
+          "tip": "Use ending ARR."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter prior quarter ARR",
+          "instruction": "Type ARR at the end of the previous quarter.",
+          "tip": "The difference is net new ARR."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter prior S&M spend",
+          "instruction": "Type sales and marketing spend for the prior quarter.",
+          "tip": "Spend leads results by about a quarter."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the magic number",
+          "instruction": "Above 0.75 is efficient; above 1.0 is very efficient.",
+          "tip": "Below 0.5 needs attention."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gauges how efficiently sales and marketing spend creates ARR.",
+    "calculationMethodology": "Net new ARR = current quarter ARR − prior quarter ARR. Magic number = net new ARR ÷ prior quarter sales and marketing expense. Above 1.0 is hyper-efficient, 0.75 to 1.0 efficient and below 0.75 inefficient.",
+    "formula": {
+      "equationText": "Magic number = (ARRₙ − ARRₙ₋₁) ÷ S&Mₙ₋₁",
+      "latexExpression": "M = \\frac{ARR_n - ARR_{n-1}}{S\\&M_{n-1}}",
+      "variables": [
+        {
+          "symbol": "ARR",
+          "name": "Ending ARR",
+          "description": "Annual recurring revenue",
+          "unit": "currency"
+        },
+        {
+          "symbol": "S&M",
+          "name": "Sales and marketing",
+          "description": "Prior quarter spend",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 450,000 quarter",
+      "scenarioDescription": "ARR grows from 2,750,000 to 3,200,000 in a quarter after 450,000 of sales and marketing spend the quarter before.",
+      "inputs": [
+        {
+          "name": "currentQuarterArr",
+          "label": "Current quarter ARR",
+          "sampleValue": "3,200,000",
+          "unit": ""
+        },
+        {
+          "name": "priorQuarterArr",
+          "label": "Prior quarter ARR",
+          "sampleValue": "2,750,000",
+          "unit": ""
+        },
+        {
+          "name": "priorQuarterSmExpense",
+          "label": "Prior quarter S&M",
+          "sampleValue": "450,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net new ARR",
+          "calculation": "3,200,000 − 2,750,000",
+          "result": "450,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Magic number",
+          "calculation": "450,000 ÷ 450,000",
+          "result": "1.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Rating",
+          "calculation": "1.00 is between 0.75 and 1.0 inclusive",
+          "result": "Efficient"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Implication",
+          "calculation": "each 1 of S&M returned 1 of net new ARR",
+          "result": "Healthy unit economics"
+        }
+      ],
+      "finalResult": {
+        "label": "Magic number",
+        "value": "1.00 (efficient)"
+      },
+      "interpretation": "Each dollar of sales and marketing added a dollar of ARR, so scaling spend is reasonable if churn stays low."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Below 0.5 is weak, 0.75 to 1.0 is efficient and above 1.0 is excellent.",
+      "goodVsBadBenchmarks": "Check gross margin and churn alongside the magic number.",
+      "actionableGuidance": "If above 0.75, consider increasing sales and marketing investment."
+    },
+    "assumptionsAndLimitations": [
+      "Uses ARR, which includes churn effects.",
+      "Quarter-to-quarter noise can be large.",
+      "Ignores gross margin.",
+      "Prior-quarter spend lag is a simplification."
+    ],
+    "faqs": [
+      {
+        "question": "What is the SaaS magic number?",
+        "directAnswer": "Net new ARR in a quarter divided by prior-quarter sales and marketing spend."
+      },
+      {
+        "question": "What is a good magic number?",
+        "directAnswer": "Above 0.75 is efficient; above 1.0 is very efficient."
+      },
+      {
+        "question": "Why use prior-quarter spend?",
+        "directAnswer": "Spend takes time to turn into closed revenue."
+      },
+      {
+        "question": "Does it include churn?",
+        "directAnswer": "Yes, because net new ARR is after churn."
+      },
+      {
+        "question": "Is it the same as CAC payback?",
+        "directAnswer": "No, but they are related efficiency measures."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "saas-rule-of-40-calculator",
+      "saas-quick-ratio-calculator",
+      "customer-acquisition-payback-months",
+      "saas-net-retention-rate-calculator",
+      "cost-per-acquisition-cpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

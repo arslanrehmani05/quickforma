@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "business-valuation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_business-valuation-calculator",
+    "recordKey": "content/tools/calculator/business-valuation-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.474Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BusinessValuationCalculator.tsx",
+        "fingerprintSha256": "2a51507f409de128b9cc00783866d2d0634eb8dea3dca6ea868a3551a7b41942",
+        "charCount": 6157,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "business-valuation-calculator",
+    "name": "Business Valuation Multiple Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_business-valuation-calculator",
+    "recordKey": "content/tools/calculator/business-valuation-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Business valuation using EBITDA, SDE and revenue multiples, with a blended estimate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "business valuation",
+      "EBITDA multiple",
+      "SDE multiple",
+      "revenue multiple",
+      "seller discretionary earnings",
+      "blended valuation",
+      "enterprise value"
+    ],
+    "summaryDirectAnswer": "Enter revenue, EBITDA, seller's discretionary earnings and a multiple for each, and the calculator returns a valuation by each method and their average. Revenue of 2,400,000 at 1.2×, EBITDA of 480,000 at 5.5× and SDE of 620,000 at 3.2× give 2,880,000, 2,640,000 and 1,984,000, a blended value of 2,501,333.",
+    "seo": {
+      "title": "Business Valuation Calculator | EBITDA, SDE, Revenue",
+      "description": "Estimate a business's value using EBITDA, SDE and revenue multiples and see the blended average of the three methods. Free.",
+      "keywords": [
+        "business valuation calculator",
+        "EBITDA multiple valuation",
+        "SDE valuation",
+        "how much is my business worth",
+        "revenue multiple"
+      ],
+      "targetQueries": [
+        "how to value a small business",
+        "EBITDA multiple vs SDE multiple",
+        "what is my business worth"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Owners and buyers getting a first estimate of a business's value",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "EBITDA, SDE and revenue valuations plus blended value"
+        },
+        {
+          "label": "Input",
+          "value": "Revenue, EBITDA, SDE and the multiple for each method"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies each earnings measure by its multiple and averages the three results.",
+      "whoShouldUseIt": "Small-business owners, brokers, buyers and advisers.",
+      "whenToUseIt": "Planning a sale, purchase or succession.",
+      "whyItIsUseful": "Different buyers use different yardsticks; seeing all three gives a range."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three methods",
+        "description": "EBITDA, SDE and revenue multiples.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Blended estimate",
+        "description": "The average of the three values.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Editable multiples",
+        "description": "Use multiples from your industry.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter revenue, EBITDA and SDE",
+          "instruction": "Type annual figures for each.",
+          "tip": "Use normalized, verified numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose multiples",
+          "instruction": "Type a multiple for each method.",
+          "tip": "Use sold-comparable data."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the three values",
+          "instruction": "Each method gives a separate valuation.",
+          "tip": "SDE suits owner-operated businesses."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use the blend as a guide",
+          "instruction": "The average is a starting point for negotiation.",
+          "tip": "Get a professional valuation for a real deal."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives a quick, multiple-based range of value for a business.",
+    "calculationMethodology": "EBITDA valuation = EBITDA × EBITDA multiple. Revenue valuation = revenue × revenue multiple. SDE valuation = SDE × SDE multiple. Blended valuation = the average of the three.",
+    "formula": {
+      "equationText": "Value = Earnings measure × Multiple",
+      "latexExpression": "V = M \\times E",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": "Multiple",
+          "description": "Industry multiple",
+          "unit": "×"
+        },
+        {
+          "symbol": "E",
+          "name": "Earnings measure",
+          "description": "EBITDA, SDE or revenue",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 2.4 million revenue business",
+      "scenarioDescription": "A business has 2,400,000 of revenue, 480,000 of EBITDA and 620,000 of SDE. Multiples are 1.2× revenue, 5.5× EBITDA and 3.2× SDE.",
+      "inputs": [
+        {
+          "name": "annualRevenue",
+          "label": "Annual revenue",
+          "sampleValue": "2,400,000",
+          "unit": ""
+        },
+        {
+          "name": "annualEbitda",
+          "label": "Annual EBITDA",
+          "sampleValue": "480,000",
+          "unit": ""
+        },
+        {
+          "name": "sellerDiscretionaryEarnings",
+          "label": "SDE",
+          "sampleValue": "620,000",
+          "unit": ""
+        },
+        {
+          "name": "ebitdaMultiple",
+          "label": "EBITDA multiple",
+          "sampleValue": "5.5",
+          "unit": "×"
+        },
+        {
+          "name": "revenueMultiple",
+          "label": "Revenue multiple",
+          "sampleValue": "1.2",
+          "unit": "×"
+        },
+        {
+          "name": "sdeMultiple",
+          "label": "SDE multiple",
+          "sampleValue": "3.2",
+          "unit": "×"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "EBITDA method",
+          "calculation": "480,000 × 5.5",
+          "result": "2,640,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Revenue method",
+          "calculation": "2,400,000 × 1.2",
+          "result": "2,880,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "SDE method",
+          "calculation": "620,000 × 3.2",
+          "result": "1,984,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Blended valuation",
+          "calculation": "(2,640,000 + 2,880,000 + 1,984,000) ÷ 3",
+          "result": "2,501,333"
+        }
+      ],
+      "finalResult": {
+        "label": "Blended valuation",
+        "value": "2,501,333"
+      },
+      "interpretation": "The methods span about 1.98 to 2.88 million, a useful negotiating range. SDE is lowest because it uses the smallest multiple."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Small business multiples vary by industry and size; larger and more stable businesses command higher multiples.",
+      "goodVsBadBenchmarks": "Use comparable sales for multiples.",
+      "actionableGuidance": "Normalize earnings for one-time items before applying a multiple."
+    },
+    "assumptionsAndLimitations": [
+      "Multiples are inputs, not market data.",
+      "Does not adjust for debt, working capital or growth.",
+      "Simple average treats all methods equally.",
+      "Not a formal valuation."
+    ],
+    "faqs": [
+      {
+        "question": "What is SDE?",
+        "directAnswer": "Seller's discretionary earnings: profit plus owner compensation and one-time items."
+      },
+      {
+        "question": "What is EBITDA?",
+        "directAnswer": "Earnings before interest, taxes, depreciation and amortization."
+      },
+      {
+        "question": "Which multiple should I use?",
+        "directAnswer": "Use multiples from comparable sales in your industry."
+      },
+      {
+        "question": "Why use three methods?",
+        "directAnswer": "To get a range of values."
+      },
+      {
+        "question": "Is this a formal valuation?",
+        "directAnswer": "No, consult a professional for a transaction."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "rule-of-thumb-valuation-calculator",
+      "economic-value-added-calculator",
+      "dupont-analysis-calculator",
+      "roce-calculator",
+      "cap-table-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

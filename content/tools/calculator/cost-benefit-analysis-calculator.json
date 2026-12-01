@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-benefit-analysis-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-benefit-analysis-calculator",
+    "recordKey": "content/tools/calculator/cost-benefit-analysis-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.471Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostBenefitAnalysisCalculator.tsx",
+        "fingerprintSha256": "a7dc61c21ef9ace8dfd3453326067441d9caf498916488bd7c965a01b5aa5d38",
+        "charCount": 4603,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cost-benefit-analysis-calculator",
+    "name": "Cost-Benefit Ratio & Net Benefit Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-benefit-analysis-calculator",
+    "recordKey": "content/tools/calculator/cost-benefit-analysis-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Cost-benefit analysis with discounting: present value of costs and benefits, benefit-cost ratio and net present value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cost-benefit analysis",
+      "benefit-cost ratio",
+      "present value",
+      "net present value",
+      "discount rate",
+      "annual benefit",
+      "time horizon"
+    ],
+    "summaryDirectAnswer": "Enter the up-front cost, the annual cost, the annual benefit, the horizon in years and a discount rate, and the calculator returns the present values, the benefit-cost ratio and the net present value. A 75,000 project with 12,000 of yearly costs and 45,000 of yearly benefits over five years at 7% has a BCR of 1.49 and an NPV of 60,307.",
+    "seo": {
+      "title": "Cost-Benefit Analysis Calculator | BCR & NPV",
+      "description": "Calculate the benefit-cost ratio and net present value of a project from costs, benefits, horizon and discount rate. Free and private.",
+      "keywords": [
+        "cost benefit analysis calculator",
+        "benefit cost ratio calculator",
+        "BCR calculator",
+        "project feasibility calculator",
+        "net present value"
+      ],
+      "targetQueries": [
+        "how to do a cost-benefit analysis",
+        "benefit cost ratio formula",
+        "what is a good BCR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Managers and analysts deciding whether a project is worth doing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "PV of costs, PV of benefits, BCR, NPV, feasibility"
+        },
+        {
+          "label": "Input",
+          "value": "Initial cost, annual cost, annual benefit, years, discount rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Discounts the yearly costs and benefits to today and compares them.",
+      "whoShouldUseIt": "Managers, analysts, public-sector planners and students.",
+      "whenToUseIt": "Comparing projects or justifying an investment.",
+      "whyItIsUseful": "Discounting makes costs and benefits at different times comparable."
+    },
+    "keyFeatures": [
+      {
+        "title": "Benefit-cost ratio",
+        "description": "Present value of benefits divided by costs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net present value",
+        "description": "Benefits minus costs in today's money.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Adjustable horizon",
+        "description": "Any number of years.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the up-front cost",
+          "instruction": "Type the initial investment.",
+          "tip": "Include all set-up costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter annual costs and benefits",
+          "instruction": "Type the recurring yearly cost and benefit.",
+          "tip": "Use net, realistic estimates."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter horizon and rate",
+          "instruction": "Type years and a discount rate.",
+          "tip": "Use your cost of capital."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read BCR and NPV",
+          "instruction": "A BCR above 1 and a positive NPV favor the project.",
+          "tip": "Test pessimistic assumptions."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Judges whether the discounted benefits of a project exceed its discounted costs.",
+    "calculationMethodology": "PV of costs = initial cost + Σ annual cost ÷ (1 + r)^t. PV of benefits = Σ annual benefit ÷ (1 + r)^t for t = 1 to the horizon. BCR = PV benefits ÷ PV costs. NPV = PV benefits − PV costs.",
+    "formula": {
+      "equationText": "BCR = PV(Benefits) ÷ PV(Costs)",
+      "latexExpression": "BCR = \\frac{\\sum B_t/(1+r)^t}{C_0 + \\sum C_t/(1+r)^t}",
+      "variables": [
+        {
+          "symbol": "C₀",
+          "name": "Initial cost",
+          "description": "Up-front",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Discount rate",
+          "description": "Per year",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 75,000 project",
+      "scenarioDescription": "A project costs 75,000 up front plus 12,000 a year and brings 45,000 a year of benefits for five years at a 7% discount rate.",
+      "inputs": [
+        {
+          "name": "initialCost",
+          "label": "Initial cost",
+          "sampleValue": "75,000",
+          "unit": ""
+        },
+        {
+          "name": "annualCost",
+          "label": "Annual cost",
+          "sampleValue": "12,000",
+          "unit": ""
+        },
+        {
+          "name": "annualBenefit",
+          "label": "Annual benefit",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "horizonYears",
+          "label": "Horizon",
+          "sampleValue": "5",
+          "unit": "years"
+        },
+        {
+          "name": "discountRate",
+          "label": "Discount rate",
+          "sampleValue": "7.0",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Present value of annual costs",
+          "calculation": "12,000 × 4.1002",
+          "result": "49,202"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total PV of costs",
+          "calculation": "75,000 + 49,202",
+          "result": "124,202"
+        },
+        {
+          "stepIndex": 3,
+          "label": "PV of benefits",
+          "calculation": "45,000 × 4.1002",
+          "result": "184,509"
+        },
+        {
+          "stepIndex": 4,
+          "label": "BCR and NPV",
+          "calculation": "184,509 ÷ 124,202; 184,509 − 124,202",
+          "result": "1.49; 60,307"
+        }
+      ],
+      "finalResult": {
+        "label": "Benefit-cost ratio",
+        "value": "1.49 (NPV 60,307)"
+      },
+      "interpretation": "Every 1 of cost returns about 1.49 of benefits in today's money, so the project is economically justified on these assumptions."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A BCR above 1 means benefits exceed costs.",
+      "goodVsBadBenchmarks": "Projects with the highest BCR are not always the largest NPV.",
+      "actionableGuidance": "Run sensitivity cases for benefits and discount rate."
+    },
+    "assumptionsAndLimitations": [
+      "Constant annual amounts assumed.",
+      "Benefits are estimates and may be uncertain.",
+      "No inflation or tax modelled.",
+      "Non-financial benefits are ignored."
+    ],
+    "faqs": [
+      {
+        "question": "What is a benefit-cost ratio?",
+        "directAnswer": "Present value of benefits divided by present value of costs."
+      },
+      {
+        "question": "What is a good BCR?",
+        "directAnswer": "Above 1, and higher is better."
+      },
+      {
+        "question": "Why discount?",
+        "directAnswer": "Money now is worth more than money later."
+      },
+      {
+        "question": "What discount rate should I use?",
+        "directAnswer": "Your cost of capital or a required return."
+      },
+      {
+        "question": "How is it different from ROI?",
+        "directAnswer": "BCR discounts cash flows over time."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "npv-irr-calculator",
+      "payback-period-calculator",
+      "capital-budgeting-payback-calculator",
+      "training-roi-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

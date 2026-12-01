@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "maintenance-labor-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_maintenance-labor-cost-calculator",
+    "recordKey": "content/tools/calculator/maintenance-labor-cost-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.271Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MaintenanceLaborCostCalculator.tsx",
+        "fingerprintSha256": "319aae77895c1c19ed5782f846ba4eb596ad977e5746b433898bf7c49a5b72b2",
+        "charCount": 5059,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "maintenance-labor-cost-calculator",
+    "name": "Preventive vs Corrective Maintenance Cost",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_maintenance-labor-cost-calculator",
+    "recordKey": "content/tools/calculator/maintenance-labor-cost-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "Maintenance labor cost: preventive and corrective hours, emergency overtime premium and the preventive-to-corrective ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "maintenance labor cost",
+      "preventive maintenance",
+      "corrective maintenance",
+      "overtime premium",
+      "PM ratio",
+      "technician rate",
+      "emergency repairs"
+    ],
+    "summaryDirectAnswer": "Enter preventive and corrective hours, the technician and overtime rates and the hours of emergency overtime, and the calculator returns the total maintenance labor cost and the preventive-to-total ratio. 120 preventive hours at 36 and 55 corrective hours (20 as overtime at 54) cost 6,660, with a 68.6% preventive share.",
+    "seo": {
+      "title": "Maintenance Labor Cost Calculator | PM vs CM",
+      "description": "Calculate maintenance labor cost from preventive and corrective hours and overtime premiums, and see your PM-to-total ratio. Free.",
+      "keywords": [
+        "maintenance labor cost calculator",
+        "preventive vs corrective maintenance cost",
+        "maintenance overtime cost",
+        "PM ratio",
+        "maintenance budget"
+      ],
+      "targetQueries": [
+        "how to calculate maintenance labor cost",
+        "preventive to corrective ratio",
+        "cost of emergency maintenance"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Maintenance",
+      "bestFor": "Maintenance managers budgeting labor and tracking reactive work",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Preventive cost, corrective cost, total labor cost, total hours, PM ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Preventive hours, corrective hours, technician rate, overtime rate, emergency overtime hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Costs preventive and corrective hours, charging the overtime rate for emergency hours.",
+      "whoShouldUseIt": "Maintenance managers, reliability engineers and plant controllers.",
+      "whenToUseIt": "Budgeting and reviewing maintenance performance.",
+      "whyItIsUseful": "Emergency work costs more per hour and signals under-investment in prevention."
+    },
+    "keyFeatures": [
+      {
+        "title": "Preventive and corrective cost",
+        "description": "Separate labor costs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Overtime premium",
+        "description": "Emergency hours at the overtime rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "PM ratio",
+        "description": "Preventive share of total hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter preventive and corrective hours",
+          "instruction": "Type the monthly hours of each type.",
+          "tip": "From work order history."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the rates",
+          "instruction": "Type the regular and overtime hourly rates.",
+          "tip": "Use loaded rates."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter emergency overtime hours",
+          "instruction": "Type corrective hours worked at overtime.",
+          "tip": "They are part of corrective hours."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cost and ratio",
+          "instruction": "A higher preventive share usually lowers cost.",
+          "tip": "Compare with your target."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how maintenance labor dollars are spent.",
+    "calculationMethodology": "Preventive cost = preventive hours × technician rate. Regular corrective hours = corrective hours − emergency overtime hours. Corrective cost = regular corrective hours × technician rate + overtime hours × overtime rate. Total = preventive + corrective. PM ratio = preventive hours ÷ total hours × 100.",
+    "formula": {
+      "equationText": "Total = PM hours × Rate + (CM − OT) × Rate + OT × OT rate",
+      "latexExpression": "C = h_p r + (h_c - h_o) r + h_o r_o",
+      "variables": [
+        {
+          "symbol": "hp, hc",
+          "name": "Preventive and corrective hours",
+          "description": "Labor hours",
+          "unit": "hours"
+        },
+        {
+          "symbol": "r, ro",
+          "name": "Regular and overtime rate",
+          "description": "Per hour",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A month of maintenance",
+      "scenarioDescription": "A team logs 120 preventive and 55 corrective hours, including 20 hours of emergency overtime. Technicians cost 36 an hour and overtime 54.",
+      "inputs": [
+        {
+          "name": "preventiveHours",
+          "label": "Preventive hours",
+          "sampleValue": "120",
+          "unit": ""
+        },
+        {
+          "name": "correctiveHours",
+          "label": "Corrective hours",
+          "sampleValue": "55",
+          "unit": ""
+        },
+        {
+          "name": "technicianHourlyRate",
+          "label": "Technician rate",
+          "sampleValue": "36.00",
+          "unit": ""
+        },
+        {
+          "name": "overtimeHourlyRate",
+          "label": "Overtime rate",
+          "sampleValue": "54.00",
+          "unit": ""
+        },
+        {
+          "name": "emergencyOvertimeHours",
+          "label": "Emergency overtime hours",
+          "sampleValue": "20",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Preventive cost",
+          "calculation": "120 × 36",
+          "result": "4,320"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Corrective cost",
+          "calculation": "35 × 36 + 20 × 54 = 1,260 + 1,080",
+          "result": "2,340"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total labor cost",
+          "calculation": "4,320 + 2,340",
+          "result": "6,660"
+        },
+        {
+          "stepIndex": 4,
+          "label": "PM ratio",
+          "calculation": "120 ÷ 175",
+          "result": "68.6%"
+        }
+      ],
+      "finalResult": {
+        "label": "Total maintenance labor",
+        "value": "6,660 (preventive share 68.6%)"
+      },
+      "interpretation": "The 20 overtime hours cost 360 more than regular time. Reaching an 80% preventive share would reduce emergency work further."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Best-practice sites often run 70% to 80% planned work.",
+      "goodVsBadBenchmarks": "High corrective share indicates reactive maintenance.",
+      "actionableGuidance": "Shift hours from corrective to preventive work."
+    },
+    "assumptionsAndLimitations": [
+      "Labor only, not parts.",
+      "Overtime hours are part of corrective hours.",
+      "One month snapshot.",
+      "Rates assumed constant."
+    ],
+    "faqs": [
+      {
+        "question": "What is the PM ratio?",
+        "directAnswer": "Preventive hours as a share of total maintenance hours."
+      },
+      {
+        "question": "Why does emergency work cost more?",
+        "directAnswer": "It uses overtime and causes downtime."
+      },
+      {
+        "question": "What is a good ratio?",
+        "directAnswer": "Best-practice sites often reach 70% or more planned work."
+      },
+      {
+        "question": "Does this include parts?",
+        "directAnswer": "No, it covers labor only; add parts and contractor costs separately."
+      },
+      {
+        "question": "How can I reduce corrective work?",
+        "directAnswer": "Improve preventive and predictive maintenance."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "mean-time-between-failures-mtbf",
+      "tpm-planned-maintenance-scheduler",
+      "overdue-maintenance-risk-calculator",
+      "equipment-replacement-capital-expenditure",
+      "overall-labor-effectiveness-ole"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

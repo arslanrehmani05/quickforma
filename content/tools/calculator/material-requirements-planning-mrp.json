@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "material-requirements-planning-mrp",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_material-requirements-planning-mrp",
+    "recordKey": "content/tools/calculator/material-requirements-planning-mrp.json",
+    "generatedAt": "2026-12-01T17:08:37.278Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MaterialRequirementsPlanningMrp.tsx",
+        "fingerprintSha256": "f0e30a37f925fbeccff7fccec99671d3a46e84c8a4b4b48198c2b68196836df5",
+        "charCount": 4993,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "material-requirements-planning-mrp",
+    "name": "Net Material Requirements & Lead Time Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_material-requirements-planning-mrp",
+    "recordKey": "content/tools/calculator/material-requirements-planning-mrp.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "MRP net requirements: gross requirements less on-hand and scheduled receipts plus safety stock, and the planned order release",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "MRP",
+      "net requirements",
+      "gross requirements",
+      "on-hand inventory",
+      "scheduled receipts",
+      "safety stock",
+      "lead time"
+    ],
+    "summaryDirectAnswer": "Enter gross requirements, on-hand inventory, scheduled receipts, safety stock and the supplier lead time, and the calculator returns the net requirement and the planned order release. Net = gross − on-hand − receipts + safety stock. 2,500 required with 650 on hand, 400 on order and 200 of safety stock needs 1,650 units ordered 3 weeks ahead.",
+    "seo": {
+      "title": "MRP Net Requirements Calculator | Order Release",
+      "description": "Calculate material requirements planning net requirements and planned order release from demand, inventory, receipts and safety stock.",
+      "keywords": [
+        "MRP calculator",
+        "net requirements calculator",
+        "material requirements planning",
+        "planned order release",
+        "MRP netting"
+      ],
+      "targetQueries": [
+        "how to calculate net requirements in MRP",
+        "MRP netting example",
+        "planned order release lead time"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Supply chain",
+      "bestFor": "Planners working out what to buy for upcoming production",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Net requirements, available inventory, inventory deficit, planned order release, release timing"
+        },
+        {
+          "label": "Input",
+          "value": "Gross requirements, on-hand inventory, scheduled receipts, safety stock, supplier lead time"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Nets available stock and incoming orders against demand, adds safety stock and sets the order quantity.",
+      "whoShouldUseIt": "Production planners, buyers and supply chain analysts.",
+      "whenToUseIt": "Weekly or monthly planning runs.",
+      "whyItIsUseful": "Ordering the right quantity at the right time avoids stock-outs and excess stock."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net requirements",
+        "description": "What still has to be ordered.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Deficit view",
+        "description": "Shortfall before safety stock.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Release timing",
+        "description": "Order release based on lead time.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter gross requirements",
+          "instruction": "Type total demand for the period.",
+          "tip": "From the master schedule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter on-hand and scheduled receipts",
+          "instruction": "Type current stock and confirmed incoming orders.",
+          "tip": "Use system data."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter safety stock",
+          "instruction": "Type the buffer you want to keep.",
+          "tip": "From your inventory policy."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the lead time",
+          "instruction": "Type supplier lead time in weeks.",
+          "tip": "Release the order that many weeks before need."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates how much to order and when.",
+    "calculationMethodology": "Net requirements = max(0, gross − on-hand − scheduled receipts + safety stock). Available inventory = on-hand + scheduled receipts. Inventory deficit = max(0, gross − available). Planned order release quantity = net requirements, released one lead time before the need date.",
+    "formula": {
+      "equationText": "Net = Gross − On-hand − Receipts + Safety stock",
+      "latexExpression": "N = \\max(0, G - O - R + S)",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": "Gross",
+          "description": "Requirements",
+          "unit": "units"
+        },
+        {
+          "symbol": "O",
+          "name": "On-hand",
+          "description": "Inventory",
+          "unit": "units"
+        },
+        {
+          "symbol": "R",
+          "name": "Receipts",
+          "description": "Scheduled",
+          "unit": "units"
+        },
+        {
+          "symbol": "S",
+          "name": "Safety stock",
+          "description": "Buffer",
+          "unit": "units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 2,500 unit requirement",
+      "scenarioDescription": "A component has gross requirements of 2,500 units, 650 on hand, 400 scheduled to arrive and a 200-unit safety stock policy. Lead time is 3 weeks.",
+      "inputs": [
+        {
+          "name": "grossRequirements",
+          "label": "Gross requirements",
+          "sampleValue": "2,500",
+          "unit": ""
+        },
+        {
+          "name": "onHandInventory",
+          "label": "On-hand",
+          "sampleValue": "650",
+          "unit": ""
+        },
+        {
+          "name": "scheduledReceipts",
+          "label": "Scheduled receipts",
+          "sampleValue": "400",
+          "unit": ""
+        },
+        {
+          "name": "safetyStockRequired",
+          "label": "Safety stock",
+          "sampleValue": "200",
+          "unit": ""
+        },
+        {
+          "name": "supplierLeadTimeWeeks",
+          "label": "Lead time",
+          "sampleValue": "3",
+          "unit": "weeks"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Available inventory",
+          "calculation": "650 + 400",
+          "result": "1,050"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Deficit before safety stock",
+          "calculation": "2,500 − 1,050",
+          "result": "1,450"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net requirements",
+          "calculation": "2,500 − 650 − 400 + 200",
+          "result": "1,650"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Planned order release",
+          "calculation": "1,650 units, released 3 weeks before the need date",
+          "result": "1,650"
+        }
+      ],
+      "finalResult": {
+        "label": "Planned order release",
+        "value": "1,650 units, placed 3 weeks before they are needed"
+      },
+      "interpretation": "The order covers the 1,450-unit shortage plus the 200-unit safety stock."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Safety stock levels depend on demand and lead time variability.",
+      "goodVsBadBenchmarks": "Check lot-size rules after netting.",
+      "actionableGuidance": "Round the order to the supplier's lot size."
+    },
+    "assumptionsAndLimitations": [
+      "Single item, single period.",
+      "No lot-sizing rules applied.",
+      "No bill-of-materials explosion.",
+      "Assumes receipts arrive on time."
+    ],
+    "faqs": [
+      {
+        "question": "What is MRP?",
+        "directAnswer": "Material requirements planning: calculating what to order and when."
+      },
+      {
+        "question": "What are net requirements?",
+        "directAnswer": "Demand not covered by existing stock and orders."
+      },
+      {
+        "question": "Why add safety stock?",
+        "directAnswer": "To protect against variability."
+      },
+      {
+        "question": "What is a planned order release?",
+        "directAnswer": "The order quantity and the date it should be placed."
+      },
+      {
+        "question": "Does it handle multiple levels?",
+        "directAnswer": "No, this is a single-item netting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "kanban-card-quantity-calculator",
+      "spare-parts-inventory-safety-stock",
+      "batch-size-economic-production",
+      "work-center-capacity-planner",
+      "bill-of-materials-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

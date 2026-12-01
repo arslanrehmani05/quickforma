@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "production-throughput-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_production-throughput-rate-calculator",
+    "recordKey": "content/tools/calculator/production-throughput-rate-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.305Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ProductionThroughputRateCalculator.tsx",
+        "fingerprintSha256": "68f3600a2ce12dfd40dac470e7c80d6adeefd605634d889c2768edcf631dc60b",
+        "charCount": 4153,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "production-throughput-rate-calculator",
+    "name": "Units Per Hour Throughput Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_production-throughput-rate-calculator",
+    "recordKey": "content/tools/calculator/production-throughput-rate-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Production throughput: gross and net rate per hour, units per minute, seconds per unit and 24-hour capacity",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "throughput rate",
+      "good units",
+      "net operating hours",
+      "downtime",
+      "units per minute",
+      "daily capacity",
+      "cycle pace"
+    ],
+    "summaryDirectAnswer": "Enter the good units produced, the shift hours and the downtime hours, and the calculator returns the gross and net throughput per hour, the pace per unit and the 24-hour capacity. 3,600 good units in an 8-hour shift with 0.75 hours of downtime is 450 units an hour gross, 496.6 net and one unit every 7.25 seconds.",
+    "seo": {
+      "title": "Production Throughput Calculator | Units per Hour",
+      "description": "Calculate gross and net throughput per hour, seconds per unit and 24-hour capacity from good units, shift hours and downtime. Free.",
+      "keywords": [
+        "throughput rate calculator",
+        "production rate calculator",
+        "units per hour calculator",
+        "net throughput",
+        "production capacity per day"
+      ],
+      "targetQueries": [
+        "how to calculate production rate",
+        "gross vs net throughput",
+        "units per hour from shift output"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing",
+      "bestFor": "Production supervisors benchmarking line speed",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross rate, net rate, units per minute, seconds per unit, 24-hour capacity"
+        },
+        {
+          "label": "Input",
+          "value": "Good units, shift hours, downtime hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides good output by scheduled and by running hours to separate speed from downtime losses.",
+      "whoShouldUseIt": "Production managers, line supervisors and industrial engineers.",
+      "whenToUseIt": "Reviewing line performance or quoting capacity.",
+      "whyItIsUseful": "The gap between gross and net rate shows what downtime costs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Gross and net rate",
+        "description": "Output per scheduled and per running hour.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Pace per unit",
+        "description": "Seconds between good units.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "24-hour capacity",
+        "description": "Output at the running pace all day.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter good units",
+          "instruction": "Type good units produced in the shift.",
+          "tip": "Exclude rejects."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter shift hours",
+          "instruction": "Type the scheduled shift length.",
+          "tip": "Include breaks."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter downtime hours",
+          "instruction": "Type hours the line was stopped.",
+          "tip": "Include changeovers and stoppages."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rates",
+          "instruction": "Net rate is the speed while running.",
+          "tip": "Use it for capacity planning."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures line speed and capacity.",
+    "calculationMethodology": "Net operating hours = shift hours − downtime (at least 0.1). Gross rate = good units ÷ shift hours. Net rate = good units ÷ net hours. Units per minute = net rate ÷ 60. Seconds per unit = 60 ÷ units per minute. 24-hour capacity = net rate × 24.",
+    "formula": {
+      "equationText": "Net throughput = Good units ÷ (Shift hours − Downtime)",
+      "latexExpression": "R = \\frac{U}{H - D}",
+      "variables": [
+        {
+          "symbol": "U",
+          "name": "Good units",
+          "description": "Output",
+          "unit": "units"
+        },
+        {
+          "symbol": "H",
+          "name": "Shift hours",
+          "description": "Scheduled",
+          "unit": "hours"
+        },
+        {
+          "symbol": "D",
+          "name": "Downtime",
+          "description": "Stopped time",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "3,600 units in a shift",
+      "scenarioDescription": "A line makes 3,600 good units in an 8-hour shift with 45 minutes (0.75 hours) of downtime.",
+      "inputs": [
+        {
+          "name": "goodUnitsProduced",
+          "label": "Good units",
+          "sampleValue": "3,600",
+          "unit": ""
+        },
+        {
+          "name": "shiftHours",
+          "label": "Shift hours",
+          "sampleValue": "8",
+          "unit": "hours"
+        },
+        {
+          "name": "downtimeHours",
+          "label": "Downtime",
+          "sampleValue": "0.75",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net operating hours",
+          "calculation": "8 − 0.75",
+          "result": "7.25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Gross rate",
+          "calculation": "3,600 ÷ 8",
+          "result": "450 per hour"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net rate",
+          "calculation": "3,600 ÷ 7.25",
+          "result": "496.6 per hour (8.28 per minute)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Pace and 24-hour capacity",
+          "calculation": "60 ÷ 8.276; 496.55 × 24",
+          "result": "7.25 s per unit; 11,917 units"
+        }
+      ],
+      "finalResult": {
+        "label": "Net throughput",
+        "value": "496.6 units per hour (one every 7.25 seconds)"
+      },
+      "interpretation": "Downtime costs about 46 units an hour of gross rate. The 24-hour capacity assumes the same running pace with no stops."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Compare against the rated speed of the line.",
+      "goodVsBadBenchmarks": "A big gap between gross and net rate points to downtime.",
+      "actionableGuidance": "Attack the largest downtime causes first."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant running pace.",
+      "Capacity ignores shifts and maintenance.",
+      "Good units only.",
+      "No quality losses beyond good units."
+    ],
+    "faqs": [
+      {
+        "question": "What is throughput rate?",
+        "directAnswer": "Good units produced per unit of time."
+      },
+      {
+        "question": "What is the difference between gross and net?",
+        "directAnswer": "Net excludes downtime hours."
+      },
+      {
+        "question": "How is 24-hour capacity calculated?",
+        "directAnswer": "The net rate times 24 hours."
+      },
+      {
+        "question": "How can I raise throughput?",
+        "directAnswer": "Cut downtime and remove bottlenecks."
+      },
+      {
+        "question": "Should I count rejects?",
+        "directAnswer": "No, count only good units so the rate reflects sellable output."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "cycle-time-calculator",
+      "manufacturing-takt-vs-cycle-time",
+      "overall-labor-effectiveness-ole",
+      "work-center-capacity-planner",
+      "line-balancing-efficiency-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

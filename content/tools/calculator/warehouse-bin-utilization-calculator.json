@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "warehouse-bin-utilization-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_warehouse-bin-utilization-calculator",
+    "recordKey": "content/tools/calculator/warehouse-bin-utilization-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.316Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WarehouseBinUtilizationCalculator.tsx",
+        "fingerprintSha256": "87b2d56a605e451401a70bb585e81965b152e58e02b464b250cb85b7fd45bac4",
+        "charCount": 5775,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "warehouse-bin-utilization-calculator",
+    "name": "Cube Utilization & Bin Storage Efficiency",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_warehouse-bin-utilization-calculator",
+    "recordKey": "content/tools/calculator/warehouse-bin-utilization-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Cube utilization of a storage bin: occupied volume versus bin volume, with wasted space and total warehouse volume",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "bin utilization",
+      "cube utilization",
+      "storage efficiency",
+      "carton dimensions",
+      "cubic feet",
+      "wasted space",
+      "warehouse slotting"
+    ],
+    "summaryDirectAnswer": "Enter the bin dimensions, the number of bins, the cartons stored per bin and the carton dimensions, and the calculator returns the cube utilization, the wasted air and the total warehouse volume. A 24 × 18 × 12 inch bin holding 8 cartons of 8 × 6 × 5 inches is 37.0% utilized, leaving 63.0% empty space.",
+    "seo": {
+      "title": "Warehouse Bin Utilization Calculator | Cube",
+      "description": "Calculate bin cube utilization, wasted space and total storage volume from bin and carton dimensions. Free, private and instant.",
+      "keywords": [
+        "bin utilization calculator",
+        "warehouse cube utilization",
+        "storage efficiency calculator",
+        "carton per bin",
+        "warehouse slotting"
+      ],
+      "targetQueries": [
+        "how to calculate bin utilization",
+        "warehouse space utilization formula",
+        "cube utilization"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Warehousing",
+      "bestFor": "Warehouse managers improving storage density",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Bin volume, carton volume, cube utilization %, wasted air %, total and occupied cubic feet"
+        },
+        {
+          "label": "Input",
+          "value": "Bin length, width, height, bin count, cartons per bin, carton dimensions"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares the volume of stored cartons with the volume of the bin.",
+      "whoShouldUseIt": "Warehouse managers, slotting analysts and supply chain engineers.",
+      "whenToUseIt": "Right-sizing bins or deciding whether to re-slot.",
+      "whyItIsUseful": "Unused cube means paying for space you do not use."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cube utilization",
+        "description": "Occupied volume as a share of the bin.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Wasted air",
+        "description": "The unused percentage.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total volumes",
+        "description": "Warehouse bin volume and occupied volume in cubic feet.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the bin dimensions",
+          "instruction": "Type bin length, width and height in inches.",
+          "tip": "Use usable interior dimensions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the bin count",
+          "instruction": "Type the number of identical bins.",
+          "tip": "Use a representative group."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the cartons",
+          "instruction": "Type cartons per bin and carton length, width and height.",
+          "tip": "Use outer dimensions."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the utilization",
+          "instruction": "Compare with your target density.",
+          "tip": "Consider smaller bins or more cartons."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies how efficiently bin space is used.",
+    "calculationMethodology": "Bin volume = L × W × H (cubic inches). Carton volume = l × w × h. Occupied volume per bin = carton volume × cartons per bin. Cube utilization = occupied ÷ bin volume × 100. Wasted air = 100 − utilization. Total cubic feet = cubic inches × bins ÷ 1,728.",
+    "formula": {
+      "equationText": "Utilization = (Carton volume × Cartons) ÷ Bin volume",
+      "latexExpression": "U = \\frac{n v_c}{V_b}",
+      "variables": [
+        {
+          "symbol": "Vb",
+          "name": "Bin volume",
+          "description": "Cubic inches",
+          "unit": "in³"
+        },
+        {
+          "symbol": "vc",
+          "name": "Carton volume",
+          "description": "Cubic inches",
+          "unit": "in³"
+        },
+        {
+          "symbol": "n",
+          "name": "Cartons",
+          "description": "Per bin",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 24 × 18 × 12 bin",
+      "scenarioDescription": "A bin measures 24 × 18 × 12 inches and holds 8 cartons of 8 × 6 × 5 inches. The warehouse has 1,200 bins.",
+      "inputs": [
+        {
+          "name": "binLengthInches",
+          "label": "Bin length",
+          "sampleValue": "24",
+          "unit": "in"
+        },
+        {
+          "name": "binWidthInches",
+          "label": "Bin width",
+          "sampleValue": "18",
+          "unit": "in"
+        },
+        {
+          "name": "binHeightInches",
+          "label": "Bin height",
+          "sampleValue": "12",
+          "unit": "in"
+        },
+        {
+          "name": "totalBinsCount",
+          "label": "Bins",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "cartonsPerBin",
+          "label": "Cartons per bin",
+          "sampleValue": "8",
+          "unit": ""
+        },
+        {
+          "name": "cartonLength",
+          "label": "Carton dimensions",
+          "sampleValue": "8 × 6 × 5",
+          "unit": "in"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Bin volume",
+          "calculation": "24 × 18 × 12",
+          "result": "5,184 in³"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Occupied volume",
+          "calculation": "(8 × 6 × 5) × 8",
+          "result": "1,920 in³"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cube utilization",
+          "calculation": "1,920 ÷ 5,184",
+          "result": "37.0% (wasted 63.0%)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Warehouse volumes",
+          "calculation": "5,184 × 1,200 ÷ 1,728; 1,920 × 1,200 ÷ 1,728",
+          "result": "3,600 cu ft; 1333 cu ft occupied"
+        }
+      ],
+      "finalResult": {
+        "label": "Cube utilization",
+        "value": "37.0% (about 63% wasted air)"
+      },
+      "interpretation": "Over 60% of the bin volume is empty. Smaller bins or taller stacking could free up to a third of the storage cube."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Practical cube utilization of 60% to 80% is common because cartons never pack perfectly.",
+      "goodVsBadBenchmarks": "Below 50% suggests oversized bins.",
+      "actionableGuidance": "Re-slot slow items into smaller bins."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores shelf thickness and access clearance.",
+      "Assumes uniform cartons.",
+      "Weight limits are not considered.",
+      "Volume only, not pick efficiency."
+    ],
+    "faqs": [
+      {
+        "question": "What is cube utilization?",
+        "directAnswer": "The share of a storage space's volume occupied by goods."
+      },
+      {
+        "question": "What is a good utilization?",
+        "directAnswer": "Often 60% to 80%, which leaves room for access and replenishment."
+      },
+      {
+        "question": "How do I convert cubic inches to cubic feet?",
+        "directAnswer": "Divide cubic inches by 1,728, since a cubic foot is 12 × 12 × 12 inches."
+      },
+      {
+        "question": "Should I always maximize it?",
+        "directAnswer": "Not at the cost of slower picking."
+      },
+      {
+        "question": "Does it include aisles?",
+        "directAnswer": "No, it measures only the inside of the bins, not aisles or racking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "packaging-tare-weight-calculator",
+      "warehouse-forklift-fleet-calculator",
+      "order-picking-route-time-calculator",
+      "factory-floor-space-productivity",
+      "cross-docking-cost-savings-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

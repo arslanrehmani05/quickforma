@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "energy-consumption-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_energy-consumption-cost-calculator",
+    "recordKey": "content/tools/calculator/energy-consumption-cost-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.256Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EnergyConsumptionCostCalculator.tsx",
+        "fingerprintSha256": "5ad46ae6285b5bfadd53a17002fe1beb00a01b8461e40837dd4383088c1a989d",
+        "charCount": 5242,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "energy-consumption-cost-calculator",
+    "name": "Industrial Machine Kilowatt-Hour Cost",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_energy-consumption-cost-calculator",
+    "recordKey": "content/tools/calculator/energy-consumption-cost-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "Electric motor energy cost: kilowatt draw at load, kWh per day and month, electricity bill and annual cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "energy cost",
+      "kWh",
+      "motor power",
+      "load factor",
+      "electricity rate",
+      "operating hours",
+      "energy efficiency"
+    ],
+    "summaryDirectAnswer": "Enter the motor power in kW, daily run hours, operating days per month, the electricity rate and the average load factor, and the calculator returns the effective draw, the kWh used and the monthly and annual electricity cost. A 45 kW motor at 80% load for 14 hours a day over 24 days uses 12,096 kWh a month, costing 1,693 a month (20,321 a year).",
+    "seo": {
+      "title": "Motor Energy Cost Calculator | kWh & Bill",
+      "description": "Calculate the electricity cost of running a motor or machine from kW, load factor, hours and rate per kWh. Free and private.",
+      "keywords": [
+        "motor energy cost calculator",
+        "electricity cost calculator",
+        "kWh cost of machine",
+        "industrial energy cost",
+        "motor load factor"
+      ],
+      "targetQueries": [
+        "how much does it cost to run a motor",
+        "how to calculate kWh cost",
+        "industrial motor electricity cost"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Energy",
+      "bestFor": "Plant and facility managers costing machine operation",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Effective kW, kWh per day and month, monthly bill, annual cost, hourly cost"
+        },
+        {
+          "label": "Input",
+          "value": "Motor power, daily run hours, operating days, electricity rate, load factor"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies the effective electrical draw by hours and the electricity rate.",
+      "whoShouldUseIt": "Plant managers, energy managers and maintenance teams.",
+      "whenToUseIt": "Budgeting energy or justifying efficient motors and drives.",
+      "whyItIsUseful": "Motors run for thousands of hours, so energy cost dwarfs purchase price over their life."
+    },
+    "keyFeatures": [
+      {
+        "title": "kWh consumption",
+        "description": "Daily and monthly energy use.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Electricity bill",
+        "description": "Monthly and annual cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Hourly operating cost",
+        "description": "Cost per running hour.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter motor power",
+          "instruction": "Type the rated power in kilowatts.",
+          "tip": "From the nameplate."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the load factor",
+          "instruction": "Type the average load as a percentage of rated power.",
+          "tip": "Typical motors run at 60% to 80% load."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter hours and days",
+          "instruction": "Type daily run hours and operating days per month.",
+          "tip": "Use actual run time."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the rate",
+          "instruction": "Type your electricity rate per kWh.",
+          "tip": "Read the bill."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the energy cost of running equipment.",
+    "calculationMethodology": "Effective kW = rated kW × load factor. Daily kWh = effective kW × daily run hours. Monthly kWh = daily × operating days. Monthly bill = monthly kWh × rate. Annual cost = monthly bill × 12. Hourly cost = effective kW × rate.",
+    "formula": {
+      "equationText": "Cost = kW × Load × Hours × Rate",
+      "latexExpression": "C = P \\cdot L \\cdot h \\cdot r",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Power",
+          "description": "Rated kW",
+          "unit": "kW"
+        },
+        {
+          "symbol": "L",
+          "name": "Load factor",
+          "description": "Average load",
+          "unit": "%"
+        },
+        {
+          "symbol": "r",
+          "name": "Rate",
+          "description": "Per kWh",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 45 kW motor",
+      "scenarioDescription": "A 45 kW motor runs at 80% load for 14 hours a day, 24 days a month, with electricity at 0.14 per kWh.",
+      "inputs": [
+        {
+          "name": "motorPowerKw",
+          "label": "Motor power",
+          "sampleValue": "45",
+          "unit": "kW"
+        },
+        {
+          "name": "dailyRunHours",
+          "label": "Daily run hours",
+          "sampleValue": "14",
+          "unit": "hours"
+        },
+        {
+          "name": "operatingDaysPerMonth",
+          "label": "Operating days per month",
+          "sampleValue": "24",
+          "unit": "days"
+        },
+        {
+          "name": "electricityRateKwh",
+          "label": "Electricity rate",
+          "sampleValue": "0.14",
+          "unit": "per kWh"
+        },
+        {
+          "name": "motorLoadFactorPercent",
+          "label": "Load factor",
+          "sampleValue": "80",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Effective draw",
+          "calculation": "45 × 80%",
+          "result": "36 kW"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Daily and monthly kWh",
+          "calculation": "36 × 14; × 24",
+          "result": "504; 12,096"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Monthly bill",
+          "calculation": "12,096 × 0.14",
+          "result": "1,693.44"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Annual cost and hourly cost",
+          "calculation": "1,693.44 × 12; 36 × 0.14",
+          "result": "20,321.28; 5.04"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual energy cost",
+        "value": "20,321.28 (5.04 per running hour)"
+      },
+      "interpretation": "A 5% efficiency gain would save about 1,016 a year. Variable-speed drives can save more when loads vary."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Electricity rates for industry vary widely by region and contract.",
+      "goodVsBadBenchmarks": "A motor's lifetime energy cost can exceed its price many times over.",
+      "actionableGuidance": "Check demand charges and power factor on your bill."
+    },
+    "assumptionsAndLimitations": [
+      "Excludes demand charges.",
+      "Assumes a constant load factor.",
+      "Ignores motor efficiency losses.",
+      "Flat energy rate assumed."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate the cost of running a motor?",
+        "directAnswer": "Multiply kW by load factor, hours and the electricity rate."
+      },
+      {
+        "question": "What is load factor?",
+        "directAnswer": "Average load as a share of rated power."
+      },
+      {
+        "question": "What is a kWh?",
+        "directAnswer": "One kilowatt used for one hour."
+      },
+      {
+        "question": "How can I cut energy cost?",
+        "directAnswer": "Use efficient motors, variable-speed drives and turn off idle equipment."
+      },
+      {
+        "question": "Do demand charges matter?",
+        "directAnswer": "Yes, they can be a large part of an industrial bill."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "industrial-electricity-peak-demand-cost",
+      "ohms-law-electrical-calculator",
+      "work-energy-power-calculator",
+      "equipment-replacement-capital-expenditure",
+      "transformer-voltage-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

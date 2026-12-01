@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "yield-loss-percentage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_yield-loss-percentage-calculator",
+    "recordKey": "content/tools/calculator/yield-loss-percentage-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.327Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/YieldLossPercentageCalculator.tsx",
+        "fingerprintSha256": "12b8d4d9e634936570916064d9f4d6ce021fbf041e3f830dd8e06257cc6b73a5",
+        "charCount": 4421,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "yield-loss-percentage-calculator",
+    "name": "Chemical / Food Production Yield Loss Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_yield-loss-percentage-calculator",
+    "recordKey": "content/tools/calculator/yield-loss-percentage-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "Process yield loss in kilograms: percentage lost, yield efficiency, cost of lost material and effective cost per finished kilogram",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "yield loss",
+      "process yield",
+      "starting mass",
+      "finished mass",
+      "raw material cost",
+      "effective cost",
+      "batch loss"
+    ],
+    "summaryDirectAnswer": "Enter the starting mass, the usable finished mass and the raw material cost per kilogram, and the calculator returns the yield loss, the yield efficiency, the financial loss and the effective cost per finished kilogram. Starting with 1,200 kg and finishing 1,095 kg is a 8.75% loss (105 kg), worth 1,522 and lifting the cost to 15.89 per finished kg.",
+    "seo": {
+      "title": "Yield Loss Calculator | Process Yield Percentage",
+      "description": "Calculate yield loss percentage, process efficiency, cost of lost material and effective cost per finished kilogram. Free.",
+      "keywords": [
+        "yield loss calculator",
+        "process yield calculator",
+        "batch yield percentage",
+        "production yield loss cost",
+        "yield efficiency"
+      ],
+      "targetQueries": [
+        "how to calculate yield loss",
+        "process yield formula",
+        "cost of yield loss"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Process manufacturing",
+      "bestFor": "Food, chemical and materials producers tracking batch yield",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Loss mass, yield loss %, yield efficiency %, financial loss, effective cost per finished kg"
+        },
+        {
+          "label": "Input",
+          "value": "Starting mass, usable finished mass, raw material cost per kg"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares what went in with what came out and prices the difference.",
+      "whoShouldUseIt": "Process engineers, food and chemical manufacturers and cost accountants.",
+      "whenToUseIt": "Batch reviews and cost reduction projects.",
+      "whyItIsUseful": "Lost material is lost money, and it raises the cost of every good kilogram."
+    },
+    "keyFeatures": [
+      {
+        "title": "Loss and efficiency",
+        "description": "Percent lost and percent recovered.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Financial loss",
+        "description": "Cost of the lost material.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Effective cost",
+        "description": "Raw material cost per finished kilogram.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the starting mass",
+          "instruction": "Type the mass of raw material put in.",
+          "tip": "Use kilograms."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the finished mass",
+          "instruction": "Type the usable output mass.",
+          "tip": "Exclude rejected product."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the material cost",
+          "instruction": "Type raw material cost per kilogram.",
+          "tip": "Use landed cost."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the loss and cost",
+          "instruction": "Compare with your yield target.",
+          "tip": "Track the trend by batch."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures and costs process yield loss.",
+    "calculationMethodology": "Loss mass = starting − finished. Yield loss % = loss ÷ starting × 100. Yield efficiency % = finished ÷ starting × 100. Financial loss = loss mass × cost per kg. Effective cost per finished kg = starting mass × cost ÷ finished mass.",
+    "formula": {
+      "equationText": "Yield loss = (Start − Finish) ÷ Start × 100",
+      "latexExpression": "L = \\frac{M_s - M_f}{M_s}\\times 100",
+      "variables": [
+        {
+          "symbol": "Ms",
+          "name": "Starting mass",
+          "description": "Input",
+          "unit": "kg"
+        },
+        {
+          "symbol": "Mf",
+          "name": "Finished mass",
+          "description": "Usable output",
+          "unit": "kg"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1,200 kg batch",
+      "scenarioDescription": "A batch starts at 1,200 kg and yields 1,095 kg of usable product. Raw material costs 14.50 per kg.",
+      "inputs": [
+        {
+          "name": "startingMassKg",
+          "label": "Starting mass",
+          "sampleValue": "1,200",
+          "unit": "kg"
+        },
+        {
+          "name": "usableFinishedMassKg",
+          "label": "Finished mass",
+          "sampleValue": "1,095",
+          "unit": "kg"
+        },
+        {
+          "name": "rawMaterialCostPerKg",
+          "label": "Raw material cost",
+          "sampleValue": "14.50",
+          "unit": "per kg"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Loss mass",
+          "calculation": "1,200 − 1,095",
+          "result": "105 kg"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Yield loss and efficiency",
+          "calculation": "105 ÷ 1,200",
+          "result": "8.75%; 91.25%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Financial loss",
+          "calculation": "105 × 14.50",
+          "result": "1,522.50"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Effective cost per finished kg",
+          "calculation": "1,200 × 14.50 ÷ 1,095",
+          "result": "15.89"
+        }
+      ],
+      "finalResult": {
+        "label": "Yield loss",
+        "value": "8.75% (1,522.50 lost; 15.89 per finished kg)"
+      },
+      "interpretation": "The loss adds about 1.39 (9.6%) to every kilogram of finished product. Halving the loss would save about 761 a batch."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Acceptable yield loss varies widely by process.",
+      "goodVsBadBenchmarks": "Track yield by batch to find patterns.",
+      "actionableGuidance": "Find where in the process mass is lost."
+    },
+    "assumptionsAndLimitations": [
+      "Mass-based only.",
+      "Does not value by-products.",
+      "Assumes uniform material cost.",
+      "Excludes labor and overhead."
+    ],
+    "faqs": [
+      {
+        "question": "What is yield loss?",
+        "directAnswer": "The share of input material that does not become usable output."
+      },
+      {
+        "question": "How do I calculate yield?",
+        "directAnswer": "Finished mass divided by starting mass."
+      },
+      {
+        "question": "Why does yield loss raise unit cost?",
+        "directAnswer": "The same input cost is spread over less output."
+      },
+      {
+        "question": "What causes yield loss?",
+        "directAnswer": "Trim, spillage, rework, evaporation and rejects."
+      },
+      {
+        "question": "Is scrap the same?",
+        "directAnswer": "Scrap is one cause of yield loss."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "scrap-rate-percentage-calculator",
+      "first-pass-yield-calculator",
+      "manufacturing-yield-variance-calculator",
+      "stoichiometry-percent-yield-calculator",
+      "standard-cost-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

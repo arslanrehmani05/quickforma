@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "work-in-process-wip-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_work-in-process-wip-calculator",
+    "recordKey": "content/tools/calculator/work-in-process-wip-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.325Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WorkInProcessWipCalculator.tsx",
+        "fingerprintSha256": "6494235bd82d21f6e51e85cfa6aac9f632dc0dce9d0f3e6e8dd893cd701624c7",
+        "charCount": 5133,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "work-in-process-wip-calculator",
+    "name": "WIP Inventory Valuation & Production Flow",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_work-in-process-wip-calculator",
+    "recordKey": "content/tools/calculator/work-in-process-wip-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "Work-in-process (WIP) valuation: material plus partial conversion cost, and the annual carrying cost of WIP",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "work in process",
+      "WIP valuation",
+      "stage of completion",
+      "carrying cost",
+      "raw material",
+      "conversion cost",
+      "working capital"
+    ],
+    "summaryDirectAnswer": "Enter the WIP units, the raw material and labor-and-overhead cost per unit, the average stage of completion and the annual holding cost percentage, and the calculator returns the value of WIP and its carrying cost. 350 units at 45 of material plus half of 35 of conversion are worth 21,875, costing 4,375 a year, about 11.99 a day, to hold.",
+    "seo": {
+      "title": "Work in Process (WIP) Calculator | Valuation",
+      "description": "Value work-in-process inventory from material and partial conversion cost and see the annual and daily cost of carrying it. Free.",
+      "keywords": [
+        "WIP calculator",
+        "work in process valuation",
+        "WIP inventory cost",
+        "carrying cost of WIP",
+        "stage of completion"
+      ],
+      "targetQueries": [
+        "how to value work in process",
+        "WIP carrying cost",
+        "cost of work in progress"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing finance",
+      "bestFor": "Cost accountants and plant managers valuing partially finished goods",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Value per WIP unit, total WIP valuation, annual and daily carrying cost"
+        },
+        {
+          "label": "Input",
+          "value": "WIP units, material per unit, labor and overhead per unit, completion %, annual holding cost %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds full material cost to the share of conversion cost incurred and applies a holding-cost rate to the total.",
+      "whoShouldUseIt": "Cost accountants, controllers and operations managers.",
+      "whenToUseIt": "Month-end inventory valuation or WIP reduction projects.",
+      "whyItIsUseful": "WIP ties up cash; the carrying cost shows why queues are expensive."
+    },
+    "keyFeatures": [
+      {
+        "title": "WIP valuation",
+        "description": "Material plus partial conversion cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annual carrying cost",
+        "description": "Holding-cost percentage applied to WIP value.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Daily cost of delay",
+        "description": "The cost of each day WIP sits.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the WIP units",
+          "instruction": "Type units in process at the date of valuation.",
+          "tip": "Count all partially finished units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter material and conversion costs",
+          "instruction": "Type raw material and full labor and overhead cost per finished unit.",
+          "tip": "Material is assumed fully applied."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the completion percentage",
+          "instruction": "Type the average stage of completion.",
+          "tip": "50% is a common simplification."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the holding cost",
+          "instruction": "Type the annual carrying cost percentage.",
+          "tip": "Typical values are 15% to 25%."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Values WIP and shows what holding it costs.",
+    "calculationMethodology": "Value per WIP unit = material per unit + conversion cost × completion %. Total WIP value = units × value per unit. Annual carrying cost = total × holding cost %. Daily cost = annual ÷ 365.",
+    "formula": {
+      "equationText": "WIP value = Units × (Material + Conversion × % complete)",
+      "latexExpression": "V = n\\,(m + c p)",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Units",
+          "description": "WIP units",
+          "unit": "count"
+        },
+        {
+          "symbol": "m",
+          "name": "Material",
+          "description": "Per unit",
+          "unit": "currency"
+        },
+        {
+          "symbol": "p",
+          "name": "Completion",
+          "description": "Stage of completion",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "350 units half complete",
+      "scenarioDescription": "A shop has 350 units in process, each with 45 of raw material and 35 of full conversion cost, on average 50% complete. Holding costs are 20% a year.",
+      "inputs": [
+        {
+          "name": "wipUnits",
+          "label": "WIP units",
+          "sampleValue": "350",
+          "unit": ""
+        },
+        {
+          "name": "rawMaterialPerUnit",
+          "label": "Raw material per unit",
+          "sampleValue": "45.00",
+          "unit": ""
+        },
+        {
+          "name": "fullLaborOverheadPerUnit",
+          "label": "Full labor and overhead per unit",
+          "sampleValue": "35.00",
+          "unit": ""
+        },
+        {
+          "name": "stageCompletionPercent",
+          "label": "Stage of completion",
+          "sampleValue": "50",
+          "unit": "%"
+        },
+        {
+          "name": "holdingCostPercentAnnual",
+          "label": "Annual holding cost",
+          "sampleValue": "20",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Value per unit",
+          "calculation": "45 + 35 × 50%",
+          "result": "62.50"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total WIP value",
+          "calculation": "350 × 62.50",
+          "result": "21,875"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Annual carrying cost",
+          "calculation": "21,875 × 20%",
+          "result": "4,375"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Daily cost",
+          "calculation": "4,375 ÷ 365",
+          "result": "11.99"
+        }
+      ],
+      "finalResult": {
+        "label": "WIP value",
+        "value": "21,875 (carrying cost 4,375 a year)"
+      },
+      "interpretation": "Each day of delay on this WIP costs about 12. Cutting WIP by a third would save about 1,458 a year."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical inventory carrying costs are 15% to 30% of value per year.",
+      "goodVsBadBenchmarks": "Lower WIP means faster flow and less cash tied up.",
+      "actionableGuidance": "Reduce queue time and batch sizes to shrink WIP."
+    },
+    "assumptionsAndLimitations": [
+      "Uses an average completion percentage.",
+      "Assumes material is fully applied at the start.",
+      "Carrying cost rate is an estimate.",
+      "No scrap or obsolescence modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How do you value work in process?",
+        "directAnswer": "Add material cost and the conversion cost incurred so far."
+      },
+      {
+        "question": "What is stage of completion?",
+        "directAnswer": "The share of conversion work done on the units."
+      },
+      {
+        "question": "What is WIP carrying cost?",
+        "directAnswer": "Cost of capital, storage and risk on inventory in process."
+      },
+      {
+        "question": "Why is WIP a problem?",
+        "directAnswer": "It ties up cash and lengthens lead times."
+      },
+      {
+        "question": "How can I reduce WIP?",
+        "directAnswer": "Smaller batches, pull systems and balanced flow."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "cycle-time-calculator",
+      "kanban-card-quantity-calculator",
+      "value-stream-mapping-lead-time",
+      "manufacturing-overhead-allocation",
+      "standard-cost-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

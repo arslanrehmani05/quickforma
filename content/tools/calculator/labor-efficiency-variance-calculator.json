@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "labor-efficiency-variance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_labor-efficiency-variance-calculator",
+    "recordKey": "content/tools/calculator/labor-efficiency-variance-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.264Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LaborEfficiencyVarianceCalculator.tsx",
+        "fingerprintSha256": "50f27f6eec1d9ade1387b34b6b25edbed4d1c44a8e4c927e3bcac6800041abcc",
+        "charCount": 4395,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "labor-efficiency-variance-calculator",
+    "name": "Standard vs Actual Labor Hours Variance",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_labor-efficiency-variance-calculator",
+    "recordKey": "content/tools/calculator/labor-efficiency-variance-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Direct labor efficiency variance: hours worked against standard hours allowed, valued at the standard rate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "labor efficiency variance",
+      "standard hours",
+      "actual hours",
+      "standard rate",
+      "favorable",
+      "unfavorable",
+      "labor productivity"
+    ],
+    "summaryDirectAnswer": "Enter the standard rate per hour, the standard hours allowed for the output and the actual hours worked, and the calculator returns the hours variance, the efficiency variance and the efficiency percentage. Working 540 hours instead of 500 at a 24 standard rate is an unfavorable variance of 960 and 92.6% efficiency.",
+    "seo": {
+      "title": "Labor Efficiency Variance Calculator",
+      "description": "Calculate direct labor efficiency variance from standard hours, actual hours and the standard rate, with efficiency percentage. Free.",
+      "keywords": [
+        "labor efficiency variance calculator",
+        "direct labor variance",
+        "labor efficiency variance formula",
+        "standard hours allowed",
+        "labor productivity variance"
+      ],
+      "targetQueries": [
+        "how to calculate labor efficiency variance",
+        "unfavorable labor efficiency variance",
+        "standard hours allowed"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cost accounting",
+      "bestFor": "Cost accountants and supervisors judging labor productivity against standard",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Hours variance, efficiency variance, favorable or unfavorable, efficiency %"
+        },
+        {
+          "label": "Input",
+          "value": "Standard rate per hour, standard hours allowed, actual hours worked"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Values the difference between actual and allowed hours at the standard hourly rate.",
+      "whoShouldUseIt": "Cost accountants, production supervisors and plant managers.",
+      "whenToUseIt": "Monthly performance reviews and standard cost updates.",
+      "whyItIsUseful": "It shows how much money was lost or saved because the work took longer or shorter than standard."
+    },
+    "keyFeatures": [
+      {
+        "title": "Hours variance",
+        "description": "Actual hours minus standard hours.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Efficiency variance",
+        "description": "Hours variance times the standard rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Efficiency percentage",
+        "description": "Standard hours as a share of actual hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the standard rate",
+          "instruction": "Type the standard cost per labor hour.",
+          "tip": "From your standard cost sheet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter standard hours allowed",
+          "instruction": "Type the hours the actual output should have taken.",
+          "tip": "Standard hours per unit times units made."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter actual hours",
+          "instruction": "Type hours actually worked.",
+          "tip": "From timesheets."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the variance",
+          "instruction": "Positive is unfavorable.",
+          "tip": "Investigate causes such as downtime or rework."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures whether labor was used efficiently.",
+    "calculationMethodology": "Hours variance = actual hours − standard hours allowed. Labor efficiency variance = hours variance × standard rate (positive is unfavorable). Efficiency % = standard hours ÷ actual hours × 100.",
+    "formula": {
+      "equationText": "Efficiency variance = (AH − SH) × SR",
+      "latexExpression": "V = (AH - SH) \\times SR",
+      "variables": [
+        {
+          "symbol": "AH",
+          "name": "Actual hours",
+          "description": "Hours worked",
+          "unit": "hours"
+        },
+        {
+          "symbol": "SH",
+          "name": "Standard hours",
+          "description": "Allowed for output",
+          "unit": "hours"
+        },
+        {
+          "symbol": "SR",
+          "name": "Standard rate",
+          "description": "Per hour",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "540 hours instead of 500",
+      "scenarioDescription": "A job was budgeted at 500 standard hours at a standard rate of 24 an hour. Workers spent 540 hours.",
+      "inputs": [
+        {
+          "name": "standardRatePerHour",
+          "label": "Standard rate",
+          "sampleValue": "24.00",
+          "unit": "per hour"
+        },
+        {
+          "name": "standardHoursAllowed",
+          "label": "Standard hours allowed",
+          "sampleValue": "500",
+          "unit": "hours"
+        },
+        {
+          "name": "actualHoursWorked",
+          "label": "Actual hours",
+          "sampleValue": "540",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Hours variance",
+          "calculation": "540 − 500",
+          "result": "40 hours over"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Efficiency variance",
+          "calculation": "40 × 24",
+          "result": "960 unfavorable"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Efficiency",
+          "calculation": "500 ÷ 540",
+          "result": "92.6%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Interpretation",
+          "calculation": "8% more hours than allowed",
+          "result": "check causes"
+        }
+      ],
+      "finalResult": {
+        "label": "Labor efficiency variance",
+        "value": "960 unfavorable (efficiency 92.6%)"
+      },
+      "interpretation": "The workforce took 8% longer than standard. Causes can include machine downtime, poor materials or training gaps."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Small favorable and unfavorable variances are normal.",
+      "goodVsBadBenchmarks": "Investigate persistent unfavorable variances.",
+      "actionableGuidance": "Review standards for realism before blaming workers."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a single standard rate.",
+      "Standards may be outdated.",
+      "Ignores rate variance (wage rate paid).",
+      "Aggregate hours hide task-level causes."
+    ],
+    "faqs": [
+      {
+        "question": "What is labor efficiency variance?",
+        "directAnswer": "The cost effect of using more or fewer labor hours than standard."
+      },
+      {
+        "question": "How is it calculated?",
+        "directAnswer": "Actual hours minus standard hours, times the standard rate."
+      },
+      {
+        "question": "What does unfavorable mean?",
+        "directAnswer": "More hours were used than allowed."
+      },
+      {
+        "question": "What causes it?",
+        "directAnswer": "Downtime, rework, training or poor standards."
+      },
+      {
+        "question": "How is it different from rate variance?",
+        "directAnswer": "Rate variance compares the wage paid with the standard wage."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "standard-cost-variance-calculator",
+      "overall-labor-effectiveness-ole",
+      "manufacturing-labor-rate-burden",
+      "maintenance-labor-cost-calculator",
+      "revenue-per-employee-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

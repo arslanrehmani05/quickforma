@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "factory-floor-space-productivity",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_factory-floor-space-productivity",
+    "recordKey": "content/tools/calculator/factory-floor-space-productivity.json",
+    "generatedAt": "2026-12-01T17:08:37.261Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FactoryFloorSpaceProductivity.tsx",
+        "fingerprintSha256": "872d694a914b9220817cc0d9108f500474ae32c3d860f6173cbae3ab9bcaae97",
+        "charCount": 4663,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "factory-floor-space-productivity",
+    "name": "Revenue & Output Per Square Foot Factory Floor",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_factory-floor-space-productivity",
+    "recordKey": "content/tools/calculator/factory-floor-space-productivity.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Floor space productivity: revenue and units per square foot, facility cost ratio and profit density",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "floor space productivity",
+      "revenue per square foot",
+      "facility cost",
+      "profit density",
+      "plant utilization",
+      "rent per square foot",
+      "space efficiency"
+    ],
+    "summaryDirectAnswer": "Enter the floor area, annual revenue, annual units, and the facility cost per square foot, and the calculator returns revenue and units per square foot, the facility cost ratio and profit density. A 25,000 sq ft plant earning 4,500,000 yields 180 of revenue and 4.8 units per sq ft, with facility costs at 8.1% of revenue.",
+    "seo": {
+      "title": "Factory Floor Space Productivity Calculator",
+      "description": "Calculate revenue per square foot, units per square foot, facility cost ratio and profit density for a plant. Free and private.",
+      "keywords": [
+        "revenue per square foot calculator",
+        "floor space productivity",
+        "plant space utilization",
+        "facility cost ratio",
+        "sales density manufacturing"
+      ],
+      "targetQueries": [
+        "how to calculate revenue per square foot",
+        "manufacturing space productivity",
+        "facility cost as percent of revenue"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing",
+      "bestFor": "Plant managers judging whether space is used productively",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Revenue per sq ft, units per sq ft, facility cost, cost ratio, profit density"
+        },
+        {
+          "label": "Input",
+          "value": "Floor area, revenue, units produced, facility cost per sq ft"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides revenue and output by floor area and compares facility cost with revenue.",
+      "whoShouldUseIt": "Plant managers, operations directors and facility planners.",
+      "whenToUseIt": "Deciding whether to expand, consolidate or re-layout.",
+      "whyItIsUseful": "Space costs money whether or not it produces."
+    },
+    "keyFeatures": [
+      {
+        "title": "Density metrics",
+        "description": "Revenue and units per square foot.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Facility cost ratio",
+        "description": "Rent and facility cost as a share of revenue.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Profit density",
+        "description": "Revenue less facility cost per square foot.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter floor area",
+          "instruction": "Type the plant area in square feet.",
+          "tip": "Use production area."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter revenue and units",
+          "instruction": "Type annual revenue and units produced.",
+          "tip": "Use the same year."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter facility cost",
+          "instruction": "Type annual rent and facility cost per square foot.",
+          "tip": "Include utilities and taxes."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the densities",
+          "instruction": "Compare with peers and your history.",
+          "tip": "Look for under-used space."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how productively floor space is used.",
+    "calculationMethodology": "Revenue per sq ft = revenue ÷ area. Units per sq ft = units ÷ area. Facility cost = area × cost per sq ft. Facility cost ratio = facility cost ÷ revenue × 100. Profit density = (revenue − facility cost) ÷ area.",
+    "formula": {
+      "equationText": "Revenue density = Revenue ÷ Area",
+      "latexExpression": "\\rho = \\frac{R}{A}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Revenue",
+          "description": "Annual",
+          "unit": "currency"
+        },
+        {
+          "symbol": "A",
+          "name": "Area",
+          "description": "Square feet",
+          "unit": "sq ft"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 25,000 sq ft plant",
+      "scenarioDescription": "A plant occupies 25,000 sq ft, earns 4,500,000 and makes 120,000 units a year. Rent and facility cost is 14.50 per sq ft.",
+      "inputs": [
+        {
+          "name": "floorAreaSqFt",
+          "label": "Floor area",
+          "sampleValue": "25,000",
+          "unit": "sq ft"
+        },
+        {
+          "name": "annualRevenue",
+          "label": "Annual revenue",
+          "sampleValue": "4,500,000",
+          "unit": ""
+        },
+        {
+          "name": "annualUnitsProduced",
+          "label": "Annual units",
+          "sampleValue": "120,000",
+          "unit": ""
+        },
+        {
+          "name": "rentAndFacilityCostSqFt",
+          "label": "Facility cost",
+          "sampleValue": "14.50",
+          "unit": "per sq ft"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Revenue per sq ft",
+          "calculation": "4,500,000 ÷ 25,000",
+          "result": "180"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Units per sq ft",
+          "calculation": "120,000 ÷ 25,000",
+          "result": "4.8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Facility cost and ratio",
+          "calculation": "25,000 × 14.50; ÷ 4,500,000",
+          "result": "362,500; 8.1%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Profit density",
+          "calculation": "(4,500,000 − 362,500) ÷ 25,000",
+          "result": "165.50"
+        }
+      ],
+      "finalResult": {
+        "label": "Revenue per sq ft",
+        "value": "180 (facility cost 8.1% of revenue)"
+      },
+      "interpretation": "Facility costs take about 8% of revenue. Raising output by 10% in the same space would lift density to about 198 per sq ft."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Manufacturing revenue per sq ft varies widely by industry.",
+      "goodVsBadBenchmarks": "Compare with similar plants.",
+      "actionableGuidance": "Consolidate under-used areas or raise output in the same space."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue is not profit.",
+      "Uses a single area measure.",
+      "Facility cost per sq ft is an input.",
+      "Product mix affects comparability."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate revenue per square foot?",
+        "directAnswer": "Divide annual revenue by floor area."
+      },
+      {
+        "question": "What is profit density?",
+        "directAnswer": "Revenue less facility cost, per square foot."
+      },
+      {
+        "question": "What is a good facility cost ratio?",
+        "directAnswer": "Often under 10% of revenue for manufacturers."
+      },
+      {
+        "question": "How can I raise space productivity?",
+        "directAnswer": "Improve layout, reduce WIP and add shifts."
+      },
+      {
+        "question": "Should I include storage space?",
+        "directAnswer": "Include whatever space you pay for."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "warehouse-bin-utilization-calculator",
+      "revenue-per-employee-calculator",
+      "asset-turnover-ratio-calculator",
+      "work-center-capacity-planner",
+      "energy-consumption-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "lean-5s-audit-score-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_lean-5s-audit-score-calculator",
+    "recordKey": "content/tools/calculator/lean-5s-audit-score-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.268Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/Lean5sAuditScoreCalculator.tsx",
+        "fingerprintSha256": "c730c2ab47ca6d29b5e7efa573afdf0783e20c2d7ca7527fe7d9354a7833b116",
+        "charCount": 4846,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "lean-5s-audit-score-calculator",
+    "name": "Lean Workplace 5S Inspection Score Sheet",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_lean-5s-audit-score-calculator",
+    "recordKey": "content/tools/calculator/lean-5s-audit-score-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "5S workplace audit: scores for sort, set in order, shine, standardize and sustain, total points and maturity tier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "5S",
+      "workplace organization",
+      "Seiri",
+      "Seiton",
+      "Seiso",
+      "Seiketsu",
+      "Shitsuke",
+      "lean audit"
+    ],
+    "summaryDirectAnswer": "Score each of the five S's from 1 to 5 (sort, set in order, shine, standardize, sustain), and the calculator returns the total out of 25, the percentage and a maturity tier. Scores of 4, 3, 4, 3 and 2 total 16 of 25, or 64%, which is a developing 5S foundation.",
+    "seo": {
+      "title": "5S Audit Score Calculator | Lean Workplace",
+      "description": "Score a 5S audit (sort, set in order, shine, standardize, sustain), see the percentage and maturity tier. Free and private.",
+      "keywords": [
+        "5S audit calculator",
+        "5S score",
+        "lean 5S audit",
+        "workplace organization score",
+        "5S maturity"
+      ],
+      "targetQueries": [
+        "how to score a 5S audit",
+        "what is a good 5S score",
+        "5S audit checklist scoring"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Lean coordinators scoring and tracking workplace organization",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total points, percentage, maturity tier, weakest area"
+        },
+        {
+          "label": "Input",
+          "value": "Scores from 1 to 5 for sort, set in order, shine, standardize and sustain"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the five scores and converts the total to a percentage with a maturity tier.",
+      "whoShouldUseIt": "Lean coordinators, supervisors and auditors.",
+      "whenToUseIt": "Routine area audits, monthly or quarterly, to track progress.",
+      "whyItIsUseful": "Scoring the five S's shows which discipline to improve next."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five scores",
+        "description": "A separate percentage for each of the five S disciplines.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Percentage and tier",
+        "description": "From initial to world-class.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Weakest S",
+        "description": "Where to focus next.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Score Sort",
+          "instruction": "Rate how well unneeded items are removed.",
+          "tip": "Use a 1 to 5 scale."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Score Set in Order and Shine",
+          "instruction": "Rate organization and cleanliness.",
+          "tip": "Walk the area with a checklist."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Score Standardize and Sustain",
+          "instruction": "Rate standards and discipline.",
+          "tip": "Sustain is usually the hardest."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the tier",
+          "instruction": "Compare with your target.",
+          "tip": "Re-audit regularly."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies 5S maturity.",
+    "calculationMethodology": "Total points = sum of the five scores (maximum 25). Percentage = total ÷ 25 × 100. Tiers: 90% or more world-class, 75% to 89% mature, 60% to 74% developing, below 60% initial.",
+    "formula": {
+      "equationText": "Score % = (S1 + S2 + S3 + S4 + S5) ÷ 25 × 100",
+      "latexExpression": "P = \\frac{\\sum S_i}{25}\\times 100",
+      "variables": [
+        {
+          "symbol": "Sᵢ",
+          "name": "Score",
+          "description": "Rating from 1 to 5",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A mixed audit",
+      "scenarioDescription": "An area scores 4 for sort, 3 for set in order, 4 for shine, 3 for standardize and 2 for sustain.",
+      "inputs": [
+        {
+          "name": "sortScore",
+          "label": "Sort",
+          "sampleValue": "4",
+          "unit": "/5"
+        },
+        {
+          "name": "setInOrderScore",
+          "label": "Set in order",
+          "sampleValue": "3",
+          "unit": "/5"
+        },
+        {
+          "name": "shineScore",
+          "label": "Shine",
+          "sampleValue": "4",
+          "unit": "/5"
+        },
+        {
+          "name": "standardizeScore",
+          "label": "Standardize",
+          "sampleValue": "3",
+          "unit": "/5"
+        },
+        {
+          "name": "sustainScore",
+          "label": "Sustain",
+          "sampleValue": "2",
+          "unit": "/5"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total points",
+          "calculation": "4 + 3 + 4 + 3 + 2",
+          "result": "16 of 25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentage",
+          "calculation": "16 ÷ 25",
+          "result": "64%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Tier",
+          "calculation": "60% to 74%",
+          "result": "Developing 5S foundation"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Weakest area",
+          "calculation": "lowest score",
+          "result": "Sustain (2)"
+        }
+      ],
+      "finalResult": {
+        "label": "5S score",
+        "value": "64% (developing foundation; weakest: Sustain)"
+      },
+      "interpretation": "The area cleans and sorts well but struggles to hold the gains. Daily routines and audits are the fix."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many companies target 80% or more.",
+      "goodVsBadBenchmarks": "Sustain is the S that usually decays first.",
+      "actionableGuidance": "Add routine audits and visual standards."
+    },
+    "assumptionsAndLimitations": [
+      "Scores are subjective.",
+      "Equal weighting of the five S's.",
+      "Tier thresholds are conventions.",
+      "One area at a time."
+    ],
+    "faqs": [
+      {
+        "question": "What are the 5S?",
+        "directAnswer": "Sort, set in order, shine, standardize and sustain."
+      },
+      {
+        "question": "How do I score a 5S audit?",
+        "directAnswer": "Rate each S from 1 to 5 and add them up."
+      },
+      {
+        "question": "What is a good 5S score?",
+        "directAnswer": "A score of 75% or more shows a mature 5S program."
+      },
+      {
+        "question": "Why is sustain hardest?",
+        "directAnswer": "It depends on culture and discipline, not one-time cleanup."
+      },
+      {
+        "question": "How often should I audit?",
+        "directAnswer": "Audit monthly, or weekly in areas that are still improving."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "overall-labor-effectiveness-ole",
+      "first-pass-yield-calculator",
+      "value-stream-mapping-lead-time",
+      "cycle-time-calculator",
+      "tpm-planned-maintenance-scheduler"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

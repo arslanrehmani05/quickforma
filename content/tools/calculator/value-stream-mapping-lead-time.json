@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "value-stream-mapping-lead-time",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_value-stream-mapping-lead-time",
+    "recordKey": "content/tools/calculator/value-stream-mapping-lead-time.json",
+    "generatedAt": "2026-12-01T17:08:37.313Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ValueStreamMappingLeadTime.tsx",
+        "fingerprintSha256": "5968c63956590297c66ee31f0e8c3384076568383e6cea40fecda9b655051cf5",
+        "charCount": 4369,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "value-stream-mapping-lead-time",
+    "name": "Process Value-Add Ratio vs Waste Lead Time",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_value-stream-mapping-lead-time",
+    "recordKey": "content/tools/calculator/value-stream-mapping-lead-time.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "Value stream lead time: value-added time versus queue time and process cycle efficiency",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "value stream mapping",
+      "lead time",
+      "process cycle efficiency",
+      "value-added time",
+      "queue time",
+      "non-value-added",
+      "lean"
+    ],
+    "summaryDirectAnswer": "Enter the value-added minutes, the queue time in days and the plant operating hours per day, and the calculator returns the total lead time, the process cycle efficiency and the lead time in days. 45 minutes of work with 12 days of queueing on a 16-hour operating day gives a lead time of 12.0 days and a process cycle efficiency of only 0.39%.",
+    "seo": {
+      "title": "Value Stream Lead Time Calculator | PCE",
+      "description": "Calculate total lead time and process cycle efficiency from value-added time and queue time. See how much of lead time is waiting. Free.",
+      "keywords": [
+        "value stream mapping calculator",
+        "process cycle efficiency calculator",
+        "lead time calculator",
+        "value added ratio",
+        "VSM lead time"
+      ],
+      "targetQueries": [
+        "how to calculate process cycle efficiency",
+        "value added time vs lead time",
+        "lean lead time calculation"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Lean teams quantifying waiting waste in a process",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Queue minutes, total lead time, process cycle efficiency, lead time in days"
+        },
+        {
+          "label": "Input",
+          "value": "Value-add minutes, queue time in days, operating hours per day"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds queue time to value-added time and divides to get the share of time that adds value.",
+      "whoShouldUseIt": "Lean practitioners, process engineers and operations managers.",
+      "whenToUseIt": "Building a value stream map or choosing improvement targets.",
+      "whyItIsUseful": "Most of a product's lead time is waiting, not work."
+    },
+    "keyFeatures": [
+      {
+        "title": "Process cycle efficiency",
+        "description": "Value-added time over total lead time.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lead time in minutes and days",
+        "description": "The total elapsed time.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Queue time total",
+        "description": "Non-value-added waiting time.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter value-added minutes",
+          "instruction": "Type the minutes of actual processing per unit.",
+          "tip": "Add all steps that change the product."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter queue time",
+          "instruction": "Type days waiting between steps.",
+          "tip": "Use the average across the process."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter operating hours",
+          "instruction": "Type plant hours per day.",
+          "tip": "It converts days to minutes."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the efficiency",
+          "instruction": "A low percentage shows the potential gain from reducing queues.",
+          "tip": "Target the longest queues first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how little of lead time is value-added.",
+    "calculationMethodology": "Queue minutes = queue days × operating hours per day × 60. Total lead time (minutes) = queue minutes + value-added minutes. Process cycle efficiency = value-added ÷ total lead time × 100. Lead time in days = total minutes ÷ (operating hours × 60).",
+    "formula": {
+      "equationText": "PCE = Value-added time ÷ Total lead time × 100",
+      "latexExpression": "PCE = \\frac{T_{va}}{T_{lead}}\\times 100",
+      "variables": [
+        {
+          "symbol": "Tva",
+          "name": "Value-added time",
+          "description": "Processing time",
+          "unit": "minutes"
+        },
+        {
+          "symbol": "Tlead",
+          "name": "Lead time",
+          "description": "Total elapsed",
+          "unit": "minutes"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "45 minutes of work",
+      "scenarioDescription": "A product receives 45 minutes of value-added work and waits 12 operating days in queues. The plant runs 16 hours a day.",
+      "inputs": [
+        {
+          "name": "valueAddMinutes",
+          "label": "Value-add time",
+          "sampleValue": "45",
+          "unit": "minutes"
+        },
+        {
+          "name": "queueTimeDays",
+          "label": "Queue time",
+          "sampleValue": "12",
+          "unit": "days"
+        },
+        {
+          "name": "operatingHoursPerDay",
+          "label": "Operating hours per day",
+          "sampleValue": "16",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Queue minutes",
+          "calculation": "12 × 16 × 60",
+          "result": "11,520"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total lead time",
+          "calculation": "11,520 + 45",
+          "result": "11,565 minutes"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Process cycle efficiency",
+          "calculation": "45 ÷ 11,565",
+          "result": "0.39%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Lead time in days",
+          "calculation": "11,565 ÷ 960",
+          "result": "12.05 days"
+        }
+      ],
+      "finalResult": {
+        "label": "Process cycle efficiency",
+        "value": "0.39% (lead time 12.0 days)"
+      },
+      "interpretation": "Over 99% of the time is waiting. Halving the queue time would cut lead time by nearly half without touching the process."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical manufacturing PCE is 1% to 10%; world-class lean operations reach 25% or more.",
+      "goodVsBadBenchmarks": "Queue time is the biggest opportunity.",
+      "actionableGuidance": "Reduce batch sizes and WIP limits to shorten queues."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a single average queue time.",
+      "No variation modelled.",
+      "Excludes transport and inspection steps unless included in value-added time.",
+      "Single product path."
+    ],
+    "faqs": [
+      {
+        "question": "What is process cycle efficiency?",
+        "directAnswer": "The percentage of lead time spent adding value."
+      },
+      {
+        "question": "Why is it so low?",
+        "directAnswer": "Products spend most time waiting in queues."
+      },
+      {
+        "question": "How do I raise it?",
+        "directAnswer": "Reduce queue time and WIP."
+      },
+      {
+        "question": "What counts as value-added?",
+        "directAnswer": "Work the customer would pay for."
+      },
+      {
+        "question": "What is lead time?",
+        "directAnswer": "Total elapsed time from start to finish."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "cycle-time-calculator",
+      "work-in-process-wip-calculator",
+      "kanban-card-quantity-calculator",
+      "production-throughput-rate-calculator",
+      "lean-5s-audit-score-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

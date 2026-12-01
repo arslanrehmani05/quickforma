@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "work-center-capacity-planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_work-center-capacity-planner",
+    "recordKey": "content/tools/calculator/work-center-capacity-planner.json",
+    "generatedAt": "2026-12-01T17:08:37.322Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WorkCenterCapacityPlanner.tsx",
+        "fingerprintSha256": "1b691d382956abb1797765906500fff41e50e063c0f8fb605f547efe41e2f59e",
+        "charCount": 5599,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "work-center-capacity-planner",
+    "name": "Work Center Available Hours & Load Factor Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_work-center-capacity-planner",
+    "recordKey": "content/tools/calculator/work-center-capacity-planner.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Work center capacity: theoretical and rated weekly hours from machines, shifts and OEE, compared with scheduled workload",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "work center capacity",
+      "rated capacity",
+      "OEE",
+      "load factor",
+      "machine hours",
+      "scheduled workload",
+      "capacity planning"
+    ],
+    "summaryDirectAnswer": "Enter the number of machines, shifts, shift hours, days per week, OEE and the weekly workload in hours, and the calculator returns the theoretical hours, the rated capacity, the load factor and the headroom. 6 machines on two 8-hour shifts, 5 days a week give 480 hours, 384 rated at 80% OEE, so a 340-hour workload is 88.5% loaded with 44 hours to spare.",
+    "seo": {
+      "title": "Work Center Capacity Planner | Load Factor",
+      "description": "Calculate work center rated capacity from machines, shifts and OEE and compare it with scheduled workload to find load and headroom. Free.",
+      "keywords": [
+        "work center capacity calculator",
+        "capacity planning calculator",
+        "rated capacity OEE",
+        "machine load factor",
+        "workload vs capacity"
+      ],
+      "targetQueries": [
+        "how to calculate work center capacity",
+        "rated capacity formula",
+        "is my work center overloaded"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations",
+      "bestFor": "Planners checking whether a work center can handle its schedule",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Theoretical hours, rated capacity, variance, load factor, overload flag"
+        },
+        {
+          "label": "Input",
+          "value": "Machines, shifts per day, shift hours, days per week, OEE %, scheduled job hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies available machine hours by OEE for rated capacity and compares it with the workload.",
+      "whoShouldUseIt": "Production planners, schedulers and operations managers.",
+      "whenToUseIt": "Weekly scheduling and capacity reviews.",
+      "whyItIsUseful": "Scheduling beyond rated capacity creates late orders and overtime."
+    },
+    "keyFeatures": [
+      {
+        "title": "Rated capacity",
+        "description": "Theoretical hours adjusted by OEE.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Load factor",
+        "description": "Workload as a share of capacity.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Headroom or overload",
+        "description": "Hours spare or short.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter machines and shifts",
+          "instruction": "Type the number of machines, shifts per day and shift hours.",
+          "tip": "Count only available machines."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter days and OEE",
+          "instruction": "Type days per week and the OEE percentage.",
+          "tip": "Use measured OEE."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the workload",
+          "instruction": "Type scheduled job hours per week.",
+          "tip": "From the production plan."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read load and headroom",
+          "instruction": "Above 100% load means overloaded.",
+          "tip": "Many planners cap loads near 85% to 90%."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Checks workload against realistic capacity.",
+    "calculationMethodology": "Theoretical hours = machines × shifts × shift hours × days per week. Rated capacity = theoretical × OEE %. Variance = rated capacity − workload. Load factor = workload ÷ rated capacity × 100. The center is overloaded if workload exceeds rated capacity.",
+    "formula": {
+      "equationText": "Rated capacity = Machines × Shifts × Hours × Days × OEE",
+      "latexExpression": "C = m s h d \\cdot OEE",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Machines",
+          "description": "Number",
+          "unit": "count"
+        },
+        {
+          "symbol": "OEE",
+          "name": "Effectiveness",
+          "description": "Overall equipment effectiveness",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Six machines",
+      "scenarioDescription": "A work center has 6 machines running 2 shifts of 8 hours, 5 days a week at 80% OEE. The schedule needs 340 hours a week.",
+      "inputs": [
+        {
+          "name": "machineCount",
+          "label": "Machines",
+          "sampleValue": "6",
+          "unit": ""
+        },
+        {
+          "name": "shiftsPerDay",
+          "label": "Shifts per day",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "shiftHours",
+          "label": "Shift hours",
+          "sampleValue": "8",
+          "unit": ""
+        },
+        {
+          "name": "daysPerWeek",
+          "label": "Days per week",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "oeeUtilizationPercent",
+          "label": "OEE",
+          "sampleValue": "80",
+          "unit": "%"
+        },
+        {
+          "name": "scheduledJobHoursRequired",
+          "label": "Scheduled workload",
+          "sampleValue": "340",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Theoretical hours",
+          "calculation": "6 × 2 × 8 × 5",
+          "result": "480"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Rated capacity",
+          "calculation": "480 × 80%",
+          "result": "384 hours"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Headroom",
+          "calculation": "384 − 340",
+          "result": "44 hours"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Load factor",
+          "calculation": "340 ÷ 384",
+          "result": "88.5%"
+        }
+      ],
+      "finalResult": {
+        "label": "Load factor",
+        "value": "88.5% (not overloaded; 44 hours of headroom)"
+      },
+      "interpretation": "The center has about 11% headroom. A machine breakdown that removes 60 hours would push it into overload."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Load factors of 85% to 90% leave room for variation.",
+      "goodVsBadBenchmarks": "Persistent loads above 100% cause backlogs.",
+      "actionableGuidance": "Add capacity or move jobs before loads exceed 100%."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes identical machines.",
+      "Uses average OEE.",
+      "No product mix or setup effects.",
+      "Weekly view only."
+    ],
+    "faqs": [
+      {
+        "question": "What is rated capacity?",
+        "directAnswer": "Theoretical capacity adjusted for real-world efficiency."
+      },
+      {
+        "question": "What is load factor?",
+        "directAnswer": "Scheduled workload as a share of rated capacity."
+      },
+      {
+        "question": "What load is safe?",
+        "directAnswer": "Many planners aim below 90%."
+      },
+      {
+        "question": "What if I am overloaded?",
+        "directAnswer": "Add shifts, outsource or move work."
+      },
+      {
+        "question": "Why use OEE?",
+        "directAnswer": "Machines never run the full theoretical time."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "overall-labor-effectiveness-ole",
+      "production-throughput-rate-calculator",
+      "cycle-time-calculator",
+      "manufacturing-takt-vs-cycle-time",
+      "material-requirements-planning-mrp"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

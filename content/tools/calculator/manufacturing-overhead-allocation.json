@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "manufacturing-overhead-allocation",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_manufacturing-overhead-allocation",
+    "recordKey": "content/tools/calculator/manufacturing-overhead-allocation.json",
+    "generatedAt": "2026-12-01T17:08:37.276Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ManufacturingOverheadAllocation.tsx",
+        "fingerprintSha256": "523bcd3eb2af2d9c5227c6fd2c88a02d04b99ead7e873d60b4fd7116e2de6054",
+        "charCount": 6108,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "manufacturing-overhead-allocation",
+    "name": "Direct Labor Hours vs Machine Hours Overhead",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_manufacturing-overhead-allocation",
+    "recordKey": "content/tools/calculator/manufacturing-overhead-allocation.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Allocating manufacturing overhead to a job with a predetermined rate per machine or labor hour",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "overhead allocation",
+      "predetermined overhead rate",
+      "cost driver",
+      "machine hours",
+      "job costing",
+      "absorption costing",
+      "full cost"
+    ],
+    "summaryDirectAnswer": "Enter the overhead pool, the estimated base hours, the job's direct material and labor and the hours the job uses, and the calculator returns the predetermined overhead rate, the overhead allocated and the full job cost. 360,000 over 12,000 machine hours is 30 an hour; a job using 65 hours takes 1,950 of overhead for a total cost of 6,150.",
+    "seo": {
+      "title": "Manufacturing Overhead Allocation Calculator",
+      "description": "Allocate overhead to a job using a predetermined rate per machine or labor hour and see the full job cost. Free and private.",
+      "keywords": [
+        "overhead allocation calculator",
+        "predetermined overhead rate",
+        "job costing calculator",
+        "machine hour overhead rate",
+        "absorption costing"
+      ],
+      "targetQueries": [
+        "how to allocate manufacturing overhead",
+        "predetermined overhead rate example",
+        "job cost with overhead"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cost accounting",
+      "bestFor": "Cost accountants and job shops pricing jobs with full cost",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Overhead rate per hour, allocated overhead, total job cost"
+        },
+        {
+          "label": "Input",
+          "value": "Overhead pool, allocation base (machine or labor hours), estimated base hours, job material, job labor, job hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the overhead pool by estimated base hours and multiplies by the hours a job uses.",
+      "whoShouldUseIt": "Cost accountants, controllers and estimators.",
+      "whenToUseIt": "Quoting jobs or costing production runs.",
+      "whyItIsUseful": "Jobs must carry a fair share of plant overhead to price at a profit."
+    },
+    "keyFeatures": [
+      {
+        "title": "Predetermined rate",
+        "description": "Overhead pool divided by estimated hours.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Job overhead",
+        "description": "The rate times the job's hours.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Full job cost",
+        "description": "Material plus labor plus overhead.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the overhead pool",
+          "instruction": "Type the annual overhead to be allocated.",
+          "tip": "Include rent, utilities and supervision."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the base and estimated hours",
+          "instruction": "Pick machine or labor hours and type the plant's estimated total.",
+          "tip": "Pick the driver that causes overhead."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the job's direct costs",
+          "instruction": "Type direct material and direct labor for the job.",
+          "tip": "Use actual job data."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the job's hours",
+          "instruction": "Type the driver hours the job used.",
+          "tip": "Read the allocated overhead and full cost."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Applies overhead to individual jobs.",
+    "calculationMethodology": "Predetermined overhead rate = overhead pool ÷ estimated base hours. Allocated overhead = job base hours × rate. Total job cost = direct material + direct labor + allocated overhead.",
+    "formula": {
+      "equationText": "Job cost = Material + Labor + (Rate × Hours)",
+      "latexExpression": "C = M + L + r h",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Overhead rate",
+          "description": "Per base hour",
+          "unit": "currency"
+        },
+        {
+          "symbol": "h",
+          "name": "Job hours",
+          "description": "Driver hours used",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 65-hour job",
+      "scenarioDescription": "A plant expects 360,000 of annual overhead and 12,000 machine hours. A job uses 2,400 of material, 1,800 of labor and 65 machine hours.",
+      "inputs": [
+        {
+          "name": "totalOverheadPool",
+          "label": "Overhead pool",
+          "sampleValue": "360,000",
+          "unit": ""
+        },
+        {
+          "name": "allocationBase",
+          "label": "Allocation base",
+          "sampleValue": "Machine hours",
+          "unit": ""
+        },
+        {
+          "name": "totalEstimatedBaseHours",
+          "label": "Estimated base hours",
+          "sampleValue": "12,000",
+          "unit": "hours"
+        },
+        {
+          "name": "jobDirectMaterialCost",
+          "label": "Job direct material",
+          "sampleValue": "2,400",
+          "unit": ""
+        },
+        {
+          "name": "jobDirectLaborCost",
+          "label": "Job direct labor",
+          "sampleValue": "1,800",
+          "unit": ""
+        },
+        {
+          "name": "jobActualBaseHours",
+          "label": "Job machine hours",
+          "sampleValue": "65",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Overhead rate",
+          "calculation": "360,000 ÷ 12,000",
+          "result": "30 per hour"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Allocated overhead",
+          "calculation": "65 × 30",
+          "result": "1,950"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Direct costs",
+          "calculation": "2,400 + 1,800",
+          "result": "4,200"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Full job cost",
+          "calculation": "4,200 + 1,950",
+          "result": "6,150"
+        }
+      ],
+      "finalResult": {
+        "label": "Full job cost",
+        "value": "6,150 (overhead 1,950)"
+      },
+      "interpretation": "Overhead adds almost 46% on top of the direct costs. Under- or over-applied overhead is reconciled at period end."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Machine-hour bases suit automated plants; labor-hour bases suit manual work.",
+      "goodVsBadBenchmarks": "The base should correlate with overhead consumption.",
+      "actionableGuidance": "Review the rate whenever volumes or costs change."
+    },
+    "assumptionsAndLimitations": [
+      "One plant-wide rate may distort product costs.",
+      "Based on estimates.",
+      "Activity-based costing is more precise.",
+      "Not for statutory reporting without review."
+    ],
+    "faqs": [
+      {
+        "question": "What is a predetermined overhead rate?",
+        "directAnswer": "Overhead pool divided by an estimated activity base, set in advance."
+      },
+      {
+        "question": "Which allocation base should I use?",
+        "directAnswer": "The one that best drives overhead: machine hours or labor hours."
+      },
+      {
+        "question": "What is under-applied overhead?",
+        "directAnswer": "Actual overhead exceeding the amount allocated to jobs."
+      },
+      {
+        "question": "How is job cost calculated?",
+        "directAnswer": "Direct material plus direct labor plus allocated overhead."
+      },
+      {
+        "question": "Can I use more than one rate?",
+        "directAnswer": "Yes, activity-based costing uses several."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "overhead-rate-calculator",
+      "standard-cost-variance-calculator",
+      "labor-efficiency-variance-calculator",
+      "manufacturing-labor-rate-burden",
+      "work-in-process-wip-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

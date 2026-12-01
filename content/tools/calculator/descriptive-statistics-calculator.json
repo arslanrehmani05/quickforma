@@ -1,0 +1,252 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "descriptive-statistics-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_descriptive-statistics-calculator",
+    "recordKey": "content/tools/calculator/descriptive-statistics-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.338Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DescriptiveStatisticsCalculator.tsx",
+        "fingerprintSha256": "d7589c265ce03bfe9287d79d659d9100e8efbed366101da43b88ed87d8b352aa",
+        "charCount": 5138,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/statisticsEngine.ts",
+        "fingerprintSha256": "01c626fdbb553eca7ca4fa9ef7ad9a705668a5354f58102bd1afebea73435b1e",
+        "charCount": 6376,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "descriptive-statistics-calculator",
+    "name": "Descriptive Statistics Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_descriptive-statistics-calculator",
+    "recordKey": "content/tools/calculator/descriptive-statistics-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Descriptive statistics of a data set: mean, median, mode, spread, quartiles and range",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "descriptive statistics",
+      "mean",
+      "median",
+      "mode",
+      "standard deviation",
+      "quartiles",
+      "range",
+      "IQR"
+    ],
+    "summaryDirectAnswer": "Paste a list of numbers and the calculator returns the mean, median, mode, sample standard deviation, quartiles, interquartile range and range in one step. For 12, 15, 18, 22, 25, 25, 30, 34 and 40 the mean is 24.56, the median is 25, the mode is 25, the sample standard deviation is 9.06 and the range is 28.",
+    "seo": {
+      "title": "Descriptive Statistics Calculator | Mean, Median, SD",
+      "description": "Get the mean, median, mode, standard deviation, quartiles, IQR and range of any data set in one step. Free and private.",
+      "keywords": [
+        "descriptive statistics calculator",
+        "mean median mode calculator",
+        "statistics summary calculator",
+        "quartile calculator",
+        "data summary"
+      ],
+      "targetQueries": [
+        "how to calculate descriptive statistics",
+        "mean median mode and range calculator",
+        "five number summary calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and analysts who want a full summary of a list of numbers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Count, sum, mean, median, mode, variance, standard deviation, quartiles, IQR, range"
+        },
+        {
+          "label": "Input",
+          "value": "A list of numbers separated by commas or spaces"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sorts the data and computes the center, spread and shape measures that summarize it.",
+      "whoShouldUseIt": "Students, researchers, teachers and analysts.",
+      "whenToUseIt": "At the start of any data analysis, or when checking homework.",
+      "whyItIsUseful": "One summary replaces many separate calculators and keeps the numbers consistent."
+    },
+    "keyFeatures": [
+      {
+        "title": "Center and spread together",
+        "description": "Mean, median, mode and standard deviation at once.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Quartiles and IQR",
+        "description": "Q1, Q3 and the interquartile range.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Sample and population measures",
+        "description": "Both standard deviations are available.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your data",
+          "instruction": "Type or paste the numbers separated by commas or spaces.",
+          "tip": "Spreadsheet columns paste directly."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the center",
+          "instruction": "Mean, median and mode describe the typical value.",
+          "tip": "A mean far from the median signals skew."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the spread",
+          "instruction": "Standard deviation, range and IQR describe how spread out the data is.",
+          "tip": "The IQR is not affected by outliers."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the count",
+          "instruction": "Confirm the number of values matches what you entered.",
+          "tip": "A stray character can change the count."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Summarizes a data set with its key statistics.",
+    "calculationMethodology": "The data is sorted. Mean = sum ÷ n. Median is the middle value or the average of the two middle values. The mode is the most frequent value (if any repeats). Sample variance = Σ(x − mean)² ÷ (n − 1). Quartiles use linear interpolation: Q at position p × (n − 1). IQR = Q3 − Q1 and range = maximum − minimum.",
+    "formula": {
+      "equationText": "mean = Σx ÷ n     s = √(Σ(x − mean)² ÷ (n − 1))",
+      "latexExpression": "\\bar{x} = \\frac{\\sum x}{n}, \\quad s = \\sqrt{\\frac{\\sum (x-\\bar{x})^2}{n-1}}",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Data values",
+          "description": "The numbers entered",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Count",
+          "description": "Number of values",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Nine measurements",
+      "scenarioDescription": "A data set contains 12, 15, 18, 22, 25, 25, 30, 34 and 40.",
+      "inputs": [
+        {
+          "name": "rawInput",
+          "label": "Data set",
+          "sampleValue": "12, 15, 18, 22, 25, 25, 30, 34, 40",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Mean",
+          "calculation": "221 ÷ 9",
+          "result": "24.56"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Median and mode",
+          "calculation": "middle of 9 sorted values; most frequent value",
+          "result": "median 25; mode 25"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Sample standard deviation",
+          "calculation": "√(656.22 ÷ 8)",
+          "result": "9.06"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Quartiles, IQR and range",
+          "calculation": "Q1 = 18, Q3 = 30; 40 − 12",
+          "result": "IQR 12; range 28"
+        }
+      ],
+      "finalResult": {
+        "label": "Summary",
+        "value": "mean 24.56, median 25, SD 9.06, IQR 12"
+      },
+      "interpretation": "The mean and median are close, so the data is roughly symmetric. A typical value sits about 9 from the mean."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no universal good value; interpret each statistic against your units and context.",
+      "goodVsBadBenchmarks": "Compare the mean with the median to check for skew.",
+      "actionableGuidance": "Report the mean with the standard deviation and the sample size."
+    },
+    "assumptionsAndLimitations": [
+      "Treats all numbers as plain values.",
+      "Quartile methods differ between textbooks and software.",
+      "Mode is only reported if a value repeats.",
+      "Non-numeric entries are ignored."
+    ],
+    "faqs": [
+      {
+        "question": "What are descriptive statistics?",
+        "directAnswer": "Numbers that summarize a data set, such as its center and spread."
+      },
+      {
+        "question": "What is the difference between mean and median?",
+        "directAnswer": "The mean is the average; the median is the middle value and is less affected by outliers."
+      },
+      {
+        "question": "What is the mode?",
+        "directAnswer": "The value that appears most often."
+      },
+      {
+        "question": "Which standard deviation should I use?",
+        "directAnswer": "Use the sample version for a subset of a larger group."
+      },
+      {
+        "question": "What is the IQR?",
+        "directAnswer": "The spread of the middle half of the data: Q3 minus Q1."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "standard-deviation-calculator",
+      "variance-calculator",
+      "interquartile-range-calculator",
+      "average-calculator",
+      "z-score-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

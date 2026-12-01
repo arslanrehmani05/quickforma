@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "circle-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_circle-calculator",
+    "recordKey": "content/tools/calculator/circle-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.317Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CircleCalculator.tsx",
+        "fingerprintSha256": "3c26194dbfa35f3782c07894c21b957aa19a9e040a0fea47c11195ca066418d2",
+        "charCount": 3231,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/mathEngine.ts",
+        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
+        "charCount": 8171,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "circle-calculator",
+    "name": "Circle & Geometry Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_circle-calculator",
+    "recordKey": "content/tools/calculator/circle-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Diameter, circumference and area of a circle from its radius",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "circle",
+      "radius",
+      "diameter",
+      "circumference",
+      "area of a circle",
+      "pi",
+      "circle formulas"
+    ],
+    "summaryDirectAnswer": "Enter the radius and the calculator returns the diameter, the circumference and the area. C = 2πr and A = πr². A circle with radius 5 has a diameter of 10, a circumference of 31.416 and an area of 78.54.",
+    "seo": {
+      "title": "Circle Calculator | Area, Circumference, Diameter",
+      "description": "Calculate the diameter, circumference and area of a circle from its radius using pi. Free, private and instant.",
+      "keywords": [
+        "circle calculator",
+        "area of a circle",
+        "circumference calculator",
+        "diameter calculator",
+        "circle formulas"
+      ],
+      "targetQueries": [
+        "how to find the area of a circle",
+        "circumference formula",
+        "diameter from radius"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Geometry",
+      "bestFor": "Students, builders and designers working with round shapes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Diameter, circumference, area"
+        },
+        {
+          "label": "Input",
+          "value": "Radius"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the circle formulas using π to the radius you enter.",
+      "whoShouldUseIt": "Students, carpenters, gardeners and engineers.",
+      "whenToUseIt": "Sizing a round table, pipe, pond or wheel.",
+      "whyItIsUseful": "All three circle measures follow from the radius."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three results",
+        "description": "Diameter, circumference and area.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Uses π",
+        "description": "Calculated with the full value of pi.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Three-decimal output",
+        "description": "Rounded for display.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the radius",
+          "instruction": "Type the distance from the center to the edge.",
+          "tip": "The radius must be positive."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the diameter",
+          "instruction": "The diameter is twice the radius.",
+          "tip": "Measure across the widest part to check."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the circumference",
+          "instruction": "The distance around the circle.",
+          "tip": "Used for fencing, edging or belts."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the area",
+          "instruction": "The space inside the circle in square units.",
+          "tip": "Used for coverings and capacity."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the main measurements of a circle.",
+    "calculationMethodology": "Diameter = 2r. Circumference = 2πr. Area = πr². Each is rounded to three decimals, and the radius must be positive.",
+    "formula": {
+      "equationText": "C = 2πr     A = πr²     d = 2r",
+      "latexExpression": "C = 2\\pi r, \\quad A = \\pi r^2",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Radius",
+          "description": "Center to edge",
+          "unit": "length"
+        },
+        {
+          "symbol": "π",
+          "name": "Pi",
+          "description": "3.14159…",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A circular pond",
+      "scenarioDescription": "A circular pond has a radius of 5 meters.",
+      "inputs": [
+        {
+          "name": "radius",
+          "label": "Radius (r)",
+          "sampleValue": "5",
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Diameter",
+          "calculation": "2 × 5",
+          "result": "10 m"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Circumference",
+          "calculation": "2 × π × 5",
+          "result": "31.416 m"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Area",
+          "calculation": "π × 5²",
+          "result": "78.54 m²"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "area is about 3.14 × 25",
+          "result": "roughly 78.5"
+        }
+      ],
+      "finalResult": {
+        "label": "Area",
+        "value": "78.54 m² (circumference 31.416 m, diameter 10 m)"
+      },
+      "interpretation": "Doubling the radius would quadruple the area but only double the circumference."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Area grows with the square of the radius.",
+      "goodVsBadBenchmarks": "C ÷ d = π for every circle.",
+      "actionableGuidance": "Convert diameter to radius by halving before entering."
+    },
+    "assumptionsAndLimitations": [
+      "Radius must be positive.",
+      "Results are rounded to three decimals.",
+      "Assumes a perfect circle.",
+      "Input is the radius, not the diameter."
+    ],
+    "faqs": [
+      {
+        "question": "What is the area of a circle?",
+        "directAnswer": "π times the radius squared."
+      },
+      {
+        "question": "What is the circumference formula?",
+        "directAnswer": "The circumference is 2 × π × radius."
+      },
+      {
+        "question": "How do I find the radius from the diameter?",
+        "directAnswer": "Divide the diameter by 2."
+      },
+      {
+        "question": "What is pi?",
+        "directAnswer": "The ratio of a circle's circumference to its diameter, about 3.14159."
+      },
+      {
+        "question": "Why does area quadruple when radius doubles?",
+        "directAnswer": "Area depends on the radius squared."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "geometry-area-volume-calculator",
+      "pythagorean-theorem-calculator",
+      "triangle-area-solver",
+      "trigonometry-calculator",
+      "distance-midpoint-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

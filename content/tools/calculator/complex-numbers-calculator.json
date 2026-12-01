@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "complex-numbers-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_complex-numbers-calculator",
+    "recordKey": "content/tools/calculator/complex-numbers-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.369Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ComplexNumbersCalculator.tsx",
+        "fingerprintSha256": "4364711a0025ca126f5f096cd023e44c11a39695d06277f237d0134dc4a5d37f",
+        "charCount": 3355,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "complex-numbers-calculator",
+    "name": "Polar vs Rectangular Complex Number Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_complex-numbers-calculator",
+    "recordKey": "content/tools/calculator/complex-numbers-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "A complex number a + bi: magnitude, phase angle, conjugate, polar and exponential form",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "complex number",
+      "magnitude",
+      "phase angle",
+      "conjugate",
+      "polar form",
+      "Euler form",
+      "phasor"
+    ],
+    "summaryDirectAnswer": "Enter the real part a and imaginary part b of a complex number and the calculator returns its magnitude, phase angle, conjugate, polar form and exponential form. For 3 + 4i the magnitude is 5, the angle is 53.13°, the conjugate is 3 − 4i and the polar form is 5.000 ∠ 53.13°.",
+    "seo": {
+      "title": "Complex Number Calculator | Polar & Rectangular",
+      "description": "Convert a complex number a + bi to magnitude, angle, conjugate, polar and exponential form. Free, private and instant.",
+      "keywords": [
+        "complex number calculator",
+        "polar form calculator",
+        "magnitude of a complex number",
+        "complex conjugate",
+        "phasor calculator"
+      ],
+      "targetQueries": [
+        "how to convert complex numbers to polar form",
+        "magnitude of 3 + 4i",
+        "complex conjugate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Algebra",
+      "bestFor": "Students and engineers converting between rectangular and polar form",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Magnitude, phase angle, conjugate, polar form, exponential form"
+        },
+        {
+          "label": "Input",
+          "value": "Real part a and imaginary part b"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts a + bi to polar and exponential forms and finds its conjugate.",
+      "whoShouldUseIt": "Algebra students, electrical engineers and physicists.",
+      "whenToUseIt": "Working with AC circuits, signals or rotations.",
+      "whyItIsUseful": "Polar form makes multiplication and powers of complex numbers easy."
+    },
+    "keyFeatures": [
+      {
+        "title": "Polar form",
+        "description": "Magnitude and angle.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Exponential form",
+        "description": "Magnitude times e raised to i times the angle.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Conjugate",
+        "description": "The same number with the sign of b reversed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the real part",
+          "instruction": "Type the real part a of the complex number.",
+          "tip": "It can be negative."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the imaginary part",
+          "instruction": "Type b, the coefficient of i.",
+          "tip": "It can be negative."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the magnitude and angle",
+          "instruction": "The magnitude is the distance from the origin; the angle is measured from the positive real axis.",
+          "tip": "The angle uses atan2 so quadrants are handled."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the other forms",
+          "instruction": "The conjugate, polar and exponential forms appear.",
+          "tip": "Use polar form to multiply."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts complex numbers between rectangular and polar representations.",
+    "calculationMethodology": "Magnitude |z| = √(a² + b²). Angle θ = atan2(b, a), shown in degrees and radians. Conjugate = a − bi. Polar form = |z| ∠ θ. Exponential form = |z| · e^(iθ).",
+    "formula": {
+      "equationText": "|z| = √(a² + b²)     θ = atan2(b, a)",
+      "latexExpression": "z = a + bi = re^{i\\theta}",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Real part",
+          "description": "Real component",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Imaginary part",
+          "description": "Coefficient of i",
+          "unit": ""
+        },
+        {
+          "symbol": "r",
+          "name": "Magnitude",
+          "description": "√(a² + b²)",
+          "unit": ""
+        },
+        {
+          "symbol": "θ",
+          "name": "Phase angle",
+          "description": "From the real axis",
+          "unit": "degrees"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "The number 3 + 4i",
+      "scenarioDescription": "Convert 3 + 4i to polar and exponential form.",
+      "inputs": [
+        {
+          "name": "realPart",
+          "label": "Real part (a)",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "imagPart",
+          "label": "Imaginary part (b)",
+          "sampleValue": "4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Magnitude",
+          "calculation": "√(3² + 4²)",
+          "result": "5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Phase angle",
+          "calculation": "atan2(4, 3)",
+          "result": "53.13° (0.927 rad)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Conjugate",
+          "calculation": "3 − 4i",
+          "result": "3 − 4i"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Polar form",
+          "calculation": "5.000 ∠ 53.13°",
+          "result": "5.000 · e^(0.927i)"
+        }
+      ],
+      "finalResult": {
+        "label": "Magnitude and angle",
+        "value": "5 at 53.13°"
+      },
+      "interpretation": "This is the 3-4-5 triangle, so the number sits 5 units from the origin at about 53 degrees above the real axis."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The magnitude is never negative; angles range from −180° to 180°.",
+      "goodVsBadBenchmarks": "A number times its conjugate equals the magnitude squared.",
+      "actionableGuidance": "Use polar form to multiply or divide complex numbers."
+    },
+    "assumptionsAndLimitations": [
+      "One complex number at a time.",
+      "No arithmetic between complex numbers.",
+      "Angle in degrees and radians only.",
+      "Display rounded to three decimals."
+    ],
+    "faqs": [
+      {
+        "question": "What is the magnitude of a complex number?",
+        "directAnswer": "The distance from the origin: √(a² + b²)."
+      },
+      {
+        "question": "What is the polar form?",
+        "directAnswer": "The magnitude and angle written as r ∠ θ."
+      },
+      {
+        "question": "What is a complex conjugate?",
+        "directAnswer": "The number with the sign of the imaginary part reversed."
+      },
+      {
+        "question": "What is Euler's form?",
+        "directAnswer": "Euler form writes a complex number as z = r e^(iθ)."
+      },
+      {
+        "question": "What is a phasor?",
+        "directAnswer": "A complex number representing the magnitude and phase of a sinusoid."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "polynomial-roots-calculator",
+      "trigonometry-calculator",
+      "vector-math-calculator",
+      "quadratic-formula-calculator",
+      "pythagorean-theorem-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

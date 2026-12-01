@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "vector-math-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_vector-math-calculator",
+    "recordKey": "content/tools/calculator/vector-math-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.400Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/VectorMathCalculator.tsx",
+        "fingerprintSha256": "8c15c41931224b4f5a3ce118420da649f291d712402452a634410b6273249383",
+        "charCount": 5806,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "vector-math-calculator",
+    "name": "Dot Product, Cross Product & Vector Magnitude Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_vector-math-calculator",
+    "recordKey": "content/tools/calculator/vector-math-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Dot product, cross product, magnitudes and the angle between two 3D vectors",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "vector",
+      "dot product",
+      "cross product",
+      "magnitude",
+      "angle between vectors",
+      "3D vectors",
+      "scalar product"
+    ],
+    "summaryDirectAnswer": "Enter the components of two 3D vectors u and v, and the calculator returns their magnitudes, the dot product, the angle between them and the cross product. For u = (2, 3, 4) and v = (1, −2, 2) the dot product is 4, the angle is 75.7° and the cross product is (14, 0, -7).",
+    "seo": {
+      "title": "Vector Calculator | Dot Product, Cross Product",
+      "description": "Calculate the dot product, cross product, magnitudes and angle between two 3D vectors. Free, private and instant.",
+      "keywords": [
+        "vector calculator",
+        "dot product calculator",
+        "cross product calculator",
+        "angle between two vectors",
+        "vector magnitude"
+      ],
+      "targetQueries": [
+        "how to calculate the dot product",
+        "how to find the angle between two vectors",
+        "cross product formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Linear algebra",
+      "bestFor": "Physics and math students working with 3D vectors",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "|u|, |v|, dot product, angle, cross product and its magnitude"
+        },
+        {
+          "label": "Input",
+          "value": "Components (x, y, z) of vectors u and v"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the standard vector products and the angle between the vectors.",
+      "whoShouldUseIt": "Physics, engineering and computer graphics students.",
+      "whenToUseIt": "Finding work done by a force, the normal to a plane or the angle between directions.",
+      "whyItIsUseful": "Dot and cross products are the core of 3D geometry and mechanics."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dot and cross products",
+        "description": "Scalar and vector products.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Angle between vectors",
+        "description": "In degrees and radians.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Magnitudes",
+        "description": "Length of each vector.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter vector u",
+          "instruction": "Type its x, y and z components.",
+          "tip": "Use 0 for missing components."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter vector v",
+          "instruction": "Type its x, y and z components.",
+          "tip": "Zero vectors have no angle."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the dot product and angle",
+          "instruction": "A dot product of zero means the vectors are perpendicular.",
+          "tip": "A negative dot product means an angle above 90°."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cross product",
+          "instruction": "It is perpendicular to both vectors.",
+          "tip": "Its magnitude is the area of the parallelogram."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Performs basic 3D vector operations.",
+    "calculationMethodology": "|u| = √(u₁² + u₂² + u₃²). Dot product u·v = u₁v₁ + u₂v₂ + u₃v₃. Angle = arccos(u·v ÷ (|u||v|)). Cross product u × v = (u₂v₃ − u₃v₂, u₃v₁ − u₁v₃, u₁v₂ − u₂v₁).",
+    "formula": {
+      "equationText": "u·v = |u||v| cos θ",
+      "latexExpression": "\\vec{u}\\cdot\\vec{v} = |\\vec{u}||\\vec{v}|\\cos\\theta",
+      "variables": [
+        {
+          "symbol": "u, v",
+          "name": "Vectors",
+          "description": "3D vectors",
+          "unit": ""
+        },
+        {
+          "symbol": "θ",
+          "name": "Angle",
+          "description": "Between u and v",
+          "unit": "degrees"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Two 3D vectors",
+      "scenarioDescription": "Find the products of u = (2, 3, 4) and v = (1, −2, 2).",
+      "inputs": [
+        {
+          "name": "u1",
+          "label": "u_x",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "u2",
+          "label": "u_y",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "u3",
+          "label": "u_z",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "v1",
+          "label": "v_x",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "v2",
+          "label": "v_y",
+          "sampleValue": "−2",
+          "unit": ""
+        },
+        {
+          "name": "v3",
+          "label": "v_z",
+          "sampleValue": "2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Magnitudes",
+          "calculation": "√29 and √9",
+          "result": "|u| = 5.385; |v| = 3.000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Dot product",
+          "calculation": "2 × 1 + 3 × (−2) + 4 × 2",
+          "result": "4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Angle",
+          "calculation": "arccos(4 ÷ (5.385 × 3))",
+          "result": "75.7°"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cross product",
+          "calculation": "(3×2 − 4×(−2), 4×1 − 2×2, 2×(−2) − 3×1)",
+          "result": "(14, 0, -7); magnitude 15.65"
+        }
+      ],
+      "finalResult": {
+        "label": "Dot product",
+        "value": "4 (angle 75.7°)"
+      },
+      "interpretation": "The vectors are not close to parallel or perpendicular. The cross product is perpendicular to both, and its length is the area of the parallelogram they span."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The angle between two vectors lies between 0° and 180°.",
+      "goodVsBadBenchmarks": "Zero dot product means perpendicular; zero cross product means parallel.",
+      "actionableGuidance": "Use the cross product to find a normal vector."
+    },
+    "assumptionsAndLimitations": [
+      "3D vectors only.",
+      "Angle is undefined for a zero vector.",
+      "Results rounded for display.",
+      "No vector addition or scaling in this tool."
+    ],
+    "faqs": [
+      {
+        "question": "What is the dot product?",
+        "directAnswer": "The sum of the products of matching components; it equals |u||v| cos θ."
+      },
+      {
+        "question": "What is the cross product?",
+        "directAnswer": "A vector perpendicular to both inputs with a length equal to the parallelogram area."
+      },
+      {
+        "question": "How do I find the angle between vectors?",
+        "directAnswer": "Take the arccos of the dot product divided by the product of magnitudes."
+      },
+      {
+        "question": "When are vectors perpendicular?",
+        "directAnswer": "When their dot product is zero."
+      },
+      {
+        "question": "Is the cross product commutative?",
+        "directAnswer": "No, the cross product is anti-commutative: u × v = −(v × u)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "distance-midpoint-calculator",
+      "trigonometry-calculator",
+      "law-of-sines-cosines-calculator",
+      "complex-numbers-calculator",
+      "torque-rotational-motion-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

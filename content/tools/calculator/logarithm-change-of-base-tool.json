@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "logarithm-change-of-base-tool",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_logarithm-change-of-base-tool",
+    "recordKey": "content/tools/calculator/logarithm-change-of-base-tool.json",
+    "generatedAt": "2026-12-01T04:03:09.377Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LogarithmChangeOfBaseTool.tsx",
+        "fingerprintSha256": "e9a1c742766587534bb9a94bc8e729a678d676d5442fc233862587aceb6f7814",
+        "charCount": 3325,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "logarithm-change-of-base-tool",
+    "name": "Logarithm Base-$b$ Conversion Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_logarithm-change-of-base-tool",
+    "recordKey": "content/tools/calculator/logarithm-change-of-base-tool.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Logarithm to any base using the change of base formula, with natural, common and binary logs",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "change of base",
+      "logarithm",
+      "natural logarithm",
+      "binary logarithm",
+      "common logarithm",
+      "base",
+      "log_b(x)"
+    ],
+    "summaryDirectAnswer": "Enter an argument x and a base b, and the calculator returns log base b of x using the change of base formula, together with ln, log₁₀ and log₂. log_b(x) = ln(x) ÷ ln(b). For x = 64 and b = 2 the answer is 6, since 2⁶ = 64; ln(64) = 4.1589 and log₁₀(64) = 1.8062.",
+    "seo": {
+      "title": "Log Change of Base Calculator | log_b(x)",
+      "description": "Calculate a logarithm in any base with the change of base formula, plus ln, log10 and log2, with a verification check. Free.",
+      "keywords": [
+        "change of base calculator",
+        "logarithm change of base formula",
+        "log base calculator",
+        "log base 2 calculator",
+        "natural log vs log"
+      ],
+      "targetQueries": [
+        "how to use the change of base formula",
+        "log base 2 of 64",
+        "how to calculate log with any base"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Math",
+      "bestFor": "Students and developers who need logarithms in bases a calculator lacks",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "log_b(x), ln(x), log₁₀(x), log₂(x), verification"
+        },
+        {
+          "label": "Input",
+          "value": "Argument x (above 0) and base b (above 0, not 1)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the natural log of x by the natural log of the base and verifies the answer by raising the base to the result.",
+      "whoShouldUseIt": "Algebra students, computer scientists and engineers.",
+      "whenToUseIt": "Computing bits needed, decibels or growth times with unusual bases.",
+      "whyItIsUseful": "Most calculators have only ln and log₁₀; the change of base formula covers every other base."
+    },
+    "keyFeatures": [
+      {
+        "title": "Any base",
+        "description": "Choose any positive base other than 1.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Common bases",
+        "description": "ln, log₁₀ and log₂ shown together.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Verification",
+        "description": "Raises the base to the result to confirm x.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the argument x",
+          "instruction": "Type a positive number.",
+          "tip": "x must be above zero."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the base b",
+          "instruction": "Type a positive base other than 1.",
+          "tip": "Invalid bases default to 2."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read log_b(x)",
+          "instruction": "The logarithm appears to four decimals.",
+          "tip": "It answers: b to what power equals x?"
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the verification",
+          "instruction": "b raised to the answer should equal x.",
+          "tip": "Rounding may cause tiny differences."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Evaluates logarithms in any base.",
+    "calculationMethodology": "log_b(x) = ln(x) ÷ ln(b). ln(x), log₁₀(x) and log₂(x) are computed directly. The check shows b^(log_b x) next to the exact x. The argument must be above zero and the base above zero and not 1.",
+    "formula": {
+      "equationText": "log_b(x) = ln(x) ÷ ln(b)",
+      "latexExpression": "\\log_b x = \\frac{\\ln x}{\\ln b}",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Argument",
+          "description": "Positive number",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Base",
+          "description": "Positive, not 1",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "log₂(64)",
+      "scenarioDescription": "How many times must 2 be multiplied by itself to reach 64?",
+      "inputs": [
+        {
+          "name": "argumentX",
+          "label": "Argument x",
+          "sampleValue": "64",
+          "unit": ""
+        },
+        {
+          "name": "baseB",
+          "label": "Base b",
+          "sampleValue": "2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Natural log of 64",
+          "calculation": "ln(64)",
+          "result": "4.1589"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Natural log of 2",
+          "calculation": "ln(2)",
+          "result": "0.6931"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Change of base",
+          "calculation": "4.1589 ÷ 0.6931",
+          "result": "6"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Verification",
+          "calculation": "2⁶",
+          "result": "64"
+        }
+      ],
+      "finalResult": {
+        "label": "log₂(64)",
+        "value": "6"
+      },
+      "interpretation": "Six doublings take 1 to 64, so 6 bits are needed to count 64 values. The same formula gives log₁₀(64) = 1.8062."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "log_b(1) is 0 for every base; log_b(b) is 1.",
+      "goodVsBadBenchmarks": "Larger bases give smaller logarithms for the same x.",
+      "actionableGuidance": "Use base 2 for bits, base 10 for orders of magnitude and base e for continuous growth."
+    },
+    "assumptionsAndLimitations": [
+      "x must be positive.",
+      "The base cannot be 1 or non-positive.",
+      "Results are rounded to four decimals.",
+      "Complex logarithms are not supported."
+    ],
+    "faqs": [
+      {
+        "question": "What is the change of base formula?",
+        "directAnswer": "log_b(x) = ln(x) ÷ ln(b), valid for any positive base other than 1."
+      },
+      {
+        "question": "Why can't the base be 1?",
+        "directAnswer": "Every power of 1 is 1, so it cannot produce other numbers."
+      },
+      {
+        "question": "How do I find log base 2?",
+        "directAnswer": "Divide ln(x) by ln(2), or use the log₂ result shown."
+      },
+      {
+        "question": "Does it work with any base?",
+        "directAnswer": "Yes, for bases above 0 except 1."
+      },
+      {
+        "question": "What is log₂ used for?",
+        "directAnswer": "Counting bits, binary search depth and doubling times."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "exponent-logarithm-calculator",
+      "scientific-notation-calculator",
+      "half-life-calculator",
+      "ph-poh-calculator",
+      "compound-annual-growth-rate-cagr"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "distance-midpoint-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_distance-midpoint-calculator",
+    "recordKey": "content/tools/calculator/distance-midpoint-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.301Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DistanceMidpointCalculator.tsx",
+        "fingerprintSha256": "6385c419b639d473681a1e011c4ed6d1e8636c9938a96b3fb190241f8b04d7b4",
+        "charCount": 5213,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "distance-midpoint-calculator",
+    "name": "Distance & Midpoint Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_distance-midpoint-calculator",
+    "recordKey": "content/tools/calculator/distance-midpoint-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Distance, midpoint and slope between two points in the plane",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "distance formula",
+      "midpoint formula",
+      "slope",
+      "coordinates",
+      "Pythagorean theorem",
+      "line segment",
+      "Cartesian plane"
+    ],
+    "summaryDirectAnswer": "Enter two points and the calculator returns the distance between them, the midpoint of the segment and the slope of the line. For (1, 2) and (4, 6) the distance is 5, the midpoint is (2.5, 4) and the slope is 1.333.",
+    "seo": {
+      "title": "Distance and Midpoint Calculator | Two Points",
+      "description": "Find the distance, midpoint and slope between two points on the coordinate plane. Free, private and instant.",
+      "keywords": [
+        "distance and midpoint calculator",
+        "distance formula calculator",
+        "midpoint formula",
+        "distance between two points",
+        "slope between two points"
+      ],
+      "targetQueries": [
+        "how to find the distance between two points",
+        "midpoint formula",
+        "slope from two points"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Geometry",
+      "bestFor": "Students and anyone measuring on a grid or map",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Distance, midpoint, slope"
+        },
+        {
+          "label": "Input",
+          "value": "Coordinates (x₁, y₁) and (x₂, y₂)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the distance formula, averages the coordinates for the midpoint and divides rise by run for the slope.",
+      "whoShouldUseIt": "Geometry students, game developers, surveyors and designers.",
+      "whenToUseIt": "Measuring between points on a grid or finding a segment's center.",
+      "whyItIsUseful": "It combines three common geometry results in one entry."
+    },
+    "keyFeatures": [
+      {
+        "title": "Distance",
+        "description": "Straight-line distance by the Pythagorean theorem.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Midpoint",
+        "description": "The point halfway between the two points.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Slope",
+        "description": "Rise over run, or undefined for vertical lines.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the first point",
+          "instruction": "Type the coordinates x₁ and y₁ of the first point.",
+          "tip": "Use any real numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the second point",
+          "instruction": "Type the coordinates x₂ and y₂ of the second point.",
+          "tip": "The same units apply to both axes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read distance and midpoint",
+          "instruction": "The distance is rounded to three decimals.",
+          "tip": "The midpoint is an ordered pair."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the slope",
+          "instruction": "Vertical lines show an undefined slope.",
+          "tip": "A zero slope is horizontal."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures and locates the segment between two points.",
+    "calculationMethodology": "Distance d = √((x₂ − x₁)² + (y₂ − y₁)²). Midpoint = ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2). Slope = (y₂ − y₁) ÷ (x₂ − x₁), undefined when x₁ = x₂.",
+    "formula": {
+      "equationText": "d = √((x₂ − x₁)² + (y₂ − y₁)²)",
+      "latexExpression": "d = \\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2}",
+      "variables": [
+        {
+          "symbol": "(x₁, y₁)",
+          "name": "First point",
+          "description": "Coordinates",
+          "unit": ""
+        },
+        {
+          "symbol": "(x₂, y₂)",
+          "name": "Second point",
+          "description": "Coordinates",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Points (1, 2) and (4, 6)",
+      "scenarioDescription": "Find the distance, midpoint and slope between (1, 2) and (4, 6).",
+      "inputs": [
+        {
+          "name": "x1",
+          "label": "x₁",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "y1",
+          "label": "y₁",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "x2",
+          "label": "x₂",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "y2",
+          "label": "y₂",
+          "sampleValue": "6",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Differences",
+          "calculation": "4 − 1 and 6 − 2",
+          "result": "dx = 3, dy = 4"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Distance",
+          "calculation": "√(3² + 4²)",
+          "result": "5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Midpoint",
+          "calculation": "((1 + 4) ÷ 2, (2 + 6) ÷ 2)",
+          "result": "(2.5, 4)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Slope",
+          "calculation": "4 ÷ 3",
+          "result": "1.333"
+        }
+      ],
+      "finalResult": {
+        "label": "Distance",
+        "value": "5 (midpoint (2.5, 4); slope 1.333)"
+      },
+      "interpretation": "The 3-4-5 right triangle gives an exact distance of 5."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Distance is never negative.",
+      "goodVsBadBenchmarks": "The midpoint lies on the segment halfway between the points.",
+      "actionableGuidance": "Use the slope-intercept calculator to write the line equation."
+    },
+    "assumptionsAndLimitations": [
+      "Two dimensions only.",
+      "Slope is undefined for vertical segments.",
+      "Distance rounded to three decimals.",
+      "Units must match on both axes."
+    ],
+    "faqs": [
+      {
+        "question": "What is the distance formula?",
+        "directAnswer": "d = √((x₂ − x₁)² + (y₂ − y₁)²)."
+      },
+      {
+        "question": "What is the midpoint formula?",
+        "directAnswer": "The average of the x-coordinates and of the y-coordinates."
+      },
+      {
+        "question": "What is the slope formula?",
+        "directAnswer": "Change in y divided by change in x."
+      },
+      {
+        "question": "Why is the slope undefined?",
+        "directAnswer": "A vertical line has zero change in x."
+      },
+      {
+        "question": "Does order of points matter?",
+        "directAnswer": "Not for distance or midpoint; slope is the same either way."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "slope-intercept-calculator",
+      "pythagorean-theorem-calculator",
+      "triangle-area-solver",
+      "circle-calculator",
+      "vector-math-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

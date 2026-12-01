@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "reading-presentation-time-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_reading-presentation-time-calculator",
+    "recordKey": "content/tools/calculator/reading-presentation-time-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.575Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ReadingPresentationTimeCalculator.tsx",
+        "fingerprintSha256": "06d1d15e3a2e01bc26991364031255cc4ca3e705a975352e676cc892b1b1c55f",
+        "charCount": 4065,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/formatting/textEngine.ts",
+        "fingerprintSha256": "c70f090cd3a0e09f2eda6c51abf3fb8b0878e379ca5587bf096d912adf05c70f",
+        "charCount": 7083,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "reading-presentation-time-calculator",
+    "name": "Reading & Presentation Time Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_reading-presentation-time-calculator",
+    "recordKey": "content/tools/calculator/reading-presentation-time-calculator.json",
+    "category": "writing",
+    "subcategory": "writing:editorial-utilities",
+    "pillar": "writing",
+    "primaryTopic": "Reading time and speaking time from a word count at slow, average and fast paces",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "reading time",
+      "speaking time",
+      "word count",
+      "presentation length",
+      "words per minute",
+      "speech time",
+      "reading speed"
+    ],
+    "summaryDirectAnswer": "Enter a word count and the calculator estimates how long it takes to read silently at slow (180 words per minute), average (225) and fast (300) paces and how long it takes to speak at 130 words per minute. A 1,500-word document takes about 7 minutes to read at an average pace and 12 minutes to present.",
+    "seo": {
+      "title": "Reading & Presentation Time Calculator",
+      "description": "Estimate silent reading time and speaking time from a word count at slow, average and fast paces. Free, private and instant.",
+      "keywords": [
+        "reading time calculator",
+        "speech time calculator",
+        "words per minute calculator",
+        "presentation length",
+        "how long to read"
+      ],
+      "targetQueries": [
+        "how long does it take to read 1500 words",
+        "how many words for a 10 minute speech",
+        "speaking words per minute"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing",
+      "bestFor": "Students, speakers and bloggers timing documents and speeches",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Slow, average and fast reading time and speaking time"
+        },
+        {
+          "label": "Input",
+          "value": "Word count"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the word count by assumed reading and speaking rates and rounds up to whole minutes.",
+      "whoShouldUseIt": "Students, presenters, bloggers and teachers.",
+      "whenToUseIt": "Planning a speech, a reading assignment or a blog post.",
+      "whyItIsUseful": "Time limits are in minutes, not words."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three reading speeds",
+        "description": "Slow, average and fast.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Speaking time",
+        "description": "At 130 words per minute.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Minutes rounded up",
+        "description": "Conservative for planning.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your word count",
+          "instruction": "Type the words in the text.",
+          "tip": "Use your word processor's count."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the reading times",
+          "instruction": "See slow, average and fast reading times.",
+          "tip": "Average is 225 words per minute."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the speaking time",
+          "instruction": "Speaking is slower than reading.",
+          "tip": "About 130 words per minute is typical."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Adjust your text",
+          "instruction": "Trim or extend to fit the time slot.",
+          "tip": "Allow time for pauses and slides."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts word counts into reading and speaking times.",
+    "calculationMethodology": "Reading time (minutes) = ⌈words ÷ pace⌉ with paces of 180 (slow), 225 (average) and 300 (fast) words per minute. Speaking time = ⌈words ÷ 130⌉.",
+    "formula": {
+      "equationText": "Time = Words ÷ Words per minute",
+      "latexExpression": "t = \\frac{W}{r}",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Words",
+          "description": "Word count",
+          "unit": "words"
+        },
+        {
+          "symbol": "r",
+          "name": "Rate",
+          "description": "Words per minute",
+          "unit": "wpm"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1,500-word text",
+      "scenarioDescription": "A text has 1,500 words. How long does it take to read and to present?",
+      "inputs": [
+        {
+          "name": "wordCount",
+          "label": "Word count",
+          "sampleValue": "1,500",
+          "unit": "words"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Slow reading",
+          "calculation": "1,500 ÷ 180 rounded up",
+          "result": "9 minutes"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Average reading",
+          "calculation": "1,500 ÷ 225 rounded up",
+          "result": "7 minutes"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Fast reading",
+          "calculation": "1,500 ÷ 300",
+          "result": "5 minutes"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Speaking",
+          "calculation": "1,500 ÷ 130 rounded up",
+          "result": "12 minutes"
+        }
+      ],
+      "finalResult": {
+        "label": "Presentation time",
+        "value": "12 minutes spoken (7 minutes to read)"
+      },
+      "interpretation": "A 10-minute talk fits about 1,300 words. Reading silently is nearly twice as fast as speaking."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Average adult silent reading is 200 to 250 words per minute.",
+      "goodVsBadBenchmarks": "Speeches usually run 120 to 150 words per minute.",
+      "actionableGuidance": "Rehearse aloud to get your own pace."
+    },
+    "assumptionsAndLimitations": [
+      "Rates are averages.",
+      "Complex text reads more slowly.",
+      "Pauses and visuals are not included.",
+      "Times are rounded up to whole minutes."
+    ],
+    "faqs": [
+      {
+        "question": "How long does it take to read 1,500 words?",
+        "directAnswer": "About 7 minutes at an average pace."
+      },
+      {
+        "question": "How many words is a 10-minute speech?",
+        "directAnswer": "About 1,300 words at 130 words per minute."
+      },
+      {
+        "question": "What is a normal speaking rate?",
+        "directAnswer": "Around 130 words per minute."
+      },
+      {
+        "question": "What is the average reading speed?",
+        "directAnswer": "About 225 words per minute."
+      },
+      {
+        "question": "Does difficulty matter?",
+        "directAnswer": "Yes, technical text takes longer."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "essay-page-count-calculator",
+      "text-to-speech-estimator",
+      "reading-ease-score-calculator",
+      "typing-speed-wpm-calculator",
+      "study-schedule-time-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

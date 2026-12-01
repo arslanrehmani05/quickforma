@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "academic-standing-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_academic-standing-calculator",
+    "recordKey": "content/tools/calculator/academic-standing-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.549Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AcademicStandingCalculator.tsx",
+        "fingerprintSha256": "c45e19f1d2249589c578bd20e1691ebd2b50eb704f119b5fa3996ec1752f7c9b",
+        "charCount": 4059,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "academic-standing-calculator",
+    "name": "Dean's List vs Academic Probation GPA Threshold",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_academic-standing-calculator",
+    "recordKey": "content/tools/calculator/academic-standing-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Academic standing from cumulative GPA, term GPA and units: Dean's List, good standing, warning and probation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "academic standing",
+      "Dean's List",
+      "probation",
+      "cumulative GPA",
+      "term GPA",
+      "satisfactory academic progress",
+      "warning"
+    ],
+    "summaryDirectAnswer": "Enter your cumulative GPA, term GPA, completed units and enrolled units this term, and the calculator tells you your standing. A 3.55 cumulative GPA, a 3.65 term GPA and 15 enrolled units meet the 3.50 and 12-unit thresholds for the Dean's List, while a cumulative GPA below 2.00 means probation.",
+    "seo": {
+      "title": "Academic Standing Calculator | Dean's List & Probation",
+      "description": "Check Dean's List eligibility and academic standing from cumulative GPA, term GPA and units. Free, private and instant.",
+      "keywords": [
+        "academic standing calculator",
+        "Dean's List calculator",
+        "academic probation GPA",
+        "good standing GPA",
+        "satisfactory academic progress"
+      ],
+      "targetQueries": [
+        "what GPA is Dean's List",
+        "what GPA is academic probation",
+        "am I in good academic standing"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "College students checking honors and probation thresholds",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Standing, explanation, Dean's List status, probation risk"
+        },
+        {
+          "label": "Input",
+          "value": "Cumulative GPA, term GPA, completed units, term enrolled units"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares your GPAs and load with standard thresholds.",
+      "whoShouldUseIt": "College students and advisers.",
+      "whenToUseIt": "After grades post, or when planning to avoid probation.",
+      "whyItIsUseful": "Standing affects financial aid, eligibility and graduation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Dean's List check",
+        "description": "Needs 3.50 GPAs and a full-time load.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Probation and warning",
+        "description": "Below 2.00 cumulative or term GPA.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Plain explanation",
+        "description": "What your standing means.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your cumulative GPA",
+          "instruction": "Type your overall GPA.",
+          "tip": "Use the latest transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your term GPA",
+          "instruction": "Type this term's GPA.",
+          "tip": "Use the current term only."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter units",
+          "instruction": "Type completed units and units enrolled this term.",
+          "tip": "Full time is at least 12 units."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read your standing",
+          "instruction": "The result and explanation appear.",
+          "tip": "Your school's thresholds may differ."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Classifies academic standing against common thresholds.",
+    "calculationMethodology": "Dean's List if cumulative GPA ≥ 3.50, term GPA ≥ 3.50 and enrolled units ≥ 12. Probation if cumulative GPA < 2.00. Warning if the term GPA < 2.00 while cumulative GPA is at least 2.00. Otherwise good standing.",
+    "formula": {
+      "equationText": "Dean's List: GPA_cum ≥ 3.50, GPA_term ≥ 3.50, units ≥ 12",
+      "latexExpression": "GPA_{cum} \\geq 3.5 \\land GPA_{term} \\geq 3.5",
+      "variables": [
+        {
+          "symbol": "GPAcum",
+          "name": "Cumulative GPA",
+          "description": "Overall",
+          "unit": ""
+        },
+        {
+          "symbol": "GPAterm",
+          "name": "Term GPA",
+          "description": "Current term",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A strong term",
+      "scenarioDescription": "A student has a 3.55 cumulative GPA, a 3.65 term GPA, 64 completed units and 15 units this term.",
+      "inputs": [
+        {
+          "name": "cumulativeGpa",
+          "label": "Cumulative GPA",
+          "sampleValue": "3.55",
+          "unit": ""
+        },
+        {
+          "name": "termGpa",
+          "label": "Term GPA",
+          "sampleValue": "3.65",
+          "unit": ""
+        },
+        {
+          "name": "totalUnitsCompleted",
+          "label": "Units completed",
+          "sampleValue": "64",
+          "unit": ""
+        },
+        {
+          "name": "termEnrolledUnits",
+          "label": "Units this term",
+          "sampleValue": "15",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Cumulative check",
+          "calculation": "3.55 ≥ 3.50",
+          "result": "passes"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Term check",
+          "calculation": "3.65 ≥ 3.50",
+          "result": "passes"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Load check",
+          "calculation": "15 ≥ 12 units",
+          "result": "full-time"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Result",
+          "calculation": "all three conditions met",
+          "result": "Dean's List / Academic Honors"
+        }
+      ],
+      "finalResult": {
+        "label": "Standing",
+        "value": "Dean's List / Academic Honors"
+      },
+      "interpretation": "All three conditions are met. A term GPA of 3.45 would drop the student to good standing instead."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Common thresholds: 3.50 for the Dean's List and 2.00 for good standing.",
+      "goodVsBadBenchmarks": "Some schools use 3.40 or 3.70 for honors.",
+      "actionableGuidance": "Check your school's catalog for its exact thresholds."
+    },
+    "assumptionsAndLimitations": [
+      "Uses common thresholds that vary by school.",
+      "No incomplete grades or special cases.",
+      "Unit minimums vary.",
+      "Not an official determination."
+    ],
+    "faqs": [
+      {
+        "question": "What GPA is the Dean's List?",
+        "directAnswer": "Commonly 3.50 for a full-time term."
+      },
+      {
+        "question": "What GPA puts me on probation?",
+        "directAnswer": "Usually a cumulative GPA below 2.00."
+      },
+      {
+        "question": "What is an academic warning?",
+        "directAnswer": "A signal that your term GPA fell below 2.00."
+      },
+      {
+        "question": "Do part-time students qualify for honors?",
+        "directAnswer": "Many schools require full-time enrollment."
+      },
+      {
+        "question": "Can standing change next term?",
+        "directAnswer": "Yes, it is reassessed every term."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "target-gpa-planner-calculator",
+      "gpa-boost-calculator",
+      "college-gpa-calculator",
+      "pass-fail-gpa-impact-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

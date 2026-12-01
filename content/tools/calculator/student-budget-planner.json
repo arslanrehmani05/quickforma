@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "student-budget-planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_student-budget-planner",
+    "recordKey": "content/tools/calculator/student-budget-planner.json",
+    "generatedAt": "2026-12-01T04:25:04.523Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StudentBudgetPlanner.tsx",
+        "fingerprintSha256": "257261f970f1c04b435169a8f6ce80ba3291186c6e9dd43f7526e5300e6189e7",
+        "charCount": 6633,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/finance/studentFinanceEngine.ts",
+        "fingerprintSha256": "e91a0dc8e7e258c5fb88146bfde0cf4a6f336c28b0b7e381c7259d73685740fa",
+        "charCount": 5205,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "student-budget-planner",
+    "name": "Student Budget Planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_student-budget-planner",
+    "recordKey": "content/tools/calculator/student-budget-planner.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "A monthly student budget: income, expenses, surplus and where the money goes",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "student budget",
+      "monthly budget",
+      "income",
+      "expenses",
+      "surplus",
+      "expense breakdown",
+      "housing cost"
+    ],
+    "summaryDirectAnswer": "List your monthly income and expense items, and the calculator totals them, shows your net surplus and breaks expenses down by percentage. With 1,600 of income and 1,130 of expenses you have a 470 monthly surplus, and housing is 57.5% of spending.",
+    "seo": {
+      "title": "Student Budget Planner | Monthly Surplus",
+      "description": "Plan a student budget: add income and expenses, see your monthly surplus and the percentage spent on each item. Free and private.",
+      "keywords": [
+        "student budget planner",
+        "college budget calculator",
+        "monthly budget for students",
+        "student expenses",
+        "budget surplus calculator"
+      ],
+      "targetQueries": [
+        "how to make a student budget",
+        "monthly college budget example",
+        "how much do students spend on rent"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students building a first monthly budget",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total income, total expenses, net surplus, expense breakdown"
+        },
+        {
+          "label": "Input",
+          "value": "Income and expense line items with amounts"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Totals income and expense lines and expresses each expense as a share of spending.",
+      "whoShouldUseIt": "College students and parents.",
+      "whenToUseIt": "Starting a term or after a change in income.",
+      "whyItIsUseful": "A written budget shows whether income covers housing, food and books."
+    },
+    "keyFeatures": [
+      {
+        "title": "Flexible line items",
+        "description": "Add, remove and rename income and expenses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net surplus",
+        "description": "Income minus expenses.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Expense shares",
+        "description": "Percentage of spending for each item.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List your income",
+          "instruction": "Add job, allowance and scholarship amounts.",
+          "tip": "Use monthly averages."
+        },
+        {
+          "stepNumber": 2,
+          "title": "List your expenses",
+          "instruction": "Add rent, groceries, books, transit and other costs.",
+          "tip": "Include irregular costs divided by month."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the surplus",
+          "instruction": "A positive number means you are saving.",
+          "tip": "A negative number is a monthly shortfall."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review the breakdown",
+          "instruction": "Look at the largest shares first.",
+          "tip": "Housing is often the biggest."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows whether student income covers student expenses.",
+    "calculationMethodology": "Total income = sum of income lines. Total expenses = sum of expense lines. Net surplus = income − expenses. Each expense's share = amount ÷ total expenses × 100. Negative amounts are treated as zero.",
+    "formula": {
+      "equationText": "Surplus = Total income − Total expenses",
+      "latexExpression": "S = I - E",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Income",
+          "description": "Monthly income",
+          "unit": "currency"
+        },
+        {
+          "symbol": "E",
+          "name": "Expenses",
+          "description": "Monthly expenses",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1,600 a month student",
+      "scenarioDescription": "A student earns 1,200 from a job and 400 from a scholarship, and spends 650 on rent, 300 on food, 100 on books and 80 on transit.",
+      "inputs": [
+        {
+          "name": "items",
+          "label": "Income and expenses",
+          "sampleValue": "Job 1,200; scholarship 400; rent 650; food 300; books 100; transit 80",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total income",
+          "calculation": "1,200 + 400",
+          "result": "1,600"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total expenses",
+          "calculation": "650 + 300 + 100 + 80",
+          "result": "1,130"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net monthly surplus",
+          "calculation": "1,600 − 1,130",
+          "result": "470"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Housing share",
+          "calculation": "650 ÷ 1,130",
+          "result": "57.5%"
+        }
+      ],
+      "finalResult": {
+        "label": "Net monthly surplus",
+        "value": "470 (housing 57.5% of spending)"
+      },
+      "interpretation": "The student saves about 29% of income. Setting some of the surplus aside for a semester's irregular costs, such as books, makes the plan safer."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Housing often takes 40% to 60% of a student's spending.",
+      "goodVsBadBenchmarks": "A surplus of 10% or more of income is a healthy cushion.",
+      "actionableGuidance": "Move any surplus to an emergency fund."
+    },
+    "assumptionsAndLimitations": [
+      "Uses fixed monthly amounts.",
+      "Irregular costs must be averaged.",
+      "No categories are predefined.",
+      "Not tailored to financial aid timing."
+    ],
+    "faqs": [
+      {
+        "question": "How do I make a student budget?",
+        "directAnswer": "List all monthly income and expenses and compare the totals."
+      },
+      {
+        "question": "What is a good surplus?",
+        "directAnswer": "Any positive amount; aim for at least 10% of income."
+      },
+      {
+        "question": "Should I include loans?",
+        "directAnswer": "Count loan disbursements as income if you use them for expenses."
+      },
+      {
+        "question": "How do I budget for books?",
+        "directAnswer": "Divide the term's cost by the number of months."
+      },
+      {
+        "question": "What if my budget is negative?",
+        "directAnswer": "Cut costs, raise income or use savings with a plan."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "budget-50-30-20-calculator",
+      "emergency-fund-calculator",
+      "roommate-rent-split-calculator",
+      "cost-per-credit-hour-calculator",
+      "personal-cash-flow-savings-rate"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

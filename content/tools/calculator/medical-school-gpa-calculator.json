@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "medical-school-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_medical-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/medical-school-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.554Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MedicalSchoolGpaCalculator.tsx",
+        "fingerprintSha256": "b77a60e97506cee1e24e06834f6902cc70f7d2bb786479082aa12b5b73620178",
+        "charCount": 7643,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "medical-school-gpa-calculator",
+    "name": "AMCAS Science / Non-Science BCPM GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_medical-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/medical-school-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "AMCAS-style GPAs: science (BCPM), non-science (AO) and cumulative from course grades",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "AMCAS",
+      "BCPM GPA",
+      "science GPA",
+      "non-science GPA",
+      "AO courses",
+      "medical school admissions",
+      "cumulative GPA"
+    ],
+    "summaryDirectAnswer": "Enter your courses with credits, grade and category (BCPM for biology, chemistry, physics and math, or AO for everything else), and the calculator returns the BCPM GPA, the AO GPA and the cumulative GPA. The sample schedule gives a BCPM GPA of 3.73, an AO GPA of 4.00 and a cumulative GPA of 3.81.",
+    "seo": {
+      "title": "Medical School GPA Calculator | AMCAS BCPM",
+      "description": "Calculate AMCAS-style BCPM science GPA, non-science GPA and cumulative GPA from course grades and credits. Free and private.",
+      "keywords": [
+        "AMCAS GPA calculator",
+        "BCPM GPA calculator",
+        "pre-med GPA calculator",
+        "science GPA",
+        "medical school GPA"
+      ],
+      "targetQueries": [
+        "how is BCPM GPA calculated",
+        "AMCAS GPA calculation",
+        "pre med science GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Pre-med students estimating their AMCAS GPAs",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "BCPM GPA, AO GPA, cumulative GPA"
+        },
+        {
+          "label": "Input",
+          "value": "Courses with category (BCPM or AO), grade and credits"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Separates science and non-science coursework and averages each by credits.",
+      "whoShouldUseIt": "Pre-med students and advisers.",
+      "whenToUseIt": "Preparing a medical school application.",
+      "whyItIsUseful": "Medical schools look at science GPA separately from overall GPA."
+    },
+    "keyFeatures": [
+      {
+        "title": "BCPM and AO",
+        "description": "Science and non-science GPAs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cumulative GPA",
+        "description": "The GPA across all courses together.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Credit-weighted",
+        "description": "Longer courses count more.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your courses",
+          "instruction": "Enter each course with credits.",
+          "tip": "Include all courses on your transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Select the category",
+          "instruction": "Mark biology, chemistry, physics and math as BCPM.",
+          "tip": "Everything else is AO."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Choose grades",
+          "instruction": "Pick the letter grade earned.",
+          "tip": "AMCAS uses plus and minus values."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the three GPAs",
+          "instruction": "Compare BCPM with the cumulative GPA.",
+          "tip": "Your official AMCAS GPA comes from AMCAS."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Approximates the GPAs reported in a medical school application.",
+    "calculationMethodology": "Grade points: A 4.0, A- 3.7, B+ 3.3, B 3.0, B- 2.7, C+ 2.3, C 2.0, C- 1.7, D+ 1.3, D 1.0, F 0. BCPM GPA = Σ(points × credits) over BCPM courses ÷ BCPM credits. AO GPA likewise. Cumulative GPA = all quality points ÷ all credits.",
+    "formula": {
+      "equationText": "GPA_BCPM = Σ(g × c) over BCPM ÷ Σc",
+      "latexExpression": "GPA = \\frac{\\sum g_i c_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "g",
+          "name": "Grade points",
+          "description": "Letter grade points",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Credits",
+          "description": "Course credits",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Six courses",
+      "scenarioDescription": "A student takes General Chemistry (4 credits, A), Organic Chemistry II (4, B+), Cell Biology (4, A-) and Calculus (3, A) as BCPM, plus Biomedical Ethics (3, A) and Sociology (3, A) as AO.",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses (category, grade, credits)",
+          "sampleValue": "BCPM A 4; BCPM B+ 4; BCPM A- 4; BCPM A 3; AO A 3; AO A 3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "BCPM quality points",
+          "calculation": "16 + 13.2 + 14.8 + 12",
+          "result": "56.0 over 15 credits"
+        },
+        {
+          "stepIndex": 2,
+          "label": "BCPM GPA",
+          "calculation": "56.0 ÷ 15",
+          "result": "3.73"
+        },
+        {
+          "stepIndex": 3,
+          "label": "AO GPA",
+          "calculation": "24 ÷ 6",
+          "result": "4.00"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cumulative GPA",
+          "calculation": "80 ÷ 21",
+          "result": "3.81"
+        }
+      ],
+      "finalResult": {
+        "label": "GPAs",
+        "value": "BCPM 3.73; AO 4.00; cumulative 3.81"
+      },
+      "interpretation": "The organic chemistry B+ keeps the science GPA a little below the overall figure. Admissions committees weigh the BCPM GPA heavily."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Accepted applicants' average science GPAs are often above 3.6.",
+      "goodVsBadBenchmarks": "Science and total GPAs are compared with school medians.",
+      "actionableGuidance": "Verify the official calculation with AMCAS."
+    },
+    "assumptionsAndLimitations": [
+      "An estimate; AMCAS applies its own course classification.",
+      "Repeated courses and transfers are not handled.",
+      "Pass/fail and withdrawn courses are ignored.",
+      "No A+ category."
+    ],
+    "faqs": [
+      {
+        "question": "What is BCPM?",
+        "directAnswer": "Biology, chemistry, physics and math courses."
+      },
+      {
+        "question": "What is AO?",
+        "directAnswer": "All other courses that are not biology, chemistry, physics or math."
+      },
+      {
+        "question": "Which GPA matters more?",
+        "directAnswer": "Both, but the science GPA is closely watched."
+      },
+      {
+        "question": "Is A+ different on AMCAS?",
+        "directAnswer": "On AMCAS an A+ is treated as an A and counts as 4.0."
+      },
+      {
+        "question": "How are repeats counted?",
+        "directAnswer": "AMCAS includes all attempts."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "nursing-school-gpa-calculator",
+      "graduate-school-gpa-calculator",
+      "law-school-gpa-calculator",
+      "college-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

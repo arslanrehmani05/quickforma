@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "quarter-to-semester-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_quarter-to-semester-gpa-calculator",
+    "recordKey": "content/tools/calculator/quarter-to-semester-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.218Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/QuarterToSemesterGpaCalculator.tsx",
+        "fingerprintSha256": "f7c23e5445450eb0c9ae0d3fe7f04b01491696fe9fd086dc497bc75fdb36f267",
+        "charCount": 5399,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "quarter-to-semester-gpa-calculator",
+    "name": "Quarter Unit to Semester Credit GPA Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_quarter-to-semester-gpa-calculator",
+    "recordKey": "content/tools/calculator/quarter-to-semester-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Converting quarter units to semester credits; the GPA stays the same because it is scale-invariant",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "quarter units",
+      "semester credits",
+      "quarter system",
+      "semester system",
+      "GPA conversion",
+      "quality points",
+      "transfer credit"
+    ],
+    "summaryDirectAnswer": "Enter your quarter units and quarter GPA, and the calculator returns the equivalent semester credits and quality points. Semester credits = quarter units × 2 ÷ 3, and the GPA does not change on the 4.0 scale. 90 quarter units at a 3.65 GPA equal 60 semester credits with the same 3.65 GPA.",
+    "seo": {
+      "title": "Quarter to Semester GPA Calculator | Credits",
+      "description": "Convert quarter units to semester credits (× 2/3) and see that your 4.0 GPA stays the same. Free, private and instant.",
+      "keywords": [
+        "quarter to semester credits",
+        "quarter to semester GPA",
+        "quarter units converter",
+        "convert quarter credits",
+        "quarter system GPA"
+      ],
+      "targetQueries": [
+        "how to convert quarter units to semester credits",
+        "does GPA change from quarter to semester",
+        "quarter units to semester hours"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students transferring between quarter and semester schools",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Semester credits, semester GPA, quality points"
+        },
+        {
+          "label": "Input",
+          "value": "Quarter units and quarter GPA"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies quarter units by two thirds and carries the GPA across unchanged.",
+      "whoShouldUseIt": "Transfer students, advisers and admissions staff.",
+      "whenToUseIt": "Moving from a quarter-system college to a semester-system one.",
+      "whyItIsUseful": "Credit totals shrink by a third when converting, but the GPA is unaffected."
+    },
+    "keyFeatures": [
+      {
+        "title": "Credit conversion",
+        "description": "Quarter units become semester credits.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "GPA unchanged",
+        "description": "Shows that the 4.0 scale is invariant.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Quality points",
+        "description": "Before and after totals.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your quarter units",
+          "instruction": "Type the quarter units you completed.",
+          "tip": "Use your transcript total."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your quarter GPA",
+          "instruction": "Type the cumulative GPA on a 4.0 scale.",
+          "tip": "Values are capped at 4.0."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the semester credits",
+          "instruction": "Credits equal quarter units times two thirds.",
+          "tip": "A 4-unit course is about 2.67 semester credits."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check with the receiving school",
+          "instruction": "Schools may round credits differently.",
+          "tip": "Ask which credits will transfer."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Translates credit totals between the two academic calendars.",
+    "calculationMethodology": "Semester credits = quarter units × 2 ÷ 3. Quality points = units × GPA. Because credits and quality points scale by the same factor, the GPA is unchanged.",
+    "formula": {
+      "equationText": "Semester credits = Quarter units × 2 ÷ 3",
+      "latexExpression": "C_s = \\tfrac{2}{3}C_q",
+      "variables": [
+        {
+          "symbol": "Cq",
+          "name": "Quarter units",
+          "description": "Units completed",
+          "unit": "units"
+        },
+        {
+          "symbol": "Cs",
+          "name": "Semester credits",
+          "description": "Equivalent credits",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "90 quarter units",
+      "scenarioDescription": "A student completed 90 quarter units with a 3.65 GPA before transferring to a semester college.",
+      "inputs": [
+        {
+          "name": "quarterUnits",
+          "label": "Quarter units",
+          "sampleValue": "90",
+          "unit": "units"
+        },
+        {
+          "name": "quarterGpa",
+          "label": "Quarter GPA",
+          "sampleValue": "3.65",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Semester credits",
+          "calculation": "90 × 2 ÷ 3",
+          "result": "60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quarter quality points",
+          "calculation": "90 × 3.65",
+          "result": "328.5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Semester quality points",
+          "calculation": "60 × 3.65",
+          "result": "219.0"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Semester GPA",
+          "calculation": "219 ÷ 60",
+          "result": "3.65 (unchanged)"
+        }
+      ],
+      "finalResult": {
+        "label": "Semester credits",
+        "value": "60 credits at a 3.65 GPA"
+      },
+      "interpretation": "The credit total drops by a third but the GPA is exactly the same. Whether all 60 credits are accepted is up to the new school."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A full-time load is about 12 to 15 semester credits or 18 to 22 quarter units.",
+      "goodVsBadBenchmarks": "Many schools also round fractional credits.",
+      "actionableGuidance": "Request a credit evaluation from the receiving college."
+    },
+    "assumptionsAndLimitations": [
+      "Uses the standard 2/3 ratio.",
+      "GPA is capped at 4.0.",
+      "Individual courses may transfer differently.",
+      "Not an official evaluation."
+    ],
+    "faqs": [
+      {
+        "question": "How do I convert quarter units to semester credits?",
+        "directAnswer": "Multiply quarter units by two thirds."
+      },
+      {
+        "question": "Does my GPA change?",
+        "directAnswer": "No, the GPA is the same on a 4.0 scale."
+      },
+      {
+        "question": "How many semester credits is a 4-unit quarter course?",
+        "directAnswer": "About 2.67 semester credits."
+      },
+      {
+        "question": "Why is the factor two thirds?",
+        "directAnswer": "A quarter is about ten weeks and a semester about fifteen."
+      },
+      {
+        "question": "Will all credits transfer?",
+        "directAnswer": "That depends on the receiving school's policy."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "transfer-credit-gpa-calculator",
+      "college-gpa-calculator",
+      "degree-completion-calculator",
+      "gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

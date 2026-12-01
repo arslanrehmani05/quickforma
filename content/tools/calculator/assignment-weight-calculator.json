@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "assignment-weight-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_assignment-weight-calculator",
+    "recordKey": "content/tools/calculator/assignment-weight-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.235Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AssignmentWeightCalculator.tsx",
+        "fingerprintSha256": "83ee5f811184abae4bd133a7db4c125dbfdab8834d3ab1a22fb9af427ff92488",
+        "charCount": 8749,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "assignment-weight-calculator",
+    "name": "Individual Category Assignment Grade Weight Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_assignment-weight-calculator",
+    "recordKey": "content/tools/calculator/assignment-weight-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Current course grade from weighted syllabus categories and the score needed on the final exam",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "syllabus weights",
+      "final exam",
+      "needed score",
+      "weighted average",
+      "current grade",
+      "remaining weight",
+      "target course grade"
+    ],
+    "summaryDirectAnswer": "Enter each graded category with its weight and score, treat the last row as the unfinished final, and the calculator returns your current grade and the score needed on the final to hit a target. With homework 20% (92), two midterms at 25% (84 and 78) and a 30% final, your grade so far is 84.1% and you need 87% on the final for an 85% course grade.",
+    "seo": {
+      "title": "Assignment Weight Calculator | Needed on Final",
+      "description": "Enter syllabus weights and scores to see your current grade and the score you need on the final exam for a target grade. Free.",
+      "keywords": [
+        "assignment weight calculator",
+        "syllabus grade calculator",
+        "what do I need on the final",
+        "weighted grade needed",
+        "final exam target"
+      ],
+      "targetQueries": [
+        "what score do I need on the final",
+        "how to use syllabus weights",
+        "calculate grade with weights"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students who know the syllabus weights and want a final exam target",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Current grade, needed score on the final, feasibility"
+        },
+        {
+          "label": "Input",
+          "value": "Category weights and scores, target course grade"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the weighted points earned so far and solves for the final score that reaches the target.",
+      "whoShouldUseIt": "High school and college students.",
+      "whenToUseIt": "Before a final exam or major assessment.",
+      "whyItIsUseful": "It turns a target grade into a concrete score."
+    },
+    "keyFeatures": [
+      {
+        "title": "Syllabus-based",
+        "description": "Use your actual category weights.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Current grade",
+        "description": "Weighted standing on completed work.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Needed on final",
+        "description": "The score that reaches your target.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List the completed categories",
+          "instruction": "Enter name, weight and score for each completed category.",
+          "tip": "Weights come from the syllabus."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the final category last",
+          "instruction": "The last row is treated as the unfinished work.",
+          "tip": "Leave its score at 0."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the target",
+          "instruction": "Type the course grade you want.",
+          "tip": "Use a percentage."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the requirement",
+          "instruction": "The needed score is shown with feasibility.",
+          "tip": "Above 100% needs extra credit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the final exam score required for a target course grade.",
+    "calculationMethodology": "Earned points = Σ(score × weight ÷ 100) over completed categories. Current grade = earned points ÷ completed weight × 100. Remaining weight = 100 − completed weight. Needed score = (target − earned points) ÷ remaining weight × 100.",
+    "formula": {
+      "equationText": "Needed = (Target − Earned) ÷ Remaining weight × 100",
+      "latexExpression": "S = \\frac{T - E}{w_r}\\times 100",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Earned points",
+          "description": "Weighted points so far",
+          "unit": ""
+        },
+        {
+          "symbol": "wr",
+          "name": "Remaining weight",
+          "description": "Weight of the final",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A syllabus with a 30% final",
+      "scenarioDescription": "Homework is 20% (92), midterm 1 is 25% (84), midterm 2 is 25% (78), and the final is 30%. The target is an 85% grade.",
+      "inputs": [
+        {
+          "name": "categories",
+          "label": "Categories (weight, score)",
+          "sampleValue": "HW 20, 92; M1 25, 84; M2 25, 78; Final 30",
+          "unit": ""
+        },
+        {
+          "name": "targetFinalGrade",
+          "label": "Target course grade",
+          "sampleValue": "85",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Earned points",
+          "calculation": "18.4 + 21.0 + 19.5",
+          "result": "58.9"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Current grade",
+          "calculation": "58.9 ÷ 70",
+          "result": "84.1%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Remaining weight",
+          "calculation": "100 − 70",
+          "result": "30%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Needed on the final",
+          "calculation": "(85 − 58.9) ÷ 30",
+          "result": "87%"
+        }
+      ],
+      "finalResult": {
+        "label": "Needed on the final",
+        "value": "87% for an 85% course grade"
+      },
+      "interpretation": "The student needs 87% on the final, a little above the current 84.1% average, which is achievable with solid preparation."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A needed score above 100% means the target is out of reach.",
+      "goodVsBadBenchmarks": "A needed score within a few points of your average is realistic.",
+      "actionableGuidance": "Plan study time around the required score."
+    },
+    "assumptionsAndLimitations": [
+      "The last row is treated as the unfinished final.",
+      "Weights should total 100%.",
+      "No drop-lowest rules.",
+      "Extra credit is not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate what I need on the final?",
+        "directAnswer": "Subtract earned points from the target and divide by the final's weight."
+      },
+      {
+        "question": "What if the needed score is over 100?",
+        "directAnswer": "The target cannot be reached without extra credit."
+      },
+      {
+        "question": "Do weights have to add up to 100?",
+        "directAnswer": "They should match your syllabus."
+      },
+      {
+        "question": "Why leave the final at 0?",
+        "directAnswer": "It is treated as not yet completed."
+      },
+      {
+        "question": "Can I test different targets?",
+        "directAnswer": "Yes, change the target and read the new requirement."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "weighted-grade-calculator",
+      "semester-grade-calculator",
+      "final-grade-calculator",
+      "test-score-percentage-calculator",
+      "target-gpa-planner-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

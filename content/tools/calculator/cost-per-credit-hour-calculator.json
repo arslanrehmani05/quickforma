@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-per-credit-hour-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-per-credit-hour-calculator",
+    "recordKey": "content/tools/calculator/cost-per-credit-hour-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.520Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostPerCreditHourCalculator.tsx",
+        "fingerprintSha256": "9ebffd0bb7b42b0ee086ad1f3df1d25d4c1378081c664b35ae3d0f06f761f2f0",
+        "charCount": 5772,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/finance/studentFinanceEngine.ts",
+        "fingerprintSha256": "e91a0dc8e7e258c5fb88146bfde0cf4a6f336c28b0b7e381c7259d73685740fa",
+        "charCount": 5205,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "cost-per-credit-hour-calculator",
+    "name": "Cost Per Credit Hour Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-per-credit-hour-calculator",
+    "recordKey": "content/tools/calculator/cost-per-credit-hour-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Tuition cost per credit hour, per course and per class session",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cost per credit hour",
+      "tuition",
+      "class session cost",
+      "cost of skipping class",
+      "course tuition",
+      "semester weeks",
+      "credit hours"
+    ],
+    "summaryDirectAnswer": "Enter total tuition and fees, enrolled credit hours, weeks in the semester and class sessions per week, and the calculator returns the cost per credit hour, the cost of a 3-credit course and the cost of each session. 6,500 for 15 credits is 433.33 per credit, 1,300 for a 3-credit course and 28.89 per class session over 45 sessions.",
+    "seo": {
+      "title": "Cost Per Credit Hour Calculator | Tuition",
+      "description": "Calculate tuition cost per credit hour, per 3-credit course and per class session, including the cost of skipping a class. Free.",
+      "keywords": [
+        "cost per credit hour calculator",
+        "tuition per credit hour",
+        "cost per class calculator",
+        "what does a class cost",
+        "college tuition breakdown"
+      ],
+      "targetQueries": [
+        "how much does one college class cost",
+        "how to calculate cost per credit hour",
+        "cost of skipping a class"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students and parents seeing what tuition buys per class",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cost per credit hour, 3-credit course tuition, cost per session, cost of a skipped class"
+        },
+        {
+          "label": "Input",
+          "value": "Tuition and fees, credits, weeks, sessions per week"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides tuition by credits and spreads a 3-credit course over its class sessions.",
+      "whoShouldUseIt": "Students, parents and advisers.",
+      "whenToUseIt": "Comparing colleges or deciding whether to skip or drop a class.",
+      "whyItIsUseful": "Seeing the price of a single class session can change attendance habits."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cost per credit",
+        "description": "Tuition divided by credits.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Course and session cost",
+        "description": "A 3-credit course and each meeting.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cost of skipping",
+        "description": "Money lost per missed class.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter tuition and fees",
+          "instruction": "Type the total for the semester.",
+          "tip": "Include mandatory fees."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter enrolled credits",
+          "instruction": "Type your credit hours.",
+          "tip": "It must be above zero."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter weeks and sessions",
+          "instruction": "Type the weeks in the semester and class sessions per week.",
+          "tip": "A common pattern is 15 weeks and 3 sessions."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the costs",
+          "instruction": "See cost per credit, per course and per session.",
+          "tip": "Compare programs fairly."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Breaks tuition into the price of a credit hour, a course and a class meeting.",
+    "calculationMethodology": "Cost per credit hour = total tuition ÷ credits. Course tuition (3 credits) = cost per credit × 3. Sessions = weeks × sessions per week. Cost per class session = course tuition ÷ sessions.",
+    "formula": {
+      "equationText": "Cost per credit = Tuition ÷ Credits",
+      "latexExpression": "c = \\frac{T}{C}",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Tuition",
+          "description": "Tuition and fees",
+          "unit": "currency"
+        },
+        {
+          "symbol": "C",
+          "name": "Credits",
+          "description": "Credit hours",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "6,500 for 15 credits",
+      "scenarioDescription": "A student pays 6,500 for 15 credits in a 15-week semester with 3 class sessions a week.",
+      "inputs": [
+        {
+          "name": "tuitionFees",
+          "label": "Tuition and fees",
+          "sampleValue": "6,500",
+          "unit": ""
+        },
+        {
+          "name": "totalCredits",
+          "label": "Enrolled credits",
+          "sampleValue": "15",
+          "unit": ""
+        },
+        {
+          "name": "weeksInSemester",
+          "label": "Weeks",
+          "sampleValue": "15",
+          "unit": ""
+        },
+        {
+          "name": "sessionsPerWeek",
+          "label": "Sessions per week",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Cost per credit hour",
+          "calculation": "6,500 ÷ 15",
+          "result": "433.33"
+        },
+        {
+          "stepIndex": 2,
+          "label": "A 3-credit course",
+          "calculation": "433.33 × 3",
+          "result": "1,300"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Sessions in the course",
+          "calculation": "15 × 3",
+          "result": "45"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost per session",
+          "calculation": "1,300 ÷ 45",
+          "result": "28.89"
+        }
+      ],
+      "finalResult": {
+        "label": "Cost per credit hour",
+        "value": "433.33 (about 28.89 per class session)"
+      },
+      "interpretation": "Each missed class costs about 29 of tuition. A 3-credit course totals 1,300."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Cost per credit varies widely by institution and residency.",
+      "goodVsBadBenchmarks": "Compare cost per credit rather than sticker price.",
+      "actionableGuidance": "Account for fees and financial aid when comparing."
+    },
+    "assumptionsAndLimitations": [
+      "Treats all credits as equal cost.",
+      "Course is assumed to be 3 credits.",
+      "Does not include books or living costs.",
+      "Fees may not scale with credits."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate cost per credit hour?",
+        "directAnswer": "Divide total tuition and fees by enrolled credit hours."
+      },
+      {
+        "question": "How much does one class session cost?",
+        "directAnswer": "Course tuition divided by the number of sessions."
+      },
+      {
+        "question": "Is a flat full-time tuition per credit?",
+        "directAnswer": "It can be lower per credit when you take more credits."
+      },
+      {
+        "question": "Do fees count?",
+        "directAnswer": "Include mandatory fees for a true cost."
+      },
+      {
+        "question": "Does this include financial aid?",
+        "directAnswer": "No, grants and scholarships are not subtracted from the cost."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "student-budget-planner",
+      "student-loan-payoff-calculator",
+      "degree-completion-calculator",
+      "college-savings-529-calculator",
+      "attendance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

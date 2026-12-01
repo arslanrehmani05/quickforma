@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pass-fail-gpa-impact-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_pass-fail-gpa-impact-calculator",
+    "recordKey": "content/tools/calculator/pass-fail-gpa-impact-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.526Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PassFailGpaImpactCalculator.tsx",
+        "fingerprintSha256": "89c0cfc251262e5cf25e3e670b3cad549413e9f6b1fe490356f9e94b359782d4",
+        "charCount": 4868,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "pass-fail-gpa-impact-calculator",
+    "name": "Pass/Fail Course Selection GPA Impact Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_pass-fail-gpa-impact-calculator",
+    "recordKey": "content/tools/calculator/pass-fail-gpa-impact-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "How taking a course pass/fail instead of for a letter grade changes your cumulative GPA",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "pass/fail",
+      "GPA impact",
+      "letter grade",
+      "credit hours",
+      "cumulative GPA",
+      "elective",
+      "pass threshold"
+    ],
+    "summaryDirectAnswer": "Enter your GPA and graded credits, the course credits, the grade you expect and the minimum passing grade, and the calculator compares your GPA with the letter grade against your GPA if you take the course pass/fail. A 3.65 GPA over 45 credits with a B- (2.7) in a 4-credit course would fall to 3.572, a change of -0.078, while pass/fail keeps it at 3.650.",
+    "seo": {
+      "title": "Pass/Fail GPA Impact Calculator | Letter vs P/F",
+      "description": "Compare your GPA with a letter grade against taking a course pass/fail, and see whether the grade meets the pass threshold. Free.",
+      "keywords": [
+        "pass fail GPA calculator",
+        "pass fail vs letter grade",
+        "does pass fail affect GPA",
+        "P/F GPA impact",
+        "elective pass fail"
+      ],
+      "targetQueries": [
+        "does pass fail affect my GPA",
+        "should I take a class pass/fail",
+        "GPA with and without a course"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students deciding whether to take an elective pass/fail",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "GPA with letter grade, GPA with pass/fail, difference, pass or fail result"
+        },
+        {
+          "label": "Input",
+          "value": "Current GPA, graded credits, course credits, expected grade points, pass threshold"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the course to your quality points under a letter grade and compares with leaving the GPA unchanged under pass/fail.",
+      "whoShouldUseIt": "College students with elective choices.",
+      "whenToUseIt": "Registration or the pass/fail deadline.",
+      "whyItIsUseful": "A pass/fail course protects your GPA from a lower grade but earns no GPA boost."
+    },
+    "keyFeatures": [
+      {
+        "title": "Two GPAs side by side",
+        "description": "With the letter grade and with pass/fail.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Difference shown",
+        "description": "The GPA change from a letter grade.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Pass check",
+        "description": "Whether the expected grade meets the threshold.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your GPA and graded credits",
+          "instruction": "Type your current cumulative GPA and graded credit hours.",
+          "tip": "Exclude pass/fail credits already earned."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the course credits",
+          "instruction": "Type the credit hours of the elective.",
+          "tip": "Courses vary from 1 to 5."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the expected grade",
+          "instruction": "Choose the letter grade you expect to earn.",
+          "tip": "Be realistic."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare the GPAs",
+          "instruction": "See which option leaves your GPA higher.",
+          "tip": "Check your school's pass/fail rules."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Helps decide between a letter grade and pass/fail.",
+    "calculationMethodology": "Current points = GPA × graded credits. GPA with letter grade = (current points + grade points × course credits) ÷ (graded credits + course credits). GPA with pass/fail = current GPA (pass/fail credits do not count). Pass if grade points ≥ the pass threshold.",
+    "formula": {
+      "equationText": "GPA = (G × C + g × c) ÷ (C + c)",
+      "latexExpression": "GPA_{new} = \\frac{GC + gc}{C + c}",
+      "variables": [
+        {
+          "symbol": "G, C",
+          "name": "Current GPA and credits",
+          "description": "Graded credits",
+          "unit": ""
+        },
+        {
+          "symbol": "g, c",
+          "name": "Course grade and credits",
+          "description": "Grade points and credit hours",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A B- in a 4-credit elective",
+      "scenarioDescription": "A student has a 3.65 GPA over 45 graded credits and expects a B- (2.7) in a 4-credit elective. A C (2.0) is required to pass.",
+      "inputs": [
+        {
+          "name": "currentGpa",
+          "label": "Current GPA",
+          "sampleValue": "3.65",
+          "unit": ""
+        },
+        {
+          "name": "completedCredits",
+          "label": "Graded credits",
+          "sampleValue": "45",
+          "unit": ""
+        },
+        {
+          "name": "courseCredits",
+          "label": "Course credits",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "projectedGrade",
+          "label": "Expected grade points",
+          "sampleValue": "2.7",
+          "unit": ""
+        },
+        {
+          "name": "passGradeThreshold",
+          "label": "Pass threshold",
+          "sampleValue": "2.0",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Current quality points",
+          "calculation": "3.65 × 45",
+          "result": "164.25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "With the letter grade",
+          "calculation": "(164.25 + 2.7 × 4) ÷ 49",
+          "result": "3.572"
+        },
+        {
+          "stepIndex": 3,
+          "label": "With pass/fail",
+          "calculation": "GPA unchanged",
+          "result": "3.650"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Difference",
+          "calculation": "3.572 − 3.65",
+          "result": "-0.078"
+        }
+      ],
+      "finalResult": {
+        "label": "GPA impact",
+        "value": "letter grade 3.572 vs pass/fail 3.650 (difference -0.078)"
+      },
+      "interpretation": "Taking the elective pass/fail protects about 0.08 of GPA. Check whether your major or scholarship allows pass/fail credits."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Large GPA changes occur when graded credits are few.",
+      "goodVsBadBenchmarks": "A P grade typically requires a C or better.",
+      "actionableGuidance": "Confirm your school's pass/fail policy and its effect on requirements."
+    },
+    "assumptionsAndLimitations": [
+      "Pass/fail credits may not count toward some requirements.",
+      "Policies on grade thresholds vary.",
+      "The pass threshold is entered by you.",
+      "Single course only."
+    ],
+    "faqs": [
+      {
+        "question": "Does pass/fail affect GPA?",
+        "directAnswer": "A passing grade usually earns credits but does not change the GPA."
+      },
+      {
+        "question": "What happens if I fail?",
+        "directAnswer": "Many schools count an F in the GPA even in pass/fail courses."
+      },
+      {
+        "question": "When should I take pass/fail?",
+        "directAnswer": "When you expect a grade below your current GPA and the course is not required."
+      },
+      {
+        "question": "Does it hurt graduate applications?",
+        "directAnswer": "It can look less rigorous in some programs."
+      },
+      {
+        "question": "Is a P the same as a C?",
+        "directAnswer": "Often a C or higher counts as a pass."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "gpa-boost-calculator",
+      "college-gpa-calculator",
+      "target-gpa-planner-calculator",
+      "academic-standing-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "middle-school-grade-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_middle-school-grade-calculator",
+    "recordKey": "content/tools/calculator/middle-school-grade-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.568Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MiddleSchoolGradeCalculator.tsx",
+        "fingerprintSha256": "74f28860be599521c42d5a21401b6636ebf7ef83124b4563fa85421ab927cc13",
+        "charCount": 6951,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "middle-school-grade-calculator",
+    "name": "Letter Grade to Percentage Scale Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_middle-school-grade-calculator",
+    "recordKey": "content/tools/calculator/middle-school-grade-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Weighted middle school grade from tests, quizzes, classwork and homework, with a letter grade and GPA point",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "middle school grade",
+      "weighted grade",
+      "tests",
+      "quizzes",
+      "homework",
+      "letter grade",
+      "grade point"
+    ],
+    "summaryDirectAnswer": "Enter each grade category with its weight and your score, and the calculator returns the overall percentage, the letter grade and the grade point. Tests (40%, 88), quizzes (25%, 92), classwork and projects (20%, 95) and homework (15%, 90) average 90.7%, an A- worth 3.7.",
+    "seo": {
+      "title": "Middle School Grade Calculator | Weighted Average",
+      "description": "Calculate a weighted middle school grade from tests, quizzes, classwork and homework with letter grade and GPA point. Free.",
+      "keywords": [
+        "middle school grade calculator",
+        "weighted grade calculator for kids",
+        "grade percentage calculator",
+        "class grade calculator",
+        "homework weight calculator"
+      ],
+      "targetQueries": [
+        "how to calculate a class grade with weights",
+        "what is my grade with tests and homework",
+        "middle school grade scale"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students and parents checking a class grade before report cards",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Weighted score, letter grade, grade point, points needed for an A"
+        },
+        {
+          "label": "Input",
+          "value": "Category names, weights and scores"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies each category score by its weight and divides by the total weight.",
+      "whoShouldUseIt": "Middle school students, parents and teachers.",
+      "whenToUseIt": "Mid-term checks and grade planning.",
+      "whyItIsUseful": "Tests count more than homework, so the weights matter."
+    },
+    "keyFeatures": [
+      {
+        "title": "Editable categories",
+        "description": "Add or remove categories.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Letter grade scale",
+        "description": "A through F with plus and minus.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Grade point",
+        "description": "The equivalent value on a 4.0 scale.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter category weights",
+          "instruction": "Type the weight of each category.",
+          "tip": "Weights come from the class syllabus."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your scores",
+          "instruction": "Type your average in each category.",
+          "tip": "Use percentages."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the overall grade",
+          "instruction": "See the weighted average and letter grade.",
+          "tip": "Compare with your report card."
+        },
+        {
+          "stepNumber": 4,
+          "title": "See how to reach an A",
+          "instruction": "The tool shows how many points an A needs.",
+          "tip": "Focus on the heaviest categories."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes a class grade from category weights.",
+    "calculationMethodology": "Weighted score = Σ(weight × score) ÷ Σweights. Letter grades: 93+ A (4.0), 90+ A- (3.7), 87+ B+ (3.3), 83+ B (3.0), 80+ B- (2.7), 77+ C+ (2.3), 73+ C (2.0), 70+ C- (1.7), 67+ D+ (1.3), 60+ D (1.0), otherwise F.",
+    "formula": {
+      "equationText": "Grade = Σ(w × s) ÷ Σw",
+      "latexExpression": "G = \\frac{\\sum w_i s_i}{\\sum w_i}",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": "Weight",
+          "description": "Category weight",
+          "unit": "%"
+        },
+        {
+          "symbol": "s",
+          "name": "Score",
+          "description": "Category score",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four categories",
+      "scenarioDescription": "A class counts tests for 40%, quizzes 25%, classwork and projects 20% and homework 15%. A student averages 88, 92, 95 and 90.",
+      "inputs": [
+        {
+          "name": "categories",
+          "label": "Categories (weight, score)",
+          "sampleValue": "Tests 40, 88; Quizzes 25, 92; Classwork 20, 95; Homework 15, 90",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Tests",
+          "calculation": "0.40 × 88",
+          "result": "35.2"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quizzes and classwork",
+          "calculation": "0.25 × 92 + 0.20 × 95",
+          "result": "23.0 + 19.0"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Homework",
+          "calculation": "0.15 × 90",
+          "result": "13.5"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Overall",
+          "calculation": "35.2 + 23.0 + 19.0 + 13.5",
+          "result": "90.7% (A-, 3.7)"
+        }
+      ],
+      "finalResult": {
+        "label": "Overall grade",
+        "value": "90.7% (A-)"
+      },
+      "interpretation": "The student is 2.3 points short of an A (93%). Raising the test average by 6 points would close the gap."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A is usually 90 or 93 and above, depending on the school.",
+      "goodVsBadBenchmarks": "Check whether your school uses plus and minus grades.",
+      "actionableGuidance": "Improve the heaviest-weighted category first."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a standard letter scale.",
+      "Weights must be positive.",
+      "Teachers may round differently.",
+      "No extra credit or drops."
+    ],
+    "faqs": [
+      {
+        "question": "How is a weighted grade calculated?",
+        "directAnswer": "Multiply each score by its weight, add them up and divide by the total weight."
+      },
+      {
+        "question": "What grade is 90.7%?",
+        "directAnswer": "A score of 90.7% is an A- on this grading scale."
+      },
+      {
+        "question": "Which category matters most?",
+        "directAnswer": "The one with the highest weight."
+      },
+      {
+        "question": "Can I add categories?",
+        "directAnswer": "Yes, add as many as your syllabus lists."
+      },
+      {
+        "question": "Is the scale the same at every school?",
+        "directAnswer": "No, grade thresholds vary between schools and districts."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "weighted-grade-calculator",
+      "test-score-percentage-calculator",
+      "assignment-weight-calculator",
+      "marks-percentage-converter",
+      "semester-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

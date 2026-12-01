@@ -1,0 +1,287 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "high-school-credit-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_high-school-credit-calculator",
+    "recordKey": "content/tools/calculator/high-school-credit-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.559Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HighSchoolCreditCalculator.tsx",
+        "fingerprintSha256": "c4ced0954472ede6ac47ec6d2654bce5d42ecab326704580dbaeb091fc921b75",
+        "charCount": 5174,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "high-school-credit-calculator",
+    "name": "High School Diploma Credit Completion Tracker",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_high-school-credit-calculator",
+    "recordKey": "content/tools/calculator/high-school-credit-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "High school diploma credit progress by subject against a graduation goal",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "high school credits",
+      "graduation requirements",
+      "credit tracker",
+      "diploma",
+      "Carnegie units",
+      "electives",
+      "progress"
+    ],
+    "summaryDirectAnswer": "Enter your credits in English, math, science, social studies, foreign language, PE/health and electives along with the total credits needed to graduate, and the calculator returns your total, the remaining credits and the percentage complete. 20 credits earned against a 24-credit goal leaves 4 to go, 83.3% complete.",
+    "seo": {
+      "title": "High School Credit Calculator | Graduation Tracker",
+      "description": "Track high school credits by subject against a 24-credit diploma goal and see remaining credits and progress. Free and private.",
+      "keywords": [
+        "high school credit calculator",
+        "graduation credits tracker",
+        "how many credits to graduate high school",
+        "diploma credit requirements",
+        "credit progress"
+      ],
+      "targetQueries": [
+        "how many credits do I need to graduate high school",
+        "high school credit tracker",
+        "remaining credits for graduation"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "High school students and parents tracking graduation progress",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Credits completed, remaining credits, percent complete"
+        },
+        {
+          "label": "Input",
+          "value": "Credits by subject and the graduation goal"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds credits across seven categories and compares with the graduation total.",
+      "whoShouldUseIt": "High school students, parents and counselors.",
+      "whenToUseIt": "Planning schedules each year.",
+      "whyItIsUseful": "Missing a subject requirement can delay graduation even if the total is enough."
+    },
+    "keyFeatures": [
+      {
+        "title": "Seven categories",
+        "description": "English, math, science, social studies, language, PE/health and electives.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Remaining credits",
+        "description": "What is left to earn.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Percent complete",
+        "description": "Progress toward the goal.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter credits by subject",
+          "instruction": "Type credits earned in each category.",
+          "tip": "Half credits are fine."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the graduation goal",
+          "instruction": "Type the total your district requires, often 24.",
+          "tip": "Check your handbook."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read progress",
+          "instruction": "See total credits and percentage complete.",
+          "tip": "Compare each subject with its requirement."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Plan remaining courses",
+          "instruction": "Fill the subjects that are short.",
+          "tip": "Talk to your counselor."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how close you are to graduating.",
+    "calculationMethodology": "Completed credits = sum of the seven categories (negative entries treated as zero). Remaining = goal − completed (not below zero). Progress % = completed ÷ goal × 100.",
+    "formula": {
+      "equationText": "Progress = Completed ÷ Goal × 100",
+      "latexExpression": "P = \\frac{C}{G}\\times 100",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Completed credits",
+          "description": "Credits earned",
+          "unit": "credits"
+        },
+        {
+          "symbol": "G",
+          "name": "Goal",
+          "description": "Credits required",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Heading into senior year",
+      "scenarioDescription": "A student has 3.5 English, 3.0 math, 3.0 science, 2.5 social studies, 2.0 language, 1.5 PE and health and 4.5 elective credits toward a 24-credit diploma.",
+      "inputs": [
+        {
+          "name": "englishCredits",
+          "label": "English",
+          "sampleValue": "3.5",
+          "unit": ""
+        },
+        {
+          "name": "mathCredits",
+          "label": "Math",
+          "sampleValue": "3.0",
+          "unit": ""
+        },
+        {
+          "name": "scienceCredits",
+          "label": "Science",
+          "sampleValue": "3.0",
+          "unit": ""
+        },
+        {
+          "name": "socialStudiesCredits",
+          "label": "Social studies",
+          "sampleValue": "2.5",
+          "unit": ""
+        },
+        {
+          "name": "foreignLangCredits",
+          "label": "Foreign language",
+          "sampleValue": "2.0",
+          "unit": ""
+        },
+        {
+          "name": "peHealthCredits",
+          "label": "PE and health",
+          "sampleValue": "1.5",
+          "unit": ""
+        },
+        {
+          "name": "electivesCredits",
+          "label": "Electives",
+          "sampleValue": "4.5",
+          "unit": ""
+        },
+        {
+          "name": "graduationGoal",
+          "label": "Goal",
+          "sampleValue": "24",
+          "unit": "credits"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Completed credits",
+          "calculation": "3.5 + 3 + 3 + 2.5 + 2 + 1.5 + 4.5",
+          "result": "20"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Remaining",
+          "calculation": "24 − 20",
+          "result": "4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Percent complete",
+          "calculation": "20 ÷ 24",
+          "result": "83.3%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Typical senior year",
+          "calculation": "about 6 to 7 credits",
+          "result": "enough to finish"
+        }
+      ],
+      "finalResult": {
+        "label": "Credits completed",
+        "value": "20 of 24 (83.3%)"
+      },
+      "interpretation": "Four credits remain, which is less than one year of coursework. The student should confirm that English still has its required fourth credit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many diplomas require 22 to 26 credits.",
+      "goodVsBadBenchmarks": "Subject minimums matter as much as the total.",
+      "actionableGuidance": "Check subject-specific requirements with your counselor."
+    },
+    "assumptionsAndLimitations": [
+      "Subject minimums are not enforced here.",
+      "Credit rules differ by district and state.",
+      "Uses simple addition.",
+      "Dual-credit courses may count differently."
+    ],
+    "faqs": [
+      {
+        "question": "How many credits do I need to graduate?",
+        "directAnswer": "Often 22 to 26, depending on your district."
+      },
+      {
+        "question": "What counts as one credit?",
+        "directAnswer": "A full-year course is typically one credit."
+      },
+      {
+        "question": "Do electives count?",
+        "directAnswer": "Yes, toward the total and sometimes with limits."
+      },
+      {
+        "question": "Can I earn half credits?",
+        "directAnswer": "Yes, semester courses usually earn half a credit."
+      },
+      {
+        "question": "Who confirms graduation eligibility?",
+        "directAnswer": "Your school counselor or registrar."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "high-school-gpa-calculator",
+      "honors-ap-ib-gpa-calculator",
+      "degree-completion-calculator",
+      "ncaa-core-gpa-calculator",
+      "class-rank-percentile-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

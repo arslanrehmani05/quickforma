@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "shopify-pos-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_shopify-pos-fee-calculator",
+    "recordKey": "content/tools/calculator/shopify-pos-fee-calculator.json",
+    "generatedAt": "2026-12-01T05:05:48.542Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ShopifyPosFeeCalculator.tsx",
+        "fingerprintSha256": "f4cfc7202ee4736f3400c4865e384b9d4d81f2128dcc33f9de7f7ef030cc3242",
+        "charCount": 5312,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "shopify-pos-fee-calculator",
+    "name": "Shopify POS In-Person Card Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_shopify-pos-fee-calculator",
+    "recordKey": "content/tools/calculator/shopify-pos-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Shopify POS in-person card rates by plan plus POS Pro software cost, as a monthly total and effective rate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Shopify POS",
+      "in-person card rate",
+      "Shopify plan",
+      "POS Pro",
+      "processing fees",
+      "effective fee",
+      "retail sales"
+    ],
+    "summaryDirectAnswer": "Enter monthly retail sales, the average ticket, the Shopify plan and the number of POS Pro locations, and the calculator returns the card fees, the software cost and the total effective rate. 35,000 of sales on the Shopify plan (2.5%) plus one POS Pro location (89) costs 964 a month, an effective 2.75%.",
+    "seo": {
+      "title": "Shopify POS Fee Calculator | In-Person Rates",
+      "description": "Calculate Shopify POS in-person processing fees by plan with POS Pro software cost and effective rate. Free and private.",
+      "keywords": [
+        "Shopify POS fee calculator",
+        "Shopify in person rates",
+        "Shopify plan comparison",
+        "POS Pro cost",
+        "retail card fees"
+      ],
+      "targetQueries": [
+        "how much does Shopify POS cost",
+        "Shopify plan in-person card rate",
+        "is Shopify POS Pro worth it"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payments",
+      "bestFor": "Retailers choosing a Shopify plan and POS setup",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Transactions, processing fees, POS software fee, total monthly cost, effective rate"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly retail sales, average ticket, plan, POS Pro locations"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the plan's in-person rate to sales and adds POS Pro cost per location.",
+      "whoShouldUseIt": "Shopify retailers and pop-up sellers.",
+      "whenToUseIt": "When choosing or changing your Shopify plan.",
+      "whyItIsUseful": "Higher plans have lower card rates but cost more per month."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three plans",
+        "description": "Basic, Shopify and Advanced rates.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "POS Pro cost",
+        "description": "Per-location software fee.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Effective rate",
+        "description": "All costs as a share of sales.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter monthly retail sales",
+          "instruction": "Type in-person card sales.",
+          "tip": "Use recent months."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the average ticket",
+          "instruction": "Type the typical receipt.",
+          "tip": "Used for transaction count."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Choose the plan",
+          "instruction": "Pick Basic, Shopify or Advanced.",
+          "tip": "Plan subscription cost is not included."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter POS Pro locations",
+          "instruction": "Type locations on POS Pro.",
+          "tip": "Each adds a monthly fee."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates monthly in-person selling costs on Shopify.",
+    "calculationMethodology": "Transactions = monthly sales ÷ ticket. Processing fees = sales × plan rate (Basic 2.7%, Shopify 2.5%, Advanced 2.4%). POS software = locations × 89. Total = fees + software. Effective rate = total ÷ sales × 100.",
+    "formula": {
+      "equationText": "Total = Sales × Rate + Locations × 89",
+      "latexExpression": "C = Sr + 89L",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Sales",
+          "description": "Monthly",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Rate",
+          "description": "Plan in-person rate",
+          "unit": "%"
+        },
+        {
+          "symbol": "L",
+          "name": "Locations",
+          "description": "POS Pro locations",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "35,000 of retail sales",
+      "scenarioDescription": "A shop takes 35,000 a month in person with a 55 average ticket on the Shopify plan with one POS Pro location.",
+      "inputs": [
+        {
+          "name": "monthlyRetailSales",
+          "label": "Monthly retail sales",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "avgTicketSize",
+          "label": "Average ticket",
+          "sampleValue": "55.00",
+          "unit": ""
+        },
+        {
+          "name": "planTier",
+          "label": "Plan",
+          "sampleValue": "Shopify",
+          "unit": ""
+        },
+        {
+          "name": "posProCount",
+          "label": "POS Pro locations",
+          "sampleValue": "1",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Transactions",
+          "calculation": "35,000 ÷ 55",
+          "result": "636"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Processing fees",
+          "calculation": "35,000 × 2.5%",
+          "result": "875"
+        },
+        {
+          "stepIndex": 3,
+          "label": "POS Pro software",
+          "calculation": "1 × 89",
+          "result": "89"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total and effective rate",
+          "calculation": "875 + 89; ÷ 35,000",
+          "result": "964; 2.75%"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly in-person cost",
+        "value": "964 (2.75% of sales)"
+      },
+      "interpretation": "Moving to the Advanced plan would save 0.1% of sales (35) a month on card fees but costs more in subscription fees, which the tool does not include."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Higher plans lower card rates by a few tenths of a percent.",
+      "goodVsBadBenchmarks": "Include the plan subscription when comparing.",
+      "actionableGuidance": "Add the plan subscription fee to compare plans fairly."
+    },
+    "assumptionsAndLimitations": [
+      "Fee rates built into this tool are examples and change over time; check the provider's current pricing before relying on a result.",
+      "Plan subscription fees are not included.",
+      "Online and international rates differ.",
+      "Assumes all sales are card payments."
+    ],
+    "faqs": [
+      {
+        "question": "How much does Shopify POS charge?",
+        "directAnswer": "In this tool card rates are 2.7%, 2.5% and 2.4% by plan, plus 89 per POS Pro location."
+      },
+      {
+        "question": "Do I need POS Pro?",
+        "directAnswer": "Only for advanced retail features."
+      },
+      {
+        "question": "Do higher plans save money?",
+        "directAnswer": "Only if sales are high enough to offset the subscription."
+      },
+      {
+        "question": "Are online rates different?",
+        "directAnswer": "Yes, online and international card rates are usually higher than in-person rates."
+      },
+      {
+        "question": "Does this include taxes?",
+        "directAnswer": "No, sales tax and income tax are not part of this calculation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "square-pos-processing-fee-calculator",
+      "credit-card-processing-savings-calculator",
+      "klarna-afterpay-fee-calculator",
+      "break-even-revenue-calculator",
+      "fulfillment-cost-per-order-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

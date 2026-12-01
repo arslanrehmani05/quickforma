@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "employee-retention-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_employee-retention-rate-calculator",
+    "recordKey": "content/tools/calculator/employee-retention-rate-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.733Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EmployeeRetentionRateCalculator.tsx",
+        "fingerprintSha256": "69efa8247f07070f0bf7c8aaceb1b316041ef147d5436696a006c3b08aeecf23",
+        "charCount": 3502,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "employee-retention-rate-calculator",
+    "name": "Employee Retention Rate & Average Tenure Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_employee-retention-rate-calculator",
+    "recordKey": "content/tools/calculator/employee-retention-rate-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Annual employee retention rate, departures and the cost of turnover",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "employee retention",
+      "turnover",
+      "departures",
+      "replacement cost",
+      "headcount",
+      "retention rate",
+      "attrition"
+    ],
+    "summaryDirectAnswer": "Enter the headcount at the start of the year, how many of those employees remain and the average replacement cost, and the calculator returns the retention rate, the departures and the turnover cost. 138 of 150 employees remaining is a 92% retention rate with 12 departures costing 222,000 at 18,500 each.",
+    "seo": {
+      "title": "Employee Retention Rate Calculator | Turnover Cost",
+      "description": "Calculate the employee retention rate, number of departures and the cost of turnover for the year. Free, private and instant.",
+      "keywords": [
+        "employee retention rate calculator",
+        "turnover cost calculator",
+        "attrition rate",
+        "how to calculate retention rate",
+        "cost of employee turnover"
+      ],
+      "targetQueries": [
+        "how to calculate employee retention rate",
+        "cost of replacing an employee",
+        "what is a good retention rate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR",
+      "bestFor": "HR teams tracking retention and quantifying turnover",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Retention rate, departures, total turnover cost"
+        },
+        {
+          "label": "Input",
+          "value": "Headcount at start of year, employees remaining from that group, replacement cost per employee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides remaining original employees by starting headcount and prices the departures.",
+      "whoShouldUseIt": "HR managers, executives and people analysts.",
+      "whenToUseIt": "Annual reviews and retention planning.",
+      "whyItIsUseful": "Turnover is a major hidden cost."
+    },
+    "keyFeatures": [
+      {
+        "title": "Retention rate",
+        "description": "Share of the starting team that stayed.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Departures",
+        "description": "How many employees left during the year.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Turnover cost",
+        "description": "Departures times replacement cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter starting headcount",
+          "instruction": "Type employees at the start of the year.",
+          "tip": "Use a clear date."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter employees remaining",
+          "instruction": "Type how many of those same employees are still employed.",
+          "tip": "Exclude new hires."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter replacement cost",
+          "instruction": "Type the average cost to replace an employee.",
+          "tip": "Include hiring, onboarding and lost productivity."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rate and cost",
+          "instruction": "Compare with industry benchmarks.",
+          "tip": "Segment by team to find hotspots."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how well a company keeps its people.",
+    "calculationMethodology": "Retention rate = employees remaining from the start ÷ headcount at start × 100. Departures = start − remaining. Turnover cost = departures × average replacement cost.",
+    "formula": {
+      "equationText": "Retention = Remaining ÷ Starting headcount × 100",
+      "latexExpression": "R = \\frac{N_r}{N_s}\\times 100",
+      "variables": [
+        {
+          "symbol": "Ns",
+          "name": "Starting headcount",
+          "description": "Employees at start",
+          "unit": "count"
+        },
+        {
+          "symbol": "Nr",
+          "name": "Remaining",
+          "description": "Still employed",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "150 employees",
+      "scenarioDescription": "A company starts the year with 150 employees and 138 of them are still there at year end. Replacing a worker costs about 18,500.",
+      "inputs": [
+        {
+          "name": "headcountAtStart",
+          "label": "Headcount at start",
+          "sampleValue": "150",
+          "unit": ""
+        },
+        {
+          "name": "employeesRemainingFromStart",
+          "label": "Remaining from start",
+          "sampleValue": "138",
+          "unit": ""
+        },
+        {
+          "name": "averageReplacementCostPerEmployee",
+          "label": "Replacement cost",
+          "sampleValue": "18,500",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Retention rate",
+          "calculation": "138 ÷ 150",
+          "result": "92%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Departures",
+          "calculation": "150 − 138",
+          "result": "12"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Turnover cost",
+          "calculation": "12 × 18,500",
+          "result": "222,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Turnover rate",
+          "calculation": "12 ÷ 150",
+          "result": "8%"
+        }
+      ],
+      "finalResult": {
+        "label": "Retention rate",
+        "value": "92% (12 departures costing 222,000)"
+      },
+      "interpretation": "A 92% retention rate is healthy, yet the 12 departures still cost about 222,000, so even small improvements pay."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Average annual retention is often 80% to 90% depending on industry.",
+      "goodVsBadBenchmarks": "Replacement costs commonly range from half to two times annual salary.",
+      "actionableGuidance": "Find the reasons people leave through exit interviews."
+    },
+    "assumptionsAndLimitations": [
+      "Excludes new hires from the calculation.",
+      "Replacement cost is an estimate.",
+      "Does not separate voluntary from involuntary exits.",
+      "Annual snapshot only."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate employee retention rate?",
+        "directAnswer": "Divide employees who stayed by the starting headcount."
+      },
+      {
+        "question": "What is a good retention rate?",
+        "directAnswer": "Often 85% to 90% or higher."
+      },
+      {
+        "question": "What counts toward replacement cost?",
+        "directAnswer": "Recruiting, onboarding and lost productivity."
+      },
+      {
+        "question": "What is turnover rate?",
+        "directAnswer": "The share of employees who left: 100% minus retention."
+      },
+      {
+        "question": "Should I exclude layoffs?",
+        "directAnswer": "You can separate voluntary and involuntary exits."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "customer-retention-rate-calculator",
+      "tenant-turnover-cost-calculator",
+      "employee-absence-rate-calculator",
+      "training-roi-calculator",
+      "full-time-equivalent-fte-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

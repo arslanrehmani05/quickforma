@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "property-management-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_property-management-fee-calculator",
+    "recordKey": "content/tools/calculator/property-management-fee-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.568Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PropertyManagementFeeCalculator.tsx",
+        "fingerprintSha256": "e00b8daf0e0deade3d7109d163343dc0ac39a779acad38ca4b3a4b291bd7a672",
+        "charCount": 4916,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "property-management-fee-calculator",
+    "name": "Monthly Property Manager Fee & Net Payout",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_property-management-fee-calculator",
+    "recordKey": "content/tools/calculator/property-management-fee-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Property management cost: monthly percentage fee, tenant placement fee and maintenance markups, with net owner payout",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "property management fee",
+      "management percentage",
+      "tenant placement fee",
+      "maintenance markup",
+      "net owner payout",
+      "effective fee",
+      "rental income"
+    ],
+    "summaryDirectAnswer": "Enter the monthly rent, the management fee percentage, the tenant placement fee and any maintenance markup, and the calculator returns the annual management cost, the effective fee rate and the net annual payout to the owner. A 3,200 rent with an 8% fee, a 1,200 placement fee and 350 of markups costs 4,622 a year, an effective 12.0%, leaving 33,778.",
+    "seo": {
+      "title": "Property Management Fee Calculator | Net Payout",
+      "description": "Calculate property management fees, effective cost percentage and net annual owner payout from rent, fee percentage and extras. Free.",
+      "keywords": [
+        "property management fee calculator",
+        "property manager cost",
+        "management fee percentage",
+        "rental net payout",
+        "is property management worth it"
+      ],
+      "targetQueries": [
+        "how much does property management cost",
+        "property management fee 8 percent",
+        "effective cost of a property manager"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Landlords comparing property management quotes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Monthly fee, annual management cost, effective fee %, net annual payout"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly rent, management fee %, tenant placement fee, annual maintenance markup"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the monthly percentage, one-time placement fee and maintenance surcharges and compares with gross rent.",
+      "whoShouldUseIt": "Landlords, investors and prospective owners.",
+      "whenToUseIt": "Choosing between self-managing and hiring a manager.",
+      "whyItIsUseful": "The headline percentage is often lower than the all-in cost."
+    },
+    "keyFeatures": [
+      {
+        "title": "Effective fee rate",
+        "description": "All costs as a share of annual rent.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net owner payout",
+        "description": "What you keep after management.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Fee breakdown",
+        "description": "Monthly, placement and markups.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the rent",
+          "instruction": "Type the monthly rent collected.",
+          "tip": "Use contract rent."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the fee percentage",
+          "instruction": "Type the monthly management percentage.",
+          "tip": "Typical rates are 6% to 12%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter placement and markups",
+          "instruction": "Type the tenant placement fee per lease and annual maintenance surcharges.",
+          "tip": "Read the contract for both."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the effective fee",
+          "instruction": "Compare with your time cost of self-managing.",
+          "tip": "Ask what services are included."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the true cost of professional property management.",
+    "calculationMethodology": "Annual rent = monthly rent × 12. Monthly fee = rent × fee %. Annual ongoing fees = monthly fee × 12. Total annual cost = ongoing fees + placement fee + maintenance markups. Net payout = annual rent − total cost. Effective fee = total cost ÷ annual rent × 100.",
+    "formula": {
+      "equationText": "Effective fee = (Fee × 12 + Placement + Markups) ÷ Annual rent",
+      "latexExpression": "f_{eff} = \\frac{12 f R + P + M}{12 R}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Monthly rent",
+          "description": "Rent collected",
+          "unit": "currency"
+        },
+        {
+          "symbol": "f",
+          "name": "Fee rate",
+          "description": "Management %",
+          "unit": "%"
+        },
+        {
+          "symbol": "P",
+          "name": "Placement fee",
+          "description": "Per lease",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 3,200 a month rental",
+      "scenarioDescription": "A manager charges 8% of rent, a 1,200 tenant placement fee and about 350 a year in maintenance markups on a 3,200 rental.",
+      "inputs": [
+        {
+          "name": "monthlyRent",
+          "label": "Monthly rent",
+          "sampleValue": "3,200",
+          "unit": ""
+        },
+        {
+          "name": "managementFeePercent",
+          "label": "Management fee",
+          "sampleValue": "8",
+          "unit": "%"
+        },
+        {
+          "name": "tenantPlacementFee",
+          "label": "Tenant placement fee",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "annualMaintenanceMarkup",
+          "label": "Maintenance markup",
+          "sampleValue": "350",
+          "unit": "per year"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly fee",
+          "calculation": "3,200 × 8%",
+          "result": "256"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual ongoing fees",
+          "calculation": "256 × 12",
+          "result": "3,072"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total annual cost",
+          "calculation": "3,072 + 1,200 + 350",
+          "result": "4,622"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net payout and effective fee",
+          "calculation": "38,400 − 4,622; 4,622 ÷ 38,400",
+          "result": "33,778; 12.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Effective management cost",
+        "value": "12.0% of rent (4,622 a year)"
+      },
+      "interpretation": "The extras push the cost from 8% to about 12%. Ask whether the placement fee applies each year or only when the tenant changes."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Management fees are commonly 6% to 12% of monthly rent.",
+      "goodVsBadBenchmarks": "Placement fees are often half to one month of rent.",
+      "actionableGuidance": "Compare quotes on total annual cost, not just the percentage."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes one placement fee per year.",
+      "Other fees (renewals, inspections) are not included.",
+      "Rent is assumed fully collected.",
+      "Vacancy is not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How much do property managers charge?",
+        "directAnswer": "Often 6% to 12% of monthly rent plus placement fees."
+      },
+      {
+        "question": "What is a tenant placement fee?",
+        "directAnswer": "A one-time fee to find and screen a tenant."
+      },
+      {
+        "question": "Is property management worth it?",
+        "directAnswer": "It depends on your time, distance and number of units."
+      },
+      {
+        "question": "What is the effective fee?",
+        "directAnswer": "All management costs divided by annual rent."
+      },
+      {
+        "question": "Are maintenance markups common?",
+        "directAnswer": "Some managers add a markup to repair invoices."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "operating-expense-ratio-calculator",
+      "tenant-turnover-cost-calculator",
+      "rental-property-roi-calculator",
+      "cap-rate-calculator",
+      "vacancy-rate-loss-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

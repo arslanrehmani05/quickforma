@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "klarna-afterpay-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_klarna-afterpay-fee-calculator",
+    "recordKey": "content/tools/calculator/klarna-afterpay-fee-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.646Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/KlarnaAfterpayFeeCalculator.tsx",
+        "fingerprintSha256": "f20e164108d942a14f12ab42b9c760a87ffd120ed084b026f8ac0852561bbcaa",
+        "charCount": 5502,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "klarna-afterpay-fee-calculator",
+    "name": "Buy Now Pay Later (BNPL) Merchant Fee Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_klarna-afterpay-fee-calculator",
+    "recordKey": "content/tools/calculator/klarna-afterpay-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Buy now, pay later merchant fees: fee per order, net payout, margin and monthly fee total by provider",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "BNPL",
+      "Klarna fee",
+      "Afterpay fee",
+      "merchant fee",
+      "buy now pay later",
+      "net payout",
+      "order value"
+    ],
+    "summaryDirectAnswer": "Choose a BNPL provider and enter the average order value, monthly BNPL volume and product cost, and the calculator returns the fee per order, the payout, the margin and the monthly fees. Using the tool's 5.99% plus 0.30 Klarna rate on a 140 order, the fee is 8.69 (6.20%), the payout 131.31 and the net margin 61.7% after a 45 product cost.",
+    "seo": {
+      "title": "BNPL Fee Calculator | Klarna, Afterpay, Affirm",
+      "description": "Compare merchant fees for Klarna, Afterpay, Affirm and Sezzle: fee per order, net payout, margin and monthly cost. Free.",
+      "keywords": [
+        "Klarna fee calculator",
+        "Afterpay merchant fee",
+        "BNPL fee calculator",
+        "buy now pay later cost",
+        "Affirm merchant fee"
+      ],
+      "targetQueries": [
+        "how much does Klarna charge merchants",
+        "is BNPL worth the fee",
+        "Afterpay merchant fees"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payments",
+      "bestFor": "Merchants weighing the cost of offering buy now, pay later",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Fee per order, effective fee %, net payout, net profit and margin, monthly fees"
+        },
+        {
+          "label": "Input",
+          "value": "Provider, average order value, monthly BNPL volume, product cost"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a percentage and fixed fee for the chosen provider to the order and projects monthly cost.",
+      "whoShouldUseIt": "Ecommerce merchants and finance teams.",
+      "whenToUseIt": "Deciding whether to add BNPL at checkout.",
+      "whyItIsUseful": "BNPL fees are higher than card fees; the question is whether conversion gains cover them."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four providers",
+        "description": "Klarna, Afterpay, Affirm and Sezzle rates.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Margin after fees",
+        "description": "Net profit per order and margin.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Monthly fee total",
+        "description": "Projected from your BNPL volume.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the provider",
+          "instruction": "Select a BNPL provider.",
+          "tip": "Rates differ slightly."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter order value and cost",
+          "instruction": "Type average order value and product cost.",
+          "tip": "Use typical BNPL orders."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter monthly volume",
+          "instruction": "Type expected BNPL sales per month.",
+          "tip": "Used for monthly fees."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the economics",
+          "instruction": "Compare margin with your card margin.",
+          "tip": "Weigh against conversion uplift."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Prices the merchant cost of buy now, pay later.",
+    "calculationMethodology": "Fee per order = order value × provider % + fixed fee (Klarna 5.99% + 0.30, Afterpay 6.00% + 0.30, Affirm 5.99% + 0, Sezzle 6.00% + 0.30). Net payout = order − fee. Effective fee % = fee ÷ order. Net profit per order = payout − product cost. Monthly orders = volume ÷ order value; monthly fees = orders × fee.",
+    "formula": {
+      "equationText": "Fee = Order × % + Fixed",
+      "latexExpression": "F = Op + f",
+      "variables": [
+        {
+          "symbol": "O",
+          "name": "Order value",
+          "description": "Average order",
+          "unit": "currency"
+        },
+        {
+          "symbol": "p",
+          "name": "Fee %",
+          "description": "Provider rate",
+          "unit": "%"
+        },
+        {
+          "symbol": "f",
+          "name": "Fixed fee",
+          "description": "Per order",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 140 Klarna order",
+      "scenarioDescription": "A store sells a 140 item through Klarna with 25,000 of monthly BNPL volume. The product costs 45.",
+      "inputs": [
+        {
+          "name": "provider",
+          "label": "Provider",
+          "sampleValue": "Klarna",
+          "unit": ""
+        },
+        {
+          "name": "orderValue",
+          "label": "Order value",
+          "sampleValue": "140",
+          "unit": ""
+        },
+        {
+          "name": "monthlyVolume",
+          "label": "Monthly BNPL volume",
+          "sampleValue": "25,000",
+          "unit": ""
+        },
+        {
+          "name": "productCost",
+          "label": "Product cost",
+          "sampleValue": "45",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Fee per order",
+          "calculation": "140 × 5.99% + 0.30",
+          "result": "8.69"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net payout",
+          "calculation": "140 − 8.69",
+          "result": "131.31"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net profit and margin",
+          "calculation": "131.31 − 45; ÷ 140",
+          "result": "86.31; 61.7%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly orders and fees",
+          "calculation": "25,000 ÷ 140; × 8.686",
+          "result": "178.6; 1,551"
+        }
+      ],
+      "finalResult": {
+        "label": "Fee per order",
+        "value": "8.69 (6.20% of the order; 1,551 a month)"
+      },
+      "interpretation": "BNPL costs more than a typical card (about 3%), so it pays only if it raises conversion or average order value enough."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "BNPL merchant fees typically run 4% to 8% plus a fixed fee.",
+      "goodVsBadBenchmarks": "Compare with card processing at about 2.5% to 3%.",
+      "actionableGuidance": "Test BNPL on a subset of products to measure uplift."
+    },
+    "assumptionsAndLimitations": [
+      "Fee rates built into this tool are examples and change over time; check the provider's current pricing before relying on a result.",
+      "Fees may vary by merchant agreement.",
+      "Conversion uplift is not modelled.",
+      "Refunds are not included."
+    ],
+    "faqs": [
+      {
+        "question": "How much does Klarna charge merchants?",
+        "directAnswer": "The tool uses 5.99% plus 0.30 per order; actual rates vary."
+      },
+      {
+        "question": "Is BNPL cheaper than cards?",
+        "directAnswer": "No, merchant fees are usually higher."
+      },
+      {
+        "question": "Why offer BNPL?",
+        "directAnswer": "It can lift conversion and order value."
+      },
+      {
+        "question": "Who bears the risk of non-payment?",
+        "directAnswer": "Typically the provider, but check your agreement."
+      },
+      {
+        "question": "Are fees tax deductible?",
+        "directAnswer": "Merchant fees are generally a business expense."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "credit-card-processing-savings-calculator",
+      "square-pos-processing-fee-calculator",
+      "shopify-pos-fee-calculator",
+      "ecommerce-conversion-rate-calculator",
+      "free-shipping-threshold-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

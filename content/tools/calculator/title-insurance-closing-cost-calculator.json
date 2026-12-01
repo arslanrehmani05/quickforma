@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "title-insurance-closing-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_title-insurance-closing-cost-calculator",
+    "recordKey": "content/tools/calculator/title-insurance-closing-cost-calculator.json",
+    "generatedAt": "2026-12-01T05:05:48.539Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TitleInsuranceClosingCostCalculator.tsx",
+        "fingerprintSha256": "05ee68d5b59f2dea7e24945a8fa0d6755f89ed53177f6d246bf55cae7b09faaa",
+        "charCount": 5429,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "title-insurance-closing-cost-calculator",
+    "name": "Buyer & Seller Closing Cost Breakdown",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_title-insurance-closing-cost-calculator",
+    "recordKey": "content/tools/calculator/title-insurance-closing-cost-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:mortgage-financing",
+    "pillar": "real-estate",
+    "primaryTopic": "Title insurance and settlement costs: owner's policy premium, simultaneous lender's policy, escrow fees and total as a share of price",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "title insurance",
+      "closing costs",
+      "owner's policy",
+      "lender's policy",
+      "escrow fee",
+      "settlement fee",
+      "title search"
+    ],
+    "summaryDirectAnswer": "Enter the purchase price, the owner's title rate per thousand, the simultaneous lender's policy fee, the settlement fee and the title search fee, and the calculator returns the total title and settlement cost. On a 375,000 purchase at 5.25 per thousand the owner's policy costs 1,968.75 and the total is 3,143.75, 0.84% of the price.",
+    "seo": {
+      "title": "Title Insurance & Closing Cost Calculator",
+      "description": "Estimate title insurance premium and settlement fees: owner's policy, lender's policy, escrow and title search. Free and private.",
+      "keywords": [
+        "title insurance calculator",
+        "closing cost calculator",
+        "owner's title policy cost",
+        "escrow fee estimate",
+        "settlement costs"
+      ],
+      "targetQueries": [
+        "how much is title insurance",
+        "title insurance rate per thousand",
+        "closing costs for a home purchase"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Home buyers and agents estimating title and escrow costs",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Owner's policy premium, total title and escrow cost, closing cost ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Purchase price, rate per thousand, lender's policy fee, settlement fee, title search fee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a rate per thousand to the price and adds the other title and settlement fees.",
+      "whoShouldUseIt": "Home buyers, sellers and real estate agents.",
+      "whenToUseIt": "When budgeting for the costs due at closing.",
+      "whyItIsUseful": "Title costs vary by state and are a meaningful part of closing costs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Owner's policy premium",
+        "description": "Rate per thousand times price.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "All title and escrow fees",
+        "description": "Simultaneous policy, settlement and search.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Share of price",
+        "description": "Total as a percentage of purchase price.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the purchase price",
+          "instruction": "Type the price of the home.",
+          "tip": "Use the contract price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the owner's rate",
+          "instruction": "Type the rate per 1,000 of price.",
+          "tip": "Rates are set by state or insurer."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the other fees",
+          "instruction": "Type the simultaneous lender's policy, settlement and title search fees.",
+          "tip": "Use your loan estimate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the total",
+          "instruction": "Compare with your loan estimate.",
+          "tip": "Ask who pays which fee in your area."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates title and settlement costs at closing.",
+    "calculationMethodology": "Owner's policy premium = purchase price ÷ 1,000 × rate per thousand. Total title and escrow cost = owner's premium + lender's simultaneous fee + settlement fee + title search fee. Ratio = total ÷ purchase price × 100.",
+    "formula": {
+      "equationText": "Owner's premium = Price ÷ 1,000 × Rate",
+      "latexExpression": "P = \\frac{Price}{1000} r",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Rate per thousand",
+          "description": "Premium rate",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 375,000 home",
+      "scenarioDescription": "A buyer purchases a home for 375,000 with a 300,000 loan. The owner's rate is 5.25 per 1,000, the simultaneous lender's policy is 175, the settlement fee is 650 and the search fee is 350.",
+      "inputs": [
+        {
+          "name": "purchasePrice",
+          "label": "Purchase price",
+          "sampleValue": "375,000",
+          "unit": ""
+        },
+        {
+          "name": "ownersRatePerThousand",
+          "label": "Owner's rate per 1,000",
+          "sampleValue": "5.25",
+          "unit": ""
+        },
+        {
+          "name": "lendersSimultaneousRate",
+          "label": "Simultaneous lender's policy",
+          "sampleValue": "175",
+          "unit": ""
+        },
+        {
+          "name": "settlementClosingFee",
+          "label": "Settlement fee",
+          "sampleValue": "650",
+          "unit": ""
+        },
+        {
+          "name": "titleSearchAndExamFee",
+          "label": "Title search and exam",
+          "sampleValue": "350",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Owner's policy",
+          "calculation": "375 × 5.25",
+          "result": "1,968.75"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Other fees",
+          "calculation": "175 + 650 + 350",
+          "result": "1,175"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total",
+          "calculation": "1,968.75 + 1,175",
+          "result": "3,143.75"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Share of price",
+          "calculation": "3,143.75 ÷ 375,000",
+          "result": "0.84%"
+        }
+      ],
+      "finalResult": {
+        "label": "Total title and settlement cost",
+        "value": "3,143.75 (0.84% of price)"
+      },
+      "interpretation": "Title and settlement fees are a small part of total closing costs, which typically also include lender fees, taxes and prepaids."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Title insurance often costs 0.5% to 1% of the purchase price, depending on the state.",
+      "goodVsBadBenchmarks": "Ask about reissue and simultaneous discounts.",
+      "actionableGuidance": "Compare title company quotes where shopping is allowed."
+    },
+    "assumptionsAndLimitations": [
+      "Rates are set by state and insurer.",
+      "Does not include recording fees or transfer taxes.",
+      "Lender's policy is a flat input.",
+      "Not a Loan Estimate."
+    ],
+    "faqs": [
+      {
+        "question": "What is title insurance?",
+        "directAnswer": "Insurance protecting against defects in a property's title."
+      },
+      {
+        "question": "Who pays for it?",
+        "directAnswer": "Customs vary by state; the buyer often pays the lender's policy."
+      },
+      {
+        "question": "What is a simultaneous issue?",
+        "directAnswer": "Buying owner's and lender's policies together at a discount."
+      },
+      {
+        "question": "Is title insurance a one-time cost?",
+        "directAnswer": "Yes, paid once at closing."
+      },
+      {
+        "question": "Can I shop for title insurance?",
+        "directAnswer": "In many states, yes, though in some states title rates are fixed by regulation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "seller-net-sheet-calculator",
+      "real-estate-commission-split-calculator",
+      "car-loan-payment-calculator",
+      "home-equity-line-of-credit-heloc",
+      "price-to-rent-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

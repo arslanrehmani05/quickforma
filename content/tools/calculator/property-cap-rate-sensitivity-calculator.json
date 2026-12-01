@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "property-cap-rate-sensitivity-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_property-cap-rate-sensitivity-calculator",
+    "recordKey": "content/tools/calculator/property-cap-rate-sensitivity-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.627Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PropertyCapRateSensitivityCalculator.tsx",
+        "fingerprintSha256": "6b1dc60d7410060fc888eed4a2b0ea9ed6e83ecd501d0f1babcd0e510cfa8f40",
+        "charCount": 5974,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "property-cap-rate-sensitivity-calculator",
+    "name": "Cap Rate Sensitivity & Exit Price Valuation Matrix",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_property-cap-rate-sensitivity-calculator",
+    "recordKey": "content/tools/calculator/property-cap-rate-sensitivity-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "Cap rate sensitivity: property value at cap rates 100 and 50 basis points above and below a baseline",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cap rate sensitivity",
+      "cap rate compression",
+      "cap rate expansion",
+      "basis points",
+      "net operating income",
+      "property valuation",
+      "NOI"
+    ],
+    "summaryDirectAnswer": "Enter the net operating income and a baseline cap rate, and the calculator shows the property's value at that rate and at 1 point and half a point lower and higher. Value = NOI ÷ cap rate. NOI of 140,000 at a 6% cap rate is worth 2,333,333; at 5% it is 2,800,000 and at 7% 2,000,000.",
+    "seo": {
+      "title": "Cap Rate Sensitivity Calculator | Valuation",
+      "description": "See how property value changes with cap rate: NOI divided by cap rate at the baseline and at plus or minus 50 and 100 basis points. Free.",
+      "keywords": [
+        "cap rate sensitivity calculator",
+        "cap rate compression",
+        "property valuation by cap rate",
+        "NOI to value",
+        "cap rate matrix"
+      ],
+      "targetQueries": [
+        "how does cap rate affect property value",
+        "value from NOI and cap rate",
+        "cap rate expansion effect"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Investors and appraisers stress-testing valuations",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Property value at five cap rates"
+        },
+        {
+          "label": "Input",
+          "value": "Annual NOI and baseline cap rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides NOI by each cap rate in a small matrix.",
+      "whoShouldUseIt": "Real estate investors, appraisers and lenders.",
+      "whenToUseIt": "Underwriting a purchase or modelling exit value.",
+      "whyItIsUseful": "Small changes in cap rates cause large changes in value."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five-point matrix",
+        "description": "Baseline plus and minus 50 and 100 bps.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Value in currency",
+        "description": "NOI divided by the cap rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Compression and expansion",
+        "description": "See both directions.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter NOI",
+          "instruction": "Type annual net operating income.",
+          "tip": "Use stabilized NOI."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the baseline cap rate",
+          "instruction": "Type the cap rate as a percentage.",
+          "tip": "Use comparable sales."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the baseline value",
+          "instruction": "It is NOI divided by the cap rate.",
+          "tip": "Compare with the asking price."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the sensitivity",
+          "instruction": "See values at lower and higher cap rates.",
+          "tip": "Plan for expansion at exit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how sensitive value is to the cap rate.",
+    "calculationMethodology": "Value = NOI ÷ (cap rate ÷ 100). Cap rates evaluated: baseline − 1.0 (minimum 1%), baseline − 0.5, baseline, baseline + 0.5 and baseline + 1.0.",
+    "formula": {
+      "equationText": "Value = NOI ÷ Cap rate",
+      "latexExpression": "V = \\frac{NOI}{c}",
+      "variables": [
+        {
+          "symbol": "NOI",
+          "name": "Net operating income",
+          "description": "Annual",
+          "unit": "currency"
+        },
+        {
+          "symbol": "c",
+          "name": "Cap rate",
+          "description": "Capitalization rate",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "140,000 of NOI",
+      "scenarioDescription": "A property earns 140,000 of NOI and comparable sales suggest a 6% cap rate.",
+      "inputs": [
+        {
+          "name": "netOperatingIncome",
+          "label": "NOI",
+          "sampleValue": "140,000",
+          "unit": ""
+        },
+        {
+          "name": "baselineCapRatePercent",
+          "label": "Baseline cap rate",
+          "sampleValue": "6.0",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "At 6.0%",
+          "calculation": "140,000 ÷ 0.06",
+          "result": "2,333,333"
+        },
+        {
+          "stepIndex": 2,
+          "label": "At 5.0% and 5.5%",
+          "calculation": "140,000 ÷ 0.05; ÷ 0.055",
+          "result": "2,800,000; 2,545,455"
+        },
+        {
+          "stepIndex": 3,
+          "label": "At 6.5% and 7.0%",
+          "calculation": "140,000 ÷ 0.065; ÷ 0.07",
+          "result": "2,153,846; 2,000,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Swing",
+          "calculation": "2,800,000 − 2,000,000",
+          "result": "800,000 across a 2-point range"
+        }
+      ],
+      "finalResult": {
+        "label": "Baseline value",
+        "value": "2,333,333 (range 2,000,000 to 2,800,000)"
+      },
+      "interpretation": "A one-point rise in the cap rate cuts the value by about 14%. Underwrite exit values with a higher cap rate than today's."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Cap rates differ by market and property type; shifts of 50 to 100 basis points are common over a cycle.",
+      "goodVsBadBenchmarks": "Lower cap rates mean higher values for the same NOI.",
+      "actionableGuidance": "Use a conservative exit cap rate."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes NOI is unchanged.",
+      "Minimum cap rate of 1%.",
+      "Ignores financing.",
+      "Five fixed scenarios only."
+    ],
+    "faqs": [
+      {
+        "question": "How does cap rate affect value?",
+        "directAnswer": "Value is NOI divided by the cap rate, so lower cap rates mean higher values."
+      },
+      {
+        "question": "What is cap rate compression?",
+        "directAnswer": "A fall in cap rates, raising property values."
+      },
+      {
+        "question": "What is a basis point?",
+        "directAnswer": "One hundredth of a percentage point."
+      },
+      {
+        "question": "What cap rate should I use?",
+        "directAnswer": "One from comparable recent sales."
+      },
+      {
+        "question": "Why stress-test?",
+        "directAnswer": "Rates can change before you sell."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "operating-expense-ratio-calculator",
+      "dscr-calculator",
+      "gross-rent-multiplier-grm",
+      "real-estate-appreciation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

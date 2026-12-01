@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "training-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_training-roi-calculator",
+    "recordKey": "content/tools/calculator/training-roi-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.726Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TrainingRoiCalculator.tsx",
+        "fingerprintSha256": "ec2ab42438dc8b4e6a82f9cbf2f73d09a72e25922e752fa98201c827384d094c",
+        "charCount": 4040,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "training-roi-calculator",
+    "name": "Employee Upskilling & Training Return on Investment",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_training-roi-calculator",
+    "recordKey": "content/tools/calculator/training-roi-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Training ROI: course cost plus employee time against annual productivity benefit, with payback in months",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "training ROI",
+      "employee training",
+      "productivity benefit",
+      "payback",
+      "training investment",
+      "hourly cost",
+      "upskilling"
+    ],
+    "summaryDirectAnswer": "Enter the course cost, the hours an employee spends training, their hourly cost and the annual productivity benefit, and the calculator returns the total investment, the first-year net benefit, the ROI and the payback in months. A 4,500 course plus 24 hours at 55 an hour is a 5,820 investment; a 14,000 annual benefit gives 141% ROI and payback in 5.0 months.",
+    "seo": {
+      "title": "Training ROI Calculator | Employee Upskilling",
+      "description": "Calculate employee training ROI and payback from course cost, time spent, hourly cost and annual productivity benefit. Free.",
+      "keywords": [
+        "training ROI calculator",
+        "employee training ROI",
+        "upskilling ROI",
+        "cost of training employees",
+        "training payback"
+      ],
+      "targetQueries": [
+        "how to calculate training ROI",
+        "is employee training worth it",
+        "training payback period"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR",
+      "bestFor": "HR and managers justifying training spend",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Employee time cost, total investment, net benefit, ROI, payback months"
+        },
+        {
+          "label": "Input",
+          "value": "Course cost, training hours, hourly employee cost, annual productivity benefit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds course fees to the cost of the time employees spend learning and compares it with the expected annual benefit.",
+      "whoShouldUseIt": "HR leaders, managers and learning and development teams.",
+      "whenToUseIt": "Requesting or reviewing a training budget.",
+      "whyItIsUseful": "The hidden cost of training is the time spent away from work."
+    },
+    "keyFeatures": [
+      {
+        "title": "True cost",
+        "description": "Course fee plus time cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net benefit and ROI",
+        "description": "First-year return on the training spend.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Payback",
+        "description": "Months to recover the investment.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the course cost",
+          "instruction": "Type the fee for the training.",
+          "tip": "Include materials and travel."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter time and hourly cost",
+          "instruction": "Type hours spent and the loaded hourly cost.",
+          "tip": "Use salary plus benefits."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the annual benefit",
+          "instruction": "Type the expected productivity gain or savings in a year.",
+          "tip": "Be conservative."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ROI",
+          "instruction": "Check net benefit and payback.",
+          "tip": "Track real results afterward."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates whether training pays for itself.",
+    "calculationMethodology": "Employee time cost = hours × hourly cost. Total investment = course cost + time cost. Net benefit = annual benefit − investment. ROI = net benefit ÷ investment × 100. Payback months = investment ÷ (annual benefit ÷ 12).",
+    "formula": {
+      "equationText": "ROI = (Benefit − (Course + Hours × Rate)) ÷ Investment",
+      "latexExpression": "ROI = \\frac{B - I}{I}",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Annual benefit",
+          "description": "Productivity gain",
+          "unit": "currency"
+        },
+        {
+          "symbol": "I",
+          "name": "Investment",
+          "description": "Course plus time",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 4,500 course",
+      "scenarioDescription": "A company sends an employee on a 4,500 course that takes 24 hours of work time at a loaded 55 an hour. It expects a 14,000 annual productivity gain.",
+      "inputs": [
+        {
+          "name": "trainingCourseCost",
+          "label": "Course cost",
+          "sampleValue": "4,500",
+          "unit": ""
+        },
+        {
+          "name": "employeeHoursSpentInTraining",
+          "label": "Training hours",
+          "sampleValue": "24",
+          "unit": ""
+        },
+        {
+          "name": "employeeHourlyCost",
+          "label": "Hourly cost",
+          "sampleValue": "55",
+          "unit": ""
+        },
+        {
+          "name": "annualProductivityBenefit",
+          "label": "Annual benefit",
+          "sampleValue": "14,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Employee time cost",
+          "calculation": "24 × 55",
+          "result": "1,320"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total investment",
+          "calculation": "4,500 + 1,320",
+          "result": "5,820"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net benefit and ROI",
+          "calculation": "14,000 − 5,820; ÷ 5,820",
+          "result": "8,180; 141%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Payback",
+          "calculation": "5,820 ÷ (14,000 ÷ 12)",
+          "result": "5.0 months"
+        }
+      ],
+      "finalResult": {
+        "label": "Training ROI",
+        "value": "141% (payback 5.0 months)"
+      },
+      "interpretation": "The training pays back in about five months if the benefit materializes. Benefits are the hardest input to prove, so seek measurable outcomes."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Training ROI claims vary widely; treat benefit estimates cautiously.",
+      "goodVsBadBenchmarks": "Shorter payback lowers risk.",
+      "actionableGuidance": "Define measurable outcomes before the training."
+    },
+    "assumptionsAndLimitations": [
+      "The benefit is an estimate.",
+      "Only one year of benefit.",
+      "Excludes replacement costs while away.",
+      "Single-employee view."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate training ROI?",
+        "directAnswer": "Compare the benefit with course cost plus time cost."
+      },
+      {
+        "question": "What is the hidden cost?",
+        "directAnswer": "The employee's time away from productive work."
+      },
+      {
+        "question": "How do I estimate the benefit?",
+        "directAnswer": "Use measurable improvements such as output, errors or time saved."
+      },
+      {
+        "question": "Is one year enough?",
+        "directAnswer": "Training benefits often last longer."
+      },
+      {
+        "question": "What is payback?",
+        "directAnswer": "Months to recover the investment."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "cost-benefit-analysis-calculator",
+      "employee-retention-rate-calculator",
+      "revenue-per-employee-calculator",
+      "payback-period-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

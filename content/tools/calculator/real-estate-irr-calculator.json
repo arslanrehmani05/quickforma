@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "real-estate-irr-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_real-estate-irr-calculator",
+    "recordKey": "content/tools/calculator/real-estate-irr-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.640Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RealEstateIrrCalculator.tsx",
+        "fingerprintSha256": "0ea9bef3f068e02b6d65ac53efc7feb129042f4b2409e62f6f5a9bf4a7e644f7",
+        "charCount": 5618,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "real-estate-irr-calculator",
+    "name": "Real Estate Internal Rate of Return (IRR) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_real-estate-irr-calculator",
+    "recordKey": "content/tools/calculator/real-estate-irr-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "Real estate internal rate of return (IRR) for a five-year hold with annual cash flows and sale proceeds",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "IRR",
+      "internal rate of return",
+      "real estate investment",
+      "cash flows",
+      "sale proceeds",
+      "equity multiple",
+      "hurdle rate"
+    ],
+    "summaryDirectAnswer": "Enter the initial investment, four years of cash flow and a fifth year that includes the sale proceeds, and the calculator returns the IRR, the total cash returned, the net profit and the equity multiple. 150,000 invested with cash flows of 12,000, 13,500, 15,000, 16,500 and 235,000 gives an IRR of 16.18% and a 1.95× multiple.",
+    "seo": {
+      "title": "Real Estate IRR Calculator | 5-Year Hold",
+      "description": "Calculate the IRR of a real estate investment from initial equity, annual cash flows and sale proceeds, with equity multiple. Free.",
+      "keywords": [
+        "real estate IRR calculator",
+        "IRR calculator",
+        "internal rate of return real estate",
+        "investment return calculator",
+        "property IRR"
+      ],
+      "targetQueries": [
+        "how to calculate IRR for a rental property",
+        "what is a good IRR in real estate",
+        "IRR vs equity multiple"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Investors evaluating a property over a five-year hold",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "IRR, total cash returned, net profit, equity multiple"
+        },
+        {
+          "label": "Input",
+          "value": "Initial equity, annual cash flows for years 1 to 4, year 5 cash flow plus sale proceeds"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Finds the annual discount rate at which the present value of all cash flows equals the investment.",
+      "whoShouldUseIt": "Real estate investors, analysts and students.",
+      "whenToUseIt": "Comparing deals with different timing of cash flows.",
+      "whyItIsUseful": "IRR accounts for when cash arrives, unlike simple returns."
+    },
+    "keyFeatures": [
+      {
+        "title": "IRR",
+        "description": "The annualized compound return.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total profit",
+        "description": "Cash returned minus cash invested.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Equity multiple",
+        "description": "Total returned per dollar invested.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the initial investment",
+          "instruction": "Type the equity you put in.",
+          "tip": "Include closing and rehab costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter years 1 to 4",
+          "instruction": "Type the net cash flow each year.",
+          "tip": "After debt service."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter year 5 with the sale",
+          "instruction": "Type year 5 cash flow plus net sale proceeds.",
+          "tip": "After loan payoff and selling costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the IRR",
+          "instruction": "Compare with your hurdle rate.",
+          "tip": "Check the multiple as well."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the annual compounded return of a real estate investment.",
+    "calculationMethodology": "IRR solves Σ CFₜ ÷ (1 + IRR)ᵗ = 0 for t = 0 to 5, with CF₀ = −initial investment, using Newton's method. Total cash returned = sum of years 1 to 5. Net profit = total returned − investment. Equity multiple = total returned ÷ investment.",
+    "formula": {
+      "equationText": "0 = −I + Σ CFₜ ÷ (1 + IRR)ᵗ",
+      "latexExpression": "0 = -I + \\sum_{t=1}^{5} \\frac{CF_t}{(1+IRR)^t}",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Initial investment",
+          "description": "Equity",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CFₜ",
+          "name": "Cash flow",
+          "description": "Year t",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 150,000 investment",
+      "scenarioDescription": "An investor puts in 150,000 and receives 12,000, 13,500, 15,000 and 16,500 over four years, then 235,000 in year 5 including sale proceeds.",
+      "inputs": [
+        {
+          "name": "initialInvestment",
+          "label": "Initial investment",
+          "sampleValue": "150,000",
+          "unit": ""
+        },
+        {
+          "name": "year1CashFlow",
+          "label": "Year 1",
+          "sampleValue": "12,000",
+          "unit": ""
+        },
+        {
+          "name": "year2CashFlow",
+          "label": "Year 2",
+          "sampleValue": "13,500",
+          "unit": ""
+        },
+        {
+          "name": "year3CashFlow",
+          "label": "Year 3",
+          "sampleValue": "15,000",
+          "unit": ""
+        },
+        {
+          "name": "year4CashFlow",
+          "label": "Year 4",
+          "sampleValue": "16,500",
+          "unit": ""
+        },
+        {
+          "name": "year5CashFlowAndSale",
+          "label": "Year 5 plus sale",
+          "sampleValue": "235,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total cash returned",
+          "calculation": "12,000 + 13,500 + 15,000 + 16,500 + 235,000",
+          "result": "292,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net profit",
+          "calculation": "292,000 − 150,000",
+          "result": "142,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Equity multiple",
+          "calculation": "292,000 ÷ 150,000",
+          "result": "1.95×"
+        },
+        {
+          "stepIndex": 4,
+          "label": "IRR",
+          "calculation": "rate at which present values equal 150,000",
+          "result": "16.18%"
+        }
+      ],
+      "finalResult": {
+        "label": "IRR",
+        "value": "16.18% (1.95× multiple; profit 142,000)"
+      },
+      "interpretation": "The deal compounds at about 16% a year, mostly from the sale in year 5. An IRR above a typical 8% to 12% hurdle suggests an attractive return."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many investors target IRRs of 12% to 20% for value-add real estate.",
+      "goodVsBadBenchmarks": "Compare IRR with the cost of capital and with alternatives.",
+      "actionableGuidance": "Stress-test the exit year proceeds."
+    },
+    "assumptionsAndLimitations": [
+      "Five-year, annual cash flow structure only.",
+      "Assumes the cash flows are received at year end.",
+      "Taxes are not modelled.",
+      "IRR may not exist for unusual cash-flow patterns."
+    ],
+    "faqs": [
+      {
+        "question": "What is IRR?",
+        "directAnswer": "The annual rate of return that makes the net present value of cash flows zero."
+      },
+      {
+        "question": "What is a good IRR in real estate?",
+        "directAnswer": "Often 12% to 20%, depending on risk."
+      },
+      {
+        "question": "IRR or equity multiple?",
+        "directAnswer": "IRR measures annual return; the multiple measures total return."
+      },
+      {
+        "question": "Why does the sale matter?",
+        "directAnswer": "It is usually the largest part of the cash returned."
+      },
+      {
+        "question": "Does IRR include leverage?",
+        "directAnswer": "Yes, if the cash flows are after debt service."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "npv-irr-calculator",
+      "real-estate-equity-multiple-calculator",
+      "cash-on-cash-return-calculator",
+      "payback-period-calculator",
+      "compound-annual-growth-rate-cagr"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

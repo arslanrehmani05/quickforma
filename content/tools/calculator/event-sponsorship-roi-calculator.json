@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "event-sponsorship-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_event-sponsorship-roi-calculator",
+    "recordKey": "content/tools/calculator/event-sponsorship-roi-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.717Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EventSponsorshipRoiCalculator.tsx",
+        "fingerprintSha256": "6505008d40ccf1242e0bdf4ba06f3cfa3e43806a6489cab07353545fca2db033",
+        "charCount": 4928,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "event-sponsorship-roi-calculator",
+    "name": "Trade Show & Conference Lead ROI Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_event-sponsorship-roi-calculator",
+    "recordKey": "content/tools/calculator/event-sponsorship-roi-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Event sponsorship ROI: badge scans to qualified leads to closed deals, margin generated, ROI and cost per qualified lead",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "event sponsorship ROI",
+      "trade show ROI",
+      "badge scans",
+      "qualified leads",
+      "close rate",
+      "deal margin",
+      "cost per lead"
+    ],
+    "summaryDirectAnswer": "Enter the sponsorship fee, booth and travel cost, the badge scans, the qualification and close rates and the average deal margin, and the calculator returns the qualified leads, closed deals, margin generated, ROI and cost per lead. 220 scans yield 44 qualified leads and 11 deals worth 132,000 against 23,500 of cost, an ROI of 462%.",
+    "seo": {
+      "title": "Event Sponsorship ROI Calculator | Trade Show",
+      "description": "Calculate trade show and event sponsorship ROI from costs, badge scans, qualification and close rates and deal margin. Free.",
+      "keywords": [
+        "event sponsorship ROI calculator",
+        "trade show ROI",
+        "conference ROI",
+        "booth ROI",
+        "cost per qualified lead"
+      ],
+      "targetQueries": [
+        "how to calculate trade show ROI",
+        "is event sponsorship worth it",
+        "cost per qualified lead from events"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "B2B marketers justifying event spend",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total event cost, qualified leads, closed deals, margin generated, net profit, ROI, cost per qualified lead"
+        },
+        {
+          "label": "Input",
+          "value": "Sponsorship fee, booth and travel, scans, qualification rate, deal margin, close rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Moves from scans through qualification and close rate to gross margin and compares it with cost.",
+      "whoShouldUseIt": "B2B marketers, event managers and sales leaders.",
+      "whenToUseIt": "Before committing to a sponsorship and when reviewing results.",
+      "whyItIsUseful": "Events are expensive; funnel math shows if the leads justify the cost."
+    },
+    "keyFeatures": [
+      {
+        "title": "Event funnel",
+        "description": "Scans to qualified leads to deals.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Margin generated",
+        "description": "Gross margin from closed deals.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "ROI and cost per lead",
+        "description": "Return and efficiency.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter event costs",
+          "instruction": "Type the sponsorship fee and booth and travel costs.",
+          "tip": "Include staff time if you can."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter badge scans",
+          "instruction": "Type scans or business cards collected.",
+          "tip": "Use counts from the event."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter rates",
+          "instruction": "Type the share that qualify and the share of qualified leads that close.",
+          "tip": "Use history from past events."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter deal margin",
+          "instruction": "Type the average gross margin per deal and read the ROI.",
+          "tip": "Sales cycles may delay results."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the return from an event sponsorship.",
+    "calculationMethodology": "Total cost = sponsorship + booth and travel. Qualified leads = scans × qualification rate. Closed deals = qualified leads × close rate. Margin generated = deals × average deal margin. Net profit = margin − cost. ROI = net profit ÷ cost × 100. Cost per qualified lead = cost ÷ qualified leads.",
+    "formula": {
+      "equationText": "ROI = (Deals × Margin − Cost) ÷ Cost",
+      "latexExpression": "ROI = \\frac{dM - C}{C}",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": "Closed deals",
+          "description": "Qualified leads × close rate",
+          "unit": "count"
+        },
+        {
+          "symbol": "M",
+          "name": "Deal margin",
+          "description": "Gross margin",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 23,500 event",
+      "scenarioDescription": "A company spends 15,000 on sponsorship and 8,500 on booth and travel, collects 220 scans, qualifies 20%, closes 25% of those and earns 12,000 margin per deal.",
+      "inputs": [
+        {
+          "name": "sponsorshipFee",
+          "label": "Sponsorship fee",
+          "sampleValue": "15,000",
+          "unit": ""
+        },
+        {
+          "name": "boothTravelTravelCost",
+          "label": "Booth and travel",
+          "sampleValue": "8,500",
+          "unit": ""
+        },
+        {
+          "name": "badgeScansCollected",
+          "label": "Badge scans",
+          "sampleValue": "220",
+          "unit": ""
+        },
+        {
+          "name": "qualifiedOpportunityRate",
+          "label": "Qualification rate",
+          "sampleValue": "20",
+          "unit": "%"
+        },
+        {
+          "name": "averageDealMargin",
+          "label": "Deal margin",
+          "sampleValue": "12,000",
+          "unit": ""
+        },
+        {
+          "name": "dealCloseRate",
+          "label": "Close rate",
+          "sampleValue": "25",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total cost",
+          "calculation": "15,000 + 8,500",
+          "result": "23,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Qualified leads and deals",
+          "calculation": "220 × 20%; 44 × 25%",
+          "result": "44; 11"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Margin generated and profit",
+          "calculation": "11 × 12,000; 132,000 − 23,500",
+          "result": "132,000; 108,500"
+        },
+        {
+          "stepIndex": 4,
+          "label": "ROI and cost per lead",
+          "calculation": "108,500 ÷ 23,500; 23,500 ÷ 44",
+          "result": "462%; 534.09"
+        }
+      ],
+      "finalResult": {
+        "label": "Event ROI",
+        "value": "462% (cost per qualified lead 534.09)"
+      },
+      "interpretation": "The event returns almost six times its cost on these assumptions. Check the close rate: halving it still leaves a positive return."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Event ROI depends heavily on the close rate and sales cycle length.",
+      "goodVsBadBenchmarks": "Compare cost per qualified lead with other channels.",
+      "actionableGuidance": "Track leads in your CRM to the closed deal."
+    },
+    "assumptionsAndLimitations": [
+      "Sales cycles can take months.",
+      "Rates are assumptions.",
+      "Brand value is not counted.",
+      "Staff time is not included."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate event ROI?",
+        "directAnswer": "Compare margin from closed deals with total event cost."
+      },
+      {
+        "question": "What is a qualified lead?",
+        "directAnswer": "A contact who meets your criteria for a sales opportunity."
+      },
+      {
+        "question": "How long until I know?",
+        "directAnswer": "Often months, depending on the sales cycle."
+      },
+      {
+        "question": "What is cost per qualified lead?",
+        "directAnswer": "Total cost divided by qualified leads."
+      },
+      {
+        "question": "Is brand exposure counted?",
+        "directAnswer": "No, only direct returns from closed deals are counted."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "content-marketing-roi-calculator",
+      "cost-per-lead-cpl-calculator",
+      "roi-calculator",
+      "influencer-marketing-roi-calculator",
+      "cost-per-acquisition-cpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

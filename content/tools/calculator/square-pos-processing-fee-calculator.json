@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "square-pos-processing-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_square-pos-processing-fee-calculator",
+    "recordKey": "content/tools/calculator/square-pos-processing-fee-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.653Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SquarePosProcessingFeeCalculator.tsx",
+        "fingerprintSha256": "804e15684bb67215c6cb4c14352a818977c36b72b35bb5e8d436db9f32908513",
+        "charCount": 5318,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "square-pos-processing-fee-calculator",
+    "name": "Square Point of Sale In-Person vs Online Fee",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_square-pos-processing-fee-calculator",
+    "recordKey": "content/tools/calculator/square-pos-processing-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Square-style point-of-sale processing fees by payment method: fee per sale, net deposit and monthly cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Square fees",
+      "processing fee",
+      "in-person rate",
+      "online rate",
+      "keyed rate",
+      "net deposit",
+      "effective rate"
+    ],
+    "summaryDirectAnswer": "Choose a transaction type, enter the average ticket and monthly sales, and the calculator returns the fee per sale, the net deposit, the effective rate and the monthly cost. In person at the rates built into the tool (2.6% plus 0.10), a 42.50 sale costs 1.21 (2.84%), and 18,000 of monthly sales costs about 510.35 in fees.",
+    "seo": {
+      "title": "Square Fee Calculator | In-Person vs Online",
+      "description": "Calculate point-of-sale processing fees by method (tap, online, keyed): fee per sale, net deposit and monthly cost. Free and private.",
+      "keywords": [
+        "Square fee calculator",
+        "POS processing fee calculator",
+        "in person vs online card fees",
+        "credit card fees per sale",
+        "card processing cost"
+      ],
+      "targetQueries": [
+        "how much does Square charge per transaction",
+        "in-person vs online card processing fee",
+        "what is my effective card rate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Payments",
+      "bestFor": "Small merchants estimating card fees by payment method",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Fee per sale, net deposit, effective rate, monthly fees, net monthly revenue"
+        },
+        {
+          "label": "Input",
+          "value": "Transaction type, average ticket, monthly sales"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the percentage and fixed fee for the selected method to the ticket size and monthly sales.",
+      "whoShouldUseIt": "Small business owners, cafes, retailers and market vendors.",
+      "whenToUseIt": "Choosing how to take payments or budgeting fees.",
+      "whyItIsUseful": "Fixed per-sale fees hit small tickets harder than large ones."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three payment methods",
+        "description": "In-person, online and keyed.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Effective rate",
+        "description": "Fee as a percentage of the ticket.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Monthly projection",
+        "description": "Fees and net revenue.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the method",
+          "instruction": "Pick in-person, online or keyed.",
+          "tip": "In-person is cheapest in this tool."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the ticket size",
+          "instruction": "Type the average sale amount.",
+          "tip": "Smaller tickets cost more in percent."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter monthly sales",
+          "instruction": "Type total card sales for the month.",
+          "tip": "Used for the monthly total."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the costs",
+          "instruction": "See fee per sale, effective rate and monthly fees.",
+          "tip": "Nudge customers to tap or chip."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows what card payments cost by method.",
+    "calculationMethodology": "In-person 2.6% + 0.10, online 2.9% + 0.30, keyed 3.5% + 0.15 (rates built into the tool). Fee per sale = ticket × % + fixed. Net deposit = ticket − fee. Effective rate = fee ÷ ticket. Transactions = monthly sales ÷ ticket. Monthly fees = transactions × fee. Net monthly revenue = sales − fees.",
+    "formula": {
+      "equationText": "Fee = Ticket × % + Fixed",
+      "latexExpression": "F = Tp + f",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Ticket",
+          "description": "Sale amount",
+          "unit": "currency"
+        },
+        {
+          "symbol": "p",
+          "name": "Percentage",
+          "description": "Method rate",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 42.50 in-person ticket",
+      "scenarioDescription": "A shop averages 42.50 per sale and takes 18,000 a month in card sales, paid in person.",
+      "inputs": [
+        {
+          "name": "transactionType",
+          "label": "Transaction type",
+          "sampleValue": "In person",
+          "unit": ""
+        },
+        {
+          "name": "ticketSize",
+          "label": "Ticket size",
+          "sampleValue": "42.50",
+          "unit": ""
+        },
+        {
+          "name": "monthlySales",
+          "label": "Monthly sales",
+          "sampleValue": "18,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Fee per sale",
+          "calculation": "42.50 × 2.6% + 0.10",
+          "result": "1.21"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net deposit",
+          "calculation": "42.50 − 1.205",
+          "result": "41.30"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Effective rate",
+          "calculation": "1.205 ÷ 42.50",
+          "result": "2.84%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly fees and net",
+          "calculation": "423.5 sales × 1.205; 18,000 − 510",
+          "result": "510.35; 17,489.65"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly processing fees",
+        "value": "510.35 (2.84% effective)"
+      },
+      "interpretation": "Taking the same sales online at 2.9% plus 0.30 would cost about 3.6% effective, so in-person payments save roughly 0.8 points."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Effective rates are typically 2.5% to 3.5% for small merchants.",
+      "goodVsBadBenchmarks": "The fixed fee matters most for small tickets.",
+      "actionableGuidance": "Encourage in-person tap and chip payments."
+    },
+    "assumptionsAndLimitations": [
+      "Fee rates built into this tool are examples and change over time; check the provider's current pricing before relying on a result.",
+      "Chargebacks and software fees are not included.",
+      "Assumes a single average ticket.",
+      "Monthly sales are assumed all card."
+    ],
+    "faqs": [
+      {
+        "question": "How much does Square charge per transaction?",
+        "directAnswer": "The tool uses 2.6% plus 0.10 in person, which may differ from current rates."
+      },
+      {
+        "question": "Why are online rates higher?",
+        "directAnswer": "Card-not-present transactions carry higher risk."
+      },
+      {
+        "question": "What is the effective rate?",
+        "directAnswer": "Total fee divided by the sale amount."
+      },
+      {
+        "question": "How do I lower fees?",
+        "directAnswer": "Take payments in person and use larger tickets."
+      },
+      {
+        "question": "Do fees vary by card?",
+        "directAnswer": "Some providers charge more for certain cards."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "shopify-pos-fee-calculator",
+      "credit-card-processing-savings-calculator",
+      "klarna-afterpay-fee-calculator",
+      "break-even-revenue-calculator",
+      "amazon-fba-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

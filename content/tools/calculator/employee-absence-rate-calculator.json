@@ -1,0 +1,258 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "employee-absence-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_employee-absence-rate-calculator",
+    "recordKey": "content/tools/calculator/employee-absence-rate-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.735Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EmployeeAbsenceRateCalculator.tsx",
+        "fingerprintSha256": "ad81991996209252a086abcfd071579d0c49040d15a6800ea4e9eadf82f1bd02",
+        "charCount": 3410,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "employee-absence-rate-calculator",
+    "name": "Bradford Factor & Absenteeism Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_employee-absence-rate-calculator",
+    "recordKey": "content/tools/calculator/employee-absence-rate-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Absenteeism rate and the Bradford Factor from days lost and number of absence spells",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "absenteeism rate",
+      "Bradford Factor",
+      "absence spells",
+      "days lost",
+      "attendance",
+      "HR metrics",
+      "sickness absence"
+    ],
+    "summaryDirectAnswer": "Enter the working days in the period, the days lost to absence and the number of absence spells, and the calculator returns the absenteeism rate, the average absence length and the Bradford Factor. 14 days lost in 4 spells over 220 working days is a 6.36% absence rate, 3.5 days per spell and a Bradford Factor of 224.",
+    "seo": {
+      "title": "Absenteeism Rate & Bradford Factor Calculator",
+      "description": "Calculate employee absenteeism rate, average absence length and the Bradford Factor from days lost and absence spells. Free.",
+      "keywords": [
+        "absenteeism rate calculator",
+        "Bradford Factor calculator",
+        "absence rate formula",
+        "sickness absence rate",
+        "employee attendance"
+      ],
+      "targetQueries": [
+        "how to calculate absenteeism rate",
+        "what is the Bradford Factor",
+        "Bradford Factor score meaning"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR",
+      "bestFor": "HR teams monitoring attendance patterns",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Absenteeism rate, average absence duration, Bradford Factor"
+        },
+        {
+          "label": "Input",
+          "value": "Working days in the period, days lost, number of absence spells"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides days lost by working days and scores the frequency of short absences with the Bradford formula.",
+      "whoShouldUseIt": "HR managers, team leaders and payroll teams.",
+      "whenToUseIt": "Attendance reviews and policy design.",
+      "whyItIsUseful": "Frequent short absences can be more disruptive than a single long one."
+    },
+    "keyFeatures": [
+      {
+        "title": "Absenteeism rate",
+        "description": "Share of working days lost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Average absence length",
+        "description": "The average number of days per absence spell.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Bradford Factor",
+        "description": "Spells squared times days.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter working days",
+          "instruction": "Type the working days in the period.",
+          "tip": "Exclude holidays."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter days lost",
+          "instruction": "Type total days of absence.",
+          "tip": "Use the same period."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the number of spells",
+          "instruction": "Type separate absence events.",
+          "tip": "Consecutive days count as one spell."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Compare the rate with company norms.",
+          "tip": "Use the Bradford score as a prompt for a conversation."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures absence levels and patterns.",
+    "calculationMethodology": "Absenteeism rate = days lost ÷ working days × 100. Average absence length = days lost ÷ spells. Bradford Factor = spells² × days lost.",
+    "formula": {
+      "equationText": "Bradford = S² × D",
+      "latexExpression": "B = S^2 \\times D",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Spells",
+          "description": "Number of absence spells",
+          "unit": "count"
+        },
+        {
+          "symbol": "D",
+          "name": "Days lost",
+          "description": "Total days of absence",
+          "unit": "days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 220-day year",
+      "scenarioDescription": "An employee has 220 working days in a year and loses 14 days across 4 separate absences.",
+      "inputs": [
+        {
+          "name": "totalWorkDaysInPeriod",
+          "label": "Working days",
+          "sampleValue": "220",
+          "unit": ""
+        },
+        {
+          "name": "totalDaysLostToAbsence",
+          "label": "Days lost",
+          "sampleValue": "14",
+          "unit": ""
+        },
+        {
+          "name": "numberOfAbsenceSpells",
+          "label": "Absence spells",
+          "sampleValue": "4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Absenteeism rate",
+          "calculation": "14 ÷ 220",
+          "result": "6.36%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Average length",
+          "calculation": "14 ÷ 4",
+          "result": "3.5 days"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Bradford Factor",
+          "calculation": "4² × 14",
+          "result": "224"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compare",
+          "calculation": "one spell of 14 days would score 1² × 14",
+          "result": "14"
+        }
+      ],
+      "finalResult": {
+        "label": "Bradford Factor",
+        "value": "224 (absence rate 6.36%)"
+      },
+      "interpretation": "Four short spells score sixteen times higher than one 14-day absence, which reflects the disruption of frequent unplanned absences. Employers set their own trigger points."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical absence rates are 2% to 4% of working days in many industries.",
+      "goodVsBadBenchmarks": "Bradford trigger points vary by employer.",
+      "actionableGuidance": "Use the numbers to start a supportive conversation, not as the sole basis for discipline."
+    },
+    "assumptionsAndLimitations": [
+      "The Bradford Factor can disadvantage people with health conditions.",
+      "Legal rules on absence vary by country.",
+      "One employee at a time.",
+      "Does not distinguish reasons for absence."
+    ],
+    "faqs": [
+      {
+        "question": "How is absenteeism rate calculated?",
+        "directAnswer": "Days lost divided by working days, times 100."
+      },
+      {
+        "question": "What is the Bradford Factor?",
+        "directAnswer": "A score that weights frequent absences: spells squared times total days."
+      },
+      {
+        "question": "What is a high Bradford score?",
+        "directAnswer": "Employers often set triggers around 50, 200 or 500."
+      },
+      {
+        "question": "Is it fair?",
+        "directAnswer": "It has been criticized for penalizing disability and illness; use with care."
+      },
+      {
+        "question": "What counts as a spell?",
+        "directAnswer": "A continuous period of absence."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change.",
+      "Absence policy must comply with employment and discrimination law; seek HR or legal advice."
+    ],
+    "relatedEntityIds": [
+      "employee-retention-rate-calculator",
+      "full-time-equivalent-fte-calculator",
+      "attendance-calculator",
+      "training-roi-calculator",
+      "revenue-per-employee-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

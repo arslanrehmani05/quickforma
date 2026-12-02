@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "marketing-qualified-lead-mql-conversion",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_marketing-qualified-lead-mql-conversion",
+    "recordKey": "content/tools/calculator/marketing-qualified-lead-mql-conversion.json",
+    "generatedAt": "2026-12-02T03:54:10.818Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MarketingQualifiedLeadMqlConversion.tsx",
+        "fingerprintSha256": "bf4b743626fc59db52576f0f0348c54696f579d2219458e854634aa39d2cb9db",
+        "charCount": 3629,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "marketing-qualified-lead-mql-conversion",
+    "name": "MQL to SQL to Customer Pipeline Rate",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_marketing-qualified-lead-mql-conversion",
+    "recordKey": "content/tools/calculator/marketing-qualified-lead-mql-conversion.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "The MQL to SQL to customer funnel: stage conversion rates, overall conversion, pipeline revenue and value per MQL",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "MQL",
+      "SQL",
+      "funnel conversion",
+      "closed-won",
+      "deal value",
+      "lead qualification",
+      "pipeline revenue"
+    ],
+    "summaryDirectAnswer": "Enter the MQLs, the SQLs accepted by sales, the deals won and the average deal value, and the calculator returns the MQL-to-SQL and SQL-to-win rates, the overall conversion, the revenue and the value of each MQL. 500 MQLs, 150 SQLs and 30 deals at 4,500 give 30% and 20% stage rates, a 6% overall rate and 135,000 of revenue.",
+    "seo": {
+      "title": "MQL to SQL Conversion Calculator | Funnel",
+      "description": "Calculate MQL to SQL and SQL to win rates, overall funnel conversion, pipeline revenue and value per MQL. Free and private.",
+      "keywords": [
+        "MQL to SQL conversion calculator",
+        "lead funnel conversion",
+        "MQL conversion rate",
+        "sales funnel calculator",
+        "value per MQL"
+      ],
+      "targetQueries": [
+        "how to calculate MQL to SQL conversion rate",
+        "what is a good MQL to SQL rate",
+        "value of a marketing qualified lead"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "B2B marketing",
+      "bestFor": "Marketing and sales ops teams measuring funnel performance",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "MQL-to-SQL rate, SQL-to-win rate, overall rate, pipeline revenue, value per MQL"
+        },
+        {
+          "label": "Input",
+          "value": "MQLs, SQLs, deals won, average deal value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides each funnel stage by the one before it and prices the won deals.",
+      "whoShouldUseIt": "Demand generation, sales operations and RevOps teams.",
+      "whenToUseIt": "Reviewing funnel health or lead quality.",
+      "whyItIsUseful": "Stage rates show where leads are lost and what each lead is worth."
+    },
+    "keyFeatures": [
+      {
+        "title": "Stage conversion",
+        "description": "MQL to SQL and SQL to win rates.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Overall conversion",
+        "description": "MQL to customer rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Value per MQL",
+        "description": "Revenue divided by MQLs.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the MQL count",
+          "instruction": "Type marketing qualified leads for the period.",
+          "tip": "Use one cohort."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter SQLs and wins",
+          "instruction": "Type sales accepted leads and closed-won deals.",
+          "tip": "From your CRM."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter deal value",
+          "instruction": "Type the average closed deal value.",
+          "tip": "Use first-year revenue."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the funnel",
+          "instruction": "Compare stage rates with your targets.",
+          "tip": "Fix the weakest stage first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures funnel conversion and lead value.",
+    "calculationMethodology": "MQL→SQL % = SQLs ÷ MQLs × 100. SQL→Win % = deals ÷ SQLs × 100. Overall % = deals ÷ MQLs × 100. Revenue = deals × average deal value. Value per MQL = revenue ÷ MQLs.",
+    "formula": {
+      "equationText": "Overall conversion = (SQL ÷ MQL) × (Won ÷ SQL)",
+      "latexExpression": "c = \\frac{S}{M}\\cdot\\frac{W}{S}",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": "MQLs",
+          "description": "Marketing qualified leads",
+          "unit": "count"
+        },
+        {
+          "symbol": "S",
+          "name": "SQLs",
+          "description": "Sales qualified leads",
+          "unit": "count"
+        },
+        {
+          "symbol": "W",
+          "name": "Won deals",
+          "description": "Closed-won",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "500 MQLs",
+      "scenarioDescription": "A team generates 500 MQLs, sales accepts 150 as SQLs and closes 30 deals with an average value of 4,500.",
+      "inputs": [
+        {
+          "name": "mqlCount",
+          "label": "MQLs",
+          "sampleValue": "500",
+          "unit": ""
+        },
+        {
+          "name": "sqlCount",
+          "label": "SQLs",
+          "sampleValue": "150",
+          "unit": ""
+        },
+        {
+          "name": "dealsWon",
+          "label": "Deals won",
+          "sampleValue": "30",
+          "unit": ""
+        },
+        {
+          "name": "averageDealValue",
+          "label": "Average deal value",
+          "sampleValue": "4,500",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "MQL to SQL",
+          "calculation": "150 ÷ 500",
+          "result": "30.0%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "SQL to win",
+          "calculation": "30 ÷ 150",
+          "result": "20.0%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Overall conversion",
+          "calculation": "30 ÷ 500",
+          "result": "6.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Revenue and value per MQL",
+          "calculation": "30 × 4,500; 135,000 ÷ 500",
+          "result": "135,000; 270"
+        }
+      ],
+      "finalResult": {
+        "label": "Overall MQL-to-customer rate",
+        "value": "6.0% (each MQL worth 270)"
+      },
+      "interpretation": "Each MQL is worth 270, so a cost per MQL below that is profitable at the first-year deal value."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "B2B MQL-to-SQL rates are often 10% to 30%.",
+      "goodVsBadBenchmarks": "Win rates of 15% to 25% are common.",
+      "actionableGuidance": "Improve lead scoring if SQL acceptance is low."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores time lag between stages.",
+      "Uses a single cohort.",
+      "Deal value is an average.",
+      "Does not allocate marketing cost."
+    ],
+    "faqs": [
+      {
+        "question": "What is an MQL?",
+        "directAnswer": "A lead that marketing has qualified as likely to buy."
+      },
+      {
+        "question": "What is an SQL?",
+        "directAnswer": "A lead that sales has accepted as worth pursuing."
+      },
+      {
+        "question": "What is a good MQL to SQL rate?",
+        "directAnswer": "Often 10% to 30%, depending on lead sources and scoring quality."
+      },
+      {
+        "question": "How is value per MQL used?",
+        "directAnswer": "To set an acceptable cost per lead."
+      },
+      {
+        "question": "Why track stage rates?",
+        "directAnswer": "To find where the funnel leaks."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "lead-scoring-threshold-calculator",
+      "cost-per-acquisition-target-calculator",
+      "customer-acquisition-cost-cac",
+      "conversion-rate-optimization-cro",
+      "email-marketing-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

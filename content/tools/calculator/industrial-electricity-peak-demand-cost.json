@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "industrial-electricity-peak-demand-cost",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_industrial-electricity-peak-demand-cost",
+    "recordKey": "content/tools/calculator/industrial-electricity-peak-demand-cost.json",
+    "generatedAt": "2026-12-02T03:54:10.797Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/IndustrialElectricityPeakDemandCost.tsx",
+        "fingerprintSha256": "b2fa16731efe1e6fa5a2840efe1a8867a9c924939b3eb3db56f101453f3e5e36",
+        "charCount": 4830,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "industrial-electricity-peak-demand-cost",
+    "name": "Industrial Utility Peak Demand Charge kW Loss Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_industrial-electricity-peak-demand-cost",
+    "recordKey": "content/tools/calculator/industrial-electricity-peak-demand-cost.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Industrial electric bills: demand charge from peak kW, energy charge from kWh, the demand share and the savings from peak shaving",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "demand charge",
+      "peak demand",
+      "kW",
+      "kWh",
+      "peak shaving",
+      "effective rate",
+      "utility bill"
+    ],
+    "summaryDirectAnswer": "Enter the recorded peak demand in kW, the demand charge rate, the monthly kWh and the energy rate, and the calculator returns the demand and energy charges, the total bill, the demand share and the effective cost per kWh. A 380 kW peak at 18.50 plus 85,000 kWh at 0.095 gives a 15,105 bill, 46.5% of it demand charges.",
+    "seo": {
+      "title": "Peak Demand Charge Calculator | Industrial Power",
+      "description": "Calculate industrial demand charges, energy charges, effective kWh rate and peak shaving savings from your peak kW. Free and private.",
+      "keywords": [
+        "demand charge calculator",
+        "peak demand cost",
+        "industrial electricity bill calculator",
+        "peak shaving savings",
+        "effective kWh rate"
+      ],
+      "targetQueries": [
+        "how are demand charges calculated",
+        "how much does peak shaving save",
+        "industrial electricity bill breakdown"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Energy",
+      "bestFor": "Plant and energy managers reading an industrial utility bill",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Demand charge, energy charge, total bill, demand share, effective cost per kWh, peak shaving savings"
+        },
+        {
+          "label": "Input",
+          "value": "Peak demand kW, demand charge rate per kW, monthly kWh, energy rate per kWh"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Charges the highest 15-minute kW spike at the demand rate and adds consumption charges.",
+      "whoShouldUseIt": "Energy managers, plant managers and facilities teams.",
+      "whenToUseIt": "Reviewing a bill or evaluating load management or batteries.",
+      "whyItIsUseful": "One short spike can set the demand charge for the whole month."
+    },
+    "keyFeatures": [
+      {
+        "title": "Demand and energy charges",
+        "description": "The two parts of the bill.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Demand share",
+        "description": "How much of the bill is the peak.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Peak shaving value",
+        "description": "Annual saving from a 50 kW reduction.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter peak demand",
+          "instruction": "Type the highest 15-minute demand in kW.",
+          "tip": "From the utility bill."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the demand rate",
+          "instruction": "Type the monthly charge per kW.",
+          "tip": "From your tariff."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter energy use and rate",
+          "instruction": "Type monthly kWh and the energy charge per kWh.",
+          "tip": "Use the base rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the shares",
+          "instruction": "See demand share and the effective rate.",
+          "tip": "Consider staggering start-ups to cut peaks."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Breaks down an industrial power bill.",
+    "calculationMethodology": "Demand charge = peak kW × demand rate. Energy charge = kWh × energy rate. Total bill = demand + energy. Demand share = demand ÷ total × 100. Effective cost per kWh = total ÷ kWh. Peak shaving saving = 50 kW × demand rate × 12.",
+    "formula": {
+      "equationText": "Bill = Peak kW × Demand rate + kWh × Energy rate",
+      "latexExpression": "B = P_{pk} r_d + E r_e",
+      "variables": [
+        {
+          "symbol": "Ppk",
+          "name": "Peak demand",
+          "description": "Highest 15-min kW",
+          "unit": "kW"
+        },
+        {
+          "symbol": "rd",
+          "name": "Demand rate",
+          "description": "Per kW per month",
+          "unit": "currency"
+        },
+        {
+          "symbol": "re",
+          "name": "Energy rate",
+          "description": "Per kWh",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 380 kW peak",
+      "scenarioDescription": "A plant records a 380 kW peak, pays 18.50 per kW of demand, uses 85,000 kWh and pays 0.095 per kWh.",
+      "inputs": [
+        {
+          "name": "peakDemandKw",
+          "label": "Peak demand",
+          "sampleValue": "380",
+          "unit": "kW"
+        },
+        {
+          "name": "demandChargeRatePerKw",
+          "label": "Demand charge rate",
+          "sampleValue": "18.50",
+          "unit": "per kW"
+        },
+        {
+          "name": "monthlyEnergyKwh",
+          "label": "Monthly energy",
+          "sampleValue": "85,000",
+          "unit": "kWh"
+        },
+        {
+          "name": "energyConsumptionRateKwh",
+          "label": "Energy rate",
+          "sampleValue": "0.095",
+          "unit": "per kWh"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Demand charge",
+          "calculation": "380 × 18.50",
+          "result": "7,030"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Energy charge",
+          "calculation": "85,000 × 0.095",
+          "result": "8,075"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total bill and demand share",
+          "calculation": "7,030 + 8,075; 7,030 ÷ 15,105",
+          "result": "15,105; 46.5%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Effective rate and peak shaving",
+          "calculation": "15,105 ÷ 85,000; 50 × 18.50 × 12",
+          "result": "0.178 per kWh; 11,100 a year"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly bill",
+        "value": "15,105 (46.5% demand; effective 0.178 per kWh)"
+      },
+      "interpretation": "Demand charges are nearly half the bill. Shaving 50 kW of peak would save about 11,100 a year with no change in energy use."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Demand charges can be 30% to 70% of industrial bills.",
+      "goodVsBadBenchmarks": "Load factor links kWh to peak kW.",
+      "actionableGuidance": "Stagger equipment start-ups and consider storage to cut peaks."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores ratchet clauses and time-of-use rates.",
+      "Single demand tier.",
+      "Fixed charges and taxes excluded.",
+      "Rates are inputs."
+    ],
+    "faqs": [
+      {
+        "question": "What is a demand charge?",
+        "directAnswer": "A charge based on the highest power draw in a billing period."
+      },
+      {
+        "question": "Why does one spike matter?",
+        "directAnswer": "It sets the demand charge for the month."
+      },
+      {
+        "question": "What is peak shaving?",
+        "directAnswer": "Reducing peak kW using load control or storage."
+      },
+      {
+        "question": "How is the effective rate calculated?",
+        "directAnswer": "Total bill divided by kWh."
+      },
+      {
+        "question": "Do all tariffs work this way?",
+        "directAnswer": "No, tariffs vary; check your utility."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "energy-consumption-cost-calculator",
+      "transformer-voltage-calculator",
+      "work-energy-power-calculator",
+      "equipment-lease-calculator",
+      "factory-floor-space-productivity"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

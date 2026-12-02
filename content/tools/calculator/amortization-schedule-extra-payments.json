@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "amortization-schedule-extra-payments",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_amortization-schedule-extra-payments",
+    "recordKey": "content/tools/calculator/amortization-schedule-extra-payments.json",
+    "generatedAt": "2026-12-02T03:54:10.725Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AmortizationScheduleExtraPayments.tsx",
+        "fingerprintSha256": "a138f3bbe837eb92e7a1d45f7d327fba4520c1be1a607b80bb5d36c54bcd3b94",
+        "charCount": 5489,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "amortization-schedule-extra-payments",
+    "name": "Mortgage Payoff Acceleration & Interest Saved",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_amortization-schedule-extra-payments",
+    "recordKey": "content/tools/calculator/amortization-schedule-extra-payments.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:mortgage-financing",
+    "pillar": "real-estate",
+    "primaryTopic": "Mortgage payoff with extra monthly principal: new payoff time, months saved and total interest saved",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "amortization",
+      "extra payments",
+      "mortgage payoff",
+      "interest saved",
+      "principal",
+      "loan term",
+      "prepayment"
+    ],
+    "summaryDirectAnswer": "Enter the loan amount, interest rate, term and an extra monthly principal payment, and the calculator returns the standard monthly payment, the new payoff time, the months saved and the total interest saved. An extra 300 a month on a 400,000 loan at 6.5% over 30 years pays it off in 22.4 years and saves 149,581 of interest.",
+    "seo": {
+      "title": "Extra Mortgage Payment Calculator | Interest Saved",
+      "description": "See how extra monthly principal shortens your loan and how much interest you save. Free amortization calculator that runs privately.",
+      "keywords": [
+        "extra mortgage payment calculator",
+        "amortization with extra payments",
+        "pay off mortgage early calculator",
+        "interest saved extra principal",
+        "mortgage prepayment calculator"
+      ],
+      "targetQueries": [
+        "how much interest do I save with extra mortgage payments",
+        "how fast can I pay off my mortgage",
+        "extra principal payment calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Loans and mortgages",
+      "bestFor": "Borrowers deciding whether to add extra principal each month",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Base payment, standard total interest, months saved, years saved, interest saved, new payoff years"
+        },
+        {
+          "label": "Input",
+          "value": "Loan amount, annual interest rate, term in years, extra monthly payment"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Runs the loan month by month with the extra payment added and compares it with the standard schedule.",
+      "whoShouldUseIt": "Homeowners, borrowers and anyone planning to prepay a fixed-rate loan.",
+      "whenToUseIt": "Before choosing between extra loan payments and investing.",
+      "whyItIsUseful": "Extra principal cuts the balance that interest is charged on, which compounds into large savings."
+    },
+    "keyFeatures": [
+      {
+        "title": "Payoff acceleration",
+        "description": "Shows the new payoff time and the months removed from the term.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Interest savings",
+        "description": "Compares total interest with and without the extra payment.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Base payment",
+        "description": "Displays the standard monthly principal and interest payment.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the loan details",
+          "instruction": "Type the original principal, the annual interest rate and the term in years.",
+          "tip": "Use the figures from your loan statement."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the extra payment",
+          "instruction": "Type the extra principal you can add every month.",
+          "tip": "Try several amounts to compare."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the new payoff",
+          "instruction": "Check the payoff time and the months saved.",
+          "tip": "Years saved are months divided by 12."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the interest saved",
+          "instruction": "Compare it with the amount you pay extra in total.",
+          "tip": "Confirm your lender applies extra money to principal."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies the benefit of paying a loan down faster.",
+    "calculationMethodology": "Monthly rate r = annual rate ÷ 12. Payment = P × r(1+r)^n ÷ ((1+r)^n − 1). Standard interest = payment × n − P. The accelerated schedule pays payment + extra each month: interest each month = balance × r and the rest reduces the balance, until the balance reaches zero. Interest saved = standard interest − accelerated interest.",
+    "formula": {
+      "equationText": "Payment = P × r(1+r)ⁿ ÷ ((1+r)ⁿ − 1)",
+      "latexExpression": "M = P\\frac{r(1+r)^n}{(1+r)^n-1}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Loan amount",
+          "description": "Original principal",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly rate",
+          "description": "Annual rate ÷ 12",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "n",
+          "name": "Payments",
+          "description": "Term in months",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "400,000 mortgage with 300 extra",
+      "scenarioDescription": "A 400,000 loan at 6.5% for 30 years adds 300 of extra principal every month.",
+      "inputs": [
+        {
+          "name": "loanAmount",
+          "label": "Loan amount",
+          "sampleValue": "400,000",
+          "unit": ""
+        },
+        {
+          "name": "interestRate",
+          "label": "Interest rate",
+          "sampleValue": "6.5",
+          "unit": "%"
+        },
+        {
+          "name": "loanTermYears",
+          "label": "Loan term",
+          "sampleValue": "30",
+          "unit": "years"
+        },
+        {
+          "name": "extraMonthlyPayment",
+          "label": "Extra monthly payment",
+          "sampleValue": "300",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Base monthly payment",
+          "calculation": "Standard amortization formula",
+          "result": "2,528.27"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Standard total interest",
+          "calculation": "2,528.27 × 360 − 400,000",
+          "result": "510,177.95"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Months to payoff with extra",
+          "calculation": "Pay 2,828.27 a month",
+          "result": "269 months (22.4 years)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Interest saved",
+          "calculation": "Standard − accelerated interest",
+          "result": "149,581.33"
+        }
+      ],
+      "finalResult": {
+        "label": "Interest saved",
+        "value": "149,581.33 and 91 months sooner"
+      },
+      "interpretation": "The extra 300 a month saves about 149,600 of interest and removes 7.6 years from the loan, an excellent return at a 6.5% rate."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Savings grow with a higher rate, a longer term and a larger extra payment.",
+      "goodVsBadBenchmarks": "Compare the loan rate with what you could earn investing the same money.",
+      "actionableGuidance": "Ask your lender to apply extra payments to principal only."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a fixed rate and monthly payments.",
+      "Ignores taxes, insurance and fees.",
+      "Assumes the extra payment is made every month.",
+      "Prepayment penalties are not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How do extra payments save interest?",
+        "directAnswer": "They reduce the balance sooner, so less interest accrues each month."
+      },
+      {
+        "question": "Is it better to pay extra or invest?",
+        "directAnswer": "It depends on the loan rate versus expected investment returns after tax and risk."
+      },
+      {
+        "question": "Do extra payments lower my monthly payment?",
+        "directAnswer": "Not by themselves; they shorten the term unless the loan is recast."
+      },
+      {
+        "question": "Does my lender apply extra money to principal?",
+        "directAnswer": "Usually, but confirm and specify principal-only payments."
+      },
+      {
+        "question": "Are there prepayment penalties?",
+        "directAnswer": "Some loans have them; check your loan terms."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "mortgage-loan-calculator",
+      "loan-payoff-calculator",
+      "mortgage-refinance-break-even-calculator",
+      "compound-interest-calculator",
+      "student-loan-payoff-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

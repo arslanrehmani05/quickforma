@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-per-acquisition-target-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-per-acquisition-target-calculator",
+    "recordKey": "content/tools/calculator/cost-per-acquisition-target-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.757Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostPerAcquisitionTargetCalculator.tsx",
+        "fingerprintSha256": "a82ad1e0cec41a26312d426cbd514cc6fb021b9c7ef7aae612e1de40664ee5b2",
+        "charCount": 3434,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cost-per-acquisition-target-calculator",
+    "name": "Maximum Allowable CPA based on LTV",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-per-acquisition-target-calculator",
+    "recordKey": "content/tools/calculator/cost-per-acquisition-target-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Target CAC from lifetime value: allowable acquisition cost at a target LTV:CAC ratio, breakeven CAC after overhead and the cash buffer",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "target CAC",
+      "LTV to CAC",
+      "customer lifetime value",
+      "breakeven CAC",
+      "overhead",
+      "unit economics",
+      "acquisition cost"
+    ],
+    "summaryDirectAnswer": "Enter the customer lifetime value, the target LTV to CAC ratio and the fixed overhead percentage, and the calculator returns the maximum target CAC, the breakeven CAC and the cash buffer per customer. A 1,800 LTV at a 3:1 target allows a 600 CAC; after 25% overhead the breakeven is 1,350, leaving a 750 buffer.",
+    "seo": {
+      "title": "Target CAC Calculator | LTV to CAC Ratio",
+      "description": "Find the maximum customer acquisition cost from lifetime value and a target LTV:CAC ratio, plus the breakeven CAC and buffer. Free.",
+      "keywords": [
+        "target CAC calculator",
+        "LTV to CAC ratio calculator",
+        "maximum customer acquisition cost",
+        "breakeven CAC",
+        "cost per acquisition target"
+      ],
+      "targetQueries": [
+        "how much can I spend to acquire a customer",
+        "what is a good LTV to CAC ratio",
+        "how to calculate target CAC"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing economics",
+      "bestFor": "Marketers setting acquisition budgets and bid caps",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Target allowable CAC, breakeven CAC, buffer per customer"
+        },
+        {
+          "label": "Input",
+          "value": "Customer LTV, target LTV:CAC ratio, overhead %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides LTV by the target ratio and compares it with LTV remaining after overhead.",
+      "whoShouldUseIt": "Growth marketers, founders and finance partners.",
+      "whenToUseIt": "Setting CPA targets or ad bid caps.",
+      "whyItIsUseful": "A target CAC keeps acquisition profitable and scalable."
+    },
+    "keyFeatures": [
+      {
+        "title": "Target CAC",
+        "description": "LTV divided by the target ratio.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Breakeven CAC",
+        "description": "Maximum CAC before a loss.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cash buffer",
+        "description": "Margin of safety per customer.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter customer LTV",
+          "instruction": "Type the average lifetime value.",
+          "tip": "Use gross margin LTV."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the target ratio",
+          "instruction": "Type the LTV to CAC multiple you want.",
+          "tip": "Three to one is a common goal."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter overhead",
+          "instruction": "Type fixed operating overhead as a percentage.",
+          "tip": "It reduces breakeven."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the CAC limits",
+          "instruction": "Compare your actual CAC with the target.",
+          "tip": "Stay under the target."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sets the most you can pay to acquire a customer.",
+    "calculationMethodology": "Target CAC = LTV ÷ target ratio. LTV after overhead = LTV × (1 − overhead %). Buffer = LTV after overhead − target CAC.",
+    "formula": {
+      "equationText": "Target CAC = LTV ÷ Target ratio",
+      "latexExpression": "CAC_{t} = \\frac{LTV}{k}",
+      "variables": [
+        {
+          "symbol": "LTV",
+          "name": "Lifetime value",
+          "description": "Customer value",
+          "unit": "currency"
+        },
+        {
+          "symbol": "k",
+          "name": "Target ratio",
+          "description": "LTV:CAC",
+          "unit": "x"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "1,800 LTV at 3:1",
+      "scenarioDescription": "A business has a customer LTV of 1,800, wants an LTV:CAC ratio of 3:1 and carries 25% fixed overhead.",
+      "inputs": [
+        {
+          "name": "customerLtv",
+          "label": "Customer LTV",
+          "sampleValue": "1,800",
+          "unit": ""
+        },
+        {
+          "name": "targetLtvToCacRatio",
+          "label": "Target LTV:CAC",
+          "sampleValue": "3.0",
+          "unit": "x"
+        },
+        {
+          "name": "operatingOverheadMarginPercent",
+          "label": "Overhead",
+          "sampleValue": "25",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Target allowable CAC",
+          "calculation": "1,800 ÷ 3",
+          "result": "600"
+        },
+        {
+          "stepIndex": 2,
+          "label": "LTV after overhead",
+          "calculation": "1,800 × (1 − 25%)",
+          "result": "1,350"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Breakeven CAC",
+          "calculation": "LTV after overhead",
+          "result": "1,350"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cash buffer",
+          "calculation": "1,350 − 600",
+          "result": "750"
+        }
+      ],
+      "finalResult": {
+        "label": "Target CAC",
+        "value": "600 (breakeven 1,350; buffer 750 per customer)"
+      },
+      "interpretation": "Spending up to 600 keeps a healthy margin; the 750 buffer covers uncertainty in LTV."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "An LTV:CAC ratio of 3:1 is a common benchmark.",
+      "goodVsBadBenchmarks": "Below 1:1 loses money on every customer.",
+      "actionableGuidance": "Set bid caps and CPA targets below the target CAC."
+    },
+    "assumptionsAndLimitations": [
+      "LTV is an estimate.",
+      "Ignores payback period and cash flow timing.",
+      "Overhead treated as a flat percentage.",
+      "Single customer segment."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good LTV to CAC ratio?",
+        "directAnswer": "Three to one is a common target."
+      },
+      {
+        "question": "What is breakeven CAC?",
+        "directAnswer": "The maximum you can spend before the customer loses money."
+      },
+      {
+        "question": "Why subtract overhead?",
+        "directAnswer": "Overhead reduces the profit available to pay for acquisition."
+      },
+      {
+        "question": "Should I use revenue or margin LTV?",
+        "directAnswer": "Margin LTV is more accurate."
+      },
+      {
+        "question": "How do I lower CAC?",
+        "directAnswer": "Improve conversion rates and targeting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "customer-acquisition-cost-cac",
+      "customer-ltv-calculator",
+      "cac-payback-calculator",
+      "customer-acquisition-payback-months",
+      "marketing-qualified-lead-mql-conversion"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

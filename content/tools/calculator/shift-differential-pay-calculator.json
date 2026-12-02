@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "shift-differential-pay-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_shift-differential-pay-calculator",
+    "recordKey": "content/tools/calculator/shift-differential-pay-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.877Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ShiftDifferentialPayCalculator.tsx",
+        "fingerprintSha256": "c69e10889bd5181624a8bf369b01a8f35d9867862f61fd5f900ce7438bee6765",
+        "charCount": 4096,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "shift-differential-pay-calculator",
+    "name": "Night & Weekend Shift Premium Pay Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_shift-differential-pay-calculator",
+    "recordKey": "content/tools/calculator/shift-differential-pay-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:overtime-shifts",
+    "pillar": "hr",
+    "primaryTopic": "Shift differential pay: premium hourly rate for nights or weekends, weekly earnings, blended wage and the premium lift",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "shift differential",
+      "night shift pay",
+      "weekend premium",
+      "blended wage",
+      "premium pay",
+      "hourly wage",
+      "weekly earnings"
+    ],
+    "summaryDirectAnswer": "Enter the base hourly wage, the hourly differential premium and the hours worked on premium and regular shifts, and the calculator returns the premium rate, the weekly earnings, the blended hourly wage and the extra pay from the differential. A 22.50 wage with a 3.50 premium over 35 night hours and 10 day hours earns 1,135, a 25.22 blended wage.",
+    "seo": {
+      "title": "Shift Differential Pay Calculator",
+      "description": "Calculate night and weekend shift differential pay: premium rate, total weekly earnings, blended hourly wage and premium lift. Free.",
+      "keywords": [
+        "shift differential calculator",
+        "night shift pay calculator",
+        "weekend differential pay",
+        "blended hourly wage",
+        "shift premium pay"
+      ],
+      "targetQueries": [
+        "how to calculate shift differential pay",
+        "night shift pay premium",
+        "blended hourly rate with differential"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and payroll",
+      "bestFor": "Employees and payroll teams computing premium shift pay",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Premium rate, regular pay, shift differential pay, total weekly earnings, blended wage, premium lift"
+        },
+        {
+          "label": "Input",
+          "value": "Base wage, differential premium per hour, premium shift hours, regular day hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Pays premium-shift hours at base plus differential and day hours at base, then averages the result.",
+      "whoShouldUseIt": "Shift workers, payroll administrators and HR teams.",
+      "whenToUseIt": "Comparing shifts or estimating a paycheck.",
+      "whyItIsUseful": "A differential can add meaningful income that a simple hourly rate hides."
+    },
+    "keyFeatures": [
+      {
+        "title": "Premium rate",
+        "description": "Base wage plus the hourly differential.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Weekly earnings",
+        "description": "Total pay across both shift types.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Blended wage",
+        "description": "Average hourly pay across all hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the base wage",
+          "instruction": "Type the regular day-shift hourly rate.",
+          "tip": "Before any premium."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the differential",
+          "instruction": "Type the extra dollars per hour for nights or weekends.",
+          "tip": "From your policy."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the hours",
+          "instruction": "Type night or weekend hours and regular day hours.",
+          "tip": "Use weekly totals."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the earnings",
+          "instruction": "Check total pay and the blended wage.",
+          "tip": "Compare shifts."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates pay including shift premiums.",
+    "calculationMethodology": "Premium rate = base wage + differential. Regular pay = day hours × base wage. Premium pay = premium hours × premium rate. Total gross pay = regular + premium. Blended wage = total pay ÷ total hours. Extra pay from the differential = premium hours × differential.",
+    "formula": {
+      "equationText": "Pay = Day hours × Base + Premium hours × (Base + Differential)",
+      "latexExpression": "P = h_d w + h_p (w + \\delta)",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": "Base wage",
+          "description": "Hourly",
+          "unit": "currency"
+        },
+        {
+          "symbol": "δ",
+          "name": "Differential",
+          "description": "Premium per hour",
+          "unit": "currency"
+        },
+        {
+          "symbol": "hp, hd",
+          "name": "Hours",
+          "description": "Premium and day hours",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A mixed week",
+      "scenarioDescription": "A worker earns 22.50 an hour with a 3.50 night differential and works 35 night hours and 10 day hours.",
+      "inputs": [
+        {
+          "name": "baseHourlyWage",
+          "label": "Base wage",
+          "sampleValue": "22.50",
+          "unit": ""
+        },
+        {
+          "name": "differentialHourlyPremium",
+          "label": "Differential premium",
+          "sampleValue": "3.50",
+          "unit": ""
+        },
+        {
+          "name": "nightWeekendHoursWorked",
+          "label": "Premium shift hours",
+          "sampleValue": "35",
+          "unit": ""
+        },
+        {
+          "name": "regularDayHoursWorked",
+          "label": "Day shift hours",
+          "sampleValue": "10",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Premium rate",
+          "calculation": "22.50 + 3.50",
+          "result": "26.00"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Regular and premium pay",
+          "calculation": "10 × 22.50; 35 × 26.00",
+          "result": "225.00; 910.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total weekly earnings",
+          "calculation": "225 + 910",
+          "result": "1,135.00"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Blended wage and premium lift",
+          "calculation": "1,135 ÷ 45; 35 × 3.50",
+          "result": "25.22; 122.50"
+        }
+      ],
+      "finalResult": {
+        "label": "Total weekly earnings",
+        "value": "1,135.00 (blended wage 25.22; 122.50 from the differential)"
+      },
+      "interpretation": "The differential raises weekly pay by about 12% over the base wage for the same 45 hours."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Differentials are often 5% to 15% of base pay, or a flat dollar amount.",
+      "goodVsBadBenchmarks": "Policies vary by employer and union contract.",
+      "actionableGuidance": "Compare total pay across shifts, not just hourly rates."
+    },
+    "assumptionsAndLimitations": [
+      "Overtime is not modelled.",
+      "Taxes are excluded.",
+      "Single premium rate.",
+      "Gross pay only."
+    ],
+    "faqs": [
+      {
+        "question": "What is a shift differential?",
+        "directAnswer": "Extra hourly pay for working less desirable shifts."
+      },
+      {
+        "question": "Is it taxed?",
+        "directAnswer": "Yes, it is part of taxable wages."
+      },
+      {
+        "question": "How is the blended wage calculated?",
+        "directAnswer": "Total pay divided by total hours."
+      },
+      {
+        "question": "Does overtime include the differential?",
+        "directAnswer": "Often yes; check local rules."
+      },
+      {
+        "question": "Is a differential required by law?",
+        "directAnswer": "Generally no; it is set by employer policy or contract."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "overtime-pay-calculator",
+      "hourly-to-salary-calculator",
+      "take-home-pay-paycheck-calculator",
+      "salary-hourly-converter",
+      "manufacturing-labor-rate-burden"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

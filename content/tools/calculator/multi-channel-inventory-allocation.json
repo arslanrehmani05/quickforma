@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "multi-channel-inventory-allocation",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_multi-channel-inventory-allocation",
+    "recordKey": "content/tools/calculator/multi-channel-inventory-allocation.json",
+    "generatedAt": "2026-12-02T03:54:10.833Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MultiChannelInventoryAllocation.tsx",
+        "fingerprintSha256": "6dcd5648b3e6f5bcf89f3714d2fd68ccd892948b3fa54b9583f55d96fc8d6461",
+        "charCount": 5064,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "multi-channel-inventory-allocation",
+    "name": "Multi-Warehouse Reorder Allocation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_multi-channel-inventory-allocation",
+    "recordKey": "content/tools/calculator/multi-channel-inventory-allocation.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Allocating finished stock across Amazon, Shopify and wholesale in proportion to daily sales velocity, with total days of supply",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "inventory allocation",
+      "sales velocity",
+      "days of supply",
+      "Amazon FBA",
+      "DTC",
+      "wholesale",
+      "stockout"
+    ],
+    "summaryDirectAnswer": "Enter total stock, the daily sales on Amazon, Shopify and wholesale and the target days of supply, and the calculator returns the days of supply and the units to allocate to each channel in proportion to its sales. 3,000 units selling 80 a day last 37.5 days and split 1,688 to Amazon, 938 to Shopify and 374 to wholesale.",
+    "seo": {
+      "title": "Multi-Channel Inventory Allocation Calculator",
+      "description": "Allocate stock across Amazon, Shopify and wholesale by sales velocity and see total days of supply. Free and private.",
+      "keywords": [
+        "multi channel inventory allocation",
+        "inventory allocation calculator",
+        "days of supply calculator",
+        "allocate stock between channels",
+        "amazon shopify wholesale inventory"
+      ],
+      "targetQueries": [
+        "how to split inventory between channels",
+        "how many days of stock do I have",
+        "allocate inventory by sales velocity"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Inventory management",
+      "bestFor": "Sellers splitting limited stock across sales channels",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total daily velocity, system days of supply, units per channel"
+        },
+        {
+          "label": "Input",
+          "value": "Total stock, daily sales per channel, target days of supply"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides stock between channels in proportion to each channel's daily sales.",
+      "whoShouldUseIt": "Ecommerce sellers, inventory planners and brand owners.",
+      "whenToUseIt": "Sending stock to FBA, a 3PL or wholesale customers.",
+      "whyItIsUseful": "Proportional allocation keeps every channel in stock for about the same number of days."
+    },
+    "keyFeatures": [
+      {
+        "title": "Velocity-based split",
+        "description": "Allocation proportional to daily sales.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Days of supply",
+        "description": "How long total stock lasts.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Three channels",
+        "description": "Amazon, Shopify and wholesale.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter total stock",
+          "instruction": "Type the finished units available.",
+          "tip": "Exclude damaged units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter daily sales per channel",
+          "instruction": "Type average units a day for each channel.",
+          "tip": "Use a recent 30-day average."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the target buffer",
+          "instruction": "Type your target days of supply.",
+          "tip": "Compare it with the result."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the allocation",
+          "instruction": "Send each channel its share.",
+          "tip": "Reorder if days of supply is below target."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Spreads limited stock fairly across channels.",
+    "calculationMethodology": "Total velocity = sum of daily sales. Days of supply = total stock ÷ total velocity. Channel share = channel velocity ÷ total velocity. Amazon and Shopify allocations = round(stock × share); wholesale gets the remainder.",
+    "formula": {
+      "equationText": "Allocation = Stock × Channel velocity ÷ Total velocity",
+      "latexExpression": "A_i = S\\frac{v_i}{\\sum v}",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Total stock",
+          "description": "Units available",
+          "unit": "units"
+        },
+        {
+          "symbol": "vi",
+          "name": "Channel velocity",
+          "description": "Daily sales",
+          "unit": "units/day"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "3,000 units, three channels",
+      "scenarioDescription": "A brand has 3,000 units. Amazon sells 45 a day, Shopify 25 and wholesale 10. The target buffer is 30 days.",
+      "inputs": [
+        {
+          "name": "totalStock",
+          "label": "Total stock",
+          "sampleValue": "3,000",
+          "unit": "units"
+        },
+        {
+          "name": "amazonDailySales",
+          "label": "Amazon daily sales",
+          "sampleValue": "45",
+          "unit": ""
+        },
+        {
+          "name": "shopifyDailySales",
+          "label": "Shopify daily sales",
+          "sampleValue": "25",
+          "unit": ""
+        },
+        {
+          "name": "wholesaleDailySales",
+          "label": "Wholesale daily sales",
+          "sampleValue": "10",
+          "unit": ""
+        },
+        {
+          "name": "targetDaysBuffer",
+          "label": "Target days of supply",
+          "sampleValue": "30",
+          "unit": "days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total daily velocity",
+          "calculation": "45 + 25 + 10",
+          "result": "80 units"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Days of supply",
+          "calculation": "3,000 ÷ 80",
+          "result": "37.5 days"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Amazon and Shopify allocation",
+          "calculation": "3,000 × 45/80; 3,000 × 25/80",
+          "result": "1,688; 938"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Wholesale allocation",
+          "calculation": "3,000 − 1,688 − 938",
+          "result": "374"
+        }
+      ],
+      "finalResult": {
+        "label": "Allocation",
+        "value": "Amazon 1,688, Shopify 938, wholesale 374 (37.5 days of supply)"
+      },
+      "interpretation": "Total stock exceeds the 30-day target by 7.5 days, so there is no immediate reorder pressure."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many sellers hold 30 to 60 days of supply.",
+      "goodVsBadBenchmarks": "Longer lead times need larger buffers.",
+      "actionableGuidance": "Reorder when days of supply drops below lead time plus buffer."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes constant sales rates.",
+      "Ignores channel margins and priorities.",
+      "No seasonality.",
+      "Lead times are not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How should I split inventory across channels?",
+        "directAnswer": "Allocate in proportion to each channel's sales velocity."
+      },
+      {
+        "question": "What is days of supply?",
+        "directAnswer": "Stock divided by average daily sales."
+      },
+      {
+        "question": "Should the best margin channel get more?",
+        "directAnswer": "You may weight it, but this tool uses pure velocity."
+      },
+      {
+        "question": "What buffer should I target?",
+        "directAnswer": "Lead time plus safety stock, often 30 to 60 days."
+      },
+      {
+        "question": "How often should I rebalance?",
+        "directAnswer": "Weekly or monthly, depending on volatility."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "reorder-point-calculator",
+      "safety-stock-calculator",
+      "inventory-turnover-ratio-calculator",
+      "amazon-storage-fee-calculator",
+      "omnichannel-channel-margin-compare"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

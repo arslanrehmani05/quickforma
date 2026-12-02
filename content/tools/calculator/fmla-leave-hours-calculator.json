@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "fmla-leave-hours-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_fmla-leave-hours-calculator",
+    "recordKey": "content/tools/calculator/fmla-leave-hours-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.785Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FmlaLeaveHoursCalculator.tsx",
+        "fingerprintSha256": "caa67a4d63ea80236a97569ae13d5289de2fc99cebeb64b1bc9a0794e13c85fa",
+        "charCount": 3488,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "fmla-leave-hours-calculator",
+    "name": "12-Week FMLA Entitlement Hours & Balance Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_fmla-leave-hours-calculator",
+    "recordKey": "content/tools/calculator/fmla-leave-hours-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "FMLA leave balance: the 12-workweek entitlement in hours, hours used, remaining hours and weeks and percent consumed",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "FMLA",
+      "leave entitlement",
+      "12 workweeks",
+      "leave balance",
+      "weekly scheduled hours",
+      "family and medical leave",
+      "job protected leave"
+    ],
+    "summaryDirectAnswer": "Enter the employee's weekly scheduled hours and the FMLA hours used so far, and the calculator returns the 12-workweek entitlement in hours, the remaining balance in hours and weeks and the percentage consumed. A 40 hour week gives 480 hours; with 120 used, 360 hours or 9 weeks remain and 25% is consumed.",
+    "seo": {
+      "title": "FMLA Leave Hours Calculator | Balance",
+      "description": "Calculate FMLA entitlement in hours, remaining balance and percent used from weekly scheduled hours and leave taken. Free.",
+      "keywords": [
+        "FMLA leave calculator",
+        "FMLA hours calculator",
+        "FMLA balance",
+        "12 weeks FMLA hours",
+        "FMLA entitlement hours"
+      ],
+      "targetQueries": [
+        "how many hours of FMLA do I have",
+        "how to calculate FMLA balance",
+        "FMLA 12 weeks in hours"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and leave",
+      "bestFor": "HR teams tracking employee FMLA balances",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total entitlement hours, remaining hours, remaining weeks, percent consumed"
+        },
+        {
+          "label": "Input",
+          "value": "Weekly scheduled hours, hours used to date"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies weekly hours by 12 and subtracts the hours already used.",
+      "whoShouldUseIt": "HR administrators, managers and employees.",
+      "whenToUseIt": "Approving, planning or tracking employee leave requests.",
+      "whyItIsUseful": "FMLA is tracked in hours, so part-time and variable schedules need a conversion."
+    },
+    "keyFeatures": [
+      {
+        "title": "Entitlement in hours",
+        "description": "12 workweeks converted to hours.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Remaining balance",
+        "description": "Hours and weeks left.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Utilization",
+        "description": "Percent of entitlement used.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter weekly hours",
+          "instruction": "Type the employee's usual scheduled hours per week.",
+          "tip": "Use the normal schedule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter hours used",
+          "instruction": "Type FMLA hours taken in the 12-month period.",
+          "tip": "Include intermittent leave."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the entitlement",
+          "instruction": "See the total hours available.",
+          "tip": "It equals 12 times weekly hours."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the balance",
+          "instruction": "Check remaining hours and weeks.",
+          "tip": "Confirm with HR records."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tracks remaining FMLA leave.",
+    "calculationMethodology": "Entitlement hours = weekly scheduled hours × 12. Remaining hours = max(0, entitlement − hours used). Remaining weeks = remaining hours ÷ weekly hours. Percent consumed = hours used ÷ entitlement × 100.",
+    "formula": {
+      "equationText": "Entitlement = Weekly hours × 12",
+      "latexExpression": "E = 12 \\times h_w",
+      "variables": [
+        {
+          "symbol": "hw",
+          "name": "Weekly hours",
+          "description": "Scheduled",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A full-time employee",
+      "scenarioDescription": "A full-time employee scheduled for 40 hours a week has used 120 hours of FMLA leave in the 12-month period.",
+      "inputs": [
+        {
+          "name": "weeklyScheduledHours",
+          "label": "Weekly scheduled hours",
+          "sampleValue": "40",
+          "unit": ""
+        },
+        {
+          "name": "hoursUsedToDate",
+          "label": "Hours used to date",
+          "sampleValue": "120",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Entitlement",
+          "calculation": "40 × 12",
+          "result": "480 hours"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Remaining hours",
+          "calculation": "480 − 120",
+          "result": "360 hours"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Remaining weeks",
+          "calculation": "360 ÷ 40",
+          "result": "9 weeks"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Percent consumed",
+          "calculation": "120 ÷ 480",
+          "result": "25.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Remaining FMLA balance",
+        "value": "360 hours (9 weeks; 25% used)"
+      },
+      "interpretation": "The employee has three quarters of the entitlement left. Part-time staff get proportionally fewer hours."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Federal FMLA provides up to 12 workweeks per 12-month period.",
+      "goodVsBadBenchmarks": "Some states offer more.",
+      "actionableGuidance": "Check how your employer defines the 12-month period."
+    },
+    "assumptionsAndLimitations": [
+      "Federal entitlement only (12 weeks).",
+      "Military caregiver leave (26 weeks) is not included.",
+      "Eligibility rules are not checked.",
+      "State leave laws may differ."
+    ],
+    "faqs": [
+      {
+        "question": "How much FMLA leave do I get?",
+        "directAnswer": "Up to 12 workweeks in a 12-month period."
+      },
+      {
+        "question": "How are the hours calculated?",
+        "directAnswer": "Weekly scheduled hours times 12."
+      },
+      {
+        "question": "Does part-time work change it?",
+        "directAnswer": "Yes, fewer weekly hours mean fewer hours."
+      },
+      {
+        "question": "What is the 12-month period?",
+        "directAnswer": "Defined by your employer, such as calendar year or rolling."
+      },
+      {
+        "question": "Is everyone eligible?",
+        "directAnswer": "No; there are service and hours requirements."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "pto-calculator",
+      "pto-payout-upon-termination",
+      "severance-pay-calculator",
+      "overtime-pay-calculator",
+      "employee-absence-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

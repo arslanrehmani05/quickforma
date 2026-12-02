@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "scrap-recycling-salvage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_scrap-recycling-salvage-calculator",
+    "recordKey": "content/tools/calculator/scrap-recycling-salvage-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.874Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ScrapRecyclingSalvageCalculator.tsx",
+        "fingerprintSha256": "0f785e1ec38d37a246995223186f784878239bc1072230089c268d4c854f001f",
+        "charCount": 4699,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "scrap-recycling-salvage-calculator",
+    "name": "Plant Floor Scrap Recovery & Recycling Value",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_scrap-recycling-salvage-calculator",
+    "recordKey": "content/tools/calculator/scrap-recycling-salvage-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "Scrap recovery: gross and net salvage revenue, the share of virgin material cost recovered and the net value per pound",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "scrap recycling",
+      "salvage value",
+      "virgin material cost",
+      "hauling fee",
+      "cost recovery",
+      "recycler rate",
+      "net value per pound"
+    ],
+    "summaryDirectAnswer": "Enter the scrap weight, the recycler buyback rate, the virgin material cost per pound and the hauling fee, and the calculator returns the gross and net salvage revenue, the share of material cost recovered and the net value per pound. 4,500 lb of aluminum scrap at 0.85 a pound nets 3,575 after a 250 hauling fee, recovering 33.1% of the 10,800 material cost.",
+    "seo": {
+      "title": "Scrap Recycling Salvage Calculator",
+      "description": "Calculate scrap salvage revenue, net cash after hauling and the share of material cost recovered. Free and private.",
+      "keywords": [
+        "scrap recycling calculator",
+        "scrap metal value calculator",
+        "salvage value calculator",
+        "scrap recovery percentage",
+        "manufacturing scrap revenue"
+      ],
+      "targetQueries": [
+        "how much is my scrap worth",
+        "how to calculate scrap recovery",
+        "net scrap revenue after hauling"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing",
+      "bestFor": "Plants valuing scrap and deciding how to sell it",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross salvage, net salvage, original material value, cost recovered %, net value per lb"
+        },
+        {
+          "label": "Input",
+          "value": "Scrap weight, recycler rate per lb, virgin cost per lb, hauling fee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Prices scrap at the recycler rate, deducts hauling and compares it with what the material cost new.",
+      "whoShouldUseIt": "Plant managers, purchasing teams and sustainability leads.",
+      "whenToUseIt": "Reviewing scrap handling or quoting recycler contracts.",
+      "whyItIsUseful": "Scrap is lost material cost; recovering a larger share improves margins."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net salvage",
+        "description": "Revenue after the hauling fee.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cost recovered",
+        "description": "Share of original material cost regained.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Value per pound",
+        "description": "Effective net rate received for each pound of scrap.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter scrap weight",
+          "instruction": "Type the pounds of scrap generated.",
+          "tip": "Use scale weights."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the recycler rate",
+          "instruction": "Type the buyback price per pound.",
+          "tip": "Use a current quote."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter virgin cost",
+          "instruction": "Type what the material cost per pound new.",
+          "tip": "From your purchase records."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the hauling fee",
+          "instruction": "Type the bin and hauling charge.",
+          "tip": "Read the recovery percentage."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Values scrap and shows the recovery rate.",
+    "calculationMethodology": "Gross salvage = weight × recycler rate. Net salvage = max(0, gross − hauling fee). Original value = weight × virgin cost. Recovery % = net ÷ original × 100. Net per lb = net ÷ weight.",
+    "formula": {
+      "equationText": "Recovery % = (Weight × Rate − Fee) ÷ (Weight × Virgin cost) × 100",
+      "latexExpression": "R = \\frac{w r - f}{w c}\\times 100",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": "Weight",
+          "description": "Scrap",
+          "unit": "lb"
+        },
+        {
+          "symbol": "r",
+          "name": "Recycler rate",
+          "description": "Per lb",
+          "unit": "currency"
+        },
+        {
+          "symbol": "c",
+          "name": "Virgin cost",
+          "description": "Per lb",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "4,500 lb of scrap",
+      "scenarioDescription": "A plant generates 4,500 lb of aluminum trimmings paid at 0.85 a pound. The material cost 2.40 a pound new, and hauling costs 250.",
+      "inputs": [
+        {
+          "name": "scrapWeightLbs",
+          "label": "Scrap weight",
+          "sampleValue": "4,500",
+          "unit": "lb"
+        },
+        {
+          "name": "scrapPricePerLb",
+          "label": "Recycler rate",
+          "sampleValue": "0.85",
+          "unit": "per lb"
+        },
+        {
+          "name": "virginMaterialCostPerLb",
+          "label": "Virgin cost",
+          "sampleValue": "2.40",
+          "unit": "per lb"
+        },
+        {
+          "name": "haulingAndBinFee",
+          "label": "Hauling fee",
+          "sampleValue": "250",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Gross salvage revenue",
+          "calculation": "4,500 × 0.85",
+          "result": "3,825"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net salvage revenue",
+          "calculation": "3,825 − 250",
+          "result": "3,575"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Original material value",
+          "calculation": "4,500 × 2.40",
+          "result": "10,800"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost recovered and per lb",
+          "calculation": "3,575 ÷ 10,800; 3,575 ÷ 4,500",
+          "result": "33.1%; 0.79"
+        }
+      ],
+      "finalResult": {
+        "label": "Net salvage revenue",
+        "value": "3,575 (33.1% of material cost recovered)"
+      },
+      "interpretation": "Two-thirds of the material cost is still lost. Reducing scrap at the source is worth more than selling it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Recovery rates depend on metal prices and cleanliness.",
+      "goodVsBadBenchmarks": "Clean, sorted scrap sells for more.",
+      "actionableGuidance": "Segregate scrap by grade and reduce generation."
+    },
+    "assumptionsAndLimitations": [
+      "Metal prices change often.",
+      "Fees are flat in this model.",
+      "Ignores internal handling costs.",
+      "Single material."
+    ],
+    "faqs": [
+      {
+        "question": "How is scrap value calculated?",
+        "directAnswer": "Weight times the recycler rate, minus fees."
+      },
+      {
+        "question": "Why compare with virgin cost?",
+        "directAnswer": "It shows how much of the original spend is recovered."
+      },
+      {
+        "question": "How can I get a better price?",
+        "directAnswer": "Sort scrap and keep it clean."
+      },
+      {
+        "question": "Is reducing scrap better than selling it?",
+        "directAnswer": "Usually yes, because scrap sells for less than it cost."
+      },
+      {
+        "question": "Does the price change?",
+        "directAnswer": "Yes, commodity prices fluctuate."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "scrap-rate-percentage-calculator",
+      "yield-loss-percentage-calculator",
+      "manufacturing-yield-variance-calculator",
+      "standard-cost-variance-calculator",
+      "energy-consumption-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "re-stocking-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_re-stocking-fee-calculator",
+    "recordKey": "content/tools/calculator/re-stocking-fee-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.861Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ReStockingFeeCalculator.tsx",
+        "fingerprintSha256": "274efc7eaa211586f5b51f8c6e3f56d5c9ce367a79925f3dea3326329e3283f5",
+        "charCount": 5379,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "re-stocking-fee-calculator",
+    "name": "Customer Refund Restocking Fee & Net Loss",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_re-stocking-fee-calculator",
+    "recordKey": "content/tools/calculator/re-stocking-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Restocking fees: the fee retained, the customer refund, return handling costs and the merchant's net recovery on a returned item",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "restocking fee",
+      "return policy",
+      "refund",
+      "return shipping",
+      "inspection labor",
+      "reverse logistics",
+      "net recovery"
+    ],
+    "summaryDirectAnswer": "Enter the item price, the restocking fee percentage, the return shipping and inspection costs and who pays shipping, and the calculator returns the fee kept, the customer refund, the handling cost and the net recovery. A 15% fee on a 180.00 item keeps 27.00, refunds 153.00 and nets 7.00 after 20.00 of handling.",
+    "seo": {
+      "title": "Restocking Fee Calculator | Return Net Loss",
+      "description": "Calculate restocking fee, customer refund, handling costs and net merchant recovery on a returned item. Free and private.",
+      "keywords": [
+        "restocking fee calculator",
+        "return restocking fee",
+        "refund after restocking fee",
+        "return handling cost",
+        "ecommerce return policy"
+      ],
+      "targetQueries": [
+        "how to calculate restocking fee",
+        "is a restocking fee worth it",
+        "cost of processing a return"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce returns",
+      "bestFor": "Merchants setting or reviewing a restocking fee policy",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Restocking fee retained, customer refund, handling expense, net recovery"
+        },
+        {
+          "label": "Input",
+          "value": "Item price, restocking fee %, return shipping cost, inspection labor, who pays shipping"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Takes the fee from the refund and subtracts return shipping and inspection costs to find what the merchant recovers.",
+      "whoShouldUseIt": "Ecommerce merchants, retailers and customer service teams.",
+      "whenToUseIt": "Setting a return policy or pricing returns.",
+      "whyItIsUseful": "A fee that does not cover handling costs leaves the merchant paying for returns."
+    },
+    "keyFeatures": [
+      {
+        "title": "Fee and refund",
+        "description": "What the merchant keeps and what the customer gets back.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Handling cost",
+        "description": "Return shipping plus inspection labor.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net recovery",
+        "description": "Fee kept minus handling expense.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the item price",
+          "instruction": "Type the price the customer paid.",
+          "tip": "Before tax."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the fee percentage",
+          "instruction": "Type your restocking fee policy.",
+          "tip": "Common fees are 10% to 25%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter handling costs",
+          "instruction": "Type return shipping and inspection labor.",
+          "tip": "Use your real costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Choose who pays shipping",
+          "instruction": "Tick if the customer pays return shipping.",
+          "tip": "Read the net recovery."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Checks whether a restocking fee covers return costs.",
+    "calculationMethodology": "Fee = price × fee %. Refund = price − fee. Handling expense = inspection labor + return shipping (zero if the customer paid shipping). Net recovery = fee − handling expense.",
+    "formula": {
+      "equationText": "Net recovery = Fee − (Inspection + Shipping)",
+      "latexExpression": "R = fp - (L + S)",
+      "variables": [
+        {
+          "symbol": "f",
+          "name": "Fee %",
+          "description": "Restocking percentage",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "p",
+          "name": "Price",
+          "description": "Item price",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 180 item returned",
+      "scenarioDescription": "A merchant charges a 15% restocking fee on a 180.00 item. Return shipping is 12.50 and inspection labor is 7.50, and the merchant pays the shipping.",
+      "inputs": [
+        {
+          "name": "itemPrice",
+          "label": "Item price",
+          "sampleValue": "180.00",
+          "unit": ""
+        },
+        {
+          "name": "restockingFeePercent",
+          "label": "Restocking fee",
+          "sampleValue": "15",
+          "unit": "%"
+        },
+        {
+          "name": "returnShippingCost",
+          "label": "Return shipping",
+          "sampleValue": "12.50",
+          "unit": ""
+        },
+        {
+          "name": "inspectionLaborCost",
+          "label": "Inspection labor",
+          "sampleValue": "7.50",
+          "unit": ""
+        },
+        {
+          "name": "customerPaidReturnShipping",
+          "label": "Customer pays shipping",
+          "sampleValue": "No",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Restocking fee kept",
+          "calculation": "180 × 15%",
+          "result": "27.00"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Customer refund",
+          "calculation": "180 − 27",
+          "result": "153.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Handling expense",
+          "calculation": "7.50 + 12.50",
+          "result": "20.00"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net recovery",
+          "calculation": "27.00 − 20.00",
+          "result": "7.00"
+        }
+      ],
+      "finalResult": {
+        "label": "Net merchant recovery",
+        "value": "7.00 per return"
+      },
+      "interpretation": "The fee covers handling with 7.00 to spare. If the customer paid return shipping, recovery would rise to 19.50."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Restocking fees are typically 10% to 25% of the price.",
+      "goodVsBadBenchmarks": "The fee should at least cover handling cost.",
+      "actionableGuidance": "Set fees so recovery is not negative for typical returns."
+    },
+    "assumptionsAndLimitations": [
+      "Does not include resale value of the returned item.",
+      "Excludes payment processing fees.",
+      "Consumer law may restrict restocking fees.",
+      "Applies to one item."
+    ],
+    "faqs": [
+      {
+        "question": "What is a restocking fee?",
+        "directAnswer": "A charge deducted from a refund to cover the cost of processing a return."
+      },
+      {
+        "question": "How is it calculated?",
+        "directAnswer": "The item price times the fee percentage."
+      },
+      {
+        "question": "Is a restocking fee legal?",
+        "directAnswer": "Often yes if disclosed, but rules vary."
+      },
+      {
+        "question": "What does net recovery mean?",
+        "directAnswer": "Fee kept minus your handling cost."
+      },
+      {
+        "question": "Who pays return shipping?",
+        "directAnswer": "It depends on your policy; the calculator handles both."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "ecommerce-refund-loss-recovery-calculator",
+      "return-rate-profit-impact-calculator",
+      "free-shipping-threshold-calculator",
+      "dropshipping-profit-margin-calculator",
+      "ecommerce-net-profit-margin-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

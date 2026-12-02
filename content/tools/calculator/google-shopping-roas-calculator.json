@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "google-shopping-roas-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_google-shopping-roas-calculator",
+    "recordKey": "content/tools/calculator/google-shopping-roas-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.791Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GoogleShoppingRoasCalculator.tsx",
+        "fingerprintSha256": "dd68c88bf65a1434758726ab4e2d1750d02c53187c5705dc31cbe468f91c3016",
+        "charCount": 5229,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "google-shopping-roas-calculator",
+    "name": "Google Performance Max ROAS & Margin Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_google-shopping-roas-calculator",
+    "recordKey": "content/tools/calculator/google-shopping-roas-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Google Shopping profitability: ROAS multiplier, break-even ROAS, profit on ad spend (POAS) and net ad profit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ROAS",
+      "POAS",
+      "break-even ROAS",
+      "Google Shopping",
+      "ad spend",
+      "gross margin",
+      "net ad profit"
+    ],
+    "summaryDirectAnswer": "Enter your ad spend, the revenue it generated and the product gross margin, and the calculator returns ROAS, profit on ad spend, break-even ROAS and net ad profit. 2,500 of spend producing 10,000 of revenue at a 45% margin is a 4.0x ROAS and a 1.8 POAS, with break-even ROAS at 2.22x and 2,000 of net profit.",
+    "seo": {
+      "title": "Google Shopping ROAS Calculator | POAS",
+      "description": "Calculate Google Shopping ROAS, break-even ROAS, POAS and net ad profit from spend, revenue and gross margin. Free and private.",
+      "keywords": [
+        "google shopping roas calculator",
+        "break even roas calculator",
+        "poas calculator",
+        "profit on ad spend",
+        "google ads roas target"
+      ],
+      "targetQueries": [
+        "what is a good ROAS for google shopping",
+        "how to calculate break-even ROAS",
+        "ROAS vs POAS"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce advertising",
+      "bestFor": "Merchants setting ROAS targets for Shopping campaigns",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "ROAS multiplier, ROAS %, gross profit, net ad profit, POAS, break-even ROAS"
+        },
+        {
+          "label": "Input",
+          "value": "Ad spend, conversion revenue, product gross margin %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides revenue by spend for ROAS and gross profit by spend for POAS, then derives the break-even ROAS from margin.",
+      "whoShouldUseIt": "Ecommerce owners, paid search managers and agencies.",
+      "whenToUseIt": "Setting a tROAS target or judging a campaign.",
+      "whyItIsUseful": "A high ROAS can still lose money when margins are thin; break-even ROAS shows the real floor."
+    },
+    "keyFeatures": [
+      {
+        "title": "ROAS and POAS",
+        "description": "Revenue per ad dollar and profit per ad dollar.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Break-even ROAS",
+        "description": "The minimum ROAS that covers product margin.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net ad profit",
+        "description": "Gross profit minus ad spend.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter ad spend",
+          "instruction": "Type the Google Ads spend for the period.",
+          "tip": "Include only Shopping campaign cost."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter revenue",
+          "instruction": "Type the conversion revenue the ads generated.",
+          "tip": "Use the same period."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter gross margin",
+          "instruction": "Type your product gross margin as a percentage.",
+          "tip": "Use margin before ad spend."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare with break-even",
+          "instruction": "Your ROAS must exceed break-even to profit.",
+          "tip": "Set your target ROAS above the break-even."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows whether Shopping ads make or lose money.",
+    "calculationMethodology": "ROAS = revenue ÷ spend. Gross profit = revenue × margin %. Net ad profit = gross profit − spend. POAS = gross profit ÷ spend. Break-even ROAS = 100 ÷ margin %.",
+    "formula": {
+      "equationText": "Break-even ROAS = 1 ÷ Gross margin",
+      "latexExpression": "ROAS_{BE} = \\frac{1}{m}",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Gross margin",
+          "description": "Margin as a decimal",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "ROAS",
+          "name": "Return on ad spend",
+          "description": "Revenue ÷ spend",
+          "unit": "x"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "2,500 of spend",
+      "scenarioDescription": "A store spends 2,500 on Shopping ads, earns 10,000 of revenue and has a 45% product margin.",
+      "inputs": [
+        {
+          "name": "adSpend",
+          "label": "Ad spend",
+          "sampleValue": "2,500",
+          "unit": ""
+        },
+        {
+          "name": "revenueGenerated",
+          "label": "Revenue generated",
+          "sampleValue": "10,000",
+          "unit": ""
+        },
+        {
+          "name": "grossMarginPct",
+          "label": "Gross margin",
+          "sampleValue": "45",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "ROAS",
+          "calculation": "10,000 ÷ 2,500",
+          "result": "4.00x (400%)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Gross profit",
+          "calculation": "10,000 × 45%",
+          "result": "4,500"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net ad profit and POAS",
+          "calculation": "4,500 − 2,500; 4,500 ÷ 2,500",
+          "result": "2,000; 1.80"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Break-even ROAS",
+          "calculation": "100 ÷ 45",
+          "result": "2.22x"
+        }
+      ],
+      "finalResult": {
+        "label": "Net ad profit",
+        "value": "2,000 (ROAS 4.0x, POAS 1.8, break-even 2.22x)"
+      },
+      "interpretation": "ROAS is well above break-even, so the campaign is profitable. The target ROAS could be lowered toward 2.5x to scale spend."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A common benchmark ROAS is 4x, but the right target depends on margin.",
+      "goodVsBadBenchmarks": "Break-even ROAS is the minimum acceptable ROAS.",
+      "actionableGuidance": "Set tROAS above break-even and scale while POAS stays above 1."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores returns and shipping costs.",
+      "Attribution windows can overstate revenue.",
+      "Margin is assumed constant across products.",
+      "No lifetime value is included."
+    ],
+    "faqs": [
+      {
+        "question": "What is ROAS?",
+        "directAnswer": "Revenue divided by ad spend."
+      },
+      {
+        "question": "What is POAS?",
+        "directAnswer": "Gross profit divided by ad spend; above 1 means ads pay for themselves."
+      },
+      {
+        "question": "How do I find break-even ROAS?",
+        "directAnswer": "Divide 1 by your gross margin as a decimal."
+      },
+      {
+        "question": "What is a good ROAS?",
+        "directAnswer": "It depends on margin; 4x is common but not universal."
+      },
+      {
+        "question": "Why does margin matter?",
+        "directAnswer": "Low margins need a much higher ROAS to be profitable."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "roas-calculator",
+      "return-on-ad-spend-roas",
+      "ecommerce-net-profit-margin-calculator",
+      "customer-acquisition-cost-cac",
+      "break-even-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

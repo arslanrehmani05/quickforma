@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ecommerce-customer-retention-revenue",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ecommerce-customer-retention-revenue",
+    "recordKey": "content/tools/calculator/ecommerce-customer-retention-revenue.json",
+    "generatedAt": "2026-12-02T03:54:10.768Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EcommerceCustomerRetentionRevenue.tsx",
+        "fingerprintSha256": "507edceb29c233bb5acc58a469447c8e96fa2431c447da7d104fac006ff1b599",
+        "charCount": 5382,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "ecommerce-customer-retention-revenue",
+    "name": "Repeat Purchase Rate & LTV Boost Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ecommerce-customer-retention-revenue",
+    "recordKey": "content/tools/calculator/ecommerce-customer-retention-revenue.json",
+    "category": "marketing",
+    "subcategory": "marketing:customer-retention",
+    "pillar": "marketing",
+    "primaryTopic": "Repeat purchase rate lift: returning customers, repeat revenue and the added annual revenue from raising retention",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "repeat purchase rate",
+      "customer retention",
+      "repeat customers",
+      "average order value",
+      "LTV",
+      "ecommerce revenue",
+      "retention lift"
+    ],
+    "summaryDirectAnswer": "Enter the customer base, the current and target repeat purchase rates, the average order value and the repeat orders per year, and the calculator returns the new repeat buyers, the added annual revenue and the lifetime value lift per customer. Raising repeat rate from 22% to 30% on 10,000 customers adds 800 buyers and 163,200 of revenue a year.",
+    "seo": {
+      "title": "Repeat Purchase Rate Calculator | Retention Revenue",
+      "description": "Calculate the revenue gained by raising your repeat purchase rate: new repeat buyers, added annual revenue and LTV lift. Free.",
+      "keywords": [
+        "repeat purchase rate calculator",
+        "customer retention revenue calculator",
+        "ecommerce retention",
+        "repeat customer revenue",
+        "LTV lift calculator"
+      ],
+      "targetQueries": [
+        "how much is a higher repeat rate worth",
+        "how to calculate repeat purchase rate impact",
+        "customer retention revenue"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce growth",
+      "bestFor": "Ecommerce teams valuing a retention program",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Current and target returning customers, new repeat buyers, repeat revenue, added annual revenue, LTV expansion per customer"
+        },
+        {
+          "label": "Input",
+          "value": "Total customers, current repeat rate, target repeat rate, average order value, repeat orders per year"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies returning customers by orders and order value at the current and target repeat rates.",
+      "whoShouldUseIt": "Ecommerce owners, CRM and lifecycle marketers.",
+      "whenToUseIt": "Justifying email, loyalty or subscription investment.",
+      "whyItIsUseful": "Raising retention is usually cheaper than acquiring new customers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Added annual revenue",
+        "description": "Revenue gained from a higher repeat rate.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "New repeat buyers",
+        "description": "Extra returning customers.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "LTV expansion",
+        "description": "Added value per customer.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the customer base",
+          "instruction": "Type the number of active customers.",
+          "tip": "Use the last 12 months."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the repeat rates",
+          "instruction": "Type the current and target repeat purchase rates.",
+          "tip": "Use realistic targets."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter order value and frequency",
+          "instruction": "Type the average order value and repeat orders per year.",
+          "tip": "From your analytics."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the added revenue",
+          "instruction": "Compare it with the retention program cost.",
+          "tip": "Test conservative targets."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Values an improvement in customer retention.",
+    "calculationMethodology": "Returning customers = customers × repeat rate. Repeat revenue = returning customers × repeat orders per year × order value. Incremental revenue = target revenue − current revenue. New repeat buyers = target returning − current returning. LTV expansion = incremental revenue ÷ total customers.",
+    "formula": {
+      "equationText": "Added revenue = Customers × ΔRate × Orders × AOV",
+      "latexExpression": "\\Delta R = N\\,\\Delta r\\, k\\, A",
+      "variables": [
+        {
+          "symbol": "N",
+          "name": "Customers",
+          "description": "Customer base",
+          "unit": "count"
+        },
+        {
+          "symbol": "Δr",
+          "name": "Rate change",
+          "description": "Target minus current",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "A",
+          "name": "AOV",
+          "description": "Average order value",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Raising repeat rate to 30%",
+      "scenarioDescription": "A store has 10,000 customers, a 22% repeat rate, a target of 30%, an 85 average order value and 2.4 repeat orders a year.",
+      "inputs": [
+        {
+          "name": "totalCustomers",
+          "label": "Total customers",
+          "sampleValue": "10,000",
+          "unit": ""
+        },
+        {
+          "name": "currentRepeatRate",
+          "label": "Current repeat rate",
+          "sampleValue": "22",
+          "unit": "%"
+        },
+        {
+          "name": "targetRepeatRate",
+          "label": "Target repeat rate",
+          "sampleValue": "30",
+          "unit": "%"
+        },
+        {
+          "name": "averageOrderValue",
+          "label": "Average order value",
+          "sampleValue": "85",
+          "unit": ""
+        },
+        {
+          "name": "repeatOrdersPerYear",
+          "label": "Repeat orders per year",
+          "sampleValue": "2.4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Returning customers now and at target",
+          "calculation": "10,000 × 22%; × 30%",
+          "result": "2,200; 3,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Repeat revenue now and at target",
+          "calculation": "2,200 × 2.4 × 85; 3,000 × 2.4 × 85",
+          "result": "448,800; 612,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Added annual revenue",
+          "calculation": "612,000 − 448,800",
+          "result": "163,200"
+        },
+        {
+          "stepIndex": 4,
+          "label": "New repeat buyers and LTV lift",
+          "calculation": "3,000 − 2,200; 163,200 ÷ 10,000",
+          "result": "800; 16.32"
+        }
+      ],
+      "finalResult": {
+        "label": "Added annual revenue",
+        "value": "163,200 (800 more repeat buyers)"
+      },
+      "interpretation": "An eight-point lift in repeat rate adds about 16 of revenue per customer in the database, which funds a sizeable retention budget."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ecommerce repeat purchase rates are often 20% to 30%.",
+      "goodVsBadBenchmarks": "Your own history is the best benchmark.",
+      "actionableGuidance": "Test email flows, loyalty rewards and subscriptions to raise repeat rate."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue, not profit.",
+      "Assumes repeat orders and AOV stay constant.",
+      "Ignores program costs.",
+      "Annual view only."
+    ],
+    "faqs": [
+      {
+        "question": "What is repeat purchase rate?",
+        "directAnswer": "The share of customers who buy again."
+      },
+      {
+        "question": "Why focus on retention?",
+        "directAnswer": "Repeat customers cost less to serve than new ones."
+      },
+      {
+        "question": "Is this revenue or profit?",
+        "directAnswer": "Revenue; apply your margin to estimate profit."
+      },
+      {
+        "question": "What is a realistic target?",
+        "directAnswer": "A few points of lift per year is common."
+      },
+      {
+        "question": "How do I raise repeat rate?",
+        "directAnswer": "Use lifecycle emails, loyalty and subscriptions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "customer-ltv-calculator",
+      "customer-churn-rate-calculator",
+      "ecommerce-conversion-rate-calculator",
+      "abandoned-cart-recovery-roi-calculator",
+      "email-marketing-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

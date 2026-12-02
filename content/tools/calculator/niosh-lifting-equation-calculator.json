@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "niosh-lifting-equation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_niosh-lifting-equation-calculator",
+    "recordKey": "content/tools/calculator/niosh-lifting-equation-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.844Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NioshLiftingEquationCalculator.tsx",
+        "fingerprintSha256": "7f5f14ee47087c2b779049b3c2d3919d031bc8f9aebc66dc6399885ea51b8dbb",
+        "charCount": 5766,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "niosh-lifting-equation-calculator",
+    "name": "Factory Worker Ergonomic Lifting Limit Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_niosh-lifting-equation-calculator",
+    "recordKey": "content/tools/calculator/niosh-lifting-equation-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "The revised NIOSH lifting equation: recommended weight limit from horizontal, vertical, distance and asymmetry multipliers, and the lifting index",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "NIOSH lifting equation",
+      "recommended weight limit",
+      "lifting index",
+      "ergonomics",
+      "horizontal multiplier",
+      "manual handling",
+      "back injury"
+    ],
+    "summaryDirectAnswer": "Enter the load weight, the horizontal reach, the starting height, the vertical travel and the torso twist angle, and the calculator returns the recommended weight limit, the lifting index and a risk tier. A 38 lb load lifted with a 14 inch reach and a 20 degree twist has a limit of 26.7 lb and a lifting index of 1.43, an increased injury hazard.",
+    "seo": {
+      "title": "NIOSH Lifting Equation Calculator | RWL & LI",
+      "description": "Calculate the NIOSH recommended weight limit and lifting index from load, reach, height, travel and twist. Free ergonomic tool.",
+      "keywords": [
+        "niosh lifting equation calculator",
+        "recommended weight limit calculator",
+        "lifting index calculator",
+        "ergonomic lifting limit",
+        "manual lifting risk"
+      ],
+      "targetQueries": [
+        "how to calculate NIOSH recommended weight limit",
+        "what is a lifting index",
+        "is my lift safe"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ergonomics",
+      "bestFor": "Safety and ergonomics teams assessing manual lifting tasks",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "RWL, lifting index, risk tier, horizontal, vertical, distance and twist multipliers"
+        },
+        {
+          "label": "Input",
+          "value": "Load weight, horizontal distance, vertical origin height, vertical travel distance, asymmetry angle"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies a 51 lb load constant by task multipliers to get the recommended limit, then divides the load by it.",
+      "whoShouldUseIt": "Safety officers, ergonomists and warehouse supervisors.",
+      "whenToUseIt": "Assessing or redesigning manual lifting tasks.",
+      "whyItIsUseful": "Lifting beyond the recommended limit raises the risk of lower back injury."
+    },
+    "keyFeatures": [
+      {
+        "title": "Recommended weight limit",
+        "description": "The maximum load for the task conditions.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lifting index",
+        "description": "Load divided by the limit.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Risk tier",
+        "description": "Safe, increased hazard or critical.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the load",
+          "instruction": "Type the weight lifted in pounds.",
+          "tip": "Use the actual weight."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter horizontal and vertical positions",
+          "instruction": "Type the reach from the body and the starting height.",
+          "tip": "Measure at the start of the lift."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter travel and twist",
+          "instruction": "Type the vertical travel distance and the twist angle.",
+          "tip": "Twist is measured at the origin."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the lifting index",
+          "instruction": "An index above 1.0 means increased risk.",
+          "tip": "Redesign the task to reduce it."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Assesses the ergonomic risk of a manual lift.",
+    "calculationMethodology": "RWL = 51 × HM × VM × DM × AM × 0.85 (frequency and coupling factors fixed). HM = 10 ÷ H (between 0.4 and 1). VM = 1 − 0.0075 × |V − 30|. DM = 0.82 + 1.8 ÷ D (max 1). AM = 1 − 0.0032 × A. Lifting index = load ÷ RWL. Tiers: ≤1.0 safe; 1.0–2.0 increased hazard; over 2.0 critical.",
+    "formula": {
+      "equationText": "RWL = 51 × HM × VM × DM × AM × FM",
+      "latexExpression": "RWL = LC \\cdot HM \\cdot VM \\cdot DM \\cdot AM \\cdot FM",
+      "variables": [
+        {
+          "symbol": "LC",
+          "name": "Load constant",
+          "description": "51 lb",
+          "unit": "lb"
+        },
+        {
+          "symbol": "HM, VM, DM, AM",
+          "name": "Multipliers",
+          "description": "Task factors",
+          "unit": "factor"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 38 lb lift",
+      "scenarioDescription": "A worker lifts 38 lb with a 14 inch horizontal reach, a 30 inch start height, 18 inches of travel and a 20 degree twist.",
+      "inputs": [
+        {
+          "name": "actualLoadLbs",
+          "label": "Load",
+          "sampleValue": "38",
+          "unit": "lb"
+        },
+        {
+          "name": "horizontalDistanceInches",
+          "label": "Horizontal distance",
+          "sampleValue": "14",
+          "unit": "in"
+        },
+        {
+          "name": "verticalOriginInches",
+          "label": "Vertical origin",
+          "sampleValue": "30",
+          "unit": "in"
+        },
+        {
+          "name": "verticalTravelInches",
+          "label": "Vertical travel",
+          "sampleValue": "18",
+          "unit": "in"
+        },
+        {
+          "name": "asymmetryAngleDeg",
+          "label": "Twist angle",
+          "sampleValue": "20",
+          "unit": "degrees"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Multipliers",
+          "calculation": "HM 10/14; VM 1.00; DM 0.82 + 1.8/18; AM 1 − 0.0032 × 20",
+          "result": "0.714; 1.000; 0.920; 0.936"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Recommended limit",
+          "calculation": "51 × 0.714 × 1 × 0.92 × 0.936 × 0.85",
+          "result": "26.66 lb"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Lifting index",
+          "calculation": "38 ÷ 26.66",
+          "result": "1.43"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Risk tier",
+          "calculation": "1.0 < 1.43 ≤ 2.0",
+          "result": "Increased hazard"
+        }
+      ],
+      "finalResult": {
+        "label": "Lifting index",
+        "value": "1.43 (recommended limit 26.7 lb; increased hazard)"
+      },
+      "interpretation": "Bringing the load closer to the body and removing the twist would raise the limit and bring the index toward 1.0."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A lifting index of 1.0 or less is considered acceptable for most workers.",
+      "goodVsBadBenchmarks": "Above 3.0 is a very high risk.",
+      "actionableGuidance": "Redesign the task to reduce reach, twist and lift height."
+    },
+    "assumptionsAndLimitations": [
+      "Frequency and coupling multipliers are fixed at 0.85 and 1.0.",
+      "Single-task analysis only.",
+      "Assumes two-handed lifting.",
+      "Not a substitute for a professional ergonomic assessment."
+    ],
+    "faqs": [
+      {
+        "question": "What is the NIOSH lifting equation?",
+        "directAnswer": "A method for estimating the recommended weight limit for manual lifting."
+      },
+      {
+        "question": "What is a lifting index?",
+        "directAnswer": "The load divided by the recommended weight limit."
+      },
+      {
+        "question": "What index is safe?",
+        "directAnswer": "1.0 or less is generally considered acceptable."
+      },
+      {
+        "question": "Why is the load constant 51 lb?",
+        "directAnswer": "It is the maximum recommended load under ideal conditions."
+      },
+      {
+        "question": "Are frequency and coupling included?",
+        "directAnswer": "They are fixed at standard values here."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General ergonomics information, not a professional safety assessment. Follow your organization's safety program and applicable regulations."
+    ],
+    "relatedEntityIds": [
+      "overall-labor-effectiveness-ole",
+      "work-energy-power-calculator",
+      "maintenance-labor-cost-calculator",
+      "manufacturing-labor-rate-burden",
+      "production-throughput-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

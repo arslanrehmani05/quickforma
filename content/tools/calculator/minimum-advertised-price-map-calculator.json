@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "minimum-advertised-price-map-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_minimum-advertised-price-map-calculator",
+    "recordKey": "content/tools/calculator/minimum-advertised-price-map-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.826Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MinimumAdvertisedPriceMapCalculator.tsx",
+        "fingerprintSha256": "196f8a87497d9550a7b39fc8b9fd6369f251bfb41a4367039aa68e06f6de9ef6",
+        "charCount": 4818,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "minimum-advertised-price-map-calculator",
+    "name": "MAP Pricing & Authorized Reseller Margin",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_minimum-advertised-price-map-calculator",
+    "recordKey": "content/tools/calculator/minimum-advertised-price-map-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:pricing-profitability",
+    "pillar": "ecommerce",
+    "primaryTopic": "MAP pricing: minimum advertised price from MSRP and the allowed discount, reseller margin at the floor and compliance of a current listing",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "MAP price",
+      "minimum advertised price",
+      "MSRP",
+      "reseller margin",
+      "wholesale cost",
+      "price compliance",
+      "brand governance"
+    ],
+    "summaryDirectAnswer": "Enter the MSRP, the wholesale cost, the maximum MAP discount and a reseller's current listed price, and the calculator returns the MAP floor, the margin at that floor, the current margin and whether the listing complies. A 199.99 MSRP with a 15% MAP discount sets a floor of 169.99, so a 165.00 listing is 4.99 below it.",
+    "seo": {
+      "title": "MAP Price Calculator | Minimum Advertised Price",
+      "description": "Calculate a minimum advertised price from MSRP, check reseller compliance and see margin at the MAP floor. Free and private.",
+      "keywords": [
+        "MAP price calculator",
+        "minimum advertised price calculator",
+        "MAP policy compliance",
+        "reseller margin calculator",
+        "MSRP discount floor"
+      ],
+      "targetQueries": [
+        "how to calculate minimum advertised price",
+        "MAP policy violation check",
+        "reseller margin at MAP"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Pricing",
+      "bestFor": "Brands setting MAP policies and checking reseller listings",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "MAP floor price, compliance status, violation amount, margin at MAP, current listed margin"
+        },
+        {
+          "label": "Input",
+          "value": "MSRP, wholesale cost, MAP discount %, current listed price"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the allowed discount to MSRP for the floor price and tests a listing against it.",
+      "whoShouldUseIt": "Brand managers, wholesalers, authorized resellers and marketplace sellers.",
+      "whenToUseIt": "Drafting a MAP policy or auditing reseller prices.",
+      "whyItIsUseful": "A floor price protects brand value and keeps resellers profitable enough to carry the product."
+    },
+    "keyFeatures": [
+      {
+        "title": "MAP floor",
+        "description": "The lowest price a reseller may advertise.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Compliance check",
+        "description": "Flags listings below the floor and the amount.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Margin check",
+        "description": "Reseller margin at the MAP and at the current price.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the MSRP",
+          "instruction": "Type the manufacturer suggested retail price.",
+          "tip": "Use the current price list."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter wholesale cost",
+          "instruction": "Type what the reseller pays.",
+          "tip": "It is needed for margin."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the MAP discount",
+          "instruction": "Type the maximum discount from MSRP allowed.",
+          "tip": "Many brands use 10% to 20%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter a current price",
+          "instruction": "Type a reseller's listed price to check it.",
+          "tip": "See the violation amount if below MAP."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sets and enforces a price floor.",
+    "calculationMethodology": "MAP = MSRP × (1 − discount %). Compliant if the listed price ≥ MAP (to within a cent). Violation amount = MAP − listed price when non-compliant. Margin at MAP = (MAP − wholesale cost) ÷ MAP × 100. Current margin = (listed price − wholesale cost) ÷ listed price × 100.",
+    "formula": {
+      "equationText": "MAP = MSRP × (1 − Discount %)",
+      "latexExpression": "MAP = MSRP(1-d)",
+      "variables": [
+        {
+          "symbol": "MSRP",
+          "name": "Suggested retail",
+          "description": "Manufacturer price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "d",
+          "name": "MAP discount",
+          "description": "Allowed discount",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 199.99 product",
+      "scenarioDescription": "A brand sets MSRP at 199.99, wholesale cost at 95.00 and allows a 15% MAP discount. A reseller lists the product at 165.00.",
+      "inputs": [
+        {
+          "name": "msrp",
+          "label": "MSRP",
+          "sampleValue": "199.99",
+          "unit": ""
+        },
+        {
+          "name": "wholesaleCost",
+          "label": "Wholesale cost",
+          "sampleValue": "95.00",
+          "unit": ""
+        },
+        {
+          "name": "mapDiscountPercent",
+          "label": "MAP discount",
+          "sampleValue": "15",
+          "unit": "%"
+        },
+        {
+          "name": "currentListedPrice",
+          "label": "Current listed price",
+          "sampleValue": "165.00",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "MAP floor",
+          "calculation": "199.99 × 0.85",
+          "result": "169.99"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Compliance",
+          "calculation": "165.00 < 169.99",
+          "result": "Non-compliant by 4.99"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Margin at MAP",
+          "calculation": "(169.99 − 95) ÷ 169.99",
+          "result": "44.11%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Current listed margin",
+          "calculation": "(165 − 95) ÷ 165",
+          "result": "42.42%"
+        }
+      ],
+      "finalResult": {
+        "label": "MAP floor",
+        "value": "169.99 (listing violates by 4.99)"
+      },
+      "interpretation": "The reseller still earns 42% at the lower price, so the floor protects the brand rather than the reseller's survival."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "MAP discounts of 10% to 25% below MSRP are common.",
+      "goodVsBadBenchmarks": "Enforcement matters as much as the number.",
+      "actionableGuidance": "Notify non-compliant resellers and document violations."
+    },
+    "assumptionsAndLimitations": [
+      "MAP governs advertised price, not the final sale price.",
+      "Legal limits on pricing policies vary by region.",
+      "Rounding tolerance is under one cent.",
+      "Not legal advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is MAP?",
+        "directAnswer": "The lowest price a reseller may advertise for a product."
+      },
+      {
+        "question": "Is MAP the same as resale price maintenance?",
+        "directAnswer": "No; MAP restricts advertising, not the actual selling price."
+      },
+      {
+        "question": "How is the MAP calculated?",
+        "directAnswer": "MSRP times one minus the allowed discount."
+      },
+      {
+        "question": "What margin does the reseller keep?",
+        "directAnswer": "The calculator shows it at the floor and at the current price."
+      },
+      {
+        "question": "Is MAP legal?",
+        "directAnswer": "Rules vary; check local competition law."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "markup-margin-calculator",
+      "discount-calculator",
+      "amazon-repricing-margin-calculator",
+      "sku-profitability-analyzer",
+      "gross-margin-standalone-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

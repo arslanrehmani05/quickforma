@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "relocation-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_relocation-cost-calculator",
+    "recordKey": "content/tools/calculator/relocation-cost-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.865Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RelocationCostCalculator.tsx",
+        "fingerprintSha256": "912765284f7ebff379a8f8eb5c6514127a1ed074cae28ba0bd55621d61106afd",
+        "charCount": 4209,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "relocation-cost-calculator",
+    "name": "Employee Job Relocation Expense Allowance Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_relocation-cost-calculator",
+    "recordKey": "content/tools/calculator/relocation-cost-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "Employee relocation package: moving, temporary housing, travel and settling-in costs plus the tax gross-up the employer pays",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "relocation package",
+      "tax gross-up",
+      "moving costs",
+      "temporary housing",
+      "relocation budget",
+      "fringe benefit",
+      "employee relocation"
+    ],
+    "summaryDirectAnswer": "Enter the moving and freight cost, temporary housing, travel and settling-in allowance and the tax gross-up rate, and the calculator returns the direct relocation costs, the gross-up and the total employer budget. 4,500 of moving, 3,200 of housing, 1,200 of travel and 2,000 of allowance total 10,900; a 30% gross-up adds 3,270 for 14,170.",
+    "seo": {
+      "title": "Relocation Cost Calculator | Tax Gross-Up",
+      "description": "Calculate an employee relocation budget with moving, housing, travel, settling-in costs and the tax gross-up. Free and private.",
+      "keywords": [
+        "relocation cost calculator",
+        "relocation package calculator",
+        "tax gross up calculator",
+        "employee relocation budget",
+        "moving expense reimbursement"
+      ],
+      "targetQueries": [
+        "how much does employee relocation cost",
+        "relocation tax gross up",
+        "relocation package budget"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and compensation",
+      "bestFor": "HR and recruiters budgeting a relocation offer",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Direct expenses, tax gross-up, total employer budget"
+        },
+        {
+          "label": "Input",
+          "value": "Moving and freight, temporary housing, airfare, settling-in allowance, gross-up rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds relocation expenses and applies the gross-up percentage to cover the employee's tax.",
+      "whoShouldUseIt": "HR managers, recruiters and finance teams.",
+      "whenToUseIt": "Drafting a job offer that includes relocation.",
+      "whyItIsUseful": "Relocation benefits are usually taxable, so employers often gross them up."
+    },
+    "keyFeatures": [
+      {
+        "title": "Direct expenses",
+        "description": "Moving, housing, travel and allowance.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Tax gross-up",
+        "description": "Extra paid to offset the employee's tax.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total budget",
+        "description": "Complete employer cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter moving and freight",
+          "instruction": "Type the cost of moving household goods.",
+          "tip": "From a mover quote."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter housing and travel",
+          "instruction": "Type temporary housing and airfare.",
+          "tip": "Estimate 30 to 60 days."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the settling-in allowance",
+          "instruction": "Type the lump sum for miscellaneous costs.",
+          "tip": "Per your policy."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the gross-up rate",
+          "instruction": "Type the tax gross-up percentage.",
+          "tip": "Check with payroll."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Budgets the full cost of relocating an employee.",
+    "calculationMethodology": "Direct expenses = moving + housing + travel + settling-in. Tax gross-up = direct expenses × gross-up %. Total employer budget = direct + gross-up.",
+    "formula": {
+      "equationText": "Total = Direct expenses × (1 + Gross-up %)",
+      "latexExpression": "T = D(1 + g)",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Direct expenses",
+          "description": "Total relocation costs",
+          "unit": "currency"
+        },
+        {
+          "symbol": "g",
+          "name": "Gross-up rate",
+          "description": "Tax offset",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A relocation offer",
+      "scenarioDescription": "An employer offers 4,500 of moving, 3,200 of temporary housing, 1,200 of airfare and a 2,000 settling-in allowance with a 30% tax gross-up.",
+      "inputs": [
+        {
+          "name": "movingVanFreightCost",
+          "label": "Moving and freight",
+          "sampleValue": "4,500",
+          "unit": ""
+        },
+        {
+          "name": "temporaryHousingCost",
+          "label": "Temporary housing",
+          "sampleValue": "3,200",
+          "unit": ""
+        },
+        {
+          "name": "travelAirfareCost",
+          "label": "Airfare",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "miscellaneousSettlingInAllowance",
+          "label": "Settling-in allowance",
+          "sampleValue": "2,000",
+          "unit": ""
+        },
+        {
+          "name": "taxGrossUpPercentage",
+          "label": "Tax gross-up",
+          "sampleValue": "30",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Direct expenses",
+          "calculation": "4,500 + 3,200 + 1,200 + 2,000",
+          "result": "10,900"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Tax gross-up",
+          "calculation": "10,900 × 30%",
+          "result": "3,270"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total budget",
+          "calculation": "10,900 + 3,270",
+          "result": "14,170"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Gross-up share",
+          "calculation": "3,270 ÷ 14,170",
+          "result": "23.1% of total"
+        }
+      ],
+      "finalResult": {
+        "label": "Total relocation budget",
+        "value": "14,170 (including a 3,270 tax gross-up)"
+      },
+      "interpretation": "The gross-up adds nearly a third on top of the direct costs, so it belongs in the offer budget from the start."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Relocation packages vary widely by seniority and distance.",
+      "goodVsBadBenchmarks": "Lump-sum packages are common for junior roles.",
+      "actionableGuidance": "Confirm taxable treatment and gross-up policy with payroll."
+    },
+    "assumptionsAndLimitations": [
+      "Tax rules differ by country and year.",
+      "Gross-up is a simple percentage (a true gross-up is slightly higher).",
+      "Excludes house sale and purchase costs.",
+      "Not tax advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is a tax gross-up?",
+        "directAnswer": "Extra pay to cover the tax the employee owes on a benefit."
+      },
+      {
+        "question": "Are relocation benefits taxable?",
+        "directAnswer": "In many cases yes; rules vary."
+      },
+      {
+        "question": "What does a relocation cost?",
+        "directAnswer": "Often 5,000 to 25,000 or more, depending on the package."
+      },
+      {
+        "question": "Is a lump sum better?",
+        "directAnswer": "It is simpler but offers less control."
+      },
+      {
+        "question": "Are home sale costs included?",
+        "directAnswer": "No, house sale and purchase costs are not part of this calculator."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "employee-turnover-cost-calculator",
+      "internal-pay-equity-calculator",
+      "remote-work-stipend-calculator",
+      "annual-bonus-tax-withholding-calculator",
+      "take-home-pay-paycheck-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

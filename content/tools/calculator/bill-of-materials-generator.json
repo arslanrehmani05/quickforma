@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bill-of-materials-generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_bill-of-materials-generator",
+    "recordKey": "content/tools/calculator/bill-of-materials-generator.json",
+    "generatedAt": "2026-12-02T03:54:10.736Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BillOfMaterialsGenerator.tsx",
+        "fingerprintSha256": "21fde6eedb5e0c10d6abaa95ed14748780610edae17072a355cb392a8ffcd426",
+        "charCount": 7490,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bill-of-materials-generator",
+    "name": "Manufacturing Bill of Materials (BOM) Sheet",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_bill-of-materials-generator",
+    "recordKey": "content/tools/calculator/bill-of-materials-generator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "A multi-level bill of materials sheet: parts with quantities and unit costs, cost per assembly and total batch material cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "bill of materials",
+      "BOM",
+      "part number",
+      "assembly",
+      "make or buy",
+      "batch cost",
+      "material cost"
+    ],
+    "summaryDirectAnswer": "Name the assembly and SKU, list each part with a part number, quantity per unit, unit cost and make-or-buy flag, and set the production run, and the generator totals the material cost per assembly and for the batch. Four parts costing 113.40 per unit make a 500-unit run cost 56,700 in materials.",
+    "seo": {
+      "title": "Bill of Materials (BOM) Generator | Printable",
+      "description": "Build a printable bill of materials with part numbers, quantities and costs, and total material cost per unit and per batch. Free.",
+      "keywords": [
+        "bill of materials generator",
+        "BOM template",
+        "bill of materials maker",
+        "BOM cost per assembly",
+        "printable BOM"
+      ],
+      "targetQueries": [
+        "how to make a bill of materials",
+        "BOM template free",
+        "calculate cost of an assembly"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing documents",
+      "bestFor": "Engineers and makers documenting an assembly",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cost per assembly, total batch material cost, printable BOM sheet"
+        },
+        {
+          "label": "Input",
+          "value": "Assembly name, SKU, batch quantity, parts with number, name, quantity, unit cost, make or buy"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies each part's quantity by its unit cost, sums them and multiplies by the batch size.",
+      "whoShouldUseIt": "Product engineers, small manufacturers and procurement teams.",
+      "whenToUseIt": "Documenting a product or costing a production run.",
+      "whyItIsUseful": "A single accurate BOM drives purchasing, costing and assembly."
+    },
+    "keyFeatures": [
+      {
+        "title": "Editable part list",
+        "description": "Add or remove parts with quantity and cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Per-unit and batch cost",
+        "description": "Material cost per assembly and for the run.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Make or buy flag",
+        "description": "Mark each part as made or bought.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Name the assembly",
+          "instruction": "Type the assembly name and master SKU.",
+          "tip": "Use your internal SKU."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Add the parts",
+          "instruction": "Enter part number, name, quantity per unit, unit cost and make or buy.",
+          "tip": "One row per part."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the production run",
+          "instruction": "Type the planned batch quantity.",
+          "tip": "The total scales with it."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read and print",
+          "instruction": "Check the cost per unit and batch cost, then print the BOM.",
+          "tip": "Review quantities for accuracy."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Creates a costed parts list for an assembly.",
+    "calculationMethodology": "Line cost = quantity per unit × unit cost. Cost per assembly = sum of line costs. Total batch cost = cost per assembly × batch quantity.",
+    "formula": {
+      "equationText": "Batch cost = Σ(Qty × Unit cost) × Batch size",
+      "latexExpression": "C = N\\sum_i q_i c_i",
+      "variables": [
+        {
+          "symbol": "qi",
+          "name": "Quantity",
+          "description": "Per assembly",
+          "unit": "count"
+        },
+        {
+          "symbol": "ci",
+          "name": "Unit cost",
+          "description": "Per part",
+          "unit": "currency"
+        },
+        {
+          "symbol": "N",
+          "name": "Batch size",
+          "description": "Units",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A gimbal assembly",
+      "scenarioDescription": "An assembly uses 2 aluminum brackets at 14.50, 3 motors at 18.20, 1 control board at 28.00 and 12 fastener packs at 0.15. The run is 500 units.",
+      "inputs": [
+        {
+          "name": "parts",
+          "label": "Parts",
+          "sampleValue": "4 lines",
+          "unit": ""
+        },
+        {
+          "name": "batchQuantity",
+          "label": "Batch quantity",
+          "sampleValue": "500",
+          "unit": "units"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Brackets and motors",
+          "calculation": "2 × 14.50; 3 × 18.20",
+          "result": "29.00; 54.60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Board and fasteners",
+          "calculation": "1 × 28.00; 12 × 0.15",
+          "result": "28.00; 1.80"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cost per assembly",
+          "calculation": "29.00 + 54.60 + 28.00 + 1.80",
+          "result": "113.40"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Batch cost",
+          "calculation": "113.40 × 500",
+          "result": "56,700"
+        }
+      ],
+      "finalResult": {
+        "label": "Material cost per unit",
+        "value": "113.40 (56,700 for 500 units)"
+      },
+      "interpretation": "Motors are the largest cost at 48% of the total, making them the best target for supplier negotiation."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Materials are often 40% to 70% of manufactured cost.",
+      "goodVsBadBenchmarks": "Keep BOMs under revision control.",
+      "actionableGuidance": "Review the largest lines for sourcing savings."
+    },
+    "assumptionsAndLimitations": [
+      "Materials only; labor and overhead are excluded.",
+      "Single-level parts list.",
+      "No scrap or yield allowance.",
+      "Costs are entered by the user."
+    ],
+    "faqs": [
+      {
+        "question": "What is a BOM?",
+        "directAnswer": "A list of all parts and quantities needed to build a product."
+      },
+      {
+        "question": "What does make or buy mean?",
+        "directAnswer": "Whether you manufacture the part or purchase it."
+      },
+      {
+        "question": "Does this include labor?",
+        "directAnswer": "No, it totals material cost only; add labor and overhead separately."
+      },
+      {
+        "question": "Can I print the BOM?",
+        "directAnswer": "Yes, there is a print button."
+      },
+      {
+        "question": "Is my data saved?",
+        "directAnswer": "No, it stays in your browser session only."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "bill-of-materials-cost-calculator",
+      "material-requirements-planning-mrp",
+      "standard-cost-variance-calculator",
+      "supplier-volume-discount-break-even",
+      "scrap-rate-percentage-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "conversion-rate-optimization-cro",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_conversion-rate-optimization-cro",
+    "recordKey": "content/tools/calculator/conversion-rate-optimization-cro.json",
+    "generatedAt": "2026-12-02T03:54:10.751Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ConversionRateOptimizationCro.tsx",
+        "fingerprintSha256": "8c66774a97e5089311b2b3cc349acf47134f9b40df36d829c5dad19d66f69d8d",
+        "charCount": 4895,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "conversion-rate-optimization-cro",
+    "name": "CRO Revenue Impact & Lift Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_conversion-rate-optimization-cro",
+    "recordKey": "content/tools/calculator/conversion-rate-optimization-cro.json",
+    "category": "marketing",
+    "subcategory": "marketing:funnel-conversion",
+    "pillar": "marketing",
+    "primaryTopic": "Conversion rate optimization: extra orders and revenue from raising conversion rate, monthly and annualized",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "conversion rate",
+      "CRO",
+      "additional orders",
+      "revenue lift",
+      "average order value",
+      "website visitors",
+      "relative lift"
+    ],
+    "summaryDirectAnswer": "Enter the monthly visitors, the current and target conversion rates and the average order value, and the calculator returns the extra orders, the added monthly revenue, the annualized lift and the relative improvement. Raising conversion from 2.2% to 2.8% on 45,000 visitors adds 270 orders and 22,950 a month, 275,400 a year.",
+    "seo": {
+      "title": "CRO Revenue Impact Calculator | Conversion Lift",
+      "description": "Calculate extra orders and revenue from a higher conversion rate: monthly, annualized and relative lift. Free and private.",
+      "keywords": [
+        "CRO calculator",
+        "conversion rate lift calculator",
+        "conversion rate optimization revenue",
+        "revenue from conversion improvement",
+        "ecommerce conversion lift"
+      ],
+      "targetQueries": [
+        "how much is a conversion rate increase worth",
+        "CRO revenue impact",
+        "calculate revenue lift from conversion"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce growth",
+      "bestFor": "Marketers justifying conversion testing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Baseline and target orders, additional orders, added monthly revenue, annualized lift, relative lift"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly visitors, baseline rate, target rate, average order value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies visitors by each conversion rate and order value and compares the results.",
+      "whoShouldUseIt": "Ecommerce managers, CRO specialists and marketers.",
+      "whenToUseIt": "Building a business case for testing.",
+      "whyItIsUseful": "Small conversion gains compound into large revenue at scale."
+    },
+    "keyFeatures": [
+      {
+        "title": "Additional orders",
+        "description": "Extra orders per month.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annualized lift",
+        "description": "Added revenue over twelve months.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Relative lift",
+        "description": "Percentage improvement over baseline.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter monthly visitors",
+          "instruction": "Type unique visitors per month.",
+          "tip": "From analytics."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the baseline rate",
+          "instruction": "Type the current conversion rate.",
+          "tip": "Use at least 30 days."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the target rate",
+          "instruction": "Type the improved rate you expect.",
+          "tip": "Keep it realistic."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter order value",
+          "instruction": "Type the average order value.",
+          "tip": "Read the revenue lift."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Values a conversion rate improvement.",
+    "calculationMethodology": "Baseline orders = visitors × baseline rate. Target orders = visitors × target rate. Additional orders = target − baseline. Added monthly revenue = additional orders × AOV. Annualized lift = monthly × 12. Relative lift = (target rate − baseline rate) ÷ baseline rate × 100.",
+    "formula": {
+      "equationText": "Added revenue = Visitors × (Target − Baseline rate) × AOV",
+      "latexExpression": "\\Delta R = V (c_t - c_b) A",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Visitors",
+          "description": "Monthly",
+          "unit": "count"
+        },
+        {
+          "symbol": "cb, ct",
+          "name": "Conversion rates",
+          "description": "Baseline and target",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "A",
+          "name": "AOV",
+          "description": "Order value",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "45,000 visitors",
+      "scenarioDescription": "A store with 45,000 monthly visitors and an 85 average order value lifts conversion from 2.2% to 2.8%.",
+      "inputs": [
+        {
+          "name": "monthlyVisitors",
+          "label": "Monthly visitors",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "baselineConversionRate",
+          "label": "Baseline rate",
+          "sampleValue": "2.2",
+          "unit": "%"
+        },
+        {
+          "name": "targetConversionRate",
+          "label": "Target rate",
+          "sampleValue": "2.8",
+          "unit": "%"
+        },
+        {
+          "name": "averageOrderValue",
+          "label": "Average order value",
+          "sampleValue": "85.00",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Baseline and target orders",
+          "calculation": "45,000 × 2.2%; × 2.8%",
+          "result": "990; 1,260"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Additional orders",
+          "calculation": "1,260 − 990",
+          "result": "270"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Added monthly revenue",
+          "calculation": "270 × 85",
+          "result": "22,950"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Annualized lift and relative lift",
+          "calculation": "22,950 × 12; 0.6 ÷ 2.2",
+          "result": "275,400; 27.3%"
+        }
+      ],
+      "finalResult": {
+        "label": "Annualized revenue lift",
+        "value": "275,400 (270 more orders a month; 27.3% relative lift)"
+      },
+      "interpretation": "A 0.6 point gain is a 27% relative improvement, worth over a quarter of a million a year with no extra traffic."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ecommerce conversion rates are often 1% to 4%.",
+      "goodVsBadBenchmarks": "Test one change at a time.",
+      "actionableGuidance": "Run A/B tests on checkout, product pages and offers."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue, not profit.",
+      "Assumes traffic and AOV are constant.",
+      "Target rate is a hypothesis.",
+      "Ignores testing cost."
+    ],
+    "faqs": [
+      {
+        "question": "What is conversion rate?",
+        "directAnswer": "The share of visitors who place an order."
+      },
+      {
+        "question": "What is relative lift?",
+        "directAnswer": "The improvement as a percentage of the baseline rate."
+      },
+      {
+        "question": "Is this revenue or profit?",
+        "directAnswer": "Revenue; multiply by margin for profit."
+      },
+      {
+        "question": "What is a good conversion rate?",
+        "directAnswer": "It varies; 2% to 3% is typical for ecommerce."
+      },
+      {
+        "question": "How do I raise it?",
+        "directAnswer": "Improve speed, trust, product pages and checkout."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "ecommerce-conversion-rate-calculator",
+      "abandoned-cart-recovery-roi-calculator",
+      "return-on-ad-spend-roas",
+      "ecommerce-customer-retention-revenue",
+      "app-store-conversion-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

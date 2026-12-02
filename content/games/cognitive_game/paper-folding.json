@@ -50,10 +50,10 @@
       "Coordinate Projection",
       "Visuospatial Reasoning"
     ],
-    "summaryDirectAnswer": "The Paper Folding game tests spatial visualization and multi-step mental transformation. Players visualize a square sheet of paper being folded in sequence, punched with a hole, and mentally unfolded to identify the correct hole pattern on the unfolded sheet.",
+    "summaryDirectAnswer": "Paper Folding is an 8-round spatial reasoning game. Each round describes how a square sheet is folded and where a hole is punched, and you choose which of four patterns shows the sheet when unfolded. The first 3 rounds have one fold and the last 5 have two. Each correct answer earns 150 points.",
     "seo": {
       "title": "Paper Folding Game - Spatial Reasoning & Hole Punch Test",
-      "description": "Free paper folding spatial test game. Practice mental folding, reflection symmetry, and hole-punch coordinate projection in timed rounds.",
+      "description": "Free paper folding spatial reasoning game. Fold, punch a hole and pick the unfolded pattern across 8 rounds, from one fold to two. Runs in your browser.",
       "keywords": [
         "paper folding test game",
         "hole punch spatial test",
@@ -71,169 +71,207 @@
       "categoryLabel": "Spatial Visualization & Coordinate Projection",
       "bestFor": "Aviation candidates, origami enthusiasts, mechanical engineers, and students",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Test Standard",
-          "value": "ETS Paper Folding Test (PFT) Paradigm"
+          "label": "Rounds",
+          "value": "8 (3 with one fold, 5 with two folds)"
         },
         {
-          "label": "Fold Counts",
-          "value": "1 to 3 Successive Folds (Horizontal, Vertical, Diagonal)"
+          "label": "Sheet",
+          "value": "4 × 4 grid of positions"
+        },
+        {
+          "label": "Options",
+          "value": "4 unfolded patterns per round"
+        },
+        {
+          "label": "Points",
+          "value": "150 per correct answer (maximum 1,200)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Shows step-by-step diagrams of a square paper folded along dashed lines, followed by a hole punch. The player mentally traces the reverse unfolding process to determine which candidate unfolded sheet displays the correct hole positions.",
-      "whoShouldUseIt": "Engineering students, aviation flight applicants, dental school PAT candidates, and anyone sharpening spatial working memory.",
-      "whenToUseIt": "Play before studying geometry, sheet metal fabrication, architectural drafting, or technical drawing.",
-      "whyItIsUseful": "Multi-step folding requires maintaining successive axis-reflection operations in working memory without losing track of paper layer thicknesses."
+      "whatItDoes": "Describes the folds in words, for example 'Fold left half over to the right', then punches a hole in the folded paper. You pick which of four unfolded sheets shows the correct hole positions.",
+      "whoShouldUseIt": "Puzzle fans, students, and anyone curious about spatial reasoning, such as designers, engineers and dental or architecture applicants.",
+      "whenToUseIt": "Use it for a short spatial reasoning exercise; there is no timer, so you can think carefully.",
+      "whyItIsUseful": "Imagining how a fold doubles each hole is a classic spatial visualization task, and the wrong options show typical reflection mistakes."
     },
     "keyFeatures": [
       {
-        "title": "Multi-Axis Fold Configurations",
-        "description": "Features horizontal, vertical, and diagonal folds with 1, 2, or 3 progressive steps."
+        "title": "Eight rounds",
+        "description": "Three with one fold and five with two folds."
       },
       {
-        "title": "Rigorous Reflection Logic",
-        "description": "Accurately mirrors hole coordinates across each fold crease during the unfolding sequence."
+        "title": "Four unfolded patterns",
+        "description": "Wrong options show typical reflection mistakes."
       },
       {
-        "title": "Plausible Symmetry Distractors",
-        "description": "Includes multiple-choice options with common reflection errors (such as missing fold layers or inverted axes)."
+        "title": "Plain-language fold steps",
+        "description": "Folds are described, for example \"Fold left half over to the right\"."
       },
       {
-        "title": "Completely Air-Gapped Local Code",
-        "description": "Zero external network dependencies; all diagrams render dynamically on local HTML5 Canvas."
+        "title": "Untimed",
+        "description": "150 points per correct answer."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Test",
-          "instruction": "Click \"Start Paper Folding\" to begin the 60-second spatial challenge."
+          "title": "Start the rounds",
+          "instruction": "Click the start button to open the first of 8 rounds."
         },
         {
           "stepNumber": 2,
-          "title": "Trace Folds in Order",
-          "instruction": "Examine the fold arrows from Step 1 to Step 3, visualizing how the layers stack."
+          "title": "Read the folds and the punch",
+          "instruction": "Follow the fold steps in order and note where the hole is punched in the folded paper."
         },
         {
           "stepNumber": 3,
-          "title": "Mentally Unfold Across Creases",
-          "instruction": "Work backwards from the hole punch, reflecting the hole across each crease line in reverse order."
+          "title": "Unfold in your mind",
+          "instruction": "Reflect the hole across each fold line, working back from the last fold to the first."
         },
         {
           "stepNumber": 4,
-          "title": "Select Unfolded Pattern",
-          "instruction": "Click the unfolded sheet (A, B, C, or D) that correctly matches the final hole coordinates."
+          "title": "Pick the unfolded sheet",
+          "instruction": "Click the pattern that matches. The game shows whether you were right and moves on after about 1.3 seconds."
         }
       ]
     },
-    "gameObjective": "Determine the exact location of all punched holes on an unfolded paper sheet after mental reverse-reflection across all fold creases.",
+    "gameObjective": "Choose the correct unfolded hole pattern in each of 8 paper folding puzzles.",
     "mechanics": [
       {
-        "phase": "Fold Sequence Display",
-        "description": "Shows 2 to 3 folding steps with direction arrows followed by a hole punch icon.",
-        "scoringImpact": "Establishes the spatial transformation problem."
+        "phase": "Fold Description",
+        "description": "Each round lists the folds, either one fold (left half over to the right) or two folds (left half over to the right, then top half down to the bottom).",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Candidate Selection",
-        "description": "Player selects from 4 unfolded candidate patterns.",
-        "scoringImpact": "Correct: +130 points. Incorrect: -40 points."
+        "phase": "Punch and Options",
+        "description": "A hole is punched in the folded paper. You are shown four unfolded sheets; wrong options show common mistakes such as forgetting to mirror, or mirroring the wrong way.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Feedback & Advance",
-        "description": "Reveals true fold lines and crease reflections on error before advancing.",
-        "scoringImpact": "Reinforces multi-axis reflection mechanics."
+        "phase": "Answer",
+        "description": "You click one of the four options.",
+        "scoringImpact": "A correct answer adds 150 points; a wrong answer adds none."
+      },
+      {
+        "phase": "Feedback and Results",
+        "description": "The game shows whether you were right for about 1.3 seconds, then loads the next round. After 8 rounds you see your total score.",
+        "scoringImpact": "Score is 150 times the number of correct answers."
       }
     ],
     "controls": [
       {
-        "action": "Choose Unfolded Pattern",
-        "keyOrGesture": "Click Option (A, B, C, D) or Keys 1-4"
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
       },
       {
-        "action": "Skip",
-        "keyOrGesture": "Click Skip Button"
+        "action": "Choose an unfolded pattern",
+        "keyOrGesture": "Click or tap one of the four options"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with progressive folding complexity",
+    "sessionStructure": "8 untimed rounds: the first 3 have one fold and the last 5 have two folds",
     "difficultyProgression": {
-      "stagesOrLevels": "Progresses from single horizontal folds to 3-fold compound diagonal sequences",
-      "adaptationTrigger": "Two consecutive correct answers introduce diagonal 45° crease folds."
+      "stagesOrLevels": "Rounds 1 to 3 have a single fold (left half over to the right). Rounds 4 to 8 add a second fold (top half down to the bottom), so each punched hole unfolds into four holes.",
+      "adaptationTrigger": "The difficulty rises once, at round 4, and does not adapt to your answers. All folds are horizontal or vertical; there are no diagonal folds."
     },
     "scoringMethodology": {
-      "formulaDescription": "Total Score = (Correct Matches * 130) + Speed Bonus - (Errors * 40)",
-      "penalties": "-40 points per incorrect pattern choice.",
+      "formulaDescription": "Score = 150 × number of correct answers, for a maximum of 1,200 over 8 rounds.",
+      "penalties": "There are no penalties and no timer. A wrong answer earns nothing for that round.",
       "benchmarkTiers": [
         {
-          "tierName": "Single-Crease Visualizer",
-          "scoreThreshold": "< 1,100 points",
-          "description": "Reliable on 1-fold and 2-fold orthogonal reflections; challenged by diagonal folds."
+          "tierName": "Developing",
+          "scoreThreshold": "0 – 450 points (0 to 3 correct)",
+          "description": "Work through each fold one at a time and reflect the hole across it."
         },
         {
-          "tierName": "Spatial Engineer",
-          "scoreThreshold": "1,100 – 2,300 points",
-          "description": "Accurately tracks 2-fold and 3-fold reflections with high consistency."
+          "tierName": "Solid",
+          "scoreThreshold": "600 – 900 points (4 to 6 correct)",
+          "description": "You handle single folds well and are working on double folds."
         },
         {
-          "tierName": "Origami Master",
-          "scoreThreshold": "> 2,300 points",
-          "description": "Flawless mental unfolding across multi-layer diagonal creases in under 3 seconds."
+          "tierName": "Excellent",
+          "scoreThreshold": "1,050 – 1,200 points (7 or 8 correct)",
+          "description": "You unfold both single and double folds reliably."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Axis Reflection Symmetry",
-        "description": "Projecting spatial coordinates across orthogonal and diagonal lines of symmetry."
+        "skillName": "Spatial Visualization",
+        "description": "Imagining how a flat sheet changes when folded and unfolded."
       },
       {
-        "skillName": "Spatial Working Memory Stack",
-        "description": "Holding multi-step sequential transformations in mind and unwinding them in reverse chronological order."
+        "skillName": "Mental Reflection",
+        "description": "Mirroring a position across a fold line."
       },
       {
-        "skillName": "Layer Depth Tracking",
-        "description": "Determining which paper layers receive the hole punch based on fold overlap boundaries."
+        "skillName": "Multi-step Reasoning",
+        "description": "Applying a second transformation after the first."
       }
     ],
-    "educationalBackground": "The Paper Folding Test was standardized by the Educational Testing Service (ETS, Ekstrom et al., 1976) as part of the Kit of Factor-Referenced Cognitive Tests, isolating the \"VZ\" (Spatial Visualization) factor from perceptual speed.",
+    "educationalBackground": "The Paper Folding Test is a spatial visualization task included in the Kit of Factor-Referenced Cognitive Tests from the Educational Testing Service (Ekstrom and colleagues, 1976). Similar paper folding and hole-punch questions appear in some aptitude tests. This game uses a simplified version with horizontal and vertical folds.",
     "gameplayTips": [
       {
-        "tipTitle": "Work Backwards from Last Fold",
-        "explanation": "Always reverse the very last fold first. Reflect the hole across that crease line, then reverse the second-to-last fold."
+        "tipTitle": "Unfold in reverse order",
+        "explanation": "Undo the last fold first, mirroring the hole across it, then undo the earlier fold."
       },
       {
-        "tipTitle": "Count the Number of Holes",
-        "explanation": "Each orthogonal fold doubles the number of layers. A 2-fold sheet often has 4 holes. Eliminate options with wrong hole counts immediately."
+        "tipTitle": "Count the holes",
+        "explanation": "One fold gives 2 holes when unfolded; two folds give 4. Options with the wrong number of holes can be ruled out."
       },
       {
-        "tipTitle": "Watch for Folds that Miss the Hole",
-        "explanation": "If a fold covers only half the paper, make sure the hole was punched through that specific section before multiplying holes."
+        "tipTitle": "Check each fold line",
+        "explanation": "A left-over-right fold mirrors the hole left to right. A top-down fold mirrors it top to bottom."
+      },
+      {
+        "tipTitle": "Rule out common mistakes",
+        "explanation": "One wrong option forgets to mirror, one mirrors the wrong way, and one mirrors diagonally by mistake."
       }
     ],
-    "performanceInterpretation": "Spatial visualization accuracy demonstrates the capacity to manipulate internal mental models without external tactile aids.",
+    "performanceInterpretation": "With four options, guessing would give about two correct answers in eight. Scores well above 300 show real spatial reasoning. If you do well on rounds 1 to 3 but miss the later ones, the second fold is the challenge: remember that each fold doubles the holes. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why do diagonal folds seem so much harder than straight folds?",
-        "directAnswer": "Straight horizontal and vertical folds preserve grid coordinates (x stays x, or y stays y). Diagonal folds invert both x and y coordinates simultaneously (x becomes y), requiring higher cognitive control."
+        "question": "How many rounds are there?",
+        "directAnswer": "There are 8 rounds. The first three have one fold and the last five have two folds."
       },
       {
-        "question": "Does this skill help with standardized entrance tests?",
-        "directAnswer": "Yes. Paper folding and hole punch tests appear extensively on the Dental Admission Test (DAT Perceptual Ability Test) and military aviation officer qualifying tests."
+        "question": "What folds does the game use?",
+        "directAnswer": "Folding the left half over to the right, and in later rounds also folding the top half down to the bottom. There are no diagonal folds."
       },
       {
-        "question": "Is any session data sent to an outside server?",
-        "directAnswer": "No. All tests, answers, and score evaluations execute 100% client-side in browser RAM with complete privacy."
+        "question": "How is the game scored?",
+        "directAnswer": "Each correct answer earns 150 points, so the maximum is 1,200. Wrong answers earn nothing, and there is no timer."
+      },
+      {
+        "question": "Why does a second fold make it harder?",
+        "directAnswer": "Each fold doubles the number of holes, so after two folds you must track four holes instead of two."
+      },
+      {
+        "question": "Is this the official Paper Folding Test?",
+        "directAnswer": "No. It is a short game inspired by the paper folding task used in psychology and some aptitude tests."
+      },
+      {
+        "question": "Is there a time limit?",
+        "directAnswer": "No. You can take as long as you like on each round."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not an accredited psychometric exam certification.",
-      "Paper thickness physics (e.g. crease displacement) is simplified to idealized zero-thickness 2D plane geometry."
+      "Designed for recreation and education; it is not an accredited aptitude test.",
+      "The game uses only horizontal and vertical folds and 8 fixed-structure rounds, so it is an introduction to the task.",
+      "Paper thickness is ignored; the sheet is treated as an ideal flat plane."
     ],
     "relatedEntityIds": [
       "mental-rotation",

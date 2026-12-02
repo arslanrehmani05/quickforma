@@ -50,10 +50,10 @@
       "Row and Column Invariants",
       "Pixel Art Decoding"
     ],
-    "summaryDirectAnswer": "The Nonogram Logic game tests deterministic discrete deduction based on Japanese picture logic puzzles (Picross). Players use numerical clues along grid axes (e.g. \"3 1\") to deduce which cells are shaded and which are empty, revealing hidden pixel artwork.",
+    "summaryDirectAnswer": "Nonogram Logic is a Picross-style puzzle game with three 5 by 5 pictures: a Heart, a Tea Cup and an Arrow. Number clues beside each row and column tell you which cells to fill. Use the Fill and Cross-Out tools, click Verify Solution when you are ready, and each solved puzzle earns 350 points.",
     "seo": {
       "title": "Nonogram Logic Game - Picross & Japanese Picture Puzzle Online",
-      "description": "Free nonogram logic puzzle game. Solve Japanese Picross grids, deduce cell shading using numerical clues, and reveal hidden pixel art.",
+      "description": "Free nonogram (Picross) game with three 5x5 picture puzzles: Heart, Tea Cup and Arrow. Fill and cross out cells using the number clues. Runs in your browser.",
       "keywords": [
         "nonogram logic game",
         "picross online free",
@@ -71,173 +71,211 @@
       "categoryLabel": "Discrete Logic & Grid Deduction",
       "bestFor": "Puzzle enthusiasts, programmers, Sudoku fans, and visual logic lovers",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–3 Minutes",
+      "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Grid Sizes",
-          "value": "5×5 (Quick) and 10×10 (Standard) Grids"
+          "label": "Puzzles",
+          "value": "3 fixed puzzles: Heart, Tea Cup, Arrow"
         },
         {
-          "label": "Clue Types",
-          "value": "Multi-Block Runs with Mandatory Single Spacers"
+          "label": "Grid Size",
+          "value": "5 × 5"
+        },
+        {
+          "label": "Tools",
+          "value": "Fill and Cross-Out (✕)"
+        },
+        {
+          "label": "Points",
+          "value": "350 per solved puzzle (maximum 1,050)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents a blank grid with numbers outside each row and column representing consecutive blocks of colored cells. The player applies mathematical overlap rules to shade guaranteed cells and mark guaranteed empty cells with X.",
-      "whoShouldUseIt": "Programmers, Sudoku players, math enthusiasts, and anyone seeking meditative, 100% deterministic deductive reasoning.",
-      "whenToUseIt": "Play during breaks to exercise working memory, systematic scanning, and spatial logic.",
-      "whyItIsUseful": "Nonograms never require guessing. Every move is mathematically provable via clue overlap and boundary intersection, cultivating disciplined analytical deduction."
+      "whatItDoes": "Shows a blank 5 by 5 grid with number clues along the rows and columns. You fill cells that belong to the picture and cross out cells you know are empty, then click Verify Solution. A correct grid scores 350 points and opens the next puzzle.",
+      "whoShouldUseIt": "Logic puzzle fans, beginners learning nonograms, and anyone who likes picture puzzles.",
+      "whenToUseIt": "Use it as a short, untimed puzzle break or to learn how nonogram clues work before trying larger puzzles elsewhere.",
+      "whyItIsUseful": "Nonograms train step-by-step deduction: each clue limits where filled cells can be, and combining row and column clues reveals the picture."
     },
     "keyFeatures": [
       {
-        "title": "Mathematically Unique Solutions",
-        "description": "Every puzzle is verified to have exactly one valid solution reachable through pure logical deduction."
+        "title": "Three 5 by 5 puzzles",
+        "description": "A Heart, a Tea Cup and an Arrow."
       },
       {
-        "title": "Dual Cell State Toggle",
-        "description": "Effortlessly toggle between Shaded (filled), Cross (confirmed empty), and Blank cell states."
+        "title": "Fill and cross-out tools",
+        "description": "Mark cells you know are filled or empty."
       },
       {
-        "title": "Automated Clue Cross-Out",
-        "description": "Completed row and column numbers dim or cross out automatically as you satisfy their run requirements."
+        "title": "Verify Solution",
+        "description": "Check your grid with no penalty for a wrong try."
       },
       {
-        "title": "100% Client-Side Execution",
-        "description": "Generates puzzles and verifies solutions locally in browser memory with zero server telemetry."
+        "title": "Untimed",
+        "description": "350 points per solved puzzle."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Examine Axis Clues",
-          "instruction": "Read the numbers at the top and left of the grid. \"3 1\" means a run of 3 shaded cells, then at least one empty space, then 1 shaded cell."
+          "title": "Start the puzzles",
+          "instruction": "Click the start button to open the first puzzle, the Heart."
         },
         {
           "stepNumber": 2,
-          "title": "Apply Overlap Principle",
-          "instruction": "If a 5-cell row has a clue of \"4\", the middle 3 cells MUST be shaded regardless of whether the run starts left or right."
+          "title": "Read the clues",
+          "instruction": "The numbers beside a row or column give the lengths of the runs of filled cells, in order. A clue of 2 3 means a run of 2, a gap, then a run of 3."
         },
         {
           "stepNumber": 3,
-          "title": "Mark Confirmed Empty Cells",
-          "instruction": "Place an \"X\" in cells that cannot possibly be shaded to constrain remaining possibilities."
+          "title": "Fill and cross out",
+          "instruction": "Choose the Fill tool or the Cross-Out (✕) tool, then click cells. Click a marked cell again to clear it."
         },
         {
           "stepNumber": 4,
-          "title": "Reveal the Hidden Picture",
-          "instruction": "Continue alternating between rows and columns until the entire pixel image is uncovered."
+          "title": "Verify your solution",
+          "instruction": "Click Verify Solution. If the grid is right you score 350 points and move on; if not, you get a message and can keep working."
         }
       ]
     },
-    "gameObjective": "Correctly deduce and shade all target cells on the grid based on numerical clues without making errors.",
+    "gameObjective": "Fill the grid so that every row and column matches its number clues, revealing the picture, for all three puzzles.",
     "mechanics": [
       {
-        "phase": "Grid Clue Rendering",
-        "description": "Displays numerical runs outside the grid boundaries.",
-        "scoringImpact": "Establishes discrete logical constraints."
+        "phase": "Clue Reading",
+        "description": "Each row and column shows numbers for the runs of consecutive filled cells. Runs are separated by at least one empty cell.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Cell State Marking",
-        "description": "Player shades or marks crosses. Shading a cell that should be empty incurs a strike.",
-        "scoringImpact": "Correct cell: +20 points. Mistake: -30 points."
+        "phase": "Marking Cells",
+        "description": "The Fill tool toggles a cell between filled and empty. The Cross-Out tool toggles a cell between crossed and empty, to mark cells you know are empty.",
+        "scoringImpact": "No score effect and no penalty for marking."
       },
       {
-        "phase": "Picture Completion",
-        "description": "Validates 100% parity with hidden pixel art template.",
-        "scoringImpact": "Completing puzzle: +500 points + time bonus."
+        "phase": "Verification",
+        "description": "Clicking Verify Solution compares your filled cells with the hidden solution. If every cell matches, the puzzle is solved.",
+        "scoringImpact": "A solved puzzle adds 350 points. An incorrect grid shows a message and costs nothing."
+      },
+      {
+        "phase": "Next Puzzle and Results",
+        "description": "After a solve you move to the next puzzle. After the third puzzle the game shows your total score.",
+        "scoringImpact": "Final score is 350 times the number of puzzles solved."
       }
     ],
     "controls": [
       {
-        "action": "Shade Cell",
-        "keyOrGesture": "Left Click or Tap Cell"
+        "action": "Choose the Fill tool",
+        "keyOrGesture": "Click the Fill Tool button"
       },
       {
-        "action": "Mark Cross (X)",
-        "keyOrGesture": "Right Click / Toggle Mode / Hold Key"
+        "action": "Choose the Cross-Out tool",
+        "keyOrGesture": "Click the Cross-Out (✕) button"
       },
       {
-        "action": "Reset Grid",
-        "keyOrGesture": "Click Reset Button"
+        "action": "Mark a cell",
+        "keyOrGesture": "Click or tap a cell in the grid"
+      },
+      {
+        "action": "Check the grid",
+        "keyOrGesture": "Click Verify Solution"
       }
     ],
-    "sessionStructure": "Untimed or timed puzzle solving with move error tracking",
+    "sessionStructure": "3 untimed puzzles in a fixed order (Heart, Tea Cup, Arrow), each solved at your own pace",
     "difficultyProgression": {
-      "stagesOrLevels": "Starts with 5×5 introductory grids; advances to 10×10 multi-block pixel artworks",
-      "adaptationTrigger": "Completing a 5×5 puzzle with zero mistakes unlocks the 10×10 grid challenge."
+      "stagesOrLevels": "Three fixed 5 by 5 puzzles in the same order. There are no larger grids and no levels.",
+      "adaptationTrigger": "The game does not adapt. Every player gets the same three puzzles."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = 800 Base + Time Bonus (up to +300) - (Mistakes * 30)",
-      "penalties": "-30 points per incorrect cell shading action.",
+      "formulaDescription": "Score = 350 × number of puzzles solved, for a maximum of 1,050. There is no timer.",
+      "penalties": "There are no point penalties for mistakes. A wrong grid simply shows a message and you can keep editing.",
       "benchmarkTiers": [
         {
-          "tierName": "Novice Picrosser",
-          "scoreThreshold": "< 600 points",
-          "description": "Solves 5×5 grids; occasionally resorts to guessing on complex intersections."
+          "tierName": "Getting Started",
+          "scoreThreshold": "0 – 350 points (0 or 1 solved)",
+          "description": "Start with rows or columns whose clues fill most of the line."
         },
         {
-          "tierName": "Logical Deductor",
-          "scoreThreshold": "600 – 950 points",
-          "description": "Systematically applies line overlap rules; solves 10×10 grids cleanly."
+          "tierName": "Solid",
+          "scoreThreshold": "700 points (2 solved)",
+          "description": "You are applying the clues consistently."
         },
         {
-          "tierName": "Nonogram Master",
-          "scoreThreshold": "> 950 points",
-          "description": "Flawlessly completes 10×10 puzzles in under 90 seconds with zero mistakes."
+          "tierName": "Complete",
+          "scoreThreshold": "1,050 points (all 3 solved)",
+          "description": "You solved every puzzle."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Line Overlap Deduction",
-        "description": "Calculating the guaranteed intersection between left-justified and right-justified clue placements."
+        "skillName": "Deductive Reasoning",
+        "description": "Working out which cells must be filled or empty from the clues."
       },
       {
-        "skillName": "Bidirectional Constraint Propagation",
-        "description": "Using row discoveries to immediately constrain intersecting column deductions."
+        "skillName": "Constraint Satisfaction",
+        "description": "Making rows and columns agree at once."
       },
       {
-        "skillName": "Systematic Elimination",
-        "description": "Marking negative evidence (X marks) to narrow the problem space."
+        "skillName": "Pattern Recognition",
+        "description": "Seeing the picture emerge from the clues."
       }
     ],
-    "educationalBackground": "Nonograms were invented independently in 1987 by Japanese graphics editor Non Ishida and puzzle inventor Tetsuya Nishio. In 1995, Nintendo popularized them globally under the \"Picross\" brand. Computer science research shows that solving generalized nonograms is NP-complete, though standard recreational puzzles are designed to be strictly polynomial-time solvable via line-by-line logic.",
+    "educationalBackground": "Nonograms were invented independently in 1987 by Non Ishida and Tetsuya Nishio in Japan. Nintendo released Picross in 1995, which made them popular worldwide. Solving general nonograms is a hard problem for computers (NP-complete), but small puzzles like these are solvable by hand.",
     "gameplayTips": [
       {
-        "tipTitle": "Look for Full Rows First",
-        "explanation": "In a 5-cell grid, a clue of \"5\" means every single cell in that line is shaded immediately."
+        "tipTitle": "Start with big clues",
+        "explanation": "In a 5-cell line, a clue of 5 fills the whole line, and a clue of 4 always fills the middle three cells."
       },
       {
-        "tipTitle": "Calculate the Overlap",
-        "explanation": "For a clue of N in a line of length L, the number of overlapping guaranteed cells is 2N - L."
+        "tipTitle": "Use the Cross-Out tool",
+        "explanation": "Marking cells that cannot be filled keeps your reasoning clear and helps with the crossing rows and columns."
       },
       {
-        "tipTitle": "Mark Xs Generously",
-        "explanation": "Marking cells that CANNOT be shaded is just as important as shading cells; it shrinks the remaining line."
+        "tipTitle": "Alternate rows and columns",
+        "explanation": "Each filled cell has to satisfy both its row and its column, so move back and forth."
+      },
+      {
+        "tipTitle": "Count the minimum length",
+        "explanation": "Add the clue numbers plus one gap between runs. If that equals the line length, the line is fully determined."
       }
     ],
-    "performanceInterpretation": "Completion time and zero-error rate indicate mastery of deterministic deductive heuristics without trial-and-error guessing.",
+    "performanceInterpretation": "The score only counts solved puzzles, so a result of 1,050 means all three pictures are complete. Verify Solution has no penalty, but a good habit is to solve by logic and not by trial and error. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Do nonograms ever require guessing?",
-        "directAnswer": "No! Well-designed nonograms NEVER require guessing. If you feel stuck, there is always at least one row or column where the overlap rule or edge clue yields a definite move."
+        "question": "What is a nonogram?",
+        "directAnswer": "A nonogram, or Picross puzzle, is a picture puzzle in which number clues for each row and column tell you which cells to fill to reveal an image."
       },
       {
-        "question": "What does a clue of \"2 2\" in a 5-cell grid mean?",
-        "directAnswer": "A \"2 2\" clue requires 2 shaded cells, at least 1 empty space, and 2 shaded cells (2 + 1 + 2 = 5). This accounts for all 5 cells: Shaded-Shaded-Empty-Shaded-Shaded!"
+        "question": "What does a clue like 2 2 mean in a 5-cell row?",
+        "directAnswer": "It means a run of 2 filled cells, at least one empty cell, then another run of 2. In 5 cells that fits exactly: two filled, one empty, two filled."
       },
       {
-        "question": "Is my puzzle data saved on a server?",
-        "directAnswer": "No. All grid states, cell toggles, and timers run 100% locally in your browser memory with zero tracking."
+        "question": "How many puzzles are there?",
+        "directAnswer": "There are three 5 by 5 puzzles: a Heart, a Tea Cup and an Arrow."
+      },
+      {
+        "question": "How is the game scored?",
+        "directAnswer": "Each solved puzzle earns 350 points, so the maximum is 1,050. There is no timer and no penalty for a wrong check."
+      },
+      {
+        "question": "What does the Cross-Out tool do?",
+        "directAnswer": "It marks a cell as known to be empty. It is only a note for you; the puzzle is checked on the filled cells."
+      },
+      {
+        "question": "Do nonograms require guessing?",
+        "directAnswer": "Well-made nonograms can be solved by logic alone. If you are stuck, look for a row or column where the clues fix some cells."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical assessment.",
-      "On mobile touchscreens, use the dedicated mode toggle switch to alternate between shading and marking X."
+      "Designed for recreation and learning; it is not a clinical assessment.",
+      "The game has three fixed 5 by 5 puzzles, so it is an introduction rather than a full puzzle library.",
+      "Use the Cross-Out tool to track your reasoning; it is not checked as part of the solution."
     ],
     "relatedEntityIds": [
       "logic-grid",

@@ -40,200 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:attention",
     "pillar": "mind-suite",
-    "primaryTopic": "Visual Change Blindness & Flicker Paradigm",
+    "primaryTopic": "Visual Working Memory & Change Detection",
     "searchIntent": "informational",
     "relevantTerminology": [
+      "Change Detection",
+      "Visual Working Memory",
       "Change Blindness",
-      "Flicker Paradigm",
-      "Visual Search",
-      "Saccadic Suppression",
-      "Attentional Spotlight",
-      "Visual Representation"
+      "Attention",
+      "Memory Capacity",
+      "Visual Encoding"
     ],
-    "summaryDirectAnswer": "The Change Detection game exercises visual attention and perceptual scanning using the classic Rensink Flicker Paradigm. Players spot subtle alterations between two alternating images separated by brief gray flicker masks, overcoming natural change blindness.",
+    "summaryDirectAnswer": "Change Detection is a visual working-memory game. You study 4 to 6 colored shapes for 1.8 seconds, see a brief blank screen, then say whether the arrangement is the Same or Changed. You play 15 trials and earn 100 points for each correct answer.",
     "seo": {
-      "title": "Change Detection Game - Visual Change Blindness & Flicker Test",
-      "description": "Free online change detection game. Test visual attention, overcome change blindness, and spot subtle image differences using the flicker paradigm.",
+      "title": "Change Detection Game - Visual Memory and Change Test",
+      "description": "Free change detection memory game. Study colored shapes for 1.8 seconds, then spot whether one changed. 15 trials, scored by accuracy. Runs in your browser.",
       "keywords": [
         "change detection game",
-        "change blindness test",
-        "flicker paradigm online",
+        "visual working memory test",
+        "spot the change memory game",
         "visual attention exercise",
-        "spot the difference game"
+        "same or changed memory test"
       ],
       "targetQueries": [
-        "change blindness test game",
-        "flicker paradigm change detection online",
-        "test visual attention spot differences"
+        "visual working memory change detection game",
+        "spot the changed shape memory test",
+        "change detection task online"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Visual Attention & Perceptual Scanning",
-      "bestFor": "Designers, quality control inspectors, pilots, and visual artists",
+      "categoryLabel": "Visual Working Memory & Change Sensitivity",
+      "bestFor": "Designers, quality inspectors, students of psychology, and anyone curious about visual memory",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–3 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
           "label": "Paradigm",
-          "value": "Rensink Flicker Paradigm"
+          "value": "One-shot change detection (Luck and Vogel style)"
         },
         {
-          "label": "Flicker Interval",
-          "value": "240ms Image / 80ms Blank"
+          "label": "Trials",
+          "value": "15"
+        },
+        {
+          "label": "Study Time",
+          "value": "1.8 seconds per display"
+        },
+        {
+          "label": "Objects per Trial",
+          "value": "4 to 6"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Alternates between an original and modified image with an intervening brief gray flicker mask. Players must visually scan the scene to locate the specific color, shape, or position change.",
-      "whoShouldUseIt": "Inspectors, radiologist trainees, UI/UX designers, and anyone looking to enhance visual attentional stamina.",
-      "whenToUseIt": "Use before proofreading visual graphics, conducting code reviews, or inspecting design layouts.",
-      "whyItIsUseful": "The human visual system does not form complete internal photographs of scenes; we only encode elements attended directly. Practicing change detection trains systematic visual scanning strategies."
+      "whatItDoes": "Shows an arrangement of 4 to 6 colored shapes for 1.8 seconds, hides it behind a 0.3 second blank screen, then shows a test arrangement. In half of the trials one shape has changed color or shape; you answer Same or Changed.",
+      "whoShouldUseIt": "Anyone curious about visual memory, including students of psychology, designers who proofread layouts, and people who like short attention exercises.",
+      "whenToUseIt": "Use it as a quick attention exercise, or to see how much visual detail you can hold in mind for a couple of seconds.",
+      "whyItIsUseful": "Most people can hold only a few visual items in working memory at once. This game makes that limit visible, which is why change detection is a standard memory research task."
     },
     "keyFeatures": [
       {
-        "title": "Authentic Flicker Paradigm",
-        "description": "Uses standardized 80ms blank masks to disrupt motion transients that would otherwise give away the change."
+        "title": "15 change detection trials",
+        "description": "Each trial shows 4 to 6 shapes for 1.8 seconds, then a 0.3 second blank."
       },
       {
-        "title": "Diverse Scene Modifications",
-        "description": "Features color shifts, item disappearances, and geometric rotations across varied visual complexity."
+        "title": "Same or Changed answer",
+        "description": "Half the trials change one shape's color or form; half are identical."
       },
       {
-        "title": "Precision Click Coordinate Tracking",
-        "description": "Accurately verifies whether user click coordinates fall within the bounding box of the altered element."
+        "title": "Simple scoring",
+        "description": "100 points for each correct answer, up to 1,500."
       },
       {
-        "title": "Zero Latency Client-Side Rendering",
-        "description": "Renders all image frames and masks in local browser memory with zero server latency."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Round",
-          "instruction": "Click \"Start Detection Challenge\" to begin the alternating flicker sequence."
+          "title": "Start the challenge",
+          "instruction": "Click Begin Challenge to start the first of 15 trials."
         },
         {
           "stepNumber": 2,
-          "title": "Scan the Scene",
-          "instruction": "Systematically scan the image quadrants to spot which element is altering between flickers."
+          "title": "Memorize the shapes",
+          "instruction": "A set of colored shapes appears for 1.8 seconds. Try to remember each one's color, shape and position."
         },
         {
           "stepNumber": 3,
-          "title": "Click the Altered Region",
-          "instruction": "Click or tap directly on the changing element as soon as you identify it."
+          "title": "Wait through the blank",
+          "instruction": "The screen goes blank for 0.3 seconds before the test display appears."
         },
         {
           "stepNumber": 4,
-          "title": "Review Latency",
-          "instruction": "Analyze how many seconds were required to detect the change on each visual trial."
+          "title": "Answer Same or Changed",
+          "instruction": "Click Same (No Change) or Changed! depending on whether any shape differs. The game then moves to the next trial and shows your accuracy and points at the end."
         }
       ]
     },
-    "gameObjective": "Locate and click the changing visual element in each scene as quickly as possible despite the disruptive flicker mask.",
+    "gameObjective": "Decide correctly, in each of 15 trials, whether a remembered arrangement of colored shapes has changed.",
     "mechanics": [
       {
-        "phase": "Flicker Loop",
-        "description": "Alternates Image A (240ms) -> Blank (80ms) -> Image B (240ms) -> Blank (80ms).",
-        "scoringImpact": "Masks the global luminance transient."
+        "phase": "Study Display",
+        "description": "A set of 4 to 6 colored shapes appears at random positions for 1.8 seconds.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Target Acquisition",
-        "description": "Player clicks target coordinates.",
-        "scoringImpact": "Correct: +150 points with speed bonus. Incorrect click: -30 points."
+        "phase": "Blank Mask",
+        "description": "The screen goes blank for 0.3 seconds so you rely on memory rather than comparing on screen.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Next Scene Loading",
-        "description": "Advances immediately to a new visual composition.",
-        "scoringImpact": "Measures detection latency across trials."
+        "phase": "Test Display and Answer",
+        "description": "The shapes reappear. In about half of the trials one shape has changed to a different color or a different shape. You choose Same (No Change) or Changed!",
+        "scoringImpact": "A correct answer adds 100 points; a wrong answer adds none."
+      },
+      {
+        "phase": "Feedback and Next Trial",
+        "description": "The game shows whether you were right for about 1.2 seconds, then starts the next trial. After 15 trials it shows your accuracy and total points.",
+        "scoringImpact": "Final score is 100 times the number of correct answers."
       }
     ],
     "controls": [
       {
-        "action": "Identify Change",
-        "keyOrGesture": "Click or Tap on Changing Element"
+        "action": "Start",
+        "keyOrGesture": "Click Begin Challenge"
       },
       {
-        "action": "Skip Scene",
-        "keyOrGesture": "Click Skip Button"
+        "action": "Say nothing changed",
+        "keyOrGesture": "Click Same (No Change)"
+      },
+      {
+        "action": "Say something changed",
+        "keyOrGesture": "Click Changed!"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click Try Again after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with sequential change detection trials",
+    "sessionStructure": "15 self-paced trials; each trial shows the display for 1.8 seconds, a 0.3 second blank, then waits for your answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Scenes scale from high-salience color changes to subtle peripheral position shifts",
-      "adaptationTrigger": "Faster correct detections introduce scenes with higher visual clutter density."
+      "stagesOrLevels": "The number of shapes varies between 4 and 6 from trial to trial, starting with 5. Study time stays at 1.8 seconds.",
+      "adaptationTrigger": "There is no adaptive difficulty: the object count follows a fixed cycle regardless of how well you do."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (150 Base Points + Max(0, 100 - Elapsed Seconds * 10)) - (Misclicks * 30)",
-      "penalties": "-30 points per incorrect click outside the target area.",
+      "formulaDescription": "Score = 100 × number of correct answers, out of a maximum of 1,500 over 15 trials. Accuracy is shown as the percentage of correct answers.",
+      "penalties": "There are no point penalties. A wrong answer simply earns nothing for that trial.",
       "benchmarkTiers": [
         {
-          "tierName": "Casual Observer",
-          "scoreThreshold": "< 600 points",
-          "description": "Requires 8+ seconds per change; prone to central fixation bias."
+          "tierName": "Developing",
+          "scoreThreshold": "Up to 800 points (about 53% accuracy)",
+          "description": "Close to chance on a task where guessing gives about 50%."
         },
         {
-          "tierName": "Vigilant Inspector",
-          "scoreThreshold": "600 – 1,200 points",
-          "description": "Systematic quadrant scanning discovering changes within 3 to 5 seconds."
+          "tierName": "Reliable",
+          "scoreThreshold": "900 – 1,200 points (60% to 80% accuracy)",
+          "description": "Holding most of the display in memory."
         },
         {
-          "tierName": "Eagle Eye",
-          "scoreThreshold": "> 1,200 points",
-          "description": "Rapid perceptual detection locating subtle modifications in under 2 seconds."
+          "tierName": "Sharp",
+          "scoreThreshold": "1,300 – 1,500 points (about 87% to 100% accuracy)",
+          "description": "Excellent detail retention."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Visual Attentional Scanning",
-        "description": "Moving the attentional spotlight systematically across visual scenes rather than wandering randomly."
+        "skillName": "Visual Working Memory",
+        "description": "Holding colors, shapes and positions in mind for a few seconds."
       },
       {
-        "skillName": "Change Blindness Mitigation",
-        "description": "Encoding detailed visual feature representations to compare against sequential memory."
+        "skillName": "Change Sensitivity",
+        "description": "Noticing a single feature that differs between two displays."
       },
       {
-        "skillName": "Saccadic Coordination",
-        "description": "Coordinating rapid eye movements with perceptual comparison cycles."
+        "skillName": "Selective Attention",
+        "description": "Choosing which items to encode in the time available."
       }
     ],
-    "educationalBackground": "Pioneered by Ronald Rensink and colleagues in 1997, the flicker paradigm demonstrated that visual change is almost impossible to notice if the motion transient is disrupted by a brief blank mask or saccade. This proves that visual awareness requires focused spatial attention.",
+    "educationalBackground": "Change detection tasks like this one were developed by memory researchers, notably Steven Luck and Edward Vogel in 1997, to estimate how many items people can hold in visual working memory. They found that most people hold about three to four items. A related idea, change blindness, shows that people often miss large changes when attention is disrupted.",
     "gameplayTips": [
       {
-        "tipTitle": "Scan by Quadrants",
-        "explanation": "Divide the screen mentally into 4 boxes and inspect each box completely before moving to the next."
+        "tipTitle": "Remember the colors by name",
+        "explanation": "Silently naming each color and shape (\"red circle, blue diamond\") often holds more detail than trying to picture the whole display."
       },
       {
-        "tipTitle": "Look Beyond the Center",
-        "explanation": "Changes often occur in background textures, foliage, or peripheral objects rather than the main subject."
+        "tipTitle": "Focus on a few items",
+        "explanation": "Most people hold about three or four items well. Choose items to remember rather than trying to take in all of them."
       },
       {
-        "tipTitle": "Do Not Click Randomly",
-        "explanation": "Misclicks carry a -30 point penalty. Confirm the change occurs before clicking."
+        "tipTitle": "Remember where as well as what",
+        "explanation": "A change can be to a shape or a color, so note each item's identity as well as its place."
+      },
+      {
+        "tipTitle": "Trust a clear difference",
+        "explanation": "If you see no difference after a careful look, answering Same is usually right, since half the trials contain no change."
       }
     ],
-    "performanceInterpretation": "Detection speed reflects the efficiency of your visual search strategy and working memory comparison speed.",
+    "performanceInterpretation": "Because half the trials contain a change and half do not, random guessing scores about 750 points (50% accuracy). Scores well above that show you retained detail. The tiers on this page are guidance, not ranks shown in the game. Tiredness and distraction can lower scores, so compare several sessions rather than a single result.",
     "faqs": [
       {
-        "question": "Why does the screen flash gray between images?",
-        "directAnswer": "In natural vision, changes create a motion transient that draws your eyes automatically. The gray flicker creates a global screen-wide transient that masks the local change, revealing how much visual information you actually retain."
+        "question": "How long do I see the shapes?",
+        "directAnswer": "Each study display shows for 1.8 seconds, followed by a 0.3 second blank screen before the test display."
       },
       {
-        "question": "Does this test 20/20 visual acuity?",
-        "directAnswer": "No. Change detection measures attentional allocation and cognitive visual encoding, not optical sharpness or prescription acuity."
+        "question": "How is my score calculated?",
+        "directAnswer": "You earn 100 points for each correct answer across 15 trials, so the maximum score is 1,500. The results screen also shows your accuracy as a percentage."
       },
       {
-        "question": "Are my scores or click locations sent anywhere?",
-        "directAnswer": "No. All image displays and click coordinates execute 100% locally in browser RAM with zero server transmission."
+        "question": "Does the game always contain a change?",
+        "directAnswer": "No. About half the trials change one shape (its color or its shape) and about half show an identical display, so you need to answer Same as often as Changed."
+      },
+      {
+        "question": "How many items can people usually remember?",
+        "directAnswer": "Research on visual working memory suggests many adults hold about three to four items at once, which is why this game uses 4 to 6 objects."
+      },
+      {
+        "question": "Is the game timed?",
+        "directAnswer": "Only the study display and blank screen are timed. You can answer at your own pace, and there is no bonus for speed."
+      },
+      {
+        "question": "Does it test my eyesight?",
+        "directAnswer": "No. It measures how well you remember what you saw, not how sharp your vision is."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical vision or neurological assessment.",
-      "Monitor color calibration and viewing angles can influence the visibility of subtle color shifts."
+      "Designed for recreation and education; it is not a clinical or neurological assessment.",
+      "Fifteen trials give only a rough estimate and results vary from session to session.",
+      "Screen size, lighting and color vision can affect how easily colors are told apart."
     ],
     "relatedEntityIds": [
       "focus-challenge",

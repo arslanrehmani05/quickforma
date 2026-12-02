@@ -50,10 +50,10 @@
       "Base Rate Fallacy",
       "False Positive Paradox"
     ],
-    "summaryDirectAnswer": "The Evidence Update game trains Bayesian thinking and posterior probability revision. Players adjust their confidence in hypotheses as new diagnostic evidence arrives, calculating the true posterior probability and overcoming the universal Base Rate Fallacy.",
+    "summaryDirectAnswer": "Evidence Update is a Bayesian reasoning quiz. It gives you 3 scenarios (credit card fraud, factory defects and software vulnerabilities) with a base rate and a test's accuracy, and asks for the true probability after a positive result. Each correct answer earns 300 points.",
     "seo": {
       "title": "Evidence Update Game - Bayesian Probability & Base Rate Test",
-      "description": "Free Bayesian reasoning game. Practice updating beliefs with Bayes' Theorem, avoid the base rate fallacy, and calculate posterior odds.",
+      "description": "Free Bayes theorem game. Three scenarios test whether you can judge the true chance after a positive test result and avoid base rate neglect.",
       "keywords": [
         "evidence update game",
         "bayesian reasoning game",
@@ -71,169 +71,211 @@
       "categoryLabel": "Bayesian Reasoning & Belief Revision",
       "bestFor": "Doctors, diagnosticians, forecasters, investors, and scientists",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60–90 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Equation",
-          "value": "P(H|E) = [P(E|H) * P(H)] / P(E)"
+          "label": "Scenarios",
+          "value": "3: fraud detection, factory inspection, code security"
         },
         {
-          "label": "Scenarios",
-          "value": "Medical Screening, Fraud Detection, Signal Alerts"
+          "label": "Format",
+          "value": "Multiple choice, 4 options each"
+        },
+        {
+          "label": "Points",
+          "value": "300 per correct answer (maximum 900)"
+        },
+        {
+          "label": "Core Idea",
+          "value": "P(H|E) = P(E|H) × P(H) ÷ P(E)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents scenarios with a rare base rate (e.g. 1 in 1,000 condition) and a test with a 95% accuracy rate. When a test comes back positive, the player must estimate the true probability that the hypothesis is true, avoiding the instinct to guess \"95%\".",
-      "whoShouldUseIt": "Physicians, intelligence analysts, risk managers, AI researchers, and students who need to evaluate diagnostic test results rationally.",
-      "whenToUseIt": "Play before reviewing medical screening tests, spam filter parameters, or security incident logs.",
-      "whyItIsUseful": "When base rates are low, false positives vastly outnumber true positives. Most untrained professionals over-estimate probability by 500% to 1,000% due to base rate neglect."
+      "whatItDoes": "Presents three real-world screening scenarios, each with a base rate and a detector's true positive and false alarm rates. After a positive flag, you pick the probability that the case is real from four options, then see a worked explanation using counts out of 1,000 or 10,000 cases.",
+      "whoShouldUseIt": "Students of statistics, analysts, doctors in training, engineers, and anyone who wants to practice reading test results.",
+      "whenToUseIt": "Use it to practice Bayesian thinking, or before learning about diagnostic tests, fraud models or spam filters.",
+      "whyItIsUseful": "When a condition is rare, most positive flags can still be false alarms. Seeing the counts makes the base rate fallacy easy to spot."
     },
     "keyFeatures": [
       {
-        "title": "Classic Diagnostic Paradox Scenarios",
-        "description": "Features medical screenings, factory defect inspections, and fraud alert case studies."
+        "title": "Three real-world scenarios",
+        "description": "Fraud detection, factory inspection and code security."
       },
       {
-        "title": "Visual Frequency Tree Layouts",
-        "description": "Translates confusing percentage probabilities into intuitive natural frequency trees (e.g. \"out of 10,000 people\")."
+        "title": "Four answer options",
+        "description": "Choose the probability after a positive result."
       },
       {
-        "title": "Step-by-Step Bayesian Updating",
-        "description": "Allows successive updating as multiple independent pieces of evidence arrive over time."
+        "title": "Worked explanations",
+        "description": "Counts out of 1,000 or 10,000 cases show how the answer is found."
       },
       {
-        "title": "100% Local Browser Computation",
-        "description": "All calculations execute in browser memory with zero tracking or remote logging."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Note the Base Rate (Prior)",
-          "instruction": "Read the background prevalence of the condition in the general population."
+          "title": "Start the challenge",
+          "instruction": "Click Begin Bayesian Challenges to open the first scenario."
         },
         {
           "stepNumber": 2,
-          "title": "Examine Test Sensitivity & False Alarms",
-          "instruction": "Identify the true positive rate (sensitivity) and the false positive rate (1 - specificity)."
+          "title": "Read the scenario",
+          "instruction": "Note the base rate (how common the problem is) and the detector's true positive and false alarm rates."
         },
         {
           "stepNumber": 3,
-          "title": "Estimate Posterior Probability",
-          "instruction": "Input your estimated probability that the condition is present given the positive result."
+          "title": "Choose the probability",
+          "instruction": "Pick the option you think is the true probability after a positive result. There is no timer."
         },
         {
           "stepNumber": 4,
-          "title": "Review Bayesian Natural Frequencies",
-          "instruction": "Compare your estimate against the exact mathematical answer and examine the visual population matrix."
+          "title": "Read the explanation and continue",
+          "instruction": "The game shows whether you were right with a worked count, then moves to the next of the 3 scenarios and shows your results at the end."
         }
       ]
     },
-    "gameObjective": "Accurately calculate and estimate posterior probabilities using Bayesian principles across varied evidence scenarios within the time limit.",
+    "gameObjective": "Choose the correct posterior probability in each of 3 scenarios by combining the base rate with the detector's accuracy.",
     "mechanics": [
       {
         "phase": "Scenario Presentation",
-        "description": "Provides prior base rate P(H), sensitivity P(E|H), and false positive rate P(E|~H).",
-        "scoringImpact": "Establishes Bayesian inquiry."
+        "description": "Each scenario gives a context, a base rate (the prior), a detector with a true positive rate and a false alarm rate, and a question about a positive result.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Probability Estimation",
-        "description": "Player selects or inputs estimated posterior percentage.",
-        "scoringImpact": "Within 5% of true posterior: +150 points. Within 15%: +75 points. Falling for base rate trap: -40 points."
+        "phase": "Choose an Answer",
+        "description": "You select one of four probability options, such as ~90%, ~15.4%, ~50% or ~1%.",
+        "scoringImpact": "A correct choice adds 300 points; a wrong choice adds none."
       },
       {
-        "phase": "Visual Frequency Breakdown",
-        "description": "Renders 100-person or 1,000-person grid showing exact count of true positives vs false positives.",
-        "scoringImpact": "Reinforces intuitive frequency tree cognition."
+        "phase": "Worked Explanation",
+        "description": "The game explains the answer with counts, for example 100 frauds in 10,000 transactions, and shows how many true and false alarms there are.",
+        "scoringImpact": "No score effect; it shows the reasoning."
+      },
+      {
+        "phase": "Next Scenario and Results",
+        "description": "You continue through all 3 scenarios, then see how many updates you got right.",
+        "scoringImpact": "Final score is 300 times the number correct."
       }
     ],
     "controls": [
       {
-        "action": "Select Probability Option",
-        "keyOrGesture": "Click Option (A, B, C, D) or Slider"
+        "action": "Start",
+        "keyOrGesture": "Click Begin Bayesian Challenges"
       },
       {
-        "action": "Submit Estimate",
-        "keyOrGesture": "Click \"Submit Estimate\" Button"
+        "action": "Choose an answer",
+        "keyOrGesture": "Click one of the four probability options"
+      },
+      {
+        "action": "Continue",
+        "keyOrGesture": "Click the button to go to the next scenario"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click Play Again after the results"
       }
     ],
-    "sessionStructure": "Multi-round challenge with timed scenario evaluations",
+    "sessionStructure": "3 untimed scenarios in a fixed order, each with one multiple-choice question and a worked explanation",
     "difficultyProgression": {
-      "stagesOrLevels": "Progresses from simple single-test binary updates to sequential dual-test evidence updating",
-      "adaptationTrigger": "High accuracy introduces counter-intuitive evidence that updates beliefs in the opposite direction."
+      "stagesOrLevels": "Fixed set of 3 scenarios in the same order: fraud detection (base rate 1%), microchip defects (2%) and code vulnerabilities (5%).",
+      "adaptationTrigger": "The game does not adapt; every player sees the same three scenarios."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (Accuracy Points [75-150] - Base Rate Trap Penalties)",
-      "penalties": "-40 points for guessing the raw test accuracy (the classic Base Rate Fallacy).",
+      "formulaDescription": "Score = 300 × number of correct answers, for a maximum of 900. There are no timers or bonuses.",
+      "penalties": "A wrong answer simply earns 0 for that scenario. The correct answer is always revealed with its working.",
       "benchmarkTiers": [
         {
-          "tierName": "Heuristic Thinker",
-          "scoreThreshold": "< 500 points",
-          "description": "Repeatedly confuses test accuracy with posterior probability (Base Rate Fallacy)."
+          "tierName": "Warming Up",
+          "scoreThreshold": "0 points (0 of 3)",
+          "description": "The base rate was probably overlooked; review the explanations."
         },
         {
-          "tierName": "Bayesian Apprentice",
-          "scoreThreshold": "500 – 1,000 points",
-          "description": "Recognizes the diluting power of rare base rates; estimates within realistic bounds."
+          "tierName": "Developing",
+          "scoreThreshold": "300 – 600 points (1 or 2 of 3)",
+          "description": "You are applying the idea in some cases."
         },
         {
-          "tierName": "Master Rationalist",
-          "scoreThreshold": "> 1,000 points",
-          "description": "Rapidly converts percentages to natural frequencies, calculating exact posteriors mentally."
+          "tierName": "Calibrated",
+          "scoreThreshold": "900 points (3 of 3)",
+          "description": "You combined the base rate and the test accuracy correctly each time."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Bayesian Updating",
-        "description": "Formally revising the probability of a hypothesis as new evidence or test results appear."
+        "skillName": "Bayesian Reasoning",
+        "description": "Combining a base rate with new evidence to get an updated probability."
       },
       {
-        "skillName": "Base Rate Integration",
-        "description": "Anchoring diagnostic evidence against background population prevalence."
+        "skillName": "Natural Frequency Thinking",
+        "description": "Turning percentages into counts out of 1,000 or 10,000 cases."
       },
       {
-        "skillName": "Natural Frequency Conversion",
-        "description": "Translating confusing conditional probabilities into intuitive counts of people or objects."
+        "skillName": "Resisting Base Rate Neglect",
+        "description": "Not ignoring how rare an event is."
       }
     ],
     "educationalBackground": "Formulated by Reverend Thomas Bayes and published posthumously in 1763 by Richard Price, Bayes' Theorem is the foundation of modern statistical inference, machine learning, and rational decision science. Gerd Gigerenzer's cognitive research proved that presenting Bayesian problems in natural frequencies eliminates cognitive errors in physicians and judges.",
     "gameplayTips": [
       {
-        "tipTitle": "Think in Groups of 1,000",
-        "explanation": "If a disease is 1 in 1,000: out of 1,000 people, 1 has it (tests positive). Out of the 999 healthy people, a 5% false alarm rate produces ~50 false positives! Total positives = 51. The true positive is only 1 out of 51 (~2%)!"
+        "tipTitle": "Imagine 10,000 cases",
+        "explanation": "Count how many real cases there are, how many the test catches, and how many healthy cases it wrongly flags. Then compare real alarms with all alarms."
       },
       {
-        "tipTitle": "Never Guess the Test's Accuracy",
-        "explanation": "If a test is 99% accurate on a rare disease, the answer is almost NEVER 99%. Don't fall for the trap."
+        "tipTitle": "Do not answer with the test accuracy",
+        "explanation": "The detector's accuracy is not the answer. The chance depends on how rare the condition is."
       },
       {
-        "tipTitle": "Watch for High Base Rates",
-        "explanation": "When the base rate is high (e.g. 50%), then the test result IS close to the test's accuracy."
+        "tipTitle": "Check the false alarms",
+        "explanation": "Even a small false alarm rate can produce more false alarms than true ones when the condition is rare."
+      },
+      {
+        "tipTitle": "Use the explanations",
+        "explanation": "After each scenario, read the working to see the numbers behind it."
       }
     ],
-    "performanceInterpretation": "Estimating posteriors within 10% of true Bayesian values demonstrates immunity to the single most common statistical fallacy in professional life.",
+    "performanceInterpretation": "Most people choose the test's accuracy (such as 90% or 95%) as the answer, which is the base rate fallacy. If you scored 900, you accounted for how rare the condition was. If not, read each explanation: it counts true alarms and false alarms among 1,000 or 10,000 cases. Three questions are a small sample, so use this as practice, not a measure of ability. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why is the chance of having the disease so low despite a positive test?",
-        "directAnswer": "Because healthy people vastly outnumber sick people. Even a small 5% false alarm rate among a massive healthy population creates far more false positive alarms than the handful of real sick people testing positive."
+        "question": "Why is the true probability so much lower than the test accuracy?",
+        "directAnswer": "Because the condition is rare. In the fraud example, only 100 of 10,000 transactions are fraud, so the 5% false alarm rate on the 9,900 legitimate ones creates 495 false alarms against only 90 true alarms."
       },
       {
         "question": "What is the natural frequency method?",
-        "directAnswer": "Instead of calculating with decimals, imagine 10,000 people. Calculate how many are sick and test positive (e.g. 10), and how many are healthy and test positive (e.g. 99). The probability is simply 10 / (10 + 99) = ~9.1%."
+        "directAnswer": "Instead of using decimals, imagine a large group such as 10,000 cases. Count how many are real and flagged and how many are not real but flagged, then divide real flagged by all flagged."
       },
       {
-        "question": "Is my statistical score saved online?",
-        "directAnswer": "No. All calculations and estimations execute purely in your local browser memory with zero server telemetry."
+        "question": "How many scenarios are there?",
+        "directAnswer": "There are 3: a financial fraud detector (1% base rate), a factory chip scanner (2% defect rate) and a code security linter (5% vulnerable files)."
+      },
+      {
+        "question": "How is the game scored?",
+        "directAnswer": "You earn 300 points for each correct answer, so the maximum is 900. Wrong answers earn nothing, and there is no timer."
+      },
+      {
+        "question": "What is the base rate fallacy?",
+        "directAnswer": "Ignoring how common or rare something is when judging a test result, and relying only on the test's accuracy."
+      },
+      {
+        "question": "Is this a medical test?",
+        "directAnswer": "No. The scenarios are fraud, factory and software examples, and the game is for learning only."
+      },
+      {
+        "question": "Is my score saved online?",
+        "directAnswer": "No. Everything runs in your browser and nothing is sent to a server."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical medical diagnostic assessment.",
-      "Scenarios use simplified discrete probabilities for educational clarity."
+      "Designed for education and recreation; it is not a medical or financial decision tool.",
+      "The game has three fixed scenarios, so it is a practice exercise rather than a full test of statistical skill.",
+      "Scenarios use simplified probabilities for clarity."
     ],
     "relatedEntityIds": [
       "probability-challenge",

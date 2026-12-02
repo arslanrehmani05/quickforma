@@ -50,10 +50,10 @@
       "Forward vs Backward Digit Span",
       "Memory Retention"
     ],
-    "summaryDirectAnswer": "Sequence Recall tests serial working memory and short-term recall. Players observe a progressively lengthening sequence of numbers, symbols, or flashed positions and reproduce the exact order from memory, measuring working memory span.",
+    "summaryDirectAnswer": "Sequence Recall is a digit span memory game. Digits from 0 to 9 flash on screen one at a time, and you type them back in the same order. You start with 4 digits, each success adds one digit, and a miss costs one of your 3 lives. Each success scores the sequence length times 150.",
     "seo": {
       "title": "Sequence Recall Game - Working Memory & Serial Span Training",
-      "description": "Free sequence recall memory game. Train short-term memory, serial order retention, and working memory chunking with progressive difficulty.",
+      "description": "Free digit span memory game. Watch digits flash one at a time and type them back in order. Starts at 4 digits and grows by one; three lives.",
       "keywords": [
         "sequence recall game",
         "working memory span test",
@@ -71,174 +71,216 @@
       "categoryLabel": "Working Memory & Serial Order Retention",
       "bestFor": "Students, programmers, language learners, and professionals",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–3 Minutes",
+      "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Span Range",
-          "value": "4 items up to 12 items"
+          "label": "Starting Length",
+          "value": "4 digits"
         },
         {
-          "label": "Presentation Rate",
-          "value": "800ms per element"
+          "label": "Digits Used",
+          "value": "0 to 9, random"
+        },
+        {
+          "label": "Display Rate",
+          "value": "0.7 seconds per digit, 0.25 second gap"
+        },
+        {
+          "label": "Lives",
+          "value": "3"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Flashes sequential items on screen one at a time. Once the presentation finishes, the player must click or type the exact sequence in identical serial order to advance to longer spans.",
-      "whoShouldUseIt": "Software developers tracking complex call stacks, students studying dense concepts, and anyone seeking to expand active working memory capacity.",
-      "whenToUseIt": "Play before intense study blocks or as a focused afternoon mental exercise.",
-      "whyItIsUseful": "Working memory capacity is one of the strongest cognitive predictors of fluid problem-solving ability. Serial recall challenges train the phonological loop and mental chunking."
+      "whatItDoes": "Flashes a random sequence of digits one by one (0.7 seconds each with a short gap), then asks you to enter the digits in order using the on-screen keypad or your keyboard. If you are right the next sequence is one digit longer; if you are wrong you lose a life and try a new sequence of the same length.",
+      "whoShouldUseIt": "Students, language learners, and anyone curious about short-term memory.",
+      "whenToUseIt": "Use it for a short memory exercise or to see how many digits you can hold in order.",
+      "whyItIsUseful": "Digit span is a classic measure of short-term memory capacity, and practicing strategies such as chunking digits into groups can help you hold more."
     },
     "keyFeatures": [
       {
-        "title": "Progressive Span Scaling",
-        "description": "Begins with accessible 4-item sequences and scales by 1 item after each successful trial."
+        "title": "Digits 0 to 9",
+        "description": "Random digit sequences starting at 4 digits."
       },
       {
-        "title": "Error Tolerance & Strikes",
-        "description": "Features a 3-strike tolerance system allowing players to reach their true maximum memory ceiling."
+        "title": "Keypad or keyboard",
+        "description": "Type digits with number keys, with Backspace to correct."
       },
       {
-        "title": "Controlled Flash Cadence",
-        "description": "Fixed 800ms stimulus timing prevents verbal rehearsal advantages and standardizes benchmark testing."
+        "title": "Three lives",
+        "description": "A miss repeats the same length with a new sequence."
       },
       {
-        "title": "Zero Cloud Storage",
-        "description": "All recall trials execute strictly in local browser memory with zero tracking."
+        "title": "Length-based scoring",
+        "description": "Each success scores the length times 150."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Test",
-          "instruction": "Click \"Start Sequence Recall\" to begin the introductory 4-item trial."
+          "title": "Start the game",
+          "instruction": "Click the start button. The first sequence has 4 digits."
         },
         {
           "stepNumber": 2,
-          "title": "Memorize Sequence",
-          "instruction": "Watch the sequence flash on screen element by element, encoding the serial order in mind."
+          "title": "Watch the digits",
+          "instruction": "Each digit appears for 0.7 seconds with a brief gap before the next. Try to remember the order."
         },
         {
           "stepNumber": 3,
-          "title": "Reproduce Sequence",
-          "instruction": "Click the response buttons in the exact order the items appeared."
+          "title": "Enter the sequence",
+          "instruction": "Type the digits with the keyboard number keys or tap the on-screen keypad. Use Backspace to remove the last digit."
         },
         {
           "stepNumber": 4,
-          "title": "Review Memory Span",
-          "instruction": "Examine your final maximum span capacity and compare against peer benchmark percentiles."
+          "title": "Keep going",
+          "instruction": "A correct sequence adds one digit to the next round. A wrong one costs a life and repeats the same length with a new sequence. The game ends when you have no lives left."
         }
       ]
     },
-    "gameObjective": "Accurately reproduce progressively longer sequences from memory to reach the highest possible working memory span.",
+    "gameObjective": "Recall digit sequences of increasing length in the exact order they were shown.",
     "mechanics": [
       {
-        "phase": "Presentation Phase",
-        "description": "Sequential elements flash sequentially at 800ms intervals with 200ms blank gaps.",
-        "scoringImpact": "Encodes visual/verbal working memory trace."
+        "phase": "Presentation",
+        "description": "A random sequence of digits (0 to 9) is shown one digit at a time. Each digit is visible for 0.7 seconds, with a 0.25 second gap between digits.",
+        "scoringImpact": "Builds the sequence you must recall."
       },
       {
-        "phase": "Recall Phase",
-        "description": "Response buttons unlock; player inputs the sequence in exact serial order.",
-        "scoringImpact": "Correct: +100 points per item in span. Incorrect: records a strike."
+        "phase": "Entry",
+        "description": "After the last digit you enter the sequence using the keypad or number keys. Backspace removes the last digit you entered.",
+        "scoringImpact": "No score effect until the sequence is complete."
       },
       {
-        "phase": "Span Escalation",
-        "description": "Successful recall adds +1 element to the next round; 3 strikes concludes the game.",
-        "scoringImpact": "Establishes peak span limit."
+        "phase": "Correct Recall",
+        "description": "If the full sequence matches, the game adds one digit to the next sequence.",
+        "scoringImpact": "Adds the sequence length × 150 points."
+      },
+      {
+        "phase": "Wrong Recall",
+        "description": "If it does not match, you lose a life and get a new sequence of the same length. At zero lives the game ends.",
+        "scoringImpact": "No points for the failed round."
       }
     ],
     "controls": [
       {
-        "action": "Input Sequence Item",
-        "keyOrGesture": "Click or Tap On-Screen Button or Press Number Key"
+        "action": "Enter a digit",
+        "keyOrGesture": "Press a number key 0 to 9, or tap the on-screen keypad"
       },
       {
-        "action": "Clear Input",
-        "keyOrGesture": "Click Reset / Clear Button"
+        "action": "Remove the last digit",
+        "keyOrGesture": "Press Backspace or tap the backspace button"
+      },
+      {
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the game ends"
       }
     ],
-    "sessionStructure": "Progressive round-based trial until 3 cumulative errors are made",
+    "sessionStructure": "Rounds of growing length, starting at 4 digits, until you run out of 3 lives",
     "difficultyProgression": {
-      "stagesOrLevels": "Span increases from 4 to 12 items sequentially",
-      "adaptationTrigger": "Each successful sequence recall increases sequence length by 1 item."
+      "stagesOrLevels": "Starts at 4 digits and adds one digit after every correct recall. There is no fixed upper limit in the game.",
+      "adaptationTrigger": "Difficulty rises only through longer sequences; a mistake repeats the same length with a new sequence."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (Span Length * 150) for all completed rounds",
-      "penalties": "Strike recorded per incorrect sequence reproduction; 3 strikes ends the session.",
+      "formulaDescription": "Each correct sequence adds (sequence length × 150) points, so a 4-digit success scores 600, a 5-digit success 750 and a 6-digit success 900. Your longest successful span is shown at the end.",
+      "penalties": "A wrong sequence scores nothing and costs one of your 3 lives.",
       "benchmarkTiers": [
         {
-          "tierName": "Standard Span",
-          "scoreThreshold": "< 1,500 points",
-          "description": "Recalls 5 to 6 items reliably (Miller's typical 7 ± 2 baseline)."
+          "tierName": "Typical Range",
+          "scoreThreshold": "Longest span of 5 – 7 digits",
+          "description": "Typical for many adults."
         },
         {
-          "tierName": "Expanded Working Memory",
-          "scoreThreshold": "1,500 – 3,000 points",
-          "description": "Maintains serial accuracy up to 8 to 9 items using chunking strategies."
+          "tierName": "Strong Memory",
+          "scoreThreshold": "Longest span of 8 – 9 digits",
+          "description": "Good retention, often helped by chunking."
         },
         {
-          "tierName": "Exceptional Serial Capacity",
-          "scoreThreshold": "> 3,000 points",
-          "description": "Sustains 10+ items in active working memory with flawless order recall."
+          "tierName": "Exceptional",
+          "scoreThreshold": "Longest span of 10 or more digits",
+          "description": "Very strong short-term recall."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Serial Working Memory",
-        "description": "Retaining both the identity of elements and their strict temporal order."
+        "skillName": "Short-Term Memory",
+        "description": "Holding a list of digits in order for a few seconds."
       },
       {
-        "skillName": "Mental Chunking",
-        "description": "Grouping individual items into higher-order clusters (e.g. 7-1-9 -> 719) to bypass span limits."
+        "skillName": "Chunking",
+        "description": "Grouping items to hold more."
       },
       {
-        "skillName": "Phonological Rehearsal",
-        "description": "Subvocal repetition of item names in working memory during presentation delays."
+        "skillName": "Sustained Attention",
+        "description": "Staying focused through the whole sequence."
       }
     ],
-    "educationalBackground": "Serial recall is one of the classic paradigms in experimental psychology, originating with Hermann Ebbinghaus (1885) and formalized by George Miller (1956) in his landmark paper on \"The Magical Number Seven, Plus or Minus Two.\" Alan Baddeley's working memory model establishes the phonological loop as the core buffer supporting this task.",
+    "educationalBackground": "Digit span tasks are among the oldest tests in experimental psychology. George Miller's 1956 paper 'The Magical Number Seven, Plus or Minus Two' popularized the idea that short-term memory holds roughly seven items, although later research suggests the limit depends on how items are grouped.",
     "gameplayTips": [
       {
-        "tipTitle": "Chunk Into Groups of Three",
-        "explanation": "Group digits into triplets (e.g. 3-8-4, 9-1-2) rather than trying to memorize a single 6-digit chain."
+        "tipTitle": "Chunk the digits",
+        "explanation": "Group digits into pairs or triples, for example 4 8 2 7 1 9 as 48, 27, 19."
       },
       {
-        "tipTitle": "Subvocalize the Rhythm",
-        "explanation": "Silently repeat the sequence in your head with a consistent rhythmic cadence."
+        "tipTitle": "Rehearse quietly",
+        "explanation": "Repeat the digits silently in order as they appear."
       },
       {
-        "tipTitle": "Anchor the Ends First",
-        "explanation": "Human memory exhibits primacy and recency effects. Secure the first and last elements firmly."
+        "tipTitle": "Do not look away",
+        "explanation": "The digits show for under a second each, so keep your eyes on the display."
+      },
+      {
+        "tipTitle": "Use the keyboard",
+        "explanation": "Typing with number keys is faster than tapping the keypad."
       }
     ],
-    "performanceInterpretation": "Maximum span length indicates active working memory buffer capacity under standardized serial presentation constraints.",
+    "performanceInterpretation": "Your longest span is the key result. Many adults manage about 5 to 8 digits. Because a wrong answer only repeats the same length with a new sequence, you get several tries at each length. Fatigue, distraction and strategy all affect results, so compare several games. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "What is the average human working memory span?",
-        "directAnswer": "Most healthy adults have a working memory span of 5 to 8 items for digits. Using chunking strategies can expand functional recall substantially."
+        "question": "What is a digit span test?",
+        "directAnswer": "A memory test where you recall a list of digits in order. It is a classic way to measure short-term memory."
       },
       {
-        "question": "Does this game test long-term memory?",
-        "directAnswer": "No. It specifically measures working memory—the temporary workspace used to hold and manipulate information over seconds."
+        "question": "How many digits can most people remember?",
+        "directAnswer": "Many adults can remember about 5 to 8 digits. Chunking can increase that."
       },
       {
-        "question": "Are sequence trials saved to a remote database?",
-        "directAnswer": "No. All trials, responses, and scores exist purely in your browser session memory and disappear when you navigate away."
+        "question": "How is the game scored?",
+        "directAnswer": "Each correct sequence earns its length times 150 points. For example, a 6-digit success is worth 900 points."
+      },
+      {
+        "question": "What happens when I make a mistake?",
+        "directAnswer": "You lose one of your 3 lives and receive a new sequence of the same length."
+      },
+      {
+        "question": "How long is each digit shown?",
+        "directAnswer": "Each digit is visible for 0.7 seconds, followed by a gap of 0.25 seconds."
+      },
+      {
+        "question": "Can I type my answer?",
+        "directAnswer": "Yes. Use the number keys on your keyboard or the on-screen keypad, and Backspace to correct."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and memory benchmarking; not a clinical neuropsychological memory assessment.",
-      "Auditory vs visual presentation modes yield slightly different span measurements in laboratory settings."
+      "Designed for recreation and education; it is not a clinical memory assessment.",
+      "Results vary with fatigue, distraction and strategy.",
+      "Digits are shown visually, so results may differ from versions that read the digits aloud."
     ],
     "relatedEntityIds": [
       "sequence-ordering",
       "dual-n-back",
-      "digit-span"
+      "spatial-sequence"
     ],
     "lastUpdated": "November 2026"
   }

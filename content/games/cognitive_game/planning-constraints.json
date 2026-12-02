@@ -40,204 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:planning",
     "pillar": "mind-suite",
-    "primaryTopic": "Resource-Bounded Scheduling & Constraint Optimization",
+    "primaryTopic": "Scheduling with Shared Resources & Ordering Rules",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Constrained Scheduling",
-      "Knapsack Optimization",
-      "Critical Path Planning",
-      "Time-Budget Tradeoff",
-      "Resource Allocation",
-      "Combinatorial Feasibility"
+      "Scheduling",
+      "Constraint Satisfaction",
+      "Precedence Rules",
+      "Shared Resources",
+      "Time Slots",
+      "Conflict Detection"
     ],
-    "summaryDirectAnswer": "Planning Under Constraints tests multi-variable scheduling and resource optimization. Players schedule activities, allocate budgets, and sequence project tasks while satisfying intersecting deadlines, dependencies, and capacity limits.",
+    "summaryDirectAnswer": "Planning Under Constraints is a scheduling puzzle with three scenarios. In each one you assign three tasks to the morning, afternoon or evening so that every rule is satisfied, such as shared resources, order of tasks and availability. Each correct schedule earns 350 points.",
     "seo": {
-      "title": "Planning Under Constraints Game - Resource Scheduling Challenge",
-      "description": "Free resource planning and scheduling game. Optimize project tasks, manage intersecting budgets and time constraints in competitive rounds.",
+      "title": "Planning Under Constraints - Scheduling Logic Puzzle",
+      "description": "Free scheduling logic puzzle. Place tasks into morning, afternoon or evening slots while obeying resource and order rules across three scenarios.",
       "keywords": [
+        "scheduling puzzle game",
         "planning under constraints game",
-        "resource scheduling puzzle",
-        "knapsack optimization game",
-        "critical path planning challenge",
-        "project planning logic game"
+        "resource conflict puzzle",
+        "precedence logic puzzle",
+        "time slot scheduling game"
       ],
       "targetQueries": [
-        "planning under constraints cognitive game",
-        "resource scheduling logic puzzle online",
-        "multi-constraint project management game"
+        "scheduling logic puzzle online",
+        "constraint scheduling puzzle game",
+        "time slot conflict puzzle"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Operations Planning & Resource Optimization",
+      "categoryLabel": "Scheduling & Constraint Logic",
       "bestFor": "Project managers, operations directors, supply chain analysts, and planners",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Constraint Types",
-          "value": "Time Windows, Budget Caps, Prerequisite Chains"
+          "label": "Scenarios",
+          "value": "3: Media Production, Server Maintenance, Laboratory Testing"
         },
         {
-          "label": "Optimization Metric",
-          "value": "Total Value Yield / Resource Ratio"
+          "label": "Tasks per Scenario",
+          "value": "3"
+        },
+        {
+          "label": "Time Slots",
+          "value": "Morning, afternoon, evening"
+        },
+        {
+          "label": "Points",
+          "value": "350 per correct schedule (maximum 1,050)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents candidate tasks with associated costs, durations, dependencies, and point values. The player must assemble a valid schedule that maximizes total value without violating budget ceilings or sequential prerequisites.",
-      "whoShouldUseIt": "Operations coordinators, sprint planners, logistical planners, and anyone training multi-factor tradeoff evaluation.",
-      "whenToUseIt": "Play before quarterly capacity planning, sprint grooming, or complex logistical scheduling.",
-      "whyItIsUseful": "Real-world business planning is rarely unconstrained. Success requires finding the Pareto-optimal frontier where budget, time, and quality intersect."
+      "whatItDoes": "Gives you three tasks and a list of rules, such as two tasks sharing the same resource, one task needing to come before another, or a resource being unavailable at certain times. You assign each task to the morning, afternoon or evening and then check your schedule.",
+      "whoShouldUseIt": "Puzzle fans, students of logic, project coordinators, and anyone who enjoys constraint puzzles.",
+      "whenToUseIt": "Use it for a short logic exercise; there is no timer.",
+      "whyItIsUseful": "Real schedules have shared resources, ordering rules and availability limits. Checking your plan against the rules is the same reasoning used in project planning."
     },
     "keyFeatures": [
       {
-        "title": "Multi-Resource Constraint Tracking",
-        "description": "Simultaneously enforces time limits (hours), budget caps ($), and prerequisite dependency links."
+        "title": "Three scenarios",
+        "description": "Media production, server maintenance and laboratory testing."
       },
       {
-        "title": "Knapsack Value Optimization",
-        "description": "Challenges players to prioritize high-yield items while fitting snugly within finite capacity boundaries."
+        "title": "Three tasks and three slots",
+        "description": "Assign each task to morning, afternoon or evening."
       },
       {
-        "title": "Instant Constraint Violation Alerts",
-        "description": "Real-time color-coded meters warn if a proposed schedule breaches maximum resource limits."
+        "title": "Named conflicts",
+        "description": "A failed check tells you which rule was broken."
       },
       {
-        "title": "100% Client-Side Computation",
-        "description": "Calculates combinatorial permutations locally in browser memory with complete privacy."
+        "title": "Untimed",
+        "description": "350 points per valid schedule."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Review Project Parameters",
-          "instruction": "Note your total available budget, time window, and the list of available candidate activities."
+          "title": "Start the scenarios",
+          "instruction": "Click Begin Scheduling to open the first scenario."
         },
         {
           "stepNumber": 2,
-          "title": "Check Prerequisites",
-          "instruction": "Ensure foundational prerequisite tasks are scheduled before selecting advanced dependent tasks."
+          "title": "Read the rules",
+          "instruction": "Each scenario lists three tasks and several rules about shared resources, order and availability."
         },
         {
           "stepNumber": 3,
-          "title": "Assign Tasks to Schedule",
-          "instruction": "Click or drag tasks into your project plan, watching your resource meters stay under 100%."
+          "title": "Assign each task a time slot",
+          "instruction": "Choose morning, afternoon or evening for every task."
         },
         {
           "stepNumber": 4,
-          "title": "Submit Optimal Schedule",
-          "instruction": "Lock in your schedule to score points based on total value created minus wasted idle capacity."
+          "title": "Check your schedule",
+          "instruction": "Click the check button. If a rule is broken, the game names the conflict so you can fix it; if all rules hold, you score 350 points and move on."
         }
       ]
     },
-    "gameObjective": "Construct a valid activity schedule that maximizes total output value without violating budget, time, or dependency constraints.",
+    "gameObjective": "Assign every task to a time slot so that all of the scenario's rules are satisfied, in all three scenarios.",
     "mechanics": [
       {
-        "phase": "Scenario Presentation",
-        "description": "Displays 5 to 8 candidate tasks with point values, time costs, budget costs, and dependencies.",
-        "scoringImpact": "Establishes constraint optimization problem."
+        "phase": "Scenario and Rules",
+        "description": "Each scenario names three tasks and lists the rules to follow. Examples: two tasks that need the same room cannot share a slot, one task must come strictly after another, and a task must be in a particular slot.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Schedule Assembly",
-        "description": "Player selects tasks. Exceeding budget or violating dependencies flags invalid status.",
-        "scoringImpact": "Valid schedule: +150 points + efficiency bonus. Invalid submission: -50 penalty."
+        "phase": "Assigning Slots",
+        "description": "For each task you choose morning, afternoon or evening.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Round Progression",
-        "description": "Introduces tighter resource margins and deeper dependency chains in subsequent rounds.",
-        "scoringImpact": "Scales optimization complexity."
+        "phase": "Checking",
+        "description": "The game checks your assignment against every rule. If one is broken it shows a message such as a resource conflict, a precedence conflict or an availability conflict.",
+        "scoringImpact": "A valid schedule adds 350 points. An invalid one costs nothing and you can try again."
+      },
+      {
+        "phase": "Next Scenario and Results",
+        "description": "After a correct schedule you move to the next scenario. After the third one you see your total score.",
+        "scoringImpact": "Final score is 350 times the number of scenarios solved."
       }
     ],
     "controls": [
       {
-        "action": "Toggle Task Selection",
-        "keyOrGesture": "Click or Tap Task Card"
+        "action": "Start",
+        "keyOrGesture": "Click Begin Scheduling"
       },
       {
-        "action": "Submit Schedule",
-        "keyOrGesture": "Click \"Submit Schedule\" Button"
+        "action": "Assign a task",
+        "keyOrGesture": "Choose a time slot (morning, afternoon or evening) for each task"
       },
       {
-        "action": "Clear Schedule",
-        "keyOrGesture": "Click \"Clear\" Button"
+        "action": "Check the schedule",
+        "keyOrGesture": "Click the check button"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click Play Again after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint to complete as many optimal schedules as possible",
+    "sessionStructure": "3 untimed scenarios in a fixed order, each with three tasks and three time slots",
     "difficultyProgression": {
-      "stagesOrLevels": "Progresses from simple 1-resource knapsack problems to multi-stage 3-resource dependency networks",
-      "adaptationTrigger": "Achieving >90% optimal value advances difficulty to tighter resource bounds."
+      "stagesOrLevels": "Three fixed scenarios: Media Production Schedule, Server Maintenance and Deployments, and Laboratory Testing Protocol. Each has three tasks and three rules.",
+      "adaptationTrigger": "The game does not adapt. Every player sees the same three scenarios."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (Achieved Value Points + Efficiency Bonus - Constraint Penalty)",
-      "penalties": "-50 points for submitting an invalid schedule that breaches constraints.",
+      "formulaDescription": "Score = 350 × number of scenarios solved, for a maximum of 1,050.",
+      "penalties": "There are no penalties and no timer. An invalid schedule shows which rule was broken and costs nothing.",
       "benchmarkTiers": [
         {
-          "tierName": "Linear Scheduler",
-          "scoreThreshold": "< 800 points",
-          "description": "Builds valid schedules; leaves significant unused budget or selects lower-value tasks."
+          "tierName": "Getting Started",
+          "scoreThreshold": "0 – 350 points (0 or 1 solved)",
+          "description": "Work through the rules one at a time and place the most restricted task first."
         },
         {
-          "tierName": "Operations Optimizer",
-          "scoreThreshold": "800 – 1,800 points",
-          "description": "Consistently finds solutions near the theoretical mathematical maximum."
+          "tierName": "Solid",
+          "scoreThreshold": "700 points (2 solved)",
+          "description": "You are resolving most conflicts."
         },
         {
-          "tierName": "Master Resource Planner",
-          "scoreThreshold": "> 1,800 points",
-          "description": "Rapidly deciphers multi-dependency knapsack frontiers in under 8 seconds per scenario."
+          "tierName": "Complete",
+          "scoreThreshold": "1,050 points (all 3 solved)",
+          "description": "You solved every scenario."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Multi-Objective Optimization",
-        "description": "Balancing competing resource constraints to maximize aggregate yield."
+        "skillName": "Constraint Satisfaction",
+        "description": "Finding an assignment that obeys every rule at once."
       },
       {
-        "skillName": "Dependency Sequencing",
-        "description": "Ensuring sequential workflows satisfy prerequisite prerequisites in chronological order."
+        "skillName": "Sequencing",
+        "description": "Putting tasks in a valid order."
       },
       {
-        "skillName": "Tradeoff Evaluation",
-        "description": "Quickly calculating value-per-cost ratios to identify high-leverage activities."
+        "skillName": "Resource Reasoning",
+        "description": "Avoiding conflicts over shared resources."
       }
     ],
-    "educationalBackground": "Planning under constraints bridges cognitive executive function with industrial engineering operations research (OR). The underlying mathematical model is related to the 0/1 Knapsack Problem and Project Evaluation and Review Techniques (PERT), foundational concepts in computer science and project management.",
+    "educationalBackground": "Scheduling with shared resources and ordering rules is a classic constraint satisfaction problem, studied in computer science and operations research. Project planners use similar reasoning when sequencing tasks that depend on each other or share equipment.",
     "gameplayTips": [
       {
-        "tipTitle": "Calculate Value per Cost",
-        "explanation": "Quickly divide each task's point value by its cost. Always pick the highest value-density tasks first."
+        "tipTitle": "Place the most restricted task first",
+        "explanation": "A task that must be in a specific slot, such as the evening, narrows the other choices right away."
       },
       {
-        "tipTitle": "Lock Prerequisites Early",
-        "explanation": "If a massive 100-point task requires Task A, add Task A to your plan immediately."
+        "tipTitle": "Handle shared resources",
+        "explanation": "Two tasks that need the same resource cannot be in the same slot."
       },
       {
-        "tipTitle": "Fill Remaining Slacks with Small Tasks",
-        "explanation": "Use small 1-hour or $5 tasks to absorb leftover capacity so zero resources go to waste."
+        "tipTitle": "Check order rules",
+        "explanation": "If one task must come strictly after another, make sure its slot is later in the day."
+      },
+      {
+        "tipTitle": "Use the conflict messages",
+        "explanation": "If the check fails, read the message. It names the rule that was broken."
       }
     ],
-    "performanceInterpretation": "Schedule yield percentage measures how closely your intuitive solutions approach the theoretical linear programming optimum.",
+    "performanceInterpretation": "The score counts only solved scenarios, so 1,050 means every schedule was valid. The conflict messages tell you exactly which rule failed, so use them to correct your plan. With three tasks and three slots, each scenario has a small number of possible schedules, so this game is a gentle introduction to constraint reasoning. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "What happens if I exceed my budget by $1?",
-        "directAnswer": "In constraint optimization, constraints are hard boundaries. A schedule that exceeds budget by even $1 is invalid and cannot be scored."
+        "question": "How many scenarios are there?",
+        "directAnswer": "There are three: Media Production Schedule, Server Maintenance and Deployments, and Laboratory Testing Protocol."
       },
       {
-        "question": "Is this game an accredited PMP or project management exam?",
-        "directAnswer": "No. It is an educational cognitive game designed to exercise multi-factor tradeoff evaluation, not a professional certification."
+        "question": "What kinds of rules appear?",
+        "directAnswer": "Shared resources (two tasks cannot use the same resource in the same slot), precedence (one task must come strictly after another) and availability (a task must or must not be in a certain slot)."
       },
       {
-        "question": "Are my scheduling solutions sent to a cloud server?",
-        "directAnswer": "No. All scenarios and calculations execute 100% locally in your browser memory with complete privacy."
+        "question": "How is the game scored?",
+        "directAnswer": "Each valid schedule earns 350 points, so the maximum is 1,050. There is no timer and no penalty for an invalid check."
+      },
+      {
+        "question": "What happens if my schedule breaks a rule?",
+        "directAnswer": "The game shows a message naming the conflict, and you can change the assignment and try again."
+      },
+      {
+        "question": "Is there a time limit?",
+        "directAnswer": "No. You can take as long as you need."
+      },
+      {
+        "question": "Is this project management software?",
+        "directAnswer": "No. It is a short logic puzzle that uses scheduling ideas, not a planning tool."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a formal project management software suite.",
-      "Task parameters are discretized into integer units for rapid mental calculation."
+      "Designed for recreation and learning; it is not a project management tool or certification.",
+      "The game has three small fixed scenarios, so it is an introduction to constraint reasoning.",
+      "Scenarios are simplified for clarity."
     ],
     "relatedEntityIds": [
       "tactical-planner",

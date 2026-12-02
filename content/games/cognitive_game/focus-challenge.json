@@ -52,200 +52,242 @@
     "category": "mind-suite",
     "subcategory": "mind:attention",
     "pillar": "mind-suite",
-    "primaryTopic": "Visual Flanker Interference & Distractor Suppression",
+    "primaryTopic": "Selective Attention, Stroop Interference & Rule Switching",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Eriksen Flanker Task",
+      "Stroop Effect",
       "Selective Attention",
-      "Distractor Suppression",
+      "Rule Switching",
+      "Cognitive Flexibility",
       "Inhibitory Control",
-      "Visual Spatial Resolution",
-      "Flanker Interference Cost"
+      "Streak Bonus"
     ],
-    "summaryDirectAnswer": "The Focus Challenge tests selective visual attention and distractor suppression based on the classic Eriksen Flanker Task. Players identify the direction of a central target arrow while actively ignoring conflicting surrounding arrows.",
+    "summaryDirectAnswer": "Focus Challenge is a 60-second attention sprint. Each question shows a word, an ink color and an instruction, such as TAP THE INK COLOR, and you choose the correct one of four options. It has four difficulty levels, from simple color matching to switching rules between word, color and shape.",
     "seo": {
-      "title": "Focus Challenge - Visual Flanker Attention & Reaction Game",
-      "description": "Free visual focus game. Train selective attention, flanker interference suppression, and millisecond reaction speed in timed 60-second sprints.",
+      "title": "Focus Challenge - Stroop & Rule-Switching Attention Game",
+      "description": "Free 60-second focus game. Tap the right color, word or shape as the rule changes. Four difficulty levels, streak and speed bonuses. Runs in your browser.",
       "keywords": [
         "focus challenge game",
-        "eriksen flanker task online",
-        "selective attention test",
-        "distractor suppression game",
-        "visual focus reaction speed"
+        "stroop test game",
+        "rule switching game",
+        "selective attention game",
+        "attention reaction game"
       ],
       "targetQueries": [
-        "online flanker task focus game",
+        "stroop rule switching game online",
         "test selective attention 60 seconds",
-        "visual distractor suppression exercise"
+        "color word shape switching game"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Selective Visual Attention & Inhibition",
-      "bestFor": "Gamers, pilots, drivers, athletes, and knowledge workers",
+      "categoryLabel": "Selective Attention & Cognitive Flexibility",
+      "bestFor": "Students, gamers, and anyone who wants a quick attention exercise",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Eriksen Flanker Arrow Array"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Stimulus Set",
-          "value": "5-Arrow Horizontal Arrays"
+          "label": "Difficulty Levels",
+          "value": "Easy, Medium, Hard, Expert"
+        },
+        {
+          "label": "Options per Question",
+          "value": "4"
+        },
+        {
+          "label": "Points Multiplier",
+          "value": "1.0×, 1.5×, 2.0× or 3.0×"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Displays horizontal rows of 5 arrows (e.g. \"<<<<<\" or \"<<><<\"). The player must respond exclusively to the pointing direction of the SINGLE CENTER ARROW while ignoring the flanking distractors.",
-      "whoShouldUseIt": "Anyone seeking to sharpen selective visual focus, reduce distractibility during deep work, or benchmark reaction times under cognitive conflict.",
-      "whenToUseIt": "Use as an executive warmup before high-stimulus tasks or between study sessions to reset visual attention.",
-      "whyItIsUseful": "Surrounding visual noise automatically activates motor response preparation in the brain. Overriding conflicting flanking stimuli trains executive attention networks in the anterior cingulate cortex."
+      "whatItDoes": "Shows a colored word and an instruction, then asks you to tap one of four options. On Easy you simply tap the named color. Medium is a classic Stroop test (tap the ink color, ignoring the word). Hard alternates between ink color and word meaning. Expert adds shape questions.",
+      "whoShouldUseIt": "Students, gamers, office workers needing a short focus break, and anyone curious about the Stroop effect and task switching.",
+      "whenToUseIt": "Use it as a one-minute attention warm-up or to practice staying accurate when the rule keeps changing.",
+      "whyItIsUseful": "Ignoring the automatic response (reading the word) and following the current rule is a core attention skill, and the sprint review shows exactly which questions you missed and why."
     },
     "keyFeatures": [
       {
-        "title": "Congruent & Incongruent Arrow Arrays",
-        "description": "Randomizes matching flankers (>>>>>) and conflicting flankers (>><>>) to measure visual interference cost."
+        "title": "Four difficulty levels",
+        "description": "Easy, Medium (classic Stroop), Hard (alternating rules) and Expert (word, ink color or shape)."
       },
       {
-        "title": "Sub-Millisecond Response Latency",
-        "description": "Captures precise keydown timestamps using performance.now() to measure exact flanker delay."
+        "title": "Streak and speed bonuses",
+        "description": "Points grow with your streak and with fast answers."
       },
       {
-        "title": "High-Paced Saccadic Flow",
-        "description": "Brief inter-stimulus intervals demand continuous visual fixation and rapid motor execution."
+        "title": "Sprint review",
+        "description": "See every question, your answer, the correct answer and an explanation."
       },
       {
-        "title": "Completely Air-Gapped Local State",
-        "description": "Zero external network calls; executes 100% inside your browser memory."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Game",
-          "instruction": "Click \"Start 60s Focus Sprint\" to initiate the session."
+          "title": "Choose a difficulty",
+          "instruction": "Pick Easy, Medium, Hard or Expert before you start. Higher levels multiply your points."
         },
         {
           "stepNumber": 2,
-          "title": "Fixate on Center",
-          "instruction": "Keep your eyes anchored to the center fixation point where the arrow array appears."
+          "title": "Start the 60-second sprint",
+          "instruction": "Click Start Focus Challenge. A question appears immediately and the timer counts down from 60."
         },
         {
           "stepNumber": 3,
-          "title": "Respond to Center Arrow",
-          "instruction": "Press Left Arrow if the center arrow points left (<); press Right Arrow if it points right (>)."
+          "title": "Follow the instruction",
+          "instruction": "Read the instruction, such as TAP THE INK COLOR or TAP THE WORD MEANING, then click one of the four options."
         },
         {
           "stepNumber": 4,
-          "title": "Review Flanker Cost",
-          "instruction": "Examine your average reaction times across congruent vs incongruent arrays."
+          "title": "Review your sprint",
+          "instruction": "When time runs out you see your score, accuracy and best streak, with a review of every question and its explanation."
         }
       ]
     },
-    "gameObjective": "Accurately identify the direction of the center target arrow as rapidly as possible while ignoring conflicting flanking distractors.",
+    "gameObjective": "Score as many points as possible in 60 seconds by following each instruction correctly while ignoring the distracting information.",
     "mechanics": [
       {
-        "phase": "Array Display",
-        "description": "Displays a 5-arrow array (e.g. \"<<><<\") against high-contrast background.",
-        "scoringImpact": "Establishes target and distractor stimuli."
+        "phase": "Question Display",
+        "description": "A word is shown in a colored font with an instruction. The instruction changes by level: tap a named color, tap the ink color, alternate between ink color and word meaning, or (Expert) word, ink color or shape.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Directional Response",
-        "description": "Player responds with Left or Right key/touch.",
-        "scoringImpact": "Correct: +100 base score + latency bonus. Error: -50 penalty."
+        "phase": "Answer Selection",
+        "description": "You click one of four option buttons. The game compares it with the correct choice for the current instruction.",
+        "scoringImpact": "A correct answer adds points; a wrong answer deducts 25 points (never below 0) and resets your streak."
       },
       {
-        "phase": "Feedback & Saccade",
-        "description": "Immediate 100ms blank interval before next array presentation.",
-        "scoringImpact": "Prevents stimulus overlapping."
+        "phase": "Instant Feedback",
+        "description": "The option flashes correct or incorrect and a new question appears after about 0.2 seconds.",
+        "scoringImpact": "Speed is measured from when each question appears."
+      },
+      {
+        "phase": "Sprint Review",
+        "description": "At 60 seconds the game ends and shows your score, accuracy and best streak, plus a filterable list of your answers with explanations.",
+        "scoringImpact": "Accuracy is correct answers divided by questions answered."
       }
     ],
     "controls": [
       {
-        "action": "Target Points Left",
-        "keyOrGesture": "Left Arrow Key or Left Touch Panel"
+        "action": "Choose difficulty",
+        "keyOrGesture": "Click Easy, Medium, Hard or Expert before starting"
       },
       {
-        "action": "Target Points Right",
-        "keyOrGesture": "Right Arrow Key or Right Touch Panel"
+        "action": "Start",
+        "keyOrGesture": "Click Start Focus Challenge"
+      },
+      {
+        "action": "Answer",
+        "keyOrGesture": "Click or tap one of the four option buttons"
+      },
+      {
+        "action": "Review",
+        "keyOrGesture": "Use the filter tabs in the sprint review"
       }
     ],
-    "sessionStructure": "60-second continuous reaction sprint with randomized flanker configurations",
+    "sessionStructure": "One 60-second sprint of back-to-back questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Balanced mix of congruent (match) and incongruent (conflict) trials",
-      "adaptationTrigger": "Faster response latencies increase presentation frequency, testing peak attentional throughput."
+      "stagesOrLevels": "Four levels you choose yourself. Easy: tap the named color. Medium: classic Stroop (tap the ink color, ignoring the word). Hard: the rule alternates between ink color and word meaning. Expert: three rules (word meaning, ink color or shape).",
+      "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Hits * 100) + Speed Bonus (up to +50 per hit) - (Errors * 50)",
-      "penalties": "-50 points per incorrect direction choice.",
+      "formulaDescription": "Each correct answer earns round(100 × difficulty multiplier × (1 + streak bonus)) plus a speed bonus. The multiplier is 1.0 (Easy), 1.5 (Medium), 2.0 (Hard) or 3.0 (Expert). The streak bonus is 5% per answer in your current streak, up to 50%. The speed bonus is up to 25 points for answering within 2.5 seconds (one point less for each extra 0.1 seconds). A wrong answer deducts 25 points, to a minimum of 0.",
+      "penalties": "-25 points for each wrong answer, and your streak resets to zero.",
       "benchmarkTiers": [
         {
-          "tierName": "Baseline Focus",
-          "scoreThreshold": "< 3,000 points",
-          "description": "Solid accuracy with noticeable flanker interference delay (> 80ms)."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 70% accuracy",
+          "description": "Slow down slightly and read each instruction before tapping."
         },
         {
-          "tierName": "Sharp Operator",
-          "scoreThreshold": "3,000 – 4,800 points",
-          "description": "High selective attention with minimal distraction from conflicting flankers."
+          "tierName": "Steady",
+          "scoreThreshold": "70% – 90% accuracy",
+          "description": "Good control with room to build a streak."
         },
         {
-          "tierName": "Elite Vigilance",
-          "scoreThreshold": "> 4,800 points",
-          "description": "Sub-350ms response times with near-zero flanker interference cost."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 90% accuracy with a long streak",
+          "description": "Consider moving up a difficulty level."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Selective Visual Attention",
-        "description": "Concentrating visual processing resources strictly on a narrow spatial locus."
+        "skillName": "Selective Attention",
+        "description": "Focusing on the relevant feature and ignoring the distracting one."
       },
       {
-        "skillName": "Distractor Inhibition",
-        "description": "Suppressing automatic motor triggers initiated by peripheral visual cues."
+        "skillName": "Cognitive Flexibility",
+        "description": "Switching quickly between rules such as ink color, word meaning and shape."
       },
       {
-        "skillName": "Sensorimotor Reaction Speed",
-        "description": "Translating visual target perception into precise motor keypresses within fractions of a second."
+        "skillName": "Response Inhibition",
+        "description": "Holding back the automatic response of reading the word."
       }
     ],
-    "educationalBackground": "Developed by Barbara and Charles Eriksen in 1974, the Eriksen Flanker Task is a cornerstone paradigm in cognitive psychology for studying selective attention and response competition. The difference in response time between incongruent and congruent arrays reflects the Flanker Interference Effect.",
+    "educationalBackground": "The Stroop effect was described by John Ridley Stroop in 1935. Later research on task switching, including work by Rogers and Monsell in 1995, showed that changing rules carries a measurable time cost. This game combines both ideas.",
     "gameplayTips": [
       {
-        "tipTitle": "Anchor Your Eyes on the Center",
-        "explanation": "Do not look at the outer arrows. Narrow your visual focus solely on the middle character."
+        "tipTitle": "Read the instruction every time",
+        "explanation": "On Hard and Expert the rule can change from one question to the next. Reading the instruction first prevents most mistakes."
       },
       {
-        "tipTitle": "Keep Fingers on the Keys",
-        "explanation": "Rest your left and right index fingers directly on the Left and Right arrow keys for instant response."
+        "tipTitle": "Protect your streak",
+        "explanation": "Each answer in a row adds 5% to your points, up to 50%. A wrong answer resets it, so accuracy usually beats guessing fast."
       },
       {
-        "tipTitle": "Maintain a Steady Cadence",
-        "explanation": "Avoid rushing into misclicks; error penalties cost more points than a 30ms verification pause."
+        "tipTitle": "Ignore the word on Medium",
+        "explanation": "On the classic Stroop level, look only at the color of the letters."
+      },
+      {
+        "tipTitle": "Use the review",
+        "explanation": "After each sprint, filter the review to incorrect answers and read the explanation to see which rule tripped you up."
       }
     ],
-    "performanceInterpretation": "The difference between your incongruent and congruent reaction times quantifies your Flanker Interference Cost. Lower interference signifies superior distractor suppression.",
+    "performanceInterpretation": "Accuracy matters more than raw speed here, because a streak raises every later answer by up to 50%. If your accuracy drops when you move up a level, the new rule is costing you attention, which is the point of the exercise. The tiers on this page are suggestions, not ranks shown in the game, and the same score means more on a harder level.",
     "faqs": [
       {
-        "question": "Why do incongruent arrows take longer to answer?",
-        "directAnswer": "Your visual system processes all 5 arrows in parallel before selective attention filters them. When flanking arrows point the opposite way, they prime the wrong motor response, requiring conscious inhibition."
+        "question": "What is the Stroop effect?",
+        "directAnswer": "It is the slowdown you feel when the meaning of a word conflicts with the color it is printed in, such as the word RED printed in blue. Reading is automatic, so naming the ink color takes extra effort."
       },
       {
-        "question": "Is this game a diagnostic test for ADHD?",
-        "directAnswer": "No. While flanker tasks are used in neuropsychological research, this web game is purely for cognitive warmup and self-benchmarking; it does not diagnose medical conditions."
+        "question": "What are the four difficulty levels?",
+        "directAnswer": "Easy asks you to tap a named color. Medium is the classic Stroop test (tap the ink color). Hard alternates between tapping the ink color and tapping the word meaning. Expert adds shape questions to the rule switching."
       },
       {
-        "question": "Are my millisecond response times recorded on a server?",
-        "directAnswer": "No. All timestamp measurements execute strictly in your browser memory and are discarded upon page reload."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each correct answer earns about 100 points times the difficulty multiplier (1.0, 1.5, 2.0 or 3.0), increased by up to 50% for a streak, plus up to 25 points for answering within 2.5 seconds. A wrong answer deducts 25 points."
+      },
+      {
+        "question": "Is this a flanker arrow task?",
+        "directAnswer": "No. It is a Stroop and rule-switching task with color, word and shape options, not a task with rows of arrows."
+      },
+      {
+        "question": "Is this a diagnostic test for ADHD?",
+        "directAnswer": "No. It is a recreational attention exercise. It cannot diagnose ADHD or any other condition, and a poor score does not mean anything medical."
+      },
+      {
+        "question": "Can I see which questions I missed?",
+        "directAnswer": "Yes. After each sprint the review lists every question with your answer, the correct answer and an explanation, and you can filter to correct or incorrect ones."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic medical assessment.",
-      "Keyboard switch actuation mechanisms and display refresh rates can subtly affect measured latencies."
+      "Designed for recreation and education; it is not a clinical or diagnostic test.",
+      "Scores depend on the difficulty you choose, so compare sprints at the same level.",
+      "Color vision differences can make the color questions harder."
     ],
     "relatedEntityIds": [
       "stroop-challenge",

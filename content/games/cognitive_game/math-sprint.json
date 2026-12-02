@@ -62,10 +62,10 @@
       "Working Memory Under Pressure",
       "Arithmetic Speed Drills"
     ],
-    "summaryDirectAnswer": "The Mental Math Sprint trains numerical calculation speed and numerical working memory through timed progressive arithmetic sprints. Players solve rapid addition, subtraction, multiplication, and division problems against a 60-second timer to build mental calculation fluency.",
+    "summaryDirectAnswer": "Mental Math Sprint is a 60-second arithmetic game. You type the answer to each problem and press Enter. It has four difficulty levels, from small additions to multi-step expressions and mental-math shortcuts, with streak and speed bonuses.",
     "seo": {
       "title": "Mental Math Sprint - Fast Arithmetic & Number Speed Game",
-      "description": "Free online mental math sprint. Practice speed arithmetic, rapid addition, subtraction, multiplication, and numerical fact fluency in timed 60-second rounds.",
+      "description": "Free 60-second mental math sprint. Type answers to arithmetic from simple sums to mental-math shortcuts. Four levels with streak and speed bonuses.",
       "keywords": [
         "mental math sprint",
         "speed arithmetic game",
@@ -83,173 +83,211 @@
       "categoryLabel": "Numerical Cognition & Calculation Speed",
       "bestFor": "Students, traders, engineers, and professionals wanting quick mental arithmetic warmup",
       "privacy": "100% Client-Side RAM (Scores never sent to external servers)",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Session Type",
-          "value": "60-Second Timed Sprint"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Operations",
-          "value": "Addition, Subtraction, Multiplication, Division"
+          "label": "Difficulty Levels",
+          "value": "Easy, Medium, Hard, Expert"
+        },
+        {
+          "label": "Answer Format",
+          "value": "Type a number and press Enter"
+        },
+        {
+          "label": "Points Multiplier",
+          "value": "1.0×, 1.5×, 2.0× or 3.0×"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents dynamic arithmetic problems sequentially, tracking correct answers, error penalties, and response time over a continuous 60-second sprint.",
-      "whoShouldUseIt": "Financial analysts, programmers, STEM students, and professionals who want to sharpen their mental arithmetic and numeric working memory.",
-      "whenToUseIt": "Use as a 1-minute morning focus warmup, before quantitative analysis meetings, or to track arithmetic calculation stamina across time.",
-      "whyItIsUseful": "Automating basic numerical operations frees up working memory bandwidth for complex problem-solving, algorithmic thinking, and strategic analysis."
+      "whatItDoes": "Shows one arithmetic problem at a time. You type the answer and press Enter. Easy uses small additions, subtractions and multiplications; Medium adds larger numbers and clean division; Hard uses two-step expressions such as 7 × 6 + 12; Expert uses shortcut families such as × 11, × 25, × 99, squares ending in 5 and difference of squares.",
+      "whoShouldUseIt": "Students, shoppers, test takers, and anyone who wants to be quicker at mental arithmetic.",
+      "whenToUseIt": "Use it for a one-minute warm-up, or to practice mental-math shortcuts without a calculator.",
+      "whyItIsUseful": "Quick recall of basic arithmetic frees attention for harder reasoning, and the sprint review shows each answer with a short explanation."
     },
     "keyFeatures": [
       {
-        "title": "Adaptive Arithmetic Operations",
-        "description": "Blends addition, subtraction, multiplication, and division across customizable difficulty levels."
+        "title": "Four difficulty levels",
+        "description": "From small sums to two-step expressions and mental-math shortcuts."
       },
       {
-        "title": "High-Precision Latency Tracking",
-        "description": "Records sub-millisecond response latencies for every equation to identify calculation bottlenecks."
+        "title": "Typed answers",
+        "description": "Type a number and press Enter, no multiple choice."
       },
       {
-        "title": "Instant Streak & Combo Multipliers",
-        "description": "Awards escalating bonus points for consecutive correct answers to incentivize consistent focus."
+        "title": "Streak and speed bonuses",
+        "description": "Points grow with your streak and with quick answers."
       },
       {
-        "title": "Zero Server Score Logging",
-        "description": "All rounds, scores, and reaction times execute strictly inside local browser memory with complete privacy."
+        "title": "Sprint review",
+        "description": "See each problem, your answer and a short explanation."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start the Sprint",
-          "instruction": "Click the \"Start Sprint\" button to begin the 60-second countdown clock."
+          "title": "Choose a difficulty",
+          "instruction": "Pick Easy, Medium, Hard or Expert. Higher levels multiply your points."
         },
         {
           "stepNumber": 2,
-          "title": "Solve the Equation",
-          "instruction": "Calculate the numerical solution in your head without using pencil, paper, or digital calculators."
+          "title": "Start the sprint",
+          "instruction": "Start the 60-second sprint. The first problem appears at once."
         },
         {
           "stepNumber": 3,
-          "title": "Submit Your Answer",
-          "instruction": "Type your numerical answer using your keyboard number row or on-screen keypad and press Enter."
+          "title": "Type your answer",
+          "instruction": "Work it out in your head, type the number in the answer box and press Enter or click the submit button."
         },
         {
           "stepNumber": 4,
-          "title": "Review Performance",
-          "instruction": "Examine your final correct hits, accuracy percentage, and average latency per operation."
+          "title": "Review your sprint",
+          "instruction": "At 60 seconds you see your score, accuracy and best streak, with every problem and its explanation."
         }
       ]
     },
-    "gameObjective": "Solve as many mental arithmetic equations correctly as possible within the 60-second sprint duration while avoiding incorrect calculation penalties.",
+    "gameObjective": "Solve as many arithmetic problems correctly as you can in 60 seconds.",
     "mechanics": [
       {
-        "phase": "Problem Generation",
-        "description": "Generates randomized arithmetic pairs calibrated to test base number facts and mental carry operations.",
-        "scoringImpact": "Presents dynamic equations with target solutions."
+        "phase": "Problem Display",
+        "description": "A new arithmetic problem is generated at random for your chosen level.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Input & Verification",
-        "description": "Evaluates user input against expected integer solutions.",
-        "scoringImpact": "Correct answer: +100 points plus streak bonus. Incorrect answer: -30 points."
+        "phase": "Typed Answer",
+        "description": "You type a whole-number answer and submit it with Enter or the submit button.",
+        "scoringImpact": "A correct answer adds points; a wrong answer deducts 25 points and resets your streak."
       },
       {
-        "phase": "Sprint Conclusion",
-        "description": "Calculates net score, questions answered per minute, and average response speed.",
-        "scoringImpact": "Computes final accuracy tier and calculation speed rank."
+        "phase": "Instant Feedback",
+        "description": "The game shows whether you were right, then moves to the next problem after about 0.25 seconds.",
+        "scoringImpact": "Speed is measured from when each problem appears."
+      },
+      {
+        "phase": "Sprint Review",
+        "description": "When 60 seconds end, the game shows your score, accuracy and best streak, with each problem, your answer and an explanation.",
+        "scoringImpact": "Accuracy is correct answers divided by problems answered."
       }
     ],
     "controls": [
       {
-        "action": "Type Answer",
-        "keyOrGesture": "Numeric keys (0-9) or on-screen numeric keypad"
+        "action": "Choose difficulty",
+        "keyOrGesture": "Click Easy, Medium, Hard or Expert before starting"
       },
       {
-        "action": "Submit Answer",
-        "keyOrGesture": "Enter key or Next button"
+        "action": "Type an answer",
+        "keyOrGesture": "Use the keyboard number keys or your phone keypad in the answer box"
       },
       {
-        "action": "Clear Entry",
-        "keyOrGesture": "Backspace key"
+        "action": "Submit",
+        "keyOrGesture": "Press Enter or click the submit button"
+      },
+      {
+        "action": "Review",
+        "keyOrGesture": "Use the filter tabs in the sprint review"
       }
     ],
-    "sessionStructure": "60-second continuous countdown sprint with real-time accuracy scoring",
+    "sessionStructure": "One 60-second sprint of back-to-back arithmetic problems, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Progressive operand scaling based on consecutive correct response streaks",
-      "adaptationTrigger": "Three consecutive correct answers increase operand ranges; errors reset streak bonuses."
+      "stagesOrLevels": "Four levels you choose before starting. Easy: small single operations. Medium: larger numbers and clean division. Hard: two-step expressions. Expert: mental-math shortcut families such as × 11, × 25, × 99, squares ending in 5 and difference of squares.",
+      "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
-      "formulaDescription": "Net Score = (Correct Hits * 100) + (Streak Multipliers * 25) - (Errors * 30)",
-      "penalties": "-30 points per incorrect arithmetic answer.",
+      "formulaDescription": "Each correct answer earns round(100 × difficulty multiplier × (1 + streak bonus)) plus a speed bonus. The multiplier is 1.0 (Easy), 1.5 (Medium), 2.0 (Hard) or 3.0 (Expert). The streak bonus is 5% per answer in your current streak, up to 50%. The speed bonus is up to 25 points for answering within 3 seconds (one point less for each extra 0.12 seconds). A wrong answer deducts 25 points, to a minimum of 0.",
+      "penalties": "-25 points for each wrong answer, and your streak resets to zero.",
       "benchmarkTiers": [
         {
-          "tierName": "Developing Fluency",
-          "scoreThreshold": "< 1,200 points",
-          "description": "Focusing on foundational retrieval; working through mental carry operations."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 70% accuracy",
+          "description": "Slow down slightly; wrong answers cost points and reset your streak."
         },
         {
-          "tierName": "Agile Calculator",
-          "scoreThreshold": "1,200 – 2,500 points",
-          "description": "Fast, reliable arithmetic fact retrieval under moderate time pressure."
+          "tierName": "Steady",
+          "scoreThreshold": "70% – 90% accuracy",
+          "description": "Good accuracy with room to build a streak."
         },
         {
-          "tierName": "Numerical Master",
-          "scoreThreshold": "> 2,500 points",
-          "description": "Exceptional arithmetic speed exceeding 25 accurate operations per minute."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 90% accuracy with a long streak",
+          "description": "Consider moving up a difficulty level."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Numerical Working Memory",
-        "description": "Holding intermediate calculation values in mind while executing subsequent operations."
+        "skillName": "Mental Arithmetic",
+        "description": "Calculating sums, differences, products and quotients without a calculator."
       },
       {
-        "skillName": "Fact Retrieval Speed",
-        "description": "Direct associative access to fundamental addition and multiplication number bonds."
+        "skillName": "Number Fact Recall",
+        "description": "Quick retrieval of multiplication facts and shortcuts."
       },
       {
-        "skillName": "Processing Speed Under Pressure",
-        "description": "Executing rapid mental decisions against an active countdown clock."
+        "skillName": "Working Memory",
+        "description": "Holding intermediate results while finishing a multi-step problem."
       }
     ],
     "educationalBackground": "Mental arithmetic exercises cognitive mechanisms related to the triple-code model of number representation (Dehaene, 1992), coordinating verbal fact retrieval, visual-spatial number lines, and analog magnitude estimations in the parietal lobe.",
     "gameplayTips": [
       {
-        "tipTitle": "Decompose Numbers",
-        "explanation": "Break complex numbers into round tens and units (e.g. 47 + 28 = 47 + 30 - 2)."
+        "tipTitle": "Learn the shortcuts",
+        "explanation": "For × 11, add the digits and place the sum between them. For × 25, divide by 4 and multiply by 100. For × 99, multiply by 100 and subtract the number."
       },
       {
-        "tipTitle": "Prioritize Accuracy Over Wild Guessing",
-        "explanation": "Because errors incur a -30 point penalty and break streak multipliers, taking a quarter second to verify saves score."
+        "tipTitle": "Keep your streak",
+        "explanation": "Each correct answer in a row adds 5% to your points, up to 50%. One mistake resets it."
       },
       {
-        "tipTitle": "Use Left-to-Right Mental Addition",
-        "explanation": "Add larger place values first (hundreds, then tens, then units) to estimate magnitude rapidly."
+        "tipTitle": "Work left to right",
+        "explanation": "On two-step expressions, do the multiplication first and then the addition or subtraction."
+      },
+      {
+        "tipTitle": "Read the review",
+        "explanation": "After each sprint, look at the explanations of the problems you missed."
       }
     ],
-    "performanceInterpretation": "Calculation speed reflects both number fact automation and working memory capacity. Regular brief drills reduce cognitive load during everyday quantitative analysis.",
+    "performanceInterpretation": "Accuracy and streaks matter because each answer in a row raises your points by up to 50%. If your accuracy falls at a higher level, practice the shortcuts shown in the review. Typing speed and touchscreen response also affect results, so compare sprints on the same device. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Does playing math sprints improve general problem-solving?",
-        "directAnswer": "Automating basic arithmetic reduces cognitive load, allowing working memory to allocate more attention to high-level conceptual logic and structural problem analysis."
+        "question": "What operations are included?",
+        "directAnswer": "Easy uses addition, subtraction and multiplication. Medium also adds division. Hard uses two-step expressions, and Expert uses mental-math shortcut problems."
       },
       {
-        "question": "Is this game a diagnostic test for dyscalculia?",
-        "directAnswer": "No. This game is designed for cognitive training and mental warmup only. It is not a clinical diagnostic instrument for dyscalculia or cognitive disorders."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each correct answer earns about 100 points times the difficulty multiplier (1.0 to 3.0), increased by up to 50% for a streak, plus up to 25 speed points for answering within 3 seconds. A wrong answer costs 25 points."
       },
       {
-        "question": "Are my scores or reaction times saved to a database?",
-        "directAnswer": "No. All game states and score calculations execute purely in client-side browser memory with zero server telemetry."
+        "question": "How do I enter my answer?",
+        "directAnswer": "Type the number in the answer box and press Enter or click the submit button. Answers are whole numbers."
+      },
+      {
+        "question": "What are the Expert shortcuts?",
+        "directAnswer": "Expert uses problems such as N × 11, N × 25, N × 99, squares of numbers ending in 5, and products like 19 × 21 that use the difference of squares."
+      },
+      {
+        "question": "Does the difficulty change during the sprint?",
+        "directAnswer": "No. The level you choose stays the same for the whole 60 seconds."
+      },
+      {
+        "question": "Is this a test for dyscalculia?",
+        "directAnswer": "No. It is a practice game and cannot diagnose dyscalculia or any other condition."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic medical assessment.",
-      "Keyboard typing speed and device touchscreen responsiveness can influence overall sprint scores."
+      "Designed for recreation and practice; it is not a clinical or diagnostic test.",
+      "Typing speed and screen responsiveness affect scores, so compare sprints on the same device.",
+      "Scores depend on the difficulty you choose."
     ],
     "relatedEntityIds": [
       "number-sense",

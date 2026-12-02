@@ -40,200 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:arithmetic",
     "pillar": "mind-suite",
-    "primaryTopic": "Numerical Magnitude Comparison across Fractions, Decimals & Scientific Notation",
+    "primaryTopic": "Quick Magnitude Comparison of Fractions, Percents, Products and Roots",
     "searchIntent": "informational",
     "relevantTerminology": [
+      "Number Comparison",
+      "Fraction Size",
+      "Percent of a Number",
+      "Square Root Estimation",
       "Numerical Distance Effect",
-      "Fraction Magnitude Comparison",
-      "Mental Number Line",
-      "Scientific Notation Scaling",
-      "Ratio Estimation",
-      "Mathematical Fluency"
+      "Mental Estimation"
     ],
-    "summaryDirectAnswer": "The Number Comparison & Estimation challenge exercises symbolic numerical cognition. Players compare fractions, decimals, percentages, and scientific powers under rapid time limits, evaluating which numerical value is greater.",
+    "summaryDirectAnswer": "Number Comparison is a 60-second game of quick magnitude judgments. Each round shows two values, such as two fractions, two percentages of numbers, a product against a round number, or a square root against a decimal. You choose which is larger or whether they are equal, scoring 100 points for each right answer and losing 50 for each wrong one.",
     "seo": {
-      "title": "Number Comparison Game - Fraction, Decimal & Magnitude Test",
-      "description": "Free math magnitude comparison game. Practice fast fraction comparison, decimal estimation, and scientific notation ordering in timed rounds.",
+      "title": "Number Comparison Game - Fractions, Percents and Roots",
+      "description": "Free 60-second number comparison game. Decide which is larger or if they are equal: fractions, percent-of, products and square roots. Runs in your browser.",
       "keywords": [
         "number comparison game",
-        "fraction comparison practice",
-        "decimal magnitude test",
-        "mental number line exercise",
-        "math speed comparison online"
+        "compare fractions game",
+        "percent of comparison practice",
+        "square root estimation game",
+        "number sense speed test"
       ],
       "targetQueries": [
-        "number comparison math game online",
-        "compare fractions and decimals speed drill",
-        "magnitude estimation cognitive game"
+        "compare fractions and percents game",
+        "square root estimation game",
+        "which number is bigger game"
       ]
     },
     "atAGlance": {
       "categoryLabel": "Symbolic Math Cognition & Magnitude Ordering",
       "bestFor": "Finance professionals, STEM students, traders, and educators",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Number Formats",
-          "value": "Fractions (3/7 vs 4/9), Decimals, Percentages"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Cognitive Effect",
-          "value": "Numerical Distance & Size Congruity Effects"
+          "label": "Trial Types",
+          "value": "Fractions, percent of a number, products, square roots"
+        },
+        {
+          "label": "Answer Choices",
+          "value": "A is larger, B is larger, or Equal"
+        },
+        {
+          "label": "Scoring",
+          "value": "+100 correct, −50 wrong"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents two numerical expressions in different formats (e.g. \"5/8\" vs \"0.65\" or \"72%\" vs \"7/10\"). Players must decide within fractions of a second which expression represents the larger quantity.",
-      "whoShouldUseIt": "Traders glancing at market bond spreads, STEM students, and professionals working with mixed numerical formats.",
-      "whenToUseIt": "Play before quantitative data analysis or financial modeling to calibrate mental number line representations.",
-      "whyItIsUseful": "Fractions and decimals are represented differently in the brain than natural integers. Comparing them requires mentally mapping diverse symbolic formats onto a unified mental number line."
+      "whatItDoes": "Shows two values in each round and asks which is bigger, or whether they are equal. The pairs come in four types: two fractions, two percentages of numbers, a product against a rounded number, and a square root against a one-decimal number. A new pair appears right after each answer.",
+      "whoShouldUseIt": "Students, shoppers, test takers, and anyone who wants quicker number sense.",
+      "whenToUseIt": "Use it for a one-minute number-sense warm-up or to practice estimating without a calculator.",
+      "whyItIsUseful": "Quick magnitude judgments are the basis of estimating costs, odds and measurements, and these pairs are chosen to be close so that estimating carefully matters."
     },
     "keyFeatures": [
       {
-        "title": "Cross-Format Numerical Pairs",
-        "description": "Seamlessly blends vulgar fractions, repeating decimals, percentages, and scientific exponents."
+        "title": "Four pair types",
+        "description": "Fractions, percentages of numbers, products against round numbers and square roots against decimals."
       },
       {
-        "title": "Close Distance Discrimination",
-        "description": "Features subtle value differences (e.g. 0.74 vs 3/4) that test fine-grained magnitude resolution."
+        "title": "A, B or Equal",
+        "description": "Three answer buttons for each pair."
       },
       {
-        "title": "Adaptive Speed Pacing",
-        "description": "Sub-second presentation intervals enforce reliance on rapid approximation rather than long division."
+        "title": "Simple scoring",
+        "description": "+100 for correct and −50 for wrong, never below 0."
       },
       {
-        "title": "Zero Latency Client-Side Computation",
-        "description": "All values and accuracy evaluations calculate locally in browser memory with zero server lag."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Sprint",
-          "instruction": "Click \"Start Comparison Sprint\" to begin the 60-second trial."
+          "title": "Start the sprint",
+          "instruction": "Click to start the 60-second sprint. The first pair appears at once."
         },
         {
           "stepNumber": 2,
-          "title": "Observe Pair",
-          "instruction": "Compare the Left value against the Right value on screen."
+          "title": "Compare the two values",
+          "instruction": "Estimate which of the two values is larger, or whether they are equal."
         },
         {
           "stepNumber": 3,
-          "title": "Select Greater Quantity",
-          "instruction": "Press Left Arrow if Left is larger; press Right Arrow if Right is larger (or click the corresponding side)."
+          "title": "Click your answer",
+          "instruction": "Click the A, B or Equal button. Right answers add 100 points; wrong ones deduct 50."
         },
         {
           "stepNumber": 4,
-          "title": "Review Accuracy",
-          "instruction": "Examine your final correct hits, speed bonus, and accuracy across fraction vs decimal trials."
+          "title": "Keep going until time ends",
+          "instruction": "A new pair appears after each answer. When the 60 seconds are up you see your score and accuracy."
         }
       ]
     },
-    "gameObjective": "Accurately identify the larger numerical quantity between mixed-format expressions as quickly as possible within 60 seconds.",
+    "gameObjective": "Score as many points as possible in 60 seconds by correctly judging which of two values is larger.",
     "mechanics": [
       {
-        "phase": "Expression Display",
-        "description": "Shows two competing numerical expressions against neutral cards.",
-        "scoringImpact": "Establishes magnitude comparison trial."
+        "phase": "Pair Display",
+        "description": "Two values are shown. The type is picked at random from four kinds: fractions, percentages of numbers, a product against a round number, and a square root against a decimal.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Directional Decision",
-        "description": "Player selects Left or Right.",
-        "scoringImpact": "Correct: +100 points + speed bonus. Error: -35 points."
+        "phase": "Choose A, B or Equal",
+        "description": "You click the button for the larger value, or Equal if they match.",
+        "scoringImpact": "A correct answer adds 100 points; a wrong answer deducts 50 points (never below 0)."
       },
       {
-        "phase": "Adaptive Delta Scaling",
-        "description": "Tightens the percentage difference between competing numbers on consecutive correct streaks.",
-        "scoringImpact": "Tighter deltas reward higher score multipliers."
+        "phase": "Instant Feedback",
+        "description": "The game shows whether you were right and loads the next pair after about 0.15 seconds.",
+        "scoringImpact": "No score effect."
+      },
+      {
+        "phase": "Session End",
+        "description": "When the timer reaches zero the game shows your score and accuracy.",
+        "scoringImpact": "Accuracy is correct answers divided by answers given."
       }
     ],
     "controls": [
       {
-        "action": "Left Expression is Greater",
-        "keyOrGesture": "Left Arrow Key or Click Left Box"
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
       },
       {
-        "action": "Right Expression is Greater",
-        "keyOrGesture": "Right Arrow Key or Click Right Box"
+        "action": "Choose the first value",
+        "keyOrGesture": "Click A"
+      },
+      {
+        "action": "Choose the second value",
+        "keyOrGesture": "Click B"
+      },
+      {
+        "action": "Choose equal",
+        "keyOrGesture": "Click Equal"
       }
     ],
-    "sessionStructure": "60-second timed sprint with rapid continuous numerical pairs",
+    "sessionStructure": "One 60-second sprint of back-to-back comparisons",
     "difficultyProgression": {
-      "stagesOrLevels": "Scales from wide decimal gaps (0.2 vs 0.8) to close fraction spreads (7/11 vs 5/8)",
-      "adaptationTrigger": "Three consecutive correct answers tighten the numerical distance delta."
+      "stagesOrLevels": "One difficulty. Each pair is randomly one of four types, built so the two values are close.",
+      "adaptationTrigger": "The game does not adapt. There are no streak or speed bonuses; every correct answer is worth the same."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Hits * 100) + Latency Bonus - (Errors * 35)",
-      "penalties": "-35 points per incorrect magnitude choice.",
+      "formulaDescription": "Score = 100 × correct answers − 50 × wrong answers, never below 0. There is no speed or streak bonus.",
+      "penalties": "−50 points for each wrong answer.",
       "benchmarkTiers": [
         {
-          "tierName": "Integer Thinker",
-          "scoreThreshold": "< 1,200 points",
-          "description": "Quick on decimals; slower conversion on non-standard fractions."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 70% accuracy",
+          "description": "Slow down slightly; two wrong answers cancel one right one."
         },
         {
-          "tierName": "Quantitative Analyst",
-          "scoreThreshold": "1,200 – 2,400 points",
-          "description": "Rapidly cross-converts fractions and percentages with high accuracy."
+          "tierName": "Steady",
+          "scoreThreshold": "70% – 90% accuracy",
+          "description": "Good estimation with room to speed up."
         },
         {
-          "tierName": "Numerical Virtuoso",
-          "scoreThreshold": "> 2,400 points",
-          "description": "Near-instantaneous magnitude resolution on subtle <2% deltas."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 90% accuracy",
+          "description": "Accurate comparisons at pace."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Mental Number Line Alignment",
-        "description": "Mapping disparate symbolic representations (fractions, decimals) onto a single internal magnitude continuum."
+        "skillName": "Magnitude Estimation",
+        "description": "Judging the size of numbers quickly without exact calculation."
       },
       {
-        "skillName": "Fraction Cross-Multiplication",
-        "description": "Using rapid mental cross-products (a*d vs b*c) to compare fractions without long division."
+        "skillName": "Fraction and Percent Sense",
+        "description": "Comparing values in different forms."
       },
       {
-        "skillName": "Distance Effect Resolution",
-        "description": "Discriminating between numbers that are separated by narrow mathematical distances."
+        "skillName": "Decision Speed",
+        "description": "Making accurate choices under a short time limit."
       }
     ],
     "educationalBackground": "The Numerical Distance Effect was first documented by Moyer and Landauer (1967), showing that the time required to compare two numbers increases as the distance between them decreases. Stanislas Dehaene's research in cognitive neuroscience demonstrates that symbolic numbers are mapped onto analog magnitude representations in the intraparietal sulcus.",
     "gameplayTips": [
       {
-        "tipTitle": "Use the Cross-Multiply Trick",
-        "explanation": "To compare a/b and c/d, simply compare (a * d) against (b * c). E.g., for 3/7 vs 4/9: 3*9=27 vs 7*4=28. Since 28 > 27, 4/9 is greater!"
+        "tipTitle": "Convert to a common form",
+        "explanation": "Turn fractions into decimals or percentages in your head, for example 3/8 is 0.375."
       },
       {
-        "tipTitle": "Convert to Benchmark Percentages",
-        "explanation": "Anchor to known benchmarks: 1/4 = 25%, 1/3 = 33.3%, 1/2 = 50%, 2/3 = 66.7%, 3/4 = 75%."
+        "tipTitle": "Estimate square roots",
+        "explanation": "For √50, think of 7² = 49, so √50 is just above 7."
       },
       {
-        "tipTitle": "Don't Calculate Exact Values",
-        "explanation": "You only need to know which is LARGER, not the exact decimal difference. Approximation is faster than exact calculation."
+        "tipTitle": "Scale percentages",
+        "explanation": "To compare 30% of 80 and 40% of 60, work out each: 24 and 24, which is Equal."
+      },
+      {
+        "tipTitle": "Do not skip Equal",
+        "explanation": "Some pairs are exactly equal, so check before choosing."
       }
     ],
-    "performanceInterpretation": "Comparison speed across narrow deltas reflects the spatial resolution of your internal mental number line.",
+    "performanceInterpretation": "Because a wrong answer costs half of what a right one earns, accuracy matters as much as speed. A score near 1,500 in 60 seconds needs roughly 15 or more correct answers with few mistakes. Close pairs are designed to be tricky, so some errors are normal. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why is comparing 7/9 and 8/10 harder than comparing 2 and 9?",
-        "directAnswer": "Due to the Numerical Distance Effect. The closer two numbers are in value, the more their internal neural activation curves overlap, requiring more cognitive effort to separate them."
+        "question": "What kinds of pairs appear?",
+        "directAnswer": "Pairs of fractions, percentages of numbers (such as 30% of 80), a product against a round number (such as 15 × 17 against 250) and a square root against a decimal (such as √57 against 7.8)."
       },
       {
-        "question": "Does this game require scratch paper?",
-        "directAnswer": "No! The game is designed to build mental approximation and rapid intuition. Relying on paper slows down the sprint."
+        "question": "How is the game scored?",
+        "directAnswer": "Each correct answer earns 100 points and each wrong answer costs 50, with the score never below 0. There are no speed or streak bonuses."
       },
       {
-        "question": "Are my scores recorded to an account?",
-        "directAnswer": "No. All game states and score calculations execute purely in client-side browser memory with zero tracking."
+        "question": "Can two values be equal?",
+        "directAnswer": "Yes. Sometimes the two values are equal, and you should click Equal."
+      },
+      {
+        "question": "Does the difficulty change?",
+        "directAnswer": "No. The game has one difficulty, and each pair is randomly one of the four types."
+      },
+      {
+        "question": "Do I need a calculator?",
+        "directAnswer": "No. The game is meant to be played by estimating in your head."
+      },
+      {
+        "question": "What is the numerical distance effect?",
+        "directAnswer": "It is the finding that people take longer to compare numbers that are close together in value, which is why this game uses close pairs."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a formal educational evaluation.",
-      "Keyboard typing speed and device touchscreen responsiveness can influence overall sprint scores."
+      "Designed for recreation and practice; it is not a formal educational evaluation.",
+      "Some close pairs may be hard to judge by estimation alone, so a few errors are normal.",
+      "Screen taps and mouse speed can affect scores."
     ],
     "relatedEntityIds": [
       "math-sprint",

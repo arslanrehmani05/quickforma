@@ -50,16 +50,16 @@
       "Zebra Puzzle / Einstein's Puzzle",
       "Deductive Proof"
     ],
-    "summaryDirectAnswer": "The Deductive Logic Grid game exercises constraint satisfaction and relational elimination. Players use a visual matrix to cross-reference positive and negative clues (such as \"The person with the green hat lives in House 2\"), deducing exact 1-to-1 relationships across multiple categories.",
+    "summaryDirectAnswer": "Logic Grid is a deduction puzzle with three 3 by 3 puzzles: City Assignments, Office Floors and Department Leads. Each gives three clues, and you use a grid of checks and crosses to work out which person goes with which item, then click Submit Deductions. Each correct puzzle earns 300 points.",
     "seo": {
-      "title": "Logic Grid Puzzle Game - Deductive Elimination & Matrix Reasoning",
-      "description": "Free logic grid puzzle game. Solve constraint satisfaction puzzles, cross-reference clues, and deduce 1-to-1 relationships on interactive elimination grids.",
+      "title": "Logic Grid Puzzle - Deduction with a 3x3 Grid",
+      "description": "Free logic grid puzzle. Use clues and a 3x3 grid to match people with cities, floors and departments across three puzzles. Mark with checks and crosses.",
       "keywords": [
+        "logic grid puzzle online",
         "logic grid game",
-        "deductive logic puzzle online",
-        "constraint satisfaction game",
-        "einstein zebra puzzle",
-        "elimination grid puzzle"
+        "deduction puzzle",
+        "matching logic puzzle",
+        "zebra style puzzle"
       ],
       "targetQueries": [
         "logic grid puzzle game online",
@@ -68,172 +68,214 @@
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Deductive Logic & Constraint Satisfaction",
+      "categoryLabel": "Deductive Logic & Constraint Matching",
       "bestFor": "Puzzle solvers, mystery fans, developers, and logic game enthusiasts",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–3 Minutes",
+      "timeRequired": "3–6 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Grid Format",
-          "value": "3×3 and 4×4 Relational Elimination Matrices"
+          "label": "Puzzles",
+          "value": "3: City Assignments, Office Floors, Department Leads"
         },
         {
-          "label": "Clue Archetypes",
-          "value": "Direct Links, Mutual Exclusions, Relative Ordering"
+          "label": "Grid",
+          "value": "3 people × 3 items"
+        },
+        {
+          "label": "Clues per Puzzle",
+          "value": "3"
+        },
+        {
+          "label": "Points",
+          "value": "300 per solved puzzle (maximum 900)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents a classic logic puzzle scenario with clues about people, attributes, and locations. Players mark checkmarks (positive matches) and X marks (negative eliminations) on an interactive grid to reveal the unique true configuration.",
-      "whoShouldUseIt": "Database architects managing relational joins, software engineers modeling business constraints, and puzzle enthusiasts.",
-      "whenToUseIt": "Play to stimulate systematic structured thinking before debugging relational architectures or legal contracts.",
-      "whyItIsUseful": "Logic grids train systematic elimination. When you prove that 3 options are impossible, the remaining option must be the truth, developing rigorous proof habits."
+      "whatItDoes": "Gives you three people, three items (cities, floors or departments) and three clues. You mark a 3 by 3 grid with checks and crosses to record what you deduce, assign each person to an item, and submit. A correct answer scores 300 points; a wrong one shows a message and lets you try again.",
+      "whoShouldUseIt": "Puzzle fans, students, and anyone who enjoys deduction puzzles.",
+      "whenToUseIt": "Use it as a short, untimed logic puzzle or to learn how logic grid puzzles work.",
+      "whyItIsUseful": "Logic grids train you to combine clues and eliminate possibilities one step at a time. Some clues use everyday knowledge, such as where a city is or what a department does."
     },
     "keyFeatures": [
       {
-        "title": "Interactive Elimination Grid",
-        "description": "Click cells to toggle between Empty, Eliminate (X), and Match (Checkmark) with automated row/column exclusion."
+        "title": "Three puzzles",
+        "description": "City Assignments, Office Floors and Department Leads."
       },
       {
-        "title": "Multi-Category Relational Tracking",
-        "description": "Cross-references 3 distinct categories (e.g. Name, Profession, City) simultaneously."
+        "title": "Check and cross grid",
+        "description": "Record what you deduce with checks and crosses."
       },
       {
-        "title": "Dynamic Clue Interpretation",
-        "description": "Includes direct clues (\"Alice is the doctor\"), negative clues (\"Bob does not live in Paris\"), and relational clues."
+        "title": "Submit Deductions",
+        "description": "Check your answer with no penalty for a wrong try."
       },
       {
-        "title": "100% Client-Side Verification",
-        "description": "Evaluates puzzle solvability and tracks progress locally in browser RAM with zero server logging."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Read the Clues",
-          "instruction": "Examine the list of clues carefully, identifying direct matches and direct exclusions."
+          "title": "Start the puzzles",
+          "instruction": "Click the start button to open the first puzzle, City Assignments."
         },
         {
           "stepNumber": 2,
-          "title": "Mark Grid Coordinates",
-          "instruction": "Click once to mark an \"X\" for impossible pairings; click twice to mark a \"✓\" for confirmed matches."
+          "title": "Read the clues",
+          "instruction": "Each puzzle gives three clues about which person goes with which item. Some use everyday facts, such as the location of a city."
         },
         {
           "stepNumber": 3,
-          "title": "Cross-Reference Indirect Links",
-          "instruction": "If Alice is the Doctor and the Doctor lives in Paris, deduce that Alice lives in Paris."
+          "title": "Mark the grid",
+          "instruction": "Use checks for matches you are sure of and crosses for matches you have ruled out, then assign each person to an item."
         },
         {
           "stepNumber": 4,
-          "title": "Complete the Grid",
-          "instruction": "Fill every cell until every entity has exactly one match across all categories."
+          "title": "Submit your deductions",
+          "instruction": "Click Submit Deductions. If every assignment is right you score 300 points and move on; otherwise the game tells you something is wrong and you can adjust."
         }
       ]
     },
-    "gameObjective": "Deduce all correct 1-to-1 relational pairings across all categories using the minimum number of hint checks in the fastest time.",
+    "gameObjective": "Match every person with the correct item in each of three puzzles by combining the clues.",
     "mechanics": [
       {
-        "phase": "Clue Reading",
-        "description": "Displays scenario backstory and 4 to 6 relational constraint clues.",
-        "scoringImpact": "Establishes constraint satisfaction problem."
+        "phase": "Clues and Grid",
+        "description": "Each puzzle shows three people, three items and three clues. A 3 by 3 grid lets you mark each pairing with a check or a cross.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Grid Manipulation",
-        "description": "Player marks cells. Setting a Checkmark automatically fills the rest of that row/column with X marks.",
-        "scoringImpact": "Correct confirmation: +50 points. Incorrect claim: -30 points."
+        "phase": "Assigning",
+        "description": "You choose which item each person is matched to. All three people must be assigned before you can submit.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Final Deduction Validation",
-        "description": "Verifies complete grid consistency against the unique puzzle solution.",
-        "scoringImpact": "Completing puzzle: +300 bonus points + time multiplier."
+        "phase": "Submitting",
+        "description": "The game compares your assignments with the answer. A fully correct set solves the puzzle.",
+        "scoringImpact": "A solved puzzle adds 300 points. A wrong submission costs nothing."
+      },
+      {
+        "phase": "Next Puzzle and Results",
+        "description": "After a solve you move on to the next puzzle. After the third the game shows your total score.",
+        "scoringImpact": "Total score is 300 times the number of puzzles solved."
       }
     ],
     "controls": [
       {
-        "action": "Toggle Cell State",
-        "keyOrGesture": "Click / Tap cell (Cycle: Empty -> X -> ✓ -> Empty)"
+        "action": "Mark a cell",
+        "keyOrGesture": "Click a grid cell to cycle between check, cross and empty"
       },
       {
-        "action": "Reset Grid",
-        "keyOrGesture": "Click Reset Grid Button"
+        "action": "Assign an item",
+        "keyOrGesture": "Choose the item for each person"
+      },
+      {
+        "action": "Submit",
+        "keyOrGesture": "Click Submit Deductions"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "Procedural logic puzzle with untimed or timed challenge options",
+    "sessionStructure": "3 untimed puzzles in a fixed order, each with three people, three items and three clues",
     "difficultyProgression": {
-      "stagesOrLevels": "Puzzles scale from 3×3 grids with direct clues to 4×4 grids with relational ordering clues",
-      "adaptationTrigger": "Completing a puzzle without errors unlocks larger multi-tier attribute matrices."
+      "stagesOrLevels": "Three fixed 3 by 3 puzzles: City Assignments, Office Floors and Department Leads.",
+      "adaptationTrigger": "The game does not adapt. Every player sees the same three puzzles."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = 500 Base + (Remaining Time * 5) - (Errors * 30)",
-      "penalties": "-30 points per incorrect cell marked as a confirmed match.",
+      "formulaDescription": "Score = 300 × number of puzzles solved, for a maximum of 900. There is no timer.",
+      "penalties": "There are no penalties. A wrong submission shows a message and you can try again.",
       "benchmarkTiers": [
         {
-          "tierName": "Deductive Student",
-          "scoreThreshold": "< 400 points",
-          "description": "Relies on direct clues; struggles with multi-hop transitive deductions."
+          "tierName": "Getting Started",
+          "scoreThreshold": "0 – 300 points (0 or 1 solved)",
+          "description": "Start with the clue that names a specific person and item."
         },
         {
-          "tierName": "Systematic Investigator",
-          "scoreThreshold": "400 – 750 points",
-          "description": "Effortlessly cross-references indirect clues to eliminate possibilities cleanly."
+          "tierName": "Solid",
+          "scoreThreshold": "600 points (2 solved)",
+          "description": "You are combining clues well."
         },
         {
-          "tierName": "Master Sleuth",
-          "scoreThreshold": "> 750 points",
-          "description": "Solves complex 4×4 constraint matrices in under 90 seconds with zero errors."
+          "tierName": "Complete",
+          "scoreThreshold": "900 points (all 3 solved)",
+          "description": "You solved every puzzle."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Constraint Satisfaction",
-        "description": "Finding states that satisfy a comprehensive set of simultaneous logical constraints."
+        "skillName": "Deductive Reasoning",
+        "description": "Working out what must be true from clues."
       },
       {
-        "skillName": "Transitive Relational Deduction",
-        "description": "Inferring unstated relationships through intermediate linked entities (If A=B and B=C, then A=C)."
+        "skillName": "Elimination",
+        "description": "Ruling out options to narrow the answer."
       },
       {
-        "skillName": "Exclusion-Based Reasoning",
-        "description": "Proving an outcome by systematically ruling out every possible alternative."
+        "skillName": "Constraint Matching",
+        "description": "Making all the clues fit together at once."
       }
     ],
-    "educationalBackground": "Logic grid puzzles were popularized by puzzle magazines and logic textbooks in the 20th century, culminating in famous brainteasers like the Zebra Puzzle (often attributed to Lewis Carroll or Albert Einstein). In computer science, constraint satisfaction forms the core of logic programming languages like Prolog.",
+    "educationalBackground": "Logic grid puzzles became popular in puzzle magazines in the 20th century. The famous Zebra Puzzle, often credited to Albert Einstein or Lewis Carroll (the attribution is uncertain), is a larger version of the same idea. In computer science, solving such puzzles is an example of constraint satisfaction.",
     "gameplayTips": [
       {
-        "tipTitle": "Cross-Reference Instantly",
-        "explanation": "Whenever you place a checkmark (e.g. Alice = Doctor), look at all clues mentioning the Doctor and apply them directly to Alice."
+        "tipTitle": "Start with direct clues",
+        "explanation": "A clue such as \"Elena works on Floor 1\" fixes one match immediately."
       },
       {
-        "tipTitle": "Fill Negative Rows Automatically",
-        "explanation": "Once you confirm an entity in a column, put an X in all other cells in that same row and column."
+        "tipTitle": "Cross out what is ruled out",
+        "explanation": "Mark an X for each impossible pairing. In a 3 by 3 grid, three crosses in a row leave one check."
       },
       {
-        "tipTitle": "Look for the Last Remaining Cell",
-        "explanation": "If a 3-cell row has two X marks, the third cell MUST be a checkmark by law of the excluded middle."
+        "tipTitle": "Use comparison clues",
+        "explanation": "A clue like \"Frank works on a higher floor than David\" tells you about the order, not the exact floor."
+      },
+      {
+        "tipTitle": "Use everyday knowledge",
+        "explanation": "Some clues rely on common facts, such as where a city is or what a department does."
       }
     ],
-    "performanceInterpretation": "Deductive speed and grid accuracy reflect the rigor of your systematic thinking and ability to avoid jumping to unproven conclusions.",
+    "performanceInterpretation": "The score counts solved puzzles, so 900 means all three are correct. A wrong submission has no penalty, but guessing through the six possible arrangements is not the intended approach. Use the grid to rule out possibilities. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Does every puzzle have a unique solution?",
-        "directAnswer": "Yes. All procedural logic grid puzzles are algorithmically pre-solved to guarantee exactly one mathematically unique solution without requiring guessing."
+        "question": "What is a logic grid puzzle?",
+        "directAnswer": "It is a puzzle where you match items from several lists, such as people and places, using clues. A grid of checks and crosses helps you track what you have ruled in or out."
       },
       {
-        "question": "What does a red cell indicate?",
-        "directAnswer": "If you mark a cell with a checkmark that contradicts one of the stated clues, the system alerts you to prevent building deductions on a false premise."
+        "question": "How many puzzles are there?",
+        "directAnswer": "There are three: City Assignments, Office Floors and Department Leads. Each has three people, three items and three clues."
       },
       {
-        "question": "Is my puzzle progress saved online?",
-        "directAnswer": "No. All puzzle states, cell marks, and timer values exist solely in local browser memory with complete privacy."
+        "question": "How is the game scored?",
+        "directAnswer": "Each solved puzzle earns 300 points, so the maximum is 900. There is no timer and no penalty for a wrong submission."
+      },
+      {
+        "question": "Are the puzzles randomly generated?",
+        "directAnswer": "No. The three puzzles are fixed, so every player sees the same ones."
+      },
+      {
+        "question": "Do I need outside knowledge?",
+        "directAnswer": "Some clues use everyday facts, such as the location of a city or the work of a department."
+      },
+      {
+        "question": "What if my submission is wrong?",
+        "directAnswer": "The game shows a message that something contradicts the clues. You can change your grid and submit again."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a formal psychometric test.",
-      "Larger 4×4 grids are best viewed on desktop screens or tablets for optimal cell readability."
+      "Designed for recreation and learning; it is not a clinical or academic test.",
+      "The game has three small fixed puzzles, so it is an introduction to logic grids.",
+      "Some clues use everyday knowledge in addition to logic."
     ],
     "relatedEntityIds": [
       "logic-challenge",

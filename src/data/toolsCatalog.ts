@@ -2967,20 +2967,20 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Prime Factors, GCF & LCM Calculator",
+    "name": "Prime Factorization Calculator",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Solves prime factor trees, Greatest Common Factor (GCF), and Least Common Multiple (LCM) for integer sets.",
+    "description": "Breaks a whole number into its prime factors in exponent form and lists all of its divisors.",
     "iconName": "Divide",
     "badge": "New",
     "keywords": [
       "prime factorization calculator",
-      "prime factors, gcf & lcm calculator",
+      "prime factors and divisors calculator",
       "students tool",
       "online calculator"
     ],
-    "metaTitle": "Prime Factors, GCF & LCM Calculator \u2014 QuickForma",
-    "metaDescription": "Free online Prime Factors, GCF & LCM Calculator. Solves prime factor trees, Greatest Common Factor (GCF), and Least Common Multiple (LCM) for integer sets. Fast, private, client-side execution.",
+    "metaTitle": "Prime Factorization Calculator \u2014 QuickForma",
+    "metaDescription": "Free prime factorization calculator. Break any whole number into its prime factors in exponent form and list all of its divisors. Fast and private.",
     "subcategory": "math-stats:basic-arithmetic",
     "subcategoryLabel": "Arithmetic & Percentages"
   },

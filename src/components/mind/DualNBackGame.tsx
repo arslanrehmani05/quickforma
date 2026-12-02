@@ -39,6 +39,18 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
   const trialsRef = useRef<TrialItem[]>([]);
   const trialTimerRef = useRef<NodeJS.Timeout | null>(null);
   const stepTimerRef = useRef<NodeJS.Timeout | null>(null);
+  // Presses are tracked in refs as well as state. The game loop reads the refs, so a
+  // key press never re-runs the loop (which used to restart the trial and erase the press).
+  const posPressedRef = useRef<boolean>(false);
+  const letterPressedRef = useRef<boolean>(false);
+  const pressPosition = () => {
+    posPressedRef.current = true;
+    setPosPressed(true);
+  };
+  const pressLetter = () => {
+    letterPressedRef.current = true;
+    setLetterPressed(true);
+  };
 
   // Generate sequence of trials with guaranteed matches (~30% position, ~30% letter)
   const generateTrialSequence = useCallback((n: number, total: number): TrialItem[] => {
@@ -74,6 +86,8 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
 
     setPosPressed(false);
     setLetterPressed(false);
+    posPressedRef.current = false;
+    letterPressedRef.current = false;
     setCurrentTrialIndex(0);
     setGameState('playing');
   };
@@ -123,6 +137,8 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
     setShowStimulus(true);
     setPosPressed(false);
     setLetterPressed(false);
+    posPressedRef.current = false;
+    letterPressedRef.current = false;
 
     // Show stimulus for 1500ms, then ISI (inter-stimulus interval) for 1000ms
     stepTimerRef.current = setTimeout(() => {
@@ -130,7 +146,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
     }, 1500);
 
     trialTimerRef.current = setTimeout(() => {
-      evaluateTrialResponses(currentTrialIndex, posPressed, letterPressed);
+      evaluateTrialResponses(currentTrialIndex, posPressedRef.current, letterPressedRef.current);
       setCurrentTrialIndex((prev) => prev + 1);
     }, 2500);
 
@@ -138,17 +154,17 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
       if (stepTimerRef.current) clearTimeout(stepTimerRef.current);
       if (trialTimerRef.current) clearTimeout(trialTimerRef.current);
     };
-  }, [gameState, currentTrialIndex, evaluateTrialResponses, posPressed, letterPressed]);
+  }, [gameState, currentTrialIndex, evaluateTrialResponses]);
 
   // Keyboard controls: 'A' for position, 'L' for letter
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (gameState !== 'playing') return;
       if (e.key === 'a' || e.key === 'A') {
-        setPosPressed(true);
+        pressPosition();
       }
       if (e.key === 'l' || e.key === 'L') {
-        setLetterPressed(true);
+        pressLetter();
       }
     };
 
@@ -297,7 +313,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
           {/* Interactive Response Controls */}
           <div className="grid grid-cols-2 gap-4">
             <button
-              onClick={() => setPosPressed(true)}
+              onClick={pressPosition}
               className={`p-4 rounded-2xl font-bold text-sm transition-all flex flex-col items-center justify-center gap-1 border ${
                 posPressed
                   ? 'bg-indigo-600 text-white border-indigo-700 ring-2 ring-indigo-200'
@@ -309,7 +325,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
             </button>
 
             <button
-              onClick={() => setLetterPressed(true)}
+              onClick={pressLetter}
               className={`p-4 rounded-2xl font-bold text-sm transition-all flex flex-col items-center justify-center gap-1 border ${
                 letterPressed
                   ? 'bg-indigo-600 text-white border-indigo-700 ring-2 ring-indigo-200'

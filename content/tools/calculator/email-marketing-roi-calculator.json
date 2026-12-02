@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "email-marketing-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_email-marketing-roi-calculator",
+    "recordKey": "content/tools/calculator/email-marketing-roi-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.896Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EmailMarketingRoiCalculator.tsx",
+        "fingerprintSha256": "64ac1812eeb974536318c9f8ac41f4f99e01785735f18088a51fdec1aebe1963",
+        "charCount": 4485,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "email-marketing-roi-calculator",
+    "name": "Email Campaign Revenue & Subscriber LTV Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_email-marketing-roi-calculator",
+    "recordKey": "content/tools/calculator/email-marketing-roi-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Email campaign ROI, net profit, revenue per subscriber and revenue per click",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "email marketing ROI",
+      "campaign revenue",
+      "revenue per subscriber",
+      "revenue per click",
+      "ESP cost",
+      "net profit",
+      "email campaign"
+    ],
+    "summaryDirectAnswer": "Enter campaign revenue, the cost of the email platform and content, the number of subscribers sent to and the clicks generated, and the calculator returns net profit, ROI, revenue per subscriber and revenue per click. 14,500 of revenue on 850 of cost is 13,650 profit and an ROI of 1606%, or 0.414 per subscriber.",
+    "seo": {
+      "title": "Email Marketing ROI Calculator | Campaign Profit",
+      "description": "Calculate email campaign ROI, net profit, revenue per subscriber and revenue per click from revenue and cost. Free and private.",
+      "keywords": [
+        "email marketing ROI calculator",
+        "email campaign ROI",
+        "revenue per subscriber",
+        "email revenue per click",
+        "email marketing profit"
+      ],
+      "targetQueries": [
+        "how to calculate email marketing ROI",
+        "what is a good email marketing ROI",
+        "revenue per email subscriber"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Marketers proving the value of email campaigns",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Net profit, ROI %, revenue per subscriber, revenue per click"
+        },
+        {
+          "label": "Input",
+          "value": "Campaign revenue, platform and content cost, subscribers sent, clicks"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts cost from revenue for profit, divides by cost for ROI, and spreads revenue over subscribers and clicks.",
+      "whoShouldUseIt": "Email marketers, ecommerce owners and agencies.",
+      "whenToUseIt": "Reporting on a campaign or comparing channels.",
+      "whyItIsUseful": "Email usually has a very high return, but only if you measure revenue against real costs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Campaign ROI",
+        "description": "Net profit as a percentage of cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Per-subscriber revenue",
+        "description": "Value of each person on the list.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Per-click revenue",
+        "description": "Value of each click.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter campaign revenue",
+          "instruction": "Type revenue attributed to the campaign.",
+          "tip": "Use consistent attribution rules."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the costs",
+          "instruction": "Type software, content and labor costs for the campaign.",
+          "tip": "Include design time."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter sends and clicks",
+          "instruction": "Type subscribers sent to and clicks generated.",
+          "tip": "Use unique sends."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the return",
+          "instruction": "ROI, net profit and per-subscriber revenue appear.",
+          "tip": "Compare campaigns to learn which work."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the return of an email campaign.",
+    "calculationMethodology": "Net profit = campaign revenue − cost. ROI = net profit ÷ cost × 100. Revenue per subscriber = revenue ÷ subscribers sent. Revenue per click = revenue ÷ clicks.",
+    "formula": {
+      "equationText": "ROI = (Revenue − Cost) ÷ Cost × 100",
+      "latexExpression": "ROI = \\frac{R - C}{C} \\times 100",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Revenue",
+          "description": "Campaign revenue",
+          "unit": "currency"
+        },
+        {
+          "symbol": "C",
+          "name": "Cost",
+          "description": "Platform and content cost",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 14,500 campaign",
+      "scenarioDescription": "A campaign sent to 35,000 subscribers generated 1,400 clicks and 14,500 of revenue. Platform and content cost 850.",
+      "inputs": [
+        {
+          "name": "campaignRevenue",
+          "label": "Campaign revenue",
+          "sampleValue": "14,500",
+          "unit": ""
+        },
+        {
+          "name": "totalEspSoftwareAndCopyCost",
+          "label": "Platform and copy cost",
+          "sampleValue": "850",
+          "unit": ""
+        },
+        {
+          "name": "totalSubscribersSent",
+          "label": "Subscribers sent",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "clicksGenerated",
+          "label": "Clicks generated",
+          "sampleValue": "1,400",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net profit",
+          "calculation": "14,500 − 850",
+          "result": "13,650"
+        },
+        {
+          "stepIndex": 2,
+          "label": "ROI",
+          "calculation": "13,650 ÷ 850 × 100",
+          "result": "1606%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Revenue per subscriber",
+          "calculation": "14,500 ÷ 35,000",
+          "result": "0.414"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Revenue per click",
+          "calculation": "14,500 ÷ 1,400",
+          "result": "10.36"
+        }
+      ],
+      "finalResult": {
+        "label": "Email campaign ROI",
+        "value": "1606% (net profit 13,650; 0.41 per subscriber)"
+      },
+      "interpretation": "Each 1 spent returned about 17 in revenue. Revenue is gross of product costs, so true profit will be lower."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Email is often cited as returning many times its cost; typical industry claims range from 30:1 to 40:1.",
+      "goodVsBadBenchmarks": "Compare your ROI across campaigns and segments rather than to a single benchmark.",
+      "actionableGuidance": "Segment your list and test offers to lift revenue per subscriber."
+    },
+    "assumptionsAndLimitations": [
+      "Attribution rules change revenue figures.",
+      "Revenue is not profit after product costs.",
+      "Does not include list-building costs.",
+      "Single-campaign view ignores lifetime value."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate email marketing ROI?",
+        "directAnswer": "Subtract cost from revenue, divide by cost and multiply by 100."
+      },
+      {
+        "question": "What is a good email ROI?",
+        "directAnswer": "Very high; many marketers see returns above 30 for every 1 spent, though measurement varies."
+      },
+      {
+        "question": "What is revenue per subscriber?",
+        "directAnswer": "Campaign revenue divided by subscribers sent to."
+      },
+      {
+        "question": "Should I include labor?",
+        "directAnswer": "Yes, include labor and design time for an honest ROI."
+      },
+      {
+        "question": "How can I raise it?",
+        "directAnswer": "Improve segmentation, offers and timing."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "roi-calculator",
+      "abandoned-cart-recovery-roi-calculator",
+      "content-marketing-roi-calculator",
+      "influencer-marketing-roi-calculator",
+      "customer-retention-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "affiliate-commission-payout-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_affiliate-commission-payout-calculator",
+    "recordKey": "content/tools/calculator/affiliate-commission-payout-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.913Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AffiliateCommissionPayoutCalculator.tsx",
+        "fingerprintSha256": "8ecaa5f205167e7a7a13d674e4a643aadc375c973f1a2c7e1501e97127336c3b",
+        "charCount": 4728,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "affiliate-commission-payout-calculator",
+    "name": "Affiliate Marketing Program Margin Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_affiliate-commission-payout-calculator",
+    "recordKey": "content/tools/calculator/affiliate-commission-payout-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:funnel-conversion",
+    "pillar": "marketing",
+    "primaryTopic": "Affiliate payout after returns and cancellations, including the network override fee and affiliate ROAS",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "affiliate payout",
+      "qualified sales",
+      "returns",
+      "network override",
+      "commission",
+      "affiliate ROAS",
+      "net revenue"
+    ],
+    "summaryDirectAnswer": "Enter affiliate-tracked sales, the commission rate, the network override fee and the return rate, and the calculator returns qualified sales, the commission, the network fee, the total expense and the affiliate ROAS. 38,000 of sales with 5% returns leaves 36,100 qualified; at 15% commission and a 20% network fee the cost is 6,498, a 5.56× ROAS.",
+    "seo": {
+      "title": "Affiliate Commission Payout Calculator | ROAS",
+      "description": "Calculate affiliate commission on qualified sales after returns, the network override fee, total cost and affiliate ROAS. Free.",
+      "keywords": [
+        "affiliate commission payout calculator",
+        "affiliate ROAS",
+        "network override fee",
+        "affiliate returns",
+        "qualified sales commission"
+      ],
+      "targetQueries": [
+        "how to calculate affiliate payout after returns",
+        "what is affiliate ROAS",
+        "network fee on affiliate commission"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Merchants budgeting affiliate payouts after returns and network fees",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Qualified sales, base commission, network fee, total affiliate expense, net revenue, affiliate ROAS"
+        },
+        {
+          "label": "Input",
+          "value": "Affiliate sales, commission %, network override %, return and cancellation rate %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Removes returned sales, applies the commission and charges the network a percentage of the commission.",
+      "whoShouldUseIt": "Merchants, affiliate managers and finance teams.",
+      "whenToUseIt": "Forecasting payouts or judging channel efficiency.",
+      "whyItIsUseful": "Affiliates are usually paid on net qualified sales and networks add their own fee on top."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net qualified sales",
+        "description": "Sales after returns and cancellations.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total affiliate expense",
+        "description": "Commission plus network override.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Affiliate ROAS",
+        "description": "Qualified sales per unit of affiliate cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter affiliate-tracked sales",
+          "instruction": "Type gross sales attributed to affiliates.",
+          "tip": "Use a full period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the commission rate",
+          "instruction": "Type the percentage paid on qualified sales.",
+          "tip": "Use the program's rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the network override",
+          "instruction": "Type the percentage of commission the network charges.",
+          "tip": "Check your network agreement."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the return rate",
+          "instruction": "Type the share of sales returned or cancelled.",
+          "tip": "Read the net revenue and ROAS."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts the full cost of an affiliate channel after returns and fees.",
+    "calculationMethodology": "Net qualified sales = affiliate sales × (1 − return rate). Base commission = qualified sales × commission rate. Network fee = base commission × override %. Total expense = commission + fee. Net revenue = qualified sales − total expense. Affiliate ROAS = qualified sales ÷ total expense.",
+    "formula": {
+      "equationText": "Expense = Qualified sales × Commission × (1 + Override)",
+      "latexExpression": "E = S_q \\, c\\,(1 + o)",
+      "variables": [
+        {
+          "symbol": "Sq",
+          "name": "Qualified sales",
+          "description": "Sales after returns",
+          "unit": "currency"
+        },
+        {
+          "symbol": "c",
+          "name": "Commission",
+          "description": "Commission rate",
+          "unit": "%"
+        },
+        {
+          "symbol": "o",
+          "name": "Override",
+          "description": "Network fee on commission",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "38,000 in affiliate sales",
+      "scenarioDescription": "Affiliates drive 38,000 of sales. The commission is 15%, the network charges a 20% override on commissions and 5% of sales are returned.",
+      "inputs": [
+        {
+          "name": "affiliateSales",
+          "label": "Affiliate sales",
+          "sampleValue": "38,000",
+          "unit": ""
+        },
+        {
+          "name": "commissionRate",
+          "label": "Commission rate",
+          "sampleValue": "15",
+          "unit": "%"
+        },
+        {
+          "name": "networkOverridePercent",
+          "label": "Network override",
+          "sampleValue": "20",
+          "unit": "%"
+        },
+        {
+          "name": "returnCancellationRate",
+          "label": "Return and cancellation rate",
+          "sampleValue": "5",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Qualified sales",
+          "calculation": "38,000 × (1 − 5%)",
+          "result": "36,100"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Base commission",
+          "calculation": "36,100 × 15%",
+          "result": "5,415"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Network fee",
+          "calculation": "5,415 × 20%",
+          "result": "1,083"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total expense and ROAS",
+          "calculation": "5,415 + 1,083; 36,100 ÷ 6,498",
+          "result": "6,498; 5.56×"
+        }
+      ],
+      "finalResult": {
+        "label": "Total affiliate expense",
+        "value": "6,498 (ROAS 5.56×; net revenue 29,602)"
+      },
+      "interpretation": "Each 1 of affiliate cost generates about 5.56 of sales. Returns reduce the commission base, so high-return products cost less per tracked sale."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Affiliate ROAS above 4× to 5× is often considered strong, depending on margins.",
+      "goodVsBadBenchmarks": "Compare with other paid channels on a margin basis.",
+      "actionableGuidance": "Pay on net sales and review network terms for override fees."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a flat commission and return rate.",
+      "Network fee structures vary.",
+      "Does not include product costs.",
+      "Attribution windows are not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How is affiliate commission paid?",
+        "directAnswer": "Usually on net qualified sales after returns and cancellations."
+      },
+      {
+        "question": "What is a network override?",
+        "directAnswer": "A percentage of the commission charged by the affiliate network."
+      },
+      {
+        "question": "What is affiliate ROAS?",
+        "directAnswer": "Qualified sales divided by total affiliate expense."
+      },
+      {
+        "question": "Do returns reduce commission?",
+        "directAnswer": "Yes, commissions are typically paid only on completed, non-returned sales."
+      },
+      {
+        "question": "How do I find a good commission rate?",
+        "directAnswer": "Keep commission plus fees well within your gross margin."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "affiliate-marketing-commission-calculator",
+      "roas-calculator",
+      "commission-payout-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "email-marketing-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

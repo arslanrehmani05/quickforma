@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "podcast-ad-cpm-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_podcast-ad-cpm-calculator",
+    "recordKey": "content/tools/calculator/podcast-ad-cpm-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.906Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PodcastAdCpmCalculator.tsx",
+        "fingerprintSha256": "e6c7542bb839d91812aabd0c2f8170ec9c0f468700911faeb7bd7ee99700c96e",
+        "charCount": 3297,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "podcast-ad-cpm-calculator",
+    "name": "Podcast Episode Downloads & Spot CPM Rate",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_podcast-ad-cpm-calculator",
+    "recordKey": "content/tools/calculator/podcast-ad-cpm-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Podcast advertising cost from downloads per episode, CPM rate and number of episodes",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "podcast advertising",
+      "CPM",
+      "downloads per episode",
+      "ad cost",
+      "impressions",
+      "midroll",
+      "podcast sponsorship"
+    ],
+    "summaryDirectAnswer": "Enter average downloads per episode, the CPM rate and the number of episodes booked, and the calculator returns the cost per episode, the total campaign cost and the audio impressions delivered. CPM is the price per 1,000 downloads. 35,000 downloads at a 25 CPM costs 875 per episode, so four episodes cost 3,500 for 140,000 impressions.",
+    "seo": {
+      "title": "Podcast Ad CPM Calculator | Sponsorship Cost",
+      "description": "Calculate podcast ad cost per episode, total campaign cost and impressions from downloads, CPM and episodes booked. Free.",
+      "keywords": [
+        "podcast ad CPM calculator",
+        "podcast advertising cost",
+        "podcast sponsorship rates",
+        "CPM calculator",
+        "how much to charge for podcast ads"
+      ],
+      "targetQueries": [
+        "how much do podcast ads cost",
+        "how to calculate podcast CPM",
+        "podcast sponsorship pricing"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Advertising",
+      "bestFor": "Podcasters pricing ad slots and advertisers budgeting campaigns",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cost per episode, total campaign cost, total impressions"
+        },
+        {
+          "label": "Input",
+          "value": "Downloads per episode, CPM rate, episodes purchased"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies downloads in thousands by the CPM rate and scales by the number of episodes.",
+      "whoShouldUseIt": "Podcast hosts, ad sales teams, advertisers and agencies.",
+      "whenToUseIt": "Pricing sponsorships or budgeting a podcast ad campaign.",
+      "whyItIsUseful": "CPM is the standard unit for audio ad pricing, so the math is simple but easy to get wrong."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cost per episode",
+        "description": "Price for a single episode slot.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Campaign total",
+        "description": "Cost across all episodes booked.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Impressions delivered",
+        "description": "Downloads multiplied by episodes.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter downloads per episode",
+          "instruction": "Type the average 30-day downloads per episode.",
+          "tip": "Use verified numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the CPM rate",
+          "instruction": "Type the price per 1,000 downloads.",
+          "tip": "Mid-roll slots usually cost more than pre-roll."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the number of episodes",
+          "instruction": "Type how many episodes the campaign covers.",
+          "tip": "Bundles may earn a discount."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cost",
+          "instruction": "The cost per episode and the total appear.",
+          "tip": "Compare cost per impression with other channels."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Prices podcast ad placements from audience size.",
+    "calculationMethodology": "Cost per episode = downloads ÷ 1,000 × CPM. Total campaign cost = cost per episode × episodes. Total impressions = downloads × episodes.",
+    "formula": {
+      "equationText": "Cost = Downloads ÷ 1,000 × CPM × Episodes",
+      "latexExpression": "C = \\frac{D}{1000} \\times CPM \\times n",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Downloads",
+          "description": "Downloads per episode",
+          "unit": "count"
+        },
+        {
+          "symbol": "CPM",
+          "name": "CPM",
+          "description": "Price per thousand downloads",
+          "unit": "currency"
+        },
+        {
+          "symbol": "n",
+          "name": "Episodes",
+          "description": "Episodes booked",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 35,000-download show",
+      "scenarioDescription": "A show averages 35,000 downloads per episode. An advertiser books four mid-roll spots at a 25 CPM.",
+      "inputs": [
+        {
+          "name": "episodeDownloads",
+          "label": "Downloads per episode",
+          "sampleValue": "35,000",
+          "unit": ""
+        },
+        {
+          "name": "cpmRate",
+          "label": "CPM rate",
+          "sampleValue": "25",
+          "unit": ""
+        },
+        {
+          "name": "episodesPurchased",
+          "label": "Episodes booked",
+          "sampleValue": "4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Thousands of downloads",
+          "calculation": "35,000 ÷ 1,000",
+          "result": "35"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Cost per episode",
+          "calculation": "35 × 25",
+          "result": "875"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total campaign cost",
+          "calculation": "875 × 4",
+          "result": "3,500"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Impressions",
+          "calculation": "35,000 × 4",
+          "result": "140,000"
+        }
+      ],
+      "finalResult": {
+        "label": "Campaign cost",
+        "value": "3,500 for 140,000 impressions (875 per episode)"
+      },
+      "interpretation": "The advertiser pays 25 for every thousand listeners reached. Unique listeners are fewer than impressions because some people hear several episodes."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Podcast CPMs commonly range from about 15 to 50, with host-read mid-rolls at the higher end.",
+      "goodVsBadBenchmarks": "Compare CPM with cost per acquisition rather than CPM alone.",
+      "actionableGuidance": "Negotiate on performance and track results with unique codes or links."
+    },
+    "assumptionsAndLimitations": [
+      "Downloads are not the same as listens.",
+      "Does not model discounts or make-goods.",
+      "Placement type does not change this tool's price.",
+      "Impressions are not unique listeners."
+    ],
+    "faqs": [
+      {
+        "question": "How is podcast advertising priced?",
+        "directAnswer": "Usually by CPM, the cost per 1,000 downloads."
+      },
+      {
+        "question": "What is a typical podcast CPM?",
+        "directAnswer": "Often 15 to 50 depending on placement and audience."
+      },
+      {
+        "question": "How do I calculate cost per episode?",
+        "directAnswer": "Multiply downloads in thousands by the CPM."
+      },
+      {
+        "question": "Are downloads the same as listeners?",
+        "directAnswer": "No, downloads are not unique listeners."
+      },
+      {
+        "question": "Which slot is most valuable?",
+        "directAnswer": "Mid-roll typically costs the most."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "cost-per-click-cpc-calculator",
+      "cost-per-lead-cpl-calculator",
+      "influencer-marketing-roi-calculator",
+      "roas-calculator",
+      "social-media-engagement-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

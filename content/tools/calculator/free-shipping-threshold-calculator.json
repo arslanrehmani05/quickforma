@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "free-shipping-threshold-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_free-shipping-threshold-calculator",
+    "recordKey": "content/tools/calculator/free-shipping-threshold-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.884Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FreeShippingThresholdCalculator.tsx",
+        "fingerprintSha256": "69933163be7b480daaff37c79fc54cc048ea4b2a221a7fb960bed4eeb4d8a6cc",
+        "charCount": 4858,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "free-shipping-threshold-calculator",
+    "name": "Free Shipping Order Value Threshold Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_free-shipping-threshold-calculator",
+    "recordKey": "content/tools/calculator/free-shipping-threshold-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:inventory-fulfillment",
+    "pillar": "ecommerce",
+    "primaryTopic": "Setting a free shipping threshold above average order value and checking that the extra basket pays for the postage",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "free shipping threshold",
+      "average order value",
+      "AOV",
+      "basket lift",
+      "gross margin",
+      "shipping cost",
+      "ecommerce"
+    ],
+    "summaryDirectAnswer": "Enter your average order value, your shipping cost and your gross margin, and the calculator recommends a free shipping threshold about 25% above AOV, rounded up to the next 5, and checks whether the extra cart value covers the postage. With a 45 AOV, 6.50 shipping and a 50% margin the threshold is 60, which needs a 15 basket lift, adds 7.50 of gross profit and nets 1.00 after postage.",
+    "seo": {
+      "title": "Free Shipping Threshold Calculator | Basket Lift",
+      "description": "Find the right free shipping threshold from AOV, shipping cost and margin, and check the extra basket value covers postage. Free.",
+      "keywords": [
+        "free shipping threshold calculator",
+        "free shipping minimum",
+        "average order value shipping",
+        "basket lift calculator",
+        "ecommerce shipping strategy"
+      ],
+      "targetQueries": [
+        "how to set a free shipping threshold",
+        "what should my free shipping minimum be",
+        "is free shipping profitable"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce",
+      "bestFor": "Store owners setting or testing a free shipping minimum",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Recommended threshold, required cart lift, added gross profit, net lift profit"
+        },
+        {
+          "label": "Input",
+          "value": "Current AOV, shipping cost to you, gross margin %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sets a threshold 25% above AOV (rounded up to the nearest 5), then compares the gross profit on the extra spend with the shipping cost.",
+      "whoShouldUseIt": "Ecommerce owners, marketers and merchandisers.",
+      "whenToUseIt": "Launching free shipping, changing a threshold or analyzing margins.",
+      "whyItIsUseful": "A threshold that is too low gives away shipping; one that is too high is ignored. It should lift baskets enough to pay for postage."
+    },
+    "keyFeatures": [
+      {
+        "title": "Recommended threshold",
+        "description": "About 25% above AOV, rounded up.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Required basket lift",
+        "description": "How much more customers must add.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Profit check",
+        "description": "Extra gross profit minus the shipping cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your AOV",
+          "instruction": "Type your current average order value.",
+          "tip": "Use a recent period."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your shipping cost",
+          "instruction": "Type what shipping costs you per order.",
+          "tip": "Use the average carrier cost."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter your margin",
+          "instruction": "Type gross margin as a percentage.",
+          "tip": "Use product margin before shipping."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the recommendation",
+          "instruction": "Check that the added gross profit exceeds the shipping cost.",
+          "tip": "A negative result means the threshold needs a bigger lift."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Chooses a free shipping bar that encourages bigger baskets without losing money.",
+    "calculationMethodology": "Recommended threshold = AOV × 1.25 rounded up to the nearest 5. Basket lift = threshold − AOV. Added gross profit = basket lift × gross margin. Net lift profit = added gross profit − shipping cost.",
+    "formula": {
+      "equationText": "Threshold = ⌈1.25 × AOV ÷ 5⌉ × 5     Net = Lift × Margin − Shipping",
+      "latexExpression": "T = 5\\left\\lceil \\frac{1.25\\,AOV}{5}\\right\\rceil",
+      "variables": [
+        {
+          "symbol": "AOV",
+          "name": "Average order value",
+          "description": "Current average order",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Margin",
+          "description": "Gross margin",
+          "unit": "%"
+        },
+        {
+          "symbol": "s",
+          "name": "Shipping cost",
+          "description": "Cost per order",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 45 AOV store",
+      "scenarioDescription": "A store has a 45 AOV, pays 6.50 per shipment and has a 50% gross margin.",
+      "inputs": [
+        {
+          "name": "currentAov",
+          "label": "Current AOV",
+          "sampleValue": "45.00",
+          "unit": ""
+        },
+        {
+          "name": "shippingCostToMerchant",
+          "label": "Shipping cost",
+          "sampleValue": "6.50",
+          "unit": ""
+        },
+        {
+          "name": "grossMarginPct",
+          "label": "Gross margin",
+          "sampleValue": "50",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Threshold",
+          "calculation": "45 × 1.25 = 56.25, rounded up to the next 5",
+          "result": "60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Required lift",
+          "calculation": "60 − 45",
+          "result": "15"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Added gross profit",
+          "calculation": "15 × 50%",
+          "result": "7.50"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net lift profit",
+          "calculation": "7.50 − 6.50",
+          "result": "1.00"
+        }
+      ],
+      "finalResult": {
+        "label": "Free shipping threshold",
+        "value": "60 (net lift profit 1.00 per order)"
+      },
+      "interpretation": "Customers who add 15 to reach 60 generate 7.50 of gross profit, just covering 6.50 of postage. A 40% margin would make the offer a loss, so the threshold or shipping cost would need to change."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Common thresholds sit 15% to 30% above AOV.",
+      "goodVsBadBenchmarks": "Test thresholds and measure AOV and conversion before and after.",
+      "actionableGuidance": "Run an A/B test and watch both AOV and margin."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes customers add enough to reach the threshold.",
+      "Ignores conversion lift and repeat-purchase effects.",
+      "Uses a single average shipping cost.",
+      "Rounding is to the nearest 5."
+    ],
+    "faqs": [
+      {
+        "question": "How do you set a free shipping threshold?",
+        "directAnswer": "Start about 15% to 30% above your AOV and check the extra basket pays for shipping."
+      },
+      {
+        "question": "Is free shipping profitable?",
+        "directAnswer": "It can be if the extra spend covers the postage."
+      },
+      {
+        "question": "Why round to the nearest 5?",
+        "directAnswer": "Round numbers are easier for customers to remember."
+      },
+      {
+        "question": "What if the net is negative?",
+        "directAnswer": "Raise the threshold, cut shipping costs or add shipping to prices."
+      },
+      {
+        "question": "Should I test several thresholds?",
+        "directAnswer": "Yes, results vary by store."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "fulfillment-cost-per-order-calculator",
+      "ecommerce-conversion-rate-calculator",
+      "roas-calculator",
+      "order-cancellation-rate-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

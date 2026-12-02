@@ -1,0 +1,282 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "fulfillment-cost-per-order-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_fulfillment-cost-per-order-calculator",
+    "recordKey": "content/tools/calculator/fulfillment-cost-per-order-calculator.json",
+    "generatedAt": "2026-11-30T17:17:21.893Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FulfillmentCostPerOrderCalculator.tsx",
+        "fingerprintSha256": "384634f682f4f87e66a6a168dbc23ee2b0ab6a52c8185a9b3fb8755b4f850fb8",
+        "charCount": 6437,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "fulfillment-cost-per-order-calculator",
+    "name": "3PL Pick, Pack, Storage & Shipping Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_fulfillment-cost-per-order-calculator",
+    "recordKey": "content/tools/calculator/fulfillment-cost-per-order-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:inventory-fulfillment",
+    "pillar": "ecommerce",
+    "primaryTopic": "Total fulfillment cost per order: pick and pack, packaging, postage, storage and returns",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "fulfillment cost",
+      "pick and pack",
+      "3PL",
+      "postage",
+      "packaging",
+      "storage fee",
+      "returns allowance",
+      "cost per order"
+    ],
+    "summaryDirectAnswer": "Enter the pick and pack fee, packaging, postage, storage allocation, returns reserve and the order value, and the calculator returns the fulfillment cost per order and its share of the sale. With 2.75 pick and pack, 0.95 packaging, 5.80 postage, 0.45 storage and 0.60 returns the cost is 10.55 per order, 23.4% of a 45.00 sale.",
+    "seo": {
+      "title": "Fulfillment Cost Per Order Calculator | 3PL",
+      "description": "Add up pick and pack, packaging, postage, storage and returns to find your fulfillment cost per order and its share of price. Free.",
+      "keywords": [
+        "fulfillment cost per order",
+        "3PL cost calculator",
+        "order fulfillment cost",
+        "pick and pack cost",
+        "shipping cost per order"
+      ],
+      "targetQueries": [
+        "how to calculate fulfillment cost per order",
+        "average cost to fulfill an order",
+        "is my fulfillment cost too high"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce",
+      "bestFor": "Ecommerce sellers checking whether fulfillment eats their margin",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total fulfillment cost per order, cost as % of sale, postage share, handling share"
+        },
+        {
+          "label": "Input",
+          "value": "Pick and pack, packaging, postage, storage per order, returns per order, order value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sums every per-order fulfillment cost and compares the total with the order value.",
+      "whoShouldUseIt": "Ecommerce owners, operations managers and 3PL customers.",
+      "whenToUseIt": "Pricing products, comparing fulfillment providers or reviewing margins.",
+      "whyItIsUseful": "Fulfillment can take a large bite out of margin on low-priced orders."
+    },
+    "keyFeatures": [
+      {
+        "title": "All cost components",
+        "description": "Five per-order costs in one total.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Share of sale",
+        "description": "Fulfillment as a percentage of order value.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Postage vs handling",
+        "description": "See which part dominates.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter handling fees",
+          "instruction": "Type the pick and pack fee and packaging cost per order.",
+          "tip": "Take them from your 3PL invoice."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter postage and storage",
+          "instruction": "Type average carrier postage and storage per order.",
+          "tip": "Allocate pallet fees per order."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the returns reserve",
+          "instruction": "Type the average returns cost per order.",
+          "tip": "Spread total returns cost across orders."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the order value",
+          "instruction": "Type the average sale price.",
+          "tip": "The ratio shows how heavy fulfillment is."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Reveals the true cost of getting an order to the customer.",
+    "calculationMethodology": "Total fulfillment cost = pick and pack + packaging + postage + storage allocation + returns allowance. Cost ratio = total ÷ order value × 100. Postage share = postage ÷ total × 100 and handling share = 100 − postage share.",
+    "formula": {
+      "equationText": "Cost per order = Pick/pack + Packaging + Postage + Storage + Returns",
+      "latexExpression": "C = p + b + s + w + r",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Pick and pack",
+          "description": "Handling fee",
+          "unit": "currency"
+        },
+        {
+          "symbol": "s",
+          "name": "Postage",
+          "description": "Carrier cost",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Returns",
+          "description": "Returns allowance per order",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 45.00 order",
+      "scenarioDescription": "An order sells for 45.00. Pick and pack is 2.75, packaging 0.95, postage 5.80, storage 0.45 and returns 0.60.",
+      "inputs": [
+        {
+          "name": "pickPackFee",
+          "label": "Pick and pack",
+          "sampleValue": "2.75",
+          "unit": ""
+        },
+        {
+          "name": "boxPackagingCost",
+          "label": "Packaging",
+          "sampleValue": "0.95",
+          "unit": ""
+        },
+        {
+          "name": "carrierPostage",
+          "label": "Postage",
+          "sampleValue": "5.80",
+          "unit": ""
+        },
+        {
+          "name": "storageAllocationPerOrder",
+          "label": "Storage",
+          "sampleValue": "0.45",
+          "unit": ""
+        },
+        {
+          "name": "returnsCostPerOrder",
+          "label": "Returns",
+          "sampleValue": "0.60",
+          "unit": ""
+        },
+        {
+          "name": "orderSalePrice",
+          "label": "Order value",
+          "sampleValue": "45.00",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total fulfillment cost",
+          "calculation": "2.75 + 0.95 + 5.80 + 0.45 + 0.60",
+          "result": "10.55"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Share of the sale",
+          "calculation": "10.55 ÷ 45.00",
+          "result": "23.4%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Postage share",
+          "calculation": "5.80 ÷ 10.55",
+          "result": "55.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Handling share",
+          "calculation": "100% − 55.0%",
+          "result": "45.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Fulfillment cost per order",
+        "value": "10.55 (23.4% of the sale)"
+      },
+      "interpretation": "Fulfillment takes almost a quarter of the sale price, and postage is over half of it, so carrier negotiation and package sizing have the biggest effect."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many ecommerce businesses see fulfillment at 10% to 25% of order value depending on size and weight.",
+      "goodVsBadBenchmarks": "A ratio above 25% leaves little room for product costs and marketing.",
+      "actionableGuidance": "Negotiate postage rates, optimize packaging and raise the average order value."
+    },
+    "assumptionsAndLimitations": [
+      "Uses averages; heavy or oversized orders cost more.",
+      "Does not include payment processing fees.",
+      "Storage allocation is an estimate.",
+      "International orders have different costs."
+    ],
+    "faqs": [
+      {
+        "question": "What is included in fulfillment cost?",
+        "directAnswer": "Pick and pack, packaging, postage, storage and returns."
+      },
+      {
+        "question": "What is a good fulfillment cost ratio?",
+        "directAnswer": "Often below 15% to 20% of order value."
+      },
+      {
+        "question": "How can I lower it?",
+        "directAnswer": "Reduce package size, renegotiate carrier rates and increase AOV."
+      },
+      {
+        "question": "Should I include returns?",
+        "directAnswer": "Yes, they are a real per-order cost."
+      },
+      {
+        "question": "Is postage the biggest part?",
+        "directAnswer": "Usually yes, postage is typically the largest single component."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and platform."
+    ],
+    "relatedEntityIds": [
+      "free-shipping-threshold-calculator",
+      "amazon-fba-calculator",
+      "order-cancellation-rate-calculator",
+      "break-even-revenue-calculator",
+      "ecommerce-conversion-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

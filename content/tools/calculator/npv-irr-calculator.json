@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "npv-irr-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_npv-irr-calculator",
+    "recordKey": "content/tools/calculator/npv-irr-calculator.json",
+    "generatedAt": "2026-11-30T15:35:22.539Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NpvIrrCalculator.tsx",
+        "fingerprintSha256": "ac89a6e4e166e12ceed7638ad1cfffb8985952c664b1589fd4c0d41fd7929a62",
+        "charCount": 6625,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "npv-irr-calculator",
+    "name": "Net Present Value (NPV) & IRR Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_npv-irr-calculator",
+    "recordKey": "content/tools/calculator/npv-irr-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Net present value (NPV), internal rate of return (IRR) and profitability index of a five-year project",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "NPV",
+      "IRR",
+      "net present value",
+      "internal rate of return",
+      "discount rate",
+      "profitability index",
+      "hurdle rate",
+      "cash flows"
+    ],
+    "summaryDirectAnswer": "Enter an initial outlay, a discount rate and five years of cash inflows, and the calculator returns the NPV, the IRR and the profitability index. For a 100,000 outlay, a 10% rate and inflows of 30,000, 35,000, 40,000, 35,000 and 25,000 the NPV is 25,679 and the IRR is 19.72%.",
+    "seo": {
+      "title": "NPV & IRR Calculator | Capital Budgeting",
+      "description": "Calculate net present value, internal rate of return and profitability index for a project with up to five years of cash flows. Free.",
+      "keywords": [
+        "NPV calculator",
+        "IRR calculator",
+        "net present value",
+        "internal rate of return",
+        "profitability index"
+      ],
+      "targetQueries": [
+        "how to calculate NPV",
+        "how to calculate IRR",
+        "NPV vs IRR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Analysts, owners and students evaluating a project or investment",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "NPV, IRR, profitability index, total undiscounted inflows, decision"
+        },
+        {
+          "label": "Input",
+          "value": "Initial outlay, discount rate, five annual cash inflows"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Discounts each year's inflow to present value, subtracts the outlay for NPV, and searches for the rate at which NPV is zero for the IRR.",
+      "whoShouldUseIt": "Business owners, finance students and investment analysts.",
+      "whenToUseIt": "When deciding whether a project, purchase or expansion is worth the money.",
+      "whyItIsUseful": "NPV shows the value created in today's money and IRR the return earned, both accounting for timing."
+    },
+    "keyFeatures": [
+      {
+        "title": "NPV and IRR together",
+        "description": "Value created and return earned in one view.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Profitability index",
+        "description": "Present value of inflows per unit invested.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Five-year cash flows",
+        "description": "Enter uneven inflows year by year.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the outlay",
+          "instruction": "Type the initial investment.",
+          "tip": "Include all up-front costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the discount rate",
+          "instruction": "Type your required return or cost of capital.",
+          "tip": "Use a rate that reflects the project's risk."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the inflows",
+          "instruction": "Type net cash for each of the five years.",
+          "tip": "Use realistic, after-tax estimates."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare NPV and IRR",
+          "instruction": "Positive NPV and IRR above the discount rate suggest value.",
+          "tip": "Test pessimistic cash flows too."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Capital budgeting tools that tell you whether a project earns more than the return you require.",
+    "calculationMethodology": "NPV = −outlay + Σ CFₜ ÷ (1 + r)^t for t = 1 to 5. IRR is the rate that makes NPV zero, found by bisection search. Profitability index = (NPV + outlay) ÷ outlay.",
+    "formula": {
+      "equationText": "NPV = −I + Σ CFₜ ÷ (1 + r)^t     IRR: NPV = 0",
+      "latexExpression": "NPV = -I + \\sum_{t=1}^{5}\\frac{CF_t}{(1+r)^t}",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Initial outlay",
+          "description": "Up-front investment",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CFₜ",
+          "name": "Cash inflow",
+          "description": "Net cash in year t",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Discount rate",
+          "description": "Required return",
+          "unit": "per year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 100,000 project",
+      "scenarioDescription": "A project costs 100,000 and returns 30,000, 35,000, 40,000, 35,000 and 25,000 over five years. The discount rate is 10%.",
+      "inputs": [
+        {
+          "name": "outlay",
+          "label": "Initial outlay",
+          "sampleValue": "100,000",
+          "unit": ""
+        },
+        {
+          "name": "rate",
+          "label": "Discount rate",
+          "sampleValue": "10",
+          "unit": "%"
+        },
+        {
+          "name": "inflows",
+          "label": "Years 1 to 5",
+          "sampleValue": "30,000; 35,000; 40,000; 35,000; 25,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Present values",
+          "calculation": "30,000 ÷ 1.10, 35,000 ÷ 1.10², 40,000 ÷ 1.10³, 35,000 ÷ 1.10⁴, 25,000 ÷ 1.10⁵",
+          "result": "125,679.44"
+        },
+        {
+          "stepIndex": 2,
+          "label": "NPV",
+          "calculation": "125,679.44 − 100,000",
+          "result": "25,679.44"
+        },
+        {
+          "stepIndex": 3,
+          "label": "IRR",
+          "calculation": "rate at which NPV = 0",
+          "result": "19.72%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Profitability index",
+          "calculation": "125,679.44 ÷ 100,000",
+          "result": "1.26x"
+        }
+      ],
+      "finalResult": {
+        "label": "NPV and IRR",
+        "value": "NPV 25,679.44; IRR 19.72%; profitability index 1.26x"
+      },
+      "interpretation": "The project returns about 19.7% a year against a 10% requirement and adds about 25,679 of value in today's money."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A positive NPV means the project beats the discount rate. A profitability index above 1.0 is equivalent.",
+      "goodVsBadBenchmarks": "IRR above the discount rate and NPV above zero both signal acceptable projects; for mutually exclusive projects prefer the higher NPV.",
+      "actionableGuidance": "Run optimistic and pessimistic cash flows and different discount rates."
+    },
+    "assumptionsAndLimitations": [
+      "Limited to five annual cash flows.",
+      "IRR may not exist or may be ambiguous with changing signs.",
+      "Cash flows are estimates.",
+      "IRR assumes reinvestment at the IRR."
+    ],
+    "faqs": [
+      {
+        "question": "What is NPV?",
+        "directAnswer": "The present value of future cash flows minus the initial investment."
+      },
+      {
+        "question": "What is IRR?",
+        "directAnswer": "The discount rate at which NPV equals zero."
+      },
+      {
+        "question": "What is a good NPV?",
+        "directAnswer": "Any positive NPV means the project beats the required return."
+      },
+      {
+        "question": "What is the profitability index?",
+        "directAnswer": "Present value of inflows divided by the outlay."
+      },
+      {
+        "question": "NPV or IRR?",
+        "directAnswer": "NPV measures value created; IRR measures percentage return. Use both."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "payback-period-calculator",
+      "wacc-calculator",
+      "roi-calculator",
+      "real-estate-irr-calculator",
+      "capital-budgeting-payback-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

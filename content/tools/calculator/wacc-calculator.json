@@ -1,0 +1,286 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "wacc-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_wacc-calculator",
+    "recordKey": "content/tools/calculator/wacc-calculator.json",
+    "generatedAt": "2026-11-30T15:35:22.537Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WaccCalculator.tsx",
+        "fingerprintSha256": "9358d050784d123829d559d87e1d9e32b22589fc1e29b251aec60a066c26d950",
+        "charCount": 4880,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "wacc-calculator",
+    "name": "Weighted Average Cost of Capital (WACC) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_wacc-calculator",
+    "recordKey": "content/tools/calculator/wacc-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Weighted average cost of capital (WACC) from equity, debt, their costs and the tax rate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "WACC",
+      "cost of equity",
+      "cost of debt",
+      "capital structure",
+      "tax shield",
+      "CAPM",
+      "discount rate"
+    ],
+    "summaryDirectAnswer": "Enter the market values of equity and debt, the cost of equity, the pre-tax cost of debt and the tax rate, and the calculator returns the WACC. With 6,000,000 of equity at 10.5%, 4,000,000 of debt at 6% and a 21% tax rate, WACC is 8.20%.",
+    "seo": {
+      "title": "WACC Calculator | Weighted Average Cost of Capital",
+      "description": "Calculate WACC from equity and debt values, cost of equity, cost of debt and tax rate. Use it as a hurdle rate for projects.",
+      "keywords": [
+        "WACC calculator",
+        "weighted average cost of capital",
+        "WACC formula",
+        "cost of capital",
+        "hurdle rate"
+      ],
+      "targetQueries": [
+        "how to calculate WACC",
+        "WACC formula example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Analysts and students building DCF models or setting hurdle rates",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "WACC, equity and debt weights, after-tax cost of debt, total capital"
+        },
+        {
+          "label": "Input",
+          "value": "Market value of equity and debt, cost of equity, pre-tax cost of debt, tax rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Weights the cost of equity and the after-tax cost of debt by their share of total capital.",
+      "whoShouldUseIt": "Finance students, analysts, CFOs and investors valuing a business.",
+      "whenToUseIt": "When discounting cash flows or setting the minimum return a project must earn.",
+      "whyItIsUseful": "WACC is the blended price of funding a company and the standard discount rate in valuation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Weights computed for you",
+        "description": "Equity and debt shares of total capital.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Tax shield included",
+        "description": "Debt cost is reduced by the tax rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Clear breakdown",
+        "description": "See each component of the blend.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter capital values",
+          "instruction": "Type market values of equity and debt.",
+          "tip": "Use market, not book, values where possible."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the costs",
+          "instruction": "Type the cost of equity (for example from CAPM) and the pre-tax cost of debt.",
+          "tip": "Cost of debt is the current borrowing rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the tax rate",
+          "instruction": "Type the marginal corporate tax rate.",
+          "tip": "Interest is tax-deductible, lowering debt cost."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read WACC",
+          "instruction": "Use it as the discount rate for similar-risk projects.",
+          "tip": "Re-run it when your capital structure changes."
+        }
+      ]
+    },
+    "purposeAndUseCases": "WACC is the average return a company must earn to satisfy its investors and lenders.",
+    "calculationMethodology": "Total capital V = E + D. Weights are E ÷ V and D ÷ V. After-tax cost of debt = cost of debt × (1 − tax rate). WACC = (E ÷ V) × cost of equity + (D ÷ V) × after-tax cost of debt.",
+    "formula": {
+      "equationText": "WACC = (E ÷ V) × Re + (D ÷ V) × Rd × (1 − T)",
+      "latexExpression": "WACC = \\frac{E}{V}R_e + \\frac{D}{V}R_d(1-T)",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Equity value",
+          "description": "Market value of equity",
+          "unit": "currency"
+        },
+        {
+          "symbol": "D",
+          "name": "Debt value",
+          "description": "Market value of debt",
+          "unit": "currency"
+        },
+        {
+          "symbol": "Re",
+          "name": "Cost of equity",
+          "description": "Required equity return",
+          "unit": "%"
+        },
+        {
+          "symbol": "Rd",
+          "name": "Cost of debt",
+          "description": "Pre-tax borrowing rate",
+          "unit": "%"
+        },
+        {
+          "symbol": "T",
+          "name": "Tax rate",
+          "description": "Corporate tax rate",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "60% equity, 40% debt",
+      "scenarioDescription": "A company has 6,000,000 of equity costing 10.5% and 4,000,000 of debt costing 6%, with a 21% tax rate.",
+      "inputs": [
+        {
+          "name": "equity",
+          "label": "Equity value",
+          "sampleValue": "6,000,000",
+          "unit": ""
+        },
+        {
+          "name": "debt",
+          "label": "Debt value",
+          "sampleValue": "4,000,000",
+          "unit": ""
+        },
+        {
+          "name": "re",
+          "label": "Cost of equity",
+          "sampleValue": "10.5",
+          "unit": "%"
+        },
+        {
+          "name": "rd",
+          "label": "Pre-tax cost of debt",
+          "sampleValue": "6.0",
+          "unit": "%"
+        },
+        {
+          "name": "tax",
+          "label": "Tax rate",
+          "sampleValue": "21",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Weights",
+          "calculation": "6M ÷ 10M and 4M ÷ 10M",
+          "result": "60% equity; 40% debt"
+        },
+        {
+          "stepIndex": 2,
+          "label": "After-tax cost of debt",
+          "calculation": "6.0% × (1 − 0.21)",
+          "result": "4.74%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Weighted equity",
+          "calculation": "0.60 × 10.5%",
+          "result": "6.30%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "WACC",
+          "calculation": "6.30% + 0.40 × 4.74%",
+          "result": "8.20%"
+        }
+      ],
+      "finalResult": {
+        "label": "WACC",
+        "value": "8.20%"
+      },
+      "interpretation": "Projects of similar risk should earn at least 8.2% to create value. Debt is cheaper than equity, so adding sensible debt lowers WACC, but too much raises risk and the cost of equity."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "WACC differs by industry and risk; many established companies fall between 6% and 12%.",
+      "goodVsBadBenchmarks": "A project IRR above WACC is expected to create value.",
+      "actionableGuidance": "Use a consistent method for cost of equity and update inputs when markets change."
+    },
+    "assumptionsAndLimitations": [
+      "Cost of equity is an estimate and drives the result.",
+      "Weights should use market values.",
+      "Constant tax rate and capital structure are assumed.",
+      "It does not include preferred stock."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate WACC?",
+        "directAnswer": "Weight the cost of equity and after-tax cost of debt by their shares of total capital."
+      },
+      {
+        "question": "Why is debt cost reduced by tax?",
+        "directAnswer": "Interest is tax-deductible, creating a tax shield."
+      },
+      {
+        "question": "How do I find the cost of equity?",
+        "directAnswer": "Commonly CAPM: risk-free rate plus beta times the equity risk premium."
+      },
+      {
+        "question": "Should I use book or market values?",
+        "directAnswer": "Market values where available."
+      },
+      {
+        "question": "What is WACC used for?",
+        "directAnswer": "As the discount rate in DCF valuation and as a hurdle rate."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "npv-irr-calculator",
+      "payback-period-calculator",
+      "economic-value-added-calculator",
+      "business-valuation-calculator",
+      "roce-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

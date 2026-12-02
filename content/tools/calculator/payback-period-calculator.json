@@ -1,0 +1,261 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "payback-period-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_payback-period-calculator",
+    "recordKey": "content/tools/calculator/payback-period-calculator.json",
+    "generatedAt": "2026-11-30T15:35:22.531Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PaybackPeriodCalculator.tsx",
+        "fingerprintSha256": "b24d058e7164187d49eff5ec777e79fa98f5252d91634ea00970413d0cd6c58b",
+        "charCount": 4329,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "payback-period-calculator",
+    "name": "Discounted Payback Period Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_payback-period-calculator",
+    "recordKey": "content/tools/calculator/payback-period-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Simple and discounted payback period of an investment",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "payback period",
+      "discounted payback",
+      "initial outlay",
+      "cash inflow",
+      "discount rate",
+      "capital recovery",
+      "cost of capital"
+    ],
+    "summaryDirectAnswer": "Enter the initial investment, the annual net cash inflow and a discount rate, and the calculator returns the simple and discounted payback periods. An investment of 100,000 returning 32,000 a year pays back in 3.12 years simply and 3.75 years when discounted at 8%.",
+    "seo": {
+      "title": "Payback Period Calculator | Simple & Discounted",
+      "description": "Calculate how many years it takes to recover an investment, with simple and discounted payback and annual return. Free and private.",
+      "keywords": [
+        "payback period calculator",
+        "discounted payback period",
+        "payback period formula",
+        "investment payback"
+      ],
+      "targetQueries": [
+        "how to calculate payback period",
+        "discounted payback period formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Owners and analysts comparing how quickly projects recover their cost",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Simple payback, discounted payback, annual return on capital"
+        },
+        {
+          "label": "Input",
+          "value": "Initial investment, annual net cash inflow, discount rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the investment by the annual cash inflow for simple payback, and discounts each year's inflow to find when the present value recovers the cost.",
+      "whoShouldUseIt": "Business owners, finance students and anyone evaluating equipment, software or property purchases.",
+      "whenToUseIt": "When comparing projects or deciding whether a purchase recovers its cost quickly enough.",
+      "whyItIsUseful": "It shows liquidity risk: how long money is tied up before it comes back."
+    },
+    "keyFeatures": [
+      {
+        "title": "Simple and discounted",
+        "description": "Both measures side by side.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annual return on capital",
+        "description": "Annual inflow as a percentage of the outlay.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Interpolated years",
+        "description": "Fractions of a year, not just whole years.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the outlay",
+          "instruction": "Type the initial investment.",
+          "tip": "Include installation and setup."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter annual inflow",
+          "instruction": "Type the net cash the investment produces each year.",
+          "tip": "Use net cash, after operating costs."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set the discount rate",
+          "instruction": "Enter your cost of capital.",
+          "tip": "Higher rates lengthen discounted payback."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare the two periods",
+          "instruction": "Read simple and discounted payback.",
+          "tip": "Prefer the discounted figure when timing matters."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Payback shows how soon an investment returns its cost, a practical risk measure alongside NPV.",
+    "calculationMethodology": "Simple payback = initial investment ÷ annual cash flow. Discounted payback adds the present value of each year's cash flow, PV = CF ÷ (1 + r)^year, until the total reaches the investment, interpolating within the final year.",
+    "formula": {
+      "equationText": "Simple payback = Investment ÷ Annual cash flow",
+      "latexExpression": "\\text{Payback} = \\frac{I}{CF}",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Initial investment",
+          "description": "Up-front cost",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CF",
+          "name": "Annual cash flow",
+          "description": "Net inflow per year",
+          "unit": "currency per year"
+        },
+        {
+          "symbol": "r",
+          "name": "Discount rate",
+          "description": "Cost of capital",
+          "unit": "per year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "100,000 returning 32,000 a year",
+      "scenarioDescription": "A project costs 100,000, returns 32,000 a year and has an 8% cost of capital.",
+      "inputs": [
+        {
+          "name": "investment",
+          "label": "Initial outlay",
+          "sampleValue": "100,000",
+          "unit": ""
+        },
+        {
+          "name": "cashFlow",
+          "label": "Annual net inflow",
+          "sampleValue": "32,000",
+          "unit": ""
+        },
+        {
+          "name": "rate",
+          "label": "Discount rate",
+          "sampleValue": "8",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Simple payback",
+          "calculation": "100,000 ÷ 32,000",
+          "result": "3.125 years"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual return on capital",
+          "calculation": "32,000 ÷ 100,000",
+          "result": "32.0% a year"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Present value of year 1",
+          "calculation": "32,000 ÷ 1.08",
+          "result": "29,629.63"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Discounted payback",
+          "calculation": "add discounted inflows until they reach 100,000",
+          "result": "3.75 years"
+        }
+      ],
+      "finalResult": {
+        "label": "Payback period",
+        "value": "Simple 3.12 years; discounted 3.75 years"
+      },
+      "interpretation": "Discounting pushes recovery out by about half a year because later cash is worth less. A project that only pays back on a simple basis may not truly recover its cost of capital as quickly."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Acceptable payback depends on the industry: software and marketing projects may need under two years, infrastructure far longer.",
+      "goodVsBadBenchmarks": "Shorter is better, but payback ignores cash after the recovery date, so a fast payback is not proof of a good project.",
+      "actionableGuidance": "Use payback as a screen and confirm with NPV or IRR."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes equal cash flows each year.",
+      "Ignores cash flows after the payback date.",
+      "Discounted payback is capped at 50 years.",
+      "Taxes and inflation are not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate payback period?",
+        "directAnswer": "Divide the initial investment by the annual cash inflow."
+      },
+      {
+        "question": "What is discounted payback?",
+        "directAnswer": "The time for the present value of inflows to equal the investment."
+      },
+      {
+        "question": "Is a shorter payback always better?",
+        "directAnswer": "Not always; it ignores profits after payback."
+      },
+      {
+        "question": "What discount rate should I use?",
+        "directAnswer": "Your cost of capital or a required return."
+      },
+      {
+        "question": "Why is discounted payback longer?",
+        "directAnswer": "Future cash is discounted so it takes longer to recover the cost."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "npv-irr-calculator",
+      "capital-budgeting-payback-calculator",
+      "roi-calculator",
+      "wacc-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

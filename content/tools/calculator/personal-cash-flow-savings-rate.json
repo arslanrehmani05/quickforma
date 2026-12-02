@@ -1,0 +1,279 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "personal-cash-flow-savings-rate",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_personal-cash-flow-savings-rate",
+    "recordKey": "content/tools/calculator/personal-cash-flow-savings-rate.json",
+    "generatedAt": "2026-11-30T15:35:22.525Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PersonalCashFlowSavingsRateCalculator.tsx",
+        "fingerprintSha256": "c9bcf3b31d8613d842669535cb9378eb56c00b15dccd96b04325db8111380c56",
+        "charCount": 5736,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "personal-cash-flow-savings-rate",
+    "name": "Monthly Household Savings Rate & Surplus Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_personal-cash-flow-savings-rate",
+    "recordKey": "content/tools/calculator/personal-cash-flow-savings-rate.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Monthly cash flow, net surplus and savings rate from income and main expense categories",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cash flow",
+      "savings rate",
+      "net surplus",
+      "take-home income",
+      "housing ratio",
+      "debt burden",
+      "monthly expenses"
+    ],
+    "summaryDirectAnswer": "Enter your monthly take-home income and your main expenses, and the calculator shows your net surplus, savings rate, housing and debt ratios and the annual amount saved. With 7,500 income and 5,650 of expenses the surplus is 1,850 a month, a savings rate of 24.7%.",
+    "seo": {
+      "title": "Savings Rate Calculator | Monthly Cash Flow",
+      "description": "Work out your monthly surplus and savings rate from income and expenses, with housing and debt ratios and annual savings. Free.",
+      "keywords": [
+        "savings rate calculator",
+        "cash flow calculator",
+        "monthly surplus calculator",
+        "how to calculate savings rate"
+      ],
+      "targetQueries": [
+        "how to calculate my savings rate",
+        "what is a good savings rate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Personal finance",
+      "bestFor": "Households checking how much of their income they actually keep",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Net surplus, savings rate, annual surplus, housing and debt ratios, total expenses"
+        },
+        {
+          "label": "Input",
+          "value": "Take-home income, housing, groceries, transport, utilities, lifestyle, debt payments"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts your monthly expenses from take-home income and expresses the surplus as a percentage of income, with the share of income going to housing and debt.",
+      "whoShouldUseIt": "Anyone budgeting, tracking progress toward financial independence or reviewing spending.",
+      "whenToUseIt": "Monthly or quarterly, or before changing housing or taking on debt.",
+      "whyItIsUseful": "Your savings rate is the strongest single predictor of how fast you build wealth."
+    },
+    "keyFeatures": [
+      {
+        "title": "Savings rate",
+        "description": "Surplus as a percentage of take-home income.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Housing and debt ratios",
+        "description": "The share of income going to housing and debt payments.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annual figure",
+        "description": "The surplus over a full year.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter income",
+          "instruction": "Type monthly take-home pay after tax.",
+          "tip": "Use an average if pay varies."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter expenses",
+          "instruction": "Fill in housing, groceries, transport, utilities, lifestyle and debt.",
+          "tip": "Check statements instead of guessing."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the surplus",
+          "instruction": "Net surplus and savings rate are shown.",
+          "tip": "A negative surplus means spending exceeds income."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check ratios",
+          "instruction": "Compare the housing and debt ratios with guidelines.",
+          "tip": "Aim to lower the largest category first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how much of your income remains after spending and highlights which categories take the largest share.",
+    "calculationMethodology": "Total expenses = sum of the six categories. Net surplus = income − expenses. Savings rate = surplus ÷ income × 100. Annual surplus = monthly surplus × 12. Housing ratio = housing ÷ income and debt burden = debt payments ÷ income.",
+    "formula": {
+      "equationText": "Savings rate = (Income − Expenses) ÷ Income × 100",
+      "latexExpression": "\\text{Savings rate} = \\frac{I - E}{I} \\times 100",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Income",
+          "description": "Monthly take-home pay",
+          "unit": "currency per month"
+        },
+        {
+          "symbol": "E",
+          "name": "Expenses",
+          "description": "Total monthly spending",
+          "unit": "currency per month"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 7,500 a month household",
+      "scenarioDescription": "A household takes home 7,500 a month and spends 2,400 on housing, 850 on groceries, 650 on transport, 350 on utilities, 950 on lifestyle and 450 on debt.",
+      "inputs": [
+        {
+          "name": "income",
+          "label": "Take-home income",
+          "sampleValue": "7,500",
+          "unit": "per month"
+        },
+        {
+          "name": "housing",
+          "label": "Housing",
+          "sampleValue": "2,400",
+          "unit": ""
+        },
+        {
+          "name": "groceries",
+          "label": "Groceries",
+          "sampleValue": "850",
+          "unit": ""
+        },
+        {
+          "name": "transport",
+          "label": "Transport",
+          "sampleValue": "650",
+          "unit": ""
+        },
+        {
+          "name": "utilities",
+          "label": "Utilities",
+          "sampleValue": "350",
+          "unit": ""
+        },
+        {
+          "name": "lifestyle",
+          "label": "Lifestyle",
+          "sampleValue": "950",
+          "unit": ""
+        },
+        {
+          "name": "debt",
+          "label": "Debt payments",
+          "sampleValue": "450",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total expenses",
+          "calculation": "2,400 + 850 + 650 + 350 + 950 + 450",
+          "result": "5,650"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net surplus",
+          "calculation": "7,500 − 5,650",
+          "result": "1,850 per month"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Savings rate",
+          "calculation": "1,850 ÷ 7,500",
+          "result": "24.7%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Annual surplus and ratios",
+          "calculation": "1,850 × 12; housing 2,400 ÷ 7,500; debt 450 ÷ 7,500",
+          "result": "22,200; housing 32.0%; debt 6.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Savings rate",
+        "value": "24.7% (surplus 1,850 a month, 22,200 a year)"
+      },
+      "interpretation": "The household saves about a quarter of its income, above the common 20% goal. Housing is under the usual 30% to 35% of income guideline."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many guides suggest saving at least 15% to 20% of income. Higher rates speed up goals such as early retirement.",
+      "goodVsBadBenchmarks": "Housing above about 35% of take-home income and debt payments above 15% leave little room to save.",
+      "actionableGuidance": "Direct the surplus to goals on payday so that it is saved before it is spent."
+    },
+    "assumptionsAndLimitations": [
+      "Only the six listed categories are counted; other expenses must be added to one of them.",
+      "Irregular annual costs should be averaged into monthly amounts.",
+      "It uses take-home income, not gross.",
+      "Savings rate here is surplus, which may include unplanned cash."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate my savings rate?",
+        "directAnswer": "Subtract expenses from take-home income and divide by income. 1,850 ÷ 7,500 = 24.7%."
+      },
+      {
+        "question": "What is a good savings rate?",
+        "directAnswer": "Many suggest 15% to 20% or more, depending on goals."
+      },
+      {
+        "question": "Should I use gross or net income?",
+        "directAnswer": "Net income, which is what you actually spend and save from."
+      },
+      {
+        "question": "What counts as debt payments?",
+        "directAnswer": "Loan and card payments such as student loans and car loans, usually excluding mortgage if counted under housing."
+      },
+      {
+        "question": "Why is my surplus negative?",
+        "directAnswer": "Your spending exceeds income; review the largest categories."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "budget-50-30-20-calculator",
+      "emergency-fund-calculator",
+      "net-worth-calculator",
+      "simple-savings-goal-calculator",
+      "fire-financial-independence-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

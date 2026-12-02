@@ -1,0 +1,274 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "retirement-nest-egg-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_retirement-nest-egg-calculator",
+    "recordKey": "content/tools/calculator/retirement-nest-egg-calculator.json",
+    "generatedAt": "2026-11-30T15:35:22.522Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RetirementNestEggCalculator.tsx",
+        "fingerprintSha256": "05e988133d725f9041182fbd020fcbebbf102211688b727e2fd69fb3a4e4e023",
+        "charCount": 6556,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "retirement-nest-egg-calculator",
+    "name": "401k / IRA Compound Growth & Safe Withdrawal",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_retirement-nest-egg-calculator",
+    "recordKey": "content/tools/calculator/retirement-nest-egg-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Projected retirement savings at a target age and the monthly income a safe withdrawal rate could provide",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "nest egg",
+      "retirement savings",
+      "safe withdrawal rate",
+      "4% rule",
+      "inflation-adjusted",
+      "compound growth",
+      "monthly contribution"
+    ],
+    "summaryDirectAnswer": "Enter your age, retirement age, savings, monthly contribution, expected return, inflation and withdrawal rate, and the calculator projects your nest egg and the income it could support. Saving 1,000 a month from age 32 to 65 at 7.5% grows 65,000 to about 2,492,872, or 1,103,602 in today's money.",
+    "seo": {
+      "title": "Retirement Nest Egg Calculator | 4% Rule Income",
+      "description": "Project your retirement savings by age 65 and the monthly income a 4% safe withdrawal could give, in future and today's money. Free.",
+      "keywords": [
+        "retirement calculator",
+        "nest egg calculator",
+        "4% rule calculator",
+        "how much will I have at retirement",
+        "retirement savings projection"
+      ],
+      "targetQueries": [
+        "how much will my savings be worth at retirement",
+        "how much can I withdraw in retirement"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retirement",
+      "bestFor": "Savers estimating whether they are on track for retirement",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Nominal and inflation-adjusted nest egg, monthly safe income, years to accumulate"
+        },
+        {
+          "label": "Input",
+          "value": "Ages, savings, monthly contribution, return, inflation, withdrawal rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compounds your current savings and monthly contributions to the retirement age, adjusts the result for inflation and applies a withdrawal rate to estimate monthly income.",
+      "whoShouldUseIt": "Workers in their 20s to 50s checking their retirement plan.",
+      "whenToUseIt": "Annually, after a pay change, or when choosing how much to contribute.",
+      "whyItIsUseful": "It shows the effect of time, contributions and return on the final amount, and what the money could pay out."
+    },
+    "keyFeatures": [
+      {
+        "title": "Future and today's money",
+        "description": "The nest egg is shown before and after inflation.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Safe withdrawal income",
+        "description": "Monthly income from the withdrawal rate you choose.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Years to accumulate",
+        "description": "The length of the saving period.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your ages",
+          "instruction": "Type your current age and target retirement age.",
+          "tip": "More years saved has a large effect."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter savings and contributions",
+          "instruction": "Type your current balance and monthly contribution.",
+          "tip": "Include employer matches."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set return and inflation",
+          "instruction": "Enter a long-term return and inflation rate.",
+          "tip": "Use cautious return assumptions."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the projection",
+          "instruction": "Compare the nest egg and monthly income with your target spending.",
+          "tip": "Try several return rates."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the size of a retirement fund and the income it could provide, to test whether a saving plan is enough.",
+    "calculationMethodology": "Months = (retirement age − current age) × 12 and monthly rate = return ÷ 12. Future value = savings × (1 + r)^n + contribution × ((1 + r)^n − 1) ÷ r. Real value = future value ÷ (1 + inflation)^years. Annual income = nest egg × withdrawal rate; monthly = ÷ 12.",
+    "formula": {
+      "equationText": "FV = S(1 + r)^n + C × ((1 + r)^n − 1) ÷ r",
+      "latexExpression": "FV = S(1+r)^n + C\\,\\frac{(1+r)^n - 1}{r}",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Current savings",
+          "description": "Balance today",
+          "unit": "currency"
+        },
+        {
+          "symbol": "C",
+          "name": "Monthly contribution",
+          "description": "Amount added each month",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly return",
+          "description": "Annual return ÷ 12",
+          "unit": "per month"
+        },
+        {
+          "symbol": "n",
+          "name": "Months",
+          "description": "Years to retirement × 12",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Age 32 to 65",
+      "scenarioDescription": "A 32-year-old has 65,000 saved, adds 1,000 a month, expects 7.5% a year and 2.5% inflation, and plans a 4% withdrawal rate.",
+      "inputs": [
+        {
+          "name": "age",
+          "label": "Current age / retirement age",
+          "sampleValue": "32 / 65",
+          "unit": "years"
+        },
+        {
+          "name": "savings",
+          "label": "Current savings",
+          "sampleValue": "65,000",
+          "unit": ""
+        },
+        {
+          "name": "contribution",
+          "label": "Monthly contribution",
+          "sampleValue": "1,000",
+          "unit": ""
+        },
+        {
+          "name": "return",
+          "label": "Return / inflation / withdrawal",
+          "sampleValue": "7.5% / 2.5% / 4%",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Years and months",
+          "calculation": "65 − 32 = 33 years",
+          "result": "396 months"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Nest egg",
+          "calculation": "savings and contributions compounded at 0.625% a month",
+          "result": "2,492,872"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Today's money",
+          "calculation": "2,492,872 ÷ 1.025^33",
+          "result": "1,103,602"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly income at 4%",
+          "calculation": "2,492,872 × 4% ÷ 12 and 1,103,602 × 4% ÷ 12",
+          "result": "8,310 nominal; 3,679 in today's money"
+        }
+      ],
+      "finalResult": {
+        "label": "Projected nest egg",
+        "value": "2,492,872 (1,103,602 in today's money); about 3,679 a month in today's money"
+      },
+      "interpretation": "Most of the final amount comes from growth, not deposits, which is why starting early matters. Compare the income in today's money with the monthly spending you expect in retirement."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Long-run stock returns have varied widely by period. Planners often test several return rates, including lower ones.",
+      "goodVsBadBenchmarks": "A common rule of thumb is a withdrawal rate near 4% of the starting balance, but the right rate depends on retirement length and market conditions.",
+      "actionableGuidance": "Test conservative returns, raise contributions as pay grows, and add Social Security or pensions separately."
+    },
+    "assumptionsAndLimitations": [
+      "Returns are assumed constant; real returns vary and can be negative.",
+      "Taxes, fees and Social Security are not included.",
+      "Contributions stay level and do not rise with inflation.",
+      "The 4% rule is a guideline, not a guarantee."
+    ],
+    "faqs": [
+      {
+        "question": "How much will I have at retirement?",
+        "directAnswer": "Enter your savings, contributions, return and years. The projection is an estimate, not a forecast."
+      },
+      {
+        "question": "What is the 4% rule?",
+        "directAnswer": "A guideline that withdrawing about 4% of the starting portfolio in the first year, adjusted for inflation after, has historically lasted about 30 years."
+      },
+      {
+        "question": "Why show inflation-adjusted values?",
+        "directAnswer": "A dollar in 33 years buys less than today, so today's-money figures are easier to compare with current spending."
+      },
+      {
+        "question": "What return should I assume?",
+        "directAnswer": "Use a cautious long-term figure and test lower rates, since future returns are uncertain."
+      },
+      {
+        "question": "Does it include employer match?",
+        "directAnswer": "Add the match to your monthly contribution."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "roth-ira-growth-calculator",
+      "fire-financial-independence-calculator",
+      "inflation-purchasing-power-calculator",
+      "compound-annual-growth-rate-cagr",
+      "401k-employer-match-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

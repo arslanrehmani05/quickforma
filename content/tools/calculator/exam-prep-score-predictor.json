@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "exam-prep-score-predictor",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_exam-prep-score-predictor",
+    "recordKey": "content/tools/calculator/exam-prep-score-predictor.json",
+    "generatedAt": "2026-12-02T04:15:04.087Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ExamPrepScorePredictor.tsx",
+        "fingerprintSha256": "22f8edd9fd40bf6020fdc7ff1f838ab9ee06ffacade636d3a9654ab25901fcf1",
+        "charCount": 4245,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "exam-prep-score-predictor",
+    "name": "Mock Test Score to Final Exam Grade Predictor",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_exam-prep-score-predictor",
+    "recordKey": "content/tools/calculator/exam-prep-score-predictor.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "The final exam score needed to reach a target course grade, from your current grade, the weight completed and the final's weight",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "final exam score needed",
+      "target grade",
+      "weighted grade",
+      "final exam weight",
+      "grade calculator",
+      "course grade",
+      "feasibility"
+    ],
+    "summaryDirectAnswer": "Enter your current grade, the share of the course already graded, the final exam's weight and your target grade, and the predictor returns the score you need on the final and whether it is achievable. With 86.5% earned on 75% of the course and a 25% final, a 90% target would need 100.5%, which is out of reach, while an 88% target needs 92.5%.",
+    "seo": {
+      "title": "Final Exam Score Needed Calculator | Predictor",
+      "description": "Find the score you need on your final exam to reach a target course grade, and check if the goal is achievable. Free.",
+      "keywords": [
+        "final exam score needed",
+        "final grade calculator",
+        "what do I need on my final",
+        "exam score predictor",
+        "target grade calculator"
+      ],
+      "targetQueries": [
+        "what do I need on the final to get an A",
+        "how much is my final worth",
+        "can I still get a 90"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Grades",
+      "bestFor": "Students deciding how much to prepare for a final exam",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Accumulated points, points needed, required final score, feasibility"
+        },
+        {
+          "label": "Input",
+          "value": "Current grade %, completed weight %, final exam weight %, target grade %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the points you have, the points you still need and the final score that supplies them.",
+      "whoShouldUseIt": "High school and college students.",
+      "whenToUseIt": "Before a final exam, when deciding how much to study.",
+      "whyItIsUseful": "Knowing the score you need turns a vague worry into a concrete target."
+    },
+    "keyFeatures": [
+      {
+        "title": "Required final score",
+        "description": "The percentage needed on the exam.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Feasibility check",
+        "description": "Flags when the target is above 100%.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Accumulated points",
+        "description": "Points already earned toward the grade.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your current grade",
+          "instruction": "Type your current weighted grade as a percentage.",
+          "tip": "From your gradebook."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the completed weight",
+          "instruction": "Type the share of the course already graded.",
+          "tip": "Usually 100 minus the final's weight."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the final weight and target",
+          "instruction": "Type the final exam weight and your target grade.",
+          "tip": "Use the syllabus weights."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the required score",
+          "instruction": "Check whether it is 100% or less.",
+          "tip": "If not, adjust your goal."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the final exam score needed for a goal.",
+    "calculationMethodology": "Points earned = current grade × (completed weight ÷ 100). Points needed = target − points earned. Required final score = points needed ÷ (final weight ÷ 100). Achievable if the required score is at most 100%; already secured if it is 0 or below.",
+    "formula": {
+      "equationText": "Required final = (Target − Current × Completed weight) ÷ Final weight",
+      "latexExpression": "F=\\frac{T-G\\,w_c}{w_f}",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": "Current grade",
+          "description": "Percent",
+          "unit": "%"
+        },
+        {
+          "symbol": "wc",
+          "name": "Completed weight",
+          "description": "Share graded",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "wf",
+          "name": "Final weight",
+          "description": "Share of final",
+          "unit": "decimal"
+        },
+        {
+          "symbol": "T",
+          "name": "Target",
+          "description": "Goal grade",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Aiming for 90%",
+      "scenarioDescription": "A student has 86.5% on the 75% of the course already graded. The final is worth 25%, and the target is 90%.",
+      "inputs": [
+        {
+          "name": "currentWeightedGrade",
+          "label": "Current grade",
+          "sampleValue": "86.5",
+          "unit": "%"
+        },
+        {
+          "name": "currentCompletedWeight",
+          "label": "Completed weight",
+          "sampleValue": "75",
+          "unit": "%"
+        },
+        {
+          "name": "finalExamWeight",
+          "label": "Final exam weight",
+          "sampleValue": "25",
+          "unit": "%"
+        },
+        {
+          "name": "targetGoalGrade",
+          "label": "Target grade",
+          "sampleValue": "90",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Points earned so far",
+          "calculation": "86.5 × 0.75",
+          "result": "64.875"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Points needed from the final",
+          "calculation": "90 − 64.875",
+          "result": "25.125"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Required final score",
+          "calculation": "25.125 ÷ 0.25",
+          "result": "100.5%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Feasibility",
+          "calculation": "100.5 > 100",
+          "result": "Not achievable"
+        }
+      ],
+      "finalResult": {
+        "label": "Required final score",
+        "value": "100.5% (not achievable; maximum possible grade 89.875%)"
+      },
+      "interpretation": "Even a perfect final would leave the grade at 89.875%. For an 88% target the required score is (88 − 64.875) ÷ 0.25 = 92.5%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A required score above 100% means the target is out of reach.",
+      "goodVsBadBenchmarks": "Consider extra credit or a different target.",
+      "actionableGuidance": "Set a target that the remaining weight can deliver."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes weights add to 100%.",
+      "No curves or dropped scores.",
+      "Ignores rounding rules for letter grades.",
+      "One final exam."
+    ],
+    "faqs": [
+      {
+        "question": "How do I find the score I need on a final?",
+        "directAnswer": "Subtract the points you have from your target and divide by the final's weight."
+      },
+      {
+        "question": "What if the result is over 100%?",
+        "directAnswer": "The target cannot be reached without extra credit."
+      },
+      {
+        "question": "What if it is negative?",
+        "directAnswer": "The target is already secured."
+      },
+      {
+        "question": "Does it include curves?",
+        "directAnswer": "No, it uses raw percentages."
+      },
+      {
+        "question": "Do I need the weights?",
+        "directAnswer": "Yes, check your syllabus."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "final-grade-calculator",
+      "weighted-grade-calculator",
+      "semester-grade-calculator",
+      "assignment-weight-calculator",
+      "curved-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

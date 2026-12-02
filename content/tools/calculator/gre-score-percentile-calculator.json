@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "gre-score-percentile-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_gre-score-percentile-calculator",
+    "recordKey": "content/tools/calculator/gre-score-percentile-calculator.json",
+    "generatedAt": "2026-12-02T04:15:04.097Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GreScorePercentileCalculator.tsx",
+        "fingerprintSha256": "8a0e270431c545d91c93de98ba6cd257da92eef6c3669fcda9460679facaf56b",
+        "charCount": 4027,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "gre-score-percentile-calculator",
+    "name": "GRE Verbal & Quant Percentile Rank Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_gre-score-percentile-calculator",
+    "recordKey": "content/tools/calculator/gre-score-percentile-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "GRE scores: estimated percentiles for Verbal, Quantitative and Analytical Writing, and the combined 340-point total",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "GRE score",
+      "GRE percentile",
+      "verbal reasoning",
+      "quantitative reasoning",
+      "analytical writing",
+      "composite score",
+      "graduate admissions"
+    ],
+    "summaryDirectAnswer": "Enter your GRE Verbal and Quantitative scores (130 to 170) and your Analytical Writing score (0 to 6), and the calculator returns the combined score and an estimated percentile for each section. A 158 Verbal, 164 Quant and 4.5 writing score gives a 322 total with percentiles of about 66, 75 and 81.",
+    "seo": {
+      "title": "GRE Score Percentile Calculator | Verbal & Quant",
+      "description": "Estimate your GRE percentiles for verbal, quantitative and writing, and see your combined 340-point score. Free and private.",
+      "keywords": [
+        "GRE percentile calculator",
+        "GRE score calculator",
+        "GRE verbal percentile",
+        "GRE quant percentile",
+        "GRE total score"
+      ],
+      "targetQueries": [
+        "what percentile is a 322 GRE score",
+        "GRE score to percentile",
+        "what is a good GRE score"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Test prep",
+      "bestFor": "Test takers checking where a GRE score stands",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Combined score, verbal, quant and writing percentiles"
+        },
+        {
+          "label": "Input",
+          "value": "Verbal score, quant score, analytical writing score"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the two reasoning scores and maps each section to an approximate percentile.",
+      "whoShouldUseIt": "Graduate school applicants and advisers.",
+      "whenToUseIt": "After a practice test or official score report.",
+      "whyItIsUseful": "Percentiles show how you compare with other test takers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Combined score",
+        "description": "Verbal plus Quantitative out of 340.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Section percentiles",
+        "description": "Approximate percentile for each section.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Writing score",
+        "description": "Analytical Writing from 0 to 6.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your Verbal score",
+          "instruction": "Type your Verbal Reasoning score from 130 to 170.",
+          "tip": "From your score report."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your Quant score",
+          "instruction": "Type your Quantitative Reasoning score from 130 to 170.",
+          "tip": "From your score report."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter your writing score",
+          "instruction": "Type the Analytical Writing score from 0 to 6.",
+          "tip": "In half-point steps."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "See the combined score and the percentiles.",
+          "tip": "Check each program's expectations."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates GRE percentiles.",
+    "calculationMethodology": "Combined = Verbal + Quant. Percentiles come from built-in lookup bands. Verbal: 169+ → 99, 165+ → 96, 160+ → 85, 155+ → 66, 150+ → 46. Quant: 170 → 96, 167+ → 87, 163+ → 75, 160+ → 66, 155+ → 48, 150+ → 33. Writing: 5.5+ → 98, 5.0+ → 91, 4.5+ → 81, 4.0+ → 54, 3.5+ → 37, otherwise 15. Scores below these bands are estimated by a linear scale.",
+    "formula": {
+      "equationText": "Combined = Verbal + Quantitative",
+      "latexExpression": "S = V + Q",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Verbal score",
+          "description": "130–170",
+          "unit": "points"
+        },
+        {
+          "symbol": "Q",
+          "name": "Quantitative score",
+          "description": "130–170",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 322 GRE",
+      "scenarioDescription": "A test taker scores 158 Verbal, 164 Quantitative and 4.5 in Analytical Writing.",
+      "inputs": [
+        {
+          "name": "verbalScore",
+          "label": "Verbal",
+          "sampleValue": "158",
+          "unit": ""
+        },
+        {
+          "name": "quantScore",
+          "label": "Quantitative",
+          "sampleValue": "164",
+          "unit": ""
+        },
+        {
+          "name": "awaScore",
+          "label": "Analytical Writing",
+          "sampleValue": "4.5",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Combined score",
+          "calculation": "158 + 164",
+          "result": "322"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Verbal percentile",
+          "calculation": "158 falls in the 155–159 band",
+          "result": "About 66th"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Quant percentile",
+          "calculation": "164 falls in the 163–166 band",
+          "result": "About 75th"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Writing percentile",
+          "calculation": "4.5 falls in the 4.5–4.9 band",
+          "result": "About 81st"
+        }
+      ],
+      "finalResult": {
+        "label": "Combined score",
+        "value": "322 (percentiles about 66, 75 and 81)"
+      },
+      "interpretation": "The Quant section is the stronger of the two. Raising Verbal by 5 points would move that percentile from about 66 to 85."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "GRE section scores range from 130 to 170; the total from 260 to 340.",
+      "goodVsBadBenchmarks": "Programs set their own expectations.",
+      "actionableGuidance": "Check each program's average admitted GRE scores."
+    },
+    "assumptionsAndLimitations": [
+      "Percentiles are approximations from built-in bands, not official ETS tables.",
+      "Official percentiles change yearly.",
+      "Does not predict admission.",
+      "No adaptive scoring."
+    ],
+    "faqs": [
+      {
+        "question": "What is a good GRE score?",
+        "directAnswer": "It depends on the program; many competitive programs look for 160 or above in the relevant section."
+      },
+      {
+        "question": "How is the total calculated?",
+        "directAnswer": "Verbal plus Quantitative."
+      },
+      {
+        "question": "Are these percentiles official?",
+        "directAnswer": "No, they are approximations; check ETS for official tables."
+      },
+      {
+        "question": "What is the writing scale?",
+        "directAnswer": "0 to 6 in half-point steps."
+      },
+      {
+        "question": "Do programs weight sections differently?",
+        "directAnswer": "Often yes; quantitative programs focus on Quant."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "gmat-score-calculator",
+      "toefl-ielts-score-converter",
+      "sat-act-concordance-calculator",
+      "graduate-school-gpa-calculator",
+      "exam-prep-score-predictor"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

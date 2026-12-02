@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "business-name-generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_business-name-generator",
+    "recordKey": "content/tools/calculator/business-name-generator.json",
+    "generatedAt": "2026-12-02T04:15:04.065Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BusinessNameGenerator.tsx",
+        "fingerprintSha256": "6c67da70ef5c6f605354bb347dbab2a45d2721ad71f21cbf187bb9a01906ce3c",
+        "charCount": 3146,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "business-name-generator",
+    "name": "Business Name Generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_business-name-generator",
+    "recordKey": "content/tools/calculator/business-name-generator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Business name ideas: prefix and suffix combinations built around a keyword, ready to copy",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "business name generator",
+      "brand names",
+      "company name ideas",
+      "prefix suffix names",
+      "keyword",
+      "naming",
+      "startup names"
+    ],
+    "summaryDirectAnswer": "Enter a keyword and the generator builds name ideas by pairing it with eight prefixes (Apex, Nova, Vanguard, Prime, Hyper, Swift, Meta, Zenith) and eight suffixes (Lab, Flow, Hub, Forma, Logic, Studio, Pulse, Craft). For the keyword \"Data\" it shows sixteen names such as Apex Data, Zenith Data, Data Lab and Data Craft, and can combine both for 64 more.",
+    "seo": {
+      "title": "Business Name Generator | Prefix & Suffix",
+      "description": "Generate business name ideas from a keyword with prefixes and suffixes. Free name generator that runs in your browser.",
+      "keywords": [
+        "business name generator",
+        "company name generator",
+        "brand name ideas",
+        "startup name generator",
+        "keyword name generator"
+      ],
+      "targetQueries": [
+        "business name ideas from a keyword",
+        "how to name a startup",
+        "brand name generator free"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Branding",
+      "bestFor": "Founders brainstorming names around a keyword",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "A list of sixteen name ideas with copy buttons"
+        },
+        {
+          "label": "Input",
+          "value": "Keyword"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Combines your keyword with built-in prefixes and suffixes.",
+      "whoShouldUseIt": "Founders, freelancers, side-hustlers and marketers.",
+      "whenToUseIt": "Brainstorming names for a business, product or project.",
+      "whyItIsUseful": "Pairing a keyword with a memorable word creates names quickly to test."
+    },
+    "keyFeatures": [
+      {
+        "title": "Prefix and suffix names",
+        "description": "Names like Apex Data and Data Lab.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "One-click copy",
+        "description": "Copy any name to the clipboard.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Instant updates",
+        "description": "The list changes as you type a keyword.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter a keyword",
+          "instruction": "Type a word that describes your business, such as Data.",
+          "tip": "Use a single word."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Browse the names",
+          "instruction": "Review the sixteen names shown.",
+          "tip": "Look for ones that sound right."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Copy favorites",
+          "instruction": "Click a name to copy it.",
+          "tip": "Note your shortlist."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check availability",
+          "instruction": "Search the name, domain and trademarks before using it.",
+          "tip": "Availability is not checked here."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Generates quick name ideas for brainstorming.",
+    "calculationMethodology": "For keyword K, the list contains \"Prefix K\" for each of 8 prefixes, then \"K Suffix\" for each of 8 suffixes, then Prefix+K+Suffix combinations for every pair (64). The first 16 are shown. If the keyword is empty, \"Brand\" is used.",
+    "formula": {
+      "equationText": "Names = 8 prefix names + 8 suffix names + 64 combined names",
+      "latexExpression": "N=8+8+8\\times 8=80",
+      "variables": [
+        {
+          "symbol": "K",
+          "name": "Keyword",
+          "description": "Your word",
+          "unit": "text"
+        },
+        {
+          "symbol": "P, S",
+          "name": "Prefixes and suffixes",
+          "description": "Built-in word lists",
+          "unit": "lists"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "The keyword \"Data\"",
+      "scenarioDescription": "A founder enters the keyword Data.",
+      "inputs": [
+        {
+          "name": "keyword",
+          "label": "Keyword",
+          "sampleValue": "Data",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Prefix names",
+          "calculation": "8 prefixes + Data",
+          "result": "Apex Data, Nova Data, Vanguard Data, Prime Data, Hyper Data, Swift Data, Meta Data, Zenith Data"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Suffix names",
+          "calculation": "Data + 8 suffixes",
+          "result": "Data Lab, Data Flow, Data Hub, Data Forma, Data Logic, Data Studio, Data Pulse, Data Craft"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total names generated",
+          "calculation": "8 + 8 + 8 × 8",
+          "result": "80"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Names shown",
+          "calculation": "First 16 of the list",
+          "result": "16"
+        }
+      ],
+      "finalResult": {
+        "label": "Name ideas",
+        "value": "16 shown, such as Apex Data and Data Lab (80 generated)"
+      },
+      "interpretation": "These are starting points. Check domain, social handles and trademarks before committing to a name."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Short, pronounceable names tend to be easiest to remember.",
+      "goodVsBadBenchmarks": "Avoid names too close to existing brands.",
+      "actionableGuidance": "Shortlist names and test them with real people."
+    },
+    "assumptionsAndLimitations": [
+      "Uses fixed word lists.",
+      "Does not check domain or trademark availability.",
+      "Names are not guaranteed unique.",
+      "English words only."
+    ],
+    "faqs": [
+      {
+        "question": "How does it generate names?",
+        "directAnswer": "By combining your keyword with built-in prefixes and suffixes."
+      },
+      {
+        "question": "Does it check if the name is taken?",
+        "directAnswer": "No, check domains and trademarks yourself."
+      },
+      {
+        "question": "Can I use any keyword?",
+        "directAnswer": "Yes, a single word works best."
+      },
+      {
+        "question": "Are the names unique?",
+        "directAnswer": "Not necessarily; others may have used similar names."
+      },
+      {
+        "question": "How many names are shown?",
+        "directAnswer": "Sixteen names are shown at a time from the 80 generated."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Name ideas are suggestions only. Check trademarks, domains and local business registration before using a name; this is not legal advice."
+    ],
+    "relatedEntityIds": [
+      "slug-generator",
+      "slug-to-title-converter",
+      "qr-code-generator",
+      "headline-analyzer",
+      "meta-tag-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

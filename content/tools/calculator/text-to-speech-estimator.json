@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "text-to-speech-estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_text-to-speech-estimator",
+    "recordKey": "content/tools/calculator/text-to-speech-estimator.json",
+    "generatedAt": "2026-12-02T04:15:04.150Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TextToSpeechEstimator.tsx",
+        "fingerprintSha256": "953b4c01df73f0eaaa2d6d872dd409e4723925752390695a05f87d08d844b248",
+        "charCount": 5033,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "text-to-speech-estimator",
+    "name": "Script Word Count to Audio Duration Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_text-to-speech-estimator",
+    "recordKey": "content/tools/calculator/text-to-speech-estimator.json",
+    "category": "writing",
+    "subcategory": "writing:editorial-utilities",
+    "pillar": "writing",
+    "primaryTopic": "Voiceover timing: spoken duration of a script at a speaking rate, and the resulting MP3 and WAV file sizes",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "voiceover duration",
+      "text to speech",
+      "words per minute",
+      "script timing",
+      "MP3 size",
+      "WAV size",
+      "narration"
+    ],
+    "summaryDirectAnswer": "Paste a voiceover script and set a speaking rate in words per minute, and the estimator returns the word and character counts, the spoken duration and the approximate MP3 (128 kbps) and WAV (44.1 kHz) file sizes. A 36-word script at 150 words per minute lasts 14 seconds, about 0.22 MB as MP3 and 1.21 MB as WAV.",
+    "seo": {
+      "title": "Voiceover Duration Estimator | Script Timing",
+      "description": "Estimate the spoken duration of a script and the MP3 and WAV file sizes from words and speaking rate. Free and private.",
+      "keywords": [
+        "voiceover duration calculator",
+        "script timing calculator",
+        "text to speech duration",
+        "words per minute narration",
+        "audio file size estimator"
+      ],
+      "targetQueries": [
+        "how long will my script take to read aloud",
+        "words per minute for voiceover",
+        "how big is a 5 minute mp3"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Audio and video",
+      "bestFor": "Creators and producers timing scripts and planning audio files",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Word and character counts, spoken duration, MP3 size, WAV size"
+        },
+        {
+          "label": "Input",
+          "value": "Script text, speaking rate in words per minute"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the word count by the speaking rate and converts seconds into file sizes.",
+      "whoShouldUseIt": "Video creators, podcasters, e-learning developers and presenters.",
+      "whenToUseIt": "Timing a script or planning a recording.",
+      "whyItIsUseful": "Knowing the length up front helps you fit a script to a time slot."
+    },
+    "keyFeatures": [
+      {
+        "title": "Spoken duration",
+        "description": "Minutes and seconds at your pace.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "File size estimates",
+        "description": "MP3 at 128 kbps and WAV at 44.1 kHz.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Adjustable rate",
+        "description": "Enter any words per minute.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste the script",
+          "instruction": "Paste your narration text.",
+          "tip": "Remove stage directions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the speaking rate",
+          "instruction": "Type words per minute, such as 150.",
+          "tip": "Typical narration is 130 to 160."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the duration",
+          "instruction": "See the time as minutes and seconds.",
+          "tip": "Add pauses if needed."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check file sizes",
+          "instruction": "See estimated MP3 and WAV sizes.",
+          "tip": "Sizes are approximate."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates how long a script takes to speak.",
+    "calculationMethodology": "Words = whitespace-separated tokens. Minutes = words ÷ rate. Seconds = round(minutes × 60), shown as minutes and seconds. MP3 size (MB) = seconds × 16 ÷ 1,024 (128 kbps). WAV size (MB) = seconds × 88.2 ÷ 1,024 (44.1 kHz, 16-bit stereo).",
+    "formula": {
+      "equationText": "Duration = Words ÷ Words per minute",
+      "latexExpression": "t = \\frac{W}{r}",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Words",
+          "description": "Script length",
+          "unit": "words"
+        },
+        {
+          "symbol": "r",
+          "name": "Rate",
+          "description": "Words per minute",
+          "unit": "wpm"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 36-word intro",
+      "scenarioDescription": "A welcome script has 36 words and 269 characters and is read at 150 words per minute.",
+      "inputs": [
+        {
+          "name": "scriptText",
+          "label": "Script",
+          "sampleValue": "36 words",
+          "unit": ""
+        },
+        {
+          "name": "speakingRateWpm",
+          "label": "Speaking rate",
+          "sampleValue": "150",
+          "unit": "wpm"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Duration in minutes",
+          "calculation": "36 ÷ 150",
+          "result": "0.24 minutes"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Spoken duration",
+          "calculation": "0.24 × 60 = 14.4, rounded",
+          "result": "14 seconds (0m 14s)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "MP3 size",
+          "calculation": "14 × 16 ÷ 1,024",
+          "result": "0.22 MB"
+        },
+        {
+          "stepIndex": 4,
+          "label": "WAV size",
+          "calculation": "14 × 88.2 ÷ 1,024",
+          "result": "1.21 MB"
+        }
+      ],
+      "finalResult": {
+        "label": "Spoken duration",
+        "value": "0m 14s (MP3 about 0.22 MB; WAV about 1.21 MB)"
+      },
+      "interpretation": "A 14-second read suits a short intro. Allow extra time for pauses and pacing around visuals."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Narration usually runs 130 to 160 words per minute; fast speech goes above 180.",
+      "goodVsBadBenchmarks": "Audiobooks average about 150 words per minute.",
+      "actionableGuidance": "Add time for pauses and breathing."
+    },
+    "assumptionsAndLimitations": [
+      "Does not include pauses.",
+      "Sizes assume 128 kbps MP3 and 44.1 kHz WAV.",
+      "Real speakers vary.",
+      "Not a text-to-speech generator."
+    ],
+    "faqs": [
+      {
+        "question": "How is the duration estimated?",
+        "directAnswer": "Word count divided by your words-per-minute rate."
+      },
+      {
+        "question": "What rate should I use?",
+        "directAnswer": "Between 130 and 160 words per minute is typical for narration."
+      },
+      {
+        "question": "How large is an MP3 minute?",
+        "directAnswer": "About 0.94 MB at 128 kbps."
+      },
+      {
+        "question": "Does it generate audio?",
+        "directAnswer": "No, it only estimates timing and size."
+      },
+      {
+        "question": "Are pauses included?",
+        "directAnswer": "No, add extra time for pauses and breathing."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "reading-presentation-time-calculator",
+      "word-counter",
+      "paragraph-counter-analyzer",
+      "essay-page-count-calculator",
+      "typing-speed-wpm-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

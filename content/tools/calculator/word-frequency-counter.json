@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "word-frequency-counter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_word-frequency-counter",
+    "recordKey": "content/tools/calculator/word-frequency-counter.json",
+    "generatedAt": "2026-12-02T04:15:04.165Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WordFrequencyCounter.tsx",
+        "fingerprintSha256": "be1541241150f74d4eef506d5b05fce1cb1a7659e522b328d4addb9da8183a6f",
+        "charCount": 6002,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "word-frequency-counter",
+    "name": "N-Gram Word Pair & Triplet Frequency Analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_word-frequency-counter",
+    "recordKey": "content/tools/calculator/word-frequency-counter.json",
+    "category": "writing",
+    "subcategory": "writing:text-analysis",
+    "pillar": "writing",
+    "primaryTopic": "Word frequency: how often each word appears in a passage, ranked, with a stop-word filter",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "word frequency",
+      "word count",
+      "stop words",
+      "repetition",
+      "text analysis",
+      "most common words",
+      "keyword counts"
+    ],
+    "summaryDirectAnswer": "Paste a passage and the counter ranks the most frequent words, with an option to ignore common stop words. The 35-word sample leaves 30 words after filtering, led by \"keyword\" with 4 uses, followed by \"search\", \"optimization\" and \"frequency\" with 2 each.",
+    "seo": {
+      "title": "Word Frequency Counter | Most Common Words",
+      "description": "Count how often each word appears in your text, with an optional stop-word filter and a ranked top-15 list. Free and private.",
+      "keywords": [
+        "word frequency counter",
+        "word frequency analyzer",
+        "most common words in text",
+        "repeated words checker",
+        "text frequency tool"
+      ],
+      "targetQueries": [
+        "how to count word frequency",
+        "find repeated words in my essay",
+        "most used words checker"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Text analysis",
+      "bestFor": "Writers and analysts finding repeated words",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total words, words after filtering, top 15 words with counts"
+        },
+        {
+          "label": "Input",
+          "value": "Text, stop-word filter toggle"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Tallies each word and sorts by count.",
+      "whoShouldUseIt": "Writers, editors, students and SEO analysts.",
+      "whenToUseIt": "Editing for repetition or exploring a text.",
+      "whyItIsUseful": "Repeated words show emphasis, and sometimes weak variety."
+    },
+    "keyFeatures": [
+      {
+        "title": "Ranked list",
+        "description": "Top 15 words by frequency.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Stop-word filter",
+        "description": "Hide filler words to see content words.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Percentage densities",
+        "description": "Frequency as a share of the text.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste your text",
+          "instruction": "Paste the passage into the box.",
+          "tip": "Any length works."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the filter",
+          "instruction": "Leave stop-word filtering on for meaningful terms.",
+          "tip": "Turn it off to count every word."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the ranking",
+          "instruction": "Check which words appear most.",
+          "tip": "Single letters are ignored."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Revise",
+          "instruction": "Replace overused words with alternatives.",
+          "tip": "Re-run to compare."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the most frequent words in a text.",
+    "calculationMethodology": "Text is lowercased, punctuation is replaced with spaces, and it is split into words; single-character words are dropped. With the filter on, stop words are excluded from the tally. Words are counted and sorted by frequency; the top 15 are shown with density relative to the total.",
+    "formula": {
+      "equationText": "Frequency = Occurrences of a word in the text",
+      "latexExpression": "f_w = \\#\\{w\\}",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": "Word",
+          "description": "Token in the text",
+          "unit": "word"
+        },
+        {
+          "symbol": "N",
+          "name": "Total words",
+          "description": "Words analyzed",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A short SEO passage",
+      "scenarioDescription": "The sample passage contains 35 words of text about search and keywords.",
+      "inputs": [
+        {
+          "name": "inputText",
+          "label": "Text",
+          "sampleValue": "35 words",
+          "unit": ""
+        },
+        {
+          "name": "filterStopWords",
+          "label": "Filter stop words",
+          "sampleValue": "On",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total words",
+          "calculation": "Split on spaces",
+          "result": "35"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Words after stop-word filter",
+          "calculation": "35 − 5 stop words",
+          "result": "30"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Distinct words counted",
+          "calculation": "Unique content words",
+          "result": "24"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Top words",
+          "calculation": "\"keyword\" ×4; \"search\", \"optimization\", \"frequency\" ×2 each",
+          "result": "keyword leads"
+        }
+      ],
+      "finalResult": {
+        "label": "Most frequent word",
+        "value": "\"keyword\" (4 uses)"
+      },
+      "interpretation": "The passage repeats \"keyword\" four times in 35 words. In a longer text that could be varied with synonyms."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Frequent content words show a text's main topic.",
+      "goodVsBadBenchmarks": "Compare frequencies across drafts.",
+      "actionableGuidance": "Replace repeated words with varied alternatives."
+    },
+    "assumptionsAndLimitations": [
+      "English stop words only.",
+      "No stemming: \"keyword\" and \"keywords\" count separately.",
+      "Top 15 shown.",
+      "Numbers and hyphenated words are split."
+    ],
+    "faqs": [
+      {
+        "question": "What is word frequency?",
+        "directAnswer": "How many times each word appears in a text."
+      },
+      {
+        "question": "What are stop words?",
+        "directAnswer": "Very common words like \"the\" or \"and\" that are often ignored."
+      },
+      {
+        "question": "Does it merge word forms?",
+        "directAnswer": "No, \"keyword\" and \"keywords\" are counted separately."
+      },
+      {
+        "question": "Is my text uploaded?",
+        "directAnswer": "No, it is analyzed in your browser."
+      },
+      {
+        "question": "How many words are shown?",
+        "directAnswer": "The ranked list shows the top 15 words by frequency."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "keyword-density-analyzer",
+      "word-counter",
+      "text-diff-checker",
+      "text-cleaner-sanitizer",
+      "reading-ease-score-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

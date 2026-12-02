@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cornell-notes-template-generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cornell-notes-template-generator",
+    "recordKey": "content/tools/calculator/cornell-notes-template-generator.json",
+    "generatedAt": "2026-12-02T04:15:04.077Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CornellNotesTemplateGenerator.tsx",
+        "fingerprintSha256": "bc498c1227abd3dd965da82d47cb3375ee97f68d49f3df989c920ff6dfcb408d",
+        "charCount": 5338,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cornell-notes-template-generator",
+    "name": "Printable & Interactive Cornell Notes Sheet",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cornell-notes-template-generator",
+    "recordKey": "content/tools/calculator/cornell-notes-template-generator.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "A plain-text Cornell note-taking sheet with a topic header, cue questions, main notes and a summary",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Cornell notes",
+      "note-taking",
+      "cues",
+      "summary",
+      "lecture notes",
+      "study template",
+      "active recall"
+    ],
+    "summaryDirectAnswer": "Enter the lecture topic, your cue questions, your main notes and a summary, and the generator formats them into a Cornell note sheet with a header, the date, a cues section, detailed notes and a bottom summary, ready to copy or print. The sample sheet covers fiscal versus monetary policy with three cue questions, three note points and a one-sentence summary.",
+    "seo": {
+      "title": "Cornell Notes Template Generator | Printable",
+      "description": "Build a Cornell note-taking sheet with topic, cue questions, main notes and summary, formatted for copying or printing. Free.",
+      "keywords": [
+        "cornell notes template",
+        "cornell notes generator",
+        "cornell note taking sheet",
+        "printable cornell notes",
+        "study notes template"
+      ],
+      "targetQueries": [
+        "how to take cornell notes",
+        "cornell notes format example",
+        "cornell notes template printable"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Study tools",
+      "bestFor": "Students organizing lecture notes with the Cornell method",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "A formatted Cornell notes sheet"
+        },
+        {
+          "label": "Input",
+          "value": "Topic, cue questions, main notes, summary"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Arranges your entries into the Cornell layout with section headings.",
+      "whoShouldUseIt": "High school and college students and self-learners.",
+      "whenToUseIt": "During or after a lecture or reading.",
+      "whyItIsUseful": "The Cornell method pairs notes with questions and a summary to improve recall."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four sections",
+        "description": "Cues, notes, summary and a topic header.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Automatic date",
+        "description": "Adds today's date to the sheet.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Copy or print",
+        "description": "Plain text ready to paste.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the topic",
+          "instruction": "Type the lecture topic.",
+          "tip": "Use the course and lecture title."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Write cue questions",
+          "instruction": "List the key questions the notes answer.",
+          "tip": "Write them after class from your notes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add your main notes",
+          "instruction": "Type the main points from the lecture.",
+          "tip": "Keep them brief."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Write the summary",
+          "instruction": "Summarize the page in a sentence or two.",
+          "tip": "Then copy or print the sheet."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Formats notes using the Cornell method.",
+    "calculationMethodology": "The generator builds a text sheet with a header (topic and date), a \"Cues / Key Questions\" section with your cue text, a \"Detailed Lecture Notes\" section with your main notes, and a \"Bottom Summary\" section with your summary, divided by rules.",
+    "formula": {
+      "equationText": "Sheet = Header(topic, date) + Cues + Notes + Summary",
+      "latexExpression": "\\text{Sheet}=H+C+N+S",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Cues",
+          "description": "Key questions",
+          "unit": "text"
+        },
+        {
+          "symbol": "N",
+          "name": "Notes",
+          "description": "Main notes",
+          "unit": "text"
+        },
+        {
+          "symbol": "S",
+          "name": "Summary",
+          "description": "Takeaways",
+          "unit": "text"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A macroeconomics lecture",
+      "scenarioDescription": "A student records notes on fiscal versus monetary policy.",
+      "inputs": [
+        {
+          "name": "topicSubject",
+          "label": "Topic",
+          "sampleValue": "Introduction to Macroeconomics: Fiscal vs Monetary Policy",
+          "unit": ""
+        },
+        {
+          "name": "cuesQuestions",
+          "label": "Cues",
+          "sampleValue": "3 questions",
+          "unit": ""
+        },
+        {
+          "name": "mainNotes",
+          "label": "Main notes",
+          "sampleValue": "3 numbered points",
+          "unit": ""
+        },
+        {
+          "name": "summarySection",
+          "label": "Summary",
+          "sampleValue": "1 sentence",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Header",
+          "calculation": "Topic and today's date",
+          "result": "Topic / Lecture: Introduction to Macroeconomics: Fiscal vs Monetary Policy"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Cues section",
+          "calculation": "Three cue questions",
+          "result": "What is the primary mandate of the Federal Reserve? and two more"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Notes section",
+          "calculation": "Three numbered points",
+          "result": "Dual mandate, open market operations, discount window"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Summary section",
+          "calculation": "One synthesized sentence",
+          "result": "Monetary policy controls money supply via the central bank; fiscal policy uses taxes and spending"
+        }
+      ],
+      "finalResult": {
+        "label": "Sheet",
+        "value": "A four-section Cornell sheet ready to copy or print"
+      },
+      "interpretation": "The cue questions let you test yourself later by covering the notes and answering from memory."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The Cornell layout typically has a narrow cue column, a wide notes column and a bottom summary.",
+      "goodVsBadBenchmarks": "Review cues within 24 hours.",
+      "actionableGuidance": "Use the cue questions for self-quizzing."
+    },
+    "assumptionsAndLimitations": [
+      "Text output, not a two-column graphic layout.",
+      "No saving of notes.",
+      "Date is today's date.",
+      "Formatting is basic."
+    ],
+    "faqs": [
+      {
+        "question": "What are Cornell notes?",
+        "directAnswer": "A note-taking system with cues, main notes and a summary."
+      },
+      {
+        "question": "What goes in the cue column?",
+        "directAnswer": "Key questions and keywords that prompt recall of the notes."
+      },
+      {
+        "question": "When do I write the summary?",
+        "directAnswer": "After the lecture, in your own words."
+      },
+      {
+        "question": "Does it save my notes?",
+        "directAnswer": "No, copy them into your own document."
+      },
+      {
+        "question": "Can I print the sheet?",
+        "directAnswer": "Yes, copy the text or print the page."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "spaced-repetition-scheduler",
+      "study-schedule-time-calculator",
+      "pomodoro-timer",
+      "thesis-statement-generator",
+      "homework-time-estimator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

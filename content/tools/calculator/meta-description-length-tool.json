@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "meta-description-length-tool",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_meta-description-length-tool",
+    "recordKey": "content/tools/calculator/meta-description-length-tool.json",
+    "generatedAt": "2026-12-02T04:15:04.111Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MetaDescriptionLengthTool.tsx",
+        "fingerprintSha256": "b61459bebd8164036a61be24867c5047afca0daa28abf6bf2473dbb527c7b3b2",
+        "charCount": 6456,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "meta-description-length-tool",
+    "name": "Pixel-Width Search Snippet Truncation Tester",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_meta-description-length-tool",
+    "recordKey": "content/tools/calculator/meta-description-length-tool.json",
+    "category": "writing",
+    "subcategory": "writing:content-optimization",
+    "pillar": "writing",
+    "primaryTopic": "Google search result length: title and meta description in characters and pixels against desktop and mobile cutoffs",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "meta description length",
+      "title tag length",
+      "SERP snippet",
+      "pixel width",
+      "character count",
+      "truncation",
+      "search result preview"
+    ],
+    "summaryDirectAnswer": "Enter a page title and meta description and the tool shows each one's characters and measured pixel width against Google's approximate cutoffs of 600 px for titles and 960 px (desktop) or 680 px (mobile) for descriptions. The sample title is 60 characters and the description is 127 characters.",
+    "seo": {
+      "title": "Meta Description & Title Pixel Width Tool",
+      "description": "Check title and meta description length in characters and pixels against Google SERP cutoffs for desktop and mobile. Free.",
+      "keywords": [
+        "meta description length checker",
+        "title tag pixel width",
+        "serp title length",
+        "meta description pixel width",
+        "google snippet length"
+      ],
+      "targetQueries": [
+        "how long should a meta description be",
+        "title tag length in pixels",
+        "will my title be truncated in google"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SEO tools",
+      "bestFor": "SEO writers previewing search results",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Character counts, pixel widths and cutoff status for title and description"
+        },
+        {
+          "label": "Input",
+          "value": "Page title, meta description"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Measures the text width in a canvas with Arial at the SERP font sizes.",
+      "whoShouldUseIt": "SEO specialists, bloggers and web developers.",
+      "whenToUseIt": "Writing titles and meta descriptions.",
+      "whyItIsUseful": "Google truncates by pixel width, not just characters."
+    },
+    "keyFeatures": [
+      {
+        "title": "Pixel measurement",
+        "description": "Width at 20px and 14px Arial.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Desktop and mobile cutoffs",
+        "description": "600, 960 and 680 pixel guides.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Character counts",
+        "description": "Characters for title and description.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the title",
+          "instruction": "Type your page title.",
+          "tip": "Include your brand if you use one."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the description",
+          "instruction": "Type the meta description.",
+          "tip": "Write a useful summary."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check pixel widths",
+          "instruction": "Compare with the 600 and 960 px guides.",
+          "tip": "Mobile cuts descriptions near 680 px."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Edit to fit",
+          "instruction": "Shorten if the text exceeds a limit.",
+          "tip": "Put key words first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Prevents truncated titles and descriptions in search results.",
+    "calculationMethodology": "The text width is measured in the browser with a canvas using 20px Arial for the title and 14px Arial for the description (an estimate of 10.5 and 7.2 pixels per character is used if canvas is unavailable). Compared with 600 px for titles, 960 px for desktop descriptions and 680 px for mobile descriptions.",
+    "formula": {
+      "equationText": "Fits if pixel width ≤ cutoff (title 600 px; description 960 px desktop, 680 px mobile)",
+      "latexExpression": "w \\le w_{max}",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": "Pixel width",
+          "description": "Measured text width",
+          "unit": "px"
+        },
+        {
+          "symbol": "wmax",
+          "name": "Cutoff",
+          "description": "SERP limit",
+          "unit": "px"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A homepage title and description",
+      "scenarioDescription": "The title is \"Free Business Financial Calculators & Utilities | QuickForma\" (60 characters) and the description has 127 characters.",
+      "inputs": [
+        {
+          "name": "title",
+          "label": "Title",
+          "sampleValue": "Free Business Financial Calculators & Utilities | QuickForma",
+          "unit": ""
+        },
+        {
+          "name": "metaDesc",
+          "label": "Meta description",
+          "sampleValue": "127 characters",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Title characters",
+          "calculation": "Count the characters",
+          "result": "60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Description characters",
+          "calculation": "Count the characters",
+          "result": "127"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Title width guide",
+          "calculation": "Compare measured width with 600 px",
+          "result": "Measured in your browser"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Description width guide",
+          "calculation": "Compare with 960 px desktop and 680 px mobile",
+          "result": "Measured in your browser"
+        }
+      ],
+      "finalResult": {
+        "label": "Lengths",
+        "value": "Title 60 characters; description 127 characters (pixel widths measured in your browser)"
+      },
+      "interpretation": "A 127-character description usually fits the desktop limit but may be cut on mobile, so the key message should come first."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Titles are usually safe up to about 60 characters; descriptions up to about 150 to 160.",
+      "goodVsBadBenchmarks": "Pixel width, not character count, decides truncation.",
+      "actionableGuidance": "Front-load the main message and test on mobile."
+    },
+    "assumptionsAndLimitations": [
+      "Google's cutoffs are approximate and change.",
+      "Google may rewrite titles and descriptions.",
+      "Pixel widths depend on the browser font.",
+      "Not a ranking factor."
+    ],
+    "faqs": [
+      {
+        "question": "How long should a meta description be?",
+        "directAnswer": "Around 150 to 160 characters, within about 960 pixels on desktop."
+      },
+      {
+        "question": "Why measure in pixels?",
+        "directAnswer": "Google truncates by pixel width."
+      },
+      {
+        "question": "Does meta description affect rankings?",
+        "directAnswer": "Not directly, but it affects clicks."
+      },
+      {
+        "question": "Will Google use my description?",
+        "directAnswer": "Sometimes it writes its own snippet."
+      },
+      {
+        "question": "What about mobile?",
+        "directAnswer": "Mobile snippets cut off sooner, near 680 pixels."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "character-count-limit-tool",
+      "headline-analyzer",
+      "meta-tag-generator",
+      "canonical-tag-generator",
+      "schema-markup-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

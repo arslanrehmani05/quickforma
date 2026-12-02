@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "study-group-expense-splitter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_study-group-expense-splitter",
+    "recordKey": "content/tools/calculator/study-group-expense-splitter.json",
+    "generatedAt": "2026-12-02T04:15:04.134Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StudyGroupExpenseSplitter.tsx",
+        "fingerprintSha256": "49b9eeef8d1f15b4efa0b7a6b02fdd55e6b3f2901f846d4b3a855ea7972773eb",
+        "charCount": 5219,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "study-group-expense-splitter",
+    "name": "Student Project & Shared Supplies Cost Splitter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_study-group-expense-splitter",
+    "recordKey": "content/tools/calculator/study-group-expense-splitter.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Splitting shared study group or project costs equally among members",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "expense splitter",
+      "study group",
+      "cost per person",
+      "shared costs",
+      "group project",
+      "split the bill",
+      "student budget"
+    ],
+    "summaryDirectAnswer": "Enter the number of group members and a list of shared expenses, and the splitter returns the total bill and the cost per person. Four members sharing a 120 textbook, 35 of supplies, a 48 software license and 56 of snacks owe 259 in total, or 64.75 each.",
+    "seo": {
+      "title": "Study Group Expense Splitter | Cost Per Person",
+      "description": "Split shared study group or project expenses equally: total bill and cost per student. Free and private.",
+      "keywords": [
+        "study group expense splitter",
+        "split expenses calculator",
+        "group project cost splitter",
+        "cost per person calculator",
+        "shared textbook cost split"
+      ],
+      "targetQueries": [
+        "how to split costs in a study group",
+        "split a group bill equally",
+        "shared expenses calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Student finance",
+      "bestFor": "Student groups splitting shared costs",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total group bill, cost per person"
+        },
+        {
+          "label": "Input",
+          "value": "Number of members, list of expenses with amounts"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the expenses and divides by the number of members.",
+      "whoShouldUseIt": "Students, project teams and roommates.",
+      "whenToUseIt": "After buying shared supplies, software or food.",
+      "whyItIsUseful": "A clear split avoids awkward conversations about who owes what."
+    },
+    "keyFeatures": [
+      {
+        "title": "Editable expense list",
+        "description": "Add or remove shared costs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total bill",
+        "description": "Sum of all expenses.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cost per student",
+        "description": "Equal share for each member.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the group size",
+          "instruction": "Type the number of members sharing the costs.",
+          "tip": "Include yourself."
+        },
+        {
+          "stepNumber": 2,
+          "title": "List the expenses",
+          "instruction": "Add each shared cost with a description and amount.",
+          "tip": "Use receipts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the total",
+          "instruction": "Check the total group bill.",
+          "tip": "Negative amounts are ignored."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the share",
+          "instruction": "See what each member owes.",
+          "tip": "Collect payments from everyone else."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Divides shared costs equally.",
+    "calculationMethodology": "Total = sum of the expense amounts (negative amounts count as zero). Members = max(1, group size). Cost per person = total ÷ members, shown to two decimals.",
+    "formula": {
+      "equationText": "Cost per person = Total expenses ÷ Members",
+      "latexExpression": "c = \\frac{E}{n}",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Total expenses",
+          "description": "Sum of amounts",
+          "unit": "currency"
+        },
+        {
+          "symbol": "n",
+          "name": "Members",
+          "description": "Group size",
+          "unit": "people"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A four-person study group",
+      "scenarioDescription": "Four students share a 120 course reader, 35 of study room and whiteboard supplies, a 48 software license and 56 of snacks.",
+      "inputs": [
+        {
+          "name": "groupMembersCount",
+          "label": "Group members",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "expenses",
+          "label": "Expenses",
+          "sampleValue": "4 items",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Reader and supplies",
+          "calculation": "120 + 35",
+          "result": "155"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Software and snacks",
+          "calculation": "48 + 56",
+          "result": "104"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total group bill",
+          "calculation": "155 + 104",
+          "result": "259"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost per person",
+          "calculation": "259 ÷ 4",
+          "result": "64.75"
+        }
+      ],
+      "finalResult": {
+        "label": "Cost per student",
+        "value": "64.75 (total 259)"
+      },
+      "interpretation": "If the person who paid fronted all 259, each of the other three owes them 64.75."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Shared costs usually split evenly unless agreed otherwise.",
+      "goodVsBadBenchmarks": "Settle up soon after the purchase.",
+      "actionableGuidance": "Agree on the split before buying."
+    },
+    "assumptionsAndLimitations": [
+      "Equal split only.",
+      "No tracking of who paid.",
+      "No currency conversion.",
+      "Does not remember data after you close the page."
+    ],
+    "faqs": [
+      {
+        "question": "How is the cost per person calculated?",
+        "directAnswer": "The total of all expenses divided by the number of members."
+      },
+      {
+        "question": "Can I split unequally?",
+        "directAnswer": "No, this tool splits equally."
+      },
+      {
+        "question": "Does it track who has paid?",
+        "directAnswer": "No, it only calculates shares."
+      },
+      {
+        "question": "What if someone joins later?",
+        "directAnswer": "Change the group size to update the share."
+      },
+      {
+        "question": "Is my data saved?",
+        "directAnswer": "No, nothing is stored; the numbers stay in your browser."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "student-budget-planner",
+      "cost-per-credit-hour-calculator",
+      "homework-time-estimator",
+      "study-schedule-time-calculator",
+      "simple-savings-goal-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "exam-assignment-countdown",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_exam-assignment-countdown",
+    "recordKey": "content/tools/calculator/exam-assignment-countdown.json",
+    "generatedAt": "2026-12-02T04:15:04.084Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ExamAssignmentCountdown.tsx",
+        "fingerprintSha256": "0455b0102f8c4f38234ec5d74b322577852a03e88eea23a98b19bbd49785bbb1",
+        "charCount": 4527,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "exam-assignment-countdown",
+    "name": "Exam & Assignment Countdown",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_exam-assignment-countdown",
+    "recordKey": "content/tools/calculator/exam-assignment-countdown.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "Counting down to an exam or deadline: days and hours left and the study hours needed per day",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "exam countdown",
+      "deadline countdown",
+      "days remaining",
+      "study hours per day",
+      "exam planning",
+      "assignment due date",
+      "study plan"
+    ],
+    "summaryDirectAnswer": "Enter your exam or due date and the total study hours you want to complete, and the countdown returns the days and hours remaining and the study hours needed each day. With the exam 12 days away and a 30 hour target, you need 2.5 hours a day.",
+    "seo": {
+      "title": "Exam Countdown | Study Hours Per Day",
+      "description": "Count the days and hours until your exam or deadline and see how many hours per day you need to study. Free and private.",
+      "keywords": [
+        "exam countdown",
+        "exam countdown calculator",
+        "days until exam",
+        "study hours per day calculator",
+        "assignment deadline countdown"
+      ],
+      "targetQueries": [
+        "how many days until my exam",
+        "how many hours a day should I study",
+        "study plan countdown"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Study planning",
+      "bestFor": "Students planning study time before an exam or deadline",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Days left, hours left, study hours per day, status"
+        },
+        {
+          "label": "Input",
+          "value": "Exam or due date, target study hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Measures the time to the date and divides your target hours by the days left.",
+      "whoShouldUseIt": "Students and anyone with a deadline.",
+      "whenToUseIt": "Planning revision for an exam or an assignment.",
+      "whyItIsUseful": "Seeing hours per day makes a big goal manageable."
+    },
+    "keyFeatures": [
+      {
+        "title": "Days and hours left",
+        "description": "Time remaining to the date.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Daily hours needed",
+        "description": "Target hours divided by days left.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Status",
+        "description": "Shows when the date has passed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the date",
+          "instruction": "Pick your exam or deadline date.",
+          "tip": "It must be in the future."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your study target",
+          "instruction": "Type the total hours you plan to study.",
+          "tip": "Estimate from the syllabus."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the countdown",
+          "instruction": "See days and hours remaining.",
+          "tip": "Days are rounded up."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Plan your days",
+          "instruction": "Use the daily hours to schedule sessions.",
+          "tip": "Adjust if you fall behind."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Turns a deadline into a daily study target.",
+    "calculationMethodology": "Days left = ceil(milliseconds to the date ÷ one day). Hours left = ceil(milliseconds ÷ one hour). Daily hours = round(target hours ÷ days left, to one decimal), at least 0.1. If the date is today or has passed the status shows \"Passed / Today\".",
+    "formula": {
+      "equationText": "Daily hours = Target study hours ÷ Days left",
+      "latexExpression": "h_d = \\frac{H}{D}",
+      "variables": [
+        {
+          "symbol": "H",
+          "name": "Target hours",
+          "description": "Total study time",
+          "unit": "hours"
+        },
+        {
+          "symbol": "D",
+          "name": "Days left",
+          "description": "Rounded up",
+          "unit": "days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "An exam in 12 days",
+      "scenarioDescription": "A student has an exam 12 days away and wants to study for 30 hours in total.",
+      "inputs": [
+        {
+          "name": "examDate",
+          "label": "Exam date",
+          "sampleValue": "12 days from today",
+          "unit": ""
+        },
+        {
+          "name": "targetStudyHours",
+          "label": "Target study hours",
+          "sampleValue": "30",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Days left",
+          "calculation": "Time to the date, rounded up",
+          "result": "12 days"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Hours left",
+          "calculation": "12 × 24",
+          "result": "288 hours"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Daily hours needed",
+          "calculation": "30 ÷ 12",
+          "result": "2.5 hours a day"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Status",
+          "calculation": "Date in the future",
+          "result": "12 days remaining"
+        }
+      ],
+      "finalResult": {
+        "label": "Study per day",
+        "value": "2.5 hours (12 days remaining)"
+      },
+      "interpretation": "At 2.5 hours a day the 30-hour target is realistic. If only 6 days remained, the same target would need 5 hours a day."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Most students study best in sessions of 1 to 3 hours.",
+      "goodVsBadBenchmarks": "Spread study over several days instead of cramming.",
+      "actionableGuidance": "Update the date as your schedule changes."
+    },
+    "assumptionsAndLimitations": [
+      "Uses your device clock.",
+      "Past dates show \"Passed / Today\".",
+      "Does not schedule specific sessions.",
+      "Equal hours per day assumed."
+    ],
+    "faqs": [
+      {
+        "question": "How are days counted?",
+        "directAnswer": "The time to the date is rounded up to whole days."
+      },
+      {
+        "question": "What if the date has passed?",
+        "directAnswer": "The tool shows \"Passed / Today\"."
+      },
+      {
+        "question": "How many hours should I study?",
+        "directAnswer": "It depends on the course; ask your instructor or use past exams as a guide."
+      },
+      {
+        "question": "Does it use my timezone?",
+        "directAnswer": "It uses your device date and time."
+      },
+      {
+        "question": "Is my date stored?",
+        "directAnswer": "No, it stays in your browser."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "study-schedule-time-calculator",
+      "homework-time-estimator",
+      "pomodoro-timer",
+      "study-hours-per-credit-calculator",
+      "exam-prep-score-predictor"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

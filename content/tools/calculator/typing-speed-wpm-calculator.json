@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "typing-speed-wpm-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_typing-speed-wpm-calculator",
+    "recordKey": "content/tools/calculator/typing-speed-wpm-calculator.json",
+    "generatedAt": "2026-12-02T04:15:04.162Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TypingSpeedWpmCalculator.tsx",
+        "fingerprintSha256": "e77dfcf9623743b6ed6f9097eb662a36e69226add315a169ffa99c117a1a09a1",
+        "charCount": 5611,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "typing-speed-wpm-calculator",
+    "name": "Words Per Minute & Accuracy Test Tool",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_typing-speed-wpm-calculator",
+    "recordKey": "content/tools/calculator/typing-speed-wpm-calculator.json",
+    "category": "productivity",
+    "subcategory": "productivity:task-performance",
+    "pillar": "productivity",
+    "primaryTopic": "Typing speed: gross WPM from characters typed over time, accuracy from uncorrected errors and net WPM",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "typing speed",
+      "words per minute",
+      "WPM",
+      "typing accuracy",
+      "net WPM",
+      "gross WPM",
+      "typing test"
+    ],
+    "summaryDirectAnswer": "Type the displayed prompt and the test measures your gross WPM (characters ÷ 5 per minute), your accuracy and your net WPM. Typing the 126-character prompt in 30 seconds with 3 uncorrected errors gives 50 gross WPM, 97.6% accuracy and 49 net WPM.",
+    "seo": {
+      "title": "Typing Speed Test | WPM & Accuracy",
+      "description": "Test your typing speed: gross and net words per minute plus accuracy from uncorrected errors. Free and private.",
+      "keywords": [
+        "typing speed test",
+        "wpm calculator",
+        "typing test online",
+        "words per minute test",
+        "typing accuracy test"
+      ],
+      "targetQueries": [
+        "how to calculate typing speed",
+        "what is a good typing speed",
+        "gross vs net wpm"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Productivity",
+      "bestFor": "People measuring and improving their typing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross WPM, accuracy %, net WPM, elapsed time"
+        },
+        {
+          "label": "Input",
+          "value": "Typed text compared with the prompt"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Counts five characters as a word, times your typing and compares each character with the prompt.",
+      "whoShouldUseIt": "Students, job seekers, writers and anyone practicing typing.",
+      "whenToUseIt": "Testing or tracking typing skill.",
+      "whyItIsUseful": "Net WPM accounts for mistakes, so it reflects usable speed."
+    },
+    "keyFeatures": [
+      {
+        "title": "Gross and net WPM",
+        "description": "Speed before and after accuracy.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Accuracy",
+        "description": "Percent of characters matching the prompt.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Live timer",
+        "description": "Starts when you begin typing.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Read the prompt",
+          "instruction": "Read the sentence shown above the box.",
+          "tip": "Get ready to type it."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Start typing",
+          "instruction": "Type the prompt exactly; the timer starts with your first key.",
+          "tip": "Do not rush errors."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Finish",
+          "instruction": "Complete the prompt to stop the timer.",
+          "tip": "Uncorrected errors count."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read your results",
+          "instruction": "Check gross WPM, accuracy and net WPM.",
+          "tip": "Retry to improve."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures typing speed and accuracy.",
+    "calculationMethodology": "Typed words = characters typed ÷ 5. Gross WPM = typed words ÷ minutes elapsed (rounded). Errors = characters that differ from the prompt at the same position. Accuracy = (characters − errors) ÷ characters × 100. Net WPM = gross WPM × accuracy ÷ 100 (rounded).",
+    "formula": {
+      "equationText": "Net WPM = (Characters ÷ 5 ÷ Minutes) × Accuracy",
+      "latexExpression": "WPM_{net}=\\frac{C/5}{t}\\times A",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Characters typed",
+          "description": "Length typed",
+          "unit": "characters"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "description": "Minutes elapsed",
+          "unit": "min"
+        },
+        {
+          "symbol": "A",
+          "name": "Accuracy",
+          "description": "Share correct",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "The 126-character prompt",
+      "scenarioDescription": "A user types the 126-character prompt in 30 seconds with 3 uncorrected errors.",
+      "inputs": [
+        {
+          "name": "userInput",
+          "label": "Characters typed",
+          "sampleValue": "126",
+          "unit": ""
+        },
+        {
+          "name": "elapsedSeconds",
+          "label": "Time",
+          "sampleValue": "30",
+          "unit": "seconds"
+        },
+        {
+          "name": "uncorrectedErrors",
+          "label": "Errors",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Typed words",
+          "calculation": "126 ÷ 5",
+          "result": "25.2"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Gross WPM",
+          "calculation": "25.2 ÷ 0.5 minutes",
+          "result": "50"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Accuracy",
+          "calculation": "(126 − 3) ÷ 126",
+          "result": "97.6%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net WPM",
+          "calculation": "50 × 0.976",
+          "result": "49"
+        }
+      ],
+      "finalResult": {
+        "label": "Net typing speed",
+        "value": "49 WPM at 97.6% accuracy (gross 50 WPM)"
+      },
+      "interpretation": "Three mistakes cost one WPM here. Average typists reach about 40 WPM, so this is above average."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Average adult typing speed is about 40 WPM; professional typists exceed 65.",
+      "goodVsBadBenchmarks": "Accuracy of 95% or more is a good target.",
+      "actionableGuidance": "Practice regularly and prioritize accuracy."
+    },
+    "assumptionsAndLimitations": [
+      "One short prompt per test.",
+      "Errors are compared by position, so a skipped letter causes many errors.",
+      "Timer needs your first keystroke.",
+      "Results vary between attempts."
+    ],
+    "faqs": [
+      {
+        "question": "How is WPM calculated?",
+        "directAnswer": "Characters typed divided by 5, divided by minutes."
+      },
+      {
+        "question": "What is net WPM?",
+        "directAnswer": "Gross WPM adjusted for accuracy."
+      },
+      {
+        "question": "What is a good typing speed?",
+        "directAnswer": "About 40 WPM is average; 65 or more is high."
+      },
+      {
+        "question": "Why does one error hurt more?",
+        "directAnswer": "Errors are compared by position, so a skipped letter shifts the rest."
+      },
+      {
+        "question": "Is my typing recorded?",
+        "directAnswer": "No, it stays in your browser."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General productivity information. Typing results vary between attempts and keyboards."
+    ],
+    "relatedEntityIds": [
+      "text-to-speech-estimator",
+      "word-counter",
+      "pomodoro-timer",
+      "homework-time-estimator",
+      "study-schedule-time-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

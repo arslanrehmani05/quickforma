@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "headline-analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_headline-analyzer",
+    "recordKey": "content/tools/calculator/headline-analyzer.json",
+    "generatedAt": "2026-12-02T04:15:04.100Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HeadlineAnalyzer.tsx",
+        "fingerprintSha256": "5f2008ff4e3fe46ce8ce5231ff0f82cca5cc37bfee7c0e39de18ed2ba3e91c68",
+        "charCount": 4560,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "headline-analyzer",
+    "name": "Click-Through Rate Headline Quality Analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_headline-analyzer",
+    "recordKey": "content/tools/calculator/headline-analyzer.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Headline scoring: length, word count, numbers, power words and emotional words combined into a 0–100 quality score",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "headline analyzer",
+      "headline score",
+      "power words",
+      "click-through rate",
+      "title length",
+      "emotional words",
+      "SEO title"
+    ],
+    "summaryDirectAnswer": "Type a headline and the analyzer returns its character and word counts and a 0 to 100 score based on length, word count, a number, a power word and an emotional word. \"10 Proven Financial Habits That Build Long-Term Wealth Fast\" has 59 characters and 9 words, and scores the maximum 100.",
+    "seo": {
+      "title": "Headline Analyzer | CTR Quality Score",
+      "description": "Score a headline for length, word count, numbers, power words and emotional words. Free headline tester that runs privately.",
+      "keywords": [
+        "headline analyzer",
+        "headline score checker",
+        "blog title analyzer",
+        "headline power words",
+        "headline length checker"
+      ],
+      "targetQueries": [
+        "how long should a headline be",
+        "what makes a good headline",
+        "headline analyzer free"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Content marketing",
+      "bestFor": "Bloggers and marketers comparing headline options",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Score, character count, word count, rating"
+        },
+        {
+          "label": "Input",
+          "value": "Headline text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds points for good length, word count, a number and power or emotional words.",
+      "whoShouldUseIt": "Bloggers, copywriters, editors and social media managers.",
+      "whenToUseIt": "Choosing between headline options.",
+      "whyItIsUseful": "Headlines drive clicks, and simple structure helps them perform."
+    },
+    "keyFeatures": [
+      {
+        "title": "0–100 score",
+        "description": "A quick heuristic rating.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Length and word counts",
+        "description": "Characters and words.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Power and emotional words",
+        "description": "Checks a built-in word list.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Type your headline",
+          "instruction": "Enter the headline or title.",
+          "tip": "Try several versions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check the length",
+          "instruction": "Aim for 45 to 65 characters.",
+          "tip": "Longer titles may truncate in search results."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Look for hooks",
+          "instruction": "Add a number or a power word.",
+          "tip": "Use wording that fits your content."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare scores",
+          "instruction": "Keep the version that scores highest and reads best.",
+          "tip": "Do not sacrifice honesty for score."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Rates a headline on simple, proven traits.",
+    "calculationMethodology": "Base score 50. +20 if length is 45 to 65 characters (or +10 if 30 to 80). +15 if 6 to 9 words. +10 if it contains a number. +10 if it includes a power word (proven, secret, fast, effortless, ultimate, essential, breakthrough, expert, guaranteed, master). +5 if it includes an emotional word (build, wealth, smart, critical, danger, thrive, success, mistakes, free, win). Capped at 100. 75 or more is rated high-converting.",
+    "formula": {
+      "equationText": "Score = 50 + length points + word points + number + power word + emotional word",
+      "latexExpression": "S=\\min(100,50+L+W+N+P+E)",
+      "variables": [
+        {
+          "symbol": "L",
+          "name": "Length points",
+          "description": "20 or 10",
+          "unit": "points"
+        },
+        {
+          "symbol": "W",
+          "name": "Word-count points",
+          "description": "15",
+          "unit": "points"
+        },
+        {
+          "symbol": "N, P, E",
+          "name": "Number, power and emotional bonuses",
+          "description": "10, 10 and 5",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A list-style headline",
+      "scenarioDescription": "The headline is \"10 Proven Financial Habits That Build Long-Term Wealth Fast\".",
+      "inputs": [
+        {
+          "name": "headline",
+          "label": "Headline",
+          "sampleValue": "10 Proven Financial Habits That Build Long-Term Wealth Fast",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Length and words",
+          "calculation": "Count characters and words",
+          "result": "59 characters, 9 words"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Length and word points",
+          "calculation": "+20 (45–65 chars); +15 (6–9 words)",
+          "result": "+35"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Hook points",
+          "calculation": "+10 number; +10 \"proven\"; +5 \"build\"",
+          "result": "+25"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total",
+          "calculation": "50 + 35 + 25 = 110, capped at 100",
+          "result": "100"
+        }
+      ],
+      "finalResult": {
+        "label": "Headline score",
+        "value": "100 (high-converting by this heuristic)"
+      },
+      "interpretation": "The headline hits every rule. A high score is a prompt, not proof; test real headlines against your audience."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "75 or more is rated high-converting.",
+      "goodVsBadBenchmarks": "Titles of 50 to 60 characters usually display fully in search results.",
+      "actionableGuidance": "Test two or three headlines with real readers."
+    },
+    "assumptionsAndLimitations": [
+      "A simple heuristic, not a prediction of clicks.",
+      "Built-in English word lists.",
+      "Rewards formulas that may feel clickbait.",
+      "No audience or topic context."
+    ],
+    "faqs": [
+      {
+        "question": "How long should a headline be?",
+        "directAnswer": "About 45 to 65 characters for search and social previews."
+      },
+      {
+        "question": "What are power words?",
+        "directAnswer": "Words that add urgency or authority, such as \"proven\" or \"ultimate\"."
+      },
+      {
+        "question": "Does a high score guarantee clicks?",
+        "directAnswer": "No, it is a simple heuristic, not a prediction of clicks."
+      },
+      {
+        "question": "Why do numbers help?",
+        "directAnswer": "List headlines set clear expectations."
+      },
+      {
+        "question": "Can I trust the score for SEO?",
+        "directAnswer": "It is only a guide; relevance matters more."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "email-subject-line-tester",
+      "meta-description-length-tool",
+      "character-count-limit-tool",
+      "keyword-density-analyzer",
+      "slug-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

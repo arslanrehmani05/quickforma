@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "toefl-ielts-score-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_toefl-ielts-score-converter",
+    "recordKey": "content/tools/calculator/toefl-ielts-score-converter.json",
+    "generatedAt": "2026-12-02T04:15:04.158Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ToeflIeltsScoreConverter.tsx",
+        "fingerprintSha256": "bcb6ce996357e1ed07b3292ab6d6bccbf9da3e856d2bfc1ca20292bc3878b4a8",
+        "charCount": 3346,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "toefl-ielts-score-converter",
+    "name": "TOEFL iBT to IELTS Band Score Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_toefl-ielts-score-converter",
+    "recordKey": "content/tools/calculator/toefl-ielts-score-converter.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "Converting a TOEFL iBT total score to an approximate IELTS band and CEFR level",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "TOEFL",
+      "IELTS",
+      "CEFR",
+      "score conversion",
+      "English proficiency",
+      "band score",
+      "admissions"
+    ],
+    "summaryDirectAnswer": "Enter a TOEFL iBT total score (0 to 120), and the converter returns the approximate IELTS band and the CEFR level. A TOEFL score of 102 corresponds to about an IELTS 7.0 and the CEFR C1 (advanced working) level.",
+    "seo": {
+      "title": "TOEFL to IELTS Converter | CEFR Level",
+      "description": "Convert a TOEFL iBT score to an approximate IELTS band and CEFR level. Free and private; for planning, not official use.",
+      "keywords": [
+        "TOEFL to IELTS converter",
+        "TOEFL IELTS score conversion",
+        "TOEFL score to IELTS band",
+        "TOEFL CEFR level",
+        "IELTS equivalent of TOEFL"
+      ],
+      "targetQueries": [
+        "what IELTS score is a 100 TOEFL",
+        "TOEFL to IELTS conversion chart",
+        "TOEFL score CEFR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Test prep",
+      "bestFor": "Students comparing TOEFL and IELTS requirements",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Concordant IELTS band, CEFR level"
+        },
+        {
+          "label": "Input",
+          "value": "TOEFL iBT total score"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Looks up the TOEFL score in a conversion table.",
+      "whoShouldUseIt": "International students and admissions advisers.",
+      "whenToUseIt": "Comparing a score with a program's English requirement.",
+      "whyItIsUseful": "Programs often state requirements in only one test."
+    },
+    "keyFeatures": [
+      {
+        "title": "IELTS band",
+        "description": "Approximate equivalent.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "CEFR level",
+        "description": "Common European Framework level.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Instant lookup",
+        "description": "Updates as you change the score.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your TOEFL score",
+          "instruction": "Type the iBT total from 0 to 120.",
+          "tip": "From your score report."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the IELTS band",
+          "instruction": "See the approximate IELTS overall band.",
+          "tip": "Bands are in half steps."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the CEFR level",
+          "instruction": "See the framework level.",
+          "tip": "From B1 to C2."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check requirements",
+          "instruction": "Compare with each program's official requirement.",
+          "tip": "Programs may not accept conversions."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives a rough TOEFL to IELTS equivalence.",
+    "calculationMethodology": "The TOEFL total is matched to bands: 118+ → IELTS 9.0 (C2); 115+ → 8.5 (C2); 110+ → 8.0 (C1); 94+ → 7.0 (C1); 79+ → 6.5 (B2); 60+ → 6.0 (B2); 46+ → 5.5 (B1); 35+ → 5.0 (B1); below 35 → 4.5 or below (A2).",
+    "formula": {
+      "equationText": "IELTS band = lookup(TOEFL total)",
+      "latexExpression": "B = f(T)",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "TOEFL total",
+          "description": "0–120",
+          "unit": "points"
+        },
+        {
+          "symbol": "B",
+          "name": "IELTS band",
+          "description": "0–9",
+          "unit": "band"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A TOEFL score of 102",
+      "scenarioDescription": "An applicant has a TOEFL iBT total of 102.",
+      "inputs": [
+        {
+          "name": "toeflScore",
+          "label": "TOEFL total",
+          "sampleValue": "102",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Matching band",
+          "calculation": "94 ≤ 102 < 110",
+          "result": "Third band from the top"
+        },
+        {
+          "stepIndex": 2,
+          "label": "IELTS equivalent",
+          "calculation": "Lookup",
+          "result": "7.0"
+        },
+        {
+          "stepIndex": 3,
+          "label": "CEFR level",
+          "calculation": "Lookup",
+          "result": "C1 (advanced)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Interpretation",
+          "calculation": "Meets many university requirements",
+          "result": "Strong proficiency"
+        }
+      ],
+      "finalResult": {
+        "label": "Concordant IELTS band",
+        "value": "7.0 (CEFR C1)"
+      },
+      "interpretation": "A 102 usually meets typical graduate admission thresholds, but each program sets its own minimum."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "TOEFL iBT totals range from 0 to 120.",
+      "goodVsBadBenchmarks": "Many universities require 80 to 100.",
+      "actionableGuidance": "Always check the program's own requirements."
+    },
+    "assumptionsAndLimitations": [
+      "An approximate concordance, not an official conversion.",
+      "Section minimums are not checked.",
+      "The IELTS scale uses half bands.",
+      "Programs may not accept conversions."
+    ],
+    "faqs": [
+      {
+        "question": "Can I convert TOEFL to IELTS exactly?",
+        "directAnswer": "No, the tests differ; this gives an approximate concordance."
+      },
+      {
+        "question": "What is CEFR?",
+        "directAnswer": "The Common European Framework of Reference for languages, from A1 to C2."
+      },
+      {
+        "question": "What TOEFL score do universities need?",
+        "directAnswer": "Often 80 to 100, but it varies."
+      },
+      {
+        "question": "Do programs accept converted scores?",
+        "directAnswer": "Usually they require the specific test score they list."
+      },
+      {
+        "question": "Are section scores considered?",
+        "directAnswer": "Not in this converter, though programs often require minimums."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "gre-score-percentile-calculator",
+      "gmat-score-calculator",
+      "sat-act-concordance-calculator",
+      "gpa-scale-converter",
+      "exam-prep-score-predictor"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

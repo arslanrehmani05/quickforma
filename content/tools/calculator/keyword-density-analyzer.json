@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "keyword-density-analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_keyword-density-analyzer",
+    "recordKey": "content/tools/calculator/keyword-density-analyzer.json",
+    "generatedAt": "2026-12-02T04:15:04.108Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/KeywordDensityAnalyzer.tsx",
+        "fingerprintSha256": "a18ecc341ae8b10147cdac7ca989959bd25d03456ae152627bf9f65dc9619e6c",
+        "charCount": 6229,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "keyword-density-analyzer",
+    "name": "Keyword Density & Frequency Counter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_keyword-density-analyzer",
+    "recordKey": "content/tools/calculator/keyword-density-analyzer.json",
+    "category": "writing",
+    "subcategory": "writing:content-optimization",
+    "pillar": "writing",
+    "primaryTopic": "Keyword density: the most frequent words in a page of copy as a share of all words, with an optional stop-word filter",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "keyword density",
+      "keyword frequency",
+      "stop words",
+      "SEO copy",
+      "over-optimization",
+      "word count",
+      "content analysis"
+    ],
+    "summaryDirectAnswer": "Paste your article or page copy and the analyzer lists the most frequent words with their counts and densities, optionally ignoring common stop words. The 39-word sample has 24 distinct keywords, led by \"business\" at 3 uses, a density of 7.69%.",
+    "seo": {
+      "title": "Keyword Density Analyzer | Frequency Counter",
+      "description": "Paste your copy to see the top keywords, counts and density percentages with an optional stop-word filter. Free and private.",
+      "keywords": [
+        "keyword density analyzer",
+        "keyword density checker",
+        "keyword frequency counter",
+        "SEO keyword density",
+        "word density tool"
+      ],
+      "targetQueries": [
+        "how to calculate keyword density",
+        "what is a good keyword density",
+        "check keyword stuffing"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SEO and content",
+      "bestFor": "SEO writers checking for keyword repetition",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total words, unique keywords, top keywords with counts and density"
+        },
+        {
+          "label": "Input",
+          "value": "Page copy, stop-word filter toggle"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Counts each word and divides by the total word count.",
+      "whoShouldUseIt": "SEO specialists, bloggers and content editors.",
+      "whenToUseIt": "Editing copy or auditing a page for over-optimization.",
+      "whyItIsUseful": "Overusing a keyword reads badly and can look manipulative."
+    },
+    "keyFeatures": [
+      {
+        "title": "Top keywords",
+        "description": "Ranked by frequency with counts.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Density percentages",
+        "description": "Each word's share of the total words.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Stop-word filter",
+        "description": "Skip words like \"the\" and \"and\".",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste your copy",
+          "instruction": "Paste the article or page text.",
+          "tip": "Use the final text."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the filter",
+          "instruction": "Keep stop-word filtering on to see meaningful terms.",
+          "tip": "Turn it off to count everything."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the list",
+          "instruction": "Check the most frequent terms and densities.",
+          "tip": "Words under three letters are ignored."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Adjust the copy",
+          "instruction": "Vary phrasing if one term dominates.",
+          "tip": "Write for readers first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows which words dominate a text.",
+    "calculationMethodology": "Text is lowercased and split into words (letters, digits, underscores, hyphens). Words of one or two letters are dropped, and with the filter on, stop words are removed. Counts are tallied and density = count ÷ total words in the text × 100. The top terms are shown by count.",
+    "formula": {
+      "equationText": "Density = Keyword count ÷ Total words × 100",
+      "latexExpression": "D = \\frac{n}{N}\\times 100",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Keyword count",
+          "description": "Occurrences",
+          "unit": "count"
+        },
+        {
+          "symbol": "N",
+          "name": "Total words",
+          "description": "All words in text",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A short product description",
+      "scenarioDescription": "The sample copy has 39 words and mentions business, financial and calculators several times.",
+      "inputs": [
+        {
+          "name": "content",
+          "label": "Copy",
+          "sampleValue": "39 words",
+          "unit": ""
+        },
+        {
+          "name": "filterStopwords",
+          "label": "Filter stop words",
+          "sampleValue": "On",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total words",
+          "calculation": "Count all words",
+          "result": "39"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Unique keywords after filtering",
+          "calculation": "Words over 2 letters, not stop words",
+          "result": "24"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Top keyword",
+          "calculation": "\"business\" × 3",
+          "result": "3 ÷ 39 = 7.69%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Next keywords",
+          "calculation": "quickforma, utilities, financial, calculators, tools each × 2",
+          "result": "5.13% each"
+        }
+      ],
+      "finalResult": {
+        "label": "Top keyword",
+        "value": "\"business\" at 7.69% density (3 of 39 words)"
+      },
+      "interpretation": "No term is overused in a short passage, but a target keyword above about 3% in long copy can read as stuffing."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no official ideal density; many writers keep a primary keyword near 1% to 2% in long copy.",
+      "goodVsBadBenchmarks": "Natural phrasing beats chasing a number.",
+      "actionableGuidance": "Use synonyms and related terms to avoid repetition."
+    },
+    "assumptionsAndLimitations": [
+      "Single words only, not phrases.",
+      "Density is not a ranking factor on its own.",
+      "Hyphenated words count as one word.",
+      "English stop words only."
+    ],
+    "faqs": [
+      {
+        "question": "What is keyword density?",
+        "directAnswer": "The percentage of a text's words taken by a given keyword."
+      },
+      {
+        "question": "What is the ideal keyword density?",
+        "directAnswer": "There is no fixed number; focus on natural writing."
+      },
+      {
+        "question": "What are stop words?",
+        "directAnswer": "Common words such as \"the\" and \"and\" that carry little meaning."
+      },
+      {
+        "question": "Does it count phrases?",
+        "directAnswer": "No, it counts single words only, not multi-word phrases."
+      },
+      {
+        "question": "Can density hurt rankings?",
+        "directAnswer": "Stuffing keywords can, but density alone is not a ranking formula."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "word-frequency-counter",
+      "word-counter",
+      "meta-description-length-tool",
+      "headline-analyzer",
+      "anchor-text-ratio-planner"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "email-subject-line-tester",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_email-subject-line-tester",
+    "recordKey": "content/tools/calculator/email-subject-line-tester.json",
+    "generatedAt": "2026-12-02T04:15:04.081Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EmailSubjectLineTester.tsx",
+        "fingerprintSha256": "09cd1822548e4eda578358fed46ccad48f3227147f730f3a1d621f57ba53501b",
+        "charCount": 6474,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "email-subject-line-tester",
+    "name": "Email Subject Line Character & Spam Word Checker",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_email-subject-line-tester",
+    "recordKey": "content/tools/calculator/email-subject-line-tester.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Email subject line testing: length, word count, spam trigger words and a 0–100 score with mobile and desktop truncation points",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "email subject line",
+      "spam trigger words",
+      "mobile truncation",
+      "subject line length",
+      "open rate",
+      "email marketing",
+      "deliverability"
+    ],
+    "summaryDirectAnswer": "Type a subject line and the tester returns its character and word counts, flags spam trigger words and gives a 0 to 100 score, noting where mobile (41 characters) and desktop (70 characters) inboxes cut it off. \"Unlock 40% Off: New Spring Developer Tools Released Today!\" has 58 characters and 9 words and scores 70.",
+    "seo": {
+      "title": "Email Subject Line Tester | Length & Spam Words",
+      "description": "Test an email subject line for length, mobile truncation, spam trigger words and overall score. Free and private.",
+      "keywords": [
+        "email subject line tester",
+        "subject line length checker",
+        "spam words checker",
+        "email subject line score",
+        "subject line character count"
+      ],
+      "targetQueries": [
+        "how long should an email subject line be",
+        "spam trigger words list",
+        "subject line mobile cutoff"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Email marketing",
+      "bestFor": "Marketers checking subject lines before sending",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Character count, word count, spam triggers found, score, mobile and desktop fit"
+        },
+        {
+          "label": "Input",
+          "value": "Subject line text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Scores the subject line on length, word count, numbers and spam trigger words.",
+      "whoShouldUseIt": "Email marketers, newsletter writers and sales teams.",
+      "whenToUseIt": "Before sending a campaign, newsletter or sales email.",
+      "whyItIsUseful": "Subject lines that are too long or spammy get truncated or filtered."
+    },
+    "keyFeatures": [
+      {
+        "title": "Length checks",
+        "description": "Mobile cutoff at 41 and desktop at 70 characters.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Spam trigger detection",
+        "description": "Flags words such as \"free\" and \"urgent\".",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Score",
+        "description": "A 0–100 heuristic rating.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Type the subject line",
+          "instruction": "Enter your subject line.",
+          "tip": "Try several versions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check the length",
+          "instruction": "Aim for 30 to 50 characters.",
+          "tip": "Mobile shows about 41 characters."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Remove spam triggers",
+          "instruction": "Replace flagged words with plainer wording.",
+          "tip": "Each trigger costs 15 points."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare scores",
+          "instruction": "Pick the strongest version.",
+          "tip": "Then A/B test it."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Rates a subject line before sending.",
+    "calculationMethodology": "Score starts at 65 for a non-empty line. +20 for 30 to 50 characters; −10 if under 20; −15 if over 60. +10 for 4 to 7 words. +5 if it contains a number. −15 for each spam trigger found (free, guaranteed, urgent, 100%, $$$, winner, risk-free, cash, act now, apply now, no cost, order now, congratulations). Score is limited to 0–100; 80 or more is strong.",
+    "formula": {
+      "equationText": "Score = 65 + length + words + number − 15 × spam triggers",
+      "latexExpression": "S=65+L+W+N-15T",
+      "variables": [
+        {
+          "symbol": "L",
+          "name": "Length points",
+          "description": "+20, −10 or −15",
+          "unit": "points"
+        },
+        {
+          "symbol": "W",
+          "name": "Word-count points",
+          "description": "+10",
+          "unit": "points"
+        },
+        {
+          "symbol": "T",
+          "name": "Spam triggers",
+          "description": "Count found",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A promotional subject",
+      "scenarioDescription": "The subject is \"Unlock 40% Off: New Spring Developer Tools Released Today!\".",
+      "inputs": [
+        {
+          "name": "subject",
+          "label": "Subject line",
+          "sampleValue": "Unlock 40% Off: New Spring Developer Tools Released Today!",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Length and words",
+          "calculation": "Count characters and words",
+          "result": "58 characters, 9 words"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Length and word points",
+          "calculation": "58 is outside 30–50 and not over 60; 9 words is outside 4–7",
+          "result": "0"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Number and spam triggers",
+          "calculation": "\"40\" present; no spam triggers",
+          "result": "+5; 0"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Score",
+          "calculation": "65 + 0 + 0 + 5",
+          "result": "70"
+        }
+      ],
+      "finalResult": {
+        "label": "Subject line score",
+        "value": "70 (room for improvement)"
+      },
+      "interpretation": "At 58 characters the line is cut off on mobile after about 41, so the offer wording after \"Developer\" may not show. Trimming it to about 40 characters would lift the score."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Aim for 30 to 50 characters; 80 or more is rated strong.",
+      "goodVsBadBenchmarks": "About 41 characters show on many phones.",
+      "actionableGuidance": "Put the key words at the start and A/B test."
+    },
+    "assumptionsAndLimitations": [
+      "A heuristic, not a measured open rate.",
+      "English spam-word list is limited.",
+      "Spam filters use many more signals.",
+      "Truncation points are typical, not exact."
+    ],
+    "faqs": [
+      {
+        "question": "How long should a subject line be?",
+        "directAnswer": "Roughly 30 to 50 characters."
+      },
+      {
+        "question": "What is the mobile cutoff?",
+        "directAnswer": "About 41 characters on many phones."
+      },
+      {
+        "question": "What are spam trigger words?",
+        "directAnswer": "Words like \"free\" and \"urgent\" that filters and readers distrust."
+      },
+      {
+        "question": "Will a high score raise open rates?",
+        "directAnswer": "Not guaranteed; test with your audience."
+      },
+      {
+        "question": "Do emojis count?",
+        "directAnswer": "They count as characters in the length."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "headline-analyzer",
+      "character-count-limit-tool",
+      "email-marketing-roi-calculator",
+      "meta-description-length-tool",
+      "word-counter"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

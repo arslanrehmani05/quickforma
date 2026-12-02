@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bibliography-generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_bibliography-generator",
+    "recordKey": "content/tools/calculator/bibliography-generator.json",
+    "generatedAt": "2026-12-02T04:15:04.062Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BibliographyGenerator.tsx",
+        "fingerprintSha256": "eda3a90f7109e6ca6c8fa45b5abb0240e73f1e2d690ec4f542c4ae5c44d7e5a7",
+        "charCount": 6959,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bibliography-generator",
+    "name": "APA 7, MLA 9, Chicago Manual Style Builder",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_bibliography-generator",
+    "recordKey": "content/tools/calculator/bibliography-generator.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "A bibliography entry for a book, website or journal article shown in APA, MLA and Chicago styles at once",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "bibliography",
+      "APA",
+      "MLA",
+      "Chicago",
+      "reference list",
+      "citation",
+      "works cited"
+    ],
+    "summaryDirectAnswer": "Choose a source type (book, website or journal), enter the author, title, publisher, year and other details, and the generator shows the same reference in APA, MLA and Chicago styles side by side. For Daniel Kahneman's Thinking, Fast and Slow (2011), APA gives Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux.",
+    "seo": {
+      "title": "Bibliography Generator | APA, MLA, Chicago",
+      "description": "Build a bibliography entry for a book, website or journal and see it in APA, MLA and Chicago styles at once. Free and private.",
+      "keywords": [
+        "bibliography generator",
+        "works cited generator",
+        "reference list maker",
+        "APA MLA Chicago generator",
+        "book citation generator"
+      ],
+      "targetQueries": [
+        "how to write a bibliography entry for a book",
+        "APA vs MLA vs Chicago book",
+        "works cited entry generator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Academic writing",
+      "bestFor": "Students who want to compare styles for one source",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "APA, MLA and Chicago entries"
+        },
+        {
+          "label": "Input",
+          "value": "Source type, author, title, publisher, year, URL, volume, issue, pages"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Fills three style templates with the same source details.",
+      "whoShouldUseIt": "Students, researchers and teachers.",
+      "whenToUseIt": "Writing a reference list or comparing style requirements.",
+      "whyItIsUseful": "Seeing the styles together makes it easy to pick the one you need."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three styles at once",
+        "description": "APA, MLA and Chicago shown together.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Book, website and journal",
+        "description": "Different fields for each type.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Live updates",
+        "description": "Entries update as you type.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the source type",
+          "instruction": "Select book, website or journal.",
+          "tip": "Fields change with the type."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the author",
+          "instruction": "Type the author's last and first name.",
+          "tip": "APA uses the first initial."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the details",
+          "instruction": "Add title, publisher, year and, if needed, URL, volume, issue and pages.",
+          "tip": "Use the published title."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy your entry",
+          "instruction": "Copy the style you need.",
+          "tip": "Add italics where marked with asterisks."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Creates reference entries in three styles.",
+    "calculationMethodology": "Book APA: Last, F. (Year). *Title*. Publisher. Book MLA: Last, First. *Title*. Publisher, Year. Book Chicago: Last, First. *Title*. New York: Publisher, Year. Website and journal entries use their own templates with URL, volume, issue and pages. Asterisks mark text that should be italic.",
+    "formula": {
+      "equationText": "APA book: Last, F. (Year). Title. Publisher.",
+      "latexExpression": "\\text{Last, F. (Year). Title. Publisher.}",
+      "variables": [
+        {
+          "symbol": "Last, First",
+          "name": "Author",
+          "description": "Name",
+          "unit": "text"
+        },
+        {
+          "symbol": "Year",
+          "name": "Publication year",
+          "description": "Year",
+          "unit": "year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A book in three styles",
+      "scenarioDescription": "Daniel Kahneman's Thinking, Fast and Slow, published by Farrar, Straus and Giroux in 2011.",
+      "inputs": [
+        {
+          "name": "sourceType",
+          "label": "Source type",
+          "sampleValue": "Book",
+          "unit": ""
+        },
+        {
+          "name": "authorLast",
+          "label": "Author last name",
+          "sampleValue": "Kahneman",
+          "unit": ""
+        },
+        {
+          "name": "authorFirst",
+          "label": "Author first name",
+          "sampleValue": "Daniel",
+          "unit": ""
+        },
+        {
+          "name": "title",
+          "label": "Title",
+          "sampleValue": "Thinking, Fast and Slow",
+          "unit": ""
+        },
+        {
+          "name": "publisher",
+          "label": "Publisher",
+          "sampleValue": "Farrar, Straus and Giroux",
+          "unit": ""
+        },
+        {
+          "name": "year",
+          "label": "Year",
+          "sampleValue": "2011",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "APA",
+          "calculation": "Last, F. (Year). *Title*. Publisher.",
+          "result": "Kahneman, D. (2011). *Thinking, Fast and Slow*. Farrar, Straus and Giroux."
+        },
+        {
+          "stepIndex": 2,
+          "label": "MLA",
+          "calculation": "Last, First. *Title*. Publisher, Year.",
+          "result": "Kahneman, Daniel. *Thinking, Fast and Slow*. Farrar, Straus and Giroux, 2011."
+        },
+        {
+          "stepIndex": 3,
+          "label": "Chicago",
+          "calculation": "Last, First. *Title*. Place: Publisher, Year.",
+          "result": "Kahneman, Daniel. *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux, 2011."
+        },
+        {
+          "stepIndex": 4,
+          "label": "Italics",
+          "calculation": "Asterisks mark italic text",
+          "result": "Apply italics to the title"
+        }
+      ],
+      "finalResult": {
+        "label": "APA entry",
+        "value": "Kahneman, D. (2011). Thinking, Fast and Slow. Farrar, Straus and Giroux."
+      },
+      "interpretation": "The Chicago entry uses \"New York\" as the place of publication, so edit it by hand if your book was published elsewhere."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Different disciplines prefer different styles.",
+      "goodVsBadBenchmarks": "Check your instructor's style guide.",
+      "actionableGuidance": "Confirm the publication place and edition by hand."
+    },
+    "assumptionsAndLimitations": [
+      "Single author only.",
+      "The Chicago book template assumes New York as the place of publication.",
+      "No edition or editor fields.",
+      "Italics are marked with asterisks."
+    ],
+    "faqs": [
+      {
+        "question": "What is a bibliography?",
+        "directAnswer": "A list of the sources used in a piece of writing."
+      },
+      {
+        "question": "What is the difference between a bibliography and works cited?",
+        "directAnswer": "Works cited lists only sources you quoted or referenced; a bibliography can include background reading."
+      },
+      {
+        "question": "Why is Chicago showing New York?",
+        "directAnswer": "The tool uses it as the default publication place; edit it if needed."
+      },
+      {
+        "question": "Can I cite several authors?",
+        "directAnswer": "Not with this tool; it supports a single author per entry."
+      },
+      {
+        "question": "Which style should I pick?",
+        "directAnswer": "The one your course requires."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "citation-formatter",
+      "thesis-statement-generator",
+      "essay-page-count-calculator",
+      "cornell-notes-template-generator",
+      "plagiarism-similarity-score-tool"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "paragraph-counter-analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_paragraph-counter-analyzer",
+    "recordKey": "content/tools/calculator/paragraph-counter-analyzer.json",
+    "generatedAt": "2026-12-02T04:15:04.114Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ParagraphCounterAnalyzer.tsx",
+        "fingerprintSha256": "ce4ca6b6b880e5ccdb347eb1cea760ba92eec7904719243926abd9be34df5a96",
+        "charCount": 4061,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "paragraph-counter-analyzer",
+    "name": "Paragraph Length & Sentence Complexity Analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_paragraph-counter-analyzer",
+    "recordKey": "content/tools/calculator/paragraph-counter-analyzer.json",
+    "category": "writing",
+    "subcategory": "writing:text-analysis",
+    "pillar": "writing",
+    "primaryTopic": "Paragraph counting and text density: paragraphs, words, sentences, average words per paragraph and reading time",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "paragraph counter",
+      "text density",
+      "average paragraph length",
+      "sentence count",
+      "reading time",
+      "readability",
+      "line breaks"
+    ],
+    "summaryDirectAnswer": "Paste text with paragraphs separated by line breaks and the analyzer returns the paragraph, word and sentence counts, the average words and sentences per paragraph and the reading time. The three-paragraph sample has 104 words and 6 sentences, averaging 34.7 words and 2.0 sentences per paragraph, with a 1 minute read.",
+    "seo": {
+      "title": "Paragraph Counter & Text Density Analyzer",
+      "description": "Count paragraphs, words and sentences, see averages per paragraph and the estimated reading time of your text. Free.",
+      "keywords": [
+        "paragraph counter",
+        "paragraph counter online",
+        "text density analyzer",
+        "average paragraph length",
+        "count paragraphs in text"
+      ],
+      "targetQueries": [
+        "how many paragraphs are in my text",
+        "ideal paragraph length",
+        "average words per paragraph"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing tools",
+      "bestFor": "Writers and students checking paragraph structure",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Paragraphs, words, sentences, average words and sentences per paragraph, reading time"
+        },
+        {
+          "label": "Input",
+          "value": "Text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits text at line breaks into paragraphs and counts words and sentences.",
+      "whoShouldUseIt": "Writers, students, editors and web content teams.",
+      "whenToUseIt": "Editing for structure and scannability.",
+      "whyItIsUseful": "Overlong paragraphs are hard to read, especially on screens."
+    },
+    "keyFeatures": [
+      {
+        "title": "Paragraph and sentence counts",
+        "description": "Totals for paragraphs, words and sentences.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Averages",
+        "description": "Words and sentences per paragraph.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Reading time",
+        "description": "At 200 words per minute, minimum one minute.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste your text",
+          "instruction": "Paste text with a line break between paragraphs.",
+          "tip": "Blank lines are ignored."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the counts",
+          "instruction": "Check paragraphs, words and sentences.",
+          "tip": "Sentences are counted at . ! ?"
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the averages",
+          "instruction": "Compare with the 40 to 75 word guide.",
+          "tip": "Shorter is easier on screens."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Edit",
+          "instruction": "Split or merge paragraphs as needed.",
+          "tip": "Re-check the averages."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures paragraph structure.",
+    "calculationMethodology": "Paragraphs = non-empty lines after splitting on line breaks. Words = whitespace-separated tokens. Sentences = count of ., ! or ? followed by whitespace or the end. Averages = words (or sentences) ÷ paragraphs. Reading time = max(1, ceil(words ÷ 200)) minutes.",
+    "formula": {
+      "equationText": "Average words per paragraph = Words ÷ Paragraphs",
+      "latexExpression": "\\bar w = \\frac{W}{P}",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Words",
+          "description": "Total words",
+          "unit": "count"
+        },
+        {
+          "symbol": "P",
+          "name": "Paragraphs",
+          "description": "Non-empty lines",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A three-paragraph article",
+      "scenarioDescription": "The sample has three paragraphs on client-side web applications.",
+      "inputs": [
+        {
+          "name": "textContent",
+          "label": "Text",
+          "sampleValue": "3 paragraphs",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Paragraphs",
+          "calculation": "Non-empty lines",
+          "result": "3"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Words and sentences",
+          "calculation": "Count tokens and sentence endings",
+          "result": "104 words; 6 sentences"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Averages",
+          "calculation": "104 ÷ 3; 6 ÷ 3",
+          "result": "34.7 words; 2.0 sentences"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Reading time",
+          "calculation": "max(1, ceil(104 ÷ 200))",
+          "result": "1 minute"
+        }
+      ],
+      "finalResult": {
+        "label": "Average paragraph length",
+        "value": "34.7 words (2.0 sentences)"
+      },
+      "interpretation": "The paragraphs are shorter than the 40 to 75 word guide, so they suit online reading but could be developed further."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many guides suggest 40 to 75 words per paragraph for web copy.",
+      "goodVsBadBenchmarks": "Aim for two to four sentences per paragraph.",
+      "actionableGuidance": "Split paragraphs that run past about 100 words."
+    },
+    "assumptionsAndLimitations": [
+      "A paragraph is any line of text.",
+      "Sentence counting can miscount abbreviations.",
+      "English-style punctuation.",
+      "Reading time is approximate."
+    ],
+    "faqs": [
+      {
+        "question": "How are paragraphs counted?",
+        "directAnswer": "Each non-empty line is a paragraph."
+      },
+      {
+        "question": "What is a good paragraph length?",
+        "directAnswer": "Often 40 to 75 words for web content."
+      },
+      {
+        "question": "How are sentences counted?",
+        "directAnswer": "By periods, exclamation marks and question marks."
+      },
+      {
+        "question": "How is reading time estimated?",
+        "directAnswer": "Words divided by 200 words per minute, at least one minute."
+      },
+      {
+        "question": "Do blank lines count?",
+        "directAnswer": "No, blank lines are ignored when counting paragraphs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "word-counter",
+      "reading-ease-score-calculator",
+      "essay-page-count-calculator",
+      "academic-readability-analyzer",
+      "reading-presentation-time-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

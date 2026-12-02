@@ -1,0 +1,311 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "citation-formatter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_citation-formatter",
+    "recordKey": "content/tools/calculator/citation-formatter.json",
+    "generatedAt": "2026-12-02T04:15:04.075Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CitationFormatter.tsx",
+        "fingerprintSha256": "fcb14406b4cf7924788d2bc639bd2a3183a7c401a1987a6f31a934cb7412d024",
+        "charCount": 7239,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/formatting/textEngine.ts",
+        "fingerprintSha256": "c70f090cd3a0e09f2eda6c51abf3fb8b0878e379ca5587bf096d912adf05c70f",
+        "charCount": 7083,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "citation-formatter",
+    "name": "Academic Citation Formatter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_citation-formatter",
+    "recordKey": "content/tools/calculator/citation-formatter.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "Formatting a source citation in APA, MLA, Chicago or IEEE style for a journal article, book or website",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "citation formatter",
+      "APA citation",
+      "MLA citation",
+      "Chicago style",
+      "IEEE style",
+      "bibliography",
+      "in-text citation"
+    ],
+    "summaryDirectAnswer": "Choose a style (APA, MLA, Chicago or IEEE) and a source type (journal, book or website), enter the author, title and publication details, and the formatter produces the full reference and the in-text citation. A 2025 journal article by John Smith becomes Smith, J. (2025). Advances in Artificial Intelligence in Modern Higher Education. Journal of Educational Technology, 14(2), 145-162. in APA.",
+    "seo": {
+      "title": "Citation Formatter | APA, MLA, Chicago, IEEE",
+      "description": "Format citations in APA, MLA, Chicago or IEEE style for journals, books and websites, with in-text citations. Free and private.",
+      "keywords": [
+        "citation formatter",
+        "APA citation generator",
+        "MLA citation generator",
+        "Chicago citation generator",
+        "IEEE citation generator"
+      ],
+      "targetQueries": [
+        "how to cite a journal article in APA",
+        "MLA vs APA citation format",
+        "format a reference list"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Academic writing",
+      "bestFor": "Students formatting references for papers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Full bibliographic reference and in-text citation"
+        },
+        {
+          "label": "Input",
+          "value": "Style, source type, author, title, container title, year, volume, issue, pages, URL or DOI"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Arranges your source details according to the rules of the chosen style.",
+      "whoShouldUseIt": "Students, researchers and writers.",
+      "whenToUseIt": "Writing a paper or building a reference list.",
+      "whyItIsUseful": "Consistent formatting is required by most courses and journals."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four styles",
+        "description": "APA, MLA, Chicago and IEEE.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Three source types",
+        "description": "Journal, book and website.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Copy button",
+        "description": "Copy the finished reference.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the style and type",
+          "instruction": "Select the citation style and the source type.",
+          "tip": "Follow your instructor's style."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the author and title",
+          "instruction": "Type the author's name and the work's title.",
+          "tip": "Use the title as published."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add the details",
+          "instruction": "Enter the journal or site, year, volume, issue, pages and DOI or URL.",
+          "tip": "Leave unused fields empty."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy the citation",
+          "instruction": "Copy the result into your document.",
+          "tip": "Check it against your style guide."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Formats references in standard citation styles.",
+    "calculationMethodology": "The formatter inserts your fields into the template of the chosen style. APA: Last, F. (Year). Title. Container, Volume(Issue), pages. DOI link. MLA: Last, First. \"Title.\" Container, vol., no., Year, pp. Chicago: Last, First. \"Title.\" Container Volume (Year): pages. IEEE: [1] F. Last, \"Title,\" Container, vol., pp., Year.",
+    "formula": {
+      "equationText": "APA: Last, F. (Year). Title. Journal, Vol(Issue), pages. DOI",
+      "latexExpression": "\\text{Last, F. (Year). Title. Journal, Vol(Issue), pages.}",
+      "variables": [
+        {
+          "symbol": "Author",
+          "name": "Author name",
+          "description": "Last and first name",
+          "unit": "text"
+        },
+        {
+          "symbol": "Year",
+          "name": "Publication year",
+          "description": "Year",
+          "unit": "year"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A journal article in four styles",
+      "scenarioDescription": "John Smith, \"Advances in Artificial Intelligence in Modern Higher Education\", Journal of Educational Technology, 2025, volume 14, issue 2, pages 145-162.",
+      "inputs": [
+        {
+          "name": "style",
+          "label": "Style",
+          "sampleValue": "APA",
+          "unit": ""
+        },
+        {
+          "name": "sourceType",
+          "label": "Source type",
+          "sampleValue": "Journal",
+          "unit": ""
+        },
+        {
+          "name": "authorLastName",
+          "label": "Author last name",
+          "sampleValue": "Smith",
+          "unit": ""
+        },
+        {
+          "name": "authorFirstName",
+          "label": "Author first name",
+          "sampleValue": "John",
+          "unit": ""
+        },
+        {
+          "name": "title",
+          "label": "Title",
+          "sampleValue": "Advances in Artificial Intelligence in Modern Higher Education",
+          "unit": ""
+        },
+        {
+          "name": "containerTitle",
+          "label": "Journal",
+          "sampleValue": "Journal of Educational Technology",
+          "unit": ""
+        },
+        {
+          "name": "year",
+          "label": "Year",
+          "sampleValue": "2025",
+          "unit": ""
+        },
+        {
+          "name": "volume",
+          "label": "Volume",
+          "sampleValue": "14",
+          "unit": ""
+        },
+        {
+          "name": "issue",
+          "label": "Issue",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "pages",
+          "label": "Pages",
+          "sampleValue": "145-162",
+          "unit": ""
+        },
+        {
+          "name": "urlOrDoi",
+          "label": "DOI",
+          "sampleValue": "10.1016/j.jedtech.2025.04.012",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "APA",
+          "calculation": "Last, F. (Year). Title. Journal, Vol(Issue), pages. DOI",
+          "result": "Smith, J. (2025). Advances in Artificial Intelligence in Modern Higher Education. Journal of Educational Technology, 14(2), 145-162. https://doi.org/10.1016/j.jedtech.2025.04.012"
+        },
+        {
+          "stepIndex": 2,
+          "label": "MLA",
+          "calculation": "Last, First. \"Title.\" Journal, vol., no., Year, pp.",
+          "result": "Smith, John. \"Advances in Artificial Intelligence in Modern Higher Education.\" Journal of Educational Technology, vol. 14, no. 2, 2025, pp. 145-162."
+        },
+        {
+          "stepIndex": 3,
+          "label": "Chicago",
+          "calculation": "Last, First. \"Title.\" Journal Volume (Year): pages.",
+          "result": "Smith, John. \"Advances in Artificial Intelligence in Modern Higher Education.\" Journal of Educational Technology 14 (2025): 145-162."
+        },
+        {
+          "stepIndex": 4,
+          "label": "IEEE",
+          "calculation": "[1] F. Last, \"Title,\" Journal, vol., pp., Year.",
+          "result": "[1] J. Smith, \"Advances in Artificial Intelligence in Modern Higher Education,\" Journal of Educational Technology, vol. 14, pp. 145-162, 2025."
+        }
+      ],
+      "finalResult": {
+        "label": "APA reference",
+        "value": "Smith, J. (2025). Advances in Artificial Intelligence in Modern Higher Education. Journal of Educational Technology, 14(2), 145-162."
+      },
+      "interpretation": "The same fields produce four different formats. Italics are shown with asterisks in the plain-text output, so apply italics in your document."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Style guides are updated, so check the edition your course requires.",
+      "goodVsBadBenchmarks": "Always verify against the official style manual.",
+      "actionableGuidance": "Proofread each citation against your style guide."
+    },
+    "assumptionsAndLimitations": [
+      "Single author only.",
+      "Does not cover every source type.",
+      "Style rules change between editions.",
+      "Italics must be applied by hand."
+    ],
+    "faqs": [
+      {
+        "question": "Which style should I use?",
+        "directAnswer": "Use the one your instructor, journal or institution requires."
+      },
+      {
+        "question": "What is the difference between APA and MLA?",
+        "directAnswer": "APA emphasizes the year and uses initials; MLA uses full names and puts the year later."
+      },
+      {
+        "question": "Does it make the in-text citation?",
+        "directAnswer": "Yes, alongside the full reference."
+      },
+      {
+        "question": "Can I cite multiple authors?",
+        "directAnswer": "Not with this tool; it handles a single author."
+      },
+      {
+        "question": "Is the output official?",
+        "directAnswer": "It follows the common rules, but check the style manual."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "bibliography-generator",
+      "essay-page-count-calculator",
+      "academic-readability-analyzer",
+      "thesis-statement-generator",
+      "plagiarism-similarity-score-tool"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

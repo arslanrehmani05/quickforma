@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "net-promoter-score-nps-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_net-promoter-score-nps-calculator",
+    "recordKey": "content/tools/calculator/net-promoter-score-nps-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.841Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NetPromoterScoreNpsCalculator.tsx",
+        "fingerprintSha256": "9f9ba9bf61ef05efa0289a8ebf061eb75bee7b7c7509e7e5e8a68fe1a41a883f",
+        "charCount": 4324,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "net-promoter-score-nps-calculator",
+    "name": "Promoters vs Detractors NPS Score Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_net-promoter-score-nps-calculator",
+    "recordKey": "content/tools/calculator/net-promoter-score-nps-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:customer-retention",
+    "pillar": "marketing",
+    "primaryTopic": "Net Promoter Score: promoter, passive and detractor shares and the NPS from survey counts, with a benchmark tier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "NPS",
+      "net promoter score",
+      "promoters",
+      "detractors",
+      "passives",
+      "customer loyalty",
+      "survey"
+    ],
+    "summaryDirectAnswer": "Enter the number of promoters (scores 9 to 10), passives (7 to 8) and detractors (0 to 6), and the calculator returns each share, the Net Promoter Score and a benchmark tier. 450 promoters, 220 passives and 80 detractors out of 750 responses give 60% promoters, 10.7% detractors and an NPS of 49.",
+    "seo": {
+      "title": "NPS Calculator | Net Promoter Score",
+      "description": "Calculate Net Promoter Score from promoter, passive and detractor counts, with percentage shares and benchmark tier. Free.",
+      "keywords": [
+        "NPS calculator",
+        "net promoter score calculator",
+        "calculate NPS",
+        "promoters detractors passives",
+        "NPS benchmark"
+      ],
+      "targetQueries": [
+        "how to calculate net promoter score",
+        "what is a good NPS",
+        "NPS formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Customer experience",
+      "bestFor": "Teams scoring a customer survey",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total respondents, promoter %, passive %, detractor %, NPS, tier"
+        },
+        {
+          "label": "Input",
+          "value": "Promoter, passive and detractor counts"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts the detractor percentage from the promoter percentage.",
+      "whoShouldUseIt": "Customer success, product and marketing teams.",
+      "whenToUseIt": "After each customer survey, to track loyalty over time.",
+      "whyItIsUseful": "NPS is a simple loyalty metric to track over time and against peers."
+    },
+    "keyFeatures": [
+      {
+        "title": "NPS score",
+        "description": "Promoters minus detractors, from −100 to +100.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Group shares",
+        "description": "Percentage of each respondent group.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Benchmark tier",
+        "description": "From needs improvement to world-class.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count promoters",
+          "instruction": "Enter respondents who scored 9 or 10.",
+          "tip": "Use the survey results."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Count passives",
+          "instruction": "Enter respondents who scored 7 or 8.",
+          "tip": "They are neutral."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Count detractors",
+          "instruction": "Enter respondents who scored 0 to 6.",
+          "tip": "They may hurt your brand."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the score",
+          "instruction": "Check the NPS and tier.",
+          "tip": "Track it every quarter."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures customer loyalty from survey results.",
+    "calculationMethodology": "Total = promoters + passives + detractors. Promoter % = promoters ÷ total × 100; detractor % likewise. NPS = round(promoter % − detractor %). Tiers: 70 or more world-class; 50 to 69 excellent; 30 to 49 good; 0 to 29 average; below 0 needs improvement.",
+    "formula": {
+      "equationText": "NPS = % Promoters − % Detractors",
+      "latexExpression": "NPS = \\%P - \\%D",
+      "variables": [
+        {
+          "symbol": "%P",
+          "name": "Promoters",
+          "description": "Scores 9–10",
+          "unit": "%"
+        },
+        {
+          "symbol": "%D",
+          "name": "Detractors",
+          "description": "Scores 0–6",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "750 survey responses",
+      "scenarioDescription": "A survey collects 450 promoters, 220 passives and 80 detractors.",
+      "inputs": [
+        {
+          "name": "promotersCount",
+          "label": "Promoters",
+          "sampleValue": "450",
+          "unit": ""
+        },
+        {
+          "name": "passivesCount",
+          "label": "Passives",
+          "sampleValue": "220",
+          "unit": ""
+        },
+        {
+          "name": "detractorsCount",
+          "label": "Detractors",
+          "sampleValue": "80",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total respondents",
+          "calculation": "450 + 220 + 80",
+          "result": "750"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Promoter share",
+          "calculation": "450 ÷ 750",
+          "result": "60.0%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Passive and detractor share",
+          "calculation": "220 ÷ 750; 80 ÷ 750",
+          "result": "29.3%; 10.7%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "NPS",
+          "calculation": "60.0 − 10.7",
+          "result": "49"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Promoter Score",
+        "value": "49 (good; just below the excellent tier)"
+      },
+      "interpretation": "Moving five detractors to passives would lift the score by about one point; moving them to promoters lifts it more."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "NPS ranges from −100 to +100.",
+      "goodVsBadBenchmarks": "Above 50 is typically considered excellent.",
+      "actionableGuidance": "Follow up with detractors and ask promoters for referrals."
+    },
+    "assumptionsAndLimitations": [
+      "Industry benchmarks differ widely.",
+      "Survey bias can distort results.",
+      "NPS does not explain why customers feel as they do.",
+      "Rounded to a whole number."
+    ],
+    "faqs": [
+      {
+        "question": "How is NPS calculated?",
+        "directAnswer": "Percent promoters minus percent detractors."
+      },
+      {
+        "question": "Who counts as a promoter?",
+        "directAnswer": "Respondents scoring 9 or 10."
+      },
+      {
+        "question": "What is a good NPS?",
+        "directAnswer": "Above 30 is good and above 50 is excellent, depending on industry."
+      },
+      {
+        "question": "Do passives count?",
+        "directAnswer": "They count in the total but not in the score."
+      },
+      {
+        "question": "How often should I survey?",
+        "directAnswer": "Quarterly or after key interactions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "net-promoter-score-roi-calculator",
+      "customer-churn-rate-calculator",
+      "customer-ltv-calculator",
+      "ecommerce-customer-retention-revenue",
+      "churn-rate-impact-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

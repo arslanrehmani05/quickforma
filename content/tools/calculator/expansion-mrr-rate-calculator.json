@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "expansion-mrr-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_expansion-mrr-rate-calculator",
+    "recordKey": "content/tools/calculator/expansion-mrr-rate-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.779Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ExpansionMrrRateCalculator.tsx",
+        "fingerprintSha256": "aa6a5fc0544e3f0a8ba143eeea63d5be202cdded0540db9c51a23dba6bc0cf5a",
+        "charCount": 3178,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "expansion-mrr-rate-calculator",
+    "name": "Customer Expansion MRR & Upsell Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_expansion-mrr-rate-calculator",
+    "recordKey": "content/tools/calculator/expansion-mrr-rate-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:funnel-conversion",
+    "pillar": "marketing",
+    "primaryTopic": "SaaS expansion MRR: monthly expansion from upgrades and add-ons, the expansion rate on beginning MRR and annualized ARR",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "expansion MRR",
+      "upsell",
+      "cross-sell",
+      "beginning MRR",
+      "expansion rate",
+      "ARR",
+      "net revenue retention"
+    ],
+    "summaryDirectAnswer": "Enter the beginning-of-month MRR, the MRR from seat or plan upgrades and the MRR from add-ons and cross-sells, and the calculator returns the total expansion MRR, the monthly expansion rate and the annualized expansion ARR. 8,500 of upgrades and 3,200 of add-ons on 100,000 of MRR is an 11.7% rate, worth 140,400 of ARR.",
+    "seo": {
+      "title": "Expansion MRR Rate Calculator | SaaS Upsell",
+      "description": "Calculate SaaS expansion MRR, the monthly expansion rate and annualized expansion ARR from upgrades and add-ons. Free and private.",
+      "keywords": [
+        "expansion MRR calculator",
+        "expansion rate SaaS",
+        "upsell MRR calculator",
+        "cross sell MRR",
+        "expansion ARR"
+      ],
+      "targetQueries": [
+        "how to calculate expansion MRR",
+        "what is a good expansion rate",
+        "SaaS upsell revenue"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS metrics",
+      "bestFor": "SaaS finance teams measuring upsell performance",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total expansion MRR, expansion rate %, annualized expansion ARR"
+        },
+        {
+          "label": "Input",
+          "value": "Beginning MRR, upgrade MRR, add-on MRR"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds upgrade and add-on MRR and divides by beginning MRR.",
+      "whoShouldUseIt": "SaaS founders, finance leads and customer success teams.",
+      "whenToUseIt": "Month-end reporting and board metrics reviews.",
+      "whyItIsUseful": "Expansion revenue is a leading indicator of net revenue retention."
+    },
+    "keyFeatures": [
+      {
+        "title": "Expansion MRR",
+        "description": "Upgrades plus add-ons.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Expansion rate",
+        "description": "Percent of beginning MRR.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annualized ARR",
+        "description": "Expansion times twelve.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter beginning MRR",
+          "instruction": "Type MRR at the start of the month.",
+          "tip": "From your billing system."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter upgrade MRR",
+          "instruction": "Type MRR added from seat or plan upgrades.",
+          "tip": "Existing customers only."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter add-on MRR",
+          "instruction": "Type MRR from cross-sells and add-ons.",
+          "tip": "Existing customers only."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rate",
+          "instruction": "Check the expansion rate and annualized ARR.",
+          "tip": "Compare with churn."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures upsell revenue growth.",
+    "calculationMethodology": "Total expansion MRR = upgrade MRR + add-on MRR. Expansion rate = total ÷ beginning MRR × 100. Annualized expansion ARR = total × 12.",
+    "formula": {
+      "equationText": "Expansion rate = Expansion MRR ÷ Beginning MRR × 100",
+      "latexExpression": "r = \\frac{E}{M_0}\\times 100",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Expansion MRR",
+          "description": "Upgrades plus add-ons",
+          "unit": "currency"
+        },
+        {
+          "symbol": "M0",
+          "name": "Beginning MRR",
+          "description": "Start of month",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "100,000 of beginning MRR",
+      "scenarioDescription": "A SaaS company starts the month with 100,000 of MRR and adds 8,500 from upgrades and 3,200 from add-ons.",
+      "inputs": [
+        {
+          "name": "startingBeginningMrr",
+          "label": "Beginning MRR",
+          "sampleValue": "100,000",
+          "unit": ""
+        },
+        {
+          "name": "expansionUpgradeMrr",
+          "label": "Upgrade MRR",
+          "sampleValue": "8,500",
+          "unit": ""
+        },
+        {
+          "name": "crossSellAddonMrr",
+          "label": "Add-on MRR",
+          "sampleValue": "3,200",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total expansion MRR",
+          "calculation": "8,500 + 3,200",
+          "result": "11,700"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Expansion rate",
+          "calculation": "11,700 ÷ 100,000",
+          "result": "11.7%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Annualized expansion ARR",
+          "calculation": "11,700 × 12",
+          "result": "140,400"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Reading",
+          "calculation": "Compare with churn",
+          "result": "Strong expansion"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly expansion rate",
+        "value": "11.7% (140,400 annualized)"
+      },
+      "interpretation": "An 11.7% monthly rate is very strong; make sure it is not driven by a one-off promotion before projecting it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Healthy monthly expansion is often 1% to 3% of MRR.",
+      "goodVsBadBenchmarks": "Expansion above churn drives net revenue retention over 100%.",
+      "actionableGuidance": "Pair expansion with churn analysis."
+    },
+    "assumptionsAndLimitations": [
+      "Single month.",
+      "Excludes churn and contraction.",
+      "Annualizing assumes the rate persists.",
+      "Existing customers only."
+    ],
+    "faqs": [
+      {
+        "question": "What is expansion MRR?",
+        "directAnswer": "New recurring revenue from existing customers."
+      },
+      {
+        "question": "How is expansion rate calculated?",
+        "directAnswer": "Expansion MRR divided by beginning MRR."
+      },
+      {
+        "question": "What is a good rate?",
+        "directAnswer": "Healthy SaaS companies often see 1% to 3% of MRR from expansion each month."
+      },
+      {
+        "question": "Does it include churn?",
+        "directAnswer": "No, only expansion; subtract churn and contraction to get net MRR growth."
+      },
+      {
+        "question": "Why annualize it?",
+        "directAnswer": "To express the monthly expansion as an annual recurring revenue figure."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "saas-net-retention-rate-calculator",
+      "churn-rate-impact-calculator",
+      "customer-ltv-calculator",
+      "saas-quick-ratio-calculator",
+      "burn-multiple-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

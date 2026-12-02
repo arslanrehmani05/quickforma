@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sqc-x-bar-r-control-chart",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_sqc-x-bar-r-control-chart",
+    "recordKey": "content/tools/calculator/sqc-x-bar-r-control-chart.json",
+    "generatedAt": "2026-12-02T03:54:10.884Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SqcXBarRControlChart.tsx",
+        "fingerprintSha256": "3310b56aaca50fa06c5ab3848632564de25a7502c660b13107c327f97674dd63",
+        "charCount": 5361,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "sqc-x-bar-r-control-chart",
+    "name": "Statistical Quality Control X-Bar & R Chart Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_sqc-x-bar-r-control-chart",
+    "recordKey": "content/tools/calculator/sqc-x-bar-r-control-chart.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "X-bar and R control chart limits: upper and lower control limits from the grand mean, average range and subgroup size",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "control chart",
+      "X-bar",
+      "R chart",
+      "UCL",
+      "LCL",
+      "subgroup",
+      "statistical process control"
+    ],
+    "summaryDirectAnswer": "Enter the subgroup size, the grand mean, the average range and the latest subgroup mean, and the calculator returns the X-bar and R chart limits and whether the process is in control. With n = 5, a mean of 50.25 and an average range of 2.40, the X-bar limits are 48.87 to 51.63, and a latest mean of 51.40 is in control.",
+    "seo": {
+      "title": "X-bar R Control Chart Calculator | UCL LCL",
+      "description": "Calculate X-bar and R chart control limits from the grand mean, average range and subgroup size, and check the latest sample. Free.",
+      "keywords": [
+        "x bar r chart calculator",
+        "control chart limits calculator",
+        "UCL LCL calculator",
+        "SPC control limits",
+        "statistical process control"
+      ],
+      "targetQueries": [
+        "how to calculate x bar and r chart limits",
+        "A2 D3 D4 factors",
+        "is my process in control"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Quality control",
+      "bestFor": "Quality engineers setting control limits and checking samples",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "X-bar UCL and LCL, R chart UCL and LCL, in-control status"
+        },
+        {
+          "label": "Input",
+          "value": "Subgroup size n, grand mean, average range, latest subgroup mean"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses the A2, D3 and D4 factors for the subgroup size to compute 3-sigma limits.",
+      "whoShouldUseIt": "Quality engineers, process engineers and Six Sigma practitioners.",
+      "whenToUseIt": "Setting up or reviewing an SPC chart.",
+      "whyItIsUseful": "Control limits tell you when a process is drifting rather than showing normal variation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Control limits",
+        "description": "X-bar and R chart limits from tabulated factors.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "In-control check",
+        "description": "Tests the latest sample mean against the limits.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Subgroup sizes 3 to 6",
+        "description": "Built-in A2, D3 and D4 factors.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the subgroup size",
+          "instruction": "Select n between 3 and 6.",
+          "tip": "Use your sampling plan."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the grand mean and average range",
+          "instruction": "Type X-double-bar and R-bar from your data.",
+          "tip": "Use at least 20 subgroups."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the latest sample mean",
+          "instruction": "Type the newest subgroup mean.",
+          "tip": "It is tested against the limits."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the limits",
+          "instruction": "Check the status and the control limits.",
+          "tip": "Investigate points outside the limits."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sets 3-sigma control limits for variable data.",
+    "calculationMethodology": "X-bar UCL = X̄̄ + A2 × R̄; X-bar LCL = X̄̄ − A2 × R̄. R chart UCL = D4 × R̄; LCL = D3 × R̄. Factors for n = 3 to 6: A2 = 1.023, 0.729, 0.577, 0.483; D3 = 0; D4 = 2.574, 2.282, 2.114, 2.004. In control if the latest mean lies within the X-bar limits.",
+    "formula": {
+      "equationText": "UCL = X̄̄ + A₂R̄; LCL = X̄̄ − A₂R̄",
+      "latexExpression": "UCL_{\\bar X} = \\bar{\\bar X} + A_2 \\bar R",
+      "variables": [
+        {
+          "symbol": "X̄̄",
+          "name": "Grand mean",
+          "description": "Average of subgroup means",
+          "unit": "units"
+        },
+        {
+          "symbol": "R̄",
+          "name": "Average range",
+          "description": "Mean subgroup range",
+          "unit": "units"
+        },
+        {
+          "symbol": "A2",
+          "name": "Factor",
+          "description": "Table value for n",
+          "unit": "factor"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Subgroups of five",
+      "scenarioDescription": "A process has a grand mean of 50.25 and an average range of 2.40 in subgroups of 5. The latest subgroup mean is 51.40.",
+      "inputs": [
+        {
+          "name": "subgroupSize",
+          "label": "Subgroup size",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "grandMeanXBarBar",
+          "label": "Grand mean",
+          "sampleValue": "50.25",
+          "unit": ""
+        },
+        {
+          "name": "averageRangeRBar",
+          "label": "Average range",
+          "sampleValue": "2.40",
+          "unit": ""
+        },
+        {
+          "name": "latestSampleXBar",
+          "label": "Latest subgroup mean",
+          "sampleValue": "51.40",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "X-bar limits",
+          "calculation": "50.25 ± 0.577 × 2.40",
+          "result": "48.87 to 51.63"
+        },
+        {
+          "stepIndex": 2,
+          "label": "R chart UCL",
+          "calculation": "2.114 × 2.40",
+          "result": "5.07"
+        },
+        {
+          "stepIndex": 3,
+          "label": "R chart LCL",
+          "calculation": "0 × 2.40",
+          "result": "0"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Status of 51.40",
+          "calculation": "48.87 ≤ 51.40 ≤ 51.63",
+          "result": "In control"
+        }
+      ],
+      "finalResult": {
+        "label": "Control status",
+        "value": "In control (limits 48.87 to 51.63)"
+      },
+      "interpretation": "The latest mean sits close to the upper limit; watch for a run of points trending upward."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Limits are 3 standard errors from the mean.",
+      "goodVsBadBenchmarks": "Use at least 20 subgroups to set limits.",
+      "actionableGuidance": "Investigate any point outside limits or any run of seven points on one side."
+    },
+    "assumptionsAndLimitations": [
+      "Factors are for n = 3 to 6 only.",
+      "Assumes normally distributed data.",
+      "Tests only one rule (outside limits).",
+      "Limits need stable baseline data."
+    ],
+    "faqs": [
+      {
+        "question": "What is an X-bar chart?",
+        "directAnswer": "A chart of subgroup means used to monitor the process average."
+      },
+      {
+        "question": "What is an R chart?",
+        "directAnswer": "A chart of subgroup ranges used to monitor variation."
+      },
+      {
+        "question": "What are A2, D3 and D4?",
+        "directAnswer": "Tabulated factors that convert average range into control limits."
+      },
+      {
+        "question": "What does in control mean?",
+        "directAnswer": "Only common-cause variation is present."
+      },
+      {
+        "question": "How many subgroups do I need?",
+        "directAnswer": "At least 20 to 25 for reliable limits."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "process-capability-cp-cpk-calculator",
+      "first-pass-yield-calculator",
+      "variance-calculator",
+      "yield-loss-percentage-calculator",
+      "manufacturing-yield-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

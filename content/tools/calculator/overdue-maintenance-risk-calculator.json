@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "overdue-maintenance-risk-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_overdue-maintenance-risk-calculator",
+    "recordKey": "content/tools/calculator/overdue-maintenance-risk-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.848Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OverdueMaintenanceRiskCalculator.tsx",
+        "fingerprintSha256": "c0378beeb4348be494de4c883d8ca86226d4b1821ad33acfddb571336826cf89",
+        "charCount": 6349,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "overdue-maintenance-risk-calculator",
+    "name": "Preventive Maintenance Overdue Risk Index Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_overdue-maintenance-risk-calculator",
+    "recordKey": "content/tools/calculator/overdue-maintenance-risk-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "Overdue maintenance risk: overdue ratio, failure probability, expected loss, risk index and urgency tier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "overdue maintenance",
+      "failure probability",
+      "risk index",
+      "expected loss",
+      "criticality",
+      "downtime cost",
+      "reliability"
+    ],
+    "summaryDirectAnswer": "Enter the hours overdue, the service interval, the asset criticality, the daily downtime cost and the rebuild cost, and the calculator returns the failure probability, the expected loss, the risk index and an urgency tier. 120 hours overdue on a 500 hour interval gives a 19.4% failure chance and a 13,793 expected loss on 71,000 of exposure.",
+    "seo": {
+      "title": "Overdue Maintenance Risk Calculator",
+      "description": "Estimate failure probability, expected loss and a risk index when preventive maintenance is overdue. Free reliability tool.",
+      "keywords": [
+        "overdue maintenance risk calculator",
+        "deferred maintenance risk",
+        "failure probability calculator",
+        "maintenance risk index",
+        "cost of skipping maintenance"
+      ],
+      "targetQueries": [
+        "what happens if maintenance is overdue",
+        "cost of deferred maintenance",
+        "maintenance risk score"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Reliability",
+      "bestFor": "Maintenance managers prioritizing overdue work",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Overdue ratio, failure probability, total exposure, expected monetary loss, risk index, urgency tier"
+        },
+        {
+          "label": "Input",
+          "value": "Hours overdue, service interval, criticality multiplier, daily downtime cost, rebuild cost"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Turns overdue hours into a failure probability and weights it by cost exposure.",
+      "whoShouldUseIt": "Maintenance managers, reliability engineers and plant managers.",
+      "whenToUseIt": "Deciding which overdue jobs to do first.",
+      "whyItIsUseful": "Putting a number on the risk helps justify taking an asset offline."
+    },
+    "keyFeatures": [
+      {
+        "title": "Failure probability",
+        "description": "Rises with the overdue ratio.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Expected loss",
+        "description": "Probability-weighted exposure cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Risk index and tier",
+        "description": "A 0 to 100 score and urgency label.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the hours overdue",
+          "instruction": "Type operating hours past due.",
+          "tip": "From the maintenance system."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the interval",
+          "instruction": "Type the standard service interval in hours.",
+          "tip": "From the PM plan."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter criticality and costs",
+          "instruction": "Choose criticality and enter downtime and rebuild costs.",
+          "tip": "Use realistic figures."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the risk",
+          "instruction": "Review probability, expected loss and the tier.",
+          "tip": "Schedule high-tier work immediately."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Prioritizes overdue maintenance by risk.",
+    "calculationMethodology": "Overdue ratio = hours overdue ÷ interval. Failure probability = min(95%, (1 − e^(−0.9 × ratio)) × 100). Exposure = rebuild cost + 2 days of downtime cost. Expected loss = exposure × probability. Risk index = min(100, round(ratio × criticality × 25)). Tiers: ≥75 emergency; ≥45 high; ≥20 moderate; otherwise low.",
+    "formula": {
+      "equationText": "P(failure) = 1 − e^(−0.9 × Overdue ratio)",
+      "latexExpression": "P = 1 - e^{-0.9 r}",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Overdue ratio",
+          "description": "Hours overdue ÷ interval",
+          "unit": "ratio"
+        },
+        {
+          "symbol": "P",
+          "name": "Failure probability",
+          "description": "Model estimate",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "120 hours overdue",
+      "scenarioDescription": "A critical machine (criticality 4) is 120 hours past a 500 hour service. A day of downtime costs 18,000 and a rebuild costs 35,000.",
+      "inputs": [
+        {
+          "name": "hoursOverdue",
+          "label": "Hours overdue",
+          "sampleValue": "120",
+          "unit": ""
+        },
+        {
+          "name": "standardServiceIntervalHours",
+          "label": "Service interval",
+          "sampleValue": "500",
+          "unit": "hours"
+        },
+        {
+          "name": "criticalityMultiplier",
+          "label": "Criticality",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "dailyDowntimeCost",
+          "label": "Daily downtime cost",
+          "sampleValue": "18,000",
+          "unit": ""
+        },
+        {
+          "name": "catastrophicRepairCost",
+          "label": "Rebuild cost",
+          "sampleValue": "35,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Overdue ratio and probability",
+          "calculation": "120 ÷ 500; 1 − e^(−0.9 × 0.24)",
+          "result": "0.24; 19.43%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total exposure",
+          "calculation": "35,000 + 2 × 18,000",
+          "result": "71,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Expected loss",
+          "calculation": "71,000 × 19.43%",
+          "result": "13,793"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Risk index",
+          "calculation": "round(0.24 × 4 × 25)",
+          "result": "24 (moderate)"
+        }
+      ],
+      "finalResult": {
+        "label": "Expected loss",
+        "value": "13,793 (failure chance 19.4%, risk index 24)"
+      },
+      "interpretation": "The risk is moderate, but the expected loss already exceeds the likely cost of doing the service now."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The failure model is a simple illustration, not a measured failure curve.",
+      "goodVsBadBenchmarks": "Risk rises sharply as the ratio grows.",
+      "actionableGuidance": "Complete the service before expected loss exceeds its cost."
+    },
+    "assumptionsAndLimitations": [
+      "The probability model is a simple assumption.",
+      "Assumes a two-day outage.",
+      "Does not use actual failure history.",
+      "Ignores safety consequences."
+    ],
+    "faqs": [
+      {
+        "question": "How is failure probability estimated?",
+        "directAnswer": "With a simple exponential curve based on the overdue ratio."
+      },
+      {
+        "question": "What is the risk index?",
+        "directAnswer": "Overdue ratio times criticality, scaled to 100."
+      },
+      {
+        "question": "What is expected loss?",
+        "directAnswer": "Exposure cost multiplied by failure probability."
+      },
+      {
+        "question": "Is this a prediction?",
+        "directAnswer": "No, it is a decision aid, not a measured forecast."
+      },
+      {
+        "question": "Why a two-day outage?",
+        "directAnswer": "It is an assumption for exposure; adjust the daily cost to match your case."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "tpm-planned-maintenance-scheduler",
+      "mean-time-between-failures-mtbf",
+      "maintenance-labor-cost-calculator",
+      "equipment-replacement-capital-expenditure",
+      "changeover-downtime-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

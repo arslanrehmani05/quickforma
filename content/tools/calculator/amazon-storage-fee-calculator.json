@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "amazon-storage-fee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_amazon-storage-fee-calculator",
+    "recordKey": "content/tools/calculator/amazon-storage-fee-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.715Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AmazonStorageFeeCalculator.tsx",
+        "fingerprintSha256": "4a62028e60dced40854d6e9cc5f5fda65cd1cb26ee11599b72f423599c6c7dd5",
+        "charCount": 6100,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "amazon-storage-fee-calculator",
+    "name": "Amazon Q4 Peak vs Standard Storage Fee Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_amazon-storage-fee-calculator",
+    "recordKey": "content/tools/calculator/amazon-storage-fee-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:marketplace-fees",
+    "pillar": "ecommerce",
+    "primaryTopic": "Amazon FBA monthly storage fees: cubic feet stored, standard versus oversize rates and the Q4 peak surcharge",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "FBA storage fee",
+      "cubic feet",
+      "Q4 peak",
+      "oversize",
+      "monthly storage",
+      "cost per unit",
+      "inventory holding"
+    ],
+    "summaryDirectAnswer": "Enter the unit dimensions, the units stored and whether the item is oversize or stored in the Q4 peak, and the calculator returns the cubic feet, the monthly FBA storage fee, the cost per unit and the peak surcharge. 500 units of 10 x 8 x 4 inches use 92.6 cubic feet and cost 80.56 a month outside Q4, or 222.22 in Q4.",
+    "seo": {
+      "title": "Amazon FBA Storage Fee Calculator | Q4",
+      "description": "Estimate monthly Amazon FBA storage fees by cubic foot, with standard, oversize and Q4 peak rates and cost per unit. Free.",
+      "keywords": [
+        "amazon fba storage fee calculator",
+        "fba monthly storage fees",
+        "q4 storage fee calculator",
+        "amazon storage cost per unit",
+        "fba cubic foot fee"
+      ],
+      "targetQueries": [
+        "how much does fba storage cost",
+        "amazon q4 storage fees",
+        "cost per unit of fba storage"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Amazon FBA",
+      "bestFor": "Amazon sellers budgeting storage and Q4 inventory",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Cubic feet per unit, total cubic feet, monthly fee, cost per unit, Q4 peak difference"
+        },
+        {
+          "label": "Input",
+          "value": "Length, width, height in inches, units stored, oversize, Q4 peak"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts unit size to cubic feet, multiplies by units, and applies the per-cubic-foot rate for the size tier and season.",
+      "whoShouldUseIt": "Amazon FBA sellers and ecommerce operators.",
+      "whenToUseIt": "Planning inventory levels before Q4.",
+      "whyItIsUseful": "Storage fees rise sharply in October to December, so overstocking is costly."
+    },
+    "keyFeatures": [
+      {
+        "title": "Monthly fee",
+        "description": "Fee at the selected size tier and season.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cost per unit",
+        "description": "Storage cost spread across units.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Q4 difference",
+        "description": "How much peak season adds or saves.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter unit dimensions",
+          "instruction": "Type length, width and height in inches.",
+          "tip": "Use the packaged size."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter units stored",
+          "instruction": "Type the average units in FBA for the month.",
+          "tip": "Use average, not peak, stock."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select size and season",
+          "instruction": "Tick oversize and Q4 peak where they apply.",
+          "tip": "Standard-size rates differ from oversize."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the fee",
+          "instruction": "Check the monthly fee and cost per unit.",
+          "tip": "Compare the Q4 difference when planning."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates FBA storage cost for the month.",
+    "calculationMethodology": "Cubic feet per unit = L × W × H ÷ 1,728. Total cubic feet = per unit × units. Rate per cubic foot: standard 0.87 (Jan–Sep) or 2.40 (Oct–Dec); oversize 0.56 or 1.40. Monthly fee = total cubic feet × rate. Cost per unit = fee ÷ units. Peak difference = the fee at the Q4 rate minus the fee at the off-peak rate.",
+    "formula": {
+      "equationText": "Fee = Cubic feet × Rate per cubic foot",
+      "latexExpression": "F = \\frac{LWH}{1728}\\, n\\, r",
+      "variables": [
+        {
+          "symbol": "L, W, H",
+          "name": "Unit size",
+          "description": "Inches",
+          "unit": "in"
+        },
+        {
+          "symbol": "n",
+          "name": "Units",
+          "description": "Stored",
+          "unit": "count"
+        },
+        {
+          "symbol": "r",
+          "name": "Rate",
+          "description": "Per cubic foot per month",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "500 units",
+      "scenarioDescription": "A seller stores 500 standard-size units of 10 x 8 x 4 inches in FBA outside the Q4 peak.",
+      "inputs": [
+        {
+          "name": "lengthInches",
+          "label": "Length",
+          "sampleValue": "10",
+          "unit": "in"
+        },
+        {
+          "name": "widthInches",
+          "label": "Width",
+          "sampleValue": "8",
+          "unit": "in"
+        },
+        {
+          "name": "heightInches",
+          "label": "Height",
+          "sampleValue": "4",
+          "unit": "in"
+        },
+        {
+          "name": "unitsStored",
+          "label": "Units stored",
+          "sampleValue": "500",
+          "unit": ""
+        },
+        {
+          "name": "isOversize",
+          "label": "Oversize",
+          "sampleValue": "No",
+          "unit": ""
+        },
+        {
+          "name": "isQ4Peak",
+          "label": "Q4 peak",
+          "sampleValue": "No",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Cubic feet per unit",
+          "calculation": "10 × 8 × 4 ÷ 1,728",
+          "result": "0.1852"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total cubic feet",
+          "calculation": "0.1852 × 500",
+          "result": "92.59"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Monthly fee",
+          "calculation": "92.59 × 0.87",
+          "result": "80.56"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost per unit and Q4 difference",
+          "calculation": "80.56 ÷ 500; 92.59 × 2.40 − 80.56",
+          "result": "0.16; 141.67"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly storage fee",
+        "value": "80.56 (0.16 per unit; 222.22 in Q4)"
+      },
+      "interpretation": "In Q4 the same stock costs 141.67 more a month, so reduce excess inventory before October."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Storage fees are a small share of cost unless stock sits for months.",
+      "goodVsBadBenchmarks": "Fees are built into the tool and may change; confirm with Amazon.",
+      "actionableGuidance": "Remove slow stock before Q4 or ship in smaller replenishments."
+    },
+    "assumptionsAndLimitations": [
+      "Rates are those built into the tool and may change.",
+      "Excludes aged inventory surcharges.",
+      "Excludes long-term storage fees.",
+      "Uses average stock for the month."
+    ],
+    "faqs": [
+      {
+        "question": "How is FBA storage priced?",
+        "directAnswer": "Per cubic foot of space used per month."
+      },
+      {
+        "question": "Why is Q4 more expensive?",
+        "directAnswer": "Amazon raises storage rates from October to December."
+      },
+      {
+        "question": "What counts as oversize?",
+        "directAnswer": "Items above Amazon's standard size limits."
+      },
+      {
+        "question": "Does it include aged inventory fees?",
+        "directAnswer": "No, only monthly storage."
+      },
+      {
+        "question": "How can I cut storage fees?",
+        "directAnswer": "Send smaller replenishments and liquidate slow stock."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "amazon-fba-calculator",
+      "inventory-holding-cost-calculator",
+      "product-packaging-dimensional-calculator",
+      "shipping-container-load-calculator",
+      "amazon-repricing-margin-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

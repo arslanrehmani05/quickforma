@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "product-packaging-dimensional-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_product-packaging-dimensional-calculator",
+    "recordKey": "content/tools/calculator/product-packaging-dimensional-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.853Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ProductPackagingDimensionalCalculator.tsx",
+        "fingerprintSha256": "9a79ac80c16efeb614d06bbd9b36d43b1eac2214a586cf1067dc2f3149cb9f88",
+        "charCount": 5361,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "product-packaging-dimensional-calculator",
+    "name": "Box Size & DIM Freight Cost Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_product-packaging-dimensional-calculator",
+    "recordKey": "content/tools/calculator/product-packaging-dimensional-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Dimensional (DIM) weight: box volume divided by the carrier divisor, billable weight and the packaging penalty over actual weight",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "DIM weight",
+      "dimensional weight",
+      "billable weight",
+      "carrier divisor",
+      "UPS",
+      "FedEx",
+      "packaging"
+    ],
+    "summaryDirectAnswer": "Enter the box length, width and height, the actual weight and the carrier divisor, and the calculator returns the box volume, the DIM weight, the billable weight and the penalty for oversized packaging. An 18 x 14 x 10 inch box weighing 6.5 lb has an 18.13 lb DIM weight at a divisor of 139, so carriers bill 18.13 lb.",
+    "seo": {
+      "title": "DIM Weight Calculator | Billable Weight",
+      "description": "Calculate dimensional weight and billable weight from box size, actual weight and carrier divisor, and see the packaging penalty. Free.",
+      "keywords": [
+        "dim weight calculator",
+        "dimensional weight calculator",
+        "billable weight calculator",
+        "ups fedex dim weight",
+        "shipping box size cost"
+      ],
+      "targetQueries": [
+        "how to calculate dimensional weight",
+        "dim divisor 139 vs 166",
+        "what is billable weight"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Shipping",
+      "bestFor": "Shippers and ecommerce sellers right-sizing boxes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Box volume, DIM weight, billable weight, DIM-billed flag, packaging penalty"
+        },
+        {
+          "label": "Input",
+          "value": "Length, width, height in inches, actual weight in lb, carrier DIM divisor"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides cubic inches by the carrier divisor and bills the larger of dimensional and actual weight.",
+      "whoShouldUseIt": "Ecommerce sellers, warehouses and packaging engineers.",
+      "whenToUseIt": "Choosing box sizes or comparing carriers.",
+      "whyItIsUseful": "Carriers charge for the space a package takes, so an oversized box can cost more than the product weighs."
+    },
+    "keyFeatures": [
+      {
+        "title": "DIM weight",
+        "description": "Dimensional weight from the box volume.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Billable weight",
+        "description": "The greater of actual and DIM weight.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Packaging penalty",
+        "description": "Pounds billed beyond the actual weight.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter box dimensions",
+          "instruction": "Type length, width and height in inches.",
+          "tip": "Measure the outer box."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter actual weight",
+          "instruction": "Type the scale weight in pounds.",
+          "tip": "Include packaging."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Choose the divisor",
+          "instruction": "Use 139 for UPS and FedEx daily rates or 166 for retail rates.",
+          "tip": "Check your carrier contract."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the billable weight",
+          "instruction": "See whether DIM or actual weight is billed.",
+          "tip": "Try a smaller box to remove the penalty."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the weight a carrier will bill.",
+    "calculationMethodology": "Cubic inches = L × W × H. DIM weight = cubic inches ÷ divisor. Billable weight = max(actual weight, DIM weight). Penalty = max(0, DIM weight − actual weight).",
+    "formula": {
+      "equationText": "DIM weight = (L × W × H) ÷ Divisor",
+      "latexExpression": "W_{dim} = \\frac{L W H}{D}",
+      "variables": [
+        {
+          "symbol": "L, W, H",
+          "name": "Box dimensions",
+          "description": "Inches",
+          "unit": "in"
+        },
+        {
+          "symbol": "D",
+          "name": "Divisor",
+          "description": "Carrier factor",
+          "unit": "in³/lb"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "An 18 x 14 x 10 box",
+      "scenarioDescription": "A package measures 18 x 14 x 10 inches and weighs 6.5 lb. The carrier uses a divisor of 139.",
+      "inputs": [
+        {
+          "name": "lengthInches",
+          "label": "Length",
+          "sampleValue": "18",
+          "unit": "in"
+        },
+        {
+          "name": "widthInches",
+          "label": "Width",
+          "sampleValue": "14",
+          "unit": "in"
+        },
+        {
+          "name": "heightInches",
+          "label": "Height",
+          "sampleValue": "10",
+          "unit": "in"
+        },
+        {
+          "name": "actualWeightLbs",
+          "label": "Actual weight",
+          "sampleValue": "6.5",
+          "unit": "lb"
+        },
+        {
+          "name": "dimDivisor",
+          "label": "DIM divisor",
+          "sampleValue": "139",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Box volume",
+          "calculation": "18 × 14 × 10",
+          "result": "2,520 cubic inches"
+        },
+        {
+          "stepIndex": 2,
+          "label": "DIM weight",
+          "calculation": "2,520 ÷ 139",
+          "result": "18.13 lb"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Billable weight",
+          "calculation": "max(6.5, 18.13)",
+          "result": "18.13 lb"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Packaging penalty",
+          "calculation": "18.13 − 6.5",
+          "result": "11.63 lb"
+        }
+      ],
+      "finalResult": {
+        "label": "Billable weight",
+        "value": "18.13 lb (DIM-billed, 11.63 lb over actual)"
+      },
+      "interpretation": "The shipper pays for almost three times the real weight. A snugger box could cut shipping cost substantially."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "DIM weight matters when a package is large and light.",
+      "goodVsBadBenchmarks": "Using a divisor of 166 gives a lower DIM weight than 139.",
+      "actionableGuidance": "Right-size boxes and negotiate the divisor."
+    },
+    "assumptionsAndLimitations": [
+      "Carrier rules vary by service and zone.",
+      "Rounding rules are not applied.",
+      "Surcharges for large packages are excluded.",
+      "Divisor must come from your contract."
+    ],
+    "faqs": [
+      {
+        "question": "What is dimensional weight?",
+        "directAnswer": "A weight calculated from package size that carriers use when it exceeds actual weight."
+      },
+      {
+        "question": "What divisor should I use?",
+        "directAnswer": "Commonly 139 for UPS and FedEx daily rates and 166 for retail rates."
+      },
+      {
+        "question": "How do I avoid DIM charges?",
+        "directAnswer": "Use smaller boxes that fit the product closely."
+      },
+      {
+        "question": "Is billable weight rounded?",
+        "directAnswer": "Carriers usually round up; this tool does not."
+      },
+      {
+        "question": "Does DIM weight apply internationally?",
+        "directAnswer": "Often yes, with different divisors."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "shipping-container-load-calculator",
+      "packaging-tare-weight-calculator",
+      "free-shipping-threshold-calculator",
+      "amazon-storage-fee-calculator",
+      "dropshipping-profit-margin-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

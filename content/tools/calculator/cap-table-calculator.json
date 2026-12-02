@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cap-table-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cap-table-calculator",
+    "recordKey": "content/tools/calculator/cap-table-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.744Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CapTableCalculator.tsx",
+        "fingerprintSha256": "0a6855abaef8e990892581cc53a25da1833704fd5cb2d285687211527dc5babc",
+        "charCount": 9135,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cap-table-calculator",
+    "name": "Capitalization Table & Equity Dilution Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cap-table-calculator",
+    "recordKey": "content/tools/calculator/cap-table-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Cap table dilution: price per share, new investor shares, post-money valuation and each holder's ownership after a funding round",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cap table",
+      "dilution",
+      "pre-money valuation",
+      "post-money valuation",
+      "price per share",
+      "ESOP",
+      "fully diluted"
+    ],
+    "summaryDirectAnswer": "Enter the current shareholders, the pre-money valuation and the new investment, and the calculator returns the price per share, the new investor's shares and ownership, the post-money valuation and the fully diluted share count. A 1,000,000 investment at a 9,000,000 pre-money valuation buys 1,111,111 shares, or 10% of the company.",
+    "seo": {
+      "title": "Cap Table Calculator | Dilution After Funding",
+      "description": "Model a funding round: price per share, new shares, post-money valuation and ownership dilution for every shareholder. Free and private.",
+      "keywords": [
+        "cap table calculator",
+        "startup dilution calculator",
+        "pre-money post-money calculator",
+        "equity dilution funding round",
+        "ownership percentage after investment"
+      ],
+      "targetQueries": [
+        "how does a funding round dilute founders",
+        "how to calculate post-money valuation",
+        "cap table after seed round"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Startup finance",
+      "bestFor": "Founders modelling a seed or Series A round",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Post-money valuation, price per share, new investor shares, total post-round shares, investor ownership"
+        },
+        {
+          "label": "Input",
+          "value": "Shareholders and share counts, pre-money valuation, new investment"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Prices the round from the pre-money valuation and existing shares, then issues new shares for the investment.",
+      "whoShouldUseIt": "Founders, angel investors and startup advisers.",
+      "whenToUseIt": "Before negotiating a term sheet.",
+      "whyItIsUseful": "Dilution is the real cost of raising money; seeing it before signing avoids surprises."
+    },
+    "keyFeatures": [
+      {
+        "title": "Round pricing",
+        "description": "Price per share from pre-money valuation.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "New investor shares",
+        "description": "Shares issued and ownership percentage.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Shareholder table",
+        "description": "Add, edit and remove holders by class.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List the shareholders",
+          "instruction": "Enter each holder's name, class and share count.",
+          "tip": "Include the option pool."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the pre-money valuation",
+          "instruction": "Type the agreed company valuation before the round.",
+          "tip": "It sets the price per share."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the investment",
+          "instruction": "Type the new money being raised.",
+          "tip": "Post-money equals pre-money plus investment."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Check price per share, new shares and the investor's stake.",
+          "tip": "Dilution is the same for every existing holder."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how a new round changes ownership.",
+    "calculationMethodology": "Total current shares = sum of all holdings. Price per share = pre-money valuation ÷ current shares. New shares = investment ÷ price per share. Post-money = pre-money + investment. Total post shares = current + new. Investor ownership = investment ÷ post-money × 100.",
+    "formula": {
+      "equationText": "Price per share = Pre-money valuation ÷ Existing shares",
+      "latexExpression": "p = \\frac{V_{pre}}{N}",
+      "variables": [
+        {
+          "symbol": "Vpre",
+          "name": "Pre-money valuation",
+          "description": "Company value before the round",
+          "unit": "currency"
+        },
+        {
+          "symbol": "N",
+          "name": "Existing shares",
+          "description": "Fully diluted count",
+          "unit": "shares"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A seed round",
+      "scenarioDescription": "A company with 10,000,000 fully diluted shares (two founders, an option pool and a seed investor) raises 1,000,000 at a 9,000,000 pre-money valuation.",
+      "inputs": [
+        {
+          "name": "preMoneyValuation",
+          "label": "Pre-money valuation",
+          "sampleValue": "9,000,000",
+          "unit": ""
+        },
+        {
+          "name": "newInvestmentAmount",
+          "label": "New investment",
+          "sampleValue": "1,000,000",
+          "unit": ""
+        },
+        {
+          "name": "shareholders",
+          "label": "Current shares",
+          "sampleValue": "10,000,000",
+          "unit": "shares"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Price per share",
+          "calculation": "9,000,000 ÷ 10,000,000",
+          "result": "0.90"
+        },
+        {
+          "stepIndex": 2,
+          "label": "New investor shares",
+          "calculation": "1,000,000 ÷ 0.90",
+          "result": "1,111,111"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Post-money valuation",
+          "calculation": "9,000,000 + 1,000,000",
+          "result": "10,000,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "New investor ownership",
+          "calculation": "1,000,000 ÷ 10,000,000",
+          "result": "10.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Post-round shares",
+        "value": "11,111,111 (new investor owns 10%)"
+      },
+      "interpretation": "Existing holders each give up 10%: the 4,500,000-share founder falls from 45% to about 40.5%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Seed rounds typically sell 10% to 25% of the company.",
+      "goodVsBadBenchmarks": "Founders often keep more than 50% through Series A.",
+      "actionableGuidance": "Negotiate pre-money valuation and the option pool size together."
+    },
+    "assumptionsAndLimitations": [
+      "Does not model liquidation preferences.",
+      "Excludes convertible notes and SAFEs.",
+      "Option pool top-ups before the round are not automatic.",
+      "Not legal advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is a cap table?",
+        "directAnswer": "A table showing who owns how many shares of a company."
+      },
+      {
+        "question": "What is the difference between pre-money and post-money?",
+        "directAnswer": "Post-money equals pre-money plus the new investment."
+      },
+      {
+        "question": "How is price per share set?",
+        "directAnswer": "Pre-money valuation divided by existing fully diluted shares."
+      },
+      {
+        "question": "Who gets diluted?",
+        "directAnswer": "All existing shareholders are diluted in proportion."
+      },
+      {
+        "question": "Do SAFEs and notes affect this?",
+        "directAnswer": "Yes; this calculator does not model them."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "dilution-calculator",
+      "stock-option-exercise-calculator",
+      "burn-multiple-calculator",
+      "roi-calculator",
+      "compound-annual-growth-rate-cagr"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

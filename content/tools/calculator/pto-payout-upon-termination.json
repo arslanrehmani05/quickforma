@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pto-payout-upon-termination",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_pto-payout-upon-termination",
+    "recordKey": "content/tools/calculator/pto-payout-upon-termination.json",
+    "generatedAt": "2026-12-02T03:54:10.859Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PtoPayoutUponTermination.tsx",
+        "fingerprintSha256": "98df99b843cde8ca9d257784b8099525111b67bd6a92d1dafbb3e3f11030e54e",
+        "charCount": 3795,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "pto-payout-upon-termination",
+    "name": "Accrued Unused Vacation PTO Payout Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_pto-payout-upon-termination",
+    "recordKey": "content/tools/calculator/pto-payout-upon-termination.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "Final paycheck PTO payout: gross payout from unused hours and estimated federal, FICA and state withholding, with the net check",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "PTO payout",
+      "unused vacation",
+      "final paycheck",
+      "supplemental withholding",
+      "FICA",
+      "termination pay",
+      "accrued leave"
+    ],
+    "summaryDirectAnswer": "Enter the hourly wage, the unused PTO hours and the state tax rate, and the calculator returns the gross payout, the 22% federal supplemental withholding, the FICA and state taxes and the estimated net check. 64 unused hours at 36 an hour is 2,304 gross and about 1,494.14 net.",
+    "seo": {
+      "title": "PTO Payout Calculator | Final Paycheck",
+      "description": "Estimate unused PTO payout at termination: gross, federal, FICA and state withholding, and the net check. Free and private.",
+      "keywords": [
+        "PTO payout calculator",
+        "unused vacation payout",
+        "final paycheck PTO",
+        "accrued PTO payout",
+        "PTO payout tax"
+      ],
+      "targetQueries": [
+        "how much is my PTO payout",
+        "is PTO paid out when you quit",
+        "tax on PTO payout"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and payroll",
+      "bestFor": "Employees and HR estimating a final check",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross payout, federal withholding, FICA and state taxes, total deductions, net payout"
+        },
+        {
+          "label": "Input",
+          "value": "Hourly wage, unused PTO hours, state tax rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies hours by wage and applies a 22% federal supplemental rate, 7.65% FICA and the state rate.",
+      "whoShouldUseIt": "Employees leaving a job, HR managers and payroll teams.",
+      "whenToUseIt": "Preparing for a resignation or termination.",
+      "whyItIsUseful": "A PTO payout is taxed as supplemental wages, so the net is lower than expected."
+    },
+    "keyFeatures": [
+      {
+        "title": "Gross payout",
+        "description": "Unused hours times hourly wage.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Tax withholding",
+        "description": "Federal, FICA and state estimates.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net check",
+        "description": "Estimated take-home payout.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the hourly wage",
+          "instruction": "Type the employee's hourly rate.",
+          "tip": "Use the base rate."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter unused PTO hours",
+          "instruction": "Type the accrued hours to be paid.",
+          "tip": "Check company policy."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the state tax rate",
+          "instruction": "Type the state supplemental rate.",
+          "tip": "Some states have none."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the net payout",
+          "instruction": "Review gross, taxes and net.",
+          "tip": "Your actual withholding may differ."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the net value of a PTO payout.",
+    "calculationMethodology": "Gross = unused hours × hourly wage. Federal withholding = gross × 22%. FICA = gross × 7.65%. State withholding = gross × state rate. Total deductions = sum of the three. Net = gross − deductions.",
+    "formula": {
+      "equationText": "Net = Gross × (1 − 0.22 − 0.0765 − State rate)",
+      "latexExpression": "N = G(1 - 0.22 - 0.0765 - s)",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": "Gross payout",
+          "description": "Hours × wage",
+          "unit": "currency"
+        },
+        {
+          "symbol": "s",
+          "name": "State rate",
+          "description": "Supplemental",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "64 unused hours",
+      "scenarioDescription": "An employee earning 36.00 an hour has 64 unused PTO hours. The state supplemental tax rate is 5.5%.",
+      "inputs": [
+        {
+          "name": "hourlyWage",
+          "label": "Hourly wage",
+          "sampleValue": "36.00",
+          "unit": ""
+        },
+        {
+          "name": "unusedPtoHours",
+          "label": "Unused PTO hours",
+          "sampleValue": "64",
+          "unit": ""
+        },
+        {
+          "name": "stateTaxRatePercent",
+          "label": "State tax rate",
+          "sampleValue": "5.5",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Gross payout",
+          "calculation": "64 × 36",
+          "result": "2,304.00"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Federal withholding",
+          "calculation": "2,304 × 22%",
+          "result": "506.88"
+        },
+        {
+          "stepIndex": 3,
+          "label": "FICA and state",
+          "calculation": "2,304 × 7.65%; 2,304 × 5.5%",
+          "result": "176.26; 126.72"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net payout",
+          "calculation": "2,304 − 809.86",
+          "result": "1,494.14"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated net check",
+        "value": "1,494.14 (35.2% withheld)"
+      },
+      "interpretation": "About 35% of the payout goes to tax. Actual amounts depend on the employee's W-4 and the employer's withholding method."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Supplemental federal withholding is 22% for most payouts under 1 million.",
+      "goodVsBadBenchmarks": "Final tax is settled on the annual return.",
+      "actionableGuidance": "Confirm your state's PTO payout law and company policy."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a flat 22% federal rate.",
+      "State rate is an input.",
+      "Ignores local taxes and pre-tax deductions.",
+      "Not tax or legal advice."
+    ],
+    "faqs": [
+      {
+        "question": "Is unused PTO paid out at termination?",
+        "directAnswer": "It depends on state law and company policy."
+      },
+      {
+        "question": "How is a PTO payout taxed?",
+        "directAnswer": "As supplemental wages, often at a flat 22% federal rate plus FICA and state tax."
+      },
+      {
+        "question": "Is the withholding the final tax?",
+        "directAnswer": "No, the actual tax is settled when you file your return."
+      },
+      {
+        "question": "How is gross calculated?",
+        "directAnswer": "Unused hours times hourly wage."
+      },
+      {
+        "question": "Does this include local taxes?",
+        "directAnswer": "No, it estimates only federal, FICA and state withholding."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "pto-calculator",
+      "severance-pay-calculator",
+      "annual-bonus-tax-withholding-calculator",
+      "take-home-pay-paycheck-calculator",
+      "fmla-leave-hours-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "inventory-shrinkage-loss-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_inventory-shrinkage-loss-calculator",
+    "recordKey": "content/tools/calculator/inventory-shrinkage-loss-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.800Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InventoryShrinkageLossCalculator.tsx",
+        "fingerprintSha256": "7bb1930bf1625e1ecf4487cb93c93bbe1a89325a6ac3c3d8360dc7ec41b6e096",
+        "charCount": 4409,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "inventory-shrinkage-loss-calculator",
+    "name": "Retail Inventory Theft & Spoilage Impact",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_inventory-shrinkage-loss-calculator",
+    "recordKey": "content/tools/calculator/inventory-shrinkage-loss-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:inventory-fulfillment",
+    "pillar": "ecommerce",
+    "primaryTopic": "Inventory shrinkage: dollar loss between book and physical inventory, shrinkage as a percent of sales and inventory, and benchmark rating",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "inventory shrinkage",
+      "book inventory",
+      "physical count",
+      "theft",
+      "spoilage",
+      "shrink rate",
+      "loss prevention"
+    ],
+    "summaryDirectAnswer": "Enter the book inventory, the physical count and annual sales, and the calculator returns the shrinkage in dollars, its percentage of sales and of inventory, the daily loss and a benchmark rating. 285,000 of book inventory against 272,000 counted is a 13,000 loss, or 1.53% of 850,000 in sales, above the 1.4% national average.",
+    "seo": {
+      "title": "Inventory Shrinkage Calculator | Loss Rate",
+      "description": "Calculate shrinkage in dollars and as a percent of sales from book versus physical inventory, with a benchmark rating. Free.",
+      "keywords": [
+        "inventory shrinkage calculator",
+        "shrink rate calculator",
+        "retail shrinkage percentage",
+        "book vs physical inventory",
+        "inventory loss calculator"
+      ],
+      "targetQueries": [
+        "how to calculate inventory shrinkage",
+        "what is a normal shrink rate",
+        "retail shrink percent of sales"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retail operations",
+      "bestFor": "Retailers and warehouses measuring loss after a stock count",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Dollar shrinkage, % of sales, % of inventory, daily loss, benchmark rating"
+        },
+        {
+          "label": "Input",
+          "value": "Book inventory, physical inventory, annual sales"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts counted inventory from recorded inventory and compares the loss with sales and inventory.",
+      "whoShouldUseIt": "Store owners, inventory controllers and loss-prevention teams.",
+      "whenToUseIt": "After a physical inventory count.",
+      "whyItIsUseful": "Shrink silently erodes margin; the rate shows whether it needs action."
+    },
+    "keyFeatures": [
+      {
+        "title": "Shrinkage dollars",
+        "description": "Value of missing inventory.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Shrink rate",
+        "description": "As a percent of sales and of inventory.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Benchmark rating",
+        "description": "Compared with the 1.4% national average.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter book inventory",
+          "instruction": "Type the value your records show.",
+          "tip": "Use cost value."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the physical count",
+          "instruction": "Type the counted value of stock on hand.",
+          "tip": "Use the same valuation basis."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter annual sales",
+          "instruction": "Type total sales for the period.",
+          "tip": "The same period as the shrink."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the rating",
+          "instruction": "Compare the percent of sales with the benchmark.",
+          "tip": "Investigate causes if it is high."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies unexplained inventory loss.",
+    "calculationMethodology": "Shrinkage = max(0, book − physical). Shrink % of sales = shrinkage ÷ annual sales × 100. Shrink % of inventory = shrinkage ÷ book × 100. Daily loss = shrinkage ÷ 365. Rating: under 1.4% normal; 1.4% to 2.0% above average; over 2.0% severe.",
+    "formula": {
+      "equationText": "Shrink % = (Book − Physical) ÷ Sales × 100",
+      "latexExpression": "S\\% = \\frac{B - P}{Sales}\\times 100",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Book inventory",
+          "description": "Recorded value",
+          "unit": "currency"
+        },
+        {
+          "symbol": "P",
+          "name": "Physical inventory",
+          "description": "Counted value",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A store count",
+      "scenarioDescription": "A retailer's books show 285,000 of inventory but the count finds 272,000. Annual sales are 850,000.",
+      "inputs": [
+        {
+          "name": "recordedBookInventory",
+          "label": "Book inventory",
+          "sampleValue": "285,000",
+          "unit": ""
+        },
+        {
+          "name": "actualPhysicalInventory",
+          "label": "Physical inventory",
+          "sampleValue": "272,000",
+          "unit": ""
+        },
+        {
+          "name": "totalAnnualSales",
+          "label": "Annual sales",
+          "sampleValue": "850,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Shrinkage",
+          "calculation": "285,000 − 272,000",
+          "result": "13,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percent of sales",
+          "calculation": "13,000 ÷ 850,000",
+          "result": "1.53%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Percent of inventory",
+          "calculation": "13,000 ÷ 285,000",
+          "result": "4.56%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Daily loss",
+          "calculation": "13,000 ÷ 365",
+          "result": "35.62"
+        }
+      ],
+      "finalResult": {
+        "label": "Shrink rate",
+        "value": "1.53% of sales (above the 1.4% average)"
+      },
+      "interpretation": "The loss is slightly above the national average. Reviewing receiving accuracy, theft controls and spoilage could recover part of it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Retail shrink averages around 1.4% of sales.",
+      "goodVsBadBenchmarks": "Above 2.0% suggests serious theft, error or spoilage.",
+      "actionableGuidance": "Audit receiving, counts and high-theft items."
+    },
+    "assumptionsAndLimitations": [
+      "Does not identify the cause.",
+      "Count timing can distort results.",
+      "Uses a single period.",
+      "Benchmark is a general average."
+    ],
+    "faqs": [
+      {
+        "question": "What is inventory shrinkage?",
+        "directAnswer": "Inventory lost to theft, error, damage or spoilage."
+      },
+      {
+        "question": "What is a normal shrink rate?",
+        "directAnswer": "About 1.4% of sales is a common retail average."
+      },
+      {
+        "question": "How is shrink calculated?",
+        "directAnswer": "Book inventory minus physical inventory."
+      },
+      {
+        "question": "What causes shrink?",
+        "directAnswer": "Employee theft, shoplifting, admin errors, vendor fraud and spoilage."
+      },
+      {
+        "question": "How do I reduce it?",
+        "directAnswer": "Tighten receiving, improve counts and add loss-prevention controls."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "inventory-turnover-ratio-calculator",
+      "inventory-holding-cost-calculator",
+      "scrap-recycling-salvage-calculator",
+      "retail-markdown-clearance-calculator",
+      "return-rate-profit-impact-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

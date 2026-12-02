@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bill-of-materials-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_bill-of-materials-cost-calculator",
+    "recordKey": "content/tools/calculator/bill-of-materials-cost-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.729Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BillOfMaterialsCostCalculator.tsx",
+        "fingerprintSha256": "2a75532c8a0d350550261911ac3ab591d76f1aaaab3efd4982ec43c1523e86bb",
+        "charCount": 5748,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bill-of-materials-cost-calculator",
+    "name": "BOM Component Cost & Raw Material Rollup",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_bill-of-materials-cost-calculator",
+    "recordKey": "content/tools/calculator/bill-of-materials-cost-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Rolled-up unit cost: materials, hardware, packaging, assembly labor and overhead, with the wholesale and retail price at a target margin",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "bill of materials",
+      "BOM cost",
+      "direct materials",
+      "direct labor",
+      "overhead",
+      "wholesale price",
+      "target margin"
+    ],
+    "summaryDirectAnswer": "Enter material, hardware and packaging costs, assembly hours and labor rate, an overhead percentage and a target margin, and the calculator rolls up the unit cost and prices it for wholesale and retail. 44.50 of materials, 19.50 of labor and 20% overhead make a 76.80 unit cost, a 139.64 wholesale price at 45% margin and a 279.27 retail price.",
+    "seo": {
+      "title": "BOM Cost Calculator | Unit Cost & Wholesale Price",
+      "description": "Roll up bill of materials, labor and overhead into unit cost, then find the wholesale and retail price at your target margin. Free.",
+      "keywords": [
+        "BOM cost calculator",
+        "unit cost calculator",
+        "manufacturing cost per unit",
+        "wholesale price from cost",
+        "product costing"
+      ],
+      "targetQueries": [
+        "how to calculate product cost",
+        "bill of materials cost rollup",
+        "wholesale price at target margin"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Manufacturing costing",
+      "bestFor": "Makers and manufacturers pricing a product",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Direct materials, direct labor, prime cost, overhead, total unit cost, wholesale price, retail MSRP"
+        },
+        {
+          "label": "Input",
+          "value": "Raw materials, hardware, packaging, labor hours, labor rate, overhead %, target margin %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds materials, labor and overhead and divides by one minus the target margin for price.",
+      "whoShouldUseIt": "Product makers, manufacturers and small-batch brands.",
+      "whenToUseIt": "Pricing a new product or reviewing the cost of an existing one.",
+      "whyItIsUseful": "Pricing from a full unit cost avoids losing money on hidden labor and overhead."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cost rollup",
+        "description": "Materials, labor and overhead in one unit cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Wholesale price",
+        "description": "Price that delivers the target margin.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Retail MSRP",
+        "description": "Keystone 2x markup on wholesale.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter material costs",
+          "instruction": "Type raw materials, hardware and packaging cost per unit.",
+          "tip": "Use landed costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter labor",
+          "instruction": "Type assembly hours and the shop labor rate.",
+          "tip": "Use burdened labor."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter overhead",
+          "instruction": "Type the overhead percentage applied to prime cost.",
+          "tip": "From your accounting."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter target margin",
+          "instruction": "Type the gross margin you need.",
+          "tip": "Read wholesale and retail prices."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Builds a unit cost and a margin-based price.",
+    "calculationMethodology": "Direct materials = raw + hardware + packaging. Direct labor = hours × rate. Prime cost = materials + labor. Overhead = prime cost × overhead %. Unit BOM cost = prime + overhead. Wholesale price = cost ÷ (1 − margin). Retail MSRP = wholesale × 2.",
+    "formula": {
+      "equationText": "Price = Unit cost ÷ (1 − Target margin)",
+      "latexExpression": "P = \\frac{C}{1-m}",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Unit cost",
+          "description": "Rolled-up cost",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Margin",
+          "description": "Target gross margin",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A hardware product",
+      "scenarioDescription": "A product uses 34.50 of materials, 6.20 of hardware and 3.80 of packaging, takes 0.75 hours of labor at 26.00, and carries 20% overhead. The target margin is 45%.",
+      "inputs": [
+        {
+          "name": "rawMaterialsCost",
+          "label": "Raw materials",
+          "sampleValue": "34.50",
+          "unit": ""
+        },
+        {
+          "name": "fastenersHardwareCost",
+          "label": "Hardware",
+          "sampleValue": "6.20",
+          "unit": ""
+        },
+        {
+          "name": "packagingCost",
+          "label": "Packaging",
+          "sampleValue": "3.80",
+          "unit": ""
+        },
+        {
+          "name": "assemblyLaborHours",
+          "label": "Assembly hours",
+          "sampleValue": "0.75",
+          "unit": ""
+        },
+        {
+          "name": "laborHourlyRate",
+          "label": "Labor rate",
+          "sampleValue": "26.00",
+          "unit": ""
+        },
+        {
+          "name": "overheadPercent",
+          "label": "Overhead",
+          "sampleValue": "20",
+          "unit": "%"
+        },
+        {
+          "name": "targetGrossMarginPercent",
+          "label": "Target margin",
+          "sampleValue": "45",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Direct materials",
+          "calculation": "34.50 + 6.20 + 3.80",
+          "result": "44.50"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Direct labor and prime cost",
+          "calculation": "0.75 × 26; 44.50 + 19.50",
+          "result": "19.50; 64.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total unit cost",
+          "calculation": "64.00 + 20% overhead",
+          "result": "76.80"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Wholesale and retail price",
+          "calculation": "76.80 ÷ 0.55; × 2",
+          "result": "139.64; 279.27"
+        }
+      ],
+      "finalResult": {
+        "label": "Wholesale price",
+        "value": "139.64 (unit cost 76.80; retail 279.27)"
+      },
+      "interpretation": "At a 45% margin each unit earns about 62.84 of gross profit. Cutting 10% from materials would add roughly 4.45 to it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Gross margins of 40% to 60% are common for physical goods.",
+      "goodVsBadBenchmarks": "Labor and overhead are often underestimated.",
+      "actionableGuidance": "Update costs each time supplier prices change."
+    },
+    "assumptionsAndLimitations": [
+      "Overhead is applied to prime cost only.",
+      "Retail price assumes a flat 2x markup.",
+      "Excludes shipping and marketing.",
+      "Scrap and yield loss are not included."
+    ],
+    "faqs": [
+      {
+        "question": "What is a bill of materials?",
+        "directAnswer": "A list of the materials and components needed to make a product."
+      },
+      {
+        "question": "What is prime cost?",
+        "directAnswer": "Direct materials plus direct labor."
+      },
+      {
+        "question": "How is the wholesale price set?",
+        "directAnswer": "Unit cost divided by one minus the target margin."
+      },
+      {
+        "question": "Why a 2x retail markup?",
+        "directAnswer": "Keystone pricing is a common retail convention."
+      },
+      {
+        "question": "Should I include scrap?",
+        "directAnswer": "Yes, add it to materials; this tool does not."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "bill-of-materials-generator",
+      "markup-margin-calculator",
+      "manufacturing-overhead-allocation",
+      "manufacturing-labor-rate-burden",
+      "standard-cost-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

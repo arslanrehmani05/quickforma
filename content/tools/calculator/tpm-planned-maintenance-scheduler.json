@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "tpm-planned-maintenance-scheduler",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_tpm-planned-maintenance-scheduler",
+    "recordKey": "content/tools/calculator/tpm-planned-maintenance-scheduler.json",
+    "generatedAt": "2026-12-02T03:54:10.890Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TpmPlannedMaintenanceScheduler.tsx",
+        "fingerprintSha256": "f3fcc9483db350fbf06ae890f973abc051b20ad7e2d8432008026147d407ef4a",
+        "charCount": 5617,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "tpm-planned-maintenance-scheduler",
+    "name": "Total Productive Maintenance Frequency",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_tpm-planned-maintenance-scheduler",
+    "recordKey": "content/tools/calculator/tpm-planned-maintenance-scheduler.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "TPM preventive maintenance schedule: annual run hours, lubrication, filter and overhaul frequencies and the calendar spacing between services",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "TPM",
+      "preventive maintenance",
+      "lubrication interval",
+      "overhaul cycle",
+      "operating hours",
+      "maintenance frequency",
+      "planned maintenance"
+    ],
+    "summaryDirectAnswer": "Enter weekly running hours, the operating weeks a year and the service intervals for lubrication, filters and major overhauls, and the scheduler returns the annual run hours, how many services fall due each year and how many days apart they are. 80 hours a week for 50 weeks is 4,000 hours: 20 lubrications, 8 filter jobs and 1 overhaul every 350 days.",
+    "seo": {
+      "title": "TPM Maintenance Scheduler | Service Intervals",
+      "description": "Turn run-hour service intervals into an annual preventive maintenance schedule: lubrication, filters and major overhauls. Free.",
+      "keywords": [
+        "TPM maintenance scheduler",
+        "preventive maintenance schedule calculator",
+        "maintenance interval calculator",
+        "lubrication schedule",
+        "overhaul frequency"
+      ],
+      "targetQueries": [
+        "how often should I service a machine",
+        "convert run hours to calendar maintenance",
+        "preventive maintenance frequency per year"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Maintenance",
+      "bestFor": "Maintenance planners converting hour-based intervals into calendar schedules",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Annual run hours, lubrication cycles, filter cycles, overhauls per year, days between overhauls"
+        },
+        {
+          "label": "Input",
+          "value": "Weekly operating hours, operating weeks, lubrication, filter and overhaul intervals in hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides annual running hours by each service interval.",
+      "whoShouldUseIt": "Maintenance planners, TPM teams and plant engineers.",
+      "whenToUseIt": "Building the annual PM plan or checking workload.",
+      "whyItIsUseful": "Hour-based intervals must become calendar dates to schedule crews and downtime."
+    },
+    "keyFeatures": [
+      {
+        "title": "Annual run time",
+        "description": "Weekly hours times operating weeks.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Service frequency",
+        "description": "Lubrication, filter and overhaul counts per year.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Calendar spacing",
+        "description": "Days between major overhauls.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter running hours",
+          "instruction": "Type the machine hours per week and weeks per year.",
+          "tip": "Use actual run time."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter lubrication interval",
+          "instruction": "Type the hours between lubrication services.",
+          "tip": "From the OEM manual."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter filter and overhaul intervals",
+          "instruction": "Type the hours between filter checks and overhauls.",
+          "tip": "Use manufacturer guidance."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the schedule",
+          "instruction": "See cycles per year and days between overhauls.",
+          "tip": "Book downtime in advance."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts service intervals into an annual plan.",
+    "calculationMethodology": "Annual hours = weekly hours × operating weeks. Cycles per year = annual hours ÷ interval. Daily running hours = weekly hours ÷ 7. Days between overhauls = overhaul interval ÷ daily running hours.",
+    "formula": {
+      "equationText": "Services per year = Annual hours ÷ Interval",
+      "latexExpression": "n = \\frac{H}{I}",
+      "variables": [
+        {
+          "symbol": "H",
+          "name": "Annual run hours",
+          "description": "Weekly × weeks",
+          "unit": "hours"
+        },
+        {
+          "symbol": "I",
+          "name": "Interval",
+          "description": "Hours between services",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A machine at 80 hours a week",
+      "scenarioDescription": "A machine runs 80 hours a week for 50 weeks. Lubrication is due every 200 hours, filters every 500 and a major overhaul every 4,000.",
+      "inputs": [
+        {
+          "name": "weeklyOperatingHours",
+          "label": "Weekly hours",
+          "sampleValue": "80",
+          "unit": ""
+        },
+        {
+          "name": "lubricationIntervalHours",
+          "label": "Lubrication interval",
+          "sampleValue": "200",
+          "unit": "hours"
+        },
+        {
+          "name": "filterInspectionIntervalHours",
+          "label": "Filter interval",
+          "sampleValue": "500",
+          "unit": "hours"
+        },
+        {
+          "name": "majorOverhaulIntervalHours",
+          "label": "Overhaul interval",
+          "sampleValue": "4,000",
+          "unit": "hours"
+        },
+        {
+          "name": "operatingWeeksPerYear",
+          "label": "Operating weeks",
+          "sampleValue": "50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Annual run hours",
+          "calculation": "80 × 50",
+          "result": "4,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Lubrications and filter checks",
+          "calculation": "4,000 ÷ 200; 4,000 ÷ 500",
+          "result": "20; 8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Overhauls per year",
+          "calculation": "4,000 ÷ 4,000",
+          "result": "1"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Days between overhauls",
+          "calculation": "4,000 ÷ (80 ÷ 7)",
+          "result": "350 days"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual schedule",
+        "value": "20 lubrications, 8 filter checks, 1 overhaul every 350 days"
+      },
+      "interpretation": "Lubrication falls due every 2.5 weeks of running, so it can be bundled with weekly checks."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Intervals come from OEM manuals and operating conditions.",
+      "goodVsBadBenchmarks": "Harsher environments shorten intervals.",
+      "actionableGuidance": "Bundle jobs that fall due together to reduce downtime."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes uniform running hours.",
+      "Does not schedule specific dates.",
+      "Intervals are inputs, not recommendations.",
+      "No condition-based adjustment."
+    ],
+    "faqs": [
+      {
+        "question": "What is TPM?",
+        "directAnswer": "Total productive maintenance: a method that involves operators and technicians in keeping equipment reliable."
+      },
+      {
+        "question": "How are services scheduled?",
+        "directAnswer": "Annual hours divided by the interval."
+      },
+      {
+        "question": "Why convert hours to days?",
+        "directAnswer": "Crews and downtime are booked by calendar."
+      },
+      {
+        "question": "Where do intervals come from?",
+        "directAnswer": "Equipment manuals and your experience."
+      },
+      {
+        "question": "Can intervals change?",
+        "directAnswer": "Yes, adjust them with condition monitoring."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "maintenance-labor-cost-calculator",
+      "overdue-maintenance-risk-calculator",
+      "mean-time-between-failures-mtbf",
+      "equipment-replacement-capital-expenditure",
+      "overall-labor-effectiveness-ole"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

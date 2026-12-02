@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "manufacturing-yield-variance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_manufacturing-yield-variance-calculator",
+    "recordKey": "content/tools/calculator/manufacturing-yield-variance-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.811Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ManufacturingYieldVarianceCalculator.tsx",
+        "fingerprintSha256": "fe3e619db553f3b14c731973988c264234f951038ec29ffce325a2e565eea304",
+        "charCount": 4838,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "manufacturing-yield-variance-calculator",
+    "name": "Standard Yield vs Actual Output Material Variance",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_manufacturing-yield-variance-calculator",
+    "recordKey": "content/tools/calculator/manufacturing-yield-variance-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:quality-continuous-improvement",
+    "pillar": "operations",
+    "primaryTopic": "Material yield variance: expected good units from standard yield, the unit and dollar variance and the actual yield",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "yield variance",
+      "standard yield",
+      "good output",
+      "material input",
+      "standard cost",
+      "favorable variance",
+      "unfavorable variance"
+    ],
+    "summaryDirectAnswer": "Enter the input units started, the standard yield percentage, the actual good output and the standard cost per unit, and the calculator returns the expected good units, the unit variance, the dollar variance and the actual yield. 5,000 units at a 92% standard should yield 4,600; 4,450 good units is 150 short, an unfavorable 2,775.",
+    "seo": {
+      "title": "Manufacturing Yield Variance Calculator",
+      "description": "Calculate material yield variance in units and dollars from input, standard yield and actual good output. Free and private.",
+      "keywords": [
+        "yield variance calculator",
+        "material yield variance",
+        "manufacturing yield variance",
+        "standard yield vs actual",
+        "yield accounting"
+      ],
+      "targetQueries": [
+        "how to calculate yield variance",
+        "favorable vs unfavorable yield variance",
+        "standard yield percentage variance"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cost accounting",
+      "bestFor": "Cost accountants and production managers reviewing yield",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Expected good units, unit variance, dollar variance, actual yield %, favorable or unfavorable"
+        },
+        {
+          "label": "Input",
+          "value": "Input units, standard yield %, actual good output, standard cost per unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares actual good output with the output the standard yield predicts and prices the gap.",
+      "whoShouldUseIt": "Cost accountants, plant controllers and process engineers.",
+      "whenToUseIt": "Month-end variance review and cost-control meetings.",
+      "whyItIsUseful": "Yield loss is a direct cost, and the variance shows how much."
+    },
+    "keyFeatures": [
+      {
+        "title": "Expected good units",
+        "description": "Input times the standard yield.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Unit and dollar variance",
+        "description": "Output shortfall or excess, priced at standard cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Actual yield",
+        "description": "Good output divided by input.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter input units",
+          "instruction": "Type the units of raw material started.",
+          "tip": "Use the period total."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the standard yield",
+          "instruction": "Type the expected yield percentage.",
+          "tip": "From your standard costing."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter actual good output",
+          "instruction": "Type verified finished good units.",
+          "tip": "Exclude scrap and rework."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter standard unit cost",
+          "instruction": "Type the standard cost per unit.",
+          "tip": "Read the dollar variance."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the cost of yield performance versus standard.",
+    "calculationMethodology": "Expected good units = input × standard yield %. Unit variance = actual good − expected. Dollar variance = unit variance × standard cost. Actual yield % = actual good ÷ input × 100. Negative variance is unfavorable.",
+    "formula": {
+      "equationText": "Yield variance = (Actual good − Input × Std yield) × Std cost",
+      "latexExpression": "V = (Q_a - Q_i y_s)\\,c_s",
+      "variables": [
+        {
+          "symbol": "Qa",
+          "name": "Actual good output",
+          "description": "Units",
+          "unit": "units"
+        },
+        {
+          "symbol": "Qi",
+          "name": "Input",
+          "description": "Units started",
+          "unit": "units"
+        },
+        {
+          "symbol": "ys",
+          "name": "Standard yield",
+          "description": "Decimal",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "5,000 units started",
+      "scenarioDescription": "A process starts 5,000 units with a 92% standard yield and a standard cost of 18.50 per unit. It produces 4,450 good units.",
+      "inputs": [
+        {
+          "name": "actualInputUnits",
+          "label": "Input units",
+          "sampleValue": "5,000",
+          "unit": ""
+        },
+        {
+          "name": "standardYieldPercent",
+          "label": "Standard yield",
+          "sampleValue": "92",
+          "unit": "%"
+        },
+        {
+          "name": "actualGoodOutputUnits",
+          "label": "Actual good output",
+          "sampleValue": "4,450",
+          "unit": ""
+        },
+        {
+          "name": "standardCostPerUnit",
+          "label": "Standard cost per unit",
+          "sampleValue": "18.50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Expected good units",
+          "calculation": "5,000 × 92%",
+          "result": "4,600"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Unit variance",
+          "calculation": "4,450 − 4,600",
+          "result": "−150"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Dollar variance",
+          "calculation": "−150 × 18.50",
+          "result": "−2,775 (unfavorable)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Actual yield",
+          "calculation": "4,450 ÷ 5,000",
+          "result": "89.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Yield variance",
+        "value": "−2,775 unfavorable (89.0% vs 92.0% standard)"
+      },
+      "interpretation": "A three-point yield shortfall costs 2,775 this period. Investigating scrap causes could recover it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Standard yields are set from historical performance.",
+      "goodVsBadBenchmarks": "A negative variance is unfavorable.",
+      "actionableGuidance": "Investigate causes of yield loss, such as setup scrap and material defects."
+    },
+    "assumptionsAndLimitations": [
+      "Uses the standard unit cost, not actual cost.",
+      "Does not separate price from usage.",
+      "Assumes uniform input.",
+      "Single product."
+    ],
+    "faqs": [
+      {
+        "question": "What is yield variance?",
+        "directAnswer": "The difference between actual and expected good output at standard yield."
+      },
+      {
+        "question": "When is it favorable?",
+        "directAnswer": "When actual good output exceeds expected output."
+      },
+      {
+        "question": "How is it priced?",
+        "directAnswer": "Unit variance times standard cost per unit."
+      },
+      {
+        "question": "Is rework counted as good?",
+        "directAnswer": "Typically no; count only first-pass good units."
+      },
+      {
+        "question": "How do I improve yield?",
+        "directAnswer": "Reduce scrap, setup loss and defects."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "yield-loss-percentage-calculator",
+      "first-pass-yield-calculator",
+      "standard-cost-variance-calculator",
+      "scrap-rate-percentage-calculator",
+      "labor-efficiency-variance-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

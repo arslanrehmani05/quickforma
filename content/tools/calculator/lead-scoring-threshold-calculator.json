@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "lead-scoring-threshold-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_lead-scoring-threshold-calculator",
+    "recordKey": "content/tools/calculator/lead-scoring-threshold-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.806Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LeadScoringThresholdCalculator.tsx",
+        "fingerprintSha256": "0881450cc3c3447c537541c5e54877c1cb81c56232437f85dec3bd9efdb6c883",
+        "charCount": 3464,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "lead-scoring-threshold-calculator",
+    "name": "Sales Readiness Behavioral Lead Score",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_lead-scoring-threshold-calculator",
+    "recordKey": "content/tools/calculator/lead-scoring-threshold-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Lead scoring: composite score from fit and engagement, whether it clears the sales handoff threshold and the routing tier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "lead scoring",
+      "sales handoff",
+      "firmographic score",
+      "engagement score",
+      "composite score",
+      "routing",
+      "SQL threshold"
+    ],
+    "summaryDirectAnswer": "Enter a lead's firmographic fit score (0 to 40), its engagement score (0 to 60) and the handoff threshold, and the calculator returns the composite score, whether the lead is sales ready and the routing tier. A fit of 35 and engagement of 45 make 80, above a threshold of 70, so the lead goes to sales as Tier 2.",
+    "seo": {
+      "title": "Lead Scoring Threshold Calculator",
+      "description": "Combine fit and engagement scores into a lead score, test it against your sales handoff threshold and see the routing tier. Free.",
+      "keywords": [
+        "lead scoring calculator",
+        "lead score threshold",
+        "sales handoff score",
+        "MQL threshold",
+        "lead qualification score"
+      ],
+      "targetQueries": [
+        "what lead score should go to sales",
+        "how to set lead scoring threshold",
+        "lead score routing tiers"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "B2B marketing",
+      "bestFor": "Marketing ops teams setting the score that triggers sales follow-up",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Composite score, sales-ready status, deficit to handoff, qualification tier"
+        },
+        {
+          "label": "Input",
+          "value": "Fit score (0-40), engagement score (0-60), handoff threshold"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the two scores and compares the total with the threshold.",
+      "whoShouldUseIt": "Marketing operations, demand generation and sales development teams.",
+      "whenToUseIt": "Designing or tuning a lead scoring model.",
+      "whyItIsUseful": "A clear threshold keeps sales focused on leads likely to convert."
+    },
+    "keyFeatures": [
+      {
+        "title": "Composite score",
+        "description": "Fit plus engagement, out of 100.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Handoff check",
+        "description": "Whether the score meets the threshold.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Routing tier",
+        "description": "Hot, sales qualified or marketing qualified.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the fit score",
+          "instruction": "Type the firmographic score out of 40.",
+          "tip": "Based on company size and industry."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the engagement score",
+          "instruction": "Type the behavioral score out of 60.",
+          "tip": "Based on visits, downloads and demos."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the threshold",
+          "instruction": "Type the score that triggers a sales handoff.",
+          "tip": "Tune it using conversion data."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "See readiness, deficit and tier.",
+          "tip": "Nurture leads below the threshold."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Decides which leads go to sales.",
+    "calculationMethodology": "Composite score = fit + engagement. Sales ready if the score ≥ threshold. Deficit = max(0, threshold − score). Tiers: 85 or more is Tier 1 (hot); 70 to 84 is Tier 2 (sales qualified); below 70 is Tier 3 (marketing qualified).",
+    "formula": {
+      "equationText": "Score = Fit + Engagement",
+      "latexExpression": "S = F + E",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Fit score",
+          "description": "Out of 40",
+          "unit": "points"
+        },
+        {
+          "symbol": "E",
+          "name": "Engagement score",
+          "description": "Out of 60",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A lead scoring 80",
+      "scenarioDescription": "A lead has a firmographic fit of 35 out of 40 and an engagement score of 45 out of 60. The sales handoff threshold is 70.",
+      "inputs": [
+        {
+          "name": "demographicFitScore",
+          "label": "Fit score",
+          "sampleValue": "35",
+          "unit": ""
+        },
+        {
+          "name": "behavioralEngagementScore",
+          "label": "Engagement score",
+          "sampleValue": "45",
+          "unit": ""
+        },
+        {
+          "name": "salesHandoffThreshold",
+          "label": "Handoff threshold",
+          "sampleValue": "70",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Composite score",
+          "calculation": "35 + 45",
+          "result": "80"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Sales ready?",
+          "calculation": "80 ≥ 70",
+          "result": "Yes"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Deficit to handoff",
+          "calculation": "max(0, 70 − 80)",
+          "result": "0"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Tier",
+          "calculation": "70 ≤ 80 < 85",
+          "result": "Tier 2: sales qualified"
+        }
+      ],
+      "finalResult": {
+        "label": "Routing",
+        "value": "Sales ready, Tier 2 (score 80)"
+      },
+      "interpretation": "The lead clears the threshold by 10 points. A 5 point rise in engagement would make it Tier 1."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Thresholds are set from historical conversion data.",
+      "goodVsBadBenchmarks": "Review the threshold quarterly.",
+      "actionableGuidance": "Validate scores against actual win rates."
+    },
+    "assumptionsAndLimitations": [
+      "Equal weights for score components are assumed.",
+      "Tier cutoffs are fixed.",
+      "Does not decay scores over time.",
+      "Not a predictive model."
+    ],
+    "faqs": [
+      {
+        "question": "What is lead scoring?",
+        "directAnswer": "Assigning points to leads based on fit and behavior."
+      },
+      {
+        "question": "What should the threshold be?",
+        "directAnswer": "The score where leads convert at an acceptable rate."
+      },
+      {
+        "question": "What is firmographic fit?",
+        "directAnswer": "How well the company matches your ideal customer."
+      },
+      {
+        "question": "What is engagement?",
+        "directAnswer": "Actions such as visits, downloads and demo requests."
+      },
+      {
+        "question": "Should scores decay?",
+        "directAnswer": "Yes, stale activity should count less; this tool does not model it."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "marketing-qualified-lead-mql-conversion",
+      "cost-per-acquisition-target-calculator",
+      "conversion-rate-optimization-cro",
+      "customer-acquisition-cost-cac",
+      "email-marketing-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

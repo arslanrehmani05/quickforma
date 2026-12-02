@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "retail-markdown-clearance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_retail-markdown-clearance-calculator",
+    "recordKey": "content/tools/calculator/retail-markdown-clearance-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.868Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RetailMarkdownClearanceCalculator.tsx",
+        "fingerprintSha256": "b5ee11c22108bd11b2ff10b4a9604b7db32f5bf2648f510d04ede0b67336345c",
+        "charCount": 4671,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "retail-markdown-clearance-calculator",
+    "name": "Clearance Discount & Liquidation Recovery",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_retail-markdown-clearance-calculator",
+    "recordKey": "content/tools/calculator/retail-markdown-clearance-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Clearance markdowns: clearance price, profit or loss per unit, margin, cash recovered and the breakeven markdown limit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "markdown",
+      "clearance",
+      "liquidation",
+      "COGS",
+      "breakeven markdown",
+      "gross margin",
+      "cash recovery"
+    ],
+    "summaryDirectAnswer": "Enter the original price, the unit cost, the markdown percentage and the units to clear, and the calculator returns the clearance price, the profit per unit, the margin, the cash recovered and the breakeven markdown. An 89.00 item with a 32.00 cost marked down 40% sells at 53.40, earning 21.40 a unit and 5,350 across 250 units.",
+    "seo": {
+      "title": "Markdown & Clearance Calculator | Retail Profit",
+      "description": "Calculate clearance price, margin, cash recovered and the breakeven markdown limit for liquidating retail inventory. Free and private.",
+      "keywords": [
+        "markdown calculator",
+        "clearance pricing calculator",
+        "retail markdown profit",
+        "breakeven markdown percentage",
+        "liquidation recovery calculator"
+      ],
+      "targetQueries": [
+        "how much can I mark down before losing money",
+        "clearance sale profit calculation",
+        "markdown percentage formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retail pricing",
+      "bestFor": "Retailers planning clearance sales",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Clearance price, profit per unit, clearance margin, cash recovered, total profit or loss, breakeven markdown"
+        },
+        {
+          "label": "Input",
+          "value": "Original price, unit cost, markdown %, clearance units"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the markdown to the price and compares the result with unit cost.",
+      "whoShouldUseIt": "Retailers, merchandisers and ecommerce sellers.",
+      "whenToUseIt": "Deciding how deep to discount slow stock.",
+      "whyItIsUseful": "Clearing stock frees cash, but a markdown deeper than the breakeven loses money on every unit."
+    },
+    "keyFeatures": [
+      {
+        "title": "Clearance price",
+        "description": "Price after the markdown.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Profit and margin",
+        "description": "Per unit and in total.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Breakeven markdown",
+        "description": "The deepest discount that still covers cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the original price",
+          "instruction": "Type the regular retail price.",
+          "tip": "Before any discount."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter unit cost",
+          "instruction": "Type your cost of goods per unit.",
+          "tip": "Include freight in."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the markdown",
+          "instruction": "Type the percentage discount.",
+          "tip": "Test several levels."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the units",
+          "instruction": "Type how many units you will clear.",
+          "tip": "Read cash recovered and total profit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows what a clearance discount earns or loses.",
+    "calculationMethodology": "Clearance price = original × (1 − markdown %). Profit per unit = clearance price − cost. Margin = profit ÷ clearance price × 100. Cash recovered = clearance price × units. Total profit = profit per unit × units. Breakeven markdown = (1 − cost ÷ original price) × 100.",
+    "formula": {
+      "equationText": "Clearance price = Original × (1 − Markdown %)",
+      "latexExpression": "P_c = P(1-d)",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Original price",
+          "description": "Regular price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "d",
+          "name": "Markdown",
+          "description": "Discount rate",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 40% markdown",
+      "scenarioDescription": "A retailer clears 250 units with a regular price of 89.00 and a unit cost of 32.00 at a 40% markdown.",
+      "inputs": [
+        {
+          "name": "originalPrice",
+          "label": "Original price",
+          "sampleValue": "89.00",
+          "unit": ""
+        },
+        {
+          "name": "costOfGoods",
+          "label": "Unit cost",
+          "sampleValue": "32.00",
+          "unit": ""
+        },
+        {
+          "name": "markdownPercent",
+          "label": "Markdown",
+          "sampleValue": "40",
+          "unit": "%"
+        },
+        {
+          "name": "clearanceUnits",
+          "label": "Clearance units",
+          "sampleValue": "250",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Clearance price",
+          "calculation": "89 × (1 − 0.40)",
+          "result": "53.40"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Profit and margin per unit",
+          "calculation": "53.40 − 32.00; ÷ 53.40",
+          "result": "21.40; 40.07%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cash recovered and total profit",
+          "calculation": "53.40 × 250; 21.40 × 250",
+          "result": "13,350; 5,350"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Breakeven markdown",
+          "calculation": "(1 − 32 ÷ 89) × 100",
+          "result": "64.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Total profit",
+        "value": "5,350 (breakeven markdown 64.0%)"
+      },
+      "interpretation": "The sale stays profitable up to a 64% discount. A 40% markdown clears stock and still earns a 40% margin."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Clearance margins are often lower than regular margins.",
+      "goodVsBadBenchmarks": "A markdown beyond the breakeven percentage loses money per unit.",
+      "actionableGuidance": "Clear in stages, starting with the smallest markdown that moves stock."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all units sell at the clearance price.",
+      "Ignores holding and handling costs.",
+      "Demand response to discounts is not modelled.",
+      "Excludes sales tax."
+    ],
+    "faqs": [
+      {
+        "question": "What is a markdown?",
+        "directAnswer": "A reduction from the regular selling price."
+      },
+      {
+        "question": "How do I find the breakeven markdown?",
+        "directAnswer": "One minus cost divided by original price."
+      },
+      {
+        "question": "Should I mark down aggressively?",
+        "directAnswer": "Not beyond what you need; deeper cuts reduce profit."
+      },
+      {
+        "question": "Does this include holding costs?",
+        "directAnswer": "No, it covers only selling price and unit cost, not storage or handling."
+      },
+      {
+        "question": "How many units will sell?",
+        "directAnswer": "The calculator assumes all clearance units sell."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "discount-calculator",
+      "markup-margin-calculator",
+      "inventory-turnover-ratio-calculator",
+      "inventory-shrinkage-loss-calculator",
+      "gross-margin-standalone-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

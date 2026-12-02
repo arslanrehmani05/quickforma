@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ecommerce-refund-loss-recovery-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ecommerce-refund-loss-recovery-calculator",
+    "recordKey": "content/tools/calculator/ecommerce-refund-loss-recovery-calculator.json",
+    "generatedAt": "2026-12-02T03:54:10.773Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EcommerceRefundLossRecoveryCalculator.tsx",
+        "fingerprintSha256": "b6bfcf3ba5f1313e86ab1cb0e64161780c3c3ca5d5a5d8af8f8fb0fd1ab6d666",
+        "charCount": 5409,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "ecommerce-refund-loss-recovery-calculator",
+    "name": "Return Logistics & Restocking Net Recovery",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ecommerce-refund-loss-recovery-calculator",
+    "recordKey": "content/tools/calculator/ecommerce-refund-loss-recovery-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Return losses: refunded revenue, reverse logistics cost, secondary-market recovery and the net monthly cost of returns",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "return rate",
+      "refund loss",
+      "reverse logistics",
+      "open-box resale",
+      "secondary market",
+      "net return loss",
+      "restocking"
+    ],
+    "summaryDirectAnswer": "Enter monthly orders, the return rate, the average order value, the cost of handling each return and the share recovered through resale, and the calculator returns the returned units, the refund value, the reverse logistics cost and the net monthly loss. 2,400 orders with 14% returns at 85 lose 19,740 a month after 45% resale recovery.",
+    "seo": {
+      "title": "Ecommerce Return Loss Calculator | Net Cost",
+      "description": "Calculate the monthly cost of ecommerce returns after reverse logistics and resale recovery. Free, private and instant.",
+      "keywords": [
+        "ecommerce return cost calculator",
+        "return rate loss calculator",
+        "reverse logistics cost",
+        "refund loss recovery",
+        "cost of returns"
+      ],
+      "targetQueries": [
+        "how much do returns cost my store",
+        "how to calculate return loss",
+        "open box resale recovery"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Ecommerce returns",
+      "bestFor": "Merchants measuring what returns really cost",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Returned units, refunded revenue, reverse logistics cost, recovered cash, net monthly loss"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly orders, return rate %, average order value, cost per return, resale recovery %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds refunds and handling cost, then subtracts the cash recovered by reselling returned goods.",
+      "whoShouldUseIt": "Ecommerce owners, operations managers and finance teams.",
+      "whenToUseIt": "Setting return policies or budgeting reverse logistics.",
+      "whyItIsUseful": "Returns can quietly consume a large share of margin."
+    },
+    "keyFeatures": [
+      {
+        "title": "Returned units",
+        "description": "Orders multiplied by the return rate.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Reverse logistics cost",
+        "description": "Shipping and handling for every return.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net return loss",
+        "description": "Refunds plus costs minus resale recovery.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter orders and return rate",
+          "instruction": "Type monthly orders and the percentage returned.",
+          "tip": "Use your last 90 days."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter order value",
+          "instruction": "Type the average order value.",
+          "tip": "Use the refunded amount."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter handling cost",
+          "instruction": "Type shipping and labor per return.",
+          "tip": "Include restocking labor."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter resale recovery",
+          "instruction": "Type the share of value recovered by reselling.",
+          "tip": "Open-box and outlet sales count."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the real monthly cost of returns.",
+    "calculationMethodology": "Returned units = orders × return rate. Refunded revenue = units × average order value. Reverse logistics cost = units × cost per return. Recovered cash = units × order value × recovery %. Net loss = refunded revenue + reverse logistics cost − recovered cash.",
+    "formula": {
+      "equationText": "Net loss = Units × (AOV + Handling − AOV × Recovery %)",
+      "latexExpression": "L = u\\,(A + h - A\\,\\rho)",
+      "variables": [
+        {
+          "symbol": "u",
+          "name": "Returned units",
+          "description": "Orders × rate",
+          "unit": "count"
+        },
+        {
+          "symbol": "A",
+          "name": "AOV",
+          "description": "Order value",
+          "unit": "currency"
+        },
+        {
+          "symbol": "ρ",
+          "name": "Recovery rate",
+          "description": "Resale recovery",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "2,400 orders a month",
+      "scenarioDescription": "A store ships 2,400 orders a month with a 14% return rate, an 85 average order, 12 of handling per return and 45% recovered through resale.",
+      "inputs": [
+        {
+          "name": "monthlyOrders",
+          "label": "Monthly orders",
+          "sampleValue": "2,400",
+          "unit": ""
+        },
+        {
+          "name": "returnRatePercent",
+          "label": "Return rate",
+          "sampleValue": "14",
+          "unit": "%"
+        },
+        {
+          "name": "averageOrderValue",
+          "label": "Average order value",
+          "sampleValue": "85.00",
+          "unit": ""
+        },
+        {
+          "name": "returnShippingAndLabor",
+          "label": "Cost per return",
+          "sampleValue": "12.00",
+          "unit": ""
+        },
+        {
+          "name": "secondaryRecoveryPercent",
+          "label": "Resale recovery",
+          "sampleValue": "45",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Returned units",
+          "calculation": "2,400 × 14%",
+          "result": "336"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Refund and handling cost",
+          "calculation": "336 × 85; 336 × 12",
+          "result": "28,560; 4,032"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cash recovered",
+          "calculation": "28,560 × 45%",
+          "result": "12,852"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net monthly loss",
+          "calculation": "28,560 + 4,032 − 12,852",
+          "result": "19,740"
+        }
+      ],
+      "finalResult": {
+        "label": "Net return loss",
+        "value": "19,740 a month"
+      },
+      "interpretation": "Returns cost about 9.7% of monthly revenue. Raising resale recovery or lowering the return rate by two points would each cut the loss noticeably."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ecommerce return rates range from about 5% to 30% by category.",
+      "goodVsBadBenchmarks": "Apparel returns tend to be highest.",
+      "actionableGuidance": "Address top return reasons and improve resale of returned goods."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue-based view, not margin.",
+      "Assumes all returns are fully refunded.",
+      "Resale recovery is an estimate.",
+      "Excludes payment processing fees."
+    ],
+    "faqs": [
+      {
+        "question": "How much do returns cost?",
+        "directAnswer": "Refunded revenue plus handling costs minus what you recover by reselling."
+      },
+      {
+        "question": "What is reverse logistics?",
+        "directAnswer": "Moving returned goods back from the customer."
+      },
+      {
+        "question": "What is a good recovery rate?",
+        "directAnswer": "It varies; open-box resale often recovers 40% to 60%."
+      },
+      {
+        "question": "How can I cut return losses?",
+        "directAnswer": "Improve product pages, sizing guidance and quality."
+      },
+      {
+        "question": "Is this revenue or profit?",
+        "directAnswer": "It is revenue-based; refunds reduce revenue directly."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter and are estimates, not guarantees."
+    ],
+    "relatedEntityIds": [
+      "re-stocking-fee-calculator",
+      "return-rate-profit-impact-calculator",
+      "ecommerce-net-profit-margin-calculator",
+      "dropshipping-profit-margin-calculator",
+      "inventory-shrinkage-loss-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -31,8 +31,8 @@ export const ForceFrictionMomentumCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Mass ($m$ in kg)</label>
-            <input
+            <label htmlFor="force-friction-momentum-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Mass ($m$ in kg)</label>
+            <input id="force-friction-momentum-calculator-field-1"
               type="number"
               value={mass}
               onChange={(e) => setMass(parseFloat(e.target.value) || 0)}
@@ -41,8 +41,8 @@ export const ForceFrictionMomentumCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Acceleration (a in m/s²)</label>
-            <input
+            <label htmlFor="force-friction-momentum-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Acceleration (a in m/s²)</label>
+            <input id="force-friction-momentum-calculator-field-2"
               type="number"
               value={accel}
               onChange={(e) => setAccel(parseFloat(e.target.value) || 0)}
@@ -51,8 +51,8 @@ export const ForceFrictionMomentumCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Velocity ($v$ in m/s)</label>
-            <input
+            <label htmlFor="force-friction-momentum-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Velocity ($v$ in m/s)</label>
+            <input id="force-friction-momentum-calculator-field-3"
               type="number"
               value={velocity}
               onChange={(e) => setVelocity(parseFloat(e.target.value) || 0)}

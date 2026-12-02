@@ -454,7 +454,7 @@ export const FractionCalculator: React.FC = () => {
                 <div className="grid grid-cols-3 gap-2 items-center">
                   <div>
                     <span className="text-[10px] text-slate-400 font-bold block mb-1">WHOLE</span>
-                    <input
+                    <input aria-label="Whole number"
                       type="number"
                       value={f1W}
                       onChange={(e) => setF1W(e.target.value)}
@@ -463,7 +463,7 @@ export const FractionCalculator: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-[10px] text-slate-400 font-bold block mb-1">NUMERATOR</span>
-                    <input
+                    <input aria-label="Numerator"
                       type="number"
                       value={f1N}
                       onChange={(e) => setF1N(e.target.value)}
@@ -472,7 +472,7 @@ export const FractionCalculator: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-[10px] text-slate-400 font-bold block mb-1">DENOMINATOR</span>
-                    <input
+                    <input aria-label="Denominator"
                       type="number"
                       value={f1D}
                       onChange={(e) => setF1D(e.target.value)}
@@ -488,7 +488,7 @@ export const FractionCalculator: React.FC = () => {
                 <div className="grid grid-cols-3 gap-2 items-center">
                   <div>
                     <span className="text-[10px] text-slate-400 font-bold block mb-1">WHOLE</span>
-                    <input
+                    <input aria-label="Whole number"
                       type="number"
                       value={f2W}
                       onChange={(e) => setF2W(e.target.value)}
@@ -497,7 +497,7 @@ export const FractionCalculator: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-[10px] text-slate-400 font-bold block mb-1">NUMERATOR</span>
-                    <input
+                    <input aria-label="Numerator"
                       type="number"
                       value={f2N}
                       onChange={(e) => setF2N(e.target.value)}
@@ -506,7 +506,7 @@ export const FractionCalculator: React.FC = () => {
                   </div>
                   <div>
                     <span className="text-[10px] text-slate-400 font-bold block mb-1">DENOMINATOR</span>
-                    <input
+                    <input aria-label="Denominator"
                       type="number"
                       value={f2D}
                       onChange={(e) => setF2D(e.target.value)}
@@ -575,8 +575,8 @@ export const FractionCalculator: React.FC = () => {
           <div className="space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Numerator</label>
-                <input
+                <label htmlFor="fraction-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Numerator</label>
+                <input id="fraction-calculator-field-1"
                   type="number"
                   value={simpNum}
                   onChange={(e) => setSimpNum(e.target.value)}
@@ -586,8 +586,8 @@ export const FractionCalculator: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Denominator</label>
-                <input
+                <label htmlFor="fraction-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Denominator</label>
+                <input id="fraction-calculator-field-2"
                   type="number"
                   value={simpDen}
                   onChange={(e) => setSimpDen(e.target.value)}
@@ -655,8 +655,8 @@ export const FractionCalculator: React.FC = () => {
             {mixDirection === 'mixedToImp' ? (
               <div className="grid grid-cols-3 gap-3 p-4 rounded-2xl bg-slate-50 border border-slate-200">
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Whole</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-3" className="block text-slate-700 text-xs font-semibold  mb-1">Whole</label>
+                  <input id="fraction-calculator-field-3"
                     type="number"
                     value={mixW}
                     onChange={(e) => setMixW(e.target.value)}
@@ -664,8 +664,8 @@ export const FractionCalculator: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Numerator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-4" className="block text-slate-700 text-xs font-semibold  mb-1">Numerator</label>
+                  <input id="fraction-calculator-field-4"
                     type="number"
                     value={mixN}
                     onChange={(e) => setMixN(e.target.value)}
@@ -673,8 +673,8 @@ export const FractionCalculator: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-5" className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
+                  <input id="fraction-calculator-field-5"
                     type="number"
                     value={mixD}
                     onChange={(e) => setMixD(e.target.value)}
@@ -685,8 +685,8 @@ export const FractionCalculator: React.FC = () => {
             ) : (
               <div className="grid grid-cols-2 gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Improper Numerator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-6" className="block text-slate-700 text-xs font-semibold  mb-1">Improper Numerator</label>
+                  <input id="fraction-calculator-field-6"
                     type="number"
                     value={impNum}
                     onChange={(e) => setImpNum(e.target.value)}
@@ -694,8 +694,8 @@ export const FractionCalculator: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-7" className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
+                  <input id="fraction-calculator-field-7"
                     type="number"
                     value={impDen}
                     onChange={(e) => setImpDen(e.target.value)}
@@ -747,8 +747,8 @@ export const FractionCalculator: React.FC = () => {
             {decDirection === 'fracToDec' ? (
               <div className="grid grid-cols-2 gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Numerator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-8" className="block text-slate-700 text-xs font-semibold  mb-1">Numerator</label>
+                  <input id="fraction-calculator-field-8"
                     type="number"
                     value={decFracN}
                     onChange={(e) => setDecFracN(e.target.value)}
@@ -756,8 +756,8 @@ export const FractionCalculator: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-9" className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
+                  <input id="fraction-calculator-field-9"
                     type="number"
                     value={decFracD}
                     onChange={(e) => setDecFracD(e.target.value)}
@@ -767,8 +767,8 @@ export const FractionCalculator: React.FC = () => {
               </div>
             ) : (
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-                <label className="block text-slate-700 text-xs font-semibold  mb-1">Decimal Number</label>
-                <input
+                <label htmlFor="fraction-calculator-field-10" className="block text-slate-700 text-xs font-semibold  mb-1">Decimal Number</label>
+                <input id="fraction-calculator-field-10"
                   type="number"
                   step="any"
                   value={decimalVal}
@@ -820,8 +820,8 @@ export const FractionCalculator: React.FC = () => {
             {pctDirection === 'fracToPct' ? (
               <div className="grid grid-cols-2 gap-4 p-4 rounded-2xl bg-slate-50 border border-slate-200">
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Numerator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-11" className="block text-slate-700 text-xs font-semibold  mb-1">Numerator</label>
+                  <input id="fraction-calculator-field-11"
                     type="number"
                     value={pctFracN}
                     onChange={(e) => setPctFracN(e.target.value)}
@@ -829,8 +829,8 @@ export const FractionCalculator: React.FC = () => {
                   />
                 </div>
                 <div>
-                  <label className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
-                  <input
+                  <label htmlFor="fraction-calculator-field-12" className="block text-slate-700 text-xs font-semibold  mb-1">Denominator</label>
+                  <input id="fraction-calculator-field-12"
                     type="number"
                     value={pctFracD}
                     onChange={(e) => setPctFracD(e.target.value)}
@@ -842,7 +842,7 @@ export const FractionCalculator: React.FC = () => {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
                 <label className="block text-slate-700 text-xs font-semibold  mb-1">Percentage Value</label>
                 <div className="flex items-center gap-2 bg-white px-3 py-2 rounded-xl border border-slate-300">
-                  <input
+                  <input aria-label="Percent Value"
                     type="number"
                     step="any"
                     value={pctVal}
@@ -883,14 +883,14 @@ export const FractionCalculator: React.FC = () => {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
                 <label className="block text-slate-700 text-xs font-semibold ">Fraction A</label>
                 <div className="grid grid-cols-2 gap-2">
-                  <input
+                  <input aria-label="Numerator"
                     type="number"
                     value={comp1N}
                     onChange={(e) => setComp1N(e.target.value)}
                     className="px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-mono font-bold text-center"
                     placeholder="Numerator"
                   />
-                  <input
+                  <input aria-label="Denominator"
                     type="number"
                     value={comp1D}
                     onChange={(e) => setComp1D(e.target.value)}
@@ -904,14 +904,14 @@ export const FractionCalculator: React.FC = () => {
               <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-3">
                 <label className="block text-slate-700 text-xs font-semibold ">Fraction B</label>
                 <div className="grid grid-cols-2 gap-2">
-                  <input
+                  <input aria-label="Numerator"
                     type="number"
                     value={comp2N}
                     onChange={(e) => setComp2N(e.target.value)}
                     className="px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-mono font-bold text-center"
                     placeholder="Numerator"
                   />
-                  <input
+                  <input aria-label="Denominator"
                     type="number"
                     value={comp2D}
                     onChange={(e) => setComp2D(e.target.value)}
@@ -971,7 +971,7 @@ export const FractionCalculator: React.FC = () => {
                   <div key={idx} className="flex items-center gap-2 bg-slate-50 p-3 rounded-2xl border border-slate-200">
                     <span className="text-xs font-bold text-slate-400 w-6">#{idx + 1}</span>
 
-                    <input
+                    <input aria-label={`Numerator, row ${idx + 1}`}
                       type="number"
                       placeholder="Num"
                       value={r.n}
@@ -985,7 +985,7 @@ export const FractionCalculator: React.FC = () => {
 
                     <span className="text-slate-400 font-bold">/</span>
 
-                    <input
+                    <input aria-label={`Denominator, row ${idx + 1}`}
                       type="number"
                       placeholder="Den"
                       value={r.d}
@@ -998,7 +998,7 @@ export const FractionCalculator: React.FC = () => {
                     />
 
                     {idx < expRows.length - 1 && (
-                      <select
+                      <select aria-label={`Operator, row ${idx + 1}`}
                         value={r.op}
                         onChange={(e) => {
                           const next = [...expRows];
@@ -1015,7 +1015,7 @@ export const FractionCalculator: React.FC = () => {
                     )}
 
                     {expRows.length > 1 && (
-                      <button
+                      <button aria-label="Remove row" title="Remove row"
                         onClick={() => setExpRows(expRows.filter((_, i) => i !== idx))}
                         className="p-1.5 text-slate-400 hover:text-rose-600 ml-auto"
                       >

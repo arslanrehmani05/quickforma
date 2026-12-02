@@ -27,8 +27,8 @@ export const SalesTaxCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Pre-Tax Amount ($)</label>
-              <input
+              <label htmlFor="sales-tax-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Pre-Tax Amount ($)</label>
+              <input id="sales-tax-calculator-field-1"
                 type="number"
                 min="0"
                 value={amount}
@@ -37,8 +37,8 @@ export const SalesTaxCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Sales Tax Rate (%)</label>
-              <input
+              <label htmlFor="sales-tax-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Sales Tax Rate (%)</label>
+              <input id="sales-tax-calculator-field-2"
                 type="number"
                 step="0.1"
                 min="0"

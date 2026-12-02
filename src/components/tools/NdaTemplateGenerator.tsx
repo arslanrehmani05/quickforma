@@ -24,20 +24,20 @@ export const NdaTemplateGenerator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Disclosing Party (Owner)</label>
-            <input type="text" value={disclosingParty} onChange={(e) => setDisclosingParty(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="nda-template-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Disclosing Party (Owner)</label>
+            <input id="nda-template-generator-field-1" type="text" value={disclosingParty} onChange={(e) => setDisclosingParty(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Receiving Party (Recipient)</label>
-            <input type="text" value={receivingParty} onChange={(e) => setReceivingParty(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="nda-template-generator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Receiving Party (Recipient)</label>
+            <input id="nda-template-generator-field-2" type="text" value={receivingParty} onChange={(e) => setReceivingParty(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Effective Date</label>
-            <input type="date" value={effectiveDate} onChange={(e) => setEffectiveDate(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="nda-template-generator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Effective Date</label>
+            <input id="nda-template-generator-field-3" type="date" value={effectiveDate} onChange={(e) => setEffectiveDate(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Governing State / Jurisdiction</label>
-            <input type="text" value={jurisdiction} onChange={(e) => setJurisdiction(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="nda-template-generator-field-4" className="block text-slate-700 text-xs font-semibold  mb-2">Governing State / Jurisdiction</label>
+            <input id="nda-template-generator-field-4" type="text" value={jurisdiction} onChange={(e) => setJurisdiction(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
         </div>
 

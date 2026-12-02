@@ -66,8 +66,8 @@ export const LinearRegressionCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
           <div className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Coordinate Points (X, Y per line)</label>
-              <textarea
+              <label htmlFor="linear-regression-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Coordinate Points (X, Y per line)</label>
+              <textarea id="linear-regression-calculator-field-1"
                 rows={6}
                 value={dataPoints}
                 onChange={(e) => setDataPoints(e.target.value)}

@@ -30,8 +30,8 @@ export const StudyScheduleTimeCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Total Semester Credit Hours</label>
-            <input
+            <label htmlFor="study-schedule-time-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Semester Credit Hours</label>
+            <input id="study-schedule-time-calculator-field-1"
               type="number"
               min="1"
               value={creditHours}

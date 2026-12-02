@@ -71,10 +71,10 @@ export const GeometryAreaVolumeCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="geometry-area-volume-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               {shape === 'cube' ? 'Side Length (s)' : 'Radius (r)'}
             </label>
-            <input
+            <input id="geometry-area-volume-calculator-field-1"
               type="number"
               min="0"
               value={dim1}
@@ -85,8 +85,8 @@ export const GeometryAreaVolumeCalculator: React.FC = () => {
 
           {(shape === 'cylinder' || shape === 'cone') && (
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Height (h)</label>
-              <input
+              <label htmlFor="geometry-area-volume-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Height (h)</label>
+              <input id="geometry-area-volume-calculator-field-2"
                 type="number"
                 min="0"
                 value={dim2}

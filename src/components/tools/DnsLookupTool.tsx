@@ -54,8 +54,8 @@ export const DnsLookupTool: React.FC = () => {
             onChange={(e) => setDomainName(e.target.value)}
           />
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">DNS Record Type</label>
-            <select
+            <label htmlFor="dns-lookup-tool-field-1" className="block text-xs font-semibold text-slate-600 mb-1">DNS Record Type</label>
+            <select id="dns-lookup-tool-field-1"
               value={recordType}
               onChange={(e) => {
                 const type = e.target.value as any;

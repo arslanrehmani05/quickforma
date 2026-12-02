@@ -32,8 +32,8 @@ export const CircleCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">Radius ($r$)</label>
-          <input
+          <label htmlFor="circle-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Radius ($r$)</label>
+          <input id="circle-calculator-field-1"
             type="number"
             min="0"
             value={radius}

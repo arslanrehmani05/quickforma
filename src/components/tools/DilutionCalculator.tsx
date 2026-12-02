@@ -35,8 +35,8 @@ export const DilutionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Concentration ($C_1$)</label>
-            <input
+            <label htmlFor="dilution-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Concentration ($C_1$)</label>
+            <input id="dilution-calculator-field-1"
               type="number"
               value={c1}
               onChange={(e) => setC1(parseFloat(e.target.value) || 0)}
@@ -45,8 +45,8 @@ export const DilutionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Volume ($V_1$)</label>
-            <input
+            <label htmlFor="dilution-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Stock Volume ($V_1$)</label>
+            <input id="dilution-calculator-field-2"
               type="number"
               value={v1}
               onChange={(e) => setV1(parseFloat(e.target.value) || 0)}
@@ -55,8 +55,8 @@ export const DilutionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Target Concentration ($C_2$)</label>
-            <input
+            <label htmlFor="dilution-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Target Concentration ($C_2$)</label>
+            <input id="dilution-calculator-field-3"
               type="number"
               value={c2}
               onChange={(e) => setC2(parseFloat(e.target.value) || 0)}

@@ -99,7 +99,7 @@ export const GraduateSchoolGpaCalculator: React.FC = () => {
           <div className="space-y-2">
             {courses.map((course, idx) => (
               <div key={idx} className="flex items-center gap-3 p-3 bg-slate-50 border border-slate-200 rounded-2xl text-xs">
-                <input
+                <input aria-label={`Name, row ${idx + 1}`}
                   type="text"
                   value={course.name}
                   onChange={(e) => {
@@ -109,7 +109,7 @@ export const GraduateSchoolGpaCalculator: React.FC = () => {
                   }}
                   className="flex-1 px-3 py-1.5 bg-white border border-slate-200 rounded-xl font-medium"
                 />
-                <select
+                <select aria-label={`Grade, row ${idx + 1}`}
                   value={course.grade}
                   onChange={(e) => {
                     const next = [...courses];
@@ -122,7 +122,7 @@ export const GraduateSchoolGpaCalculator: React.FC = () => {
                     <option key={g} value={g}>{g}</option>
                   ))}
                 </select>
-                <input
+                <input aria-label={`Credits, row ${idx + 1}`}
                   type="number"
                   min={1}
                   max={6}
@@ -134,7 +134,7 @@ export const GraduateSchoolGpaCalculator: React.FC = () => {
                   }}
                   className="w-14 px-2 py-1.5 bg-white border border-slate-200 rounded-xl text-center font-semibold"
                 />
-                <button
+                <button aria-label="Remove row" title="Remove row"
                   type="button"
                   onClick={() => setCourses(courses.filter((_, i) => i !== idx))}
                   className="p-1.5 text-slate-400 hover:text-red-500"

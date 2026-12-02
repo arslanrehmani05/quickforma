@@ -51,8 +51,8 @@ export const HypothesisTestCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Mean (x̄)</label>
-            <DraftInput
+            <label htmlFor="hypothesis-test-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Mean (x̄)</label>
+            <DraftInput id="hypothesis-test-calculator-field-1"
               type="number"
               value={sampleMean}
               onChange={(e) => setSampleMean(parseFloat(e.target.value) || 0)}
@@ -61,8 +61,8 @@ export const HypothesisTestCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Hypothesized Mean ($\mu_0$)</label>
-            <DraftInput
+            <label htmlFor="hypothesis-test-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Hypothesized Mean ($\mu_0$)</label>
+            <DraftInput id="hypothesis-test-calculator-field-2"
               type="number"
               value={hypothesizedMean}
               onChange={(e) => setHypothesizedMean(parseFloat(e.target.value) || 0)}
@@ -71,8 +71,8 @@ export const HypothesisTestCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$)</label>
-            <DraftInput
+            <label htmlFor="hypothesis-test-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$)</label>
+            <DraftInput id="hypothesis-test-calculator-field-3"
               type="number"
               min="0.01"
               value={stdDev}
@@ -82,8 +82,8 @@ export const HypothesisTestCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
-            <DraftInput
+            <label htmlFor="hypothesis-test-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
+            <DraftInput id="hypothesis-test-calculator-field-4"
               type="number"
               min="1"
               value={sampleSize}

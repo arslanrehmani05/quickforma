@@ -97,8 +97,8 @@ export const CssMinifierUnminifier: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-2">
-            <label className="text-xs font-bold text-slate-700 uppercase tracking-wider">CSS Input</label>
-            <textarea
+            <label htmlFor="css-minifier-unminifier-field-1" className="text-xs font-bold text-slate-700 uppercase tracking-wider">CSS Input</label>
+            <textarea id="css-minifier-unminifier-field-1"
               rows={10}
               value={cssInput}
               onChange={(e) => setCssInput(e.target.value)}
@@ -113,7 +113,7 @@ export const CssMinifierUnminifier: React.FC = () => {
               </label>
               <CopyButton textToCopy={outputCss} />
             </div>
-            <textarea
+            <textarea aria-label="Output css"
               rows={10}
               readOnly
               value={outputCss}

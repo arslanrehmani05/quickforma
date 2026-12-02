@@ -34,8 +34,8 @@ export const MortgageLoanCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Home Purchase Price ($)</label>
-              <input
+              <label htmlFor="mortgage-loan-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Home Purchase Price ($)</label>
+              <input id="mortgage-loan-calculator-field-1"
                 type="number"
                 min="0"
                 value={homePrice}
@@ -44,8 +44,8 @@ export const MortgageLoanCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Down Payment ($)</label>
-              <input
+              <label htmlFor="mortgage-loan-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Down Payment ($)</label>
+              <input id="mortgage-loan-calculator-field-2"
                 type="number"
                 min="0"
                 value={downPayment}
@@ -55,8 +55,8 @@ export const MortgageLoanCalculator: React.FC = () => {
             </div>
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Interest Rate (%)</label>
-                <input
+                <label htmlFor="mortgage-loan-calculator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Interest Rate (%)</label>
+                <input id="mortgage-loan-calculator-field-3"
                   type="number"
                   step="0.1"
                   min="0"
@@ -66,8 +66,8 @@ export const MortgageLoanCalculator: React.FC = () => {
                 />
               </div>
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Term (Years)</label>
-                <select
+                <label htmlFor="mortgage-loan-calculator-field-4" className="block text-slate-700 text-xs font-semibold  mb-2">Term (Years)</label>
+                <select id="mortgage-loan-calculator-field-4"
                   value={loanTermYears}
                   onChange={(e) => setLoanTermYears(Number(e.target.value))}
                   className="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs"

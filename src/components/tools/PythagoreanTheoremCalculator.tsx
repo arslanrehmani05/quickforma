@@ -35,10 +35,10 @@ export const PythagoreanTheoremCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="pythagorean-theorem-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Leg $a$
             </label>
-            <input
+            <input id="pythagorean-theorem-calculator-field-1"
               type="number"
               value={sideA || ''}
               onChange={(e) => setSideA(parseFloat(e.target.value) || 0)}
@@ -48,10 +48,10 @@ export const PythagoreanTheoremCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+            <label htmlFor="pythagorean-theorem-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
               Leg $b$
             </label>
-            <input
+            <input id="pythagorean-theorem-calculator-field-2"
               type="number"
               value={sideB || ''}
               onChange={(e) => setSideB(parseFloat(e.target.value) || 0)}

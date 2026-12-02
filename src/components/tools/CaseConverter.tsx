@@ -33,7 +33,7 @@ export const CaseConverter: React.FC = () => {
         </div>
 
         <div className="space-y-4">
-          <textarea
+          <textarea aria-label="Type or paste text here"
             rows={5}
             value={text}
             onChange={(e) => setText(e.target.value)}

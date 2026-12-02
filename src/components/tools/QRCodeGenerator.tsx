@@ -99,8 +99,8 @@ export const QRCodeGenerator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Target URL or Content</label>
-              <textarea
+              <label htmlFor="qrcode-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Target URL or Content</label>
+              <textarea id="qrcode-generator-field-1"
                 rows={4}
                 value={text}
                 onChange={(e) => setText(e.target.value)}

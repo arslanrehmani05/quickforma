@@ -313,7 +313,7 @@ export const GpaCalculator: React.FC = () => {
               <div className="space-y-3">
                 {semesterCourses.map((c) => (
                   <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                    <input
+                    <input aria-label="Course Name (e.g. Biology)"
                       type="text"
                       placeholder="Course Name (e.g. Biology)"
                       value={c.name}
@@ -321,7 +321,7 @@ export const GpaCalculator: React.FC = () => {
                       className="col-span-5 sm:col-span-6 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
                     />
 
-                    <select
+                    <select aria-label="Credits"
                       value={c.credits}
                       onChange={(e) => updateCourse(c.id, 'credits', Number(e.target.value), 'semester')}
                       className="col-span-3 sm:col-span-3 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
@@ -334,7 +334,7 @@ export const GpaCalculator: React.FC = () => {
                       <option value={0.5}>0.5 Credits</option>
                     </select>
 
-                    <select
+                    <select aria-label="Grade"
                       value={c.grade}
                       onChange={(e) => updateCourse(c.id, 'grade', e.target.value, 'semester')}
                       className="col-span-3 sm:col-span-2 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-bold text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
@@ -399,8 +399,8 @@ export const GpaCalculator: React.FC = () => {
           <div className="space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Current Cumulative GPA</label>
-                <input
+                <label htmlFor="gpa-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Current Cumulative GPA</label>
+                <input id="gpa-calculator-field-1"
                   type="number"
                   step="0.01"
                   min="0"
@@ -412,8 +412,8 @@ export const GpaCalculator: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Completed GPA Credits</label>
-                <input
+                <label htmlFor="gpa-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Completed GPA Credits</label>
+                <input id="gpa-calculator-field-2"
                   type="number"
                   min="0"
                   value={completedCredits}
@@ -430,7 +430,7 @@ export const GpaCalculator: React.FC = () => {
               <div className="space-y-3">
                 {newCourses.map((c) => (
                   <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                    <input
+                    <input aria-label="Course Name"
                       type="text"
                       placeholder="Course Name"
                       value={c.name}
@@ -438,7 +438,7 @@ export const GpaCalculator: React.FC = () => {
                       className="col-span-5 sm:col-span-6 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
                     />
 
-                    <select
+                    <select aria-label="Credits"
                       value={c.credits}
                       onChange={(e) => updateCourse(c.id, 'credits', Number(e.target.value), 'cumulative')}
                       className="col-span-3 sm:col-span-3 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
@@ -449,7 +449,7 @@ export const GpaCalculator: React.FC = () => {
                       <option value={4}>4 Credits</option>
                     </select>
 
-                    <select
+                    <select aria-label="Grade"
                       value={c.grade}
                       onChange={(e) => updateCourse(c.id, 'grade', e.target.value, 'cumulative')}
                       className="col-span-3 sm:col-span-2 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-bold text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
@@ -459,7 +459,7 @@ export const GpaCalculator: React.FC = () => {
                       ))}
                     </select>
 
-                    <button
+                    <button aria-label="Remove course" title="Remove course"
                       onClick={() => removeCourse(c.id, 'cumulative')}
                       disabled={newCourses.length <= 1}
                       className="col-span-1 p-2 text-slate-400 hover:text-rose-600 disabled:opacity-30 flex justify-center"
@@ -512,8 +512,8 @@ export const GpaCalculator: React.FC = () => {
           <div className="space-y-6">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Current Cumulative GPA</label>
-                <input
+                <label htmlFor="gpa-calculator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Current Cumulative GPA</label>
+                <input id="gpa-calculator-field-3"
                   type="number"
                   step="0.01"
                   min="0"
@@ -525,8 +525,8 @@ export const GpaCalculator: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Completed Credits</label>
-                <input
+                <label htmlFor="gpa-calculator-field-4" className="block text-slate-700 text-xs font-semibold  mb-2">Completed Credits</label>
+                <input id="gpa-calculator-field-4"
                   type="number"
                   min="0"
                   value={targetCompletedCredits}
@@ -536,8 +536,8 @@ export const GpaCalculator: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Remaining Credits</label>
-                <input
+                <label htmlFor="gpa-calculator-field-5" className="block text-slate-700 text-xs font-semibold  mb-2">Remaining Credits</label>
+                <input id="gpa-calculator-field-5"
                   type="number"
                   min="1"
                   value={targetRemainingCredits}
@@ -547,8 +547,8 @@ export const GpaCalculator: React.FC = () => {
               </div>
 
               <div>
-                <label className="block text-slate-700 text-xs font-semibold  mb-2">Target Cumulative GPA Goal</label>
-                <input
+                <label htmlFor="gpa-calculator-field-6" className="block text-slate-700 text-xs font-semibold  mb-2">Target Cumulative GPA Goal</label>
+                <input id="gpa-calculator-field-6"
                   type="number"
                   step="0.01"
                   min="0"
@@ -614,7 +614,7 @@ export const GpaCalculator: React.FC = () => {
               <div className="space-y-3">
                 {whatIfCourses.map((c) => (
                   <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                    <input
+                    <input aria-label="Course Name"
                       type="text"
                       placeholder="Course Name"
                       value={c.name}
@@ -622,7 +622,7 @@ export const GpaCalculator: React.FC = () => {
                       className="col-span-4 sm:col-span-4 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
                     />
 
-                    <select
+                    <select aria-label="Credits"
                       value={c.credits}
                       onChange={(e) => updateCourse(c.id, 'credits', Number(e.target.value), 'whatif')}
                       className="col-span-2 sm:col-span-2 px-2 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
@@ -636,7 +636,7 @@ export const GpaCalculator: React.FC = () => {
                     <div className="col-span-5 sm:col-span-5 grid grid-cols-2 gap-1.5">
                       <div>
                         <span className="text-[10px] text-slate-400 font-bold block uppercase">Current</span>
-                        <select
+                        <select aria-label="Current"
                           value={c.grade}
                           onChange={(e) => updateCourse(c.id, 'grade', e.target.value, 'whatif')}
                           className="w-full px-2 py-1.5 rounded-lg bg-white border border-slate-300 text-slate-700 font-bold text-xs focus:outline-none focus:border-indigo-600"
@@ -649,7 +649,7 @@ export const GpaCalculator: React.FC = () => {
 
                       <div>
                         <span className="text-[10px] text-indigo-600 font-bold block uppercase">What-If</span>
-                        <select
+                        <select aria-label="What-If"
                           value={c.whatIfGrade || c.grade}
                           onChange={(e) => updateCourse(c.id, 'whatIfGrade', e.target.value, 'whatif')}
                           className="w-full px-2 py-1.5 rounded-lg bg-indigo-50 border border-indigo-300 text-indigo-900 font-extrabold text-xs focus:outline-none focus:border-indigo-600"
@@ -661,7 +661,7 @@ export const GpaCalculator: React.FC = () => {
                       </div>
                     </div>
 
-                    <button
+                    <button aria-label="Remove course" title="Remove course"
                       onClick={() => removeCourse(c.id, 'whatif')}
                       disabled={whatIfCourses.length <= 1}
                       className="col-span-1 p-2 text-slate-400 hover:text-rose-600 disabled:opacity-30 flex justify-center"
@@ -751,7 +751,7 @@ export const GpaCalculator: React.FC = () => {
                   {Object.keys(customGradePoints).map((g) => (
                     <div key={g} className="flex items-center gap-2 bg-white px-2.5 py-1.5 rounded-xl border border-amber-200 text-xs">
                       <span className="font-bold text-slate-800 w-6">{g}</span>
-                      <input
+                      <input aria-label={`Grade points for ${g}`}
                         type="number"
                         step="0.01"
                         value={customGradePoints[g]}
@@ -768,7 +768,7 @@ export const GpaCalculator: React.FC = () => {
             <div className="space-y-3">
               {hsCourses.map((c) => (
                 <div key={c.id} className="grid grid-cols-12 gap-2 sm:gap-3 items-center bg-slate-50 p-3 rounded-2xl border border-slate-200">
-                  <input
+                  <input aria-label="High School Course Name"
                     type="text"
                     placeholder="High School Course Name"
                     value={c.name}
@@ -777,7 +777,7 @@ export const GpaCalculator: React.FC = () => {
                   />
 
                   {hsWeightType === 'weighted' && (
-                    <select
+                    <select aria-label="Type"
                       value={c.type || 'regular'}
                       onChange={(e) => updateCourse(c.id, 'type', e.target.value, 'highschool')}
                       className="col-span-3 sm:col-span-3 px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 text-xs sm:text-sm focus:outline-none focus:border-indigo-600"
@@ -789,7 +789,7 @@ export const GpaCalculator: React.FC = () => {
                     </select>
                   )}
 
-                  <select
+                  <select aria-label="Grade"
                     value={c.grade}
                     onChange={(e) => updateCourse(c.id, 'grade', e.target.value, 'highschool')}
                     className={`${hsWeightType === 'weighted' ? 'col-span-3 sm:col-span-3' : 'col-span-6 sm:col-span-6'} px-3 py-2 rounded-xl bg-white border border-slate-300 text-slate-900 font-bold text-xs sm:text-sm focus:outline-none focus:border-indigo-600`}
@@ -799,7 +799,7 @@ export const GpaCalculator: React.FC = () => {
                     ))}
                   </select>
 
-                  <button
+                  <button aria-label="Remove course" title="Remove course"
                     onClick={() => removeCourse(c.id, 'highschool')}
                     disabled={hsCourses.length <= 1}
                     className="col-span-1 p-2 text-slate-400 hover:text-rose-600 disabled:opacity-30 flex justify-center"

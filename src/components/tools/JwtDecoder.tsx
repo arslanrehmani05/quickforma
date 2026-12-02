@@ -60,10 +60,10 @@ export const JwtDecoder: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+          <label htmlFor="jwt-decoder-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
             Encoded JSON Web Token (JWT)
           </label>
-          <textarea
+          <textarea id="jwt-decoder-field-1"
             value={jwt}
             onChange={(e) => handleDecode(e.target.value)}
             placeholder="Paste eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
@@ -87,7 +87,7 @@ export const JwtDecoder: React.FC = () => {
                 <span className="text-xs font-bold text-zinc-900 ">Header (Algorithm & Type)</span>
                 <CopyButton textToCopy={header} />
               </div>
-              <textarea
+              <textarea aria-label="Header"
                 readOnly
                 value={header}
                 rows={8}
@@ -100,7 +100,7 @@ export const JwtDecoder: React.FC = () => {
                 <span className="text-xs font-bold text-zinc-900 ">Payload (Data Claims)</span>
                 <CopyButton textToCopy={payload} />
               </div>
-              <textarea
+              <textarea aria-label="Payload"
                 readOnly
                 value={payload}
                 rows={8}

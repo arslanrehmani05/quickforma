@@ -150,7 +150,7 @@ Website: ${websiteUrl}
           {hasPaidSubscriptions && (
             <div className="flex items-center gap-2">
               <span className="text-slate-600 whitespace-nowrap">Refund Window:</span>
-              <input
+              <input aria-label="Refund Window"
                 type="number"
                 value={refundPeriodDays}
                 onChange={(e) => setRefundPeriodDays(Number(e.target.value))}

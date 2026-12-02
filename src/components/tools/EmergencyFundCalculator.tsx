@@ -55,8 +55,8 @@ export const EmergencyFundCalculator: React.FC = () => {
             <h3 className="text-sm font-bold text-slate-800 pt-2 border-t border-slate-100">Fund Goals & Current Balance</h3>
             <div className="grid grid-cols-2 gap-3">
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1.5">Target Horizon (Months)</label>
-                <select
+                <label htmlFor="emergency-fund-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Target Horizon (Months)</label>
+                <select id="emergency-fund-calculator-field-1"
                   value={targetMonths}
                   onChange={(e) => setTargetMonths(Number(e.target.value))}
                   className="w-full px-3 py-2.5 rounded-xl border border-slate-200 text-xs font-semibold bg-white"

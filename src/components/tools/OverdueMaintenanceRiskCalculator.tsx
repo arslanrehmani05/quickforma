@@ -42,8 +42,8 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs space-y-4">
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1">Asset Line Criticality</label>
-          <select
+          <label htmlFor="overdue-maintenance-risk-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">Asset Line Criticality</label>
+          <select id="overdue-maintenance-risk-calculator-field-1"
             value={criticalityMultiplier}
             onChange={(e) => setCriticalityMultiplier(Number(e.target.value))}
             className="w-full text-sm border border-slate-300 rounded-lg p-2.5 bg-white text-slate-800 focus:outline-indigo-500 font-medium"

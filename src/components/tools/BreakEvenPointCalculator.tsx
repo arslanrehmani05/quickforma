@@ -29,8 +29,8 @@ export const BreakEvenPointCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="space-y-4">
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Total Monthly Fixed Costs ($)</label>
-              <input
+              <label htmlFor="break-even-point-calculator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Total Monthly Fixed Costs ($)</label>
+              <input id="break-even-point-calculator-field-1"
                 type="number"
                 min="0"
                 value={fixedCosts}
@@ -39,8 +39,8 @@ export const BreakEvenPointCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Sale Price Per Unit ($)</label>
-              <input
+              <label htmlFor="break-even-point-calculator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Sale Price Per Unit ($)</label>
+              <input id="break-even-point-calculator-field-2"
                 type="number"
                 min="0"
                 value={pricePerUnit}
@@ -49,8 +49,8 @@ export const BreakEvenPointCalculator: React.FC = () => {
               />
             </div>
             <div>
-              <label className="block text-slate-700 text-xs font-semibold  mb-2">Variable Cost Per Unit ($)</label>
-              <input
+              <label htmlFor="break-even-point-calculator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Variable Cost Per Unit ($)</label>
+              <input id="break-even-point-calculator-field-3"
                 type="number"
                 min="0"
                 value={costPerUnit}

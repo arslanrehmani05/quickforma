@@ -31,10 +31,10 @@ export const SpecialRelativityTimeDilationCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">
+            <label htmlFor="special-relativity-time-dilation-calculator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">
               Velocity as Fraction of Light Speed: <strong className="text-indigo-600">{beta.toFixed(3)} c</strong>
             </label>
-            <input
+            <input id="special-relativity-time-dilation-calculator-field-1"
               type="range"
               min={0}
               max={0.999}

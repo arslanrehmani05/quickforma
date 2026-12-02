@@ -24,20 +24,20 @@ export const WorkedExample: React.FC<WorkedExampleProps> = ({ data }) => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {/* Sample Inputs */}
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
+          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 space-y-2 min-w-0">
             <span className="text-xs font-bold text-indigo-600 uppercase tracking-wider block mb-2">Sample Inputs</span>
             {data.sampleInputs.map((input, idx) => (
-              <div key={idx} className="flex justify-between items-center text-xs py-1 border-b border-slate-200 last:border-0">
-                <span className="text-slate-600 font-medium">{input.label}</span>
-                <span className="font-mono font-bold text-slate-900">{input.value}</span>
+              <div key={idx} className="flex justify-between items-center gap-3 text-xs py-1 border-b border-slate-200 last:border-0">
+                <span className="text-slate-600 font-medium shrink-0">{input.label}</span>
+                <span className="font-mono font-bold text-slate-900 min-w-0 text-right [overflow-wrap:anywhere]">{input.value}</span>
               </div>
             ))}
           </div>
 
           {/* Final Output Result */}
-          <div className="p-5 rounded-2xl bg-indigo-600 text-white flex flex-col justify-center items-center text-center shadow-sm">
+          <div className="p-5 rounded-2xl bg-indigo-600 text-white flex flex-col justify-center items-center text-center shadow-sm min-w-0">
             <span className="text-xs uppercase font-bold text-indigo-200 tracking-wider mb-1">{data.finalOutput.label}</span>
-            <span className="text-3xl font-extrabold tracking-tight">{data.finalOutput.value}</span>
+            <span className="text-3xl font-extrabold tracking-tight max-w-full [overflow-wrap:anywhere]">{data.finalOutput.value}</span>
           </div>
         </div>
 

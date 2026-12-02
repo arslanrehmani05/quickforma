@@ -39,7 +39,7 @@ export const CharacterCountLimitTool: React.FC = () => {
           <span>Words: <strong className="text-slate-900 text-sm">{wordCount}</strong></span>
         </div>
 
-        <textarea
+        <textarea aria-label="Paste or type social copy to inspect character restrictions"
           rows={6}
           value={text}
           onChange={(e) => setText(e.target.value)}

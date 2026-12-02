@@ -74,26 +74,26 @@ Printed Name: ${serviceProvider}
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Client Business Name</label>
-            <input type="text" value={clientName} onChange={(e) => setClientName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="statement-of-work-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Client Business Name</label>
+            <input id="statement-of-work-generator-field-1" type="text" value={clientName} onChange={(e) => setClientName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Contractor / Agency Name</label>
-            <input type="text" value={serviceProvider} onChange={(e) => setServiceProvider(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="statement-of-work-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Contractor / Agency Name</label>
+            <input id="statement-of-work-generator-field-2" type="text" value={serviceProvider} onChange={(e) => setServiceProvider(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Project Title</label>
-            <input type="text" value={projectName} onChange={(e) => setProjectName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="statement-of-work-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Project Title</label>
+            <input id="statement-of-work-generator-field-3" type="text" value={projectName} onChange={(e) => setProjectName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Total Fixed Project Fee ($)</label>
-            <input type="number" value={totalFixedFee} onChange={(e) => setTotalFixedFee(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="statement-of-work-generator-field-4" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Total Fixed Project Fee ($)</label>
+            <input id="statement-of-work-generator-field-4" type="number" value={totalFixedFee} onChange={(e) => setTotalFixedFee(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
         </div>
 
         <div>
-          <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Scope of Work Items</label>
-          <textarea rows={3} value={scopeDetails} onChange={(e) => setScopeDetails(e.target.value)} className="w-full p-2.5 text-xs font-mono rounded-xl border border-slate-200 bg-slate-50" />
+          <label htmlFor="statement-of-work-generator-field-5" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Scope of Work Items</label>
+          <textarea id="statement-of-work-generator-field-5" rows={3} value={scopeDetails} onChange={(e) => setScopeDetails(e.target.value)} className="w-full p-2.5 text-xs font-mono rounded-xl border border-slate-200 bg-slate-50" />
         </div>
 
         <div className="space-y-2">
@@ -101,7 +101,7 @@ Printed Name: ${serviceProvider}
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Generated Statement of Work</span>
             <CopyButton textToCopy={formattedDoc} variant="ghost" />
           </div>
-          <textarea readOnly rows={12} value={formattedDoc} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted doc" readOnly rows={12} value={formattedDoc} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

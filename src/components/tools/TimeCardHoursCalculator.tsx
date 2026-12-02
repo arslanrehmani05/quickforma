@@ -86,7 +86,7 @@ export const TimeCardHoursCalculator: React.FC = () => {
                   <tr key={row.day} className="hover:bg-slate-50/50">
                     <td className="p-2.5 font-semibold text-slate-800">{row.day}</td>
                     <td className="p-2.5">
-                      <input
+                      <input aria-label={`In time, row ${idx + 1}`}
                         type="time"
                         value={row.inTime}
                         onChange={(e) => updateDay(idx, "inTime", e.target.value)}
@@ -94,7 +94,7 @@ export const TimeCardHoursCalculator: React.FC = () => {
                       />
                     </td>
                     <td className="p-2.5">
-                      <input
+                      <input aria-label={`Lunch minutes, row ${idx + 1}`}
                         type="number"
                         min="0"
                         step="5"
@@ -104,7 +104,7 @@ export const TimeCardHoursCalculator: React.FC = () => {
                       />
                     </td>
                     <td className="p-2.5">
-                      <input
+                      <input aria-label={`Out time, row ${idx + 1}`}
                         type="time"
                         value={row.outTime}
                         onChange={(e) => updateDay(idx, "outTime", e.target.value)}

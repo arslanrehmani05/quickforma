@@ -53,7 +53,7 @@ export const UrlEncoderDecoder: React.FC = () => {
             </button>
           </div>
 
-          <textarea
+          <textarea aria-label="Type or paste URL parameter string"
             rows={4}
             value={input}
             onChange={(e) => setInput(e.target.value)}

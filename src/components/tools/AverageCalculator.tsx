@@ -43,10 +43,10 @@ export const AverageCalculator: React.FC = () => {
         </div>
 
         <div>
-          <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+          <label htmlFor="average-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
             Enter Numbers (separated by commas, spaces, or lines)
           </label>
-          <textarea
+          <textarea id="average-calculator-field-1"
             rows={4}
             value={rawInput}
             onChange={(e) => setRawInput(e.target.value)}

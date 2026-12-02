@@ -111,8 +111,8 @@ Facility General Manager: _______________________   Date: ____________
             onChange={(e) => setLocationFacility(e.target.value)}
           />
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">Severity Level</label>
-            <select
+            <label htmlFor="incident-report-generator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">Severity Level</label>
+            <select id="incident-report-generator-field-1"
               value={incidentSeverity}
               onChange={(e) => setIncidentSeverity(e.target.value)}
               className="w-full px-3 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:ring-2 focus:ring-indigo-500 font-medium"
@@ -139,8 +139,8 @@ Facility General Manager: _______________________   Date: ____________
 
         <div className="space-y-4">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">1. Incident Narrative & Details</label>
-            <textarea
+            <label htmlFor="incident-report-generator-field-2" className="block text-xs font-semibold text-slate-700 mb-1">1. Incident Narrative & Details</label>
+            <textarea id="incident-report-generator-field-2"
               rows={3}
               value={incidentDescription}
               onChange={(e) => setIncidentDescription(e.target.value)}
@@ -148,8 +148,8 @@ Facility General Manager: _______________________   Date: ____________
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">2. Immediate Containment Action Taken</label>
-            <textarea
+            <label htmlFor="incident-report-generator-field-3" className="block text-xs font-semibold text-slate-700 mb-1">2. Immediate Containment Action Taken</label>
+            <textarea id="incident-report-generator-field-3"
               rows={2}
               value={immediateAction}
               onChange={(e) => setImmediateAction(e.target.value)}
@@ -158,8 +158,8 @@ Facility General Manager: _______________________   Date: ____________
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1">3. Root Cause Analysis</label>
-              <textarea
+              <label htmlFor="incident-report-generator-field-4" className="block text-xs font-semibold text-slate-700 mb-1">3. Root Cause Analysis</label>
+              <textarea id="incident-report-generator-field-4"
                 rows={2}
                 value={rootCause}
                 onChange={(e) => setRootCause(e.target.value)}
@@ -167,8 +167,8 @@ Facility General Manager: _______________________   Date: ____________
               />
             </div>
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1">4. Corrective & Preventative Actions (CAPA)</label>
-              <textarea
+              <label htmlFor="incident-report-generator-field-5" className="block text-xs font-semibold text-slate-700 mb-1">4. Corrective & Preventative Actions (CAPA)</label>
+              <textarea id="incident-report-generator-field-5"
                 rows={2}
                 value={preventativeMeasures}
                 onChange={(e) => setPreventativeMeasures(e.target.value)}

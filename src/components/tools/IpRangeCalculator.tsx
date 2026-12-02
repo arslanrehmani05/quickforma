@@ -71,10 +71,10 @@ export const IpRangeCalculator: React.FC = () => {
             onChange={(e) => setIpAddress(e.target.value.trim())}
           />
           <div>
-            <label className="block text-xs font-semibold text-slate-600 mb-1">
+            <label htmlFor="ip-range-calculator-field-1" className="block text-xs font-semibold text-slate-600 mb-1">
               CIDR Subnet Mask Prefix (/{safePrefix})
             </label>
-            <input
+            <input id="ip-range-calculator-field-1"
               type="range"
               min={8}
               max={32}

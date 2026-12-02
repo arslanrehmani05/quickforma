@@ -43,10 +43,10 @@ export const UuidGenerator: React.FC = () => {
         {/* Controls */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="uuid-generator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Quantity to Generate ({count})
             </label>
-            <input
+            <input id="uuid-generator-field-1"
               type="range"
               min="1"
               max="50"
@@ -83,7 +83,7 @@ export const UuidGenerator: React.FC = () => {
               <span className="text-xs font-semibold text-zinc-700">Generated UUIDs ({uuids.length})</span>
               <CopyButton textToCopy={outputText} label="Copy All UUIDs" />
             </div>
-            <textarea
+            <textarea aria-label="Output text"
               readOnly
               value={outputText}
               rows={Math.min(uuids.length + 1, 12)}

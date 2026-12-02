@@ -9,7 +9,7 @@ const html = (props: any) => renderToStaticMarkup(React.createElement(InputField
 describe('InputField markup', () => {
   it('associates the label with the input and derives the id from the label', () => {
     const h = html({ label: 'Home Price', type: 'number', value: 350000, onValueChange: () => {} });
-    expect(h).toContain('for="input-home-price"'); expect(h).toContain('id="input-home-price"'); expect(h).toContain('value="350000"');
+    const m = /for="(input-home-price-[^"]+)"/.exec(h); expect(m).not.toBeNull(); expect(h).toContain(`id="${m![1]}"`); expect(h).toContain('value="350000"');
   });
   it('controlled fields show the tool value initially (no draft yet) and render no notice', () => {
     const h = html({ label: 'Rate', type: 'number', value: 6.5, min: 0, max: 20, onValueChange: () => {} });

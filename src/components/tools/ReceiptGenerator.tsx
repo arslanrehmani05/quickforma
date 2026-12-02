@@ -25,20 +25,20 @@ export const ReceiptGenerator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Business Name</label>
-            <input type="text" value={businessName} onChange={(e) => setBusinessName(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="receipt-generator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Business Name</label>
+            <input id="receipt-generator-field-1" type="text" value={businessName} onChange={(e) => setBusinessName(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Customer Name</label>
-            <input type="text" value={customerName} onChange={(e) => setCustomerName(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="receipt-generator-field-2" className="block text-slate-700 text-xs font-semibold  mb-2">Customer Name</label>
+            <input id="receipt-generator-field-2" type="text" value={customerName} onChange={(e) => setCustomerName(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Amount Paid ($)</label>
-            <input type="number" min="0" value={amount} onChange={(e) => setAmount(Number(e.target.value))} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="receipt-generator-field-3" className="block text-slate-700 text-xs font-semibold  mb-2">Amount Paid ($)</label>
+            <input id="receipt-generator-field-3" type="number" min="0" value={amount} onChange={(e) => setAmount(Number(e.target.value))} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Payment Method</label>
-            <input type="text" value={paymentMethod} onChange={(e) => setPaymentMethod(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
+            <label htmlFor="receipt-generator-field-4" className="block text-slate-700 text-xs font-semibold  mb-2">Payment Method</label>
+            <input id="receipt-generator-field-4" type="text" value={paymentMethod} onChange={(e) => setPaymentMethod(e.target.value)} className="w-full px-4 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm focus:outline-none focus:border-indigo-600 shadow-xs" />
           </div>
         </div>
 

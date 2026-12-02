@@ -36,8 +36,8 @@ export const ZScoreCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Raw Score (X)</label>
-            <DraftInput
+            <label htmlFor="zscore-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Raw Score (X)</label>
+            <DraftInput id="zscore-calculator-field-1"
               type="number"
               value={valX}
               onChange={(e) => setValX(parseFloat(e.target.value) || 0)}
@@ -46,8 +46,8 @@ export const ZScoreCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Mean ($\mu$)</label>
-            <DraftInput
+            <label htmlFor="zscore-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Mean ($\mu$)</label>
+            <DraftInput id="zscore-calculator-field-2"
               type="number"
               value={mean}
               onChange={(e) => setMean(parseFloat(e.target.value) || 0)}
@@ -56,8 +56,8 @@ export const ZScoreCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Dev ($\sigma$)</label>
-            <DraftInput
+            <label htmlFor="zscore-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Dev ($\sigma$)</label>
+            <DraftInput id="zscore-calculator-field-3"
               type="number"
               min="0.001"
               value={stdDev}

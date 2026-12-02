@@ -82,10 +82,10 @@ export const CumulativeGpaCalculator: React.FC = () => {
         {/* Prior GPA & Credits */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50 p-4 rounded-2xl border border-slate-200/80">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">
+            <label htmlFor="cumulative-gpa-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">
               Prior Cumulative GPA
             </label>
-            <input
+            <input id="cumulative-gpa-calculator-field-1"
               type="number"
               step="0.01"
               min="0"
@@ -96,10 +96,10 @@ export const CumulativeGpaCalculator: React.FC = () => {
             />
           </div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">
+            <label htmlFor="cumulative-gpa-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1">
               Prior Completed Credits
             </label>
-            <input
+            <input id="cumulative-gpa-calculator-field-2"
               type="number"
               step="1"
               min="0"
@@ -131,7 +131,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
                 className="grid grid-cols-12 gap-2 items-center bg-slate-50/60 p-2.5 rounded-2xl border border-slate-200/60"
               >
                 <div className="col-span-5 sm:col-span-6">
-                  <input
+                  <input aria-label="Course name (e.g. Physics)"
                     type="text"
                     placeholder="Course name (e.g. Physics)"
                     value={course.name}
@@ -140,7 +140,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3 sm:col-span-2">
-                  <input
+                  <input aria-label="Credits"
                     type="number"
                     min="0"
                     step="0.5"
@@ -152,7 +152,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-3">
-                  <select
+                  <select aria-label="Grade"
                     value={course.grade}
                     onChange={(e) => updateCourse(course.id, 'grade', e.target.value)}
                     className="w-full bg-white border border-slate-200 rounded-xl px-2.5 py-1.5 text-xs sm:text-sm text-slate-900 outline-none focus:border-indigo-600"
@@ -165,7 +165,7 @@ export const CumulativeGpaCalculator: React.FC = () => {
                   </select>
                 </div>
                 <div className="col-span-1 text-right">
-                  <button
+                  <button aria-label="Remove course" title="Remove course"
                     onClick={() => removeCourse(course.id)}
                     disabled={courses.length <= 1}
                     className="p-1 text-slate-400 hover:text-rose-600 disabled:opacity-30 rounded-lg transition-colors"

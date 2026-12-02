@@ -69,8 +69,8 @@ export const SubnetCalculator: React.FC = () => {
               placeholder="e.g. 192.168.1.1"
             />
             <div className="space-y-1.5">
-              <label className="block text-xs font-semibold text-slate-700">Subnet Mask Prefix (/{cidr})</label>
-              <input
+              <label htmlFor="subnet-calculator-field-1" className="block text-xs font-semibold text-slate-700">Subnet Mask Prefix (/{cidr})</label>
+              <input id="subnet-calculator-field-1"
                 type="range"
                 min="1"
                 max="32"

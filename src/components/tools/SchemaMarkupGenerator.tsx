@@ -100,8 +100,8 @@ export const SchemaMarkupGenerator: React.FC = () => {
             <div className="space-y-3">
               <InputField label="FAQ Question #1" value={faqQ1} onChange={(e) => setFaqQ1(e.target.value)} />
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1">FAQ Answer #1</label>
-                <textarea
+                <label htmlFor="schema-markup-generator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">FAQ Answer #1</label>
+                <textarea id="schema-markup-generator-field-1"
                   rows={2}
                   value={faqA1}
                   onChange={(e) => setFaqA1(e.target.value)}

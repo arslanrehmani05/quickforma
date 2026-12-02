@@ -43,8 +43,8 @@ export const RatioProportionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 p-6 rounded-2xl border border-slate-200/80 items-center text-center">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">A</label>
-            <input
+            <label htmlFor="ratio-proportion-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1">A</label>
+            <input id="ratio-proportion-calculator-field-1"
               type="number"
               value={valA}
               onChange={(e) => setValA(parseFloat(e.target.value) || 0)}
@@ -53,8 +53,8 @@ export const RatioProportionCalculator: React.FC = () => {
           </div>
           <div className="text-lg font-bold text-slate-500">:</div>
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">B</label>
-            <input
+            <label htmlFor="ratio-proportion-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1">B</label>
+            <input id="ratio-proportion-calculator-field-2"
               type="number"
               value={valB}
               onChange={(e) => setValB(parseFloat(e.target.value) || 0)}
@@ -67,8 +67,8 @@ export const RatioProportionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 bg-slate-50 p-6 rounded-2xl border border-slate-200/80 items-center text-center">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1">C</label>
-            <input
+            <label htmlFor="ratio-proportion-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1">C</label>
+            <input id="ratio-proportion-calculator-field-3"
               type="number"
               value={valC}
               onChange={(e) => setValC(parseFloat(e.target.value) || 0)}

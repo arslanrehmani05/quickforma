@@ -71,10 +71,10 @@ export const CapTableCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="cap-table-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Pre-Money Valuation ($)
             </label>
-            <input
+            <input id="cap-table-calculator-field-1"
               type="number"
               min={0}
               step={100000}
@@ -84,10 +84,10 @@ export const CapTableCalculator: React.FC = () => {
             />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="cap-table-calculator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               New Investment Raised ($)
             </label>
-            <input
+            <input id="cap-table-calculator-field-2"
               type="number"
               min={0}
               step={50000}
@@ -113,7 +113,7 @@ export const CapTableCalculator: React.FC = () => {
               return (
                 <div key={s.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                   <div className="col-span-4">
-                    <input
+                    <input aria-label="Name"
                       type="text"
                       value={s.name}
                       onChange={(e) => updateShareholder(s.id, "name", e.target.value)}
@@ -121,7 +121,7 @@ export const CapTableCalculator: React.FC = () => {
                     />
                   </div>
                   <div className="col-span-3">
-                    <input
+                    <input aria-label="Shares"
                       type="number"
                       min={0}
                       value={s.shares}
@@ -136,7 +136,7 @@ export const CapTableCalculator: React.FC = () => {
                     {postPct.toFixed(1)}% post
                   </div>
                   <div className="col-span-1 flex justify-center">
-                    <button onClick={() => removeShareholder(s.id)} className="text-slate-400 hover:text-rose-600">
+                    <button aria-label="Remove shareholder" title="Remove shareholder" onClick={() => removeShareholder(s.id)} className="text-slate-400 hover:text-rose-600">
                       <Trash2 className="w-4 h-4" />
                     </button>
                   </div>

@@ -36,8 +36,8 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Side $a$</label>
-            <input
+            <label htmlFor="law-of-sines-cosines-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Side $a$</label>
+            <input id="law-of-sines-cosines-calculator-field-1"
               type="number"
               value={sideA}
               onChange={(e) => setSideA(parseFloat(e.target.value) || 0)}
@@ -46,8 +46,8 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Side $b$</label>
-            <input
+            <label htmlFor="law-of-sines-cosines-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Side $b$</label>
+            <input id="law-of-sines-cosines-calculator-field-2"
               type="number"
               value={sideB}
               onChange={(e) => setSideB(parseFloat(e.target.value) || 0)}
@@ -56,8 +56,8 @@ export const LawOfSinesCosinesCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Enclosed Angle $C$ (°)</label>
-            <input
+            <label htmlFor="law-of-sines-cosines-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Enclosed Angle $C$ (°)</label>
+            <input id="law-of-sines-cosines-calculator-field-3"
               type="number"
               value={angleC}
               onChange={(e) => setAngleC(parseFloat(e.target.value) || 0)}

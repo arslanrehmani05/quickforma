@@ -57,8 +57,8 @@ const computeRoi = (gain, cost) => ((gain - cost) / cost) * 100;
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <label className="text-xs font-semibold text-slate-700">Markdown Editor</label>
-            <textarea
+            <label htmlFor="markdown-to-html-converter-field-1" className="text-xs font-semibold text-slate-700">Markdown Editor</label>
+            <textarea id="markdown-to-html-converter-field-1"
               rows={14}
               value={markdown}
               onChange={(e) => setMarkdown(e.target.value)}
@@ -86,7 +86,7 @@ const computeRoi = (gain, cost) => ((gain - cost) / cost) * 100;
             </div>
 
             {viewTab === "html" ? (
-              <textarea
+              <textarea aria-label="Html output"
                 readOnly
                 rows={14}
                 value={htmlOutput}

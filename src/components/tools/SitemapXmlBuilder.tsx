@@ -89,7 +89,7 @@ ${entries
 
         <div className="space-y-3">
           <div className="flex gap-2">
-            <input
+            <input aria-label="e.g. /pricing or /blog/post-title"
               type="text"
               value={newPath}
               onChange={(e) => setNewPath(e.target.value)}
@@ -110,7 +110,7 @@ ${entries
               <div key={idx} className="flex items-center justify-between p-2.5 bg-slate-50 rounded-xl border border-slate-200 text-xs gap-2">
                 <span className="font-mono text-slate-700 truncate max-w-xs">{entry.path}</span>
                 <div className="flex items-center gap-2">
-                  <select
+                  <select aria-label={`Changefreq, row ${idx + 1}`}
                     value={entry.changefreq}
                     onChange={(e) => {
                       const next = [...entries];
@@ -125,7 +125,7 @@ ${entries
                     <option value="weekly">weekly</option>
                     <option value="monthly">monthly</option>
                   </select>
-                  <select
+                  <select aria-label={`Priority, row ${idx + 1}`}
                     value={entry.priority}
                     onChange={(e) => {
                       const next = [...entries];
@@ -141,7 +141,7 @@ ${entries
                     <option value="0.5">0.5</option>
                     <option value="0.3">0.3</option>
                   </select>
-                  <button
+                  <button aria-label={`Remove entry, row ${idx + 1}`} title="Remove entry"
                     type="button"
                     onClick={() => removeEntry(idx)}
                     className="p-1 text-slate-400 hover:text-red-500"

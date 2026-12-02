@@ -48,8 +48,8 @@ export const StandardDeviationCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
           <div className="space-y-4">
             <div>
-              <label className="block text-xs font-semibold text-slate-700 mb-1.5">Enter Numbers (separated by commas or spaces)</label>
-              <textarea
+              <label htmlFor="standard-deviation-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Enter Numbers (separated by commas or spaces)</label>
+              <textarea id="standard-deviation-calculator-field-1"
                 rows={5}
                 value={dataInput}
                 onChange={(e) => setDataInput(e.target.value)}

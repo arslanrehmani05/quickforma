@@ -44,8 +44,8 @@ export const JsonFormatterValidator: React.FC = () => {
 
         <div className="space-y-4">
           <div>
-            <label className="block text-slate-700 text-xs font-semibold  mb-2">Raw JSON Input</label>
-            <textarea
+            <label htmlFor="json-formatter-validator-field-1" className="block text-slate-700 text-xs font-semibold  mb-2">Raw JSON Input</label>
+            <textarea id="json-formatter-validator-field-1"
               rows={6}
               value={jsonInput}
               onChange={(e) => setJsonInput(e.target.value)}

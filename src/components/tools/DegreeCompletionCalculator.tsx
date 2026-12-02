@@ -85,7 +85,7 @@ export const DegreeCompletionCalculator: React.FC = () => {
           {includeSummerTerms && (
             <div className="flex items-center gap-2">
               <span className="text-slate-500 text-xs">Summer Credits:</span>
-              <input
+              <input aria-label="Summer Credits"
                 type="number"
                 value={summerCredits}
                 onChange={(e) => setSummerCredits(Number(e.target.value))}

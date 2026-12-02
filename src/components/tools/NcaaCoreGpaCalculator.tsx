@@ -77,13 +77,13 @@ export const NcaaCoreGpaCalculator: React.FC = () => {
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
               <label className="text-xs font-bold text-slate-800">English (Min 4)</label>
               <div className="flex gap-2">
-                <input
+                <input aria-label="English credits"
                   type="number"
                   value={englishCredits}
                   onChange={(e) => setEnglishCredits(Number(e.target.value))}
                   className="w-16 px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg text-center"
                 />
-                <input
+                <input aria-label="English GPA"
                   type="number"
                   step={0.01}
                   value={englishGpa}
@@ -96,13 +96,13 @@ export const NcaaCoreGpaCalculator: React.FC = () => {
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
               <label className="text-xs font-bold text-slate-800">Mathematics (Min 3)</label>
               <div className="flex gap-2">
-                <input
+                <input aria-label="Math credits"
                   type="number"
                   value={mathCredits}
                   onChange={(e) => setMathCredits(Number(e.target.value))}
                   className="w-16 px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg text-center"
                 />
-                <input
+                <input aria-label="Math GPA"
                   type="number"
                   step={0.01}
                   value={mathGpa}
@@ -115,13 +115,13 @@ export const NcaaCoreGpaCalculator: React.FC = () => {
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
               <label className="text-xs font-bold text-slate-800">Natural / Phys Science (Min 2)</label>
               <div className="flex gap-2">
-                <input
+                <input aria-label="Science credits"
                   type="number"
                   value={scienceCredits}
                   onChange={(e) => setScienceCredits(Number(e.target.value))}
                   className="w-16 px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg text-center"
                 />
-                <input
+                <input aria-label="Science GPA"
                   type="number"
                   step={0.01}
                   value={scienceGpa}
@@ -134,13 +134,13 @@ export const NcaaCoreGpaCalculator: React.FC = () => {
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl space-y-2">
               <label className="text-xs font-bold text-slate-800">Social Science (Min 2)</label>
               <div className="flex gap-2">
-                <input
+                <input aria-label="Social science credits"
                   type="number"
                   value={socialScienceCredits}
                   onChange={(e) => setSocialScienceCredits(Number(e.target.value))}
                   className="w-16 px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg text-center"
                 />
-                <input
+                <input aria-label="Social science GPA"
                   type="number"
                   step={0.01}
                   value={socialScienceGpa}
@@ -153,13 +153,13 @@ export const NcaaCoreGpaCalculator: React.FC = () => {
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl space-y-2 sm:col-span-2">
               <label className="text-xs font-bold text-slate-800">Additional Core Courses (4-5 units)</label>
               <div className="flex gap-2">
-                <input
+                <input aria-label="Additional core credits"
                   type="number"
                   value={additionalCoreCredits}
                   onChange={(e) => setAdditionalCoreCredits(Number(e.target.value))}
                   className="w-16 px-2 py-1 text-xs bg-white border border-slate-200 rounded-lg text-center"
                 />
-                <input
+                <input aria-label="Additional core GPA"
                   type="number"
                   step={0.01}
                   value={additionalCoreGpa}

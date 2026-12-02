@@ -79,7 +79,7 @@ export const ExpenseReportGenerator: React.FC = () => {
             {expenses.map((item) => (
               <div key={item.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                 <div className="col-span-3">
-                  <input
+                  <input aria-label="Date"
                     type="date"
                     value={item.date}
                     onChange={(e) => updateExpense(item.id, "date", e.target.value)}
@@ -87,7 +87,7 @@ export const ExpenseReportGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Category"
                     type="text"
                     value={item.category}
                     onChange={(e) => updateExpense(item.id, "category", e.target.value)}
@@ -95,7 +95,7 @@ export const ExpenseReportGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-4">
-                  <input
+                  <input aria-label="Description"
                     type="text"
                     value={item.description}
                     onChange={(e) => updateExpense(item.id, "description", e.target.value)}
@@ -103,7 +103,7 @@ export const ExpenseReportGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-2">
-                  <input
+                  <input aria-label="Amount"
                     type="number"
                     step="0.01"
                     value={item.amount}
@@ -112,7 +112,7 @@ export const ExpenseReportGenerator: React.FC = () => {
                   />
                 </div>
                 <div className="col-span-1 flex justify-center">
-                  <button onClick={() => removeExpense(item.id)} className="text-slate-400 hover:text-rose-600">
+                  <button aria-label="Remove expense" title="Remove expense" onClick={() => removeExpense(item.id)} className="text-slate-400 hover:text-rose-600">
                     <Trash2 className="w-4 h-4" />
                   </button>
                 </div>

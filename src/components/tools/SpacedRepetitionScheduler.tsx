@@ -71,10 +71,10 @@ export const SpacedRepetitionScheduler: React.FC = () => {
             onChange={(e) => setEasinessFactor(Math.max(1.3, Number(e.target.value)))}
           />
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+            <label htmlFor="spaced-repetition-scheduler-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
               Recall Quality Score (0 to 5)
             </label>
-            <select
+            <select id="spaced-repetition-scheduler-field-1"
               value={reviewQuality}
               onChange={(e) => setReviewQuality(Number(e.target.value))}
               className="w-full text-sm font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white"

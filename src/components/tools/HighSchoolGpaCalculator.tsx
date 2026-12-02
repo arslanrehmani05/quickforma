@@ -93,7 +93,7 @@ export const HighSchoolGpaCalculator: React.FC = () => {
               {courses.map((c) => (
                 <div key={c.id} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-xl border border-slate-200">
                   <div className="col-span-5">
-                    <input
+                    <input aria-label="Name"
                       type="text"
                       value={c.name}
                       onChange={(e) => updateCourse(c.id, "name", e.target.value)}
@@ -101,7 +101,7 @@ export const HighSchoolGpaCalculator: React.FC = () => {
                     />
                   </div>
                   <div className="col-span-3">
-                    <select
+                    <select aria-label="Grade"
                       value={c.grade}
                       onChange={(e) => updateCourse(c.id, "grade", e.target.value)}
                       className="w-full text-xs font-semibold px-2 py-1.5 rounded-lg border border-slate-200 bg-white"
@@ -112,7 +112,7 @@ export const HighSchoolGpaCalculator: React.FC = () => {
                     </select>
                   </div>
                   <div className="col-span-3">
-                    <select
+                    <select aria-label="Level"
                       value={c.level}
                       onChange={(e) => updateCourse(c.id, "level", e.target.value as any)}
                       className="w-full text-xs font-semibold px-1 py-1.5 rounded-lg border border-slate-200 bg-white"
@@ -123,7 +123,7 @@ export const HighSchoolGpaCalculator: React.FC = () => {
                     </select>
                   </div>
                   <div className="col-span-1 text-center">
-                    <button onClick={() => removeCourse(c.id)} className="text-slate-400 hover:text-rose-500">
+                    <button aria-label="Remove course" title="Remove course" onClick={() => removeCourse(c.id)} className="text-slate-400 hover:text-rose-500">
                       <Trash2 className="w-4 h-4" />
                     </button>
                   </div>

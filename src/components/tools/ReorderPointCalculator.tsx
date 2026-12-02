@@ -29,10 +29,10 @@ export const ReorderPointCalculator: React.FC = () => {
         {/* Inputs */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="reorder-point-calculator-field-1" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Average Daily Sales / Usage (Units)
             </label>
-            <input
+            <input id="reorder-point-calculator-field-1"
               type="number"
               value={dailyUsage}
               onChange={(e) => setDailyUsage(Number(e.target.value))}
@@ -41,10 +41,10 @@ export const ReorderPointCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="reorder-point-calculator-field-2" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Supplier Lead Time (Days)
             </label>
-            <input
+            <input id="reorder-point-calculator-field-2"
               type="number"
               value={leadTimeDays}
               onChange={(e) => setLeadTimeDays(Number(e.target.value))}
@@ -53,10 +53,10 @@ export const ReorderPointCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-zinc-700 mb-1.5">
+            <label htmlFor="reorder-point-calculator-field-3" className="block text-xs font-semibold text-zinc-700 mb-1.5">
               Safety Stock Buffer (Units)
             </label>
-            <input
+            <input id="reorder-point-calculator-field-3"
               type="number"
               value={safetyStock}
               onChange={(e) => setSafetyStock(Number(e.target.value))}

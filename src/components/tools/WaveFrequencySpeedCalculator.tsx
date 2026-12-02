@@ -35,8 +35,8 @@ export const WaveFrequencySpeedCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Frequency ($f$ in Hz)</label>
-            <input
+            <label htmlFor="wave-frequency-speed-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Frequency ($f$ in Hz)</label>
+            <input id="wave-frequency-speed-calculator-field-1"
               type="number"
               value={frequency}
               onChange={(e) => setFrequency(parseFloat(e.target.value) || 0)}
@@ -45,8 +45,8 @@ export const WaveFrequencySpeedCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Wavelength ($\lambda$ in meters)</label>
-            <input
+            <label htmlFor="wave-frequency-speed-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Wavelength ($\lambda$ in meters)</label>
+            <input id="wave-frequency-speed-calculator-field-2"
               type="number"
               value={wavelength}
               onChange={(e) => setWavelength(parseFloat(e.target.value) || 0)}

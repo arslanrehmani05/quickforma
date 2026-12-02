@@ -54,10 +54,10 @@ export const CorrelationCoefficientCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="correlation-coefficient-calculator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Variable X Values (comma/space separated)
             </label>
-            <textarea
+            <textarea id="correlation-coefficient-calculator-field-1"
               rows={3}
               value={xText}
               onChange={(e) => setXText(e.target.value)}
@@ -67,10 +67,10 @@ export const CorrelationCoefficientCalculator: React.FC = () => {
           </div>
 
           <div className="p-3 bg-slate-50 rounded-xl border border-slate-200">
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
+            <label htmlFor="correlation-coefficient-calculator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">
               Variable Y Values (comma/space separated)
             </label>
-            <textarea
+            <textarea id="correlation-coefficient-calculator-field-2"
               rows={3}
               value={yText}
               onChange={(e) => setYText(e.target.value)}

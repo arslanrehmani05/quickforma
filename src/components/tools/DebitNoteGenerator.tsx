@@ -56,20 +56,20 @@ Signature & Date: ______________________________
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Buyer Business Name</label>
-            <input type="text" value={buyerName} onChange={(e) => setBuyerName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="debit-note-generator-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Buyer Business Name</label>
+            <input id="debit-note-generator-field-1" type="text" value={buyerName} onChange={(e) => setBuyerName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Vendor Name</label>
-            <input type="text" value={vendorName} onChange={(e) => setVendorName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="debit-note-generator-field-2" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Vendor Name</label>
+            <input id="debit-note-generator-field-2" type="text" value={vendorName} onChange={(e) => setVendorName(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Original Invoice Number</label>
-            <input type="text" value={originalInvoiceNo} onChange={(e) => setOriginalInvoiceNo(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="debit-note-generator-field-3" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Original Invoice Number</label>
+            <input id="debit-note-generator-field-3" type="text" value={originalInvoiceNo} onChange={(e) => setOriginalInvoiceNo(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
           <div>
-            <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Debit Amount ($)</label>
-            <input type="number" value={debitAmount} onChange={(e) => setDebitAmount(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
+            <label htmlFor="debit-note-generator-field-4" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1">Debit Amount ($)</label>
+            <input id="debit-note-generator-field-4" type="number" value={debitAmount} onChange={(e) => setDebitAmount(e.target.value)} className="w-full text-xs font-semibold px-3 py-2 rounded-xl border border-slate-200 bg-white" />
           </div>
         </div>
 
@@ -78,7 +78,7 @@ Signature & Date: ______________________________
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Formatted Debit Note Document</span>
             <CopyButton textToCopy={formattedDebitNote} variant="ghost" />
           </div>
-          <textarea readOnly rows={10} value={formattedDebitNote} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
+          <textarea aria-label="Formatted debit note" readOnly rows={10} value={formattedDebitNote} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>
       </div>
     </div>

@@ -87,7 +87,7 @@ export const MiddleSchoolGradeCalculator: React.FC = () => {
           {categories.map((cat, idx) => (
             <div key={idx} className="grid grid-cols-12 gap-2 items-center bg-slate-50 p-2.5 rounded-lg border border-slate-200">
               <div className="col-span-5">
-                <input
+                <input aria-label={`Category Name, row ${idx + 1}`}
                   type="text"
                   value={cat.name}
                   onChange={(e) => handleCategoryChange(idx, "name", e.target.value)}
@@ -96,7 +96,7 @@ export const MiddleSchoolGradeCalculator: React.FC = () => {
                 />
               </div>
               <div className="col-span-3">
-                <input
+                <input aria-label={`Weight %, row ${idx + 1}`}
                   type="number"
                   value={cat.weight}
                   onChange={(e) => handleCategoryChange(idx, "weight", Number(e.target.value))}
@@ -107,7 +107,7 @@ export const MiddleSchoolGradeCalculator: React.FC = () => {
                 />
               </div>
               <div className="col-span-3">
-                <input
+                <input aria-label={`Score %, row ${idx + 1}`}
                   type="number"
                   value={cat.score}
                   onChange={(e) => handleCategoryChange(idx, "score", Number(e.target.value))}
@@ -119,7 +119,7 @@ export const MiddleSchoolGradeCalculator: React.FC = () => {
               </div>
               <div className="col-span-1 flex justify-center">
                 {categories.length > 1 && (
-                  <button
+                  <button aria-label={`Remove category, row ${idx + 1}`} title="Remove category"
                     onClick={() => removeCategory(idx)}
                     className="text-slate-400 hover:text-rose-500 p-1"
                   >

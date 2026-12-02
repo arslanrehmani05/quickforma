@@ -35,8 +35,8 @@ export const KinematicsMotionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Initial Velocity ($u$ in m/s)</label>
-            <input
+            <label htmlFor="kinematics-motion-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Initial Velocity ($u$ in m/s)</label>
+            <input id="kinematics-motion-calculator-field-1"
               type="number"
               value={initVel}
               onChange={(e) => setInitVel(parseFloat(e.target.value) || 0)}
@@ -45,8 +45,8 @@ export const KinematicsMotionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Acceleration (a in m/s²)</label>
-            <input
+            <label htmlFor="kinematics-motion-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Acceleration (a in m/s²)</label>
+            <input id="kinematics-motion-calculator-field-2"
               type="number"
               value={accel}
               onChange={(e) => setAccel(parseFloat(e.target.value) || 0)}
@@ -55,8 +55,8 @@ export const KinematicsMotionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Elapsed Time ($t$ in s)</label>
-            <input
+            <label htmlFor="kinematics-motion-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Elapsed Time ($t$ in s)</label>
+            <input id="kinematics-motion-calculator-field-3"
               type="number"
               min="0"
               value={time}

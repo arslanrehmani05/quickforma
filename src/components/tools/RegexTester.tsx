@@ -83,8 +83,8 @@ export const RegexTester: React.FC = () => {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-slate-700 mb-1.5">Test String Payload</label>
-            <textarea
+            <label htmlFor="regex-tester-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Test String Payload</label>
+            <textarea id="regex-tester-field-1"
               rows={4}
               value={testText}
               onChange={(e) => setTestText(e.target.value)}

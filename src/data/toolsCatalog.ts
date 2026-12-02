@@ -3012,20 +3012,20 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Simple Linear Regression & $R^2$ Line of Best Fit",
+    "name": "Simple Linear Regression & R² Line of Best Fit",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Calculates regression line equation $\\hat{y} = \\beta_0 + \\beta_1 x$, correlation $r$, and coefficient of determination $R^2$.",
+    "description": "Calculates regression line equation ŷ = β₀ + β₁ x, correlation r, and coefficient of determination R².",
     "iconName": "BarChart3",
     "badge": "New",
     "keywords": [
       "linear regression calculator",
-      "simple linear regression & $r^2$ line of best fit",
+      "simple linear regression & r² line of best fit",
       "students tool",
       "online calculator"
     ],
-    "metaTitle": "Simple Linear Regression & $R^2$ Line of Best Fit \u2014 QuickForma",
-    "metaDescription": "Free online Simple Linear Regression & $R^2$ Line of Best Fit. Calculates regression line equation $\\hat{y} = \\beta_0 + \\beta_1 x$, correlation $r$, and coefficient of determination $R^2$. Fast, private, client-side execution.",
+    "metaTitle": "Simple Linear Regression & R² Line of Best Fit \u2014 QuickForma",
+    "metaDescription": "Free online Simple Linear Regression & R² Line of Best Fit. Calculates regression line equation ŷ = β₀ + β₁ x, correlation r, and coefficient of determination R². Fast, private, client-side execution.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -3039,7 +3039,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Sample & Population Standard Deviation Solver",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Solves sample ($s$) and population ($\\sigma$) standard deviation with variance steps.",
+    "description": "Solves sample (s) and population (σ) standard deviation with variance steps.",
     "iconName": "GraduationCap",
     "badge": "New",
     "keywords": [
@@ -3049,7 +3049,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Sample & Population Standard Deviation Solver \u2014 QuickForma",
-    "metaDescription": "Free online Sample & Population Standard Deviation Solver. Solves sample ($s$) and population ($\\sigma$) standard deviation with variance steps. Fast, private, client-side execution.",
+    "metaDescription": "Free online Sample & Population Standard Deviation Solver. Solves sample (s) and population (σ) standard deviation with variance steps. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -3085,7 +3085,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Density, Mass & Volume Chemistry Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves $\\text{Density} = \\frac{\\text{Mass}}{\\text{Volume}}$ with automatic unit conversions ($\\text{g/cm}^3, \\text{kg/m}^3, \\text{g/mL}$).",
+    "description": "Solves Density = Mass/Volume with automatic unit conversions (g/cm³, kg/m³, g/mL).",
     "iconName": "FlaskConical",
     "badge": "New",
     "keywords": [
@@ -3095,7 +3095,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Density, Mass & Volume Chemistry Solver \u2014 QuickForma",
-    "metaDescription": "Free online Density, Mass & Volume Chemistry Solver. Solves $\\text{Density} = \\frac{\\text{Mass}}{\\text{Volume}}$ with automatic unit conversions ($\\text{g/cm}^3, \\text{kg/m}^3, \\text{g/mL}$). Fast, private, client-side execution.",
+    "metaDescription": "Free online Density, Mass & Volume Chemistry Solver. Solves Density = Mass/Volume with automatic unit conversions (g/cm³, kg/m³, g/mL). Fast, private, client-side execution.",
     "subcategory": "science:chemistry-solutions",
     "subcategoryLabel": "Chemistry & Solutions"
   },
@@ -3108,7 +3108,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "2D Trajectory, Range & Max Height Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves 2D projectile motion: launching angle $\\theta$, velocity $v_0$, flight time, maximum height, and horizontal range.",
+    "description": "Solves 2D projectile motion: launching angle θ, velocity v₀, flight time, maximum height, and horizontal range.",
     "iconName": "Compass",
     "badge": "New",
     "keywords": [
@@ -3118,7 +3118,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "2D Trajectory, Range & Max Height Solver \u2014 QuickForma",
-    "metaDescription": "Free online 2D Trajectory, Range & Max Height Solver. Solves 2D projectile motion: launching angle $\\theta$, velocity $v_0$, flight time, maximum height, and horizontal range. Fast, private, client-side execution.",
+    "metaDescription": "Free online 2D Trajectory, Range & Max Height Solver. Solves 2D projectile motion: launching angle θ, velocity v₀, flight time, maximum height, and horizontal range. Fast, private, client-side execution.",
     "subcategory": "science:classical-mechanics",
     "subcategoryLabel": "Classical Mechanics & Motion"
   },
@@ -3247,7 +3247,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Safety Stock & Desired Service Level Solver",
     "category": "operations",
     "categoryLabel": "Operations, Logistics & Manufacturing",
-    "description": "Solves required safety stock $SS = Z \\times \\sigma_{LT}$ based on lead time variability and service level targets (95%, 99%).",
+    "description": "Solves required safety stock SS = Z × σ_(LT) based on lead time variability and service level targets (95%, 99%).",
     "iconName": "Shield",
     "badge": "New",
     "keywords": [
@@ -3257,7 +3257,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Safety Stock & Desired Service Level Solver \u2014 QuickForma",
-    "metaDescription": "Free online Safety Stock & Desired Service Level Solver. Solves required safety stock $SS = Z \\times \\sigma_{LT}$ based on lead time variability and service level targets (95%, 99%). Fast, private, client-side execution.",
+    "metaDescription": "Free online Safety Stock & Desired Service Level Solver. Solves required safety stock SS = Z × σ_(LT) based on lead time variability and service level targets (95%, 99%). Fast, private, client-side execution.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -3316,7 +3316,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Production Pace & Customer Demand Rate Solver",
     "category": "operations",
     "categoryLabel": "Operations, Logistics & Manufacturing",
-    "description": "Solves Takt Time $T = \\frac{\\text{Available Production Time}}{\\text{Customer Demand Quantity}}$ in seconds per unit.",
+    "description": "Solves Takt Time T = (Available Production Time)/(Customer Demand Quantity) in seconds per unit.",
     "iconName": "Clock",
     "badge": "New",
     "keywords": [
@@ -3326,7 +3326,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Production Pace & Customer Demand Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free online Production Pace & Customer Demand Rate Solver. Solves Takt Time $T = \\frac{\\text{Available Production Time}}{\\text{Customer Demand Quantity}}$ in seconds per unit. Fast, private, client-side execution.",
+    "metaDescription": "Free online Production Pace & Customer Demand Rate Solver. Solves Takt Time T = (Available Production Time)/(Customer Demand Quantity) in seconds per unit. Fast, private, client-side execution.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -3338,7 +3338,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Real Estate Capitalization Rate & Net Operating Income",
     "category": "real-estate",
     "categoryLabel": "Real Estate & Property Finance",
-    "description": "Calculates Cap Rate $\\text{Cap Rate} = \\frac{\\text{NOI}}{\\text{Property Price}}$ and Net Operating Income (NOI).",
+    "description": "Calculates Cap Rate Cap Rate = NOI/(Property Price) and Net Operating Income (NOI).",
     "iconName": "Percent",
     "badge": "New",
     "keywords": [
@@ -3348,7 +3348,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Real Estate Capitalization Rate & Net Operating Income \u2014 QuickForma",
-    "metaDescription": "Free online Real Estate Capitalization Rate & Net Operating Income. Calculates Cap Rate $\\text{Cap Rate} = \\frac{\\text{NOI}}{\\text{Property Price}}$ and Net Operating Income (NOI). Fast, private, client-side execution.",
+    "metaDescription": "Free online Real Estate Capitalization Rate & Net Operating Income. Calculates Cap Rate Cap Rate = NOI/(Property Price) and Net Operating Income (NOI). Fast, private, client-side execution.",
     "subcategory": "real-estate:investment-returns",
     "subcategoryLabel": "Investment ROI & Cash Flow"
   },
@@ -3360,7 +3360,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Cash-on-Cash Return & Initial Outlay Solver",
     "category": "finance",
     "categoryLabel": "Business Finance & Accounting",
-    "description": "Solves annual pre-tax cash flow divided by total cash invested ($\\text{Down Payment} + \\text{Closing Costs}$).",
+    "description": "Solves annual pre-tax cash flow divided by total cash invested (Down Payment + Closing Costs).",
     "iconName": "Building",
     "badge": "New",
     "keywords": [
@@ -3370,7 +3370,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Cash-on-Cash Return & Initial Outlay Solver \u2014 QuickForma",
-    "metaDescription": "Free online Cash-on-Cash Return & Initial Outlay Solver. Solves annual pre-tax cash flow divided by total cash invested ($\\text{Down Payment} + \\text{Closing Costs}$). Fast, private, client-side execution.",
+    "metaDescription": "Free online Cash-on-Cash Return & Initial Outlay Solver. Solves annual pre-tax cash flow divided by total cash invested (Down Payment + Closing Costs). Fast, private, client-side execution.",
     "subcategory": "finance:taxes-accounting",
     "subcategoryLabel": "Taxes & Accounting"
   },
@@ -3449,7 +3449,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Blended vs Paid CAC & Channel Efficiency Solver",
     "category": "marketing",
     "categoryLabel": "Sales & Growth Marketing",
-    "description": "Solves Customer Acquisition Cost (CAC = $\\text{Total S&M Spend} / \\text{New Customers}$) by channel.",
+    "description": "Solves Customer Acquisition Cost (CAC = Total S&M Spend / New Customers) by channel.",
     "iconName": "Target",
     "badge": "New",
     "keywords": [
@@ -3459,7 +3459,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Blended vs Paid CAC & Channel Efficiency Solver \u2014 QuickForma",
-    "metaDescription": "Free online Blended vs Paid CAC & Channel Efficiency Solver. Solves Customer Acquisition Cost (CAC = $\\text{Total S&M Spend} / \\text{New Customers}$) by channel. Fast, private, client-side execution.",
+    "metaDescription": "Free online Blended vs Paid CAC & Channel Efficiency Solver. Solves Customer Acquisition Cost (CAC = Total S&M Spend / New Customers) by channel. Fast, private, client-side execution.",
     "subcategory": "marketing:customer-retention",
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
@@ -3472,7 +3472,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Google, Meta, TikTok Ad Spend ROAS & Break-Even",
     "category": "marketing",
     "categoryLabel": "Sales & Growth Marketing",
-    "description": "Solves Return on Ad Spend ($ROAS = \\text{Ad Revenue} / \\text{Ad Cost}$) and break-even target.",
+    "description": "Solves Return on Ad Spend (ROAS = Ad Revenue / Ad Cost) and break-even target.",
     "iconName": "Percent",
     "badge": "New",
     "keywords": [
@@ -3482,7 +3482,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Google, Meta, TikTok Ad Spend ROAS & Break-Even \u2014 QuickForma",
-    "metaDescription": "Free online Google, Meta, TikTok Ad Spend ROAS & Break-Even. Solves Return on Ad Spend ($ROAS = \\text{Ad Revenue} / \\text{Ad Cost}$) and break-even target. Fast, private, client-side execution.",
+    "metaDescription": "Free online Google, Meta, TikTok Ad Spend ROAS & Break-Even. Solves Return on Ad Spend (ROAS = Ad Revenue / Ad Cost) and break-even target. Fast, private, client-side execution.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -3495,7 +3495,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Impressions & Clicks CTR Percentage Solver",
     "category": "marketing",
     "categoryLabel": "Sales & Growth Marketing",
-    "description": "Solves Click-Through Rate ($CTR = \\frac{\\text{Clicks}}{\\text{Impressions}} \\times 100\\%$) for ads and organic search.",
+    "description": "Solves Click-Through Rate (CTR = Clicks/Impressions × 100%) for ads and organic search.",
     "iconName": "Percent",
     "badge": "New",
     "keywords": [
@@ -3505,7 +3505,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Impressions & Clicks CTR Percentage Solver \u2014 QuickForma",
-    "metaDescription": "Free online Impressions & Clicks CTR Percentage Solver. Solves Click-Through Rate ($CTR = \\frac{\\text{Clicks}}{\\text{Impressions}} \\times 100\\%$) for ads and organic search. Fast, private, client-side execution.",
+    "metaDescription": "Free online Impressions & Clicks CTR Percentage Solver. Solves Click-Through Rate (CTR = Clicks/Impressions × 100%) for ads and organic search. Fast, private, client-side execution.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -3518,7 +3518,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Statistical Significance & Confidence Level Solver",
     "category": "marketing",
     "categoryLabel": "Sales & Growth Marketing",
-    "description": "Evaluates A/B test conversion rate results for statistical significance ($p < 0.05$).",
+    "description": "Evaluates A/B test conversion rate results for statistical significance (p < 0.05).",
     "iconName": "Target",
     "badge": "New",
     "keywords": [
@@ -3528,7 +3528,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Statistical Significance & Confidence Level Solver \u2014 QuickForma",
-    "metaDescription": "Free online Statistical Significance & Confidence Level Solver. Evaluates A/B test conversion rate results for statistical significance ($p < 0.05$). Fast, private, client-side execution.",
+    "metaDescription": "Free online Statistical Significance & Confidence Level Solver. Evaluates A/B test conversion rate results for statistical significance (p < 0.05). Fast, private, client-side execution.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -3879,7 +3879,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Monthly Household Savings Rate & Surplus Solver",
     "category": "finance",
     "categoryLabel": "Business Finance & Accounting",
-    "description": "Solves household net savings rate % ($\\frac{\\text{Income} - \\text{Expenses}}{\\text{Income}} \\times 100\\%$).",
+    "description": "Solves household net savings rate % ((Income - Expenses)/Income × 100%).",
     "iconName": "DollarSign",
     "badge": "New",
     "keywords": [
@@ -3890,7 +3890,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Monthly Household Savings Rate & Surplus Solver \u2014 QuickForma",
-    "metaDescription": "Free online Monthly Household Savings Rate & Surplus Solver. Solves household net savings rate % ($\\frac{\\text{Income} - \\text{Expenses}}{\\text{Income}} \\times 100\\%$). Fast, private, client-side execution.",
+    "metaDescription": "Free online Monthly Household Savings Rate & Surplus Solver. Solves household net savings rate % ((Income - Expenses)/Income × 100%). Fast, private, client-side execution.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   },
@@ -5115,7 +5115,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Standard Bell Curve & Root Grade Curve Solver",
     "category": "academic",
     "categoryLabel": "Education & Academic Tools",
-    "description": "Calculates curved exam grades using Flat Addition, Root Curve ($\\sqrt{\\text{score}} \\times 10$), or Bell Curve ($Z$-score).",
+    "description": "Calculates curved exam grades using Flat Addition, Root Curve (√score × 10), or Bell Curve (Z-score).",
     "iconName": "TrendingUp",
     "badge": "New",
     "keywords": [
@@ -5126,7 +5126,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Standard Bell Curve & Root Grade Curve Solver \u2014 QuickForma",
-    "metaDescription": "Free online Standard Bell Curve & Root Grade Curve Solver. Calculates curved exam grades using Flat Addition, Root Curve ($\\sqrt{\\text{score}} \\times 10$), or Bell Curve ($Z$-score). Fast, private, client-side execution.",
+    "metaDescription": "Free online Standard Bell Curve & Root Grade Curve Solver. Calculates curved exam grades using Flat Addition, Root Curve (√score × 10), or Bell Curve (Z-score). Fast, private, client-side execution.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -5279,7 +5279,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Dot Product, Cross Product & Vector Magnitude Solver",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Solves 2D/3D vector addition, magnitude $|\\vec{v}|$, dot product $\\vec{a}\\cdot\\vec{b}$, and cross product $\\vec{a}\\times\\vec{b}$.",
+    "description": "Solves 2D/3D vector addition, magnitude $|\\vec{v}|$, dot product a⃗·b⃗, and cross product a⃗×b⃗.",
     "iconName": "Compass",
     "badge": "New",
     "keywords": [
@@ -5290,7 +5290,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Dot Product, Cross Product & Vector Magnitude Solver \u2014 QuickForma",
-    "metaDescription": "Free online Dot Product, Cross Product & Vector Magnitude Solver. Solves 2D/3D vector addition, magnitude $|\\vec{v}|$, dot product $\\vec{a}\\cdot\\vec{b}$, and cross product $\\vec{a}\\times\\vec{b}$. Fast, private, client-side execution.",
+    "metaDescription": "Free online Dot Product, Cross Product & Vector Magnitude Solver. Solves 2D/3D vector addition, magnitude $|\\vec{v}|$, dot product a⃗·b⃗, and cross product a⃗×b⃗. Fast, private, client-side execution.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -5351,7 +5351,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Line Slope, Y-Intercept & Equation Solver",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Solves line slope $m = \\frac{y_2-y_1}{x_2-x_1}$, point-slope form, and slope-intercept equation $y=mx+b$.",
+    "description": "Solves line slope m = (y₂-y₁)/(x₂-x₁), point-slope form, and slope-intercept equation y=mx+b.",
     "iconName": "TrendingUp",
     "badge": "New",
     "keywords": [
@@ -5362,7 +5362,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Line Slope, Y-Intercept & Equation Solver \u2014 QuickForma",
-    "metaDescription": "Free online Line Slope, Y-Intercept & Equation Solver. Solves line slope $m = \\frac{y_2-y_1}{x_2-x_1}$, point-slope form, and slope-intercept equation $y=mx+b$. Fast, private, client-side execution.",
+    "metaDescription": "Free online Line Slope, Y-Intercept & Equation Solver. Solves line slope m = (y₂-y₁)/(x₂-x₁), point-slope form, and slope-intercept equation y=mx+b. Fast, private, client-side execution.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -5400,7 +5400,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Chi-Square Goodness-of-Fit & Independence Test",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Calculates Chi-Square statistic ($\\chi^2$), degrees of freedom, and $p$-value for contingency tables.",
+    "description": "Calculates Chi-Square statistic (chi²), degrees of freedom, and p-value for contingency tables.",
     "iconName": "BarChart3",
     "badge": "New",
     "keywords": [
@@ -5411,7 +5411,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Chi-Square Goodness-of-Fit & Independence Test \u2014 QuickForma",
-    "metaDescription": "Free online Chi-Square Goodness-of-Fit & Independence Test. Calculates Chi-Square statistic ($\\chi^2$), degrees of freedom, and $p$-value for contingency tables. Fast, private, client-side execution.",
+    "metaDescription": "Free online Chi-Square Goodness-of-Fit & Independence Test. Calculates Chi-Square statistic (chi²), degrees of freedom, and p-value for contingency tables. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5424,7 +5424,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "One-Way & Two-Way ANOVA F-Test Calculator",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Computes Analysis of Variance (ANOVA) table, Sum of Squares, Mean Squares, and $F$-statistic.",
+    "description": "Computes Analysis of Variance (ANOVA) table, Sum of Squares, Mean Squares, and F-statistic.",
     "iconName": "BarChart2",
     "badge": "New",
     "keywords": [
@@ -5435,7 +5435,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "One-Way & Two-Way ANOVA F-Test Calculator \u2014 QuickForma",
-    "metaDescription": "Free online One-Way & Two-Way ANOVA F-Test Calculator. Computes Analysis of Variance (ANOVA) table, Sum of Squares, Mean Squares, and $F$-statistic. Fast, private, client-side execution.",
+    "metaDescription": "Free online One-Way & Two-Way ANOVA F-Test Calculator. Computes Analysis of Variance (ANOVA) table, Sum of Squares, Mean Squares, and F-statistic. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5448,7 +5448,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Sample & Population Variance Standalone Solver",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Calculates sample variance ($s^2$) and population variance ($\\sigma^2$) with step-by-step deviation sums.",
+    "description": "Calculates sample variance (s²) and population variance (σ²) with step-by-step deviation sums.",
     "iconName": "Activity",
     "badge": "New",
     "keywords": [
@@ -5459,7 +5459,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Sample & Population Variance Standalone Solver \u2014 QuickForma",
-    "metaDescription": "Free online Sample & Population Variance Standalone Solver. Calculates sample variance ($s^2$) and population variance ($\\sigma^2$) with step-by-step deviation sums. Fast, private, client-side execution.",
+    "metaDescription": "Free online Sample & Population Variance Standalone Solver. Calculates sample variance (s²) and population variance (σ²) with step-by-step deviation sums. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5472,7 +5472,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Paired & Unpaired Two-Sample Student's t-Test",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Calculates 1-sample, 2-sample independent, and paired $t$-test statistics and $p$-values.",
+    "description": "Calculates 1-sample, 2-sample independent, and paired t-test statistics and p-values.",
     "iconName": "GitCommit",
     "badge": "New",
     "keywords": [
@@ -5483,7 +5483,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Paired & Unpaired Two-Sample Student's t-Test \u2014 QuickForma",
-    "metaDescription": "Free online Paired & Unpaired Two-Sample Student's t-Test. Calculates 1-sample, 2-sample independent, and paired $t$-test statistics and $p$-values. Fast, private, client-side execution.",
+    "metaDescription": "Free online Paired & Unpaired Two-Sample Student's t-Test. Calculates 1-sample, 2-sample independent, and paired t-test statistics and p-values. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5496,7 +5496,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "p-Value Calculator from Z, t, F & Chi-Square Statistics",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Converts test statistics ($Z, t, F, \\chi^2$) into one-tailed and two-tailed $p$-values.",
+    "description": "Converts test statistics (Z, t, F, chi²) into one-tailed and two-tailed p-values.",
     "iconName": "Percent",
     "badge": "New",
     "keywords": [
@@ -5507,7 +5507,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "p-Value Calculator from Z, t, F & Chi-Square Statistics \u2014 QuickForma",
-    "metaDescription": "Free online p-Value Calculator from Z, t, F & Chi-Square Statistics. Converts test statistics ($Z, t, F, \\chi^2$) into one-tailed and two-tailed $p$-values. Fast, private, client-side execution.",
+    "metaDescription": "Free online p-Value Calculator from Z, t, F & Chi-Square Statistics. Converts test statistics (Z, t, F, chi²) into one-tailed and two-tailed p-values. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5520,7 +5520,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Pearson r & Spearman Rank Correlation",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Computes Pearson product-moment correlation coefficient $r$ and Spearman rank correlation.",
+    "description": "Computes Pearson product-moment correlation coefficient r and Spearman rank correlation.",
     "iconName": "TrendingUp",
     "badge": "New",
     "keywords": [
@@ -5531,7 +5531,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Pearson r & Spearman Rank Correlation \u2014 QuickForma",
-    "metaDescription": "Free online Pearson r & Spearman Rank Correlation. Computes Pearson product-moment correlation coefficient $r$ and Spearman rank correlation. Fast, private, client-side execution.",
+    "metaDescription": "Free online Pearson r & Spearman Rank Correlation. Computes Pearson product-moment correlation coefficient r and Spearman rank correlation. Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5544,7 +5544,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "IQR, Box Plot Quartiles & Outlier Detector",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Solves Q1, Q2 (Median), Q3, Interquartile Range (IQR), and identifies mild/extreme outliers ($1.5 \\times \\text{IQR}$).",
+    "description": "Solves Q1, Q2 (Median), Q3, Interquartile Range (IQR), and identifies mild/extreme outliers (1.5 × IQR).",
     "iconName": "Sliders",
     "badge": "New",
     "keywords": [
@@ -5555,7 +5555,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "IQR, Box Plot Quartiles & Outlier Detector \u2014 QuickForma",
-    "metaDescription": "Free online IQR, Box Plot Quartiles & Outlier Detector. Solves Q1, Q2 (Median), Q3, Interquartile Range (IQR), and identifies mild/extreme outliers ($1.5 \\times \\text{IQR}$). Fast, private, client-side execution.",
+    "metaDescription": "Free online IQR, Box Plot Quartiles & Outlier Detector. Solves Q1, Q2 (Median), Q3, Interquartile Range (IQR), and identifies mild/extreme outliers (1.5 × IQR). Fast, private, client-side execution.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -5568,7 +5568,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Radioactive & Chemical Half-Life Decay Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves remaining quantity $N(t) = N_0 (\\frac{1}{2})^{t/t_{1/2}}$, decay constant $\\lambda$, and elapsed time.",
+    "description": "Solves remaining quantity N(t) = N₀ (1/2)^(t/t½), decay constant λ, and elapsed time.",
     "iconName": "Atom",
     "badge": "New",
     "keywords": [
@@ -5579,7 +5579,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Radioactive & Chemical Half-Life Decay Solver \u2014 QuickForma",
-    "metaDescription": "Free online Radioactive & Chemical Half-Life Decay Solver. Solves remaining quantity $N(t) = N_0 (\\frac{1}{2})^{t/t_{1/2}}$, decay constant $\\lambda$, and elapsed time. Fast, private, client-side execution.",
+    "metaDescription": "Free online Radioactive & Chemical Half-Life Decay Solver. Solves remaining quantity N(t) = N₀ (1/2)^(t/t½), decay constant λ, and elapsed time. Fast, private, client-side execution.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -5613,21 +5613,21 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Gibbs Free Energy $\\Delta G = \\Delta H - T\\Delta S$",
+    "name": "Gibbs Free Energy Δ G = Δ H - TΔ S",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves enthalpy, entropy, temperature, and reaction spontaneity ($\\Delta G < 0$).",
+    "description": "Solves enthalpy, entropy, temperature, and reaction spontaneity (Δ G < 0).",
     "iconName": "Flame",
     "badge": "New",
     "keywords": [
       "thermodynamics gibbs calculator",
-      "gibbs free energy $\\delta g = \\delta h - t\\delta s$",
+      "gibbs free energy δ g = δ h - tδ s",
       "students & education",
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Gibbs Free Energy $\\Delta G = \\Delta H - T\\Delta S$ \u2014 QuickForma",
-    "metaDescription": "Free online Gibbs Free Energy $\\Delta G = \\Delta H - T\\Delta S$. Solves enthalpy, entropy, temperature, and reaction spontaneity ($\\Delta G < 0$). Fast, private, client-side execution.",
+    "metaTitle": "Gibbs Free Energy Δ G = Δ H - TΔ S \u2014 QuickForma",
+    "metaDescription": "Free online Gibbs Free Energy Δ G = Δ H - TΔ S. Solves enthalpy, entropy, temperature, and reaction spontaneity (Δ G < 0). Fast, private, client-side execution.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -5640,7 +5640,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Molarity, Molality & Mass Percent Converter",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Converts solution concentrations between Molarity ($M$), Molality ($m$), Mass %, and Mole Fraction.",
+    "description": "Converts solution concentrations between Molarity (M), Molality (m), Mass %, and Mole Fraction.",
     "iconName": "Droplet",
     "badge": "New",
     "keywords": [
@@ -5651,7 +5651,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Molarity, Molality & Mass Percent Converter \u2014 QuickForma",
-    "metaDescription": "Free online Molarity, Molality & Mass Percent Converter. Converts solution concentrations between Molarity ($M$), Molality ($m$), Mass %, and Mole Fraction. Fast, private, client-side execution.",
+    "metaDescription": "Free online Molarity, Molality & Mass Percent Converter. Converts solution concentrations between Molarity (M), Molality (m), Mass %, and Mole Fraction. Fast, private, client-side execution.",
     "subcategory": "science:chemistry-solutions",
     "subcategoryLabel": "Chemistry & Solutions"
   },
@@ -5664,7 +5664,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Newton's Law of Universal Gravitation Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves gravitational force $F = G \\frac{m_1 m_2}{r^2}$ between celestial bodies or masses.",
+    "description": "Solves gravitational force F = G (m₁ m₂)/(r²) between celestial bodies or masses.",
     "iconName": "Orbit",
     "badge": "New",
     "keywords": [
@@ -5675,7 +5675,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Newton's Law of Universal Gravitation Solver \u2014 QuickForma",
-    "metaDescription": "Free online Newton's Law of Universal Gravitation Solver. Solves gravitational force $F = G \\frac{m_1 m_2}{r^2}$ between celestial bodies or masses. Fast, private, client-side execution.",
+    "metaDescription": "Free online Newton's Law of Universal Gravitation Solver. Solves gravitational force F = G (m₁ m₂)/(r²) between celestial bodies or masses. Fast, private, client-side execution.",
     "subcategory": "science:classical-mechanics",
     "subcategoryLabel": "Classical Mechanics & Motion"
   },
@@ -5688,7 +5688,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Circular Motion & Centripetal Acceleration Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves centripetal acceleration $a_c = \\frac{v^2}{r}$ and centripetal force $F_c = \\frac{m v^2}{r}$.",
+    "description": "Solves centripetal acceleration a_c = (v²)/r and centripetal force F_c = (m v²)/r.",
     "iconName": "RotateCw",
     "badge": "New",
     "keywords": [
@@ -5699,7 +5699,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Circular Motion & Centripetal Acceleration Solver \u2014 QuickForma",
-    "metaDescription": "Free online Circular Motion & Centripetal Acceleration Solver. Solves centripetal acceleration $a_c = \\frac{v^2}{r}$ and centripetal force $F_c = \\frac{m v^2}{r}$. Fast, private, client-side execution.",
+    "metaDescription": "Free online Circular Motion & Centripetal Acceleration Solver. Solves centripetal acceleration a_c = (v²)/r and centripetal force F_c = (m v²)/r. Fast, private, client-side execution.",
     "subcategory": "science:classical-mechanics",
     "subcategoryLabel": "Classical Mechanics & Motion"
   },
@@ -5709,21 +5709,21 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Specific Heat Capacity $Q = mc\\Delta T$ Solver",
+    "name": "Specific Heat Capacity Q = mcΔ T Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Solves heat transfer $Q = m c \\Delta T$, latent heat of fusion/vaporization ($Q = m L$), and final mixture temperature.",
+    "description": "Solves heat transfer Q = m c Δ T, latent heat of fusion/vaporization (Q = m L), and final mixture temperature.",
     "iconName": "Flame",
     "badge": "New",
     "keywords": [
       "heat transfer calorimetry calculator",
-      "specific heat capacity $q = mc\\delta t$ solver",
+      "specific heat capacity q = mcδ t solver",
       "operations & manufacturing",
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Specific Heat Capacity $Q = mc\\Delta T$ Solver \u2014 QuickForma",
-    "metaDescription": "Free online Specific Heat Capacity $Q = mc\\Delta T$ Solver. Solves heat transfer $Q = m c \\Delta T$, latent heat of fusion/vaporization ($Q = m L$), and final mixture temperature. Fast, private, client-side execution.",
+    "metaTitle": "Specific Heat Capacity Q = mcΔ T Solver \u2014 QuickForma",
+    "metaDescription": "Free online Specific Heat Capacity Q = mcΔ T Solver. Solves heat transfer Q = m c Δ T, latent heat of fusion/vaporization (Q = m L), and final mixture temperature. Fast, private, client-side execution.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -5924,7 +5924,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Free Shipping Order Value Threshold Solver",
     "category": "ecommerce",
     "categoryLabel": "Ecommerce & Retail",
-    "description": "Solves optimal minimum order value threshold ($AOV$) to offer free shipping profitably.",
+    "description": "Solves optimal minimum order value threshold (AOV) to offer free shipping profitably.",
     "iconName": "Truck",
     "badge": "New",
     "keywords": [
@@ -5935,7 +5935,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Free Shipping Order Value Threshold Solver \u2014 QuickForma",
-    "metaDescription": "Free online Free Shipping Order Value Threshold Solver. Solves optimal minimum order value threshold ($AOV$) to offer free shipping profitably. Fast, private, client-side execution.",
+    "metaDescription": "Free online Free Shipping Order Value Threshold Solver. Solves optimal minimum order value threshold (AOV) to offer free shipping profitably. Fast, private, client-side execution.",
     "subcategory": "ecommerce:inventory-fulfillment",
     "subcategoryLabel": "Inventory & Fulfillment"
   },
@@ -7658,21 +7658,21 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Factorial $n!$ & Permutation Formula Solver",
+    "name": "Factorial n! & Permutation Formula Solver",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Online client-side Factorial $n!$ & Permutation Formula Solver tool.",
+    "description": "Online client-side Factorial n! & Permutation Formula Solver tool.",
     "iconName": "FunctionSquare",
     "badge": "New",
     "keywords": [
       "factorial calculator",
-      "factorial $n!$ & permutation formula solver",
+      "factorial n! & permutation formula solver",
       "converters & formats",
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Factorial $n!$ & Permutation Formula Solver \u2014 QuickForma",
-    "metaDescription": "Free online Factorial $n!$ & Permutation Formula Solver. Online client-side Factorial $n!$ & Permutation Formula Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Factorial n! & Permutation Formula Solver \u2014 QuickForma",
+    "metaDescription": "Free online Factorial n! & Permutation Formula Solver. Online client-side Factorial n! & Permutation Formula Solver tool. Fast, private, client-side execution.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -7682,21 +7682,21 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Logarithm Base-$b$ Conversion Solver",
+    "name": "Logarithm Base-b Conversion Solver",
     "category": "math-stats",
     "categoryLabel": "Mathematics & Statistics",
-    "description": "Online client-side Logarithm Base-$b$ Conversion Solver tool.",
+    "description": "Online client-side Logarithm Base-b Conversion Solver tool.",
     "iconName": "Divide",
     "badge": "New",
     "keywords": [
       "logarithm change of base tool",
-      "logarithm base-$b$ conversion solver",
+      "logarithm base-b conversion solver",
       "converters & formats",
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Logarithm Base-$b$ Conversion Solver \u2014 QuickForma",
-    "metaDescription": "Free online Logarithm Base-$b$ Conversion Solver. Online client-side Logarithm Base-$b$ Conversion Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Logarithm Base-b Conversion Solver \u2014 QuickForma",
+    "metaDescription": "Free online Logarithm Base-b Conversion Solver. Online client-side Logarithm Base-b Conversion Solver tool. Fast, private, client-side execution.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -7946,21 +7946,21 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "science",
       "students"
     ],
-    "name": "Chemical Equilibrium $K_c$ and $K_p$ Solver",
+    "name": "Chemical Equilibrium K_c and Kₚ Solver",
     "category": "science",
     "categoryLabel": "Science & Engineering",
-    "description": "Online client-side Chemical Equilibrium $K_c$ and $K_p$ Solver tool.",
+    "description": "Online client-side Chemical Equilibrium K_c and Kₚ Solver tool.",
     "iconName": "ArrowLeftRight",
     "badge": "New",
     "keywords": [
       "equilibrium constant calculator",
-      "chemical equilibrium $k_c$ and $k_p$ solver",
+      "chemical equilibrium k_c and kₚ solver",
       "students & education",
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Chemical Equilibrium $K_c$ and $K_p$ Solver \u2014 QuickForma",
-    "metaDescription": "Free online Chemical Equilibrium $K_c$ and $K_p$ Solver. Online client-side Chemical Equilibrium $K_c$ and $K_p$ Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Chemical Equilibrium K_c and Kₚ Solver \u2014 QuickForma",
+    "metaDescription": "Free online Chemical Equilibrium K_c and Kₚ Solver. Online client-side Chemical Equilibrium K_c and Kₚ Solver tool. Fast, private, client-side execution.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },

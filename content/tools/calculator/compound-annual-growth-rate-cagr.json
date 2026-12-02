@@ -1,0 +1,265 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "compound-annual-growth-rate-cagr",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_compound-annual-growth-rate-cagr",
+    "recordKey": "content/tools/calculator/compound-annual-growth-rate-cagr.json",
+    "generatedAt": "2026-11-30T15:03:14.301Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CompoundAnnualGrowthRateCagr.tsx",
+        "fingerprintSha256": "9b3cf0aede970c15e3187f3d9675e48a1839e47dac94c100c6e1034f4d5faae8",
+        "charCount": 3275,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "compound-annual-growth-rate-cagr",
+    "name": "Compound Annual Growth Rate CAGR Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_compound-annual-growth-rate-cagr",
+    "recordKey": "content/tools/calculator/compound-annual-growth-rate-cagr.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Compound annual growth rate (CAGR) of an investment or metric between a beginning and an ending value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "CAGR",
+      "compound annual growth rate",
+      "beginning value",
+      "ending value",
+      "holding period",
+      "annualized return",
+      "growth multiple",
+      "total growth"
+    ],
+    "summaryDirectAnswer": "Enter a beginning value, an ending value and the number of years, and the calculator returns the compound annual growth rate: the single yearly rate that would take the beginning value to the ending value. CAGR = (ending ÷ beginning)^(1 ÷ years) − 1. Growing 250,000 to 1,200,000 over 5 years is a CAGR of 36.85%.",
+    "seo": {
+      "title": "CAGR Calculator | Compound Annual Growth Rate",
+      "description": "Calculate compound annual growth rate (CAGR) from a beginning value, ending value and years, with total growth and growth multiple. Free.",
+      "keywords": [
+        "CAGR calculator",
+        "compound annual growth rate calculator",
+        "annualized return calculator",
+        "how to calculate CAGR",
+        "CAGR formula"
+      ],
+      "targetQueries": [
+        "how to calculate CAGR",
+        "CAGR formula",
+        "what is a good CAGR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Finance",
+      "bestFor": "Investors, founders and analysts comparing growth over different time periods",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "CAGR, total growth percentage, growth multiple"
+        },
+        {
+          "label": "Input",
+          "value": "Beginning value, ending value, number of years"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts a beginning value, an ending value and a time period into one smooth annual growth rate. It also reports the total growth and the growth multiple.",
+      "whoShouldUseIt": "Investors comparing funds, business owners tracking revenue or customers, analysts building reports, and students working on time-value-of-money problems.",
+      "whenToUseIt": "When growth was uneven from year to year but you want one comparable yearly figure, or when you need to compare two investments held for different lengths of time.",
+      "whyItIsUseful": "A simple average of yearly returns ignores compounding and overstates growth when returns swing. CAGR describes what steady yearly growth would have produced the same end result."
+    },
+    "keyFeatures": [
+      {
+        "title": "One comparable yearly rate",
+        "description": "Puts investments or metrics with different time spans on the same footing.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total growth and multiple",
+        "description": "See the overall percentage gain and how many times the starting value you ended with.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Works for any metric",
+        "description": "Use it for investments, revenue, users, savings or population.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the beginning value",
+          "instruction": "Type the value at the start of the period.",
+          "tip": "It must be greater than zero, because growth from zero has no rate."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the ending value",
+          "instruction": "Type the value at the end of the period.",
+          "tip": "Use the same measure for both values, for example both before fees or both after."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the number of years",
+          "instruction": "Type the length of the period in years. Decimals are fine, so 2.5 years works.",
+          "tip": "Count the years between the two dates, not the number of data points."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "CAGR is the yearly rate. Total growth and the growth multiple show the overall change.",
+          "tip": "Multiply the beginning value by (1 + CAGR) once per year to confirm you reach the ending value."
+        }
+      ]
+    },
+    "purposeAndUseCases": "CAGR smooths uneven growth into a single yearly rate. It is used to compare funds, to report business growth, to project forward at a historical rate, and to sanity-check claims such as \"our revenue grew 4.8 times in five years\".",
+    "calculationMethodology": "The growth multiple is ending value ÷ beginning value. CAGR is that multiple raised to the power of 1 ÷ years, minus 1. Total growth is the multiple minus 1. CAGR assumes growth compounds once a year and ignores the path between the two end points, including any deposits or withdrawals made along the way.",
+    "formula": {
+      "equationText": "CAGR = (Ending value ÷ Beginning value)^(1 ÷ Years) − 1",
+      "latexExpression": "\\text{CAGR} = \\left(\\frac{V_{end}}{V_{begin}}\\right)^{\\frac{1}{n}} - 1",
+      "variables": [
+        {
+          "symbol": "V_begin",
+          "name": "Beginning value",
+          "description": "Value at the start",
+          "unit": "currency or units"
+        },
+        {
+          "symbol": "V_end",
+          "name": "Ending value",
+          "description": "Value at the end",
+          "unit": "same as V_begin"
+        },
+        {
+          "symbol": "n",
+          "name": "Years",
+          "description": "Length of the period",
+          "unit": "years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Growing 250,000 to 1,200,000 in five years",
+      "scenarioDescription": "A small business had revenue of 250,000 five years ago and has 1,200,000 today. The owner wants the yearly growth rate.",
+      "inputs": [
+        {
+          "name": "beginningValue",
+          "label": "Beginning value",
+          "sampleValue": "250,000",
+          "unit": ""
+        },
+        {
+          "name": "endingValue",
+          "label": "Ending value",
+          "sampleValue": "1,200,000",
+          "unit": ""
+        },
+        {
+          "name": "years",
+          "label": "Years",
+          "sampleValue": "5",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Growth multiple",
+          "calculation": "1,200,000 ÷ 250,000",
+          "result": "4.80×"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Take the fifth root",
+          "calculation": "4.8^(1 ÷ 5)",
+          "result": "1.3685"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Subtract 1 and convert to a percentage",
+          "calculation": "(1.3685 − 1) × 100",
+          "result": "CAGR = 36.85%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total growth",
+          "calculation": "(4.8 − 1) × 100",
+          "result": "380%"
+        }
+      ],
+      "finalResult": {
+        "label": "Compound annual growth rate",
+        "value": "36.85% per year (total growth 380%, multiple 4.80×)"
+      },
+      "interpretation": "Revenue grew by about 36.85% each year on a compounding basis. The check: 250,000 × 1.3685 five times in a row returns 1,200,000. Total growth of 380% divided by five years would suggest 76% a year, which is why a simple average is the wrong measure for compounding growth."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Long-run broad stock market returns have historically been in the single digits to low double digits per year before inflation, while young businesses can show very high CAGR from a small base. A CAGR is only meaningful next to the time period and the starting size.",
+      "goodVsBadBenchmarks": "Compare CAGR with the alternatives available over the same period, such as inflation, a savings rate or an index fund. A CAGR below inflation means a loss of purchasing power.",
+      "actionableGuidance": "Do not project a very high historical CAGR far into the future: growth from a small base rarely continues. Use a more conservative rate when you plan."
+    },
+    "assumptionsAndLimitations": [
+      "CAGR smooths the path: it hides volatility, losses in individual years and the timing of deposits or withdrawals.",
+      "The beginning value must be positive and the period must be longer than zero.",
+      "It describes the past; it does not predict future returns.",
+      "It ignores fees, taxes and inflation unless you have already adjusted the values for them."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate CAGR?",
+        "directAnswer": "Divide the ending value by the beginning value, raise the result to the power of one divided by the number of years, and subtract 1. For 250,000 growing to 1,200,000 in 5 years: 4.8^(1/5) − 1 = 36.85%."
+      },
+      {
+        "question": "What is a good CAGR?",
+        "directAnswer": "It depends on what you compare it with and the risk taken. A useful test is whether it beats inflation and the return of a low-cost alternative over the same period."
+      },
+      {
+        "question": "What is the difference between CAGR and average annual return?",
+        "directAnswer": "The average annual return is the arithmetic mean of yearly returns and ignores compounding. CAGR is the constant yearly rate that gives the same end value, so it is lower than the arithmetic average whenever returns vary."
+      },
+      {
+        "question": "Can CAGR be negative?",
+        "directAnswer": "Yes. If the ending value is lower than the beginning value the CAGR is negative. It means the value shrank by that percentage per year on a compounding basis."
+      },
+      {
+        "question": "Does CAGR include deposits and withdrawals?",
+        "directAnswer": "No. It only uses the two end values. If money was added or withdrawn during the period, use a money-weighted measure such as IRR instead."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "Past growth does not guarantee future results."
+    ],
+    "relatedEntityIds": [
+      "roi-calculator",
+      "percentage-change-standalone-calculator",
+      "inflation-purchasing-power-calculator",
+      "real-estate-irr-calculator",
+      "retirement-nest-egg-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

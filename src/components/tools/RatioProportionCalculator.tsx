@@ -36,7 +36,7 @@ export const RatioProportionCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Ratio & Proportion Calculator</h2>
             <p className="text-xs text-slate-500">
-              Solve for missing ratio variable x in $A : B = C : X$ or simplify complex ratios into lowest integer terms.
+              Solve for missing ratio variable x in A : B = C : X or simplify complex ratios into lowest integer terms.
             </p>
           </div>
         </div>

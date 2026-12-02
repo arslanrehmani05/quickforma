@@ -1,0 +1,254 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "standard-deviation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_standard-deviation-calculator",
+    "recordKey": "content/tools/calculator/standard-deviation-calculator.json",
+    "generatedAt": "2026-11-30T14:54:52.750Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StandardDeviationCalculator.tsx",
+        "fingerprintSha256": "459eeeaf7d0619e6720705dd139a5b027fd48d18bfe6c4af93ec46c22e433d9e",
+        "charCount": 5276,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "standard-deviation-calculator",
+    "name": "Sample & Population Standard Deviation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_standard-deviation-calculator",
+    "recordKey": "content/tools/calculator/standard-deviation-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Sample and population standard deviation, variance, mean and range of a data set",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "standard deviation",
+      "sample standard deviation",
+      "population standard deviation",
+      "variance",
+      "mean",
+      "Bessel's correction",
+      "degrees of freedom",
+      "dispersion"
+    ],
+    "summaryDirectAnswer": "Paste your numbers and the calculator returns the sample standard deviation (s), the population standard deviation (σ), both variances, the mean, the median, the range and the count. Standard deviation measures how far values typically sit from the mean: s = √(Σ(x − x̄)² ÷ (n − 1)) for a sample, σ = √(Σ(x − μ)² ÷ n) for a whole population.",
+    "seo": {
+      "title": "Standard Deviation Calculator | Sample & Population",
+      "description": "Calculate sample and population standard deviation, variance, mean, median and range from any list of numbers. Free, runs in your browser.",
+      "keywords": [
+        "standard deviation calculator",
+        "sample standard deviation",
+        "population standard deviation",
+        "variance calculator",
+        "how to calculate standard deviation",
+        "mean and standard deviation"
+      ],
+      "targetQueries": [
+        "how do I calculate standard deviation",
+        "sample vs population standard deviation",
+        "standard deviation calculator with steps"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students, researchers, analysts and anyone summarizing how spread out a set of measurements is",
+      "privacy": "100% in your browser: the numbers you paste are never uploaded",
+      "timeRequired": "Under 10 seconds",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Sample and population standard deviation, variance, mean, median, range, count"
+        },
+        {
+          "label": "Input",
+          "value": "Numbers separated by commas, spaces or line breaks"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Reads a list of numbers and reports how much they vary. It computes the sample standard deviation (dividing by n − 1) and the population standard deviation (dividing by n) side by side, together with the variances, the mean, the median, the range and the number of values.",
+      "whoShouldUseIt": "Students checking homework, researchers summarizing a sample, quality engineers tracking process variation, and analysts who need a quick spread figure without opening a spreadsheet.",
+      "whenToUseIt": "Whenever you have a set of measurements and need a single number for their spread: test scores, response times, daily sales, lab readings or batch weights.",
+      "whyItIsUseful": "The mean alone hides how consistent the data is. Two sets can share a mean of 35 and still differ enormously in spread. Standard deviation puts that spread in the same units as the data, so it is easy to interpret."
+    },
+    "keyFeatures": [
+      {
+        "title": "Sample and population side by side",
+        "description": "See both versions at once, so you can pick the one that matches your data without recalculating.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Variance shown with each result",
+        "description": "The variance (the square of the standard deviation) appears next to each figure, since many formulas and exam questions ask for it.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Flexible input",
+        "description": "Separate values with commas, spaces or new lines. Paste a spreadsheet column directly.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private by design",
+        "description": "The calculation runs in your browser and nothing you paste is sent anywhere.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your numbers",
+          "instruction": "Type or paste the values into the box, separated by commas, spaces or line breaks.",
+          "tip": "A column copied from a spreadsheet works as is."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Decide: sample or population",
+          "instruction": "Use the sample figure (s) when your numbers are a subset of a larger group, and the population figure (σ) when they are every member of the group you care about.",
+          "tip": "If in doubt, use the sample standard deviation: it is the default in most statistics courses and software."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the results",
+          "instruction": "The mean and median show the center, the range shows the extremes, and the standard deviation shows the typical distance from the mean.",
+          "tip": "When the mean and median are far apart, the data is skewed and the standard deviation describes it less well."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the count",
+          "instruction": "Confirm that Count (n) matches the number of values you meant to include.",
+          "tip": "A pasted header or stray text can change the count, so check it before you rely on the result."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Standard deviation is the most common summary of spread. This calculator is for quickly summarizing a data set, checking hand calculations, comparing the consistency of two groups, and preparing the inputs for later steps such as z-scores, confidence intervals or control charts.",
+    "calculationMethodology": "First the mean x̄ is the sum of the values divided by n. Each value is compared with the mean: the deviation is x − x̄, and the deviations are squared so that negatives do not cancel. The squared deviations are added to give the sum of squares SS. The population variance is SS ÷ n and the sample variance is SS ÷ (n − 1). The standard deviation is the square root of the variance. Dividing by n − 1 (Bessel's correction) compensates for the fact that a sample tends to understate the spread of the group it came from.",
+    "formula": {
+      "equationText": "s = √( Σ(xᵢ − x̄)² ÷ (n − 1) )     σ = √( Σ(xᵢ − μ)² ÷ n )",
+      "latexExpression": "s = \\sqrt{\\frac{\\sum (x_i-\\bar{x})^2}{n-1}}, \\qquad \\sigma = \\sqrt{\\frac{\\sum (x_i-\\mu)^2}{n}}",
+      "variables": [
+        {
+          "symbol": "xᵢ",
+          "name": "Each value",
+          "description": "One number in the data set",
+          "unit": "same as the data"
+        },
+        {
+          "symbol": "x̄ or μ",
+          "name": "Mean",
+          "description": "Sum of the values divided by n",
+          "unit": "same as the data"
+        },
+        {
+          "symbol": "n",
+          "name": "Count",
+          "description": "How many values there are",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Eight measurements",
+      "scenarioDescription": "A lab records eight readings: 12, 18, 25, 31, 38, 42, 55 and 60. The team wants the typical spread, treating the readings as a sample.",
+      "inputs": [
+        {
+          "name": "values",
+          "label": "Numbers",
+          "sampleValue": "12, 18, 25, 31, 38, 42, 55, 60",
+          "unit": "readings"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Mean",
+          "calculation": "(12 + 18 + 25 + 31 + 38 + 42 + 55 + 60) ÷ 8 = 281 ÷ 8",
+          "result": "35.125"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Square each deviation from the mean",
+          "calculation": "for example (12 − 35.125)² = 534.77 and (60 − 35.125)² = 618.77; the eight squares are added",
+          "result": "Sum of squares = 2,016.875"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Variance",
+          "calculation": "Sample: 2,016.875 ÷ (8 − 1)    Population: 2,016.875 ÷ 8",
+          "result": "Sample 288.125; population 252.109"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Standard deviation",
+          "calculation": "√288.125 and √252.109",
+          "result": "Sample s = 16.974; population σ = 15.878"
+        }
+      ],
+      "finalResult": {
+        "label": "Spread of the readings",
+        "value": "Sample standard deviation 16.974 (variance 288.125); population standard deviation 15.878 (variance 252.109)"
+      },
+      "interpretation": "The readings have a mean of 35.125 and a median of 34.5, and a typical reading sits about 17.0 away from the mean. The range is 48. Because these readings are a sample of all the readings the lab could take, the sample figure (16.974) is the one to report. The population figure is smaller because it divides by 8 instead of 7."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no universal \"good\" standard deviation: it only means something relative to the mean and the units. A standard deviation of 16.97 is large against a mean of 35 and tiny against a mean of 35,000. Divide the standard deviation by the mean to get the coefficient of variation when you need to compare spreads across different scales.",
+      "goodVsBadBenchmarks": "For data that is roughly bell-shaped, about 68% of values fall within one standard deviation of the mean and about 95% within two. A value more than two or three standard deviations from the mean deserves a second look. Heavily skewed data does not follow those percentages.",
+      "actionableGuidance": "Report the standard deviation together with the mean and the number of observations, and say whether it is the sample or population figure. If a single extreme value is inflating the spread, check it for a data-entry error before deciding what to do with it."
+    },
+    "assumptionsAndLimitations": [
+      "The calculator treats every number you enter as a plain value: it does not weight values or handle missing entries.",
+      "Standard deviation describes spread around the mean. It is most informative for roughly symmetric data and less so for strongly skewed data or data with extreme outliers.",
+      "The sample figure assumes your numbers are a random sample from a larger group.",
+      "Results are shown rounded to a few decimal places; the underlying calculation uses full precision."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between sample and population standard deviation?",
+        "directAnswer": "The population standard deviation divides the sum of squared deviations by n and applies when your numbers are every member of the group. The sample standard deviation divides by n − 1 and applies when your numbers are only a subset. The n − 1 version corrects for samples tending to understate the true spread."
+      },
+      {
+        "question": "Which one should I use?",
+        "directAnswer": "Use the sample standard deviation unless you truly have the entire population. Most coursework, research and statistical software default to the sample version."
+      },
+      {
+        "question": "Why is the standard deviation always positive?",
+        "directAnswer": "It is the square root of the variance, which is a sum of squares. A standard deviation of zero means every value is identical; any variation makes it positive."
+      },
+      {
+        "question": "What is the relationship between variance and standard deviation?",
+        "directAnswer": "Variance is the standard deviation squared. Variance is in squared units (for example dollars squared), while standard deviation is in the original units, which is why it is easier to interpret."
+      },
+      {
+        "question": "How many numbers do I need?",
+        "directAnswer": "The sample standard deviation needs at least two values. With very few values the result is unreliable as an estimate of the group's spread, so interpret it cautiously."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational and general-purpose tool. For regulated, clinical or safety-critical analysis use validated statistical software and follow your field's standards.",
+      "Results are only as good as the numbers entered: check your data for typing errors and stray text."
+    ],
+    "relatedEntityIds": [
+      "variance-calculator",
+      "z-score-calculator",
+      "confidence-interval-calculator",
+      "average-calculator",
+      "descriptive-statistics-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

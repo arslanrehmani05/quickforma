@@ -35,7 +35,7 @@ export const ExponentLogarithmCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Exponent & Logarithm Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate base-10 log ($\log_{10}$), natural log ($\ln$), custom base log ($\log_b(x)$), and powers ($b^x$).
+              Calculate base-10 log (log₁₀), natural log (ln), custom base log (log_b(x)), and powers (bˣ).
             </p>
           </div>
         </div>
@@ -43,7 +43,7 @@ export const ExponentLogarithmCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
             <label htmlFor="exponent-logarithm-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Value $x$
+              Value x
             </label>
             <input id="exponent-logarithm-calculator-field-1"
               type="number"
@@ -55,7 +55,7 @@ export const ExponentLogarithmCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="exponent-logarithm-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Base $b$
+              Base b
             </label>
             <input id="exponent-logarithm-calculator-field-2"
               type="number"
@@ -76,19 +76,19 @@ export const ExponentLogarithmCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$\log_{10}(x)$</div>
+            <div className="text-xs text-indigo-200 mb-1">log₁₀(x)</div>
             <div className="text-2xl font-extrabold text-white font-mono">{calculation.log10}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Natural Log $\ln(x)$</div>
+            <div className="text-xs text-indigo-200 mb-1">Natural Log ln(x)</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{calculation.ln}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$\log_b(x)$</div>
+            <div className="text-xs text-indigo-200 mb-1">log_b(x)</div>
             <div className="text-2xl font-extrabold text-emerald-400 font-mono">{calculation.logBase}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Exponent $b^x$</div>
+            <div className="text-xs text-indigo-200 mb-1">Exponent bˣ</div>
             <div className="text-2xl font-extrabold text-amber-300 font-mono">{calculation.powerResult}</div>
           </div>
         </div>

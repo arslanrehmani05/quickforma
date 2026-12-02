@@ -28,7 +28,7 @@ export const QuadraticFormulaCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Quadratic Formula Calculator</h2>
             <p className="text-xs text-slate-500">
-              Solve quadratic equations $ax^2 + bx + c = 0$ for real & complex roots, discriminant, and parabola vertex.
+              Solve quadratic equations ax² + bx + c = 0 for real & complex roots, discriminant, and parabola vertex.
             </p>
           </div>
         </div>
@@ -36,7 +36,7 @@ export const QuadraticFormulaCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
             <label htmlFor="quadratic-formula-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Coefficient $a$ ($x^2$)
+              Coefficient a (x²)
             </label>
             <input id="quadratic-formula-calculator-field-1"
               type="number"
@@ -48,7 +48,7 @@ export const QuadraticFormulaCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="quadratic-formula-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Coefficient $b$ ($x$)
+              Coefficient b (x)
             </label>
             <input id="quadratic-formula-calculator-field-2"
               type="number"
@@ -60,7 +60,7 @@ export const QuadraticFormulaCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="quadratic-formula-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Constant $c$
+              Constant c
             </label>
             <input id="quadratic-formula-calculator-field-3"
               type="number"
@@ -81,15 +81,15 @@ export const QuadraticFormulaCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Root $x_1$</div>
+            <div className="text-xs text-indigo-200 mb-1">Root x₁</div>
             <div className="text-2xl font-extrabold text-white font-mono">{result.root1}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Root $x_2$</div>
+            <div className="text-xs text-indigo-200 mb-1">Root x₂</div>
             <div className="text-2xl font-extrabold text-indigo-300 font-mono">{result.root2}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Discriminant ($\Delta = b^2 - 4ac$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Discriminant (Δ = b² - 4ac)</div>
             <div className="text-2xl font-extrabold text-emerald-400 font-mono">{result.discriminant}</div>
           </div>
         </div>

@@ -36,7 +36,7 @@ export const MolesMolarityCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="moles-molarity-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Solute Mass ($m$ in grams)</label>
+            <label htmlFor="moles-molarity-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Solute Mass (m in grams)</label>
             <DraftInput id="moles-molarity-calculator-field-1"
               type="number"
               value={mass}
@@ -46,7 +46,7 @@ export const MolesMolarityCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="moles-molarity-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Molar Mass ($M$ in g/mol)</label>
+            <label htmlFor="moles-molarity-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Molar Mass (M in g/mol)</label>
             <DraftInput id="moles-molarity-calculator-field-2"
               type="number"
               min="0.01"
@@ -57,7 +57,7 @@ export const MolesMolarityCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="moles-molarity-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Solution Volume ($V$ in Liters)</label>
+            <label htmlFor="moles-molarity-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Solution Volume (V in Liters)</label>
             <DraftInput id="moles-molarity-calculator-field-3"
               type="number"
               min="0.001"
@@ -78,11 +78,11 @@ export const MolesMolarityCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Amount of Moles ($n$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Amount of Moles (n)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.moles} mol</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Molarity ($M$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Molarity (M)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.molarity} M (mol/L)</div>
           </div>
         </div>

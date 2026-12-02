@@ -61,7 +61,7 @@ export const HypothesisTestCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="hypothesis-test-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Hypothesized Mean ($\mu_0$)</label>
+            <label htmlFor="hypothesis-test-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Hypothesized Mean (μ₀)</label>
             <DraftInput id="hypothesis-test-calculator-field-2"
               type="number"
               value={hypothesizedMean}
@@ -71,7 +71,7 @@ export const HypothesisTestCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="hypothesis-test-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation ($s$)</label>
+            <label htmlFor="hypothesis-test-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Standard Deviation (s)</label>
             <DraftInput id="hypothesis-test-calculator-field-3"
               type="number"
               min="0.01"
@@ -82,7 +82,7 @@ export const HypothesisTestCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="hypothesis-test-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($n$)</label>
+            <label htmlFor="hypothesis-test-calculator-field-4" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size (n)</label>
             <DraftInput id="hypothesis-test-calculator-field-4"
               type="number"
               min="1"
@@ -103,11 +103,11 @@ export const HypothesisTestCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Test Statistic ($Z$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Test Statistic (Z)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.zStat}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$p$-value (Two-Tailed)</div>
+            <div className="text-xs text-indigo-200 mb-1">p-value (Two-Tailed)</div>
             <div className="text-3xl font-extrabold text-amber-300 font-mono">{result.pValue}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">

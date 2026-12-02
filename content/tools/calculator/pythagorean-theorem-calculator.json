@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pythagorean-theorem-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_pythagorean-theorem-calculator",
+    "recordKey": "content/tools/calculator/pythagorean-theorem-calculator.json",
+    "generatedAt": "2026-11-30T14:58:02.392Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PythagoreanTheoremCalculator.tsx",
+        "fingerprintSha256": "26f061eb273715a836802cf5f10d8d46eafe4a6705cfe68aa570a3f36c9f3c33",
+        "charCount": 4231,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/mathEngine.ts",
+        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
+        "charCount": 8171,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "pythagorean-theorem-calculator",
+    "name": "Pythagorean Theorem Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_pythagorean-theorem-calculator",
+    "recordKey": "content/tools/calculator/pythagorean-theorem-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Pythagorean theorem: hypotenuse, area and perimeter of a right triangle from its two legs",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Pythagorean theorem",
+      "hypotenuse",
+      "right triangle",
+      "legs",
+      "Pythagorean triple",
+      "perimeter",
+      "area of a triangle"
+    ],
+    "summaryDirectAnswer": "Enter the two legs of a right triangle (a and b) and the calculator returns the hypotenuse c, the area and the perimeter. The Pythagorean theorem says a² + b² = c², so c = √(a² + b²). With legs 3 and 4 the hypotenuse is 5, the area is 6 and the perimeter is 12.",
+    "seo": {
+      "title": "Pythagorean Theorem Calculator | Find the Hypotenuse",
+      "description": "Find the hypotenuse of a right triangle from its two legs, with the area and perimeter. Uses a² + b² = c². Free, runs in your browser.",
+      "keywords": [
+        "pythagorean theorem calculator",
+        "hypotenuse calculator",
+        "right triangle calculator",
+        "a squared plus b squared equals c squared",
+        "pythagorean triples"
+      ],
+      "targetQueries": [
+        "how to find the hypotenuse of a right triangle",
+        "pythagorean theorem calculator",
+        "a2 + b2 = c2 calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Geometry",
+      "bestFor": "Students, builders, DIYers and anyone who needs the diagonal or hypotenuse of a right angle",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "A few seconds",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Hypotenuse, triangle area and perimeter"
+        },
+        {
+          "label": "Input",
+          "value": "The two legs, a and b"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Takes the two shorter sides (legs) of a right triangle and solves for the hypotenuse, the side opposite the right angle. It also reports the triangle's area and perimeter.",
+      "whoShouldUseIt": "Geometry students, carpenters and tilers checking a square corner, designers working out screen or frame diagonals, and anyone solving a right-triangle problem.",
+      "whenToUseIt": "When you know two perpendicular lengths and need the straight-line distance between their ends: a ladder against a wall, the diagonal of a rectangle, a ramp, a TV screen.",
+      "whyItIsUseful": "It applies the theorem without manual squaring and square roots, and the area and perimeter come with the same entry."
+    },
+    "keyFeatures": [
+      {
+        "title": "Hypotenuse from the legs",
+        "description": "Solves c = √(a² + b²) instantly for any two positive leg lengths.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Area and perimeter included",
+        "description": "Triangle area (½ × a × b) and perimeter (a + b + c) are shown together.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Works in any unit",
+        "description": "Enter centimeters, inches, feet or meters; the results use the same unit.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Identify the legs",
+          "instruction": "The legs are the two sides that meet at the right angle. The hypotenuse is the longest side, opposite it.",
+          "tip": "If your triangle does not contain a right angle, use the law of cosines instead."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter both legs",
+          "instruction": "Type the length of leg a and leg b, in the same unit.",
+          "tip": "The order does not matter: a and b can be swapped."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the solution",
+          "instruction": "The solved side c is the hypotenuse. The area and perimeter appear alongside it.",
+          "tip": "The hypotenuse is always longer than either leg. If it is not, recheck your entries."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Apply it",
+          "instruction": "Use c as the diagonal, slope length or straight-line distance in your project.",
+          "tip": "For building work, add allowance for material thickness and cuts."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The theorem links the three sides of every right triangle. It is used to check that a corner is square (the 3-4-5 method), to find a diagonal, to compute distances on a grid, and as a building block in trigonometry and coordinate geometry.",
+    "calculationMethodology": "The hypotenuse is c = √(a² + b²). The area of a right triangle is half the product of the legs: ½ × a × b. The perimeter is a + b + c. Inputs must be positive numbers in the same unit.",
+    "formula": {
+      "equationText": "a² + b² = c²     c = √(a² + b²)",
+      "latexExpression": "c = \\sqrt{a^2 + b^2}, \\quad A = \\tfrac{1}{2}ab, \\quad P = a + b + c",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": "Legs",
+          "description": "The two sides that form the right angle",
+          "unit": "length"
+        },
+        {
+          "symbol": "c",
+          "name": "Hypotenuse",
+          "description": "The side opposite the right angle",
+          "unit": "length"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "The 3-4-5 triangle",
+      "scenarioDescription": "A carpenter marks 3 feet along one wall and 4 feet along the other from the corner and wants the diagonal that confirms the corner is square.",
+      "inputs": [
+        {
+          "name": "legA",
+          "label": "Leg a",
+          "sampleValue": "3",
+          "unit": "ft"
+        },
+        {
+          "name": "legB",
+          "label": "Leg b",
+          "sampleValue": "4",
+          "unit": "ft"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Square the legs",
+          "calculation": "3² + 4² = 9 + 16",
+          "result": "25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Take the square root",
+          "calculation": "√25",
+          "result": "c = 5 ft"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Area",
+          "calculation": "½ × 3 × 4",
+          "result": "6 sq ft"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Perimeter",
+          "calculation": "3 + 4 + 5",
+          "result": "12 ft"
+        }
+      ],
+      "finalResult": {
+        "label": "Hypotenuse",
+        "value": "c = 5 (area 6, perimeter 12)"
+      },
+      "interpretation": "If the diagonal between the two marks measures exactly 5 feet, the corner is a true right angle. 3, 4, 5 is the best-known Pythagorean triple; another is 5, 12, 13, where the legs 5 and 12 give a hypotenuse of exactly 13."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The result is a length in the same unit as your inputs. A set of whole numbers that satisfies a² + b² = c² is called a Pythagorean triple, for example 3-4-5, 5-12-13 and 8-15-17.",
+      "goodVsBadBenchmarks": "A hypotenuse that equals or is shorter than one of the legs means an input is wrong. In construction, a diagonal that differs from the calculated value shows that the corner is not square.",
+      "actionableGuidance": "Measure carefully in a single unit, enter both legs, and compare the calculated diagonal with the one you measure. For long distances, small measuring errors grow, so measure to the same point each time."
+    },
+    "assumptionsAndLimitations": [
+      "The triangle must contain a right angle (90 degrees); the theorem does not apply to other triangles.",
+      "Both legs must be positive numbers in the same unit.",
+      "This tool solves for the hypotenuse from the two legs; it does not solve for a missing leg."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Pythagorean theorem?",
+        "directAnswer": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c². It lets you find one side when you know the other two."
+      },
+      {
+        "question": "How do I find the hypotenuse?",
+        "directAnswer": "Square both legs, add them, and take the square root. For legs 3 and 4: 9 + 16 = 25, and √25 = 5."
+      },
+      {
+        "question": "Does the theorem work for any triangle?",
+        "directAnswer": "No, only for triangles with a 90-degree angle. For other triangles, use the law of cosines, which reduces to the Pythagorean theorem when the angle is 90 degrees."
+      },
+      {
+        "question": "What is a Pythagorean triple?",
+        "directAnswer": "Three whole numbers a, b, c with a² + b² = c². The smallest is 3, 4, 5. Multiples such as 6, 8, 10 also work."
+      },
+      {
+        "question": "How do I use it to check a square corner?",
+        "directAnswer": "Measure 3 units along one edge and 4 units along the other from the corner. If the distance between those two points is exactly 5 units, the corner is a right angle."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "For construction and engineering work, check dimensions on site and follow the applicable standards.",
+      "Results are rounded for display."
+    ],
+    "relatedEntityIds": [
+      "triangle-area-solver",
+      "law-of-sines-cosines-calculator",
+      "trigonometry-calculator",
+      "circle-calculator",
+      "distance-midpoint-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

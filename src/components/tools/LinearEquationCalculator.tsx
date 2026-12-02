@@ -28,7 +28,7 @@ export const LinearEquationCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Linear Equation Solver</h2>
             <p className="text-xs text-slate-500">
-              Solve 1-variable linear equations of the form $ax + b = c$ for $x$.
+              Solve 1-variable linear equations of the form ax + b = c for x.
             </p>
           </div>
         </div>
@@ -36,7 +36,7 @@ export const LinearEquationCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
             <label htmlFor="linear-equation-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Coefficient $a$
+              Coefficient a
             </label>
             <input id="linear-equation-calculator-field-1"
               type="number"
@@ -48,7 +48,7 @@ export const LinearEquationCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="linear-equation-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Constant $b$
+              Constant b
             </label>
             <input id="linear-equation-calculator-field-2"
               type="number"
@@ -60,7 +60,7 @@ export const LinearEquationCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="linear-equation-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Constant $c$
+              Constant c
             </label>
             <input id="linear-equation-calculator-field-3"
               type="number"
@@ -80,7 +80,7 @@ export const LinearEquationCalculator: React.FC = () => {
         </div>
 
         <div className="text-center">
-          <div className="text-xs text-indigo-200 mb-1">Solved Variable $x$</div>
+          <div className="text-xs text-indigo-200 mb-1">Solved Variable x</div>
           <div className="text-4xl font-extrabold text-white font-mono">
             {calculation.error ? calculation.error : `x = ${calculation.x}`}
           </div>

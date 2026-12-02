@@ -35,7 +35,7 @@ export const KinematicsMotionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="kinematics-motion-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Initial Velocity ($u$ in m/s)</label>
+            <label htmlFor="kinematics-motion-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Initial Velocity (u in m/s)</label>
             <input id="kinematics-motion-calculator-field-1"
               type="number"
               value={initVel}
@@ -55,7 +55,7 @@ export const KinematicsMotionCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="kinematics-motion-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Elapsed Time ($t$ in s)</label>
+            <label htmlFor="kinematics-motion-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Elapsed Time (t in s)</label>
             <input id="kinematics-motion-calculator-field-3"
               type="number"
               min="0"
@@ -76,11 +76,11 @@ export const KinematicsMotionCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Final Velocity ($v$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Final Velocity (v)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.v} m/s</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Displacement ($s$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Displacement (s)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.s} m</div>
           </div>
         </div>

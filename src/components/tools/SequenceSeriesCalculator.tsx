@@ -46,7 +46,7 @@ export const SequenceSeriesCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Sequence & Series Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate $n$-th terms and sum of terms for Arithmetic and Geometric sequences.
+              Calculate n-th terms and sum of terms for Arithmetic and Geometric sequences.
             </p>
           </div>
         </div>
@@ -70,7 +70,7 @@ export const SequenceSeriesCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
             <label htmlFor="sequence-series-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              First Term ($a_1$)
+              First Term (a₁)
             </label>
             <input id="sequence-series-calculator-field-1"
               type="number"
@@ -94,7 +94,7 @@ export const SequenceSeriesCalculator: React.FC = () => {
 
           <div>
             <label htmlFor="sequence-series-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">
-              Number of Terms ($n$)
+              Number of Terms (n)
             </label>
             <input id="sequence-series-calculator-field-3"
               type="number"
@@ -116,11 +116,11 @@ export const SequenceSeriesCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$n$-th Term ($a_n$)</div>
+            <div className="text-xs text-indigo-200 mb-1">n-th Term (aₙ)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{calculation.nthTerm}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Sum of $n$ Terms ($S_n$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Sum of n Terms (Sₙ)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{calculation.sum}</div>
           </div>
         </div>

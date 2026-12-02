@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "hourly-to-salary-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_hourly-to-salary-calculator",
+    "recordKey": "content/tools/calculator/hourly-to-salary-calculator.json",
+    "generatedAt": "2026-11-30T15:03:14.309Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HourlyToSalaryCalculator.tsx",
+        "fingerprintSha256": "81dc028ce6ce8136da34ad6c9f6f5bda4997391ff714b0e3afdb9496546c7ad0",
+        "charCount": 3471,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "hourly-to-salary-calculator",
+    "name": "Hourly Wage to Equivalent Annual Salary Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_hourly-to-salary-calculator",
+    "recordKey": "content/tools/calculator/hourly-to-salary-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:wages-salary",
+    "pillar": "hr",
+    "primaryTopic": "Converting an hourly wage to annual, monthly, biweekly and daily pay before tax",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "hourly wage",
+      "annual salary",
+      "gross pay",
+      "hours per week",
+      "weeks per year",
+      "biweekly pay",
+      "paid time off"
+    ],
+    "summaryDirectAnswer": "Enter an hourly rate, the hours you work each week and the weeks you are paid per year, and the calculator returns gross annual, monthly, biweekly and daily pay. Annual pay = hourly rate × hours per week × weeks per year. At 38.50 an hour, 40 hours a week for 52 weeks is 80,080 a year, or about 6,673 a month before tax.",
+    "seo": {
+      "title": "Hourly to Salary Calculator | Annual & Monthly Pay",
+      "description": "Convert an hourly wage to annual, monthly, biweekly and daily pay before tax from your hours per week and weeks per year. Free.",
+      "keywords": [
+        "hourly to salary calculator",
+        "hourly wage to annual salary",
+        "hourly to yearly",
+        "how to convert hourly to salary",
+        "hourly to monthly"
+      ],
+      "targetQueries": [
+        "how to convert hourly pay to annual salary",
+        "hourly rate to yearly salary",
+        "what is 38 an hour annually"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Income",
+      "bestFor": "Job seekers and employees comparing an hourly offer with a salary",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Annual, monthly, biweekly and daily gross pay"
+        },
+        {
+          "label": "Input",
+          "value": "Hourly rate, hours per week, weeks per year"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies your hourly rate by the hours you work in a year and shows the result per year, per month, per two weeks and per day.",
+      "whoShouldUseIt": "People comparing an hourly job with a salaried offer, workers planning a budget, and freelancers or contractors setting a rate.",
+      "whenToUseIt": "When you need a salary-equivalent figure for a loan application, a budget, or to compare job offers.",
+      "whyItIsUseful": "Hourly and salary numbers are hard to compare by eye. Conversion shows the real yearly value and lets you adjust the weeks worked for unpaid time off or extra holiday."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four pay periods at once",
+        "description": "Annual, monthly, biweekly and daily pay shown together.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Adjustable hours and weeks",
+        "description": "Change hours per week and weeks per year to match part-time work or unpaid leave.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Gross before tax",
+        "description": "Figures are before tax and deductions, which is how offers are quoted.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the hourly rate",
+          "instruction": "Type your pay per hour before tax.",
+          "tip": "Use the base rate; add overtime or bonuses separately."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter hours per week",
+          "instruction": "Type the hours you normally work in a week.",
+          "tip": "Use 40 for a standard full-time week."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter weeks per year",
+          "instruction": "Use 52 if you are paid every week of the year, or fewer if you take unpaid time off.",
+          "tip": "Paid holidays and paid leave count as paid weeks."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the pay periods",
+          "instruction": "Compare the annual figure with a salary offer, and use the monthly or biweekly figure for budgeting.",
+          "tip": "These are gross figures. Take-home pay is lower after tax and deductions."
+        }
+      ]
+    },
+    "purposeAndUseCases": "The conversion answers \"what is this hourly rate worth as a yearly salary?\" It supports comparing offers, applying for rentals or loans that ask for annual income, and budgeting from an hourly paycheck.",
+    "calculationMethodology": "Annual pay = hourly rate × hours per week × weeks per year. Monthly pay is annual pay ÷ 12. Biweekly pay is annual pay ÷ 26. Daily pay is the hourly rate × hours in a workday, calculated on an 8-hour day. Everything is before tax and deductions, and overtime premiums are not included.",
+    "formula": {
+      "equationText": "Annual = Rate × Hours per week × Weeks per year     Monthly = Annual ÷ 12",
+      "latexExpression": "\\text{Annual} = r \\times h \\times w, \\qquad \\text{Monthly} = \\frac{\\text{Annual}}{12}",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Hourly rate",
+          "description": "Pay per hour",
+          "unit": "currency per hour"
+        },
+        {
+          "symbol": "h",
+          "name": "Hours per week",
+          "description": "Hours worked weekly",
+          "unit": "hours"
+        },
+        {
+          "symbol": "w",
+          "name": "Weeks per year",
+          "description": "Paid weeks in the year",
+          "unit": "weeks"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 38.50 an hour full-time job",
+      "scenarioDescription": "An offer pays 38.50 an hour for 40 hours a week, 52 paid weeks a year.",
+      "inputs": [
+        {
+          "name": "hourlyRate",
+          "label": "Hourly rate",
+          "sampleValue": "38.50",
+          "unit": "per hour"
+        },
+        {
+          "name": "hoursPerWeek",
+          "label": "Hours per week",
+          "sampleValue": "40",
+          "unit": "hours"
+        },
+        {
+          "name": "weeksPerYear",
+          "label": "Weeks per year",
+          "sampleValue": "52",
+          "unit": "weeks"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Weekly pay",
+          "calculation": "38.50 × 40",
+          "result": "1,540"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual pay",
+          "calculation": "1,540 × 52",
+          "result": "80,080"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Monthly and biweekly",
+          "calculation": "80,080 ÷ 12 and 80,080 ÷ 26",
+          "result": "6,673.33 per month; 3,080 per two weeks"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Daily",
+          "calculation": "38.50 × 8",
+          "result": "308 per day"
+        }
+      ],
+      "finalResult": {
+        "label": "Gross annual pay",
+        "value": "80,080 a year (6,673.33 a month, 3,080 biweekly, 308 a day)"
+      },
+      "interpretation": "The hourly offer is equivalent to a salary of 80,080 before tax. If the worker takes two unpaid weeks off, set weeks per year to 50 and the annual pay drops to 77,000, a difference of 3,080."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A full-time year is commonly 2,080 hours (40 hours × 52 weeks). Wages vary widely by location and occupation, so compare the result with local pay data for your role.",
+      "goodVsBadBenchmarks": "When comparing an hourly job with a salaried one, include benefits, paid leave and bonuses. A salary that looks lower can be worth more once those are counted.",
+      "actionableGuidance": "Use the gross figure to compare offers and the net (after-tax) figure to budget. A paycheck calculator or tax estimator can turn gross pay into take-home pay."
+    },
+    "assumptionsAndLimitations": [
+      "Figures are gross, before income tax, social contributions and deductions.",
+      "Overtime premiums, bonuses and tips are not included.",
+      "It assumes the same hours every paid week.",
+      "Daily pay uses an 8-hour day."
+    ],
+    "faqs": [
+      {
+        "question": "How do I convert hourly pay to an annual salary?",
+        "directAnswer": "Multiply the hourly rate by hours per week and by weeks per year. For 38.50 an hour, 40 hours, 52 weeks: 38.50 × 40 × 52 = 80,080."
+      },
+      {
+        "question": "How many working hours are in a year?",
+        "directAnswer": "A standard full-time year is 2,080 hours: 40 hours a week for 52 weeks. Fewer paid weeks or hours reduces the total."
+      },
+      {
+        "question": "Is the result before or after tax?",
+        "directAnswer": "Before tax. These are gross figures. Your take-home pay is lower after income tax and deductions."
+      },
+      {
+        "question": "How do I account for unpaid time off?",
+        "directAnswer": "Reduce the weeks per year to the number of paid weeks. Taking two unpaid weeks means entering 50 instead of 52."
+      },
+      {
+        "question": "How do I convert a salary to an hourly rate?",
+        "directAnswer": "Divide the annual salary by the hours worked in the year. For 80,080 and 2,080 hours: 80,080 ÷ 2,080 = 38.50 an hour."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not tax or employment advice. Actual pay depends on your contract, local laws, taxes and deductions."
+    ],
+    "relatedEntityIds": [
+      "salary-hourly-converter",
+      "glassdoor-salary-benchmark-calculator",
+      "budget-50-30-20-calculator",
+      "debt-to-income-dti-ratio-calculator",
+      "personal-cash-flow-savings-rate"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

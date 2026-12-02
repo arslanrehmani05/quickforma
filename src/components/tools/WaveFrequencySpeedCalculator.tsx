@@ -28,14 +28,14 @@ export const WaveFrequencySpeedCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Wave, Frequency & Light Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate wave speed ($v = f \lambda$), period ($T = 1/f$), and photon energy ($E = hf$).
+              Calculate wave speed (v = fλ), period (T = 1/f), and photon energy (E = hf).
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="wave-frequency-speed-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Frequency ($f$ in Hz)</label>
+            <label htmlFor="wave-frequency-speed-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Frequency (f in Hz)</label>
             <input id="wave-frequency-speed-calculator-field-1"
               type="number"
               value={frequency}
@@ -45,7 +45,7 @@ export const WaveFrequencySpeedCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="wave-frequency-speed-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Wavelength ($\lambda$ in meters)</label>
+            <label htmlFor="wave-frequency-speed-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Wavelength (λ in meters)</label>
             <input id="wave-frequency-speed-calculator-field-2"
               type="number"
               value={wavelength}
@@ -65,15 +65,15 @@ export const WaveFrequencySpeedCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Wave Speed ($v = f\lambda$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Wave Speed (v = fλ)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.speed} m/s</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Period ($T = 1/f$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Period (T = 1/f)</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.period} s</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Photon Energy ($E = hf$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Photon Energy (E = hf)</div>
             <div className="text-lg font-bold text-emerald-400 font-mono mt-1">{result.photonEnergy_J.toExponential(3)} J</div>
           </div>
         </div>

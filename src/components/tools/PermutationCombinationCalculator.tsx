@@ -41,7 +41,7 @@ export const PermutationCombinationCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="permutation-combination-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Objects ($n$)</label>
+            <label htmlFor="permutation-combination-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Total Objects (n)</label>
             <input id="permutation-combination-calculator-field-1"
               type="number"
               min="0"
@@ -52,7 +52,7 @@ export const PermutationCombinationCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="permutation-combination-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size ($r$)</label>
+            <label htmlFor="permutation-combination-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Sample Size (r)</label>
             <input id="permutation-combination-calculator-field-2"
               type="number"
               min="0"
@@ -74,17 +74,17 @@ export const PermutationCombinationCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Permutations ($nPr$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Permutations (nPr)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.nPr}</div>
             <div className="text-xs text-indigo-300 mt-1">Order Matters</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Combinations ($nCr$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Combinations (nCr)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.nCr}</div>
             <div className="text-xs text-indigo-300 mt-1">Order Does Not Matter</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Factorial ($n!$)</div>
+            <div className="text-xs text-indigo-200 mb-1">Factorial (n!)</div>
             <div className="text-3xl font-extrabold text-amber-300 font-mono">{result.nFact}</div>
             <div className="text-xs text-indigo-300 mt-1">{valN}!</div>
           </div>

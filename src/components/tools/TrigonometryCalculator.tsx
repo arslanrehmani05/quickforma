@@ -33,14 +33,14 @@ export const TrigonometryCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Trigonometry Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate sine ($\sin\theta$), cosine ($\cos\theta$), and tangent ($\tan\theta$) in degrees or radians.
+              Calculate sine (sinθ), cosine (cosθ), and tangent (tanθ) in degrees or radians.
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
           <div>
-            <label htmlFor="trigonometry-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Angle ($\theta$)</label>
+            <label htmlFor="trigonometry-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Angle (θ)</label>
             <input id="trigonometry-calculator-field-1"
               type="number"
               value={angle}
@@ -78,15 +78,15 @@ export const TrigonometryCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$\sin(\theta)$</div>
+            <div className="text-xs text-indigo-200 mb-1">sin(θ)</div>
             <div className="text-3xl font-extrabold text-white font-mono">{calculation.sin}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$\cos(\theta)$</div>
+            <div className="text-xs text-indigo-200 mb-1">cos(θ)</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{calculation.cos}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">$\tan(\theta)$</div>
+            <div className="text-xs text-indigo-200 mb-1">tan(θ)</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{calculation.tan}</div>
           </div>
         </div>

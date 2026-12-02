@@ -29,14 +29,14 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
           <div>
             <h2 className="text-xl font-bold text-slate-900">Binomial Distribution Calculator</h2>
             <p className="text-xs text-slate-500">
-              Calculate exact probability $P(X = k)$, at least $P(X \ge k)$, and at most $P(X \le k)$ for Binomial distributions.
+              Calculate exact probability P(X = k), at least P(X ≥ k), and at most P(X ≤ k) for Binomial distributions.
             </p>
           </div>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
           <div>
-            <label htmlFor="probability-distributions-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Number of Trials ($n$)</label>
+            <label htmlFor="probability-distributions-calculator-field-1" className="block text-xs font-semibold text-slate-700 mb-1.5">Number of Trials (n)</label>
             <input id="probability-distributions-calculator-field-1"
               type="number"
               min="1"
@@ -47,7 +47,7 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="probability-distributions-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Successes ($k$)</label>
+            <label htmlFor="probability-distributions-calculator-field-2" className="block text-xs font-semibold text-slate-700 mb-1.5">Successes (k)</label>
             <input id="probability-distributions-calculator-field-2"
               type="number"
               min="0"
@@ -59,7 +59,7 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
           </div>
 
           <div>
-            <label htmlFor="probability-distributions-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Success ($p$)</label>
+            <label htmlFor="probability-distributions-calculator-field-3" className="block text-xs font-semibold text-slate-700 mb-1.5">Probability of Success (p)</label>
             <input id="probability-distributions-calculator-field-3"
               type="number"
               step="0.05"
@@ -82,15 +82,15 @@ export const ProbabilityDistributionsCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">Exact $P(X = {successesK})$</div>
+            <div className="text-xs text-indigo-200 mb-1">Exact P(X = {successesK})</div>
             <div className="text-3xl font-extrabold text-white font-mono">{result.probExact}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">At Least $P(X \ge {successesK})$</div>
+            <div className="text-xs text-indigo-200 mb-1">At Least P(X ≥ {successesK})</div>
             <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.probAtLeast}</div>
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
-            <div className="text-xs text-indigo-200 mb-1">At Most $P(X \le {successesK})$</div>
+            <div className="text-xs text-indigo-200 mb-1">At Most P(X ≤ {successesK})</div>
             <div className="text-3xl font-extrabold text-indigo-300 font-mono">{result.probAtMost}</div>
           </div>
         </div>

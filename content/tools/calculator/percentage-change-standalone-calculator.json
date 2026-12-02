@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "percentage-change-standalone-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_percentage-change-standalone-calculator",
+    "recordKey": "content/tools/calculator/percentage-change-standalone-calculator.json",
+    "generatedAt": "2026-11-30T14:58:02.387Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PercentageChangeStandaloneCalculator.tsx",
+        "fingerprintSha256": "c6b060c57107050ca4033858e3689bb49af2f75d926076b8e85c2f5da1198a2b",
+        "charCount": 5107,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "percentage-change-standalone-calculator",
+    "name": "Percentage Change & Percentage Difference Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_percentage-change-standalone-calculator",
+    "recordKey": "content/tools/calculator/percentage-change-standalone-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Percentage change (increase or decrease), absolute change, relative difference and growth multiplier between two values",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "percentage change",
+      "percent increase",
+      "percent decrease",
+      "percentage difference",
+      "absolute change",
+      "growth factor",
+      "baseline value"
+    ],
+    "summaryDirectAnswer": "Enter a starting value and a new value to get the percentage change, the absolute change, the relative percentage difference and the growth multiplier. Percentage change = (new − old) ÷ old × 100. Going from 120 to 180 is a 50% increase: (180 − 120) ÷ 120 = 0.5.",
+    "seo": {
+      "title": "Percentage Change Calculator | Increase & Decrease",
+      "description": "Calculate percentage increase or decrease between two numbers, plus absolute change and percentage difference. Free, runs in your browser.",
+      "keywords": [
+        "percentage change calculator",
+        "percent increase calculator",
+        "percent decrease calculator",
+        "percentage difference",
+        "how to calculate percent change"
+      ],
+      "targetQueries": [
+        "how to calculate percentage increase",
+        "percent change formula",
+        "percentage change vs percentage difference"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Math",
+      "bestFor": "Comparing prices, salaries, grades, sales, traffic or any before-and-after pair of numbers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "A few seconds",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Percentage change, absolute change, relative difference, growth multiplier"
+        },
+        {
+          "label": "Input",
+          "value": "A starting value and a final value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares two numbers and reports how much the second differs from the first as a percentage (with a plus or minus sign), as an absolute amount, as a relative difference and as a growth multiplier.",
+      "whoShouldUseIt": "Shoppers comparing prices, employees comparing salaries, analysts tracking sales or traffic, and students solving percentage problems.",
+      "whenToUseIt": "When you have a before and an after: last year and this year, the old price and the sale price, the first score and the retake.",
+      "whyItIsUseful": "Percent change puts differences on a common scale, so a rise of 60 on a base of 120 can be compared with a rise of 60 on a base of 6,000. It also guards against a common mistake: the same absolute change is a different percentage depending on which value you start from."
+    },
+    "keyFeatures": [
+      {
+        "title": "Increase or decrease, signed",
+        "description": "The result carries a plus or minus sign so the direction is clear.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Four views of the same change",
+        "description": "Percentage change, absolute change, relative difference and growth multiplier are shown together.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Zero-base protection",
+        "description": "A starting value of zero cannot produce a percentage change, and the calculator handles that case instead of showing a meaningless number.",
+        "iconName": "Shield"
+      },
+      {
+        "title": "Private",
+        "description": "The numbers stay in your browser.",
+        "iconName": "FileText"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the starting value",
+          "instruction": "Type the original value (V₁), the number you are comparing from.",
+          "tip": "The starting value is the baseline: percentage change is always measured relative to it."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the final value",
+          "instruction": "Type the new value (V₂).",
+          "tip": "Swapping the two values changes the result: a rise from 120 to 180 is +50%, but a fall from 180 to 120 is −33.33%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the change",
+          "instruction": "The headline figure is the percentage change with its sign. Below it you see the absolute variance (V₂ − V₁), the relative difference and the growth multiplier (V₂ ÷ V₁).",
+          "tip": "A multiplier above 1 means growth and below 1 means decline."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Choose the right measure",
+          "instruction": "Use percentage change when one value is clearly the \"before\". Use the relative difference when neither value is the reference.",
+          "tip": "Relative difference divides by the average of the two values, so it is the same in either direction."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Percentage change answers \"by how much did it rise or fall, relative to where it started?\" It is used for prices, wages, inflation, grades, sales and web traffic, and for checking discounts and mark-ups.",
+    "calculationMethodology": "Percentage change = (V₂ − V₁) ÷ V₁ × 100, using the starting value V₁ as the base. The absolute variance is V₂ − V₁. The growth multiplier is V₂ ÷ V₁. The relative percentage difference is |V₂ − V₁| ÷ ((V₁ + V₂) ÷ 2) × 100, which treats the two values symmetrically. If V₁ is zero a percentage change is not defined, so the calculator flags it.",
+    "formula": {
+      "equationText": "Percentage change = (V₂ − V₁) ÷ |V₁| × 100     Relative difference = |V₂ − V₁| ÷ ((V₁ + V₂) ÷ 2) × 100",
+      "latexExpression": "\\%\\Delta = \\frac{V_2 - V_1}{|V_1|} \\times 100, \\qquad \\text{relative difference} = \\frac{|V_2 - V_1|}{(V_1 + V_2)/2} \\times 100",
+      "variables": [
+        {
+          "symbol": "V₁",
+          "name": "Starting value",
+          "description": "The baseline the change is measured from",
+          "unit": "any"
+        },
+        {
+          "symbol": "V₂",
+          "name": "Final value",
+          "description": "The new value",
+          "unit": "same as V₁"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A price that rises from 120 to 180",
+      "scenarioDescription": "A product costs 120 last year and 180 this year.",
+      "inputs": [
+        {
+          "name": "initialValue",
+          "label": "Initial Baseline Value (V₁)",
+          "sampleValue": "120",
+          "unit": ""
+        },
+        {
+          "name": "finalValue",
+          "label": "Final New Value (V₂)",
+          "sampleValue": "180",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Absolute change",
+          "calculation": "180 − 120",
+          "result": "+60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by the starting value",
+          "calculation": "60 ÷ 120",
+          "result": "0.5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Convert to a percentage",
+          "calculation": "0.5 × 100",
+          "result": "+50.00%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Growth multiplier and relative difference",
+          "calculation": "180 ÷ 120 = 1.5; 60 ÷ ((120 + 180) ÷ 2) = 60 ÷ 150",
+          "result": "Multiplier 1.500×; relative difference 40.00%"
+        }
+      ],
+      "finalResult": {
+        "label": "Percentage change",
+        "value": "+50.00% (absolute change +60, multiplier 1.500×, relative difference 40.00%)"
+      },
+      "interpretation": "The price rose by half of its starting value. Note the asymmetry: if the price later falls from 180 back to 120, the change is −33.33%, not −50%, because the percentage is now measured against the larger starting value of 180."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no standard range: the meaning of a percentage change depends on the context. A 50% rise in a price is large, a 50% rise in a tiny number of daily visitors may be noise. Always look at the absolute values behind the percentage.",
+      "goodVsBadBenchmarks": "Percentage changes cannot be added or averaged directly across periods. A 50% rise followed by a 50% fall leaves you at 75% of where you started (1.5 × 0.5 = 0.75). Use the growth multiplier to combine changes.",
+      "actionableGuidance": "When you report a change, give the starting value, the final value and the percentage, so readers can check it. When neither number is the baseline, report the relative difference or the absolute change instead."
+    },
+    "assumptionsAndLimitations": [
+      "Percentage change is measured against the starting value; a starting value of zero has no percentage change.",
+      "The relative difference uses the average of the two values as its base and is always positive.",
+      "Negative starting values are mathematically possible but hard to interpret; treat results for them with care."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate percentage increase?",
+        "directAnswer": "Subtract the old value from the new value, divide by the old value, and multiply by 100. From 120 to 180: (180 − 120) ÷ 120 × 100 = 50%."
+      },
+      {
+        "question": "What is the difference between percentage change and percentage difference?",
+        "directAnswer": "Percentage change measures from a baseline (the old value) and has a direction. Percentage difference compares two values symmetrically by dividing by their average, so it is the same whichever value you list first."
+      },
+      {
+        "question": "Why is a 50% increase followed by a 50% decrease not back to the start?",
+        "directAnswer": "Because the second percentage is measured against a bigger number. Starting at 100, +50% gives 150 and −50% of 150 gives 75."
+      },
+      {
+        "question": "Can a percentage change be more than 100%?",
+        "directAnswer": "Yes. A value that doubles has increased by 100%, and a value that triples has increased by 200%. A decrease can never exceed 100% for positive numbers, since the value cannot go below zero."
+      },
+      {
+        "question": "What if the starting value is zero?",
+        "directAnswer": "A percentage change from zero is undefined because you cannot divide by zero. The calculator flags this so you do not read a meaningless number."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General-purpose arithmetic tool. Verify important figures before using them in contracts, pricing or reports.",
+      "Results are shown rounded to two decimal places."
+    ],
+    "relatedEntityIds": [
+      "average-calculator",
+      "compound-annual-growth-rate-cagr",
+      "inflation-purchasing-power-calculator",
+      "ratio-proportion-calculator",
+      "test-score-percentage-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "probability-distributions-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_probability-distributions-calculator",
+    "recordKey": "content/tools/calculator/probability-distributions-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.845Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ProbabilityDistributionsCalculator.tsx",
+        "fingerprintSha256": "150aef2bada618b660537b6f136da30d61c6f45bf2aad2cc5c49e2b5538bd12a",
+        "charCount": 5013,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/statisticsEngine.ts",
+        "fingerprintSha256": "01c626fdbb553eca7ca4fa9ef7ad9a705668a5354f58102bd1afebea73435b1e",
+        "charCount": 6376,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "probability-distributions-calculator",
+    "name": "Binomial Probability Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_probability-distributions-calculator",
+    "recordKey": "content/tools/calculator/probability-distributions-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:probability-distributions",
+    "pillar": "math-stats",
+    "primaryTopic": "The binomial distribution: the probability of exactly k, at most k and at least k successes in n independent trials",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "binomial distribution",
+      "probability",
+      "successes",
+      "trials",
+      "cumulative probability",
+      "combinations",
+      "Bernoulli trials"
+    ],
+    "summaryDirectAnswer": "Enter the number of trials n, the number of successes k and the probability of success p, and the calculator returns the probability of exactly k, at most k and at least k successes. With 10 trials at p = 0.5, the chance of exactly 3 successes is 0.11719, at most 3 is 0.17188 and at least 3 is 0.94531.",
+    "seo": {
+      "title": "Binomial Probability Calculator | Exactly, At Most",
+      "description": "Calculate binomial probabilities for exactly k, at most k and at least k successes in n trials. Free, instant and private.",
+      "keywords": [
+        "binomial probability calculator",
+        "binomial distribution calculator",
+        "probability of exactly k successes",
+        "cumulative binomial",
+        "n choose k probability"
+      ],
+      "targetQueries": [
+        "how to calculate binomial probability",
+        "probability of at least 3 successes in 10 trials",
+        "binomial formula example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students solving binomial probability problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "P(X = k), P(X ≤ k), P(X ≥ k)"
+        },
+        {
+          "label": "Input",
+          "value": "Trials n, successes k, probability p"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the binomial formula and sums the probabilities for the cumulative cases.",
+      "whoShouldUseIt": "Statistics students, teachers and analysts.",
+      "whenToUseIt": "Solving coin, quality control or survey problems with a fixed number of trials.",
+      "whyItIsUseful": "Binomial models count successes in repeated yes/no experiments."
+    },
+    "keyFeatures": [
+      {
+        "title": "Exact probability",
+        "description": "P(X = k) from the binomial formula.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cumulative probabilities",
+        "description": "At most and at least k successes.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Input checks",
+        "description": "Validates p between 0 and 1 and k within n.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the number of trials",
+          "instruction": "Type n, the number of independent trials.",
+          "tip": "Whole number of at least 1."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the successes",
+          "instruction": "Type k, the count of successes you want.",
+          "tip": "It cannot exceed n."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the probability",
+          "instruction": "Type p, the chance of success on each trial.",
+          "tip": "Between 0 and 1."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Compare exact, at most and at least probabilities.",
+          "tip": "Probabilities are rounded to five decimals."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds binomial probabilities.",
+    "calculationMethodology": "P(X = k) = C(n,k) pᵏ (1 − p)ⁿ⁻ᵏ with C(n,k) = n! ÷ (k!(n − k)!). P(X ≤ k) is the sum of P(X = i) for i = 0 to k. P(X ≥ k) = 1 − P(X ≤ k) + P(X = k).",
+    "formula": {
+      "equationText": "P(X = k) = C(n,k) · pᵏ · (1 − p)ⁿ⁻ᵏ",
+      "latexExpression": "P(X=k)=\\binom{n}{k}p^k(1-p)^{n-k}",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Trials",
+          "description": "Number of trials",
+          "unit": "count"
+        },
+        {
+          "symbol": "k",
+          "name": "Successes",
+          "description": "Target count",
+          "unit": "count"
+        },
+        {
+          "symbol": "p",
+          "name": "Probability",
+          "description": "Success chance per trial",
+          "unit": "decimal"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "3 heads in 10 flips",
+      "scenarioDescription": "A fair coin is flipped 10 times. Find the chance of exactly 3 heads, at most 3 heads and at least 3 heads.",
+      "inputs": [
+        {
+          "name": "trialsN",
+          "label": "Trials n",
+          "sampleValue": "10",
+          "unit": ""
+        },
+        {
+          "name": "successesK",
+          "label": "Successes k",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "probP",
+          "label": "Probability p",
+          "sampleValue": "0.5",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Combinations",
+          "calculation": "C(10,3) = 10! ÷ (3! × 7!)",
+          "result": "120"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Exactly 3",
+          "calculation": "120 × 0.5³ × 0.5⁷ = 120 ÷ 1,024",
+          "result": "0.11719"
+        },
+        {
+          "stepIndex": 3,
+          "label": "At most 3",
+          "calculation": "(1 + 10 + 45 + 120) ÷ 1,024",
+          "result": "0.17188"
+        },
+        {
+          "stepIndex": 4,
+          "label": "At least 3",
+          "calculation": "1 − 0.17188 + 0.11719",
+          "result": "0.94531"
+        }
+      ],
+      "finalResult": {
+        "label": "P(X = 3)",
+        "value": "0.11719 (at most 3: 0.17188; at least 3: 0.94531)"
+      },
+      "interpretation": "Getting exactly 3 heads in 10 flips happens about 11.7% of the time, but at least 3 heads is very likely."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Probabilities lie between 0 and 1.",
+      "goodVsBadBenchmarks": "The mean of the distribution is n·p.",
+      "actionableGuidance": "Use the cumulative values for threshold questions such as at least k."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes independent trials with constant probability.",
+      "Large n may lose precision.",
+      "Rounded to five decimals.",
+      "Only the binomial distribution is covered."
+    ],
+    "faqs": [
+      {
+        "question": "What is a binomial distribution?",
+        "directAnswer": "It models the number of successes in a fixed number of independent yes/no trials."
+      },
+      {
+        "question": "What does at least k mean?",
+        "directAnswer": "k or more successes: P(X ≥ k)."
+      },
+      {
+        "question": "How is C(n,k) calculated?",
+        "directAnswer": "As n! divided by k! times (n − k)!."
+      },
+      {
+        "question": "When is the binomial model valid?",
+        "directAnswer": "When trials are independent and p is constant."
+      },
+      {
+        "question": "What is the mean of a binomial distribution?",
+        "directAnswer": "The expected number of successes is n times p."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "probability-calculator",
+      "permutation-combination-calculator",
+      "descriptive-statistics-calculator",
+      "confidence-interval-calculator",
+      "hypothesis-test-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

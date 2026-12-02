@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "integral-calculus-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_integral-calculus-calculator",
+    "recordKey": "content/tools/calculator/integral-calculus-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.830Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/IntegralCalculusCalculator.tsx",
+        "fingerprintSha256": "9bfc9786fd837b5aaa9e31d8e263fefecd75d5ea656a8842ab010fcb35a89a77",
+        "charCount": 5423,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "integral-calculus-calculator",
+    "name": "Definite & Indefinite Integration Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_integral-calculus-calculator",
+    "recordKey": "content/tools/calculator/integral-calculus-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Definite integrals of a cubic polynomial: the exact area from the antiderivative and a Simpson's rule check",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "definite integral",
+      "antiderivative",
+      "area under the curve",
+      "Simpson's rule",
+      "Fundamental Theorem of Calculus",
+      "polynomial",
+      "calculus"
+    ],
+    "summaryDirectAnswer": "Enter the coefficients of f(x) = ax³ + bx² + cx + d and the lower and upper limits, and the calculator returns the antiderivative, the exact definite integral and a Simpson's rule approximation. For f(x) = x³ − 2x + 4 from 0 to 3, the exact integral is 23.25.",
+    "seo": {
+      "title": "Definite Integral Calculator | Polynomial Area",
+      "description": "Integrate ax³ + bx² + cx + d between two limits: antiderivative, area and Simpson check. Free and private.",
+      "keywords": [
+        "definite integral calculator",
+        "polynomial integral calculator",
+        "area under curve calculator",
+        "antiderivative calculator",
+        "simpson's rule calculator"
+      ],
+      "targetQueries": [
+        "how to compute a definite integral of a polynomial",
+        "area under x^3 - 2x + 4",
+        "fundamental theorem of calculus example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Calculus",
+      "bestFor": "Students checking definite integrals of polynomials",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Antiderivative F(x), exact definite integral, Simpson approximation"
+        },
+        {
+          "label": "Input",
+          "value": "Coefficients a, b, c, d and lower and upper limits"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Evaluates the antiderivative at both limits and subtracts, then checks the answer numerically.",
+      "whoShouldUseIt": "Calculus students, teachers and engineers.",
+      "whenToUseIt": "Practicing integration or confirming an area.",
+      "whyItIsUseful": "The Fundamental Theorem of Calculus turns area into a subtraction of antiderivative values."
+    },
+    "keyFeatures": [
+      {
+        "title": "Exact integral",
+        "description": "Uses the Fundamental Theorem of Calculus.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Simpson check",
+        "description": "A 100-interval numerical approximation.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Antiderivative",
+        "description": "Shows F(x) for the cubic.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the coefficients",
+          "instruction": "Type a, b, c and d for ax³ + bx² + cx + d.",
+          "tip": "Use 0 for missing terms."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the limits",
+          "instruction": "Type the lower and upper bounds.",
+          "tip": "The upper limit should be larger."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the exact value",
+          "instruction": "The result is F(upper) − F(lower).",
+          "tip": "A negative value means net area below the axis."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare with Simpson",
+          "instruction": "The approximation should match closely.",
+          "tip": "It is exact for cubics."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes definite integrals of cubic polynomials.",
+    "calculationMethodology": "F(x) = (a/4)x⁴ + (b/3)x³ + (c/2)x² + d·x. Exact integral = F(upper) − F(lower). Simpson's 1/3 rule uses n = 100 intervals of width h = (upper − lower) ÷ 100: (h/3)[f₀ + 4f₁ + 2f₂ + … + fₙ].",
+    "formula": {
+      "equationText": "∫ₗᵘ f(x)dx = F(u) − F(l)",
+      "latexExpression": "\\int_l^u f(x)\\,dx = F(u)-F(l)",
+      "variables": [
+        {
+          "symbol": "F(x)",
+          "name": "Antiderivative",
+          "description": "Integral of f",
+          "unit": "function"
+        },
+        {
+          "symbol": "l, u",
+          "name": "Limits",
+          "description": "Lower and upper bounds",
+          "unit": "x units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Integrate x³ − 2x + 4",
+      "scenarioDescription": "Find the definite integral of f(x) = x³ − 2x + 4 from x = 0 to x = 3.",
+      "inputs": [
+        {
+          "name": "a",
+          "label": "x³ coefficient",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "b",
+          "label": "x² coefficient",
+          "sampleValue": "0",
+          "unit": ""
+        },
+        {
+          "name": "c",
+          "label": "x coefficient",
+          "sampleValue": "−2",
+          "unit": ""
+        },
+        {
+          "name": "d",
+          "label": "Constant",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "lowerBound",
+          "label": "Lower limit",
+          "sampleValue": "0",
+          "unit": ""
+        },
+        {
+          "name": "upperBound",
+          "label": "Upper limit",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Antiderivative",
+          "calculation": "x⁴/4 − x² + 4x",
+          "result": "F(x) = x⁴/4 − x² + 4x"
+        },
+        {
+          "stepIndex": 2,
+          "label": "F(3)",
+          "calculation": "81/4 − 9 + 12",
+          "result": "23.25"
+        },
+        {
+          "stepIndex": 3,
+          "label": "F(0)",
+          "calculation": "0 − 0 + 0",
+          "result": "0"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Definite integral",
+          "calculation": "23.25 − 0",
+          "result": "23.25"
+        }
+      ],
+      "finalResult": {
+        "label": "Definite integral",
+        "value": "23.25 (Simpson approximation 23.25)"
+      },
+      "interpretation": "The area under the curve between 0 and 3 is 23.25 square units; Simpson's rule agrees because it is exact for cubic polynomials."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A negative integral means more area lies below the x-axis than above it.",
+      "goodVsBadBenchmarks": "Simpson's rule is exact for polynomials up to degree 3.",
+      "actionableGuidance": "Sketch the function to check where it crosses the axis."
+    },
+    "assumptionsAndLimitations": [
+      "Polynomials up to degree 3 only.",
+      "Net signed area, not total area.",
+      "No improper integrals.",
+      "Numeric rounding in display."
+    ],
+    "faqs": [
+      {
+        "question": "What is a definite integral?",
+        "directAnswer": "The net signed area under a curve between two limits."
+      },
+      {
+        "question": "How is it computed?",
+        "directAnswer": "Subtract the antiderivative at the lower limit from the upper limit."
+      },
+      {
+        "question": "What is Simpson's rule?",
+        "directAnswer": "A numerical method that fits parabolas to approximate area."
+      },
+      {
+        "question": "Why does Simpson match exactly?",
+        "directAnswer": "It is exact for cubic and lower-degree polynomials."
+      },
+      {
+        "question": "What if the result is negative?",
+        "directAnswer": "More of the area lies below the x-axis."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "derivative-limit-calculator",
+      "partial-fraction-calculator",
+      "linear-equation-calculator",
+      "sequence-series-calculator",
+      "circle-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

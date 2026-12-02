@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "buffer-solution-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_buffer-solution-calculator",
+    "recordKey": "content/tools/calculator/buffer-solution-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.795Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BufferSolutionCalculator.tsx",
+        "fingerprintSha256": "8a6366ad20d06b6d1b4ff2647ce136e2a8fe98d35d1c993b721c183b77e9317a",
+        "charCount": 3124,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "buffer-solution-calculator",
+    "name": "Henderson-Hasselbalch Buffer pH Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_buffer-solution-calculator",
+    "recordKey": "content/tools/calculator/buffer-solution-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "The Henderson–Hasselbalch equation: buffer pH and pOH from pKa and the conjugate base to weak acid ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "buffer",
+      "Henderson-Hasselbalch",
+      "pKa",
+      "pH",
+      "pOH",
+      "conjugate base",
+      "weak acid"
+    ],
+    "summaryDirectAnswer": "Enter the weak acid pKa and the concentrations of the weak acid and its conjugate base, and the calculator returns the buffer pH, the pOH and the base-to-acid ratio. An acetate buffer with pKa 4.76, 0.15 M acetate and 0.10 M acetic acid has a ratio of 1.5 and a pH of 4.94.",
+    "seo": {
+      "title": "Buffer pH Calculator | Henderson-Hasselbalch",
+      "description": "Calculate buffer pH and pOH with the Henderson-Hasselbalch equation from pKa and acid and base concentrations. Free.",
+      "keywords": [
+        "buffer pH calculator",
+        "henderson hasselbalch calculator",
+        "buffer solution calculator",
+        "pH of acetate buffer",
+        "pKa buffer ratio"
+      ],
+      "targetQueries": [
+        "how to calculate buffer pH",
+        "henderson hasselbalch equation example",
+        "acetate buffer pH"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry and biology students preparing buffers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "pH, pOH, base-to-acid ratio"
+        },
+        {
+          "label": "Input",
+          "value": "pKa, conjugate base concentration, weak acid concentration"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the logarithm of the base-to-acid ratio to the pKa.",
+      "whoShouldUseIt": "Chemistry, biochemistry and biology students and lab technicians.",
+      "whenToUseIt": "Designing or analyzing a buffer.",
+      "whyItIsUseful": "A buffer resists pH change; its pH is set by the pKa and the ratio."
+    },
+    "keyFeatures": [
+      {
+        "title": "Buffer pH",
+        "description": "From pKa and the ratio.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "pOH",
+        "description": "Calculated as 14 − pH at 25 °C.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Ratio",
+        "description": "Base-to-acid ratio shown.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the pKa",
+          "instruction": "Type the pKa of the weak acid.",
+          "tip": "Acetic acid is 4.76."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter [A⁻]",
+          "instruction": "Type the conjugate base concentration in M.",
+          "tip": "Use molarity."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter [HA]",
+          "instruction": "Type the weak acid concentration in M.",
+          "tip": "Use molarity."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the pH",
+          "instruction": "Check pH, pOH and the ratio.",
+          "tip": "A good buffer has a ratio between 0.1 and 10."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the pH of a buffer solution.",
+    "calculationMethodology": "Ratio = [A⁻] ÷ [HA]. pH = pKa + log₁₀(ratio). pOH = 14.00 − pH (at 25 °C). Concentrations are floored at 0.00001 M to avoid log errors.",
+    "formula": {
+      "equationText": "pH = pKa + log₁₀([A⁻] ÷ [HA])",
+      "latexExpression": "pH=pK_a+\\log_{10}\\frac{[A^-]}{[HA]}",
+      "variables": [
+        {
+          "symbol": "pKa",
+          "name": "Acid dissociation constant",
+          "description": "−log Ka",
+          "unit": "unitless"
+        },
+        {
+          "symbol": "[A⁻]",
+          "name": "Conjugate base",
+          "description": "Molarity",
+          "unit": "M"
+        },
+        {
+          "symbol": "[HA]",
+          "name": "Weak acid",
+          "description": "Molarity",
+          "unit": "M"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "An acetate buffer",
+      "scenarioDescription": "A buffer contains 0.15 M acetate and 0.10 M acetic acid (pKa = 4.76).",
+      "inputs": [
+        {
+          "name": "pKa",
+          "label": "pKa",
+          "sampleValue": "4.76",
+          "unit": ""
+        },
+        {
+          "name": "conjugateBaseMolarity",
+          "label": "Conjugate base [A⁻]",
+          "sampleValue": "0.15",
+          "unit": "M"
+        },
+        {
+          "name": "weakAcidMolarity",
+          "label": "Weak acid [HA]",
+          "sampleValue": "0.10",
+          "unit": "M"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Ratio",
+          "calculation": "0.15 ÷ 0.10",
+          "result": "1.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Logarithm",
+          "calculation": "log₁₀(1.5)",
+          "result": "0.1761"
+        },
+        {
+          "stepIndex": 3,
+          "label": "pH",
+          "calculation": "4.76 + 0.1761",
+          "result": "4.94"
+        },
+        {
+          "stepIndex": 4,
+          "label": "pOH",
+          "calculation": "14.00 − 4.936",
+          "result": "9.06"
+        }
+      ],
+      "finalResult": {
+        "label": "Buffer pH",
+        "value": "4.94 (pOH 9.06)"
+      },
+      "interpretation": "The buffer is slightly above the pKa because it has more base than acid."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Buffers work best within one pH unit of the pKa.",
+      "goodVsBadBenchmarks": "At equal concentrations pH equals pKa.",
+      "actionableGuidance": "Choose an acid with a pKa near your target pH."
+    },
+    "assumptionsAndLimitations": [
+      "Ideal solutions assumed.",
+      "Valid for a ratio between about 0.1 and 10.",
+      "pOH assumes 25 °C.",
+      "Ignores ionic strength."
+    ],
+    "faqs": [
+      {
+        "question": "What is a buffer?",
+        "directAnswer": "A solution of a weak acid and its conjugate base that resists changes in pH."
+      },
+      {
+        "question": "What is the Henderson-Hasselbalch equation?",
+        "directAnswer": "pH = pKa + log of the base to acid ratio."
+      },
+      {
+        "question": "When does pH equal pKa?",
+        "directAnswer": "When the base and acid concentrations are equal."
+      },
+      {
+        "question": "How do I choose a buffer?",
+        "directAnswer": "Pick an acid whose pKa is within one unit of your target pH."
+      },
+      {
+        "question": "Why is pOH 14 minus pH?",
+        "directAnswer": "At 25 °C, pH plus pOH always equals 14."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "solution-concentration-converter",
+      "equilibrium-constant-calculator",
+      "boiling-point-elevation-calculator",
+      "oxidation-number-calculator",
+      "electrolysis-faraday-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

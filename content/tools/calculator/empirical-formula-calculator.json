@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "empirical-formula-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_empirical-formula-calculator",
+    "recordKey": "content/tools/calculator/empirical-formula-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.815Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EmpiricalFormulaCalculator.tsx",
+        "fingerprintSha256": "0f32694893a8f00d27d97f59e638f359ef85a77085cf4e889f71d53111238747",
+        "charCount": 7132,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "empirical-formula-calculator",
+    "name": "Empirical & Molecular Formula Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_empirical-formula-calculator",
+    "recordKey": "content/tools/calculator/empirical-formula-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Empirical and molecular formulas of a C-H-O compound from mass percentages and molar mass",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "empirical formula",
+      "molecular formula",
+      "mass percent",
+      "mole ratio",
+      "molar mass",
+      "glucose",
+      "stoichiometry"
+    ],
+    "summaryDirectAnswer": "Enter the mass percentages of carbon, hydrogen and oxygen and the molar mass, and the calculator converts them to moles, finds the simplest whole-number ratio and scales it to the molecular formula. 40.00% C, 6.67% H and 53.33% O give CH₂O, and a molar mass of 180.16 g/mol gives C₆H₁₂O₆.",
+    "seo": {
+      "title": "Empirical Formula Calculator | % Composition",
+      "description": "Find the empirical and molecular formula of a C, H, O compound from mass percent and molar mass. Free and private.",
+      "keywords": [
+        "empirical formula calculator",
+        "molecular formula calculator",
+        "percent composition to empirical formula",
+        "mole ratio calculator",
+        "empirical formula from percent"
+      ],
+      "targetQueries": [
+        "how to find the empirical formula from percent composition",
+        "empirical to molecular formula",
+        "empirical formula of glucose"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students working composition problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Empirical formula, molecular formula, mole ratios, mass balance"
+        },
+        {
+          "label": "Input",
+          "value": "Carbon %, hydrogen %, oxygen %, molar mass"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts mass percent to moles, divides by the smallest value and scales to whole numbers.",
+      "whoShouldUseIt": "General and organic chemistry students and teachers.",
+      "whenToUseIt": "Determining a formula from analysis data.",
+      "whyItIsUseful": "The empirical formula is the simplest whole-number ratio of atoms in a compound."
+    },
+    "keyFeatures": [
+      {
+        "title": "Empirical formula",
+        "description": "Simplest whole-number ratio.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Molecular formula",
+        "description": "Scaled using the molar mass.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Mass balance",
+        "description": "Checks that percentages total 100.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the percentages",
+          "instruction": "Type the mass percent of C, H and O.",
+          "tip": "They should total about 100%."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the molar mass",
+          "instruction": "Type the compound's molar mass in g/mol.",
+          "tip": "Needed for the molecular formula."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the empirical formula",
+          "instruction": "The tool divides moles by the smallest value.",
+          "tip": "It scales fractions up to whole numbers."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the molecular formula",
+          "instruction": "The molar mass divided by the empirical mass gives the multiplier.",
+          "tip": "Check the answer by hand."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Derives chemical formulas from composition.",
+    "calculationMethodology": "Moles = mass % ÷ atomic mass (C 12.011, H 1.008, O 15.999). Divide all by the smallest to get ratios; if needed multiply by 2 to 6 until all are near integers. Empirical mass = sum of atomic masses. Multiplier n = round(molar mass ÷ empirical mass); molecular formula = empirical × n.",
+    "formula": {
+      "equationText": "n = Molar mass ÷ Empirical formula mass",
+      "latexExpression": "n=\\frac{M}{M_{emp}}",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": "Molar mass",
+          "description": "Compound",
+          "unit": "g/mol"
+        },
+        {
+          "symbol": "Memp",
+          "name": "Empirical mass",
+          "description": "From the empirical formula",
+          "unit": "g/mol"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Glucose composition",
+      "scenarioDescription": "A compound is 40.00% carbon, 6.67% hydrogen and 53.33% oxygen by mass, with a molar mass of 180.16 g/mol.",
+      "inputs": [
+        {
+          "name": "carbonPercent",
+          "label": "Carbon %",
+          "sampleValue": "40.00",
+          "unit": "%"
+        },
+        {
+          "name": "hydrogenPercent",
+          "label": "Hydrogen %",
+          "sampleValue": "6.67",
+          "unit": "%"
+        },
+        {
+          "name": "oxygenPercent",
+          "label": "Oxygen %",
+          "sampleValue": "53.33",
+          "unit": "%"
+        },
+        {
+          "name": "molarMass",
+          "label": "Molar mass",
+          "sampleValue": "180.16",
+          "unit": "g/mol"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Moles of C, H, O (per 100 g)",
+          "calculation": "40 ÷ 12.011; 6.67 ÷ 1.008; 53.33 ÷ 15.999",
+          "result": "3.330; 6.617; 3.333"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by smallest (3.330)",
+          "calculation": "1 : 1.987 : 1.001",
+          "result": "C : H : O = 1 : 2 : 1"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Empirical formula and mass",
+          "calculation": "CH₂O: 12.011 + 2.016 + 15.999",
+          "result": "CH₂O, 30.026 g/mol"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Molecular formula",
+          "calculation": "180.16 ÷ 30.026 = 6.0",
+          "result": "C₆H₁₂O₆"
+        }
+      ],
+      "finalResult": {
+        "label": "Molecular formula",
+        "value": "C₆H₁₂O₆ (empirical CH₂O)"
+      },
+      "interpretation": "The compound is glucose: six times the empirical unit CH₂O."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Percentages should total 100%.",
+      "goodVsBadBenchmarks": "Ratios near x.5 or x.33 require scaling.",
+      "actionableGuidance": "Check that the percentages sum to 100 before relying on the formula."
+    },
+    "assumptionsAndLimitations": [
+      "C, H and O only.",
+      "Multipliers of 1 to 6 are tried.",
+      "Rounding of percentages can mislead.",
+      "Molecular formula depends on accurate molar mass."
+    ],
+    "faqs": [
+      {
+        "question": "What is an empirical formula?",
+        "directAnswer": "The simplest whole-number ratio of atoms in a compound."
+      },
+      {
+        "question": "How do I find it?",
+        "directAnswer": "Convert mass percent to moles and divide by the smallest."
+      },
+      {
+        "question": "How do I get the molecular formula?",
+        "directAnswer": "Multiply the empirical formula by molar mass divided by empirical mass."
+      },
+      {
+        "question": "What if ratios are fractions?",
+        "directAnswer": "Multiply all ratios by a small integer to make them whole."
+      },
+      {
+        "question": "Does it work for other elements?",
+        "directAnswer": "Not here; only C, H and O."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "combustion-analysis-calculator",
+      "stoichiometry-percent-yield-calculator",
+      "solution-concentration-converter",
+      "oxidation-number-calculator",
+      "buffer-solution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

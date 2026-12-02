@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "equilibrium-constant-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_equilibrium-constant-calculator",
+    "recordKey": "content/tools/calculator/equilibrium-constant-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.817Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EquilibriumConstantCalculator.tsx",
+        "fingerprintSha256": "9892c354c121b837b84d04aa58751cb9ec0796277ca8aa8916146a702a725abb",
+        "charCount": 2988,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "equilibrium-constant-calculator",
+    "name": "Chemical Equilibrium $K_c$ and $K_p$ Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_equilibrium-constant-calculator",
+    "recordKey": "content/tools/calculator/equilibrium-constant-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Converting Kc to Kp with Kp = Kc·(RT)^Δn from the temperature and the change in moles of gas",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "equilibrium constant",
+      "Kc",
+      "Kp",
+      "gas constant",
+      "moles of gas",
+      "partial pressure",
+      "chemical equilibrium"
+    ],
+    "summaryDirectAnswer": "Enter the concentration-based constant Kc, the temperature in °C and the change in moles of gas Δn, and the calculator returns Kp. With Kc = 0.042, T = 25 °C and Δn = −1, Kp = 0.042 × (0.08206 × 298.15)⁻¹ = 1.72×10⁻³.",
+    "seo": {
+      "title": "Kc to Kp Calculator | Equilibrium Constant",
+      "description": "Convert Kc to Kp with Kp = Kc(RT)^Δn from temperature and the change in moles of gas. Free chemistry tool.",
+      "keywords": [
+        "kc to kp calculator",
+        "equilibrium constant converter",
+        "Kp = Kc(RT)^Δn",
+        "kp from kc",
+        "chemical equilibrium calculator"
+      ],
+      "targetQueries": [
+        "how to convert Kc to Kp",
+        "what is delta n in Kp",
+        "Kp and Kc relationship"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students converting equilibrium constants",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Kp, absolute temperature, RT"
+        },
+        {
+          "label": "Input",
+          "value": "Kc, temperature in °C, Δn (moles of gas)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Raises RT to the power of Δn and multiplies by Kc.",
+      "whoShouldUseIt": "General and physical chemistry students.",
+      "whenToUseIt": "Solving gas-phase equilibrium problems.",
+      "whyItIsUseful": "Gas equilibria can be expressed with concentrations or partial pressures; the constants differ."
+    },
+    "keyFeatures": [
+      {
+        "title": "Kc to Kp",
+        "description": "Applies Kp = Kc(RT)^Δn.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Temperature conversion",
+        "description": "°C is converted to kelvin.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Δn input",
+        "description": "Moles of gaseous products minus reactants.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter Kc",
+          "instruction": "Type the equilibrium constant in terms of concentration.",
+          "tip": "Scientific notation is fine."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the temperature",
+          "instruction": "Type the temperature in °C.",
+          "tip": "It is converted to kelvin."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Δn",
+          "instruction": "Type moles of gaseous products minus gaseous reactants.",
+          "tip": "For N₂ + 3H₂ ⇌ 2NH₃, Δn = −2."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read Kp",
+          "instruction": "Kp is calculated with R = 0.08206 L·atm/(mol·K).",
+          "tip": "Check the units convention."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts between equilibrium constants.",
+    "calculationMethodology": "T(K) = °C + 273.15. Kp = Kc × (R × T)^Δn with R = 0.08206 L·atm/(mol·K).",
+    "formula": {
+      "equationText": "Kp = Kc·(RT)^Δn",
+      "latexExpression": "K_p=K_c\\,(RT)^{\\Delta n}",
+      "variables": [
+        {
+          "symbol": "Kc",
+          "name": "Concentration constant",
+          "description": "Equilibrium",
+          "unit": "dimensionless"
+        },
+        {
+          "symbol": "R",
+          "name": "Gas constant",
+          "description": "0.08206",
+          "unit": "L·atm/(mol·K)"
+        },
+        {
+          "symbol": "Δn",
+          "name": "Change in gas moles",
+          "description": "Products − reactants",
+          "unit": "mol"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Kc = 0.042 at 25 °C",
+      "scenarioDescription": "A gas-phase reaction has Kc = 0.042 at 25 °C and Δn = −1.",
+      "inputs": [
+        {
+          "name": "kcConstant",
+          "label": "Kc",
+          "sampleValue": "0.042",
+          "unit": ""
+        },
+        {
+          "name": "tempCelsius",
+          "label": "Temperature",
+          "sampleValue": "25",
+          "unit": "°C"
+        },
+        {
+          "name": "deltaNGas",
+          "label": "Δn",
+          "sampleValue": "−1",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Temperature",
+          "calculation": "25 + 273.15",
+          "result": "298.15 K"
+        },
+        {
+          "stepIndex": 2,
+          "label": "RT",
+          "calculation": "0.08206 × 298.15",
+          "result": "24.466"
+        },
+        {
+          "stepIndex": 3,
+          "label": "(RT)^Δn",
+          "calculation": "24.466⁻¹",
+          "result": "0.04087"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Kp",
+          "calculation": "0.042 × 0.04087",
+          "result": "1.72×10⁻³"
+        }
+      ],
+      "finalResult": {
+        "label": "Kp",
+        "value": "1.72×10⁻³"
+      },
+      "interpretation": "Because there are fewer moles of gas on the product side, Kp is smaller than Kc."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "When Δn = 0, Kp equals Kc.",
+      "goodVsBadBenchmarks": "Large Kp favors products.",
+      "actionableGuidance": "Check Δn carefully: count only gaseous species."
+    },
+    "assumptionsAndLimitations": [
+      "Ideal gas behavior assumed.",
+      "Ignores units conventions of K.",
+      "Assumes constant temperature.",
+      "Single reaction."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between Kc and Kp?",
+        "directAnswer": "Kc uses molar concentrations; Kp uses partial pressures."
+      },
+      {
+        "question": "What is Δn?",
+        "directAnswer": "Moles of gaseous products minus moles of gaseous reactants."
+      },
+      {
+        "question": "When is Kp equal to Kc?",
+        "directAnswer": "They are equal when Δn is zero, because (RT) is raised to the power 0."
+      },
+      {
+        "question": "Which R do I use?",
+        "directAnswer": "0.08206 L·atm/(mol·K) when pressures are in atm."
+      },
+      {
+        "question": "Do solids count in Δn?",
+        "directAnswer": "No, only gaseous species count toward Δn."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "thermodynamics-gibbs-calculator",
+      "buffer-solution-calculator",
+      "activation-energy-calculator",
+      "solution-concentration-converter",
+      "stoichiometry-percent-yield-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

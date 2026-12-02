@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "combustion-analysis-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_combustion-analysis-calculator",
+    "recordKey": "content/tools/calculator/combustion-analysis-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.803Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CombustionAnalysisCalculator.tsx",
+        "fingerprintSha256": "86b69351fed5f79a34d166f4998a07e2c754c4ee65a5d83ff8fa84271c578497",
+        "charCount": 3854,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "combustion-analysis-calculator",
+    "name": "Hydrocarbon Combustion Formula Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_combustion-analysis-calculator",
+    "recordKey": "content/tools/calculator/combustion-analysis-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Combustion analysis: carbon and hydrogen masses from CO₂ and H₂O, oxygen by difference and the mole ratio of the compound",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "combustion analysis",
+      "empirical formula",
+      "carbon dioxide",
+      "water",
+      "mass percent",
+      "mole ratio",
+      "hydrocarbon"
+    ],
+    "summaryDirectAnswer": "Enter the sample mass and the grams of CO₂ and H₂O produced, and the calculator finds the carbon and hydrogen masses, takes oxygen by difference, and returns the mass percentages and mole ratios. A 2.50 g sample giving 5.50 g CO₂ and 2.25 g H₂O contains 60.0% C, 10.1% H and 29.9% O, a mole ratio of about 2.68 : 5.35 : 1.",
+    "seo": {
+      "title": "Combustion Analysis Calculator | Empirical Formula",
+      "description": "Find carbon, hydrogen and oxygen content and mole ratios from CO2 and H2O produced in combustion analysis. Free.",
+      "keywords": [
+        "combustion analysis calculator",
+        "empirical formula from combustion",
+        "CO2 H2O to formula",
+        "carbon hydrogen mass from combustion",
+        "hydrocarbon combustion analysis"
+      ],
+      "targetQueries": [
+        "how to do combustion analysis",
+        "find empirical formula from CO2 and H2O",
+        "oxygen by difference combustion"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students solving combustion analysis problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Mass of C, H, O, mass percentages, mole ratios, rounded formula"
+        },
+        {
+          "label": "Input",
+          "value": "Sample mass, CO₂ produced, H₂O produced"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts CO₂ to carbon mass and H₂O to hydrogen mass, then finds oxygen by subtraction.",
+      "whoShouldUseIt": "General and organic chemistry students.",
+      "whenToUseIt": "Determining a formula from combustion data.",
+      "whyItIsUseful": "Burning a compound converts its carbon and hydrogen into measurable CO₂ and H₂O."
+    },
+    "keyFeatures": [
+      {
+        "title": "Element masses",
+        "description": "Carbon, hydrogen and oxygen masses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Mass percent",
+        "description": "Composition of the sample.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Mole ratios",
+        "description": "Ratios normalized to the smallest.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the sample mass",
+          "instruction": "Type the mass of compound burned in grams.",
+          "tip": "Use precise weights."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter CO₂ and H₂O",
+          "instruction": "Type the grams of each product collected.",
+          "tip": "From the absorbers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the element masses",
+          "instruction": "Carbon and hydrogen come from the products.",
+          "tip": "Oxygen is the difference."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Scale the ratios",
+          "instruction": "If ratios are not whole, multiply by a small integer.",
+          "tip": "The tool rounds each ratio individually."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Derives composition from combustion products.",
+    "calculationMethodology": "Carbon mass = CO₂ mass × (12.011 ÷ 44.01). Hydrogen mass = H₂O mass × (2.016 ÷ 18.015). Oxygen mass = sample − (C + H). Moles = mass ÷ atomic mass (C 12.011, H 1.008, O 16.00). Ratios = moles ÷ smallest moles.",
+    "formula": {
+      "equationText": "mass C = m(CO₂) × 12.011/44.01;  mass H = m(H₂O) × 2.016/18.015",
+      "latexExpression": "m_C=m_{CO_2}\\cdot\\frac{12.011}{44.01}",
+      "variables": [
+        {
+          "symbol": "m(CO₂)",
+          "name": "CO₂ produced",
+          "description": "Collected",
+          "unit": "g"
+        },
+        {
+          "symbol": "m(H₂O)",
+          "name": "H₂O produced",
+          "description": "Collected",
+          "unit": "g"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 2.50 g sample",
+      "scenarioDescription": "Burning 2.50 g of a compound produces 5.50 g of CO₂ and 2.25 g of H₂O.",
+      "inputs": [
+        {
+          "name": "sampleMassGrams",
+          "label": "Sample mass",
+          "sampleValue": "2.50",
+          "unit": "g"
+        },
+        {
+          "name": "co2ProducedGrams",
+          "label": "CO₂ produced",
+          "sampleValue": "5.50",
+          "unit": "g"
+        },
+        {
+          "name": "h2oProducedGrams",
+          "label": "H₂O produced",
+          "sampleValue": "2.25",
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Carbon mass",
+          "calculation": "5.50 × 12.011 ÷ 44.01",
+          "result": "1.501 g (60.0%)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Hydrogen mass",
+          "calculation": "2.25 × 2.016 ÷ 18.015",
+          "result": "0.252 g (10.1%)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Oxygen by difference",
+          "calculation": "2.50 − 1.501 − 0.252",
+          "result": "0.747 g (29.9%)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Mole ratio C : H : O",
+          "calculation": "0.1250 : 0.2498 : 0.0467 ÷ 0.0467",
+          "result": "2.68 : 5.35 : 1"
+        }
+      ],
+      "finalResult": {
+        "label": "Mole ratio",
+        "value": "C : H : O = 2.68 : 5.35 : 1 (the tool displays the rounded C₃H₅O)"
+      },
+      "interpretation": "These ratios are not whole numbers; multiplying by 3 gives 8.03 : 16.05 : 3, so the empirical formula is C₈H₁₆O₃. Always scale the ratios before reading the formula."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ratios close to whole numbers indicate a clean result.",
+      "goodVsBadBenchmarks": "Ratios ending in .33 or .67 need ×3; .5 needs ×2.",
+      "actionableGuidance": "Multiply ratios by 2, 3 or 4 until all are near integers."
+    },
+    "assumptionsAndLimitations": [
+      "Rounds each ratio independently, so scaling by hand may be needed.",
+      "Assumes only C, H and O.",
+      "Needs accurate product masses.",
+      "No molecular formula step."
+    ],
+    "faqs": [
+      {
+        "question": "What is combustion analysis?",
+        "directAnswer": "Burning a compound and measuring the CO₂ and H₂O produced to find its composition."
+      },
+      {
+        "question": "How is oxygen found?",
+        "directAnswer": "By subtracting the carbon and hydrogen masses from the sample mass."
+      },
+      {
+        "question": "Why scale the mole ratios?",
+        "directAnswer": "Empirical formulas need whole numbers."
+      },
+      {
+        "question": "What if the ratio is 2.5?",
+        "directAnswer": "Multiply all ratios by 2."
+      },
+      {
+        "question": "Does it give the molecular formula?",
+        "directAnswer": "No, only the empirical ratio; molar mass is needed for the molecular formula."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "empirical-formula-calculator",
+      "stoichiometry-percent-yield-calculator",
+      "solution-concentration-converter",
+      "oxidation-number-calculator",
+      "equilibrium-constant-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

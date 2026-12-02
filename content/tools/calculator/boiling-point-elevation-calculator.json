@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "boiling-point-elevation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_boiling-point-elevation-calculator",
+    "recordKey": "content/tools/calculator/boiling-point-elevation-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.776Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BoilingPointElevationCalculator.tsx",
+        "fingerprintSha256": "e270dc84c59c5b60cfdcc44ef95112992af195e38b833717f18b713180c6c06b",
+        "charCount": 3902,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "boiling-point-elevation-calculator",
+    "name": "Colligative Properties & Freezing Point Depression",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_boiling-point-elevation-calculator",
+    "recordKey": "content/tools/calculator/boiling-point-elevation-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Colligative properties: boiling point elevation and freezing point depression from molality and the van't Hoff factor",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "boiling point elevation",
+      "freezing point depression",
+      "colligative properties",
+      "molality",
+      "van't Hoff factor",
+      "ebullioscopic constant",
+      "cryoscopic constant"
+    ],
+    "summaryDirectAnswer": "Enter the van't Hoff factor, the molality and the Kb and Kf constants, and the calculator returns the boiling point elevation, the freezing point depression and the new boiling and freezing points. A 1.5 molal NaCl solution (i = 2) in water raises the boiling point by 1.536 °C to 101.536 °C and lowers the freezing point by 5.58 °C to −5.58 °C.",
+    "seo": {
+      "title": "Boiling Point Elevation Calculator | Freezing Point",
+      "description": "Calculate boiling point elevation and freezing point depression from molality, van't Hoff factor, Kb and Kf. Free chemistry tool.",
+      "keywords": [
+        "boiling point elevation calculator",
+        "freezing point depression calculator",
+        "colligative properties calculator",
+        "delta Tb = i Kb m",
+        "molality boiling point"
+      ],
+      "targetQueries": [
+        "how to calculate boiling point elevation",
+        "freezing point depression of salt water",
+        "van't Hoff factor of NaCl"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students solving colligative property problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "ΔTb, ΔTf, new boiling point, new freezing point"
+        },
+        {
+          "label": "Input",
+          "value": "van't Hoff factor, molality, Kb, Kf, pure boiling and freezing points"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies i, the constant and molality for each property and applies it to the pure solvent's temperatures.",
+      "whoShouldUseIt": "General chemistry students and teachers.",
+      "whenToUseIt": "Predicting how solutes change boiling and freezing points.",
+      "whyItIsUseful": "Dissolved particles change phase-transition temperatures in proportion to their number."
+    },
+    "keyFeatures": [
+      {
+        "title": "Boiling and freezing shifts",
+        "description": "ΔTb and ΔTf from the same inputs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "New transition points",
+        "description": "Boiling and freezing temperatures of the solution.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Editable constants",
+        "description": "Kb, Kf and pure-solvent points can be changed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter i and molality",
+          "instruction": "Type the van't Hoff factor and the molality in mol/kg.",
+          "tip": "NaCl has i ≈ 2."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Kb and Kf",
+          "instruction": "Type the solvent constants.",
+          "tip": "Water: Kb 0.512, Kf 1.86."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the pure points",
+          "instruction": "Type the solvent's normal boiling and freezing points.",
+          "tip": "Water: 100 °C and 0 °C."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the shifts",
+          "instruction": "Check ΔTb, ΔTf and the new points.",
+          "tip": "Boiling rises; freezing falls."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts colligative temperature changes.",
+    "calculationMethodology": "ΔTb = i × Kb × m. ΔTf = i × Kf × m. New boiling point = pure boiling point + ΔTb. New freezing point = pure freezing point − ΔTf.",
+    "formula": {
+      "equationText": "ΔT = i·K·m",
+      "latexExpression": "\\Delta T=i\\,K\\,m",
+      "variables": [
+        {
+          "symbol": "i",
+          "name": "van't Hoff factor",
+          "description": "Particles per formula unit",
+          "unit": "number"
+        },
+        {
+          "symbol": "K",
+          "name": "Kb or Kf",
+          "description": "Solvent constant",
+          "unit": "°C·kg/mol"
+        },
+        {
+          "symbol": "m",
+          "name": "Molality",
+          "description": "Moles solute per kg solvent",
+          "unit": "mol/kg"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "1.5 molal salt water",
+      "scenarioDescription": "A 1.5 molal solution of NaCl (i = 2) in water, with Kb = 0.512 and Kf = 1.86 °C·kg/mol.",
+      "inputs": [
+        {
+          "name": "vanTHoffI",
+          "label": "van't Hoff factor",
+          "sampleValue": "2.0",
+          "unit": ""
+        },
+        {
+          "name": "molalityM",
+          "label": "Molality",
+          "sampleValue": "1.5",
+          "unit": "mol/kg"
+        },
+        {
+          "name": "kbConstant",
+          "label": "Kb",
+          "sampleValue": "0.512",
+          "unit": "°C·kg/mol"
+        },
+        {
+          "name": "kfConstant",
+          "label": "Kf",
+          "sampleValue": "1.86",
+          "unit": "°C·kg/mol"
+        },
+        {
+          "name": "pureBoilingPoint",
+          "label": "Pure boiling point",
+          "sampleValue": "100.0",
+          "unit": "°C"
+        },
+        {
+          "name": "pureFreezingPoint",
+          "label": "Pure freezing point",
+          "sampleValue": "0.0",
+          "unit": "°C"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Boiling point elevation",
+          "calculation": "2.0 × 0.512 × 1.5",
+          "result": "1.536 °C"
+        },
+        {
+          "stepIndex": 2,
+          "label": "New boiling point",
+          "calculation": "100 + 1.536",
+          "result": "101.536 °C"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Freezing point depression",
+          "calculation": "2.0 × 1.86 × 1.5",
+          "result": "5.58 °C"
+        },
+        {
+          "stepIndex": 4,
+          "label": "New freezing point",
+          "calculation": "0 − 5.58",
+          "result": "−5.58 °C"
+        }
+      ],
+      "finalResult": {
+        "label": "New boiling point",
+        "value": "101.536 °C (freezing point −5.58 °C)"
+      },
+      "interpretation": "Salt raises the boiling point only slightly but lowers the freezing point several degrees, which is why road salt melts ice."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Effects are largest for concentrated solutions of ionic solutes.",
+      "goodVsBadBenchmarks": "The freezing shift is about 3.6 times the boiling shift for water.",
+      "actionableGuidance": "Use the correct i for the solute (about 1 for sugar, 2 for NaCl)."
+    },
+    "assumptionsAndLimitations": [
+      "Ideal dilute solutions assumed.",
+      "Real ionic solutions deviate at high concentration.",
+      "Non-volatile solute assumed.",
+      "Constants are inputs."
+    ],
+    "faqs": [
+      {
+        "question": "What is boiling point elevation?",
+        "directAnswer": "The rise in boiling point caused by dissolving a solute."
+      },
+      {
+        "question": "What is the van't Hoff factor?",
+        "directAnswer": "The number of particles a solute produces per formula unit."
+      },
+      {
+        "question": "Why does salt lower the freezing point?",
+        "directAnswer": "Dissolved particles disrupt ice formation."
+      },
+      {
+        "question": "What are Kb and Kf for water?",
+        "directAnswer": "0.512 and 1.86 °C·kg/mol."
+      },
+      {
+        "question": "Does it depend on the type of solute?",
+        "directAnswer": "Only through the number of particles, not identity."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "solution-concentration-converter",
+      "heat-transfer-calorimetry-calculator",
+      "buffer-solution-calculator",
+      "thermodynamics-gibbs-calculator",
+      "equilibrium-constant-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

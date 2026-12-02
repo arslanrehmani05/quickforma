@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "oxidation-number-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_oxidation-number-calculator",
+    "recordKey": "content/tools/calculator/oxidation-number-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.838Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OxidationNumberCalculator.tsx",
+        "fingerprintSha256": "13d9c11b308a94f4bee6b693d7e6ad049e585d82bb65a4701210e0dbb0b17f85",
+        "charCount": 3289,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "oxidation-number-calculator",
+    "name": "Redox Reaction Oxidation State Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_oxidation-number-calculator",
+    "recordKey": "content/tools/calculator/oxidation-number-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Oxidation numbers: the central atom's oxidation state in common compounds and polyatomic ions, with the algebra shown",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "oxidation number",
+      "oxidation state",
+      "redox",
+      "sulfuric acid",
+      "permanganate",
+      "polyatomic ion",
+      "chemistry"
+    ],
+    "summaryDirectAnswer": "Choose a compound or ion from the list (H₂SO₄, KMnO₄, K₂Cr₂O₇, HNO₃, H₃PO₄ or ClO₃⁻), and the calculator shows the central atom's oxidation number and the algebra behind it. In H₂SO₄ sulfur is +6 because 2(+1) + x + 4(−2) = 0.",
+    "seo": {
+      "title": "Oxidation Number Calculator | Redox States",
+      "description": "Find the oxidation number of the central atom in common compounds and ions with the algebra shown. Free chemistry tool.",
+      "keywords": [
+        "oxidation number calculator",
+        "oxidation state calculator",
+        "oxidation number of sulfur in H2SO4",
+        "redox oxidation numbers",
+        "oxidation number rules"
+      ],
+      "targetQueries": [
+        "how to find oxidation numbers",
+        "oxidation state of manganese in KMnO4",
+        "oxidation number of chromium in K2Cr2O7"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students learning redox",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Central atom, oxidation number, step-by-step algebra"
+        },
+        {
+          "label": "Input",
+          "value": "Selected compound or ion"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Shows the sum-of-oxidation-numbers equation for each preset compound.",
+      "whoShouldUseIt": "General chemistry students and teachers.",
+      "whenToUseIt": "Learning or reviewing redox reactions.",
+      "whyItIsUseful": "Oxidation numbers track electron transfer in redox reactions."
+    },
+    "keyFeatures": [
+      {
+        "title": "Six presets",
+        "description": "Common acids, oxidizers and ions.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Algebraic explanation",
+        "description": "Shows how the number is derived.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Charge balance",
+        "description": "Sum equals net charge.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select a compound",
+          "instruction": "Choose from the list of compounds and ions.",
+          "tip": "Examples: H₂SO₄, KMnO₄."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the central atom",
+          "instruction": "The tool names the element solved for.",
+          "tip": "For example sulfur in H₂SO₄."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the oxidation number",
+          "instruction": "See the value and the algebra.",
+          "tip": "Compare with the rules."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the charge",
+          "instruction": "The oxidation numbers must sum to the net charge.",
+          "tip": "Zero for neutral compounds."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how oxidation numbers are assigned.",
+    "calculationMethodology": "Assign known oxidation numbers (H +1, O −2, K +1) and let x be the unknown. The sum of all oxidation numbers equals the net charge of the species. Solve for x.",
+    "formula": {
+      "equationText": "Σ(oxidation numbers) = net charge",
+      "latexExpression": "\\sum n_i = q",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Unknown oxidation number",
+          "description": "Central atom",
+          "unit": "integer"
+        },
+        {
+          "symbol": "q",
+          "name": "Net charge",
+          "description": "0 for neutral species",
+          "unit": "integer"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Sulfur in H₂SO₄",
+      "scenarioDescription": "Find the oxidation number of sulfur in sulfuric acid.",
+      "inputs": [
+        {
+          "name": "selectedMolecule",
+          "label": "Compound",
+          "sampleValue": "H₂SO₄",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Hydrogen contribution",
+          "calculation": "2 × (+1)",
+          "result": "+2"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Oxygen contribution",
+          "calculation": "4 × (−2)",
+          "result": "−8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Equation",
+          "calculation": "2 + x − 8 = 0",
+          "result": "x = +6"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Result",
+          "calculation": "Sulfur",
+          "result": "+6"
+        }
+      ],
+      "finalResult": {
+        "label": "Oxidation number of S",
+        "value": "+6 in H₂SO₄"
+      },
+      "interpretation": "Sulfur is in its highest common oxidation state, which is why sulfuric acid is a strong oxidizing agent when concentrated."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Oxidation numbers range from −4 to +7 for common main-group and transition elements.",
+      "goodVsBadBenchmarks": "O is usually −2 and H is usually +1.",
+      "actionableGuidance": "Apply the same method to compounds not in the list."
+    },
+    "assumptionsAndLimitations": [
+      "Six presets only.",
+      "Central atom only.",
+      "Exceptions such as peroxides are not covered.",
+      "Not a general solver."
+    ],
+    "faqs": [
+      {
+        "question": "What is an oxidation number?",
+        "directAnswer": "The charge an atom would have if all bonds were ionic."
+      },
+      {
+        "question": "What is the sum rule?",
+        "directAnswer": "Oxidation numbers add to the species' net charge."
+      },
+      {
+        "question": "What are the usual values for O and H?",
+        "directAnswer": "Oxygen is −2 and hydrogen +1 in most compounds."
+      },
+      {
+        "question": "Can oxidation numbers be fractions?",
+        "directAnswer": "In some cases, such as Fe₃O₄, average values are fractional."
+      },
+      {
+        "question": "Does it solve any compound?",
+        "directAnswer": "No, only the six preset species."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "electrolysis-faraday-calculator",
+      "empirical-formula-calculator",
+      "equilibrium-constant-calculator",
+      "buffer-solution-calculator",
+      "stoichiometry-percent-yield-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

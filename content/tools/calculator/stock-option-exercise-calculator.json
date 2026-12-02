@@ -1,0 +1,293 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "stock-option-exercise-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_stock-option-exercise-calculator",
+    "recordKey": "content/tools/calculator/stock-option-exercise-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.863Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StockOptionExerciseCalculator.tsx",
+        "fingerprintSha256": "25b3c5325e16bfb7b6de1b9b64146b9af127e7a77cefdb21c45319d112db4edb",
+        "charCount": 6927,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/optionTax.ts",
+        "fingerprintSha256": "974b29cafd9d2e278c92ff48d408db2e898e7e706e7f3a3a2c3c10c7888b8632",
+        "charCount": 5495,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/calculators/payrollTax.ts",
+        "fingerprintSha256": "fa97ee9fdd5dc4b3e7110d0e472fffdaa3d04fa2ff039a657875a16ae5e000f4",
+        "charCount": 13266,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "stock-option-exercise-calculator",
+    "name": "ISO / NSO Stock Option Strike Price & Tax",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_stock-option-exercise-calculator",
+    "recordKey": "content/tools/calculator/stock-option-exercise-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "Exercising employee stock options: exercise cost, pre-tax spread, estimated federal AMT (ISO) or ordinary income tax (NSO) and net gain",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "stock options",
+      "ISO",
+      "NSO",
+      "strike price",
+      "fair market value",
+      "AMT",
+      "spread"
+    ],
+    "summaryDirectAnswer": "Enter the vested options, the strike price, the current fair market value, the option type, your filing status and other income, and the calculator returns the exercise cost, the pre-tax spread, the estimated federal tax and the net gain. 10,000 options with a 2.50 strike and a 14.00 FMV cost 25,000 to exercise and have a 115,000 spread, with an estimated 20,740 of AMT for ISOs or 31,370 of extra income tax for NSOs.",
+    "seo": {
+      "title": "Stock Option Exercise Calculator | ISO vs NSO",
+      "description": "Estimate exercise cost, spread, federal AMT for ISOs or income tax for NSOs, and net gain when exercising stock options. Free.",
+      "keywords": [
+        "stock option exercise calculator",
+        "ISO AMT calculator",
+        "NSO tax calculator",
+        "option spread calculator",
+        "exercise cost stock options"
+      ],
+      "targetQueries": [
+        "how much tax will I owe exercising options",
+        "ISO vs NSO tax difference",
+        "stock option spread calculation"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Equity compensation",
+      "bestFor": "Employees deciding whether and when to exercise options",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Exercise cash required, pre-tax spread, estimated federal tax, net paper gain"
+        },
+        {
+          "label": "Input",
+          "value": "Vested options, strike price, FMV, option type, filing status, other income, tax year"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies options by the strike and by the FMV and estimates the federal tax triggered by the spread.",
+      "whoShouldUseIt": "Startup employees and anyone holding vested stock options.",
+      "whenToUseIt": "Before exercising options, to plan the cash and tax you will need.",
+      "whyItIsUseful": "Exercising costs cash up front and can trigger tax on gains you have not sold."
+    },
+    "keyFeatures": [
+      {
+        "title": "Exercise cost and spread",
+        "description": "Cash needed and paper gain.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "ISO and NSO tax estimate",
+        "description": "AMT for ISOs, ordinary income tax for NSOs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net paper gain",
+        "description": "Spread minus the estimated federal tax.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your options",
+          "instruction": "Type the vested options, strike price and current FMV.",
+          "tip": "FMV is the 409A or market price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the option type",
+          "instruction": "Select ISO (incentive) or NSO (non-qualified) for your grant.",
+          "tip": "Check your grant agreement."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter your tax details",
+          "instruction": "Choose filing status and enter other ordinary income.",
+          "tip": "Use your expected taxable income."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the estimate",
+          "instruction": "Review the cash required, spread and tax.",
+          "tip": "Confirm with a tax professional."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the cost and tax of exercising options.",
+    "calculationMethodology": "Exercise cost = options × strike. Total FMV = options × FMV. Spread = max(0, total FMV − exercise cost). The federal tax uses the tool's built-in 2026 tables: for ISOs the extra alternative minimum tax over regular tax, for NSOs the extra ordinary income tax on the spread. Net paper gain = spread − estimated tax.",
+    "formula": {
+      "equationText": "Spread = Options × (FMV − Strike)",
+      "latexExpression": "S = n\\,(FMV - K)",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Options",
+          "description": "Vested",
+          "unit": "count"
+        },
+        {
+          "symbol": "FMV",
+          "name": "Fair market value",
+          "description": "Per share",
+          "unit": "currency"
+        },
+        {
+          "symbol": "K",
+          "name": "Strike price",
+          "description": "Per share",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "10,000 options",
+      "scenarioDescription": "An employee with 150,000 of other income (single, 2026) exercises 10,000 vested options with a 2.50 strike when the FMV is 14.00.",
+      "inputs": [
+        {
+          "name": "vestedOptionsCount",
+          "label": "Vested options",
+          "sampleValue": "10,000",
+          "unit": ""
+        },
+        {
+          "name": "strikePrice",
+          "label": "Strike price",
+          "sampleValue": "2.50",
+          "unit": ""
+        },
+        {
+          "name": "fairMarketValueFmv",
+          "label": "Fair market value",
+          "sampleValue": "14.00",
+          "unit": ""
+        },
+        {
+          "name": "optionType",
+          "label": "Option type",
+          "sampleValue": "ISO",
+          "unit": ""
+        },
+        {
+          "name": "filingStatus",
+          "label": "Filing status",
+          "sampleValue": "Single",
+          "unit": ""
+        },
+        {
+          "name": "otherIncome",
+          "label": "Other income",
+          "sampleValue": "150,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Exercise cost",
+          "calculation": "10,000 × 2.50",
+          "result": "25,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total FMV and spread",
+          "calculation": "10,000 × 14.00; 140,000 − 25,000",
+          "result": "140,000; 115,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Estimated ISO AMT",
+          "calculation": "Tool's 2026 AMT calculation on the spread",
+          "result": "20,740"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net paper gain",
+          "calculation": "115,000 − 20,740",
+          "result": "94,260"
+        }
+      ],
+      "finalResult": {
+        "label": "Net paper gain (ISO)",
+        "value": "94,260 after 20,740 of estimated AMT (NSO: 31,370 tax, 83,630 net)"
+      },
+      "interpretation": "The exercise needs 25,000 of cash plus the tax. Exercising NSOs would trigger about 10,600 more tax than ISOs in this example, but ISO AMT may be recoverable later as a credit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Tax depends heavily on your other income and the size of the spread.",
+      "goodVsBadBenchmarks": "Exercising early at a low FMV reduces the spread.",
+      "actionableGuidance": "Model several exercise sizes and consult a tax adviser."
+    },
+    "assumptionsAndLimitations": [
+      "Federal tax only; no state tax or payroll tax.",
+      "AMT credits and holding period outcomes are not modelled.",
+      "Tax tables are the tool's built-in 2026 figures.",
+      "Not tax or financial advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is the spread?",
+        "directAnswer": "The difference between the fair market value and your strike price, times the options."
+      },
+      {
+        "question": "What is the difference between ISOs and NSOs?",
+        "directAnswer": "ISOs can qualify for capital gains treatment but may trigger AMT; NSOs are taxed as ordinary income on exercise."
+      },
+      {
+        "question": "Do I owe tax when I exercise?",
+        "directAnswer": "For NSOs yes; for ISOs possibly through AMT."
+      },
+      {
+        "question": "Does this include state tax?",
+        "directAnswer": "No, only an estimated federal amount."
+      },
+      {
+        "question": "Should I exercise?",
+        "directAnswer": "It depends on your finances and company outlook; consult an adviser."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "cap-table-calculator",
+      "dilution-calculator",
+      "annual-bonus-tax-withholding-calculator",
+      "take-home-pay-paycheck-calculator",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

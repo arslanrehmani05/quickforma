@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "heat-transfer-calorimetry-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_heat-transfer-calorimetry-calculator",
+    "recordKey": "content/tools/calculator/heat-transfer-calorimetry-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.828Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HeatTransferCalorimetryCalculator.tsx",
+        "fingerprintSha256": "57921b89c2849c28fcbb829ebb27da049558bee9c31aba514337feadc5f1f010",
+        "charCount": 7086,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "heat-transfer-calorimetry-calculator",
+    "name": "Specific Heat Capacity $Q = mc\\\\Delta T$ Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_heat-transfer-calorimetry-calculator",
+    "recordKey": "content/tools/calculator/heat-transfer-calorimetry-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Calorimetry Q = m·c·ΔT: heat absorbed or released by a sample, in joules, kilojoules and calories",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "calorimetry",
+      "specific heat",
+      "heat transfer",
+      "Q = mcΔT",
+      "joules",
+      "calories",
+      "temperature change"
+    ],
+    "summaryDirectAnswer": "Enter the mass, the specific heat and the initial and final temperatures, and the calculator returns the heat transferred in joules, kilojoules and calories. Heating 500 g of liquid water (c = 4.184 J/g·°C) from 20 °C to 85 °C takes 135,980 J, or 135.98 kJ, about 32,500 calories.",
+    "seo": {
+      "title": "Calorimetry Calculator | Q = mcΔT Heat",
+      "description": "Calculate heat transferred with Q = mcΔT from mass, specific heat and temperature change, in joules, kJ and calories. Free.",
+      "keywords": [
+        "calorimetry calculator",
+        "Q = mc delta T calculator",
+        "specific heat calculator",
+        "heat energy calculator",
+        "heating water energy"
+      ],
+      "targetQueries": [
+        "how to calculate heat energy",
+        "energy to heat water",
+        "Q = mcΔT example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry and physics",
+      "bestFor": "Students solving specific heat problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Heat in J, kJ and calories, temperature change, heating or cooling"
+        },
+        {
+          "label": "Input",
+          "value": "Mass, specific heat, initial and final temperature"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies mass, specific heat and the temperature change.",
+      "whoShouldUseIt": "Chemistry and physics students, teachers and lab technicians.",
+      "whenToUseIt": "Solving calorimetry or heating problems.",
+      "whyItIsUseful": "Specific heat links temperature change to energy."
+    },
+    "keyFeatures": [
+      {
+        "title": "Q in three units",
+        "description": "Joules, kilojoules and thermochemical calories.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Material presets",
+        "description": "Common specific heats such as water.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Direction",
+        "description": "Positive Q means heat absorbed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the mass",
+          "instruction": "Type the sample mass in grams.",
+          "tip": "Use a positive value."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the specific heat",
+          "instruction": "Type c in J/(g·°C) or choose a preset.",
+          "tip": "Water is 4.184."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the temperatures",
+          "instruction": "Type the initial and final temperatures in °C.",
+          "tip": "Both must be above −273.15 °C."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the heat",
+          "instruction": "Q is positive when the sample warms.",
+          "tip": "Negative Q means it released heat."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates thermal energy exchanged.",
+    "calculationMethodology": "ΔT = final − initial. Q (J) = m × c × ΔT. Q (kJ) = Q ÷ 1,000. Q (cal) = Q ÷ 4.184. Mass and specific heat must be positive and temperatures above absolute zero.",
+    "formula": {
+      "equationText": "Q = m·c·ΔT",
+      "latexExpression": "Q=mc\\,\\Delta T",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "description": "Sample mass",
+          "unit": "g"
+        },
+        {
+          "symbol": "c",
+          "name": "Specific heat",
+          "description": "Heat capacity per gram",
+          "unit": "J/(g·°C)"
+        },
+        {
+          "symbol": "ΔT",
+          "name": "Temperature change",
+          "description": "Final − initial",
+          "unit": "°C"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Heating 500 g of water",
+      "scenarioDescription": "A 500 g sample of liquid water is heated from 20 °C to 85 °C.",
+      "inputs": [
+        {
+          "name": "massGrams",
+          "label": "Mass",
+          "sampleValue": "500",
+          "unit": "g"
+        },
+        {
+          "name": "specificHeat",
+          "label": "Specific heat",
+          "sampleValue": "4.184",
+          "unit": "J/(g·°C)"
+        },
+        {
+          "name": "initialTempC",
+          "label": "Initial temperature",
+          "sampleValue": "20",
+          "unit": "°C"
+        },
+        {
+          "name": "finalTempC",
+          "label": "Final temperature",
+          "sampleValue": "85",
+          "unit": "°C"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Temperature change",
+          "calculation": "85 − 20",
+          "result": "65 °C"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Heat in joules",
+          "calculation": "500 × 4.184 × 65",
+          "result": "135,980 J"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Heat in kilojoules",
+          "calculation": "135,980 ÷ 1,000",
+          "result": "135.98 kJ"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Heat in calories",
+          "calculation": "135,980 ÷ 4.184",
+          "result": "32,500 cal"
+        }
+      ],
+      "finalResult": {
+        "label": "Heat absorbed",
+        "value": "135,980 J (135.98 kJ; 32,500 cal)"
+      },
+      "interpretation": "About 136 kJ is needed. Water's high specific heat means it takes a lot of energy to warm."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Water has one of the highest specific heats of common substances.",
+      "goodVsBadBenchmarks": "Metals warm much faster per joule.",
+      "actionableGuidance": "Use the correct specific heat for the phase of the substance."
+    },
+    "assumptionsAndLimitations": [
+      "No phase changes (latent heat).",
+      "Constant specific heat assumed.",
+      "Ignores heat loss to surroundings.",
+      "Grams and °C only."
+    ],
+    "faqs": [
+      {
+        "question": "What is specific heat?",
+        "directAnswer": "The energy needed to raise one gram of a substance by one degree Celsius."
+      },
+      {
+        "question": "What does negative Q mean?",
+        "directAnswer": "The sample released heat as it cooled."
+      },
+      {
+        "question": "How many joules in a calorie?",
+        "directAnswer": "The thermochemical calorie is 4.184 joules."
+      },
+      {
+        "question": "Does it handle boiling or melting?",
+        "directAnswer": "No, phase changes need latent heat."
+      },
+      {
+        "question": "Why is water special?",
+        "directAnswer": "Its specific heat is unusually high at 4.184 J/(g·°C)."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "thermodynamics-gibbs-calculator",
+      "boiling-point-elevation-calculator",
+      "work-energy-power-calculator",
+      "solution-concentration-converter",
+      "bernoullis-equation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

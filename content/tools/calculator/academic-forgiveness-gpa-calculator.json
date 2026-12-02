@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "academic-forgiveness-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_academic-forgiveness-gpa-calculator",
+    "recordKey": "content/tools/calculator/academic-forgiveness-gpa-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.749Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AcademicForgivenessGpaCalculator.tsx",
+        "fingerprintSha256": "c3cac1311bc2e9691dcc78e73a9153cc758b753f6867f195303b369b659a661f",
+        "charCount": 5506,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "academic-forgiveness-gpa-calculator",
+    "name": "Course Repeat & Grade Replacement GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_academic-forgiveness-gpa-calculator",
+    "recordKey": "content/tools/calculator/academic-forgiveness-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Grade forgiveness: your GPA after retaking a course under a replacement policy versus a grade averaging policy",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "grade forgiveness",
+      "grade replacement",
+      "grade averaging",
+      "repeated course",
+      "cumulative GPA",
+      "quality points",
+      "retake"
+    ],
+    "summaryDirectAnswer": "Enter your cumulative GPA and attempted credits, the repeated course credits and the original and new grades, and the calculator returns your GPA under grade replacement and grade averaging. Retaking a 4-credit F as an A with a 2.85 GPA over 45 credits gives 3.206 under replacement and 2.944 under averaging.",
+    "seo": {
+      "title": "Grade Forgiveness GPA Calculator | Replace vs Average",
+      "description": "See your GPA after retaking a course under grade replacement or grade averaging policies. Free and private for students.",
+      "keywords": [
+        "grade forgiveness calculator",
+        "grade replacement GPA",
+        "retake GPA calculator",
+        "repeat course GPA",
+        "academic forgiveness"
+      ],
+      "targetQueries": [
+        "how does retaking a class affect GPA",
+        "grade replacement vs grade averaging",
+        "GPA after repeating a course"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "GPA",
+      "bestFor": "Students deciding whether to retake a course",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Replacement GPA, averaged GPA, GPA boost, quality points gained"
+        },
+        {
+          "label": "Input",
+          "value": "Cumulative GPA, attempted credits, repeated credits, original and new grade points"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Recalculates your GPA two ways: removing the old grade or averaging both attempts.",
+      "whoShouldUseIt": "College students, advisers and anyone planning a course retake.",
+      "whenToUseIt": "Before retaking a course, to see how much it will help your GPA.",
+      "whyItIsUseful": "Schools treat repeats differently, and the policy changes how much a retake helps."
+    },
+    "keyFeatures": [
+      {
+        "title": "Replacement GPA",
+        "description": "The old grade is removed and the new one counts.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Averaging GPA",
+        "description": "Both attempts count in the GPA.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "GPA boost",
+        "description": "The change compared with your current GPA.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your GPA and credits",
+          "instruction": "Type the cumulative GPA and total attempted credits.",
+          "tip": "From your transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the repeated credits",
+          "instruction": "Type the credit hours of the repeated course.",
+          "tip": "Course credit value."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Select the grades",
+          "instruction": "Choose the original grade and the new retake grade.",
+          "tip": "On the 4.0 scale."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare the policies",
+          "instruction": "Read the GPA under each policy.",
+          "tip": "Check which one your school uses."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Compares retake policies on GPA.",
+    "calculationMethodology": "Current quality points = GPA × attempted credits. Replacement: (current points − original grade points × credits + new grade points × credits) ÷ attempted credits. Averaging: (current points + new grade points × credits) ÷ (attempted credits + repeated credits). Boost = replacement GPA − current GPA.",
+    "formula": {
+      "equationText": "Replacement GPA = (QP − g₀c + g₁c) ÷ Credits",
+      "latexExpression": "GPA_{rep}=\\frac{QP-g_0 c+g_1 c}{C}",
+      "variables": [
+        {
+          "symbol": "QP",
+          "name": "Quality points",
+          "description": "GPA × credits",
+          "unit": "points"
+        },
+        {
+          "symbol": "g0, g1",
+          "name": "Original and new grade points",
+          "description": "4.0 scale",
+          "unit": "points"
+        },
+        {
+          "symbol": "c",
+          "name": "Repeated credits",
+          "description": "Course credits",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Retaking a failed course",
+      "scenarioDescription": "A student with a 2.85 GPA over 45 credits retakes a 4-credit course, improving from an F (0.0) to an A (4.0).",
+      "inputs": [
+        {
+          "name": "cumulativeGpa",
+          "label": "Cumulative GPA",
+          "sampleValue": "2.85",
+          "unit": ""
+        },
+        {
+          "name": "totalAttemptedCredits",
+          "label": "Attempted credits",
+          "sampleValue": "45",
+          "unit": ""
+        },
+        {
+          "name": "repeatedCourseCredits",
+          "label": "Repeated credits",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "originalGradePoints",
+          "label": "Original grade",
+          "sampleValue": "F (0.0)",
+          "unit": ""
+        },
+        {
+          "name": "newGradePoints",
+          "label": "New grade",
+          "sampleValue": "A (4.0)",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Current quality points",
+          "calculation": "2.85 × 45",
+          "result": "128.25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Replacement GPA",
+          "calculation": "(128.25 − 0 + 16) ÷ 45",
+          "result": "3.206"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Averaging GPA",
+          "calculation": "(128.25 + 16) ÷ (45 + 4)",
+          "result": "2.944"
+        },
+        {
+          "stepIndex": 4,
+          "label": "GPA boost under replacement",
+          "calculation": "3.206 − 2.85",
+          "result": "+0.356"
+        }
+      ],
+      "finalResult": {
+        "label": "GPA after retake",
+        "value": "3.206 with replacement; 2.944 with averaging"
+      },
+      "interpretation": "Replacement is worth more than three times the averaging boost here, so check which policy your school uses before deciding."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Replacement helps most when the original grade is low.",
+      "goodVsBadBenchmarks": "Policies often limit the number of repeats.",
+      "actionableGuidance": "Confirm your school's repeat policy with the registrar."
+    },
+    "assumptionsAndLimitations": [
+      "One repeated course at a time.",
+      "Policy rules vary by school.",
+      "Assumes the 4.0 scale.",
+      "Does not model repeat limits."
+    ],
+    "faqs": [
+      {
+        "question": "What is grade replacement?",
+        "directAnswer": "A policy where the new grade replaces the old one in the GPA."
+      },
+      {
+        "question": "What is grade averaging?",
+        "directAnswer": "A policy where both attempts count toward the GPA."
+      },
+      {
+        "question": "Which policy do schools use?",
+        "directAnswer": "It varies; check your catalog or registrar."
+      },
+      {
+        "question": "Does the original grade stay on the transcript?",
+        "directAnswer": "Usually yes, even if it is excluded from the GPA."
+      },
+      {
+        "question": "Is a retake worth it?",
+        "directAnswer": "Often yes for a low grade under replacement."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "gpa-boost-calculator",
+      "gpa-calculator",
+      "pass-fail-gpa-impact-calculator",
+      "academic-standing-calculator",
+      "graduate-school-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

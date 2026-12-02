@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "glassdoor-salary-benchmark-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_glassdoor-salary-benchmark-calculator",
+    "recordKey": "content/tools/calculator/glassdoor-salary-benchmark-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.823Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GlassdoorSalaryBenchmarkCalculator.tsx",
+        "fingerprintSha256": "d4410661110a4eaa3226f0a819abf01e71df4c63cbca120282b558c6cf5b1626",
+        "charCount": 3761,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "glassdoor-salary-benchmark-calculator",
+    "name": "Industry Percentile Salary Benchmark Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_glassdoor-salary-benchmark-calculator",
+    "recordKey": "content/tools/calculator/glassdoor-salary-benchmark-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:wages-salary",
+    "pillar": "hr",
+    "primaryTopic": "Salary benchmarking: compa-ratio against the market median, dollar difference and the offer's position among the 25th, 50th and 75th percentiles",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "salary benchmark",
+      "compa-ratio",
+      "market median",
+      "percentile",
+      "job offer",
+      "compensation",
+      "competitive pay"
+    ],
+    "summaryDirectAnswer": "Enter a salary offer and the market 25th, 50th and 75th percentile salaries, and the calculator returns the compa-ratio, the difference from the median and the competitive tier. A 115,000 offer against a 112,000 median is a compa-ratio of 102.7%, 3,000 above median and in the 50th to 75th percentile band.",
+    "seo": {
+      "title": "Salary Benchmark Calculator | Compa-Ratio",
+      "description": "Compare a job offer with market percentiles: compa-ratio, dollar gap to the median and competitive tier. Free and private.",
+      "keywords": [
+        "salary benchmark calculator",
+        "compa ratio calculator",
+        "job offer vs market median",
+        "salary percentile calculator",
+        "is my salary competitive"
+      ],
+      "targetQueries": [
+        "how to calculate compa ratio",
+        "is this salary offer above market",
+        "salary percentile position"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Compensation",
+      "bestFor": "Candidates and HR teams comparing an offer with the market",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Compa-ratio, dollar difference from median, competitive tier"
+        },
+        {
+          "label": "Input",
+          "value": "Offered salary, market 25th, 50th and 75th percentile salaries"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the offer by the median and places it within the percentile range.",
+      "whoShouldUseIt": "Job seekers, recruiters and compensation analysts.",
+      "whenToUseIt": "Evaluating an offer or setting pay for a role.",
+      "whyItIsUseful": "A compa-ratio shows how an offer sits against what the market pays."
+    },
+    "keyFeatures": [
+      {
+        "title": "Compa-ratio",
+        "description": "Offer as a percent of the market median.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Dollar gap",
+        "description": "Difference from the median.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Market tier",
+        "description": "Below median, above median or top quartile.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the offer",
+          "instruction": "Type the offered annual salary.",
+          "tip": "Base pay."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter market percentiles",
+          "instruction": "Type the 25th, 50th and 75th percentile salaries.",
+          "tip": "From salary surveys or sites."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the compa-ratio",
+          "instruction": "Above 100% means above the median.",
+          "tip": "Within 90% to 110% is typical."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the tier",
+          "instruction": "See where the offer falls.",
+          "tip": "Negotiate if it is below your target."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Benchmarks a salary against market data.",
+    "calculationMethodology": "Compa-ratio = offered salary ÷ market median × 100. Difference = offer − median. Tier: offer ≥ 75th percentile is top quartile; ≥ median is above median (50th to 75th); otherwise below median (25th to 50th).",
+    "formula": {
+      "equationText": "Compa-ratio = Salary ÷ Market median × 100",
+      "latexExpression": "CR=\\frac{S}{S_{50}}\\times 100",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Offered salary",
+          "description": "Annual base",
+          "unit": "currency"
+        },
+        {
+          "symbol": "S50",
+          "name": "Market median",
+          "description": "50th percentile",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 115,000 offer",
+      "scenarioDescription": "A candidate is offered 115,000 for a role whose market percentiles are 98,000 (25th), 112,000 (median) and 130,000 (75th).",
+      "inputs": [
+        {
+          "name": "offeredSalary",
+          "label": "Offered salary",
+          "sampleValue": "115,000",
+          "unit": ""
+        },
+        {
+          "name": "marketP25Salary",
+          "label": "Market 25th",
+          "sampleValue": "98,000",
+          "unit": ""
+        },
+        {
+          "name": "marketP50MedianSalary",
+          "label": "Market median",
+          "sampleValue": "112,000",
+          "unit": ""
+        },
+        {
+          "name": "marketP75Salary",
+          "label": "Market 75th",
+          "sampleValue": "130,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Compa-ratio",
+          "calculation": "115,000 ÷ 112,000",
+          "result": "102.7%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Difference from median",
+          "calculation": "115,000 − 112,000",
+          "result": "+3,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Gap to 75th percentile",
+          "calculation": "130,000 − 115,000",
+          "result": "15,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Tier",
+          "calculation": "112,000 ≤ 115,000 < 130,000",
+          "result": "Above median (50th–75th)"
+        }
+      ],
+      "finalResult": {
+        "label": "Compa-ratio",
+        "value": "102.7% (above median, 3,000 over)"
+      },
+      "interpretation": "The offer is slightly above the market median. Negotiation room exists up to the 75th percentile if experience justifies it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A compa-ratio between 90% and 110% is generally considered competitive.",
+      "goodVsBadBenchmarks": "Data quality matters more than the formula.",
+      "actionableGuidance": "Use several salary sources for the percentiles."
+    },
+    "assumptionsAndLimitations": [
+      "Percentiles are entered by the user.",
+      "Base salary only; excludes bonus and equity.",
+      "Location and level adjustments are not modelled.",
+      "Not salary advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is a compa-ratio?",
+        "directAnswer": "Salary divided by the market median, as a percentage."
+      },
+      {
+        "question": "What is a good compa-ratio?",
+        "directAnswer": "Around 100% matches the market; 90% to 110% is typical."
+      },
+      {
+        "question": "Where do I get percentiles?",
+        "directAnswer": "Salary surveys, job boards and compensation reports."
+      },
+      {
+        "question": "Does it include bonuses?",
+        "directAnswer": "No, it compares base salary only; add bonus and equity separately."
+      },
+      {
+        "question": "Should I negotiate?",
+        "directAnswer": "If the offer is below your target or the median, often yes."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "internal-pay-equity-calculator",
+      "hourly-to-salary-calculator",
+      "salary-hourly-converter",
+      "take-home-pay-paycheck-calculator",
+      "freelance-hourly-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

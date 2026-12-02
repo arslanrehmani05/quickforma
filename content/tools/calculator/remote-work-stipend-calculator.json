@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "remote-work-stipend-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_remote-work-stipend-calculator",
+    "recordKey": "content/tools/calculator/remote-work-stipend-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.848Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RemoteWorkStipendCalculator.tsx",
+        "fingerprintSha256": "3daa081a3168672d43b83cfc4a044c1c3f6fca6f26c3c9e1d3e4a8172f8fdd4c",
+        "charCount": 3799,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "remote-work-stipend-calculator",
+    "name": "Remote Work Home Office Expense Allowance",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_remote-work-stipend-calculator",
+    "recordKey": "content/tools/calculator/remote-work-stipend-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "A remote work stipend package: one-time setup allowance, monthly internet and phone subsidies, annual wellness stipend and first-year cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "remote work stipend",
+      "home office",
+      "internet subsidy",
+      "phone reimbursement",
+      "wellness stipend",
+      "first-year cost",
+      "remote employees"
+    ],
+    "summaryDirectAnswer": "Enter a one-time desk setup allowance, the monthly internet and phone subsidies and an annual wellness stipend, and the calculator returns the monthly recurring allowance, the annual recurring cost and the first-year total per employee. A 750 setup, 65 internet, 50 phone and 500 wellness package costs 115 a month, 1,880 a year recurring and 2,630 in the first year.",
+    "seo": {
+      "title": "Remote Work Stipend Calculator | Cost per Employee",
+      "description": "Calculate the monthly, annual and first-year cost of a remote work stipend package with setup, internet, phone and wellness. Free.",
+      "keywords": [
+        "remote work stipend calculator",
+        "work from home stipend",
+        "home office allowance calculator",
+        "remote employee benefits cost",
+        "internet phone reimbursement"
+      ],
+      "targetQueries": [
+        "how much should a remote work stipend be",
+        "cost of a work from home stipend",
+        "home office stipend per employee"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and benefits",
+      "bestFor": "HR teams budgeting a remote work stipend",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Monthly recurring allowance, annual recurring package, first-year total"
+        },
+        {
+          "label": "Input",
+          "value": "One-time setup, monthly internet subsidy, monthly phone, annual wellness stipend"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds monthly recurring items, annualizes them with the wellness stipend and adds the one-time setup.",
+      "whoShouldUseIt": "HR leaders, people operations and finance teams.",
+      "whenToUseIt": "Designing a remote or hybrid benefits package.",
+      "whyItIsUseful": "A clear per-employee cost makes stipend decisions easier to budget and compare."
+    },
+    "keyFeatures": [
+      {
+        "title": "Recurring monthly cost",
+        "description": "Internet and phone subsidies.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annual recurring package",
+        "description": "Twelve months plus the wellness stipend.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "First-year total",
+        "description": "Includes the one-time setup allowance.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the one-time allowance",
+          "instruction": "Type the desk and ergonomic setup allowance.",
+          "tip": "Paid once."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the monthly subsidies",
+          "instruction": "Type the internet and phone amounts per month.",
+          "tip": "Per employee."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the wellness stipend",
+          "instruction": "Type the annual co-working or wellness amount.",
+          "tip": "Optional."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cost",
+          "instruction": "See monthly, annual and first-year totals.",
+          "tip": "Multiply by headcount."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Budgets a remote work stipend per employee.",
+    "calculationMethodology": "Monthly recurring = internet subsidy + phone reimbursement. Annual recurring = monthly recurring × 12 + wellness stipend. First-year total = one-time setup + annual recurring.",
+    "formula": {
+      "equationText": "First-year cost = Setup + 12 × (Internet + Phone) + Wellness",
+      "latexExpression": "C_1 = S + 12(I + P) + W",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Setup",
+          "description": "One-time allowance",
+          "unit": "currency"
+        },
+        {
+          "symbol": "I, P",
+          "name": "Internet and phone",
+          "description": "Monthly",
+          "unit": "currency"
+        },
+        {
+          "symbol": "W",
+          "name": "Wellness",
+          "description": "Annual",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A standard package",
+      "scenarioDescription": "A company gives each remote employee a 750 desk allowance, 65 a month for internet, 50 a month for a phone and a 500 annual wellness stipend.",
+      "inputs": [
+        {
+          "name": "oneTimeDeskErgoAllowance",
+          "label": "One-time setup",
+          "sampleValue": "750",
+          "unit": ""
+        },
+        {
+          "name": "monthlyInternetSubsidy",
+          "label": "Internet subsidy",
+          "sampleValue": "65",
+          "unit": "per month"
+        },
+        {
+          "name": "monthlyCellPhoneReimbursement",
+          "label": "Phone reimbursement",
+          "sampleValue": "50",
+          "unit": "per month"
+        },
+        {
+          "name": "annualWellnessStipend",
+          "label": "Wellness stipend",
+          "sampleValue": "500",
+          "unit": "per year"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly recurring",
+          "calculation": "65 + 50",
+          "result": "115"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual recurring",
+          "calculation": "115 × 12 + 500",
+          "result": "1,880"
+        },
+        {
+          "stepIndex": 3,
+          "label": "First-year total",
+          "calculation": "750 + 1,880",
+          "result": "2,630"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cost for 50 employees (first year)",
+          "calculation": "2,630 × 50",
+          "result": "131,500"
+        }
+      ],
+      "finalResult": {
+        "label": "First-year cost per employee",
+        "value": "2,630 (annual recurring 1,880)"
+      },
+      "interpretation": "The one-time setup is 28% of the first-year cost, so costs drop to 1,880 per employee from the second year."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Remote stipends are often 50 to 150 a month plus a one-time setup allowance.",
+      "goodVsBadBenchmarks": "Compare with the cost of office space per employee.",
+      "actionableGuidance": "Check local tax rules for reimbursing home office costs."
+    },
+    "assumptionsAndLimitations": [
+      "Tax treatment varies by country and state.",
+      "Does not model equipment replacement.",
+      "Per employee, flat amounts.",
+      "Excludes administration costs."
+    ],
+    "faqs": [
+      {
+        "question": "What is a remote work stipend?",
+        "directAnswer": "Money an employer provides to cover home office and connectivity costs."
+      },
+      {
+        "question": "Is a stipend taxable?",
+        "directAnswer": "In many places yes, unless it is an accountable reimbursement; check local rules."
+      },
+      {
+        "question": "How much should I offer?",
+        "directAnswer": "Often 50 to 150 a month plus a setup allowance."
+      },
+      {
+        "question": "What is included in the first year?",
+        "directAnswer": "The one-time setup plus twelve months of recurring costs."
+      },
+      {
+        "question": "How do I budget for many employees?",
+        "directAnswer": "Multiply the per-employee total by headcount."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "relocation-cost-calculator",
+      "employee-turnover-cost-calculator",
+      "manufacturing-labor-rate-burden",
+      "training-roi-calculator",
+      "internal-pay-equity-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

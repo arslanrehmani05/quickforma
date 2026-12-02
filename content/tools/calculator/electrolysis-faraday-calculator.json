@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "electrolysis-faraday-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_electrolysis-faraday-calculator",
+    "recordKey": "content/tools/calculator/electrolysis-faraday-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.810Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ElectrolysisFaradayCalculator.tsx",
+        "fingerprintSha256": "c9236bba881bfd7ab8b4967c8838a74a0b6661687a7bc79ae6d88dbc13b24449",
+        "charCount": 3483,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "electrolysis-faraday-calculator",
+    "name": "Faraday's Law of Electrolysis Mass Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_electrolysis-faraday-calculator",
+    "recordKey": "content/tools/calculator/electrolysis-faraday-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Faraday's law of electrolysis: mass of metal plated from current, time, molar mass and electrons transferred",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Faraday's law",
+      "electrolysis",
+      "electroplating",
+      "charge",
+      "molar mass",
+      "moles of electrons",
+      "coulombs"
+    ],
+    "summaryDirectAnswer": "Enter the current in amperes, the time in minutes, the molar mass and the number of electrons transferred, and the calculator returns the charge, the moles of electrons and the mass deposited. 5.0 A for 30 minutes plating copper (63.55 g/mol, z = 2) passes 9,000 C and deposits 2.964 g.",
+    "seo": {
+      "title": "Faraday's Law Calculator | Electroplating Mass",
+      "description": "Calculate the mass of metal deposited by electrolysis from current, time, molar mass and electrons transferred. Free.",
+      "keywords": [
+        "faraday's law calculator",
+        "electrolysis calculator",
+        "electroplating mass calculator",
+        "mass deposited by electrolysis",
+        "faraday constant calculator"
+      ],
+      "targetQueries": [
+        "how to calculate mass deposited in electrolysis",
+        "faraday's law of electrolysis example",
+        "copper plating mass from current"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students solving electrolysis problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Charge Q, moles of electrons, plated mass"
+        },
+        {
+          "label": "Input",
+          "value": "Current, time in minutes, molar mass, electrons transferred"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes Q = I·t and the mass m = Q·M ÷ (z·F).",
+      "whoShouldUseIt": "Chemistry students and electroplating technicians.",
+      "whenToUseIt": "Calculating deposition during electrolysis.",
+      "whyItIsUseful": "Faraday's law links electric charge directly to the amount of substance deposited."
+    },
+    "keyFeatures": [
+      {
+        "title": "Mass deposited",
+        "description": "The plated mass, reported in grams.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Charge and moles of electrons",
+        "description": "Q in coulombs and moles of e⁻.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Valency input",
+        "description": "Electrons transferred per ion.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the current",
+          "instruction": "Type the current in amperes.",
+          "tip": "Assume it is constant."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the time",
+          "instruction": "Type the duration in minutes.",
+          "tip": "It is converted to seconds."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter molar mass and z",
+          "instruction": "Type the molar mass and the electrons per ion.",
+          "tip": "Cu²⁺ has z = 2."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the mass",
+          "instruction": "The result is the mass deposited.",
+          "tip": "Efficiency is assumed to be 100%."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates how much substance electrolysis deposits.",
+    "calculationMethodology": "t (s) = minutes × 60. Q = I × t. Moles of electrons = Q ÷ F with F = 96,485.33 C/mol. Mass = (Q × M) ÷ (z × F).",
+    "formula": {
+      "equationText": "m = (I·t·M) ÷ (z·F)",
+      "latexExpression": "m=\\frac{I\\,t\\,M}{zF}",
+      "variables": [
+        {
+          "symbol": "I",
+          "name": "Current",
+          "description": "Constant",
+          "unit": "A"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "description": "Duration",
+          "unit": "s"
+        },
+        {
+          "symbol": "M",
+          "name": "Molar mass",
+          "description": "Of the metal",
+          "unit": "g/mol"
+        },
+        {
+          "symbol": "z",
+          "name": "Electrons",
+          "description": "Per ion",
+          "unit": "number"
+        },
+        {
+          "symbol": "F",
+          "name": "Faraday constant",
+          "description": "96,485.33",
+          "unit": "C/mol"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Copper plating",
+      "scenarioDescription": "A current of 5.0 A runs for 30 minutes to plate copper (63.55 g/mol, Cu²⁺ so z = 2).",
+      "inputs": [
+        {
+          "name": "currentAmps",
+          "label": "Current",
+          "sampleValue": "5.0",
+          "unit": "A"
+        },
+        {
+          "name": "timeMinutes",
+          "label": "Time",
+          "sampleValue": "30",
+          "unit": "min"
+        },
+        {
+          "name": "molarMass",
+          "label": "Molar mass",
+          "sampleValue": "63.55",
+          "unit": "g/mol"
+        },
+        {
+          "name": "valencyZ",
+          "label": "Electrons z",
+          "sampleValue": "2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Charge",
+          "calculation": "5.0 × (30 × 60)",
+          "result": "9,000 C"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Moles of electrons",
+          "calculation": "9,000 ÷ 96,485.33",
+          "result": "0.0933 mol"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Moles of copper",
+          "calculation": "0.0933 ÷ 2",
+          "result": "0.0466 mol"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Mass deposited",
+          "calculation": "9,000 × 63.55 ÷ (2 × 96,485.33)",
+          "result": "2.964 g"
+        }
+      ],
+      "finalResult": {
+        "label": "Copper deposited",
+        "value": "2.964 g"
+      },
+      "interpretation": "Doubling the current or the time would double the mass deposited, because deposition is proportional to charge."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Deposition is directly proportional to charge.",
+      "goodVsBadBenchmarks": "Real plating efficiency is below 100%.",
+      "actionableGuidance": "Apply a current efficiency factor for real cells."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes 100% current efficiency.",
+      "Constant current.",
+      "Single reaction at the electrode.",
+      "No side reactions modelled."
+    ],
+    "faqs": [
+      {
+        "question": "What is Faraday's law of electrolysis?",
+        "directAnswer": "The mass deposited is proportional to the charge passed."
+      },
+      {
+        "question": "What is the Faraday constant?",
+        "directAnswer": "About 96,485 coulombs per mole of electrons."
+      },
+      {
+        "question": "What is z?",
+        "directAnswer": "The number of electrons transferred per ion."
+      },
+      {
+        "question": "Is the efficiency 100%?",
+        "directAnswer": "The calculator assumes so; real cells are less efficient."
+      },
+      {
+        "question": "How is charge calculated?",
+        "directAnswer": "Current times time in seconds."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "oxidation-number-calculator",
+      "ohms-law-electrical-calculator",
+      "solution-concentration-converter",
+      "stoichiometry-percent-yield-calculator",
+      "activation-energy-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

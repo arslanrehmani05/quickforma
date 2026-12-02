@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "merchant-cash-advance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_merchant-cash-advance-calculator",
+    "recordKey": "content/tools/calculator/merchant-cash-advance-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.462Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MerchantCashAdvanceCalculator.tsx",
+        "fingerprintSha256": "3560631292eab2fecbccccb1124537b2f645797c9353135ad905e588e68e6d23",
+        "charCount": 4658,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "merchant-cash-advance-calculator",
+    "name": "Merchant Cash Advance Factor Rate & APR Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_merchant-cash-advance-calculator",
+    "recordKey": "content/tools/calculator/merchant-cash-advance-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Merchant cash advance cost: total repayment, finance charge, effective APR and daily payment from a factor rate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "merchant cash advance",
+      "factor rate",
+      "effective APR",
+      "total repayment",
+      "finance charge",
+      "daily payment",
+      "MCA"
+    ],
+    "summaryDirectAnswer": "Enter the advance, the factor rate and the repayment term in months, and the calculator returns the total repayment, the finance charge, the effective APR and an estimated daily payment. A 50,000 advance at a 1.28 factor rate repays 64,000, a fee of 14,000, which is an effective APR of about 56.0% over six months.",
+    "seo": {
+      "title": "Merchant Cash Advance Calculator | Factor Rate to APR",
+      "description": "Convert an MCA factor rate to total repayment, finance charge, effective APR and estimated daily payment. Free and private.",
+      "keywords": [
+        "merchant cash advance calculator",
+        "factor rate to APR",
+        "MCA calculator",
+        "factor rate calculator",
+        "true cost of merchant cash advance"
+      ],
+      "targetQueries": [
+        "how to convert factor rate to APR",
+        "how much does a merchant cash advance cost",
+        "MCA total repayment"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business financing",
+      "bestFor": "Business owners comparing an MCA with other financing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total repayment, finance charge, effective APR, estimated daily payment"
+        },
+        {
+          "label": "Input",
+          "value": "Advance amount, factor rate, repayment term in months"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies the advance by the factor rate for total payback and annualizes the fee over the term.",
+      "whoShouldUseIt": "Small-business owners, accountants and advisers.",
+      "whenToUseIt": "Before accepting an MCA offer or comparing financing options.",
+      "whyItIsUseful": "Factor rates look small but the effective APR is often very high."
+    },
+    "keyFeatures": [
+      {
+        "title": "Factor rate to APR",
+        "description": "Annualizes the true cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total repayment",
+        "description": "Advance times factor rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Daily payment estimate",
+        "description": "Assumes weekday withholding.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the advance",
+          "instruction": "Type the cash you will receive.",
+          "tip": "Use the funded amount."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the factor rate",
+          "instruction": "Type the factor rate quoted, such as 1.28.",
+          "tip": "Rates are usually 1.1 to 1.5."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the term",
+          "instruction": "Type the expected repayment period in months.",
+          "tip": "Shorter terms mean higher APR."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cost",
+          "instruction": "Compare the APR with loans and lines of credit.",
+          "tip": "Check for additional fees."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Reveals the real annual cost of a merchant cash advance.",
+    "calculationMethodology": "Total repayment = advance × factor rate. Finance charge = total repayment − advance. Days = months × 30.4. Effective APR = finance charge ÷ advance × (365 ÷ days) × 100. Estimated daily payment = total repayment ÷ (days × 5 ÷ 7), assuming weekday withholding.",
+    "formula": {
+      "equationText": "APR = (Fee ÷ Advance) × (365 ÷ Days) × 100",
+      "latexExpression": "APR = \\frac{F}{A}\\cdot\\frac{365}{d}\\times 100",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Advance",
+          "description": "Funded amount",
+          "unit": "currency"
+        },
+        {
+          "symbol": "f",
+          "name": "Factor rate",
+          "description": "Multiplier on the advance",
+          "unit": ""
+        },
+        {
+          "symbol": "d",
+          "name": "Days",
+          "description": "Repayment period",
+          "unit": "days"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 50,000 advance at 1.28",
+      "scenarioDescription": "A business receives a 50,000 advance at a 1.28 factor rate repaid over six months.",
+      "inputs": [
+        {
+          "name": "advanceAmount",
+          "label": "Advance amount",
+          "sampleValue": "50,000",
+          "unit": ""
+        },
+        {
+          "name": "factorRate",
+          "label": "Factor rate",
+          "sampleValue": "1.28",
+          "unit": ""
+        },
+        {
+          "name": "estimatedTermMonths",
+          "label": "Repayment term",
+          "sampleValue": "6",
+          "unit": "months"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total repayment",
+          "calculation": "50,000 × 1.28",
+          "result": "64,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Finance charge",
+          "calculation": "64,000 − 50,000",
+          "result": "14,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Effective APR",
+          "calculation": "14,000 ÷ 50,000 × (365 ÷ 182.4)",
+          "result": "56.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Daily payment (weekdays)",
+          "calculation": "64,000 ÷ (182.4 × 5/7)",
+          "result": "491.23"
+        }
+      ],
+      "finalResult": {
+        "label": "Effective APR",
+        "value": "56.0% (total repayment 64,000)"
+      },
+      "interpretation": "A 28% fee on a six-month advance is about 56% annualized, far above typical bank loan rates. Shorter terms push the APR even higher."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "MCA effective APRs often range from about 40% to over 100%.",
+      "goodVsBadBenchmarks": "Compare with term loans, lines of credit and invoice financing.",
+      "actionableGuidance": "Ask for the repayment schedule and any extra fees."
+    },
+    "assumptionsAndLimitations": [
+      "APR is a simple annualization, not a compounded IRR.",
+      "Actual term depends on sales volume.",
+      "Daily payments assume weekdays only.",
+      "Fees beyond the factor rate are not included."
+    ],
+    "faqs": [
+      {
+        "question": "What is a factor rate?",
+        "directAnswer": "A multiplier applied to the advance to give the total repayment."
+      },
+      {
+        "question": "How do I convert a factor rate to APR?",
+        "directAnswer": "Divide the fee by the advance and annualize over the term."
+      },
+      {
+        "question": "Is a 1.28 factor rate expensive?",
+        "directAnswer": "On a six-month term it equals roughly 56% APR."
+      },
+      {
+        "question": "Why does a shorter term raise the APR?",
+        "directAnswer": "The same fee is spread over fewer days."
+      },
+      {
+        "question": "Are there cheaper alternatives?",
+        "directAnswer": "Often term loans, lines of credit or invoice factoring cost less."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry.",
+      "This is not a loan offer; actual terms depend on the provider."
+    ],
+    "relatedEntityIds": [
+      "invoice-factoring-calculator",
+      "equipment-lease-calculator",
+      "payback-period-calculator",
+      "dscr-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

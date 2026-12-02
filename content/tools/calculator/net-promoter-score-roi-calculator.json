@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "net-promoter-score-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_net-promoter-score-roi-calculator",
+    "recordKey": "content/tools/calculator/net-promoter-score-roi-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.521Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NetPromoterScoreRoiCalculator.tsx",
+        "fingerprintSha256": "e55a6459015c9ea633d4a2a4af2b84226b5ad8a9e007ff88e8e9ad088fdb7e2f",
+        "charCount": 5886,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "net-promoter-score-roi-calculator",
+    "name": "NPS Impact & Retention Revenue Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_net-promoter-score-roi-calculator",
+    "recordKey": "content/tools/calculator/net-promoter-score-roi-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Net Promoter Score from survey counts and the annual revenue at risk from detractor churn",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "net promoter score",
+      "NPS",
+      "promoters",
+      "detractors",
+      "passives",
+      "detractor churn",
+      "revenue at risk"
+    ],
+    "summaryDirectAnswer": "Enter the number of promoters, passives and detractors, the average annual spend and the churn probability of detractors, and the calculator returns the NPS and the revenue at risk. 450 promoters, 300 passives and 100 detractors give an NPS of 41; at 35% churn and 1,200 a year, 35 detractors put 42,000 of annual revenue at risk.",
+    "seo": {
+      "title": "NPS Calculator with Revenue at Risk",
+      "description": "Calculate Net Promoter Score from survey counts and estimate the annual revenue at risk from detractor churn. Free and private.",
+      "keywords": [
+        "NPS calculator",
+        "net promoter score calculator",
+        "NPS revenue at risk",
+        "detractor churn",
+        "customer loyalty score"
+      ],
+      "targetQueries": [
+        "how to calculate NPS",
+        "what is a good NPS",
+        "revenue risk from detractors"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Customer experience",
+      "bestFor": "Customer success and marketing teams linking NPS to revenue",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "NPS, promoter and detractor percentages, at-risk customers and revenue"
+        },
+        {
+          "label": "Input",
+          "value": "Promoters, passives, detractors, average annual spend, detractor churn %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates NPS as promoter % minus detractor % and values the expected detractor churn.",
+      "whoShouldUseIt": "Customer success managers, CX teams and marketers.",
+      "whenToUseIt": "After a survey or when building a case for retention investment.",
+      "whyItIsUseful": "NPS becomes more persuasive when linked to money."
+    },
+    "keyFeatures": [
+      {
+        "title": "NPS score",
+        "description": "Promoter percent minus detractor percent.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Revenue at risk",
+        "description": "Expected annual revenue from churning detractors.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Respondent breakdown",
+        "description": "Promoter, passive and detractor shares.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter promoters",
+          "instruction": "Type respondents who scored 9 or 10.",
+          "tip": "Count whole respondents."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter passives and detractors",
+          "instruction": "Type those who scored 7 to 8 and 0 to 6.",
+          "tip": "Use the same survey."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter spend and churn probability",
+          "instruction": "Type average annual spend and expected detractor churn.",
+          "tip": "Use historical churn if known."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read NPS and revenue at risk",
+          "instruction": "NPS ranges from −100 to +100.",
+          "tip": "Prioritize detractor follow-up."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures loyalty and sizes the revenue exposure of unhappy customers.",
+    "calculationMethodology": "Promoter % = promoters ÷ total respondents × 100. Detractor % = detractors ÷ total × 100. NPS = round(promoter % − detractor %). At-risk customers = detractors × churn probability. At-risk revenue = at-risk customers × average annual spend.",
+    "formula": {
+      "equationText": "NPS = % Promoters − % Detractors",
+      "latexExpression": "NPS = \\%P - \\%D",
+      "variables": [
+        {
+          "symbol": "%P",
+          "name": "Promoters",
+          "description": "Scores 9 to 10",
+          "unit": "%"
+        },
+        {
+          "symbol": "%D",
+          "name": "Detractors",
+          "description": "Scores 0 to 6",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "850 survey responses",
+      "scenarioDescription": "A survey has 450 promoters, 300 passives and 100 detractors. Customers spend 1,200 a year and 35% of detractors are expected to churn.",
+      "inputs": [
+        {
+          "name": "promotersCount",
+          "label": "Promoters",
+          "sampleValue": "450",
+          "unit": ""
+        },
+        {
+          "name": "passivesCount",
+          "label": "Passives",
+          "sampleValue": "300",
+          "unit": ""
+        },
+        {
+          "name": "detractorsCount",
+          "label": "Detractors",
+          "sampleValue": "100",
+          "unit": ""
+        },
+        {
+          "name": "averageCustomerAnnualSpend",
+          "label": "Average annual spend",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "detractorChurnRatePct",
+          "label": "Detractor churn",
+          "sampleValue": "35",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Promoter and detractor shares",
+          "calculation": "450 ÷ 850; 100 ÷ 850",
+          "result": "52.9%; 11.8%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "NPS",
+          "calculation": "52.9 − 11.8",
+          "result": "41"
+        },
+        {
+          "stepIndex": 3,
+          "label": "At-risk customers",
+          "calculation": "100 × 35%",
+          "result": "35"
+        },
+        {
+          "stepIndex": 4,
+          "label": "At-risk revenue",
+          "calculation": "35 × 1,200",
+          "result": "42,000"
+        }
+      ],
+      "finalResult": {
+        "label": "Net Promoter Score",
+        "value": "41 (at-risk revenue 42,000 a year)"
+      },
+      "interpretation": "An NPS of 41 is generally considered good. Winning back even half of the detractors would protect about 21,000 of revenue."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "NPS above 0 is good, above 30 is strong and above 50 is excellent, though norms vary by industry.",
+      "goodVsBadBenchmarks": "Track NPS over time and by segment.",
+      "actionableGuidance": "Contact detractors quickly and fix recurring issues."
+    },
+    "assumptionsAndLimitations": [
+      "Churn probability is an assumption.",
+      "Survey bias can affect scores.",
+      "Ignores revenue from referrals by promoters.",
+      "Annual spend is an average."
+    ],
+    "faqs": [
+      {
+        "question": "How is NPS calculated?",
+        "directAnswer": "Subtract the percentage of detractors from the percentage of promoters."
+      },
+      {
+        "question": "Who are promoters?",
+        "directAnswer": "Respondents who score 9 or 10."
+      },
+      {
+        "question": "Who are detractors?",
+        "directAnswer": "Respondents who score 0 to 6."
+      },
+      {
+        "question": "What is a good NPS?",
+        "directAnswer": "Above 30 is usually strong."
+      },
+      {
+        "question": "Does NPS predict revenue?",
+        "directAnswer": "It is correlated with retention and growth."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "net-promoter-score-nps-calculator",
+      "customer-retention-rate-calculator",
+      "customer-churn-rate-calculator",
+      "churn-rate-impact-calculator",
+      "training-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

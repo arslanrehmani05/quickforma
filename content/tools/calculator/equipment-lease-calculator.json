@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "equipment-lease-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_equipment-lease-calculator",
+    "recordKey": "content/tools/calculator/equipment-lease-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.486Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EquipmentLeaseCalculator.tsx",
+        "fingerprintSha256": "da8356c542eddfce7f50373ef8e8a0e79c30a3e14fda3243f249ee07c0fdd744",
+        "charCount": 5529,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "equipment-lease-calculator",
+    "name": "Equipment Lease Payment & Buyout Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_equipment-lease-calculator",
+    "recordKey": "content/tools/calculator/equipment-lease-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Equipment lease payment from a lease rate factor, with total cost and buyout",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "equipment lease",
+      "lease rate factor",
+      "monthly payment",
+      "buyout",
+      "fair market value",
+      "finance premium",
+      "lease term"
+    ],
+    "summaryDirectAnswer": "Enter the equipment cost, the lease term, the lease rate factor and a buyout option, and the calculator returns the monthly payment, the total of the payments, the buyout and the premium over the cash price. A 75,000 machine at a factor of 0.032 for 36 months costs 2,400 a month, 86,400 in payments and 11,401 more than buying outright with a 1 buyout.",
+    "seo": {
+      "title": "Equipment Lease Calculator | Payment & Buyout",
+      "description": "Calculate an equipment lease payment from the lease rate factor and see total cost, buyout and the premium over cash price. Free.",
+      "keywords": [
+        "equipment lease calculator",
+        "lease rate factor calculator",
+        "equipment financing payment",
+        "dollar buyout lease",
+        "fair market value lease"
+      ],
+      "targetQueries": [
+        "how to calculate an equipment lease payment",
+        "what is a lease rate factor",
+        "$1 buyout vs FMV lease"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business financing",
+      "bestFor": "Businesses comparing equipment lease offers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Monthly payment, total payments, buyout cost, total cost, finance premium"
+        },
+        {
+          "label": "Input",
+          "value": "Equipment cost, lease term, lease rate factor, buyout option"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies the cost by the lease rate factor for the payment and adds the buyout.",
+      "whoShouldUseIt": "Business owners, contractors and finance managers.",
+      "whenToUseIt": "Evaluating a lease quote or comparing it with a loan.",
+      "whyItIsUseful": "The lease rate factor hides the interest cost; the total shows it."
+    },
+    "keyFeatures": [
+      {
+        "title": "Payment from LRF",
+        "description": "Equipment cost times the lease rate factor.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Buyout choice",
+        "description": "A $1 buyout or a 10% fair market value buyout.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Finance premium",
+        "description": "The cost above the cash price.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the equipment cost",
+          "instruction": "Type the price of the equipment.",
+          "tip": "Exclude sales tax."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the term",
+          "instruction": "Type the lease length in months.",
+          "tip": "Common terms are 24 to 60 months."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the lease rate factor",
+          "instruction": "Type the factor quoted, such as 0.032.",
+          "tip": "It is the monthly payment per dollar of cost."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Choose the buyout",
+          "instruction": "Pick a $1 buyout or fair market value.",
+          "tip": "A 10% buyout is added at the end."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Prices an equipment lease and its true cost.",
+    "calculationMethodology": "Monthly payment = equipment cost × lease rate factor. Total lease payments = payment × months. Buyout = 1 for a $1 buyout or 10% of cost for fair market value. Total cost = payments + buyout. Finance premium = total cost − equipment cost.",
+    "formula": {
+      "equationText": "Payment = Cost × LRF",
+      "latexExpression": "P = C \\times LRF",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Equipment cost",
+          "description": "Price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "LRF",
+          "name": "Lease rate factor",
+          "description": "Monthly factor",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 75,000 machine",
+      "scenarioDescription": "A 75,000 machine is leased for 36 months at a lease rate factor of 0.032 with a 1 buyout.",
+      "inputs": [
+        {
+          "name": "equipmentCost",
+          "label": "Equipment cost",
+          "sampleValue": "75,000",
+          "unit": ""
+        },
+        {
+          "name": "leaseTermMonths",
+          "label": "Lease term",
+          "sampleValue": "36",
+          "unit": "months"
+        },
+        {
+          "name": "leaseRateFactor",
+          "label": "Lease rate factor",
+          "sampleValue": "0.032",
+          "unit": ""
+        },
+        {
+          "name": "buyoutOption",
+          "label": "Buyout",
+          "sampleValue": "$1",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly payment",
+          "calculation": "75,000 × 0.032",
+          "result": "2,400"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total payments",
+          "calculation": "2,400 × 36",
+          "result": "86,400"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total cost with buyout",
+          "calculation": "86,400 + 1",
+          "result": "86,401"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Finance premium",
+          "calculation": "86,401 − 75,000",
+          "result": "11,401"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly payment",
+        "value": "2,400 (total cost 86,401; premium 11,401)"
+      },
+      "interpretation": "The lease costs about 15% more than paying cash, which is the price of spreading payments over three years. A fair-market-value buyout would add 7,500 at the end."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lease rate factors commonly fall between 0.030 and 0.036 for three-year terms, depending on credit.",
+      "goodVsBadBenchmarks": "A lower factor means a lower cost of financing.",
+      "actionableGuidance": "Compare the lease with a loan at the same term."
+    },
+    "assumptionsAndLimitations": [
+      "Sales tax and fees are not included.",
+      "Buyout assumptions are simplified.",
+      "No tax benefits modelled.",
+      "Real quotes may include residual values."
+    ],
+    "faqs": [
+      {
+        "question": "What is a lease rate factor?",
+        "directAnswer": "The monthly payment per dollar of equipment cost."
+      },
+      {
+        "question": "What is a $1 buyout lease?",
+        "directAnswer": "A lease that transfers ownership for one dollar at the end."
+      },
+      {
+        "question": "What is a fair market value lease?",
+        "directAnswer": "A lease with a buyout based on the equipment's value at the end."
+      },
+      {
+        "question": "How do I compare a lease with a loan?",
+        "directAnswer": "Compare total cost and the implied interest rate."
+      },
+      {
+        "question": "Does the premium equal interest?",
+        "directAnswer": "Roughly, the premium is the financing cost plus any fees in the lease."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "lease-vs-buy-calculator",
+      "merchant-cash-advance-calculator",
+      "equipment-replacement-capital-expenditure",
+      "payback-period-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

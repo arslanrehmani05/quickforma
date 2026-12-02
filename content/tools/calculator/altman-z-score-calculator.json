@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "altman-z-score-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_altman-z-score-calculator",
+    "recordKey": "content/tools/calculator/altman-z-score-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.465Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AltmanZScoreCalculator.tsx",
+        "fingerprintSha256": "0d30c03b05fb992f4aa8a270d967ef9c7768fa5a5e382021f1333112414808a7",
+        "charCount": 5300,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "altman-z-score-calculator",
+    "name": "Altman Z-Score Business Bankruptcy Predictor",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_altman-z-score-calculator",
+    "recordKey": "content/tools/calculator/altman-z-score-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Altman Z-score for public manufacturers: a five-ratio measure of bankruptcy risk",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Altman Z-score",
+      "bankruptcy prediction",
+      "working capital",
+      "retained earnings",
+      "EBIT",
+      "market value of equity",
+      "financial distress"
+    ],
+    "summaryDirectAnswer": "Enter total assets, total liabilities, working capital, retained earnings, EBIT, equity value and sales, and the calculator returns the Altman Z-score and its zone. Z = 1.2X₁ + 1.4X₂ + 3.3X₃ + 0.6X₄ + 0.999X₅. A company with 5,000,000 of assets, 2,400,000 of liabilities and 6,000,000 of sales scores 3.03, in the safe zone (above 2.99).",
+    "seo": {
+      "title": "Altman Z-Score Calculator | Bankruptcy Risk",
+      "description": "Calculate the Altman Z-score from five financial ratios to gauge bankruptcy risk: safe, grey or distress zone. Free and private.",
+      "keywords": [
+        "Altman Z-score calculator",
+        "bankruptcy predictor",
+        "Z score formula",
+        "financial distress score",
+        "corporate bankruptcy risk"
+      ],
+      "targetQueries": [
+        "how to calculate the Altman Z-score",
+        "what is a good Altman Z-score",
+        "Altman Z-score zones"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Lenders, investors and managers screening for financial distress",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Z-score, five ratios, risk zone"
+        },
+        {
+          "label": "Input",
+          "value": "Total assets, liabilities, working capital, retained earnings, EBIT, market equity value, sales"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes five balance-sheet and income ratios and weights them in the original Altman formula.",
+      "whoShouldUseIt": "Credit analysts, investors, accountants and students.",
+      "whenToUseIt": "Screening a counterparty or monitoring a company's health.",
+      "whyItIsUseful": "It summarizes several signals of distress in one score."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five component ratios",
+        "description": "X₁ to X₅ shown with the score.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Risk zone",
+        "description": "Safe, grey or distress.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Original model weights",
+        "description": "Uses the classic Altman coefficients.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter assets and liabilities",
+          "instruction": "Type total assets and total liabilities.",
+          "tip": "From the balance sheet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter working capital and retained earnings",
+          "instruction": "Type working capital and retained earnings in currency.",
+          "tip": "Working capital is current assets minus current liabilities."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter EBIT, equity and sales",
+          "instruction": "Type EBIT, market equity value and sales revenue.",
+          "tip": "Use the same period."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the zone",
+          "instruction": "Above 2.99 is safe; 1.81 to 2.99 grey; below 1.81 distress.",
+          "tip": "Combine with other analysis."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the likelihood of corporate bankruptcy.",
+    "calculationMethodology": "X₁ = working capital ÷ total assets, X₂ = retained earnings ÷ total assets, X₃ = EBIT ÷ total assets, X₄ = equity value ÷ total liabilities, X₅ = sales ÷ total assets. Z = 1.2X₁ + 1.4X₂ + 3.3X₃ + 0.6X₄ + 0.999X₅. Zones: 2.99+ safe, 1.81 to 2.99 grey, below 1.81 distress.",
+    "formula": {
+      "equationText": "Z = 1.2X₁ + 1.4X₂ + 3.3X₃ + 0.6X₄ + 0.999X₅",
+      "latexExpression": "Z = 1.2X_1 + 1.4X_2 + 3.3X_3 + 0.6X_4 + 0.999X_5",
+      "variables": [
+        {
+          "symbol": "X₁–X₅",
+          "name": "Ratios",
+          "description": "Working capital, retained earnings, EBIT, equity and sales ratios",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A mid-size manufacturer",
+      "scenarioDescription": "A company has 5,000,000 of assets, 2,400,000 of liabilities, 800,000 of working capital, 1,200,000 of retained earnings, 650,000 of EBIT, 3,500,000 of equity value and 6,000,000 of sales.",
+      "inputs": [
+        {
+          "name": "totalAssets",
+          "label": "Total assets",
+          "sampleValue": "5,000,000",
+          "unit": ""
+        },
+        {
+          "name": "totalLiabilities",
+          "label": "Total liabilities",
+          "sampleValue": "2,400,000",
+          "unit": ""
+        },
+        {
+          "name": "workingCapital",
+          "label": "Working capital",
+          "sampleValue": "800,000",
+          "unit": ""
+        },
+        {
+          "name": "retainedEarnings",
+          "label": "Retained earnings",
+          "sampleValue": "1,200,000",
+          "unit": ""
+        },
+        {
+          "name": "ebit",
+          "label": "EBIT",
+          "sampleValue": "650,000",
+          "unit": ""
+        },
+        {
+          "name": "equityValue",
+          "label": "Equity value",
+          "sampleValue": "3,500,000",
+          "unit": ""
+        },
+        {
+          "name": "salesRevenue",
+          "label": "Sales revenue",
+          "sampleValue": "6,000,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Ratios",
+          "calculation": "X₁ 0.16, X₂ 0.24, X₃ 0.13, X₄ 1.458, X₅ 1.20",
+          "result": "five inputs"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Weighted terms",
+          "calculation": "1.2×0.16 + 1.4×0.24 + 3.3×0.13",
+          "result": "0.192 + 0.336 + 0.429"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Remaining terms",
+          "calculation": "0.6×1.458 + 0.999×1.20",
+          "result": "0.875 + 1.199"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Z-score",
+          "calculation": "sum of terms",
+          "result": "3.03"
+        }
+      ],
+      "finalResult": {
+        "label": "Altman Z-score",
+        "value": "3.03 (safe zone)"
+      },
+      "interpretation": "A score above 2.99 places the company in the low-risk zone. A fall in EBIT or equity value could move it into the grey zone."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Zones: above 2.99 safe, 1.81 to 2.99 grey, below 1.81 distress.",
+      "goodVsBadBenchmarks": "The original model was built for public manufacturing firms.",
+      "actionableGuidance": "Track the score over time rather than at one point."
+    },
+    "assumptionsAndLimitations": [
+      "Original Z-score is designed for public manufacturers.",
+      "Other versions exist for private and non-manufacturing firms.",
+      "Relies on market value of equity.",
+      "A screening tool, not a prediction."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Altman Z-score?",
+        "directAnswer": "A formula combining five financial ratios to estimate bankruptcy risk."
+      },
+      {
+        "question": "What is a safe Z-score?",
+        "directAnswer": "Above 2.99 in the original model."
+      },
+      {
+        "question": "What is the grey zone?",
+        "directAnswer": "Scores between 1.81 and 2.99 where risk is uncertain."
+      },
+      {
+        "question": "Does it work for private companies?",
+        "directAnswer": "A modified Z′-score is used for private firms."
+      },
+      {
+        "question": "Is it a guarantee?",
+        "directAnswer": "No, it is a statistical indicator."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "solvency-ratio-calculator",
+      "quick-ratio-acid-test-calculator",
+      "roce-calculator",
+      "dupont-analysis-calculator",
+      "working-capital-cycle-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

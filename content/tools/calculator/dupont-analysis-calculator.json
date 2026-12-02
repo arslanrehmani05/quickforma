@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "dupont-analysis-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_dupont-analysis-calculator",
+    "recordKey": "content/tools/calculator/dupont-analysis-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.495Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DupontAnalysisCalculator.tsx",
+        "fingerprintSha256": "b469a1c24d3816533f3aacffe7d95ffbeaa110b6eb2c7560071001b380924852",
+        "charCount": 5015,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "dupont-analysis-calculator",
+    "name": "DuPont 3-Step & 5-Step ROE Breakdown",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_dupont-analysis-calculator",
+    "recordKey": "content/tools/calculator/dupont-analysis-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "DuPont analysis: return on equity decomposed into profit margin, asset turnover and equity multiplier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "DuPont analysis",
+      "return on equity",
+      "profit margin",
+      "asset turnover",
+      "equity multiplier",
+      "financial leverage",
+      "ROE"
+    ],
+    "summaryDirectAnswer": "Enter net income, sales, average assets and average equity, and the calculator breaks return on equity into net profit margin, asset turnover and the equity multiplier. ROE = margin × turnover × leverage. With 350,000 of net income on 2,800,000 of sales, ROE is 31.82%: 12.5% × 1.40 × 1.818.",
+    "seo": {
+      "title": "DuPont Analysis Calculator | ROE Breakdown",
+      "description": "Break return on equity into net margin, asset turnover and equity multiplier with the three-step DuPont formula. Free and private.",
+      "keywords": [
+        "DuPont analysis calculator",
+        "DuPont ROE",
+        "return on equity breakdown",
+        "equity multiplier",
+        "three step DuPont"
+      ],
+      "targetQueries": [
+        "how to do a DuPont analysis",
+        "DuPont formula ROE",
+        "what drives return on equity"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Analysts and managers explaining why ROE is high or low",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "ROE, net profit margin, asset turnover, equity multiplier"
+        },
+        {
+          "label": "Input",
+          "value": "Net income, sales, average assets, average equity"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies the three components of ROE and shows each.",
+      "whoShouldUseIt": "Financial analysts, investors, CFOs and students.",
+      "whenToUseIt": "Comparing companies or diagnosing changes in ROE.",
+      "whyItIsUseful": "Two companies can have the same ROE for very different reasons."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three-factor breakdown",
+        "description": "Margin, turnover and leverage.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "ROE result",
+        "description": "The product of the three.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Clear drivers",
+        "description": "See which factor drives returns.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter net income and sales",
+          "instruction": "Type net income and revenue.",
+          "tip": "Use the same year."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter average assets",
+          "instruction": "Type average total assets.",
+          "tip": "Average opening and closing balances."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter average equity",
+          "instruction": "Type average shareholders' equity.",
+          "tip": "Use the same period."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the components",
+          "instruction": "Compare each with peers.",
+          "tip": "High leverage raises ROE and risk."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Explains return on equity through profitability, efficiency and leverage.",
+    "calculationMethodology": "Net profit margin = net income ÷ sales. Asset turnover = sales ÷ average assets. Equity multiplier = average assets ÷ average equity. ROE = margin × turnover × multiplier.",
+    "formula": {
+      "equationText": "ROE = (NI ÷ Sales) × (Sales ÷ Assets) × (Assets ÷ Equity)",
+      "latexExpression": "ROE = \\frac{NI}{S}\\times\\frac{S}{A}\\times\\frac{A}{E}",
+      "variables": [
+        {
+          "symbol": "NI",
+          "name": "Net income",
+          "description": "Profit",
+          "unit": "currency"
+        },
+        {
+          "symbol": "S",
+          "name": "Sales",
+          "description": "Revenue",
+          "unit": "currency"
+        },
+        {
+          "symbol": "A",
+          "name": "Assets",
+          "description": "Average total assets",
+          "unit": "currency"
+        },
+        {
+          "symbol": "E",
+          "name": "Equity",
+          "description": "Average equity",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 350,000 profit",
+      "scenarioDescription": "A company earns 350,000 on 2,800,000 of sales, with average assets of 2,000,000 and average equity of 1,100,000.",
+      "inputs": [
+        {
+          "name": "netIncome",
+          "label": "Net income",
+          "sampleValue": "350,000",
+          "unit": ""
+        },
+        {
+          "name": "salesRevenue",
+          "label": "Sales revenue",
+          "sampleValue": "2,800,000",
+          "unit": ""
+        },
+        {
+          "name": "averageAssets",
+          "label": "Average assets",
+          "sampleValue": "2,000,000",
+          "unit": ""
+        },
+        {
+          "name": "averageEquity",
+          "label": "Average equity",
+          "sampleValue": "1,100,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net profit margin",
+          "calculation": "350,000 ÷ 2,800,000",
+          "result": "12.5%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Asset turnover",
+          "calculation": "2,800,000 ÷ 2,000,000",
+          "result": "1.40"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Equity multiplier",
+          "calculation": "2,000,000 ÷ 1,100,000",
+          "result": "1.818"
+        },
+        {
+          "stepIndex": 4,
+          "label": "ROE",
+          "calculation": "12.5% × 1.40 × 1.818",
+          "result": "31.82%"
+        }
+      ],
+      "finalResult": {
+        "label": "Return on equity",
+        "value": "31.82%"
+      },
+      "interpretation": "The company earns an ROE of about 32% through a moderate margin, decent asset use and meaningful leverage. Without leverage the ROE would be 17.5%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "ROE above 15% is often viewed as strong, but leverage can inflate it.",
+      "goodVsBadBenchmarks": "Compare each factor with industry peers.",
+      "actionableGuidance": "Look at which factor changed when ROE moves."
+    },
+    "assumptionsAndLimitations": [
+      "Three-step version only.",
+      "Uses average balances you supply.",
+      "Net income includes interest and taxes.",
+      "Leverage raises risk."
+    ],
+    "faqs": [
+      {
+        "question": "What is DuPont analysis?",
+        "directAnswer": "A breakdown of ROE into margin, turnover and leverage."
+      },
+      {
+        "question": "What is the equity multiplier?",
+        "directAnswer": "Average assets divided by average equity."
+      },
+      {
+        "question": "Why decompose ROE?",
+        "directAnswer": "To see whether returns come from profitability, efficiency or debt."
+      },
+      {
+        "question": "Is high ROE always good?",
+        "directAnswer": "Not if it comes mainly from high leverage."
+      },
+      {
+        "question": "Is there a five-step version?",
+        "directAnswer": "Yes, which splits margin further into tax and interest."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "asset-turnover-ratio-calculator",
+      "roce-calculator",
+      "solvency-ratio-calculator",
+      "economic-value-added-calculator",
+      "retained-earnings-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

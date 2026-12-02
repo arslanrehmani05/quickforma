@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "economic-value-added-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_economic-value-added-calculator",
+    "recordKey": "content/tools/calculator/economic-value-added-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.498Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EconomicValueAddedCalculator.tsx",
+        "fingerprintSha256": "743a733b6e393b9b6052b30612e49690fb68ae1be7d86e5af3121b355778fa6a",
+        "charCount": 4833,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "economic-value-added-calculator",
+    "name": "Economic Value Added (EVA) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_economic-value-added-calculator",
+    "recordKey": "content/tools/calculator/economic-value-added-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:valuation-investment",
+    "pillar": "finance",
+    "primaryTopic": "Economic value added (EVA): NOPAT minus a charge for the capital invested",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "EVA",
+      "economic value added",
+      "NOPAT",
+      "capital charge",
+      "ROIC",
+      "WACC",
+      "economic profit"
+    ],
+    "summaryDirectAnswer": "Enter NOPAT, the invested capital and the WACC, and the calculator returns the capital charge, the economic value added, the return on invested capital and the spread over WACC. NOPAT of 650,000 on 4,500,000 of capital at a 9.5% WACC leaves an EVA of 222,500, with an ROIC of 14.44% and a 4.94-point spread.",
+    "seo": {
+      "title": "EVA Calculator | Economic Value Added",
+      "description": "Calculate economic value added from NOPAT, invested capital and WACC, with ROIC and the spread over the cost of capital. Free.",
+      "keywords": [
+        "EVA calculator",
+        "economic value added calculator",
+        "economic profit",
+        "ROIC minus WACC",
+        "capital charge"
+      ],
+      "targetQueries": [
+        "how to calculate economic value added",
+        "EVA formula",
+        "ROIC vs WACC"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Managers and investors checking whether a business earns more than its cost of capital",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "EVA, capital charge, ROIC, ROIC − WACC spread"
+        },
+        {
+          "label": "Input",
+          "value": "NOPAT, invested capital, WACC"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts the dollar cost of capital from after-tax operating profit.",
+      "whoShouldUseIt": "CFOs, investors, analysts and business students.",
+      "whenToUseIt": "Assessing value creation by a business or division.",
+      "whyItIsUseful": "Accounting profit ignores the cost of equity; EVA charges for it."
+    },
+    "keyFeatures": [
+      {
+        "title": "EVA in currency",
+        "description": "Value created above the cost of capital.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "ROIC and spread",
+        "description": "Return on capital and its margin over WACC.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Capital charge",
+        "description": "The required return in currency.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter NOPAT",
+          "instruction": "Type net operating profit after tax.",
+          "tip": "Exclude financing costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter invested capital",
+          "instruction": "Type the total capital employed.",
+          "tip": "Debt plus equity less cash."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter WACC",
+          "instruction": "Type your weighted average cost of capital.",
+          "tip": "Use the WACC calculator if needed."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read EVA",
+          "instruction": "Positive EVA creates value for shareholders.",
+          "tip": "The spread shows how much margin of safety exists."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures true economic profit after charging for all capital.",
+    "calculationMethodology": "Capital charge = invested capital × WACC. EVA = NOPAT − capital charge. ROIC = NOPAT ÷ invested capital × 100. Spread = ROIC − WACC.",
+    "formula": {
+      "equationText": "EVA = NOPAT − (Invested capital × WACC)",
+      "latexExpression": "EVA = NOPAT - WACC \\times IC",
+      "variables": [
+        {
+          "symbol": "NOPAT",
+          "name": "Operating profit after tax",
+          "description": "Net operating profit after tax",
+          "unit": "currency"
+        },
+        {
+          "symbol": "IC",
+          "name": "Invested capital",
+          "description": "Capital employed",
+          "unit": "currency"
+        },
+        {
+          "symbol": "WACC",
+          "name": "Cost of capital",
+          "description": "Weighted average",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "650,000 of NOPAT",
+      "scenarioDescription": "A business earns 650,000 of NOPAT on 4,500,000 of invested capital with a 9.5% WACC.",
+      "inputs": [
+        {
+          "name": "nopat",
+          "label": "NOPAT",
+          "sampleValue": "650,000",
+          "unit": ""
+        },
+        {
+          "name": "totalInvestedCapital",
+          "label": "Invested capital",
+          "sampleValue": "4,500,000",
+          "unit": ""
+        },
+        {
+          "name": "waccPct",
+          "label": "WACC",
+          "sampleValue": "9.5",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Capital charge",
+          "calculation": "4,500,000 × 9.5%",
+          "result": "427,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "EVA",
+          "calculation": "650,000 − 427,500",
+          "result": "222,500"
+        },
+        {
+          "stepIndex": 3,
+          "label": "ROIC",
+          "calculation": "650,000 ÷ 4,500,000",
+          "result": "14.44%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Spread",
+          "calculation": "14.44% − 9.5%",
+          "result": "4.94 points"
+        }
+      ],
+      "finalResult": {
+        "label": "Economic value added",
+        "value": "222,500 (ROIC 14.44%; spread 4.94 points)"
+      },
+      "interpretation": "After paying a full charge for capital the business still adds 222,500 of value a year. ROIC would have to fall below 9.5% for EVA to turn negative."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Positive EVA means value creation; negative means destruction.",
+      "goodVsBadBenchmarks": "Compare ROIC with WACC over several years.",
+      "actionableGuidance": "Invest in projects with returns above WACC."
+    },
+    "assumptionsAndLimitations": [
+      "NOPAT and invested capital definitions vary.",
+      "WACC is an estimate.",
+      "Single-period snapshot.",
+      "Does not reflect growth prospects."
+    ],
+    "faqs": [
+      {
+        "question": "What is EVA?",
+        "directAnswer": "Economic value added: operating profit after tax minus a charge for the capital used."
+      },
+      {
+        "question": "What is NOPAT?",
+        "directAnswer": "Net operating profit after tax, excluding interest."
+      },
+      {
+        "question": "What is ROIC?",
+        "directAnswer": "NOPAT divided by invested capital."
+      },
+      {
+        "question": "What does positive EVA mean?",
+        "directAnswer": "The business earns more than its cost of capital."
+      },
+      {
+        "question": "How is EVA different from net income?",
+        "directAnswer": "EVA charges for equity capital as well as debt."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "wacc-calculator",
+      "roce-calculator",
+      "dupont-analysis-calculator",
+      "business-valuation-calculator",
+      "npv-irr-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

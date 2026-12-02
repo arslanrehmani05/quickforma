@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "accounts-receivable-aging-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_accounts-receivable-aging-calculator",
+    "recordKey": "content/tools/calculator/accounts-receivable-aging-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.526Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AccountsReceivableAgingCalculator.tsx",
+        "fingerprintSha256": "0fc4eee253e22000a42598bdc72d09783f0fcba00eb9b26e2e7b38984413e8ec",
+        "charCount": 4136,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "accounts-receivable-aging-calculator",
+    "name": "Accounts Receivable Aging & Bad Debt Reserve",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_accounts-receivable-aging-calculator",
+    "recordKey": "content/tools/calculator/accounts-receivable-aging-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Accounts receivable aging: bad debt allowance, delinquency rate and net realizable value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "accounts receivable aging",
+      "allowance for doubtful accounts",
+      "bad debt reserve",
+      "delinquency rate",
+      "past due",
+      "net realizable value",
+      "aging buckets"
+    ],
+    "summaryDirectAnswer": "Enter receivables in four aging buckets, and the calculator returns the total outstanding, the bad debt allowance, the delinquency rate and the net realizable value. Using 1%, 5%, 20% and 50% loss rates, 261,000 of receivables needs a 15,450 allowance, 31.0% is past due and the expected collectable amount is 245,550.",
+    "seo": {
+      "title": "Accounts Receivable Aging Calculator | Bad Debt",
+      "description": "Calculate the bad debt allowance, delinquency rate and net realizable value from aged accounts receivable buckets. Free and private.",
+      "keywords": [
+        "accounts receivable aging calculator",
+        "allowance for doubtful accounts calculator",
+        "bad debt reserve",
+        "aging report",
+        "delinquent receivables"
+      ],
+      "targetQueries": [
+        "how to calculate allowance for doubtful accounts",
+        "aging method bad debt",
+        "accounts receivable aging example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Accountants and credit managers estimating uncollectible receivables",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total receivables, bad debt allowance, delinquent amount and rate, net realizable value"
+        },
+        {
+          "label": "Input",
+          "value": "Receivables in 0 to 30, 31 to 60, 61 to 90 and 90+ day buckets"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a rising loss percentage to each aging bucket and sums the expected losses.",
+      "whoShouldUseIt": "Accountants, controllers and credit managers.",
+      "whenToUseIt": "Period-end close or collections reviews.",
+      "whyItIsUseful": "Older invoices are less likely to be paid, so reserves should grow with age."
+    },
+    "keyFeatures": [
+      {
+        "title": "Aging buckets",
+        "description": "Four age groups of receivables.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Allowance estimate",
+        "description": "Loss rates of 1%, 5%, 20% and 50%.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Delinquency rate",
+        "description": "Share of receivables past 30 days.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the 0 to 30 day bucket",
+          "instruction": "Type current receivables.",
+          "tip": "Use your aging report."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the older buckets",
+          "instruction": "Type 31 to 60, 61 to 90 and over 90 days.",
+          "tip": "Totals should tie to the ledger."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the allowance",
+          "instruction": "The reserve uses a rising loss percentage by bucket.",
+          "tip": "Adjust rates to your history."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the delinquency rate",
+          "instruction": "Past-due share of total receivables.",
+          "tip": "Chase the oldest invoices first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates how much of receivables may not be collected.",
+    "calculationMethodology": "Allowance = 1% × (0 to 30) + 5% × (31 to 60) + 20% × (61 to 90) + 50% × (90+). Total receivables = sum of buckets. Delinquent = sum of buckets over 30 days. Delinquency rate = delinquent ÷ total × 100. Net realizable value = total − allowance.",
+    "formula": {
+      "equationText": "Allowance = Σ (bucket × loss rate)",
+      "latexExpression": "A = \\sum_i b_i \\, p_i",
+      "variables": [
+        {
+          "symbol": "bᵢ",
+          "name": "Bucket balance",
+          "description": "Receivables in age group i",
+          "unit": "currency"
+        },
+        {
+          "symbol": "pᵢ",
+          "name": "Loss rate",
+          "description": "1%, 5%, 20%, 50%",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "261,000 of receivables",
+      "scenarioDescription": "A company has 180,000 current, 45,000 at 31 to 60 days, 22,000 at 61 to 90 days and 14,000 over 90 days.",
+      "inputs": [
+        {
+          "name": "currentBucket0to30",
+          "label": "0 to 30 days",
+          "sampleValue": "180,000",
+          "unit": ""
+        },
+        {
+          "name": "pastDue31to60",
+          "label": "31 to 60 days",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "pastDue61to90",
+          "label": "61 to 90 days",
+          "sampleValue": "22,000",
+          "unit": ""
+        },
+        {
+          "name": "pastDue90Plus",
+          "label": "Over 90 days",
+          "sampleValue": "14,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total receivables",
+          "calculation": "180,000 + 45,000 + 22,000 + 14,000",
+          "result": "261,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Allowance",
+          "calculation": "1,800 + 2,250 + 4,400 + 7,000",
+          "result": "15,450"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Delinquent amount and rate",
+          "calculation": "45,000 + 22,000 + 14,000; ÷ 261,000",
+          "result": "81,000; 31.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net realizable value",
+          "calculation": "261,000 − 15,450",
+          "result": "245,550"
+        }
+      ],
+      "finalResult": {
+        "label": "Bad debt allowance",
+        "value": "15,450 (31.0% of receivables past due)"
+      },
+      "interpretation": "The 14,000 over 90 days produces nearly half of the reserve, so collecting the oldest invoices reduces risk most."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Loss rates should reflect your own collection history.",
+      "goodVsBadBenchmarks": "A delinquency rate above 30% signals collection problems.",
+      "actionableGuidance": "Follow up on the oldest invoices and review credit terms."
+    },
+    "assumptionsAndLimitations": [
+      "Loss rates are fixed at 1%, 5%, 20% and 50%.",
+      "Individual customer risk is ignored.",
+      "Bucket totals must be accurate.",
+      "Accounting rules may require other methods."
+    ],
+    "faqs": [
+      {
+        "question": "What is an accounts receivable aging report?",
+        "directAnswer": "A report grouping unpaid invoices by how long they have been outstanding."
+      },
+      {
+        "question": "What is the allowance for doubtful accounts?",
+        "directAnswer": "An estimate of receivables that will not be collected."
+      },
+      {
+        "question": "How is it calculated?",
+        "directAnswer": "Multiply each aging bucket by a loss percentage and add them up."
+      },
+      {
+        "question": "What is net realizable value?",
+        "directAnswer": "Receivables less the allowance."
+      },
+      {
+        "question": "Can I change the loss rates?",
+        "directAnswer": "This tool uses fixed rates; adjust results by hand for your own history."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "accounts-receivable-turnover-calculator",
+      "working-capital-cycle-calculator",
+      "invoice-factoring-calculator",
+      "quick-ratio-acid-test-calculator",
+      "accounts-payable-turnover-ratio"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "deferred-revenue-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_deferred-revenue-calculator",
+    "recordKey": "content/tools/calculator/deferred-revenue-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.493Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DeferredRevenueCalculator.tsx",
+        "fingerprintSha256": "17195c3228ab41c25e864ac23652fd8b972c192b88525bd1bd459b7c692a38c4",
+        "charCount": 4714,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "deferred-revenue-calculator",
+    "name": "SaaS Deferred Revenue & ASC 606 Schedule",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_deferred-revenue-calculator",
+    "recordKey": "content/tools/calculator/deferred-revenue-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Deferred revenue and ratable revenue recognition for a subscription or service contract (ASC 606)",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "deferred revenue",
+      "revenue recognition",
+      "ASC 606",
+      "ratable",
+      "contract value",
+      "unearned revenue",
+      "liability"
+    ],
+    "summaryDirectAnswer": "Enter the contract value, its term and the months elapsed, and the calculator returns the revenue recognized to date, the deferred revenue still on the balance sheet and the monthly recognition. A 36,000 annual contract recognizes 3,000 a month, so after 4 months 12,000 is earned and 24,000 remains deferred for 8 months.",
+    "seo": {
+      "title": "Deferred Revenue Calculator | ASC 606 Schedule",
+      "description": "Calculate deferred revenue and ratable revenue recognition for a contract from its value, term and months elapsed. Free and private.",
+      "keywords": [
+        "deferred revenue calculator",
+        "revenue recognition calculator",
+        "ASC 606 calculator",
+        "unearned revenue",
+        "ratable revenue"
+      ],
+      "targetQueries": [
+        "how to calculate deferred revenue",
+        "ratable revenue recognition example",
+        "unearned revenue on balance sheet"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Accountants and SaaS finance teams recognizing prepaid contracts",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Monthly recognition, recognized to date, deferred balance, remaining months"
+        },
+        {
+          "label": "Input",
+          "value": "Contract value, term in months, months elapsed"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Spreads the contract value evenly over the service term.",
+      "whoShouldUseIt": "Accountants, controllers and SaaS finance teams.",
+      "whenToUseIt": "Month-end closes and when preparing financial statements.",
+      "whyItIsUseful": "Cash received upfront is a liability until the service is delivered."
+    },
+    "keyFeatures": [
+      {
+        "title": "Ratable recognition",
+        "description": "Equal monthly revenue over the term.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Deferred balance",
+        "description": "The unearned liability remaining.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Months remaining",
+        "description": "How long until fully earned.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the contract value",
+          "instruction": "Type the total amount billed.",
+          "tip": "Use the full contract price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the term",
+          "instruction": "Type the service period in months.",
+          "tip": "Use at least 1 month."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter months elapsed",
+          "instruction": "Type the months of service delivered.",
+          "tip": "It cannot exceed the term."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the schedule",
+          "instruction": "See recognized revenue and the deferred balance.",
+          "tip": "Repeat each month."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Allocates prepaid revenue to the periods in which it is earned.",
+    "calculationMethodology": "Monthly recognized revenue = contract value ÷ term. Recognized to date = monthly × months elapsed. Deferred revenue = contract value − recognized to date. Remaining months = term − months elapsed.",
+    "formula": {
+      "equationText": "Deferred revenue = Contract value × (1 − Elapsed ÷ Term)",
+      "latexExpression": "D = V\\left(1 - \\frac{m}{T}\\right)",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Contract value",
+          "description": "Total billed",
+          "unit": "currency"
+        },
+        {
+          "symbol": "T",
+          "name": "Term",
+          "description": "Months",
+          "unit": "months"
+        },
+        {
+          "symbol": "m",
+          "name": "Elapsed",
+          "description": "Months delivered",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 36,000 annual contract",
+      "scenarioDescription": "A customer prepays 36,000 for 12 months of service. Four months have been delivered.",
+      "inputs": [
+        {
+          "name": "contractValue",
+          "label": "Contract value",
+          "sampleValue": "36,000",
+          "unit": ""
+        },
+        {
+          "name": "contractTermMonths",
+          "label": "Term",
+          "sampleValue": "12",
+          "unit": "months"
+        },
+        {
+          "name": "monthsElapsed",
+          "label": "Months elapsed",
+          "sampleValue": "4",
+          "unit": "months"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly recognition",
+          "calculation": "36,000 ÷ 12",
+          "result": "3,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Recognized to date",
+          "calculation": "3,000 × 4",
+          "result": "12,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Deferred revenue",
+          "calculation": "36,000 − 12,000",
+          "result": "24,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Months remaining",
+          "calculation": "12 − 4",
+          "result": "8"
+        }
+      ],
+      "finalResult": {
+        "label": "Deferred revenue",
+        "value": "24,000 (recognized 12,000)"
+      },
+      "interpretation": "The 24,000 remains a liability until it is earned over the next eight months, even though the cash has been collected."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ratable recognition suits services delivered evenly over time.",
+      "goodVsBadBenchmarks": "Some contracts require other recognition patterns.",
+      "actionableGuidance": "Review each contract's performance obligations."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes straight-line recognition.",
+      "One contract at a time.",
+      "Does not handle discounts or multiple deliverables.",
+      "Accounting treatment should be confirmed by an accountant."
+    ],
+    "faqs": [
+      {
+        "question": "What is deferred revenue?",
+        "directAnswer": "Cash received for goods or services not yet delivered."
+      },
+      {
+        "question": "Is deferred revenue a liability?",
+        "directAnswer": "Yes, until the service is provided."
+      },
+      {
+        "question": "What is ratable recognition?",
+        "directAnswer": "Recognizing revenue evenly over the service period."
+      },
+      {
+        "question": "What is ASC 606?",
+        "directAnswer": "The US accounting standard for revenue from contracts with customers."
+      },
+      {
+        "question": "How is it shown?",
+        "directAnswer": "On the balance sheet as a liability."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "saas-net-retention-rate-calculator",
+      "accounts-receivable-turnover-calculator",
+      "working-capital-cycle-calculator",
+      "retained-earnings-calculator",
+      "customer-churn-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

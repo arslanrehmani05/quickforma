@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "rental-property-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_rental-property-roi-calculator",
+    "recordKey": "content/tools/calculator/rental-property-roi-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.407Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RentalPropertyRoiCalculator.tsx",
+        "fingerprintSha256": "e0290a37cdeb6c44f5d893010fc1cb30b3ca682c1d76eb8bd9090c8758da9c08",
+        "charCount": 5378,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "rental-property-roi-calculator",
+    "name": "All-In Rental Property Monthly Cash Flow & ROI",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_rental-property-roi-calculator",
+    "recordKey": "content/tools/calculator/rental-property-roi-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "Monthly cash flow and cash-on-cash return of a rental property from rent, mortgage, taxes, insurance, HOA and reserves",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "rental property",
+      "monthly cash flow",
+      "cash-on-cash return",
+      "mortgage payment",
+      "property taxes",
+      "maintenance reserve",
+      "HOA"
+    ],
+    "summaryDirectAnswer": "Enter the price, monthly rent, mortgage payment, taxes, insurance, HOA dues and a maintenance reserve, and the calculator returns monthly cash flow, annual cash flow and an estimated cash-on-cash return on a 25% down payment. Rent of 2,900 against 2,595 of monthly costs leaves 305 a month, 3,660 a year and a 3.85% return on 95,000 invested.",
+    "seo": {
+      "title": "Rental Property ROI Calculator | Cash Flow",
+      "description": "Calculate monthly cash flow and cash-on-cash return for a rental property from rent, mortgage, taxes, insurance, HOA and reserves.",
+      "keywords": [
+        "rental property ROI calculator",
+        "rental cash flow calculator",
+        "rental property cash on cash",
+        "monthly rental income",
+        "landlord calculator"
+      ],
+      "targetQueries": [
+        "how to calculate rental property cash flow",
+        "is my rental profitable",
+        "cash on cash return rental"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Landlords and buyers checking whether a rental pays for itself",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Monthly cash flow, total monthly expenses, annual cash flow, cash-on-cash return"
+        },
+        {
+          "label": "Input",
+          "value": "Price, rent, mortgage, taxes, insurance, HOA, maintenance reserve"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts all monthly costs from rent and measures the annual surplus against an assumed 25% down payment.",
+      "whoShouldUseIt": "Landlords, first-time investors and real estate students.",
+      "whenToUseIt": "Evaluating a purchase or checking an existing rental.",
+      "whyItIsUseful": "Rent alone does not show profit; taxes, insurance and reserves can erase the margin."
+    },
+    "keyFeatures": [
+      {
+        "title": "Monthly and annual cash flow",
+        "description": "See what is left after all costs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cash-on-cash estimate",
+        "description": "Annual cash flow as a share of a 25% down payment.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Reserve built in",
+        "description": "A monthly maintenance allowance is included.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter price and rent",
+          "instruction": "Type the purchase price and expected monthly rent.",
+          "tip": "Use realistic market rent."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the monthly costs",
+          "instruction": "Type mortgage, taxes, insurance and HOA.",
+          "tip": "Use principal and interest for the mortgage."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add a maintenance reserve",
+          "instruction": "Type a monthly amount for repairs.",
+          "tip": "Many investors reserve 5% to 10% of rent."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cash flow",
+          "instruction": "Positive cash flow means the rent covers all costs.",
+          "tip": "Compare cash-on-cash with other investments."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows whether a rental produces positive cash flow and a reasonable return on the cash invested.",
+    "calculationMethodology": "Total monthly outflow = mortgage + taxes + insurance + HOA + maintenance reserve. Monthly cash flow = rent − outflow. Annual cash flow = monthly × 12. Initial equity is taken as 25% of the price. Cash-on-cash = annual cash flow ÷ initial equity × 100.",
+    "formula": {
+      "equationText": "Cash flow = Rent − (Mortgage + Taxes + Insurance + HOA + Reserve)",
+      "latexExpression": "CF = R - (M + T + I + H + A)",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Rent",
+          "description": "Monthly rent",
+          "unit": "currency"
+        },
+        {
+          "symbol": "M",
+          "name": "Mortgage",
+          "description": "Monthly P&I",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 380,000 rental",
+      "scenarioDescription": "A property costs 380,000 and rents for 2,900 a month. Monthly costs are 1,850 mortgage, 350 taxes, 120 insurance, 75 HOA and 200 reserves.",
+      "inputs": [
+        {
+          "name": "purchasePrice",
+          "label": "Purchase price",
+          "sampleValue": "380,000",
+          "unit": ""
+        },
+        {
+          "name": "monthlyRent",
+          "label": "Monthly rent",
+          "sampleValue": "2,900",
+          "unit": ""
+        },
+        {
+          "name": "monthlyMortgage",
+          "label": "Mortgage (P&I)",
+          "sampleValue": "1,850",
+          "unit": ""
+        },
+        {
+          "name": "monthlyTaxes",
+          "label": "Property taxes",
+          "sampleValue": "350",
+          "unit": ""
+        },
+        {
+          "name": "monthlyInsurance",
+          "label": "Insurance",
+          "sampleValue": "120",
+          "unit": ""
+        },
+        {
+          "name": "monthlyHoa",
+          "label": "HOA",
+          "sampleValue": "75",
+          "unit": ""
+        },
+        {
+          "name": "maintenanceReserve",
+          "label": "Maintenance reserve",
+          "sampleValue": "200",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total monthly costs",
+          "calculation": "1,850 + 350 + 120 + 75 + 200",
+          "result": "2,595"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Monthly cash flow",
+          "calculation": "2,900 − 2,595",
+          "result": "305"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Annual cash flow",
+          "calculation": "305 × 12",
+          "result": "3,660"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Cash-on-cash return",
+          "calculation": "3,660 ÷ (95,000 equity)",
+          "result": "3.85%"
+        }
+      ],
+      "finalResult": {
+        "label": "Cash flow",
+        "value": "305 a month (3.85% cash-on-cash)"
+      },
+      "interpretation": "The rental is cash-flow positive but only just: a month of vacancy would erase more than three months of surplus."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many investors target cash-on-cash returns of 8% or more; low single digits depend on appreciation.",
+      "goodVsBadBenchmarks": "Positive cash flow after reserves is a basic requirement.",
+      "actionableGuidance": "Stress-test with vacancy and higher repair costs."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a 25% down payment for the return figure.",
+      "Excludes vacancy, management fees and income tax.",
+      "Rent and costs are assumed constant.",
+      "Appreciation and principal paydown are not counted."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate rental cash flow?",
+        "directAnswer": "Subtract mortgage, taxes, insurance, HOA and reserves from monthly rent."
+      },
+      {
+        "question": "What is cash-on-cash return?",
+        "directAnswer": "Annual cash flow divided by the cash invested."
+      },
+      {
+        "question": "How much should I reserve for repairs?",
+        "directAnswer": "Many investors set aside 5% to 10% of rent."
+      },
+      {
+        "question": "Does it include vacancy?",
+        "directAnswer": "No, add a vacancy allowance to your costs."
+      },
+      {
+        "question": "Why a 25% down payment?",
+        "directAnswer": "It is a common assumption for investment loans."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "cash-on-cash-return-calculator",
+      "cap-rate-calculator",
+      "vacancy-rate-loss-calculator",
+      "gross-rent-multiplier-grm",
+      "brrrr-strategy-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

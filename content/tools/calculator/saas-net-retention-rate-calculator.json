@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "saas-net-retention-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_saas-net-retention-rate-calculator",
+    "recordKey": "content/tools/calculator/saas-net-retention-rate-calculator.json",
+    "generatedAt": "2026-12-01T04:12:38.424Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SaasNetRetentionRateCalculator.tsx",
+        "fingerprintSha256": "837c289f1d774956585906f5c24bd28078a5e85ca7f284f519893184ba0204ac",
+        "charCount": 5172,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "saas-net-retention-rate-calculator",
+    "name": "Net Revenue Retention (NRR) & Expansion ARR Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_saas-net-retention-rate-calculator",
+    "recordKey": "content/tools/calculator/saas-net-retention-rate-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:customer-retention",
+    "pillar": "marketing",
+    "primaryTopic": "Net revenue retention (NRR) and gross revenue retention (GRR) from starting ARR, expansion, contraction and churn",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "net revenue retention",
+      "NRR",
+      "gross revenue retention",
+      "GRR",
+      "expansion ARR",
+      "contraction",
+      "churned ARR"
+    ],
+    "summaryDirectAnswer": "Enter starting ARR, expansion, contraction and churned ARR, and the calculator returns net revenue retention, gross revenue retention and the ending ARR of the cohort. Starting at 500,000 with 85,000 of expansion, 15,000 of contraction and 25,000 of churn gives an NRR of 109%, a GRR of 92% and an ending ARR of 545,000.",
+    "seo": {
+      "title": "Net Revenue Retention Calculator | NRR & GRR",
+      "description": "Calculate NRR and GRR for a SaaS cohort from starting ARR, expansion, contraction and churn. Free, private and instant.",
+      "keywords": [
+        "net revenue retention calculator",
+        "NRR calculator",
+        "gross revenue retention",
+        "SaaS retention",
+        "dollar retention"
+      ],
+      "targetQueries": [
+        "how to calculate net revenue retention",
+        "NRR vs GRR",
+        "what is a good NRR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SaaS metrics",
+      "bestFor": "SaaS teams tracking how much revenue an existing customer base keeps and grows",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "NRR, GRR, ending cohort ARR, net change, tier"
+        },
+        {
+          "label": "Input",
+          "value": "Starting ARR, expansion ARR, contraction ARR, churned ARR"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Combines upsells, downgrades and cancellations on a fixed cohort of customers into two retention percentages.",
+      "whoShouldUseIt": "SaaS founders, finance teams and investors.",
+      "whenToUseIt": "Quarterly or annual reporting, fundraising and planning.",
+      "whyItIsUseful": "NRR above 100% means the existing customer base grows even without new customers."
+    },
+    "keyFeatures": [
+      {
+        "title": "NRR and GRR",
+        "description": "Net and gross revenue retention side by side.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Ending ARR",
+        "description": "The cohort value after the period.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Tier label",
+        "description": "Elite, good or weak retention.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter starting ARR",
+          "instruction": "Type the ARR of the customers at the start of the period.",
+          "tip": "Use a fixed cohort."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter expansion ARR",
+          "instruction": "Type upsells and add-ons from that cohort.",
+          "tip": "Exclude new customers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter contraction and churn",
+          "instruction": "Type downgrades and cancelled ARR.",
+          "tip": "Both reduce retention."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read NRR and GRR",
+          "instruction": "NRR includes expansion; GRR does not.",
+          "tip": "GRR can never exceed 100%."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures revenue retention of an existing customer cohort.",
+    "calculationMethodology": "Ending ARR = starting + expansion − contraction − churn. NRR = ending ÷ starting × 100. GRR = (starting − contraction − churn) ÷ starting × 100. NRR of 120% or more is labelled elite, 100% to 120% good.",
+    "formula": {
+      "equationText": "NRR = (Start + Expansion − Contraction − Churn) ÷ Start",
+      "latexExpression": "NRR = \\frac{S + E - C - X}{S}",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Starting ARR",
+          "description": "Cohort ARR at the start",
+          "unit": "currency"
+        },
+        {
+          "symbol": "E",
+          "name": "Expansion",
+          "description": "Upsell ARR",
+          "unit": "currency"
+        },
+        {
+          "symbol": "C, X",
+          "name": "Contraction and churn",
+          "description": "Lost ARR",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 500,000 ARR cohort",
+      "scenarioDescription": "A cohort starts at 500,000 ARR, adds 85,000 of expansion and loses 15,000 to downgrades and 25,000 to cancellations.",
+      "inputs": [
+        {
+          "name": "startingArr",
+          "label": "Starting ARR",
+          "sampleValue": "500,000",
+          "unit": ""
+        },
+        {
+          "name": "expansionArr",
+          "label": "Expansion ARR",
+          "sampleValue": "85,000",
+          "unit": ""
+        },
+        {
+          "name": "contractionArr",
+          "label": "Contraction ARR",
+          "sampleValue": "15,000",
+          "unit": ""
+        },
+        {
+          "name": "churnArr",
+          "label": "Churned ARR",
+          "sampleValue": "25,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Ending ARR",
+          "calculation": "500,000 + 85,000 − 15,000 − 25,000",
+          "result": "545,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "NRR",
+          "calculation": "545,000 ÷ 500,000",
+          "result": "109%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "GRR",
+          "calculation": "(500,000 − 40,000) ÷ 500,000",
+          "result": "92%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net change",
+          "calculation": "545,000 − 500,000",
+          "result": "+45,000"
+        }
+      ],
+      "finalResult": {
+        "label": "NRR",
+        "value": "109% (GRR 92%; ending ARR 545,000)"
+      },
+      "interpretation": "Expansion more than offsets the losses, so the existing customers are worth 9% more than a year ago. Good retention, short of the 120% elite tier."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Best-in-class SaaS companies report NRR above 120%; many are between 90% and 110%.",
+      "goodVsBadBenchmarks": "GRR above 90% is considered strong.",
+      "actionableGuidance": "Improve onboarding and add expansion paths to lift NRR."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a fixed cohort; new customers are excluded.",
+      "ARR timing within the period is ignored.",
+      "Annual view only.",
+      "Does not segment by plan or customer size."
+    ],
+    "faqs": [
+      {
+        "question": "What is net revenue retention?",
+        "directAnswer": "The share of starting revenue kept after expansion, contraction and churn."
+      },
+      {
+        "question": "What is the difference between NRR and GRR?",
+        "directAnswer": "GRR excludes expansion and cannot exceed 100%."
+      },
+      {
+        "question": "What is a good NRR?",
+        "directAnswer": "100% or more is good; 120%+ is elite."
+      },
+      {
+        "question": "How do I calculate it?",
+        "directAnswer": "Divide ending cohort ARR by starting ARR."
+      },
+      {
+        "question": "Should new customers be included?",
+        "directAnswer": "No, only the starting cohort."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "customer-churn-rate-calculator",
+      "churn-rate-impact-calculator",
+      "saas-quick-ratio-calculator",
+      "saas-rule-of-40-calculator",
+      "expansion-mrr-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

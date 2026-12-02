@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const EventSponsorshipRoiCalculator: React.FC = () => {
   const [sponsorshipFee, setSponsorshipFee] = useState<number>(15000);
@@ -103,7 +104,7 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           />
           <ResultCard
             title="Cost per SQL"
-            value={`$${costPerQualifiedLead.toFixed(0)}`}
+            value={`$${fmt(costPerQualifiedLead, 0)}`}
             subtitle={`${qualifiedLeads.toFixed(0)} qualified opportunities`}
             variant="light"
           />

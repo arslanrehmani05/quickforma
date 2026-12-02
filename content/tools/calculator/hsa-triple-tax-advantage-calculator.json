@@ -14,18 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
-        "fingerprintSha256": "d1a3876bf72e37ac4f7a12bf5ac3e82ba7eba6ed504218897cb7a728fc056c51",
-        "charCount": 7042,
+        "fingerprintSha256": "b438f7dca9df70ff402606014c94c3cbf987993ece9e85864a626e9c779c3e3e",
+        "charCount": 7411,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/calculators/hsa.ts",
-        "fingerprintSha256": "b68c557b41c030decb3d3379d7a9aa2dd767702e2b3aafc1a36c34c3c169b9cb",
-        "charCount": 1709,
+        "fingerprintSha256": "2e4b8afc1b321b7009f6d834f91d2efc31116c38879a72181b3454a3becf0564",
+        "charCount": 1960,
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-29T11:31:31.387Z",
+    "lastAdaptedAt": "2026-11-30T06:03:47.418Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:31:31.387Z",
@@ -55,6 +55,62 @@
           "faqs"
         ],
         "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T05:42:53.526Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
+          "src/utils/calculators/hsa.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "keyFeatures"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "commonMistakes",
+          "faqs"
+        ],
+        "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T06:03:47.418Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
+          "src/utils/calculators/hsa.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -153,6 +209,11 @@
         "title": "Tax-Free Capital Gains Separation",
         "description": "Separates out-of-pocket cash contributions from cumulative untaxed market earnings.",
         "iconName": "DollarSign"
+      },
+      {
+        "title": "HSA limits for 2026 or 2027",
+        "description": "Choose the 2026 or the 2027 contribution limit. IRS Revenue Procedure 2026-24 sets 2027 at $4,500 for self-only and $9,000 for family coverage; the $1,000 catch-up from age 55 is set by statute.",
+        "iconName": "Percent"
       }
     ],
     "howToUse": {
@@ -285,7 +346,8 @@
       "Contributions are made through an employer cafeteria plan (payroll), which avoids both federal income tax and 7.65% FICA. If you contribute directly instead, switch off the payroll option: only income tax is saved.",
       "Withdrawals are utilized for qualified medical expenses, ensuring 100% tax-free distributions.",
       "Investment returns compound annually and dividends are automatically reinvested tax-free.",
-      "The limits used are the 2026 figures from IRS Rev. Proc. 2025-19 ($4,400 self-only, $8,750 family, $1,000 catch-up at 55+). Not modelled: partial-year eligibility and the last-month rule, Medicare enrolment, a spouse catch-up on a family plan, and state income tax."
+      "The limits used are the 2026 figures from IRS Rev. Proc. 2025-19 ($4,400 self-only, $8,750 family, $1,000 catch-up at 55+). Not modelled: partial-year eligibility and the last-month rule, Medicare enrolment, a spouse catch-up on a family plan, and state income tax.",
+      "Tax year: 2026 is the default until January 1, 2027. The 2027 limits come from IRS Revenue Procedure 2026-24 ($4,500 self-only, $9,000 family, plus $1,000 at 55 or older by statute)."
     ],
     "faqs": [
       {

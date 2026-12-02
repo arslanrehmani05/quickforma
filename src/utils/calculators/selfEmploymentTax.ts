@@ -13,7 +13,10 @@
  */
 export const SE_TAX_PARAMS = {
   2026: { ssWageBase: 184500, ssRate: 0.124, medicareRate: 0.029, earningsFactor: 0.9235, minimumSeEarnings: 400, additionalMedicareRate: 0.009, additionalMedicareThresholdSingle: 200000 },
+  // 2027: the Social Security wage base is the SSA's 2027 contribution and benefit base (announced October 14, 2026); every other parameter is statutory and not indexed.
+  2027: { ssWageBase: 192300, ssRate: 0.124, medicareRate: 0.029, earningsFactor: 0.9235, minimumSeEarnings: 400, additionalMedicareRate: 0.009, additionalMedicareThresholdSingle: 200000 },
 } as const;
+export const SELECTABLE_SE_TAX_YEARS: readonly SeTaxYear[] = [2026, 2027];
 export type SeTaxYear = keyof typeof SE_TAX_PARAMS;
 export const CURRENT_SE_TAX_YEAR: SeTaxYear = 2026;
 

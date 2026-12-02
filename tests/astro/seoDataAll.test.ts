@@ -13,10 +13,8 @@ const games = JSON.parse(fs.readFileSync(path.join(root, 'astro/registry/game-re
  * CIS adapter throws. The Astro build degrades them to the generic fallback (astro/registry/seo.ts).
  * When the records are regenerated, remove ids from this list; the test fails if the list is stale or grows.
  */
-const KNOWN_ADAPTER_FAILURES = [
-  'invoice-generator', 'receipt-generator', 'bill-of-sale-generator', 'freelance-contract-generator', 'meeting-minutes-generator',
-  'rent-receipt-generator', 'promissory-note-generator', 'bill-of-lading-generator', 'lorem-ipsum-generator', 'purchase-order-generator',
-].sort();
+// Fixed 2026-11-30: the ten generator records now match the schema (see astro/DEFECT-REPORT-generator-records.md). No record may fail the adapter.
+const KNOWN_ADAPTER_FAILURES: string[] = [];
 
 describe('SEO content resolves for every tool and game (the loader must never throw)', () => {
   it('getToolSeoDataWithFallback works for all 511 tools except the 10 known-incompatible records', () => {

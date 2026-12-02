@@ -19,7 +19,7 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.132Z",
+    "lastAdaptedAt": "2026-11-30T06:00:18.900Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.506Z",
@@ -93,6 +93,34 @@
           "legalDisclaimer",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-11-30T06:00:18.900Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/ReceiptGenerator.tsx"
+        ],
+        "adaptedSections": [
+          "sampleDocument",
+          "complianceNotice"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ],
+        "sectionEvidences": []
       }
     ]
   },
@@ -267,6 +295,10 @@
           "heading": "Payment Acknowledgment",
           "bodyText": "Received from Marcus Sterling the sum of $1,450.00 for November Residential Lease in full satisfaction."
         }
+      ],
+      "scenarioDescription": "A property manager issues a receipt to a tenant for a $1,450 payment made by bank transfer, receipt REC-2026-089, dated 15 November 2026.",
+      "keyIncludedSections": [
+        "Payment Acknowledgment"
       ]
     },
     "practicalTips": [
@@ -275,7 +307,12 @@
     ],
     "complianceNotice": {
       "disclaimerText": "This receipt serves as commercial proof of transaction. For sales subject to VAT or specialized excise taxes, ensure all required tax registration numbers are included.",
-      "requiresLegalProfessionalReview": false
+      "jurisdictionGuidance": "Whether a receipt is required, and what it must say, depends on the country, state and type of payment (rent, retail sale, donation). Check local rules.",
+      "limitations": [
+        "A receipt confirms that a payment was received. It is not a contract or an invoice, and it says only what you type about the purpose of the payment.",
+        "Nothing is stored or sent. Save or print the receipt yourself and keep a copy.",
+        "It cannot verify that the money arrived. Check your bank record before issuing it."
+      ]
     },
     "faqs": [
       {

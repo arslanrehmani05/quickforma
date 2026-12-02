@@ -6,11 +6,13 @@
  * Not modelled: the last-month rule, partial-year eligibility, employer contributions counting toward the limit, spouse catch-up on a family plan, Medicare enrolment.
  */
 export type HsaCoverage = 'self' | 'family';
-export type HsaYear = 2024 | 2026;
+export type HsaYear = 2024 | 2026 | 2027;
 export const HSA_LIMITS: Record<HsaYear, { self: number; family: number; catchUp: number; source: string }> = {
   2024: { self: 4150, family: 8300, catchUp: 1000, source: 'previous calculator values (2024), not re-verified' },
   2026: { self: 4400, family: 8750, catchUp: 1000, source: 'IRS Rev. Proc. 2025-19 section 2.01(1)' },
+  2027: { self: 4500, family: 9000, catchUp: 1000, source: 'IRS Rev. Proc. 2026-24 section 3.01(1); the 55+ catch-up is set by statute (IRC 223(b)(3)) and is not indexed' },
 };
+export const SELECTABLE_HSA_YEARS: readonly HsaYear[] = [2026, 2027];
 export const CURRENT_HSA_YEAR: HsaYear = 2026;
 export function hsaContributionLimit(coverage: HsaCoverage, age55OrOlder: boolean, year: HsaYear = CURRENT_HSA_YEAR): number {
   const p = HSA_LIMITS[year];

@@ -69,7 +69,7 @@ export const FreeShippingThresholdCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Recommended Bar</span>
-              <p className="text-4xl font-extrabold text-emerald-400 mt-1">${recommendedThreshold.toFixed(0)}</p>
+              <p className="text-4xl font-extrabold text-emerald-400 mt-1">${fmt(recommendedThreshold, 0)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Free shipping on orders ${recommendedThreshold}+</span>
             </div>
 

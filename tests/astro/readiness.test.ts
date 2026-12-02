@@ -26,9 +26,11 @@ describe('content readiness classification', () => {
     for (const r of rd.tools.filter((t: any) => t.source === 'generic')) expect(r.tier, r.id).toBe('hold-generic');
   });
 
-  it('the 10 known-incompatible generator records are held as hold-broken', () => {
-    const broken = rd.tools.filter((t: any) => t.tier === 'hold-broken').map((t: any) => t.id).sort();
-    expect(broken).toEqual(['bill-of-lading-generator', 'bill-of-sale-generator', 'freelance-contract-generator', 'invoice-generator', 'lorem-ipsum-generator', 'meeting-minutes-generator', 'promissory-note-generator', 'purchase-order-generator', 'receipt-generator', 'rent-receipt-generator']);
+  it('no record is hold-broken: the ten generator records that the adapter could not read were repaired on 2026-11-30', () => {
+    expect(rd.tools.filter((t: any) => t.tier === 'hold-broken').map((t: any) => t.id)).toEqual([]);
+    for (const id of ['bill-of-lading-generator', 'bill-of-sale-generator', 'freelance-contract-generator', 'invoice-generator', 'lorem-ipsum-generator', 'meeting-minutes-generator', 'promissory-note-generator', 'purchase-order-generator', 'receipt-generator', 'rent-receipt-generator']) {
+      expect(['ready', 'ready-fix-meta'], id).toContain(rd.tools.find((t: any) => t.id === id).tier);
+    }
   });
 
   it('committed artifacts are up to date with the content (regenerate with: npx vite-node scripts/astro_content_readiness.ts)', () => {

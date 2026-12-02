@@ -26,9 +26,8 @@
   },
   "counts": {
     "tools": {
-      "ready": 63,
-      "ready-fix-meta": 99,
-      "hold-broken": 10,
+      "ready": 67,
+      "ready-fix-meta": 105,
       "hold-generic": 339
     },
     "games": {
@@ -184,27 +183,23 @@
     },
     {
       "id": "invoice-generator",
-      "tier": "hold-broken",
+      "tier": "ready",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 822,
+      "faqs": 3,
       "metaTitleLen": 39,
       "metaDescriptionLen": 92,
-      "reasons": [
-        "content record is incompatible with the content adapter"
-      ]
+      "reasons": []
     },
     {
       "id": "receipt-generator",
-      "tier": "hold-broken",
+      "tier": "ready",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 726,
+      "faqs": 3,
       "metaTitleLen": 41,
       "metaDescriptionLen": 70,
-      "reasons": [
-        "content record is incompatible with the content adapter"
-      ]
+      "reasons": []
     },
     {
       "id": "nda-template-generator",
@@ -218,74 +213,72 @@
     },
     {
       "id": "bill-of-sale-generator",
-      "tier": "hold-broken",
+      "tier": "ready",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 1062,
+      "faqs": 3,
       "metaTitleLen": 40,
       "metaDescriptionLen": 71,
-      "reasons": [
-        "content record is incompatible with the content adapter"
-      ]
+      "reasons": []
     },
     {
       "id": "freelance-contract-generator",
-      "tier": "hold-broken",
+      "tier": "ready-fix-meta",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 954,
+      "faqs": 3,
       "metaTitleLen": 46,
       "metaDescriptionLen": 60,
       "reasons": [
-        "content record is incompatible with the content adapter"
+        "catalog metadata out of bounds: description 60 chars"
       ]
     },
     {
       "id": "meeting-minutes-generator",
-      "tier": "hold-broken",
+      "tier": "ready-fix-meta",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 957,
+      "faqs": 3,
       "metaTitleLen": 38,
       "metaDescriptionLen": 61,
       "reasons": [
-        "content record is incompatible with the content adapter"
+        "catalog metadata out of bounds: description 61 chars"
       ]
     },
     {
       "id": "rent-receipt-generator",
-      "tier": "hold-broken",
+      "tier": "ready-fix-meta",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 927,
+      "faqs": 3,
       "metaTitleLen": 40,
       "metaDescriptionLen": 67,
       "reasons": [
-        "content record is incompatible with the content adapter"
+        "catalog metadata out of bounds: description 67 chars"
       ]
     },
     {
       "id": "promissory-note-generator",
-      "tier": "hold-broken",
+      "tier": "ready-fix-meta",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 1012,
+      "faqs": 3,
       "metaTitleLen": 43,
       "metaDescriptionLen": 61,
       "reasons": [
-        "content record is incompatible with the content adapter"
+        "catalog metadata out of bounds: description 61 chars"
       ]
     },
     {
       "id": "bill-of-lading-generator",
-      "tier": "hold-broken",
+      "tier": "ready-fix-meta",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 993,
+      "faqs": 3,
       "metaTitleLen": 48,
       "metaDescriptionLen": 65,
       "reasons": [
-        "content record is incompatible with the content adapter"
+        "catalog metadata out of bounds: description 65 chars"
       ]
     },
     {
@@ -494,15 +487,13 @@
     },
     {
       "id": "lorem-ipsum-generator",
-      "tier": "hold-broken",
+      "tier": "ready",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 864,
+      "faqs": 3,
       "metaTitleLen": 34,
       "metaDescriptionLen": 77,
-      "reasons": [
-        "content record is incompatible with the content adapter"
-      ]
+      "reasons": []
     },
     {
       "id": "business-name-generator",
@@ -1410,14 +1401,14 @@
     },
     {
       "id": "purchase-order-generator",
-      "tier": "hold-broken",
+      "tier": "ready-fix-meta",
       "source": "generated",
-      "words": 0,
-      "faqs": 0,
+      "words": 737,
+      "faqs": 3,
       "metaTitleLen": 46,
       "metaDescriptionLen": 185,
       "reasons": [
-        "content record is incompatible with the content adapter"
+        "catalog metadata out of bounds: description 185 chars"
       ]
     },
     {
@@ -5756,7 +5747,7 @@
       "id": "annual-bonus-tax-withholding-calculator",
       "tier": "ready",
       "source": "generated",
-      "words": 1287,
+      "words": 1392,
       "faqs": 5,
       "metaTitleLen": 50,
       "metaDescriptionLen": 100,
@@ -5934,7 +5925,7 @@
       "id": "hsa-triple-tax-advantage-calculator",
       "tier": "ready",
       "source": "generated",
-      "words": 1291,
+      "words": 1380,
       "faqs": 5,
       "metaTitleLen": 55,
       "metaDescriptionLen": 105,
@@ -5944,7 +5935,7 @@
       "id": "side-hustle-tax-calculator",
       "tier": "ready",
       "source": "generated",
-      "words": 1424,
+      "words": 1529,
       "faqs": 5,
       "metaTitleLen": 53,
       "metaDescriptionLen": 103,

@@ -86,7 +86,7 @@ export const EoqCalculator: React.FC = () => {
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Total Annual Cost</span>
             <div className="text-xl font-bold text-zinc-900">${fmt(totalInventoryCost)}</div>
-            <span className="text-[11px] text-zinc-500 font-mono">${annualOrderingCost.toFixed(0)} order + ${annualHoldingCost.toFixed(0)} hold</span>
+            <span className="text-[11px] text-zinc-500 font-mono">${fmt(annualOrderingCost, 0)} order + ${fmt(annualHoldingCost, 0)} hold</span>
           </div>
         </div>
       </div>

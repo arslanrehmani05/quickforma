@@ -173,3 +173,20 @@ div:has(> button[data-testid*="task"]) {
     line-height: 1.35;
   }
 }
+
+/* Phones, tool pages: rows of fields (course rows, line items) wrap instead of squeezing inputs to a few pixels.
+   Flex rows that directly contain a field may wrap; stretchy name fields keep a readable minimum and fixed-width fields keep their width.
+   Unprefixed 12-column form rows (grid-cols-12 without a breakpoint prefix) stack into one column. */
+@media (max-width: 639px) {
+  [data-tool-island] .flex:has(> :is(input, select, textarea)) { flex-wrap: wrap; }
+  [data-tool-island] .flex > :is(input, select, textarea).flex-1 { min-width: 9rem; }
+  [data-tool-island] .flex > :is(input, select, textarea)[class*="w-"]:not(.w-full) { flex-shrink: 0; }
+  [data-tool-island] .grid.grid-cols-12 { grid-template-columns: minmax(0, 1fr); row-gap: 0.5rem; }
+  [data-tool-island] .grid.grid-cols-12 > * { grid-column: 1 / -1; }
+}
+
+/* Phones, tool pages: long unbroken strings (URLs, hashes, encoded text) wrap inside their box instead of widening the page; range sliders get a finger-sized touch area. */
+@media (max-width: 767px) {
+  [data-tool-island] { overflow-wrap: anywhere; }
+  [data-tool-island] input[type="range"] { min-height: 36px; }
+}

@@ -77,7 +77,7 @@ export const CustomerAcquisitionPaybackMonths: React.FC = () => {
           />
           <ResultCard
             title="Annual Net Return per User"
-            value={`$${(monthlyGrossMarginContribution * 12).toFixed(0)}/yr`}
+            value={`$${fmt((monthlyGrossMarginContribution * 12), 0)}/yr`}
             subtitle="Annual gross margin generated"
             variant="indigo"
           />

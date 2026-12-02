@@ -7,7 +7,7 @@
     "generationId": "gen_tool_generator_lorem-ipsum-generator",
     "recordKey": "content/tools/generator/lorem-ipsum-generator.json",
     "generatedAt": "2026-11-18T06:27:26.147Z",
-    "model": "gemini-2.5-pro",
+    "model": "antigravity-gemini",
     "provider": "antigravity_agent",
     "isDevelopmentMock": false,
     "validationStatus": "valid",
@@ -19,7 +19,7 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:17.337Z",
+    "lastAdaptedAt": "2026-11-30T06:00:18.938Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:17.337Z",
@@ -44,6 +44,34 @@
           "legalDisclaimer",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-11-30T06:00:18.938Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/LoremIpsumGenerator.tsx"
+        ],
+        "adaptedSections": [
+          "sampleDocument",
+          "complianceNotice"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ],
+        "sectionEvidences": []
       }
     ]
   },
@@ -198,6 +226,12 @@
           "heading": "Paragraph 3",
           "bodyText": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
         }
+      ],
+      "scenarioDescription": "A designer generates three paragraphs of classical placeholder text to fill a page layout before the real copy is written.",
+      "keyIncludedSections": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3"
       ]
     },
     "practicalTips": [
@@ -207,8 +241,12 @@
     ],
     "complianceNotice": {
       "disclaimerText": "Lorem Ipsum is nonsensical pseudo-Latin text intended solely as temporary visual placeholder material for typography and design. It conveys no legal, contractual, or factual meaning and must never be left in public production websites.",
-      "requiresLegalProfessionalReview": false,
-      "jurisdictionNotes": "Universally recognized design placeholder text across global digital and print publishing."
+      "jurisdictionGuidance": "Placeholder text has no legal effect in any jurisdiction.",
+      "limitations": [
+        "Placeholder text only. It carries no meaning and must be replaced before anything is published.",
+        "Lorem ipsum is adapted from a passage by Cicero (De Finibus Bonorum et Malorum, 1.10.32-33). Real copy behaves differently, so test readability and layout with real content before launch.",
+        "Generated text is not stored, and the tool does not know the length limits of your layout."
+      ]
     },
     "faqs": [
       {

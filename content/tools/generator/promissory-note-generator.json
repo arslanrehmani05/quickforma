@@ -7,7 +7,7 @@
     "generationId": "gen_tool_generator_promissory-note-generator",
     "recordKey": "content/tools/generator/promissory-note-generator.json",
     "generatedAt": "2026-11-18T04:44:14.895Z",
-    "model": "gemini-2.5-pro",
+    "model": "antigravity-gemini",
     "provider": "antigravity_agent",
     "isDevelopmentMock": false,
     "validationStatus": "valid",
@@ -19,7 +19,7 @@
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:16.687Z",
+    "lastAdaptedAt": "2026-11-30T06:00:18.928Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.687Z",
@@ -44,6 +44,34 @@
           "legalDisclaimer",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-11-30T06:00:18.928Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/PromissoryNoteGenerator.tsx"
+        ],
+        "adaptedSections": [
+          "sampleDocument",
+          "complianceNotice"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ],
+        "sectionEvidences": []
       }
     ]
   },
@@ -234,6 +262,13 @@
           "heading": "4. Attorney Fees & Collection Costs",
           "bodyText": "If this Note is placed in the hands of an attorney for collection following default, Borrower agrees to pay all reasonable attorney fees and court costs incurred by Lender."
         }
+      ],
+      "scenarioDescription": "Andy Bernard promises to repay Scranton Financial Corp LLC a $5,000 principal with 5% annual interest on a stated payment schedule, with clauses for default and acceleration and for attorney fees and collection costs.",
+      "keyIncludedSections": [
+        "1. Unconditional Promise to Pay",
+        "2. Payment Terms & Schedule",
+        "3. Default & Acceleration",
+        "4. Attorney Fees & Collection Costs"
       ]
     },
     "practicalTips": [
@@ -244,8 +279,12 @@
     ],
     "complianceNotice": {
       "disclaimerText": "This promissory note template is designed for standard commercial and personal lending arrangements. State usury laws restrict maximum allowable interest rates, especially on personal and non-commercial loans.",
-      "requiresLegalProfessionalReview": false,
-      "jurisdictionNotes": "Governed by general US commercial debt instrument rules under Uniform Commercial Code (UCC) Article 3."
+      "jurisdictionGuidance": "General US guidance: negotiable notes fall under Article 3 of the Uniform Commercial Code as adopted by each state, with state usury and consumer-lending rules on top. Consider legal review for larger loans or consumer loans.",
+      "limitations": [
+        "Interest rates and fees are limited by state usury laws and, for consumer loans, by lending and disclosure rules that this template does not apply.",
+        "A note is only as good as its signatures and the borrower's ability to pay. It does not secure the loan with collateral.",
+        "Nothing is filed, notarised or recorded. Some notes need witnesses or notarisation to be enforceable in your state."
+      ]
     },
     "faqs": [
       {

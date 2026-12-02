@@ -4,7 +4,8 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { optionExerciseTax } from "../../utils/calculators/optionTax";
+import { optionExerciseTax, SELECTABLE_OPTION_TAX_YEARS, type OptionTaxYear } from "../../utils/calculators/optionTax";
+import { TaxYearSelect } from "../ui/TaxYearSelect";
 import type { FilingStatus } from "../../utils/calculators/payrollTax";
 
 export const StockOptionExerciseCalculator: React.FC = () => {
@@ -14,8 +15,10 @@ export const StockOptionExerciseCalculator: React.FC = () => {
   const [optionType, setOptionType] = useState<'iso' | 'nso'>('iso');
   const [filingStatus, setFilingStatus] = useState<FilingStatus>('single');
   const [otherIncome, setOtherIncome] = useState<number>(150000);
+  const [taxYear, setTaxYear] = useState<OptionTaxYear>(2026);
 
   const handleReset = () => {
+    setTaxYear(2026);
     setVestedOptionsCount(10000);
     setStrikePrice(2.50);
     setFairMarketValueFmv(14.00);
@@ -28,7 +31,7 @@ export const StockOptionExerciseCalculator: React.FC = () => {
   const totalFairMarketValue = vestedOptionsCount * fairMarketValueFmv;
   const grossPreTaxSpread = Math.max(0, totalFairMarketValue - totalExerciseCost);
   // 2026 federal tax on the spread (IRS Rev. Proc. 2025-32; Form 6251 instructions): ISO -> AMT over regular tax; NSO -> ordinary income. See src/utils/calculators/optionTax.ts.
-  const tax = optionExerciseTax({ optionType, filingStatus, otherOrdinaryIncome: otherIncome, spread: grossPreTaxSpread });
+  const tax = optionExerciseTax({ taxYear, optionType, filingStatus, otherOrdinaryIncome: otherIncome, spread: grossPreTaxSpread });
   const estimatedAmtTaxLiability = tax.extraTax;
   const netEquityGain = grossPreTaxSpread - estimatedAmtTaxLiability;
 
@@ -41,6 +44,7 @@ export const StockOptionExerciseCalculator: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <TaxYearSelect years={SELECTABLE_OPTION_TAX_YEARS} value={taxYear} onChange={setTaxYear} />
           <InputField
             label="Vested Options to Exercise"
             value={vestedOptionsCount}
@@ -113,8 +117,8 @@ export const StockOptionExerciseCalculator: React.FC = () => {
             variant="indigo"
           />
           <ResultCard
-            title={optionType === 'iso' ? "Estimated 2026 AMT" : "Extra Federal Income Tax"}
-            value={`-$${estimatedAmtTaxLiability.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            title={optionType === 'iso' ? `Estimated ${taxYear} AMT` : "Extra Federal Income Tax"}
+            value={`$${estimatedAmtTaxLiability.toLocaleString('en-US', { maximumFractionDigits: 0 })}`}
             subtitle={optionType === 'iso' ? "Alternative minimum tax above your regular tax" : "Spread taxed as ordinary income"}
             variant="light"
           />
@@ -125,7 +129,7 @@ export const StockOptionExerciseCalculator: React.FC = () => {
             variant="indigo"
           />
         </div>
-        <p className="mt-4 text-xs text-slate-500">2026 federal estimate (IRS Rev. Proc. 2025-32, Form 6251). Not modelled: capital gains rates, AMT credit, itemised deductions, state tax, FICA on NSO spread. Educational estimate, not tax advice.</p>
+        <p className="mt-4 text-xs text-slate-500">{taxYear} federal estimate ({taxYear === 2027 ? 'IRS Rev. Proc. 2026-35' : 'IRS Rev. Proc. 2025-32'}, Form 6251). Not modelled: capital gains rates, AMT credit, itemised deductions, state tax, FICA on NSO spread. Educational estimate, not tax advice.</p>
       </div>
     </div>
   );

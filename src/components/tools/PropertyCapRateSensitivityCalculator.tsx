@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const PropertyCapRateSensitivityCalculator: React.FC = () => {
   const [netOperatingIncome, setNetOperatingIncome] = useState<number>(140000); // NOI
@@ -90,27 +91,27 @@ export const PropertyCapRateSensitivityCalculator: React.FC = () => {
         <div className="grid grid-cols-5 gap-2 text-center text-xs">
           <div className="p-2.5 bg-emerald-50 rounded-lg border border-emerald-200">
             <div className="font-bold text-emerald-800">{capMinus1.toFixed(1)}% Cap</div>
-            <div className="font-semibold text-slate-900 mt-1">${(getValuation(capMinus1) / 1000).toFixed(0)}k</div>
+            <div className="font-semibold text-slate-900 mt-1">${fmt((getValuation(capMinus1) / 1000), 0)}k</div>
             <div className="text-[10px] text-emerald-600 mt-0.5">+{( (getValuation(capMinus1)/baselineValuation - 1)*100 ).toFixed(0)}%</div>
           </div>
           <div className="p-2.5 bg-emerald-50/60 rounded-lg border border-emerald-100">
             <div className="font-bold text-emerald-700">{capMinus05.toFixed(1)}% Cap</div>
-            <div className="font-semibold text-slate-900 mt-1">${(getValuation(capMinus05) / 1000).toFixed(0)}k</div>
+            <div className="font-semibold text-slate-900 mt-1">${fmt((getValuation(capMinus05) / 1000), 0)}k</div>
             <div className="text-[10px] text-emerald-600 mt-0.5">+{( (getValuation(capMinus05)/baselineValuation - 1)*100 ).toFixed(0)}%</div>
           </div>
           <div className="p-2.5 bg-indigo-50 rounded-lg border border-indigo-200">
             <div className="font-bold text-indigo-700">{baselineCapRatePercent.toFixed(1)}% Base</div>
-            <div className="font-bold text-indigo-900 mt-1">${(baselineValuation / 1000).toFixed(0)}k</div>
+            <div className="font-bold text-indigo-900 mt-1">${fmt((baselineValuation / 1000), 0)}k</div>
             <div className="text-[10px] text-indigo-500 mt-0.5">Baseline</div>
           </div>
           <div className="p-2.5 bg-rose-50/60 rounded-lg border border-rose-100">
             <div className="font-bold text-rose-700">{capPlus05.toFixed(1)}% Cap</div>
-            <div className="font-semibold text-slate-900 mt-1">${(getValuation(capPlus05) / 1000).toFixed(0)}k</div>
+            <div className="font-semibold text-slate-900 mt-1">${fmt((getValuation(capPlus05) / 1000), 0)}k</div>
             <div className="text-[10px] text-rose-600 mt-0.5">{( (getValuation(capPlus05)/baselineValuation - 1)*100 ).toFixed(0)}%</div>
           </div>
           <div className="p-2.5 bg-rose-50 rounded-lg border border-rose-200">
             <div className="font-bold text-rose-800">{capPlus1.toFixed(1)}% Cap</div>
-            <div className="font-semibold text-slate-900 mt-1">${(getValuation(capPlus1) / 1000).toFixed(0)}k</div>
+            <div className="font-semibold text-slate-900 mt-1">${fmt((getValuation(capPlus1) / 1000), 0)}k</div>
             <div className="text-[10px] text-rose-600 mt-0.5">{( (getValuation(capPlus1)/baselineValuation - 1)*100 ).toFixed(0)}%</div>
           </div>
         </div>

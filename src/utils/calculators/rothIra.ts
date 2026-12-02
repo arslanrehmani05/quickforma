@@ -12,13 +12,15 @@
  * Not modelled: Roth conversions and recharacterisations, spousal IRAs, the saver's credit, MAGI calculation itself (the user enters their Roth MAGI).
  * Later years: the dollar limits are indexed each year; add a row to ROTH_YEAR_PARAMS when the IRS publishes it.
  */
-export type RothYear = 2025 | 2026;
+export type RothYear = 2025 | 2026 | 2027;
 export type RothFilingStatus = 'single' | 'married_joint' | 'married_separate_lived_together';
 
 export const ROTH_YEAR_PARAMS: Record<RothYear, { limit: number; catchUp: number; start: Record<RothFilingStatus, number>; range: Record<RothFilingStatus, number>; source: string }> = {
   2025: { limit: 7000, catchUp: 1000, start: { single: 150000, married_joint: 236000, married_separate_lived_together: 0 }, range: { single: 15000, married_joint: 10000, married_separate_lived_together: 10000 }, source: 'IRS Publication 590-A (2025)' },
   2026: { limit: 7500, catchUp: 1100, start: { single: 153000, married_joint: 242000, married_separate_lived_together: 0 }, range: { single: 15000, married_joint: 10000, married_separate_lived_together: 10000 }, source: 'IRS IR-2025-111 / Notice 2025-67' },
+  2027: { limit: 7500, catchUp: 1100, start: { single: 158000, married_joint: 250000, married_separate_lived_together: 0 }, range: { single: 15000, married_joint: 10000, married_separate_lived_together: 10000 }, source: 'IRS Notice 2026-66' },
 };
+export const SELECTABLE_ROTH_YEARS: readonly RothYear[] = [2026, 2027];
 export const CURRENT_ROTH_YEAR: RothYear = 2026;
 
 export interface RothLimitInputs {

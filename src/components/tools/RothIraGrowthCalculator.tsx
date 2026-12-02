@@ -4,7 +4,8 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { rothContributionLimit, type RothFilingStatus } from '../../utils/calculators/rothIra';
+import { rothContributionLimit, CURRENT_ROTH_YEAR, SELECTABLE_ROTH_YEARS, type RothFilingStatus, type RothYear } from '../../utils/calculators/rothIra';
+import { TaxYearSelect } from '../ui/TaxYearSelect';
 
 export const RothIraGrowthCalculator: React.FC = () => {
   const [currentBalance, setCurrentBalance] = useState<number>(25000);
@@ -12,11 +13,13 @@ export const RothIraGrowthCalculator: React.FC = () => {
   const [expectedAnnualReturnPercent, setExpectedAnnualReturnPercent] = useState<number>(8.0); // 8% S&P500
   const [investmentHorizonYears, setInvestmentHorizonYears] = useState<number>(25);
   const [age50OrOlder, setAge50OrOlder] = useState<boolean>(false);
+  const [taxYear, setTaxYear] = useState<RothYear>(CURRENT_ROTH_YEAR);
   const [filingStatus, setFilingStatus] = useState<RothFilingStatus>('single');
   const [magi, setMagi] = useState<number>(0); // 0 = no income reduction
   const [taxableCompensation, setTaxableCompensation] = useState<number>(0); // 0 = not limited by compensation
 
   const handleReset = () => {
+    setTaxYear(CURRENT_ROTH_YEAR);
     setCurrentBalance(25000);
     setAnnualContribution(7500);
     setAge50OrOlder(false);
@@ -28,7 +31,7 @@ export const RothIraGrowthCalculator: React.FC = () => {
   };
 
   // Contribution limit by age, income and compensation (IRS Publication 590-A Worksheet 2-2; 2026 figures). The projection uses the smaller of what you enter and what is allowed.
-  const rothLimit = rothContributionLimit({ age50OrOlder, filingStatus, magi, taxableCompensation });
+  const rothLimit = rothContributionLimit({ year: taxYear, age50OrOlder, filingStatus, magi, taxableCompensation });
   const effectiveContribution = Math.min(annualContribution, rothLimit.limit);
   const limitNotice = annualContribution > rothLimit.limit
     ? `Your ${rothLimit.year} Roth IRA limit is $${rothLimit.limit.toLocaleString()}${rothLimit.status === 'not_allowed' ? ' (income too high to contribute directly)' : rothLimit.status === 'reduced' ? ' (reduced because of your income)' : rothLimit.limitedByCompensation ? ' (limited by your taxable compensation)' : ''}. The projection uses $${rothLimit.limit.toLocaleString()}.`
@@ -50,6 +53,7 @@ export const RothIraGrowthCalculator: React.FC = () => {
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <TaxYearSelect years={SELECTABLE_ROTH_YEARS} value={taxYear} onChange={setTaxYear} />
           <InputField
             label="Current Roth IRA Balance ($)"
             value={currentBalance}

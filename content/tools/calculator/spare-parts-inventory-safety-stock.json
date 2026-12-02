@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "spare-parts-inventory-safety-stock",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_spare-parts-inventory-safety-stock",
+    "recordKey": "content/tools/calculator/spare-parts-inventory-safety-stock.json",
+    "generatedAt": "2026-11-30T17:24:02.033Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SparePartsInventorySafetyStock.tsx",
+        "fingerprintSha256": "e45dbe8b4b6f0acefa3028a9b36caa8927b7ae06b57310626d9da5f5f8d177c4",
+        "charCount": 5365,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "spare-parts-inventory-safety-stock",
+    "name": "Critical MRO Spare Parts Safety Stock Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_spare-parts-inventory-safety-stock",
+    "recordKey": "content/tools/calculator/spare-parts-inventory-safety-stock.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "Safety stock and reorder point for critical spare parts with variable lead time",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "spare parts",
+      "safety stock",
+      "reorder point",
+      "lead time variability",
+      "service level",
+      "MRO inventory",
+      "z-score"
+    ],
+    "summaryDirectAnswer": "Enter monthly usage, lead time, lead time variability, unit cost and a service level z-score, and the calculator returns the safety stock, the reorder point and the capital tied up in the buffer. 15 parts a month, a 2-month lead time with 0.6 months of variation and z = 2.33 (99%) needs 21 parts of safety stock and a reorder point of 51.",
+    "seo": {
+      "title": "Spare Parts Safety Stock Calculator | Reorder Point",
+      "description": "Calculate safety stock and reorder point for critical MRO spares from usage, lead time variability and service level. Free and private.",
+      "keywords": [
+        "spare parts safety stock calculator",
+        "MRO safety stock",
+        "reorder point calculator",
+        "safety stock formula",
+        "critical spares inventory"
+      ],
+      "targetQueries": [
+        "how to calculate safety stock for spare parts",
+        "reorder point formula",
+        "service level z-score safety stock"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Maintenance and inventory",
+      "bestFor": "Maintenance and stores managers sizing buffers for critical spares",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Safety stock, reorder point, lead time demand, capital tied up"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly usage, lead time (months), lead time standard deviation, unit cost, service level z-score"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sizes a buffer against lead time variability for a chosen service level and values the investment.",
+      "whoShouldUseIt": "Maintenance managers, storeroom planners and reliability engineers.",
+      "whenToUseIt": "Setting min and max levels or justifying stocking critical spares.",
+      "whyItIsUseful": "A missing critical spare can stop a line; excess stock ties up cash."
+    },
+    "keyFeatures": [
+      {
+        "title": "Safety stock",
+        "description": "Buffer against lead time variability.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Reorder point",
+        "description": "Stock level that triggers an order.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Capital committed",
+        "description": "Money tied up in safety stock.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter monthly usage",
+          "instruction": "Type average parts consumed per month.",
+          "tip": "Use history."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter lead time and variability",
+          "instruction": "Type the mean lead time and its standard deviation in months.",
+          "tip": "Use supplier delivery records."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the unit cost",
+          "instruction": "Type the cost of one part.",
+          "tip": "To value the buffer."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Choose the service level",
+          "instruction": "Enter the z-score: 1.28 for 90%, 1.65 for 95%, 2.33 for 99%.",
+          "tip": "Use higher levels for critical parts."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Protects against stock-outs of critical spares caused by lead time uncertainty.",
+    "calculationMethodology": "Lead time demand = monthly usage × lead time. Safety stock = ⌈z × monthly usage × lead time standard deviation⌉. Reorder point = ⌈lead time demand + safety stock⌉. Capital tied up = safety stock × unit cost.",
+    "formula": {
+      "equationText": "SS = z × d × σ_LT     ROP = d × LT + SS",
+      "latexExpression": "SS = z\\, d\\, \\sigma_{LT}",
+      "variables": [
+        {
+          "symbol": "z",
+          "name": "Service level factor",
+          "description": "Z-score",
+          "unit": ""
+        },
+        {
+          "symbol": "d",
+          "name": "Monthly usage",
+          "description": "Average demand",
+          "unit": "parts per month"
+        },
+        {
+          "symbol": "σLT",
+          "name": "Lead time variability",
+          "description": "Standard deviation of lead time",
+          "unit": "months"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A critical pump part",
+      "scenarioDescription": "A critical part is used 15 times a month, has a 2-month lead time with a 0.6-month standard deviation and costs 280. The target service level is 99% (z = 2.33).",
+      "inputs": [
+        {
+          "name": "monthlyUsageParts",
+          "label": "Monthly usage",
+          "sampleValue": "15",
+          "unit": "parts"
+        },
+        {
+          "name": "leadTimeMonths",
+          "label": "Lead time",
+          "sampleValue": "2.0",
+          "unit": "months"
+        },
+        {
+          "name": "leadTimeStdDev",
+          "label": "Lead time std deviation",
+          "sampleValue": "0.6",
+          "unit": "months"
+        },
+        {
+          "name": "unitCost",
+          "label": "Unit cost",
+          "sampleValue": "280",
+          "unit": ""
+        },
+        {
+          "name": "serviceLevelZ",
+          "label": "Service level z",
+          "sampleValue": "2.33",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Lead time demand",
+          "calculation": "15 × 2.0",
+          "result": "30"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Safety stock",
+          "calculation": "2.33 × 15 × 0.6 = 20.97, rounded up",
+          "result": "21"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Reorder point",
+          "calculation": "30 + 21",
+          "result": "51"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Capital in safety stock",
+          "calculation": "21 × 280",
+          "result": "5,880"
+        }
+      ],
+      "finalResult": {
+        "label": "Reorder point",
+        "value": "51 parts (safety stock 21; 5,880 tied up)"
+      },
+      "interpretation": "Order more when stock falls to 51 parts. Dropping the service level to 95% (z = 1.65) would cut safety stock to 15 parts and save about 1,680."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Common service levels are 90% (z 1.28), 95% (z 1.65) and 99% (z 2.33).",
+      "goodVsBadBenchmarks": "Match the service level to the criticality of the part.",
+      "actionableGuidance": "Review lead time variability regularly with supplier data."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a simplified formula for lead time variability only.",
+      "Demand variability is ignored.",
+      "Assumes normally distributed lead times.",
+      "Results are rounded up to whole parts."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate safety stock?",
+        "directAnswer": "Multiply the service level z-score by monthly usage and lead time variability."
+      },
+      {
+        "question": "What is the reorder point?",
+        "directAnswer": "Lead time demand plus safety stock."
+      },
+      {
+        "question": "What z-score should I use?",
+        "directAnswer": "1.28 for 90%, 1.65 for 95% and 2.33 for 99% service."
+      },
+      {
+        "question": "Should I stock every spare?",
+        "directAnswer": "Stock based on criticality, cost and lead time."
+      },
+      {
+        "question": "Why round up?",
+        "directAnswer": "You cannot hold a fraction of a part."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "kanban-card-quantity-calculator",
+      "mean-time-between-failures-mtbf",
+      "material-requirements-planning-mrp",
+      "maintenance-labor-cost-calculator",
+      "overdue-maintenance-risk-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

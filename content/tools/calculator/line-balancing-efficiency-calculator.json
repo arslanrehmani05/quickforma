@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "line-balancing-efficiency-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_line-balancing-efficiency-calculator",
+    "recordKey": "content/tools/calculator/line-balancing-efficiency-calculator.json",
+    "generatedAt": "2026-11-30T17:24:02.026Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LineBalancingEfficiencyCalculator.tsx",
+        "fingerprintSha256": "172c7894b7c87ab95980466d5f61a244e4c06c2aa75beeeb8234d10423354ff2",
+        "charCount": 4819,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "line-balancing-efficiency-calculator",
+    "name": "Assembly Line Balancing & Idle Time Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_line-balancing-efficiency-calculator",
+    "recordKey": "content/tools/calculator/line-balancing-efficiency-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:production-capacity",
+    "pillar": "operations",
+    "primaryTopic": "Assembly line balancing efficiency, balance delay, idle time and the theoretical minimum number of stations",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "line balancing",
+      "balance efficiency",
+      "balance delay",
+      "idle time",
+      "bottleneck",
+      "takt time",
+      "workstations"
+    ],
+    "summaryDirectAnswer": "Enter the total task time, the number of workstations, the bottleneck cycle time and the takt time, and the calculator returns the balancing efficiency, the idle percentage, the idle time per unit and the minimum stations required. 320 seconds of work across 5 stations with a 75 s bottleneck is 85.3% efficient with 55 s of idle time per unit.",
+    "seo": {
+      "title": "Line Balancing Calculator | Efficiency & Idle Time",
+      "description": "Calculate assembly line balancing efficiency, balance delay, idle time and the minimum stations needed for your takt time. Free.",
+      "keywords": [
+        "line balancing calculator",
+        "assembly line efficiency",
+        "balance delay",
+        "minimum number of workstations",
+        "line balance efficiency"
+      ],
+      "targetQueries": [
+        "how to calculate line balancing efficiency",
+        "minimum number of workstations formula",
+        "balance delay formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Industrial engineers balancing assembly lines",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Balance efficiency %, balance delay %, idle time per unit, minimum stations"
+        },
+        {
+          "label": "Input",
+          "value": "Total task time, number of workstations, bottleneck cycle time, takt time"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares the total work content with the capacity of the stations set by the slowest one.",
+      "whoShouldUseIt": "Industrial engineers, line supervisors and lean practitioners.",
+      "whenToUseIt": "Designing a line, re-balancing after a change or adding capacity.",
+      "whyItIsUseful": "Idle time on faster stations is waste; balancing moves work between stations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Balance efficiency",
+        "description": "Work content as a share of line capacity.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Idle time per unit",
+        "description": "Seconds of unused station time per unit.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Minimum stations",
+        "description": "The theoretical minimum at your takt time.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the total task time",
+          "instruction": "Type the sum of all work element times in seconds.",
+          "tip": "Use standard times."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the workstations",
+          "instruction": "Type the number of stations and the slowest cycle time.",
+          "tip": "The bottleneck sets the line pace."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the takt time",
+          "instruction": "Type the takt time required by demand.",
+          "tip": "Compare with the bottleneck."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the balance",
+          "instruction": "Higher efficiency means less idle time.",
+          "tip": "Move tasks away from the bottleneck."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how evenly work is spread across stations.",
+    "calculationMethodology": "Line capacity time = workstations × bottleneck cycle time. Balance efficiency = total task time ÷ capacity × 100. Balance delay = 100 − efficiency. Idle time per unit = capacity − total task time. Minimum stations = ⌈total task time ÷ takt time⌉.",
+    "formula": {
+      "equationText": "Efficiency = ΣTask times ÷ (Stations × Bottleneck) × 100",
+      "latexExpression": "E = \\frac{\\sum t_i}{n \\, c} \\times 100",
+      "variables": [
+        {
+          "symbol": "Σtᵢ",
+          "name": "Total task time",
+          "description": "Sum of work elements",
+          "unit": "s"
+        },
+        {
+          "symbol": "n",
+          "name": "Stations",
+          "description": "Number of workstations",
+          "unit": "count"
+        },
+        {
+          "symbol": "c",
+          "name": "Bottleneck",
+          "description": "Slowest station cycle time",
+          "unit": "s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Five stations",
+      "scenarioDescription": "An assembly line has 320 seconds of total work, 5 stations, a 75 s bottleneck and a 70 s takt time.",
+      "inputs": [
+        {
+          "name": "totalTaskTimeSeconds",
+          "label": "Total task time",
+          "sampleValue": "320",
+          "unit": "s"
+        },
+        {
+          "name": "workstationCount",
+          "label": "Workstations",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "bottleneckCycleTimeSeconds",
+          "label": "Bottleneck cycle time",
+          "sampleValue": "75",
+          "unit": "s"
+        },
+        {
+          "name": "taktTimeSeconds",
+          "label": "Takt time",
+          "sampleValue": "70",
+          "unit": "s"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Line capacity time",
+          "calculation": "5 × 75",
+          "result": "375 s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Balance efficiency",
+          "calculation": "320 ÷ 375",
+          "result": "85.3%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Balance delay and idle time",
+          "calculation": "100 − 85.3; 375 − 320",
+          "result": "14.7%; 55 s"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Minimum stations",
+          "calculation": "320 ÷ 70 = 4.57, rounded up",
+          "result": "5"
+        }
+      ],
+      "finalResult": {
+        "label": "Balance efficiency",
+        "value": "85.3% (55 s idle per unit; minimum 5 stations)"
+      },
+      "interpretation": "The line wastes about 15% of its capacity waiting on the 75 s bottleneck. It is also slower than the 70 s takt, so reducing the bottleneck below 70 s is the priority."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Balance efficiencies of 85% to 95% are typical targets.",
+      "goodVsBadBenchmarks": "The bottleneck should be at or below takt time.",
+      "actionableGuidance": "Rebalance tasks between stations to cut the longest cycle time."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores precedence constraints between tasks.",
+      "Uses average task times.",
+      "Does not model station variability.",
+      "Assumes one operator per station."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate line balancing efficiency?",
+        "directAnswer": "Divide total task time by stations times bottleneck cycle time."
+      },
+      {
+        "question": "What is balance delay?",
+        "directAnswer": "The idle share of line capacity: 100% minus efficiency."
+      },
+      {
+        "question": "How many stations do I need?",
+        "directAnswer": "At least total task time divided by takt time, rounded up."
+      },
+      {
+        "question": "Why does the bottleneck matter?",
+        "directAnswer": "It sets the pace for the whole line."
+      },
+      {
+        "question": "How can I improve balance?",
+        "directAnswer": "Redistribute tasks so station times are close to equal."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "cycle-time-calculator",
+      "manufacturing-takt-vs-cycle-time",
+      "work-center-capacity-planner",
+      "production-throughput-rate-calculator",
+      "overall-labor-effectiveness-ole"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

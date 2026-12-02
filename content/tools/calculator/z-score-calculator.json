@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "z-score-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_z-score-calculator",
+    "recordKey": "content/tools/calculator/z-score-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.547Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ZScoreCalculator.tsx",
+        "fingerprintSha256": "e7d5126006ede5dcfbaa7986e78453ca31bdf44eadeb23e6fcaafaf6616b203e",
+        "charCount": 4596,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/statisticsEngine.ts",
+        "fingerprintSha256": "01c626fdbb553eca7ca4fa9ef7ad9a705668a5354f58102bd1afebea73435b1e",
+        "charCount": 6376,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "z-score-calculator",
+    "name": "Z-Score Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_z-score-calculator",
+    "recordKey": "content/tools/calculator/z-score-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Z-score: how many standard deviations a value is from the mean, and its percentile in a normal distribution",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "z-score",
+      "standard score",
+      "standard deviation",
+      "mean",
+      "percentile",
+      "normal distribution",
+      "standardization"
+    ],
+    "summaryDirectAnswer": "Enter a raw score, the mean and the standard deviation, and the calculator returns the z-score and the percentile rank under a normal distribution. z = (x − μ) ÷ σ. A score of 85 with a mean of 75 and a standard deviation of 10 has z = 1.00, which is about the 84.13th percentile.",
+    "seo": {
+      "title": "Z-Score Calculator | Standard Score & Percentile",
+      "description": "Calculate a z-score from a value, mean and standard deviation and find its percentile in the normal distribution. Free and private.",
+      "keywords": [
+        "z-score calculator",
+        "z score formula",
+        "standard score",
+        "z score to percentile",
+        "how to calculate z score"
+      ],
+      "targetQueries": [
+        "how to calculate a z-score",
+        "z-score to percentile",
+        "what does a z-score mean"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and analysts comparing values across different scales",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Z-score and percentile rank"
+        },
+        {
+          "label": "Input",
+          "value": "Raw score (x), mean (μ), standard deviation (σ)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts the mean from your score, divides by the standard deviation, and converts the z-score into a percentile using the standard normal curve.",
+      "whoShouldUseIt": "Statistics students, teachers interpreting test scores and analysts screening for outliers.",
+      "whenToUseIt": "When comparing scores from different tests, checking if a value is unusual, or converting a score to a percentile.",
+      "whyItIsUseful": "A z-score puts any value on a common scale: how far it sits from average in units of spread."
+    },
+    "keyFeatures": [
+      {
+        "title": "Z-score and percentile",
+        "description": "The standardized score and where it ranks.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Works for any scale",
+        "description": "Test scores, heights, prices and measurements.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Negative scores handled",
+        "description": "Values below the mean give negative z-scores.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the raw score",
+          "instruction": "Type the value you want to standardize.",
+          "tip": "Use the same units as the mean."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the mean",
+          "instruction": "Type the average of the group.",
+          "tip": "Use the population or reference mean."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the standard deviation",
+          "instruction": "Type the spread of the group. It must be above zero.",
+          "tip": "A larger deviation makes the same gap less unusual."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "The z-score shows distance from the mean; the percentile shows the share of values below.",
+          "tip": "Beyond ±2 is unusual; beyond ±3 is rare."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Z-scores let you compare values from different distributions and flag unusual values.",
+    "calculationMethodology": "z = (x − mean) ÷ standard deviation. The percentile is the area under the standard normal curve to the left of z, estimated with the Abramowitz and Stegun polynomial approximation and rounded to two decimal places. The standard deviation must be positive.",
+    "formula": {
+      "equationText": "z = (x − μ) ÷ σ",
+      "latexExpression": "z = \\frac{x - \\mu}{\\sigma}",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Raw score",
+          "description": "The value being standardized",
+          "unit": "same as data"
+        },
+        {
+          "symbol": "μ",
+          "name": "Mean",
+          "description": "Average of the distribution",
+          "unit": "same as data"
+        },
+        {
+          "symbol": "σ",
+          "name": "Standard deviation",
+          "description": "Spread of the distribution",
+          "unit": "same as data"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A score of 85",
+      "scenarioDescription": "An exam has a mean of 75 and a standard deviation of 10. A student scored 85.",
+      "inputs": [
+        {
+          "name": "x",
+          "label": "Raw score (X)",
+          "sampleValue": "85",
+          "unit": ""
+        },
+        {
+          "name": "mean",
+          "label": "Mean",
+          "sampleValue": "75",
+          "unit": ""
+        },
+        {
+          "name": "sd",
+          "label": "Standard deviation",
+          "sampleValue": "10",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Difference from mean",
+          "calculation": "85 − 75",
+          "result": "10"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by the standard deviation",
+          "calculation": "10 ÷ 10",
+          "result": "z = 1.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Percentile",
+          "calculation": "area under the normal curve below z = 1",
+          "result": "84.13%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compare a low score",
+          "calculation": "a score of 60: (60 − 75) ÷ 10 = −1.50",
+          "result": "z = −1.50, percentile 6.68%"
+        }
+      ],
+      "finalResult": {
+        "label": "Z-score",
+        "value": "1.00, about the 84.13th percentile"
+      },
+      "interpretation": "The student scored one standard deviation above average, better than about 84% of test takers, if scores are roughly normally distributed."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "In a normal distribution about 68% of values lie within ±1, 95% within ±2 and 99.7% within ±3.",
+      "goodVsBadBenchmarks": "A z-score beyond ±2 or ±3 is often flagged as unusual; the right cut-off depends on context.",
+      "actionableGuidance": "Check that your data is roughly bell-shaped before reading percentiles."
+    },
+    "assumptionsAndLimitations": [
+      "Percentiles assume a normal distribution.",
+      "The standard deviation must be above zero.",
+      "The percentile uses an approximation accurate to about four decimals.",
+      "Heavy skew or outliers make z-scores less meaningful."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate a z-score?",
+        "directAnswer": "Subtract the mean from the value and divide by the standard deviation."
+      },
+      {
+        "question": "What does a negative z-score mean?",
+        "directAnswer": "The value is below the mean."
+      },
+      {
+        "question": "What is a good z-score?",
+        "directAnswer": "It depends on the context: higher is better for test scores, but z near 0 is typical."
+      },
+      {
+        "question": "How do I convert z to a percentile?",
+        "directAnswer": "Find the area under the standard normal curve to the left of z; the calculator does this."
+      },
+      {
+        "question": "Can I use it for non-normal data?",
+        "directAnswer": "The z-score is valid, but the percentile is only accurate for normal data."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "standard-deviation-calculator",
+      "variance-calculator",
+      "confidence-interval-calculator",
+      "hypothesis-test-calculator",
+      "p-value-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

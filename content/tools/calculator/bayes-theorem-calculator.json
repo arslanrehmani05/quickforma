@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bayes-theorem-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_bayes-theorem-calculator",
+    "recordKey": "content/tools/calculator/bayes-theorem-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.603Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BayesTheoremCalculator.tsx",
+        "fingerprintSha256": "46b2ab95d6bdae38f2a85ea3358843f806e2be71a415f890e52ea698d7b4e8ff",
+        "charCount": 3499,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bayes-theorem-calculator",
+    "name": "Bayesian Conditional Probability & Prior Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_bayes-theorem-calculator",
+    "recordKey": "content/tools/calculator/bayes-theorem-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:probability-distributions",
+    "pillar": "math-stats",
+    "primaryTopic": "Bayes' theorem: updating a probability given new evidence, such as a positive test",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Bayes theorem",
+      "prior probability",
+      "posterior probability",
+      "sensitivity",
+      "false positive rate",
+      "base rate fallacy",
+      "conditional probability"
+    ],
+    "summaryDirectAnswer": "Enter the prior probability of an event, the test's sensitivity and its false positive rate, and the calculator returns the probability of the event after a positive result. With 1% prevalence, 95% sensitivity and a 5% false positive rate, the probability of having the condition after a positive test is only 16.1%.",
+    "seo": {
+      "title": "Bayes Theorem Calculator | Conditional Probability",
+      "description": "Calculate the probability after a positive test from prevalence, sensitivity and false positive rate with Bayes' theorem. Free.",
+      "keywords": [
+        "Bayes theorem calculator",
+        "conditional probability calculator",
+        "posterior probability",
+        "base rate fallacy",
+        "positive predictive value"
+      ],
+      "targetQueries": [
+        "how to use Bayes theorem",
+        "probability of disease after positive test",
+        "what is the base rate fallacy"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Probability",
+      "bestFor": "Students, clinicians and analysts interpreting test results",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Posterior probability P(A|B), marginal probability P(B)"
+        },
+        {
+          "label": "Input",
+          "value": "Prior P(A) %, sensitivity P(B|A) %, false positive rate P(B|¬A) %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Combines a prior probability with the likelihood of the evidence to give the updated (posterior) probability.",
+      "whoShouldUseIt": "Students of probability, medical and diagnostic professionals, data scientists.",
+      "whenToUseIt": "When interpreting a positive screening test, spam filter or any evidence-based update.",
+      "whyItIsUseful": "Intuition often ignores how rare the condition is. Bayes' theorem corrects that base rate fallacy."
+    },
+    "keyFeatures": [
+      {
+        "title": "Posterior probability",
+        "description": "The updated probability after the evidence.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Marginal probability",
+        "description": "The overall chance of a positive result.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Base rate effect",
+        "description": "Shows how a rare event dilutes a positive result.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the prior",
+          "instruction": "Type the base rate of the event as a percentage.",
+          "tip": "Use real prevalence data."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter sensitivity",
+          "instruction": "The chance of a positive result when the event is true.",
+          "tip": "Also called the true positive rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the false positive rate",
+          "instruction": "The chance of a positive result when the event is false.",
+          "tip": "One minus specificity."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the posterior",
+          "instruction": "Compare it with the prior and with the sensitivity.",
+          "tip": "A low prior keeps the posterior low."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Updates beliefs when new evidence arrives.",
+    "calculationMethodology": "P(B) = P(B|A) × P(A) + P(B|¬A) × P(¬A). P(A|B) = P(B|A) × P(A) ÷ P(B). Inputs are percentages converted to probabilities.",
+    "formula": {
+      "equationText": "P(A|B) = P(B|A) × P(A) ÷ P(B)",
+      "latexExpression": "P(A|B) = \\frac{P(B|A)P(A)}{P(B)}",
+      "variables": [
+        {
+          "symbol": "P(A)",
+          "name": "Prior",
+          "description": "Base rate of the event",
+          "unit": ""
+        },
+        {
+          "symbol": "P(B|A)",
+          "name": "Sensitivity",
+          "description": "Positive if event true",
+          "unit": ""
+        },
+        {
+          "symbol": "P(B|¬A)",
+          "name": "False positive rate",
+          "description": "Positive if event false",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 95% accurate test for a 1% condition",
+      "scenarioDescription": "A condition affects 1% of people. A test has 95% sensitivity and a 5% false positive rate.",
+      "inputs": [
+        {
+          "name": "prior",
+          "label": "Prior P(A)",
+          "sampleValue": "1",
+          "unit": "%"
+        },
+        {
+          "name": "sensitivity",
+          "label": "Sensitivity P(B|A)",
+          "sampleValue": "95",
+          "unit": "%"
+        },
+        {
+          "name": "falsePositive",
+          "label": "False positive P(B|¬A)",
+          "sampleValue": "5",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "True positives",
+          "calculation": "0.95 × 0.01",
+          "result": "0.0095"
+        },
+        {
+          "stepIndex": 2,
+          "label": "False positives",
+          "calculation": "0.05 × 0.99",
+          "result": "0.0495"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Probability of a positive result",
+          "calculation": "0.0095 + 0.0495",
+          "result": "0.059 (5.9%)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Posterior",
+          "calculation": "0.0095 ÷ 0.059",
+          "result": "16.1%"
+        }
+      ],
+      "finalResult": {
+        "label": "P(A|B)",
+        "value": "16.1%"
+      },
+      "interpretation": "Out of every 1,000 people, about 59 test positive but only 9.5 truly have the condition. Most positives are false because the condition is rare."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The posterior depends strongly on the prior.",
+      "goodVsBadBenchmarks": "A test with 95% sensitivity is not 95% reliable after a positive result when the base rate is low.",
+      "actionableGuidance": "Use real base rates, and confirm positives with a second independent test."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes the inputs are accurate and independent of the event.",
+      "One binary test only.",
+      "Real-world rates vary by population.",
+      "Not medical advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is Bayes' theorem?",
+        "directAnswer": "A formula for updating a probability after new evidence."
+      },
+      {
+        "question": "What is the base rate fallacy?",
+        "directAnswer": "Ignoring how rare an event is when interpreting evidence."
+      },
+      {
+        "question": "What is sensitivity?",
+        "directAnswer": "The chance a test is positive when the condition is present."
+      },
+      {
+        "question": "Why is the posterior so low?",
+        "directAnswer": "Because most people do not have the condition, false positives outnumber true ones."
+      },
+      {
+        "question": "What is positive predictive value?",
+        "directAnswer": "The posterior probability after a positive result."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions.",
+      "Not medical advice; interpret clinical tests with a professional."
+    ],
+    "relatedEntityIds": [
+      "probability-calculator",
+      "permutation-combination-calculator",
+      "poisson-distribution-calculator",
+      "probability-distributions-calculator",
+      "chi-square-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

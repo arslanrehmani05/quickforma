@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sample-size-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_sample-size-calculator",
+    "recordKey": "content/tools/calculator/sample-size-calculator.json",
+    "generatedAt": "2026-11-30T15:46:28.982Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SampleSizeCalculator.tsx",
+        "fingerprintSha256": "2fdb15c65a1242eeb242b1785ae1bcee71ab2c96e7a725807ef21388690ed3d7",
+        "charCount": 5252,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "sample-size-calculator",
+    "name": "Margin of Error & Survey Sample Size Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_sample-size-calculator",
+    "recordKey": "content/tools/calculator/sample-size-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Survey sample size from population, confidence level, margin of error and expected proportion",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "sample size",
+      "margin of error",
+      "confidence level",
+      "population size",
+      "finite population correction",
+      "Cochran formula",
+      "z-score"
+    ],
+    "summaryDirectAnswer": "Enter the population size, confidence level, margin of error and expected proportion, and the calculator returns the number of respondents you need. For a population of 50,000, 95% confidence, a 5% margin of error and 50% proportion you need 382 respondents (n₀ = 384.16 before the finite population correction).",
+    "seo": {
+      "title": "Sample Size Calculator | Survey Respondents",
+      "description": "Find how many survey respondents you need from population size, confidence level and margin of error. Free and private.",
+      "keywords": [
+        "sample size calculator",
+        "survey sample size",
+        "margin of error calculator",
+        "Cochran formula",
+        "how many respondents do I need"
+      ],
+      "targetQueries": [
+        "how to calculate sample size for a survey",
+        "sample size for 95% confidence",
+        "sample size formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Researchers and marketers planning surveys",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Required sample size, z-score used, finite population correction"
+        },
+        {
+          "label": "Input",
+          "value": "Population size, confidence level (90, 95 or 99%), margin of error, expected proportion"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses Cochran's formula for the sample size of an infinite population and adjusts it for your finite population size.",
+      "whoShouldUseIt": "Survey researchers, marketers, students and UX researchers.",
+      "whenToUseIt": "Before collecting survey data.",
+      "whyItIsUseful": "Too small a sample gives unreliable results; too large wastes effort."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cochran's formula",
+        "description": "Standard method for proportions.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Finite population correction",
+        "description": "Adjusts for small populations.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Choice of confidence",
+        "description": "Choose a 90%, 95% or 99% confidence level.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the population",
+          "instruction": "Type the total number of people in the group.",
+          "tip": "For very large populations use a large number."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose confidence",
+          "instruction": "Select 90%, 95% or 99%.",
+          "tip": "95% is the most common."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set the margin of error",
+          "instruction": "Type how close to the true value you need to be.",
+          "tip": "A smaller margin requires a larger sample."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Set the proportion",
+          "instruction": "Use 50% if unsure, which gives the largest sample.",
+          "tip": "Use a known estimate to reduce the sample."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Determines how many responses are needed for results within a chosen precision.",
+    "calculationMethodology": "n₀ = z² × p × (1 − p) ÷ e², with z = 1.645, 1.96 or 2.576 for 90%, 95% or 99% confidence. The finite population correction is n = n₀ ÷ (1 + (n₀ − 1) ÷ N), rounded up.",
+    "formula": {
+      "equationText": "n₀ = z² p (1 − p) ÷ e²     n = n₀ ÷ (1 + (n₀ − 1) ÷ N)",
+      "latexExpression": "n_0 = \\frac{z^2 p(1-p)}{e^2}",
+      "variables": [
+        {
+          "symbol": "z",
+          "name": "Z-score",
+          "description": "For the confidence level",
+          "unit": ""
+        },
+        {
+          "symbol": "p",
+          "name": "Proportion",
+          "description": "Expected response proportion",
+          "unit": ""
+        },
+        {
+          "symbol": "e",
+          "name": "Margin of error",
+          "description": "Desired precision",
+          "unit": ""
+        },
+        {
+          "symbol": "N",
+          "name": "Population",
+          "description": "Total group size",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A population of 50,000",
+      "scenarioDescription": "A survey of 50,000 people with 95% confidence, a 5% margin of error and 50% expected proportion.",
+      "inputs": [
+        {
+          "name": "population",
+          "label": "Population size",
+          "sampleValue": "50,000",
+          "unit": ""
+        },
+        {
+          "name": "confidence",
+          "label": "Confidence level",
+          "sampleValue": "95",
+          "unit": "%"
+        },
+        {
+          "name": "margin",
+          "label": "Margin of error",
+          "sampleValue": "5",
+          "unit": "%"
+        },
+        {
+          "name": "proportion",
+          "label": "Expected proportion",
+          "sampleValue": "50",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Infinite population size",
+          "calculation": "1.96² × 0.5 × 0.5 ÷ 0.05²",
+          "result": "384.16"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Correction denominator",
+          "calculation": "1 + (384.16 − 1) ÷ 50,000",
+          "result": "1.00766"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Divide",
+          "calculation": "384.16 ÷ 1.00766",
+          "result": "381.24"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Round up",
+          "calculation": "whole respondents",
+          "result": "382"
+        }
+      ],
+      "finalResult": {
+        "label": "Required sample size",
+        "value": "382 respondents"
+      },
+      "interpretation": "Surveying 382 randomly chosen people gives results within ±5 percentage points 95% of the time. For large populations the correction barely matters: the answer is close to 385."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many surveys use 95% confidence and a 3% to 5% margin of error.",
+      "goodVsBadBenchmarks": "Halving the margin of error roughly quadruples the sample.",
+      "actionableGuidance": "Plan for non-response by inviting more people than the calculated sample."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a simple random sample.",
+      "Designed for proportions, not means.",
+      "Only 90, 95 and 99% confidence are supported.",
+      "Does not adjust for non-response or clustering."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate sample size?",
+        "directAnswer": "Use n₀ = z² p (1 − p) ÷ e², then apply the finite population correction."
+      },
+      {
+        "question": "Why use 50% proportion?",
+        "directAnswer": "It maximizes p(1 − p) and gives the most conservative (largest) sample."
+      },
+      {
+        "question": "Does population size matter?",
+        "directAnswer": "Only for small populations; beyond tens of thousands the sample barely changes."
+      },
+      {
+        "question": "What is the margin of error?",
+        "directAnswer": "The maximum expected difference between the sample result and the true value."
+      },
+      {
+        "question": "What if response rates are low?",
+        "directAnswer": "Invite more people so that enough respond."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "confidence-interval-calculator",
+      "z-score-calculator",
+      "hypothesis-test-calculator",
+      "standard-deviation-calculator",
+      "p-value-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "system-of-equations-solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_system-of-equations-solver",
+    "recordKey": "content/tools/calculator/system-of-equations-solver.json",
+    "generatedAt": "2026-11-30T15:45:49.598Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SystemOfEquationsSolver.tsx",
+        "fingerprintSha256": "1a0493f737dc63f2b2d89ded2898db1861b25da09498dde4a5e4bcb45635b35a",
+        "charCount": 5016,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "system-of-equations-solver",
+    "name": "3x3 Systems of Linear Equations Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_system-of-equations-solver",
+    "recordKey": "content/tools/calculator/system-of-equations-solver.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Solving a system of two linear equations in two unknowns with Cramer's rule",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "system of equations",
+      "Cramer's rule",
+      "determinant",
+      "simultaneous equations",
+      "consistent",
+      "inconsistent",
+      "intersection"
+    ],
+    "summaryDirectAnswer": "Enter the coefficients of two equations a₁x + b₁y = c₁ and a₂x + b₂y = c₂ and the calculator returns x and y, or tells you if there is no solution or infinitely many. For 2x + 3y = 13 and 5x − y = 7 the solution is x = 2, y = 3.",
+    "seo": {
+      "title": "System of Equations Solver | 2 Linear Equations",
+      "description": "Solve two simultaneous linear equations for x and y with Cramer's rule and see whether the lines intersect. Free and private.",
+      "keywords": [
+        "system of equations solver",
+        "simultaneous equations calculator",
+        "Cramer's rule calculator",
+        "solve for x and y",
+        "two variable equations"
+      ],
+      "targetQueries": [
+        "how to solve a system of two equations",
+        "Cramer's rule 2x2",
+        "when does a system have no solution"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Algebra",
+      "bestFor": "Students solving simultaneous equations",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "x, y and the type of solution"
+        },
+        {
+          "label": "Input",
+          "value": "Coefficients a, b and constant c for each of two equations"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the determinant of the coefficient matrix and uses Cramer's rule to find x and y, classifying the system by its determinants.",
+      "whoShouldUseIt": "Algebra students and teachers.",
+      "whenToUseIt": "When two conditions must hold at once, such as prices and quantities.",
+      "whyItIsUseful": "It avoids elimination errors and tells you when the system has no unique solution."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cramer's rule",
+        "description": "Direct formulas using determinants.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Classification",
+        "description": "Unique, none or infinitely many solutions.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Intersection meaning",
+        "description": "The solution is where the two lines cross.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write both equations",
+          "instruction": "Put them in the form ax + by = c.",
+          "tip": "Move constants to the right."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the coefficients",
+          "instruction": "Type a₁, b₁, c₁ and a₂, b₂, c₂.",
+          "tip": "Keep negative signs."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read x and y",
+          "instruction": "If the determinant is non-zero, a unique solution is shown.",
+          "tip": "Substitute back into both equations."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the classification",
+          "instruction": "Zero determinant means parallel or identical lines.",
+          "tip": "No solution means the lines are parallel."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves two-variable linear systems and identifies degenerate cases.",
+    "calculationMethodology": "D = a₁b₂ − a₂b₁, Dx = c₁b₂ − c₂b₁ and Dy = a₁c₂ − a₂c₁. If D ≠ 0 then x = Dx ÷ D and y = Dy ÷ D. If D = 0 and Dx = Dy = 0 the lines coincide (infinitely many solutions); otherwise they are parallel (no solution).",
+    "formula": {
+      "equationText": "x = Dx ÷ D     y = Dy ÷ D     D = a₁b₂ − a₂b₁",
+      "latexExpression": "x = \\frac{D_x}{D}, \\quad y = \\frac{D_y}{D}",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Determinant",
+          "description": "a₁b₂ − a₂b₁",
+          "unit": ""
+        },
+        {
+          "symbol": "Dx, Dy",
+          "name": "Numerator determinants",
+          "description": "With constants replacing a column",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "2x + 3y = 13 and 5x − y = 7",
+      "scenarioDescription": "Two conditions must hold: 2x + 3y = 13 and 5x − y = 7.",
+      "inputs": [
+        {
+          "name": "eq1",
+          "label": "Equation 1 (a₁, b₁, c₁)",
+          "sampleValue": "2, 3, 13",
+          "unit": ""
+        },
+        {
+          "name": "eq2",
+          "label": "Equation 2 (a₂, b₂, c₂)",
+          "sampleValue": "5, −1, 7",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determinant",
+          "calculation": "2 × (−1) − 5 × 3",
+          "result": "D = −17"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Dx",
+          "calculation": "13 × (−1) − 7 × 3",
+          "result": "−34"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Dy",
+          "calculation": "2 × 7 − 5 × 13",
+          "result": "−51"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Solve",
+          "calculation": "−34 ÷ −17 and −51 ÷ −17",
+          "result": "x = 2; y = 3"
+        }
+      ],
+      "finalResult": {
+        "label": "Solution",
+        "value": "x = 2, y = 3"
+      },
+      "interpretation": "Check: 2(2) + 3(3) = 13 and 5(2) − 3 = 7. The lines intersect at the point (2, 3)."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A system can have one solution, none or infinitely many.",
+      "goodVsBadBenchmarks": "A determinant near zero means the lines are almost parallel and the solution is sensitive to small changes.",
+      "actionableGuidance": "Always substitute the answer into both equations."
+    },
+    "assumptionsAndLimitations": [
+      "Two equations in two unknowns only.",
+      "Real coefficients.",
+      "Rounding may hide small errors.",
+      "Larger systems need matrix methods."
+    ],
+    "faqs": [
+      {
+        "question": "What is Cramer's rule?",
+        "directAnswer": "A method using determinants to solve linear systems: x = Dx ÷ D and y = Dy ÷ D."
+      },
+      {
+        "question": "When is there no solution?",
+        "directAnswer": "When the determinant is zero but the lines are not identical, so they are parallel."
+      },
+      {
+        "question": "When are there infinitely many?",
+        "directAnswer": "When the two equations describe the same line."
+      },
+      {
+        "question": "How do I check my answer?",
+        "directAnswer": "Substitute x and y into both original equations."
+      },
+      {
+        "question": "Can I solve three equations?",
+        "directAnswer": "Not with this tool, which handles two."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "linear-equation-calculator",
+      "slope-intercept-calculator",
+      "quadratic-formula-calculator",
+      "polynomial-roots-calculator",
+      "distance-midpoint-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

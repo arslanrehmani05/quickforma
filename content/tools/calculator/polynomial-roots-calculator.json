@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "polynomial-roots-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_polynomial-roots-calculator",
+    "recordKey": "content/tools/calculator/polynomial-roots-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.594Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PolynomialRootsCalculator.tsx",
+        "fingerprintSha256": "f162663953ea312c3598987191ae6f405f15d125794a0aac7691e2da72abd617",
+        "charCount": 5371,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "polynomial-roots-calculator",
+    "name": "Polynomial Factoring & Synthetic Division Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_polynomial-roots-calculator",
+    "recordKey": "content/tools/calculator/polynomial-roots-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Roots of a quadratic equation including repeated and complex roots, with the parabola vertex",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "quadratic roots",
+      "discriminant",
+      "complex roots",
+      "repeated root",
+      "parabola",
+      "vertex",
+      "zeros"
+    ],
+    "summaryDirectAnswer": "Enter a, b and c of ax² + bx + c = 0 and the calculator returns the root type, both roots and the vertex of the parabola, including complex roots when the discriminant is negative. For x² + 2x + 5 = 0 the discriminant is −16, the roots are −1 ± 2i and the vertex is (−1, 4).",
+    "seo": {
+      "title": "Polynomial Roots Calculator | Quadratic Solver",
+      "description": "Solve quadratic equations for real, repeated or complex roots and find the parabola vertex. Free and runs in your browser.",
+      "keywords": [
+        "polynomial roots calculator",
+        "quadratic roots",
+        "complex roots calculator",
+        "parabola vertex calculator",
+        "discriminant"
+      ],
+      "targetQueries": [
+        "how to find complex roots of a quadratic",
+        "find the vertex of a parabola",
+        "what is the discriminant"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Algebra",
+      "bestFor": "Students solving quadratics, especially ones with complex roots",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Root type, both roots, vertex"
+        },
+        {
+          "label": "Input",
+          "value": "Coefficients a, b and c"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Classifies the equation by its discriminant, solves for the roots (real, repeated or complex) and finds the vertex of the parabola.",
+      "whoShouldUseIt": "Algebra and precalculus students and teachers.",
+      "whenToUseIt": "When a quadratic has no real roots, when checking factoring, or when you need the vertex.",
+      "whyItIsUseful": "It covers the special cases: linear equations, identities, contradictions, double roots and complex pairs."
+    },
+    "keyFeatures": [
+      {
+        "title": "All root types",
+        "description": "Two real, repeated, complex and degenerate cases.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Vertex included",
+        "description": "The turning point (h, k) of the parabola.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Special cases flagged",
+        "description": "Linear, identity and contradiction cases are identified.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write standard form",
+          "instruction": "Rearrange as ax² + bx + c = 0.",
+          "tip": "Keep signs with coefficients."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter a, b and c",
+          "instruction": "Type the three coefficients.",
+          "tip": "a = 0 turns it into a linear equation."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the root type",
+          "instruction": "The discriminant decides: positive two real, zero repeated, negative complex.",
+          "tip": "Roots are rounded to three decimals."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use the vertex",
+          "instruction": "The vertex is the minimum (a > 0) or maximum (a < 0).",
+          "tip": "The axis of symmetry is x = −b ÷ 2a."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves quadratics in every case and describes the parabola.",
+    "calculationMethodology": "D = b² − 4ac. If D > 0 the roots are (−b ± √D) ÷ 2a. If D = 0 the root is −b ÷ 2a. If D < 0 the roots are −b ÷ 2a ± (√|D| ÷ 2a)i. The vertex is (−b ÷ 2a, c − b² ÷ 4a). If a = 0 the equation is linear: x = −c ÷ b.",
+    "formula": {
+      "equationText": "x = (−b ± √(b² − 4ac)) ÷ 2a     Vertex = (−b ÷ 2a, c − b² ÷ 4a)",
+      "latexExpression": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+      "variables": [
+        {
+          "symbol": "a, b, c",
+          "name": "Coefficients",
+          "description": "Of ax² + bx + c",
+          "unit": ""
+        },
+        {
+          "symbol": "D",
+          "name": "Discriminant",
+          "description": "b² − 4ac",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "x² + 2x + 5 = 0",
+      "scenarioDescription": "A student solves x² + 2x + 5 = 0 and finds the vertex.",
+      "inputs": [
+        {
+          "name": "a",
+          "label": "a",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "b",
+          "label": "b",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "c",
+          "label": "c",
+          "sampleValue": "5",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Discriminant",
+          "calculation": "2² − 4 × 1 × 5",
+          "result": "−16"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Real part",
+          "calculation": "−2 ÷ 2",
+          "result": "−1"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Imaginary part",
+          "calculation": "√16 ÷ 2",
+          "result": "2"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Vertex",
+          "calculation": "(−2 ÷ 2, 5 − 4 ÷ 4)",
+          "result": "(−1, 4)"
+        }
+      ],
+      "finalResult": {
+        "label": "Roots",
+        "value": "x = −1 + 2i and x = −1 − 2i (vertex (−1, 4))"
+      },
+      "interpretation": "The parabola opens upward with its lowest point at y = 4, so it never reaches the x-axis; hence the complex roots."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The sign of the discriminant tells you the number of real roots: positive 2, zero 1, negative 0.",
+      "goodVsBadBenchmarks": "Complex roots always come as conjugate pairs for real coefficients.",
+      "actionableGuidance": "Check by substituting a root back."
+    },
+    "assumptionsAndLimitations": [
+      "Only quadratic (and degenerate) equations.",
+      "Coefficients are real numbers.",
+      "Roots are rounded to three decimals.",
+      "Higher-degree polynomials are not supported."
+    ],
+    "faqs": [
+      {
+        "question": "What are complex roots?",
+        "directAnswer": "Roots involving i, the square root of −1, which occur when the discriminant is negative."
+      },
+      {
+        "question": "How do I find the vertex?",
+        "directAnswer": "The x-coordinate is −b ÷ 2a and the y-coordinate is c − b² ÷ 4a."
+      },
+      {
+        "question": "What is a repeated root?",
+        "directAnswer": "When the discriminant is zero both roots are equal and the parabola touches the x-axis."
+      },
+      {
+        "question": "What if a is zero?",
+        "directAnswer": "The equation is linear and has a single root, −c ÷ b."
+      },
+      {
+        "question": "Do complex roots mean no solution?",
+        "directAnswer": "There are no real solutions, but there are two complex ones."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "quadratic-formula-calculator",
+      "complex-numbers-calculator",
+      "linear-equation-calculator",
+      "system-of-equations-solver",
+      "slope-intercept-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

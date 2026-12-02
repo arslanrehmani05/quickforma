@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "poisson-distribution-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_poisson-distribution-calculator",
+    "recordKey": "content/tools/calculator/poisson-distribution-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.605Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PoissonDistributionCalculator.tsx",
+        "fingerprintSha256": "88eb270bd8708e07a4dee29f1d967afe9017e0e5174222efe6c2866d186b0839",
+        "charCount": 3050,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "poisson-distribution-calculator",
+    "name": "Poisson Event Probability & Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_poisson-distribution-calculator",
+    "recordKey": "content/tools/calculator/poisson-distribution-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:probability-distributions",
+    "pillar": "math-stats",
+    "primaryTopic": "Poisson distribution probabilities for the number of events in a fixed interval",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Poisson distribution",
+      "lambda",
+      "event rate",
+      "exact probability",
+      "cumulative probability",
+      "rare events",
+      "discrete distribution"
+    ],
+    "summaryDirectAnswer": "Enter the average number of events per interval (λ) and a number of events k, and the calculator returns P(X = k), P(X ≤ k) and P(X > k). With λ = 4.5 and k = 3, P(X = 3) = 16.87%, P(X ≤ 3) = 34.23% and P(X > 3) = 65.77%.",
+    "seo": {
+      "title": "Poisson Distribution Calculator | Event Probability",
+      "description": "Calculate exact and cumulative Poisson probabilities from an average event rate λ and a number of events k. Free and private.",
+      "keywords": [
+        "Poisson distribution calculator",
+        "Poisson probability",
+        "Poisson formula",
+        "cumulative Poisson",
+        "lambda calculator"
+      ],
+      "targetQueries": [
+        "how to calculate Poisson probability",
+        "Poisson distribution example",
+        "Poisson formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Probability",
+      "bestFor": "Students and analysts modelling counts of random events such as calls, defects or arrivals",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "P(X = k), P(X ≤ k), P(X > k)"
+        },
+        {
+          "label": "Input",
+          "value": "Average rate λ per interval and number of events k"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the Poisson formula to give the probability of exactly k events, at most k events and more than k events.",
+      "whoShouldUseIt": "Statistics students, operations and quality analysts, and engineers.",
+      "whenToUseIt": "For random independent events at a steady average rate: calls per hour, defects per batch, visitors per minute.",
+      "whyItIsUseful": "It answers \"how likely is it that exactly this many events happen?\""
+    },
+    "keyFeatures": [
+      {
+        "title": "Exact and cumulative",
+        "description": "P(X = k), P(X ≤ k) and P(X > k) together.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Any rate",
+        "description": "Works for any positive λ.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Interval-based",
+        "description": "Use any interval as long as λ matches it.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter λ",
+          "instruction": "Type the average number of events per interval.",
+          "tip": "Match the interval to your question."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter k",
+          "instruction": "Type the number of events of interest.",
+          "tip": "Use whole numbers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the probabilities",
+          "instruction": "Exactly k, at most k and more than k.",
+          "tip": "P(X ≥ k) = 1 − P(X ≤ k − 1)."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check assumptions",
+          "instruction": "Events should be independent with a constant average rate.",
+          "tip": "Clustered events violate the model."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Models the probability of counts of rare, independent events.",
+    "calculationMethodology": "P(X = k) = λ^k × e^(−λ) ÷ k!. The cumulative probability P(X ≤ k) is the sum of P(X = i) for i = 0 to k. P(X > k) = 1 − P(X ≤ k).",
+    "formula": {
+      "equationText": "P(X = k) = λ^k e^(−λ) ÷ k!",
+      "latexExpression": "P(X=k) = \\frac{\\lambda^k e^{-\\lambda}}{k!}",
+      "variables": [
+        {
+          "symbol": "λ",
+          "name": "Average rate",
+          "description": "Expected events per interval",
+          "unit": ""
+        },
+        {
+          "symbol": "k",
+          "name": "Events",
+          "description": "Count of interest",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "4.5 calls per hour",
+      "scenarioDescription": "A help desk receives 4.5 calls an hour on average. What is the chance of exactly 3 calls in an hour?",
+      "inputs": [
+        {
+          "name": "lambda",
+          "label": "Average rate (λ)",
+          "sampleValue": "4.5",
+          "unit": "per hour"
+        },
+        {
+          "name": "k",
+          "label": "Target occurrences (k)",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Numerator",
+          "calculation": "4.5³ × e^(−4.5)",
+          "result": "1.0123"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by k!",
+          "calculation": "1.0123 ÷ 6",
+          "result": "P(X = 3) = 0.1687"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cumulative",
+          "calculation": "P(0) + P(1) + P(2) + P(3)",
+          "result": "0.3423"
+        },
+        {
+          "stepIndex": 4,
+          "label": "More than 3",
+          "calculation": "1 − 0.3423",
+          "result": "0.6577"
+        }
+      ],
+      "finalResult": {
+        "label": "P(X = 3)",
+        "value": "16.87% (at most 3: 34.23%; more than 3: 65.77%)"
+      },
+      "interpretation": "Exactly three calls happens about 17% of hours, and more than three happens about 66% of the time, so staffing for four or more calls is usually needed."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "For a Poisson distribution the mean and variance both equal λ.",
+      "goodVsBadBenchmarks": "Counts far above λ become very unlikely as λ grows.",
+      "actionableGuidance": "Choose capacity so that the probability of exceeding it is acceptable."
+    },
+    "assumptionsAndLimitations": [
+      "Events must be independent with a constant average rate.",
+      "The tool floors k to a whole number.",
+      "Very large k may lose precision in the exact formula.",
+      "Real data is often over-dispersed."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Poisson distribution?",
+        "directAnswer": "A probability model for the number of events in a fixed interval when events occur independently at a constant average rate."
+      },
+      {
+        "question": "What does λ mean?",
+        "directAnswer": "The average number of events per interval."
+      },
+      {
+        "question": "How do I find P(X ≥ k)?",
+        "directAnswer": "Subtract P(X ≤ k − 1) from 1."
+      },
+      {
+        "question": "When is Poisson appropriate?",
+        "directAnswer": "For counts of rare, independent events."
+      },
+      {
+        "question": "What is the mean of a Poisson distribution?",
+        "directAnswer": "It equals λ, and so does the variance."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "probability-distributions-calculator",
+      "exponential-distribution-calculator",
+      "probability-calculator",
+      "bayes-theorem-calculator",
+      "factorial-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

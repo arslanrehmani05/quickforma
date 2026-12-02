@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "slope-intercept-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_slope-intercept-calculator",
+    "recordKey": "content/tools/calculator/slope-intercept-calculator.json",
+    "generatedAt": "2026-11-30T15:46:28.985Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SlopeInterceptCalculator.tsx",
+        "fingerprintSha256": "218ba1260f650e09291fcda4fe4c4e7cbddf326cab8b7d1b57c48fc851cc749d",
+        "charCount": 5684,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "slope-intercept-calculator",
+    "name": "Line Slope, Y-Intercept & Equation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_slope-intercept-calculator",
+    "recordKey": "content/tools/calculator/slope-intercept-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Slope, y-intercept and equation of a line through two points, plus distance, midpoint and angle",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "slope",
+      "y-intercept",
+      "slope-intercept form",
+      "line equation",
+      "two points",
+      "midpoint",
+      "distance"
+    ],
+    "summaryDirectAnswer": "Enter two points and the calculator returns the slope m, the y-intercept b, the equation y = mx + b, the distance between the points, their midpoint and the angle of the line. Through (1, 2) and (4, 8) the slope is 2, the line is y = 2x and the distance is 6.708.",
+    "seo": {
+      "title": "Slope Intercept Form Calculator | Line Equation",
+      "description": "Find the slope, y-intercept and equation y = mx + b of a line through two points, with distance, midpoint and angle. Free.",
+      "keywords": [
+        "slope intercept calculator",
+        "slope calculator",
+        "line equation from two points",
+        "y = mx + b",
+        "find slope"
+      ],
+      "targetQueries": [
+        "how to find the equation of a line from two points",
+        "slope formula",
+        "slope intercept form"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Algebra",
+      "bestFor": "Algebra students and anyone who needs the equation of a line",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Slope, y-intercept, equation, distance, midpoint, angle"
+        },
+        {
+          "label": "Input",
+          "value": "Coordinates of two points (x₁, y₁) and (x₂, y₂)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates the rise over run between two points, finds where the line crosses the y-axis and writes the equation in slope-intercept form.",
+      "whoShouldUseIt": "Algebra and geometry students, teachers, and anyone modelling a straight-line trend.",
+      "whenToUseIt": "When you have two points and need the line through them.",
+      "whyItIsUseful": "It automates the slope formula and intercept and also gives the geometry of the segment."
+    },
+    "keyFeatures": [
+      {
+        "title": "Equation in y = mx + b form",
+        "description": "Slope and intercept with the equation.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Distance and midpoint",
+        "description": "Geometric measures of the segment.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Special cases",
+        "description": "Vertical, horizontal and identical points are identified.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter point 1",
+          "instruction": "Type the coordinates x₁ and y₁ of the first point.",
+          "tip": "Use any real numbers."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter point 2",
+          "instruction": "Type the coordinates x₂ and y₂ of the second point.",
+          "tip": "The points must be different."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read slope and intercept",
+          "instruction": "The slope is rise ÷ run; the intercept is where the line crosses the y-axis.",
+          "tip": "A vertical line has no slope-intercept form."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use the equation",
+          "instruction": "Substitute any x to find y.",
+          "tip": "Check that both points satisfy the equation."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the straight line through two points and describes the segment.",
+    "calculationMethodology": "Slope m = (y₂ − y₁) ÷ (x₂ − x₁). Intercept b = y₁ − m × x₁. Distance = √((x₂ − x₁)² + (y₂ − y₁)²). Midpoint = ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2). Angle = arctan(m). A vertical line (x₁ = x₂) has no slope-intercept form.",
+    "formula": {
+      "equationText": "m = (y₂ − y₁) ÷ (x₂ − x₁)     y = mx + b",
+      "latexExpression": "m = \\frac{y_2-y_1}{x_2-x_1}, \\quad b = y_1 - m x_1",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Slope",
+          "description": "Rise over run",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "y-intercept",
+          "description": "Value of y when x = 0",
+          "unit": ""
+        },
+        {
+          "symbol": "(x, y)",
+          "name": "Point",
+          "description": "Coordinates",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Points (1, 2) and (4, 8)",
+      "scenarioDescription": "A line passes through (1, 2) and (4, 8).",
+      "inputs": [
+        {
+          "name": "x1",
+          "label": "x₁",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "y1",
+          "label": "y₁",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "x2",
+          "label": "x₂",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "y2",
+          "label": "y₂",
+          "sampleValue": "8",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Slope",
+          "calculation": "(8 − 2) ÷ (4 − 1)",
+          "result": "2"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Intercept",
+          "calculation": "2 − 2 × 1",
+          "result": "0"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Equation",
+          "calculation": "y = mx + b",
+          "result": "y = 2x"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Distance, midpoint, angle",
+          "calculation": "√(3² + 6²); (2.5, 5); arctan 2",
+          "result": "6.708; (2.5, 5); 63.43°"
+        }
+      ],
+      "finalResult": {
+        "label": "Line",
+        "value": "y = 2x (slope 2, intercept 0, distance 6.708)"
+      },
+      "interpretation": "For every 1 unit across, the line rises 2 units, and it passes through the origin. Check: at x = 4, y = 8."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Slope can be any real number: positive rises, negative falls, zero is horizontal.",
+      "goodVsBadBenchmarks": "Steeper lines have larger absolute slopes.",
+      "actionableGuidance": "Verify by substituting both points into the equation."
+    },
+    "assumptionsAndLimitations": [
+      "Vertical lines cannot be written as y = mx + b.",
+      "The two points must be distinct.",
+      "Results are rounded for display.",
+      "Assumes a straight line."
+    ],
+    "faqs": [
+      {
+        "question": "How do you find the slope between two points?",
+        "directAnswer": "Divide the change in y by the change in x."
+      },
+      {
+        "question": "What is slope-intercept form?",
+        "directAnswer": "y = mx + b, with slope m and y-intercept b."
+      },
+      {
+        "question": "How do you find the y-intercept?",
+        "directAnswer": "Compute b = y₁ − m × x₁ using either of the two points."
+      },
+      {
+        "question": "What if the line is vertical?",
+        "directAnswer": "The slope is undefined; the equation is x = constant."
+      },
+      {
+        "question": "What does a negative slope mean?",
+        "directAnswer": "The line falls as x increases."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "linear-equation-calculator",
+      "distance-midpoint-calculator",
+      "system-of-equations-solver",
+      "linear-regression-calculator",
+      "trigonometry-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

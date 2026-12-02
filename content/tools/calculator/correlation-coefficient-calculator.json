@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "correlation-coefficient-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_correlation-coefficient-calculator",
+    "recordKey": "content/tools/calculator/correlation-coefficient-calculator.json",
+    "generatedAt": "2026-11-30T15:45:49.567Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CorrelationCoefficientCalculator.tsx",
+        "fingerprintSha256": "142e5a7280f6987b9fa0086b6809209db289ffd4c32d8fd91b0204cd1aa745e8",
+        "charCount": 6135,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "correlation-coefficient-calculator",
+    "name": "Pearson r & Spearman Rank Correlation",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_correlation-coefficient-calculator",
+    "recordKey": "content/tools/calculator/correlation-coefficient-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Pearson correlation coefficient r, R-squared and sample covariance for two variables",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Pearson correlation",
+      "correlation coefficient",
+      "r",
+      "R-squared",
+      "covariance",
+      "linear relationship",
+      "scatter plot"
+    ],
+    "summaryDirectAnswer": "Enter paired X and Y values and the calculator returns the Pearson correlation coefficient r, R² and the sample covariance. For X = 10 to 35 and Y = 15, 22, 28, 32, 40, 48, r = 0.9955, a very strong positive linear relationship, and R² = 0.9910.",
+    "seo": {
+      "title": "Correlation Coefficient Calculator | Pearson r",
+      "description": "Calculate Pearson r, R-squared and covariance for paired data and see how strong the linear relationship is. Free and private.",
+      "keywords": [
+        "correlation coefficient calculator",
+        "Pearson correlation",
+        "calculate r",
+        "R squared calculator",
+        "covariance calculator"
+      ],
+      "targetQueries": [
+        "how to calculate Pearson correlation",
+        "what does r mean in statistics",
+        "r vs r squared"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and analysts testing whether two variables move together",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Pearson r, R², sample covariance, relationship strength"
+        },
+        {
+          "label": "Input",
+          "value": "Two lists of numbers of equal length (X and Y)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Pairs each X with its Y, measures how they vary together relative to their individual spread, and reports r, R² and the covariance.",
+      "whoShouldUseIt": "Statistics students, researchers and analysts exploring data.",
+      "whenToUseIt": "When asking whether study time relates to grades, ad spend to sales, or any two measured variables.",
+      "whyItIsUseful": "r summarizes the strength and direction of a linear relationship in one number between −1 and 1."
+    },
+    "keyFeatures": [
+      {
+        "title": "r and R²",
+        "description": "Direction and strength, and the share of variance explained.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Sample covariance",
+        "description": "How the variables vary together.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Strength label",
+        "description": "A plain-language description of the correlation.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter X values",
+          "instruction": "Type the first variable separated by commas.",
+          "tip": "Keep the order of the pairs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter Y values",
+          "instruction": "Type the second variable with the same number of values.",
+          "tip": "If lengths differ, extra values are ignored."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read r",
+          "instruction": "Close to 1 is a strong positive link; close to −1 a strong negative link; near 0 little linear link.",
+          "tip": "Always plot the data too."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use R²",
+          "instruction": "R² is the share of variation in Y explained by X.",
+          "tip": "Correlation is not causation."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies how closely two variables follow a straight-line pattern.",
+    "calculationMethodology": "Means of X and Y are computed. For each pair the deviations are multiplied; r = Σ(dx × dy) ÷ √(Σdx² × Σdy²). R² = r². Sample covariance = Σ(dx × dy) ÷ (n − 1). Needs at least two pairs and non-zero variance in both variables.",
+    "formula": {
+      "equationText": "r = Σ(x − x̄)(y − ȳ) ÷ √(Σ(x − x̄)² × Σ(y − ȳ)²)",
+      "latexExpression": "r = \\frac{\\sum (x_i-\\bar{x})(y_i-\\bar{y})}{\\sqrt{\\sum (x_i-\\bar{x})^2 \\sum (y_i-\\bar{y})^2}}",
+      "variables": [
+        {
+          "symbol": "x, y",
+          "name": "Paired values",
+          "description": "Observations of two variables",
+          "unit": ""
+        },
+        {
+          "symbol": "x̄, ȳ",
+          "name": "Means",
+          "description": "Averages of X and Y",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Pairs",
+          "description": "Number of observations",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Six pairs",
+      "scenarioDescription": "X = 10, 15, 20, 25, 30, 35 and Y = 15, 22, 28, 32, 40, 48.",
+      "inputs": [
+        {
+          "name": "x",
+          "label": "Variable X",
+          "sampleValue": "10, 15, 20, 25, 30, 35",
+          "unit": ""
+        },
+        {
+          "name": "y",
+          "label": "Variable Y",
+          "sampleValue": "15, 22, 28, 32, 40, 48",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Means",
+          "calculation": "22.5 and 30.833",
+          "result": "x̄ = 22.5; ȳ = 30.833"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Sums of products and squares",
+          "calculation": "Σdx·dy, Σdx², Σdy²",
+          "result": "557.50; 437.50; 716.83"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Pearson r",
+          "calculation": "557.50 ÷ √(437.50 × 716.83)",
+          "result": "0.9955"
+        },
+        {
+          "stepIndex": 4,
+          "label": "R² and covariance",
+          "calculation": "r²; 557.50 ÷ 5",
+          "result": "R² = 0.9910; covariance = 111.50"
+        }
+      ],
+      "finalResult": {
+        "label": "Pearson r",
+        "value": "0.9955 (R² = 0.9910)"
+      },
+      "interpretation": "About 99.1% of the variation in Y is explained by a straight-line relationship with X. The relationship is very strong and positive."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "By a common convention |r| above 0.8 is very strong, 0.5 to 0.8 moderate and below 0.5 weak.",
+      "goodVsBadBenchmarks": "These labels vary by field; in some sciences r = 0.5 is strong.",
+      "actionableGuidance": "Plot the data and check for outliers or curves before trusting r."
+    },
+    "assumptionsAndLimitations": [
+      "Measures linear association only.",
+      "Correlation is not causation.",
+      "Sensitive to outliers.",
+      "Small samples can produce a high r by chance."
+    ],
+    "faqs": [
+      {
+        "question": "What does the correlation coefficient tell me?",
+        "directAnswer": "The direction and strength of a linear relationship between two variables, from −1 to 1."
+      },
+      {
+        "question": "What is a good correlation?",
+        "directAnswer": "It depends on the field; above 0.8 is generally strong."
+      },
+      {
+        "question": "What is R²?",
+        "directAnswer": "The proportion of variance in Y explained by the linear relationship with X."
+      },
+      {
+        "question": "Does correlation mean causation?",
+        "directAnswer": "No. Other factors may drive both variables."
+      },
+      {
+        "question": "Why is r undefined?",
+        "directAnswer": "If all X or all Y values are identical there is no variation to correlate."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "linear-regression-calculator",
+      "descriptive-statistics-calculator",
+      "standard-deviation-calculator",
+      "z-score-calculator",
+      "hypothesis-test-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

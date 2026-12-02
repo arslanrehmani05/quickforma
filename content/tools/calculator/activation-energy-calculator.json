@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "activation-energy-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_activation-energy-calculator",
+    "recordKey": "content/tools/calculator/activation-energy-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.767Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ActivationEnergyCalculator.tsx",
+        "fingerprintSha256": "fbea79bc2b4e1903d2849c3ac4f294717381874e58e6f34f13e0905baef34c69",
+        "charCount": 3459,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "activation-energy-calculator",
+    "name": "Arrhenius Equation & Activation Energy Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_activation-energy-calculator",
+    "recordKey": "content/tools/calculator/activation-energy-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "The Arrhenius equation: activation energy from rate constants measured at two temperatures",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "activation energy",
+      "Arrhenius equation",
+      "rate constant",
+      "chemical kinetics",
+      "temperature dependence",
+      "reaction rate",
+      "kJ/mol"
+    ],
+    "summaryDirectAnswer": "Enter the rate constants k₁ and k₂ at two temperatures, and the calculator returns the activation energy in kJ/mol and the rate acceleration. A rate constant that rises from 0.024 at 25 °C to 0.096 at 45 °C, a fourfold increase, gives an activation energy of 54.67 kJ/mol.",
+    "seo": {
+      "title": "Activation Energy Calculator | Arrhenius",
+      "description": "Calculate activation energy from rate constants at two temperatures using the Arrhenius equation. Free chemical kinetics tool.",
+      "keywords": [
+        "activation energy calculator",
+        "arrhenius equation calculator",
+        "activation energy from two temperatures",
+        "rate constant temperature",
+        "kinetics calculator"
+      ],
+      "targetQueries": [
+        "how to calculate activation energy",
+        "arrhenius equation two temperatures",
+        "effect of temperature on rate constant"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students analyzing reaction kinetics",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Activation energy (kJ/mol), temperatures in kelvin, rate acceleration"
+        },
+        {
+          "label": "Input",
+          "value": "Temperatures T₁ and T₂ in °C, rate constants k₁ and k₂"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Rearranges the two-point Arrhenius equation for Ea.",
+      "whoShouldUseIt": "Physical chemistry students and kinetics researchers.",
+      "whenToUseIt": "Analyzing rate data at two temperatures.",
+      "whyItIsUseful": "Activation energy tells how sensitive a reaction rate is to temperature."
+    },
+    "keyFeatures": [
+      {
+        "title": "Activation energy",
+        "description": "The Arrhenius result, reported in kJ/mol.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Kelvin conversion",
+        "description": "Temperatures converted automatically.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Rate acceleration",
+        "description": "The ratio of k₂ to k₁ across the temperature rise.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter T₁ and k₁",
+          "instruction": "Type the first temperature in °C and its rate constant.",
+          "tip": "Use consistent units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter T₂ and k₂",
+          "instruction": "Type the second temperature and rate constant.",
+          "tip": "Use the same units as k₁."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read Ea",
+          "instruction": "The activation energy is in kJ/mol.",
+          "tip": "Higher Ea means more temperature sensitivity."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the acceleration",
+          "instruction": "k₂ ÷ k₁ shows how much faster the reaction runs.",
+          "tip": "Compare with the temperature rise."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Determines the activation energy from rate data.",
+    "calculationMethodology": "T(K) = °C + 273.15. ln(k₂/k₁) = −(Ea/R)(1/T₂ − 1/T₁). Ea = −R × ln(k₂/k₁) ÷ (1/T₂ − 1/T₁) with R = 8.314462 J/(mol·K), shown in kJ/mol.",
+    "formula": {
+      "equationText": "ln(k₂/k₁) = −(Ea/R)(1/T₂ − 1/T₁)",
+      "latexExpression": "\\ln\\frac{k_2}{k_1}=-\\frac{E_a}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)",
+      "variables": [
+        {
+          "symbol": "Ea",
+          "name": "Activation energy",
+          "description": "Energy barrier",
+          "unit": "J/mol"
+        },
+        {
+          "symbol": "R",
+          "name": "Gas constant",
+          "description": "8.314462",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "symbol": "k",
+          "name": "Rate constant",
+          "description": "At each temperature",
+          "unit": "s⁻¹"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Rate constant quadruples",
+      "scenarioDescription": "A first-order reaction has k = 0.024 s⁻¹ at 25 °C and k = 0.096 s⁻¹ at 45 °C.",
+      "inputs": [
+        {
+          "name": "t1Celsius",
+          "label": "T₁",
+          "sampleValue": "25",
+          "unit": "°C"
+        },
+        {
+          "name": "k1Rate",
+          "label": "k₁",
+          "sampleValue": "0.024",
+          "unit": "s⁻¹"
+        },
+        {
+          "name": "t2Celsius",
+          "label": "T₂",
+          "sampleValue": "45",
+          "unit": "°C"
+        },
+        {
+          "name": "k2Rate",
+          "label": "k₂",
+          "sampleValue": "0.096",
+          "unit": "s⁻¹"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Temperatures",
+          "calculation": "25 + 273.15; 45 + 273.15",
+          "result": "298.15 K; 318.15 K"
+        },
+        {
+          "stepIndex": 2,
+          "label": "ln(k₂/k₁)",
+          "calculation": "ln(0.096 ÷ 0.024) = ln 4",
+          "result": "1.3863"
+        },
+        {
+          "stepIndex": 3,
+          "label": "1/T₂ − 1/T₁",
+          "calculation": "0.003143 − 0.003354",
+          "result": "−2.108×10⁻⁴ K⁻¹"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Activation energy",
+          "calculation": "−8.314462 × 1.3863 ÷ (−2.108×10⁻⁴)",
+          "result": "54.67 kJ/mol"
+        }
+      ],
+      "finalResult": {
+        "label": "Activation energy",
+        "value": "54.67 kJ/mol (rate 4.0 times faster)"
+      },
+      "interpretation": "A 20 °C rise quadruples the rate, consistent with a moderate activation energy of about 55 kJ/mol."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical activation energies range from tens to hundreds of kJ/mol.",
+      "goodVsBadBenchmarks": "A rough rule is that rates double for every 10 °C when Ea is around 50 kJ/mol.",
+      "actionableGuidance": "Use more than two temperatures for an Arrhenius plot in lab work."
+    },
+    "assumptionsAndLimitations": [
+      "Two-point estimate only.",
+      "Assumes Ea is constant over the range.",
+      "Rate constants must have the same units.",
+      "No pre-exponential factor output."
+    ],
+    "faqs": [
+      {
+        "question": "What is activation energy?",
+        "directAnswer": "The minimum energy needed for a reaction to occur."
+      },
+      {
+        "question": "What is the Arrhenius equation?",
+        "directAnswer": "It links the rate constant to temperature and activation energy."
+      },
+      {
+        "question": "Why use two temperatures?",
+        "directAnswer": "The ratio of rate constants lets you solve for Ea without the pre-exponential factor."
+      },
+      {
+        "question": "Why convert to kelvin?",
+        "directAnswer": "The equation uses absolute temperature."
+      },
+      {
+        "question": "How accurate is a two-point estimate?",
+        "directAnswer": "It is rough; an Arrhenius plot with many points is better."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "thermodynamics-gibbs-calculator",
+      "equilibrium-constant-calculator",
+      "heat-transfer-calorimetry-calculator",
+      "electrolysis-faraday-calculator",
+      "buffer-solution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "bernoullis-equation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_bernoullis-equation-calculator",
+    "recordKey": "content/tools/calculator/bernoullis-equation-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.773Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BernoullisEquationCalculator.tsx",
+        "fingerprintSha256": "3352e7680007117fba9f161a1eab66c2a8d417dc801ff1891270c529c06f0e70",
+        "charCount": 4259,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "bernoullis-equation-calculator",
+    "name": "Fluid Dynamics Pressure & Flow Velocity Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_bernoullis-equation-calculator",
+    "recordKey": "content/tools/calculator/bernoullis-equation-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Bernoulli's principle for a horizontal pipe constriction: downstream velocity from continuity and downstream pressure from the pressure-velocity trade-off",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Bernoulli's equation",
+      "continuity equation",
+      "Venturi effect",
+      "dynamic pressure",
+      "fluid velocity",
+      "pipe constriction",
+      "pressure drop"
+    ],
+    "summaryDirectAnswer": "Enter the fluid density, the inlet pressure and velocity, and the inlet and constriction diameters, and the calculator returns the constriction velocity, the downstream pressure and the dynamic pressure. Water at 200 kPa and 2 m/s narrowing from 10 cm to 5 cm speeds up to 8 m/s and drops to 170 kPa.",
+    "seo": {
+      "title": "Bernoulli Equation Calculator | Venturi Flow",
+      "description": "Calculate velocity and pressure through a pipe constriction with the continuity and Bernoulli equations. Free fluid mechanics tool.",
+      "keywords": [
+        "bernoulli's equation calculator",
+        "venturi effect calculator",
+        "continuity equation calculator",
+        "pipe constriction pressure",
+        "fluid velocity and pressure"
+      ],
+      "targetQueries": [
+        "how to use bernoulli equation",
+        "pressure drop in a venturi",
+        "continuity equation velocity change"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics and engineering students studying fluid flow",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Constriction velocity v₂, downstream pressure P₂, dynamic pressure"
+        },
+        {
+          "label": "Input",
+          "value": "Density, inlet pressure, inlet velocity, inlet diameter, constriction diameter"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses A₁v₁ = A₂v₂ for the velocity and Bernoulli's equation for the pressure at the same height.",
+      "whoShouldUseIt": "Physics and engineering students and teachers.",
+      "whenToUseIt": "Solving fluid flow problems for pipes and Venturi meters.",
+      "whyItIsUseful": "Pressure drops where a fluid speeds up, which underlies flow meters and lift."
+    },
+    "keyFeatures": [
+      {
+        "title": "Velocity from continuity",
+        "description": "Smaller area means faster flow.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Pressure from Bernoulli",
+        "description": "P₂ for horizontal flow.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Dynamic pressure",
+        "description": "½ρv² at the constriction.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the fluid density",
+          "instruction": "Type the density ρ in kilograms per cubic meter.",
+          "tip": "Water is about 1,000."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter inlet conditions",
+          "instruction": "Type the inlet pressure in pascals and the velocity in m/s.",
+          "tip": "Use gauge or absolute consistently."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the diameters",
+          "instruction": "Type the inlet and constriction diameters in meters.",
+          "tip": "The constriction must be smaller to speed up."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read v₂ and P₂",
+          "instruction": "Check the velocity and pressure at the constriction.",
+          "tip": "Compare dynamic pressures."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds velocity and pressure through a constriction.",
+    "calculationMethodology": "Continuity: v₂ = v₁ × (d₁ ÷ d₂)². Bernoulli at equal height: P₂ = P₁ + ½ρ(v₁² − v₂²). Dynamic pressure q = ½ρv².",
+    "formula": {
+      "equationText": "P₁ + ½ρv₁² = P₂ + ½ρv₂²",
+      "latexExpression": "P_1+\\tfrac12\\rho v_1^2=P_2+\\tfrac12\\rho v_2^2",
+      "variables": [
+        {
+          "symbol": "ρ",
+          "name": "Density",
+          "description": "Fluid",
+          "unit": "kg/m³"
+        },
+        {
+          "symbol": "v",
+          "name": "Velocity",
+          "description": "Flow speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "P",
+          "name": "Pressure",
+          "description": "Static",
+          "unit": "Pa"
+        },
+        {
+          "symbol": "d",
+          "name": "Diameter",
+          "description": "Pipe",
+          "unit": "m"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Water through a constriction",
+      "scenarioDescription": "Water (1,000 kg/m³) flows at 2 m/s at 200,000 Pa through a 0.10 m pipe that narrows to 0.05 m.",
+      "inputs": [
+        {
+          "name": "fluidDensity",
+          "label": "Density",
+          "sampleValue": "1,000",
+          "unit": "kg/m³"
+        },
+        {
+          "name": "upstreamPressureP1",
+          "label": "Inlet pressure",
+          "sampleValue": "200,000",
+          "unit": "Pa"
+        },
+        {
+          "name": "upstreamVelocityV1",
+          "label": "Inlet velocity",
+          "sampleValue": "2.0",
+          "unit": "m/s"
+        },
+        {
+          "name": "pipeDiameterD1",
+          "label": "Inlet diameter",
+          "sampleValue": "0.10",
+          "unit": "m"
+        },
+        {
+          "name": "pipeDiameterD2",
+          "label": "Constriction diameter",
+          "sampleValue": "0.05",
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Velocity at constriction",
+          "calculation": "2 × (0.10 ÷ 0.05)²",
+          "result": "8 m/s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Dynamic pressure at constriction",
+          "calculation": "½ × 1,000 × 8²",
+          "result": "32,000 Pa"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Pressure change",
+          "calculation": "½ × 1,000 × (2² − 8²)",
+          "result": "−30,000 Pa"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Downstream pressure",
+          "calculation": "200,000 − 30,000",
+          "result": "170,000 Pa"
+        }
+      ],
+      "finalResult": {
+        "label": "Downstream pressure",
+        "value": "170,000 Pa (velocity 8 m/s)"
+      },
+      "interpretation": "Halving the diameter quadruples the velocity and drops pressure by 30 kPa. A Venturi meter measures flow from this difference."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Valid for steady, incompressible, frictionless flow.",
+      "goodVsBadBenchmarks": "Pressure drops as velocity rises.",
+      "actionableGuidance": "Use consistent SI units throughout."
+    },
+    "assumptionsAndLimitations": [
+      "Horizontal flow only.",
+      "Ignores viscosity and turbulence losses.",
+      "Incompressible fluid assumed.",
+      "Steady flow."
+    ],
+    "faqs": [
+      {
+        "question": "What is Bernoulli's principle?",
+        "directAnswer": "In steady flow, an increase in speed comes with a decrease in pressure."
+      },
+      {
+        "question": "What is the continuity equation?",
+        "directAnswer": "A₁v₁ = A₂v₂ for an incompressible fluid."
+      },
+      {
+        "question": "What is a Venturi meter?",
+        "directAnswer": "A pipe constriction used to measure flow from pressure drop."
+      },
+      {
+        "question": "Does it include height differences?",
+        "directAnswer": "No, the pipe is assumed horizontal."
+      },
+      {
+        "question": "Why does pressure fall at the constriction?",
+        "directAnswer": "Kinetic energy rises while the total stays constant."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "wave-frequency-speed-calculator",
+      "fluid-buoyancy-archimedes-calculator",
+      "work-energy-power-calculator",
+      "gravitational-force-calculator",
+      "torque-rotational-motion-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

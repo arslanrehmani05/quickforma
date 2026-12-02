@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "business-major-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_business-major-gpa-calculator",
+    "recordKey": "content/tools/calculator/business-major-gpa-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.798Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BusinessMajorGpaCalculator.tsx",
+        "fingerprintSha256": "f05f78a361abfc10c161b2da33b5ffadccdf988b9336da1eca9c1eeab204ae65",
+        "charCount": 5853,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "business-major-gpa-calculator",
+    "name": "Finance & Accounting Major Core GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_business-major-gpa-calculator",
+    "recordKey": "content/tools/calculator/business-major-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Business major GPA: credit-weighted GPA across accounting, finance and analytics courses and a recruiting tier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "business GPA",
+      "major GPA",
+      "finance",
+      "accounting",
+      "recruiting",
+      "credit-weighted GPA",
+      "honors"
+    ],
+    "summaryDirectAnswer": "List your business courses with grades and credits, and the calculator returns the credit-weighted business major GPA and a recruiting tier. Five 3-credit courses graded A, A−, A, B+ and A average 3.800, in the High Honor tier used for investment banking and consulting screens.",
+    "seo": {
+      "title": "Business Major GPA Calculator | Recruiting Tier",
+      "description": "Calculate your credit-weighted business major GPA from finance, accounting and analytics courses with a recruiting tier. Free.",
+      "keywords": [
+        "business major GPA calculator",
+        "finance GPA calculator",
+        "accounting GPA calculator",
+        "major GPA for recruiting",
+        "investment banking GPA"
+      ],
+      "targetQueries": [
+        "what GPA do I need for investment banking",
+        "how to calculate business major GPA",
+        "finance recruiting GPA cutoff"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "GPA",
+      "bestFor": "Business students preparing for finance and consulting recruiting",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Business core GPA, credits, recruiting tier"
+        },
+        {
+          "label": "Input",
+          "value": "Course names, letter grades and credits"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Weights each grade by credits and averages across your business courses.",
+      "whoShouldUseIt": "Business, finance and accounting majors.",
+      "whenToUseIt": "Applying for internships and recruiting programs.",
+      "whyItIsUseful": "Recruiters often look at the major GPA against firm-specific cutoffs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Editable course list",
+        "description": "Add or remove business courses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Credit-weighted GPA",
+        "description": "Three-decimal precision.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Recruiting tier",
+        "description": "High Honor, Corporate or Standard.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your courses",
+          "instruction": "Enter each business course, grade and credits.",
+          "tip": "Include major courses only."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check the grades",
+          "instruction": "Pick letter grades from A+ to F.",
+          "tip": "A+ and A both count as 4.0."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the GPA",
+          "instruction": "The GPA is credit-weighted.",
+          "tip": "Compare with firm cutoffs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the tier",
+          "instruction": "See the recruiting tier.",
+          "tip": "Treat tiers as rough guidance."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates a major GPA for recruiting.",
+    "calculationMethodology": "Grade points: A+ and A 4.0, A− 3.7, B+ 3.3, B 3.0, B− 2.7, C+ 2.3, C 2.0, C− 1.7, D 1.0, F 0.0. GPA = Σ(points × credits) ÷ Σ credits. Tier: 3.7 or higher High Honor (IB/MBB target); 3.5 to 3.69 Corporate/Big 4 target; otherwise Standard.",
+    "formula": {
+      "equationText": "GPA = Σ(points × credits) ÷ Σ credits",
+      "latexExpression": "GPA=\\frac{\\sum g_i c_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "gi",
+          "name": "Grade points",
+          "description": "Per course",
+          "unit": "points"
+        },
+        {
+          "symbol": "ci",
+          "name": "Credits",
+          "description": "Per course",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Five business courses",
+      "scenarioDescription": "A student takes Financial Accounting (A), Corporate Finance (A−), Managerial Accounting (A), Business Analytics (B+) and Operations Strategy (A), all 3 credits.",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses",
+          "sampleValue": "5 courses, 15 credits",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Quality points",
+          "calculation": "3 × (4.0 + 3.7 + 4.0 + 3.3 + 4.0)",
+          "result": "3 × 19.0 = 57.0"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total credits",
+          "calculation": "5 × 3",
+          "result": "15"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Business GPA",
+          "calculation": "57.0 ÷ 15",
+          "result": "3.800"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Recruiting tier",
+          "calculation": "3.800 ≥ 3.7",
+          "result": "High Honor"
+        }
+      ],
+      "finalResult": {
+        "label": "Business major GPA",
+        "value": "3.800 (High Honor)"
+      },
+      "interpretation": "The GPA clears the 3.7 level often cited for top finance screens, but firms also weigh internships and interviews."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many banking and consulting firms screen near 3.5 to 3.7.",
+      "goodVsBadBenchmarks": "Cutoffs vary by employer.",
+      "actionableGuidance": "Check each firm's stated requirements."
+    },
+    "assumptionsAndLimitations": [
+      "Standard 4.0 scale only.",
+      "Tiers are generic guidance.",
+      "No school-specific plus/minus differences.",
+      "Unofficial estimate."
+    ],
+    "faqs": [
+      {
+        "question": "What is a business major GPA?",
+        "directAnswer": "The GPA of your business courses only."
+      },
+      {
+        "question": "What GPA do investment banks want?",
+        "directAnswer": "Many screen around 3.5 to 3.7, but it varies."
+      },
+      {
+        "question": "Are all grades weighted by credits?",
+        "directAnswer": "Yes, the GPA is credit-weighted."
+      },
+      {
+        "question": "Do tiers reflect real cutoffs?",
+        "directAnswer": "They are general guides, not official standards."
+      },
+      {
+        "question": "Which courses count?",
+        "directAnswer": "Those your school counts toward the major."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "stem-major-gpa-calculator",
+      "gpa-calculator",
+      "gpa-boost-calculator",
+      "graduate-school-gpa-calculator",
+      "academic-standing-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

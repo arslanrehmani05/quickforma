@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "stoichiometry-percent-yield-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_stoichiometry-percent-yield-calculator",
+    "recordKey": "content/tools/calculator/stoichiometry-percent-yield-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.867Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StoichiometryPercentYieldCalculator.tsx",
+        "fingerprintSha256": "e21fbd41bda36c47062af745a9a9a049039d4c5a6cc76828b9d2b4df19407587",
+        "charCount": 3376,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "stoichiometry-percent-yield-calculator",
+    "name": "Stoichiometry & Percent Yield Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_stoichiometry-percent-yield-calculator",
+    "recordKey": "content/tools/calculator/stoichiometry-percent-yield-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Percent yield: the actual yield of a reaction as a percentage of the theoretical yield",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "percent yield",
+      "actual yield",
+      "theoretical yield",
+      "stoichiometry",
+      "reaction efficiency",
+      "limiting reagent",
+      "grams"
+    ],
+    "summaryDirectAnswer": "Enter the actual yield and the theoretical yield in grams, and the calculator returns the percent yield, the efficiency of the reaction. An experiment that produces 42.5 g against a theoretical 50.0 g has a percent yield of 85.0%.",
+    "seo": {
+      "title": "Percent Yield Calculator | Stoichiometry",
+      "description": "Calculate percent yield from actual and theoretical yield in grams. Simple, accurate and free for chemistry class.",
+      "keywords": [
+        "percent yield calculator",
+        "percent yield formula",
+        "actual yield theoretical yield",
+        "reaction efficiency calculator",
+        "chemistry yield"
+      ],
+      "targetQueries": [
+        "how to calculate percent yield",
+        "percent yield formula chemistry",
+        "what is a good percent yield"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students reporting lab results",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Percent yield"
+        },
+        {
+          "label": "Input",
+          "value": "Actual yield in grams, theoretical yield in grams"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the actual yield by the theoretical yield and multiplies by 100.",
+      "whoShouldUseIt": "Chemistry students, teachers and lab technicians.",
+      "whenToUseIt": "Writing lab reports or judging reaction efficiency.",
+      "whyItIsUseful": "Percent yield shows how much of the possible product was actually obtained."
+    },
+    "keyFeatures": [
+      {
+        "title": "Percent yield",
+        "description": "Rounded to one decimal place.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Gram inputs",
+        "description": "Enter yields in grams.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Instant result",
+        "description": "Updates as you type.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Find the theoretical yield",
+          "instruction": "Calculate it from the balanced equation and the limiting reagent.",
+          "tip": "Use stoichiometry."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the theoretical yield",
+          "instruction": "Type the theoretical yield in grams, from your stoichiometry.",
+          "tip": "It must be greater than zero."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the actual yield",
+          "instruction": "Type the mass of product you collected.",
+          "tip": "Weigh the dry product."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the percent yield",
+          "instruction": "Compare it with expectations.",
+          "tip": "Over 100% suggests impurities or errors."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures reaction efficiency.",
+    "calculationMethodology": "Percent yield = (actual yield ÷ theoretical yield) × 100, rounded to one decimal place. The theoretical yield must be greater than zero.",
+    "formula": {
+      "equationText": "% yield = (Actual ÷ Theoretical) × 100",
+      "latexExpression": "\\%\\text{ yield}=\\frac{\\text{actual}}{\\text{theoretical}}\\times 100",
+      "variables": [
+        {
+          "symbol": "Actual",
+          "name": "Actual yield",
+          "description": "Measured product",
+          "unit": "g"
+        },
+        {
+          "symbol": "Theoretical",
+          "name": "Theoretical yield",
+          "description": "Predicted maximum",
+          "unit": "g"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "42.5 g of product",
+      "scenarioDescription": "A synthesis has a theoretical yield of 50.0 g and produces 42.5 g of product.",
+      "inputs": [
+        {
+          "name": "actualYield",
+          "label": "Actual yield",
+          "sampleValue": "42.5",
+          "unit": "g"
+        },
+        {
+          "name": "theoreticalYield",
+          "label": "Theoretical yield",
+          "sampleValue": "50.0",
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Ratio",
+          "calculation": "42.5 ÷ 50.0",
+          "result": "0.85"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percent",
+          "calculation": "0.85 × 100",
+          "result": "85"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Rounded",
+          "calculation": "One decimal place",
+          "result": "85.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Product lost",
+          "calculation": "50.0 − 42.5",
+          "result": "7.5 g"
+        }
+      ],
+      "finalResult": {
+        "label": "Percent yield",
+        "value": "85.0%"
+      },
+      "interpretation": "The reaction recovered 85% of the maximum product, a typical value for a purified organic synthesis."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Percent yield is normally below 100%.",
+      "goodVsBadBenchmarks": "Values above 100% usually indicate an impure or wet product.",
+      "actionableGuidance": "Dry and purify the product before weighing."
+    },
+    "assumptionsAndLimitations": [
+      "Does not calculate the theoretical yield.",
+      "No limiting reagent step.",
+      "Grams only.",
+      "Rounded to one decimal."
+    ],
+    "faqs": [
+      {
+        "question": "What is percent yield?",
+        "directAnswer": "Actual yield divided by theoretical yield, times 100."
+      },
+      {
+        "question": "What is theoretical yield?",
+        "directAnswer": "The maximum product predicted by stoichiometry."
+      },
+      {
+        "question": "Can percent yield exceed 100%?",
+        "directAnswer": "Only through impurities, solvent or weighing error."
+      },
+      {
+        "question": "Why is yield less than 100%?",
+        "directAnswer": "Side reactions, incomplete reactions and losses during purification."
+      },
+      {
+        "question": "How do I find the theoretical yield?",
+        "directAnswer": "Use the balanced equation and the limiting reagent."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "empirical-formula-calculator",
+      "combustion-analysis-calculator",
+      "solution-concentration-converter",
+      "buffer-solution-calculator",
+      "equilibrium-constant-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "internal-pay-equity-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_internal-pay-equity-calculator",
+    "recordKey": "content/tools/calculator/internal-pay-equity-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.833Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InternalPayEquityCalculator.tsx",
+        "fingerprintSha256": "2190c007b9c30db462385e0aa9ca981c977d13ccf1deb46711d9fe22f7a39906",
+        "charCount": 3746,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "internal-pay-equity-calculator",
+    "name": "Internal Job Transfer Pay Equity Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_internal-pay-equity-calculator",
+    "recordKey": "content/tools/calculator/internal-pay-equity-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Internal pay equity: an employee's salary against the cohort average, the percentage variance, a 5% review flag and the tenure gap",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "pay equity",
+      "pay disparity",
+      "cohort average",
+      "tenure",
+      "salary audit",
+      "compensation review",
+      "wage gap"
+    ],
+    "summaryDirectAnswer": "Enter an employee's salary, the cohort average salary and both tenures, and the calculator returns the wage disparity, the percentage variance, the tenure difference and an equity review flag. An 88,000 salary against a 94,000 cohort average is 6,000 below, a 6.4% variance that exceeds the 5% threshold and recommends a review, even though the employee has 0.3 years more tenure.",
+    "seo": {
+      "title": "Internal Pay Equity Calculator | Disparity Check",
+      "description": "Compare an employee's salary with their cohort: dollar gap, percent variance, tenure delta and a 5% pay equity review flag. Free.",
+      "keywords": [
+        "pay equity calculator",
+        "internal pay equity",
+        "pay disparity calculator",
+        "salary cohort comparison",
+        "compensation audit"
+      ],
+      "targetQueries": [
+        "how to run a pay equity analysis",
+        "is my salary fair compared to peers",
+        "pay disparity 5 percent threshold"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Compensation",
+      "bestFor": "HR teams screening for internal pay gaps",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Wage disparity, percentage variance, tenure delta, equity audit status"
+        },
+        {
+          "label": "Input",
+          "value": "Employee salary, cohort average salary, employee tenure, cohort average tenure"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares one salary with the cohort average and flags variances over 5%.",
+      "whoShouldUseIt": "HR business partners, compensation analysts and managers.",
+      "whenToUseIt": "Compensation reviews and pay equity audits.",
+      "whyItIsUseful": "Early screening finds pay gaps before they become retention or legal problems."
+    },
+    "keyFeatures": [
+      {
+        "title": "Disparity in dollars and percent",
+        "description": "Gap to the cohort average.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Tenure comparison",
+        "description": "Tenure difference from the cohort.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Review flag",
+        "description": "Flags variances above 5%.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the employee salary",
+          "instruction": "Type the current salary.",
+          "tip": "Base pay."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the cohort average",
+          "instruction": "Type the average salary of comparable roles.",
+          "tip": "Same level and location."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the tenures",
+          "instruction": "Type the employee and cohort average tenure in years.",
+          "tip": "Context for the gap."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the flag",
+          "instruction": "See whether the variance exceeds 5%.",
+          "tip": "Investigate, do not conclude."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Screens for pay disparity within a job cohort.",
+    "calculationMethodology": "Disparity = employee salary − cohort average. Variance % = disparity ÷ cohort average × 100. Flag if |variance| > 5%. Tenure delta = employee tenure − cohort average tenure.",
+    "formula": {
+      "equationText": "Variance % = (Salary − Cohort average) ÷ Cohort average × 100",
+      "latexExpression": "v=\\frac{S-\\bar S}{\\bar S}\\times 100",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Salary",
+          "description": "Employee",
+          "unit": "currency"
+        },
+        {
+          "symbol": "S̄",
+          "name": "Cohort average",
+          "description": "Peers",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "An 88,000 salary",
+      "scenarioDescription": "An employee earns 88,000 with 3.5 years of tenure. The cohort average is 94,000 with an average tenure of 3.2 years.",
+      "inputs": [
+        {
+          "name": "employeeSalary",
+          "label": "Employee salary",
+          "sampleValue": "88,000",
+          "unit": ""
+        },
+        {
+          "name": "cohortAverageSalary",
+          "label": "Cohort average salary",
+          "sampleValue": "94,000",
+          "unit": ""
+        },
+        {
+          "name": "tenureYears",
+          "label": "Employee tenure",
+          "sampleValue": "3.5",
+          "unit": "years"
+        },
+        {
+          "name": "cohortAverageTenure",
+          "label": "Cohort average tenure",
+          "sampleValue": "3.2",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Wage disparity",
+          "calculation": "88,000 − 94,000",
+          "result": "−6,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentage variance",
+          "calculation": "−6,000 ÷ 94,000",
+          "result": "−6.38%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Tenure delta",
+          "calculation": "3.5 − 3.2",
+          "result": "+0.3 years"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Equity flag",
+          "calculation": "|−6.38%| > 5%",
+          "result": "Review recommended"
+        }
+      ],
+      "finalResult": {
+        "label": "Equity audit status",
+        "value": "Review recommended (−6.4% vs cohort, +0.3 years of tenure)"
+      },
+      "interpretation": "The employee earns less than peers despite slightly longer tenure, which warrants a closer look at job scope, performance and history."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many organizations use 5% as a screening threshold.",
+      "goodVsBadBenchmarks": "A flag is a prompt for review, not proof of inequity.",
+      "actionableGuidance": "Review job level, performance and market data before adjusting pay."
+    },
+    "assumptionsAndLimitations": [
+      "Single employee against an average.",
+      "No regression or statistical controls.",
+      "A 5% flag is a simple heuristic.",
+      "Not legal advice."
+    ],
+    "faqs": [
+      {
+        "question": "What is pay equity?",
+        "directAnswer": "Similar pay for similar work, regardless of unrelated personal characteristics."
+      },
+      {
+        "question": "Why is 5% used as the review threshold?",
+        "directAnswer": "It is a common screening threshold for review, not a legal standard."
+      },
+      {
+        "question": "Does a flag mean discrimination?",
+        "directAnswer": "No, it prompts a review of legitimate pay factors."
+      },
+      {
+        "question": "What is a cohort?",
+        "directAnswer": "A group of employees in comparable roles."
+      },
+      {
+        "question": "Should tenure matter?",
+        "directAnswer": "It can be a legitimate factor alongside performance and scope."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General HR information, not legal or tax advice. Leave, pay and termination rules vary by country, state and employer policy; confirm with a qualified professional."
+    ],
+    "relatedEntityIds": [
+      "glassdoor-salary-benchmark-calculator",
+      "employee-turnover-cost-calculator",
+      "manufacturing-labor-rate-burden",
+      "hourly-to-salary-calculator",
+      "shift-differential-pay-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

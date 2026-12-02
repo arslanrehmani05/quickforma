@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "subscription-cost-analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_subscription-cost-analyzer",
+    "recordKey": "content/tools/calculator/subscription-cost-analyzer.json",
+    "generatedAt": "2026-12-02T04:02:36.869Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SubscriptionCostAnalyzer.tsx",
+        "fingerprintSha256": "9bd5baaea0897c97a06959db9751be94b35cc0197469a07bc3c55565eb842497",
+        "charCount": 3939,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "subscription-cost-analyzer",
+    "name": "Monthly & Annual Recurring Subscription Tracker",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_subscription-cost-analyzer",
+    "recordKey": "content/tools/calculator/subscription-cost-analyzer.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Subscription costs: total monthly and annual spending across streaming, software, fitness and other services, and the 10-year invested opportunity cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "subscription cost",
+      "recurring charges",
+      "streaming",
+      "SaaS",
+      "opportunity cost",
+      "annual cost",
+      "subscription audit"
+    ],
+    "summaryDirectAnswer": "Enter your monthly spending on streaming, software and cloud, fitness and miscellaneous subscriptions, and the analyzer returns the monthly total, the annual cost and what the same money would grow to if invested at 7% for 10 years. 68 + 145 + 85 + 55 is 353 a month, 4,236 a year and a 10-year invested opportunity cost of 58,526.",
+    "seo": {
+      "title": "Subscription Cost Analyzer | Monthly & Annual",
+      "description": "Add up monthly subscriptions, see the annual total and the 10-year opportunity cost if invested at 7%. Free and private.",
+      "keywords": [
+        "subscription cost calculator",
+        "subscription tracker",
+        "monthly subscriptions total",
+        "subscription audit",
+        "opportunity cost of subscriptions"
+      ],
+      "targetQueries": [
+        "how much do I spend on subscriptions",
+        "subscription cost per year",
+        "what if I invested my subscriptions"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Personal finance",
+      "bestFor": "People auditing recurring subscription spending",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total monthly, annual cost, 10-year opportunity cost"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly streaming, software and cloud, fitness and miscellaneous costs"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the categories, annualizes them and compounds the annual amount for ten years at 7%.",
+      "whoShouldUseIt": "Households and freelancers reviewing recurring charges.",
+      "whenToUseIt": "Doing a subscription audit or setting a budget.",
+      "whyItIsUseful": "Small recurring charges add up to a large annual cost."
+    },
+    "keyFeatures": [
+      {
+        "title": "Monthly and annual totals",
+        "description": "All categories combined.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Four categories",
+        "description": "Streaming, software, fitness and other.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Opportunity cost",
+        "description": "Ten-year value if invested at 7%.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter each category",
+          "instruction": "Type your monthly cost for streaming, software, fitness and other.",
+          "tip": "Check your statements."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the monthly total",
+          "instruction": "See what recurs each month.",
+          "tip": "Look for overlaps."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the annual cost",
+          "instruction": "Twelve times the monthly total.",
+          "tip": "Compare with your budget."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Consider the opportunity cost",
+          "instruction": "See what the money could grow to if invested.",
+          "tip": "Cancel what you do not use."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the true cost of recurring subscriptions.",
+    "calculationMethodology": "Total monthly = sum of the four categories. Annual cost = monthly × 12. Ten-year opportunity cost = annual × ((1.07¹⁰ − 1) ÷ 0.07), the future value of a yearly investment at 7%.",
+    "formula": {
+      "equationText": "Opportunity cost = Annual × ((1.07¹⁰ − 1) ÷ 0.07)",
+      "latexExpression": "FV=A\\,\\frac{(1.07)^{10}-1}{0.07}",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Annual cost",
+          "description": "Monthly × 12",
+          "unit": "currency"
+        },
+        {
+          "symbol": "7%",
+          "name": "Assumed return",
+          "description": "Fixed",
+          "unit": "rate"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four subscription groups",
+      "scenarioDescription": "A household pays 68 a month for streaming, 145 for software and cloud, 85 for fitness and 55 for miscellaneous services.",
+      "inputs": [
+        {
+          "name": "streamingEntertainmentMonthly",
+          "label": "Streaming",
+          "sampleValue": "68",
+          "unit": ""
+        },
+        {
+          "name": "softwareSaaSCloudMonthly",
+          "label": "Software and cloud",
+          "sampleValue": "145",
+          "unit": ""
+        },
+        {
+          "name": "fitnessGymMonthly",
+          "label": "Fitness",
+          "sampleValue": "85",
+          "unit": ""
+        },
+        {
+          "name": "miscellaneousServicesMonthly",
+          "label": "Miscellaneous",
+          "sampleValue": "55",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Monthly total",
+          "calculation": "68 + 145 + 85 + 55",
+          "result": "353"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual cost",
+          "calculation": "353 × 12",
+          "result": "4,236"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Future-value factor",
+          "calculation": "(1.07¹⁰ − 1) ÷ 0.07",
+          "result": "13.816"
+        },
+        {
+          "stepIndex": 4,
+          "label": "10-year opportunity cost",
+          "calculation": "4,236 × 13.816",
+          "result": "58,526"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual subscription cost",
+        "value": "4,236 (10-year invested value 58,526)"
+      },
+      "interpretation": "Cancelling one 55-a-month service would free 660 a year, which is about 9,100 after ten years at 7%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many households underestimate their subscription spending.",
+      "goodVsBadBenchmarks": "Review subscriptions every six months.",
+      "actionableGuidance": "Cancel duplicate or unused services."
+    },
+    "assumptionsAndLimitations": [
+      "The 7% return is an illustrative assumption.",
+      "Excludes taxes and price increases.",
+      "Four fixed categories.",
+      "Annual contributions assumed."
+    ],
+    "faqs": [
+      {
+        "question": "How do I find all my subscriptions?",
+        "directAnswer": "Review bank and card statements for recurring charges."
+      },
+      {
+        "question": "What is opportunity cost?",
+        "directAnswer": "What the money could have earned if invested instead."
+      },
+      {
+        "question": "Is 7% realistic?",
+        "directAnswer": "It is an illustrative long-run average, not a guarantee."
+      },
+      {
+        "question": "How often should I audit?",
+        "directAnswer": "Every six months is a good habit."
+      },
+      {
+        "question": "Does it track renewal dates?",
+        "directAnswer": "No, it totals costs only."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "simple-savings-goal-calculator",
+      "compound-interest-calculator",
+      "personal-cash-flow-savings-rate",
+      "roth-ira-growth-calculator",
+      "credit-card-minimum-payment-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

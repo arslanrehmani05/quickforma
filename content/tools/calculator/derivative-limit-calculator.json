@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "derivative-limit-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_derivative-limit-calculator",
+    "recordKey": "content/tools/calculator/derivative-limit-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.807Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DerivativeLimitCalculator.tsx",
+        "fingerprintSha256": "de0708ade3d675063fbf86143ba738b09a25833de0b891bc43836f941f8ccca1",
+        "charCount": 4550,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/mathEngine.ts",
+        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
+        "charCount": 8171,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "derivative-limit-calculator",
+    "name": "Derivative & Limit Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_derivative-limit-calculator",
+    "recordKey": "content/tools/calculator/derivative-limit-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "The power rule: the derivative of a term a·xⁿ and its slope at a chosen x",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "derivative",
+      "power rule",
+      "slope",
+      "tangent line",
+      "calculus",
+      "rate of change",
+      "polynomial"
+    ],
+    "summaryDirectAnswer": "Enter the coefficient a, the power n and a value of x, and the calculator applies the power rule to give the derivative of a·xⁿ and the slope of the curve at that x. For f(x) = 3x² the derivative is 6x, so the slope at x = 4 is 24.",
+    "seo": {
+      "title": "Derivative Calculator | Power Rule & Slope",
+      "description": "Differentiate a·xⁿ with the power rule and evaluate the slope at any x. Step-by-step and free; runs privately in your browser.",
+      "keywords": [
+        "derivative calculator",
+        "power rule calculator",
+        "slope at a point calculator",
+        "differentiate ax^n",
+        "calculus derivative"
+      ],
+      "targetQueries": [
+        "how to use the power rule",
+        "derivative of 3x^2",
+        "slope of a curve at a point"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Calculus",
+      "bestFor": "Students checking power-rule derivatives and slopes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Derivative f'(x) and the slope at x"
+        },
+        {
+          "label": "Input",
+          "value": "Coefficient a, power n, x value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies the coefficient by the power, reduces the power by one and evaluates the result at x.",
+      "whoShouldUseIt": "Calculus and pre-calculus students and teachers.",
+      "whenToUseIt": "Practicing derivatives or checking homework.",
+      "whyItIsUseful": "The power rule is the first tool of differential calculus."
+    },
+    "keyFeatures": [
+      {
+        "title": "Power rule",
+        "description": "Differentiates a term of the form a·xⁿ.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Slope at a point",
+        "description": "Evaluates the derivative at any x.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Derivative expression",
+        "description": "Shows f'(x) in simple form.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the coefficient",
+          "instruction": "Type the coefficient a of the term a·xⁿ.",
+          "tip": "Use any real number."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the power",
+          "instruction": "Type the exponent n.",
+          "tip": "It can be positive, zero or negative."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter x",
+          "instruction": "Type the point where you want the slope.",
+          "tip": "It gives the tangent slope there."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the derivative",
+          "instruction": "Check f'(x) and the slope at x.",
+          "tip": "Verify by hand for practice."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the derivative of a single power term.",
+    "calculationMethodology": "For f(x) = a·xⁿ the derivative is f'(x) = a·n·xⁿ⁻¹. The slope at x₀ is f'(x₀) = (a·n)·x₀ⁿ⁻¹, rounded to three decimals.",
+    "formula": {
+      "equationText": "d/dx (a·xⁿ) = a·n·xⁿ⁻¹",
+      "latexExpression": "\\frac{d}{dx}\\left(a x^n\\right) = a n x^{n-1}",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Coefficient",
+          "description": "Multiplier of the term",
+          "unit": "number"
+        },
+        {
+          "symbol": "n",
+          "name": "Power",
+          "description": "Exponent",
+          "unit": "number"
+        },
+        {
+          "symbol": "x",
+          "name": "Evaluation point",
+          "description": "Where the slope is read",
+          "unit": "number"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Differentiate 3x²",
+      "scenarioDescription": "Find the derivative of f(x) = 3x² and the slope of the curve at x = 4.",
+      "inputs": [
+        {
+          "name": "coefficient",
+          "label": "Coefficient a",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "power",
+          "label": "Power n",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "evalX",
+          "label": "Evaluate at x",
+          "sampleValue": "4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "New coefficient",
+          "calculation": "3 × 2",
+          "result": "6"
+        },
+        {
+          "stepIndex": 2,
+          "label": "New power",
+          "calculation": "2 − 1",
+          "result": "1"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Derivative",
+          "calculation": "6x¹",
+          "result": "f'(x) = 6x"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Slope at x = 4",
+          "calculation": "6 × 4",
+          "result": "24"
+        }
+      ],
+      "finalResult": {
+        "label": "Slope at x = 4",
+        "value": "24 (f'(x) = 6x)"
+      },
+      "interpretation": "The curve is rising steeply at x = 4: each unit step in x increases f by about 24."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The slope is positive where the function increases and negative where it decreases.",
+      "goodVsBadBenchmarks": "Check results against the tangent line.",
+      "actionableGuidance": "Practice with several powers, including n = 1 and n = 0."
+    },
+    "assumptionsAndLimitations": [
+      "Handles a single term a·xⁿ only.",
+      "No sums, products, chain rule or limits.",
+      "Results are rounded to three decimals.",
+      "Not a symbolic algebra system."
+    ],
+    "faqs": [
+      {
+        "question": "What is the power rule?",
+        "directAnswer": "The derivative of a·xⁿ is a·n·xⁿ⁻¹."
+      },
+      {
+        "question": "What does the slope at a point mean?",
+        "directAnswer": "It is the instantaneous rate of change, or the slope of the tangent line."
+      },
+      {
+        "question": "What is the derivative of a constant?",
+        "directAnswer": "Zero, which is the case n = 0."
+      },
+      {
+        "question": "Can I differentiate sums?",
+        "directAnswer": "Yes by hand, term by term, but this tool does one term at a time."
+      },
+      {
+        "question": "Does it compute limits?",
+        "directAnswer": "No, it only applies the power rule."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "integral-calculus-calculator",
+      "exponent-logarithm-calculator",
+      "linear-equation-calculator",
+      "sequence-series-calculator",
+      "trigonometry-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

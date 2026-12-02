@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ellipse-hyperbola-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ellipse-hyperbola-calculator",
+    "recordKey": "content/tools/calculator/ellipse-hyperbola-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.813Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EllipseHyperbolaCalculator.tsx",
+        "fingerprintSha256": "0a2aff02d137e1449cc746dd3bfee07f833d8d2d3c3bd3601cb4a2ac929c1d69",
+        "charCount": 4088,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "ellipse-hyperbola-calculator",
+    "name": "Conic Sections: Ellipse & Hyperbola Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ellipse-hyperbola-calculator",
+    "recordKey": "content/tools/calculator/ellipse-hyperbola-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Conic sections: focal distance, eccentricity and area or asymptotes of an ellipse or hyperbola from its semi-axes",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ellipse",
+      "hyperbola",
+      "eccentricity",
+      "focal distance",
+      "semi-major axis",
+      "asymptote",
+      "conic section"
+    ],
+    "summaryDirectAnswer": "Choose ellipse or hyperbola, enter the semi-major (or transverse) axis a and the semi-minor (or conjugate) axis b, and the calculator returns the focal distance c, the eccentricity and the area or asymptotes. An ellipse with a = 5 and b = 3 has c = 4, eccentricity 0.8 and an area of 47.124 square units.",
+    "seo": {
+      "title": "Ellipse & Hyperbola Calculator | Foci, Eccentricity",
+      "description": "Find the focal distance, eccentricity and area or asymptotes of an ellipse or hyperbola from its axes. Free and private.",
+      "keywords": [
+        "ellipse calculator",
+        "hyperbola calculator",
+        "eccentricity calculator",
+        "focal distance of an ellipse",
+        "ellipse area calculator"
+      ],
+      "targetQueries": [
+        "how to find the foci of an ellipse",
+        "eccentricity of a hyperbola",
+        "area of an ellipse formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Geometry",
+      "bestFor": "Students studying conic sections",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Focal distance c, eccentricity e, area (ellipse) or asymptotes (hyperbola)"
+        },
+        {
+          "label": "Input",
+          "value": "Conic type, semi-major axis a, semi-minor axis b"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses c² = a² − b² for ellipses and c² = a² + b² for hyperbolas.",
+      "whoShouldUseIt": "Pre-calculus and analytic geometry students and teachers.",
+      "whenToUseIt": "Working on conic section problems.",
+      "whyItIsUseful": "Eccentricity and foci define how elongated or open a conic is."
+    },
+    "keyFeatures": [
+      {
+        "title": "Ellipse and hyperbola",
+        "description": "Switch between conic types.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Focal distance and eccentricity",
+        "description": "Both key conic measures in a single result.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Area or asymptotes",
+        "description": "Area for ellipses and asymptote slopes for hyperbolas.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the conic",
+          "instruction": "Select ellipse or hyperbola.",
+          "tip": "The formulas differ."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter a",
+          "instruction": "Type the semi-major axis (ellipse) or transverse axis (hyperbola).",
+          "tip": "Use positive numbers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter b",
+          "instruction": "Type the semi-minor axis or conjugate axis.",
+          "tip": "Positive numbers only."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "See c, e and the area or asymptotes.",
+          "tip": "Eccentricity below 1 is an ellipse."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes basic measures of an ellipse or hyperbola.",
+    "calculationMethodology": "Ellipse: c = √(max² − min²), e = c ÷ max, area = π·a·b. Hyperbola: c = √(a² + b²), e = c ÷ a, asymptotes y = ±(b/a)x.",
+    "formula": {
+      "equationText": "Ellipse: c² = a² − b²;  Hyperbola: c² = a² + b²",
+      "latexExpression": "c^2=a^2-b^2\\ (\\text{ellipse}),\\quad c^2=a^2+b^2\\ (\\text{hyperbola})",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Semi-major or transverse axis",
+          "description": "Half-length",
+          "unit": "units"
+        },
+        {
+          "symbol": "b",
+          "name": "Semi-minor or conjugate axis",
+          "description": "Half-length",
+          "unit": "units"
+        },
+        {
+          "symbol": "c",
+          "name": "Focal distance",
+          "description": "Center to focus",
+          "unit": "units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Ellipse with a = 5, b = 3",
+      "scenarioDescription": "An ellipse has semi-major axis 5 and semi-minor axis 3.",
+      "inputs": [
+        {
+          "name": "conicType",
+          "label": "Conic type",
+          "sampleValue": "Ellipse",
+          "unit": ""
+        },
+        {
+          "name": "semiMajorA",
+          "label": "Semi-major a",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "semiMinorB",
+          "label": "Semi-minor b",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Focal distance",
+          "calculation": "√(5² − 3²) = √16",
+          "result": "4"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Eccentricity",
+          "calculation": "4 ÷ 5",
+          "result": "0.8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Area",
+          "calculation": "π × 5 × 3",
+          "result": "47.124 units²"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Hyperbola check (a = 5, b = 3)",
+          "calculation": "c = √34; e = 5.831 ÷ 5; asymptotes y = ±0.6x",
+          "result": "c = 5.831, e = 1.166"
+        }
+      ],
+      "finalResult": {
+        "label": "Eccentricity",
+        "value": "0.8 (c = 4; area 47.124 square units)"
+      },
+      "interpretation": "An eccentricity of 0.8 means the ellipse is fairly elongated; the foci lie 4 units from the center along the major axis."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ellipse eccentricity is between 0 and 1; hyperbola eccentricity is above 1.",
+      "goodVsBadBenchmarks": "A circle has e = 0.",
+      "actionableGuidance": "Sketch the conic with its foci to confirm the result."
+    },
+    "assumptionsAndLimitations": [
+      "Axis-aligned conics only.",
+      "No rotated or translated forms.",
+      "Ellipse area only; no perimeter.",
+      "No equation output."
+    ],
+    "faqs": [
+      {
+        "question": "What is eccentricity?",
+        "directAnswer": "The ratio c ÷ a that measures how stretched a conic is."
+      },
+      {
+        "question": "How do I find the foci of an ellipse?",
+        "directAnswer": "Use c = √(a² − b²) along the major axis."
+      },
+      {
+        "question": "What are hyperbola asymptotes?",
+        "directAnswer": "Lines y = ±(b/a)x that the branches approach."
+      },
+      {
+        "question": "What is the area of an ellipse?",
+        "directAnswer": "The area is π times the semi-major axis times the semi-minor axis."
+      },
+      {
+        "question": "Why are the c formulas different?",
+        "directAnswer": "The foci of a hyperbola lie farther from the center than its vertices."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "circle-calculator",
+      "distance-midpoint-calculator",
+      "triangle-area-solver",
+      "geometry-area-volume-calculator",
+      "trigonometry-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

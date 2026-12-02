@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "clep-credit-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_clep-credit-calculator",
+    "recordKey": "content/tools/calculator/clep-credit-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.800Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ClepCreditCalculator.tsx",
+        "fingerprintSha256": "4e984a923fdc55286f6b2cf9b55db4ed772a223363779d10f964ee5821d0759a",
+        "charCount": 3512,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "clep-credit-calculator",
+    "name": "CLEP Exam Credit Hour & Tuition Savings Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_clep-credit-calculator",
+    "recordKey": "content/tools/calculator/clep-credit-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "CLEP exam savings: college credits earned by passing exams, tuition avoided, testing fees and net savings",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "CLEP",
+      "college credit",
+      "tuition savings",
+      "exam fee",
+      "credit by exam",
+      "semesters saved",
+      "test out"
+    ],
+    "summaryDirectAnswer": "Enter the number of CLEP exams you pass, the credits each awards, your tuition per credit and the exam fee, and the calculator returns the credits earned, the tuition avoided, the testing cost and the net savings. Four exams worth 3 credits each at 475 a credit and 93 an exam earn 12 credits and save 5,328, about 0.8 of a semester.",
+    "seo": {
+      "title": "CLEP Credit Calculator | Tuition Savings",
+      "description": "Calculate college credits earned and net tuition saved by passing CLEP exams, after testing fees. Free and private.",
+      "keywords": [
+        "CLEP credit calculator",
+        "CLEP savings calculator",
+        "credit by exam savings",
+        "CLEP tuition savings",
+        "how many credits is CLEP"
+      ],
+      "targetQueries": [
+        "how much money does CLEP save",
+        "CLEP credits per exam",
+        "is CLEP worth it"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "College planning",
+      "bestFor": "Students deciding whether to earn credit by exam",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Credits earned, tuition saved, testing fees, net savings, semesters saved"
+        },
+        {
+          "label": "Input",
+          "value": "Exams passed, credits per exam, tuition per credit, fee per exam"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies credits by tuition and subtracts the exam fees.",
+      "whoShouldUseIt": "Students, parents and adult learners.",
+      "whenToUseIt": "Planning a degree and weighing exam options.",
+      "whyItIsUseful": "Passing a 93 exam can replace a course costing over a thousand dollars."
+    },
+    "keyFeatures": [
+      {
+        "title": "Credits and tuition saved",
+        "description": "What the exams replace.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net savings",
+        "description": "After subtracting exam fees.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Semesters saved",
+        "description": "Credits divided by 15.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter exams passed",
+          "instruction": "Type the number of exams you expect to pass.",
+          "tip": "A score of 50 or more usually passes."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter credits per exam",
+          "instruction": "Type credits your school awards per exam.",
+          "tip": "Often 3 or 6."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter tuition and fee",
+          "instruction": "Type your tuition per credit and the CLEP fee.",
+          "tip": "The exam fee is 93 in this tool."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the savings",
+          "instruction": "Check net savings and semesters saved.",
+          "tip": "Confirm that your school accepts CLEP."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Values credit by exam.",
+    "calculationMethodology": "Credits earned = exams × credits per exam. Gross tuition saved = credits × tuition per credit. Testing fees = exams × exam fee. Net savings = max(0, gross − fees). Semesters saved = credits ÷ 15.",
+    "formula": {
+      "equationText": "Net savings = Credits × Tuition per credit − Exams × Fee",
+      "latexExpression": "S = C\\,t - n\\,f",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Credits",
+          "description": "Earned",
+          "unit": "credits"
+        },
+        {
+          "symbol": "t",
+          "name": "Tuition per credit",
+          "description": "Cost",
+          "unit": "currency"
+        },
+        {
+          "symbol": "f",
+          "name": "Exam fee",
+          "description": "Per exam",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four CLEP exams",
+      "scenarioDescription": "A student passes 4 CLEP exams worth 3 credits each. Tuition is 475 per credit and each exam costs 93.",
+      "inputs": [
+        {
+          "name": "examsPassed",
+          "label": "Exams passed",
+          "sampleValue": "4",
+          "unit": ""
+        },
+        {
+          "name": "creditsPerExam",
+          "label": "Credits per exam",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "tuitionPerCredit",
+          "label": "Tuition per credit",
+          "sampleValue": "475",
+          "unit": ""
+        },
+        {
+          "name": "clepExamCost",
+          "label": "Exam fee",
+          "sampleValue": "93",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Credits earned",
+          "calculation": "4 × 3",
+          "result": "12"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Tuition avoided",
+          "calculation": "12 × 475",
+          "result": "5,700"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Testing fees",
+          "calculation": "4 × 93",
+          "result": "372"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net savings and semesters saved",
+          "calculation": "5,700 − 372; 12 ÷ 15",
+          "result": "5,328; 0.8"
+        }
+      ],
+      "finalResult": {
+        "label": "Net savings",
+        "value": "5,328 (12 credits, about 0.8 of a semester)"
+      },
+      "interpretation": "Each exam returns about 1,332 in net tuition savings for a 93 fee."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Savings depend on tuition rates and which exams your school accepts.",
+      "goodVsBadBenchmarks": "Policies on CLEP credit vary by school.",
+      "actionableGuidance": "Check your college's CLEP policy before testing."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all credits transfer.",
+      "Excludes study materials and test-center fees.",
+      "Policies differ by school.",
+      "Exam fee is built into the tool."
+    ],
+    "faqs": [
+      {
+        "question": "What is CLEP?",
+        "directAnswer": "A set of exams that let you earn college credit by demonstrating knowledge."
+      },
+      {
+        "question": "How many credits per exam?",
+        "directAnswer": "Typically 3, sometimes 6, depending on the school."
+      },
+      {
+        "question": "What score passes?",
+        "directAnswer": "Usually 50 or higher, but colleges set their own minimum."
+      },
+      {
+        "question": "Do all colleges accept CLEP?",
+        "directAnswer": "No, check your institution's policy."
+      },
+      {
+        "question": "How are semesters saved estimated?",
+        "directAnswer": "Credits divided by 15 per full-time semester."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "cost-per-credit-hour-calculator",
+      "degree-completion-calculator",
+      "student-budget-planner",
+      "ged-score-calculator",
+      "high-school-credit-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

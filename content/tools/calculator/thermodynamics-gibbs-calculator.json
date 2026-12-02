@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "thermodynamics-gibbs-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_thermodynamics-gibbs-calculator",
+    "recordKey": "content/tools/calculator/thermodynamics-gibbs-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.872Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ThermodynamicsGibbsCalculator.tsx",
+        "fingerprintSha256": "6642cd058579a0614ff86f9da7daa7cf4b7c3a3aac743fe471bea438b2c9cc9a",
+        "charCount": 5061,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "thermodynamics-gibbs-calculator",
+    "name": "Gibbs Free Energy $\\\\Delta G = \\\\Delta H - T\\\\Delta S$",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_thermodynamics-gibbs-calculator",
+    "recordKey": "content/tools/calculator/thermodynamics-gibbs-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Gibbs free energy ΔG = ΔH − TΔS: spontaneity at a temperature and the crossover temperature where ΔG = 0",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Gibbs free energy",
+      "enthalpy",
+      "entropy",
+      "spontaneity",
+      "crossover temperature",
+      "thermodynamics",
+      "ΔG"
+    ],
+    "summaryDirectAnswer": "Enter the enthalpy change ΔH in kJ/mol, the entropy change ΔS in J/(mol·K) and the temperature in °C, and the calculator returns ΔG, whether the reaction is spontaneous and the crossover temperature. For ammonia synthesis (ΔH = −92.2, ΔS = −198.7) at 25 °C, ΔG is −32.96 kJ/mol, spontaneous below 464 K.",
+    "seo": {
+      "title": "Gibbs Free Energy Calculator | ΔG = ΔH − TΔS",
+      "description": "Calculate Gibbs free energy, test spontaneity and find the crossover temperature from ΔH, ΔS and temperature. Free chemistry tool.",
+      "keywords": [
+        "gibbs free energy calculator",
+        "delta G calculator",
+        "spontaneity calculator",
+        "ΔG = ΔH − TΔS",
+        "crossover temperature"
+      ],
+      "targetQueries": [
+        "how to calculate Gibbs free energy",
+        "is a reaction spontaneous",
+        "temperature where delta G is zero"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students checking reaction spontaneity",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "ΔG (kJ/mol), spontaneity, crossover temperature, temperature in kelvin"
+        },
+        {
+          "label": "Input",
+          "value": "ΔH in kJ/mol, ΔS in J/(mol·K), temperature in °C"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts the temperature to kelvin and applies ΔG = ΔH − TΔS with ΔS in kJ units.",
+      "whoShouldUseIt": "General chemistry and physical chemistry students.",
+      "whenToUseIt": "Predicting whether a reaction will proceed at a given temperature.",
+      "whyItIsUseful": "A negative ΔG means a reaction is thermodynamically spontaneous."
+    },
+    "keyFeatures": [
+      {
+        "title": "ΔG and spontaneity",
+        "description": "Sign tells whether the reaction proceeds.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Crossover temperature",
+        "description": "Where ΔG changes sign.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Unit handling",
+        "description": "ΔS entered in J/(mol·K), ΔH in kJ/mol.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter ΔH",
+          "instruction": "Type the enthalpy change in kJ/mol.",
+          "tip": "Exothermic reactions are negative."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter ΔS",
+          "instruction": "Type the entropy change in J/(mol·K).",
+          "tip": "The tool converts to kJ."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the temperature",
+          "instruction": "Type °C; it is converted to kelvin.",
+          "tip": "Must be at least −273.15 °C."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read ΔG",
+          "instruction": "Negative means spontaneous.",
+          "tip": "Check the crossover temperature."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts thermodynamic spontaneity.",
+    "calculationMethodology": "T(K) = °C + 273.15. ΔG = ΔH − T × (ΔS ÷ 1000) in kJ/mol. Crossover temperature T = ΔH ÷ (ΔS ÷ 1000). The reaction is spontaneous when ΔG < 0.",
+    "formula": {
+      "equationText": "ΔG = ΔH − T·ΔS",
+      "latexExpression": "\\Delta G=\\Delta H-T\\,\\Delta S",
+      "variables": [
+        {
+          "symbol": "ΔH",
+          "name": "Enthalpy change",
+          "description": "Heat of reaction",
+          "unit": "kJ/mol"
+        },
+        {
+          "symbol": "ΔS",
+          "name": "Entropy change",
+          "description": "Disorder change",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "symbol": "T",
+          "name": "Temperature",
+          "description": "Absolute",
+          "unit": "K"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Ammonia synthesis at 25 °C",
+      "scenarioDescription": "N₂ + 3H₂ → 2NH₃ has ΔH = −92.2 kJ/mol and ΔS = −198.7 J/(mol·K). Evaluate at 25 °C.",
+      "inputs": [
+        {
+          "name": "deltaH",
+          "label": "ΔH",
+          "sampleValue": "−92.2",
+          "unit": "kJ/mol"
+        },
+        {
+          "name": "deltaS",
+          "label": "ΔS",
+          "sampleValue": "−198.7",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "name": "temperatureCelsius",
+          "label": "Temperature",
+          "sampleValue": "25",
+          "unit": "°C"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Temperature",
+          "calculation": "25 + 273.15",
+          "result": "298.15 K"
+        },
+        {
+          "stepIndex": 2,
+          "label": "ΔG",
+          "calculation": "−92.2 − 298.15 × (−0.1987)",
+          "result": "−32.96 kJ/mol"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Spontaneous?",
+          "calculation": "ΔG < 0",
+          "result": "Yes"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Crossover temperature",
+          "calculation": "−92.2 ÷ (−0.1987)",
+          "result": "464.0 K (190.9 °C)"
+        }
+      ],
+      "finalResult": {
+        "label": "ΔG at 25 °C",
+        "value": "−32.96 kJ/mol (spontaneous; crossover 464.0 K)"
+      },
+      "interpretation": "The reaction is spontaneous at room temperature but becomes non-spontaneous above about 191 °C because the entropy term dominates."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "ΔG < 0 is spontaneous; ΔG > 0 is not; ΔG = 0 is at equilibrium.",
+      "goodVsBadBenchmarks": "Spontaneous does not mean fast.",
+      "actionableGuidance": "Consider kinetics separately; spontaneity says nothing about rate."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes ΔH and ΔS are constant with temperature.",
+      "Standard-state values only.",
+      "No reaction quotient correction.",
+      "Thermodynamics, not kinetics."
+    ],
+    "faqs": [
+      {
+        "question": "What is Gibbs free energy?",
+        "directAnswer": "A quantity combining enthalpy and entropy that predicts spontaneity."
+      },
+      {
+        "question": "What does a negative ΔG mean?",
+        "directAnswer": "The reaction is spontaneous under those conditions."
+      },
+      {
+        "question": "What is the crossover temperature?",
+        "directAnswer": "The temperature where ΔG = 0 and spontaneity changes."
+      },
+      {
+        "question": "Why convert ΔS to kJ?",
+        "directAnswer": "ΔH is in kJ/mol while ΔS is in J/(mol·K)."
+      },
+      {
+        "question": "Does spontaneous mean fast?",
+        "directAnswer": "No, rate is a separate question."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "equilibrium-constant-calculator",
+      "activation-energy-calculator",
+      "heat-transfer-calorimetry-calculator",
+      "boiling-point-elevation-calculator",
+      "buffer-solution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

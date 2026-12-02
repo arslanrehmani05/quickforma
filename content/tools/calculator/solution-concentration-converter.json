@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "solution-concentration-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_solution-concentration-converter",
+    "recordKey": "content/tools/calculator/solution-concentration-converter.json",
+    "generatedAt": "2026-12-02T04:02:36.853Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SolutionConcentrationConverter.tsx",
+        "fingerprintSha256": "47c1ed819bda472973299c36f865db2db0b52e739214e03e5d0447d5d5332330",
+        "charCount": 8147,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "solution-concentration-converter",
+    "name": "Molarity, Molality & Mass Percent Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_solution-concentration-converter",
+    "recordKey": "content/tools/calculator/solution-concentration-converter.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Converting solution concentration: molarity, molality, mass percent and ppm from solute mass, molar mass, volume and density",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "molarity",
+      "molality",
+      "mass percent",
+      "ppm",
+      "solution density",
+      "solute",
+      "solvent"
+    ],
+    "summaryDirectAnswer": "Enter the solute mass, its molar mass, the solution volume and the solution density, and the converter returns the molarity, molality, mass percent and parts per million. 58.44 g of NaCl in 1 L of 1.05 g/mL solution is 1.000 M, 1.009 m, 5.566% by mass or 55,657 ppm.",
+    "seo": {
+      "title": "Solution Concentration Converter | M, m, wt%",
+      "description": "Convert between molarity, molality, mass percent and ppm using solute mass, molar mass, volume and density. Free.",
+      "keywords": [
+        "molarity to molality converter",
+        "solution concentration calculator",
+        "molality calculator",
+        "mass percent calculator",
+        "ppm calculator solution"
+      ],
+      "targetQueries": [
+        "how to convert molarity to molality",
+        "calculate molality from molarity and density",
+        "mass percent of a solution"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students converting between concentration units",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Molarity, molality, mass percent, ppm, solvent mass"
+        },
+        {
+          "label": "Input",
+          "value": "Solute mass, molar mass, solution volume, solution density"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the moles of solute and the solution and solvent masses, then expresses concentration four ways.",
+      "whoShouldUseIt": "Chemistry students and lab technicians.",
+      "whenToUseIt": "Preparing or comparing solutions.",
+      "whyItIsUseful": "Different problems call for different units, and density links them."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four units",
+        "description": "Molarity, molality, wt% and ppm.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Density link",
+        "description": "Uses density to find solution mass.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Validity check",
+        "description": "Warns if the solute mass exceeds the solution mass.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter solute mass and molar mass",
+          "instruction": "Type grams of solute and its molar mass.",
+          "tip": "Pick a preset or enter your own."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter volume",
+          "instruction": "Type the final solution volume in liters.",
+          "tip": "Volume of solution, not solvent."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter density",
+          "instruction": "Type the solution density in g/mL.",
+          "tip": "From a table or measurement."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the concentrations",
+          "instruction": "Compare the four values.",
+          "tip": "Molality does not change with temperature."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Converts concentration units for a solution.",
+    "calculationMethodology": "Solution mass = volume (L) × 1,000 × density. Solvent mass = solution mass − solute mass. Moles = solute mass ÷ molar mass. Molarity = moles ÷ liters of solution. Molality = moles ÷ kg of solvent. Mass percent = solute ÷ solution mass × 100. ppm = solute ÷ solution mass × 1,000,000.",
+    "formula": {
+      "equationText": "M = n ÷ V;  m = n ÷ kg solvent;  wt% = solute ÷ solution × 100",
+      "latexExpression": "M=\\frac{n}{V},\\quad m=\\frac{n}{m_{solvent}}",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Moles of solute",
+          "description": "Mass ÷ molar mass",
+          "unit": "mol"
+        },
+        {
+          "symbol": "V",
+          "name": "Solution volume",
+          "description": "Liters",
+          "unit": "L"
+        },
+        {
+          "symbol": "ρ",
+          "name": "Density",
+          "description": "Solution density",
+          "unit": "g/mL"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1 M NaCl solution",
+      "scenarioDescription": "A solution contains 58.44 g of NaCl (molar mass 58.44 g/mol) in 1.0 L, with a density of 1.05 g/mL.",
+      "inputs": [
+        {
+          "name": "soluteMassGrams",
+          "label": "Solute mass",
+          "sampleValue": "58.44",
+          "unit": "g"
+        },
+        {
+          "name": "soluteMolarMass",
+          "label": "Molar mass",
+          "sampleValue": "58.44",
+          "unit": "g/mol"
+        },
+        {
+          "name": "solutionVolumeLiters",
+          "label": "Solution volume",
+          "sampleValue": "1.0",
+          "unit": "L"
+        },
+        {
+          "name": "solutionDensityGml",
+          "label": "Density",
+          "sampleValue": "1.05",
+          "unit": "g/mL"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Solution mass",
+          "calculation": "1 × 1,000 × 1.05",
+          "result": "1,050 g"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Solvent mass and moles",
+          "calculation": "1,050 − 58.44; 58.44 ÷ 58.44",
+          "result": "991.56 g; 1.000 mol"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Molarity and molality",
+          "calculation": "1.000 ÷ 1; 1.000 ÷ 0.99156",
+          "result": "1.000 M; 1.009 m"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Mass percent and ppm",
+          "calculation": "58.44 ÷ 1,050",
+          "result": "5.566%; 55,657 ppm"
+        }
+      ],
+      "finalResult": {
+        "label": "Concentration",
+        "value": "1.000 M = 1.009 m = 5.566 wt% = 55,657 ppm"
+      },
+      "interpretation": "Molality is slightly higher than molarity because the solvent mass is less than 1 kg once the dense solute is included."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Dilute aqueous solutions have molarity close to molality.",
+      "goodVsBadBenchmarks": "Density matters for converting between volume and mass bases.",
+      "actionableGuidance": "Use the measured density of your solution, not of pure water."
+    },
+    "assumptionsAndLimitations": [
+      "Single solute only.",
+      "Assumes volumes are known precisely.",
+      "ppm here is mass per mass.",
+      "Temperature effects on density are not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between molarity and molality?",
+        "directAnswer": "Molarity is moles per liter of solution; molality is moles per kilogram of solvent."
+      },
+      {
+        "question": "Why is density needed?",
+        "directAnswer": "To convert between solution volume and mass."
+      },
+      {
+        "question": "Does molality change with temperature?",
+        "directAnswer": "No, because it uses masses."
+      },
+      {
+        "question": "What is ppm?",
+        "directAnswer": "Parts per million by mass: milligrams of solute per kilogram of solution."
+      },
+      {
+        "question": "Why a validity warning?",
+        "directAnswer": "The solute mass cannot exceed the solution mass."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "buffer-solution-calculator",
+      "boiling-point-elevation-calculator",
+      "empirical-formula-calculator",
+      "stoichiometry-percent-yield-calculator",
+      "dilution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

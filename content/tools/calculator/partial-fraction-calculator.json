@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "partial-fraction-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_partial-fraction-calculator",
+    "recordKey": "content/tools/calculator/partial-fraction-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.841Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PartialFractionCalculator.tsx",
+        "fingerprintSha256": "ae1165ac14e1ba3da88851214e34e1a5274a35be8e15f44fe7b834d9177ab43b",
+        "charCount": 4002,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "partial-fraction-calculator",
+    "name": "Partial Fraction Decomposition Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_partial-fraction-calculator",
+    "recordKey": "content/tools/calculator/partial-fraction-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Partial fraction decomposition of (Px + Q) ÷ ((x − r₁)(x − r₂)) by the cover-up method, with its logarithmic antiderivative",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "partial fractions",
+      "cover-up method",
+      "Heaviside",
+      "rational function",
+      "decomposition",
+      "integration",
+      "logarithm"
+    ],
+    "summaryDirectAnswer": "Enter the numerator Px + Q and two distinct roots r₁ and r₂, and the calculator decomposes the fraction into A ÷ (x − r₁) + B ÷ (x − r₂) with the cover-up method. For (3x + 5) ÷ ((x − 1)(x + 2)), A = 8/3 ≈ 2.67 and B = 1/3 ≈ 0.33.",
+    "seo": {
+      "title": "Partial Fraction Calculator | Cover-Up Method",
+      "description": "Decompose (Px+Q)/((x-r1)(x-r2)) into partial fractions with the cover-up method and get the integral form. Free.",
+      "keywords": [
+        "partial fraction calculator",
+        "partial fraction decomposition",
+        "cover up method",
+        "heaviside cover up",
+        "integrate partial fractions"
+      ],
+      "targetQueries": [
+        "how to do partial fraction decomposition",
+        "cover up method example",
+        "integral of rational function"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Calculus",
+      "bestFor": "Students decomposing rational functions before integrating",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Coefficients A and B, decomposition, logarithmic antiderivative"
+        },
+        {
+          "label": "Input",
+          "value": "Numerator coefficients P and Q, roots r₁ and r₂"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Finds A and B by evaluating the numerator at each root and dividing by the difference of the roots.",
+      "whoShouldUseIt": "Calculus students and teachers.",
+      "whenToUseIt": "Integrating rational functions or checking algebra.",
+      "whyItIsUseful": "Partial fractions turn a hard rational integral into simple logarithms."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cover-up method",
+        "description": "Direct formulas for A and B.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Decomposition",
+        "description": "Writes A/(x − r₁) + B/(x − r₂).",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Antiderivative",
+        "description": "Logarithmic form of the integral.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the numerator",
+          "instruction": "Type P and Q for Px + Q.",
+          "tip": "Linear numerator only."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the roots",
+          "instruction": "Type the two distinct roots r₁ and r₂.",
+          "tip": "Roots must be different."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read A and B",
+          "instruction": "The calculator evaluates the cover-up formulas.",
+          "tip": "Check by recombining."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Integrate",
+          "instruction": "Use A ln|x − r₁| + B ln|x − r₂| + C.",
+          "tip": "Each term is a logarithm."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Decomposes a rational function with distinct linear factors.",
+    "calculationMethodology": "For (Px + Q) ÷ ((x − r₁)(x − r₂)): A = (P·r₁ + Q) ÷ (r₁ − r₂) and B = (P·r₂ + Q) ÷ (r₂ − r₁). The integral is A·ln|x − r₁| + B·ln|x − r₂| + C. Roots must be distinct.",
+    "formula": {
+      "equationText": "A = (P·r₁ + Q) ÷ (r₁ − r₂);  B = (P·r₂ + Q) ÷ (r₂ − r₁)",
+      "latexExpression": "A=\\frac{Pr_1+Q}{r_1-r_2},\\quad B=\\frac{Pr_2+Q}{r_2-r_1}",
+      "variables": [
+        {
+          "symbol": "P, Q",
+          "name": "Numerator coefficients",
+          "description": "Px + Q",
+          "unit": "number"
+        },
+        {
+          "symbol": "r1, r2",
+          "name": "Roots",
+          "description": "Denominator roots",
+          "unit": "number"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "(3x + 5) ÷ ((x − 1)(x + 2))",
+      "scenarioDescription": "Decompose the fraction with numerator 3x + 5 and roots r₁ = 1 and r₂ = −2.",
+      "inputs": [
+        {
+          "name": "pCoeff",
+          "label": "P",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "qConst",
+          "label": "Q",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "root1",
+          "label": "Root r₁",
+          "sampleValue": "1",
+          "unit": ""
+        },
+        {
+          "name": "root2",
+          "label": "Root r₂",
+          "sampleValue": "−2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "A",
+          "calculation": "(3 × 1 + 5) ÷ (1 − (−2))",
+          "result": "8 ÷ 3 = 2.67"
+        },
+        {
+          "stepIndex": 2,
+          "label": "B",
+          "calculation": "(3 × (−2) + 5) ÷ (−2 − 1)",
+          "result": "−1 ÷ −3 = 0.33"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Decomposition",
+          "calculation": "A/(x − 1) + B/(x + 2)",
+          "result": "2.67/(x − 1) + 0.33/(x + 2)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "2.67(x + 2) + 0.33(x − 1) = 3x + 5",
+          "result": "Matches the numerator"
+        }
+      ],
+      "finalResult": {
+        "label": "Decomposition",
+        "value": "(3x + 5)/((x − 1)(x + 2)) = 2.67/(x − 1) + 0.33/(x + 2)"
+      },
+      "interpretation": "The integral is 2.67 ln|x − 1| + 0.33 ln|x + 2| + C."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Roots must be distinct for this simple form.",
+      "goodVsBadBenchmarks": "Recombining the fractions must return the original.",
+      "actionableGuidance": "Check by combining A and B over the common denominator."
+    },
+    "assumptionsAndLimitations": [
+      "Two distinct linear factors only.",
+      "Repeated or quadratic factors are not handled.",
+      "Numerator must be linear.",
+      "Decimals are rounded to two places."
+    ],
+    "faqs": [
+      {
+        "question": "What is partial fraction decomposition?",
+        "directAnswer": "Writing a rational function as a sum of simpler fractions."
+      },
+      {
+        "question": "What is the cover-up method?",
+        "directAnswer": "Evaluating the rest of the fraction at a root to find its coefficient."
+      },
+      {
+        "question": "Why do roots need to be distinct?",
+        "directAnswer": "Repeated roots require a different decomposition."
+      },
+      {
+        "question": "How do I integrate the result?",
+        "directAnswer": "Each term integrates to a logarithm."
+      },
+      {
+        "question": "Can the numerator be quadratic?",
+        "directAnswer": "Not in this tool; it handles a linear numerator over two linear factors."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "integral-calculus-calculator",
+      "derivative-limit-calculator",
+      "linear-equation-calculator",
+      "exponent-logarithm-calculator",
+      "sequence-series-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

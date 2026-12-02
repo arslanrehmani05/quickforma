@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "matrix-algebra-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_matrix-algebra-calculator",
+    "recordKey": "content/tools/calculator/matrix-algebra-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.836Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MatrixAlgebraCalculator.tsx",
+        "fingerprintSha256": "b022012d8800d4f360d0b9e8e5d2686ebff77730d52317412da7cefdbe84a1bd",
+        "charCount": 7250,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "matrix-algebra-calculator",
+    "name": "Matrix Addition, Multiplication & Determinant Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_matrix-algebra-calculator",
+    "recordKey": "content/tools/calculator/matrix-algebra-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "2×2 matrix algebra: determinant, inverse, sum and product of two matrices",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "matrix",
+      "determinant",
+      "inverse matrix",
+      "matrix multiplication",
+      "matrix addition",
+      "singular matrix",
+      "linear algebra"
+    ],
+    "summaryDirectAnswer": "Enter the four entries of two 2×2 matrices A and B, and the calculator returns the determinant and inverse of A, the sum A + B and the product A × B. For A = [[3, 1], [2, 4]] and B = [[1, 0], [5, 2]], det A is 10, A + B is [[4, 1], [7, 6]] and A × B is [[8, 2], [22, 8]].",
+    "seo": {
+      "title": "2x2 Matrix Calculator | Determinant & Inverse",
+      "description": "Calculate the determinant, inverse, sum and product of 2x2 matrices. Free linear algebra tool that runs privately.",
+      "keywords": [
+        "2x2 matrix calculator",
+        "matrix determinant calculator",
+        "inverse of 2x2 matrix",
+        "matrix multiplication calculator",
+        "matrix addition calculator"
+      ],
+      "targetQueries": [
+        "how to find the inverse of a 2x2 matrix",
+        "multiply two 2x2 matrices",
+        "determinant of a 2x2 matrix"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Linear algebra",
+      "bestFor": "Students practicing 2×2 matrix operations",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "det A, inverse of A, A + B, A × B"
+        },
+        {
+          "label": "Input",
+          "value": "Entries a11–a22 and b11–b22"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the standard 2×2 formulas for determinant, inverse, addition and multiplication.",
+      "whoShouldUseIt": "Linear algebra students, teachers and engineers.",
+      "whenToUseIt": "Checking homework or solving small systems.",
+      "whyItIsUseful": "2×2 matrices are the foundation of linear transformations and linear systems."
+    },
+    "keyFeatures": [
+      {
+        "title": "Determinant and inverse",
+        "description": "Flags a singular matrix with no inverse.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Addition and multiplication",
+        "description": "A + B and A × B in one view.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Two editable matrices",
+        "description": "Eight input cells with live results.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter matrix A",
+          "instruction": "Type the four entries of A.",
+          "tip": "Row by row."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter matrix B",
+          "instruction": "Type the four entries of B.",
+          "tip": "Used for the sum and product."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the determinant",
+          "instruction": "If det A is 0 the matrix is singular.",
+          "tip": "A singular matrix has no inverse."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Review the inverse, sum and product.",
+          "tip": "Multiplication is not commutative."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Performs basic 2×2 matrix operations.",
+    "calculationMethodology": "det A = a11·a22 − a12·a21. If det ≠ 0: A⁻¹ = (1/det)·[[a22, −a12], [−a21, a11]]. Sum entries add elementwise. Product: p11 = a11b11 + a12b21; p12 = a11b12 + a12b22; p21 = a21b11 + a22b21; p22 = a21b12 + a22b22.",
+    "formula": {
+      "equationText": "det A = ad − bc;  A⁻¹ = (1/det A)·[[d, −b], [−c, a]]",
+      "latexExpression": "A^{-1}=\\frac{1}{ad-bc}\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}",
+      "variables": [
+        {
+          "symbol": "a, b, c, d",
+          "name": "Entries of A",
+          "description": "Matrix elements",
+          "unit": "number"
+        },
+        {
+          "symbol": "det A",
+          "name": "Determinant",
+          "description": "ad − bc",
+          "unit": "number"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Two 2×2 matrices",
+      "scenarioDescription": "Let A = [[3, 1], [2, 4]] and B = [[1, 0], [5, 2]].",
+      "inputs": [
+        {
+          "name": "a11, a12, a21, a22",
+          "label": "Matrix A",
+          "sampleValue": "3, 1, 2, 4",
+          "unit": ""
+        },
+        {
+          "name": "b11, b12, b21, b22",
+          "label": "Matrix B",
+          "sampleValue": "1, 0, 5, 2",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Determinant of A",
+          "calculation": "3 × 4 − 1 × 2",
+          "result": "10"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Inverse of A",
+          "calculation": "(1/10) × [[4, −1], [−2, 3]]",
+          "result": "[[0.4, −0.1], [−0.2, 0.3]]"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Sum A + B",
+          "calculation": "Add entries",
+          "result": "[[4, 1], [7, 6]]"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Product A × B",
+          "calculation": "Row by column",
+          "result": "[[8, 2], [22, 8]]"
+        }
+      ],
+      "finalResult": {
+        "label": "Determinant of A",
+        "value": "10 (A is invertible)"
+      },
+      "interpretation": "Because the determinant is not zero, A has an inverse; multiplying A by it returns the identity matrix."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A determinant of 0 means the matrix is singular.",
+      "goodVsBadBenchmarks": "Check inverses by multiplying back.",
+      "actionableGuidance": "Verify A × A⁻¹ = I for practice."
+    },
+    "assumptionsAndLimitations": [
+      "2×2 matrices only.",
+      "No eigenvalues or larger systems.",
+      "Floating-point rounding in the inverse.",
+      "Product shown only as A × B."
+    ],
+    "faqs": [
+      {
+        "question": "What is the determinant?",
+        "directAnswer": "ad − bc for a 2×2 matrix; it measures how the matrix scales area."
+      },
+      {
+        "question": "When does an inverse exist?",
+        "directAnswer": "Only when the determinant is not zero."
+      },
+      {
+        "question": "Is A × B equal to B × A?",
+        "directAnswer": "Not in general; matrix multiplication is not commutative."
+      },
+      {
+        "question": "What is a singular matrix?",
+        "directAnswer": "One whose determinant is zero and which has no inverse."
+      },
+      {
+        "question": "Can I use larger matrices?",
+        "directAnswer": "Not with this tool; it handles 2×2 only."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "linear-equation-calculator",
+      "complex-numbers-calculator",
+      "vector-math-calculator",
+      "ratio-proportion-calculator",
+      "derivative-limit-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

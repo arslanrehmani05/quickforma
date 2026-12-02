@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "gravitational-force-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_gravitational-force-calculator",
+    "recordKey": "content/tools/calculator/gravitational-force-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.826Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GravitationalForceCalculator.tsx",
+        "fingerprintSha256": "635fa99827dc3273d96d9c1b90e458ae7c2a092e4de467fc9312315c7c0c87dd",
+        "charCount": 3808,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "gravitational-force-calculator",
+    "name": "Newton's Law of Universal Gravitation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_gravitational-force-calculator",
+    "recordKey": "content/tools/calculator/gravitational-force-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Newton's law of universal gravitation: the attraction between two masses at a given distance and the acceleration it produces",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "gravitational force",
+      "universal gravitation",
+      "gravitational constant",
+      "Earth Moon",
+      "inverse square law",
+      "orbital mechanics",
+      "acceleration"
+    ],
+    "summaryDirectAnswer": "Enter two masses in kilograms (scientific notation allowed) and their separation in kilometers, and the calculator returns the gravitational force and the acceleration of the second mass. Earth (5.972×10²⁴ kg) and the Moon (7.348×10²² kg) at 384,400 km attract each other with about 1.98×10²⁰ N, accelerating the Moon at 0.0027 m/s².",
+    "seo": {
+      "title": "Gravitational Force Calculator | Newton's Law",
+      "description": "Calculate gravitational force between two masses and the resulting acceleration using Newton's law of gravitation. Free.",
+      "keywords": [
+        "gravitational force calculator",
+        "newton law of gravitation calculator",
+        "gravity between two objects",
+        "earth moon gravitational force",
+        "inverse square law"
+      ],
+      "targetQueries": [
+        "how to calculate gravitational force",
+        "force of gravity between earth and moon",
+        "universal gravitation formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and astronomy enthusiasts",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gravitational force (N), acceleration on mass 2"
+        },
+        {
+          "label": "Input",
+          "value": "Mass 1, mass 2, distance in kilometers"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies F = G·m₁·m₂ ÷ r² with G = 6.6743×10⁻¹¹ N·m²/kg².",
+      "whoShouldUseIt": "Physics and astronomy students and teachers.",
+      "whenToUseIt": "Solving gravitation or orbital problems.",
+      "whyItIsUseful": "The inverse-square law explains orbits and weight."
+    },
+    "keyFeatures": [
+      {
+        "title": "Force in newtons",
+        "description": "Attraction between two masses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Acceleration of mass 2",
+        "description": "Force divided by the second mass.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Scientific notation",
+        "description": "Handles planetary masses.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the masses",
+          "instruction": "Type both masses in kilograms.",
+          "tip": "Scientific notation such as 5.972e24 works."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the distance",
+          "instruction": "Type the center-to-center distance in kilometers.",
+          "tip": "It is converted to meters."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the force",
+          "instruction": "The force is shown in newtons.",
+          "tip": "It is the same on both bodies."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the acceleration",
+          "instruction": "See the acceleration of mass 2.",
+          "tip": "It follows from F = ma."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes gravitational attraction.",
+    "calculationMethodology": "Distance in meters = km × 1,000. Force = G × m₁ × m₂ ÷ r², with G = 6.6743×10⁻¹¹ N·m²/kg². Acceleration of mass 2 = G × m₁ ÷ r².",
+    "formula": {
+      "equationText": "F = G·m₁·m₂ ÷ r²",
+      "latexExpression": "F=\\frac{G m_1 m_2}{r^2}",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": "Gravitational constant",
+          "description": "6.6743×10⁻¹¹",
+          "unit": "N·m²/kg²"
+        },
+        {
+          "symbol": "m1, m2",
+          "name": "Masses",
+          "description": "Bodies",
+          "unit": "kg"
+        },
+        {
+          "symbol": "r",
+          "name": "Distance",
+          "description": "Center to center",
+          "unit": "m"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Earth and Moon",
+      "scenarioDescription": "Earth (5.972×10²⁴ kg) and the Moon (7.348×10²² kg) are 384,400 km apart.",
+      "inputs": [
+        {
+          "name": "m1",
+          "label": "Mass 1",
+          "sampleValue": "5.972e24",
+          "unit": "kg"
+        },
+        {
+          "name": "m2",
+          "label": "Mass 2",
+          "sampleValue": "7.348e22",
+          "unit": "kg"
+        },
+        {
+          "name": "distanceKm",
+          "label": "Distance",
+          "sampleValue": "384,400",
+          "unit": "km"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Distance in meters",
+          "calculation": "384,400 × 1,000",
+          "result": "3.844×10⁸ m"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Numerator",
+          "calculation": "6.6743×10⁻¹¹ × 5.972×10²⁴ × 7.348×10²²",
+          "result": "2.929×10³⁷"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Force",
+          "calculation": "2.929×10³⁷ ÷ (3.844×10⁸)²",
+          "result": "1.98×10²⁰ N"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Moon's acceleration",
+          "calculation": "F ÷ m₂ = G·m₁ ÷ r²",
+          "result": "0.0027 m/s²"
+        }
+      ],
+      "finalResult": {
+        "label": "Gravitational force",
+        "value": "1.98×10²⁰ N (Moon accelerates at 0.0027 m/s²)"
+      },
+      "interpretation": "The pull is enormous in newtons but gives the Moon only a tiny acceleration because its mass is so large."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Force falls with the square of distance.",
+      "goodVsBadBenchmarks": "Doubling the distance cuts the force to a quarter.",
+      "actionableGuidance": "Use center-to-center distances for spherical bodies."
+    },
+    "assumptionsAndLimitations": [
+      "Point masses or uniform spheres assumed.",
+      "Newtonian gravity, not relativity.",
+      "Two-body only.",
+      "Distance is in kilometers."
+    ],
+    "faqs": [
+      {
+        "question": "What is Newton's law of gravitation?",
+        "directAnswer": "Every mass attracts every other with a force proportional to the product of the masses and inversely proportional to the square of the distance."
+      },
+      {
+        "question": "What is G?",
+        "directAnswer": "The gravitational constant, about 6.6743×10⁻¹¹ N·m²/kg²."
+      },
+      {
+        "question": "Is the force the same on both bodies?",
+        "directAnswer": "Yes, by Newton's third law."
+      },
+      {
+        "question": "Why is the Moon's acceleration small?",
+        "directAnswer": "Its mass is large, so the same force gives small acceleration."
+      },
+      {
+        "question": "Does distance mean surface-to-surface?",
+        "directAnswer": "No, use center-to-center."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "force-friction-momentum-calculator",
+      "work-energy-power-calculator",
+      "pendulum-harmonic-motion-calculator",
+      "special-relativity-time-dilation-calculator",
+      "bernoullis-equation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

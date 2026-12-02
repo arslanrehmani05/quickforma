@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "force-friction-momentum-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_force-friction-momentum-calculator",
+    "recordKey": "content/tools/calculator/force-friction-momentum-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.821Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ForceFrictionMomentumCalculator.tsx",
+        "fingerprintSha256": "378e7adbe04fdf5af6fbbbc5aba13955a0ce2382c97a7b3ce52d30e7e2b1e542",
+        "charCount": 4617,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/physicsEngine.ts",
+        "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
+        "charCount": 5129,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "force-friction-momentum-calculator",
+    "name": "Force, Friction & Momentum Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_force-friction-momentum-calculator",
+    "recordKey": "content/tools/calculator/force-friction-momentum-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Newton's second law and momentum: force, momentum and weight from mass, acceleration and velocity",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "force",
+      "Newton's second law",
+      "momentum",
+      "weight",
+      "mass",
+      "acceleration",
+      "kinematics"
+    ],
+    "summaryDirectAnswer": "Enter the mass, the acceleration and the velocity, and the calculator returns the net force, the momentum and the weight. A 10 kg object accelerating at 2.5 m/s² and moving at 15 m/s needs a force of 25 N, has a momentum of 150 kg·m/s and weighs 98.067 N.",
+    "seo": {
+      "title": "Force & Momentum Calculator | F = ma",
+      "description": "Calculate force (F = ma), momentum (p = mv) and weight from mass, acceleration and velocity. Free physics tool.",
+      "keywords": [
+        "force calculator",
+        "F = ma calculator",
+        "momentum calculator",
+        "weight from mass",
+        "newton second law calculator"
+      ],
+      "targetQueries": [
+        "how to calculate force from mass and acceleration",
+        "momentum formula example",
+        "weight in newtons from kg"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students solving dynamics problems",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Force (N), momentum (kg·m/s), weight (N)"
+        },
+        {
+          "label": "Input",
+          "value": "Mass, acceleration, velocity"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies mass by acceleration for force, by velocity for momentum and by g for weight.",
+      "whoShouldUseIt": "High school and college physics students and teachers.",
+      "whenToUseIt": "Practicing mechanics problems.",
+      "whyItIsUseful": "Force, momentum and weight are the core quantities of Newtonian mechanics."
+    },
+    "keyFeatures": [
+      {
+        "title": "Force",
+        "description": "Net force from F = ma.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Momentum",
+        "description": "Momentum p = mv, reported in kg·m/s.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Weight",
+        "description": "Gravitational force with g = 9.80665 m/s².",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the mass",
+          "instruction": "Type the mass in kilograms.",
+          "tip": "Use positive values."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the acceleration",
+          "instruction": "Type the acceleration in m/s².",
+          "tip": "Use negative for deceleration."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the velocity",
+          "instruction": "Type the velocity in m/s.",
+          "tip": "Direction sets the sign of momentum."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Check force, momentum and weight.",
+          "tip": "Results are rounded to three decimals."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes basic dynamics quantities.",
+    "calculationMethodology": "Force = m × a. Momentum = m × v. Weight = m × g with g = 9.80665 m/s². Mass is not allowed below zero; values are rounded to three decimals.",
+    "formula": {
+      "equationText": "F = m·a;  p = m·v;  W = m·g",
+      "latexExpression": "F=ma,\\quad p=mv,\\quad W=mg",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "description": "Object mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "a",
+          "name": "Acceleration",
+          "description": "Rate of velocity change",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v",
+          "name": "Velocity",
+          "description": "Speed with direction",
+          "unit": "m/s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 10 kg object",
+      "scenarioDescription": "A 10 kg object accelerates at 2.5 m/s² and is moving at 15 m/s.",
+      "inputs": [
+        {
+          "name": "mass",
+          "label": "Mass",
+          "sampleValue": "10",
+          "unit": "kg"
+        },
+        {
+          "name": "accel",
+          "label": "Acceleration",
+          "sampleValue": "2.5",
+          "unit": "m/s²"
+        },
+        {
+          "name": "velocity",
+          "label": "Velocity",
+          "sampleValue": "15",
+          "unit": "m/s"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Force",
+          "calculation": "10 × 2.5",
+          "result": "25 N"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Momentum",
+          "calculation": "10 × 15",
+          "result": "150 kg·m/s"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Weight",
+          "calculation": "10 × 9.80665",
+          "result": "98.067 N"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Force to weight ratio",
+          "calculation": "25 ÷ 98.067",
+          "result": "0.255"
+        }
+      ],
+      "finalResult": {
+        "label": "Net force",
+        "value": "25 N (momentum 150 kg·m/s; weight 98.067 N)"
+      },
+      "interpretation": "The net force is about a quarter of the object's weight, so the push is modest compared with gravity."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Weight uses standard gravity on Earth.",
+      "goodVsBadBenchmarks": "Momentum is conserved in isolated collisions.",
+      "actionableGuidance": "Use consistent SI units for all inputs."
+    },
+    "assumptionsAndLimitations": [
+      "Friction is not calculated, only net force.",
+      "Assumes constant mass.",
+      "One-dimensional motion.",
+      "Standard gravity on Earth."
+    ],
+    "faqs": [
+      {
+        "question": "What is Newton's second law?",
+        "directAnswer": "Net force equals mass times acceleration."
+      },
+      {
+        "question": "What is momentum?",
+        "directAnswer": "Momentum is mass times velocity, measured in kg·m/s."
+      },
+      {
+        "question": "What is the difference between mass and weight?",
+        "directAnswer": "Mass is the amount of matter; weight is the gravitational force on it."
+      },
+      {
+        "question": "What units are used?",
+        "directAnswer": "Kilograms, meters and seconds, giving newtons."
+      },
+      {
+        "question": "Does it include friction?",
+        "directAnswer": "No, it computes net force from the acceleration you enter."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General educational information. Results depend on the numbers you enter; check them against your course materials or a qualified source for graded, lab or professional work."
+    ],
+    "relatedEntityIds": [
+      "work-energy-power-calculator",
+      "gravitational-force-calculator",
+      "pendulum-harmonic-motion-calculator",
+      "torque-rotational-motion-calculator",
+      "wave-frequency-speed-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

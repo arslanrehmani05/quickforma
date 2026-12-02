@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "stem-major-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_stem-major-gpa-calculator",
+    "recordKey": "content/tools/calculator/stem-major-gpa-calculator.json",
+    "generatedAt": "2026-12-02T04:02:36.856Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StemMajorGpaCalculator.tsx",
+        "fingerprintSha256": "60ac10a881e21f6396cc9abc798bc795518828ed8282dd438a36307c8c5ef66d",
+        "charCount": 5873,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "stem-major-gpa-calculator",
+    "name": "Engineering & Science Major Core GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_stem-major-gpa-calculator",
+    "recordKey": "content/tools/calculator/stem-major-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "STEM major GPA: credit-weighted GPA across technical courses and an honors tier for your math, computer science and science core",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "STEM GPA",
+      "major GPA",
+      "technical courses",
+      "credit-weighted GPA",
+      "grade points",
+      "honors",
+      "engineering"
+    ],
+    "summaryDirectAnswer": "List your technical courses with grades and credits, and the calculator returns the credit-weighted STEM major GPA and an honor tier. Five courses worth 18 credits with grades of A, A−, B+, A and A average 3.778, a High Honors result.",
+    "seo": {
+      "title": "STEM Major GPA Calculator | Technical Core",
+      "description": "Calculate your credit-weighted STEM major GPA from math, CS and science courses with an honor tier. Free and private.",
+      "keywords": [
+        "STEM GPA calculator",
+        "major GPA calculator",
+        "engineering GPA calculator",
+        "technical GPA",
+        "computer science GPA calculator"
+      ],
+      "targetQueries": [
+        "how to calculate major GPA",
+        "STEM GPA for internships",
+        "technical course GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "GPA",
+      "bestFor": "STEM students computing their major GPA for recruiters",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "STEM major GPA, total credits, honor tier"
+        },
+        {
+          "label": "Input",
+          "value": "Course names, letter grades and credits"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts grades to points, weights them by credits and averages.",
+      "whoShouldUseIt": "Engineering, math, CS and science majors.",
+      "whenToUseIt": "Applying for internships, jobs or honors.",
+      "whyItIsUseful": "Recruiters often ask for the major GPA, which differs from the overall GPA."
+    },
+    "keyFeatures": [
+      {
+        "title": "Editable course list",
+        "description": "Add or remove technical courses.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Credit-weighted GPA",
+        "description": "Each grade counts by its credits.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Honor tier",
+        "description": "High Honors at 3.7 or higher.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your courses",
+          "instruction": "Enter each course name, grade and credit hours.",
+          "tip": "Include only major courses."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check the grades",
+          "instruction": "Pick letter grades from A+ to F.",
+          "tip": "A+ and A both count as 4.0."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the GPA",
+          "instruction": "The result is credit-weighted to three decimals.",
+          "tip": "Compare with recruiter cutoffs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the tier",
+          "instruction": "See where you stand.",
+          "tip": "Remember each school defines honors differently."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates a major-specific GPA.",
+    "calculationMethodology": "Grade points: A+ and A 4.0, A− 3.7, B+ 3.3, B 3.0, B− 2.7, C+ 2.3, C 2.0, C− 1.7, D+ 1.3, D 1.0, F 0.0. GPA = Σ(grade points × credits) ÷ Σ credits. Tier: 3.7 or higher High Honors; 3.5 to 3.69 Honors; otherwise Solid Standing.",
+    "formula": {
+      "equationText": "GPA = Σ(points × credits) ÷ Σ credits",
+      "latexExpression": "GPA=\\frac{\\sum g_i c_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "gi",
+          "name": "Grade points",
+          "description": "Per course",
+          "unit": "points"
+        },
+        {
+          "symbol": "ci",
+          "name": "Credits",
+          "description": "Per course",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Five technical courses",
+      "scenarioDescription": "A student takes Calculus II (A, 4 cr), Data Structures (A−, 4), Physics I (B+, 4), Linear Algebra (A, 3) and Computer Systems (A, 3).",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses",
+          "sampleValue": "5 courses, 18 credits",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Quality points",
+          "calculation": "4.0×4 + 3.7×4 + 3.3×4 + 4.0×3 + 4.0×3",
+          "result": "16 + 14.8 + 13.2 + 12 + 12 = 68.0"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total credits",
+          "calculation": "4 + 4 + 4 + 3 + 3",
+          "result": "18"
+        },
+        {
+          "stepIndex": 3,
+          "label": "STEM GPA",
+          "calculation": "68.0 ÷ 18",
+          "result": "3.778"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Honor tier",
+          "calculation": "3.778 ≥ 3.7",
+          "result": "High Honors"
+        }
+      ],
+      "finalResult": {
+        "label": "STEM major GPA",
+        "value": "3.778 (High Honors)"
+      },
+      "interpretation": "The B+ in Physics is the only grade below an A−; raising it to an A would lift the GPA to about 3.93."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many STEM recruiters screen at 3.0 or 3.5.",
+      "goodVsBadBenchmarks": "Check your school's own honors definition.",
+      "actionableGuidance": "Include all the courses your school counts in the major."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a standard 4.0 scale.",
+      "Honor tiers here are generic.",
+      "No plus/minus variation by school.",
+      "Unofficial estimate only."
+    ],
+    "faqs": [
+      {
+        "question": "What is a major GPA?",
+        "directAnswer": "The GPA of courses in your major only."
+      },
+      {
+        "question": "Which courses count?",
+        "directAnswer": "Those your department designates as required for the major."
+      },
+      {
+        "question": "Is A+ worth more than A?",
+        "directAnswer": "Not here; both are counted as 4.0 on this scale."
+      },
+      {
+        "question": "What GPA do recruiters want?",
+        "directAnswer": "Often 3.0 to 3.5 or higher, depending on the employer."
+      },
+      {
+        "question": "Does this match my transcript?",
+        "directAnswer": "It is an estimate; your registrar is the official source."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "gpa-calculator",
+      "business-major-gpa-calculator",
+      "gpa-boost-calculator",
+      "honors-ap-ib-gpa-calculator",
+      "graduate-school-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

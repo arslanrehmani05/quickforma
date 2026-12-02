@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "vacation-rental-short-term-occupancy",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_vacation-rental-short-term-occupancy",
+    "recordKey": "content/tools/calculator/vacation-rental-short-term-occupancy.json",
+    "generatedAt": "2026-12-01T05:05:11.635Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/VacationRentalShortTermOccupancy.tsx",
+        "fingerprintSha256": "e190e7ba5f68bedd62a0869ddc28b757a9494a71bfcc0d81e59a86669dc1d8d7",
+        "charCount": 5338,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "vacation-rental-short-term-occupancy",
+    "name": "STR Seasonal Occupancy & Revenue Per Available Night",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_vacation-rental-short-term-occupancy",
+    "recordKey": "content/tools/calculator/vacation-rental-short-term-occupancy.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "Annual vacation rental performance: booked nights, RevPAN, bookings, cleaning revenue, platform fees and net payout",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "vacation rental",
+      "occupancy rate",
+      "ADR",
+      "RevPAN",
+      "platform commission",
+      "cleaning fee",
+      "annual revenue"
+    ],
+    "summaryDirectAnswer": "Enter the nightly rate, the annual occupancy, the platform commission, the cleaning fee and the average stay, and the calculator returns booked nights, revenue per available night, gross bookings and the net payout. At 245 a night and 68% occupancy you book 248 nights, earn 60,760 from nights and keep 58,937 after a 3% commission.",
+    "seo": {
+      "title": "Vacation Rental Occupancy Calculator | Annual",
+      "description": "Estimate annual vacation rental revenue, RevPAN, bookings and net payout from ADR, occupancy, cleaning fees and platform commission. Free.",
+      "keywords": [
+        "vacation rental calculator",
+        "occupancy rate calculator",
+        "RevPAN calculator",
+        "short term rental annual income",
+        "ADR occupancy"
+      ],
+      "targetQueries": [
+        "how much can a vacation rental earn",
+        "what is RevPAN",
+        "annual Airbnb revenue from occupancy"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Owners and investors forecasting a vacation rental's annual revenue",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Booked nights, RevPAN, nightly revenue, bookings, cleaning revenue, gross bookings, platform fees, net payout"
+        },
+        {
+          "label": "Input",
+          "value": "ADR, occupancy %, platform commission %, cleaning fee, average stay nights"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies occupancy to 365 nights and then values nights, cleaning fees and platform costs.",
+      "whoShouldUseIt": "Vacation rental owners, investors and managers.",
+      "whenToUseIt": "Underwriting a purchase or setting pricing.",
+      "whyItIsUseful": "RevPAN combines price and occupancy, the true measure of performance."
+    },
+    "keyFeatures": [
+      {
+        "title": "Booked nights and bookings",
+        "description": "From occupancy and stay length.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "RevPAN",
+        "description": "Revenue per available night.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net payout",
+        "description": "Nightly revenue after the platform commission.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter ADR and occupancy",
+          "instruction": "Type the average nightly rate and annual occupancy.",
+          "tip": "Use local comparable data."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter commission and cleaning",
+          "instruction": "Type the platform commission percentage and cleaning fee per stay.",
+          "tip": "Hosts often pay about 3%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter average stay",
+          "instruction": "Type the typical length of stay in nights.",
+          "tip": "It sets the number of bookings."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the annual figures",
+          "instruction": "Check nightly revenue, cleaning revenue and the net payout.",
+          "tip": "Subtract operating costs for profit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Forecasts annual vacation rental revenue.",
+    "calculationMethodology": "Booked nights = round(365 × occupancy). RevPAN = ADR × occupancy. Nightly revenue = booked nights × ADR. Bookings = booked nights ÷ average stay. Cleaning collected = bookings × cleaning fee. Gross bookings = nightly revenue + cleaning. Platform fees = nightly revenue × commission %. Net nightly payout = nightly revenue − platform fees.",
+    "formula": {
+      "equationText": "RevPAN = ADR × Occupancy",
+      "latexExpression": "RevPAN = ADR \\times occ",
+      "variables": [
+        {
+          "symbol": "ADR",
+          "name": "Average daily rate",
+          "description": "Nightly price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "occ",
+          "name": "Occupancy",
+          "description": "Share of nights booked",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 245 a night property",
+      "scenarioDescription": "A vacation rental charges 245 a night, is 68% occupied, pays a 3% platform commission, charges a 140 cleaning fee and has an average stay of 3.5 nights.",
+      "inputs": [
+        {
+          "name": "adr",
+          "label": "ADR",
+          "sampleValue": "245",
+          "unit": ""
+        },
+        {
+          "name": "occupancyRatePercent",
+          "label": "Occupancy",
+          "sampleValue": "68",
+          "unit": "%"
+        },
+        {
+          "name": "platformCommissionPercent",
+          "label": "Platform commission",
+          "sampleValue": "3.0",
+          "unit": "%"
+        },
+        {
+          "name": "cleaningFeePerStay",
+          "label": "Cleaning fee",
+          "sampleValue": "140",
+          "unit": ""
+        },
+        {
+          "name": "avgStayNights",
+          "label": "Average stay",
+          "sampleValue": "3.5",
+          "unit": "nights"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Booked nights and RevPAN",
+          "calculation": "round(365 × 68%); 245 × 68%",
+          "result": "248; 166.60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Nightly revenue",
+          "calculation": "248 × 245",
+          "result": "60,760"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Bookings and cleaning revenue",
+          "calculation": "248 ÷ 3.5; × 140",
+          "result": "70.9; 9,920"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Platform fees and net payout",
+          "calculation": "60,760 × 3%; 60,760 − 1,822.80",
+          "result": "1,822.80; 58,937.20"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual net nightly payout",
+        "value": "58,937.20 (gross bookings 70,680)"
+      },
+      "interpretation": "The property generates about 166.60 of revenue for every available night. Cleaning fees mostly pass through to cleaners."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Occupancy varies widely by season and location.",
+      "goodVsBadBenchmarks": "Compare RevPAN with similar listings.",
+      "actionableGuidance": "Test pricing: a higher rate with lower occupancy can earn the same RevPAN."
+    },
+    "assumptionsAndLimitations": [
+      "Annual figures use a constant occupancy.",
+      "Operating costs are not included.",
+      "Platform fees may vary.",
+      "Seasonality not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "What is RevPAN?",
+        "directAnswer": "Revenue per available night: ADR times occupancy."
+      },
+      {
+        "question": "How are bookings calculated?",
+        "directAnswer": "Booked nights divided by average stay."
+      },
+      {
+        "question": "What does the platform fee apply to?",
+        "directAnswer": "In this tool the commission applies to nightly revenue only, not to cleaning fees."
+      },
+      {
+        "question": "Is the cleaning fee income?",
+        "directAnswer": "It usually covers cleaning costs."
+      },
+      {
+        "question": "What is a good occupancy?",
+        "directAnswer": "It depends on the market and season."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "short-term-rental-airbnb-calculator",
+      "rental-property-roi-calculator",
+      "vacancy-rate-loss-calculator",
+      "cap-rate-calculator",
+      "cash-on-cash-return-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

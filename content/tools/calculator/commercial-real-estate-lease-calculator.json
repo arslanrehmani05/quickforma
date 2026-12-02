@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "commercial-real-estate-lease-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_commercial-real-estate-lease-calculator",
+    "recordKey": "content/tools/calculator/commercial-real-estate-lease-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.576Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CommercialRealEstateLeaseCalculator.tsx",
+        "fingerprintSha256": "1f907e655617d2ff34c58526e4dc64bf1165ca1ca61d744037027ad91700247f",
+        "charCount": 6279,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "commercial-real-estate-lease-calculator",
+    "name": "Triple Net NNN vs Modified Gross Lease",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_commercial-real-estate-lease-calculator",
+    "recordKey": "content/tools/calculator/commercial-real-estate-lease-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:commercial-underwriting",
+    "pillar": "real-estate",
+    "primaryTopic": "Commercial lease cost: base rent plus NNN pass-throughs (CAM, property tax, insurance), monthly and per square foot",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "NNN lease",
+      "triple net",
+      "CAM",
+      "base rent",
+      "rentable square feet",
+      "pass-through",
+      "gross lease"
+    ],
+    "summaryDirectAnswer": "Enter the rentable square feet, the base rent per square foot, the CAM, tax and insurance charges and the lease type, and the calculator returns the total annual and monthly cost and the all-in rate per square foot. For 3,500 sq ft at 26 base plus 10 of NNN charges, the annual cost is 126,000, or 10,500 a month (36 per sq ft).",
+    "seo": {
+      "title": "Commercial Lease Calculator | NNN Rent per Sq Ft",
+      "description": "Calculate commercial lease costs with base rent and NNN pass-throughs: annual and monthly rent and all-in cost per square foot. Free.",
+      "keywords": [
+        "commercial lease calculator",
+        "NNN lease calculator",
+        "triple net lease cost",
+        "CAM charges",
+        "rent per square foot"
+      ],
+      "targetQueries": [
+        "how to calculate NNN rent",
+        "commercial rent per square foot",
+        "what is CAM"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Businesses budgeting for commercial space",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Annual base rent, pass-through total, total annual and monthly rent, all-in cost per sq ft"
+        },
+        {
+          "label": "Input",
+          "value": "Square feet, base rent per sq ft, CAM, tax and insurance per sq ft, lease type"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the base rent and, for NNN leases, the operating pass-throughs.",
+      "whoShouldUseIt": "Business owners, brokers and landlords.",
+      "whenToUseIt": "Comparing lease offers or budgeting rent.",
+      "whyItIsUseful": "A low base rent can hide high pass-through charges."
+    },
+    "keyFeatures": [
+      {
+        "title": "NNN or gross",
+        "description": "Include or exclude pass-throughs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "All-in rate per sq ft",
+        "description": "The effective annual rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Monthly payment",
+        "description": "Total annual divided by 12.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter square feet",
+          "instruction": "Type the rentable area.",
+          "tip": "Check how the landlord measures it."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the base rent",
+          "instruction": "Type the annual base rent per sq ft.",
+          "tip": "Quotes are usually annual per square foot."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter pass-throughs",
+          "instruction": "Type annual CAM, tax and insurance per sq ft.",
+          "tip": "Ask for last year's actuals."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Choose the lease type",
+          "instruction": "Select NNN or gross and read the total.",
+          "tip": "Gross leases include the charges in base rent."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows the total occupancy cost of a commercial lease.",
+    "calculationMethodology": "Annual base rent = square feet × base rate. Pass-through rate = CAM + property tax + insurance per sq ft. For NNN leases pass-throughs = square feet × pass-through rate (zero for gross). Total annual rent = base + pass-throughs. Monthly = annual ÷ 12. All-in rate = total ÷ square feet.",
+    "formula": {
+      "equationText": "Total rent = SF × (Base + CAM + Tax + Insurance)",
+      "latexExpression": "R = A(b + c + t + i)",
+      "variables": [
+        {
+          "symbol": "A",
+          "name": "Area",
+          "description": "Rentable square feet",
+          "unit": "sq ft"
+        },
+        {
+          "symbol": "b",
+          "name": "Base rent",
+          "description": "Per sq ft per year",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 3,500 sq ft unit",
+      "scenarioDescription": "A 3,500 sq ft space has base rent of 26 per sq ft, CAM of 5.50, property tax of 3.20 and insurance of 1.30 on an NNN lease.",
+      "inputs": [
+        {
+          "name": "rentableSqFt",
+          "label": "Rentable area",
+          "sampleValue": "3,500",
+          "unit": "sq ft"
+        },
+        {
+          "name": "baseRentPerSqFtAnnual",
+          "label": "Base rent",
+          "sampleValue": "26.00",
+          "unit": "per sq ft"
+        },
+        {
+          "name": "camCostPerSqFtAnnual",
+          "label": "CAM",
+          "sampleValue": "5.50",
+          "unit": "per sq ft"
+        },
+        {
+          "name": "propertyTaxPerSqFtAnnual",
+          "label": "Property tax",
+          "sampleValue": "3.20",
+          "unit": "per sq ft"
+        },
+        {
+          "name": "insurancePerSqFtAnnual",
+          "label": "Insurance",
+          "sampleValue": "1.30",
+          "unit": "per sq ft"
+        },
+        {
+          "name": "leaseType",
+          "label": "Lease type",
+          "sampleValue": "NNN",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Annual base rent",
+          "calculation": "3,500 × 26",
+          "result": "91,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Pass-throughs",
+          "calculation": "3,500 × (5.50 + 3.20 + 1.30)",
+          "result": "35,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total annual rent",
+          "calculation": "91,000 + 35,000",
+          "result": "126,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly and per sq ft",
+          "calculation": "126,000 ÷ 12; ÷ 3,500",
+          "result": "10,500; 36"
+        }
+      ],
+      "finalResult": {
+        "label": "Total annual rent",
+        "value": "126,000 (36 per sq ft all-in)"
+      },
+      "interpretation": "The advertised 26 rate is really 36 per sq ft once the charges are added, a 38% difference."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "NNN pass-throughs often add 20% to 40% to base rent.",
+      "goodVsBadBenchmarks": "Compare leases on an all-in basis.",
+      "actionableGuidance": "Ask for the CAM reconciliation history and any caps on increases."
+    },
+    "assumptionsAndLimitations": [
+      "Pass-throughs are estimates.",
+      "No escalations or free rent included.",
+      "Measurement standards vary.",
+      "Does not include utilities or tenant improvements."
+    ],
+    "faqs": [
+      {
+        "question": "What is an NNN lease?",
+        "directAnswer": "A triple net lease where the tenant pays base rent plus taxes, insurance and common area costs."
+      },
+      {
+        "question": "What is CAM?",
+        "directAnswer": "Common area maintenance charges."
+      },
+      {
+        "question": "How do I compare lease quotes?",
+        "directAnswer": "Convert each to an all-in rate per square foot."
+      },
+      {
+        "question": "What is a gross lease?",
+        "directAnswer": "One where the landlord pays the operating expenses out of rent."
+      },
+      {
+        "question": "Do rents escalate?",
+        "directAnswer": "Most commercial leases have annual increases, not modelled here."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "lease-vs-buy-calculator",
+      "equipment-lease-calculator",
+      "cap-rate-calculator",
+      "break-even-revenue-calculator",
+      "price-to-rent-ratio-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "seller-net-sheet-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_seller-net-sheet-calculator",
+    "recordKey": "content/tools/calculator/seller-net-sheet-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.608Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SellerNetSheetCalculator.tsx",
+        "fingerprintSha256": "01b0bf2e477656d1ba9f08489276e8d9327bc65d32d65f22ecd34f43c8e44588",
+        "charCount": 5098,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "seller-net-sheet-calculator",
+    "name": "Real Estate Home Seller Net Proceeds Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_seller-net-sheet-calculator",
+    "recordKey": "content/tools/calculator/seller-net-sheet-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Seller net proceeds: sale price minus mortgage payoff, broker commission, closing fees and buyer concessions",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "seller net sheet",
+      "net proceeds",
+      "mortgage payoff",
+      "broker commission",
+      "closing costs",
+      "buyer concessions",
+      "seller equity"
+    ],
+    "summaryDirectAnswer": "Enter the sale price, the mortgage payoff, the broker commission percentage, closing fees and buyer concessions, and the calculator returns your estimated net proceeds at closing. A 460,000 sale with a 235,000 payoff, 5.5% commission, 3,500 of fees and 4,000 of concessions nets 192,200, 41.8% of the price.",
+    "seo": {
+      "title": "Seller Net Sheet Calculator | Net Proceeds",
+      "description": "Estimate your net proceeds from a home sale after mortgage payoff, commission, closing fees and buyer concessions. Free.",
+      "keywords": [
+        "seller net sheet calculator",
+        "home sale proceeds calculator",
+        "net proceeds from selling a house",
+        "selling costs calculator",
+        "seller closing costs"
+      ],
+      "targetQueries": [
+        "how much will I net from selling my house",
+        "seller net proceeds",
+        "costs of selling a home"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Home sellers estimating the check they will receive",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Commission, total deductions, net proceeds, net as % of price"
+        },
+        {
+          "label": "Input",
+          "value": "Sale price, mortgage payoff, commission %, seller closing fees, concessions"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts the main costs of selling from the sale price.",
+      "whoShouldUseIt": "Home sellers and real estate agents.",
+      "whenToUseIt": "Deciding whether to sell or setting an asking price.",
+      "whyItIsUseful": "Equity on paper is not the amount you receive."
+    },
+    "keyFeatures": [
+      {
+        "title": "All deductions",
+        "description": "Mortgage, commission, fees and concessions.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net proceeds",
+        "description": "Estimated check at closing.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net as a percentage",
+        "description": "Share of the sale price you keep.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the sale price",
+          "instruction": "Type the agreed contract price.",
+          "tip": "Use the expected price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the mortgage payoff",
+          "instruction": "Type the payoff balance at closing.",
+          "tip": "Request a payoff letter."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the commission",
+          "instruction": "Type the total broker commission percentage.",
+          "tip": "Both sides are usually included."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter fees and concessions",
+          "instruction": "Type seller closing fees and any repair credits.",
+          "tip": "Read the net proceeds."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates what you take home when selling.",
+    "calculationMethodology": "Commission = price × commission %. Total deductions = mortgage payoff + commission + seller closing fees + buyer concessions. Net proceeds = sale price − deductions. Net percentage = net ÷ price × 100.",
+    "formula": {
+      "equationText": "Net = Price − Mortgage − Commission − Fees − Concessions",
+      "latexExpression": "N = P - M - cP - F - C",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Price",
+          "description": "Sale price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "M",
+          "name": "Mortgage",
+          "description": "Payoff",
+          "unit": "currency"
+        },
+        {
+          "symbol": "c",
+          "name": "Commission",
+          "description": "Percent",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 460,000 sale",
+      "scenarioDescription": "A home sells for 460,000. The mortgage payoff is 235,000, the commission 5.5%, seller closing fees 3,500 and buyer repair credits 4,000.",
+      "inputs": [
+        {
+          "name": "salePrice",
+          "label": "Sale price",
+          "sampleValue": "460,000",
+          "unit": ""
+        },
+        {
+          "name": "existingMortgageBalance",
+          "label": "Mortgage payoff",
+          "sampleValue": "235,000",
+          "unit": ""
+        },
+        {
+          "name": "brokerCommissionPercent",
+          "label": "Commission",
+          "sampleValue": "5.5",
+          "unit": "%"
+        },
+        {
+          "name": "sellerClosingFees",
+          "label": "Seller closing fees",
+          "sampleValue": "3,500",
+          "unit": ""
+        },
+        {
+          "name": "buyerConcessionsRepairs",
+          "label": "Concessions",
+          "sampleValue": "4,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Commission",
+          "calculation": "460,000 × 5.5%",
+          "result": "25,300"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total deductions",
+          "calculation": "235,000 + 25,300 + 3,500 + 4,000",
+          "result": "267,800"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net proceeds",
+          "calculation": "460,000 − 267,800",
+          "result": "192,200"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Net as % of price",
+          "calculation": "192,200 ÷ 460,000",
+          "result": "41.8%"
+        }
+      ],
+      "finalResult": {
+        "label": "Net proceeds",
+        "value": "192,200 (41.8% of the price)"
+      },
+      "interpretation": "The seller keeps about 42% of the sale price. Each 1% of commission is worth 4,600."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Selling costs often total 6% to 10% of the sale price including commission.",
+      "goodVsBadBenchmarks": "Request a payoff letter for the exact mortgage figure.",
+      "actionableGuidance": "Add moving costs and taxes on gains to your plan."
+    },
+    "assumptionsAndLimitations": [
+      "Does not include capital gains tax.",
+      "Property tax prorations are not included.",
+      "Fees vary by area.",
+      "An estimate, not a settlement statement."
+    ],
+    "faqs": [
+      {
+        "question": "How much do I net when I sell my house?",
+        "directAnswer": "Sale price minus payoff, commission, closing fees and concessions."
+      },
+      {
+        "question": "What are seller closing costs?",
+        "directAnswer": "Escrow, transfer taxes and recording fees paid by the seller."
+      },
+      {
+        "question": "Is the commission negotiable?",
+        "directAnswer": "Yes, commission rates are negotiable between seller and brokerage."
+      },
+      {
+        "question": "Do I owe tax on the sale?",
+        "directAnswer": "Possibly, depending on gain and exclusions."
+      },
+      {
+        "question": "What is a concession?",
+        "directAnswer": "A credit or repair given to the buyer."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "real-estate-commission-split-calculator",
+      "title-insurance-closing-cost-calculator",
+      "house-flipping-profit-calculator",
+      "real-estate-appreciation-calculator",
+      "home-equity-line-of-credit-heloc"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

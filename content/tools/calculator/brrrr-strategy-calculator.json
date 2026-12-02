@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "brrrr-strategy-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_brrrr-strategy-calculator",
+    "recordKey": "content/tools/calculator/brrrr-strategy-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.561Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BrrrrStrategyCalculator.tsx",
+        "fingerprintSha256": "6912a661e06a435ef6ca8f51ab0e74c6189cbf60d94321707b74cd2855bc816d",
+        "charCount": 5919,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "brrrr-strategy-calculator",
+    "name": "Buy, Rehab, Rent, Refinance, Repeat Profit Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_brrrr-strategy-calculator",
+    "recordKey": "content/tools/calculator/brrrr-strategy-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "BRRRR (buy, rehab, rent, refinance, repeat): cash left in the deal after the refinance and cash-on-cash return",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "BRRRR",
+      "refinance",
+      "after repair value",
+      "cash left in deal",
+      "cash-on-cash",
+      "rehab",
+      "infinite return"
+    ],
+    "summaryDirectAnswer": "Enter the purchase price, rehab cost, after-repair value, refinance loan-to-value, rent, mortgage payment and operating expenses, and the calculator returns the cash recovered at refinance, the cash left in the deal and the cash flow. A 140,000 purchase with 45,000 of rehab and a 260,000 ARV refinanced at 75% returns 195,000 against 185,000 invested, so no cash is left in the deal and cash flow is 400 a month.",
+    "seo": {
+      "title": "BRRRR Calculator | Cash Left in Deal & Refinance",
+      "description": "Calculate BRRRR cash recovered at refinance, cash left in the deal, monthly cash flow and cash-on-cash return. Free and private.",
+      "keywords": [
+        "BRRRR calculator",
+        "BRRRR strategy calculator",
+        "cash out refinance calculator",
+        "cash left in deal",
+        "BRRRR real estate"
+      ],
+      "targetQueries": [
+        "how to calculate BRRRR",
+        "how much cash is left in a BRRRR deal",
+        "BRRRR refinance 75% LTV"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Investors modelling a buy, rehab, rent, refinance, repeat deal",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "All-in cost, new loan, cash left in deal, monthly and annual cash flow, cash-on-cash return"
+        },
+        {
+          "label": "Input",
+          "value": "Purchase price, rehab, ARV, refinance LTV, rent, mortgage payment, operating expenses"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares the cash-out refinance loan with total cost and calculates cash flow after the new mortgage.",
+      "whoShouldUseIt": "Real estate investors and agents.",
+      "whenToUseIt": "Evaluating a distressed purchase you plan to refinance.",
+      "whyItIsUseful": "The goal is to recover most or all of your cash so you can repeat the deal."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cash recovered",
+        "description": "The refinance loan compared with all-in cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cash left in the deal",
+        "description": "Zero means an infinite cash-on-cash return.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cash flow",
+        "description": "Monthly and annual after the new mortgage.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the purchase and rehab",
+          "instruction": "Type the buy price and renovation budget.",
+          "tip": "Include closing and holding costs in rehab if you can."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the ARV and refinance LTV",
+          "instruction": "Type the appraised value after repairs and the loan-to-value the lender allows.",
+          "tip": "Typical cash-out limits are 70% to 80%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter rent and expenses",
+          "instruction": "Type monthly rent, mortgage P&I and operating expenses.",
+          "tip": "Use realistic numbers."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the verdict",
+          "instruction": "Check cash left in the deal and cash flow.",
+          "tip": "A positive cash flow with little cash left is the goal."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether a BRRRR deal returns your capital.",
+    "calculationMethodology": "All-in cost = purchase price + rehab. New loan = ARV × refinance LTV. Cash left in deal = max(0, all-in cost − new loan). Monthly cash flow = rent − mortgage − operating expenses. Cash-on-cash = annual cash flow ÷ cash left in the deal (undefined when no cash is left).",
+    "formula": {
+      "equationText": "Cash left = max(0, Price + Rehab − ARV × LTV)",
+      "latexExpression": "C_{left} = \\max(0, P + R - L \\cdot ARV)",
+      "variables": [
+        {
+          "symbol": "ARV",
+          "name": "After repair value",
+          "description": "Appraised value after rehab",
+          "unit": "currency"
+        },
+        {
+          "symbol": "LTV",
+          "name": "Refinance LTV",
+          "description": "Loan-to-value",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 185,000 all-in deal",
+      "scenarioDescription": "An investor buys for 140,000, spends 45,000 on rehab, and the property appraises at 260,000. The refinance is at 75% LTV. Rent is 2,200, the mortgage 1,350 and expenses 450 a month.",
+      "inputs": [
+        {
+          "name": "purchasePrice",
+          "label": "Purchase price",
+          "sampleValue": "140,000",
+          "unit": ""
+        },
+        {
+          "name": "rehabCost",
+          "label": "Rehab cost",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "arvAfterRepair",
+          "label": "ARV",
+          "sampleValue": "260,000",
+          "unit": ""
+        },
+        {
+          "name": "refinanceLtvPercent",
+          "label": "Refinance LTV",
+          "sampleValue": "75",
+          "unit": "%"
+        },
+        {
+          "name": "monthlyRent",
+          "label": "Monthly rent",
+          "sampleValue": "2,200",
+          "unit": ""
+        },
+        {
+          "name": "monthlyMortgagePandI",
+          "label": "Mortgage P&I",
+          "sampleValue": "1,350",
+          "unit": ""
+        },
+        {
+          "name": "monthlyOperatingExpenses",
+          "label": "Operating expenses",
+          "sampleValue": "450",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "All-in cost",
+          "calculation": "140,000 + 45,000",
+          "result": "185,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "New loan",
+          "calculation": "260,000 × 75%",
+          "result": "195,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cash left in deal",
+          "calculation": "max(0, 185,000 − 195,000)",
+          "result": "0 (all cash recovered)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly cash flow",
+          "calculation": "2,200 − 1,350 − 450",
+          "result": "400 (4,800 a year)"
+        }
+      ],
+      "finalResult": {
+        "label": "Cash left in the deal",
+        "value": "0 with 400 a month of cash flow"
+      },
+      "interpretation": "The refinance returns all invested cash with 10,000 to spare, so the investor can repeat the strategy. The result depends on the appraisal reaching 260,000."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Most lenders cap cash-out refinances around 70% to 80% of value.",
+      "goodVsBadBenchmarks": "Many investors aim to leave under 20% of the cash in the deal.",
+      "actionableGuidance": "Stress-test with a lower appraisal and higher rehab cost."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores refinance closing costs and holding costs.",
+      "Depends on the appraisal.",
+      "Cash-on-cash is undefined when no cash remains.",
+      "No taxes modelled."
+    ],
+    "faqs": [
+      {
+        "question": "What does BRRRR stand for?",
+        "directAnswer": "Buy, rehab, rent, refinance, repeat."
+      },
+      {
+        "question": "What is the 70% rule for BRRRR?",
+        "directAnswer": "Many investors keep purchase plus rehab below 70% to 75% of ARV."
+      },
+      {
+        "question": "What if I leave cash in the deal?",
+        "directAnswer": "The calculator shows cash-on-cash on the remaining cash."
+      },
+      {
+        "question": "Why can the return be infinite?",
+        "directAnswer": "If no cash remains invested, any cash flow is a return on zero cash."
+      },
+      {
+        "question": "Do I pay closing costs on the refinance?",
+        "directAnswer": "Yes; add them to your costs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "house-flipping-profit-calculator",
+      "cash-on-cash-return-calculator",
+      "rental-property-roi-calculator",
+      "dscr-calculator",
+      "cap-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

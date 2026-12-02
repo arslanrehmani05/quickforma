@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "real-estate-equity-multiple-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_real-estate-equity-multiple-calculator",
+    "recordKey": "content/tools/calculator/real-estate-equity-multiple-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.623Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RealEstateEquityMultipleCalculator.tsx",
+        "fingerprintSha256": "f2658ddf5e178024aff3ce072e665f4330ce2c634d0792aa6518eaa955c06167",
+        "charCount": 4848,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "real-estate-equity-multiple-calculator",
+    "name": "Total Equity Multiple & LP Return Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_real-estate-equity-multiple-calculator",
+    "recordKey": "content/tools/calculator/real-estate-equity-multiple-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "Equity multiple: total cash returned divided by equity invested, with total and average annual return",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "equity multiple",
+      "syndication",
+      "distributions",
+      "total return",
+      "holding period",
+      "capital returned",
+      "real estate investing"
+    ],
+    "summaryDirectAnswer": "Enter the equity invested, the cumulative operating distributions, the capital returned at exit and the holding period, and the calculator returns the equity multiple, the net profit and the average annual return. 100,000 invested that returns 38,000 of distributions and 175,000 at sale after 5 years is a 2.13× multiple, a 113,000 profit and 22.6% a year on average.",
+    "seo": {
+      "title": "Equity Multiple Calculator | Real Estate",
+      "description": "Calculate the equity multiple, net profit and average annual return of a real estate investment or syndication. Free and private.",
+      "keywords": [
+        "equity multiple calculator",
+        "real estate equity multiple",
+        "syndication returns",
+        "total return real estate",
+        "EM formula"
+      ],
+      "targetQueries": [
+        "how to calculate equity multiple",
+        "what is a good equity multiple",
+        "equity multiple vs IRR"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Investors comparing syndications and holdings",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Equity multiple, total cash returned, net profit, total return %, average annual return"
+        },
+        {
+          "label": "Input",
+          "value": "Equity invested, operating distributions, capital returned at exit, holding years"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds all cash received and divides by the equity invested.",
+      "whoShouldUseIt": "Real estate investors and syndication limited partners.",
+      "whenToUseIt": "Reviewing a deal or comparing opportunities.",
+      "whyItIsUseful": "It shows how many times your money comes back, but ignores timing."
+    },
+    "keyFeatures": [
+      {
+        "title": "Equity multiple",
+        "description": "Total cash back per unit invested.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net profit",
+        "description": "Cash returned minus equity invested.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Average annual return",
+        "description": "Simple average over the holding period.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter equity invested",
+          "instruction": "Type the cash you put in.",
+          "tip": "Include fees paid to the sponsor."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter distributions",
+          "instruction": "Type cumulative operating distributions.",
+          "tip": "Add all cash received before exit."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the exit proceeds",
+          "instruction": "Type capital returned at sale or refinance.",
+          "tip": "Use the net amount to you."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the multiple",
+          "instruction": "A multiple of 2.0 doubles your money.",
+          "tip": "Compare with the IRR for timing."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures total cash returned relative to cash invested.",
+    "calculationMethodology": "Total cash returned = distributions + capital returned at exit. Equity multiple = total cash returned ÷ equity invested. Net profit = total returned − invested. Total return % = profit ÷ invested × 100. Average annual return = total return % ÷ years.",
+    "formula": {
+      "equationText": "EM = (Distributions + Exit proceeds) ÷ Equity invested",
+      "latexExpression": "EM = \\frac{D + X}{E}",
+      "variables": [
+        {
+          "symbol": "E",
+          "name": "Equity",
+          "description": "Invested",
+          "unit": "currency"
+        },
+        {
+          "symbol": "D",
+          "name": "Distributions",
+          "description": "Operating cash",
+          "unit": "currency"
+        },
+        {
+          "symbol": "X",
+          "name": "Exit proceeds",
+          "description": "Capital returned",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A five-year syndication",
+      "scenarioDescription": "An investor puts in 100,000, receives 38,000 of distributions and 175,000 at sale after five years.",
+      "inputs": [
+        {
+          "name": "initialEquityInvested",
+          "label": "Equity invested",
+          "sampleValue": "100,000",
+          "unit": ""
+        },
+        {
+          "name": "cumulativeOperatingDistributions",
+          "label": "Distributions",
+          "sampleValue": "38,000",
+          "unit": ""
+        },
+        {
+          "name": "capitalReturnedOnExit",
+          "label": "Exit proceeds",
+          "sampleValue": "175,000",
+          "unit": ""
+        },
+        {
+          "name": "holdingPeriodYears",
+          "label": "Holding period",
+          "sampleValue": "5",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total cash returned",
+          "calculation": "38,000 + 175,000",
+          "result": "213,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Equity multiple",
+          "calculation": "213,000 ÷ 100,000",
+          "result": "2.13×"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net profit",
+          "calculation": "213,000 − 100,000",
+          "result": "113,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Average annual return",
+          "calculation": "113% ÷ 5",
+          "result": "22.6%"
+        }
+      ],
+      "finalResult": {
+        "label": "Equity multiple",
+        "value": "2.13× (profit 113,000)"
+      },
+      "interpretation": "The investor more than doubled their money. The simple average annual return ignores compounding and the timing of distributions, so compare with the IRR."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Value-add deals often target 1.7× to 2.5× over five years.",
+      "goodVsBadBenchmarks": "A multiple of 1.0 is breaking even.",
+      "actionableGuidance": "Compare IRR and equity multiple together."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores the timing of cash flows.",
+      "Average annual return is simple, not compounded.",
+      "Taxes are not included.",
+      "Projected figures are uncertain."
+    ],
+    "faqs": [
+      {
+        "question": "What is an equity multiple?",
+        "directAnswer": "Total cash returned divided by equity invested."
+      },
+      {
+        "question": "What is a good equity multiple?",
+        "directAnswer": "Often 1.5× to 2.5× depending on hold time and risk."
+      },
+      {
+        "question": "How is it different from IRR?",
+        "directAnswer": "IRR accounts for timing; the equity multiple does not."
+      },
+      {
+        "question": "Does it include profit?",
+        "directAnswer": "Yes, total returned includes the return of capital."
+      },
+      {
+        "question": "Can it be below 1?",
+        "directAnswer": "Yes, a multiple below 1.0 means you got back less than you invested."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "real-estate-irr-calculator",
+      "cash-on-cash-return-calculator",
+      "npv-irr-calculator",
+      "rental-property-roi-calculator",
+      "real-estate-appreciation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

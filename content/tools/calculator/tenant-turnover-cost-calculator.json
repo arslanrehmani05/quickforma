@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "tenant-turnover-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_tenant-turnover-cost-calculator",
+    "recordKey": "content/tools/calculator/tenant-turnover-cost-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.572Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TenantTurnoverCostCalculator.tsx",
+        "fingerprintSha256": "9ee457fd414483271e8b616fb14a025c1285784f2fe670abf58493912b80182e",
+        "charCount": 5243,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "tenant-turnover-cost-calculator",
+    "name": "Vacancy Loss, Cleaning & Lease Up Cost Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_tenant-turnover-cost-calculator",
+    "recordKey": "content/tools/calculator/tenant-turnover-cost-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "The cost of tenant turnover: lost rent during vacancy plus cleaning, painting, leasing commission and marketing",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "tenant turnover",
+      "vacancy cost",
+      "make-ready",
+      "leasing commission",
+      "lost rent",
+      "tenant retention",
+      "turnover cost"
+    ],
+    "summaryDirectAnswer": "Enter the monthly rent, the weeks of vacancy and the cleaning, leasing commission and advertising costs, and the calculator returns the lost rent, the make-ready costs and the total turnover cost. At 2,400 rent and 5 empty weeks, turnover costs 5,619, about 2.3 months of rent.",
+    "seo": {
+      "title": "Tenant Turnover Cost Calculator | Vacancy",
+      "description": "Calculate what a tenant move-out costs in lost rent, cleaning, painting, leasing fees and marketing. Free, private and instant.",
+      "keywords": [
+        "tenant turnover cost calculator",
+        "cost of vacancy",
+        "make ready cost",
+        "tenant retention ROI",
+        "turnover cost rental"
+      ],
+      "targetQueries": [
+        "how much does tenant turnover cost",
+        "cost of an empty rental",
+        "is it worth keeping a tenant"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Landlords deciding how much to spend to keep a tenant",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Lost rent, make-ready expenses, total turnover loss, months of rent lost"
+        },
+        {
+          "label": "Input",
+          "value": "Monthly rent, vacancy weeks, cleaning and paint, leasing commission, advertising and screening"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts weeks of vacancy into lost rent and adds the costs to prepare and re-let the unit.",
+      "whoShouldUseIt": "Landlords, property managers and investors.",
+      "whenToUseIt": "Deciding on a rent increase, renewal incentive or retention effort.",
+      "whyItIsUseful": "A turnover often costs more than a month or two of rent."
+    },
+    "keyFeatures": [
+      {
+        "title": "Lost rent",
+        "description": "Rent not earned during vacancy.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Make-ready costs",
+        "description": "Cleaning, paint, commission and marketing.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Months of rent lost",
+        "description": "Total cost in months of rent.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter rent and vacancy weeks",
+          "instruction": "Type monthly rent and weeks the unit sits empty.",
+          "tip": "Use your average turnaround time."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter make-ready costs",
+          "instruction": "Type cleaning, painting and repair costs.",
+          "tip": "Include carpet and touch-ups."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter leasing and marketing costs",
+          "instruction": "Type the leasing commission and advertising and screening costs.",
+          "tip": "Include any agent fee."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the total",
+          "instruction": "Compare with the cost of a retention concession.",
+          "tip": "It is often cheaper to keep a good tenant."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies the financial impact of a tenant leaving.",
+    "calculationMethodology": "Lost rent = (monthly rent ÷ 4.333) × vacancy weeks. Make-ready expenses = cleaning and paint + leasing commission + advertising and screening. Total loss = lost rent + make-ready. Months of rent lost = total ÷ monthly rent.",
+    "formula": {
+      "equationText": "Turnover cost = Rent ÷ 4.333 × Weeks + Make-ready costs",
+      "latexExpression": "T = \\frac{R}{4.333}w + M",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Monthly rent",
+          "description": "Rent",
+          "unit": "currency"
+        },
+        {
+          "symbol": "w",
+          "name": "Vacancy",
+          "description": "Weeks empty",
+          "unit": "weeks"
+        },
+        {
+          "symbol": "M",
+          "name": "Make-ready",
+          "description": "One-time costs",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 2,400 rental",
+      "scenarioDescription": "A tenant moves out of a 2,400 a month unit. It sits empty for 5 weeks, needs 1,400 of cleaning and paint, a 1,200 leasing commission and 250 of advertising and screening.",
+      "inputs": [
+        {
+          "name": "monthlyRent",
+          "label": "Monthly rent",
+          "sampleValue": "2,400",
+          "unit": ""
+        },
+        {
+          "name": "vacancyDurationWeeks",
+          "label": "Vacancy",
+          "sampleValue": "5",
+          "unit": "weeks"
+        },
+        {
+          "name": "cleaningAndPaintCost",
+          "label": "Cleaning and paint",
+          "sampleValue": "1,400",
+          "unit": ""
+        },
+        {
+          "name": "leasingBrokerCommission",
+          "label": "Leasing commission",
+          "sampleValue": "1,200",
+          "unit": ""
+        },
+        {
+          "name": "advertisingAndScreeningCost",
+          "label": "Advertising and screening",
+          "sampleValue": "250",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Lost rent",
+          "calculation": "2,400 ÷ 4.333 × 5",
+          "result": "2,769.44"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Make-ready expenses",
+          "calculation": "1,400 + 1,200 + 250",
+          "result": "2,850"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total turnover loss",
+          "calculation": "2,769.44 + 2,850",
+          "result": "5,619.44"
+        },
+        {
+          "stepIndex": 4,
+          "label": "In months of rent",
+          "calculation": "5,619.44 ÷ 2,400",
+          "result": "2.34"
+        }
+      ],
+      "finalResult": {
+        "label": "Turnover cost",
+        "value": "5,619.44 (2.3 months of rent)"
+      },
+      "interpretation": "Offering a 100 a month discount to a tenant who would otherwise leave costs 1,200 a year, far less than a 5,619 turnover."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Industry estimates often put turnover at one to two months of rent or more.",
+      "goodVsBadBenchmarks": "Shorter vacancy is the biggest lever.",
+      "actionableGuidance": "Weigh retention concessions against turnover cost."
+    },
+    "assumptionsAndLimitations": [
+      "Uses 4.333 weeks per month.",
+      "Excludes unpaid utilities and legal costs.",
+      "Assumes a standard make-ready.",
+      "Does not include rent increases on re-letting."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a tenant turnover cost?",
+        "directAnswer": "Often one to two months of rent or more."
+      },
+      {
+        "question": "What is make-ready?",
+        "directAnswer": "Cleaning and repairs to prepare a unit for the next tenant."
+      },
+      {
+        "question": "How can I reduce turnover?",
+        "directAnswer": "Maintain the unit, respond to repairs and price rent fairly."
+      },
+      {
+        "question": "Is it worth discounting to keep a tenant?",
+        "directAnswer": "Often yes, if the discount is below turnover cost."
+      },
+      {
+        "question": "Does it include missed rent after move-out?",
+        "directAnswer": "Only vacancy rent as entered."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "vacancy-rate-loss-calculator",
+      "property-management-fee-calculator",
+      "employee-retention-rate-calculator",
+      "rental-property-roi-calculator",
+      "cap-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

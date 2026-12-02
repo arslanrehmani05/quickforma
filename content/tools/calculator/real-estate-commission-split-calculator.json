@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "real-estate-commission-split-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_real-estate-commission-split-calculator",
+    "recordKey": "content/tools/calculator/real-estate-commission-split-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.593Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RealEstateCommissionSplitCalculator.tsx",
+        "fingerprintSha256": "15a738ff12be7f1e4947ae65b689bab5430b81ad4b227d8af8ec5feb4c523253",
+        "charCount": 5398,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "real-estate-commission-split-calculator",
+    "name": "Agent vs Brokerage Commission Split Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_real-estate-commission-split-calculator",
+    "recordKey": "content/tools/calculator/real-estate-commission-split-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Real estate commission: total commission, listing or buyer side share, agent and brokerage split and agent take-home",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "real estate commission",
+      "commission split",
+      "brokerage split",
+      "listing side",
+      "agent take-home",
+      "desk fee",
+      "gross commission"
+    ],
+    "summaryDirectAnswer": "Enter the sale price, the total commission percentage, your side's share, the agent split and any transaction fee, and the calculator returns the gross commission, the agent's share and the brokerage's share. On a 480,000 sale at 5.5%, one side earns 13,200; a 75/25 split with a 350 fee leaves the agent 9,550 and the brokerage 3,650.",
+    "seo": {
+      "title": "Commission Split Calculator | Agent vs Brokerage",
+      "description": "Calculate real estate commission, the agent and brokerage split and agent net take-home after fees. Free, private and instant.",
+      "keywords": [
+        "real estate commission calculator",
+        "commission split calculator",
+        "agent brokerage split",
+        "75/25 split",
+        "agent take home"
+      ],
+      "targetQueries": [
+        "how much does a real estate agent make per sale",
+        "75/25 commission split example",
+        "how to calculate agent commission"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Agents and brokers estimating commission take-home",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Gross commission, side commission, agent pre-fee and net, brokerage retained"
+        },
+        {
+          "label": "Input",
+          "value": "Sale price, commission %, side share %, agent split %, desk or transaction fee"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the commission rate, splits it between sides and then between agent and brokerage, and subtracts fees.",
+      "whoShouldUseIt": "Real estate agents, brokers and recruiters.",
+      "whenToUseIt": "Comparing brokerages or forecasting income.",
+      "whyItIsUseful": "Gross commission is not what agents keep."
+    },
+    "keyFeatures": [
+      {
+        "title": "Side share",
+        "description": "Listing and buyer side split.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Agent and broker shares",
+        "description": "Split percentages applied.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Net take-home",
+        "description": "After the desk or transaction fee.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the sale price",
+          "instruction": "Type the agreed price.",
+          "tip": "Use the closing price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter total commission and side share",
+          "instruction": "Type the total percentage and your side's share.",
+          "tip": "A 50% side share is common."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the split and fee",
+          "instruction": "Type the agent split and the transaction or desk fee.",
+          "tip": "Check your brokerage agreement."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the take-home",
+          "instruction": "Compare agent and brokerage amounts.",
+          "tip": "Taxes and expenses still apply."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how a commission is divided.",
+    "calculationMethodology": "Gross commission = price × commission %. Side commission = gross × side share %. Agent pre-fee = side commission × agent split %. Agent net = pre-fee − fee (not below zero). Brokerage retained = side commission − agent pre-fee + fee.",
+    "formula": {
+      "equationText": "Agent net = Price × Rate × Side × Split − Fee",
+      "latexExpression": "N = P r s k - F",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Price",
+          "description": "Sale price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Commission rate",
+          "description": "Total",
+          "unit": "%"
+        },
+        {
+          "symbol": "k",
+          "name": "Split",
+          "description": "Agent share",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 480,000 sale",
+      "scenarioDescription": "A 480,000 home sells at a 5.5% total commission. The agent's side is 50%, the split is 75/25 and a 350 fee applies.",
+      "inputs": [
+        {
+          "name": "homeSalePrice",
+          "label": "Sale price",
+          "sampleValue": "480,000",
+          "unit": ""
+        },
+        {
+          "name": "totalCommissionPercent",
+          "label": "Total commission",
+          "sampleValue": "5.5",
+          "unit": "%"
+        },
+        {
+          "name": "sideSharePercent",
+          "label": "Side share",
+          "sampleValue": "50",
+          "unit": "%"
+        },
+        {
+          "name": "agentSplitPercent",
+          "label": "Agent split",
+          "sampleValue": "75",
+          "unit": "%"
+        },
+        {
+          "name": "deskAndFranchiseFee",
+          "label": "Desk or transaction fee",
+          "sampleValue": "350",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Gross commission",
+          "calculation": "480,000 × 5.5%",
+          "result": "26,400"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Side commission",
+          "calculation": "26,400 × 50%",
+          "result": "13,200"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Agent pre-fee",
+          "calculation": "13,200 × 75%",
+          "result": "9,900"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Agent net and brokerage",
+          "calculation": "9,900 − 350; 13,200 − 9,900 + 350",
+          "result": "9,550; 3,650"
+        }
+      ],
+      "finalResult": {
+        "label": "Agent net take-home",
+        "value": "9,550 (brokerage 3,650)"
+      },
+      "interpretation": "The agent keeps about 36% of the total 26,400 commission before taxes and expenses."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Splits commonly range from 50/50 to 90/10, sometimes with caps.",
+      "goodVsBadBenchmarks": "Compare splits together with fees and support.",
+      "actionableGuidance": "Check commission caps and fee schedules."
+    },
+    "assumptionsAndLimitations": [
+      "Commission structures vary and are negotiable.",
+      "No cap or tiered split modelled.",
+      "Referral fees are not included.",
+      "Taxes and business expenses excluded."
+    ],
+    "faqs": [
+      {
+        "question": "How is a real estate commission split?",
+        "directAnswer": "Between listing and buyer sides, and then between agent and brokerage."
+      },
+      {
+        "question": "What is a 75/25 split?",
+        "directAnswer": "The agent keeps 75% and the brokerage 25%."
+      },
+      {
+        "question": "Are commissions negotiable?",
+        "directAnswer": "Yes, rates and splits are negotiable."
+      },
+      {
+        "question": "What is a desk fee?",
+        "directAnswer": "A monthly or per-transaction fee paid to the brokerage."
+      },
+      {
+        "question": "Do agents pay their own expenses?",
+        "directAnswer": "Generally yes, as independent contractors."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "seller-net-sheet-calculator",
+      "title-insurance-closing-cost-calculator",
+      "commission-payout-calculator",
+      "house-flipping-profit-calculator",
+      "real-estate-appreciation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "home-equity-line-of-credit-heloc",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_home-equity-line-of-credit-heloc",
+    "recordKey": "content/tools/calculator/home-equity-line-of-credit-heloc.json",
+    "generatedAt": "2026-12-01T05:05:11.589Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HomeEquityLineOfCreditHeloc.tsx",
+        "fingerprintSha256": "9e92a2cd3bed29a100422d8c79aaa94aefb19368356f493de1d06f0daf3fa736",
+        "charCount": 5714,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "home-equity-line-of-credit-heloc",
+    "name": "HELOC Monthly Interest-Only & Repayment",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_home-equity-line-of-credit-heloc",
+    "recordKey": "content/tools/calculator/home-equity-line-of-credit-heloc.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:mortgage-financing",
+    "pillar": "real-estate",
+    "primaryTopic": "HELOC borrowing limit from combined loan-to-value, interest-only draw payment and 20-year repayment payment",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "HELOC",
+      "home equity line of credit",
+      "combined LTV",
+      "interest-only payment",
+      "repayment period",
+      "available equity",
+      "first mortgage"
+    ],
+    "summaryDirectAnswer": "Enter the home value, the first mortgage balance, a maximum combined loan-to-value, the amount you want to draw and the interest rate, and the calculator returns the available credit, the interest-only payment and the 20-year repayment payment. A 550,000 home with a 310,000 mortgage at 80% CLTV supports 130,000 of credit; drawing 65,000 at 8.5% costs 460.42 a month interest-only and 564.09 in repayment.",
+    "seo": {
+      "title": "HELOC Calculator | Available Credit & Payments",
+      "description": "Calculate how much a HELOC could provide from your home value and mortgage, with interest-only and 20-year repayment payments. Free.",
+      "keywords": [
+        "HELOC calculator",
+        "home equity line of credit calculator",
+        "combined LTV calculator",
+        "HELOC payment",
+        "how much equity can I borrow"
+      ],
+      "targetQueries": [
+        "how much HELOC can I get",
+        "HELOC interest only payment",
+        "HELOC payment after draw period"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Mortgages",
+      "bestFor": "Homeowners estimating HELOC limits and payments",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Maximum lending, available credit, interest-only payment, repayment payment"
+        },
+        {
+          "label": "Input",
+          "value": "Home value, first mortgage balance, max CLTV, draw amount, interest rate"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a combined LTV cap to find available equity, then computes interest-only and amortizing payments on the draw.",
+      "whoShouldUseIt": "Homeowners, buyers and advisers.",
+      "whenToUseIt": "Planning renovations or other large expenses.",
+      "whyItIsUseful": "Payments jump when the draw period ends and repayment begins."
+    },
+    "keyFeatures": [
+      {
+        "title": "Available credit",
+        "description": "Equity available under the CLTV cap.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Draw-period payment",
+        "description": "Interest-only monthly cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Repayment payment",
+        "description": "20-year principal and interest.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter home value and mortgage",
+          "instruction": "Type the appraised value and first mortgage balance.",
+          "tip": "Use current figures."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the maximum CLTV",
+          "instruction": "Type the lender's combined loan-to-value limit.",
+          "tip": "Commonly 80% to 85%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the draw and rate",
+          "instruction": "Type the amount you want and the HELOC rate.",
+          "tip": "HELOC rates are usually variable."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare the payments",
+          "instruction": "See interest-only against repayment.",
+          "tip": "Plan for the payment increase."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates HELOC capacity and payments.",
+    "calculationMethodology": "Maximum total lending = home value × max CLTV. Available credit = max lending − first mortgage balance. Draw used = the smaller of your draw and the available credit. Interest-only payment = draw × annual rate ÷ 12. Repayment payment uses the amortization formula over 240 months.",
+    "formula": {
+      "equationText": "Available = Value × CLTV − Mortgage",
+      "latexExpression": "A = V \\cdot CLTV - M",
+      "variables": [
+        {
+          "symbol": "V",
+          "name": "Home value",
+          "description": "Appraised value",
+          "unit": "currency"
+        },
+        {
+          "symbol": "M",
+          "name": "Mortgage",
+          "description": "First mortgage balance",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 550,000 home",
+      "scenarioDescription": "A home is worth 550,000 with a 310,000 first mortgage. The lender allows 80% CLTV and the owner wants to draw 65,000 at 8.5%.",
+      "inputs": [
+        {
+          "name": "propertyAppraisedValue",
+          "label": "Home value",
+          "sampleValue": "550,000",
+          "unit": ""
+        },
+        {
+          "name": "firstMortgageBalance",
+          "label": "First mortgage",
+          "sampleValue": "310,000",
+          "unit": ""
+        },
+        {
+          "name": "maxCltvPercent",
+          "label": "Maximum CLTV",
+          "sampleValue": "80",
+          "unit": "%"
+        },
+        {
+          "name": "drawnAmount",
+          "label": "Draw amount",
+          "sampleValue": "65,000",
+          "unit": ""
+        },
+        {
+          "name": "helocInterestRatePercent",
+          "label": "Interest rate",
+          "sampleValue": "8.5",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Maximum total lending",
+          "calculation": "550,000 × 80%",
+          "result": "440,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Available credit",
+          "calculation": "440,000 − 310,000",
+          "result": "130,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Interest-only payment",
+          "calculation": "65,000 × 8.5% ÷ 12",
+          "result": "460.42"
+        },
+        {
+          "stepIndex": 4,
+          "label": "20-year repayment payment",
+          "calculation": "amortization over 240 months",
+          "result": "564.09"
+        }
+      ],
+      "finalResult": {
+        "label": "HELOC",
+        "value": "130,000 available; 460.42 interest-only, 564.09 repayment"
+      },
+      "interpretation": "The payment rises by about 100 a month when repayment starts, and by more if the variable rate increases. Borrowing against a home puts it at risk if you cannot repay."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Lenders often allow combined loan-to-value up to 80% to 85%.",
+      "goodVsBadBenchmarks": "Keep some equity cushion in case values fall.",
+      "actionableGuidance": "Confirm rate caps, fees and the draw period length."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a fixed rate for the example.",
+      "Repayment period fixed at 20 years.",
+      "Fees and closing costs not included.",
+      "Lender criteria beyond CLTV are not modelled."
+    ],
+    "faqs": [
+      {
+        "question": "How much can I borrow with a HELOC?",
+        "directAnswer": "Home value times the CLTV limit, minus your first mortgage."
+      },
+      {
+        "question": "What is CLTV?",
+        "directAnswer": "Combined loan-to-value: all liens divided by home value."
+      },
+      {
+        "question": "What is a draw period?",
+        "directAnswer": "The initial period, often 10 years, when you can borrow and pay interest only."
+      },
+      {
+        "question": "Are HELOC rates fixed?",
+        "directAnswer": "Usually variable, tied to a benchmark rate."
+      },
+      {
+        "question": "What are the risks?",
+        "directAnswer": "Your home secures the loan and payments can rise."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision.",
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "car-loan-payment-calculator",
+      "amortization-schedule-extra-payments",
+      "real-estate-appreciation-calculator",
+      "net-worth-calculator",
+      "seller-net-sheet-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

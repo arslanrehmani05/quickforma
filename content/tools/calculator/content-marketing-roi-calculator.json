@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "content-marketing-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_content-marketing-roi-calculator",
+    "recordKey": "content/tools/calculator/content-marketing-roi-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.689Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ContentMarketingRoiCalculator.tsx",
+        "fingerprintSha256": "beca1f5c25940a2c1d97474ab5bbfb6f8a836f20be78ff1552487e0080f0fc17",
+        "charCount": 4436,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "content-marketing-roi-calculator",
+    "name": "Blog & SEO Content Creation ROI Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_content-marketing-roi-calculator",
+    "recordKey": "content/tools/calculator/content-marketing-roi-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Content marketing ROI: total investment, leads, closed customers, attributed revenue, profit and cost per customer",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "content marketing ROI",
+      "SEO ROI",
+      "content investment",
+      "leads",
+      "close rate",
+      "customer LTV",
+      "cost per customer"
+    ],
+    "summaryDirectAnswer": "Enter content creation and distribution costs, the leads generated, the close rate and the average customer lifetime value, and the calculator returns the customers won, the revenue, the profit and the ROI. 7,500 of content that produces 140 leads at an 8% close rate wins 11 customers worth 26,400, a profit of 18,900 and a 252% ROI.",
+    "seo": {
+      "title": "Content Marketing ROI Calculator | SEO ROI",
+      "description": "Calculate content marketing and SEO ROI from creation and distribution costs, leads, close rate and customer lifetime value. Free.",
+      "keywords": [
+        "content marketing ROI calculator",
+        "SEO ROI calculator",
+        "blog ROI",
+        "content marketing profit",
+        "cost per customer content"
+      ],
+      "targetQueries": [
+        "how to calculate content marketing ROI",
+        "is content marketing worth it",
+        "SEO return on investment"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Marketers justifying content and SEO spend",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total investment, customers acquired, attributed revenue, net profit, ROI, cost per customer"
+        },
+        {
+          "label": "Input",
+          "value": "Creation cost, distribution cost, leads, close rate %, average customer LTV"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts organic leads to customers by the close rate and values them at lifetime value.",
+      "whoShouldUseIt": "Content marketers, SEO managers and founders.",
+      "whenToUseIt": "Reporting on content results or planning a budget.",
+      "whyItIsUseful": "Content pays back over time; ROI shows whether it is worth continuing."
+    },
+    "keyFeatures": [
+      {
+        "title": "Full investment",
+        "description": "Creation plus distribution.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Customers and revenue",
+        "description": "From leads and close rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "ROI and cost per customer",
+        "description": "Return and acquisition cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter creation and distribution costs",
+          "instruction": "Type writing, design and promotion costs.",
+          "tip": "Include agency fees."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter leads",
+          "instruction": "Type leads attributed to the content.",
+          "tip": "Use analytics or CRM data."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the close rate and LTV",
+          "instruction": "Type the lead-to-customer rate and average lifetime value.",
+          "tip": "Use realistic LTV."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ROI",
+          "instruction": "Compare with other channels.",
+          "tip": "Content often compounds over time."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the financial return of a content program.",
+    "calculationMethodology": "Total investment = creation + distribution. Customers = floor(leads × close rate). Revenue = customers × average LTV. Net profit = revenue − investment. ROI = net profit ÷ investment × 100. Cost per customer = investment ÷ customers.",
+    "formula": {
+      "equationText": "ROI = (Customers × LTV − Cost) ÷ Cost × 100",
+      "latexExpression": "ROI = \\frac{nL - C}{C}\\times 100",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Customers",
+          "description": "Leads × close rate",
+          "unit": "count"
+        },
+        {
+          "symbol": "L",
+          "name": "LTV",
+          "description": "Lifetime value",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 7,500 content program",
+      "scenarioDescription": "A company spends 6,000 creating and 1,500 distributing content that generates 140 leads. The close rate is 8% and customer LTV is 2,400.",
+      "inputs": [
+        {
+          "name": "contentCreationCost",
+          "label": "Creation cost",
+          "sampleValue": "6,000",
+          "unit": ""
+        },
+        {
+          "name": "contentDistributionCost",
+          "label": "Distribution cost",
+          "sampleValue": "1,500",
+          "unit": ""
+        },
+        {
+          "name": "leadsGenerated",
+          "label": "Leads",
+          "sampleValue": "140",
+          "unit": ""
+        },
+        {
+          "name": "leadCloseRate",
+          "label": "Close rate",
+          "sampleValue": "8",
+          "unit": "%"
+        },
+        {
+          "name": "averageCustomerLtv",
+          "label": "Customer LTV",
+          "sampleValue": "2,400",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total investment",
+          "calculation": "6,000 + 1,500",
+          "result": "7,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Customers",
+          "calculation": "floor(140 × 8%) = floor(11.2)",
+          "result": "11"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Revenue and profit",
+          "calculation": "11 × 2,400; 26,400 − 7,500",
+          "result": "26,400; 18,900"
+        },
+        {
+          "stepIndex": 4,
+          "label": "ROI and cost per customer",
+          "calculation": "18,900 ÷ 7,500; 7,500 ÷ 11",
+          "result": "252%; 681.82"
+        }
+      ],
+      "finalResult": {
+        "label": "Content marketing ROI",
+        "value": "252% (profit 18,900; 681.82 per customer)"
+      },
+      "interpretation": "The program returns 3.5 times its cost over the customers' lifetime. Revenue assumes full LTV, so cash payback is slower."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Content ROI varies widely and often grows over time.",
+      "goodVsBadBenchmarks": "Compare cost per customer with paid channels.",
+      "actionableGuidance": "Update content that already ranks."
+    },
+    "assumptionsAndLimitations": [
+      "Customers are rounded down.",
+      "LTV is revenue, not margin.",
+      "Attribution to content is imperfect.",
+      "Ongoing traffic after the period is not counted."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate content marketing ROI?",
+        "directAnswer": "Compare attributed customer value with total content cost."
+      },
+      {
+        "question": "Why round customers down?",
+        "directAnswer": "Customers are whole people, so fractional results are rounded down."
+      },
+      {
+        "question": "Should I use revenue or margin?",
+        "directAnswer": "Margin gives a more conservative ROI."
+      },
+      {
+        "question": "How long does content take to pay off?",
+        "directAnswer": "Often months, since SEO builds over time."
+      },
+      {
+        "question": "How do I attribute leads?",
+        "directAnswer": "Use UTM tags and CRM source fields."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "email-marketing-roi-calculator",
+      "influencer-marketing-roi-calculator",
+      "cost-per-lead-cpl-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "event-sponsorship-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

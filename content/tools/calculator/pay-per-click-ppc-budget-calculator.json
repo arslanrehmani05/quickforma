@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pay-per-click-ppc-budget-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_pay-per-click-ppc-budget-calculator",
+    "recordKey": "content/tools/calculator/pay-per-click-ppc-budget-calculator.json",
+    "generatedAt": "2026-12-01T05:05:48.544Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PayPerClickPpcBudgetCalculator.tsx",
+        "fingerprintSha256": "fcc1ec241d794455ca1ff50295cc22bad6ed319cdc97103fc4705de22a28014c",
+        "charCount": 4102,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "pay-per-click-ppc-budget-calculator",
+    "name": "Target Clicks & Monthly PPC Budget Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_pay-per-click-ppc-budget-calculator",
+    "recordKey": "content/tools/calculator/pay-per-click-ppc-budget-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "PPC budget needed to hit a revenue target from average order value, conversion rate and cost per click",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "PPC budget",
+      "revenue target",
+      "conversion rate",
+      "cost per click",
+      "orders required",
+      "clicks required",
+      "target ROAS"
+    ],
+    "summaryDirectAnswer": "Enter a revenue target, the average order value, the landing page conversion rate and the average CPC, and the calculator returns the orders and clicks needed, the monthly budget, the daily spend and the implied ROAS. 50,000 of revenue at a 250 AOV and 2.5% conversion needs 200 orders from 8,000 clicks, a budget of 14,800 (487 a day) and a 3.38× ROAS.",
+    "seo": {
+      "title": "PPC Budget Calculator | Spend for a Revenue Goal",
+      "description": "Calculate the pay-per-click budget, clicks and daily spend needed to reach a revenue target from AOV, conversion and CPC. Free.",
+      "keywords": [
+        "PPC budget calculator",
+        "Google Ads budget calculator",
+        "how much to spend on PPC",
+        "ad budget for revenue goal",
+        "clicks needed calculator"
+      ],
+      "targetQueries": [
+        "how much PPC budget do I need",
+        "budget to reach a revenue target with ads",
+        "clicks needed for sales goal"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Advertising",
+      "bestFor": "Advertisers planning a budget backwards from a revenue goal",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Orders required, clicks required, monthly budget, daily spend, CPA, target ROAS"
+        },
+        {
+          "label": "Input",
+          "value": "Revenue target, AOV, conversion rate %, average CPC"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Works backward from revenue to orders to clicks to cost.",
+      "whoShouldUseIt": "Advertisers, ecommerce owners and agencies.",
+      "whenToUseIt": "When setting a monthly advertising budget.",
+      "whyItIsUseful": "A budget based on the target is more defensible than a guess."
+    },
+    "keyFeatures": [
+      {
+        "title": "Orders and clicks needed",
+        "description": "The funnel to your target.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Monthly and daily budget",
+        "description": "Spend implied by your CPC and clicks.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Implied ROAS",
+        "description": "Revenue per unit of ad spend.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the revenue target",
+          "instruction": "Type the monthly revenue you want from ads.",
+          "tip": "Be realistic."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter AOV and conversion rate",
+          "instruction": "Type average order value and landing page conversion.",
+          "tip": "Use your analytics."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the average CPC",
+          "instruction": "Type the expected cost per click.",
+          "tip": "Use your keyword research."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the budget",
+          "instruction": "Check daily spend and ROAS.",
+          "tip": "Compare ROAS with your margin."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sets an ad budget needed to reach a revenue target.",
+    "calculationMethodology": "Orders required = ⌈revenue target ÷ AOV⌉. Clicks required = ⌈orders ÷ conversion rate⌉. Monthly budget = clicks × CPC. Daily spend = monthly budget ÷ 30.4. Target ROAS = revenue target ÷ budget. CPA = budget ÷ orders.",
+    "formula": {
+      "equationText": "Budget = (Target ÷ AOV) ÷ CR × CPC",
+      "latexExpression": "B = \\frac{T}{AOV \\cdot CR}\\,CPC",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Revenue target",
+          "description": "Goal",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CR",
+          "name": "Conversion rate",
+          "description": "Clicks that convert",
+          "unit": "%"
+        },
+        {
+          "symbol": "CPC",
+          "name": "Cost per click",
+          "description": "Average",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 50,000 target",
+      "scenarioDescription": "An advertiser wants 50,000 of monthly revenue from ads at a 250 average order, a 2.5% conversion rate and a 1.85 CPC.",
+      "inputs": [
+        {
+          "name": "revenueTarget",
+          "label": "Revenue target",
+          "sampleValue": "50,000",
+          "unit": ""
+        },
+        {
+          "name": "averageOrderValue",
+          "label": "AOV",
+          "sampleValue": "250",
+          "unit": ""
+        },
+        {
+          "name": "conversionRatePercent",
+          "label": "Conversion rate",
+          "sampleValue": "2.5",
+          "unit": "%"
+        },
+        {
+          "name": "averageCpc",
+          "label": "Average CPC",
+          "sampleValue": "1.85",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Orders required",
+          "calculation": "50,000 ÷ 250",
+          "result": "200"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Clicks required",
+          "calculation": "200 ÷ 2.5%",
+          "result": "8,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Monthly budget",
+          "calculation": "8,000 × 1.85",
+          "result": "14,800"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Daily spend, ROAS and CPA",
+          "calculation": "14,800 ÷ 30.4; 50,000 ÷ 14,800; 14,800 ÷ 200",
+          "result": "487; 3.38×; 74"
+        }
+      ],
+      "finalResult": {
+        "label": "Monthly PPC budget",
+        "value": "14,800 (487 a day; ROAS 3.38×)"
+      },
+      "interpretation": "The plan returns about 3.4 in revenue per 1 of ad spend. With a 40% gross margin the campaign would only just break even, so check margin before committing."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Budgets rise sharply as conversion rate falls.",
+      "goodVsBadBenchmarks": "Compare ROAS with your breakeven ROAS.",
+      "actionableGuidance": "Run a smaller test to validate conversion and CPC first."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes constant CPC and conversion at scale.",
+      "Does not model impression limits.",
+      "Revenue is not profit.",
+      "Seasonality ignored."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate a PPC budget?",
+        "directAnswer": "Work back from revenue to orders to clicks and multiply by CPC."
+      },
+      {
+        "question": "What is a good conversion rate?",
+        "directAnswer": "Often 2% to 5% depending on the industry."
+      },
+      {
+        "question": "Does CPC stay constant?",
+        "directAnswer": "Not necessarily; competition changes it."
+      },
+      {
+        "question": "How is daily spend calculated?",
+        "directAnswer": "Monthly budget divided by 30.4."
+      },
+      {
+        "question": "What if ROAS is too low?",
+        "directAnswer": "Improve conversion, raise AOV or lower CPC."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "cost-per-click-cpc-calculator",
+      "roas-calculator",
+      "ecommerce-conversion-rate-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

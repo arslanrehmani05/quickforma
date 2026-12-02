@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "influencer-marketing-roi-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_influencer-marketing-roi-calculator",
+    "recordKey": "content/tools/calculator/influencer-marketing-roi-calculator.json",
+    "generatedAt": "2026-12-01T05:05:11.674Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/InfluencerMarketingRoiCalculator.tsx",
+        "fingerprintSha256": "aac13b8fedfadf9cb6dc86a3e66a686461f8e95a51cc2072f04f5bfd9100ebdf",
+        "charCount": 5012,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "influencer-marketing-roi-calculator",
+    "name": "Sponsored Post Engagement Rate & ROI Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_influencer-marketing-roi-calculator",
+    "recordKey": "content/tools/calculator/influencer-marketing-roi-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Influencer campaign performance: engagement rate, cost per engagement, direct ROAS and net profit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "influencer marketing",
+      "engagement rate",
+      "cost per engagement",
+      "ROAS",
+      "sponsorship fee",
+      "attributed sales",
+      "creator"
+    ],
+    "summaryDirectAnswer": "Enter the sponsorship fee, the creator's followers and engagements, the sales attributed to the post and the cost of free product, and the calculator returns the engagement rate, cost per engagement, ROAS and net profit. A 2,500 fee plus 150 of product on 85,000 followers with 3,400 engagements and 7,800 of sales gives 4.0% engagement, a 2.94× ROAS and 5,150 of profit.",
+    "seo": {
+      "title": "Influencer Marketing ROI Calculator | ROAS",
+      "description": "Calculate influencer campaign ROAS, engagement rate, cost per engagement and net profit from fees, followers and attributed sales. Free.",
+      "keywords": [
+        "influencer marketing ROI calculator",
+        "influencer ROAS",
+        "cost per engagement",
+        "influencer campaign profit",
+        "creator sponsorship ROI"
+      ],
+      "targetQueries": [
+        "how to calculate influencer ROI",
+        "what is a good influencer ROAS",
+        "cost per engagement formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Brands judging whether a creator partnership paid off",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total cost, engagement rate, cost per engagement, direct ROAS, net profit"
+        },
+        {
+          "label": "Input",
+          "value": "Sponsorship fee, followers, likes and comments, attributed sales, free product cost"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Totals the collaboration cost and compares it with engagement and attributed sales.",
+      "whoShouldUseIt": "Brand managers, ecommerce owners and agencies.",
+      "whenToUseIt": "After a sponsored post or when negotiating rates.",
+      "whyItIsUseful": "Follower counts do not show whether a collaboration pays."
+    },
+    "keyFeatures": [
+      {
+        "title": "Engagement rate",
+        "description": "Likes and comments over followers.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cost per engagement",
+        "description": "Cost divided by engagements.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "ROAS and profit",
+        "description": "Attributed sales against total cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the fee and product cost",
+          "instruction": "Type the sponsorship fee and the cost of gifted product.",
+          "tip": "Include shipping."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter followers and engagements",
+          "instruction": "Type the creator's followers and the likes and comments on the post.",
+          "tip": "Use the post-specific numbers."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter attributed sales",
+          "instruction": "Type sales from codes or links.",
+          "tip": "Use tracking links where possible."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Compare ROAS with your target.",
+          "tip": "ROAS above 1 means sales exceed cost."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the return of an influencer collaboration.",
+    "calculationMethodology": "Total cost = fee + product cost. Engagement rate = likes and comments ÷ followers × 100. Cost per engagement = total cost ÷ engagements. Direct ROAS = attributed sales ÷ total cost. Net profit = attributed sales − total cost (before product margins).",
+    "formula": {
+      "equationText": "ROAS = Attributed sales ÷ Total cost",
+      "latexExpression": "ROAS = \\frac{S}{C}",
+      "variables": [
+        {
+          "symbol": "S",
+          "name": "Sales",
+          "description": "Attributed revenue",
+          "unit": "currency"
+        },
+        {
+          "symbol": "C",
+          "name": "Cost",
+          "description": "Fee plus product",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 2,500 sponsorship",
+      "scenarioDescription": "A brand pays an 85,000-follower creator 2,500 plus 150 of free product. The post earns 3,400 likes and comments and 7,800 of attributed sales.",
+      "inputs": [
+        {
+          "name": "sponsorshipFee",
+          "label": "Sponsorship fee",
+          "sampleValue": "2,500",
+          "unit": ""
+        },
+        {
+          "name": "followerCount",
+          "label": "Followers",
+          "sampleValue": "85,000",
+          "unit": ""
+        },
+        {
+          "name": "totalLikesAndComments",
+          "label": "Likes and comments",
+          "sampleValue": "3,400",
+          "unit": ""
+        },
+        {
+          "name": "attributedSalesRevenue",
+          "label": "Attributed sales",
+          "sampleValue": "7,800",
+          "unit": ""
+        },
+        {
+          "name": "freeProductCost",
+          "label": "Free product cost",
+          "sampleValue": "150",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total cost",
+          "calculation": "2,500 + 150",
+          "result": "2,650"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Engagement rate",
+          "calculation": "3,400 ÷ 85,000",
+          "result": "4.0%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Cost per engagement",
+          "calculation": "2,650 ÷ 3,400",
+          "result": "0.78"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Direct ROAS and net",
+          "calculation": "7,800 ÷ 2,650; 7,800 − 2,650",
+          "result": "2.94×; 5,150"
+        }
+      ],
+      "finalResult": {
+        "label": "Direct ROAS",
+        "value": "2.94× (net 5,150; engagement 4.0%)"
+      },
+      "interpretation": "Sales are nearly three times the cost. If gross margin is 50% the campaign still roughly breaks even on profit, so check margin before scaling."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Engagement rates of 1.5% to 3% are often cited as healthy.",
+      "goodVsBadBenchmarks": "Target ROAS depends on gross margin.",
+      "actionableGuidance": "Use unique codes and links to attribute sales."
+    },
+    "assumptionsAndLimitations": [
+      "Attributed sales undercount halo effects.",
+      "Net profit ignores product margin.",
+      "Engagements are a weak proxy for sales.",
+      "A single post only."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate influencer ROI?",
+        "directAnswer": "Compare attributed sales with total cost."
+      },
+      {
+        "question": "What is a good engagement rate?",
+        "directAnswer": "About 1.5% to 3% is often considered healthy."
+      },
+      {
+        "question": "What is cost per engagement?",
+        "directAnswer": "Total cost divided by engagements."
+      },
+      {
+        "question": "How do I track sales?",
+        "directAnswer": "Use unique discount codes or tracking links."
+      },
+      {
+        "question": "Does ROAS equal profit?",
+        "directAnswer": "No, include product margins."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial, legal or tax advice. Results depend on the numbers you enter; fees and benchmarks change."
+    ],
+    "relatedEntityIds": [
+      "social-media-engagement-rate-calculator",
+      "roas-calculator",
+      "content-marketing-roi-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "email-marketing-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

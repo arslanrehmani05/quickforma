@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const WarehouseForkliftFleetCalculator: React.FC = () => {
   const [dailyPalletMoves, setDailyPalletMoves] = useState<number>(650);
@@ -109,7 +110,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
         />
         <ResultCard
           title="Equipment Cost / Move"
-          value={`$${costPerPalletMove.toFixed(2)} / pallet`}
+          value={`$${fmt(costPerPalletMove)} / pallet`}
           subtitle="Excludes driver wage"
           variant="light"
         />

@@ -50,7 +50,7 @@ export const CopyButton: React.FC<CopyButtonProps> = ({
       type="button"
       onClick={handleCopy}
       aria-label={isCopied ? copiedLabel : label}
-      className={`px-3 py-2 rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all duration-150 focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:outline-none ${variantClasses[variant]} ${className}`}
+      className={`px-3.5 py-2 min-h-11 sm:min-h-0 rounded-xl text-xs flex items-center justify-center gap-1.5 transition-all duration-150 focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:outline-none ${variantClasses[variant]} ${className}`}
     >
       {isCopied ? (
         <>

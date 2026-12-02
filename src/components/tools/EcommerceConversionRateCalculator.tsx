@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const EcommerceConversionRateCalculator: React.FC = () => {
   const [visitors, setVisitors] = useState<number>(35000);
@@ -59,7 +60,7 @@ export const EcommerceConversionRateCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Revenue per Visitor (RPV)</span>
-                    <span className="text-base font-bold text-white">${revenuePerVisitor.toFixed(2)}</span>
+                    <span className="text-base font-bold text-white">${fmt(revenuePerVisitor)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Gross Sales Revenue</span>

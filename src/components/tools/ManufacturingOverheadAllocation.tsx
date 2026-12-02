@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ManufacturingOverheadAllocation: React.FC = () => {
   const [totalOverheadPool, setTotalOverheadPool] = useState<number>(360000); // Annual plant rent, utilities, supervision
@@ -98,7 +99,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="POHR Overhead Rate"
-          value={`$${pohrRate.toFixed(2)}/hr`}
+          value={`$${fmt(pohrRate)}/hr`}
           subtitle="Absorption rate per hour"
           variant="indigo"
         />
@@ -125,7 +126,7 @@ export const ManufacturingOverheadAllocation: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Job Costing Summary</h4>
         <p className="text-slate-600">
-          Using a predetermined rate of <strong className="text-slate-800">${pohrRate.toFixed(2)} per hour</strong>, this job absorbs <strong className="text-slate-800">${jobAllocatedOverhead.toLocaleString()}</strong> in facility indirect expenses on top of <strong className="text-slate-800">${(jobDirectMaterialCost + jobDirectLaborCost).toLocaleString()}</strong> in direct prime costs, bringing full inventory cost to <strong className="text-slate-800">${jobTotalCost.toLocaleString()}</strong>.
+          Using a predetermined rate of <strong className="text-slate-800">${fmt(pohrRate)} per hour</strong>, this job absorbs <strong className="text-slate-800">${jobAllocatedOverhead.toLocaleString()}</strong> in facility indirect expenses on top of <strong className="text-slate-800">${(jobDirectMaterialCost + jobDirectLaborCost).toLocaleString()}</strong> in direct prime costs, bringing full inventory cost to <strong className="text-slate-800">${jobTotalCost.toLocaleString()}</strong>.
         </p>
       </div>
     </div>

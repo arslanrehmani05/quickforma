@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const InventoryHoldingCostCalculator: React.FC = () => {
   const [averageInventoryValue, setAverageInventoryValue] = useState<number>(500000);
@@ -64,7 +65,7 @@ export const InventoryHoldingCostCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Daily Cash Burn Drag:</span>
-                    <p className="text-rose-400 font-bold text-sm mt-0.5">${dailyHoldingCost.toFixed(2)}/day</p>
+                    <p className="text-rose-400 font-bold text-sm mt-0.5">${fmt(dailyHoldingCost)}/day</p>
                   </div>
                 </div>
               </div>

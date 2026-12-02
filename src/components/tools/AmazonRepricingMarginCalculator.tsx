@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const AmazonRepricingMarginCalculator: React.FC = () => {
   const [landedCost, setLandedCost] = useState<number>(14.50);
@@ -91,19 +92,19 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Repricer Min Floor Price"
-          value={`$${minimumFloorPrice.toFixed(2)}`}
-          subtitle={`Secures $${minTargetProfitDollars.toFixed(2)} net`}
+          value={`$${fmt(minimumFloorPrice)}`}
+          subtitle={`Secures $${fmt(minTargetProfitDollars)} net`}
           variant="indigo"
         />
         <ResultCard
           title="Breakeven Zero Profit Floor"
-          value={`$${zeroProfitFloor.toFixed(2)}`}
+          value={`$${fmt(zeroProfitFloor)}`}
           subtitle="Absolute bottom stop"
           variant="light"
         />
         <ResultCard
           title="Amazon Referral Deduction"
-          value={`$${referralFeeAtFloor.toFixed(2)}`}
+          value={`$${fmt(referralFeeAtFloor)}`}
           subtitle={`${referralFeePercent}% of selling price`}
           variant="light"
         />
@@ -118,7 +119,7 @@ export const AmazonRepricingMarginCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Repricer Configuration Rule</h4>
         <p className="text-slate-600">
-          Enter <strong className="text-slate-800">${minimumFloorPrice.toFixed(2)}</strong> as your automated tool minimum price. Even if competitors trigger a race to the bottom, this floor ensures Amazon takes <strong className="text-slate-800">${referralFeeAtFloor.toFixed(2)}</strong> while locking in your required <strong className="text-slate-800">${minTargetProfitDollars.toFixed(2)}</strong> net margin per unit sold.
+          Enter <strong className="text-slate-800">${fmt(minimumFloorPrice)}</strong> as your automated tool minimum price. Even if competitors trigger a race to the bottom, this floor ensures Amazon takes <strong className="text-slate-800">${fmt(referralFeeAtFloor)}</strong> while locking in your required <strong className="text-slate-800">${fmt(minTargetProfitDollars)}</strong> net margin per unit sold.
         </p>
       </div>
     </div>

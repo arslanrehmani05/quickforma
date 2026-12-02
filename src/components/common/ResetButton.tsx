@@ -39,7 +39,7 @@ export const ResetButton: React.FC<ResetButtonProps> = ({
       type="button"
       onClick={handleClick}
       aria-label={isConfirming ? confirmLabel : label}
-      className={`px-3 py-2 rounded-xl text-xs font-bold transition-all duration-150 flex items-center justify-center gap-1.5 focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:outline-none ${
+      className={`px-3.5 py-2 min-h-11 sm:min-h-0 rounded-xl text-xs font-bold transition-all duration-150 flex items-center justify-center gap-1.5 focus-visible:ring-2 focus-visible:ring-indigo-600 focus-visible:outline-none ${
         isConfirming
           ? 'bg-rose-50 text-rose-700 border border-rose-200 animate-in zoom-in-95 duration-150'
           : 'bg-slate-100 hover:bg-slate-200 text-slate-600 hover:text-slate-900 active:scale-95'

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const OrderCancellationRateCalculator: React.FC = () => {
   const [totalOrdersPlaced, setTotalOrdersPlaced] = useState<number>(4500);
@@ -93,7 +94,7 @@ export const OrderCancellationRateCalculator: React.FC = () => {
         />
         <ResultCard
           title="Processor Fees Lost"
-          value={`-$${nonRefundableFeesWasted.toFixed(2)}`}
+          value={`-$${fmt(nonRefundableFeesWasted)}`}
           subtitle="Unreturned card swipe fees"
           variant="light"
         />

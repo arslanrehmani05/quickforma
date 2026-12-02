@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ManufacturingLaborRateBurden: React.FC = () => {
   const [baseHourlyWage, setBaseHourlyWage] = useState<number>(22.00);
@@ -90,13 +91,13 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Fully Burdened Rate"
-          value={`$${fullyBurdenedHourlyRate.toFixed(2)}/hr`}
+          value={`$${fmt(fullyBurdenedHourlyRate)}/hr`}
           subtitle={`${burdenMultiplier.toFixed(2)}x wage multiplier`}
           variant="indigo"
         />
         <ResultCard
           title="Fringe Overhead Adder"
-          value={`+$${hourlyBurdenDollar.toFixed(2)}/hr`}
+          value={`+$${fmt(hourlyBurdenDollar)}/hr`}
           subtitle={`${totalBurdenPercent.toFixed(1)}% total burden`}
           variant="light"
         />
@@ -117,7 +118,7 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Job Costing Guideline</h4>
         <p className="text-slate-600">
-          When quoting production jobs, charging only the base wage ($${baseHourlyWage.toFixed(2)}) loses money. The real out-of-pocket employer cost is <strong className="text-slate-800">${fullyBurdenedHourlyRate.toFixed(2)} per hour</strong> once mandatory benefits and payroll taxes are absorbed.
+          When quoting production jobs, charging only the base wage ($${fmt(baseHourlyWage)}) loses money. The real out-of-pocket employer cost is <strong className="text-slate-800">${fmt(fullyBurdenedHourlyRate)} per hour</strong> once mandatory benefits and payroll taxes are absorbed.
         </p>
       </div>
     </div>

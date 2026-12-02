@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ContractorVsEmployeeCostCalculator: React.FC = () => {
   const [employeeSalary, setEmployeeSalary] = useState<number>(95000);
@@ -75,7 +76,7 @@ export const ContractorVsEmployeeCostCalculator: React.FC = () => {
                     <>1099 contractor saves <strong>${Math.round(costDifference).toLocaleString()}/year</strong> due to zero payroll tax/benefit burden.</>
                   )}
                   <div className="text-[11px] text-indigo-300 mt-1">
-                    Break-even contractor rate: <strong>${breakEvenContractorRate.toFixed(2)}/hour</strong>
+                    Break-even contractor rate: <strong>${fmt(breakEvenContractorRate)}/hour</strong>
                   </div>
                 </div>
               </div>

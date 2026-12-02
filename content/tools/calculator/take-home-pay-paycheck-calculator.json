@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TakeHomePayCalculator.tsx",
-        "fingerprintSha256": "89b80690a56c933a033d1956dca62566f642c8f1433ef604393d7fcb39c50775",
-        "charCount": 5777,
+        "fingerprintSha256": "98a573e224dc7edbf26deda3afea07844724f0b8335cdb27f40b9ef7c4b478b8",
+        "charCount": 6100,
         "role": "primary_component"
       },
       {
@@ -23,9 +23,15 @@
         "fingerprintSha256": "657e390935e54e7fbfd7c4979cef2216d15ad9f2ef398b205170296568685844",
         "charCount": 2616,
         "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/calculators/payrollTax.ts",
+        "fingerprintSha256": "fa97ee9fdd5dc4b3e7110d0e472fffdaa3d04fa2ff039a657875a16ae5e000f4",
+        "charCount": 13266,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-29T11:34:16.485Z",
+    "lastAdaptedAt": "2026-11-30T05:27:23.271Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:34:16.485Z",
@@ -54,6 +60,36 @@
           "interpretResults",
           "assumptionsAndLimitations",
           "commonMistakes"
+        ],
+        "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T05:27:23.271Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Calculator change (see docs/numeric-corrections): wording and worked example updated to match the tool.",
+        "modifiedFiles": [
+          "src/components/tools/TakeHomePayCalculator.tsx",
+          "src/utils/calculators/takeHomePay.ts",
+          "src/utils/calculators/payrollTax.ts"
+        ],
+        "adaptedSections": [
+          "assumptionsAndLimitations",
+          "keyFeatures"
+        ],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "commonMistakes",
+          "faqs"
         ],
         "sectionEvidences": []
       }
@@ -153,6 +189,11 @@
         "title": "Strict Financial Privacy",
         "description": "Executes 100% in local browser memory with zero tracking, server transmission, or identity profiling.",
         "benefit": "Safely calculate personal salary withholdings without exposing earnings data."
+      },
+      {
+        "title": "Tax year 2026 or 2027",
+        "description": "Choose the 2026 rules or the newly published 2027 rules (IRS Rev. Proc. 2026-35, Social Security wage base $192,300) to plan this year or next.",
+        "iconName": "Percent"
       }
     ],
     "howToUse": {
@@ -284,7 +325,8 @@
     "assumptionsAndLimitations": [
       "Models tax withholdings based on standard single filing status with standard IRS deduction thresholds.",
       "Does not model child tax credits, itemized deductions, or student loan interest deductions.",
-      "Treats state income tax as an estimated effective percentage rather than simulating multi-tier state bracket schedules."
+      "Treats state income tax as an estimated effective percentage rather than simulating multi-tier state bracket schedules.",
+      "Tax year: the tool uses the 2026 rules by default (until January 1, 2027) and lets you switch to 2027. The 2027 figures come from IRS Revenue Procedure 2026-35 (standard deduction $16,600 single, $33,200 married filing jointly, $24,925 head of household, and the 2027 rate tables) and the Social Security Administration's 2027 wage base of $192,300."
     ],
     "faqs": [
       {

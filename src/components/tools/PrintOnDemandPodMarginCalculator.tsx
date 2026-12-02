@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const PrintOnDemandPodMarginCalculator: React.FC = () => {
   const [sellingPrice, setSellingPrice] = useState<number>(29.99);
@@ -87,7 +88,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Profit / Sale"
-          value={`$${netProfit.toFixed(2)}`}
+          value={`$${fmt(netProfit)}`}
           subtitle="Cash take-home"
           variant="indigo"
         />
@@ -99,7 +100,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
         />
         <ResultCard
           title="Platform Deductions"
-          value={`-$${platformFees.toFixed(2)}`}
+          value={`-$${fmt(platformFees)}`}
           subtitle={`${platformFeePercent}% fees`}
           variant="light"
         />
@@ -114,7 +115,7 @@ export const PrintOnDemandPodMarginCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Merchandise Economics</h4>
         <p className="text-slate-600">
-          On an order total of <strong className="text-slate-800">${totalRevenue.toFixed(2)}</strong>, your production costs absorb <strong className="text-slate-800">${totalPodCosts.toFixed(2)}</strong> and platform fees deduct <strong className="text-slate-800">${platformFees.toFixed(2)}</strong>, leaving <strong className="text-slate-800">${netProfit.toFixed(2)}</strong> in clean profit without holding any physical inventory.
+          On an order total of <strong className="text-slate-800">${fmt(totalRevenue)}</strong>, your production costs absorb <strong className="text-slate-800">${fmt(totalPodCosts)}</strong> and platform fees deduct <strong className="text-slate-800">${fmt(platformFees)}</strong>, leaving <strong className="text-slate-800">${fmt(netProfit)}</strong> in clean profit without holding any physical inventory.
         </p>
       </div>
     </div>

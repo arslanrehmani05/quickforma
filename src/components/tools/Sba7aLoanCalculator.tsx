@@ -5,6 +5,7 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { sbaUpfrontFee } from '../../utils/calculators/sbaFees';
+import { fmt } from '../../utils/formatNumber';
 
 export const Sba7aLoanCalculator: React.FC = () => {
   const [loanAmount, setLoanAmount] = useState<number>(500000);
@@ -65,7 +66,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
               <div className="space-y-4">
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Monthly Payment (P&I)</div>
-                  <div className="text-4xl font-extrabold text-white">${monthlyPayment.toFixed(2)}/mo</div>
+                  <div className="text-4xl font-extrabold text-white">${fmt(monthlyPayment)}/mo</div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Combined Rate: {interestRate.toFixed(2)}% over {termYears} years
                   </div>

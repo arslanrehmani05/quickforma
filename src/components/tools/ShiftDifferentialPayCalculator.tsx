@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ShiftDifferentialPayCalculator: React.FC = () => {
   const [baseHourlyWage, setBaseHourlyWage] = useState<number>(22.50);
@@ -75,25 +76,25 @@ export const ShiftDifferentialPayCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Premium Shift Wage"
-            value={`$${differentialRate.toFixed(2)}/hr`}
-            subtitle={`Base + $${differentialHourlyPremium.toFixed(2)} premium`}
+            value={`$${fmt(differentialRate)}/hr`}
+            subtitle={`Base + $${fmt(differentialHourlyPremium)} premium`}
             variant="indigo"
           />
           <ResultCard
             title="Total Weekly Earnings"
-            value={`$${totalGrossPay.toFixed(2)}`}
+            value={`$${fmt(totalGrossPay)}`}
             subtitle={`Across ${totalHours} total hours`}
             variant="indigo"
           />
           <ResultCard
             title="Shift Premium Lift"
-            value={`+$${(nightWeekendHoursWorked * differentialHourlyPremium).toFixed(2)}`}
+            value={`+$${fmt((nightWeekendHoursWorked * differentialHourlyPremium))}`}
             subtitle="Extra cash from differential"
             variant="light"
           />
           <ResultCard
             title="Blended Effective Wage"
-            value={`$${effectiveBlendedWage.toFixed(2)}/hr`}
+            value={`$${fmt(effectiveBlendedWage)}/hr`}
             subtitle="Weighted average pay rate"
             variant="light"
           />

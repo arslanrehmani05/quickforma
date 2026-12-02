@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const BillOfMaterialsCostCalculator: React.FC = () => {
   const [rawMaterialsCost, setRawMaterialsCost] = useState<number>(34.50);
@@ -104,25 +105,25 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Rolled-Up Unit BOM Cost"
-          value={`$${totalRolledUpBOMCost.toFixed(2)}`}
+          value={`$${fmt(totalRolledUpBOMCost)}`}
           subtitle="Full absorption cost"
           variant="indigo"
         />
         <ResultCard
           title="Direct Materials"
-          value={`$${directMaterialCost.toFixed(2)}`}
+          value={`$${fmt(directMaterialCost)}`}
           subtitle={`${((directMaterialCost / (totalRolledUpBOMCost || 1)) * 100).toFixed(0)}% of cost`}
           variant="light"
         />
         <ResultCard
           title="Direct Labor Cost"
-          value={`$${directLaborCost.toFixed(2)}`}
+          value={`$${fmt(directLaborCost)}`}
           subtitle={`${(assemblyLaborHours * 60).toFixed(0)} mins assembly`}
           variant="light"
         />
         <ResultCard
           title="Suggested Wholesale Price"
-          value={`$${wholesalePrice.toFixed(2)}`}
+          value={`$${fmt(wholesalePrice)}`}
           subtitle={`${targetGrossMarginPercent}% gross margin`}
           variant="light"
         />
@@ -131,7 +132,7 @@ export const BillOfMaterialsCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Commercial Margin Architecture</h4>
         <p className="text-slate-600">
-          Total manufacturing cost rolls up to <strong className="text-slate-800">${totalRolledUpBOMCost.toFixed(2)}</strong>. To maintain your {targetGrossMarginPercent}% wholesale margin, distribute to dealers at <strong className="text-slate-800">${wholesalePrice.toFixed(2)}</strong> and recommend an MSRP of <strong className="text-slate-800">${suggestedRetailMSRP.toFixed(2)}</strong>.
+          Total manufacturing cost rolls up to <strong className="text-slate-800">${fmt(totalRolledUpBOMCost)}</strong>. To maintain your {targetGrossMarginPercent}% wholesale margin, distribute to dealers at <strong className="text-slate-800">${fmt(wholesalePrice)}</strong> and recommend an MSRP of <strong className="text-slate-800">${fmt(suggestedRetailMSRP)}</strong>.
         </p>
       </div>
     </div>

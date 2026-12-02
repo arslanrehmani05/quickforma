@@ -5,6 +5,7 @@ import { Box, TrendingUp } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
+import { fmt } from '../../utils/formatNumber';
 
 export const EoqCalculator: React.FC = () => {
   const [annualDemand, setAnnualDemand] = useState<number>(10000); // D
@@ -84,7 +85,7 @@ export const EoqCalculator: React.FC = () => {
 
           <div className="p-4 bg-zinc-50 border border-zinc-200 rounded-xl space-y-1">
             <span className="text-xs font-semibold text-zinc-500">Total Annual Cost</span>
-            <div className="text-xl font-bold text-zinc-900">${totalInventoryCost.toFixed(2)}</div>
+            <div className="text-xl font-bold text-zinc-900">${fmt(totalInventoryCost)}</div>
             <span className="text-[11px] text-zinc-500 font-mono">${annualOrderingCost.toFixed(0)} order + ${annualHoldingCost.toFixed(0)} hold</span>
           </div>
         </div>

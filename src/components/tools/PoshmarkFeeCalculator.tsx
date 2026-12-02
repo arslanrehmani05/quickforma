@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const PoshmarkFeeCalculator: React.FC = () => {
   const [salePrice, setSalePrice] = useState<number>(38.0);
@@ -63,19 +64,19 @@ export const PoshmarkFeeCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Net Take-Home Profit"
-            value={`$${netProfit.toFixed(2)}`}
+            value={`$${fmt(netProfit)}`}
             subtitle={`Net profit margin: ${profitMarginPct}%`}
           />
           <ResultCard
             variant="light"
             title="Poshmark Commission"
-            value={`$${poshmarkFee.toFixed(2)}`}
+            value={`$${fmt(poshmarkFee)}`}
             subtitle={salePrice < 15 ? "Flat $2.95 fee (<$15)" : "Standard 20% platform commission"}
           />
           <ResultCard
             variant="light"
             title="Poshmark Net Deposit"
-            value={`$${netPayout.toFixed(2)}`}
+            value={`$${fmt(netPayout)}`}
             subtitle="Credited directly to Poshmark balance"
           />
         </div>

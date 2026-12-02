@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const WalmartMarketplaceFeeCalculator: React.FC = () => {
   const [salePrice, setSalePrice] = useState<number>(45.00);
@@ -124,7 +125,7 @@ export const WalmartMarketplaceFeeCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Profit / Unit</span>
               <p className={`text-4xl font-extrabold mt-1 ${netProfit >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
-                ${netProfit.toFixed(2)}
+                ${fmt(netProfit)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">After all Walmart deductions</span>
             </div>
@@ -137,8 +138,8 @@ export const WalmartMarketplaceFeeCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Walmart Fees</span>
-              <p className="text-4xl font-extrabold text-amber-300 mt-1">${totalFees.toFixed(2)}</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Ref (${referralFee.toFixed(2)}) + WFS (${wfsFulfillmentFee.toFixed(2)})</span>
+              <p className="text-4xl font-extrabold text-amber-300 mt-1">${fmt(totalFees)}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Ref (${fmt(referralFee)}) + WFS (${fmt(wfsFulfillmentFee)})</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

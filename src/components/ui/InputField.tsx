@@ -77,6 +77,8 @@ export const InputField: React.FC<InputFieldProps> = ({
             onBlur?.(e);
           }}
           data-draft={controlled ? 'true' : undefined}
+          // Non-negative number fields open the decimal keypad on phones (a type=number field can otherwise show a full keyboard); fields that may be negative keep the default so the minus sign stays available.
+          inputMode={type === 'number' && props.min !== undefined && Number(props.min) >= 0 ? 'decimal' : undefined}
           aria-invalid={error || notice ? true : undefined}
           aria-describedby={notice && noticeId ? noticeId : undefined}
           className={`w-full bg-white border ${

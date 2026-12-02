@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const GrossMarginReturnOnInvestmentGmroi: React.FC = () => {
   const [annualGrossSales, setAnnualGrossSales] = useState<number>(650000);
@@ -65,7 +66,7 @@ export const GrossMarginReturnOnInvestmentGmroi: React.FC = () => {
           <ResultCard
             title="GMROI Multiple"
             value={`${gmroiRatio.toFixed(2)}x`}
-            subtitle={`$${gmroiRatio.toFixed(2)} margin per $1 inventory cost`}
+            subtitle={`$${fmt(gmroiRatio)} margin per $1 inventory cost`}
             variant="light"
           />
           <ResultCard

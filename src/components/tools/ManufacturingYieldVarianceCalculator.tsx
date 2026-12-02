@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const ManufacturingYieldVarianceCalculator: React.FC = () => {
   const [actualInputUnits, setActualInputUnits] = useState<number>(5000);
@@ -101,7 +102,7 @@ export const ManufacturingYieldVarianceCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Yield Accounting Insight</h4>
         <p className="text-slate-600">
-          The batch yielded <strong className="text-slate-800">{actualYieldPercent.toFixed(1)}% usable parts</strong> compared to the standard expectation of {standardYieldPercent}%. This {Math.abs(yieldVarianceUnits)} unit difference results in a <strong className="text-slate-800">{isFavorable ? "favorable profit bonus of" : "unfavorable material loss of"} ${Math.abs(yieldVarianceDollars).toFixed(2)}</strong> on standard cost sheets.
+          The batch yielded <strong className="text-slate-800">{actualYieldPercent.toFixed(1)}% usable parts</strong> compared to the standard expectation of {standardYieldPercent}%. This {Math.abs(yieldVarianceUnits)} unit difference results in a <strong className="text-slate-800">{isFavorable ? "favorable profit bonus of" : "unfavorable material loss of"} ${fmt(Math.abs(yieldVarianceDollars))}</strong> on standard cost sheets.
         </p>
       </div>
     </div>

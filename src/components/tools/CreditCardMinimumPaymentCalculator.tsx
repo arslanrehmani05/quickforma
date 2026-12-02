@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CreditCardMinimumPaymentCalculator: React.FC = () => {
   const [currentBalance, setCurrentBalance] = useState<number>(8500);
@@ -98,7 +99,7 @@ export const CreditCardMinimumPaymentCalculator: React.FC = () => {
           />
           <ResultCard
             title="Monthly Interest Cost"
-            value={`$${firstMonthInterest.toFixed(2)}/mo`}
+            value={`$${fmt(firstMonthInterest)}/mo`}
             subtitle="Current interest accruing each month"
             variant="light"
           />

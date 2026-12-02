@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const SquarePosProcessingFeeCalculator: React.FC = () => {
   const [transactionType, setTransactionType] = useState<string>("in_person");
@@ -83,13 +84,13 @@ export const SquarePosProcessingFeeCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Square Fee Per Sale"
-          value={`$${feePerTransaction.toFixed(2)}`}
+          value={`$${fmt(feePerTransaction)}`}
           subtitle={`${selected.pct}% + $${selected.fixed.toFixed(2)}`}
           variant="indigo"
         />
         <ResultCard
           title="Net Take-Home / Sale"
-          value={`$${netDeposit.toFixed(2)}`}
+          value={`$${fmt(netDeposit)}`}
           subtitle={`${effectiveRate.toFixed(2)}% effective fee`}
           variant="light"
         />

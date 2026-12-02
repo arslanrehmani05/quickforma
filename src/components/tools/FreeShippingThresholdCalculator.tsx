@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const FreeShippingThresholdCalculator: React.FC = () => {
   const [currentAov, setCurrentAov] = useState<number>(45.00);
@@ -74,20 +75,20 @@ export const FreeShippingThresholdCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Required Cart Lift</span>
-              <p className="text-4xl font-extrabold text-white mt-1">+${basketLift.toFixed(2)}</p>
+              <p className="text-4xl font-extrabold text-white mt-1">+${fmt(basketLift)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">AOV expansion</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Added Gross Profit</span>
-              <p className="text-4xl font-extrabold text-indigo-300 mt-1">${additionalGrossProfit.toFixed(2)}</p>
+              <p className="text-4xl font-extrabold text-indigo-300 mt-1">${fmt(additionalGrossProfit)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">From extra cart items</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Lift Profitability</span>
               <p className={`text-2xl font-bold mt-1 ${netThresholdMargin >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                ${netThresholdMargin.toFixed(2)}
+                ${fmt(netThresholdMargin)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Profit lift minus postage</span>
             </div>

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const StandardCostVarianceCalculator: React.FC = () => {
   const [standardPrice, setStandardPrice] = useState<number>(12.00);
@@ -101,7 +102,7 @@ export const StandardCostVarianceCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Variance Accounting Audit</h4>
         <p className="text-slate-600">
-          The total cost overrun of <strong className="text-slate-800">${totalVariance.toFixed(2)}</strong> is driven by two independent factors: paying <strong className="text-slate-800">${priceVariance.toFixed(2)}</strong> more due to price increases ($${actualPricePaid} vs $${standardPrice}) and wasting <strong className="text-slate-800">${quantityVariance.toFixed(2)}</strong> in excess material consumption ({actualQuantityUsed} vs {standardQuantity} units).
+          The total cost overrun of <strong className="text-slate-800">${fmt(totalVariance)}</strong> is driven by two independent factors: paying <strong className="text-slate-800">${fmt(priceVariance)}</strong> more due to price increases ($${actualPricePaid} vs $${standardPrice}) and wasting <strong className="text-slate-800">${fmt(quantityVariance)}</strong> in excess material consumption ({actualQuantityUsed} vs {standardQuantity} units).
         </p>
       </div>
     </div>

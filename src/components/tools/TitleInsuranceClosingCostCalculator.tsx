@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const TitleInsuranceClosingCostCalculator: React.FC = () => {
   const [purchasePrice, setPurchasePrice] = useState<number>(375000);
@@ -100,19 +101,19 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Owner's Policy Premium"
-          value={`$${ownersPolicyPremium.toFixed(2)}`}
+          value={`$${fmt(ownersPolicyPremium)}`}
           subtitle="One-time policy for buyer"
           variant="light"
         />
         <ResultCard
           title="Lender's Policy (Discounted)"
-          value={`$${lendersSimultaneousRate.toFixed(2)}`}
+          value={`$${fmt(lendersSimultaneousRate)}`}
           subtitle="Simultaneous issue savings"
           variant="light"
         />
         <ResultCard
           title="Search & Settlement"
-          value={`$${(settlementClosingFee + titleSearchAndExamFee).toFixed(2)}`}
+          value={`$${fmt((settlementClosingFee + titleSearchAndExamFee))}`}
           subtitle="Escrow attorney fees"
           variant="light"
         />

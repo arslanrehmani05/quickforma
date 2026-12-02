@@ -5,6 +5,7 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { ebayFinalValueFee } from "../../utils/calculators/ebayFees";
+import { fmt } from '../../utils/formatNumber';
 
 export const EbayFinalValueFeeCalculator: React.FC = () => {
   const [itemPrice, setItemPrice] = useState<number>(85);
@@ -81,21 +82,21 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Net Take-Home Profit</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${netProfit.toFixed(2)}
+                    ${fmt(netProfit)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Net Profit Margin: <strong className="text-white">{netMargin.toFixed(1)}%</strong> of buyer payment (${totalOrderPaid.toFixed(2)}).
+                    Net Profit Margin: <strong className="text-white">{netMargin.toFixed(1)}%</strong> of buyer payment (${fmt(totalOrderPaid)}).
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Total eBay Fees</span>
-                    <span className="text-base font-bold text-white">${totalEbayFees.toFixed(2)}</span>
+                    <span className="text-base font-bold text-white">${fmt(totalEbayFees)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Final Value Fee (FVF)</span>
-                    <span className="text-base font-bold text-white">${finalValueFee.toFixed(2)}</span>
+                    <span className="text-base font-bold text-white">${fmt(finalValueFee)}</span>
                   </div>
                 </div>
               </div>

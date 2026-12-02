@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CommercialRealEstateLeaseCalculator: React.FC = () => {
   const [rentableSqFt, setRentableSqFt] = useState<number>(3500);
@@ -106,20 +107,20 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
         />
         <ResultCard
           title="All-In Cost / Sq Ft"
-          value={`$${effectiveAnnualRatePerSqFt.toFixed(2)}/sq ft`}
+          value={`$${fmt(effectiveAnnualRatePerSqFt)}/sq ft`}
           subtitle={`Annual blended rate`}
           variant="light"
         />
         <ResultCard
           title="Monthly Base Rent"
           value={`$${(annualBaseRent / 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`$${baseRentPerSqFtAnnual.toFixed(2)} base rate`}
+          subtitle={`$${fmt(baseRentPerSqFtAnnual)} base rate`}
           variant="light"
         />
         <ResultCard
           title="Monthly NNN Pass-Through"
           value={leaseType === "nnn" ? `$${(annualPassThroughTotal / 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}` : "$0 (Gross Lease)"}
-          subtitle={`+$${nnnPassThroughPerSqFt.toFixed(2)}/sq ft pass-through`}
+          subtitle={`+$${fmt(nnnPassThroughPerSqFt)}/sq ft pass-through`}
           variant="light"
         />
       </div>

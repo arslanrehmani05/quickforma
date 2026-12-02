@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const OmnichannelChannelMarginCompare: React.FC = () => {
   const [retailPrice, setRetailPrice] = useState<number>(65.00);
@@ -99,11 +100,11 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
             <h4 className="font-bold text-slate-900">Shopify DTC</h4>
             <span className="text-xs font-semibold px-2 py-0.5 bg-indigo-50 text-indigo-700 rounded">Highest Margin</span>
           </div>
-          <div className="text-2xl font-bold text-indigo-600">${dtcProfit.toFixed(2)}</div>
+          <div className="text-2xl font-bold text-indigo-600">${fmt(dtcProfit)}</div>
           <p className="text-xs text-slate-500 font-medium">Profit per unit ({dtcMargin.toFixed(1)}% margin)</p>
           <div className="text-xs text-slate-600 space-y-1 pt-2 border-t border-slate-100">
-            <div>Gateway Fee: ${dtcGatewayFee.toFixed(2)}</div>
-            <div>Pick & Ship: ${dtcPickPackShipping.toFixed(2)}</div>
+            <div>Gateway Fee: ${fmt(dtcGatewayFee)}</div>
+            <div>Pick & Ship: ${fmt(dtcPickPackShipping)}</div>
           </div>
         </div>
 
@@ -112,11 +113,11 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
             <h4 className="font-bold text-slate-900">Amazon FBA</h4>
             <span className="text-xs font-semibold px-2 py-0.5 bg-amber-50 text-amber-700 rounded">High Volume</span>
           </div>
-          <div className="text-2xl font-bold text-slate-900">${amazonProfit.toFixed(2)}</div>
+          <div className="text-2xl font-bold text-slate-900">${fmt(amazonProfit)}</div>
           <p className="text-xs text-slate-500 font-medium">Profit per unit ({amazonMargin.toFixed(1)}% margin)</p>
           <div className="text-xs text-slate-600 space-y-1 pt-2 border-t border-slate-100">
-            <div>15% Referral: ${amazonReferralFee.toFixed(2)}</div>
-            <div>FBA Fee: ${fbaFee.toFixed(2)}</div>
+            <div>15% Referral: ${fmt(amazonReferralFee)}</div>
+            <div>FBA Fee: ${fmt(fbaFee)}</div>
           </div>
         </div>
 
@@ -125,10 +126,10 @@ export const OmnichannelChannelMarginCompare: React.FC = () => {
             <h4 className="font-bold text-slate-900">B2B Wholesale</h4>
             <span className="text-xs font-semibold px-2 py-0.5 bg-emerald-50 text-emerald-700 rounded">Bulk Cash</span>
           </div>
-          <div className="text-2xl font-bold text-slate-900">${wholesaleProfit.toFixed(2)}</div>
+          <div className="text-2xl font-bold text-slate-900">${fmt(wholesaleProfit)}</div>
           <p className="text-xs text-slate-500 font-medium">Profit per unit ({wholesaleMargin.toFixed(1)}% margin)</p>
           <div className="text-xs text-slate-600 space-y-1 pt-2 border-t border-slate-100">
-            <div>Wholesale Price: ${wholesalePrice.toFixed(2)}</div>
+            <div>Wholesale Price: ${fmt(wholesalePrice)}</div>
             <div>Bulk Packing: $1.00</div>
           </div>
         </div>

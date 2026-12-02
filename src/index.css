@@ -145,3 +145,31 @@ div:has(> button[data-testid*="task"]) {
 
 
 
+
+
+/* Phones: iOS Safari zooms the whole page when a focused field has a font size below 16px. Keep fields at 16px on small screens (tool fields are 12 to 14px on desktop). */
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* Phones, tool pages only (games keep their own sizing): comfortable touch targets and readable text.
+   44 px is the touch-target size recommended for phones; 10 px helper text is raised to 12 px. */
+@media (max-width: 767px) {
+  [data-tool-island] :is(button, select, summary, [role="button"]),
+  [data-tool-island] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="file"]) {
+    min-height: 44px;
+  }
+  [data-tool-island] button:has(> svg:only-child) {
+    min-width: 44px;
+    justify-content: center;
+  }
+  [data-tool-island] .text-\[10px\],
+  [data-tool-island] .text-\[11px\] {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+}

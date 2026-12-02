@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const PackagingTareWeightCalculator: React.FC = () => {
   const [grossWeightPerPalletKg, setGrossWeightPerPalletKg] = useState<number>(680);
@@ -103,7 +104,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
         />
         <ResultCard
           title="Freight Paid / Pallet Tare"
-          value={`$${tareFreightCostPerPallet.toFixed(2)}`}
+          value={`$${fmt(tareFreightCostPerPallet)}`}
           subtitle="Packaging weight penalty"
           variant="light"
         />

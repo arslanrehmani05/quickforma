@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const AmazonStorageFeeCalculator: React.FC = () => {
   const [lengthInches, setLengthInches] = useState<number>(10);
@@ -115,8 +116,8 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly FBA Storage"
-          value={`$${monthlyFee.toFixed(2)}`}
-          subtitle={`$${ratePerCuFt.toFixed(2)} / cu ft`}
+          value={`$${fmt(monthlyFee)}`}
+          subtitle={`$${fmt(ratePerCuFt)} / cu ft`}
           variant="indigo"
         />
         <ResultCard
@@ -142,7 +143,7 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Storage Optimization Strategy</h4>
         <p className="text-slate-600">
-          In Q4 peak season, standard-size storage costs jump by <strong className="text-slate-800">175%</strong> (from $0.87 to $2.40 per cu ft). For {unitsStored} units, storage increases from <strong className="text-slate-800">${(totalCubicFeet * 0.87).toFixed(2)}</strong> to <strong className="text-slate-800">${(totalCubicFeet * 2.40).toFixed(2)}</strong> monthly. Maintain a 30-day inventory buffer to avoid aged inventory surcharges.
+          In Q4 peak season, standard-size storage costs jump by <strong className="text-slate-800">175%</strong> (from $0.87 to $2.40 per cu ft). For {unitsStored} units, storage increases from <strong className="text-slate-800">${fmt((totalCubicFeet * 0.87))}</strong> to <strong className="text-slate-800">${fmt((totalCubicFeet * 2.40))}</strong> monthly. Maintain a 30-day inventory buffer to avoid aged inventory surcharges.
         </p>
       </div>
     </div>

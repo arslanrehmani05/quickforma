@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EbayFinalValueFeeCalculator.tsx",
-        "fingerprintSha256": "173c0ddea74ba66241d8da2baa7b2e3454dddb5d6dfd4d8753307bbf795eef5f",
-        "charCount": 6580,
+        "fingerprintSha256": "e528c29963c85c128b4c23ff1cd57ec3106fa34bdfd6157e2a140e4c130f7b87",
+        "charCount": 6604,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T03:40:41.502Z",
+    "lastAdaptedAt": "2026-11-30T05:34:48.300Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:33:20.821Z",
@@ -85,6 +85,61 @@
           "faqs"
         ],
         "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T05:27:07.109Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/EbayFinalValueFeeCalculator.tsx",
+          "src/utils/calculators/ebayFees.ts",
+          "src/utils/formatNumber.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-11-30T05:34:48.300Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/EbayFinalValueFeeCalculator.tsx",
+          "src/utils/calculators/ebayFees.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {

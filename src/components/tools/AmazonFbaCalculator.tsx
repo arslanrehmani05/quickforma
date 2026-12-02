@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const AmazonFbaCalculator: React.FC = () => {
   const [sellingPrice, setSellingPrice] = useState<number>(29.99);
@@ -99,7 +100,7 @@ export const AmazonFbaCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Net Profit per Unit</div>
                   <div className={`text-4xl font-extrabold ${netProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${netProfit.toFixed(2)}
+                    ${fmt(netProfit)}
                   </div>
                   <div className="text-xs text-slate-300 mt-1">
                     Net Profit Margin: <span className="font-bold text-white">{profitMargin.toFixed(1)}%</span> | ROI: <span className="font-bold text-white">{roi.toFixed(1)}%</span>
@@ -109,19 +110,19 @@ export const AmazonFbaCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Amazon Referral Fee</div>
-                    <div className="text-base font-bold text-white mt-0.5">${referralFee.toFixed(2)}</div>
+                    <div className="text-base font-bold text-white mt-0.5">${fmt(referralFee)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Total Amazon Take</div>
-                    <div className="text-base font-bold text-rose-300 mt-0.5">${totalAmazonFees.toFixed(2)}</div>
+                    <div className="text-base font-bold text-rose-300 mt-0.5">${fmt(totalAmazonFees)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Landed Product Cost</div>
-                    <div className="text-base font-bold text-white mt-0.5">${totalCogs.toFixed(2)}</div>
+                    <div className="text-base font-bold text-white mt-0.5">${fmt(totalCogs)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Break-Even Price</div>
-                    <div className="text-base font-bold text-indigo-300 mt-0.5">${breakEvenPrice.toFixed(2)}</div>
+                    <div className="text-base font-bold text-indigo-300 mt-0.5">${fmt(breakEvenPrice)}</div>
                   </div>
                 </div>
               </div>

@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const RetailMarkdownClearanceCalculator: React.FC = () => {
   const [originalPrice, setOriginalPrice] = useState<number>(89.00);
@@ -75,7 +76,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Clearance Ticket Price"
-          value={`$${clearancePrice.toFixed(2)}`}
+          value={`$${fmt(clearancePrice)}`}
           subtitle={`${markdownPercent}% off original`}
           variant="indigo"
         />
@@ -102,7 +103,7 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Liquidation Breakeven</h4>
         <p className="text-slate-600">
-          Your cost breakeven markdown limit is <strong className="text-slate-800">{((1 - (costOfGoods / originalPrice)) * 100).toFixed(1)}%</strong>. Liquidating at {markdownPercent}% preserves a gross profit of <strong className="text-slate-800">${grossProfitPerUnit.toFixed(2)}</strong> per unit while liberating <strong className="text-slate-800">${totalCashRecovered.toLocaleString()}</strong> in liquid working capital.
+          Your cost breakeven markdown limit is <strong className="text-slate-800">{((1 - (costOfGoods / originalPrice)) * 100).toFixed(1)}%</strong>. Liquidating at {markdownPercent}% preserves a gross profit of <strong className="text-slate-800">${fmt(grossProfitPerUnit)}</strong> per unit while liberating <strong className="text-slate-800">${totalCashRecovered.toLocaleString()}</strong> in liquid working capital.
         </p>
       </div>
     </div>

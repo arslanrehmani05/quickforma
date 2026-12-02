@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/Sba7aLoanCalculator.tsx",
-        "fingerprintSha256": "cff66f370db55d395c1b519966849fbcaeb7dfc9f92099919a8ced462886d513",
-        "charCount": 5940,
+        "fingerprintSha256": "963ba69ec3b793777cfa03a7099793d4c63eb77a1900dba0588bfce3bac0e2ed",
+        "charCount": 5982,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-29T11:34:53.801Z",
+    "lastAdaptedAt": "2026-11-30T05:34:48.374Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:34:53.801Z",
@@ -55,6 +55,61 @@
           "commonMistakes"
         ],
         "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-11-30T05:27:07.529Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/Sba7aLoanCalculator.tsx",
+          "src/utils/calculators/sbaFees.ts",
+          "src/utils/formatNumber.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-11-30T05:34:48.374Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/Sba7aLoanCalculator.tsx",
+          "src/utils/calculators/sbaFees.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {

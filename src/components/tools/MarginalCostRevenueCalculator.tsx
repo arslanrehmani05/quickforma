@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const MarginalCostRevenueCalculator: React.FC = () => {
   const [initialQuantity, setInitialQuantity] = useState<number>(1000);
@@ -97,20 +98,20 @@ export const MarginalCostRevenueCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Marginal Revenue (MR)</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${marginalRevenue.toFixed(2)}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${fmt(marginalRevenue)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Per incremental unit</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Marginal Cost (MC)</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${marginalCost.toFixed(2)}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">${fmt(marginalCost)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Per incremental unit</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Marginal Unit Profit</span>
               <p className={`text-3xl font-extrabold mt-2 ${marginalProfitPerUnit >= 0 ? "text-indigo-300" : "text-rose-400"}`}>
-                ${marginalProfitPerUnit.toFixed(2)}
+                ${fmt(marginalProfitPerUnit)}
               </p>
               <span className="text-[11px] text-indigo-200 mt-1 block">MR minus MC</span>
             </div>

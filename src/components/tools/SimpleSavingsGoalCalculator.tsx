@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const SimpleSavingsGoalCalculator: React.FC = () => {
   const [savingsTarget, setSavingsTarget] = useState<number>(30000);
@@ -80,8 +81,8 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Required Monthly Deposit"
-            value={`$${monthlyDepositRequired.toFixed(2)}/mo`}
-            subtitle={`$${(monthlyDepositRequired / 4.33).toFixed(2)}/week`}
+            value={`$${fmt(monthlyDepositRequired)}/mo`}
+            subtitle={`$${fmt((monthlyDepositRequired / 4.33))}/week`}
             variant="indigo"
           />
           <ResultCard

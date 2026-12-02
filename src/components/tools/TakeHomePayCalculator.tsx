@@ -5,17 +5,20 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { calculateTakeHome } from '../../utils/calculators/takeHomePay';
+import { CURRENT_TAX_YEAR, type TaxYear } from '../../utils/calculators/payrollTax';
+import { TaxYearSelect } from '../ui/TaxYearSelect';
 
 export const TakeHomePayCalculator: React.FC = () => {
   const [grossSalary, setGrossSalary] = useState<number>(85000);
   const [payFrequency, setPayFrequency] = useState<"biweekly" | "monthly" | "weekly" | "semimonthly">("biweekly");
   const [stateTaxRate, setStateTaxRate] = useState<number>(4.5);
   const [preTaxDeductions, setPreTaxDeductions] = useState<number>(4000);
+  const [taxYear, setTaxYear] = useState<TaxYear>(CURRENT_TAX_YEAR);
 
   const {
     federalTax: fedTax, socialSecurityTax, medicareTax, stateTax, annualNetTakeHome,
     netPerPaycheck, grossPerPaycheck, effectiveTaxRate,
-  } = calculateTakeHome({ grossSalary, payFrequency, stateTaxRate, preTaxDeductions });
+  } = calculateTakeHome({ grossSalary, payFrequency, stateTaxRate, preTaxDeductions, taxYear });
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -31,8 +34,11 @@ export const TakeHomePayCalculator: React.FC = () => {
             setPayFrequency("biweekly");
             setStateTaxRate(4.5);
             setPreTaxDeductions(4000);
+            setTaxYear(CURRENT_TAX_YEAR);
           }} />
         </div>
+
+        <TaxYearSelect value={taxYear} onChange={setTaxYear} />
 
         <div className="flex gap-2 p-1.5 bg-slate-100 rounded-xl max-w-md">
           {(["biweekly", "monthly", "semimonthly", "weekly"] as const).map((freq) => (

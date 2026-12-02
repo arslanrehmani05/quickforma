@@ -9,7 +9,7 @@
   "defect": 0,
   "stale": 0,
   "input-broken": 0,
-  "cases": "95/95 pass"
+  "cases": "97/97 pass"
  },
  "rows": [
   {
@@ -273,8 +273,8 @@
    "id": "payroll-tax-estimator",
    "tier": "A1",
    "status": "verified-pending-signoff",
-   "casesPassed": 5,
-   "casesTotal": 5,
+   "casesPassed": 7,
+   "casesTotal": 7,
    "failedCases": [],
    "findings": "Resolved on main (docs/numeric-corrections/payroll-tax-estimator.md; all reference cases pass on the current build). Earlier finding, kept for history: Correct for tax year 2024 (4/4 reference cases) and says so. Out of date for 2025/2026: standard deduction 14,600 vs 16,100, brackets, Social Security wage base 168,600 vs 184,500. Understates net pay by about 196/year at 60,000 and 725/year at 250,000.",
    "sources": [

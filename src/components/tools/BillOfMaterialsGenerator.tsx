@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { Button } from "../ui/Button";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 interface BomRow {
   id: string;
@@ -129,7 +130,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
         <div className="p-4 bg-slate-900 text-white rounded-2xl flex items-center justify-between">
           <div className="space-y-0.5">
             <span className="text-xs text-slate-400">Total Material Cost per Finished Unit:</span>
-            <p className="text-2xl font-extrabold text-white">${costPerAssembly.toFixed(2)}/unit</p>
+            <p className="text-2xl font-extrabold text-white">${fmt(costPerAssembly)}/unit</p>
             <span className="text-xs text-emerald-400 font-semibold block">
               Extended Batch Cost ({batchQuantity} units): ${totalBatchCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}
             </span>

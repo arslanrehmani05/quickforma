@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmt } from '../../utils/formatNumber';
 
 export const CostPerLeadCplCalculator: React.FC = () => {
   const [campaignSpend, setCampaignSpend] = useState<number>(6000);
@@ -77,13 +78,13 @@ export const CostPerLeadCplCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Cost Per Lead (CPL)"
-          value={`$${cpl.toFixed(2)}`}
+          value={`$${fmt(cpl)}`}
           subtitle="Spend / lead count"
           variant="indigo"
         />
         <ResultCard
           title="Customer CAC"
-          value={`$${customerAcquisitionCost.toFixed(2)}`}
+          value={`$${fmt(customerAcquisitionCost)}`}
           subtitle={`${Math.round(closedDeals)} deals closed`}
           variant="light"
         />
@@ -104,7 +105,7 @@ export const CostPerLeadCplCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Funnel Economics</h4>
         <p className="text-slate-600">
-          Paying <strong className="text-slate-800">${cpl.toFixed(2)} per lead</strong> converts into <strong className="text-slate-800">${customerAcquisitionCost.toFixed(2)} per paying customer</strong> at your {closeRatePercent}% close rate. Against an average deal size of ${averageDealValue.toLocaleString()}, every customer generates <strong className="text-slate-800">${(averageDealValue - customerAcquisitionCost).toLocaleString()} in net margin</strong> after marketing.
+          Paying <strong className="text-slate-800">${fmt(cpl)} per lead</strong> converts into <strong className="text-slate-800">${fmt(customerAcquisitionCost)} per paying customer</strong> at your {closeRatePercent}% close rate. Against an average deal size of ${averageDealValue.toLocaleString()}, every customer generates <strong className="text-slate-800">${(averageDealValue - customerAcquisitionCost).toLocaleString()} in net margin</strong> after marketing.
         </p>
       </div>
     </div>

@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "changeover-downtime-cost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_changeover-downtime-cost-calculator",
+    "recordKey": "content/tools/calculator/changeover-downtime-cost-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.241Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ChangeoverDowntimeCostCalculator.tsx",
+        "fingerprintSha256": "72530c9164839a9f09119a1bcea172585f3c3b8d738c093e3dafb5a1c10ca187",
+        "charCount": 5101,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "changeover-downtime-cost-calculator",
+    "name": "Setup Time Changeover Productivity Financial Loss",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_changeover-downtime-cost-calculator",
+    "recordKey": "content/tools/calculator/changeover-downtime-cost-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "The monthly and annual cost of changeover downtime: idle crew labor plus lost machine margin",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "changeover cost",
+      "downtime cost",
+      "idle labor",
+      "lost margin",
+      "setup crew",
+      "changeover frequency",
+      "SMED"
+    ],
+    "summaryDirectAnswer": "Enter the changeovers per month, the hours per changeover, the crew size and wage and the margin lost per hour of downtime, and the calculator returns the total downtime hours, the idle labor cost, the lost margin and the monthly and annual cost. 35 changeovers of 1.5 hours with a crew of 3 cost 13,860 a month, 166,320 a year.",
+    "seo": {
+      "title": "Changeover Downtime Cost Calculator",
+      "description": "Calculate monthly and annual changeover downtime cost from crew labor and lost machine margin per hour of downtime. Free and private.",
+      "keywords": [
+        "changeover cost calculator",
+        "downtime cost calculator",
+        "setup cost per month",
+        "lost margin downtime",
+        "changeover loss"
+      ],
+      "targetQueries": [
+        "how much do changeovers cost",
+        "cost of machine downtime per changeover",
+        "justify changeover reduction"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Plant managers pricing changeovers to justify improvements",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Downtime hours, idle labor cost, lost margin, monthly cost, annualized loss"
+        },
+        {
+          "label": "Input",
+          "value": "Changeovers per month, hours per changeover, crew size, crew wage, lost margin per hour"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the crew labor and the machine contribution lost during the stoppage.",
+      "whoShouldUseIt": "Plant managers, lean coaches and finance partners.",
+      "whenToUseIt": "Making the case for SMED or scheduling changes.",
+      "whyItIsUseful": "Changeover cost is hidden in downtime unless you count lost margin."
+    },
+    "keyFeatures": [
+      {
+        "title": "Idle labor cost",
+        "description": "Crew time during changeovers.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Lost machine margin",
+        "description": "Contribution lost while stopped.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annualized loss",
+        "description": "Twelve months of cost.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter changeover frequency and length",
+          "instruction": "Type changeovers per month and hours each.",
+          "tip": "Use averages."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter crew size and wage",
+          "instruction": "Type the crew and hourly wage.",
+          "tip": "Use loaded wages."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter lost margin per hour",
+          "instruction": "Type the gross margin lost per stopped hour.",
+          "tip": "Use contribution margin."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the cost",
+          "instruction": "Compare with project cost.",
+          "tip": "Convert to savings per hour recovered."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies what changeovers cost.",
+    "calculationMethodology": "Downtime hours = changeovers × hours per changeover. Idle labor cost = downtime hours × crew size × crew wage. Lost margin = downtime hours × lost margin per hour. Monthly cost = idle labor + lost margin. Annual = monthly × 12.",
+    "formula": {
+      "equationText": "Cost = Hours × (Crew × Wage + Margin per hour)",
+      "latexExpression": "C = h(nw + m)",
+      "variables": [
+        {
+          "symbol": "h",
+          "name": "Downtime hours",
+          "description": "Changeovers × length",
+          "unit": "hours"
+        },
+        {
+          "symbol": "n",
+          "name": "Crew",
+          "description": "Size",
+          "unit": "people"
+        },
+        {
+          "symbol": "m",
+          "name": "Margin lost",
+          "description": "Per hour",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "35 changeovers a month",
+      "scenarioDescription": "A press line does 35 changeovers a month of 1.5 hours each with a crew of 3 paid 28 an hour. Each stopped hour loses 180 of margin.",
+      "inputs": [
+        {
+          "name": "changeoversPerMonth",
+          "label": "Changeovers per month",
+          "sampleValue": "35",
+          "unit": ""
+        },
+        {
+          "name": "hoursPerChangeover",
+          "label": "Hours per changeover",
+          "sampleValue": "1.5",
+          "unit": "hours"
+        },
+        {
+          "name": "crewSize",
+          "label": "Crew size",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "crewWagePerHour",
+          "label": "Crew wage",
+          "sampleValue": "28.00",
+          "unit": "per hour"
+        },
+        {
+          "name": "lostMarginPerHourDowntime",
+          "label": "Lost margin per hour",
+          "sampleValue": "180.00",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Downtime hours",
+          "calculation": "35 × 1.5",
+          "result": "52.5 hours a month"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Idle labor cost",
+          "calculation": "52.5 × 3 × 28",
+          "result": "4,410"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Lost machine margin",
+          "calculation": "52.5 × 180",
+          "result": "9,450"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly and annual cost",
+          "calculation": "4,410 + 9,450; × 12",
+          "result": "13,860; 166,320"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual changeover cost",
+        "value": "166,320 (13,860 a month)"
+      },
+      "interpretation": "Lost machine margin is more than twice the labor cost. Halving changeover time would save about 83,000 a year."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Changeover costs depend on frequency and the value of machine time.",
+      "goodVsBadBenchmarks": "Count lost margin only if the machine is a bottleneck.",
+      "actionableGuidance": "Use SMED to cut changeover time, or reduce frequency with longer runs."
+    },
+    "assumptionsAndLimitations": [
+      "Lost margin applies only if capacity is constrained.",
+      "Assumes constant frequency.",
+      "Excludes scrap at startup.",
+      "Crew is assumed fully idle."
+    ],
+    "faqs": [
+      {
+        "question": "How much does a changeover cost?",
+        "directAnswer": "Crew labor plus margin lost while the machine is stopped."
+      },
+      {
+        "question": "When does lost margin count?",
+        "directAnswer": "When the machine is a bottleneck and output cannot be recovered."
+      },
+      {
+        "question": "How can I reduce the cost?",
+        "directAnswer": "Shorten changeovers with SMED or run longer batches."
+      },
+      {
+        "question": "Do startup losses count?",
+        "directAnswer": "Not here, add them separately."
+      },
+      {
+        "question": "How is annual loss calculated?",
+        "directAnswer": "Monthly cost times twelve."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "changeover-time-smed-calculator",
+      "batch-size-economic-production",
+      "overall-labor-effectiveness-ole",
+      "production-throughput-rate-calculator",
+      "cycle-time-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

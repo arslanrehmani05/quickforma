@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cross-docking-cost-savings-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cross-docking-cost-savings-calculator",
+    "recordKey": "content/tools/calculator/cross-docking-cost-savings-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.246Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CrossDockingCostSavingsCalculator.tsx",
+        "fingerprintSha256": "f9606e42cae9c42bffc8c9d0b511f7cbb67acc67e6dd753878c584f1bddbe2c6",
+        "charCount": 5276,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cross-docking-cost-savings-calculator",
+    "name": "Direct Transshipment vs Storage Cost",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cross-docking-cost-savings-calculator",
+    "recordKey": "content/tools/calculator/cross-docking-cost-savings-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Cross-docking versus storage: handling and storage cost avoided by transferring pallets directly from inbound to outbound",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cross-docking",
+      "putaway cost",
+      "storage cost",
+      "transshipment",
+      "warehouse savings",
+      "pallet",
+      "transit days"
+    ],
+    "summaryDirectAnswer": "Enter annual pallets, the traditional putaway and storage costs, the cross-dock fee and the transit days saved, and the calculator returns the annual cost of each approach, the savings and the percentage saved. 14,000 pallets at 30.50 of traditional handling versus a 7.00 cross-dock fee save 329,000 a year, 77%.",
+    "seo": {
+      "title": "Cross-Docking Savings Calculator | Pallets",
+      "description": "Calculate annual savings from cross-docking pallets instead of storing them: handling, storage and fee compared. Free and private.",
+      "keywords": [
+        "cross docking calculator",
+        "cross dock savings",
+        "cross docking vs warehousing cost",
+        "pallet handling cost",
+        "transshipment savings"
+      ],
+      "targetQueries": [
+        "how much does cross-docking save",
+        "cross docking cost per pallet",
+        "cross dock vs storage"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Supply chain",
+      "bestFor": "Logistics managers evaluating cross-dock flows",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Traditional cost per pallet, traditional and cross-dock annual cost, net savings, savings %"
+        },
+        {
+          "label": "Input",
+          "value": "Annual pallets, putaway cost, storage cost, cross-dock fee, transit days saved"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares putaway plus storage cost with a flat cross-dock fee for every pallet.",
+      "whoShouldUseIt": "Logistics managers, distribution planners and retailers.",
+      "whenToUseIt": "Designing flows or negotiating with a 3PL.",
+      "whyItIsUseful": "Cross-docking skips storage and putaway, and speeds up delivery."
+    },
+    "keyFeatures": [
+      {
+        "title": "Cost per pallet",
+        "description": "Traditional versus cross-dock.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annual savings",
+        "description": "Net saving across all pallets.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Savings percentage",
+        "description": "Share of the traditional cost saved.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter annual pallets",
+          "instruction": "Type pallets passing through each year.",
+          "tip": "Use eligible pallets only."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter traditional costs",
+          "instruction": "Type putaway and storage cost per pallet.",
+          "tip": "Include pick retrieval."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the cross-dock fee",
+          "instruction": "Type the fee per pallet for direct transfer.",
+          "tip": "From your 3PL quote."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the savings",
+          "instruction": "Check savings and speed gains.",
+          "tip": "Not all freight can be cross-docked."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies the value of avoiding storage.",
+    "calculationMethodology": "Traditional cost per pallet = putaway + storage. Traditional annual cost = pallets × that cost. Cross-dock annual cost = pallets × cross-dock fee. Net savings = traditional − cross-dock. Savings % = savings ÷ traditional × 100.",
+    "formula": {
+      "equationText": "Savings = Pallets × (Putaway + Storage − Cross-dock fee)",
+      "latexExpression": "S = n(p + s - f)",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Pallets",
+          "description": "Annual",
+          "unit": "count"
+        },
+        {
+          "symbol": "p, s",
+          "name": "Putaway and storage",
+          "description": "Per pallet",
+          "unit": "currency"
+        },
+        {
+          "symbol": "f",
+          "name": "Cross-dock fee",
+          "description": "Per pallet",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "14,000 pallets a year",
+      "scenarioDescription": "A distributor moves 14,000 pallets a year. Traditional handling costs 12.50 putaway and 18.00 storage per pallet; cross-docking costs 7.00 a pallet and saves 4 days.",
+      "inputs": [
+        {
+          "name": "annualPallets",
+          "label": "Annual pallets",
+          "sampleValue": "14,000",
+          "unit": ""
+        },
+        {
+          "name": "traditionalPutawayCost",
+          "label": "Putaway cost",
+          "sampleValue": "12.50",
+          "unit": ""
+        },
+        {
+          "name": "traditionalStorageCost",
+          "label": "Storage cost",
+          "sampleValue": "18.00",
+          "unit": ""
+        },
+        {
+          "name": "crossDockFeePerPallet",
+          "label": "Cross-dock fee",
+          "sampleValue": "7.00",
+          "unit": ""
+        },
+        {
+          "name": "transitDaysSaved",
+          "label": "Transit days saved",
+          "sampleValue": "4",
+          "unit": "days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Traditional cost per pallet",
+          "calculation": "12.50 + 18.00",
+          "result": "30.50"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual traditional and cross-dock cost",
+          "calculation": "14,000 × 30.50; 14,000 × 7.00",
+          "result": "427,000; 98,000"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net savings",
+          "calculation": "427,000 − 98,000",
+          "result": "329,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Savings percentage",
+          "calculation": "329,000 ÷ 427,000",
+          "result": "77.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual savings",
+        "value": "329,000 (77% lower cost; 4 days faster)"
+      },
+      "interpretation": "Cross-docking costs less than a quarter of traditional handling for eligible pallets. Not every product can skip storage, so apply the savings to the eligible share."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Cross-docking suits fast-moving, predictable flows.",
+      "goodVsBadBenchmarks": "Savings depend on the share of freight that can be cross-docked.",
+      "actionableGuidance": "Identify which lanes and SKUs are eligible."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all pallets are eligible.",
+      "Fees are inputs.",
+      "Does not model inventory carrying benefits.",
+      "Requires tight scheduling."
+    ],
+    "faqs": [
+      {
+        "question": "What is cross-docking?",
+        "directAnswer": "Moving goods directly from receiving to shipping without storing them."
+      },
+      {
+        "question": "When does it work best?",
+        "directAnswer": "For predictable, high-volume flows."
+      },
+      {
+        "question": "Does it save time?",
+        "directAnswer": "Yes, it skips storage and retrieval."
+      },
+      {
+        "question": "What are the risks?",
+        "directAnswer": "Tight timing and coordination are needed."
+      },
+      {
+        "question": "Is it cheaper than storage?",
+        "directAnswer": "Often, as in this example."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "warehouse-bin-utilization-calculator",
+      "warehouse-forklift-fleet-calculator",
+      "fulfillment-cost-per-order-calculator",
+      "order-picking-route-time-calculator",
+      "supplier-on-time-in-full-otif"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

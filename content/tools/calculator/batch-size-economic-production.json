@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "batch-size-economic-production",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_batch-size-economic-production",
+    "recordKey": "content/tools/calculator/batch-size-economic-production.json",
+    "generatedAt": "2026-12-01T17:08:37.238Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BatchSizeEconomicProduction.tsx",
+        "fingerprintSha256": "174f7d28d594d85895188238fcf82c2b6d05e2b016db3bec9788bef8af0087d2",
+        "charCount": 4985,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "batch-size-economic-production",
+    "name": "Economic Production Quantity (EPQ) Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_batch-size-economic-production",
+    "recordKey": "content/tools/calculator/batch-size-economic-production.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "Economic production quantity (EPQ): the batch size that minimizes setup plus holding cost when production is continuous",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "EPQ",
+      "economic production quantity",
+      "batch size",
+      "setup cost",
+      "holding cost",
+      "production rate",
+      "lot size"
+    ],
+    "summaryDirectAnswer": "Enter annual demand, the annual production capacity, the setup cost per run and the annual holding cost per unit, and the calculator returns the optimal batch size, runs per year and the minimum total cost. EPQ = √(2DS ÷ (H × (1 − D/P))). With 12,000 demand, 36,000 capacity, 450 per setup and 5.50 holding, the best batch is 1,716 units at about 6,293 a year.",
+    "seo": {
+      "title": "Economic Production Quantity (EPQ) Calculator",
+      "description": "Find the optimal production batch size and annual setup and holding cost with the EPQ formula. Free, private and instant.",
+      "keywords": [
+        "EPQ calculator",
+        "economic production quantity",
+        "optimal batch size",
+        "lot size calculator",
+        "production run size"
+      ],
+      "targetQueries": [
+        "how to calculate economic production quantity",
+        "EPQ vs EOQ",
+        "optimal production batch size"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Operations",
+      "bestFor": "Production planners choosing batch sizes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Optimal batch size, runs per year, setup cost, holding cost, total annual cost, maximum inventory"
+        },
+        {
+          "label": "Input",
+          "value": "Annual demand, production rate, setup cost, holding cost per unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Balances setup costs (small batches) against holding cost (large batches) when stock builds up during production.",
+      "whoShouldUseIt": "Production planners, industrial engineers and supply chain analysts.",
+      "whenToUseIt": "Setting lot sizes for items made in-house.",
+      "whyItIsUseful": "Too many setups waste time; too large a batch ties up inventory."
+    },
+    "keyFeatures": [
+      {
+        "title": "Optimal batch size",
+        "description": "The economic production quantity, in units per run.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Cost breakdown",
+        "description": "Annual setup and holding costs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Runs per year",
+        "description": "How often to produce.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter annual demand",
+          "instruction": "Type units demanded per year.",
+          "tip": "Use a forecast."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the production capacity",
+          "instruction": "Type annual units if the line ran continuously.",
+          "tip": "It must exceed demand."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter setup and holding costs",
+          "instruction": "Type cost per setup and annual holding cost per unit.",
+          "tip": "Include all setup costs."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the batch size",
+          "instruction": "See the EPQ, runs per year and total cost.",
+          "tip": "Round to practical lot sizes."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the cost-minimizing production lot size.",
+    "calculationMethodology": "Demand-to-capacity ratio = D ÷ P. EPQ = √(2 × D × S ÷ (H × (1 − D ÷ P))). Runs per year = D ÷ EPQ. Annual setup cost = runs × S. Maximum inventory = EPQ × (1 − D ÷ P). Annual holding cost = maximum inventory ÷ 2 × H. Total = setup + holding.",
+    "formula": {
+      "equationText": "EPQ = √(2DS ÷ (H(1 − D/P)))",
+      "latexExpression": "EPQ = \\sqrt{\\frac{2DS}{H(1 - D/P)}}",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Annual demand",
+          "description": "Units per year",
+          "unit": "units"
+        },
+        {
+          "symbol": "P",
+          "name": "Production rate",
+          "description": "Units per year",
+          "unit": "units"
+        },
+        {
+          "symbol": "S",
+          "name": "Setup cost",
+          "description": "Per run",
+          "unit": "currency"
+        },
+        {
+          "symbol": "H",
+          "name": "Holding cost",
+          "description": "Per unit per year",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "12,000 units a year",
+      "scenarioDescription": "A plant has annual demand of 12,000 units and can make 36,000 a year. A setup costs 450 and holding costs 5.50 per unit per year.",
+      "inputs": [
+        {
+          "name": "annualDemand",
+          "label": "Annual demand",
+          "sampleValue": "12,000",
+          "unit": "units"
+        },
+        {
+          "name": "productionRunRate",
+          "label": "Production rate",
+          "sampleValue": "36,000",
+          "unit": "units per year"
+        },
+        {
+          "name": "setupCostPerRun",
+          "label": "Setup cost per run",
+          "sampleValue": "450",
+          "unit": ""
+        },
+        {
+          "name": "annualHoldingCostPerUnit",
+          "label": "Holding cost per unit",
+          "sampleValue": "5.50",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Demand-to-capacity ratio",
+          "calculation": "12,000 ÷ 36,000",
+          "result": "0.333"
+        },
+        {
+          "stepIndex": 2,
+          "label": "EPQ",
+          "calculation": "√(2 × 12,000 × 450 ÷ (5.50 × 0.667))",
+          "result": "1716.2 → 1,716 units"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Runs and setup cost",
+          "calculation": "12,000 ÷ 1,716; × 450",
+          "result": "6.99 runs; 3,147"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Holding and total cost",
+          "calculation": "(1,716 × 0.667 ÷ 2) × 5.50",
+          "result": "3,146; total 6,293"
+        }
+      ],
+      "finalResult": {
+        "label": "Optimal batch size",
+        "value": "1,716 units (total cost about 6,293 a year)"
+      },
+      "interpretation": "The two costs are nearly equal at the optimum, which is a feature of the EPQ formula. About seven runs a year is the best compromise."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Total cost is flat near the optimum, so rounding the batch is usually fine.",
+      "goodVsBadBenchmarks": "Reducing setup cost reduces the optimal batch size.",
+      "actionableGuidance": "Cut setup cost to justify smaller, more flexible batches."
+    },
+    "assumptionsAndLimitations": [
+      "Constant demand and production rates assumed.",
+      "No shortages allowed.",
+      "Single product only.",
+      "Practical limits such as shelf life are ignored."
+    ],
+    "faqs": [
+      {
+        "question": "What is EPQ?",
+        "directAnswer": "The production batch size that minimizes total setup and holding cost."
+      },
+      {
+        "question": "How is EPQ different from EOQ?",
+        "directAnswer": "EPQ assumes gradual production; EOQ assumes instant delivery."
+      },
+      {
+        "question": "Why does capacity matter?",
+        "directAnswer": "Inventory builds more slowly when production is slower."
+      },
+      {
+        "question": "What if setup costs fall?",
+        "directAnswer": "The optimal batch size falls."
+      },
+      {
+        "question": "Can I round the batch size?",
+        "directAnswer": "Yes, cost is flat near the optimum."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "changeover-time-smed-calculator",
+      "kanban-card-quantity-calculator",
+      "spare-parts-inventory-safety-stock",
+      "material-requirements-planning-mrp",
+      "work-in-process-wip-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

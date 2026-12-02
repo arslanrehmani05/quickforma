@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "equipment-replacement-capital-expenditure",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_equipment-replacement-capital-expenditure",
+    "recordKey": "content/tools/calculator/equipment-replacement-capital-expenditure.json",
+    "generatedAt": "2026-12-01T17:08:37.259Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EquipmentReplacementCapitalExpenditure.tsx",
+        "fingerprintSha256": "39f34a22d6b05a86af160d1441c9ef8f413d63a65e22fb97af85820f2eec2f70",
+        "charCount": 5677,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "equipment-replacement-capital-expenditure",
+    "name": "Asset Equipment Replacement Timing NPV",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_equipment-replacement-capital-expenditure",
+    "recordKey": "content/tools/calculator/equipment-replacement-capital-expenditure.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "Equipment replacement analysis: net capex after trade-in, annual savings, simple payback and five-year net benefit",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "equipment replacement",
+      "capex",
+      "payback period",
+      "maintenance savings",
+      "trade-in value",
+      "return on capital",
+      "five-year savings"
+    ],
+    "summaryDirectAnswer": "Enter the new equipment cost, the trade-in value, the old and new annual maintenance costs and other annual savings, and the calculator returns the net capex, the annual savings, the payback and the five-year net benefit. A 185,000 machine with 25,000 trade-in and 53,500 of yearly savings pays back in 3.0 years with a 107,500 five-year net gain.",
+    "seo": {
+      "title": "Equipment Replacement Calculator | Capex Payback",
+      "description": "Compare replacing old equipment: net capex, annual maintenance and operating savings, payback and five-year net benefit. Free.",
+      "keywords": [
+        "equipment replacement calculator",
+        "replace vs repair machine",
+        "capex payback calculator",
+        "machine replacement ROI",
+        "asset replacement analysis"
+      ],
+      "targetQueries": [
+        "should I replace my old machine",
+        "equipment replacement payback",
+        "capex replacement decision"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Capital planning",
+      "bestFor": "Managers deciding whether to replace aging equipment",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Net initial capex, annual savings, simple payback, five-year net savings, return on capital"
+        },
+        {
+          "label": "Input",
+          "value": "New equipment cost, trade-in value, old and new maintenance, energy and labor savings"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds maintenance and operating savings and compares them with the net purchase cost.",
+      "whoShouldUseIt": "Plant managers, maintenance leaders and finance teams.",
+      "whenToUseIt": "Evaluating a replacement or upgrade.",
+      "whyItIsUseful": "Old equipment often costs more to run than the savings from keeping it."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net capex",
+        "description": "New cost less trade-in.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annual savings",
+        "description": "Maintenance plus energy and labor savings.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Payback and five-year view",
+        "description": "When the machine pays for itself.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the new equipment cost",
+          "instruction": "Type the purchase and installation cost.",
+          "tip": "Include commissioning."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the trade-in value",
+          "instruction": "Type what the old machine will fetch.",
+          "tip": "Use a realistic quote."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter maintenance costs",
+          "instruction": "Type annual maintenance for the old and new machines.",
+          "tip": "Use maintenance records."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter other annual savings",
+          "instruction": "Type energy and labor savings per year.",
+          "tip": "Be conservative."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether replacing equipment pays back.",
+    "calculationMethodology": "Net capex = new cost − trade-in (at least 1). Maintenance savings = old − new maintenance (not below zero). Total annual savings = maintenance savings + energy and labor savings. Payback = net capex ÷ annual savings. Five-year net savings = annual savings × 5 − net capex. Return on capital = annual savings ÷ net capex × 100.",
+    "formula": {
+      "equationText": "Payback = (Cost − Trade-in) ÷ Annual savings",
+      "latexExpression": "P = \\frac{C - T}{S}",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "New cost",
+          "description": "Equipment cost",
+          "unit": "currency"
+        },
+        {
+          "symbol": "T",
+          "name": "Trade-in",
+          "description": "Old machine value",
+          "unit": "currency"
+        },
+        {
+          "symbol": "S",
+          "name": "Annual savings",
+          "description": "Per year",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 185,000 replacement",
+      "scenarioDescription": "A new machine costs 185,000, the old one trades in for 25,000. Maintenance falls from 34,000 to 8,500 and energy and labor savings add 28,000 a year.",
+      "inputs": [
+        {
+          "name": "newEquipmentCost",
+          "label": "New equipment cost",
+          "sampleValue": "185,000",
+          "unit": ""
+        },
+        {
+          "name": "oldEquipmentTradeInValue",
+          "label": "Trade-in value",
+          "sampleValue": "25,000",
+          "unit": ""
+        },
+        {
+          "name": "oldMachineAnnualMaintenance",
+          "label": "Old maintenance",
+          "sampleValue": "34,000",
+          "unit": ""
+        },
+        {
+          "name": "newMachineAnnualMaintenance",
+          "label": "New maintenance",
+          "sampleValue": "8,500",
+          "unit": ""
+        },
+        {
+          "name": "annualEnergyAndLaborSavings",
+          "label": "Energy and labor savings",
+          "sampleValue": "28,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Net capex",
+          "calculation": "185,000 − 25,000",
+          "result": "160,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Annual savings",
+          "calculation": "(34,000 − 8,500) + 28,000",
+          "result": "53,500"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Simple payback",
+          "calculation": "160,000 ÷ 53,500",
+          "result": "2.99 years"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Five-year net and return",
+          "calculation": "53,500 × 5 − 160,000; 53,500 ÷ 160,000",
+          "result": "107,500; 33.4% a year"
+        }
+      ],
+      "finalResult": {
+        "label": "Payback",
+        "value": "3.0 years (five-year net 107,500)"
+      },
+      "interpretation": "The machine pays for itself in about three years and returns a third of its net cost each year after that."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Payback of three years or less is a common approval threshold.",
+      "goodVsBadBenchmarks": "Compare with the remaining life of the old machine.",
+      "actionableGuidance": "Add production gains and downtime avoided for a fuller case."
+    },
+    "assumptionsAndLimitations": [
+      "Simple payback ignores the time value of money.",
+      "Assumes constant savings.",
+      "No financing cost.",
+      "Does not include disposal costs."
+    ],
+    "faqs": [
+      {
+        "question": "When should I replace equipment?",
+        "directAnswer": "When savings and reliability gains pay back quickly relative to remaining life."
+      },
+      {
+        "question": "What is simple payback?",
+        "directAnswer": "Net cost divided by annual savings."
+      },
+      {
+        "question": "Should I include trade-in value?",
+        "directAnswer": "Yes, it reduces net capex."
+      },
+      {
+        "question": "What other benefits count?",
+        "directAnswer": "Higher output, quality and safety."
+      },
+      {
+        "question": "How accurate is a five-year view?",
+        "directAnswer": "It depends on savings holding."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "capital-budgeting-payback-calculator",
+      "payback-period-calculator",
+      "maintenance-labor-cost-calculator",
+      "energy-consumption-cost-calculator",
+      "equipment-lease-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

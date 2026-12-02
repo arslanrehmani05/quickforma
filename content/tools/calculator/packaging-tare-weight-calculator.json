@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "packaging-tare-weight-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_packaging-tare-weight-calculator",
+    "recordKey": "content/tools/calculator/packaging-tare-weight-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.293Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PackagingTareWeightCalculator.tsx",
+        "fingerprintSha256": "1f1062891c3434b03c8e7b052eb49550a26335f3299888b396f4d7ad6a09f126",
+        "charCount": 5244,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "packaging-tare-weight-calculator",
+    "name": "Gross vs Net Freight Shipping Tare Weight",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_packaging-tare-weight-calculator",
+    "recordKey": "content/tools/calculator/packaging-tare-weight-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Pallet tare weight: packaging weight, net product weight, tare percentage and the freight cost paid for packaging",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "tare weight",
+      "gross weight",
+      "net weight",
+      "pallet weight",
+      "freight cost",
+      "packaging",
+      "lightweighting"
+    ],
+    "summaryDirectAnswer": "Enter the gross pallet weight, the pallet and packaging tare, the freight rate per kilogram and the annual pallets shipped, and the calculator returns the net product weight, the tare percentage and the freight paid for packaging. A 680 kg pallet with 57 kg of tare is 8.4% packaging and costs 136.80 per pallet, or 61,560 a year over 450 pallets.",
+    "seo": {
+      "title": "Packaging Tare Weight Calculator | Freight Cost",
+      "description": "Calculate tare weight percentage, net product weight and the annual freight cost of shipping pallets and packaging. Free and private.",
+      "keywords": [
+        "tare weight calculator",
+        "packaging weight freight cost",
+        "net weight calculator",
+        "pallet tare weight",
+        "lightweight packaging savings"
+      ],
+      "targetQueries": [
+        "how to calculate tare weight",
+        "cost of shipping packaging weight",
+        "tare vs gross vs net weight"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Logistics",
+      "bestFor": "Shippers measuring the freight cost of packaging",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total tare, net product weight, tare %, freight per pallet, annual tare freight cost"
+        },
+        {
+          "label": "Input",
+          "value": "Gross pallet weight, pallet weight, carton and wrap tare, freight rate per kg, annual pallets"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds pallet and packaging weights and prices them at the freight rate.",
+      "whoShouldUseIt": "Shippers, packaging engineers and logistics managers.",
+      "whenToUseIt": "Evaluating lighter packaging or air freight costs.",
+      "whyItIsUseful": "Weight-based freight charges you for packaging as well as product."
+    },
+    "keyFeatures": [
+      {
+        "title": "Tare percentage",
+        "description": "Packaging share of gross weight.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Net product weight",
+        "description": "Gross weight minus tare: the weight of product shipped.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Freight cost of tare",
+        "description": "Per pallet and per year.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the gross weight",
+          "instruction": "Type the loaded pallet weight in kilograms.",
+          "tip": "Weigh a typical pallet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the tare weights",
+          "instruction": "Type pallet weight and carton, strapping and wrap weight.",
+          "tip": "Include all non-product weight."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the freight rate",
+          "instruction": "Type the cost per kilogram.",
+          "tip": "Use your actual freight rate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter annual pallets",
+          "instruction": "Type pallets shipped per year.",
+          "tip": "Read the freight cost of tare."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows what packaging weight costs in freight.",
+    "calculationMethodology": "Total tare = pallet weight + carton tare. Net product weight = gross − tare. Tare % = tare ÷ gross × 100. Tare freight per pallet = tare × freight rate. Annual tare freight cost = per pallet × annual pallets.",
+    "formula": {
+      "equationText": "Tare freight cost = Tare weight × Rate × Pallets",
+      "latexExpression": "C = W_t \\, r \\, n",
+      "variables": [
+        {
+          "symbol": "Wt",
+          "name": "Tare weight",
+          "description": "Pallet plus packaging",
+          "unit": "kg"
+        },
+        {
+          "symbol": "r",
+          "name": "Freight rate",
+          "description": "Per kg",
+          "unit": "currency"
+        },
+        {
+          "symbol": "n",
+          "name": "Pallets",
+          "description": "Per year",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 680 kg pallet",
+      "scenarioDescription": "A pallet weighs 680 kg loaded. The wooden pallet is 22 kg and cartons, strapping and wrap add 35 kg. Freight costs 2.40 per kg and 450 pallets ship a year.",
+      "inputs": [
+        {
+          "name": "grossWeightPerPalletKg",
+          "label": "Gross weight",
+          "sampleValue": "680",
+          "unit": "kg"
+        },
+        {
+          "name": "palletWoodWeightKg",
+          "label": "Pallet weight",
+          "sampleValue": "22",
+          "unit": "kg"
+        },
+        {
+          "name": "cartonsTareWeightKg",
+          "label": "Carton and wrap tare",
+          "sampleValue": "35",
+          "unit": "kg"
+        },
+        {
+          "name": "freightRatePerKg",
+          "label": "Freight rate",
+          "sampleValue": "2.40",
+          "unit": "per kg"
+        },
+        {
+          "name": "annualPalletsShipped",
+          "label": "Annual pallets",
+          "sampleValue": "450",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total tare",
+          "calculation": "22 + 35",
+          "result": "57 kg"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Net product weight",
+          "calculation": "680 − 57",
+          "result": "623 kg"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Tare percentage",
+          "calculation": "57 ÷ 680",
+          "result": "8.38%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Freight paid for tare",
+          "calculation": "57 × 2.40; × 450",
+          "result": "136.80 per pallet; 61,560 a year"
+        }
+      ],
+      "finalResult": {
+        "label": "Tare freight cost",
+        "value": "61,560 a year (8.4% of shipped weight)"
+      },
+      "interpretation": "Packaging is 8% of shipped weight. Cutting tare by 10 kg per pallet would save about 10,800 a year in freight."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Tare is often 5% to 15% of gross weight.",
+      "goodVsBadBenchmarks": "Lighter pallets and film reduce freight cost.",
+      "actionableGuidance": "Test lighter pallets and stretch wrap."
+    },
+    "assumptionsAndLimitations": [
+      "Only weight-based freight is modelled.",
+      "Packaging protects product; savings must not raise damage.",
+      "Assumes uniform pallets.",
+      "Dimensional weight is not included."
+    ],
+    "faqs": [
+      {
+        "question": "What is tare weight?",
+        "directAnswer": "The weight of packaging and the pallet, excluding the product."
+      },
+      {
+        "question": "What is net weight?",
+        "directAnswer": "The weight of the product alone."
+      },
+      {
+        "question": "Why does tare matter for freight?",
+        "directAnswer": "Carriers charge for gross weight."
+      },
+      {
+        "question": "How can I reduce tare?",
+        "directAnswer": "Use lighter pallets, thinner film and right-sized cartons."
+      },
+      {
+        "question": "Does dimensional weight matter?",
+        "directAnswer": "Yes, but it is not part of this calculator."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "warehouse-bin-utilization-calculator",
+      "fulfillment-cost-per-order-calculator",
+      "free-shipping-threshold-calculator",
+      "cross-docking-cost-savings-calculator",
+      "energy-consumption-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

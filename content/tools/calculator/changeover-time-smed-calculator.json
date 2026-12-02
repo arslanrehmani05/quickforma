@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "changeover-time-smed-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_changeover-time-smed-calculator",
+    "recordKey": "content/tools/calculator/changeover-time-smed-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.243Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ChangeoverTimeSmedCalculator.tsx",
+        "fingerprintSha256": "1fd08a5843da7590fcc59f6e7d8c8b361c71bb0fc5fe6703fde0830d50918ed6",
+        "charCount": 5047,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "changeover-time-smed-calculator",
+    "name": "SMED Tooling Changeover Setup Loss Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_changeover-time-smed-calculator",
+    "recordKey": "content/tools/calculator/changeover-time-smed-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "SMED (single-minute exchange of die): hours, cost and capacity recovered by cutting changeover time",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "SMED",
+      "changeover time",
+      "setup reduction",
+      "downtime cost",
+      "machine hourly rate",
+      "recovered capacity",
+      "lean manufacturing"
+    ],
+    "summaryDirectAnswer": "Enter your current changeover time, a SMED target, changeovers per week, the machine's hourly downtime rate and units per hour, and the calculator returns the annual hours recovered, the cost saved and the extra capacity. Cutting a 65-minute changeover to 9 minutes across 8 a week recovers 388 hours a year, worth 54,357.",
+    "seo": {
+      "title": "SMED Calculator | Changeover Reduction Savings",
+      "description": "Calculate hours, cost and extra capacity recovered by reducing changeover time to a SMED target. Free, private and instant.",
+      "keywords": [
+        "SMED calculator",
+        "changeover reduction calculator",
+        "setup time reduction savings",
+        "single minute exchange of die",
+        "changeover downtime cost"
+      ],
+      "targetQueries": [
+        "how much does SMED save",
+        "changeover reduction ROI",
+        "what is SMED"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lean manufacturing",
+      "bestFor": "Production teams justifying setup-reduction projects",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Current and target annual changeover hours, hours recovered, annual savings, added capacity"
+        },
+        {
+          "label": "Input",
+          "value": "Current and target changeover minutes, changeovers per week, machine hourly rate, units per hour"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts changeover minutes into annual hours and values the hours saved at the machine's downtime rate.",
+      "whoShouldUseIt": "Plant managers, lean coaches and industrial engineers.",
+      "whenToUseIt": "Building the business case for a SMED project.",
+      "whyItIsUseful": "Changeovers steal productive hours; seeing them in dollars shows what reduction is worth."
+    },
+    "keyFeatures": [
+      {
+        "title": "Annual hours recovered",
+        "description": "Difference between current and target changeover hours.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Annual savings",
+        "description": "Hours recovered at the machine hourly rate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Added capacity",
+        "description": "Extra units produced in the recovered hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter current and target changeover times",
+          "instruction": "Type minutes per changeover now and the SMED target.",
+          "tip": "SMED targets are under 10 minutes."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter changeovers per week",
+          "instruction": "Type how many changeovers occur weekly.",
+          "tip": "Use actual schedules."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the machine hourly rate",
+          "instruction": "Type the cost of an hour of downtime.",
+          "tip": "Include fixed cost and lost margin."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter units per hour",
+          "instruction": "Type the output rate to see added capacity.",
+          "tip": "Read the annual savings."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Sizes the benefit of faster changeovers.",
+    "calculationMethodology": "Annual hours = minutes ÷ 60 × changeovers per week × 52. Hours recovered = current annual hours − target annual hours. Annual savings = hours recovered × hourly rate. Added capacity = hours recovered × units per hour.",
+    "formula": {
+      "equationText": "Savings = (Current − Target) ÷ 60 × Changeovers/week × 52 × Rate",
+      "latexExpression": "S = \\frac{(t_c - t_t)}{60} n \\cdot 52 \\cdot r",
+      "variables": [
+        {
+          "symbol": "tc, tt",
+          "name": "Current and target minutes",
+          "description": "Changeover times",
+          "unit": "minutes"
+        },
+        {
+          "symbol": "n",
+          "name": "Changeovers",
+          "description": "Per week",
+          "unit": "count"
+        },
+        {
+          "symbol": "r",
+          "name": "Rate",
+          "description": "Hourly machine rate",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 65-minute changeover",
+      "scenarioDescription": "A line changes over 8 times a week for 65 minutes each. A SMED project targets 9 minutes. The machine costs 140 an hour in downtime and makes 85 units an hour.",
+      "inputs": [
+        {
+          "name": "currentChangeoverMinutes",
+          "label": "Current changeover",
+          "sampleValue": "65",
+          "unit": "minutes"
+        },
+        {
+          "name": "targetSmedMinutes",
+          "label": "SMED target",
+          "sampleValue": "9",
+          "unit": "minutes"
+        },
+        {
+          "name": "changeoversPerWeek",
+          "label": "Changeovers per week",
+          "sampleValue": "8",
+          "unit": ""
+        },
+        {
+          "name": "hourlyMachineRate",
+          "label": "Machine hourly rate",
+          "sampleValue": "140",
+          "unit": ""
+        },
+        {
+          "name": "unitsProducedPerHour",
+          "label": "Units per hour",
+          "sampleValue": "85",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Current annual hours",
+          "calculation": "65 ÷ 60 × 8 × 52",
+          "result": "450.7"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Target annual hours",
+          "calculation": "9 ÷ 60 × 8 × 52",
+          "result": "62.4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Hours recovered",
+          "calculation": "450.7 − 62.4",
+          "result": "388.3"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Savings and capacity",
+          "calculation": "388.3 × 140; 388.3 × 85",
+          "result": "54,357; 33,003 units"
+        }
+      ],
+      "finalResult": {
+        "label": "Annual savings",
+        "value": "54,357 (388 hours and 33,003 units of capacity)"
+      },
+      "interpretation": "The project recovers about 86% of changeover time. Even reaching 20 minutes would recover about 270 hours."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "SMED aims for changeovers under 10 minutes; many plants cut times by 50% or more.",
+      "goodVsBadBenchmarks": "Reducing external setup work first is the usual starting point.",
+      "actionableGuidance": "Separate internal from external setup tasks."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant changeover schedule.",
+      "Hourly rate must reflect true downtime cost.",
+      "Savings are not all cash.",
+      "Excludes project cost."
+    ],
+    "faqs": [
+      {
+        "question": "What is SMED?",
+        "directAnswer": "Single-minute exchange of die: a method to cut changeovers to under ten minutes."
+      },
+      {
+        "question": "How do I calculate changeover savings?",
+        "directAnswer": "Multiply the hours recovered by the machine hourly rate."
+      },
+      {
+        "question": "What is internal setup?",
+        "directAnswer": "Setup work that can only be done while the machine is stopped."
+      },
+      {
+        "question": "Is SMED only for press shops?",
+        "directAnswer": "No, it applies to any changeover."
+      },
+      {
+        "question": "What happens to the extra hours?",
+        "directAnswer": "They add capacity or reduce overtime."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "changeover-downtime-cost-calculator",
+      "cycle-time-calculator",
+      "overall-labor-effectiveness-ole",
+      "batch-size-economic-production",
+      "work-center-capacity-planner"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

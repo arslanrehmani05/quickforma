@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "supplier-on-time-in-full-otif",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_supplier-on-time-in-full-otif",
+    "recordKey": "content/tools/calculator/supplier-on-time-in-full-otif.json",
+    "generatedAt": "2026-12-01T17:08:37.310Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SupplierOnTimeInFullOtif.tsx",
+        "fingerprintSha256": "4b5dbb5b49ca554eac418d5808fc54471252e805891c917aa9adbe40fc64cd57",
+        "charCount": 5631,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "supplier-on-time-in-full-otif",
+    "name": "OTIF Supplier Delivery Performance Rating",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_supplier-on-time-in-full-otif",
+    "recordKey": "content/tools/calculator/supplier-on-time-in-full-otif.json",
+    "category": "operations",
+    "subcategory": "operations:inventory-supply-chain",
+    "pillar": "operations",
+    "primaryTopic": "OTIF (on-time, in-full) delivery performance and the retailer chargeback exposure on non-compliant orders",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "OTIF",
+      "on time in full",
+      "fill rate",
+      "on-time delivery",
+      "chargeback",
+      "vendor compliance",
+      "order lines"
+    ],
+    "summaryDirectAnswer": "Enter total order lines, lines on time, lines in full, lines that were both, the order value and the retailer's penalty rate, and the calculator returns the OTIF rate, the on-time and in-full rates and the chargeback exposure. 575 of 650 lines both on time and in full is an OTIF of 88.5%, below a 98% target, with about 1,558 of chargebacks at 3%.",
+    "seo": {
+      "title": "OTIF Calculator | On-Time In-Full & Chargebacks",
+      "description": "Calculate OTIF, on-time and in-full rates and estimate retailer chargeback penalties for non-compliant orders. Free and private.",
+      "keywords": [
+        "OTIF calculator",
+        "on time in full calculator",
+        "OTIF chargeback",
+        "fill rate calculator",
+        "vendor compliance"
+      ],
+      "targetQueries": [
+        "how to calculate OTIF",
+        "OTIF penalty calculation",
+        "what is a good OTIF"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Supply chain",
+      "bestFor": "Suppliers selling to big-box retailers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "OTIF %, on-time %, in-full %, defect lines, non-compliant value, estimated penalty, rating"
+        },
+        {
+          "label": "Input",
+          "value": "Order lines, lines on time, in full, both, order value, penalty rate %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides lines delivered both on time and in full by total lines and prices the shortfall.",
+      "whoShouldUseIt": "Suppliers, logistics managers and account managers.",
+      "whenToUseIt": "Monitoring retailer scorecards.",
+      "whyItIsUseful": "Retailers fine suppliers below their OTIF targets."
+    },
+    "keyFeatures": [
+      {
+        "title": "OTIF and components",
+        "description": "On-time and in-full rates.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Chargeback exposure",
+        "description": "Penalty on non-compliant value.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Compliance rating",
+        "description": "Compliant, at risk or severe.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter total order lines",
+          "instruction": "Type lines ordered in the period.",
+          "tip": "Count lines, not orders."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter on-time and in-full lines",
+          "instruction": "Type lines delivered on time and lines delivered in full.",
+          "tip": "Use the retailer's definition."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter lines that met both",
+          "instruction": "Type lines both on time and in full.",
+          "tip": "This is the OTIF numerator."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter value and penalty rate",
+          "instruction": "Type the order value and the retailer's penalty percentage.",
+          "tip": "Read the exposure."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures delivery reliability and the cost of falling short.",
+    "calculationMethodology": "OTIF % = lines both on time and in full ÷ total lines × 100. On-time % = lines on time ÷ total. In-full % = lines in full ÷ total. Defect lines = total − OTIF lines. Non-compliant value = order value × defect share. Chargeback = non-compliant value × penalty rate. Ratings: 98%+ compliant, 90% to 98% at risk, below 90% severe.",
+    "formula": {
+      "equationText": "OTIF = Lines on time and in full ÷ Total lines",
+      "latexExpression": "OTIF = \\frac{L_{OT\\&IF}}{L}",
+      "variables": [
+        {
+          "symbol": "L",
+          "name": "Total lines",
+          "description": "Order lines",
+          "unit": "count"
+        },
+        {
+          "symbol": "LOTIF",
+          "name": "OTIF lines",
+          "description": "On time and in full",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "650 order lines",
+      "scenarioDescription": "A supplier shipped 650 lines: 610 on time, 595 in full and 575 both. The order value was 450,000 and the retailer charges 3% on non-compliant value.",
+      "inputs": [
+        {
+          "name": "totalOrderLines",
+          "label": "Order lines",
+          "sampleValue": "650",
+          "unit": ""
+        },
+        {
+          "name": "linesOnTime",
+          "label": "On time",
+          "sampleValue": "610",
+          "unit": ""
+        },
+        {
+          "name": "linesInFull",
+          "label": "In full",
+          "sampleValue": "595",
+          "unit": ""
+        },
+        {
+          "name": "linesBothOtif",
+          "label": "Both",
+          "sampleValue": "575",
+          "unit": ""
+        },
+        {
+          "name": "totalOrderValue",
+          "label": "Order value",
+          "sampleValue": "450,000",
+          "unit": ""
+        },
+        {
+          "name": "retailerPenaltyRatePercent",
+          "label": "Penalty rate",
+          "sampleValue": "3.0",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "OTIF rate",
+          "calculation": "575 ÷ 650",
+          "result": "88.5%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "On-time and in-full rates",
+          "calculation": "610 ÷ 650; 595 ÷ 650",
+          "result": "93.8%; 91.5%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Non-compliant value",
+          "calculation": "450,000 × 75 ÷ 650",
+          "result": "51,923"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Chargeback",
+          "calculation": "51,923 × 3%",
+          "result": "1,558"
+        }
+      ],
+      "finalResult": {
+        "label": "OTIF",
+        "value": "88.5% (severe non-compliance; chargeback about 1,558)"
+      },
+      "interpretation": "Both components are below target. Lifting OTIF to 98% would remove nearly all of the chargebacks."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Retailer OTIF targets are commonly 95% to 98%.",
+      "goodVsBadBenchmarks": "Below 90% typically triggers heavy fines.",
+      "actionableGuidance": "Find the root causes of late and short lines."
+    },
+    "assumptionsAndLimitations": [
+      "Retailer definitions differ.",
+      "Penalty rates are examples.",
+      "Penalty applies to non-compliant value, not total.",
+      "Line-level rather than case-level."
+    ],
+    "faqs": [
+      {
+        "question": "What is OTIF?",
+        "directAnswer": "On time, in full: the share of order lines delivered on time and complete."
+      },
+      {
+        "question": "How is OTIF calculated?",
+        "directAnswer": "Lines that met both conditions divided by total lines."
+      },
+      {
+        "question": "What is a good OTIF?",
+        "directAnswer": "Most retailers expect 95% to 98% or higher, with fines below that."
+      },
+      {
+        "question": "How do chargebacks work?",
+        "directAnswer": "Retailers fine suppliers a percentage of non-compliant order value."
+      },
+      {
+        "question": "How can I improve OTIF?",
+        "directAnswer": "Improve forecasting, inventory and carrier performance."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "order-cancellation-rate-calculator",
+      "fulfillment-cost-per-order-calculator",
+      "spare-parts-inventory-safety-stock",
+      "warehouse-forklift-fleet-calculator",
+      "cross-docking-cost-savings-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "order-picking-route-time-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_order-picking-route-time-calculator",
+    "recordKey": "content/tools/calculator/order-picking-route-time-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.281Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OrderPickingRouteTimeCalculator.tsx",
+        "fingerprintSha256": "8669511898362bb6d1cf26bbee492530899db568181df099ff2409bcbb10c71b",
+        "charCount": 5314,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "order-picking-route-time-calculator",
+    "name": "Warehouse Order Picker Travel Time Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_order-picking-route-time-calculator",
+    "recordKey": "content/tools/calculator/order-picking-route-time-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Order picking time and labor cost: walking time, scan time, share of the shift spent walking and cost per pick line",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "order picking",
+      "pick path",
+      "walking time",
+      "pick rate",
+      "warehouse labor",
+      "cost per pick",
+      "travel time"
+    ],
+    "summaryDirectAnswer": "Enter picks per shift, the walking distance per pick, walking speed, scan time and hourly wage, and the calculator returns time per pick, total shift hours, the share spent walking and the labor cost. 450 picks at 65 feet each and 15 seconds of handling take 3.85 hours, of which 51% is walking, costing 84.77 or 0.19 per pick.",
+    "seo": {
+      "title": "Order Picking Time Calculator | Walk & Labor Cost",
+      "description": "Calculate picking time, walking share and labor cost per pick from picks per shift, distance, speed and scan time. Free.",
+      "keywords": [
+        "order picking calculator",
+        "pick time calculator",
+        "warehouse walking time",
+        "cost per pick",
+        "picking productivity"
+      ],
+      "targetQueries": [
+        "how long does order picking take",
+        "cost per pick line",
+        "how much time pickers spend walking"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Warehousing",
+      "bestFor": "Warehouse managers sizing the benefit of better pick routes",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Walk time per pick, seconds per pick, shift hours, walking share, daily labor cost, cost per pick"
+        },
+        {
+          "label": "Input",
+          "value": "Picks per shift, walk distance per pick, walking speed, scan time, hourly wage"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts distance into walking time and adds handling time for each pick.",
+      "whoShouldUseIt": "Warehouse and fulfillment managers and industrial engineers.",
+      "whenToUseIt": "Evaluating slotting or route optimization.",
+      "whyItIsUseful": "Walking is often half of a picker's time and adds no value."
+    },
+    "keyFeatures": [
+      {
+        "title": "Time per pick",
+        "description": "Walking plus scan time.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Walking share",
+        "description": "How much of the shift is travel.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cost per pick line",
+        "description": "Labor cost per pick.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter picks per shift",
+          "instruction": "Type the pick lines completed per shift.",
+          "tip": "Use a typical day."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter distance and speed",
+          "instruction": "Type average feet walked per pick and walking speed in mph.",
+          "tip": "A typical pace is 2.8 mph."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the scan time",
+          "instruction": "Type seconds to find, scan and place an item.",
+          "tip": "Time a few picks."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter the hourly wage",
+          "instruction": "Type the loaded wage.",
+          "tip": "Read the cost per pick."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows where picking time goes.",
+    "calculationMethodology": "Feet per second = mph × 1.467. Walk time per pick = distance ÷ feet per second. Seconds per pick = walk time + scan time. Shift hours = picks × seconds per pick ÷ 3,600. Walking share = walking hours ÷ total hours. Daily labor cost = hours × wage. Cost per pick = cost ÷ picks.",
+    "formula": {
+      "equationText": "Time per pick = Distance ÷ (mph × 1.467) + Scan time",
+      "latexExpression": "t = \\frac{d}{1.467v} + s",
+      "variables": [
+        {
+          "symbol": "d",
+          "name": "Distance",
+          "description": "Feet per pick",
+          "unit": "ft"
+        },
+        {
+          "symbol": "v",
+          "name": "Speed",
+          "description": "Walking speed",
+          "unit": "mph"
+        },
+        {
+          "symbol": "s",
+          "name": "Scan time",
+          "description": "Seconds per pick",
+          "unit": "s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "450 picks a shift",
+      "scenarioDescription": "A picker completes 450 pick lines per shift, walking 65 feet per pick at 2.8 mph, with 15 seconds of scanning and handling. The wage is 22 an hour.",
+      "inputs": [
+        {
+          "name": "picksPerShift",
+          "label": "Picks per shift",
+          "sampleValue": "450",
+          "unit": ""
+        },
+        {
+          "name": "avgWalkDistancePerPickFeet",
+          "label": "Walk distance per pick",
+          "sampleValue": "65",
+          "unit": "ft"
+        },
+        {
+          "name": "walkingSpeedMph",
+          "label": "Walking speed",
+          "sampleValue": "2.8",
+          "unit": "mph"
+        },
+        {
+          "name": "itemScanTimeSeconds",
+          "label": "Scan time",
+          "sampleValue": "15",
+          "unit": "s"
+        },
+        {
+          "name": "hourlyWage",
+          "label": "Hourly wage",
+          "sampleValue": "22.00",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Walk time per pick",
+          "calculation": "65 ÷ (2.8 × 1.467)",
+          "result": "15.82 s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Time per pick and shift hours",
+          "calculation": "15.82 + 15; 450 × 30.82 ÷ 3,600",
+          "result": "30.82 s; 3.85 h"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Walking share",
+          "calculation": "1.98 h ÷ 3.85 h",
+          "result": "51.3%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Labor cost and per pick",
+          "calculation": "3.853 × 22; ÷ 450",
+          "result": "84.77; 0.188"
+        }
+      ],
+      "finalResult": {
+        "label": "Walking share of picking time",
+        "value": "51% (0.19 labor cost per pick)"
+      },
+      "interpretation": "Over half of the picking time is walking. Cutting walking distance by 20% would save about 0.4 hours per picker per shift."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Walking commonly accounts for 40% to 60% of picker time.",
+      "goodVsBadBenchmarks": "Better slotting and batching reduce distance.",
+      "actionableGuidance": "Slot fast movers closer to the pack station and batch orders."
+    },
+    "assumptionsAndLimitations": [
+      "Average distance per pick is a simplification.",
+      "No congestion or breaks modelled.",
+      "Excludes travel to the packing area.",
+      "Walking speed varies with load."
+    ],
+    "faqs": [
+      {
+        "question": "How much time do pickers spend walking?",
+        "directAnswer": "Often about half of their time."
+      },
+      {
+        "question": "How do I reduce walking?",
+        "directAnswer": "Slotting by velocity, batching and zone picking."
+      },
+      {
+        "question": "What is a normal walking speed?",
+        "directAnswer": "About 2.8 mph in this model."
+      },
+      {
+        "question": "How is cost per pick calculated?",
+        "directAnswer": "Labor cost divided by picks."
+      },
+      {
+        "question": "Do scanners help?",
+        "directAnswer": "They cut handling time but not walking."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "warehouse-bin-utilization-calculator",
+      "warehouse-forklift-fleet-calculator",
+      "fulfillment-cost-per-order-calculator",
+      "cross-docking-cost-savings-calculator",
+      "production-throughput-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

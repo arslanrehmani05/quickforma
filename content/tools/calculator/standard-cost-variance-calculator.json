@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "standard-cost-variance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_standard-cost-variance-calculator",
+    "recordKey": "content/tools/calculator/standard-cost-variance-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.308Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StandardCostVarianceCalculator.tsx",
+        "fingerprintSha256": "eeb734c9338225ce3f17d05257aed01ae1481dc58bf1302d63f02bda957a5606",
+        "charCount": 4898,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "standard-cost-variance-calculator",
+    "name": "Direct Material & Labor Variance Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_standard-cost-variance-calculator",
+    "recordKey": "content/tools/calculator/standard-cost-variance-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Direct materials price and quantity variances against a standard cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "standard cost",
+      "price variance",
+      "quantity variance",
+      "material variance",
+      "favorable",
+      "unfavorable",
+      "variance analysis"
+    ],
+    "summaryDirectAnswer": "Enter the standard and actual price and quantity, and the calculator returns the price variance, the quantity variance and the total variance. Price variance = (actual price − standard price) × actual quantity. Paying 13.20 instead of 12.00 and using 1,050 units instead of 1,000 gives a 1,260 price variance and a 600 quantity variance, a total of 1,860 over budget.",
+    "seo": {
+      "title": "Standard Cost Variance Calculator | Price & Quantity",
+      "description": "Calculate direct material price and quantity variances and the total cost overrun against a standard budget. Free and private.",
+      "keywords": [
+        "standard cost variance calculator",
+        "material price variance",
+        "material quantity variance",
+        "direct material variance",
+        "cost variance analysis"
+      ],
+      "targetQueries": [
+        "how to calculate material price variance",
+        "price variance vs quantity variance",
+        "unfavorable variance meaning"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cost accounting",
+      "bestFor": "Cost accountants and managers explaining why costs differ from standard",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Price variance, quantity variance, total variance, standard budget"
+        },
+        {
+          "label": "Input",
+          "value": "Standard and actual price, standard and actual quantity"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits the difference between actual and standard cost into a price effect and a quantity effect.",
+      "whoShouldUseIt": "Cost accountants, buyers and production managers.",
+      "whenToUseIt": "Monthly variance reviews and cost-control meetings.",
+      "whyItIsUseful": "Separating price from usage shows who can fix the problem: purchasing or production."
+    },
+    "keyFeatures": [
+      {
+        "title": "Price variance",
+        "description": "Effect of paying more or less than standard.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Quantity variance",
+        "description": "Effect of using more or less than standard.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total variance",
+        "description": "The overall budget difference.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter standard price and quantity",
+          "instruction": "Type the standard price per unit and the standard allowed quantity.",
+          "tip": "From your standard cost sheet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter actual price and quantity",
+          "instruction": "Type the price actually paid and quantity actually used.",
+          "tip": "From purchase and usage records."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the variances",
+          "instruction": "Positive means unfavorable (costs more than standard).",
+          "tip": "Negative means favorable."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Investigate large variances",
+          "instruction": "Price variances usually point to purchasing, quantity variances to production.",
+          "tip": "Act on the biggest first."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Explains cost overruns against standards.",
+    "calculationMethodology": "Price variance = (actual price − standard price) × actual quantity. Quantity variance = (actual quantity − standard quantity) × standard price. Total variance = actual price × actual quantity − standard price × standard quantity, which equals the sum of the two.",
+    "formula": {
+      "equationText": "Price var = (AP − SP) × AQ     Quantity var = (AQ − SQ) × SP",
+      "latexExpression": "V_p = (AP - SP)AQ, \\quad V_q = (AQ - SQ)SP",
+      "variables": [
+        {
+          "symbol": "SP, AP",
+          "name": "Standard and actual price",
+          "description": "Per unit",
+          "unit": "currency"
+        },
+        {
+          "symbol": "SQ, AQ",
+          "name": "Standard and actual quantity",
+          "description": "Units",
+          "unit": "units"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1,860 overrun",
+      "scenarioDescription": "A material has a standard price of 12.00 and a standard quantity of 1,000 units. The company paid 13.20 and used 1,050 units.",
+      "inputs": [
+        {
+          "name": "standardPrice",
+          "label": "Standard price",
+          "sampleValue": "12.00",
+          "unit": ""
+        },
+        {
+          "name": "actualPricePaid",
+          "label": "Actual price",
+          "sampleValue": "13.20",
+          "unit": ""
+        },
+        {
+          "name": "standardQuantity",
+          "label": "Standard quantity",
+          "sampleValue": "1,000",
+          "unit": ""
+        },
+        {
+          "name": "actualQuantityUsed",
+          "label": "Actual quantity",
+          "sampleValue": "1,050",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Price variance",
+          "calculation": "(13.20 − 12.00) × 1,050",
+          "result": "1,260 unfavorable"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quantity variance",
+          "calculation": "(1,050 − 1,000) × 12.00",
+          "result": "600 unfavorable"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total variance",
+          "calculation": "13.20 × 1,050 − 12.00 × 1,000 = 13,860 − 12,000",
+          "result": "1,860"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "1,260 + 600",
+          "result": "1,860"
+        }
+      ],
+      "finalResult": {
+        "label": "Total variance",
+        "value": "1,860 unfavorable (price 1,260; quantity 600)"
+      },
+      "interpretation": "Two thirds of the overrun comes from the higher price, so purchasing should review supplier terms, while the 5% extra usage points to scrap or waste."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Small variances are normal; large ones warrant investigation.",
+      "goodVsBadBenchmarks": "Variance as a percentage of standard cost is a useful screen.",
+      "actionableGuidance": "Assign each variance to the person who can control it."
+    },
+    "assumptionsAndLimitations": [
+      "Direct materials style analysis only.",
+      "Standards may be outdated.",
+      "Mix and yield variances are not separated.",
+      "Sign convention: positive is unfavorable."
+    ],
+    "faqs": [
+      {
+        "question": "What is a price variance?",
+        "directAnswer": "The cost effect of paying a different price than standard."
+      },
+      {
+        "question": "What is a quantity variance?",
+        "directAnswer": "The cost effect of using more or less than standard."
+      },
+      {
+        "question": "What is an unfavorable variance?",
+        "directAnswer": "Actual cost above standard."
+      },
+      {
+        "question": "How are they related to the total?",
+        "directAnswer": "The two variances add up to the total variance."
+      },
+      {
+        "question": "Who is responsible?",
+        "directAnswer": "Purchasing for price and production for usage, as a rule."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "labor-efficiency-variance-calculator",
+      "manufacturing-yield-variance-calculator",
+      "manufacturing-overhead-allocation",
+      "scrap-rate-percentage-calculator",
+      "overhead-rate-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

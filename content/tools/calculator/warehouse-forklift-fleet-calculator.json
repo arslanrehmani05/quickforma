@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "warehouse-forklift-fleet-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_warehouse-forklift-fleet-calculator",
+    "recordKey": "content/tools/calculator/warehouse-forklift-fleet-calculator.json",
+    "generatedAt": "2026-12-01T17:08:37.320Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WarehouseForkliftFleetCalculator.tsx",
+        "fingerprintSha256": "8361c731033c885a6627ef67556c1dc421fcf51dbb385190331139dfdd4ec4b0",
+        "charCount": 5742,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "warehouse-forklift-fleet-calculator",
+    "name": "Warehouse Fleet Size & Operating Cost",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_warehouse-forklift-fleet-calculator",
+    "recordKey": "content/tools/calculator/warehouse-forklift-fleet-calculator.json",
+    "category": "operations",
+    "subcategory": "operations:maintenance-facilities",
+    "pillar": "operations",
+    "primaryTopic": "Forklift fleet sizing from daily pallet moves, cycle time per move, shifts and target utilization, with monthly fleet cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "forklift fleet",
+      "pallet moves",
+      "utilization",
+      "fleet sizing",
+      "cost per move",
+      "warehouse equipment",
+      "material handling"
+    ],
+    "summaryDirectAnswer": "Enter the daily pallet moves, minutes per move, shift length, shifts per day, the target utilization and the monthly cost per forklift, and the calculator returns the fleet size, the monthly cost and the cost per pallet move. 650 moves a day at 4.5 minutes needs 4.06 forklifts at 75% utilization, so 5 trucks costing 7,250 a month, about 0.51 per move.",
+    "seo": {
+      "title": "Forklift Fleet Calculator | How Many Do I Need",
+      "description": "Size a forklift fleet from pallet moves, cycle time, shifts and utilization and see monthly fleet cost and cost per move. Free.",
+      "keywords": [
+        "forklift fleet calculator",
+        "how many forklifts do I need",
+        "fleet sizing warehouse",
+        "cost per pallet move",
+        "forklift utilization"
+      ],
+      "targetQueries": [
+        "how many forklifts do I need",
+        "forklift cost per pallet move",
+        "warehouse equipment sizing"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Warehousing",
+      "bestFor": "Warehouse managers sizing and costing a lift truck fleet",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Daily drive time, available minutes per truck, forklifts needed, recommended fleet, monthly cost, cost per move"
+        },
+        {
+          "label": "Input",
+          "value": "Daily pallet moves, minutes per move, shift hours, shifts, target utilization, monthly cost per forklift"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides total daily move minutes by the practical minutes available per truck and rounds up.",
+      "whoShouldUseIt": "Warehouse managers, logistics planners and operations analysts.",
+      "whenToUseIt": "Planning peak season or a new facility.",
+      "whyItIsUseful": "Too few trucks create queues; too many waste money."
+    },
+    "keyFeatures": [
+      {
+        "title": "Fleet size",
+        "description": "Forklifts needed, rounded up.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Monthly fleet cost",
+        "description": "Trucks times cost per truck.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Cost per move",
+        "description": "Equipment cost per pallet move.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter pallet moves and cycle time",
+          "instruction": "Type moves per day and average minutes per move.",
+          "tip": "Include travel, pick and put-away."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter shift pattern",
+          "instruction": "Type shift hours and shifts per day.",
+          "tip": "Use operating hours."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter target utilization",
+          "instruction": "Type a practical utilization, such as 75%.",
+          "tip": "Leave room for charging and breaks."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter monthly cost per truck",
+          "instruction": "Type lease, battery and maintenance cost.",
+          "tip": "Read the fleet size and cost per move."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Right-sizes a forklift fleet.",
+    "calculationMethodology": "Total move minutes per day = moves × minutes per move. Available minutes per truck = shift hours × shifts × 60 × utilization. Forklifts needed = total minutes ÷ available minutes, rounded up. Monthly cost = fleet size × cost per truck. Cost per move = monthly cost ÷ (daily moves × 22 working days).",
+    "formula": {
+      "equationText": "Fleet = ⌈Moves × Minutes ÷ (Hours × Shifts × 60 × Utilization)⌉",
+      "latexExpression": "N = \\left\\lceil \\frac{m t}{60 h s u}\\right\\rceil",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Daily moves",
+          "description": "Pallet moves",
+          "unit": "count"
+        },
+        {
+          "symbol": "t",
+          "name": "Cycle time",
+          "description": "Minutes per move",
+          "unit": "min"
+        },
+        {
+          "symbol": "u",
+          "name": "Utilization",
+          "description": "Target",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "650 pallet moves a day",
+      "scenarioDescription": "A warehouse moves 650 pallets a day at 4.5 minutes each over two 8-hour shifts, targeting 75% utilization. Each forklift costs 1,450 a month.",
+      "inputs": [
+        {
+          "name": "dailyPalletMoves",
+          "label": "Daily pallet moves",
+          "sampleValue": "650",
+          "unit": ""
+        },
+        {
+          "name": "minutesPerMove",
+          "label": "Minutes per move",
+          "sampleValue": "4.5",
+          "unit": ""
+        },
+        {
+          "name": "shiftHours",
+          "label": "Shift hours",
+          "sampleValue": "8",
+          "unit": ""
+        },
+        {
+          "name": "operatingShiftsPerDay",
+          "label": "Shifts per day",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "targetUtilizationPercent",
+          "label": "Target utilization",
+          "sampleValue": "75",
+          "unit": "%"
+        },
+        {
+          "name": "monthlyCostPerForklift",
+          "label": "Monthly cost per forklift",
+          "sampleValue": "1,450",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Daily move minutes",
+          "calculation": "650 × 4.5",
+          "result": "2,925"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Available minutes per truck",
+          "calculation": "8 × 2 × 60 × 75%",
+          "result": "720"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Forklifts needed",
+          "calculation": "2,925 ÷ 720 = 4.06, rounded up",
+          "result": "5"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly cost and per move",
+          "calculation": "5 × 1,450; ÷ (650 × 22)",
+          "result": "7,250; 0.507"
+        }
+      ],
+      "finalResult": {
+        "label": "Recommended fleet",
+        "value": "5 forklifts (7,250 a month; 0.51 per move)"
+      },
+      "interpretation": "The fleet needs 4.06 trucks, so the fifth is barely used. Trimming 3 minutes of travel per move would let four trucks handle the load."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Practical utilization is usually 60% to 80%.",
+      "goodVsBadBenchmarks": "Operator wages are excluded.",
+      "actionableGuidance": "Reduce cycle time before adding trucks."
+    },
+    "assumptionsAndLimitations": [
+      "Uses 22 working days per month.",
+      "Excludes operator labor.",
+      "Assumes even demand through the day.",
+      "Peaks may need spare capacity."
+    ],
+    "faqs": [
+      {
+        "question": "How many forklifts do I need?",
+        "directAnswer": "Divide daily move minutes by the practical minutes each truck can work."
+      },
+      {
+        "question": "What utilization should I target?",
+        "directAnswer": "Around 75% leaves room for charging and breaks."
+      },
+      {
+        "question": "Why round up?",
+        "directAnswer": "You cannot run a fraction of a truck."
+      },
+      {
+        "question": "Does the cost include drivers?",
+        "directAnswer": "No, operator wages are excluded; add them separately."
+      },
+      {
+        "question": "How do I lower the fleet size?",
+        "directAnswer": "Cut cycle times with better layout and slotting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "order-picking-route-time-calculator",
+      "warehouse-bin-utilization-calculator",
+      "cross-docking-cost-savings-calculator",
+      "equipment-lease-calculator",
+      "work-center-capacity-planner"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

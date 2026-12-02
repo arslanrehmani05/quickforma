@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "manufacturing-labor-rate-burden",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_manufacturing-labor-rate-burden",
+    "recordKey": "content/tools/calculator/manufacturing-labor-rate-burden.json",
+    "generatedAt": "2026-12-01T17:08:37.274Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ManufacturingLaborRateBurden.tsx",
+        "fingerprintSha256": "e19cd254c76954f3b522b96f072c427a7a5fea782e9a4ab161384c002449098d",
+        "charCount": 5312,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "manufacturing-labor-rate-burden",
+    "name": "Fringe Benefit & Overhead Labor Rate Burden",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_manufacturing-labor-rate-burden",
+    "recordKey": "content/tools/calculator/manufacturing-labor-rate-burden.json",
+    "category": "operations",
+    "subcategory": "operations:logistics-freight",
+    "pillar": "operations",
+    "primaryTopic": "Fully burdened labor rate: base wage plus payroll taxes, benefits, paid time off and workers' compensation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "labor burden",
+      "fully burdened rate",
+      "payroll taxes",
+      "benefits",
+      "paid time off",
+      "workers compensation",
+      "burden multiplier"
+    ],
+    "summaryDirectAnswer": "Enter the base hourly wage and the percentages for payroll taxes, health and benefits, paid time off and workers' compensation, and the calculator returns the burden multiplier, the fully burdened hourly rate and the annual cost per worker. A 22 wage with 38% of burden costs 30.36 an hour fully burdened, 63,149 a year.",
+    "seo": {
+      "title": "Labor Rate Burden Calculator | Fully Burdened Rate",
+      "description": "Calculate the fully burdened hourly labor rate from base wage, payroll taxes, benefits, PTO and workers comp. Free and private.",
+      "keywords": [
+        "labor burden calculator",
+        "fully burdened labor rate",
+        "employee cost calculator",
+        "burden rate calculation",
+        "true cost of an employee"
+      ],
+      "targetQueries": [
+        "how to calculate labor burden rate",
+        "fully burdened hourly rate",
+        "true cost of an hourly employee"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cost accounting",
+      "bestFor": "Manufacturers and contractors pricing labor at its true cost",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total burden %, multiplier, fully burdened hourly rate, burden per hour, annual base and burdened cost"
+        },
+        {
+          "label": "Input",
+          "value": "Base hourly wage and burden percentages"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the burden percentages to the wage and annualizes using 2,080 hours.",
+      "whoShouldUseIt": "Cost accountants, estimators, HR and plant managers.",
+      "whenToUseIt": "Pricing jobs, building standard costs or comparing contractors.",
+      "whyItIsUseful": "Wages are only part of what an employee costs."
+    },
+    "keyFeatures": [
+      {
+        "title": "Burden multiplier",
+        "description": "One factor from total burden %.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Fully burdened rate",
+        "description": "The true hourly cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annual cost",
+        "description": "Base and burdened over 2,080 hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the base wage",
+          "instruction": "Type the hourly wage.",
+          "tip": "Before any burden."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter payroll taxes and benefits",
+          "instruction": "Type the employer tax and benefits percentages.",
+          "tip": "Use your actual rates."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter paid time off",
+          "instruction": "Type the percentage for holidays, sick and vacation.",
+          "tip": "It reflects unproductive paid hours."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Enter workers' comp",
+          "instruction": "Type the insurance percentage.",
+          "tip": "Rates depend on job class."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the true hourly cost of labor.",
+    "calculationMethodology": "Total burden % = payroll taxes + health and benefits + paid time off + workers' compensation. Burden multiplier = 1 + burden % ÷ 100. Fully burdened rate = base wage × multiplier. Annual base = wage × 2,080; annual burdened = burdened rate × 2,080.",
+    "formula": {
+      "equationText": "Burdened rate = Base wage × (1 + Burden %)",
+      "latexExpression": "r_b = w(1 + b)",
+      "variables": [
+        {
+          "symbol": "w",
+          "name": "Base wage",
+          "description": "Hourly",
+          "unit": "currency"
+        },
+        {
+          "symbol": "b",
+          "name": "Burden",
+          "description": "Total percentage",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 22 an hour worker",
+      "scenarioDescription": "A worker earns 22 an hour. Payroll taxes are 8.5%, health and benefits 18%, paid time off 7.5% and workers' comp 4%.",
+      "inputs": [
+        {
+          "name": "baseHourlyWage",
+          "label": "Base wage",
+          "sampleValue": "22.00",
+          "unit": "per hour"
+        },
+        {
+          "name": "payrollTaxesPercent",
+          "label": "Payroll taxes",
+          "sampleValue": "8.5",
+          "unit": "%"
+        },
+        {
+          "name": "healthAndBenefitsPercent",
+          "label": "Health and benefits",
+          "sampleValue": "18.0",
+          "unit": "%"
+        },
+        {
+          "name": "paidTimeOffPercent",
+          "label": "Paid time off",
+          "sampleValue": "7.5",
+          "unit": "%"
+        },
+        {
+          "name": "workersCompPercent",
+          "label": "Workers' comp",
+          "sampleValue": "4.0",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total burden",
+          "calculation": "8.5 + 18 + 7.5 + 4",
+          "result": "38%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Multiplier",
+          "calculation": "1 + 0.38",
+          "result": "1.38"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Fully burdened rate",
+          "calculation": "22 × 1.38",
+          "result": "30.36"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Annual cost",
+          "calculation": "30.36 × 2,080 vs 22 × 2,080",
+          "result": "63,149 vs 45,760"
+        }
+      ],
+      "finalResult": {
+        "label": "Fully burdened rate",
+        "value": "30.36 an hour (63,149 a year)"
+      },
+      "interpretation": "The burden adds 8.36 an hour. Quoting jobs at the base wage would understate labor cost by more than a quarter."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Burden rates of 25% to 45% of wages are common.",
+      "goodVsBadBenchmarks": "Use your actual payroll records for each percentage.",
+      "actionableGuidance": "Update burden percentages annually."
+    },
+    "assumptionsAndLimitations": [
+      "Uses 2,080 paid hours a year.",
+      "Overtime is not modelled.",
+      "Percentages are inputs.",
+      "Overhead beyond burden is excluded."
+    ],
+    "faqs": [
+      {
+        "question": "What is a labor burden rate?",
+        "directAnswer": "The percentage added to wages for taxes, benefits and other employer costs."
+      },
+      {
+        "question": "What is a fully burdened rate?",
+        "directAnswer": "Wage plus burden: the true hourly cost."
+      },
+      {
+        "question": "Why 2,080 hours?",
+        "directAnswer": "A full-time year of 40 hours times 52 weeks."
+      },
+      {
+        "question": "What counts as burden?",
+        "directAnswer": "Taxes, benefits, paid time off and insurance."
+      },
+      {
+        "question": "Is overhead included?",
+        "directAnswer": "No, only direct employer costs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General operations information. Results depend on the numbers you enter; targets and benchmarks vary by industry, process and company."
+    ],
+    "relatedEntityIds": [
+      "hourly-to-salary-calculator",
+      "overhead-rate-calculator",
+      "labor-efficiency-variance-calculator",
+      "manufacturing-overhead-allocation",
+      "internal-pay-equity-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

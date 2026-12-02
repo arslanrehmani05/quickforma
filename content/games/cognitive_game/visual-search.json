@@ -36,16 +36,16 @@
     "searchIntent": "informational",
     "relevantTerminology": [
       "Visual Search",
-      "feature search vs conjunction search",
-      "Treisman feature integration",
-      "distractor clutter",
-      "saccadic search latency",
-      "pop-out effect"
+      "Feature vs Conjunction Search",
+      "Treisman Feature Integration",
+      "Distractor Clutter",
+      "Response Time",
+      "Visual Scanning"
     ],
-    "summaryDirectAnswer": "The Visual Search Attention Challenge tests selective visual attention and scan efficiency. Players must locate a specific target shape and color among an increasing field of confounding distractor items across successive timed rounds.",
+    "summaryDirectAnswer": "Visual Search is a 10-round scanning game. In each round you click the single red letter T hidden among red L's, blue T's and blue L's. The number of items grows from 16 to 40, and each round scores up to 500 points depending on how fast you click. A click on a wrong letter costs 50 points.",
     "seo": {
       "title": "Visual Search Challenge - Test Visual Scanning Speed & Attention",
-      "description": "Test your visual search efficiency and selective focus. Spot target objects hidden among visual distractor clutter across progressive difficulty rounds.",
+      "description": "Free visual search game. Find the red T among red Ls and blue letters across 10 rounds as the clutter grows from 16 to 40 items. Faster clicks score more.",
       "keywords": [
         "visual search test online",
         "visual attention game",
@@ -63,153 +63,213 @@
       "categoryLabel": "Visual Perception & Selective Focus",
       "bestFor": "Inspectors, radiologists, quality assurance engineers, pilots, and researchers",
       "privacy": "100% Client-Side RAM (Zero score transmission)",
-      "timeRequired": "Under 2 minutes",
+      "timeRequired": "2–3 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Treisman Feature Integration Model"
+          "label": "Rounds",
+          "value": "10"
         },
         {
-          "label": "Search Type",
-          "value": "Conjunction & Feature Search"
+          "label": "Target",
+          "value": "A red letter T"
+        },
+        {
+          "label": "Items per Round",
+          "value": "16 in round 1, growing to 40"
+        },
+        {
+          "label": "Points per Round",
+          "value": "50 to 500, by speed"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Generates an array of visual objects on screen with a designated target (e.g. Red Circle). Players must spot and click the target as rapidly as possible while distractor count scales up each round.",
-      "whoShouldUseIt": "Quality inspectors scanning products for defects, developers reviewing code diffs, and individuals wanting to sharpen everyday visual observation speed.",
-      "whenToUseIt": "Use before tasks that require intense proofreading, visual auditing, complex dashboard monitoring, or data visualization analysis.",
-      "whyItIsUseful": "In feature searches (differing by only color), targets \"pop out\" effortlessly. In conjunction searches (sharing color with some distractors and shape with others), the brain must deploy serial visual attention, measuring true scan efficiency."
+      "whatItDoes": "Fills the screen with rotated letters in two colors. One is the target, a red T. The distractors are red L's, blue T's and blue L's, so the target shares a color or a shape with most of them. You click the target as fast as you can; each round adds more items until there are 40.",
+      "whoShouldUseIt": "Puzzle fans, students of psychology, and anyone who wants to practice visual scanning.",
+      "whenToUseIt": "Use it for a short attention exercise or to see how clutter slows your search.",
+      "whyItIsUseful": "Because the target is defined by a combination of color and shape, you cannot spot it at a glance. Search time rises with the number of items, which is the classic visual search effect."
     },
     "keyFeatures": [
       {
-        "title": "Progressive Clutter Scaling",
-        "description": "Expands distractor count from 16 items up to 40 items across 10 rounds to measure search latency degradation under visual noise."
+        "title": "Ten rounds",
+        "description": "From 16 to 40 letters on screen."
       },
       {
-        "title": "Precision Saccade Latency Timing",
-        "description": "Records response time per round down to the millisecond using performance.now() to measure visual search slopes."
+        "title": "Combination target",
+        "description": "A red T among red L's, blue T's and blue L's."
       },
       {
-        "title": "Conjunction Distractor Generation",
-        "description": "Distributes distractors that share partial features (same color or same shape) to prevent simple peripheral preattentive filtering."
+        "title": "Speed scoring",
+        "description": "Up to 500 points per round, less for slower clicks."
+      },
+      {
+        "title": "Wrong-click penalty",
+        "description": "Each wrong click costs 50 points."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Review Target Specification",
-          "instruction": "Inspect the target shape and color displayed in the header banner before each round begins."
+          "title": "Start the rounds",
+          "instruction": "Click the start button to begin round 1 of 10."
         },
         {
           "stepNumber": 2,
-          "title": "Scan the Field",
-          "instruction": "Search the visual grid as rapidly as possible to isolate the unique target object."
+          "title": "Find the red T",
+          "instruction": "Scan the field of letters for the one red T. All other letters share its color or its shape, or neither."
         },
         {
           "stepNumber": 3,
-          "title": "Click the Target",
-          "instruction": "Click the target object immediately upon identification to stop the round timer."
+          "title": "Click the target",
+          "instruction": "Click the red T as quickly as you can. A faster click earns more points."
         },
         {
           "stepNumber": 4,
-          "title": "Advance Through Rounds",
-          "instruction": "Complete all 10 rounds to view your overall search speed score and average latency."
+          "title": "Avoid wrong clicks",
+          "instruction": "Clicking any other letter costs 50 points. After the target is found, the next round starts with more items."
         }
       ]
     },
-    "gameObjective": "Locate and click the target object across all 10 rounds with the lowest possible cumulative search time.",
+    "gameObjective": "Find and click the red T in each of 10 rounds, as quickly as possible, while the field grows from 16 to 40 letters.",
     "mechanics": [
       {
-        "phase": "Round Initiation",
-        "description": "Field of distractors spawns with exactly one target object placed at randomized coordinates.",
-        "scoringImpact": "Starts round timer."
+        "phase": "Field Generation",
+        "description": "Each round places one red T target and a number of distractors at random positions. Distractors are red L, blue T or blue L, drawn at random and rotated by 0°, 90°, 180° or 270°.",
+        "scoringImpact": "Starts the round timer."
       },
       {
-        "phase": "Target Identification",
-        "description": "Player clicks the target object; latency is recorded.",
-        "scoringImpact": "Faster latency awards higher point multipliers."
+        "phase": "Target Click",
+        "description": "You click the red T. The game records your response time for the round.",
+        "scoringImpact": "You score max(50, 500 − time in milliseconds ÷ 15) points for the round."
       },
       {
-        "phase": "Round Transition",
-        "description": "Distractor density increases for the subsequent round.",
-        "scoringImpact": "Scales difficulty."
+        "phase": "Wrong Click",
+        "description": "Clicking any distractor counts as a false click.",
+        "scoringImpact": "Deducts 50 points (the total never goes below 0). The round timer keeps running."
+      },
+      {
+        "phase": "Next Round",
+        "description": "After a short pause the next round starts with more items, up to 40. After 10 rounds the game shows your score and average response time.",
+        "scoringImpact": "Total score is the sum of the 10 round scores."
       }
     ],
     "controls": [
       {
-        "action": "Select Target",
-        "keyOrGesture": "Click or tap the target shape on screen"
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
+      },
+      {
+        "action": "Select the target",
+        "keyOrGesture": "Click or tap the red T"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "10 progressive rounds with increasing distractor density",
+    "sessionStructure": "10 rounds, each with one red T among 16 to 40 letters; the round ends when you click the target",
     "difficultyProgression": {
-      "stagesOrLevels": "10 rounds starting with 16 distractors and ending with 40 distractors",
-      "adaptationTrigger": "Each successful target click advances to the next round with +4 distractors."
+      "stagesOrLevels": "Item count per round: 16, 20, 24, 28, 32, 36, 40, 40, 40, 40. The target is always the red T.",
+      "adaptationTrigger": "The game does not adapt; the field grows with the round number up to 40 items."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum across 10 rounds of Math.max(100, 2000 - Round Latency in ms). Faster clicks yield higher scores.",
-      "penalties": "Misclicking on a distractor costs 250 points and adds search latency.",
+      "formulaDescription": "Round points = max(50, round(500 − response time in milliseconds ÷ 15)). A click in 1 second scores about 433 points, 3 seconds about 300, and 6.75 seconds or longer scores the minimum of 50. Each wrong click deducts 50 points from the total, which never goes below 0. The maximum total is 5,000.",
+      "penalties": "−50 points for each click on a wrong letter.",
       "benchmarkTiers": [
         {
-          "tierName": "Casual Scanner",
-          "scoreThreshold": "< 10,000 points",
-          "description": "Average scan time > 1,000ms per round."
+          "tierName": "Careful Scanner",
+          "scoreThreshold": "Under 2,500 points",
+          "description": "Scan in a pattern, row by row, instead of jumping around."
+        },
+        {
+          "tierName": "Quick Finder",
+          "scoreThreshold": "2,500 – 3,500 points",
+          "description": "You find the target quickly even in a crowded field."
         },
         {
           "tierName": "Eagle Eye",
-          "scoreThreshold": "10,000 - 15,000 points",
-          "description": "Swift visual scanning averaging 500-800ms per round."
-        },
-        {
-          "tierName": "Apex Saccade",
-          "scoreThreshold": "> 15,000 points",
-          "description": "Elite visual search speed averaging < 500ms even in dense clutter."
+          "scoreThreshold": "Above 3,500 points",
+          "description": "Very fast, accurate searching."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skill": "Selective Visual Search",
-        "cognitiveDomain": "Visual Perception",
-        "realWorldApplication": "Spotting code syntax errors or security anomalies in log files."
+        "skillName": "Visual Search",
+        "description": "Finding a target among distractors."
       },
       {
-        "skill": "Attentional Filtering",
-        "cognitiveDomain": "Visual Attention",
-        "realWorldApplication": "Ignoring visual UI clutter to find relevant data on complex dashboards."
+        "skillName": "Selective Attention",
+        "description": "Focusing on the features that define the target."
+      },
+      {
+        "skillName": "Scanning Strategy",
+        "description": "Searching the field efficiently."
       }
     ],
-    "educationalBackground": "Grounded in Anne Treisman’s Feature Integration Theory (1980), visual search experiments demonstrate how the brain binds independent visual primitives (color, orientation, size) through focal attention.",
+    "educationalBackground": "Visual search experiments by Anne Treisman and Garry Gelade in 1980 led to Feature Integration Theory. They found that a target defined by a single feature pops out, while a target defined by a combination of features takes longer to find as the number of distractors grows. This game uses a combination target, a red T.",
     "gameplayTips": [
-      "Scan in an orderly raster pattern (top-to-bottom, left-to-right) rather than jumping your eyes randomly across the canvas.",
-      "Defocus slightly to allow peripheral color filters to eliminate half of the distractor candidates instantly."
+      {
+        "tipTitle": "Scan systematically",
+        "explanation": "Sweep the field row by row or in quadrants, so you do not revisit the same area."
+      },
+      {
+        "tipTitle": "Check color first",
+        "explanation": "Ignore the blue letters and look at the red ones. Then look for the T among the red letters."
+      },
+      {
+        "tipTitle": "Look for the crossbar",
+        "explanation": "A T has a bar across the top, while an L has a corner at the bottom. Rotation can make this harder."
+      },
+      {
+        "tipTitle": "Do not guess",
+        "explanation": "A wrong click costs 50 points. Make sure it is the red T first."
+      }
     ],
     "faqs": [
       {
-        "question": "What is the difference between feature search and conjunction search?",
-        "directAnswer": "In a feature search, the target differs by a single property (e.g. red among green) and pops out instantly. In a conjunction search, the target combines two features (e.g. red square among red circles and blue squares), requiring serial inspection of items."
+        "question": "What is the target?",
+        "directAnswer": "The target is always the red letter T."
       },
       {
-        "question": "Does visual search speed decrease with age?",
-        "directAnswer": "Conjunction search slopes tend to become slower with age as saccadic eye movement velocity and visual processing speed naturally decline, though regular practice helps preserve efficiency."
+        "question": "What are the distractors?",
+        "directAnswer": "Red L letters, blue T letters and blue L letters, each rotated at random."
       },
       {
-        "question": "How does distractor set size affect search time?",
-        "directAnswer": "In serial conjunction searches, each additional distractor adds approximately 20 to 40 milliseconds to target search time, creating a linear search slope."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each round scores 500 minus your response time in milliseconds divided by 15, with a minimum of 50. A wrong click deducts 50 points from your total."
+      },
+      {
+        "question": "How many items appear?",
+        "directAnswer": "Round 1 has 16 items, and each round adds 4 more until there are 40 items."
+      },
+      {
+        "question": "What is a conjunction search?",
+        "directAnswer": "A search where the target is defined by a combination of features, such as red and T, so each distractor shares one feature with it. These searches take longer as items are added."
+      },
+      {
+        "question": "Does search time depend on the number of items?",
+        "directAnswer": "Usually yes. In a conjunction search like this one, each extra item tends to add a little time, so rounds with 40 letters take longer than rounds with 16."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Performance can be influenced by monitor resolution, refresh rate, and display scaling settings."
+      "Designed for recreation and education; it is not a clinical test.",
+      "Response times depend on your screen, mouse or touch screen, so compare results on the same device.",
+      "The target is always the same red T."
     ],
     "relatedEntityIds": [
       "go-no-go",
       "stroop-challenge",
       "spatial-sequence"
     ],
-    "lastUpdated": "November 2026"
+    "lastUpdated": "November 2026",
+    "performanceInterpretation": "Your average response time is the key number. Search usually slows as the field grows, because the target is defined by a combination of color and shape. Wrong clicks cost points, so speed without accuracy does not help. Compare your results across several sessions. The tiers on this page are suggestions, not ranks shown in the game."
   }
 }

@@ -62,16 +62,16 @@
       "Gambler's Fallacy",
       "Base Rate Neglect"
     ],
-    "summaryDirectAnswer": "The Probability Challenge tests statistical intuition, combinatorics, and risk estimation. Players evaluate coin tosses, dice rolls, card draws, and compound event odds against a 60-second timer to overcome common probabilistic cognitive biases.",
+    "summaryDirectAnswer": "Probability Challenge is a 60-second probability sprint. Each question asks for an odds, a complement, an expected-value comparison or a base-rate judgment, and you choose from the answer options. It has four difficulty levels with streak and speed bonuses.",
     "seo": {
-      "title": "Probability Challenge - Statistical Intuition & Odds Game",
-      "description": "Free online probability game. Practice rapid odds calculation, expected value estimation, and combinatorics in competitive 60-second rounds.",
+      "title": "Probability Challenge - Odds and Expected Value Game",
+      "description": "Free 60-second probability game. Work out odds, complements, expected value and base-rate questions. Four levels with streak and speed bonuses.",
       "keywords": [
         "probability challenge game",
-        "statistical intuition game",
-        "odds calculation practice",
+        "odds practice game",
         "expected value game",
-        "combinatorics training online"
+        "gambler fallacy quiz",
+        "probability quiz sprint"
       ],
       "targetQueries": [
         "probability training game online",
@@ -80,172 +80,214 @@
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Statistical Cognition & Risk Estimation",
+      "categoryLabel": "Probability & Expected Value Reasoning",
       "bestFor": "Traders, poker players, data scientists, and risk managers",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Event Scenarios",
-          "value": "Coins, Dice, Urns, Card Permutations"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Calculations",
-          "value": "Independent, Conditional, Compound Odds"
+          "label": "Difficulty Levels",
+          "value": "Easy, Medium, Hard, Expert"
+        },
+        {
+          "label": "Question Types",
+          "value": "Single events, complements, expected value, Bayes and gambler's fallacy"
+        },
+        {
+          "label": "Points Multiplier",
+          "value": "1.0×, 1.5×, 2.0× or 3.0×"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents rapid-fire probability scenarios (e.g. \"What are the odds of rolling at least one 6 on three dice?\"), challenging players to select the correct probability fraction or comparative likelihood.",
-      "whoShouldUseIt": "Quantitative traders, game designers, poker enthusiasts, investors, and students seeking to eliminate gut-feeling fallacies in risk calculations.",
-      "whenToUseIt": "Play before trading sessions, financial risk evaluations, or strategic games requiring rapid odds calculation.",
-      "whyItIsUseful": "Human brains evolved to look for patterns rather than probabilities, making us deeply vulnerable to the Gambler's Fallacy, base rate neglect, and loss aversion. Deliberate practice builds authentic statistical intuition."
+      "whatItDoes": "Asks probability questions and offers answer options. Easy asks about single events such as drawing from an urn or rolling a die. Medium uses the complement rule and independent events. Hard compares the expected value of two games. Expert uses base-rate (Bayes) questions and tests the gambler's fallacy.",
+      "whoShouldUseIt": "Students, statistics beginners, poker and board-game players, and anyone who wants better intuition about odds.",
+      "whenToUseIt": "Use it for a one-minute warm-up, or to practice thinking in probabilities before a statistics class or exam.",
+      "whyItIsUseful": "Most everyday risk decisions depend on probability and expected value. The sprint review explains each answer so you can see where your intuition was off."
     },
     "keyFeatures": [
       {
-        "title": "Diverse Random Event Scenarios",
-        "description": "Features dice permutations, urn draws with and without replacement, and independent coin trials."
+        "title": "Four difficulty levels",
+        "description": "Single events, complements, expected value, and Bayes and gambler's fallacy questions."
       },
       {
-        "title": "Comparative Odds Decisions",
-        "description": "Tests which of two competing probabilistic wagers carries higher expected value or win probability."
+        "title": "Streak and speed bonuses",
+        "description": "Points grow with your streak and fast answers."
       },
       {
-        "title": "Fallacy-Busting Prompts",
-        "description": "Includes classic cognitive traps (e.g. hot hand fallacy, Monty Hall dilemmas) to test genuine understanding."
+        "title": "Sprint review",
+        "description": "See each question, your answer and an explanation."
       },
       {
-        "title": "Zero Latency Client-Side Computation",
-        "description": "Evaluates permutations locally in browser memory with zero server roundtrips."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Sprint",
-          "instruction": "Click \"Start Probability Sprint\" to initiate the 60-second countdown timer."
+          "title": "Choose a difficulty",
+          "instruction": "Pick Easy, Medium, Hard or Expert. Higher levels multiply your points."
         },
         {
           "stepNumber": 2,
-          "title": "Assess Probability Conditions",
-          "instruction": "Read the event scenario and determine whether events are independent, mutually exclusive, or conditional."
+          "title": "Start the sprint",
+          "instruction": "Start the 60-second sprint. The first question appears at once."
         },
         {
           "stepNumber": 3,
-          "title": "Select Odds or Compare Scenarios",
-          "instruction": "Click the fraction, percentage, or favored option that accurately reflects the mathematical probability."
+          "title": "Work out the probability",
+          "instruction": "Read the question, work it out in your head and click an answer option."
         },
         {
           "stepNumber": 4,
-          "title": "Examine Probabilistic Accuracy",
-          "instruction": "Review your total score, speed-accuracy balance, and accuracy on compound vs simple odds."
+          "title": "Review your sprint",
+          "instruction": "At 60 seconds you see your score, accuracy and best streak, with every question and its explanation."
         }
       ]
     },
-    "gameObjective": "Accurately calculate and compare probability values across varied scenarios within 60 seconds to maximize net score.",
+    "gameObjective": "Answer as many probability questions correctly as you can in 60 seconds.",
     "mechanics": [
       {
-        "phase": "Scenario Presentation",
-        "description": "Displays a probability problem with sample space and target event.",
-        "scoringImpact": "Establishes the statistical query."
+        "phase": "Question Display",
+        "description": "A probability question appears with answer options. The type depends on your level: single-event odds, complements and independent events, expected-value comparisons, or base-rate and gambler's fallacy questions.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Probability Selection",
-        "description": "Player selects from 4 probability options (fractions/percentages).",
-        "scoringImpact": "Correct: +115 points. Incorrect: -40 points."
+        "phase": "Answer Selection",
+        "description": "You click one of the answer options. Wrong options are typical mistakes.",
+        "scoringImpact": "A correct answer adds points; a wrong answer deducts 25 points and resets your streak."
       },
       {
-        "phase": "Analytical Feedback",
-        "description": "Displays exact mathematical formula breakdown (e.g. P(A∪B) = P(A)+P(B)-P(A∩B)) on error.",
-        "scoringImpact": "Reinforces foundational statistical mechanics."
+        "phase": "Instant Feedback",
+        "description": "The game shows whether you were right and loads the next question after about 0.25 seconds.",
+        "scoringImpact": "Speed is measured from when each question appears."
+      },
+      {
+        "phase": "Sprint Review",
+        "description": "When 60 seconds end, the game shows your score, accuracy and best streak, with each question, your answer and an explanation of the reasoning.",
+        "scoringImpact": "Accuracy is correct answers divided by questions answered."
       }
     ],
     "controls": [
       {
-        "action": "Choose Option",
-        "keyOrGesture": "Click or Tap Option Card (A, B, C, D) or Keys 1-4"
+        "action": "Choose difficulty",
+        "keyOrGesture": "Click Easy, Medium, Hard or Expert before starting"
       },
       {
-        "action": "Skip",
-        "keyOrGesture": "Click Skip Button"
+        "action": "Start",
+        "keyOrGesture": "Click the start button for the 60-second sprint"
+      },
+      {
+        "action": "Answer",
+        "keyOrGesture": "Click or tap one of the answer options"
+      },
+      {
+        "action": "Review",
+        "keyOrGesture": "Use the filter tabs in the sprint review"
       }
     ],
-    "sessionStructure": "60-second timed sprint with procedural probability calculations",
+    "sessionStructure": "One 60-second sprint of back-to-back probability questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Scales from single-die odds (1/6) to multi-stage conditional draws without replacement",
-      "adaptationTrigger": "Three consecutive correct answers introduce compound permutations and binomial coefficients."
+      "stagesOrLevels": "Four levels you choose before starting. Easy: single-event odds (urn draws and die rolls). Medium: the complement rule and independent events. Hard: comparing the expected value of two games. Expert: base-rate (Bayes) questions and the gambler's fallacy.",
+      "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Hits * 115) + (Streak Multipliers * 25) - (Errors * 40)",
-      "penalties": "-40 points per incorrect probability calculation.",
+      "formulaDescription": "Each correct answer earns round(100 × difficulty multiplier × (1 + streak bonus)) plus a speed bonus. The multiplier is 1.0 (Easy), 1.5 (Medium), 2.0 (Hard) or 3.0 (Expert). The streak bonus is 5% per answer in your current streak, up to 50%. The speed bonus is up to 25 points for answering within 3 seconds (one point less for each extra 0.12 seconds). A wrong answer deducts 25 points, to a minimum of 0.",
+      "penalties": "-25 points for each wrong answer, and your streak resets to zero.",
       "benchmarkTiers": [
         {
-          "tierName": "Heuristic Thinker",
-          "scoreThreshold": "< 1,150 points",
-          "description": "Good intuition on simple independent events; occasionally misled by conditional dependencies."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 70% accuracy",
+          "description": "Slow down and write the sample space or the complement first."
         },
         {
-          "tierName": "Statistical Analyst",
-          "scoreThreshold": "1,150 – 2,300 points",
-          "description": "Rapid, dependable calculation of compound probabilities and sample space ratios."
+          "tierName": "Steady",
+          "scoreThreshold": "70% – 90% accuracy",
+          "description": "Good probability sense with room to build a streak."
         },
         {
-          "tierName": "Quant Strategist",
-          "scoreThreshold": "> 2,300 points",
-          "description": "Exceptional probabilistic fluency calculating expected values in under 2 seconds."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 90% accuracy with a long streak",
+          "description": "Consider moving up a difficulty level."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Probabilistic Modeling",
-        "description": "Translating narrative real-world scenarios into formal sample spaces and event probabilities."
+        "skillName": "Probability Reasoning",
+        "description": "Working out the chance of simple and combined events."
       },
       {
-        "skillName": "Combinatorial Counting",
-        "description": "Calculating permutations and combinations under replacement and non-replacement constraints."
+        "skillName": "Expected Value Thinking",
+        "description": "Comparing risky choices by their long-run average."
       },
       {
-        "skillName": "Cognitive Bias Resistance",
-        "description": "Overcoming the Gambler's Fallacy and availability heuristic through systematic mathematical logic."
+        "skillName": "Resisting Bias",
+        "description": "Avoiding common errors such as the gambler's fallacy and base rate neglect."
       }
     ],
-    "educationalBackground": "Probability theory emerged from correspondence between Blaise Pascal and Pierre de Fermat in 1654 regarding the division of gambling stakes. Research by Kahneman and Tversky (1974) demonstrated that human decision-makers rely on flawed heuristics (representativeness, availability) rather than normative probability axioms.",
+    "educationalBackground": "Probability theory began in 1654 in letters between Blaise Pascal and Pierre de Fermat about dividing the stakes of an unfinished game of chance. Psychologists Daniel Kahneman and Amos Tversky later showed in the 1970s that people often misjudge probabilities, which is why this game includes questions on base rates and the gambler's fallacy.",
     "gameplayTips": [
       {
-        "tipTitle": "Calculate the Complementary Event",
-        "explanation": "For \"at least one\" problems, calculate the probability of ZERO occurrences and subtract from 1 (1 - P(none))."
+        "tipTitle": "Count favorable over total",
+        "explanation": "For simple events, divide the number of ways the event can happen by the total number of equally likely outcomes."
       },
       {
-        "tipTitle": "Remember Past Rolls Have No Memory",
-        "explanation": "Flipping 5 heads in a row does NOT make tails more likely on the 6th flip. Independent trials remain 50/50."
+        "tipTitle": "Use the complement",
+        "explanation": "For \"at least one\", find the chance of none and subtract it from 1."
       },
       {
-        "tipTitle": "Simplify Fractions First",
-        "explanation": "Reduce fractions early (e.g. 12/36 = 1/3) to quickly match multiple-choice answers."
+        "tipTitle": "Compare expected values",
+        "explanation": "Multiply each outcome by its probability and add them. The game with the higher result has the higher expected value."
+      },
+      {
+        "tipTitle": "Remember that coins have no memory",
+        "explanation": "After a run of heads, the next fair flip is still 50% heads. Do not fall for the gambler's fallacy."
       }
     ],
-    "performanceInterpretation": "Probabilistic accuracy indicates your capacity to evaluate uncertain outcomes rationally rather than emotionally under time constraints.",
+    "performanceInterpretation": "Accuracy matters because a streak raises later answers by up to 50%. If you miss Expert questions, the review will usually show a base-rate or gambler's fallacy error, which is very common. Scores depend on the level, so compare sprints at the same level. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why is calculating \"at least one\" easier via the complement?",
-        "directAnswer": "Calculating all combinations of 1, 2, or 3 successes requires multiple binomial terms. Calculating zero successes requires only one term: (5/6)^3. Subtracting from 1 gives the exact answer instantly."
+        "question": "What kinds of questions does it ask?",
+        "directAnswer": "Easy asks about single events like urns and dice. Medium uses the complement rule and independent events. Hard compares the expected value of two games. Expert uses base-rate (Bayes) problems and gambler's fallacy questions."
       },
       {
-        "question": "Does this game require advanced calculus?",
-        "directAnswer": "No. All questions rely on discrete probability, basic fractions, and combinatorics suitable for mental calculation."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each correct answer earns about 100 points times the difficulty multiplier (1.0 to 3.0), increased by up to 50% for a streak, plus up to 25 speed points for answering within 3 seconds. A wrong answer costs 25 points."
       },
       {
-        "question": "Is my statistical performance logged anywhere?",
-        "directAnswer": "No. All calculations and scores remain strictly local to your browser session with zero server tracking."
+        "question": "What is the gambler's fallacy?",
+        "directAnswer": "It is the mistaken belief that past independent results change future odds, such as thinking tails is due after several heads in a row."
+      },
+      {
+        "question": "What is the complement rule?",
+        "directAnswer": "The probability that an event does not happen is 1 minus the probability that it does, which makes \"at least one\" questions easier."
+      },
+      {
+        "question": "Do I need to know advanced math?",
+        "directAnswer": "No. The questions use basic fractions and percentages that you can work out in your head."
+      },
+      {
+        "question": "Can I see my mistakes?",
+        "directAnswer": "Yes. After each sprint the review shows each question, your answer, the correct answer and an explanation."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a professional financial or actuarial certification.",
-      "Mental approximation is encouraged; scratch paper may be used during practice if needed."
+      "Designed for recreation and practice; it is not financial, gambling or actuarial advice or certification.",
+      "Questions come from a few templates, so similar problems repeat.",
+      "Scores depend on the difficulty you choose."
     ],
     "relatedEntityIds": [
       "probability-lab",

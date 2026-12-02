@@ -42,16 +42,16 @@
       "omission error",
       "prefrontal cortex"
     ],
-    "summaryDirectAnswer": "The Go / No-Go task is a gold-standard behavioral paradigm that measures response inhibition and motor impulse control. Players must rapidly press a key when frequent \"Go\" stimuli appear while actively withholding responses when rare \"No-Go\" stimuli appear.",
+    "summaryDirectAnswer": "Go / No-Go is a 60-second response-inhibition game. Green circles (Go) appear 75% of the time and red squares (No-Go) 25% of the time. Tap or press Space for green, and do nothing for red. Hits and correct rejections earn points; misses and false alarms cost points.",
     "seo": {
-      "title": "Go / No-Go Test Online - Measure Response Inhibition & Impulse Control",
-      "description": "Test your mental brakes and response inhibition with the online Go / No-Go challenge. Measure reaction time and impulse control across 60 seconds.",
+      "title": "Go / No-Go Game - Test Your Impulse Control and Reaction",
+      "description": "Free Go/No-Go game. Tap for green circles, hold back for red squares in a 60-second session. See your hits, false alarms and mean reaction time.",
       "keywords": [
         "go no go test online",
+        "go no go game",
         "response inhibition game",
-        "impulse control test",
-        "measure reaction time and inhibition",
-        "adhd attention test go no go"
+        "impulse control game",
+        "reaction time game"
       ],
       "targetQueries": [
         "go no go task online free",
@@ -63,152 +63,213 @@
       "categoryLabel": "Inhibitory Control & Sustained Attention",
       "bestFor": "Traders, gamers, athletes, and professionals operating in fast-paced decision environments",
       "privacy": "100% Client-Side RAM (Zero score logging)",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
           "label": "Go Stimulus",
-          "value": "Green Circle (75% Probability)"
+          "value": "Green circle (75% of trials)"
         },
         {
           "label": "No-Go Stimulus",
-          "value": "Red Square (25% Probability)"
+          "value": "Red square (25% of trials)"
+        },
+        {
+          "label": "Stimulus Time",
+          "value": "0.7 seconds, then a 0.35 second gap"
+        },
+        {
+          "label": "Session Length",
+          "value": "60 seconds"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents rapid visual stimuli: frequent green circles (Go) and occasional red squares (No-Go). Players must click or hit spacebar as fast as possible for Go, but hold back completely when a No-Go appears.",
-      "whoShouldUseIt": "Financial day traders needing disciplined execution, athletes wanting sharp reaction brakes, and professionals seeking to measure mental fatigue.",
-      "whenToUseIt": "Play in the morning to benchmark baseline reaction speed or in the afternoon to test whether decision fatigue is degrading impulse control.",
-      "whyItIsUseful": "Because Go trials occur 75% of the time, the brain builds strong motor prepotency (an automatic urge to click). Suppressing that urge on No-Go trials exercises the prefrontal cortex’s inhibitory control circuitry."
+      "whatItDoes": "Shows one stimulus at a time for 0.7 seconds. If it is a green circle you tap the screen or press Space; if it is a red square you must not respond. The game tracks hits, misses, false alarms, correct rejections and your mean reaction time.",
+      "whoShouldUseIt": "Anyone who wants a quick focus exercise, students of psychology, and gamers who enjoy reaction challenges.",
+      "whenToUseIt": "Use it as a one-minute attention warm-up or to see how well you can hold back a response you have grown used to making.",
+      "whyItIsUseful": "Because Go trials are far more common, tapping becomes a habit, and withholding it on a No-Go takes deliberate control."
     },
     "keyFeatures": [
       {
-        "title": "Biased Stimulus Distribution",
-        "description": "Maintains a 75/25 Go-to-No-Go ratio to build automatic motor momentum and challenge impulse suppression."
+        "title": "75/25 Go and No-Go mix",
+        "description": "Green circles are common and red squares are rare, so tapping becomes habitual."
       },
       {
-        "title": "Millisecond Latency Logging",
-        "description": "Measures reaction time down to the exact millisecond using the browser performance.now() API."
+        "title": "Clear scoring",
+        "description": "Hits, misses, correct rejections and false alarms all have set point values."
       },
       {
-        "title": "Error Discrimination Tracking",
-        "description": "Separates false alarms (clicking on a red square) from misses (failing to click on a green circle)."
+        "title": "Mean reaction time",
+        "description": "See the average time of your correct hits."
+      },
+      {
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start 60s Session",
-          "instruction": "Click \"Start Challenge\" to begin the 60-second timed trial sequence."
+          "title": "Start the session",
+          "instruction": "Click Start 60s Session to begin the sequence of green and red shapes."
         },
         {
           "stepNumber": 2,
-          "title": "React to Green Circles (Go)",
-          "instruction": "Immediately click the button or press Spacebar whenever a Green Circle appears."
+          "title": "Respond to green circles",
+          "instruction": "Tap the screen or press Spacebar when a green circle appears. Do it while the shape is visible."
         },
         {
           "stepNumber": 3,
-          "title": "Withhold on Red Squares (No-Go)",
-          "instruction": "Do not click or touch anything when a Red Square appears; let the stimulus pass."
+          "title": "Hold back on red squares",
+          "instruction": "Do nothing when a red square appears. A tap on a red square is a false alarm."
         },
         {
           "stepNumber": 4,
-          "title": "Review Performance",
-          "instruction": "Inspect your mean reaction time, hit rate, and commission error count."
+          "title": "Review your results",
+          "instruction": "At 60 seconds you see correct hits, false alarms, your inhibition score and your mean reaction time."
         }
       ]
     },
-    "gameObjective": "Score maximum points by reacting rapidly to Go signals while maintaining zero false alarms on No-Go signals over 60 seconds.",
+    "gameObjective": "Respond quickly to green Go circles and withhold your response to red No-Go squares for 60 seconds.",
     "mechanics": [
       {
         "phase": "Stimulus Presentation",
-        "description": "Green circle or red square appears for 450ms followed by a randomized 600-900ms inter-stimulus delay.",
-        "scoringImpact": "Establishes rapid decision window."
+        "description": "A green circle (75% chance) or red square (25% chance) appears for 0.7 seconds, followed by a 0.35 second gap before the next one.",
+        "scoringImpact": "Starts the response window."
       },
       {
-        "phase": "Response Evaluation",
-        "description": "Hits on Go award points; clicks on No-Go (false alarms) deduct points and break streaks.",
-        "scoringImpact": "Hit: +100 pts. Correct Rejection: +50 pts. False Alarm: -150 pts. Miss: -50 pts."
+        "phase": "Go Response",
+        "description": "Tapping or pressing Space on a green circle counts as a hit and records your reaction time. Letting a green circle pass counts as a miss.",
+        "scoringImpact": "Hit +100 points. Miss −50 points."
+      },
+      {
+        "phase": "No-Go Response",
+        "description": "Withholding a response to a red square counts as a correct rejection. Tapping on a red square counts as a false alarm.",
+        "scoringImpact": "Correct rejection +150 points. False alarm −200 points."
+      },
+      {
+        "phase": "Session End",
+        "description": "After 60 seconds the sprint ends and the results show hits, false alarms, the inhibition score and the mean reaction time.",
+        "scoringImpact": "Score never goes below 0."
       }
     ],
     "controls": [
       {
-        "action": "Go Response",
-        "keyOrGesture": "Click the \"GO!\" button or tap Spacebar"
+        "action": "Respond to Go",
+        "keyOrGesture": "Tap the screen or press Spacebar"
       },
       {
-        "action": "No-Go Response",
-        "keyOrGesture": "Do nothing (withhold response)"
+        "action": "Respond to No-Go",
+        "keyOrGesture": "Do nothing and let the red square pass"
+      },
+      {
+        "action": "Start",
+        "keyOrGesture": "Click Start 60s Session"
       }
     ],
-    "sessionStructure": "60-second timed sprint with randomized inter-stimulus intervals",
+    "sessionStructure": "One 60-second session of back-to-back trials, each lasting about 1.05 seconds (0.7 seconds of stimulus plus a 0.35 second gap)",
     "difficultyProgression": {
-      "stagesOrLevels": "Fixed duration with randomized presentation delays to prevent rhythmic anticipation",
-      "adaptationTrigger": "Random interval jitter prevents motor habituation."
+      "stagesOrLevels": "Single difficulty with a fixed 75% Go and 25% No-Go mix and fixed timing.",
+      "adaptationTrigger": "The game does not adapt. Each trial is randomly Go or No-Go, so you cannot predict the next one."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Hits * 100) + (Correct Rejections * 50) - (False Alarms * 150) - (Misses * 50). Minimum score is 0.",
-      "penalties": "-150 points for clicking on No-Go stimuli.",
+      "formulaDescription": "Score = 100 per hit + 150 per correct rejection − 50 per miss − 200 per false alarm, never below 0. Mean reaction time is the average of your hit reaction times.",
+      "penalties": "−200 points for tapping on a red square and −50 points for missing a green circle.",
       "benchmarkTiers": [
         {
           "tierName": "Impulsive",
-          "scoreThreshold": "< 2,000 points",
-          "description": "Frequent commission errors; difficulty suppressing motor impulses."
+          "scoreThreshold": "Many false alarms and a low score",
+          "description": "Slow down slightly and wait to see the color."
         },
         {
-          "tierName": "Disciplined",
-          "scoreThreshold": "2,000 - 3,500 points",
-          "description": "Strong balance of reaction speed and impulse control."
+          "tierName": "Controlled",
+          "scoreThreshold": "Few false alarms with a steady score",
+          "description": "You are balancing speed and restraint."
         },
         {
-          "tierName": "Sharpshooter",
-          "scoreThreshold": "> 3,500 points",
-          "description": "Sub-300ms reaction times with zero or near-zero false alarms."
+          "tierName": "Precise",
+          "scoreThreshold": "Almost no false alarms and no misses",
+          "description": "Excellent control; try to speed up your hits."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skill": "Motor Inhibition",
-        "cognitiveDomain": "Inhibitory Control",
-        "realWorldApplication": "Stopping an impulsive email send or avoiding clicking on phishing links."
+        "skillName": "Response Inhibition",
+        "description": "Withholding a response that has become automatic."
       },
       {
-        "skill": "Sustained Vigilance",
-        "cognitiveDomain": "Selective Attention",
-        "realWorldApplication": "Monitoring operational dashboards and ignoring routine telemetry."
+        "skillName": "Sustained Attention",
+        "description": "Staying alert across 60 seconds of repetitive trials."
+      },
+      {
+        "skillName": "Reaction Speed",
+        "description": "Responding quickly to the green circles."
       }
     ],
-    "educationalBackground": "The Go/No-Go task originated in neurophysiology to measure executive inhibition localized in the right inferior frontal gyrus and pre-supplementary motor area.",
+    "educationalBackground": "Go/No-Go tasks have been used in psychology and neuroscience research for decades to study how people inhibit responses. Researchers typically make Go trials more common than No-Go trials so that responding becomes habitual, which is the design used here.",
     "gameplayTips": [
-      "Rest your finger lightly on the spacebar or button to minimize mechanical latency.",
-      "Focus your eyes on the center marker and look for color rather than shape to trigger faster recognition."
+      {
+        "tipTitle": "Wait for the color",
+        "explanation": "Start your tap only after you have seen the color. A tiny delay is cheaper than a false alarm."
+      },
+      {
+        "tipTitle": "Expect red now and then",
+        "explanation": "One trial in four is a red square, so stay ready to withhold."
+      },
+      {
+        "tipTitle": "Keep your finger relaxed",
+        "explanation": "Rest your finger over the Space bar rather than pressing in advance."
+      },
+      {
+        "tipTitle": "Weigh the penalties",
+        "explanation": "A false alarm costs 200 points, but a miss costs only 50. When unsure, it is better to hold back."
+      }
     ],
     "faqs": [
       {
-        "question": "What is a commission error in a Go/No-Go test?",
-        "directAnswer": "A commission error (false alarm) occurs when a player responds to a No-Go stimulus. It indicates a failure of inhibitory control, where motor momentum overpowered executive braking."
+        "question": "What is a Go/No-Go task?",
+        "directAnswer": "It is a test where you respond to one kind of stimulus (Go) and withhold your response to another (No-Go). It is widely used in psychology to study impulse control."
       },
       {
-        "question": "What is considered a fast Go reaction time for adults?",
-        "directAnswer": "Average healthy adult reaction times on visual Go stimuli range from 280ms to 380ms. Elite gamers and athletes frequently achieve reaction times below 250ms."
+        "question": "How is the score calculated?",
+        "directAnswer": "A hit on a green circle earns 100 points and a correct rejection of a red square earns 150. A miss costs 50 points and a false alarm costs 200. The score never goes below 0."
       },
       {
-        "question": "How does fatigue affect Go/No-Go performance?",
-        "directAnswer": "Cognitive fatigue and sleep deprivation significantly increase commission error rates on No-Go trials while increasing reaction time variability on Go trials."
+        "question": "What is a false alarm?",
+        "directAnswer": "A false alarm is tapping or pressing Space when a red No-Go square is showing."
+      },
+      {
+        "question": "How long is each stimulus shown?",
+        "directAnswer": "Each shape is visible for 0.7 seconds, followed by a 0.35 second gap before the next trial."
+      },
+      {
+        "question": "What is a good reaction time?",
+        "directAnswer": "Typical visual reaction times are roughly 250 to 400 milliseconds, but device and display delays vary, so use the game to compare your own sessions."
+      },
+      {
+        "question": "Is this a test for ADHD?",
+        "directAnswer": "No. It is a recreational focus game and cannot diagnose ADHD or any other condition."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "This tool is for personal cognitive measurement and is not a certified diagnostic assessment for clinical ADHD or neurological disorders."
+      "Designed for recreation and education; it is not a clinical or diagnostic test.",
+      "Reaction times depend on your device, screen refresh rate and input method, so compare results on the same device.",
+      "The game has a single fixed difficulty."
     ],
     "relatedEntityIds": [
       "stroop-challenge",
       "visual-search",
       "dual-n-back"
     ],
-    "lastUpdated": "November 2026"
+    "lastUpdated": "November 2026",
+    "performanceInterpretation": "Look at false alarms and misses together. Many false alarms mean you are responding too quickly; many misses mean you are being too cautious. A fast mean reaction time is only useful with few false alarms, because a false alarm costs 200 points and a hit earns 100. The tiers on this page are suggestions, not ranks shown in the game."
   }
 }

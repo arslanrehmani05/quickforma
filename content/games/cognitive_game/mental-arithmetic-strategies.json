@@ -44,20 +44,20 @@
     "searchIntent": "informational",
     "relevantTerminology": [
       "Compensation Strategy",
-      "Factoring & Decomposition",
-      "Near-Doubles Method",
-      "Algebraic Shortcut (a² - b²)",
-      "Vedic Math Principles",
-      "Modular Arithmetic"
+      "Doubling and Halving",
+      "Difference of Two Squares",
+      "Mental Math Shortcuts",
+      "Decomposition",
+      "Number Sense"
     ],
-    "summaryDirectAnswer": "The Mental Arithmetic Strategies game trains rapid algorithmic mental calculation shortcuts. Rather than tedious column arithmetic, players apply mathematical heuristics—such as compensation, factoring, near-doubles, and difference of squares—to solve complex multiplications and additions in seconds.",
+    "summaryDirectAnswer": "Mental Arithmetic Strategies is a 6-drill practice game. Each drill names a mental-math shortcut, such as rounding and compensation or difference of two squares, and asks you to choose the right answer from four options. A correct answer earns 250 points, and a step-by-step explanation follows every drill.",
     "seo": {
       "title": "Mental Arithmetic Strategies Game - Math Shortcuts & Tricks",
-      "description": "Free mental math strategies game. Master compensation, factoring, near-doubles, and algebraic shortcuts to calculate complex arithmetic in your head.",
+      "description": "Free mental math strategies game. Six guided drills teach rounding, doubling and halving, difference of squares and more, with worked steps after each.",
       "keywords": [
         "mental arithmetic strategies",
         "mental math shortcuts game",
-        "vedic math tricks practice",
+        "mental math tricks practice",
         "speed calculation strategies",
         "math decomposition game"
       ],
@@ -71,173 +71,211 @@
       "categoryLabel": "Numerical Strategy & Mental Heuristics",
       "bestFor": "STEM students, competitive math participants, traders, and engineers",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Strategy Toolkit",
-          "value": "Compensation, Factoring, Difference of Squares"
+          "label": "Drills",
+          "value": "6 fixed problems"
         },
         {
-          "label": "Problem Scope",
-          "value": "Double-Digit Multiplication & Multi-Term Addition"
+          "label": "Strategies",
+          "value": "Compensation, doubling and halving, 15× rule, difference of squares, × 5, squaring numbers ending in 5"
+        },
+        {
+          "label": "Options",
+          "value": "4 per drill"
+        },
+        {
+          "label": "Points",
+          "value": "250 per correct answer (maximum 1,500)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents challenging arithmetic problems paired with guided strategic prompts (e.g. solving 48 × 52 by recognizing (50 - 2)(50 + 2) = 2500 - 4 = 2496). Players select and execute the optimal strategic shortcut to calculate solutions rapidly.",
-      "whoShouldUseIt": "Students preparing for quantitative tests, programmers, and professionals looking to replace mechanical brute-force calculation with elegant number theory.",
-      "whenToUseIt": "Play to stimulate creative numerical problem solving before tackling complex quantitative analysis.",
-      "whyItIsUseful": "Standard pencil-and-paper algorithms are optimized for physical paper, not human working memory. Mental math heuristics dramatically reduce working memory load by leveraging round numbers."
+      "whatItDoes": "Shows six multiplication problems, each tagged with a strategy name: 38 × 19, 24 × 25, 48 × 15, 49 × 51, 184 × 5 and 65². You choose the answer from four options, then read the worked steps that show how the shortcut works.",
+      "whoShouldUseIt": "Students, adult learners, and anyone who wants to calculate faster in their head.",
+      "whenToUseIt": "Use it to learn the shortcuts before practicing them in a timed game such as Mental Math Sprint.",
+      "whyItIsUseful": "Each drill teaches a reusable idea, so the same trick works on many numbers, not just the example."
     },
     "keyFeatures": [
       {
-        "title": "Strategy Categorization Modules",
-        "description": "Dedicated drills for Compensation, Factoring (Doubling and Halving), and Near-Doubles."
+        "title": "Six named strategies",
+        "description": "Compensation, doubling and halving, the 15× rule, difference of squares, × 5 and squaring numbers ending in 5."
       },
       {
-        "title": "Interactive Shortcut Explanations",
-        "description": "Displays the step-by-step algebraic simplification alongside every problem to build transferable mastery."
+        "title": "Worked steps",
+        "description": "Each drill ends with numbered steps showing the shortcut."
       },
       {
-        "title": "Speed & Elegance Scoring",
-        "description": "Rewards applying the most efficient decomposition strategy over slow brute-force iteration."
+        "title": "Four options",
+        "description": "Choose the answer without a timer."
       },
       {
-        "title": "100% Local Execution",
-        "description": "Generates arithmetic problems locally in browser RAM with zero server communication."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Examine Equation Structure",
-          "instruction": "Look at the numbers to identify structural shortcuts (e.g. numbers near round tens, or numbers centered around an average)."
+          "title": "Start the drills",
+          "instruction": "Click Begin Arithmetic Strategies to open the first drill."
         },
         {
           "stepNumber": 2,
-          "title": "Apply the Shortcut Heuristic",
-          "instruction": "Use the indicated strategy (such as (x - y)(x + y) or doubling and halving) to simplify the calculation."
+          "title": "Read the strategy and problem",
+          "instruction": "The drill names the shortcut and shows the problem to calculate. Try to use the shortcut in your head."
         },
         {
           "stepNumber": 3,
-          "title": "Submit the Solution",
-          "instruction": "Type your final numerical answer or choose the correct option from the candidate cards."
+          "title": "Choose an answer",
+          "instruction": "Pick one of the four options. There is no timer."
         },
         {
           "stepNumber": 4,
-          "title": "Review the Elegant Decomposition",
-          "instruction": "Read the breakdown explanation to cement the mathematical principle in memory."
+          "title": "Read the steps and continue",
+          "instruction": "The game shows whether you were right and the worked steps. Click to move to the next of the 6 drills; the results appear at the end."
         }
       ]
     },
-    "gameObjective": "Solve multi-digit arithmetic problems rapidly by applying algebraic decomposition shortcuts within the 60-second sprint.",
+    "gameObjective": "Answer six multiplication problems correctly using mental-math strategies, and learn the shortcut behind each.",
     "mechanics": [
       {
-        "phase": "Problem Display",
-        "description": "Presents equation with subtle cue tags (e.g. \"Difference of Squares\").",
-        "scoringImpact": "Establishes the shortcut opportunity."
+        "phase": "Strategy Drill",
+        "description": "Each drill shows the name of a mental-math strategy and a problem to solve, with four numeric answer options.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Calculation & Answer",
-        "description": "Player inputs numerical solution.",
-        "scoringImpact": "Correct shortcut solution: +130 points. Brute force / slow answer: reduced bonus. Error: -35 points."
+        "phase": "Answer Selection",
+        "description": "You click one of the four options. There is no time limit.",
+        "scoringImpact": "A correct answer adds 250 points; a wrong answer adds none."
       },
       {
-        "phase": "Strategic Feedback",
-        "description": "Displays full algebraic breakdown (e.g. 35 × 16 = 70 × 8 = 560).",
-        "scoringImpact": "Reinforces procedural knowledge."
+        "phase": "Worked Explanation",
+        "description": "After each answer the game shows numbered steps that apply the shortcut to that problem.",
+        "scoringImpact": "No score effect; it shows the method."
+      },
+      {
+        "phase": "Results",
+        "description": "After six drills the game shows how many you answered correctly and your total points.",
+        "scoringImpact": "Score is 250 times the number correct."
       }
     ],
     "controls": [
       {
-        "action": "Type Answer",
-        "keyOrGesture": "Numeric keys (0-9) or on-screen keypad"
+        "action": "Start",
+        "keyOrGesture": "Click Begin Arithmetic Strategies"
       },
       {
-        "action": "Submit",
-        "keyOrGesture": "Enter Key or \"Submit\" Button"
+        "action": "Choose an answer",
+        "keyOrGesture": "Click or tap one of the four options"
       },
       {
-        "action": "Clear",
-        "keyOrGesture": "Backspace Key"
+        "action": "Continue",
+        "keyOrGesture": "Click the button to go to the next drill"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with progressive shortcut problem archetypes",
+    "sessionStructure": "6 untimed drills in a fixed order, each with a multiple-choice question and a worked explanation",
     "difficultyProgression": {
-      "stagesOrLevels": "Scales from compensation addition (99 + 47) to double-digit difference of squares (63 × 57)",
-      "adaptationTrigger": "Three consecutive fast answers advance to multi-step factoring problems."
+      "stagesOrLevels": "Fixed set of six drills in the same order: rounding and compensation (38 × 19), doubling and halving (24 × 25), the 15× rule (48 × 15), difference of two squares (49 × 51), multiplying by 5 (184 × 5) and squaring a number ending in 5 (65²).",
+      "adaptationTrigger": "The game does not adapt. Every player sees the same six drills."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Shortcuts * 130) + Speed Bonus - (Errors * 35)",
-      "penalties": "-35 points per incorrect arithmetic answer.",
+      "formulaDescription": "Score = 250 × number of correct answers, for a maximum of 1,500 over 6 drills.",
+      "penalties": "There are no penalties and no timer. A wrong answer earns nothing for that drill.",
       "benchmarkTiers": [
         {
-          "tierName": "Arithmetic Beginner",
-          "scoreThreshold": "< 1,000 points",
-          "description": "Uses standard column carry methods; beginning to adopt basic compensation."
+          "tierName": "Getting Started",
+          "scoreThreshold": "0 – 500 points (0 to 2 correct)",
+          "description": "Read the worked steps for each drill and try them again."
         },
         {
-          "tierName": "Strategic Calculator",
-          "scoreThreshold": "1,000 – 2,200 points",
-          "description": "Routinely applies doubling/halving and round-number compensations in under 3 seconds."
+          "tierName": "Solid",
+          "scoreThreshold": "750 – 1,000 points (3 or 4 correct)",
+          "description": "You know several of the shortcuts."
         },
         {
-          "tierName": "Mental Math Master",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Effortlessly executes algebraic shortcuts on complex double-digit multiplications."
+          "tierName": "Fluent",
+          "scoreThreshold": "1,250 – 1,500 points (5 or 6 correct)",
+          "description": "You can apply the main shortcuts mentally."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Mathematical Decomposition",
-        "description": "Breaking difficult numbers into friendly components (tens, fives, factors) that require zero carry tracking."
+        "skillName": "Mental Decomposition",
+        "description": "Breaking a problem into friendlier pieces."
       },
       {
-        "skillName": "Algebraic Shortcut Application",
-        "description": "Applying identities like (a+b)(a-b) = a² - b² and a(b+c) = ab + ac to mental numbers."
+        "skillName": "Strategy Selection",
+        "description": "Spotting which shortcut fits the numbers."
       },
       {
-        "skillName": "Working Memory Load Minimization",
-        "description": "Restructuring problems to minimize the number of intermediate digits that must be actively held."
+        "skillName": "Number Sense",
+        "description": "Seeing relationships such as 49 and 51 sitting either side of 50."
       }
     ],
-    "educationalBackground": "Mental arithmetic strategies were formalized by Swiss engineer Jakow Trachtenberg in Nazi concentration camps and by Bharati Krishna Tirthaji in Vedic Mathematics. Research in mathematical cognition (Siegler & Shrager, 1984) shows that elite mathematical performers possess a flexible repertoire of adaptive strategies rather than relying on a single rote algorithm.",
+    "educationalBackground": "The shortcuts in this game are standard mental-math techniques taught in many arithmetic and algebra courses. They rely on algebraic identities, such as the difference of two squares, (X − D)(X + D) = X² − D², and on properties of multiplication, such as halving one factor while doubling the other.",
     "gameplayTips": [
       {
-        "tipTitle": "Doubling and Halving",
-        "explanation": "When multiplying by an even number, double one side and halve the other: 35 × 14 = 70 × 7 = 490!"
+        "tipTitle": "Round to a friendly number",
+        "explanation": "For 38 × 19, calculate 38 × 20 = 760 and subtract one 38 to get 722."
       },
       {
-        "tipTitle": "Use Difference of Squares",
-        "explanation": "When multiplying two numbers centered around a round number (like 39 × 41), calculate 40² - 1² = 1600 - 1 = 1599!"
+        "tipTitle": "Halve and double",
+        "explanation": "To calculate 24 × 25, halve 24 and double 25 until the numbers are friendly: 6 × 100 = 600."
       },
       {
-        "tipTitle": "Multiply by 5 by Halving and Adding a Zero",
-        "explanation": "Never multiply by 5 directly. Take half the number and multiply by 10: 64 × 5 = 32 × 10 = 320."
+        "tipTitle": "Use symmetry around a round number",
+        "explanation": "49 × 51 is 50 − 1 times 50 + 1, so it equals 50² − 1² = 2,499."
+      },
+      {
+        "tipTitle": "Square numbers ending in 5",
+        "explanation": "For 65², multiply 6 by 7 to get 42, then write 25 after it: 4,225."
       }
     ],
-    "performanceInterpretation": "Calculation speed on shortcut-amenable problems reflects cognitive strategy flexibility and number sense depth.",
+    "performanceInterpretation": "This game is about learning rather than speed. A score of 1,500 means you answered all six correctly; if you missed some, read the worked steps and replay. Because the six drills never change, a perfect score the second time may reflect memory, so try the shortcuts on your own numbers too. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why is standard school math slower for mental calculation?",
-        "directAnswer": "School algorithms (like right-to-left carrying) were designed 500 years ago for pencil and paper. In your head, carrying digits from right to left overflows working memory. Mental strategies work left-to-right using friendly round numbers."
+        "question": "Which strategies does the game teach?",
+        "directAnswer": "Rounding and compensation, doubling and halving, the 15× rule, difference of two squares, multiplying by 5, and squaring numbers ending in 5."
       },
       {
-        "question": "Can anyone learn these mental math shortcuts?",
-        "directAnswer": "Yes! Mental calculation is not a genetic gift; it is a collection of 5 to 6 simple algebraic patterns that anyone can learn and practice."
+        "question": "How many drills are there?",
+        "directAnswer": "There are six drills, each with four answer options, always in the same order."
       },
       {
-        "question": "Are my scores or calculations uploaded to an external server?",
-        "directAnswer": "No. All problems and calculations execute 100% locally in your browser memory with zero tracking."
+        "question": "How is the game scored?",
+        "directAnswer": "Each correct answer earns 250 points, so the maximum is 1,500. Wrong answers earn nothing, and there is no timer."
+      },
+      {
+        "question": "Is there a time limit?",
+        "directAnswer": "No. The game is untimed because its purpose is learning the methods."
+      },
+      {
+        "question": "Can I type my own answer?",
+        "directAnswer": "No. Each drill has four options to choose from."
+      },
+      {
+        "question": "How do I practice with speed?",
+        "directAnswer": "After learning the shortcuts here, try Mental Math Sprint, which is timed and generates new problems."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic assessment.",
-      "Keyboard typing speed and device layout can slightly affect final sprint completion times."
+      "Designed for recreation and learning; it is not a clinical or diagnostic test.",
+      "The game has six fixed drills, so repeated plays show the same problems.",
+      "Scores reflect only these six problems."
     ],
     "relatedEntityIds": [
       "math-sprint",

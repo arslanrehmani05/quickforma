@@ -40,200 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:spatial",
     "pillar": "mind-suite",
-    "primaryTopic": "3D/2D Mental Spatial Rotation & Spatial Working Memory",
+    "primaryTopic": "Mental Rotation & Mirror Discrimination of Flat Shapes",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Shepard-Metzler Paradigm",
       "Mental Rotation",
+      "Spatial Visualization",
+      "Mirror Reflection",
+      "Rotation Angle",
       "Spatial Working Memory",
-      "Angular Disparity",
-      "Visuospatial Sketchpad",
-      "Isometric 3D Blocks"
+      "Shepard and Metzler"
     ],
-    "summaryDirectAnswer": "The Mental Rotation game measures spatial visualization and manipulation based on the Shepard-Metzler paradigm. Players examine paired 2D and 3D shapes rotated at varied angular disparities to determine whether they are identical rotated objects or mirrored enantiomers.",
+    "summaryDirectAnswer": "Mental Rotation is a 10-round spatial reasoning game. Each round shows a flat block shape and a second copy that has been rotated, and you decide whether it is an identical shape or a mirror reflection. Each correct answer earns 100 points plus a speed bonus.",
     "seo": {
-      "title": "Mental Rotation Game - 3D Spatial Visualization & Rotation Test",
-      "description": "Free mental rotation test game. Train 3D spatial visualization, mental rotation speed, and angular disparity matching in 60-second rounds.",
+      "title": "Mental Rotation Game - 2D Spatial Reasoning Test",
+      "description": "Free mental rotation game. Decide if a rotated shape is identical or a mirror image across 10 rounds, with a speed bonus. Runs in your browser.",
       "keywords": [
         "mental rotation game",
-        "shepard metzler test online",
-        "3d spatial visualization game",
-        "spatial reasoning exercise",
-        "mental rotation speed test"
+        "mental rotation test online",
+        "spatial reasoning game",
+        "mirror or rotation puzzle",
+        "shepard metzler task"
       ],
       "targetQueries": [
         "mental rotation test online",
-        "3d mental rotation game 60 seconds",
-        "shepard and metzler spatial challenge"
+        "rotation or mirror image puzzle",
+        "spatial rotation game"
       ]
     },
     "atAGlance": {
       "categoryLabel": "Spatial Visualization & 3D Manipulation",
       "bestFor": "Architects, mechanical engineers, surgeons, pilots, and 3D animators",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–3 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Shepard & Metzler 3D Block Pairs"
+          "label": "Rounds",
+          "value": "10"
         },
         {
-          "label": "Angular Disparity",
-          "value": "45°, 90°, 135°, 180°"
+          "label": "Shapes",
+          "value": "4 flat block shapes (F, L-hook, Z-stepped, T-cross)"
+        },
+        {
+          "label": "Rotation Angles",
+          "value": "45° to 315° in 45° steps"
+        },
+        {
+          "label": "Answer Choices",
+          "value": "Identical Shape or Mirror Reflection"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Displays two 3D multi-cube objects side by side. One object is rotated in 3D space by an angle between 45° and 180°. The player must mentally rotate the shape to verify whether it matches the target or is a mirrored distractor.",
-      "whoShouldUseIt": "Engineers, surgeons, CAD modelers, pilots, and students preparing for dental/medical spatial perception tests.",
-      "whenToUseIt": "Play before 3D CAD modeling, architectural drawing, or studying organic chemistry stereochemistry.",
-      "whyItIsUseful": "Mental rotation speed is one of the purest measures of the visuospatial sketchpad. Reaction time increases linearly with angular disparity, reflecting genuine mental simulation."
+      "whatItDoes": "Shows a flat shape made of blocks next to a second copy that has been turned by an angle between 45° and 315°. In about half the rounds the copy is a mirror reflection. You choose Identical Shape or Mirror Reflection; correct answers earn 100 points plus a bonus for answering quickly.",
+      "whoShouldUseIt": "Puzzle fans, students, and anyone interested in spatial reasoning, such as designers, engineers and mapmakers.",
+      "whenToUseIt": "Use it for a short visual reasoning exercise or to experience how rotating shapes in your head feels.",
+      "whyItIsUseful": "Mental rotation is a classic spatial skill. Telling a rotation from a reflection shows why a left glove cannot be turned into a right glove."
     },
     "keyFeatures": [
       {
-        "title": "Isometric 3D Block Renderings",
-        "description": "Features complex 10-cube branched shapes rendered with consistent isometric lighting."
+        "title": "Four flat shapes",
+        "description": "F, L-hook, Z-stepped and T-cross block shapes."
       },
       {
-        "title": "Calibrated Angular Disparities",
-        "description": "Tests rotation angles across 45°, 90°, 135°, and 180° to measure rotation rate in degrees per second."
+        "title": "Seven rotation angles",
+        "description": "From 45° to 315° in 45° steps."
       },
       {
-        "title": "Challenging Mirrored Enantiomers",
-        "description": "Includes non-superimposable mirror reflections that cannot match through physical rotation."
+        "title": "Rotation or reflection",
+        "description": "Decide whether the second shape is identical or a mirror image."
       },
       {
-        "title": "100% Client-Side Canvas Operations",
-        "description": "Generates shapes locally in browser state with zero server roundtrips or score logging."
+        "title": "Speed bonus",
+        "description": "100 points plus a bonus for answering quickly."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Challenge",
-          "instruction": "Click \"Start Mental Rotation\" to begin the 60-second trial."
+          "title": "Start the challenge",
+          "instruction": "Click to begin the first of 10 rounds."
         },
         {
           "stepNumber": 2,
-          "title": "Compare the Two Shapes",
-          "instruction": "Inspect the reference shape on the left and the rotated candidate on the right."
+          "title": "Compare the two shapes",
+          "instruction": "Look at the reference shape and the rotated shape beside it. Imagine turning one to match the other."
         },
         {
           "stepNumber": 3,
-          "title": "Mentally Rotate to Align",
-          "instruction": "Visualize rotating the right object in your mind until its main limb matches the left shape."
+          "title": "Choose your answer",
+          "instruction": "Click Identical Shape if the second shape is only rotated, or Mirror Reflection if it is flipped."
         },
         {
           "stepNumber": 4,
-          "title": "Confirm Match or Mirror",
-          "instruction": "Select \"Same (Rotated)\" if they match, or \"Different (Mirrored)\" if they do not."
+          "title": "Review your result",
+          "instruction": "The game shows if you were right, moves to the next round after about 1.1 seconds, and shows your score after 10 rounds."
         }
       ]
     },
-    "gameObjective": "Accurately identify whether paired 3D block figures are identical rotated objects or mirrored distractors within 60 seconds.",
+    "gameObjective": "Decide correctly in each of 10 rounds whether a rotated block shape is identical to the original or a mirror reflection.",
     "mechanics": [
       {
         "phase": "Shape Presentation",
-        "description": "Displays reference and comparison 3D block objects at a defined angular disparity.",
-        "scoringImpact": "Establishes spatial problem."
+        "description": "One of four flat block shapes (F, L-hook, Z-stepped or T-cross) is shown with a second copy, rotated by 45°, 90°, 135°, 180°, 225°, 270° or 315°.",
+        "scoringImpact": "Starts the timer for the speed bonus."
       },
       {
-        "phase": "Rotation Decision",
-        "description": "Player selects \"Same\" or \"Different\".",
-        "scoringImpact": "Correct: +125 points + latency bonus. Incorrect: -40 points."
+        "phase": "Identical or Mirror",
+        "description": "About half the time the second copy is flipped into its mirror image. You choose Identical Shape or Mirror Reflection.",
+        "scoringImpact": "A correct answer scores 100 points plus a speed bonus; a wrong answer scores none."
       },
       {
-        "phase": "Disparity Analysis",
-        "description": "Logs rotation latency across 45° vs 180° trials to compute rotation speed.",
-        "scoringImpact": "Calculates degrees-per-second mental velocity."
+        "phase": "Feedback",
+        "description": "The game shows whether you were right for about 1.1 seconds and then loads the next round.",
+        "scoringImpact": "No score effect."
+      },
+      {
+        "phase": "Results",
+        "description": "After 10 rounds the game shows your score and how many rounds you got right.",
+        "scoringImpact": "Score is the total of the points earned in each correct round."
       }
     ],
     "controls": [
       {
-        "action": "Shapes are Same",
-        "keyOrGesture": "Left Arrow Key or \"Same\" Button"
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
       },
       {
-        "action": "Shapes are Different",
-        "keyOrGesture": "Right Arrow Key or \"Different\" Button"
+        "action": "Say the shapes match",
+        "keyOrGesture": "Click Identical Shape"
+      },
+      {
+        "action": "Say it is flipped",
+        "keyOrGesture": "Click Mirror Reflection"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with randomized angular disparity block pairs",
+    "sessionStructure": "10 rounds with no overall time limit; each round is answered at your own pace and a faster answer earns a larger bonus",
     "difficultyProgression": {
-      "stagesOrLevels": "Progresses from simple 45° planar rotations to compound 180° dual-axis 3D rotations",
-      "adaptationTrigger": "High accuracy introduces complex asymmetric block branches with higher cube counts."
+      "stagesOrLevels": "Single difficulty. Each round picks one of four flat shapes, a random rotation angle from 45° to 315° and a 50% chance of a mirror reflection.",
+      "adaptationTrigger": "The game does not adapt. Rounds are random, so difficulty varies with the angle and shape."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Matches * 125) + Latency Bonus - (Errors * 40)",
-      "penalties": "-40 points per incorrect spatial judgment.",
+      "formulaDescription": "A correct round scores 100 points plus a speed bonus of (5,000 − your response time in milliseconds) ÷ 30, rounded and never below 0. That is up to about 166 bonus points for an instant answer and no bonus after 5 seconds.",
+      "penalties": "There are no point penalties; a wrong answer scores 0 for that round.",
       "benchmarkTiers": [
         {
-          "tierName": "Planar Thinker",
-          "scoreThreshold": "< 1,100 points",
-          "description": "Reliable on 2D rotations; slower mental simulation on deep 3D axis shifts."
+          "tierName": "Developing",
+          "scoreThreshold": "Under 1,000 points",
+          "description": "Take a moment to turn one shape in your mind; tracing one corner can help."
         },
         {
-          "tierName": "Spatial Navigator",
-          "scoreThreshold": "1,100 – 2,200 points",
-          "description": "Fast, accurate mental rotation across 90° and 135° 3D angles."
+          "tierName": "Solid",
+          "scoreThreshold": "1,000 – 1,600 points",
+          "description": "Good accuracy with moderate speed."
         },
         {
-          "tierName": "Master Topologist",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Exceptional 3D visualization rotating complex figures at over 60 degrees per second."
+          "tierName": "Quick",
+          "scoreThreshold": "Above 1,600 points",
+          "description": "Fast and accurate rotation judgments."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "3D Spatial Visualization",
-        "description": "Forming and retaining a coherent 3D mental model of multi-component geometric objects."
+        "skillName": "Mental Rotation",
+        "description": "Turning a shape in your mind and comparing it with another."
       },
       {
-        "skillName": "Continuous Mental Rotation",
-        "description": "Simulating smooth rotational trajectory transformations within the visuospatial sketchpad."
+        "skillName": "Spatial Visualization",
+        "description": "Holding the shape of an object in mind."
       },
       {
-        "skillName": "Enantiomer Discrimination",
-        "description": "Distinguishing between rotational invariance and chiral mirror inversion."
+        "skillName": "Mirror Discrimination",
+        "description": "Telling a rotation from a reflection."
       }
     ],
-    "educationalBackground": "Roger Shepard and Jacqueline Metzler (1971) published the seminal mental rotation study in Science, showing that reaction time is a strictly linear function of the angle of rotation between shapes. This provided the first definitive empirical proof that mental images are analog representations subjected to physical-like mental physics.",
+    "educationalBackground": "Mental rotation was studied by Roger Shepard and Jacqueline Metzler in 1971. They found that the time to decide whether two shapes match rises steadily as the angle between them grows. Their experiment used three-dimensional block figures, while this game uses simpler flat shapes.",
     "gameplayTips": [
       {
-        "tipTitle": "Pick One Distinct Feature",
-        "explanation": "Do not try to rotate the whole object at once. Focus on one distinct elbow bend or protruding arm."
+        "tipTitle": "Trace one feature",
+        "explanation": "Pick a distinctive corner or arm of the shape, imagine turning it to match, and check whether the rest lines up."
       },
       {
-        "tipTitle": "Track the Hand Rule",
-        "explanation": "Notice whether a branch bends to the \"right\" or \"left\" relative to the main trunk."
+        "tipTitle": "Check handedness",
+        "explanation": "A mirror reflection cannot be matched by rotation alone. If the arms are in the opposite order, the shape is a reflection."
       },
       {
-        "tipTitle": "Verify with a Second Landmark",
-        "explanation": "Once one branch aligns, quickly glance at the opposite end to ensure it wasn't mirrored."
+        "tipTitle": "Rotate in steps",
+        "explanation": "For large angles, turn the shape in your mind in 90° steps."
+      },
+      {
+        "tipTitle": "Balance speed and accuracy",
+        "explanation": "A quick wrong answer earns nothing, so take the time to check."
       }
     ],
-    "performanceInterpretation": "Mental rotation speed is typically expressed in degrees rotated per second. Professional 3D artists and surgeons often achieve rates above 50°/s.",
+    "performanceInterpretation": "Your score combines accuracy and speed. Ten correct answers give at least 1,000 points, and quick answers add up to about 166 each. Larger angles such as 180° usually take longer to judge. Because the game has only 10 rounds, scores vary between sessions. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why does a 180-degree rotation take longer than a 45-degree rotation?",
-        "directAnswer": "Your brain physically simulates the trajectory of rotation step-by-step. A 180° rotation requires traversing twice as much angular distance through working memory as a 90° rotation, directly increasing response time."
+        "question": "What does Identical Shape mean?",
+        "directAnswer": "It means the second shape is the same as the first one, only turned. You could match it by rotating it without flipping."
       },
       {
-        "question": "Can mental rotation ability be trained?",
-        "directAnswer": "Yes. Extensive cognitive research demonstrates that spatial visualization and mental rotation speed show marked improvement with regular practice and feedback."
+        "question": "What is a mirror reflection?",
+        "directAnswer": "A mirror reflection is the flipped version of a shape, like a left hand and a right hand. No rotation can make it match the original."
       },
       {
-        "question": "Are my scores or rotation rates uploaded anywhere?",
-        "directAnswer": "No. All 3D rendering and timing measurements occur 100% locally in browser memory with complete privacy."
+        "question": "How many rounds are there?",
+        "directAnswer": "There are 10 rounds, each with a random shape, a random angle between 45° and 315° and a 50% chance of a reflection."
+      },
+      {
+        "question": "How is the score calculated?",
+        "directAnswer": "A correct answer earns 100 points plus a speed bonus of (5,000 − response time in milliseconds) ÷ 30, never below 0. A wrong answer earns nothing."
+      },
+      {
+        "question": "Are the shapes 3D?",
+        "directAnswer": "No. In this game the shapes are flat block figures, not three-dimensional cube structures."
+      },
+      {
+        "question": "Why does a larger angle take longer?",
+        "directAnswer": "Research by Shepard and Metzler in 1971 found that people take longer to judge shapes the more they have to be rotated."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a formal dental or medical spatial aptitude score.",
-      "Perspective rendering on 2D flat screens requires visual depth cues; high ambient glare may reduce contrast."
+      "Designed for recreation and education; it is not a formal spatial aptitude test.",
+      "The game uses four flat shapes and 10 rounds, so results are only a rough indication.",
+      "Screen size and viewing conditions can affect how easily shapes can be compared."
     ],
     "relatedEntityIds": [
       "paper-folding",

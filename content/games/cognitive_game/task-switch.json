@@ -40,20 +40,20 @@
     "category": "mind-suite",
     "subcategory": "mind:flexibility",
     "pillar": "mind-suite",
-    "primaryTopic": "Cognitive Flexibility & Switch Cost Latency",
+    "primaryTopic": "Cognitive Flexibility & Switch Cost",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Cognitive Flexibility",
       "Task Switching",
-      "Switch Cost Latency",
-      "Rule Alternation",
-      "Executive Function",
-      "Mental Set Shifting"
+      "Switch Cost",
+      "Parity",
+      "Magnitude",
+      "Cognitive Flexibility",
+      "Reaction Time"
     ],
-    "summaryDirectAnswer": "The Task Switch game measures cognitive flexibility and executive shifting. Players alternate between two distinct categorization rules (such as Number Parity vs Number Magnitude) based on color or position cues, quantifying the cognitive switch cost in milliseconds.",
+    "summaryDirectAnswer": "Task Switch is a 60-second game of changing rules. A digit appears and a prompt says either 'Classify Parity: Even or Odd' or 'Classify Magnitude: Low or High', and you press Left or Right. The rule changes unpredictably, correct switch trials earn 150 points, repeat trials 100, and the results show your switch cost in milliseconds.",
     "seo": {
       "title": "Task Switch Game - Cognitive Flexibility & Switch Cost Test",
-      "description": "Free cognitive flexibility game. Train mental set shifting, rule alternation, and minimize switch cost latency in timed 60-second rounds.",
+      "description": "Free task switching game. Classify digits as even or odd, or low or high, as the rule changes. 60 seconds, extra points for switches, shows your switch cost.",
       "keywords": [
         "task switch game",
         "cognitive flexibility test",
@@ -62,178 +62,220 @@
         "executive function training"
       ],
       "targetQueries": [
-        "task switching cognitive game online",
-        "test mental flexibility switch cost",
-        "rule alternation cognitive exercise"
+        "task switching game online",
+        "switch cost test",
+        "even odd high low switching game"
       ]
     },
     "atAGlance": {
       "categoryLabel": "Cognitive Flexibility & Mental Shifting",
       "bestFor": "Multitaskers, executives, software engineers, and project managers",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Rogers & Monsell Alternating Runs"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Rule Sets",
-          "value": "Even/Odd vs Greater/Less Than 5"
+          "label": "Rules",
+          "value": "Parity (even or odd) and Magnitude (low or high)"
+        },
+        {
+          "label": "Digits",
+          "value": "1, 2, 3, 4, 6, 7, 8, 9"
+        },
+        {
+          "label": "Scoring",
+          "value": "+100 repeat, +150 switch, −50 wrong"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents numbers inside colored or positioned boxes. When in the top box (or blue frame), classify the number as Even or Odd. When in the bottom box (or yellow frame), classify it as Greater or Less than 5. Measures the reaction time difference between repeat trials and switch trials.",
-      "whoShouldUseIt": "Anyone managing rapid context shifts throughout their workday, including managers, developers, and writers.",
-      "whenToUseIt": "Play before shifting between disparate project contexts to stimulate cognitive flexibility networks.",
-      "whyItIsUseful": "Switching mental sets requires reconfiguring neural task representations. Calculating your switch cost shows how much speed is lost during rapid context changes."
+      "whatItDoes": "Shows a digit and a prompt telling you which rule to use. With the Parity rule you choose Even or Odd, and with the Magnitude rule you choose Low (below 5) or High (above 5). Each new trial keeps the same rule or switches it with equal chance, and the game compares your speed on repeat and switch trials.",
+      "whoShouldUseIt": "Students, people who juggle tasks at work, and anyone curious about how costly switching tasks is.",
+      "whenToUseIt": "Use it for a one-minute exercise in flexibility or to measure your switch cost.",
+      "whyItIsUseful": "Switching between tasks slows people down. Seeing your own switch cost in milliseconds makes that effect concrete."
     },
     "keyFeatures": [
       {
-        "title": "Alternating Runs Paradigm",
-        "description": "Standardized 2-repeat / 2-switch sequence allows clean comparison between repeat trials and switch trials."
+        "title": "Two rules",
+        "description": "Parity (even or odd) and Magnitude (low or high)."
       },
       {
-        "title": "Switch Cost Calculation",
-        "description": "Measures exact millisecond difference between repeat latency and switch latency."
+        "title": "Switch cost result",
+        "description": "Average switch time minus average repeat time, in milliseconds."
       },
       {
-        "title": "Multi-Rule Congruency",
-        "description": "Features both congruent stimuli (same key for both rules) and incongruent stimuli (competing keys)."
+        "title": "Extra points for switches",
+        "description": "150 points for a correct switch and 100 for a repeat."
       },
       {
-        "title": "Zero Latency Client-Side Execution",
-        "description": "Measures keypresses locally in browser memory with zero network delay or server telemetry."
+        "title": "Keyboard controls",
+        "description": "Left and Right arrows, or A and D."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Sprint",
-          "instruction": "Click \"Start 60s Task Switch\" to launch the session."
+          "title": "Start the sprint",
+          "instruction": "Click to start the 60-second sprint. The first digit and rule prompt appear at once."
         },
         {
           "stepNumber": 2,
-          "title": "Observe Cue & Location",
-          "instruction": "Check whether the number is displayed in the Top (Parity) or Bottom (Magnitude) zone."
+          "title": "Read the rule",
+          "instruction": "The prompt says whether to classify the digit by parity (even or odd) or by magnitude (low or high). The rule can change from trial to trial."
         },
         {
           "stepNumber": 3,
-          "title": "Apply Active Rule",
-          "instruction": "Top Zone: Press Left for Even, Right for Odd. Bottom Zone: Press Left for < 5, Right for > 5."
+          "title": "Answer Left or Right",
+          "instruction": "Use the Left or Right button, or the Left and Right arrow keys (A and D also work). The labels on the buttons show which side is which for the current rule."
         },
         {
           "stepNumber": 4,
-          "title": "Analyze Switch Cost",
-          "instruction": "Review your average switch delay and overall accuracy across rule shifts."
+          "title": "Review your results",
+          "instruction": "When time ends, you see your score, accuracy and switch cost, the extra time you take after a rule change."
         }
       ]
     },
-    "gameObjective": "Categorize numbers accurately as the governing classification rule rapidly alternates, minimizing switch latency penalties.",
+    "gameObjective": "Classify as many digits correctly as possible in 60 seconds while the rule keeps switching between parity and magnitude.",
     "mechanics": [
       {
-        "phase": "Rule Cueing",
-        "description": "Visual position (top/bottom) cues which classification rule is currently active.",
-        "scoringImpact": "Establishes task set."
+        "phase": "Digit and Rule",
+        "description": "Each trial shows a digit (1 to 9 except 5) and a rule: parity (Even left, Odd right) or magnitude (Low left, High right). The rule is chosen at random, so about half the trials repeat the previous rule and half switch.",
+        "scoringImpact": "Marks each trial as a repeat or a switch."
       },
       {
-        "phase": "Categorization Response",
-        "description": "Player responds with Left or Right key.",
-        "scoringImpact": "Correct: +110 points. Incorrect: -45 points."
+        "phase": "Answer",
+        "description": "You press Left or Right. The labels on the buttons change with the rule.",
+        "scoringImpact": "A correct switch trial adds 150 points, a correct repeat trial adds 100, and a wrong answer deducts 50 points (never below 0)."
       },
       {
-        "phase": "Latency Tagging",
-        "description": "Tags trial as \"Repeat\" (same rule as prior) or \"Switch\" (new rule).",
-        "scoringImpact": "Quantifies millisecond switch cost."
+        "phase": "Instant Feedback",
+        "description": "The game shows whether you were right and loads the next trial after about 0.12 seconds.",
+        "scoringImpact": "Reaction time is measured from when each digit appears."
+      },
+      {
+        "phase": "Results",
+        "description": "When 60 seconds end, the game shows your score, accuracy and switch cost, which is your average reaction time on switch trials minus your average on repeat trials.",
+        "scoringImpact": "Switch cost does not affect the score."
       }
     ],
     "controls": [
       {
-        "action": "Left Category (Even / < 5)",
-        "keyOrGesture": "Left Arrow Key or Left Button"
+        "action": "Choose the left option",
+        "keyOrGesture": "Press the Left Arrow key or A, or click the left button"
       },
       {
-        "action": "Right Category (Odd / > 5)",
-        "keyOrGesture": "Right Arrow Key or Right Button"
+        "action": "Choose the right option",
+        "keyOrGesture": "Press the Right Arrow key or D, or click the right button"
+      },
+      {
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with alternating classification rules",
+    "sessionStructure": "One 60-second sprint of back-to-back digit classifications",
     "difficultyProgression": {
-      "stagesOrLevels": "Predictable alternating runs transition to randomized rule switches",
-      "adaptationTrigger": "High accuracy introduces unpredictable color cues requiring instant reorientation."
+      "stagesOrLevels": "Single difficulty. The rule for each trial is random, so repeats and switches occur about equally often.",
+      "adaptationTrigger": "The game does not adapt, and there are no levels."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Hits * 110) + Latency Bonus - (Errors * 45)",
-      "penalties": "-45 points per incorrect category assignment.",
+      "formulaDescription": "Score = 100 per correct repeat trial + 150 per correct switch trial − 50 per wrong answer, never below 0. Switch cost (average switch reaction time minus average repeat reaction time) is reported separately.",
+      "penalties": "−50 points for each wrong answer.",
       "benchmarkTiers": [
         {
-          "tierName": "Structured Shifter",
-          "scoreThreshold": "< 1,200 points",
-          "description": "High accuracy on repeat trials with noticeable switch cost (> 250ms)."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 80% accuracy",
+          "description": "Slow down slightly and read each rule prompt."
         },
         {
-          "tierName": "Flexible Operator",
-          "scoreThreshold": "1,200 – 2,300 points",
-          "description": "Smooth rule shifting with switch costs under 150ms."
+          "tierName": "Steady",
+          "scoreThreshold": "80% – 95% accuracy",
+          "description": "Good flexibility with room to speed up."
         },
         {
-          "tierName": "Cognitive Polymath",
-          "scoreThreshold": "> 2,300 points",
-          "description": "Near-instantaneous task re-configuration with sub-80ms switch delay."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 95% accuracy",
+          "description": "Accurate even right after a switch."
         }
       ]
     },
     "skillsExercised": [
       {
         "skillName": "Cognitive Flexibility",
-        "description": "Disengaging from a previously active mental task set and activating an alternate set."
+        "description": "Changing between rules quickly."
       },
       {
-        "skillName": "Rule Representation in Working Memory",
-        "description": "Maintaining two competing rule sets simultaneously and referencing environmental cues to select the active one."
+        "skillName": "Working Memory",
+        "description": "Holding the current rule in mind."
       },
       {
-        "skillName": "Inhibition of Prior Response Mapping",
-        "description": "Suppressing the motor response associated with the recently completed trial."
+        "skillName": "Response Speed",
+        "description": "Answering quickly and accurately under time pressure."
       }
     ],
-    "educationalBackground": "Formalized by Rogers and Monsell (1995), task switching paradigms demonstrate that switching between tasks takes significantly longer than repeating the same task. This \"switch cost\" persists even when players know in advance which task is coming, demonstrating the physical time required for executive neural reconfiguration in the prefrontal cortex.",
+    "educationalBackground": "Task switching experiments were developed by researchers including Robert Rogers and Stephen Monsell in 1995. They found that people respond more slowly on a trial when the task has changed, a difference called the switch cost. This game is a simplified recreational version using digits.",
     "gameplayTips": [
       {
-        "tipTitle": "Say the Active Rule Silently",
-        "explanation": "Briefly subvocalizing \"Even/Odd\" or \"High/Low\" as the box moves helps prime the correct neural map."
+        "tipTitle": "Read the prompt each time",
+        "explanation": "The rule can change at any trial, so check whether it says Parity or Magnitude before you answer."
       },
       {
-        "tipTitle": "Rest Fingers on Both Keys",
-        "explanation": "Keep your index fingers steady on the Left and Right keys to avoid hand repositioning latency."
+        "tipTitle": "Know the mappings",
+        "explanation": "Parity: Even is left and Odd is right. Magnitude: Low (below 5) is left and High (above 5) is right."
       },
       {
-        "tipTitle": "Do Not Guess on Switch Trials",
-        "explanation": "A 50ms pause to ensure you are using the correct rule is far better than losing 45 points on a mistake."
+        "tipTitle": "Use the keyboard",
+        "explanation": "Pressing the arrow keys or A and D is faster than clicking."
+      },
+      {
+        "tipTitle": "Expect a slowdown after a switch",
+        "explanation": "Aim for accuracy on switch trials, which are worth more points."
       }
     ],
-    "performanceInterpretation": "Switch cost latency reveals the overhead of mental reorientation. Lower switch costs correlate with easier task transitions during workday multitasking.",
+    "performanceInterpretation": "Most people respond more slowly right after a rule change. A switch cost of roughly 100 to 300 milliseconds is common, though results vary by person and device. A very small switch cost with low accuracy can mean you are guessing quickly. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why do switch trials feel noticeably slower?",
-        "directAnswer": "Your brain must suppress the previous rule's stimulus-response mapping and load the new rule into working memory. This neural reconfiguration takes between 100ms and 300ms even in young, healthy adults."
+        "question": "What is a switch cost?",
+        "directAnswer": "It is the extra time you need on a trial where the rule has changed compared with a trial where it stayed the same."
       },
       {
-        "question": "Is multitasking actually beneficial?",
-        "directAnswer": "Cognitive psychology shows that multitasking is actually rapid task-switching. Every switch incurs a latency and error cost, which is why batching similar tasks is generally more productive."
+        "question": "What are the two rules?",
+        "directAnswer": "Parity: decide whether the digit is even or odd. Magnitude: decide whether the digit is low (below 5) or high (above 5)."
       },
       {
-        "question": "Are my reaction times tracked on an external server?",
-        "directAnswer": "No. All millisecond timings and switch cost computations exist solely in local browser memory and are never transmitted externally."
+        "question": "How is the score calculated?",
+        "directAnswer": "A correct repeat trial earns 100 points, a correct switch trial earns 150 points and a wrong answer costs 50 points. The score never goes below 0."
+      },
+      {
+        "question": "Which keys can I use?",
+        "directAnswer": "The Left and Right arrow keys, or A and D, or the on-screen Left and Right buttons."
+      },
+      {
+        "question": "Why is the digit 5 never shown?",
+        "directAnswer": "Five is neither low nor high, so the game leaves it out to keep each answer clear."
+      },
+      {
+        "question": "Is multitasking good for me?",
+        "directAnswer": "Research suggests that switching between tasks costs time and can cause errors, which is why this game measures switch cost."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic assessment.",
-      "Keyboard latency and finger motor habits can contribute slightly to recorded reaction times."
+      "Designed for recreation and education; it is not a clinical or diagnostic test.",
+      "Reaction times depend on your device and input method, so compare results on the same device.",
+      "The game has a single difficulty and random rule changes, so switch cost estimates vary between sessions."
     ],
     "relatedEntityIds": [
       "stroop-challenge",

@@ -62,16 +62,16 @@
       "Fallacy Avoidance",
       "Truth Value Evaluation"
     ],
-    "summaryDirectAnswer": "The Logic Challenge tests deductive logical reasoning through formal premises, conditional rules, and syllogistic evaluations. Players assess whether conclusions follow necessarily from stated premises, sharpening formal propositional deduction.",
+    "summaryDirectAnswer": "Logic Challenge is a 60-second deductive reasoning sprint. Each question gives you a short set of premises and four possible conclusions, and you choose the one that must follow. It has four difficulty levels, from one-step deductions to constraint puzzles.",
     "seo": {
-      "title": "Logic Challenge - Deductive Reasoning & Syllogism Game",
-      "description": "Free deductive logic puzzle game. Test syllogisms, conditional arguments, and formal propositional truth values in fast-paced 60-second rounds.",
+      "title": "Logic Challenge - Deductive Reasoning Sprint Game",
+      "description": "Free 60-second logic game. Work out what must follow from premises, from simple deductions to constraint puzzles. Four levels, instant explanations.",
       "keywords": [
         "logic challenge game",
-        "deductive reasoning puzzles",
-        "syllogism practice online",
-        "propositional logic game",
-        "critical thinking exercises"
+        "deductive reasoning game",
+        "modus ponens practice",
+        "transitive reasoning puzzle",
+        "logic puzzle sprint"
       ],
       "targetQueries": [
         "deductive logic practice game",
@@ -83,169 +83,211 @@
       "categoryLabel": "Deductive Logic & Critical Reasoning",
       "bestFor": "Law students, software architects, debaters, and philosophy enthusiasts",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Logic Frameworks",
-          "value": "Categorical Syllogisms, Conditionals"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Evaluation Types",
-          "value": "Valid, Invalid, Logically Sound"
+          "label": "Difficulty Levels",
+          "value": "Easy, Medium, Hard, Expert"
+        },
+        {
+          "label": "Options per Question",
+          "value": "4"
+        },
+        {
+          "label": "Points Multiplier",
+          "value": "1.0×, 1.5×, 2.0× or 3.0×"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents paired premises (e.g. \"All A are B; Some B are C\") alongside proposed conclusions, requiring players to determine whether the conclusion is logically guaranteed or invalid.",
-      "whoShouldUseIt": "Lawyers, developers, technical writers, and students preparing for the LSAT, GMAT, or coding logic interviews.",
-      "whenToUseIt": "Play before drafting technical specifications, reviewing contractual terms, or structuring philosophical arguments.",
-      "whyItIsUseful": "Untrained human reasoning frequently confuses real-world plausibility with formal logical validity. Practicing formal syllogisms builds immunity to deductive fallacies."
+      "whatItDoes": "Shows a short premise, such as an if-then rule or an ordering of items, and asks what must logically follow. You choose one of four answers. Questions cover Modus Ponens and simple syllogisms (Easy), three-item ordering and Modus Tollens (Medium), four-item ordering chains (Hard) and constraint puzzles (Expert).",
+      "whoShouldUseIt": "Students, test preparation learners, programmers, and anyone who enjoys short reasoning puzzles.",
+      "whenToUseIt": "Use it for a quick reasoning warm-up or to practice spotting what a set of statements guarantees.",
+      "whyItIsUseful": "Deductive reasoning asks what is guaranteed, not what seems likely. The sprint review explains each answer so you can learn from mistakes."
     },
     "keyFeatures": [
       {
-        "title": "Formal Syllogistic Arguments",
-        "description": "Features universal affirmatives (All), particular negatives (Some not), and hypothetical syllogisms."
+        "title": "Four difficulty levels",
+        "description": "From one-step deductions to constraint puzzles."
       },
       {
-        "title": "Belief-Bias Fallacy Traps",
-        "description": "Presents factually counter-intuitive premises that are formally valid to test strict logical adherence."
+        "title": "Four answer options",
+        "description": "Choose the conclusion that must follow from the premises."
       },
       {
-        "title": "Rapid True/False Verification",
-        "description": "Quick binary or multi-choice responses allow rapid evaluation of 15+ arguments per minute."
+        "title": "Streak and speed bonuses",
+        "description": "Points grow with your streak and fast answers."
       },
       {
-        "title": "Zero Cloud Storage",
-        "description": "No telemetry, user tracking, or backend recording; runs strictly in your local browser."
+        "title": "Sprint review",
+        "description": "See each question, your answer and an explanation of the rule."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Round",
-          "instruction": "Click \"Start Logic Challenge\" to launch the timed argument evaluation sprint."
+          "title": "Choose a difficulty",
+          "instruction": "Pick Easy, Medium, Hard or Expert. Higher levels multiply your points."
         },
         {
           "stepNumber": 2,
-          "title": "Read Stated Premises",
-          "instruction": "Accept all stated premises as 100% true, regardless of real-world scientific or everyday facts."
+          "title": "Start the sprint",
+          "instruction": "Click Start Logic Challenge (60s). The first question appears at once."
         },
         {
           "stepNumber": 3,
-          "title": "Evaluate Proposed Conclusion",
-          "instruction": "Determine whether the conclusion MUST be true based solely on the provided premises."
+          "title": "Pick what must follow",
+          "instruction": "Read the premises, then click the one conclusion that is guaranteed by them. Treat the premises as true."
         },
         {
           "stepNumber": 4,
-          "title": "Review Deductive Accuracy",
-          "instruction": "Analyze your correct hit count, error deductions, and average seconds taken per argument."
+          "title": "Review your sprint",
+          "instruction": "At 60 seconds you see your score, accuracy and best streak, plus every question with an explanation."
         }
       ]
     },
-    "gameObjective": "Correctly classify the logical validity of as many formal deductive conclusions as possible within the 60-second limit.",
+    "gameObjective": "Choose the conclusion that logically must follow from the premises as many times as possible in 60 seconds.",
     "mechanics": [
       {
-        "phase": "Argument Display",
-        "description": "Shows Major Premise, Minor Premise, and Proposed Conclusion.",
-        "scoringImpact": "Establishes the logical framework."
+        "phase": "Premises and Question",
+        "description": "Each question shows premises, for example an if-then rule or a chain of comparisons, and asks what must follow or which statement must be true.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Validity Decision",
-        "description": "Player selects \"Logically Valid\" or \"Invalid / Does Not Follow\".",
-        "scoringImpact": "Correct: +110 points. Incorrect: -45 points."
+        "phase": "Answer Selection",
+        "description": "You click one of four options. Wrong options are plausible but not guaranteed by the premises.",
+        "scoringImpact": "A correct answer adds points; a wrong answer deducts 25 points and resets your streak."
       },
       {
-        "phase": "Feedback Cycle",
-        "description": "Shows brief explanation of the governing rule (e.g. undistributed middle) before advancing.",
-        "scoringImpact": "Enhances educational reinforcement."
+        "phase": "Instant Feedback",
+        "description": "The answer flashes correct or incorrect and the next question appears after about 0.25 seconds.",
+        "scoringImpact": "Speed is measured from when each question appears."
+      },
+      {
+        "phase": "Sprint Review",
+        "description": "When 60 seconds end, the game shows your score, accuracy and best streak, with each question, your answer and a short explanation.",
+        "scoringImpact": "Accuracy is correct answers divided by questions answered."
       }
     ],
     "controls": [
       {
-        "action": "Choose Valid",
-        "keyOrGesture": "Click \"Valid\" Button or Left Arrow Key"
+        "action": "Choose difficulty",
+        "keyOrGesture": "Click Easy, Medium, Hard or Expert before starting"
       },
       {
-        "action": "Choose Invalid",
-        "keyOrGesture": "Click \"Invalid\" Button or Right Arrow Key"
+        "action": "Start",
+        "keyOrGesture": "Click Start Logic Challenge (60s)"
+      },
+      {
+        "action": "Answer",
+        "keyOrGesture": "Click or tap one of the four answer options"
+      },
+      {
+        "action": "Review",
+        "keyOrGesture": "Use the filter tabs in the sprint review after the sprint"
       }
     ],
-    "sessionStructure": "60-second timed sprint with randomized formal deductive logic trials",
+    "sessionStructure": "One 60-second sprint of back-to-back logic questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Progresses from simple Modus Ponens to complex negative categorical syllogisms",
-      "adaptationTrigger": "Four consecutive correct answers introduce multi-step hypothetical chain syllogisms."
+      "stagesOrLevels": "Four levels you choose before starting. Easy: one-step deductions (Modus Ponens and basic syllogisms). Medium: three-item ordering and Modus Tollens. Hard: a four-item ordering chain. Expert: constraint puzzles with several conditions.",
+      "adaptationTrigger": "The level does not change during a sprint. You select it before you start."
     },
     "scoringMethodology": {
-      "formulaDescription": "Net Score = (Correct Validations * 110) + (Streak Bonus * 25) - (Errors * 45)",
-      "penalties": "-45 points per incorrect validity judgment.",
+      "formulaDescription": "Each correct answer earns round(100 × difficulty multiplier × (1 + streak bonus)) plus a speed bonus. The multiplier is 1.0 (Easy), 1.5 (Medium), 2.0 (Hard) or 3.0 (Expert). The streak bonus is 5% per answer in your current streak, up to 50%. The speed bonus is up to 25 points for answering within 3 seconds (one point less for each extra 0.12 seconds). A wrong answer deducts 25 points, to a minimum of 0.",
+      "penalties": "-25 points for each wrong answer, and your streak resets to zero.",
       "benchmarkTiers": [
         {
-          "tierName": "Apprentice Thinker",
-          "scoreThreshold": "< 1,100 points",
-          "description": "Solid intuition on basic conditionals; susceptible to belief-bias traps."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 70% accuracy",
+          "description": "Slow down and check what is actually guaranteed."
         },
         {
-          "tierName": "Rigorous Deductor",
-          "scoreThreshold": "1,100 – 2,200 points",
-          "description": "Distinguishes validity from factual plausibility with high consistency."
+          "tierName": "Steady",
+          "scoreThreshold": "70% – 90% accuracy",
+          "description": "Good reasoning with room to build a streak."
         },
         {
-          "tierName": "Master Logician",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Flawless deductive execution across complex syllogistic structures."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 90% accuracy with a long streak",
+          "description": "Consider moving up a difficulty level."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Formal Deductive Reasoning",
-        "description": "Evaluating argument structures strictly by inferential validity independent of empirical content."
+        "skillName": "Deductive Reasoning",
+        "description": "Working out what must follow from given statements."
       },
       {
-        "skillName": "Belief-Bias Suppression",
-        "description": "Inhibiting the reflex to accept an invalid conclusion simply because it sounds true in everyday life."
+        "skillName": "Conditional Reasoning",
+        "description": "Using if-then rules, including Modus Ponens and Modus Tollens."
       },
       {
-        "skillName": "Propositional Analysis",
-        "description": "Tracing logical implications through conditional (if-then) and disjunctive (either-or) statements."
+        "skillName": "Transitive Ordering",
+        "description": "Chaining comparisons to rank items."
       }
     ],
     "educationalBackground": "Deductive reasoning originated with Aristotle's Prior Analytics (4th century BC) and forms the foundation of modern mathematical proof and Boolean computer architecture. Psychological research (Evans et al., 1983) shows that separating validity from prior belief requires active prefrontal cognitive control.",
     "gameplayTips": [
       {
-        "tipTitle": "Never Use Outside Knowledge",
-        "explanation": "If a premise says \"All fish can fly\", you must treat flying fish as a guaranteed truth within the puzzle."
+        "tipTitle": "Treat the premises as true",
+        "explanation": "Do not use outside knowledge. Only what the premises guarantee counts."
       },
       {
-        "tipTitle": "Search for Counterexamples",
-        "explanation": "An argument is valid ONLY if there is zero possible universe where the premises are true and the conclusion is false."
+        "tipTitle": "Look for the guaranteed answer",
+        "explanation": "Wrong options are often possible but not certain. Choose the one that must be true."
       },
       {
-        "tipTitle": "Watch for \"Some\" vs \"All\"",
-        "explanation": "\"Some\" means at least one; it never implies \"all\". Many invalid arguments depend on conflating the two."
+        "tipTitle": "Draw the chain",
+        "explanation": "For ordering questions, write the items in order (A > B > C) before looking at the options."
+      },
+      {
+        "tipTitle": "Use the review",
+        "explanation": "After each sprint, filter to incorrect answers and read the explanation to learn the rule, such as Modus Tollens."
       }
     ],
-    "performanceInterpretation": "Deductive accuracy reflects your ability to decouple structural logical necessity from prior subjective beliefs and verbal intuition.",
+    "performanceInterpretation": "Accuracy matters more than speed because a streak raises every later answer by up to 50%. Mistakes usually come from choosing an answer that sounds reasonable but is not guaranteed. Use the review explanations to see which rule you missed. The tiers here are suggestions, not ranks shown in the game, and the same score means more on a harder level.",
     "faqs": [
       {
-        "question": "What is the difference between valid and true?",
-        "directAnswer": "Validity refers strictly to the argument structure: if the premises are true, the conclusion MUST follow. Truth refers to empirical facts. An argument can be 100% valid even if its premises are factually absurd."
+        "question": "What does must logically follow mean?",
+        "directAnswer": "It means the conclusion is guaranteed if the premises are true. A conclusion that is merely possible or likely does not count."
       },
       {
-        "question": "Why did I lose points on an argument that made sense?",
-        "directAnswer": "You likely fell into the \"belief-bias\" trap—a conclusion may sound sensible in real life, but if it does not strictly follow from the provided premises, it is logically invalid."
+        "question": "What are Modus Ponens and Modus Tollens?",
+        "directAnswer": "Modus Ponens: if P then Q, and P is true, so Q is true. Modus Tollens: if P then Q, and Q is false, so P is false."
       },
       {
-        "question": "Does this game prepare for standardized tests?",
-        "directAnswer": "Yes. Formal syllogisms and conditional evaluations form the core of the LSAT Logical Reasoning and GMAT Critical Reasoning sections."
+        "question": "What are the four difficulty levels?",
+        "directAnswer": "Easy uses one-step deductions, Medium uses three-item ordering and Modus Tollens, Hard uses a four-item ordering chain, and Expert uses constraint puzzles."
+      },
+      {
+        "question": "How is the score calculated?",
+        "directAnswer": "Each correct answer earns about 100 points times the difficulty multiplier (1.0 to 3.0), increased by up to 50% for a streak, plus up to 25 speed points for answering within 3 seconds. A wrong answer costs 25 points."
+      },
+      {
+        "question": "Is every question a valid or invalid choice?",
+        "directAnswer": "No. Each question offers four possible conclusions and you pick the one that must follow."
+      },
+      {
+        "question": "Will this prepare me for logic tests?",
+        "directAnswer": "It practices the kind of reasoning used in many reasoning tests, but it is a short practice game, not an official test preparation course."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and critical thinking practice; not an accredited academic credential.",
-      "Operates under classical two-valued Boolean logic; does not model fuzzy or non-monotonic logic systems."
+      "Designed for recreation and critical thinking practice; it is not an accredited course or credential.",
+      "Questions are generated from a fixed set of templates, so you will see similar patterns repeat.",
+      "Scores depend on the difficulty you choose, so compare sprints at the same level."
     ],
     "relatedEntityIds": [
       "pattern-challenge",

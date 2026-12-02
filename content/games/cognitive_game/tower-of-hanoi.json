@@ -42,10 +42,10 @@
       "executive planning",
       "mathematical puzzle"
     ],
-    "summaryDirectAnswer": "Tower of Hanoi is a classic mathematical puzzle consisting of three pegs and disks of increasing sizes. The objective is to move the entire stack from the first peg to the third peg, moving only one disk at a time and never placing a larger disk on top of a smaller one.",
+    "summaryDirectAnswer": "Tower of Hanoi is a classic puzzle with three pegs and a stack of disks. You move the whole stack from the first peg to the third, one disk at a time, never placing a larger disk on a smaller one. This version lets you choose 3, 4 or 5 disks, counts your moves, has an undo button and reports your efficiency against the minimum of 2^n − 1 moves.",
     "seo": {
       "title": "Tower of Hanoi Online - Play Recursive Logic & Planning Puzzle",
-      "description": "Play Tower of Hanoi online. Test recursive planning and problem-solving skills across 3, 4, 5, or 6 disks with move counters and undo support.",
+      "description": "Play Tower of Hanoi online with 3, 4 or 5 disks. Move the stack to the last peg in the fewest moves, with a move counter, efficiency score and undo.",
       "keywords": [
         "tower of hanoi online",
         "hanoi puzzle game",
@@ -63,80 +63,97 @@
       "categoryLabel": "Logic & Executive Planning",
       "bestFor": "Computer science students, engineers, mathematicians, and puzzle enthusiasts",
       "privacy": "100% Client-Side RAM (Zero score transmission)",
-      "timeRequired": "1 to 5 minutes",
+      "timeRequired": "1–10 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
+          "label": "Disk Options",
+          "value": "3, 4 or 5 disks"
+        },
+        {
           "label": "Minimum Moves (3 Disks)",
-          "value": "7 Moves (2^3 - 1)"
+          "value": "7 (2^3 − 1)"
         },
         {
           "label": "Minimum Moves (4 Disks)",
-          "value": "15 Moves (2^4 - 1)"
+          "value": "15 (2^4 − 1)"
+        },
+        {
+          "label": "Minimum Moves (5 Disks)",
+          "value": "31 (2^5 − 1)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Provides an interactive digital simulation of the Tower of Hanoi puzzle with customizable disk counts (3 to 6 disks), move validation, move history counters, and undo capabilities.",
-      "whoShouldUseIt": "Computer programmers studying recursion, students practicing working memory sub-goal planning, and anyone seeking an elegant mathematical logic challenge.",
-      "whenToUseIt": "Use when learning recursive programming concepts or looking for a structured strategic puzzle that requires multi-step lookahead planning.",
-      "whyItIsUseful": "Solving Tower of Hanoi requires decomposing a large goal into recursive sub-goals (e.g. to move disk 4 to peg C, you must first move disks 1-3 to peg B), mirroring modern software architecture decomposition."
+      "whatItDoes": "Provides an interactive Tower of Hanoi with 3, 4 or 5 disks, a move counter, an undo button and a check of every move. Illegal moves, such as placing a larger disk on a smaller one, are blocked with a message. When the stack reaches the third peg, the game shows your moves, the theoretical minimum and your efficiency percentage.",
+      "whoShouldUseIt": "Computer science students learning recursion, students practicing planning, and anyone who enjoys a classic logic puzzle.",
+      "whenToUseIt": "Use it when learning recursion or looking for an untimed puzzle that needs several steps of planning.",
+      "whyItIsUseful": "Solving Tower of Hanoi means breaking a big goal into smaller sub-goals: to move the biggest disk, you first move all the smaller disks out of the way. That idea underlies recursion in programming."
     },
     "keyFeatures": [
       {
-        "title": "Configurable Difficulty",
-        "description": "Toggle between 3 disks (7 moves), 4 disks (15 moves), 5 disks (31 moves), or 6 disks (63 moves)."
+        "title": "Choose 3, 4 or 5 disks",
+        "description": "Pick the size of the puzzle. The minimum moves are 7, 15 and 31."
       },
       {
-        "title": "Strict Rule Enforcement",
-        "description": "Prevents illegal moves: enforces that only top disks can move and larger disks cannot be placed on smaller ones."
+        "title": "Move validation",
+        "description": "Only the top disk can move, and a larger disk cannot go on a smaller one. Blocked moves show a message."
       },
       {
-        "title": "Full Undo & Optimal Move Counter",
-        "description": "Tracks current move count against the theoretical mathematical optimum (2^n - 1) with unlimited move undo."
+        "title": "Move counter and undo",
+        "description": "Tracks your moves against the theoretical minimum (2^n − 1), with undo for your last moves."
+      },
+      {
+        "title": "Efficiency result",
+        "description": "At the end the game shows your moves, the minimum and your efficiency percentage."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select Disk Count",
-          "instruction": "Choose your desired difficulty: 3 disks (introductory) up to 6 disks (advanced challenge)."
+          "title": "Choose the number of disks",
+          "instruction": "Select 3, 4 or 5 disks. Each button shows the minimum number of moves for that size."
         },
         {
           "stepNumber": 2,
-          "title": "Select Source Peg",
-          "instruction": "Click the peg holding the disk you wish to move to select its top disk."
+          "title": "Select a source peg",
+          "instruction": "Click the peg whose top disk you want to move."
         },
         {
           "stepNumber": 3,
-          "title": "Select Destination Peg",
-          "instruction": "Click the target peg where you wish to drop the disk."
+          "title": "Select a destination peg",
+          "instruction": "Click the peg where you want to place it. Illegal moves are blocked and a message explains why."
         },
         {
           "stepNumber": 4,
-          "title": "Transfer the Stack",
-          "instruction": "Repeat until the entire stack has been successfully transferred to Peg 3 (Peg C)."
+          "title": "Move the stack to the third peg",
+          "instruction": "Keep going until all disks are on the third peg. Use Undo to take back a move. The game then shows your moves, the minimum and your efficiency."
         }
       ]
     },
-    "gameObjective": "Transfer the complete stack of disks from Peg 1 to Peg 3 in the minimum possible number of moves (2^n - 1) without placing a larger disk on a smaller disk.",
+    "gameObjective": "Move the full stack of disks from the first peg to the third peg, one disk at a time, never placing a larger disk on a smaller one, in as few moves as possible.",
     "mechanics": [
       {
         "phase": "Disk Selection",
-        "description": "Player selects a peg to pick up its uppermost disk.",
-        "scoringImpact": "Validates source has at least one disk."
+        "description": "You click a peg to pick up its top disk.",
+        "scoringImpact": "Nothing is counted until the disk is placed."
       },
       {
         "phase": "Disk Placement",
-        "description": "Player selects destination peg. If top disk on target is larger than moving disk (or empty), move succeeds.",
-        "scoringImpact": "Increments move counter by 1."
+        "description": "You click a destination peg. If that peg is empty or its top disk is larger, the move succeeds. Otherwise the game blocks the move and shows an illegal move message.",
+        "scoringImpact": "A legal move adds 1 to the move counter. Blocked moves are not counted."
+      },
+      {
+        "phase": "Undo",
+        "description": "The Undo button takes back your most recent move.",
+        "scoringImpact": "Undoing reduces the move counter."
       },
       {
         "phase": "Victory Check",
-        "description": "When all disks reside on Peg 3 in correct descending order, game triggers victory state.",
-        "scoringImpact": "Compares total moves against 2^n - 1."
+        "description": "When all disks are stacked on the third peg, the game shows the number of moves, the theoretical minimum (2^n − 1) and your efficiency.",
+        "scoringImpact": "Efficiency = minimum moves ÷ your moves × 100, rounded."
       }
     ],
     "controls": [
@@ -149,29 +166,29 @@
         "keyOrGesture": "Click \"Undo\" button to reverse last move"
       }
     ],
-    "sessionStructure": "Untimed strategic puzzle with persistent move counter",
+    "sessionStructure": "Untimed puzzle with a move counter, an undo button and an efficiency result",
     "difficultyProgression": {
-      "stagesOrLevels": "3, 4, 5, or 6 disks with exponential move growth (7, 15, 31, 63 moves)",
-      "adaptationTrigger": "Player selects disk count from control toolbar."
+      "stagesOrLevels": "You choose 3, 4 or 5 disks. The minimum number of moves grows from 7 to 15 to 31.",
+      "adaptationTrigger": "The game does not adapt. You pick the number of disks yourself."
     },
     "scoringMethodology": {
-      "formulaDescription": "Efficiency Ratio = (Minimum Optimal Moves / Player Move Count) * 100. 100% indicates flawless mathematical execution.",
-      "penalties": "Attempting an illegal move (larger disk onto smaller disk) is blocked and adds invalid move counts.",
+      "formulaDescription": "Efficiency = (minimum moves ÷ moves you used) × 100, rounded, where the minimum is 2^n − 1 for n disks. 100% means you solved it in the fewest possible moves.",
+      "penalties": "There are no penalties. Illegal moves are blocked and are not counted, and you can undo moves freely.",
       "benchmarkTiers": [
         {
-          "tierName": "Optimal Execution",
-          "scoreThreshold": "100% Efficiency",
-          "description": "Flawless execution matching the exact 2^n - 1 theoretical minimum."
+          "tierName": "Optimal",
+          "scoreThreshold": "100% efficiency",
+          "description": "You used the minimum number of moves."
         },
         {
-          "tierName": "Strong Strategist",
-          "scoreThreshold": "80% - 99% Efficiency",
-          "description": "Minor backtracking but swift recovery to optimal path."
+          "tierName": "Strong",
+          "scoreThreshold": "80% – 99% efficiency",
+          "description": "A few extra moves, recovered quickly."
         },
         {
           "tierName": "Exploratory",
-          "scoreThreshold": "< 80% Efficiency",
-          "description": "Trial-and-error strategy with frequent cyclical moves."
+          "scoreThreshold": "Under 80% efficiency",
+          "description": "Trial and error with some back-and-forth moves."
         }
       ]
     },
@@ -189,31 +206,64 @@
     ],
     "educationalBackground": "Invented in 1883 by French mathematician Édouard Lucas, Tower of Hanoi is a staple textbook example of recursion in computer science, used to teach mathematical induction and call stacks.",
     "gameplayTips": [
-      "For an odd number of disks, make your very first move from Peg 1 to Peg 3. For an even number, move your first disk to Peg 2.",
-      "Never move the same smallest disk twice in a row; alternate between moving the smallest disk and making the only legal move with a larger disk."
+      {
+        "tipTitle": "Know the pattern for the smallest disk",
+        "explanation": "With an odd number of disks, start by moving the smallest disk to the third peg. With an even number, start by moving it to the middle peg."
+      },
+      {
+        "tipTitle": "Alternate moves",
+        "explanation": "Move the smallest disk, then make the only other legal move, and repeat. Do not move the smallest disk twice in a row."
+      },
+      {
+        "tipTitle": "Think in sub-goals",
+        "explanation": "To move a stack of n disks, move the top n − 1 to the spare peg, move the largest disk, then move the n − 1 disks on top of it."
+      },
+      {
+        "tipTitle": "Use Undo to explore",
+        "explanation": "If you lose track, undo a few moves rather than starting over."
+      }
     ],
     "faqs": [
       {
-        "question": "What is the formula for the minimum moves to solve Tower of Hanoi?",
-        "directAnswer": "The minimum number of moves is given by 2^n - 1, where n is the number of disks. For 3 disks it takes 7 moves, for 4 disks 15 moves, for 5 disks 31 moves, and for 6 disks 63 moves."
+        "question": "What is the formula for the minimum moves in Tower of Hanoi?",
+        "directAnswer": "The minimum is 2^n − 1 moves for n disks. That is 7 moves for 3 disks, 15 for 4 disks and 31 for 5 disks."
       },
       {
-        "question": "Why is Tower of Hanoi used to teach recursion in programming?",
-        "directAnswer": "Because the solution to moving n disks naturally reduces to moving n-1 disks to an auxiliary peg, moving the largest disk to the destination, and then moving the n-1 disks onto the destination."
+        "question": "How many disks can I play with?",
+        "directAnswer": "This version offers 3, 4 or 5 disks."
       },
       {
-        "question": "Can Tower of Hanoi be solved iteratively without recursion?",
-        "directAnswer": "Yes, an iterative algorithm exists: alternate between moving the smallest disk clockwise (for odd n) or counterclockwise (for even n) and making the only other legal move with a larger disk."
+        "question": "Why is Tower of Hanoi used to teach recursion?",
+        "directAnswer": "Because the solution to moving n disks reduces to moving n − 1 disks to a spare peg, moving the largest disk, and then moving the n − 1 disks onto it. That is a recursive solution."
+      },
+      {
+        "question": "Can it be solved without recursion?",
+        "directAnswer": "Yes. An iterative method alternates between moving the smallest disk in a fixed direction and making the only other legal move."
+      },
+      {
+        "question": "Do illegal moves count against me?",
+        "directAnswer": "No. The game blocks a move that puts a larger disk on a smaller one and shows a message. Blocked moves are not counted."
+      },
+      {
+        "question": "How is my efficiency calculated?",
+        "directAnswer": "It is the minimum number of moves divided by the number of moves you used, times 100, rounded to a whole number."
+      },
+      {
+        "question": "Is my progress sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "This simulation models standard 3-peg Hanoi. Generalizations with 4 or more pegs (the Frame-Stewart algorithm) are not modeled in this tool."
+      "This game models the standard 3-peg Tower of Hanoi. Variations with 4 or more pegs, which have different minimum moves, are not included.",
+      "The game offers 3, 4 and 5 disks only.",
+      "Designed for recreation and learning; it is not a clinical test."
     ],
     "relatedEntityIds": [
       "spatial-sequence",
       "dual-n-back",
       "visual-search"
     ],
-    "lastUpdated": "November 2026"
+    "lastUpdated": "November 2026",
+    "performanceInterpretation": "Your efficiency shows how close you came to the minimum. For 3 disks the minimum is 7 moves, so 9 moves is 78% efficiency. Higher disk counts need many more moves, so a lower percentage on 5 disks is normal on a first try. The tiers on this page are suggestions, not ranks shown in the game."
   }
 }

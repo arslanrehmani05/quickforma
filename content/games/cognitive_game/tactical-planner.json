@@ -40,204 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:planning",
     "pillar": "mind-suite",
-    "primaryTopic": "Multi-Step Goal Planning & Resource Movement Optimization",
+    "primaryTopic": "Knight-Move Route Planning with Hazards",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Tower of London / Shallice Planning",
-      "Tactical Planning",
-      "Subgoal Sequencing",
-      "Lookahead Horizon",
-      "Step-Bounded Optimization",
-      "Working Memory State Buffer"
+      "Knight Moves",
+      "Route Planning",
+      "Hazard Avoidance",
+      "Move Limit",
+      "Efficiency",
+      "Spatial Planning"
     ],
-    "summaryDirectAnswer": "The Tactical Planner challenge tests multi-step forward planning and goal-directed resource movement based on the Tower of London paradigm. Players configure tokens or resources to match a target goal state within the minimum allowable move threshold.",
+    "summaryDirectAnswer": "Tactical Planner is a three-level knight puzzle. You move a chess knight with L-shaped moves to collect every gem on the board, avoiding hazard squares and staying within a move limit. Each level scores up to 350 points, depending on how close your move count is to the best possible.",
     "seo": {
-      "title": "Tactical Planner Game - Multi-Step Executive Planning Challenge",
-      "description": "Free executive planning game. Practice multi-step lookahead, subgoal generation, and resource movement optimization in timed rounds.",
+      "title": "Tactical Planner - Knight Move Planning Puzzle",
+      "description": "Free knight-move planning puzzle. Reach the gems with L-shaped moves while avoiding hazard squares, within a move limit. Three levels, scored by efficiency.",
       "keywords": [
-        "tactical planner game",
-        "tower of london task online",
-        "executive planning puzzle",
-        "subgoal sequencing game",
-        "step bounded problem solving"
+        "knight move puzzle",
+        "chess knight planning game",
+        "knight tour puzzle",
+        "move planning game",
+        "hazard avoidance puzzle"
       ],
       "targetQueries": [
-        "tactical planning cognitive game online",
-        "tower of london planning puzzle",
-        "test multi step forward planning"
+        "knight move puzzle online",
+        "chess knight planning game",
+        "plan knight moves around hazards"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Executive Planning & Subgoal Generation",
+      "categoryLabel": "Spatial Planning with Knight Moves",
       "bestFor": "Managers, logistics coordinators, chess players, and software architects",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Shallice Tower of London (TOL)"
+          "label": "Levels",
+          "value": "3"
         },
         {
-          "label": "Minimum Moves",
-          "value": "3 to 6 Optimal Plies per Problem"
+          "label": "Piece",
+          "value": "Chess knight (L-shaped moves)"
+        },
+        {
+          "label": "Boards",
+          "value": "4×4 on level 1, 5×5 on levels 2 and 3"
+        },
+        {
+          "label": "Points per Level",
+          "value": "175 to 350, based on move efficiency"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents an initial configuration of colored pegs or resource tokens on pegs of unequal capacity alongside a target goal image. The player must plan and execute the exact sequence of moves to replicate the target in the fewest moves possible.",
-      "whoShouldUseIt": "Project managers, engineers, developers, and strategists seeking to build disciplined mental lookahead and intermediate subgoal structuring.",
-      "whenToUseIt": "Play before complex sprint planning, architectural design, or strategic logistics evaluations.",
-      "whyItIsUseful": "Complex real-world tasks require decomposing big goals into sequential subgoals. Forward planning tasks isolate the prefrontal executive control network responsible for lookahead."
+      "whatItDoes": "Places a knight on a small board with gems to collect and hazard squares you cannot land on. You click a square to jump there, but only legal knight moves are allowed. Each level has a move limit, and your points depend on how few moves you use compared with the best possible route.",
+      "whoShouldUseIt": "Puzzle fans, chess beginners, and anyone who enjoys planning routes.",
+      "whenToUseIt": "Use it for a short planning exercise; there is no timer.",
+      "whyItIsUseful": "Planning a route several moves ahead while avoiding obstacles is a core planning skill, and the knight's unusual movement makes it a good puzzle."
     },
     "keyFeatures": [
       {
-        "title": "Unequal Peg Capacity Constraints",
-        "description": "Features 3 pegs that hold a maximum of 3, 2, and 1 token respectively, enforcing strict move routing."
+        "title": "Three levels",
+        "description": "Boards of 4×4 and 5×5 with gems and hazard squares."
       },
       {
-        "title": "Optimal Move Benchmarking",
-        "description": "Compares user move counts against the mathematically proven minimum move solution."
+        "title": "Real knight moves",
+        "description": "Only legal L-shaped moves are allowed; hazards are blocked."
       },
       {
-        "title": "Undo & Branch Exploration",
-        "description": "Allows non-destructive undoing of moves to facilitate exploring alternate branches of the state space."
+        "title": "Move limits",
+        "description": "Each level has a limit and a best possible move count."
       },
       {
-        "title": "Zero Latency Browser Architecture",
-        "description": "Runs entirely in local browser memory with zero network delay or remote score transmission."
+        "title": "Efficiency scoring",
+        "description": "Up to 350 points per level."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Inspect Target State",
-          "instruction": "Examine the target goal diagram on the right, noting which colored balls belong on which pegs."
+          "title": "Start the session",
+          "instruction": "Click Begin Tactical Session to open level 1."
         },
         {
           "stepNumber": 2,
-          "title": "Identify Intermediate Blockers",
-          "instruction": "Determine which tokens must be temporarily relocated to free up target peg slots."
+          "title": "Plan the route",
+          "instruction": "Find a path of knight moves to the gem, avoiding the hazard squares. Count moves against the limit."
         },
         {
           "stepNumber": 3,
-          "title": "Execute Move Sequence",
-          "instruction": "Click a peg to pick up its top ball, then click the destination peg to drop it."
+          "title": "Move the knight",
+          "instruction": "Click a square the knight can legally reach. An illegal move or a hazard shows a message and does not use a move."
         },
         {
           "stepNumber": 4,
-          "title": "Match Target in Minimum Moves",
-          "instruction": "Achieve the goal state within the target move limit to earn the maximum efficiency multiplier."
+          "title": "Collect all gems",
+          "instruction": "When the last gem is collected the level is scored. Run out of moves and the level restarts. After 3 levels you see your total."
         }
       ]
     },
-    "gameObjective": "Transform the initial token configuration into the target goal state in the minimum possible number of moves within the 60-second timer.",
+    "gameObjective": "Collect all the gems on each level using legal knight moves, avoiding hazards, within the move limit and in as few moves as possible.",
     "mechanics": [
       {
-        "phase": "Problem Setup",
-        "description": "Shows start arrangement (left) and target goal (right) with peg capacity limits (3, 2, 1).",
-        "scoringImpact": "Establishes state space and optimal move baseline."
+        "phase": "Board and Rules",
+        "description": "Each level has a board, a start square, gems and hazard squares, plus a move limit. The knight moves two squares in one direction and one square at a right angle.",
+        "scoringImpact": "Sets the move limit and the best possible move count."
       },
       {
-        "phase": "Move Execution",
-        "description": "Player moves top balls between legal pegs. Exceeding minimum moves incurs minor score decay.",
-        "scoringImpact": "Optimal solve: +200 points. Extra moves reduce bonus."
+        "phase": "Moving",
+        "description": "You click a destination square. Hazards and non-knight moves are rejected with a message and do not count as moves.",
+        "scoringImpact": "Each legal move uses one move from the limit."
       },
       {
-        "phase": "Progressive Escalation",
-        "description": "Each completed puzzle loads a configuration requiring 1 additional move in its optimal path.",
-        "scoringImpact": "Scales planning horizon from 3 plies to 6 plies."
+        "phase": "Level Complete",
+        "description": "When the knight has landed on every gem, the level is solved and scored by efficiency, which is the best possible move count divided by the moves you used (at least 0.5).",
+        "scoringImpact": "Points = 350 × efficiency, rounded."
+      },
+      {
+        "phase": "Move Limit",
+        "description": "If you use up the move limit before collecting the gems, the level restarts after a moment.",
+        "scoringImpact": "No points for a failed attempt, and you can try again."
       }
     ],
     "controls": [
       {
-        "action": "Select Source Peg",
-        "keyOrGesture": "Click Peg 1, 2, or 3"
+        "action": "Move the knight",
+        "keyOrGesture": "Click or tap a square the knight can reach with an L-shaped move"
       },
       {
-        "action": "Select Destination Peg",
-        "keyOrGesture": "Click Target Peg 1, 2, or 3"
+        "action": "Start",
+        "keyOrGesture": "Click Begin Tactical Session"
       },
       {
-        "action": "Undo Move",
-        "keyOrGesture": "Click \"Undo\" Button"
+        "action": "Next level",
+        "keyOrGesture": "Click the button after solving a level"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint to solve sequential tactical planning puzzles",
+    "sessionStructure": "3 untimed levels in a fixed order, each with its own board, move limit and best possible score",
     "difficultyProgression": {
-      "stagesOrLevels": "Puzzles scale from 3-move introductory setups to deep 6-move branching problems",
-      "adaptationTrigger": "Solving a problem in the minimum move count unlocks the next complexity tier."
+      "stagesOrLevels": "Level 1 (4×4): reach one gem in at most 4 moves, with a best possible 3. Level 2 (5×5): collect two gems in at most 6 moves, with a best possible 4. Level 3 (5×5): cross a board with three hazards in at most 6 moves, with a best possible 4.",
+      "adaptationTrigger": "The game does not adapt. Every player sees the same three levels."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (200 Base + Max(0, 100 - (Actual Moves - Min Moves) * 25))",
-      "penalties": "-25 points per move taken beyond the theoretical minimum.",
+      "formulaDescription": "Level points = round(350 × efficiency), where efficiency = best possible moves ÷ moves you used, with a minimum of 0.5. A best-possible solution scores 350. Using the full move limit scores about 233 on level 1 (3 of 4 moves is 0.75 efficiency, 263 points) and about 233 on levels 2 and 3 (4 of 6 is 0.67 efficiency).",
+      "penalties": "There are no penalties. Failing to finish within the move limit restarts the level without a score for it.",
       "benchmarkTiers": [
         {
-          "tierName": "Reactive Mover",
-          "scoreThreshold": "< 600 points",
-          "description": "Solves 3-move puzzles; struggles with counter-intuitive intermediate moves on 5-move problems."
+          "tierName": "Completed",
+          "scoreThreshold": "About 700 – 900 points",
+          "description": "You solved the levels, using more moves than the best route."
         },
         {
-          "tierName": "Tactical Planner",
-          "scoreThreshold": "600 – 1,200 points",
-          "description": "Consistently identifies optimal move paths up to 5 plies ahead."
+          "tierName": "Efficient",
+          "scoreThreshold": "About 950 – 1,000 points",
+          "description": "Close to the best routes on most levels."
         },
         {
-          "tierName": "Master Grandmaster",
-          "scoreThreshold": "> 1,200 points",
-          "description": "Flawlessly executes 6-move optimal sequences in under 8 seconds per puzzle."
+          "tierName": "Optimal",
+          "scoreThreshold": "1,050 points",
+          "description": "Best possible routes on all three levels."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Forward Lookahead Horizon",
-        "description": "Mentally maintaining and evaluating future board states several moves ahead of action."
+        "skillName": "Forward Planning",
+        "description": "Working out a route several moves ahead."
       },
       {
-        "skillName": "Subgoal Decomposition",
-        "description": "Identifying necessary intermediate steps that temporarily look further from the final goal."
+        "skillName": "Spatial Reasoning",
+        "description": "Picturing the knight's L-shaped moves on the board."
       },
       {
-        "skillName": "Working Memory Buffer",
-        "description": "Holding constraints and intermediate states active while planning subsequent moves."
+        "skillName": "Efficiency Awareness",
+        "description": "Looking for the shortest route."
       }
     ],
-    "educationalBackground": "Developed by neuropsychologist Tim Shallice in 1982, the Tower of London test is a widely recognized cognitive paradigm for assessing executive function and frontal lobe planning ability. Patients with dorsolateral prefrontal lesions show significant deficits in generating subgoals.",
+    "educationalBackground": "The knight's tour, a puzzle about visiting squares with knight moves, has been studied for centuries, including by the mathematician Leonhard Euler in the 1700s. Planning tasks such as the Tower of London, developed by Tim Shallice in 1982, are used in psychology to study how people plan ahead. This game is a simple planning puzzle with knight moves.",
     "gameplayTips": [
       {
-        "tipTitle": "Don't Move Immediately",
-        "explanation": "Spend the first 3 seconds thinking through the entire sequence before clicking any pegs."
+        "tipTitle": "Map the knight moves first",
+        "explanation": "From the start, list the squares the knight can reach in one move, then in two, to find the shortest path to the gem."
       },
       {
-        "tipTitle": "Look at the Tallest Peg First",
-        "explanation": "Peg 1 can hold 3 balls. The ball at the bottom of Peg 1 must be placed first before stacking others on top."
+        "tipTitle": "Avoid the hazards",
+        "explanation": "Hazard squares cannot be landed on, but a knight can still jump over them, so use that."
       },
       {
-        "tipTitle": "Embrace Counter-Intuitive Moves",
-        "explanation": "Sometimes you must move a ball AWAY from its target destination to clear space for another ball."
+        "tipTitle": "Plan multi-gem levels in order",
+        "explanation": "On the level with two gems, choose which one to collect first so the second is close."
+      },
+      {
+        "tipTitle": "Count against the limit",
+        "explanation": "Check your planned route has no more moves than the limit allows."
       }
     ],
-    "performanceInterpretation": "The ratio of actual moves to minimum moves and planning time before the first move indicate executive planning efficiency.",
+    "performanceInterpretation": "The maximum total is 1,050 (350 per level). Using the move limit exactly gives a lower score on each level, so look for the shortest route before you start moving. Because failing a level simply restarts it, you can use the first attempt to learn the layout. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "How is this different from the Tower of Hanoi?",
-        "directAnswer": "In Tower of Hanoi, disks have different sizes and all 3 pegs have equal capacity. In Tower of London (Tactical Planner), balls are the same size but pegs have different capacities (3, 2, 1), requiring distinct routing strategies."
+        "question": "How does a knight move?",
+        "directAnswer": "A knight moves two squares in one direction and then one square at a right angle, forming an L shape. It can jump over other squares."
       },
       {
-        "question": "What is a counter-intuitive intermediate move?",
-        "directAnswer": "A counter-intuitive move is a step where you place a token into a non-target spot temporarily. People who plan reactively resist these moves, leading to deadlocks."
+        "question": "How many levels are there?",
+        "directAnswer": "There are three levels: Forward Infiltration, Dual Target Extraction and Minefield Maneuver."
       },
       {
-        "question": "Are my move paths stored on a server?",
-        "directAnswer": "No. All state calculations and move validations execute purely in client-side browser memory with zero tracking."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each level scores 350 times your efficiency, which is the best possible number of moves divided by the number you used, with a minimum factor of 0.5. A best-possible solution scores 350."
+      },
+      {
+        "question": "What happens if I run out of moves?",
+        "directAnswer": "The game shows a move-limit message and restarts the level. You can try again."
+      },
+      {
+        "question": "Does an illegal move count?",
+        "directAnswer": "No. Hazard squares and non-knight moves are rejected with a message and do not use up a move."
+      },
+      {
+        "question": "Is there a timer?",
+        "directAnswer": "No. The game is untimed, so you can plan before you move."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical neurological diagnostic assessment.",
-      "Touch interaction latency may vary slightly based on mobile device hardware."
+      "Designed for recreation and education; it is not a clinical or neuropsychological test.",
+      "The game has three small fixed levels, so it is an introduction to route planning.",
+      "Boards are small, so there may be only a few good routes."
     ],
     "relatedEntityIds": [
       "peg-solitaire",

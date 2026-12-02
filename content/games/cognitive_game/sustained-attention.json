@@ -50,16 +50,16 @@
       "Omission Errors",
       "Signal Detection Theory"
     ],
-    "summaryDirectAnswer": "The Sustained Attention challenge measures attentional endurance and vigilance based on the clinical Continuous Performance Task (CPT). Players monitor rapid stimulus sequences over continuous rounds, responding to rare targets while suppressing responses to frequent non-targets.",
+    "summaryDirectAnswer": "Sustained Attention is a 60-second vigilance game based on the AX continuous performance task. Letters appear one at a time, and you press Space (or tap) only when an X comes straight after an A. A hit scores 150 points, a miss costs 60 and a false alarm costs 120.",
     "seo": {
-      "title": "Sustained Attention Game - Continuous Performance & Vigilance Test",
-      "description": "Free sustained attention game. Measure your vigilance stamina, reaction consistency, and error inhibition with a continuous performance challenge.",
+      "title": "Sustained Attention Game - A then X Vigilance Task",
+      "description": "Free vigilance game. Watch a stream of letters for 60 seconds and press Space only when an X follows an A. Tracks hits, misses and false alarms.",
       "keywords": [
         "sustained attention game",
-        "continuous performance task cpt",
-        "vigilance test online",
-        "attention stamina training",
-        "focus endurance challenge"
+        "vigilance task online",
+        "AX continuous performance task",
+        "attention stamina game",
+        "focus endurance game"
       ],
       "targetQueries": [
         "continuous performance task game online",
@@ -68,168 +68,210 @@
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Attention Endurance & Vigilance Stamina",
+      "categoryLabel": "Vigilance & Sustained Attention",
       "bestFor": "Knowledge workers, air traffic controllers, drivers, and students",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "90 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Conners Continuous Performance Task (CPT)"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Target Frequency",
-          "value": "15% Rare Targets vs 85% Non-Targets"
+          "label": "Target",
+          "value": "The letter X immediately after an A"
+        },
+        {
+          "label": "Letter Display",
+          "value": "0.6 seconds, with a 0.3 second gap"
+        },
+        {
+          "label": "Response",
+          "value": "Space bar or tap"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Streams rapid visual letters or shapes every few hundred milliseconds. Players must press spacebar only when a specific rare target appears (e.g. letter \"X\" immediately following \"A\"), withholding responses for all other stimuli.",
-      "whoShouldUseIt": "Professionals monitoring critical control panels, students tracking focus stamina, and anyone working on long deep-work tasks.",
-      "whenToUseIt": "Play in the afternoon to gauge mental fatigue or before long study blocks to prime attentional vigilance.",
-      "whyItIsUseful": "Maintaining attention over repetitive streams is biologically taxing. Tracking omission errors (misses) and commission errors (false alarms) reveals vigilance endurance over time."
+      "whatItDoes": "Shows one letter at a time for 0.6 seconds followed by a 0.3 second gap. You press Space only when the current letter is an X and the one before it was an A. All other letters, including an X that does not follow an A, should be ignored.",
+      "whoShouldUseIt": "Students, people who do long monitoring tasks, and anyone curious about how well they can stay focused.",
+      "whenToUseIt": "Use it as a one-minute focus exercise or to see how your attention holds over time.",
+      "whyItIsUseful": "Staying alert for a rare event while most stimuli are irrelevant is a basic attention skill. Watching your hits and false alarms shows whether you tend to be too eager or too cautious."
     },
     "keyFeatures": [
       {
-        "title": "Rare Target Distribution",
-        "description": "Features an authentic 15/85 target-to-non-target ratio to simulate real-world surveillance tasks."
+        "title": "A then X target",
+        "description": "Respond only when an X comes straight after an A."
       },
       {
-        "title": "Variable Inter-Stimulus Intervals",
-        "description": "Jitters timing between 800ms and 1500ms to prevent rhythmic guessing and test true vigilance."
+        "title": "60-second stream",
+        "description": "Letters shown for 0.6 seconds with a 0.3 second gap."
       },
       {
-        "title": "Signal Detection Theory Metrics",
-        "description": "Calculates d-prime sensitivity and response bias (beta) to separate perceptual acuity from trigger-happy guessing."
+        "title": "Hits, misses, false alarms",
+        "description": "See how you balanced speed and restraint."
       },
       {
-        "title": "Completely Local Execution",
-        "description": "Zero score uploads or cloud monitoring; all latencies calculate locally in browser memory."
+        "title": "Space bar or tap",
+        "description": "Simple one-button response."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Vigilance Session",
-          "instruction": "Click \"Start Vigilance Task\" to begin the continuous stimulus stream."
+          "title": "Start the session",
+          "instruction": "Click the start button to begin the 60-second stream of letters."
         },
         {
           "stepNumber": 2,
-          "title": "Monitor Continuous Stream",
-          "instruction": "Keep your eyes on the screen as letters appear sequentially at variable intervals."
+          "title": "Watch for A then X",
+          "instruction": "Letters appear one at a time. Remember the previous letter so you know when an X follows an A."
         },
         {
           "stepNumber": 3,
-          "title": "Trigger on Target",
-          "instruction": "Press Spacebar immediately when the target stimulus appears; do not press for any other stimulus."
+          "title": "Respond only to the target",
+          "instruction": "Press Space (or tap) when an X appears right after an A. Do nothing for every other letter."
         },
         {
           "stepNumber": 4,
-          "title": "Review Vigilance Report",
-          "instruction": "Examine your hit rate, false alarm rate, and reaction time stability across the 90-second duration."
+          "title": "Review your results",
+          "instruction": "When the 60 seconds end, the game shows your hits, misses, false alarms and score."
         }
       ]
     },
-    "gameObjective": "Maximize target detection accuracy while avoiding false alarm presses during a continuous 90-second stimulus stream.",
+    "gameObjective": "Respond to every X that comes right after an A and ignore everything else for 60 seconds.",
     "mechanics": [
       {
-        "phase": "Stimulus Presentation",
-        "description": "Letters appear for 250ms with jittered 800ms–1500ms blank intervals.",
-        "scoringImpact": "Establishes continuous vigilance requirement."
+        "phase": "Letter Stream",
+        "description": "Letters are shown one at a time from A, B, C, D, E, F, G, H, J, X, Y and Z. Each is visible for 0.6 seconds, with a 0.3 second gap. After an A, the next letter is an X about half the time.",
+        "scoringImpact": "Creates the target (A then X) at intervals."
       },
       {
-        "phase": "Response Decision",
-        "description": "Press Spacebar for target. Omission (missed target): -40 points. Commission (pressed non-target): -50 points.",
-        "scoringImpact": "Correct hit: +120 points + speed bonus."
+        "phase": "Response",
+        "description": "You press Space or tap the button when you think the current letter is an X that follows an A.",
+        "scoringImpact": "A correct response is a hit: +150 points. A response to anything else is a false alarm: −120 points."
       },
       {
-        "phase": "Session Breakdown",
-        "description": "Calculates performance decay across first half vs second half of the session.",
-        "scoringImpact": "Identifies vigilance decrement slope."
+        "phase": "Missed Target",
+        "description": "If an A-then-X pair passes without a response, it is a miss.",
+        "scoringImpact": "A miss costs 60 points."
+      },
+      {
+        "phase": "Session End",
+        "description": "After 60 seconds the game ends and shows your hits, misses, false alarms and score.",
+        "scoringImpact": "Score never goes below 0."
       }
     ],
     "controls": [
       {
-        "action": "Target Detection Hit",
-        "keyOrGesture": "Spacebar or Tap On-Screen Button"
+        "action": "Respond to the target",
+        "keyOrGesture": "Press the Space bar, or tap the on-screen button"
+      },
+      {
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "90-second continuous vigilance stream with randomized inter-stimulus intervals",
+    "sessionStructure": "One 60-second stream of letters, about 0.9 seconds per letter",
     "difficultyProgression": {
-      "stagesOrLevels": "Target ratios and stimulus speeds adjust based on false alarm rates",
-      "adaptationTrigger": "High accuracy speeds up stimulus presentation rate to test peak attentional throughput."
+      "stagesOrLevels": "Single difficulty with fixed timing: 0.6 seconds per letter and a 0.3 second gap.",
+      "adaptationTrigger": "The game does not adapt. The target appears after an A, and A letters occur frequently, so you will often see A followed by something else."
     },
     "scoringMethodology": {
-      "formulaDescription": "Net Score = (Hits * 120) + Speed Bonus - (Misses * 40) - (False Alarms * 50)",
-      "penalties": "-40 points per missed target; -50 points per false alarm press on non-targets.",
+      "formulaDescription": "Score = 150 per hit − 60 per miss − 120 per false alarm, never below 0. A correct non-response earns no points but is counted as a correct rejection.",
+      "penalties": "−120 points for a false alarm and −60 points for a missed target.",
       "benchmarkTiers": [
         {
-          "tierName": "Variable Vigilance",
-          "scoreThreshold": "< 1,200 points",
-          "description": "Notable false alarm rate or missed targets during vigilance dips."
+          "tierName": "Impulsive",
+          "scoreThreshold": "Many false alarms",
+          "description": "You are pressing too often; wait to confirm an A came first."
         },
         {
-          "tierName": "Consistent Monitor",
-          "scoreThreshold": "1,200 – 2,200 points",
-          "description": "High target detection (>90%) with disciplined inhibition on non-targets."
+          "tierName": "Balanced",
+          "scoreThreshold": "Few false alarms and few misses",
+          "description": "Good control and steady focus."
         },
         {
-          "tierName": "Unwavering Focus",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Near-zero false alarms with rapid sub-300ms hit latencies throughout 90 seconds."
+          "tierName": "Vigilant",
+          "scoreThreshold": "Almost no errors",
+          "description": "Excellent sustained attention."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Sustained Vigilance",
-        "description": "Maintaining conscious alertness over repetitive, low-salience stimulus streams."
+        "skillName": "Sustained Attention",
+        "description": "Staying alert over a continuous task."
       },
       {
-        "skillName": "Impulse Inhibition",
-        "description": "Suppressing automatic motor triggers when frequent non-target letters appear."
+        "skillName": "Response Inhibition",
+        "description": "Holding back on non-target letters."
       },
       {
-        "skillName": "Reaction Consistency",
-        "description": "Minimizing reaction time standard deviation across extended monitoring periods."
+        "skillName": "Working Memory",
+        "description": "Remembering the previous letter while watching the next."
       }
     ],
-    "educationalBackground": "Continuous Performance Tasks were created by H.E. Rosvold in 1956 to evaluate sustained attention and brain dysfunction. Vigilance decrement—the natural decay in perceptual detection over time—was famously documented by N.H. Mackworth (1948) when studying World War II radar operators.",
+    "educationalBackground": "Continuous performance tasks were first used by Rosvold and colleagues in 1956 to study sustained attention. The AX version, where a response is needed only for one letter following another, is widely used in cognitive research. This game is a simplified recreational version.",
     "gameplayTips": [
       {
-        "tipTitle": "Maintain Relaxed Posture",
-        "explanation": "Do not tense your shoulders. Tense muscles lead to impulsive trigger-happy misclicks."
+        "tipTitle": "Watch for the A",
+        "explanation": "When an A appears, get ready: the next letter may be the target X."
       },
       {
-        "tipTitle": "Keep Eyes Centered",
-        "explanation": "Fixate on the center point so your peripheral vision catches the stimulus immediately."
+        "tipTitle": "Ignore X on its own",
+        "explanation": "An X is a target only right after an A. An X after any other letter should not be pressed."
       },
       {
-        "tipTitle": "Prioritize Accuracy Over Wild Pushes",
-        "explanation": "A false alarm carries a heavy -50 point penalty. Confirm target identity before pressing."
+        "tipTitle": "Do not anticipate",
+        "explanation": "Wait to see the letter before pressing. Pressing early on the A is a false alarm."
+      },
+      {
+        "tipTitle": "Keep your eyes still",
+        "explanation": "Focus on the center of the screen to avoid missing the quick changes."
       }
     ],
-    "performanceInterpretation": "Reaction time standard deviation (intra-individual variability) is often more revealing than mean reaction time in sustained attention tasks.",
+    "performanceInterpretation": "Read hits, misses and false alarms together. Many false alarms mean you responded to X on its own or to other letters; many misses mean you were slow or lost track of the previous letter. A false alarm costs twice as much as a miss, so waiting is usually the safer choice when unsure. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why are non-targets shown so much more often than targets?",
-        "directAnswer": "Frequent non-targets create a strong prepotent habit to remain passive (or respond impulsively). Rare targets require active sustained alertness to detect."
+        "question": "What is the AX task?",
+        "directAnswer": "It is a continuous performance task in which you respond to a specific pair of letters, here an X that comes right after an A."
       },
       {
-        "question": "Is this game a clinical ADHD assessment?",
-        "directAnswer": "No. While clinical CPT tests share similar mechanics, this web game is intended strictly for educational focus practice and cognitive self-benchmarking; it is not a medical diagnostic."
+        "question": "How is the score calculated?",
+        "directAnswer": "A hit earns 150 points, a missed target costs 60 points and a false alarm costs 120 points. The score never goes below 0."
       },
       {
-        "question": "Are my vigilance metrics shared with any third party?",
-        "directAnswer": "No. All calculations exist purely in local browser memory and are deleted immediately upon closing the page."
+        "question": "How long is each letter shown?",
+        "directAnswer": "Each letter is visible for 0.6 seconds, followed by a gap of 0.3 seconds."
+      },
+      {
+        "question": "Do I press for every X?",
+        "directAnswer": "No. Only press for an X that comes immediately after an A. An X after any other letter is not a target."
+      },
+      {
+        "question": "How long does the game last?",
+        "directAnswer": "The game lasts 60 seconds from the first letter to the results screen."
+      },
+      {
+        "question": "Is this an ADHD test?",
+        "directAnswer": "No. It is a recreational focus game and cannot diagnose ADHD or any other condition."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical diagnostic medical assessment.",
-      "Sleep deprivation, caffeine, and environmental distractions can significantly impact vigilance endurance scores."
+      "Designed for recreation and education; it is not a clinical test.",
+      "The game has a single fixed pace and a 60-second duration, so it shows only a short sample of your attention.",
+      "Tiredness, caffeine and distractions can change your results."
     ],
     "relatedEntityIds": [
       "focus-challenge",

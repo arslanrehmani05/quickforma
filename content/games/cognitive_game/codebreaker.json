@@ -50,10 +50,10 @@
       "Combinatorial Deduction",
       "Entropy Reduction"
     ],
-    "summaryDirectAnswer": "The Codebreaker game tests combinatorial deduction and information-theory optimization based on the classic Mastermind and Bulls and Cows paradigms. Players guess a hidden 4-element code, using feedback on exact position matches and wrong-position matches to crack the code in minimum turns.",
+    "summaryDirectAnswer": "Codebreaker is a Mastermind-style deduction game. The game hides a secret code of 4 different colors chosen from 6, and you have 8 guesses to find it using green (right color, right place) and amber (right color, wrong place) feedback.",
     "seo": {
       "title": "Codebreaker Game - Mastermind & Bulls and Cows Logic Puzzle",
-      "description": "Free online Mastermind codebreaker game. Crack the secret 4-color code using deductive feedback in minimum turns against the clock.",
+      "description": "Play Mastermind online free. Crack a hidden 4-color code in 8 guesses using exact and color-match feedback. Runs in your browser; nothing is uploaded.",
       "keywords": [
         "codebreaker game",
         "mastermind game online",
@@ -71,173 +71,207 @@
       "categoryLabel": "Combinatorial Deduction & Information Theory",
       "bestFor": "Programmers, cybersecurity enthusiasts, cryptographers, and puzzle fans",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "1–2 Minutes",
+      "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
           "label": "Code Length",
-          "value": "4 Discrete Color/Number Pegs"
+          "value": "4 pegs, all different colors"
         },
         {
-          "label": "Permutation Space",
-          "value": "6^4 = 1,296 Possible Secret Codes"
+          "label": "Colors",
+          "value": "6 (red, blue, green, yellow, purple, orange)"
+        },
+        {
+          "label": "Possible Secret Codes",
+          "value": "6 × 5 × 4 × 3 = 360"
+        },
+        {
+          "label": "Guesses Allowed",
+          "value": "8"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Generates a secret 4-peg code from 6 distinct colors. On each turn, the player proposes a 4-peg guess. The game returns feedback: exact matches (correct color in correct position) and partial matches (correct color in wrong position).",
+      "whatItDoes": "Hides a secret code of 4 different colors picked from 6. You build a 4-peg guess, submit it, and the game reports how many pegs are the right color in the right place (green) and how many are the right color in the wrong place (amber).",
       "whoShouldUseIt": "Software engineers, cybersecurity analysts, math students, and anyone wanting to practice hypothesis pruning under uncertainty.",
-      "whenToUseIt": "Play to stimulate analytical problem-solving before tackling complex debugging or cryptographic investigations.",
-      "whyItIsUseful": "Mastermind exemplifies Shannon entropy reduction. Choosing guesses that maximize information gain regardless of whether they \"hit\" is the key to algorithmic optimization."
+      "whenToUseIt": "Play for a short logic break, to practice systematic elimination, or to learn how Mastermind and Bulls and Cows style deduction works.",
+      "whyItIsUseful": "Every guess is a small experiment. Choosing guesses that rule out as many codes as possible is the core skill, and it mirrors how debugging and hypothesis testing work."
     },
     "keyFeatures": [
       {
-        "title": "Authentic Peg Feedback System",
-        "description": "Displays green/black pegs for exact hits and yellow/white pegs for misplaced hits."
+        "title": "Green and amber feedback",
+        "description": "Green pegs mark the right color in the right place; amber marks the right color in the wrong place."
       },
       {
-        "title": "Turn History Ledger",
-        "description": "Chronicles all prior guesses and their corresponding feedback to enable rigorous backward deduction."
+        "title": "Guess history",
+        "description": "Every guess and its feedback stay on screen so you can reason back over them."
       },
       {
-        "title": "Move Count & Timer Scoring",
-        "description": "Rewards cracking the code in fewer turns (Knuth's 5-guess benchmark) with high score bonuses."
+        "title": "8 guesses, 360 codes",
+        "description": "Four different colors from six, with at most eight guesses."
       },
       {
-        "title": "100% Client-Side RNG",
-        "description": "Secret codes are generated locally via browser random generators with zero server transmission."
+        "title": "Private",
+        "description": "The secret code is generated in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select 4 Pegs",
-          "instruction": "Click colors from the palette to place 4 pegs on your active guess row."
+          "title": "Start the game",
+          "instruction": "Click Start Cracking Code. The game hides a new secret code of 4 different colors."
         },
         {
           "stepNumber": 2,
-          "title": "Submit Guess",
-          "instruction": "Click \"Check Guess\" to submit your sequence and receive feedback pegs."
+          "title": "Build a guess",
+          "instruction": "Click colors in the palette to fill the 4 slots, left to right. Use Backspace to remove the last color."
         },
         {
           "stepNumber": 3,
-          "title": "Analyze Feedback",
-          "instruction": "Count exact position hits and misplaced color hits, cross-referencing with earlier guesses."
+          "title": "Submit and read feedback",
+          "instruction": "Click Submit Guess. Green means right color in the right place; amber means right color in the wrong place."
         },
         {
           "stepNumber": 4,
-          "title": "Crack the Code",
-          "instruction": "Refine your hypothesis until you achieve 4 exact hits and unlock the secret combination."
+          "title": "Crack it in 8 guesses",
+          "instruction": "Use the history of past guesses to narrow the possibilities. Four green pegs wins; 8 guesses without a win reveals the code."
         }
       ]
     },
-    "gameObjective": "Deduce the secret 4-element code in the fewest possible turns before running out of attempts.",
+    "gameObjective": "Find the hidden 4-color code in as few guesses as possible, within a maximum of 8 guesses.",
     "mechanics": [
       {
         "phase": "Code Creation",
-        "description": "Procedurally selects 4 pegs from 6 colors (duplicates allowed or disallowed by difficulty).",
-        "scoringImpact": "Establishes the hidden state."
+        "description": "The game shuffles the 6 colors and takes 4, so the secret code never repeats a color. There are 360 possible codes.",
+        "scoringImpact": "Sets the hidden state; no points yet."
       },
       {
-        "phase": "Guess Evaluation",
-        "description": "Calculates exact hits (Bulls) and misplaced hits (Cows).",
-        "scoringImpact": "Each turn costs score; cracking code awards +500 completion bonus."
+        "phase": "Guess Entry",
+        "description": "You click palette colors to fill 4 slots in order. Your own guesses may repeat a color; the Backspace button removes the last color placed.",
+        "scoringImpact": "No score effect until you submit."
       },
       {
-        "phase": "Victory / Failure",
-        "description": "Reveals the secret code upon successful solve or after 8 failed guesses.",
-        "scoringImpact": "Calculates final efficiency rating based on turns taken."
+        "phase": "Feedback",
+        "description": "Submitting compares your guess to the code: green pegs count exact matches, amber pegs count colors that appear in the code but in a different position.",
+        "scoringImpact": "Each submitted guess uses up one of your 8 attempts."
+      },
+      {
+        "phase": "Win or Loss",
+        "description": "Four green pegs wins and shows your score. After 8 guesses without a win the game ends and reveals the code.",
+        "scoringImpact": "A win scores 1,000 minus 100 per guess used; a loss scores nothing."
       }
     ],
     "controls": [
       {
-        "action": "Place Color Peg",
-        "keyOrGesture": "Click Color Palette Swatch or Keys 1-6"
+        "action": "Place a color",
+        "keyOrGesture": "Click a color swatch in the palette"
       },
       {
-        "action": "Submit Guess",
-        "keyOrGesture": "Click \"Check Guess\" or Press Enter"
+        "action": "Remove the last color",
+        "keyOrGesture": "Click the Backspace button"
       },
       {
-        "action": "Clear Current Row",
-        "keyOrGesture": "Click Clear or Backspace"
+        "action": "Submit a guess",
+        "keyOrGesture": "Click Submit Guess once all 4 slots are filled"
+      },
+      {
+        "action": "Start a new game",
+        "keyOrGesture": "Click Start Cracking Code"
       }
     ],
-    "sessionStructure": "Multi-turn puzzle with up to 8 guess attempts per secret code",
+    "sessionStructure": "Untimed, turn-based puzzle with up to 8 guesses per secret code",
     "difficultyProgression": {
-      "stagesOrLevels": "Starts with no-duplicate 4-peg codes; hard mode permits duplicate colors",
-      "adaptationTrigger": "Solving a code in under 5 turns advances difficulty to allow repeated color pegs."
+      "stagesOrLevels": "Single difficulty: 4 different colors from 6, with 8 guesses allowed",
+      "adaptationTrigger": "The game has no levels or timer. Each new game simply hides a fresh random code."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = 1,000 Base - (Turns Taken * 80) + Time Bonus (up to +200)",
-      "penalties": "-80 points per guess turn consumed; 0 points if code is uncracked after 8 turns.",
+      "formulaDescription": "Score on a win = 1,000 − (100 × guesses used), with a minimum of 100. Solving on guess 1 scores 900, guess 4 scores 600 and guess 8 scores 200. If the code is not cracked in 8 guesses the game ends without a score.",
+      "penalties": "No points are lost for wrong guesses directly; each guess simply lowers the possible maximum by 100, and failing to solve within 8 guesses earns nothing.",
       "benchmarkTiers": [
         {
-          "tierName": "Intuitive Guesser",
-          "scoreThreshold": "< 500 points",
-          "description": "Requires 7 to 8 turns to crack codes; occasionally repeats ruled-out colors."
+          "tierName": "Sharp Deducer",
+          "scoreThreshold": "600 points or more (solved in 4 guesses or fewer)",
+          "description": "Efficient elimination with few wasted guesses."
         },
         {
-          "tierName": "Deductive Cryptanalyst",
-          "scoreThreshold": "500 – 750 points",
-          "description": "Consistently cracks codes in 5 to 6 turns using structured elimination."
+          "tierName": "Steady Solver",
+          "scoreThreshold": "300 – 500 points (5 to 7 guesses)",
+          "description": "Reached the answer with careful but slower deduction."
         },
         {
-          "tierName": "Master Codebreaker",
-          "scoreThreshold": "> 750 points",
-          "description": "Optimizes information gain (Knuth-level efficiency), solving in 4 or fewer turns."
+          "tierName": "Late Finisher",
+          "scoreThreshold": "200 points (8 guesses)",
+          "description": "Solved on the final attempt."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Combinatorial Information Theory",
-        "description": "Choosing queries that partition the remaining candidate space as evenly as possible."
-      },
-      {
         "skillName": "Hypothesis Elimination",
-        "description": "Using negative feedback to prune large subsets of the 1,296 possible code permutations."
+        "description": "Using each piece of feedback to rule out codes that cannot be the answer."
       },
       {
-        "skillName": "Constraint Consistency Checking",
-        "description": "Ensuring that new candidate guesses satisfy the feedback received from ALL prior turns."
+        "skillName": "Constraint Checking",
+        "description": "Making sure a new guess is consistent with the feedback from all earlier guesses."
+      },
+      {
+        "skillName": "Systematic Planning",
+        "description": "Choosing guesses that reveal the most information with the fewest attempts."
       }
     ],
     "educationalBackground": "Invented by Mordecai Meirowitz in 1970, Mastermind is an adaptation of the century-old pencil-and-paper game Bulls and Cows. In 1977, computer scientist Donald Knuth published a five-guess algorithm proving that any code can be solved in at most five turns using a minimax information-theoretic strategy.",
     "gameplayTips": [
       {
-        "tipTitle": "Start with Two Pairs",
-        "explanation": "A strong opening guess is two of one color and two of another (e.g. Red-Red-Blue-Blue), testing two colors efficiently."
+        "tipTitle": "Open with four different colors",
+        "explanation": "Because the secret never repeats a color, a first guess of 4 different colors tells you quickly how many of those colors are in the code."
       },
       {
-        "tipTitle": "Never Guess a Color Ruled Out",
-        "explanation": "If a turn returned 0 exact and 0 misplaced hits, those 4 colors are dead. Never include them in future guesses."
+        "tipTitle": "Remember the code has no repeats",
+        "explanation": "A guess with the same color twice wastes a slot, because that color can appear at most once in the secret."
       },
       {
-        "tipTitle": "Test Swapped Positions",
-        "explanation": "If you have misplaced hits, keep the same colors on the next turn but rotate their positions to pinpoint the right slots."
+        "tipTitle": "Rearrange before replacing",
+        "explanation": "If you get amber pegs, keep those colors and change their positions. If a guess returns no pegs, none of its colors are in the code."
+      },
+      {
+        "tipTitle": "Check every old guess",
+        "explanation": "Before submitting, make sure your new guess would have produced the same feedback as all your earlier guesses."
       }
     ],
-    "performanceInterpretation": "Turns-to-solve directly measures information-theoretic reasoning and disciplined hypothesis testing.",
+    "performanceInterpretation": "Your score is set by how many guesses you needed: fewer guesses mean a higher score. Solving in 4 or fewer guesses shows strong elimination. If you often use all 8, try choosing guesses that use new colors to learn which ones are in the code, then rearrange the confirmed colors. The tiers on this page are suggested benchmarks, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Can colors be repeated in the secret code?",
-        "directAnswer": "In Standard Mode, all 4 pegs are distinct colors. In Advanced Mode, duplicate colors (e.g. two Reds) can appear in the code, expanding complexity."
+        "question": "Can colors repeat in the secret code?",
+        "directAnswer": "No. The game picks 4 different colors from the 6 available, so every color appears at most once in the secret. You may repeat colors in your own guesses."
       },
       {
-        "question": "What is Donald Knuth's five-guess rule?",
-        "directAnswer": "In 1977, Donald Knuth proved mathematically that any Mastermind code can be cracked in 5 guesses or fewer by selecting guesses that minimize the maximum remaining possible codes in the worst-case scenario."
+        "question": "How many possible codes are there?",
+        "directAnswer": "There are 360 possible secret codes: 6 choices for the first peg, 5 for the second, 4 for the third and 3 for the fourth."
+      },
+      {
+        "question": "What do the green and amber pegs mean?",
+        "directAnswer": "A green peg means one of your colors is correct and in the right position. An amber peg means a color is in the code but in a different position. Neither tells you which peg it refers to."
+      },
+      {
+        "question": "What is Knuth's five-guess result?",
+        "directAnswer": "In 1977 Donald Knuth showed that the classic Mastermind game (4 positions, 6 colors, repeats allowed) can always be solved in at most five guesses with the right strategy. This version uses no repeated colors, so it is a smaller puzzle."
       },
       {
         "question": "Is the secret code generated online?",
-        "directAnswer": "No. The secret code is generated locally in your browser memory using client-side randomization; zero data is sent to a remote server."
+        "directAnswer": "No. The code is generated in your browser when you click Start, and nothing is sent to a server."
+      },
+      {
+        "question": "Is there a time limit?",
+        "directAnswer": "No. The game is untimed; only the 8-guess limit applies, and the score depends on guesses, not speed."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a professional cryptanalysis tool.",
-      "Color-blind accessible indicators (numbers 1-6) are provided alongside color swatches for visual accessibility."
+      "Designed for recreation and learning; it is not a professional cryptanalysis tool.",
+      "The game is untimed and has a single difficulty setting with no repeated colors in the secret code.",
+      "Pegs are distinguished by color alone, so players with color vision differences may find the palette harder to use."
     ],
     "relatedEntityIds": [
       "logic-grid",

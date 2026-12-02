@@ -50,10 +50,10 @@
       "Jump Elimination Mechanics",
       "Combinatorial Invariants"
     ],
-    "summaryDirectAnswer": "Peg Solitaire is a classical combinatorial planning board puzzle. Starting on a traditional 33-hole cross-shaped board filled with pegs except for the center hole, players jump pegs over adjacent pegs into vacant holes to remove them, aiming to leave exactly one peg in the center.",
+    "summaryDirectAnswer": "Peg Solitaire is the classic 33-hole English cross puzzle. The board starts with 32 pegs and the center hole empty. You jump a peg over a neighbor into an empty hole to remove it, and try to finish with a single peg, ideally in the center. The game ends when no legal jumps remain and shows how many pegs are left.",
     "seo": {
       "title": "Peg Solitaire Game - Classical English Board Puzzle Online",
-      "description": "Free online Peg Solitaire board puzzle. Test forward planning, tree search, and jump elimination on the traditional 33-hole cross board.",
+      "description": "Free peg solitaire on the classic 33-hole English board. Jump pegs to clear the board down to one peg, with undo and a pegs-remaining counter.",
       "keywords": [
         "peg solitaire online",
         "english board peg puzzle",
@@ -71,173 +71,211 @@
       "categoryLabel": "Combinatorial Planning & Forward Tree Search",
       "bestFor": "Board gamers, mathematicians, strategists, and puzzle enthusiasts",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–3 Minutes",
+      "timeRequired": "3–10 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Board Style",
-          "value": "English 33-Hole Cross-Shaped Board"
+          "label": "Board",
+          "value": "33 holes in an English cross shape"
         },
         {
-          "label": "Starting Pegs",
-          "value": "32 Pegs with Center Hole Empty"
+          "label": "Start",
+          "value": "32 pegs, center hole empty"
+        },
+        {
+          "label": "Jump Rules",
+          "value": "Orthogonal jumps over one adjacent peg"
+        },
+        {
+          "label": "Goal",
+          "value": "1 peg left, ideally in the center"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Simulates the classic 33-hole English cross board. Valid moves consist of jumping one peg horizontally or vertically over an adjacent peg into an empty hole, removing the jumped peg. The game tracks move counts, undo history, and remaining peg counts.",
-      "whoShouldUseIt": "Engineers, chess players, strategists, and anyone training multi-step lookahead and irreversible decision planning.",
-      "whenToUseIt": "Play as a meditative strategic puzzle during breaks to exercise non-verbal spatial forward planning.",
-      "whyItIsUseful": "Peg solitaire is governed by Klein four-group mathematical invariants. Because early jumps can inadvertently isolate pegs into unsolvable dead states, every move requires deep forward tree search."
+      "whatItDoes": "Shows the 33-hole cross-shaped board with 32 pegs. You click a peg, then click an empty hole two spaces away in a straight line with a peg between them. The jumped peg is removed. The game counts jumps and remaining pegs and ends when no legal jump is left.",
+      "whoShouldUseIt": "Puzzle fans, board-game lovers, and anyone who enjoys planning moves ahead.",
+      "whenToUseIt": "Use it for an untimed planning puzzle, a quiet break, or to explore why some positions are impossible to finish.",
+      "whyItIsUseful": "Every jump removes a peg and changes what is possible next, so the puzzle rewards looking several moves ahead. Undo lets you explore alternatives."
     },
     "keyFeatures": [
       {
-        "title": "Authentic 33-Hole English Cross Layout",
-        "description": "Standard 33-hole grid layout with 32 starting pegs and centered empty position."
+        "title": "Classic 33-hole board",
+        "description": "The English cross with 32 pegs and the center empty."
       },
       {
-        "title": "Interactive Jump Highlighting",
-        "description": "Clicking a peg highlights all valid orthogonal jump destination holes."
+        "title": "Undo",
+        "description": "Take back jumps to explore other branches."
       },
       {
-        "title": "Multi-Step Move History & Undo",
-        "description": "Supports full move history and step-by-step undo to facilitate exploration of alternate branches."
+        "title": "Pegs remaining counter",
+        "description": "See your result as the number of pegs left."
       },
       {
-        "title": "Zero Latency Client-Side Mechanics",
-        "description": "Executes board state updates locally in browser RAM with zero server latency or score logging."
+        "title": "Private",
+        "description": "Runs in your browser and nothing is uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select a Peg",
-          "instruction": "Click on any peg that has an adjacent peg with an empty hole immediately beyond it."
+          "title": "Start the game",
+          "instruction": "Click the start button to set up the board with 32 pegs and the center hole empty."
         },
         {
           "stepNumber": 2,
-          "title": "Execute the Jump",
-          "instruction": "Click the highlighted destination hole to jump over and eliminate the intervening peg."
+          "title": "Select a peg",
+          "instruction": "Click a peg that has a neighboring peg next to it and an empty hole just beyond."
         },
         {
           "stepNumber": 3,
-          "title": "Plan Ahead to Avoid Isolation",
-          "instruction": "Work systematically inward toward the center, ensuring pegs are not left stranded in outer arms."
+          "title": "Jump",
+          "instruction": "Click the empty hole to jump. The peg you jumped over is removed. Jumps must be horizontal or vertical, not diagonal."
         },
         {
           "stepNumber": 4,
-          "title": "Clear the Board",
-          "instruction": "Continue jumping until only one peg remains, ideally in the exact center hole."
+          "title": "Aim for one peg",
+          "instruction": "Keep jumping until no legal moves remain. Use Undo to take back a jump. The game then shows how many pegs remain and how many jumps you made."
         }
       ]
     },
-    "gameObjective": "Eliminate 31 pegs through sequential orthogonal jumps, leaving exactly one final peg in the center hole of the board.",
+    "gameObjective": "Remove pegs by jumping until only one peg remains, ideally in the center hole.",
     "mechanics": [
       {
-        "phase": "Board Initialization",
-        "description": "Sets up 32 pegs on the 33-hole cross board with coordinate (3,3) vacant.",
-        "scoringImpact": "Establishes initial state space."
+        "phase": "Board Setup",
+        "description": "The English board has 33 holes in a cross shape. At the start every hole except the center holds a peg, so there are 32 pegs.",
+        "scoringImpact": "Sets the starting position."
       },
       {
-        "phase": "Jump Execution",
-        "description": "Validates jump legality (distance = 2, middle = peg, landing = empty).",
-        "scoringImpact": "Each successful jump removes 1 peg and awards points."
+        "phase": "Jump",
+        "description": "You select a peg, then an empty hole two cells away in a straight line. The cell between them must hold a peg, which is removed.",
+        "scoringImpact": "Each jump removes one peg and adds one to your jump count."
       },
       {
-        "phase": "Game Over Verification",
-        "description": "Detects victory (1 peg remaining) or stalemate (no valid jumps remaining).",
-        "scoringImpact": "Final score calculated based on remaining pegs and time."
+        "phase": "Undo",
+        "description": "The Undo button takes back your most recent jump, so you can try a different move.",
+        "scoringImpact": "Undoing reduces the jump count."
+      },
+      {
+        "phase": "Game End",
+        "description": "The game ends when no legal jumps remain. It reports how many pegs are left and how many jumps you made.",
+        "scoringImpact": "There are no points; the result is the number of pegs remaining."
       }
     ],
     "controls": [
       {
-        "action": "Select / Move Peg",
-        "keyOrGesture": "Click Peg, then Click Target Hole"
+        "action": "Select a peg",
+        "keyOrGesture": "Click or tap the peg you want to move"
       },
       {
-        "action": "Undo Last Move",
-        "keyOrGesture": "Click \"Undo\" Button"
+        "action": "Jump",
+        "keyOrGesture": "Click or tap the empty hole two cells away in a straight line"
       },
       {
-        "action": "Reset Board",
-        "keyOrGesture": "Click \"Reset\" Button"
+        "action": "Undo",
+        "keyOrGesture": "Click the Undo button"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click Play Again after the game ends"
       }
     ],
-    "sessionStructure": "Single-session strategy puzzle with move counter and timer",
+    "sessionStructure": "One untimed game on a single board, with an undo button and a count of remaining pegs and jumps",
     "difficultyProgression": {
-      "stagesOrLevels": "Full 33-hole English board with mini-puzzle presets (e.g. cross, plus, arrow mini-boards)",
-      "adaptationTrigger": "Completing smaller board configurations unlocks the full 32-peg challenge."
+      "stagesOrLevels": "One difficulty: the standard English 33-hole board with 32 pegs and the center empty.",
+      "adaptationTrigger": "There are no levels, smaller boards or timers."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = 1,000 Base - (Remaining Pegs * 80) + Time Bonus",
-      "penalties": "-80 points per peg remaining on the board at stalemate.",
+      "formulaDescription": "This game has no points. Your result is the number of pegs remaining when no legal jumps are left; fewer is better, and one peg is a perfect finish.",
+      "penalties": "There are no penalties. You can undo moves freely.",
       "benchmarkTiers": [
         {
-          "tierName": "Casual Jumper",
-          "scoreThreshold": "< 400 points",
-          "description": "Leaves 5 to 8 isolated pegs stranded in corner pockets."
+          "tierName": "Keep Practicing",
+          "scoreThreshold": "4 or more pegs left",
+          "description": "Look for moves that keep pegs connected to each other."
         },
         {
-          "tierName": "Strategic Pruner",
-          "scoreThreshold": "400 – 800 points",
-          "description": "Cleans up outer arms, leaving only 2 to 3 pegs near the center."
+          "tierName": "Excellent Look-Ahead",
+          "scoreThreshold": "2 or 3 pegs left",
+          "description": "Strong planning; try for a single peg."
         },
         {
-          "tierName": "Solitaire Master",
-          "scoreThreshold": "> 800 points",
-          "description": "Achieves the perfect 1-peg center solution with zero isolated dead-ends."
+          "tierName": "Masterful",
+          "scoreThreshold": "1 peg left",
+          "description": "You cleared the board down to one peg."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Forward Tree Search",
-        "description": "Visualizing branching sequences of jumps several plies ahead before executing moves."
+        "skillName": "Forward Planning",
+        "description": "Thinking several jumps ahead."
       },
       {
-        "skillName": "Invariance Reasoning",
-        "description": "Maintaining balanced parity across the board's quadrants to prevent un-jumpable isolated pegs."
+        "skillName": "Spatial Reasoning",
+        "description": "Seeing which pegs can jump and where they will land."
       },
       {
-        "skillName": "Dead-State Recognition",
-        "description": "Recognizing positions from which a complete clearance is mathematically impossible."
+        "skillName": "Problem Solving by Backtracking",
+        "description": "Undoing and trying other branches when a plan fails."
       }
     ],
-    "educationalBackground": "Peg Solitaire dates back to the court of Louis XIV in 1697. In 1961, mathematician John Conway analyzed the game using the Klein four-group, proving that certain board states are mathematically impossible to solve due to parity invariants.",
+    "educationalBackground": "Peg solitaire is a classic board puzzle with a long history in Europe, and the 33-hole English cross board is one of its two standard layouts. It has been studied mathematically: parity arguments show that some end positions cannot be reached from the standard starting position.",
     "gameplayTips": [
       {
-        "tipTitle": "Clear Outer Arms First",
-        "explanation": "The 3-peg outer branches (top, bottom, left, right) easily become isolated. Clean them out early."
+        "tipTitle": "Clear the outer arms early",
+        "explanation": "Pegs left far out on the arms can become stuck with nothing to jump over."
       },
       {
-        "tipTitle": "Keep Pegs Clustered",
-        "explanation": "A peg cannot jump without a partner. Never leave single isolated pegs alone in corner holes."
+        "tipTitle": "Keep pegs together",
+        "explanation": "Isolated pegs cannot jump or be jumped, so try to keep pegs in connected groups."
       },
       {
-        "tipTitle": "Work in Symmetrical Pairs",
-        "explanation": "Maintaining rotational or reflective symmetry across the board often preserves legal jumping paths."
+        "tipTitle": "Plan backwards from the center",
+        "explanation": "Think about which final jump would leave one peg in the center, and work backwards."
+      },
+      {
+        "tipTitle": "Use Undo to explore",
+        "explanation": "If you reach a dead end, undo a few jumps and try a different order."
       }
     ],
-    "performanceInterpretation": "The number of remaining pegs at stalemate reflects planning horizon depth and spatial lookahead discipline.",
+    "performanceInterpretation": "The game tells you how many pegs you finished with. One peg is the best result, and it is the goal even if it is not in the center. Finishing with the last peg in the center is harder still. Most first attempts finish with several pegs, so a result of 4 or 5 is normal. The tiers here are suggestions based on the game's own messages, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Is it always possible to leave the final peg in the center?",
-        "directAnswer": "Yes. There are numerous mathematically proven solution paths (such as the standard 31-move solution) that culminate with the last peg in the center."
+        "question": "What are the rules of peg solitaire?",
+        "directAnswer": "A peg may jump over an adjacent peg, horizontally or vertically, into an empty hole just beyond it. The peg that was jumped is removed. The aim is to leave just one peg."
       },
       {
         "question": "Can pegs jump diagonally?",
-        "directAnswer": "No. In traditional English peg solitaire, jumps must be strictly horizontal or vertical."
+        "directAnswer": "No. In this game, as in traditional English peg solitaire, jumps are only horizontal or vertical."
       },
       {
-        "question": "Is my puzzle progress saved to a database?",
-        "directAnswer": "No. All board states and move histories execute purely in local browser memory with zero tracking."
+        "question": "How many jumps does a perfect game take?",
+        "directAnswer": "Starting with 32 pegs, removing 31 pegs to leave one requires 31 jumps."
+      },
+      {
+        "question": "Does the game give a score or a timer?",
+        "directAnswer": "No. The result is the number of pegs left when no legal jumps remain. There is no timer and no point score."
+      },
+      {
+        "question": "Is it always possible to finish with one peg in the center?",
+        "directAnswer": "Yes. This board has known solutions that end with a single peg in the center, but they require careful planning."
+      },
+      {
+        "question": "Can I undo a move?",
+        "directAnswer": "Yes. The Undo button takes back the last jump, and you can undo several in a row."
+      },
+      {
+        "question": "Is my progress saved or sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical assessment.",
-      "Touchscreen dragging versus two-click selection behavior can vary based on device browser support."
+      "Designed for recreation and learning; it is not a clinical assessment.",
+      "The game has one board and no scoring, so progress is measured only by the pegs you leave.",
+      "On touch screens, tap the peg and then tap the destination hole; dragging is not used."
     ],
     "relatedEntityIds": [
       "pathfinding",

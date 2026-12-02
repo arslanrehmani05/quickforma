@@ -40,20 +40,20 @@
     "category": "mind-suite",
     "subcategory": "mind:logic",
     "pillar": "mind-suite",
-    "primaryTopic": "Non-Verbal Inductive Reasoning & Progressive Matrices",
+    "primaryTopic": "Visual Pattern Reasoning & Matrix Completion",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Raven's Progressive Matrices",
-      "Fluid Intelligence (Gf)",
       "Matrix Reasoning",
-      "Dual-Axis Rule Induction",
-      "Abstract Visual Logic",
-      "Relational Integration"
+      "Progressive Matrices",
+      "Pattern Recognition",
+      "Abstract Reasoning",
+      "Visual Attention",
+      "Rule Finding"
     ],
-    "summaryDirectAnswer": "The Matrix Reasoning challenge tests non-verbal abstract problem solving based on the classic Raven's Progressive Matrices paradigm. Players examine 3×3 visual grids of geometric figures changing along horizontal rows and vertical columns to deduce the missing 9th figure.",
+    "summaryDirectAnswer": "Matrix Reasoning is an 8-puzzle visual logic game inspired by progressive matrices. Each puzzle shows a 3 by 3 grid of shapes with the bottom-right cell missing, and you pick the missing piece from four options. Each correct answer earns 200 points.",
     "seo": {
       "title": "Matrix Reasoning Game - Non-Verbal Fluid Logic & Matrix Test",
-      "description": "Free progressive matrix reasoning game. Test fluid intelligence, abstract pattern induction, and relational visual logic in timed 60-second rounds.",
+      "description": "Free matrix reasoning game. Eight 3x3 puzzles of shapes, counts and fills; pick the missing piece from four options. Untimed, runs in your browser.",
       "keywords": [
         "matrix reasoning game",
         "progressive matrices online",
@@ -62,178 +62,216 @@
         "non verbal reasoning test"
       ],
       "targetQueries": [
-        "matrix reasoning test online",
-        "raven progressive matrices game",
-        "abstract 3x3 matrix logic puzzle"
+        "matrix reasoning puzzle online",
+        "3x3 shape pattern puzzle",
+        "find the missing piece puzzle"
       ]
     },
     "atAGlance": {
       "categoryLabel": "Non-Verbal Logic & Fluid Intelligence",
       "bestFor": "Engineers, researchers, analysts, and students preparing for cognitive assessments",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "3×3 Abstract Geometric Matrix"
+          "label": "Puzzles",
+          "value": "8"
         },
         {
-          "label": "Relational Rules",
-          "value": "Row-wise & Column-wise Dual Transformations"
+          "label": "Grid",
+          "value": "3 × 3 with one missing cell"
+        },
+        {
+          "label": "Options",
+          "value": "4 per puzzle"
+        },
+        {
+          "label": "Points",
+          "value": "200 per correct answer (maximum 1,600)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents a 3×3 matrix where 8 cells contain abstract geometric figures and the bottom-right cell is empty. The player must discover the rules governing both rows and columns to select the correct 9th tile from 6 candidate options.",
-      "whoShouldUseIt": "Software architects, researchers, and professionals wanting to exercise relational integration and inductive logic without linguistic cues.",
-      "whenToUseIt": "Play before strategic planning, complex system modeling, or as a mental focus activator.",
-      "whyItIsUseful": "Progressive matrix tasks are widely considered the gold standard measure of Spearman's \"g\" and fluid intelligence, activating the rostrolateral prefrontal cortex for complex relational reasoning."
+      "whatItDoes": "Shows a 3 by 3 grid where each cell holds a shape (circle, square or triangle) with 1 to 3 marks, drawn solid or empty. The bottom-right cell is blank. You choose which of four options completes the pattern.",
+      "whoShouldUseIt": "Puzzle fans, students, and anyone who enjoys visual pattern-spotting.",
+      "whenToUseIt": "Use it for a short visual reasoning break; there is no timer, so you can take your time.",
+      "whyItIsUseful": "Finding the rule that links the cells is the same skill used in progressive matrix puzzles, and the three wrong options each differ from the answer in only one feature, so you must check shape, count and fill."
     },
     "keyFeatures": [
       {
-        "title": "Dual-Axis Transformation Rules",
-        "description": "Features compound rules including visual addition/XOR, progressive shading, and rotational symmetry."
+        "title": "Eight 3 by 3 puzzles",
+        "description": "Find the missing bottom-right cell in each grid."
       },
       {
-        "title": "Calibrated Distractor Options",
-        "description": "Includes plausible answer options that satisfy row rules but violate column rules to test deep integration."
+        "title": "Shape, count and fill",
+        "description": "Each cell has a shape, 1 to 3 marks and a solid or empty fill."
       },
       {
-        "title": "Progressive Difficulty Ladder",
-        "description": "Starts with 1-rule matrices and scales up to 3-rule intersecting transformations."
+        "title": "Four options",
+        "description": "Each wrong option differs from the answer in just one feature."
       },
       {
-        "title": "100% Client-Side Execution",
-        "description": "Generates and validates all geometric matrices locally in browser memory with zero tracking."
+        "title": "Untimed",
+        "description": "Take as long as you need; 200 points per correct puzzle."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Matrix Trial",
-          "instruction": "Click \"Start Matrix Reasoning\" to reveal the first 3×3 grid puzzle."
+          "title": "Start the puzzles",
+          "instruction": "Click the start button to open the first of 8 matrices."
         },
         {
           "stepNumber": 2,
-          "title": "Analyze Horizontal Rows",
-          "instruction": "Identify how shapes, counts, and orientations change across Row 1 and Row 2."
+          "title": "Study the grid",
+          "instruction": "Look at how the shape, the number of marks and the fill change across the 8 filled cells."
         },
         {
           "stepNumber": 3,
-          "title": "Verify Vertical Columns",
-          "instruction": "Check that your hypothesized rule also explains the changes from Top to Bottom in Columns 1 and 2."
+          "title": "Pick the missing piece",
+          "instruction": "Click the option that completes the bottom-right cell. Each wrong option differs in one feature: shape, count or fill."
         },
         {
           "stepNumber": 4,
-          "title": "Select Missing 9th Tile",
-          "instruction": "Click the candidate card that satisfies both row and column transformations simultaneously."
+          "title": "Check your result",
+          "instruction": "The game shows whether you were right, moves to the next matrix after about 1.4 seconds, and shows your total at the end."
         }
       ]
     },
-    "gameObjective": "Deduce the intersecting row and column rules to select the correct missing tile for as many 3×3 matrices as possible within 60 seconds.",
+    "gameObjective": "Choose the correct missing piece in each of 8 matrix puzzles.",
     "mechanics": [
       {
         "phase": "Matrix Display",
-        "description": "Renders an 8-panel grid with an empty target slot in the bottom-right.",
-        "scoringImpact": "Establishes relational reasoning problem."
+        "description": "A 3 by 3 grid shows 8 cells, each with a shape, a count of 1 to 3 and a solid or empty fill. The bottom-right cell is blank.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Candidate Selection",
-        "description": "Player selects from 6 candidate options below the matrix.",
-        "scoringImpact": "Correct: +140 points. Incorrect: -45 points."
+        "phase": "Option Selection",
+        "description": "You choose from four candidate cells. One is correct; the others change just one feature of the answer (the shape, the count or the fill).",
+        "scoringImpact": "A correct answer adds 200 points; a wrong answer adds none."
       },
       {
-        "phase": "Procedural Advance",
-        "description": "Loads the next randomized relational matrix configuration.",
-        "scoringImpact": "Maintains rapid problem-solving tempo."
+        "phase": "Feedback and Next Puzzle",
+        "description": "The game shows whether you were right for about 1.4 seconds and then loads the next matrix. The shape pattern shifts from puzzle to puzzle.",
+        "scoringImpact": "No score effect."
+      },
+      {
+        "phase": "Results",
+        "description": "After 8 puzzles the game shows how many you solved out of 8 and your score.",
+        "scoringImpact": "Score is 200 times the number of correct answers."
       }
     ],
     "controls": [
       {
-        "action": "Choose Option",
-        "keyOrGesture": "Click Option Tile (1-6) or Number Keys 1-6"
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
       },
       {
-        "action": "Skip",
-        "keyOrGesture": "Click Skip Button"
+        "action": "Choose an option",
+        "keyOrGesture": "Click or tap one of the four option cells"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click Play Again after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with progressive relational matrix puzzles",
+    "sessionStructure": "8 untimed matrix puzzles, each followed by about 1.4 seconds of feedback",
     "difficultyProgression": {
-      "stagesOrLevels": "Levels scale from single-rule visual shifts to compound 3-attribute Boolean operations",
-      "adaptationTrigger": "Two consecutive correct answers introduce XOR overlay and rotational transformation rules."
+      "stagesOrLevels": "Fixed set of 8 puzzles of the same type. The pattern keeps one structure (shape, count and fill all follow the diagonal pattern of the grid) while the starting shape changes between puzzles.",
+      "adaptationTrigger": "There is no adaptive difficulty and no timer."
     },
     "scoringMethodology": {
-      "formulaDescription": "Net Score = (Correct Matches * 140) + Speed Bonus - (Errors * 45)",
-      "penalties": "-45 points per incorrect tile selection.",
+      "formulaDescription": "Score = 200 × number of correct answers, for a maximum of 1,600 over 8 puzzles.",
+      "penalties": "There are no penalties. A wrong answer earns no points.",
       "benchmarkTiers": [
         {
-          "tierName": "Pattern Solver",
-          "scoreThreshold": "< 1,100 points",
-          "description": "Solves single-rule progressive shapes; occasional confusion on multi-rule overlays."
+          "tierName": "Developing",
+          "scoreThreshold": "0 – 600 points (0 to 3 correct)",
+          "description": "Look for how each feature changes along the diagonals of the grid."
         },
         {
-          "tierName": "Relational Analyst",
-          "scoreThreshold": "1,100 – 2,200 points",
-          "description": "Consistently integrates horizontal and vertical rules simultaneously."
+          "tierName": "Solid",
+          "scoreThreshold": "800 – 1,200 points (4 to 6 correct)",
+          "description": "You are finding the rule in most puzzles."
         },
         {
-          "tierName": "Fluid Architect",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Rapidly deciphers compound Boolean matrices in under 3 seconds per grid."
+          "tierName": "Excellent",
+          "scoreThreshold": "1,400 – 1,600 points (7 or 8 correct)",
+          "description": "You are checking shape, count and fill consistently."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Relational Integration",
-        "description": "Coordinating multiple independent relations across rows and columns into a unified solution."
+        "skillName": "Pattern Recognition",
+        "description": "Finding the rule that links shapes in a grid."
       },
       {
-        "skillName": "Fluid Problem Solving",
-        "description": "Solving novel abstract problems without relying on prior factual or verbal knowledge."
+        "skillName": "Visual Attention to Detail",
+        "description": "Checking shape, count and fill together."
       },
       {
-        "skillName": "Systematic Feature Verification",
-        "description": "Checking shape, line count, fill pattern, and rotation sequentially to eliminate candidate errors."
+        "skillName": "Abstract Reasoning",
+        "description": "Using a rule to predict a missing item."
       }
     ],
     "educationalBackground": "Created by John C. Raven in 1936, progressive matrices were developed to assess Spearman's \"eductive\" ability—the capacity to forge new insights and discern meaning from confusion. Neuroimaging confirms that matrix solving recruits the frontoparietal control network.",
     "gameplayTips": [
       {
-        "tipTitle": "Test Rows First, Then Columns",
-        "explanation": "Find the rule along the top row (left to right). Then verify that the exact same logic works going down the left column."
+        "tipTitle": "Check all three features",
+        "explanation": "For each option compare the shape, the number of marks and the fill. The wrong options each differ in just one of them."
       },
       {
-        "tipTitle": "Look for Feature Conservation",
-        "explanation": "Many matrices use conservation rules where each row must have exactly one circle, one square, and one triangle."
+        "tipTitle": "Look along the diagonals",
+        "explanation": "The cells in this game change along the diagonals of the grid, so compare cells that sit diagonally from each other."
       },
       {
-        "tipTitle": "Watch for Visual Arithmetic",
-        "explanation": "Sometimes Shape 1 + Shape 2 = Shape 3, where overlapping lines either combine or cancel each other out (XOR logic)."
+        "tipTitle": "Name each cell",
+        "explanation": "Say it to yourself, such as \"two solid triangles\", to compare cells quickly."
+      },
+      {
+        "tipTitle": "Take your time",
+        "explanation": "There is no timer, so accuracy is all that counts."
       }
     ],
-    "performanceInterpretation": "Matrix reasoning speed and accuracy reflect non-verbal abstract cognitive capacity and relational integration efficiency.",
+    "performanceInterpretation": "Because every wrong option differs from the answer in only one feature, a miss usually means you checked two features but not the third. With four options, guessing would give about two correct answers out of eight, so scores well above 400 show real pattern finding. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Is this game an official Raven's Progressive Matrices test?",
-        "directAnswer": "No. It is a recreational cognitive game built on the open scientific principles of progressive matrices; it is not an official Raven's test and does not produce clinical IQ scores."
+        "question": "Is this an official Raven's Progressive Matrices test?",
+        "directAnswer": "No. It is a recreational puzzle game inspired by progressive matrices and it is not an official or clinical test."
       },
       {
-        "question": "Why are there multiple candidate options that look almost right?",
-        "directAnswer": "The distractor options are intentionally designed to satisfy only ONE rule (e.g. correct shape, but wrong rotation) to test whether you fully integrated both axes."
+        "question": "How many puzzles are there?",
+        "directAnswer": "There are 8 puzzles per game, each with four answer options."
       },
       {
-        "question": "Are my scores saved to a profile?",
-        "directAnswer": "No. All game states and score calculations execute purely in client-side browser memory with zero tracking."
+        "question": "How is the game scored?",
+        "directAnswer": "You earn 200 points for each correct answer, so the maximum is 1,600. Wrong answers earn nothing and there is no timer."
+      },
+      {
+        "question": "Why do the wrong options look almost right?",
+        "directAnswer": "Each wrong option changes just one feature of the correct answer: the shape, the number of marks or the fill. That makes you check all three."
+      },
+      {
+        "question": "What changes in the grid?",
+        "directAnswer": "Each cell has a shape, a count of marks from 1 to 3, and a solid or empty fill. These change following a regular pattern across the grid."
+      },
+      {
+        "question": "Is there a time limit?",
+        "directAnswer": "No. You can take as long as you like on each puzzle."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a formal psychometric or clinical IQ assessment.",
-      "Screen size and display contrast can influence perception of subtle grid fill line styles."
+      "Designed for recreation and education; it is not a formal intelligence or clinical test.",
+      "The 8 puzzles use one type of rule, so the game is a short exercise, not a full matrix reasoning test.",
+      "Screen size and display contrast can affect how easily solid and empty shapes are told apart."
     ],
     "relatedEntityIds": [
       "pattern-challenge",

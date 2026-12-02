@@ -40,208 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:flexibility",
     "pillar": "mind-suite",
-    "primaryTopic": "Hypothesis Testing & Wisconsin Card Sort Paradigm",
+    "primaryTopic": "Inductive Reasoning from Examples & Counterexamples",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Wisconsin Card Sorting Test (WCST)",
-      "Rule Discovery",
-      "Perseverative Errors",
+      "Inductive Reasoning",
       "Hypothesis Testing",
-      "Cognitive Shifting",
-      "Feedback-Driven Learning"
+      "Positive and Negative Examples",
+      "Rule Discovery",
+      "Counterexamples",
+      "Pattern Finding"
     ],
-    "summaryDirectAnswer": "The Rule Discovery game tests inductive hypothesis formation and cognitive flexibility based on the Wisconsin Card Sorting Test (WCST). Players match multi-attribute cards to reference decks, discovering the hidden sorting rule (Color, Shape, or Number) solely through trial-and-error feedback, and adapting when the rule unpredictably shifts.",
+    "summaryDirectAnswer": "Rule Discovery is an 8-round inductive reasoning game. Each round shows three examples that follow a hidden rule and three that break it, and you decide whether a new test item satisfies the rule. Each correct answer earns 150 points, and the game then reveals the rule.",
     "seo": {
-      "title": "Rule Discovery Game - Wisconsin Card Sort & Cognitive Shifting Test",
-      "description": "Free online Wisconsin card sort game. Test hypothesis testing, cognitive flexibility, and rule discovery with unannounced rule shifts.",
+      "title": "Rule Discovery Game - Find the Hidden Rule",
+      "description": "Free inductive reasoning game. Study examples that follow a hidden rule and those that break it, then decide if a new item fits. 8 rounds, instant explanations.",
       "keywords": [
         "rule discovery game",
-        "wisconsin card sorting test online",
-        "cognitive shifting game",
-        "hypothesis testing puzzle",
-        "perseverative error test"
+        "inductive reasoning game",
+        "find the hidden rule puzzle",
+        "hypothesis testing game",
+        "pattern rule puzzle"
       ],
       "targetQueries": [
-        "wisconsin card sort test game online",
-        "rule discovery cognitive flexibility",
-        "test ability to adapt to shifting rules"
+        "find the hidden rule game",
+        "inductive reasoning puzzle online",
+        "rule from examples puzzle"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Cognitive Flexibility & Inductive Learning",
+      "categoryLabel": "Inductive Reasoning & Hypothesis Testing",
       "bestFor": "Strategists, scientists, executives, and students of cognitive psychology",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60–90 Seconds",
+      "timeRequired": "3–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Berg's Wisconsin Card Sorting Test (WCST)"
+          "label": "Rounds",
+          "value": "8 fixed rounds"
         },
         {
-          "label": "Sorting Dimensions",
-          "value": "Color (4), Shape (4), Number (1–4)"
+          "label": "Examples per Round",
+          "value": "3 that follow the rule, 3 that break it"
+        },
+        {
+          "label": "Answer Choices",
+          "value": "Yes, Satisfies Rule or No, Violates Rule"
+        },
+        {
+          "label": "Points",
+          "value": "150 per correct answer (maximum 1,200)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Presents a target card that can be matched to 4 reference cards along 3 dimensions: Color, Shape, or Quantity. The player is not told the active rule—only \"Correct\" or \"Incorrect\" feedback is given. Once 5 consecutive correct matches occur, the rule silently shifts, testing mental flexibility.",
-      "whoShouldUseIt": "Researchers, leaders operating in uncertain environments, software debuggers, and anyone looking to overcome stubborn cognitive rigidity.",
-      "whenToUseIt": "Play before strategic meetings or when transitioning from a well-trodden plan to a fluid, evolving project.",
-      "whyItIsUseful": "Human nature tends to cling to previous successes (perseveration). Rule discovery trains the brain to abandon obsolete assumptions immediately when feedback turns negative."
+      "whatItDoes": "Each round gives you a category (such as number sequences, divisibility, polygon sides or word lengths), three examples that follow a hidden rule and three that do not, and a test item. You decide whether the test item satisfies the rule, then the game reveals the rule.",
+      "whoShouldUseIt": "Puzzle fans, students, and anyone who enjoys figuring out a rule from examples.",
+      "whenToUseIt": "Use it for an untimed reasoning exercise with immediate explanations.",
+      "whyItIsUseful": "Working out a rule from examples and counterexamples is the core of inductive reasoning and scientific thinking."
     },
     "keyFeatures": [
       {
-        "title": "Authentic 3-Dimension Card Attributes",
-        "description": "Features 4 colors (Red, Green, Blue, Yellow), 4 shapes (Circles, Crosses, Triangles, Stars), and 1–4 items."
+        "title": "Eight rounds",
+        "description": "Categories include number sequences, divisibility, polygon sides and word lengths."
       },
       {
-        "title": "Unannounced Rule Shifts",
-        "description": "Changes the governing sorting dimension after streaks of 5 correct matches to test perseverative resistance."
+        "title": "Positive and negative examples",
+        "description": "Three examples that fit and three that do not, in every round."
       },
       {
-        "title": "Perseverative Error Tracking",
-        "description": "Measures how many trials a player continues using an old rule after receiving negative feedback."
+        "title": "Yes or No judgment",
+        "description": "Decide whether the test item satisfies the rule."
       },
       {
-        "title": "Zero Latency Client-Side Mechanics",
-        "description": "Executes card matching logic and feedback rendering entirely in local browser memory."
+        "title": "Rule reveal",
+        "description": "Each round states the rule after you answer."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Game",
-          "instruction": "Click \"Start Rule Discovery\" to reveal the 4 key cards and your first target card."
+          "title": "Start the rounds",
+          "instruction": "Click Begin Rule Induction to open the first of 8 rounds."
         },
         {
           "stepNumber": 2,
-          "title": "Formulate an Initial Hypothesis",
-          "instruction": "Choose whether to match by Color, Shape, or Count and click the corresponding key card."
+          "title": "Study the examples",
+          "instruction": "Compare the examples that satisfy the hidden rule with those that violate it and form a hypothesis."
         },
         {
           "stepNumber": 3,
-          "title": "Learn from Feedback",
-          "instruction": "If \"Correct\", stick with that rule. If \"Incorrect\", switch immediately to one of the other two dimensions."
+          "title": "Judge the test item",
+          "instruction": "Click Yes, Satisfies Rule or No, Violates Rule for the test item."
         },
         {
           "stepNumber": 4,
-          "title": "Detect Rule Shifts",
-          "instruction": "When a previously working rule suddenly returns \"Incorrect\", adapt your hypothesis without delay."
+          "title": "Read the reveal",
+          "instruction": "The game shows whether you were right and states the rule for about 2 seconds, then moves to the next round."
         }
       ]
     },
-    "gameObjective": "Discover the hidden sorting rule, maintain accurate streaks, and adapt immediately when the rule shifts to maximize total categories completed.",
+    "gameObjective": "Infer the hidden rule from examples and decide correctly whether each test item satisfies it, across 8 rounds.",
     "mechanics": [
       {
-        "phase": "Card Presentation",
-        "description": "Displays 4 reference cards at top and a dynamic target card at bottom.",
-        "scoringImpact": "Establishes multi-dimensional matching problem."
+        "phase": "Examples and Test Item",
+        "description": "Each round shows a category, three positive examples, three negative examples and a test item. The rule itself is hidden.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Feedback Evaluation",
-        "description": "Player selects a reference card; system provides instant binary feedback.",
-        "scoringImpact": "Correct: +100 points. Incorrect: -30 points. Consecutive shifts reward +150 bonus."
+        "phase": "Your Judgment",
+        "description": "You choose whether the test item satisfies the rule or violates it.",
+        "scoringImpact": "A correct answer adds 150 points; a wrong answer adds none."
       },
       {
-        "phase": "Unannounced Rule Shift",
-        "description": "After 5 consecutive correct matches, the active dimension rotates to a new attribute.",
-        "scoringImpact": "Tests cognitive flexibility and perseveration."
+        "phase": "Reveal",
+        "description": "The game shows the rule in words for about 2 seconds before the next round.",
+        "scoringImpact": "No score effect."
+      },
+      {
+        "phase": "Results",
+        "description": "After 8 rounds the game shows how many you judged correctly and your total score.",
+        "scoringImpact": "Score is 150 times the number correct."
       }
     ],
     "controls": [
       {
-        "action": "Match to Card 1",
-        "keyOrGesture": "Click Card 1 or Press \"1\""
+        "action": "Start",
+        "keyOrGesture": "Click Begin Rule Induction"
       },
       {
-        "action": "Match to Card 2",
-        "keyOrGesture": "Click Card 2 or Press \"2\""
+        "action": "Say the item fits",
+        "keyOrGesture": "Click Yes, Satisfies Rule"
       },
       {
-        "action": "Match to Card 3",
-        "keyOrGesture": "Click Card 3 or Press \"3\""
+        "action": "Say the item breaks the rule",
+        "keyOrGesture": "Click No, Violates Rule"
       },
       {
-        "action": "Match to Card 4",
-        "keyOrGesture": "Click Card 4 or Press \"4\""
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint to complete as many sorting rule categories as possible",
+    "sessionStructure": "8 untimed rounds in a fixed order, each followed by about 2 seconds of feedback that states the rule",
     "difficultyProgression": {
-      "stagesOrLevels": "Rule shift threshold tightens from 6 matches down to 4 matches",
-      "adaptationTrigger": "Achieving 3 category completions introduces compound ambiguous cards that match along multiple axes."
+      "stagesOrLevels": "Eight fixed rounds in the same order, covering categories such as number sequences, parity of a sum, polygon sides, divisibility, word length order and vowel counts.",
+      "adaptationTrigger": "The game does not adapt. Every player sees the same eight rounds."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Hits * 100) + (Categories Completed * 250) - (Perseverative Errors * 40)",
-      "penalties": "-40 points per perseverative error (repeating a previously failed rule).",
+      "formulaDescription": "Score = 150 × number of correct answers, for a maximum of 1,200 over 8 rounds.",
+      "penalties": "There are no penalties and no timer. A wrong answer earns nothing for that round.",
       "benchmarkTiers": [
         {
-          "tierName": "Structured Sorter",
-          "scoreThreshold": "< 1,200 points",
-          "description": "Discovers initial rules; exhibits 2–3 perseverative errors following unannounced shifts."
+          "tierName": "Getting Started",
+          "scoreThreshold": "0 – 450 points (0 to 3 correct)",
+          "description": "Compare the positive and negative examples carefully before answering."
         },
         {
-          "tierName": "Adaptive Thinker",
-          "scoreThreshold": "1,200 – 2,400 points",
-          "description": "Rapid hypothesis shifting; discovers new rules within 1–2 trials of negative feedback."
+          "tierName": "Solid",
+          "scoreThreshold": "600 – 900 points (4 to 6 correct)",
+          "description": "You are forming good hypotheses from examples."
         },
         {
-          "tierName": "Executive Strategist",
-          "scoreThreshold": "> 2,400 points",
-          "description": "Near-zero perseveration; completes 4+ full rule shifts with maximum accuracy."
+          "tierName": "Excellent",
+          "scoreThreshold": "1,050 – 1,200 points (7 or 8 correct)",
+          "description": "You infer rules reliably from limited examples."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Inductive Hypothesis Generation",
-        "description": "Formulating potential operational rules based solely on trial-and-error outcome feedback."
+        "skillName": "Inductive Reasoning",
+        "description": "Inferring a general rule from specific examples."
       },
       {
-        "skillName": "Cognitive Set Shifting",
-        "description": "Rapidly abandoning a previously validated mental model when environmental contingencies change."
+        "skillName": "Hypothesis Testing",
+        "description": "Checking whether an idea fits both positive and negative examples."
       },
       {
-        "skillName": "Perseverative Error Suppression",
-        "description": "Inhibiting the cognitive impulse to repeat actions that were historically rewarded but are now ineffective."
+        "skillName": "Attention to Detail",
+        "description": "Noticing the features that separate the two example sets."
       }
     ],
-    "educationalBackground": "Developed by David A. Grant and Esta A. Berg in 1948, the Wisconsin Card Sorting Test is the classic neuropsychological measure of executive function, cognitive flexibility, and frontal lobe integrity. It demonstrates how humans balance exploitation of known rules with exploration of new ones.",
+    "educationalBackground": "Inferring rules from examples and counterexamples is a central idea in the psychology of reasoning. Tasks of this kind, such as Peter Wason's 2-4-6 task from 1960, show that people tend to test only examples that fit their idea, which is why this game gives you both fitting and non-fitting examples.",
     "gameplayTips": [
       {
-        "tipTitle": "Never Repeat a Failed Dimension",
-        "explanation": "If sorting by Color produced an \"Incorrect\" signal, your very next card MUST be sorted by Shape or Number."
+        "tipTitle": "Compare positives and negatives",
+        "explanation": "The rule is what the positive examples share and the negative examples lack."
       },
       {
-        "tipTitle": "Track the 3 Dimensions Mentally",
-        "explanation": "Keep a mental checklist: [Color, Shape, Number]. Eliminate the failed ones systematically."
+        "tipTitle": "Test more than one idea",
+        "explanation": "Several rules can fit the examples. Check whether another feature, such as sum, order or divisibility, also fits."
       },
       {
-        "tipTitle": "Expect the Shift After 5 Hits",
-        "explanation": "Do not be surprised when your working rule fails after 5 successes; that is the signal that the shift occurred."
+        "tipTitle": "Check the test item against every example",
+        "explanation": "A test item that looks like the positives may still break a rule, especially in lists of three items."
+      },
+      {
+        "tipTitle": "Use the reveal",
+        "explanation": "After each round, read the rule and check which hint you overlooked."
       }
     ],
-    "performanceInterpretation": "The number of trials required to shift rules (and the absence of perseverative errors) reflects executive function agility in the prefrontal cortex.",
+    "performanceInterpretation": "Each round is a yes or no question, so guessing would give about 4 correct out of 8. Scores well above 600 show you were using the examples. Use the revealed rule after each round to see which feature you missed. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why doesn't the game tell me the rules upfront?",
-        "directAnswer": "That is the entire purpose of the task! In real life and research, the rules of complex systems are rarely handed to you. You must deduce them through observation and feedback."
+        "question": "How many rounds are there?",
+        "directAnswer": "There are 8 rounds. They are always the same, in the same order."
       },
       {
-        "question": "What is a perseverative error?",
-        "directAnswer": "A perseverative error occurs when the rule has shifted and you receive an \"Incorrect\" warning, but you persist in applying the old rule on the next trial anyway."
+        "question": "How is the game scored?",
+        "directAnswer": "Each correct answer earns 150 points, so the maximum is 1,200. There is no timer and no penalty for a wrong answer."
       },
       {
-        "question": "Is this game a clinical medical assessment?",
-        "directAnswer": "No. While modeled on the WCST, this game is intended for educational insights and mental agility training, not clinical diagnosis."
+        "question": "Is this the Wisconsin Card Sorting Test?",
+        "directAnswer": "No. It is inspired by the idea of discovering a hidden rule, but it does not use cards or rule shifts, and it is not a clinical test."
+      },
+      {
+        "question": "Why are negative examples shown?",
+        "directAnswer": "Examples that break the rule rule out wrong hypotheses, which is how scientists test ideas too."
+      },
+      {
+        "question": "Does the game tell me the rule?",
+        "directAnswer": "Yes, after you answer. The game states the rule for about 2 seconds before the next round."
+      },
+      {
+        "question": "What categories are covered?",
+        "directAnswer": "Examples include number sequences that increase by multiples of 3, sums that are even, polygons with four or more sides, numbers divisible by 4, and word lengths that grow."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical neurological diagnosis.",
-      "A small percentage of target cards match reference cards along multiple dimensions simultaneously, requiring careful tracking."
+      "Designed for recreation and education; it is not a clinical or diagnostic test.",
+      "The game has eight fixed rounds, so repeated plays show the same rules.",
+      "Some rules have more than one reasonable reading; use the revealed rule to learn from each round."
     ],
     "relatedEntityIds": [
       "task-switch",

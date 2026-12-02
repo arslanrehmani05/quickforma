@@ -52,200 +52,242 @@
     "category": "mind-suite",
     "subcategory": "mind:arithmetic",
     "pillar": "mind-suite",
-    "primaryTopic": "Approximate Number System (ANS) & Magnitude Estimation",
+    "primaryTopic": "Number Sense, Estimation & Magnitude Reasoning",
     "searchIntent": "informational",
     "relevantTerminology": [
       "Number Sense",
-      "Approximate Number System (ANS)",
-      "Magnitude Estimation",
-      "Weber Fraction",
-      "Subitizing vs Estimation",
-      "Mental Number Line"
+      "Estimation",
+      "Fraction Benchmarks",
+      "Percent Estimation",
+      "Square Root Bounds",
+      "Magnitude Reasoning"
     ],
-    "summaryDirectAnswer": "The Number Sense challenge exercises non-symbolic numerical magnitude comparison and estimation. Players quickly identify larger arrays of visual dots and estimate numerical quantities on bounded number lines to sharpen intuitive mathematical intuition.",
+    "summaryDirectAnswer": "Number Sense is a 60-second estimation sprint. Each question asks which value is larger, which is closest, or what is impossible, using decimals, fractions, ratios, percentages and square roots, and you choose from the options shown. It has four difficulty levels with streak and speed bonuses.",
     "seo": {
-      "title": "Number Sense Game - Approximate Number System & Estimation",
-      "description": "Free online number sense game. Train your Approximate Number System (ANS), visual dot array estimation, and intuitive magnitude comparison.",
+      "title": "Number Sense Game - Estimate Fractions, Percents and Roots",
+      "description": "Free 60-second number sense game. Compare fractions, estimate percentages and judge square roots without a calculator. Four levels with bonuses.",
       "keywords": [
         "number sense game",
-        "approximate number system test",
-        "dot array estimation game",
-        "magnitude comparison exercise",
-        "intuitive math cognition"
+        "estimation game",
+        "fraction comparison practice",
+        "percent estimation practice",
+        "mental math estimation"
       ],
       "targetQueries": [
-        "test my number sense online",
-        "approximate number system training game",
-        "dot estimation cognition game"
+        "number sense estimation game online",
+        "estimate percentages and fractions quickly",
+        "mental estimation practice"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Numerical Intuition & Magnitude Estimation",
+      "categoryLabel": "Numerical Estimation & Magnitude Reasoning",
       "bestFor": "Students, educators, data analysts, and individuals wanting sharper numerical intuition",
       "privacy": "100% Client-Side RAM (Zero telemetry)",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Visual Dot Array Ratio Comparison"
+          "label": "Session Length",
+          "value": "60 seconds"
         },
         {
-          "label": "Ratio Range",
-          "value": "1:2 (Easy) down to 9:10 (Challenging)"
+          "label": "Difficulty Levels",
+          "value": "Easy, Medium, Hard, Expert"
+        },
+        {
+          "label": "Question Types",
+          "value": "Comparing, estimating, percentage change, square roots"
+        },
+        {
+          "label": "Points Multiplier",
+          "value": "1.0×, 1.5×, 2.0× or 3.0×"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Flashes two competing dot arrays or numerical magnitudes side by side for brief intervals, requiring players to choose the greater set before individual dots can be counted.",
-      "whoShouldUseIt": "Educators, STEM students, and professionals wishing to develop instinctive numerical fluency and magnitude estimation accuracy.",
-      "whenToUseIt": "Play as a quick visual warmup before data visualization tasks or as part of a daily cognitive agility routine.",
-      "whyItIsUseful": "A finely tuned Approximate Number System underlies higher mathematical intuition, helping people spot order-of-magnitude errors in business forecasts instantly."
+      "whatItDoes": "Asks quick estimation questions and gives you a few answer options. Easy compares obviously different values (such as 0.8 against 1/2). Medium estimates products, percentages and fraction benchmarks. Hard compares close fractions and percentage changes. Expert uses structural fractions, square-root bounds and spotting impossible metrics.",
+      "whoShouldUseIt": "Students, shoppers, test takers, and anyone who wants better intuition about numbers.",
+      "whenToUseIt": "Use it for a one-minute estimation warm-up, or to practice reasoning about size without exact calculation.",
+      "whyItIsUseful": "Estimating well catches errors, speeds up decisions and makes exact calculations easier. The sprint review explains the reasoning after each question."
     },
     "keyFeatures": [
       {
-        "title": "Non-Symbolic Dot Displays",
-        "description": "Displays randomized arrays with controlled surface area to prevent visual density artifacts from skewing counts."
+        "title": "Four difficulty levels",
+        "description": "From obvious comparisons to square-root bounds and impossible metrics."
       },
       {
-        "title": "Adaptive Ratio Discrimination",
-        "description": "Adjusts ratio difficulty from wide ratios (e.g. 10 vs 20) to subtle ratios (e.g. 18 vs 20) based on accuracy."
+        "title": "Estimation questions",
+        "description": "Compare fractions, estimate percentages and judge sizes without a calculator."
       },
       {
-        "title": "Sub-Second Stimulus Duration",
-        "description": "Flashes stimuli briefly to prevent sequential counting, forcing reliance on genuine magnitude estimation."
+        "title": "Streak and speed bonuses",
+        "description": "Points grow with your streak and fast answers."
       },
       {
-        "title": "100% Private Client-Side RAM",
-        "description": "All canvas rendering and response timings execute locally inside browser memory with zero tracking."
+        "title": "Sprint review",
+        "description": "See each question, your answer and an explanation."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Initiate the Challenge",
-          "instruction": "Click \"Start Game\" to begin the sequence of rapid visual magnitude comparisons."
+          "title": "Choose a difficulty",
+          "instruction": "Pick Easy, Medium, Hard or Expert. Higher levels multiply your points."
         },
         {
           "stepNumber": 2,
-          "title": "Observe Flashed Arrays",
-          "instruction": "Observe the two side-by-side dot arrays without attempting to sequentially count individual dots."
+          "title": "Start the sprint",
+          "instruction": "Start the 60-second sprint. The first question appears at once."
         },
         {
           "stepNumber": 3,
-          "title": "Select the Greater Set",
-          "instruction": "Press the Left or Right arrow key (or tap the corresponding panel) to indicate which side contains more dots."
+          "title": "Estimate and choose",
+          "instruction": "Read the question, estimate without a calculator, and click an answer option."
         },
         {
           "stepNumber": 4,
-          "title": "Review Weber Ratio Score",
-          "instruction": "Examine your final threshold ratio and accuracy curve across trial difficulties."
+          "title": "Review your sprint",
+          "instruction": "At 60 seconds you see your score, accuracy and best streak, with every question and an explanation."
         }
       ]
     },
-    "gameObjective": "Accurately identify which side contains the greater quantity of elements across rapid visual trials without counting individual items.",
+    "gameObjective": "Answer as many number sense questions correctly as you can in 60 seconds.",
     "mechanics": [
       {
-        "phase": "Brief Exposure",
-        "description": "Two dot clouds appear on screen for 500ms before masking.",
-        "scoringImpact": "Prevents symbolic counting reflexes."
+        "phase": "Question Display",
+        "description": "A question appears with answer options, such as \"Which is larger?\" with two values, or \"Which is closest to 30% of 80?\" with several numbers.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Discrimination Response",
-        "description": "Player selects Left or Right using keyboard or touch.",
-        "scoringImpact": "Correct: +100 base score. Faster responses receive up to +50 speed bonus."
+        "phase": "Answer Selection",
+        "description": "You click an option. Questions are generated at random for your chosen level.",
+        "scoringImpact": "A correct answer adds points; a wrong answer deducts 25 points and resets your streak."
       },
       {
-        "phase": "Adaptive Ratio Shift",
-        "description": "Ratio between sets tightens following consecutive correct responses.",
-        "scoringImpact": "Tighter ratios award higher score multipliers."
+        "phase": "Instant Feedback",
+        "description": "The game shows whether you were right and loads the next question after about 0.25 seconds.",
+        "scoringImpact": "Speed is measured from when each question appears."
+      },
+      {
+        "phase": "Sprint Review",
+        "description": "When 60 seconds end, the game shows your score, accuracy and best streak, with each question, your answer and an explanation.",
+        "scoringImpact": "Accuracy is correct answers divided by questions answered."
       }
     ],
     "controls": [
       {
-        "action": "Choose Left Array",
-        "keyOrGesture": "Left Arrow Key or Click Left Side"
+        "action": "Choose difficulty",
+        "keyOrGesture": "Click Easy, Medium, Hard or Expert before starting"
       },
       {
-        "action": "Choose Right Array",
-        "keyOrGesture": "Right Arrow Key or Click Right Side"
+        "action": "Start",
+        "keyOrGesture": "Click the start button for the 60-second sprint"
+      },
+      {
+        "action": "Answer",
+        "keyOrGesture": "Click or tap one of the answer options"
+      },
+      {
+        "action": "Review",
+        "keyOrGesture": "Use the filter tabs in the sprint review"
       }
     ],
-    "sessionStructure": "20 rapid discrimination trials with adaptive ratio difficulty",
+    "sessionStructure": "One 60-second sprint of back-to-back estimation questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Weber ratios scale from 1:2 to 4:5 and 9:10",
-      "adaptationTrigger": "Two consecutive correct answers narrow the ratio; an error widens the ratio to maintain optimal challenge."
+      "stagesOrLevels": "Four levels you choose before starting. Easy: obvious comparisons of decimals, fractions and ratios. Medium: estimating products, percentages and fraction benchmarks. Hard: close fractions, percentage change and orders of magnitude. Expert: structural fractions, square-root bounds and impossible metrics.",
+      "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (Trial Ratio Difficulty Multiplier * 100) + Latency Bonus - (Errors * 40)",
-      "penalties": "-40 points per incorrect magnitude judgment.",
+      "formulaDescription": "Each correct answer earns round(100 × difficulty multiplier × (1 + streak bonus)) plus a speed bonus. The multiplier is 1.0 (Easy), 1.5 (Medium), 2.0 (Hard) or 3.0 (Expert). The streak bonus is 5% per answer in your current streak, up to 50%. The speed bonus is up to 25 points for answering within 3 seconds (one point less for each extra 0.12 seconds). A wrong answer deducts 25 points, to a minimum of 0.",
+      "penalties": "-25 points for each wrong answer, and your streak resets to zero.",
       "benchmarkTiers": [
         {
-          "tierName": "Foundational Estimator",
-          "scoreThreshold": "< 1,400 points",
-          "description": "Reliable discrimination down to a 3:4 ratio; occasional density interference."
+          "tierName": "Warming Up",
+          "scoreThreshold": "Under 70% accuracy",
+          "description": "Slow down and estimate before you click."
         },
         {
-          "tierName": "Intuitive Analyst",
-          "scoreThreshold": "1,400 – 2,200 points",
-          "description": "Strong Approximate Number System acuity discriminating fine 4:5 and 5:6 ratios."
+          "tierName": "Steady",
+          "scoreThreshold": "70% – 90% accuracy",
+          "description": "Good estimation with room to build a streak."
         },
         {
-          "tierName": "Master Estimator",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Exceptional magnitude intuition resolving subtle 8:9 differences under 400ms."
+          "tierName": "Sharp",
+          "scoreThreshold": "Over 90% accuracy with a long streak",
+          "description": "Consider moving up a difficulty level."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Approximate Number System (ANS)",
-        "description": "Non-symbolic cognitive capacity to perceive and differentiate continuous quantities without counting."
+        "skillName": "Numerical Estimation",
+        "description": "Judging the size of an answer without exact calculation."
       },
       {
-        "skillName": "Perceptual Discrimination",
-        "description": "Separating aggregate visual quantity from secondary cues such as surface area and dot size."
+        "skillName": "Fraction and Percent Sense",
+        "description": "Comparing quantities written in different forms."
       },
       {
-        "skillName": "Rapid Decision-Making",
-        "description": "Evaluating perceptual evidence and committing to an answer within tight temporal windows."
+        "skillName": "Benchmark Reasoning",
+        "description": "Using familiar numbers as reference points."
       }
     ],
-    "educationalBackground": "The Approximate Number System (ANS) is a phylogenetically ancient cognitive mechanism shared across species (Feigenson et al., 2004). Individual differences in ANS acuity correlate with formal symbolic mathematical competence in both children and adults.",
+    "educationalBackground": "Number sense is a core idea in mathematics education. It covers estimating, comparing quantities, and understanding fractions and percentages as sizes. Researchers have found that people also have a basic, approximate sense of quantity, which supports later learning in school mathematics.",
     "gameplayTips": [
       {
-        "tipTitle": "Trust Your Peripheral Vision",
-        "explanation": "Fixate your gaze on the center dividing line rather than looking back and forth between sides."
+        "tipTitle": "Use benchmarks",
+        "explanation": "Compare fractions with 1/2, 1/4 and 3/4, and percentages with 10%, 25% and 50%."
       },
       {
-        "tipTitle": "Look at Overall Cloud Density",
-        "explanation": "Try to perceive the clouds as textures rather than clusters of individual shapes."
+        "tipTitle": "Round first",
+        "explanation": "Round numbers to friendly values to estimate products and percentages quickly."
       },
       {
-        "tipTitle": "Commit Without Overthinking",
-        "explanation": "First impressions in magnitude estimation are often more accurate than second-guessing."
+        "tipTitle": "Square roots sit between squares",
+        "explanation": "For √57, note that 7² = 49 and 8² = 64, so it is between 7 and 8, closer to 8."
+      },
+      {
+        "tipTitle": "Read the question carefully",
+        "explanation": "Some questions ask which is closest, and one level asks which statement is impossible."
       }
     ],
-    "performanceInterpretation": "ANS acuity is quantified by the Weber fraction, representing the minimum proportional difference between two sets that you can reliably detect.",
+    "performanceInterpretation": "Accuracy matters because a streak raises later answers by up to 50%. If your accuracy drops at a higher level, read the review explanations to see which kind of question tripped you up, such as percentage change or square roots. Scores depend on the level, so compare sprints at the same level. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why are the dots shown for such a short duration?",
-        "directAnswer": "Subitizing (instant counting) works only up to 4 items. By keeping the display duration under 600ms, the game prevents sequential counting and forces the brain to use pure magnitude estimation."
+        "question": "What kinds of questions does it ask?",
+        "directAnswer": "Easy compares decimals, fractions and ratios. Medium estimates products and percentages and matches fractions to percentages. Hard compares close fractions, percentage increases and sizes. Expert uses structural fractions, square-root bounds and impossible metrics."
       },
       {
-        "question": "Does dot size influence estimation accuracy?",
-        "directAnswer": "Yes, people naturally conflate total surface area with quantity. The game balances dot sizes across trials so that sometimes the smaller set has larger dots, isolating pure numerical intuition."
+        "question": "Does it use dots or pictures?",
+        "directAnswer": "No. In this game the questions use numbers, fractions, percentages and expressions, not dot arrays."
       },
       {
-        "question": "Is this game a medical diagnostic test?",
-        "directAnswer": "No. It is an educational cognitive exercise based on psychological research paradigms and does not constitute a diagnostic medical evaluation."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each correct answer earns about 100 points times the difficulty multiplier (1.0 to 3.0), increased by up to 50% for a streak, plus up to 25 speed points for answering within 3 seconds. A wrong answer costs 25 points."
+      },
+      {
+        "question": "Should I use a calculator?",
+        "directAnswer": "No. The game is meant to be played by estimating in your head."
+      },
+      {
+        "question": "Can I see my mistakes?",
+        "directAnswer": "Yes. After each sprint the review shows each question, your answer, the correct answer and an explanation."
+      },
+      {
+        "question": "What is number sense?",
+        "directAnswer": "Number sense is an intuitive feel for the size of numbers and how they relate to each other, which helps you estimate and check results."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for educational insight and cognitive exercise; not a clinical diagnostic assessment.",
-      "Display size and viewing distance can influence visual dot field perception."
+      "Designed for recreation and practice; it is not a clinical or diagnostic test.",
+      "Questions are generated from templates, so similar questions repeat.",
+      "Scores depend on the difficulty you choose."
     ],
     "relatedEntityIds": [
       "math-sprint",

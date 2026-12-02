@@ -43,23 +43,23 @@
     "primaryTopic": "Law of Large Numbers, Monte Carlo Simulation & Empirical Distributions",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Law of Large Numbers (LLN)",
+      "Probability",
       "Monte Carlo Simulation",
-      "Central Limit Theorem",
-      "Empirical vs Theoretical Probability",
-      "Random Walk",
-      "Binomial Distribution"
+      "Law of Large Numbers",
+      "Theoretical vs Empirical Probability",
+      "Expected Outcomes",
+      "Prediction Accuracy"
     ],
-    "summaryDirectAnswer": "The Probability Lab is an interactive statistical simulation and intuition game. Players explore the Law of Large Numbers, binomial random walks, and Monte Carlo trials to observe how small sample noise smooths into predictable theoretical distributions.",
+    "summaryDirectAnswer": "Probability Lab is a 3-experiment prediction game. For each experiment (two dice summing to 7, at least 4 heads in 5 coin tosses, and drawing two red marbles) you set your predicted probability with a slider, then run 1,000 simulated trials. The closer your prediction is to the true probability, the more points you earn, from 50 to 300.",
     "seo": {
-      "title": "Probability Lab - Monte Carlo Simulation & Statistics Game",
-      "description": "Free interactive probability lab. Simulate random walks, Law of Large Numbers, coin tosses, and dice distributions in real time.",
+      "title": "Probability Lab - Predict Odds, Then Simulate 1,000 Trials",
+      "description": "Free probability lab. Predict the odds of dice, coin and marble events, then run 1,000 simulated trials to see how close you were. Runs in your browser.",
       "keywords": [
         "probability lab game",
-        "monte carlo simulation online",
-        "law of large numbers interactive",
-        "statistics simulation game",
-        "binomial distribution visualizer"
+        "monte carlo simulation game",
+        "probability prediction game",
+        "dice sum probability",
+        "law of large numbers demo"
       ],
       "targetQueries": [
         "interactive probability simulation game",
@@ -68,176 +68,214 @@
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Empirical Statistics & Simulation Modeling",
+      "categoryLabel": "Probability Intuition & Simulation",
       "bestFor": "Data scientists, finance professionals, educators, and curious thinkers",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "1–2 Minutes",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Simulation Engines",
-          "value": "Coin Toss, Galton Board / Binomial, Random Walk"
+          "label": "Experiments",
+          "value": "3: two dice, five coin tosses, two marbles"
         },
         {
-          "label": "Trial Capacity",
-          "value": "1 to 10,000 Client-Side Monte Carlo Runs"
+          "label": "Prediction",
+          "value": "A slider from 0% to 100% in 0.5% steps"
+        },
+        {
+          "label": "Simulation Size",
+          "value": "1,000 trials per experiment"
+        },
+        {
+          "label": "Points per Experiment",
+          "value": "50 to 300, by prediction accuracy"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Allows players to run real-time Monte Carlo simulations of random processes, testing their predictions against empirical convergence curves and discovering the emergence of the Gaussian bell curve.",
-      "whoShouldUseIt": "Traders seeking an intuitive grasp of volatility clustering, statistics students, and programmers learning simulation algorithms.",
-      "whenToUseIt": "Use when explaining probability distributions, evaluating sample size reliability, or exploring statistical convergence.",
-      "whyItIsUseful": "Small samples deceive human intuition with streaks and clusters. Watching 10,000 simulated iterations demonstrates why large sample sizes are indispensable for truth."
+      "whatItDoes": "Presents a probability question, asks for your prediction on a 0 to 100% slider, and then runs 1,000 simulated trials while showing the running result. It then shows the true probability, with an explanation, and your points for that experiment.",
+      "whoShouldUseIt": "Students, statistics beginners, and anyone who wants to test their probability intuition against a simulation.",
+      "whenToUseIt": "Use it for a short hands-on probability exercise or to see how simulation results settle near the theoretical value.",
+      "whyItIsUseful": "Guessing first and then watching a simulation shows how close intuition gets, and how simulation estimates approach the true value as trials accumulate."
     },
     "keyFeatures": [
       {
-        "title": "Real-Time Monte Carlo Engine",
-        "description": "Runs thousands of iterations per second directly inside browser JavaScript using Web Workers."
+        "title": "Predict then simulate",
+        "description": "Set a prediction with a slider, then run 1,000 trials."
       },
       {
-        "title": "Dynamic Convergence Graphing",
-        "description": "Plots empirical frequencies against theoretical mathematical lines as sample sizes grow from N=10 to N=10,000."
+        "title": "Three experiments",
+        "description": "Two dice summing to 7, at least 4 heads in 5 tosses, and two red marbles without replacement."
       },
       {
-        "title": "Prediction Challenge Mode",
-        "description": "Gamified forecasting challenges players to predict convergence intervals and variance bounds."
+        "title": "Prediction scoring",
+        "description": "Up to 300 points, less 15 for each percentage point of error."
       },
       {
-        "title": "Zero Latency Client-Side Rendering",
-        "description": "All graphs render via local HTML5 Canvas with zero server bandwidth or tracking cookies."
+        "title": "Worked explanation",
+        "description": "The game shows the true probability and how it is counted."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select Simulation Paradigm",
-          "instruction": "Choose between Coin Toss (Binomial), Multi-Dice Sums (Central Limit Theorem), or 1D Random Walk."
+          "title": "Read the experiment",
+          "instruction": "Each experiment describes a random event, such as the sum of two dice being exactly 7."
         },
         {
           "stepNumber": 2,
-          "title": "Adjust Sample Size",
-          "instruction": "Set the trial count slider from 10 to 10,000 iterations."
+          "title": "Set your prediction",
+          "instruction": "Drag the slider to the percentage you think is the true probability (0% to 100%, in steps of 0.5%)."
         },
         {
           "stepNumber": 3,
-          "title": "Make a Convergence Prediction",
-          "instruction": "Forecast whether empirical results will fall within 1%, 2%, or 5% of the theoretical expectation."
+          "title": "Run the simulation",
+          "instruction": "Click Run 1,000 Monte Carlo Simulations and watch the success count and percentage update."
         },
         {
           "stepNumber": 4,
-          "title": "Run Simulation & Observe",
-          "instruction": "Click \"Simulate\" to watch the real-time distribution form and evaluate your forecast accuracy."
+          "title": "See your result",
+          "instruction": "The game reveals the theoretical probability with an explanation and awards points. Continue to the next of the 3 experiments."
         }
       ]
     },
-    "gameObjective": "Accurately predict sample variance, convergence bounds, and distribution parameters across simulated random experiments.",
+    "gameObjective": "Predict the true probability of each random event as closely as you can, then compare it with a simulation.",
     "mechanics": [
       {
-        "phase": "Scenario Configuration",
-        "description": "User selects parameters (sample size N, probability P, number of trials).",
-        "scoringImpact": "Establishes statistical environment."
+        "phase": "Experiment and Prediction",
+        "description": "Each experiment describes an event. You set a predicted probability from 0% to 100% using a slider.",
+        "scoringImpact": "No score effect yet."
       },
       {
-        "phase": "Forecast Submission",
-        "description": "Player predicts empirical deviation range.",
-        "scoringImpact": "Correct bounds prediction awards points based on precision tier."
+        "phase": "Simulation",
+        "description": "The game runs 1,000 simulated trials of the experiment in groups of 50, showing how many succeeded and the running percentage.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Monte Carlo Execution",
-        "description": "Canvas plots empirical distribution against theoretical Gaussian curve.",
-        "scoringImpact": "Reveals statistical convergence and scores forecast."
+        "phase": "Reveal and Score",
+        "description": "The game shows the theoretical probability and a short explanation, such as counting the favorable outcomes.",
+        "scoringImpact": "Points = 300 − 15 per percentage point of error, never below 50."
+      },
+      {
+        "phase": "Next Experiment and Results",
+        "description": "You continue through all 3 experiments and see your total at the end.",
+        "scoringImpact": "Total score is the sum of the experiment scores."
       }
     ],
     "controls": [
       {
-        "action": "Adjust Sample Slider",
-        "keyOrGesture": "Slider Drag or Arrow Keys"
+        "action": "Set your prediction",
+        "keyOrGesture": "Drag the slider (0% to 100%, in 0.5% steps)"
       },
       {
-        "action": "Run Simulation",
-        "keyOrGesture": "Click \"Run Simulation\" Button"
+        "action": "Run the simulation",
+        "keyOrGesture": "Click Run 1,000 Monte Carlo Simulations"
       },
       {
-        "action": "Reset Canvas",
-        "keyOrGesture": "Click \"Reset\" Button"
+        "action": "Continue",
+        "keyOrGesture": "Click the button for the next experiment"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Use the replay button after the results"
       }
     ],
-    "sessionStructure": "Interactive lab with prediction challenge milestones",
+    "sessionStructure": "3 untimed experiments in a fixed order; each has a prediction step, a 1,000-trial simulation and a reveal",
     "difficultyProgression": {
-      "stagesOrLevels": "Challenges scale from simple binary coin tosses to skewed asymmetric distribution forecasts",
-      "adaptationTrigger": "Accurate variance predictions unlock fat-tailed and multi-variable random walk simulations."
+      "stagesOrLevels": "Three fixed experiments: the probability that two fair dice sum to 7 (16.67%), the probability of at least 4 heads in 5 fair coin tosses (18.75%), and the probability of drawing two red marbles without replacement from 5 red and 5 blue (22.22%).",
+      "adaptationTrigger": "The game does not adapt. Every player sees the same three experiments."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Accurate Forecasts * 150) + Precision Bonus - (Variance Outliers * 30)",
-      "penalties": "-30 points for forecasts that underestimate small-sample volatility.",
+      "formulaDescription": "Points per experiment = max(50, round(300 − 15 × error)), where error is the difference in percentage points between your prediction and the true probability. A perfect prediction scores 300; an error of 16.7 points or more scores the minimum of 50. The maximum total is 900.",
+      "penalties": "There are no penalties. The minimum is 50 points per experiment.",
       "benchmarkTiers": [
         {
-          "tierName": "Sample Observer",
-          "scoreThreshold": "< 600 points",
-          "description": "Grasps general trends; surprised by small-sample clustering and streaks."
+          "tierName": "Exploring",
+          "scoreThreshold": "150 – 450 points",
+          "description": "Try counting favorable outcomes over total outcomes before predicting."
         },
         {
-          "tierName": "Empirical Modeler",
-          "scoreThreshold": "600 – 1,200 points",
-          "description": "Accurately anticipates 1/sqrt(N) error decay across sample sizes."
+          "tierName": "Calibrated",
+          "scoreThreshold": "500 – 750 points",
+          "description": "Your predictions land within a few percentage points."
         },
         {
-          "tierName": "Monte Carlo Specialist",
-          "scoreThreshold": "> 1,200 points",
-          "description": "Flawless statistical intuition on variance bounds and confidence intervals."
+          "tierName": "Sharp",
+          "scoreThreshold": "800 – 900 points",
+          "description": "Predictions very close to the true probabilities."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Law of Large Numbers Intuition",
-        "description": "Understanding how sample means converge on expected values as N approaches infinity."
+        "skillName": "Probability Estimation",
+        "description": "Judging the likelihood of an event and expressing it as a percentage."
       },
       {
-        "skillName": "Variance & Sample Size Scaling",
-        "description": "Recognizing that estimation error shrinks proportionally to 1/sqrt(N)."
+        "skillName": "Counting Outcomes",
+        "description": "Finding favorable and total outcomes."
       },
       {
-        "skillName": "Central Limit Theorem Recognition",
-        "description": "Observing how independent sums naturally shape into normal Gaussian distributions."
+        "skillName": "Statistical Intuition",
+        "description": "Seeing how simulation results settle near the theoretical value."
       }
     ],
-    "educationalBackground": "The Law of Large Numbers was proven by Jacob Bernoulli in Ars Conjectandi (1713). Monte Carlo methods were developed in the 1940s by Stanislaw Ulam, John von Neumann, and Nicholas Metropolis during the Manhattan Project to solve deterministic problems using repeated random sampling.",
+    "educationalBackground": "The Law of Large Numbers, proved by Jacob Bernoulli and published in 1713, explains why simulation results settle near the true probability as trials increase. Monte Carlo methods were developed in the 1940s by Stanislaw Ulam and John von Neumann, among others, and are now used widely in science and finance.",
     "gameplayTips": [
       {
-        "tipTitle": "Expect Wild Swings at Low N",
-        "explanation": "At N = 10, a coin can easily land on 80% heads without defying probability. Small samples are noisy."
+        "tipTitle": "Count outcomes",
+        "explanation": "For dice and coins, list the possible outcomes and count the ones that satisfy the event."
       },
       {
-        "tipTitle": "Remember the Square Root Rule",
-        "explanation": "To cut your estimation error in half, you must quadruple (4x) your sample size, not double it."
+        "tipTitle": "Use fractions",
+        "explanation": "Convert your fraction to a percentage: 6 out of 36 is 16.67%."
       },
       {
-        "tipTitle": "Distinguish Variance from Expectation",
-        "explanation": "The proportion of heads converges to 50%, but the absolute difference between heads and tails grows over time!"
+        "tipTitle": "Remember without replacement",
+        "explanation": "When you draw without putting items back, the second probability changes, for example 5/10 then 4/9."
+      },
+      {
+        "tipTitle": "Do not trust a single simulation",
+        "explanation": "Run results vary a little each time; the theoretical value is the reference."
       }
     ],
-    "performanceInterpretation": "Predictive accuracy across sample sizes reflects mature statistical intuition free from the law of small numbers bias.",
+    "performanceInterpretation": "Your points show how close your intuition was. An error of 2 percentage points still earns 270, while a guess that is 10 points off earns 150. The simulation itself will rarely land exactly on the theoretical value, because 1,000 trials still contain random variation of about a percentage point or two. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "What is the Law of Large Numbers?",
-        "directAnswer": "The Law of Large Numbers states that as the number of trials in a random experiment increases, the empirical average outcome will get closer and closer to the expected theoretical value."
+        "question": "What experiments does the game use?",
+        "directAnswer": "Two fair dice summing to exactly 7, getting at least 4 heads in 5 coin tosses, and drawing two red marbles in a row without replacement from an urn with 5 red and 5 blue marbles."
       },
       {
-        "question": "Why does the bell curve appear when rolling multiple dice?",
-        "directAnswer": "Because of the Central Limit Theorem. When you add multiple independent random variables together, their sum tends toward a normal (bell-shaped) distribution regardless of the underlying variable's shape."
+        "question": "How is the score calculated?",
+        "directAnswer": "You earn 300 points minus 15 points for every percentage point your prediction is off, with a minimum of 50 points per experiment. The maximum total is 900."
       },
       {
-        "question": "Are the simulated coin flips genuinely random?",
-        "directAnswer": "The simulation uses the Web Crypto API's cryptographically secure pseudo-random number generator (CSPRNG), providing uniform entropy for mathematical simulation."
+        "question": "Does the simulation show the true probability?",
+        "directAnswer": "The simulation estimates it from 1,000 random trials, so it may differ slightly. The game then reveals the exact theoretical probability and explains it."
+      },
+      {
+        "question": "What is a Monte Carlo simulation?",
+        "directAnswer": "A method that estimates a probability by running many random trials and counting how often the event happens."
+      },
+      {
+        "question": "Is the random number generator cryptographically secure?",
+        "directAnswer": "No. The simulation uses the browser's ordinary random number generator, which is fine for a learning game."
+      },
+      {
+        "question": "Can I change the number of trials?",
+        "directAnswer": "No. Each experiment runs 1,000 trials."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a formal financial risk modeling suite.",
-      "High sample sizes (>50,000) may throttle display frame rates on older mobile devices."
+      "Designed for recreation and education; it is not a financial or risk modeling tool.",
+      "The game has three fixed experiments and 1,000 trials each, so it illustrates the idea rather than exploring distributions in depth.",
+      "Simulation results vary from run to run."
     ],
     "relatedEntityIds": [
       "probability-challenge",

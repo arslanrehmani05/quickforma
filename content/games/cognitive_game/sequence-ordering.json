@@ -40,204 +40,242 @@
     "category": "mind-suite",
     "subcategory": "mind:memory",
     "pillar": "mind-suite",
-    "primaryTopic": "Working Memory Manipulation & Numerical/Alphabetical Re-Ordering",
+    "primaryTopic": "Task Sequencing & Dependency Reasoning",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Working Memory Manipulation",
-      "Letter-Number Sequencing",
-      "Central Executive",
-      "Mental Re-Ordering",
-      "Cognitive Sorting",
-      "Serial Position"
+      "Task Sequencing",
+      "Dependencies",
+      "Prerequisites",
+      "Workflow Ordering",
+      "Topological Ordering",
+      "Constraint Checking"
     ],
-    "summaryDirectAnswer": "The Sequence Ordering game tests working memory manipulation based on clinical Letter-Number Sequencing tests. Players receive a scrambled list of numbers and letters, mentally re-ordering them (e.g. numbers in ascending order, then letters alphabetically) before submission.",
+    "summaryDirectAnswer": "Sequence Ordering is a task-sequencing puzzle with three scenarios: a software deployment pipeline, a customer onboarding workflow and a manufacturing assembly. In each one a shuffled list of four steps must be put in an order that satisfies the dependency rules, using the Move Up and Move Down buttons. Each valid order earns 250 points.",
     "seo": {
-      "title": "Sequence Ordering Game - Working Memory Manipulation & Sorting",
-      "description": "Free sequence ordering memory game. Train active working memory manipulation, mental sorting, and executive control in timed rounds.",
+      "title": "Sequence Ordering - Task Dependency Puzzle",
+      "description": "Free sequencing puzzle. Put the steps of a software release, onboarding flow or assembly line in a valid order using dependency rules. Three scenarios.",
       "keywords": [
         "sequence ordering game",
-        "letter number sequencing test",
-        "working memory manipulation",
-        "mental sorting exercise",
-        "cognitive ordering game"
+        "task order puzzle",
+        "dependency ordering puzzle",
+        "workflow sequencing game",
+        "logical sequencing puzzle"
       ],
       "targetQueries": [
-        "letter number sequencing game online",
-        "working memory mental sorting test",
-        "practice sequence ordering cognitive exercise"
+        "task ordering puzzle online",
+        "workflow sequence logic puzzle",
+        "dependency ordering game"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Working Memory Manipulation & Executive Control",
-      "bestFor": "Students, researchers, editors, programmers, and speech therapists",
+      "categoryLabel": "Sequencing & Dependency Logic",
+      "bestFor": "Puzzle fans, students of logic, and anyone who plans workflows",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Wechsler Letter-Number Sequencing (LNS)"
+          "label": "Scenarios",
+          "value": "3: Software Deployment, Customer Onboarding, Manufacturing Assembly"
         },
         {
-          "label": "Sequence Length",
-          "value": "4 to 8 Mixed Alphanumeric Elements"
+          "label": "Steps per Scenario",
+          "value": "4, shuffled at the start"
+        },
+        {
+          "label": "Controls",
+          "value": "Move Up and Move Down buttons"
+        },
+        {
+          "label": "Points",
+          "value": "250 per valid order (maximum 750)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Flashes a mixed, scrambled series of digits and letters (e.g. \"7 - C - 2 - K - 4\"). The player must mentally sort them into numbers first in ascending order, then letters alphabetically (\"2 - 4 - 7 - C - K\"), testing active mental manipulation.",
-      "whoShouldUseIt": "Anyone seeking to strengthen the Central Executive component of working memory, not just passive rote recall.",
-      "whenToUseIt": "Play as an intense 60-second mental activator to challenge active working memory capacity.",
-      "whyItIsUseful": "Passive recall (remembering in order) tests memory storage. Sequence ordering tests active manipulation—the true hallmark of high-level cognitive working memory."
+      "whatItDoes": "Shows a shuffled list of four workflow steps and a list of dependency rules, such as 'Code Review must happen after Writing Code'. You reorder the steps with Move Up and Move Down and then validate the order. If a rule is broken, the game names the violated dependency.",
+      "whoShouldUseIt": "Puzzle fans, students, project coordinators, and anyone who enjoys ordering problems.",
+      "whenToUseIt": "Use it for a short untimed logic exercise.",
+      "whyItIsUseful": "Real workflows depend on prerequisites. Working out a valid order is the same reasoning used in project planning and build systems."
     },
     "keyFeatures": [
       {
-        "title": "Mixed Alphanumeric Stimuli",
-        "description": "Combines integers (1-9) and uppercase letters (A-Z) in randomized scrambled sequences."
+        "title": "Three workflows",
+        "description": "Software deployment, customer onboarding and manufacturing assembly."
       },
       {
-        "title": "Dual-Sorting Rule Execution",
-        "description": "Requires sorting numbers ascendingly first, followed by letters alphabetically."
+        "title": "Move Up and Move Down",
+        "description": "Reorder four shuffled steps one position at a time."
       },
       {
-        "title": "Timed Presentation Rate",
-        "description": "Presents items at 900ms intervals to prevent premature external sorting before the full list appears."
+        "title": "Named violations",
+        "description": "A failed check says which dependency was broken."
       },
       {
-        "title": "Zero Latency Browser Execution",
-        "description": "Runs entirely in local browser RAM with zero server communication or telemetry."
+        "title": "Untimed",
+        "description": "250 points per valid order."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Round",
-          "instruction": "Click \"Start Sequence Ordering\" to launch the timed session."
+          "title": "Start the scenarios",
+          "instruction": "Click the start button to open the first scenario, Software Deployment Pipeline."
         },
         {
           "stepNumber": 2,
-          "title": "Observe Mixed Sequence",
-          "instruction": "Watch the scrambled sequence of numbers and letters appear on screen."
+          "title": "Read the rules",
+          "instruction": "Each scenario lists the dependency rules that the final order must satisfy."
         },
         {
           "stepNumber": 3,
-          "title": "Mentally Re-Order",
-          "instruction": "Sort the numbers from lowest to highest, then sort the letters alphabetically."
+          "title": "Reorder the steps",
+          "instruction": "Use the Move Up and Move Down buttons beside each step to place them in a valid order."
         },
         {
           "stepNumber": 4,
-          "title": "Submit Sorted Sequence",
-          "instruction": "Type or click the items in their correctly sorted order and press Submit."
+          "title": "Validate your order",
+          "instruction": "Click Validate Sequence Order. If a dependency is violated, the game tells you which one; if the order is valid you score 250 points and move on."
         }
       ]
     },
-    "gameObjective": "Mentally re-order scrambled alphanumeric sequences into ascending numbers followed by alphabetical letters and submit accurately within the time limit.",
+    "gameObjective": "Arrange the steps of each scenario in an order that satisfies all of the dependency rules.",
     "mechanics": [
       {
-        "phase": "Presentation Phase",
-        "description": "Shows scrambled elements (e.g. 5, M, 2, B) sequentially.",
-        "scoringImpact": "Encodes mixed working memory buffer."
+        "phase": "Shuffled List",
+        "description": "At the start of each scenario the four steps appear in a random order, with the dependency rules listed above.",
+        "scoringImpact": "No score effect."
       },
       {
-        "phase": "Mental Sorting & Input",
-        "description": "Player submits re-ordered answer (2, 5, B, M).",
-        "scoringImpact": "Correct: +130 points + speed bonus. Incorrect: -40 points."
+        "phase": "Reordering",
+        "description": "You move a step up or down one position at a time using the Move Up and Move Down buttons.",
+        "scoringImpact": "No score effect and no penalty for moving."
       },
       {
-        "phase": "Span Increment",
-        "description": "Successful trials increase the sequence length by +1 element.",
-        "scoringImpact": "Scales mental manipulation difficulty."
+        "phase": "Validation",
+        "description": "Clicking Validate Sequence Order checks each prerequisite pair. If a prerequisite comes after the step that depends on it, the game shows a dependency violation message.",
+        "scoringImpact": "A valid order adds 250 points. An invalid order costs nothing, and you can keep editing."
+      },
+      {
+        "phase": "Next Scenario and Results",
+        "description": "After a valid order you move to the next scenario. After the third one the game shows your total score.",
+        "scoringImpact": "Final score is 250 times the number of scenarios solved."
       }
     ],
     "controls": [
       {
-        "action": "Input Character",
-        "keyOrGesture": "Keyboard letter/number keys or on-screen buttons"
+        "action": "Move a step earlier",
+        "keyOrGesture": "Click the Move Up button beside the step"
       },
       {
-        "action": "Submit Answer",
-        "keyOrGesture": "Enter Key or \"Submit\" Button"
+        "action": "Move a step later",
+        "keyOrGesture": "Click the Move Down button beside the step"
       },
       {
-        "action": "Backspace / Undo",
-        "keyOrGesture": "Backspace Key"
+        "action": "Check the order",
+        "keyOrGesture": "Click Validate Sequence Order"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "60-second timed sprint with progressive sequence lengths",
+    "sessionStructure": "3 untimed scenarios in a fixed order, each with four steps that begin in a random order",
     "difficultyProgression": {
-      "stagesOrLevels": "Sequence spans scale from 4 items up to 8 mixed alphanumeric characters",
-      "adaptationTrigger": "Two consecutive correct submissions add +1 item to the next sequence."
+      "stagesOrLevels": "Three fixed scenarios: Software Deployment Pipeline, Customer Onboarding Workflow and Manufacturing Assembly. Each has four steps and a chain of dependencies.",
+      "adaptationTrigger": "The game does not adapt. The scenarios are always the same, but the starting order of the steps is shuffled each time."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Correct Submissions * 130) + (Span Length * 20) - (Errors * 40)",
-      "penalties": "-40 points per incorrect sequence ordering submission.",
+      "formulaDescription": "Score = 250 × number of scenarios solved, for a maximum of 750.",
+      "penalties": "There are no penalties and no timer. An invalid order shows which dependency was violated and costs nothing.",
       "benchmarkTiers": [
         {
-          "tierName": "Linear Recaller",
-          "scoreThreshold": "< 1,000 points",
-          "description": "Handles 4-item sequences; working memory drops items during 5+ item mental sorting."
+          "tierName": "Getting Started",
+          "scoreThreshold": "0 – 250 points (0 or 1 solved)",
+          "description": "Start by identifying the first and last steps from the rules."
         },
         {
-          "tierName": "Mental Organizer",
-          "scoreThreshold": "1,000 – 2,200 points",
-          "description": "Flawlessly sorts 5 and 6-item mixed alphanumeric sequences with steady speed."
+          "tierName": "Solid",
+          "scoreThreshold": "500 points (2 solved)",
+          "description": "You are working out the dependency chains."
         },
         {
-          "tierName": "Executive Arranger",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Masterfully manipulates 7 to 8-item scrambled sequences in under 3 seconds."
+          "tierName": "Complete",
+          "scoreThreshold": "750 points (all 3 solved)",
+          "description": "You solved every scenario."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Working Memory Manipulation",
-        "description": "Actively transforming and re-ordering information held in the temporary cognitive buffer."
+        "skillName": "Dependency Reasoning",
+        "description": "Working out which steps must come before others."
       },
       {
-        "skillName": "Dual-Track Categorization",
-        "description": "Separating numerical items from alphabetical items while retaining all items in memory."
+        "skillName": "Sequencing",
+        "description": "Building a valid order from a set of rules."
       },
       {
-        "skillName": "Sequential Output Planning",
-        "description": "Inhibiting the impulse to output items in their presentation order in favor of the target sorted order."
+        "skillName": "Constraint Checking",
+        "description": "Testing an order against every rule."
       }
     ],
-    "educationalBackground": "Letter-Number Sequencing was introduced by David Wechsler into the WAIS-III (Wechsler Adult Intelligence Scale, 1997) to specifically evaluate the Working Memory Index (WMI). Unlike simple digit span, it requires active mental manipulation governed by the central executive in the dorsolateral prefrontal cortex.",
+    "educationalBackground": "Putting tasks into an order that respects their prerequisites is a classic problem in computer science and operations research, known as topological sorting. Build tools and project planners use it to decide what has to happen first.",
     "gameplayTips": [
       {
-        "tipTitle": "Create Two Mental Bins",
-        "explanation": "As items appear, mentally assign numbers to your \"left bin\" and letters to your \"right bin\"."
+        "tipTitle": "Find the first and last step",
+        "explanation": "A rule such as \"must be the very last step\" or \"is the first step\" fixes the ends of the order."
       },
       {
-        "tipTitle": "Sort Numbers as They Arrive",
-        "explanation": "If you see 7 then 3, store them immediately as \"3, 7\" in memory so you don't have to sort at the end."
+        "tipTitle": "Chain the rules",
+        "explanation": "If A comes before B and B comes before C, the order is A, B, C."
       },
       {
-        "tipTitle": "Whisper the Letter Alphabet",
-        "explanation": "For letters, quickly run through the alphabet sequence (A, B, C...) to find their relative order."
+        "tipTitle": "Use the violation message",
+        "explanation": "If validation fails, read the message. It names the pair that is out of order."
+      },
+      {
+        "tipTitle": "Re-read the rules at the end",
+        "explanation": "Before validating, check every rule against your final order."
       }
     ],
-    "performanceInterpretation": "Sequence ordering ability reflects executive manipulation bandwidth, which strongly correlates with complex reading comprehension and programming competence.",
+    "performanceInterpretation": "The score counts only solved scenarios, so 750 means all three were put in a valid order. With four steps in a single chain of dependencies, each scenario has one valid order, so careful reading is more important than speed. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Why is this harder than regular sequence recall?",
-        "directAnswer": "Regular recall only requires passive playback in the order you saw it. Sequence ordering forces you to hold the items while simultaneously running a mental sorting algorithm."
+        "question": "How many scenarios are there?",
+        "directAnswer": "There are three: a software deployment pipeline, a customer onboarding workflow and a manufacturing assembly."
       },
       {
-        "question": "Is this game an official WAIS-IV test?",
-        "directAnswer": "No. It is an educational cognitive game inspired by clinical letter-number sequencing tasks; it does not provide an official psychological evaluation."
+        "question": "How do I reorder the steps?",
+        "directAnswer": "Use the Move Up and Move Down buttons beside each step to shift it one place at a time."
       },
       {
-        "question": "Are my scores or answers recorded on a server?",
-        "directAnswer": "No. All trials, inputs, and score calculations execute 100% locally in browser memory with zero tracking."
+        "question": "How is the game scored?",
+        "directAnswer": "Each valid order earns 250 points, so the maximum is 750. There is no timer and no penalty for an invalid check."
+      },
+      {
+        "question": "Is this a letter and number sorting task?",
+        "directAnswer": "No. It is a workflow ordering puzzle based on dependency rules; it does not use scrambled letters and numbers."
+      },
+      {
+        "question": "What happens if the order is wrong?",
+        "directAnswer": "The game shows a message naming the dependency that was violated, and you can keep editing the order."
+      },
+      {
+        "question": "Is there a time limit?",
+        "directAnswer": "No. You can take as long as you need."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical neuropsychological assessment.",
-      "Keyboard typing speed and device layout can slightly affect final sprint completion times."
+      "Designed for recreation and learning; it is not a clinical or neuropsychological test.",
+      "The game has three fixed scenarios with four steps each, so it is a short introduction to dependency reasoning.",
+      "Scenarios are simplified for clarity."
     ],
     "relatedEntityIds": [
       "sequence-recall",

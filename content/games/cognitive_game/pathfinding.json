@@ -40,208 +40,246 @@
     "category": "mind-suite",
     "subcategory": "mind:planning",
     "pillar": "mind-suite",
-    "primaryTopic": "Maze Traversal, Spatial Planning & Shortest Path Heuristics",
+    "primaryTopic": "Grid Route Planning & Obstacle Avoidance",
     "searchIntent": "informational",
     "relevantTerminology": [
-      "Spatial Pathfinding",
-      "Maze Traversal",
-      "Shortest Path Heuristic",
-      "Dead-End Pruning",
-      "Mental Forward Search",
-      "Graph Search Algorithms (A* / Dijkstra)"
+      "Pathfinding",
+      "Route Planning",
+      "Shortest Path",
+      "Breadth-First Search",
+      "Obstacle Avoidance",
+      "Spatial Planning"
     ],
-    "summaryDirectAnswer": "The Pathfinding game tests forward spatial planning, maze navigation, and heuristic search. Players analyze complex grid labyrinths to find the shortest viable route between start and goal nodes while avoiding dead ends and calculating optimal move counts.",
+    "summaryDirectAnswer": "Pathfinding is a 5-level route-planning puzzle on a 7 by 7 grid with random obstacles. You move a token from the top-left corner to the bottom-right corner with the arrow keys or WASD, and the fewer extra moves you take compared with the shortest route, the more points you earn, from 150 to 300 per level.",
     "seo": {
-      "title": "Pathfinding Game - Maze Traversal & Spatial Planning Puzzle",
-      "description": "Free spatial pathfinding puzzle game. Practice mental maze traversal, forward planning, and shortest path search against the clock.",
+      "title": "Pathfinding Game - Shortest Route Grid Puzzle",
+      "description": "Free pathfinding puzzle. Guide a token across a 7x7 grid of obstacles in 5 levels; fewer moves earn more points. Use arrow keys or WASD in your browser.",
       "keywords": [
         "pathfinding game",
-        "maze traversal puzzle",
+        "shortest path puzzle",
+        "grid navigation puzzle",
         "spatial planning game",
-        "shortest path puzzle online",
-        "forward search cognitive game"
+        "route planning game"
       ],
       "targetQueries": [
-        "pathfinding puzzle game online",
-        "maze navigation spatial planning",
-        "shortest path logic puzzle 60 seconds"
+        "grid pathfinding puzzle online",
+        "shortest route puzzle game",
+        "obstacle grid navigation game"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Spatial Planning & Heuristic Search",
-      "bestFor": "Gamers, robotics engineers, programmers, logistics planners, and chess players",
+      "categoryLabel": "Spatial Planning & Route Finding",
+      "bestFor": "Puzzle fans, students, and anyone who enjoys planning routes",
       "privacy": "100% Client-Side RAM",
-      "timeRequired": "60 Seconds",
+      "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Grid Sizes",
-          "value": "10×10 up to 20×20 Procedural Mazes"
+          "label": "Grid",
+          "value": "7 × 7 with random obstacle cells"
         },
         {
-          "label": "Algorithm",
-          "value": "Kruskal / Prim Maze Generation with A* Validation"
+          "label": "Levels",
+          "value": "5"
+        },
+        {
+          "label": "Obstacle Density",
+          "value": "About 22% on level 1, rising 3% per level"
+        },
+        {
+          "label": "Points per Level",
+          "value": "150 to 300, based on path efficiency"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Renders procedural 2D labyrinths with walls, obstacles, start nodes, and target exit points. Players trace and select the shortest viable route or navigate a token to the exit within a time limit.",
-      "whoShouldUseIt": "Developers learning pathfinding algorithms, logistics coordinators, drone pilots, and strategy game players.",
-      "whenToUseIt": "Play before strategic planning sessions or as a mental exercise in tree pruning and lookahead.",
-      "whyItIsUseful": "Spatial navigation engages place cells and grid cells in the hippocampus and entorhinal cortex. Practicing lookahead improves forward tree-search abilities."
+      "whatItDoes": "Places a token in the top-left corner and a goal in the bottom-right corner of a 7 by 7 grid with random obstacles. You move one cell at a time with the arrow keys or WASD. The game guarantees a route exists, and your points depend on how close your path is to the shortest one.",
+      "whoShouldUseIt": "Puzzle fans, students interested in planning and algorithms, and anyone who likes route puzzles.",
+      "whenToUseIt": "Use it for a short planning exercise; there is no timer, so you can look ahead before moving.",
+      "whyItIsUseful": "Looking several steps ahead and avoiding dead ends is the core of route planning, and the efficiency score shows how close you came to the best path."
     },
     "keyFeatures": [
       {
-        "title": "Procedurally Generated Mazes",
-        "description": "Creates unique labyrinths with guaranteed solvability and calibrated dead-end branch depths."
+        "title": "Five levels",
+        "description": "Each is a fresh 7 by 7 grid, with more obstacles on later levels."
       },
       {
-        "title": "Shortest Path Distance Benchmarking",
-        "description": "Computes true Manhattan and Dijkstra optimal move counts to compare against player path efficiency."
+        "title": "Solvable by design",
+        "description": "A breadth-first search checks that a route exists."
       },
       {
-        "title": "Smooth Arrow / Touch Navigation",
-        "description": "Responsive directional controls allow rapid mental navigation without cursor lag."
+        "title": "Efficiency scoring",
+        "description": "150 to 300 points depending on how close your path is to the shortest."
       },
       {
-        "title": "Zero Server Telemetry",
-        "description": "Generates and solves all mazes locally inside your browser memory with zero network delay."
+        "title": "Arrow and WASD controls",
+        "description": "Move with the keyboard or on-screen arrows."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Maze",
-          "instruction": "Click \"Start Pathfinding\" to load the initial procedural labyrinth and start the timer."
+          "title": "Start the game",
+          "instruction": "Click the start button to load level 1: a 7 by 7 grid with the token at the top-left and the goal at the bottom-right."
         },
         {
           "stepNumber": 2,
-          "title": "Trace Route Mentally",
-          "instruction": "Scan ahead from the green Start node toward the red Exit node, pruning dead-end branches."
+          "title": "Plan your route",
+          "instruction": "Look ahead for obstacle cells and dead ends before you move. There is no timer."
         },
         {
           "stepNumber": 3,
-          "title": "Navigate to Exit",
-          "instruction": "Use Arrow Keys or Swipe gestures to move the runner token through the corridors."
+          "title": "Move the token",
+          "instruction": "Use the arrow keys or WASD (or the on-screen arrows) to move one cell at a time. Walls block your path, and the Reset button returns the token to the start."
         },
         {
           "stepNumber": 4,
-          "title": "Review Efficiency",
-          "instruction": "Check your completion time and path efficiency ratio compared to the mathematical optimal path."
+          "title": "Reach the goal",
+          "instruction": "Reaching the goal scores 150 to 300 points depending on how few moves you used, then moves you on to the next of the 5 levels."
         }
       ]
     },
-    "gameObjective": "Navigate the runner token from start to finish along the most direct path in the minimum possible time without getting trapped in dead ends.",
+    "gameObjective": "Reach the goal in each of 5 levels using as few moves as possible, close to the shortest route.",
     "mechanics": [
       {
-        "phase": "Maze Construction",
-        "description": "Procedurally renders grid walls with single or multi-solution corridors.",
-        "scoringImpact": "Establishes spatial environment."
+        "phase": "Grid Generation",
+        "description": "Each level creates a 7 by 7 grid and fills random cells with obstacles. The game checks with a breadth-first search that a route exists and that the shortest route is at least 8 moves.",
+        "scoringImpact": "Sets the shortest route length used for scoring."
       },
       {
-        "phase": "Active Traversal",
-        "description": "Player moves token through corridors. Backtracking incurs time cost.",
-        "scoringImpact": "Reaching exit: +150 points + efficiency bonus."
+        "phase": "Movement",
+        "description": "You move the token one cell up, down, left or right. Moves into obstacles or off the grid are ignored.",
+        "scoringImpact": "Each successful move is counted."
       },
       {
-        "phase": "Round Progression",
-        "description": "Expands maze grid dimensions (10x10 -> 14x14 -> 18x18) upon successful completion.",
-        "scoringImpact": "Scales difficulty and reward multipliers."
+        "phase": "Reaching the Goal",
+        "description": "When the token reaches the bottom-right cell, the level is cleared and your efficiency is calculated as the shortest route length divided by the moves you used (at least 0.5).",
+        "scoringImpact": "You earn 300 × efficiency points, rounded: between 150 and 300."
+      },
+      {
+        "phase": "Next Level and Results",
+        "description": "Each later level has more obstacles. After 5 levels the game shows your total score.",
+        "scoringImpact": "Total score is the sum of the five level scores."
       }
     ],
     "controls": [
       {
-        "action": "Move Up",
-        "keyOrGesture": "Up Arrow / \"W\" Key / Swipe Up"
+        "action": "Move up",
+        "keyOrGesture": "Up Arrow or W, or the on-screen up arrow"
       },
       {
-        "action": "Move Down",
-        "keyOrGesture": "Down Arrow / \"S\" Key / Swipe Down"
+        "action": "Move down",
+        "keyOrGesture": "Down Arrow or S, or the on-screen down arrow"
       },
       {
-        "action": "Move Left",
-        "keyOrGesture": "Left Arrow / \"A\" Key / Swipe Left"
+        "action": "Move left",
+        "keyOrGesture": "Left Arrow or A, or the on-screen left arrow"
       },
       {
-        "action": "Move Right",
-        "keyOrGesture": "Right Arrow / \"D\" Key / Swipe Right"
+        "action": "Move right",
+        "keyOrGesture": "Right Arrow or D, or the on-screen right arrow"
+      },
+      {
+        "action": "Restart the level position",
+        "keyOrGesture": "Click the Reset Position button"
       }
     ],
-    "sessionStructure": "60-second timed sprint to complete as many progressive mazes as possible",
+    "sessionStructure": "5 untimed levels, each a fresh random 7 by 7 grid",
     "difficultyProgression": {
-      "stagesOrLevels": "Grid size expands from 10×10 to 18×18 with deeper dead-end branch complexity",
-      "adaptationTrigger": "Completing a maze with >85% path efficiency advances to a larger grid."
+      "stagesOrLevels": "Level 1 has about 22% of the cells blocked and each later level adds about 3 percentage points, up to about 34% on level 5.",
+      "adaptationTrigger": "The game does not adapt to your performance. More obstacles make routes narrower and dead ends more likely."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = Sum of (Maze Clear Points [150-300] + Path Efficiency Bonus - Time Penalties)",
-      "penalties": "-20 points per dead-end entry requiring full reversal.",
+      "formulaDescription": "Level points = round(300 × efficiency), where efficiency = shortest route length ÷ the number of moves you used, with a minimum of 0.5. A perfect route scores 300 and any route at least twice as long as the shortest scores 150. The maximum total is 1,500.",
+      "penalties": "There are no explicit penalties. Extra moves simply lower the efficiency, and the minimum per level is 150.",
       "benchmarkTiers": [
         {
-          "tierName": "Corridor Walker",
-          "scoreThreshold": "< 1,000 points",
-          "description": "Solves small mazes with frequent backtrack reversals."
+          "tierName": "Wandering",
+          "scoreThreshold": "750 – 900 points",
+          "description": "You reach the goal, but with many extra moves."
         },
         {
-          "tierName": "Route Navigator",
-          "scoreThreshold": "1,000 – 2,200 points",
-          "description": "Effective forward scanning pruning obvious dead ends before entering."
+          "tierName": "Efficient",
+          "scoreThreshold": "1,000 – 1,300 points",
+          "description": "Mostly direct routes with a few detours."
         },
         {
-          "tierName": "Topological Pathfinder",
-          "scoreThreshold": "> 2,200 points",
-          "description": "Fluid continuous lookahead clearing complex 18×18 mazes on optimal paths."
+          "tierName": "Optimal",
+          "scoreThreshold": "1,400 – 1,500 points",
+          "description": "Near-shortest routes on almost every level."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skillName": "Spatial Forward Planning",
-        "description": "Simulating sequential route branches ahead of physical execution."
+        "skillName": "Spatial Planning",
+        "description": "Planning a route through a grid several steps ahead."
       },
       {
-        "skillName": "Dead-End Pruning",
-        "description": "Visually eliminating blind corridors without having to physically walk them."
+        "skillName": "Forward Search",
+        "description": "Mentally exploring branches and rejecting dead ends."
       },
       {
-        "skillName": "Spatial Working Memory",
-        "description": "Remembering previously explored junctions and maintaining orientation within the maze."
+        "skillName": "Efficiency Awareness",
+        "description": "Balancing speed of decision with the length of your path."
       }
     ],
-    "educationalBackground": "Maze solving is a foundational problem in artificial intelligence and cognitive science. Porteus (1965) established the Porteus Maze Test to measure planning and impulsivity. In neuroscience, O'Keefe and Nadel (1978) discovered that hippocampal place cells create an internal cognitive map supporting spatial pathfinding.",
+    "educationalBackground": "Finding the shortest route through a grid is a classic problem in computer science. Breadth-first search, which this game uses to check that a route exists, finds the shortest path in an unweighted grid. Maze tasks have also been used in psychology to study planning, such as the Porteus Maze Test developed in the early 20th century.",
     "gameplayTips": [
       {
-        "tipTitle": "Trace Backwards from the Goal",
-        "explanation": "Mazes often have many decoy branches from the start, but fewer branches leading into the exit. Tracing from exit to start can reveal the path faster."
+        "tipTitle": "Look before you move",
+        "explanation": "Trace a possible route from start to goal with your eyes and check each step for obstacles."
       },
       {
-        "tipTitle": "Identify Corridor Bottlenecks",
-        "explanation": "Look for the single corridor that bridges the left and right halves of the maze; your path must pass through it."
+        "tipTitle": "Avoid dead ends",
+        "explanation": "If a corridor looks like it ends against obstacles, try another route before entering it."
       },
       {
-        "tipTitle": "Keep Moving Smoothly",
-        "explanation": "Do not stop at every junction. Scan 3 steps ahead so your fingers move continuously."
+        "tipTitle": "Prefer diagonal-like staircases",
+        "explanation": "Alternating right and down moves usually keeps you on a short route."
+      },
+      {
+        "tipTitle": "Use Reset if you are boxed in",
+        "explanation": "Reset returns you to the start, but the extra moves already made still count toward your efficiency."
       }
     ],
-    "performanceInterpretation": "Path efficiency (actual steps divided by optimal steps) measures spatial planning discipline versus impulsive trial-and-error wandering.",
+    "performanceInterpretation": "The game always lets you finish, so the score measures route quality. A level score of 300 means you took the shortest route; 150 means your route was twice as long or more. Because each level has random obstacles, scores vary between plays. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
-        "question": "Does the game always guarantee a valid path exists?",
-        "directAnswer": "Yes. Every generated maze is mathematically validated using the A* pathfinding algorithm before being displayed to ensure at least one valid path exists."
+        "question": "Is a route always possible?",
+        "directAnswer": "Yes. Each grid is checked with a breadth-first search so that at least one route from the start to the goal exists."
       },
       {
-        "question": "What is path efficiency?",
-        "directAnswer": "Path efficiency is the ratio of the shortest possible path length to the number of moves you actually took. An efficiency of 100% means you never took a single wrong turn."
+        "question": "How is the score calculated?",
+        "directAnswer": "Each level scores round(300 × efficiency), where efficiency is the shortest route length divided by your moves, with a minimum of 0.5. So each level is worth between 150 and 300 points."
       },
       {
-        "question": "Are my maze routes saved or monitored?",
-        "directAnswer": "No. All mazes are generated, played, and discarded purely within local browser RAM with zero telemetry."
+        "question": "Is there a timer?",
+        "directAnswer": "No. The game is untimed, so you can plan before you move."
+      },
+      {
+        "question": "How big is the grid?",
+        "directAnswer": "The grid is 7 by 7 on every level; the difficulty rises by adding more obstacle cells."
+      },
+      {
+        "question": "Which keys can I use?",
+        "directAnswer": "The arrow keys or WASD move the token, and the on-screen arrows work on touch devices."
+      },
+      {
+        "question": "Are these mazes with corridors?",
+        "directAnswer": "Not exactly. Each level is an open grid with randomly placed obstacle cells, and the game makes sure a route exists."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Designed for recreational cognitive exercise and educational insight; not a clinical neurological diagnostic test.",
-      "Keyboard and touch input response latency can affect rapid navigation speed."
+      "Designed for recreation and education; it is not a clinical or neurological test.",
+      "Grids are randomly generated, so level difficulty varies between plays.",
+      "Keyboard and touch response can affect how smoothly you move."
     ],
     "relatedEntityIds": [
       "tactical-planner",

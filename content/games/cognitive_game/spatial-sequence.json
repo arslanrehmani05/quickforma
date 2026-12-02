@@ -42,10 +42,10 @@
       "sequence recall",
       "spatial working memory"
     ],
-    "summaryDirectAnswer": "Spatial Sequence Memory is a computerized adaptation of the classic Corsi block-tapping task. A grid of blocks illuminates in an increasingly long sequential order, and players must reproduce the exact pattern from memory to measure their visuospatial span.",
+    "summaryDirectAnswer": "Spatial Sequence Memory is a Corsi-style block-tapping game on a 4 by 4 grid. Cells light up one at a time and you tap them back in the same order. You start with 3 cells, each success adds one, and a wrong tap costs one of your 3 lives. Each success scores the sequence length times 100.",
     "seo": {
       "title": "Spatial Sequence Memory Game - Test Visuospatial Memory Span",
-      "description": "Test your visuospatial working memory with the Spatial Sequence Memory challenge. Remember and reproduce illuminated grid sequences to discover your maximum memory span.",
+      "description": "Free Corsi-style spatial memory game. Watch cells light up on a 4x4 grid and tap them in the same order. Starts at 3 and grows by one; three lives.",
       "keywords": [
         "spatial sequence memory",
         "corsi block test online",
@@ -63,153 +63,213 @@
       "categoryLabel": "Visuospatial Memory & Recall",
       "bestFor": "Designers, architects, chess players, and professionals relying on mental mapping",
       "privacy": "100% Client-Side RAM (Zero score transmission)",
-      "timeRequired": "1 to 2 minutes",
+      "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
         {
-          "label": "Paradigm",
-          "value": "Corsi Block-Tapping Paradigm"
+          "label": "Grid",
+          "value": "4 × 4 (16 cells)"
         },
         {
-          "label": "Grid Size",
-          "value": "3x3 (9 Visual Cells)"
+          "label": "Starting Length",
+          "value": "3 cells"
+        },
+        {
+          "label": "Display Rate",
+          "value": "0.55 seconds lit, 0.2 second gap"
+        },
+        {
+          "label": "Lives",
+          "value": "3"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Illuminates a sequence of grid squares in random order. Once the demonstration completes, the player must click the squares in the identical sequential order. Each successful round adds an additional step to the pattern.",
-      "whoShouldUseIt": "Professionals and students who want to assess their visual memory capacity, mental navigation capability, and pattern retention under pressure.",
-      "whenToUseIt": "Use as a cognitive warmup before tasks that involve navigation, spatial CAD modeling, complex system architectures, or tactical games.",
-      "whyItIsUseful": "The human visuospatial memory span typically averages 5 to 6 items. Testing your spatial span reveals how effectively your right hemisphere encodes location sequences without verbal cues."
+      "whatItDoes": "Lights up cells on a 4 by 4 grid one at a time, then lets you tap the cells in the same order. A correct sequence is followed by a longer one. A wrong tap costs a life and repeats the same length with a new sequence. The game ends when you have no lives left.",
+      "whoShouldUseIt": "Students, puzzle fans, and anyone curious about visual and spatial short-term memory.",
+      "whenToUseIt": "Use it for a short memory exercise or to see how long a sequence of positions you can hold.",
+      "whyItIsUseful": "Remembering where and in what order things happened is a basic memory skill. Chunking positions into shapes or paths helps you hold longer sequences."
     },
     "keyFeatures": [
       {
-        "title": "Adaptive Sequence Length",
-        "description": "Begins with a simple 3-item sequence and automatically expands length by 1 after each correct trial."
+        "title": "4 by 4 grid",
+        "description": "Sixteen cells light up one at a time."
       },
       {
-        "title": "Three-Life Error Buffer",
-        "description": "Allows players 3 lives so an accidental slip does not immediately terminate an otherwise strong memory run."
+        "title": "Growing sequences",
+        "description": "Starts at 3 and adds one cell after each success."
       },
       {
-        "title": "Highest Span Benchmark",
-        "description": "Tracks and displays your highest achieved sequence span for immediate comparison against human normative baselines."
+        "title": "Three lives",
+        "description": "A wrong tap repeats the same length with a new sequence."
+      },
+      {
+        "title": "Length-based scoring",
+        "description": "Each success scores the length times 100."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Start Round",
-          "instruction": "Click \"Start Challenge\" to observe the first sequence demonstration."
+          "title": "Start the game",
+          "instruction": "Click the start button. The first sequence has 3 cells."
         },
         {
           "stepNumber": 2,
-          "title": "Memorize the Sequence",
-          "instruction": "Watch carefully as grid cells light up in sequential order without clicking."
+          "title": "Watch the grid",
+          "instruction": "Cells light up one at a time, for about half a second each. Do not tap yet."
         },
         {
           "stepNumber": 3,
-          "title": "Replicate the Pattern",
-          "instruction": "Click each cell in the exact order it was illuminated during the demonstration phase."
+          "title": "Tap the sequence",
+          "instruction": "When the lights stop, tap the cells in the same order they lit up."
         },
         {
           "stepNumber": 4,
-          "title": "Advance to Longer Spans",
-          "instruction": "Successfully completing a sequence increases the length by one block for the next round."
+          "title": "Keep going",
+          "instruction": "A correct sequence adds one more cell to the next round. A wrong tap costs a life and repeats the same length with a new sequence. The game ends when you run out of lives."
         }
       ]
     },
-    "gameObjective": "Achieve the longest possible spatial memory span by accurately reproducing illuminated grid sequences without losing all 3 lives.",
+    "gameObjective": "Reproduce longer and longer sequences of lit cells in the exact order they were shown.",
     "mechanics": [
       {
-        "phase": "Demonstration Phase",
-        "description": "Cells flash in amber/indigo sequence at 600ms intervals.",
-        "scoringImpact": "Presents the target pattern to be encoded into working memory."
+        "phase": "Demonstration",
+        "description": "A random sequence of cells on the 4 by 4 grid lights up one at a time, each for 0.55 seconds with a 0.2 second gap. The same cell does not light twice in a row.",
+        "scoringImpact": "Builds the sequence you must recall."
       },
       {
-        "phase": "Player Recall Phase",
-        "description": "Player clicks grid cells in sequential order.",
-        "scoringImpact": "Correct tap advances sequence; incorrect tap costs 1 life."
+        "phase": "Recall",
+        "description": "You tap the cells in order. Each tap is checked against the sequence as you go.",
+        "scoringImpact": "A wrong tap ends the round immediately and costs one life."
       },
       {
-        "phase": "Progression Phase",
-        "description": "If pattern is completed, sequence length increments by 1; if 3 lives are lost, game ends.",
-        "scoringImpact": "Records highest span achieved."
+        "phase": "Success",
+        "description": "If you tap the whole sequence correctly, the next round has one more cell.",
+        "scoringImpact": "Adds the sequence length × 100 points."
+      },
+      {
+        "phase": "Game End",
+        "description": "When all 3 lives are gone, the game ends and shows your highest span and score.",
+        "scoringImpact": "No points for failed rounds."
       }
     ],
     "controls": [
       {
-        "action": "Tap Cell",
-        "keyOrGesture": "Click or touch the target grid square"
+        "action": "Tap a cell",
+        "keyOrGesture": "Click or tap a square on the grid"
+      },
+      {
+        "action": "Start",
+        "keyOrGesture": "Click the start button"
+      },
+      {
+        "action": "Play again",
+        "keyOrGesture": "Click the replay button after the game ends"
       }
     ],
-    "sessionStructure": "Progressive difficulty session lasting until 3 lives are depleted",
+    "sessionStructure": "Rounds of growing length, starting at 3 cells, until you run out of 3 lives",
     "difficultyProgression": {
-      "stagesOrLevels": "Starts at span 3, increases infinitely until player fails 3 times",
-      "adaptationTrigger": "Each successful sequence recall triggers a +1 length expansion."
+      "stagesOrLevels": "Starts at 3 cells and adds one cell after every correct recall. There is no fixed upper limit.",
+      "adaptationTrigger": "Difficulty rises only through longer sequences. A wrong tap repeats the same length with a new sequence."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = (Highest Span Achieved * 100) + (Total Successful Sequences * 50).",
-      "penalties": "Incorrect cell selection costs 1 life; 3 errors terminates the session.",
+      "formulaDescription": "Each correct sequence adds (sequence length × 100) points, so a 3-cell success scores 300, a 5-cell success 500 and a 7-cell success 700. The longest successful span is shown at the end.",
+      "penalties": "A wrong tap costs one of your 3 lives and the round scores nothing.",
       "benchmarkTiers": [
         {
-          "tierName": "Average Span",
-          "scoreThreshold": "Span 4 - 5",
-          "description": "Standard adult baseline visuospatial memory span."
+          "tierName": "Typical Range",
+          "scoreThreshold": "Highest span of 5 or 6",
+          "description": "Typical for many adults on spatial tasks."
         },
         {
-          "tierName": "High Span",
-          "scoreThreshold": "Span 6 - 7",
-          "description": "Superior spatial working memory and sequence retention."
+          "tierName": "Strong Memory",
+          "scoreThreshold": "Highest span of 7 or 8",
+          "description": "Good spatial memory, often helped by chunking."
         },
         {
-          "tierName": "Elite Span",
-          "scoreThreshold": "Span 8+",
-          "description": "Exceptional visuospatial memory capacity typical of chess masters."
+          "tierName": "Exceptional",
+          "scoreThreshold": "Highest span of 9 or more",
+          "description": "Very strong spatial recall."
         }
       ]
     },
     "skillsExercised": [
       {
-        "skill": "Visuospatial Encoding",
-        "cognitiveDomain": "Visual Memory",
-        "realWorldApplication": "Remembering directions, architectural layouts, and complex UI navigations."
+        "skillName": "Visuospatial Working Memory",
+        "description": "Holding positions and their order in mind."
       },
       {
-        "skill": "Sequential Organization",
-        "cognitiveDomain": "Executive Memory",
-        "realWorldApplication": "Executing multi-step procedural workflows without checking checklists."
+        "skillName": "Chunking",
+        "description": "Grouping cells into shapes or paths."
+      },
+      {
+        "skillName": "Sustained Attention",
+        "description": "Following the whole sequence closely."
       }
     ],
-    "educationalBackground": "Originating from PM Corsi in 1972, the Corsi block-tapping task is one of the most widely used neuropsychological assessments of visuospatial short-term memory.",
+    "educationalBackground": "The Corsi block-tapping task was developed by Philip Corsi in the early 1970s to measure visuospatial short-term memory. In it, an examiner taps blocks in a sequence and the person repeats it. This game is a simplified computer version using a grid.",
     "gameplayTips": [
-      "Mentally trace a continuous line or geometric shape between the blocks rather than memorizing isolated numbers.",
-      "Maintain steady gaze at the center of the grid to capture peripheral flashes with minimal eye saccades."
+      {
+        "tipTitle": "Look for shapes",
+        "explanation": "Link consecutive cells into lines, corners or Z shapes. A shape is easier to remember than separate points."
+      },
+      {
+        "tipTitle": "Rehearse the path",
+        "explanation": "Trace the sequence silently with your eyes as it plays."
+      },
+      {
+        "tipTitle": "Tap without hurrying",
+        "explanation": "The game is not timed after the display, so take a moment to recall the order."
+      },
+      {
+        "tipTitle": "Stay relaxed",
+        "explanation": "Tension makes slips more likely; a slow breath between rounds can help."
+      }
     ],
     "faqs": [
       {
-        "question": "What is the average human spatial sequence memory span?",
-        "directAnswer": "The average human Corsi spatial span is approximately 5 to 6 blocks, which is typically slightly lower than the auditory digit span (7 items) due to how visuospatial information is compressed."
+        "question": "Is this the Corsi block-tapping test?",
+        "directAnswer": "It is inspired by it. The Corsi test uses nine blocks on a board; this game uses a 4 by 4 grid on screen and is not a clinical test."
       },
       {
-        "question": "Can you improve spatial sequence memory through regular training?",
-        "directAnswer": "Yes, regular spatial memory practice trains chunking strategies (grouping adjacent points into geometric shapes), which allows the brain to hold longer sequences in working memory."
+        "question": "How is the game scored?",
+        "directAnswer": "Each correct sequence earns its length times 100 points. For example, a 6-cell success is worth 600 points."
       },
       {
-        "question": "How does spatial sequence memory differ from pattern recognition?",
-        "directAnswer": "Pattern recognition evaluates static arrangements of elements, whereas spatial sequence memory requires retaining the temporal order in which spatial elements occurred."
+        "question": "What happens if I tap the wrong cell?",
+        "directAnswer": "You lose one of your 3 lives, the round ends, and you get a new sequence of the same length."
+      },
+      {
+        "question": "How fast do cells light up?",
+        "directAnswer": "Each cell is lit for 0.55 seconds, with a 0.2 second gap before the next one."
+      },
+      {
+        "question": "How long can the sequences get?",
+        "directAnswer": "There is no fixed limit; each success adds one cell until you run out of lives."
+      },
+      {
+        "question": "What is a typical result?",
+        "directAnswer": "Many adults reach a span of about 5 or 6, but results vary."
+      },
+      {
+        "question": "Are my results sent anywhere?",
+        "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
       }
     ],
     "limitationsAndDisclaimers": [
-      "This memory game is an educational cognitive challenge and is not a clinical assessment of neurological health."
+      "Designed for recreation and education; it is not a clinical neuropsychological assessment.",
+      "The grid is 4 by 4, not the nine-block board of the original task, so results are not comparable with clinical norms.",
+      "Results vary with fatigue and attention."
     ],
     "relatedEntityIds": [
       "dual-n-back",
       "stroop-challenge",
       "tower-of-hanoi"
     ],
-    "lastUpdated": "November 2026"
+    "lastUpdated": "November 2026",
+    "performanceInterpretation": "Your highest span is the key result. Many adults reach about 5 or 6 cells. Because a wrong tap only repeats the same length with a new sequence, you get a few tries at each length. Results vary with fatigue and attention, so compare several games. The tiers here are suggestions, not ranks shown in the game."
   }
 }

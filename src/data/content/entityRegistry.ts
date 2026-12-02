@@ -1580,7 +1580,7 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
   },
   {
     "id": "prime-factorization-calculator",
-    "name": "Prime Factors, GCF & LCM Calculator",
+    "name": "Prime Factorization Calculator",
     "entityKind": "tool",
     "contentType": "calculator",
     "schemaVersion": "1.0.0",

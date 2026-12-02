@@ -62,8 +62,8 @@ const RULE_BANK: RuleTrial[] = [
   {
     categoryName: 'Vowel Frequency',
     ruleExplanation: 'The word contains exactly two distinct vowels.',
-    positiveExamples: ['Boat (o, a)', 'House (o, u, e = 3 vowels? No: Lion (i, o))', 'Rain (a, i)'],
-    negativeExamples: ['Tree (only e = 1 vowel)', 'Queue (u, e)', 'Sky (0 vowels)'],
+    positiveExamples: ['Boat (o, a)', 'Lion (i, o)', 'Rain (a, i)'],
+    negativeExamples: ['Tree (only e = 1 vowel)', 'Audio (a, u, i, o = 4 vowels)', 'Sky (0 vowels)'],
     testItem: 'Cloud (o, u)',
     satisfiesRule: true,
   },

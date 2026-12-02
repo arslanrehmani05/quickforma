@@ -14,15 +14,44 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PrimeFactorizationCalculator.tsx",
-        "fingerprintSha256": "9978fa04aec83e2a32251cb522ad24d0af30b7007195910746a9b692e567dd66",
-        "charCount": 3942,
+        "fingerprintSha256": "0571ad6a5e0f9b48469f5cc093115d53b922fd782de0ee3f00cb38cea54d645b",
+        "charCount": 3937,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-02T18:56:14.487Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-02T18:56:14.487Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PrimeFactorizationCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
   "content": {
     "id": "prime-factorization-calculator",
-    "name": "Prime Factors, GCF & LCM Calculator",
+    "name": "Prime Factorization Calculator",
     "entityKind": "tool",
     "contentType": "calculator",
     "schemaVersion": "1.0.0",

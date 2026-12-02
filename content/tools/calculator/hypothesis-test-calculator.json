@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "hypothesis-test-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_hypothesis-test-calculator",
+    "recordKey": "content/tools/calculator/hypothesis-test-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.351Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HypothesisTestCalculator.tsx",
+        "fingerprintSha256": "70501a2067190aa2d672472927453b0db720ec6ad28fb5ca1b0a607e2e0d5832",
+        "charCount": 6022,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "hypothesis-test-calculator",
+    "name": "Hypothesis Test Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_hypothesis-test-calculator",
+    "recordKey": "content/tools/calculator/hypothesis-test-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "One-sample z-test: z statistic, two-tailed p-value and decision at the 0.05 level",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "hypothesis test",
+      "z-test",
+      "null hypothesis",
+      "p-value",
+      "test statistic",
+      "significance level",
+      "standard error"
+    ],
+    "summaryDirectAnswer": "Enter the sample mean, the hypothesized mean, the standard deviation and the sample size, and the calculator returns the z statistic, the two-tailed p-value and a decision at the 0.05 level. A sample mean of 104 against 100 with s = 15 and n = 36 gives z = 1.6 and p = 0.1096, so you fail to reject the null hypothesis.",
+    "seo": {
+      "title": "Hypothesis Test Calculator | One-Sample Z-Test",
+      "description": "Run a one-sample z-test: get the z statistic, two-tailed p-value and the decision at alpha 0.05. Free and private.",
+      "keywords": [
+        "hypothesis test calculator",
+        "z test calculator",
+        "one sample z test",
+        "p value from z",
+        "null hypothesis calculator"
+      ],
+      "targetQueries": [
+        "how to do a z-test",
+        "how to calculate a z statistic",
+        "reject or fail to reject null hypothesis"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students testing whether a sample mean differs from a claimed value",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "z statistic, two-tailed p-value, decision"
+        },
+        {
+          "label": "Input",
+          "value": "Sample mean, hypothesized mean, standard deviation, sample size"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Standardizes the difference between the sample mean and the hypothesized mean and converts it to a p-value.",
+      "whoShouldUseIt": "Statistics students, quality analysts and researchers.",
+      "whenToUseIt": "Testing a claim about a mean with a known or well-estimated standard deviation.",
+      "whyItIsUseful": "It tells you whether the observed difference is larger than chance would explain."
+    },
+    "keyFeatures": [
+      {
+        "title": "z statistic",
+        "description": "The standardized difference.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Two-tailed p-value",
+        "description": "The probability of a result at least this extreme.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Decision at 0.05",
+        "description": "Reject or fail to reject H₀.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the sample mean and hypothesized mean",
+          "instruction": "Type what you observed and the value being tested.",
+          "tip": "Use the same units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the standard deviation and n",
+          "instruction": "Type the standard deviation and sample size.",
+          "tip": "Both must be positive."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the z statistic",
+          "instruction": "Larger absolute values mean stronger evidence.",
+          "tip": "The sign shows the direction."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the decision",
+          "instruction": "A p-value below 0.05 rejects the null hypothesis.",
+          "tip": "Consider practical significance too."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests a mean against a hypothesized value.",
+    "calculationMethodology": "Standard error = s ÷ √n. z = (sample mean − hypothesized mean) ÷ standard error. The two-tailed p-value = 2 × (1 − Φ(|z|)) using the Abramowitz and Stegun normal approximation. If p < 0.05, reject H₀.",
+    "formula": {
+      "equationText": "z = (x̄ − μ₀) ÷ (s ÷ √n)",
+      "latexExpression": "z = \\frac{\\bar{x} - \\mu_0}{s/\\sqrt{n}}",
+      "variables": [
+        {
+          "symbol": "x̄",
+          "name": "Sample mean",
+          "description": "Observed mean",
+          "unit": ""
+        },
+        {
+          "symbol": "μ₀",
+          "name": "Hypothesized mean",
+          "description": "Value under H₀",
+          "unit": ""
+        },
+        {
+          "symbol": "s",
+          "name": "Standard deviation",
+          "description": "Of the sample",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Sample size",
+          "description": "Observations",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A test of 104 against 100",
+      "scenarioDescription": "A sample of 36 has a mean of 104 and a standard deviation of 15. Test H₀: μ = 100.",
+      "inputs": [
+        {
+          "name": "sampleMean",
+          "label": "Sample mean",
+          "sampleValue": "104",
+          "unit": ""
+        },
+        {
+          "name": "hypothesizedMean",
+          "label": "Hypothesized mean",
+          "sampleValue": "100",
+          "unit": ""
+        },
+        {
+          "name": "stdDev",
+          "label": "Standard deviation",
+          "sampleValue": "15",
+          "unit": ""
+        },
+        {
+          "name": "sampleSize",
+          "label": "Sample size",
+          "sampleValue": "36",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Standard error",
+          "calculation": "15 ÷ √36",
+          "result": "2.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "z statistic",
+          "calculation": "(104 − 100) ÷ 2.5",
+          "result": "1.6"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Two-tailed p-value",
+          "calculation": "2 × (1 − Φ(1.6))",
+          "result": "0.1096"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Decision",
+          "calculation": "0.1096 is above 0.05",
+          "result": "Fail to reject H₀"
+        }
+      ],
+      "finalResult": {
+        "label": "z statistic",
+        "value": "1.6 (p = 0.1096; fail to reject H₀)"
+      },
+      "interpretation": "A difference of 4 is 1.6 standard errors from 100, which is not unusual enough to rule out chance at the 5% level."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "|z| above 1.96 corresponds to p below 0.05.",
+      "goodVsBadBenchmarks": "Failing to reject is not proof that H₀ is true.",
+      "actionableGuidance": "Pre-define alpha before looking at the data."
+    },
+    "assumptionsAndLimitations": [
+      "Z-test assumptions: roughly normal data or a large sample.",
+      "The p-value uses a numerical approximation.",
+      "Two-tailed only.",
+      "The sample standard deviation is treated as known."
+    ],
+    "faqs": [
+      {
+        "question": "What is a hypothesis test?",
+        "directAnswer": "A procedure to decide whether data are consistent with a claim about a population."
+      },
+      {
+        "question": "What is the null hypothesis?",
+        "directAnswer": "The default claim, here that the mean equals the hypothesized value."
+      },
+      {
+        "question": "What is a p-value?",
+        "directAnswer": "The probability of a result at least as extreme if the null hypothesis were true."
+      },
+      {
+        "question": "What does fail to reject mean?",
+        "directAnswer": "The data do not provide enough evidence against H₀."
+      },
+      {
+        "question": "Should I use a t-test instead?",
+        "directAnswer": "For small samples with an estimated standard deviation, yes."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "t-test-calculator",
+      "p-value-calculator",
+      "z-score-calculator",
+      "confidence-interval-calculator",
+      "sample-size-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

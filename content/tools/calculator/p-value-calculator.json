@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "p-value-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_p-value-calculator",
+    "recordKey": "content/tools/calculator/p-value-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.367Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PValueCalculator.tsx",
+        "fingerprintSha256": "439bff97a62533d36ccc2d2c34c4608d823dadab6175bb8c5b1d86672bb4bb1c",
+        "charCount": 5024,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "p-value-calculator",
+    "name": "p-Value Calculator from Z, t, F & Chi-Square Statistics",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_p-value-calculator",
+    "recordKey": "content/tools/calculator/p-value-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "P-value from a z-score or a t statistic, one-tailed and two-tailed",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "p-value",
+      "z-score",
+      "t-distribution",
+      "one-tailed",
+      "two-tailed",
+      "degrees of freedom",
+      "statistical significance"
+    ],
+    "summaryDirectAnswer": "Choose a z or t test, enter the test statistic and, for t, the degrees of freedom, and the calculator returns the two-tailed and one-tailed p-values. A z-score of 2.15 gives a two-tailed p-value of 0.0316 and a one-tailed p-value of 0.0158.",
+    "seo": {
+      "title": "P-Value Calculator | From Z-Score or t",
+      "description": "Convert a z-score or t statistic into one-tailed and two-tailed p-values with degrees of freedom. Free, private and instant.",
+      "keywords": [
+        "p value calculator",
+        "p value from z score",
+        "p value from t statistic",
+        "two tailed p value",
+        "significance calculator"
+      ],
+      "targetQueries": [
+        "how to calculate a p-value from a z-score",
+        "one-tailed vs two-tailed p-value",
+        "p-value for t statistic"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students converting test statistics into p-values",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Two-tailed and one-tailed p-values, inference"
+        },
+        {
+          "label": "Input",
+          "value": "Test type (z or t), test statistic, degrees of freedom for t"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts the absolute value of the statistic to tail probabilities of the standard normal, with a transformation for t.",
+      "whoShouldUseIt": "Statistics students and researchers.",
+      "whenToUseIt": "After computing a z or t statistic by hand or in a spreadsheet.",
+      "whyItIsUseful": "The p-value turns a test statistic into a probability you can compare with a significance level."
+    },
+    "keyFeatures": [
+      {
+        "title": "Z and t",
+        "description": "Choose the distribution.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "One and two tails",
+        "description": "Both probabilities shown.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Inference label",
+        "description": "A plain summary of significance.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the distribution",
+          "instruction": "Select z (normal) or t.",
+          "tip": "Use t when σ is estimated from a small sample."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the test statistic",
+          "instruction": "Type the z or t value.",
+          "tip": "The sign does not affect the tails."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter degrees of freedom",
+          "instruction": "For t, type df, at least 1.",
+          "tip": "df = n − 1 for a one-sample test."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the p-values",
+          "instruction": "Compare with your α, usually 0.05.",
+          "tip": "Use the one-tailed value only for a directional hypothesis."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives the probability of a statistic at least as extreme as observed.",
+    "calculationMethodology": "The normal tail uses the Abramowitz and Stegun approximation. For t the statistic is transformed to an equivalent z by z′ = t ÷ √(1 + t² ÷ 2df). One-tailed p = 1 − Φ(|z|); two-tailed p = 2 × one-tailed. Values below 0.0001 are shown as \"< 0.0001\".",
+    "formula": {
+      "equationText": "p (two-tailed) = 2 × (1 − Φ(|z|))",
+      "latexExpression": "p = 2\\left(1 - \\Phi(|z|)\\right)",
+      "variables": [
+        {
+          "symbol": "z",
+          "name": "Test statistic",
+          "description": "z-score or t value",
+          "unit": ""
+        },
+        {
+          "symbol": "df",
+          "name": "Degrees of freedom",
+          "description": "For the t distribution",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A z-score of 2.15",
+      "scenarioDescription": "A test produced a z-score of 2.15.",
+      "inputs": [
+        {
+          "name": "testType",
+          "label": "Distribution",
+          "sampleValue": "z",
+          "unit": ""
+        },
+        {
+          "name": "score",
+          "label": "Test statistic",
+          "sampleValue": "2.15",
+          "unit": ""
+        },
+        {
+          "name": "df",
+          "label": "Degrees of freedom",
+          "sampleValue": "24",
+          "unit": "(used for t only)"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Upper tail area",
+          "calculation": "1 − Φ(2.15)",
+          "result": "0.0158"
+        },
+        {
+          "stepIndex": 2,
+          "label": "One-tailed p-value",
+          "calculation": "upper tail",
+          "result": "0.0158"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Two-tailed p-value",
+          "calculation": "2 × 0.0158",
+          "result": "0.0316"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Decision at 0.05",
+          "calculation": "0.0316 is below 0.05",
+          "result": "Statistically significant"
+        }
+      ],
+      "finalResult": {
+        "label": "Two-tailed p-value",
+        "value": "0.0316"
+      },
+      "interpretation": "There is about a 3% chance of a result this extreme if the null hypothesis were true, so it is significant at the 5% level."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "p below 0.05 is the usual cutoff; 0.01 and 0.001 are stricter.",
+      "goodVsBadBenchmarks": "A z of 1.96 gives a two-tailed p of 0.05.",
+      "actionableGuidance": "Choose one- or two-tailed before seeing the data."
+    },
+    "assumptionsAndLimitations": [
+      "The t p-value is an approximation.",
+      "Approximations are accurate to about three decimals.",
+      "No exact distribution tables.",
+      "A p-value does not measure effect size."
+    ],
+    "faqs": [
+      {
+        "question": "What is a p-value?",
+        "directAnswer": "The probability of a result at least as extreme as observed, assuming the null hypothesis is true."
+      },
+      {
+        "question": "What is the difference between one-tailed and two-tailed?",
+        "directAnswer": "Two-tailed counts extremes in both directions; one-tailed only one."
+      },
+      {
+        "question": "How do I get a p-value from a t statistic?",
+        "directAnswer": "Use the t distribution with the right degrees of freedom; this tool approximates it."
+      },
+      {
+        "question": "Is p < 0.05 proof?",
+        "directAnswer": "No, it is evidence against the null hypothesis."
+      },
+      {
+        "question": "Does a small p mean a large effect?",
+        "directAnswer": "No, it depends also on sample size."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "hypothesis-test-calculator",
+      "t-test-calculator",
+      "z-score-calculator",
+      "confidence-interval-calculator",
+      "chi-square-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

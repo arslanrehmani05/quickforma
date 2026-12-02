@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "linear-equation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_linear-equation-calculator",
+    "recordKey": "content/tools/calculator/linear-equation-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.298Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LinearEquationCalculator.tsx",
+        "fingerprintSha256": "8e7bf94a92aca38c8dd14896e53165c8013025124be8099d3e79aad4756853fb",
+        "charCount": 4271,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "linear-equation-calculator",
+    "name": "Linear Equation Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_linear-equation-calculator",
+    "recordKey": "content/tools/calculator/linear-equation-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Solving the linear equation ax + b = c for x",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "linear equation",
+      "solve for x",
+      "coefficient",
+      "constant",
+      "one variable",
+      "isolate the variable",
+      "inverse operations"
+    ],
+    "summaryDirectAnswer": "Enter the coefficients a, b and c of the equation ax + b = c and the calculator solves for x by subtracting b and dividing by a: x = (c − b) ÷ a. For 3x + 6 = 18 the solution is x = 4.",
+    "seo": {
+      "title": "Linear Equation Solver | Solve ax + b = c",
+      "description": "Solve one-variable linear equations of the form ax + b = c and see the solution for x. Free, private and instant.",
+      "keywords": [
+        "linear equation solver",
+        "solve for x",
+        "ax+b=c calculator",
+        "one step equation calculator",
+        "algebra equation solver"
+      ],
+      "targetQueries": [
+        "how to solve a linear equation",
+        "solve 3x + 6 = 18",
+        "ax + b = c formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Algebra",
+      "bestFor": "Students checking homework on one-variable equations",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "The solution x"
+        },
+        {
+          "label": "Input",
+          "value": "Coefficient a and constants b and c"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts b from both sides and divides by a.",
+      "whoShouldUseIt": "Algebra students, teachers and parents.",
+      "whenToUseIt": "Checking a solution or solving quickly.",
+      "whyItIsUseful": "It confirms hand-solved answers and avoids sign errors."
+    },
+    "keyFeatures": [
+      {
+        "title": "Direct solution",
+        "description": "Solves x = (c − b) ÷ a in one step.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Zero check",
+        "description": "A coefficient a of zero is flagged as invalid.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Four-decimal result",
+        "description": "Decimals shown precisely.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Write the equation as ax + b = c",
+          "instruction": "Move all variable terms to one side.",
+          "tip": "Keep the signs with each number."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter a, b and c",
+          "instruction": "Type the three values.",
+          "tip": "a cannot be zero."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read x",
+          "instruction": "The solution appears rounded to four decimals.",
+          "tip": "Substitute it back to check."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Verify",
+          "instruction": "Compute a × x + b and compare it with c.",
+          "tip": "They should match."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves the standard one-variable linear equation.",
+    "calculationMethodology": "Subtract b from both sides: ax = c − b. Divide by a: x = (c − b) ÷ a. If a = 0 the equation is not linear in x.",
+    "formula": {
+      "equationText": "x = (c − b) ÷ a",
+      "latexExpression": "x = \\frac{c - b}{a}",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Coefficient",
+          "description": "Multiplies x",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Constant",
+          "description": "Added to ax",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Right side",
+          "description": "Result",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Solving 3x + 6 = 18",
+      "scenarioDescription": "A student solves 3x + 6 = 18 and checks the answer.",
+      "inputs": [
+        {
+          "name": "valA",
+          "label": "Coefficient a",
+          "sampleValue": "3",
+          "unit": ""
+        },
+        {
+          "name": "valB",
+          "label": "Constant b",
+          "sampleValue": "6",
+          "unit": ""
+        },
+        {
+          "name": "valC",
+          "label": "Constant c",
+          "sampleValue": "18",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Subtract b",
+          "calculation": "18 − 6",
+          "result": "12"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Divide by a",
+          "calculation": "12 ÷ 3",
+          "result": "x = 4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Check",
+          "calculation": "3 × 4 + 6",
+          "result": "18, matching the right side"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Another case: 2x + 7 = 10",
+          "calculation": "(10 − 7) ÷ 2",
+          "result": "x = 1.5"
+        }
+      ],
+      "finalResult": {
+        "label": "Solution",
+        "value": "x = 4"
+      },
+      "interpretation": "Substituting x = 4 returns 18, so the solution is correct."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A linear equation has exactly one solution when a is not zero.",
+      "goodVsBadBenchmarks": "If a = 0 there is either no solution or infinitely many.",
+      "actionableGuidance": "Always substitute back to verify."
+    },
+    "assumptionsAndLimitations": [
+      "Only equations of the form ax + b = c.",
+      "a must not be zero.",
+      "Results are rounded to four decimals.",
+      "One variable only."
+    ],
+    "faqs": [
+      {
+        "question": "How do you solve ax + b = c?",
+        "directAnswer": "Subtract b from both sides, then divide by a."
+      },
+      {
+        "question": "What if a is zero?",
+        "directAnswer": "The equation is no longer linear in x."
+      },
+      {
+        "question": "How do I check my answer?",
+        "directAnswer": "Substitute x back into the original equation."
+      },
+      {
+        "question": "Can x be negative or a fraction?",
+        "directAnswer": "Yes, the solution can be any real number, including negatives and decimals."
+      },
+      {
+        "question": "What about two variables?",
+        "directAnswer": "Use the system of equations solver."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "system-of-equations-solver",
+      "quadratic-formula-calculator",
+      "slope-intercept-calculator",
+      "polynomial-roots-calculator",
+      "ratio-proportion-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "chi-square-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_chi-square-calculator",
+    "recordKey": "content/tools/calculator/chi-square-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.353Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ChiSquareCalculator.tsx",
+        "fingerprintSha256": "7e299465d93e41d5314fe9b33301fc86d47e595edb63a5c70ce13fc37b35c3f9",
+        "charCount": 8034,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "chi-square-calculator",
+    "name": "Chi-Square Goodness-of-Fit & Independence Test",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_chi-square-calculator",
+    "recordKey": "content/tools/calculator/chi-square-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "Chi-square goodness-of-fit test comparing observed and expected frequencies",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "chi-square",
+      "goodness of fit",
+      "observed frequency",
+      "expected frequency",
+      "degrees of freedom",
+      "critical value",
+      "categories"
+    ],
+    "summaryDirectAnswer": "Enter the observed and expected counts for each category and the calculator returns the chi-square statistic, the degrees of freedom, the 0.05 critical value and whether the result is significant. For observed counts of 25, 15, 18 and 22 against 20 expected each, χ² = 2.900 with 3 degrees of freedom, below the 7.815 critical value.",
+    "seo": {
+      "title": "Chi-Square Calculator | Goodness of Fit Test",
+      "description": "Run a chi-square goodness-of-fit test from observed and expected counts, with degrees of freedom and the 0.05 critical value. Free.",
+      "keywords": [
+        "chi square calculator",
+        "goodness of fit test",
+        "chi square test",
+        "chi square statistic",
+        "observed vs expected"
+      ],
+      "targetQueries": [
+        "how to calculate chi square",
+        "chi square critical value 0.05",
+        "goodness of fit test example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and researchers testing whether counts match an expected distribution",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Chi-square statistic, degrees of freedom, critical value, significance"
+        },
+        {
+          "label": "Input",
+          "value": "Observed and expected counts for each category"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Sums (observed − expected)² ÷ expected across categories and compares it with the 0.05 critical value.",
+      "whoShouldUseIt": "Statistics students, researchers and quality analysts.",
+      "whenToUseIt": "Testing whether dice, surveys or categories follow an expected pattern.",
+      "whyItIsUseful": "It shows whether differences between observed and expected counts are bigger than chance."
+    },
+    "keyFeatures": [
+      {
+        "title": "Any number of categories",
+        "description": "Add or remove category rows as needed.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Critical value at 0.05",
+        "description": "Table values for 1 to 10 degrees of freedom.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Significance verdict",
+        "description": "Whether to reject the expected pattern.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List your categories",
+          "instruction": "Enter a name for each category.",
+          "tip": "Use at least two categories."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter observed counts",
+          "instruction": "Type the counts you saw.",
+          "tip": "Use counts, not percentages."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter expected counts",
+          "instruction": "Type the counts expected under your hypothesis.",
+          "tip": "Each must be above zero."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "Compare χ² with the critical value.",
+          "tip": "Larger than the critical value means significant."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether observed frequencies fit an expected distribution.",
+    "calculationMethodology": "χ² = Σ (O − E)² ÷ E. Degrees of freedom = categories − 1. The critical value at α = 0.05 comes from a table for 1 to 10 degrees of freedom (for example 3.841, 5.991, 7.815, 9.488). The result is significant if χ² exceeds it.",
+    "formula": {
+      "equationText": "χ² = Σ (O − E)² ÷ E",
+      "latexExpression": "\\chi^2 = \\sum \\frac{(O-E)^2}{E}",
+      "variables": [
+        {
+          "symbol": "O",
+          "name": "Observed",
+          "description": "Observed count",
+          "unit": "count"
+        },
+        {
+          "symbol": "E",
+          "name": "Expected",
+          "description": "Expected count",
+          "unit": "count"
+        },
+        {
+          "symbol": "df",
+          "name": "Degrees of freedom",
+          "description": "Categories − 1",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four categories of 20",
+      "scenarioDescription": "A survey of 80 responses expects 20 in each of four categories but observes 25, 15, 18 and 22.",
+      "inputs": [
+        {
+          "name": "rows",
+          "label": "Observed vs expected",
+          "sampleValue": "A 25/20; B 15/20; C 18/20; D 22/20",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Contributions",
+          "calculation": "(5² + 5² + 2² + 2²) ÷ 20",
+          "result": "(25 + 25 + 4 + 4) ÷ 20"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Chi-square",
+          "calculation": "58 ÷ 20",
+          "result": "2.900"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Degrees of freedom",
+          "calculation": "4 − 1",
+          "result": "3"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Critical value at 0.05",
+          "calculation": "table value for df = 3",
+          "result": "7.815; the result is not significant"
+        }
+      ],
+      "finalResult": {
+        "label": "χ²",
+        "value": "2.900 with 3 df: not significant at 0.05"
+      },
+      "interpretation": "The differences are small enough to be explained by chance, so there is no evidence against an even distribution."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Critical values at 0.05: 3.841 (1 df), 5.991 (2), 7.815 (3), 9.488 (4).",
+      "goodVsBadBenchmarks": "Expected counts should usually be at least 5.",
+      "actionableGuidance": "Combine sparse categories before testing."
+    },
+    "assumptionsAndLimitations": [
+      "Goodness-of-fit test only, not a test of independence.",
+      "Critical values come from a table for up to 10 df.",
+      "Expected counts must be positive.",
+      "Assumes independent observations."
+    ],
+    "faqs": [
+      {
+        "question": "What is a chi-square test?",
+        "directAnswer": "A test comparing observed counts with expected counts."
+      },
+      {
+        "question": "How do I calculate degrees of freedom?",
+        "directAnswer": "Number of categories minus one."
+      },
+      {
+        "question": "What is the critical value?",
+        "directAnswer": "The threshold above which the result is significant at the chosen level."
+      },
+      {
+        "question": "Can I use percentages?",
+        "directAnswer": "No, enter counts rather than percentages for each category."
+      },
+      {
+        "question": "What if expected counts are small?",
+        "directAnswer": "Combine categories or use an exact test."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "hypothesis-test-calculator",
+      "p-value-calculator",
+      "probability-calculator",
+      "anova-calculator",
+      "sample-size-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

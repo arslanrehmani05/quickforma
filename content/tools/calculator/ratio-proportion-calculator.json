@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ratio-proportion-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ratio-proportion-calculator",
+    "recordKey": "content/tools/calculator/ratio-proportion-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.285Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RatioProportionCalculator.tsx",
+        "fingerprintSha256": "acb74ba1a88368298e11b0fc8604bcca1532f81083e3deb9ae67a28c3a8e4a9c",
+        "charCount": 5599,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/mathEngine.ts",
+        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
+        "charCount": 8171,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "ratio-proportion-calculator",
+    "name": "Ratio & Proportion Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ratio-proportion-calculator",
+    "recordKey": "content/tools/calculator/ratio-proportion-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Solving a proportion a : b = c : x for the unknown value and simplifying a ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ratio",
+      "proportion",
+      "cross multiplication",
+      "unknown value",
+      "simplest form",
+      "greatest common divisor",
+      "scaling"
+    ],
+    "summaryDirectAnswer": "Enter three values of a proportion a : b = c : x and the calculator solves for x and simplifies the ratio a : b. Cross multiplication gives x = (b × c) ÷ a. If 2 is to 5 as 10 is to x, then x = 25, and 2 : 5 is already in lowest terms.",
+    "seo": {
+      "title": "Ratio and Proportion Calculator | Solve for X",
+      "description": "Solve a proportion a : b = c : x for the missing value and reduce a ratio to its simplest whole-number form. Free and private.",
+      "keywords": [
+        "ratio calculator",
+        "proportion calculator",
+        "solve for x proportion",
+        "cross multiplication calculator",
+        "simplify ratio"
+      ],
+      "targetQueries": [
+        "how to solve a proportion",
+        "how to simplify a ratio",
+        "cross multiplication example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Math",
+      "bestFor": "Students and anyone scaling recipes, maps, prices or dimensions",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "The unknown x and the ratio in lowest terms"
+        },
+        {
+          "label": "Input",
+          "value": "Three known values a, b and c"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Cross multiplies the proportion to find x and divides a and b by their greatest common divisor to simplify the ratio.",
+      "whoShouldUseIt": "Students, cooks, designers and anyone scaling quantities.",
+      "whenToUseIt": "When two ratios must be equal: scaling a recipe, converting map distances, comparing prices.",
+      "whyItIsUseful": "It avoids cross-multiplication mistakes and shows the ratio in its simplest form."
+    },
+    "keyFeatures": [
+      {
+        "title": "Solves for the unknown",
+        "description": "Finds x in a : b = c : x.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Simplest ratio",
+        "description": "Reduces a : b with the greatest common divisor.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Three-decimal results",
+        "description": "Shows x rounded to three decimals.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter a and b",
+          "instruction": "Type the first ratio, a to b.",
+          "tip": "a cannot be zero."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter c",
+          "instruction": "Type the known value that corresponds to a.",
+          "tip": "Keep units consistent."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read x",
+          "instruction": "The calculator gives the value that keeps the ratios equal.",
+          "tip": "Check that c : x matches a : b."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use the simplified ratio",
+          "instruction": "The lowest whole-number ratio is shown beside the answer.",
+          "tip": "Useful for mixing and scaling."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves proportional relationships and reduces ratios.",
+    "calculationMethodology": "For a : b = c : x, cross multiplication gives a × x = b × c, so x = b × c ÷ a. The result is rounded to three decimals. The ratio a : b is simplified by dividing both by their greatest common divisor. a must not be zero.",
+    "formula": {
+      "equationText": "x = (b × c) ÷ a",
+      "latexExpression": "\\frac{a}{b} = \\frac{c}{x} \\Rightarrow x = \\frac{bc}{a}",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": "Known ratio",
+          "description": "The first ratio",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Matching value",
+          "description": "Corresponds to a",
+          "unit": ""
+        },
+        {
+          "symbol": "x",
+          "name": "Unknown",
+          "description": "Value that keeps the ratio equal",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A recipe scaled up",
+      "scenarioDescription": "A recipe uses 2 cups of flour for 5 servings. How much flour is needed for 10 servings written as 2 : 5 = 10 : x?",
+      "inputs": [
+        {
+          "name": "valA",
+          "label": "Value A",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "valB",
+          "label": "Value B",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "valC",
+          "label": "Value C",
+          "sampleValue": "10",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Cross multiply",
+          "calculation": "2 × x = 5 × 10",
+          "result": "2x = 50"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Solve for x",
+          "calculation": "50 ÷ 2",
+          "result": "x = 25"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Simplify the ratio",
+          "calculation": "gcd(2, 5) = 1",
+          "result": "2 : 5 is already in lowest terms"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Another case: 3 : 4 = 24 : x",
+          "calculation": "4 × 24 ÷ 3",
+          "result": "x = 18"
+        }
+      ],
+      "finalResult": {
+        "label": "Solved x",
+        "value": "25 (ratio 2 : 5)"
+      },
+      "interpretation": "Ten is five times two, so x must be five times five. The proportion 2 : 5 = 10 : 25 holds true."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Any non-zero values work; results can be fractions.",
+      "goodVsBadBenchmarks": "Check by confirming that a ÷ b equals c ÷ x.",
+      "actionableGuidance": "Keep units consistent on both sides of the proportion."
+    },
+    "assumptionsAndLimitations": [
+      "a must not be zero.",
+      "Results are rounded to three decimals.",
+      "Only one unknown can be solved at a time.",
+      "Assumes a direct (not inverse) proportion."
+    ],
+    "faqs": [
+      {
+        "question": "How do you solve a proportion?",
+        "directAnswer": "Cross multiply and divide: for a : b = c : x, x = b × c ÷ a."
+      },
+      {
+        "question": "How do you simplify a ratio?",
+        "directAnswer": "Divide both numbers by their greatest common divisor."
+      },
+      {
+        "question": "What is a proportion?",
+        "directAnswer": "An equation stating that two ratios are equal."
+      },
+      {
+        "question": "Can x be a decimal?",
+        "directAnswer": "Yes, the answer can be any real number."
+      },
+      {
+        "question": "What is an inverse proportion?",
+        "directAnswer": "One where the product, not the ratio, stays constant; this tool handles direct proportions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "percentage-calculator",
+      "linear-equation-calculator",
+      "percentage-change-standalone-calculator",
+      "scientific-notation-calculator",
+      "prime-factorization-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

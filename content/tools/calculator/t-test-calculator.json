@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "t-test-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_t-test-calculator",
+    "recordKey": "content/tools/calculator/t-test-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.364Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TTestCalculator.tsx",
+        "fingerprintSha256": "4a7c2373811fc339c8b1fa3654eb8c68dff38e54f983e1cdf74e17ea9163da77",
+        "charCount": 5037,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "t-test-calculator",
+    "name": "Paired & Unpaired Two-Sample Student's t-Test",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_t-test-calculator",
+    "recordKey": "content/tools/calculator/t-test-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "One-sample t-test: t statistic, standard error and an approximate 0.05 critical value",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "t-test",
+      "one-sample t-test",
+      "t statistic",
+      "standard error",
+      "degrees of freedom",
+      "critical value",
+      "null hypothesis"
+    ],
+    "summaryDirectAnswer": "Enter the sample mean, the hypothesized mean, the sample standard deviation and the sample size, and the calculator returns the t statistic, the standard error and the approximate two-tailed critical value. A mean of 104.2 against 100 with s = 8.5 and n = 25 gives t = 2.471 against a threshold of about 2.12, so the difference is significant.",
+    "seo": {
+      "title": "One-Sample t-Test Calculator | t Statistic",
+      "description": "Run a one-sample t-test: t statistic, standard error, degrees of freedom and the approximate 0.05 critical value. Free and private.",
+      "keywords": [
+        "t test calculator",
+        "one sample t test",
+        "t statistic calculator",
+        "student t test",
+        "critical t value"
+      ],
+      "targetQueries": [
+        "how to do a one-sample t-test",
+        "how to calculate the t statistic",
+        "t test critical value"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students testing a sample mean when the standard deviation is estimated",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "t statistic, standard error, critical threshold, significance"
+        },
+        {
+          "label": "Input",
+          "value": "Sample mean, hypothesized mean, sample standard deviation, sample size"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the difference between the sample mean and the hypothesized mean by the standard error and compares it with an approximate critical value.",
+      "whoShouldUseIt": "Statistics students, scientists and analysts.",
+      "whenToUseIt": "Small samples where the population standard deviation is unknown.",
+      "whyItIsUseful": "The t-test accounts for the extra uncertainty of estimating the standard deviation."
+    },
+    "keyFeatures": [
+      {
+        "title": "t statistic",
+        "description": "The standardized difference from the hypothesized mean.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Standard error",
+        "description": "The sample standard deviation divided by √n.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Significance check",
+        "description": "Compared with an approximate 0.05 threshold.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the means",
+          "instruction": "Type the sample mean and the hypothesized mean.",
+          "tip": "Use the same units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter s and n",
+          "instruction": "Type the sample standard deviation and the sample size.",
+          "tip": "n must be at least 2."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the t statistic",
+          "instruction": "Larger absolute values mean stronger evidence.",
+          "tip": "The sign shows direction."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare with the threshold",
+          "instruction": "If |t| exceeds the critical value the result is significant at 0.05.",
+          "tip": "Confirm with an exact table for important decisions."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests a mean against a hypothesized value when σ is unknown.",
+    "calculationMethodology": "df = n − 1. Standard error = s ÷ √n. t = (sample mean − hypothesized mean) ÷ standard error. The two-tailed 0.05 critical value is approximated as 1.96 for df above 30 and 2.0 + 4 ÷ (df + 10) otherwise. The result is significant if |t| exceeds it.",
+    "formula": {
+      "equationText": "t = (x̄ − μ₀) ÷ (s ÷ √n)",
+      "latexExpression": "t = \\frac{\\bar{x} - \\mu_0}{s/\\sqrt{n}}",
+      "variables": [
+        {
+          "symbol": "x̄",
+          "name": "Sample mean",
+          "description": "Observed",
+          "unit": ""
+        },
+        {
+          "symbol": "μ₀",
+          "name": "Hypothesized mean",
+          "description": "Under H₀",
+          "unit": ""
+        },
+        {
+          "symbol": "s",
+          "name": "Sample SD",
+          "description": "Standard deviation",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Sample size",
+          "description": "Observations",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "25 observations",
+      "scenarioDescription": "A sample of 25 has a mean of 104.2 and a standard deviation of 8.5. Test whether the true mean is 100.",
+      "inputs": [
+        {
+          "name": "sampleMean",
+          "label": "Sample mean",
+          "sampleValue": "104.2",
+          "unit": ""
+        },
+        {
+          "name": "hypothesizedMean",
+          "label": "Hypothesized mean",
+          "sampleValue": "100.0",
+          "unit": ""
+        },
+        {
+          "name": "sampleStdDev",
+          "label": "Sample standard deviation",
+          "sampleValue": "8.5",
+          "unit": ""
+        },
+        {
+          "name": "sampleSize",
+          "label": "Sample size",
+          "sampleValue": "25",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Standard error",
+          "calculation": "8.5 ÷ √25",
+          "result": "1.7"
+        },
+        {
+          "stepIndex": 2,
+          "label": "t statistic",
+          "calculation": "(104.2 − 100) ÷ 1.7",
+          "result": "2.471"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Degrees of freedom and threshold",
+          "calculation": "df = 24; 2.0 + 4 ÷ 34",
+          "result": "2.12 (the exact table value is about 2.064)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Decision",
+          "calculation": "2.471 exceeds 2.12",
+          "result": "Significant at 0.05"
+        }
+      ],
+      "finalResult": {
+        "label": "t statistic",
+        "value": "2.471 (df 24; significant at 0.05)"
+      },
+      "interpretation": "The sample mean is about 2.5 standard errors above 100, unlikely if the true mean were 100. The tool's threshold is an approximation, but the exact 2.064 gives the same decision."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "For large samples the critical value approaches 1.96.",
+      "goodVsBadBenchmarks": "Smaller samples need larger t values for significance.",
+      "actionableGuidance": "Use the exact critical value or p-value from statistical software for formal reporting."
+    },
+    "assumptionsAndLimitations": [
+      "The critical value is approximate.",
+      "One-sample, two-tailed test only.",
+      "Assumes approximately normal data.",
+      "No exact p-value is given."
+    ],
+    "faqs": [
+      {
+        "question": "What is a t-test?",
+        "directAnswer": "A test of a mean using the t distribution when σ is estimated from the sample."
+      },
+      {
+        "question": "When do I use t instead of z?",
+        "directAnswer": "When the sample is small and the population standard deviation is unknown."
+      },
+      {
+        "question": "How do I find degrees of freedom?",
+        "directAnswer": "n minus one for a one-sample test."
+      },
+      {
+        "question": "Is the critical value exact?",
+        "directAnswer": "It is an approximation; exact values come from a t table."
+      },
+      {
+        "question": "What does significant mean?",
+        "directAnswer": "The result is unlikely under the null hypothesis at the 5% level."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "hypothesis-test-calculator",
+      "p-value-calculator",
+      "confidence-interval-calculator",
+      "z-score-calculator",
+      "anova-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

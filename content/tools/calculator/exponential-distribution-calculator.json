@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "exponential-distribution-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_exponential-distribution-calculator",
+    "recordKey": "content/tools/calculator/exponential-distribution-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.390Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ExponentialDistributionCalculator.tsx",
+        "fingerprintSha256": "e068fca666169275978c048d92976559f6d47fbb0285dad3b90872706c3e1fae",
+        "charCount": 3145,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "exponential-distribution-calculator",
+    "name": "Continuous Exponential Decay & Reliability",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_exponential-distribution-calculator",
+    "recordKey": "content/tools/calculator/exponential-distribution-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:probability-distributions",
+    "pillar": "math-stats",
+    "primaryTopic": "Exponential distribution for time to failure: reliability, failure probability, MTBF and median life",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "exponential distribution",
+      "failure rate",
+      "reliability",
+      "survival function",
+      "MTBF",
+      "median life",
+      "CDF"
+    ],
+    "summaryDirectAnswer": "Enter a failure rate λ per hour and an operating time t, and the calculator returns the reliability, the failure probability, the mean life and the median life. At λ = 0.2 per hour and t = 5 hours the reliability is 36.79%, the failure probability 63.21%, the MTBF 5 hours and the median life 3.47 hours.",
+    "seo": {
+      "title": "Exponential Distribution Calculator | Reliability",
+      "description": "Calculate reliability, failure probability, MTBF and median life from a constant failure rate and time. Free and private.",
+      "keywords": [
+        "exponential distribution calculator",
+        "reliability calculator",
+        "failure rate calculator",
+        "survival function",
+        "MTBF from failure rate"
+      ],
+      "targetQueries": [
+        "how to calculate reliability from failure rate",
+        "exponential distribution formula",
+        "probability of failure before time t"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Reliability",
+      "bestFor": "Engineers modelling components with a constant failure rate",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Reliability R(t), failure CDF, MTBF, median time"
+        },
+        {
+          "label": "Input",
+          "value": "Failure rate λ per hour and elapsed time t"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the exponential model to give the survival probability and the failure probability at time t.",
+      "whoShouldUseIt": "Reliability engineers, maintenance planners and statistics students.",
+      "whenToUseIt": "Estimating the chance that a part survives a mission or a warranty period.",
+      "whyItIsUseful": "Constant failure rates are a common first model for electronics and random failures."
+    },
+    "keyFeatures": [
+      {
+        "title": "Reliability",
+        "description": "The probability of surviving to time t.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Failure probability",
+        "description": "The cumulative probability of failing by t.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "MTBF and median",
+        "description": "Mean and median lifetimes.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the failure rate",
+          "instruction": "Type λ, failures per hour.",
+          "tip": "Use the reciprocal of MTBF."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the time",
+          "instruction": "Type the operating time t in hours.",
+          "tip": "Use the same time unit as λ."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read reliability and failure probability",
+          "instruction": "The two probabilities always add up to 100%.",
+          "tip": "Reliability falls exponentially."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read MTBF and median",
+          "instruction": "MTBF = 1 ÷ λ; median = ln 2 ÷ λ.",
+          "tip": "The median is shorter than the mean."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Models the time to random failure with a constant rate.",
+    "calculationMethodology": "Reliability R(t) = e^(−λt). Failure CDF = 1 − e^(−λt). MTBF = 1 ÷ λ. Median life = ln 2 ÷ λ. λ must be positive (minimum 0.0001) and t not negative.",
+    "formula": {
+      "equationText": "R(t) = e^(−λt)     F(t) = 1 − e^(−λt)",
+      "latexExpression": "R(t) = e^{-\\lambda t}",
+      "variables": [
+        {
+          "symbol": "λ",
+          "name": "Failure rate",
+          "description": "Failures per unit time",
+          "unit": "per hour"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "description": "Operating time",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A component with λ = 0.2 per hour",
+      "scenarioDescription": "A component fails at a constant rate of 0.2 per hour. What is the chance it survives 5 hours?",
+      "inputs": [
+        {
+          "name": "lambdaRate",
+          "label": "Failure rate (λ)",
+          "sampleValue": "0.2",
+          "unit": "per hour"
+        },
+        {
+          "name": "timeX",
+          "label": "Elapsed time (t)",
+          "sampleValue": "5",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Exponent",
+          "calculation": "0.2 × 5",
+          "result": "1"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Reliability",
+          "calculation": "e⁻¹",
+          "result": "36.79%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Failure probability",
+          "calculation": "1 − 0.3679",
+          "result": "63.21%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "MTBF and median",
+          "calculation": "1 ÷ 0.2; ln 2 ÷ 0.2",
+          "result": "5 h; 3.47 h"
+        }
+      ],
+      "finalResult": {
+        "label": "Reliability at 5 hours",
+        "value": "36.79%"
+      },
+      "interpretation": "Surviving for exactly one MTBF has a probability of 1 ÷ e, about 36.8%, so most units fail before the mean life."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "After one MTBF about 63% of units have failed.",
+      "goodVsBadBenchmarks": "The median life is 69% of the MTBF.",
+      "actionableGuidance": "Check that failure rates really are constant before using this model."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant failure rate (no wear-out).",
+      "Time and rate units must match.",
+      "Rate has a minimum of 0.0001.",
+      "Single component, not a system."
+    ],
+    "faqs": [
+      {
+        "question": "What is the exponential distribution?",
+        "directAnswer": "A model for the time between random events at a constant rate."
+      },
+      {
+        "question": "How is it related to MTBF?",
+        "directAnswer": "The mean of the distribution is 1 ÷ λ, the MTBF."
+      },
+      {
+        "question": "What is reliability?",
+        "directAnswer": "The probability of surviving beyond time t."
+      },
+      {
+        "question": "Why is the median shorter than the mean?",
+        "directAnswer": "The distribution is skewed with a long tail."
+      },
+      {
+        "question": "Is the memoryless property true?",
+        "directAnswer": "Yes, past survival does not change future failure chances."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "mean-time-between-failures-mtbf",
+      "poisson-distribution-calculator",
+      "probability-distributions-calculator",
+      "half-life-calculator",
+      "bayes-theorem-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

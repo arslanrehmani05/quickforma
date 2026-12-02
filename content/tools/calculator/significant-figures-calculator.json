@@ -1,0 +1,239 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "significant-figures-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_significant-figures-calculator",
+    "recordKey": "content/tools/calculator/significant-figures-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.408Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SignificantFiguresCalculator.tsx",
+        "fingerprintSha256": "4a8864f557a70fc7e0415f0bf80ba27efae0e0ffc00289b13c780bc708a7e802",
+        "charCount": 3919,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "significant-figures-calculator",
+    "name": "Significant Figures Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_significant-figures-calculator",
+    "recordKey": "content/tools/calculator/significant-figures-calculator.json",
+    "category": "converters",
+    "subcategory": "converters:measurement-units",
+    "pillar": "converters",
+    "primaryTopic": "Counting significant figures and rounding to two significant figures",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "significant figures",
+      "sig figs",
+      "rounding",
+      "leading zeros",
+      "trailing zeros",
+      "scientific notation",
+      "precision"
+    ],
+    "summaryDirectAnswer": "Enter a number and the calculator counts its significant figures, rounds it to two significant figures and writes it in scientific notation. The number 0.0045020 has 5 significant figures, rounds to 0.0045 at 2 sig figs and is 4.5020 × 10^-3 in scientific notation.",
+    "seo": {
+      "title": "Significant Figures Calculator | Sig Fig Counter",
+      "description": "Count the significant figures in a number, round it to 2 sig figs and see it in scientific notation. Free, private and instant.",
+      "keywords": [
+        "significant figures calculator",
+        "sig fig counter",
+        "how many significant figures",
+        "round to significant figures",
+        "significant digits"
+      ],
+      "targetQueries": [
+        "how many significant figures does 0.0045020 have",
+        "rules for significant figures",
+        "round to 2 significant figures"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry and physics",
+      "bestFor": "Science students applying sig fig rules to measurements",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Sig fig count, value rounded to 2 sig figs, scientific notation"
+        },
+        {
+          "label": "Input",
+          "value": "A number"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the leading and trailing zero rules to count significant figures and rounds to two.",
+      "whoShouldUseIt": "Chemistry, physics and engineering students.",
+      "whenToUseIt": "Reporting measurements or checking lab calculations.",
+      "whyItIsUseful": "Significant figures show how precise a measurement is, and the zero rules are easy to mix up."
+    },
+    "keyFeatures": [
+      {
+        "title": "Sig fig count",
+        "description": "Applies the standard zero rules.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Rounded to 2 sig figs",
+        "description": "A common reporting precision.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Scientific notation",
+        "description": "Keeps all significant digits.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the number",
+          "instruction": "Type it exactly as measured, including trailing zeros.",
+          "tip": "Trailing zeros after the decimal count."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the count",
+          "instruction": "Leading zeros never count; zeros between digits do.",
+          "tip": "Trailing zeros count only with a decimal point."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the rounded value",
+          "instruction": "The number is rounded to two significant figures.",
+          "tip": "Use for quick estimates."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the scientific notation",
+          "instruction": "All counted digits appear in the mantissa.",
+          "tip": "It makes precision explicit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Determines the precision of a number.",
+    "calculationMethodology": "Leading zeros are ignored. For numbers with a decimal point all digits after the first non-zero digit count. For integers without a decimal point, trailing zeros do not count. Scientific notation uses count − 1 decimals; the rounded value uses 2 significant figures.",
+    "formula": {
+      "equationText": "Sig figs = digits from the first non-zero digit onward",
+      "latexExpression": "N = d.ddd \\times 10^{n}",
+      "variables": [
+        {
+          "symbol": "N",
+          "name": "Number",
+          "description": "Entered value",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "The number 0.0045020",
+      "scenarioDescription": "A balance reads 0.0045020 g. How many significant figures does it have?",
+      "inputs": [
+        {
+          "name": "numInput",
+          "label": "Number",
+          "sampleValue": "0.0045020",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Drop leading zeros",
+          "calculation": "0.0045020",
+          "result": "the significant digits start at 4"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Count digits",
+          "calculation": "4, 5, 0, 2, 0",
+          "result": "5 significant figures"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Round to 2 significant figures",
+          "calculation": "0.0045020",
+          "result": "0.0045"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Scientific notation",
+          "calculation": "keep 5 digits",
+          "result": "4.5020 × 10^-3"
+        }
+      ],
+      "finalResult": {
+        "label": "Significant figures",
+        "value": "5 (0.0045 at 2 sig figs)"
+      },
+      "interpretation": "The trailing zero after the decimal point shows the measurement is precise to the millionths place, so it counts."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Most lab measurements have two to five significant figures.",
+      "goodVsBadBenchmarks": "Report answers with the fewest sig figs of the inputs when multiplying.",
+      "actionableGuidance": "Keep extra digits in intermediate steps and round at the end."
+    },
+    "assumptionsAndLimitations": [
+      "Counts the digits as typed.",
+      "Integers with trailing zeros are ambiguous.",
+      "Exact numbers and counted values have unlimited sig figs.",
+      "Only rounds to two sig figs."
+    ],
+    "faqs": [
+      {
+        "question": "What are significant figures?",
+        "directAnswer": "The digits in a number that carry meaning about its precision."
+      },
+      {
+        "question": "Do leading zeros count?",
+        "directAnswer": "No, they only locate the decimal point."
+      },
+      {
+        "question": "Do trailing zeros count?",
+        "directAnswer": "Yes after a decimal point, for example 0.0045020 has five."
+      },
+      {
+        "question": "How do I round to significant figures?",
+        "directAnswer": "Keep the required number of digits starting from the first non-zero digit."
+      },
+      {
+        "question": "Why do sig figs matter?",
+        "directAnswer": "They show how precise a measurement and a calculated result are."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "scientific-notation-calculator",
+      "exponent-logarithm-calculator",
+      "density-mass-volume-calculator",
+      "molar-mass-calculator",
+      "half-life-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

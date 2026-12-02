@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "scientific-notation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_scientific-notation-calculator",
+    "recordKey": "content/tools/calculator/scientific-notation-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.289Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ScientificNotationCalculator.tsx",
+        "fingerprintSha256": "8338a270ef06c828fee303c9a462119d2fe06c2d568fe00fee7c75e12bc8752c",
+        "charCount": 3715,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "scientific-notation-calculator",
+    "name": "Scientific Notation Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_scientific-notation-calculator",
+    "recordKey": "content/tools/calculator/scientific-notation-calculator.json",
+    "category": "converters",
+    "subcategory": "converters:measurement-units",
+    "pillar": "converters",
+    "primaryTopic": "Converting a number to scientific, engineering and exponential notation",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "scientific notation",
+      "engineering notation",
+      "exponent",
+      "mantissa",
+      "power of ten",
+      "standard form",
+      "significant digits"
+    ],
+    "summaryDirectAnswer": "Enter a decimal number and the calculator writes it in scientific notation, engineering notation and exponential form. The speed of light, 300000000 m/s, is 3.0000 × 10^8 in scientific notation with four decimals, or 3 × 10^8 in its shortest form.",
+    "seo": {
+      "title": "Scientific Notation Calculator | Convert Numbers",
+      "description": "Convert any number to scientific notation, engineering notation and exponential form. Handles very large and very small numbers. Free.",
+      "keywords": [
+        "scientific notation calculator",
+        "convert to scientific notation",
+        "engineering notation calculator",
+        "standard form calculator",
+        "powers of ten"
+      ],
+      "targetQueries": [
+        "how to convert to scientific notation",
+        "scientific notation vs engineering notation",
+        "write 0.00045 in scientific notation"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Math and science",
+      "bestFor": "Students and engineers working with very large or very small numbers",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Scientific notation, engineering notation, exponential form"
+        },
+        {
+          "label": "Input",
+          "value": "A decimal number"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Rewrites the number as a mantissa times a power of ten, and also with an exponent that is a multiple of three.",
+      "whoShouldUseIt": "Students, scientists and engineers.",
+      "whenToUseIt": "Reading or writing very large or small values such as distances, masses and concentrations.",
+      "whyItIsUseful": "Scientific notation keeps long numbers readable and makes magnitude clear."
+    },
+    "keyFeatures": [
+      {
+        "title": "Scientific form",
+        "description": "One digit before the decimal point times a power of ten.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Engineering form",
+        "description": "Exponent in multiples of three, matching SI prefixes.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Exponential output",
+        "description": "The compact computer-style form.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the number",
+          "instruction": "Type any decimal number, large or small.",
+          "tip": "You can use a leading minus sign."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read scientific notation",
+          "instruction": "The result shows the number as a × 10^n with 1 ≤ a < 10.",
+          "tip": "Four decimals are shown."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read engineering notation",
+          "instruction": "The exponent is a multiple of three.",
+          "tip": "It lines up with kilo, mega and milli."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the exponent",
+          "instruction": "Positive exponents are large numbers; negative are small.",
+          "tip": "Count how many places the decimal moved."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Expresses numbers by magnitude in a compact standard form.",
+    "calculationMethodology": "The number is written as a × 10^n with a between 1 and 10, using four decimals for the scientific display. For engineering notation the exponent is reduced to a multiple of three, and the mantissa is scaled to match.",
+    "formula": {
+      "equationText": "N = a × 10ⁿ, where 1 ≤ |a| < 10",
+      "latexExpression": "N = a \\times 10^{n}",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Mantissa",
+          "description": "Number between 1 and 10",
+          "unit": ""
+        },
+        {
+          "symbol": "n",
+          "name": "Exponent",
+          "description": "Power of ten",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "The speed of light",
+      "scenarioDescription": "The speed of light is about 300,000,000 m/s. Write it in scientific and engineering notation.",
+      "inputs": [
+        {
+          "name": "standardInput",
+          "label": "Standard decimal number",
+          "sampleValue": "300000000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Move the decimal point",
+          "calculation": "300000000 → 3.0000",
+          "result": "8 places to the left"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Scientific notation",
+          "calculation": "a × 10^n",
+          "result": "3.0000 × 10^8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Engineering notation",
+          "calculation": "exponent 8 reduced to 6",
+          "result": "300.0000 × 10^6"
+        },
+        {
+          "stepIndex": 4,
+          "label": "A small number: 0.004502",
+          "calculation": "move 3 places right",
+          "result": "4.5020 × 10^-3"
+        }
+      ],
+      "finalResult": {
+        "label": "Scientific notation",
+        "value": "3 × 10^8 (shown as 3.0000 × 10^8)"
+      },
+      "interpretation": "The exponent 8 means the number is on the order of one hundred million. Engineering notation writes it as 300 million, which maps to the SI prefix mega."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Everyday numbers have small exponents; astronomy and atomic physics use large positive or negative ones.",
+      "goodVsBadBenchmarks": "Each step of 3 in the exponent is a factor of 1,000.",
+      "actionableGuidance": "Use engineering notation when you want to attach an SI prefix."
+    },
+    "assumptionsAndLimitations": [
+      "Display uses four decimal places.",
+      "Very large inputs lose precision beyond about 15 digits.",
+      "Only one number at a time.",
+      "Does not perform arithmetic in scientific notation."
+    ],
+    "faqs": [
+      {
+        "question": "What is scientific notation?",
+        "directAnswer": "A way of writing a number as a mantissa between 1 and 10 times a power of ten."
+      },
+      {
+        "question": "How is engineering notation different?",
+        "directAnswer": "Its exponent is always a multiple of three."
+      },
+      {
+        "question": "How do I convert a small number?",
+        "directAnswer": "Move the decimal point right until one non-zero digit is left of it; the exponent is negative."
+      },
+      {
+        "question": "Why use scientific notation?",
+        "directAnswer": "It is compact and makes the order of magnitude obvious."
+      },
+      {
+        "question": "What does e+8 mean?",
+        "directAnswer": "It is the same as × 10^8."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "significant-figures-calculator",
+      "exponent-logarithm-calculator",
+      "logarithm-change-of-base-tool",
+      "ratio-proportion-calculator",
+      "half-life-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

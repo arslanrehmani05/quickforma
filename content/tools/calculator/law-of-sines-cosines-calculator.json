@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "law-of-sines-cosines-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_law-of-sines-cosines-calculator",
+    "recordKey": "content/tools/calculator/law-of-sines-cosines-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.332Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LawOfSinesCosinesCalculator.tsx",
+        "fingerprintSha256": "ccb6c9bac950fb746d960defe65518c43d3fac182f4ac95fb0fe3e480812542d",
+        "charCount": 4999,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/mathEngine.ts",
+        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
+        "charCount": 8171,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "law-of-sines-cosines-calculator",
+    "name": "Law of Sines & Cosines Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_law-of-sines-cosines-calculator",
+    "recordKey": "content/tools/calculator/law-of-sines-cosines-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Solving a triangle from two sides and the included angle (SAS) or from three sides (SSS)",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "law of cosines",
+      "law of sines",
+      "SAS triangle",
+      "SSS triangle",
+      "side",
+      "angle",
+      "triangle area"
+    ],
+    "summaryDirectAnswer": "Enter two sides and the angle between them and the calculator returns the third side, the other two angles and the area. For sides 5 and 7 with a 60° angle between them the third side is 6.24, the other angles are 43.9° and 76.1°, and the area is 15.16.",
+    "seo": {
+      "title": "Law of Cosines Calculator | Solve a Triangle",
+      "description": "Solve a triangle from two sides and the included angle: find the third side, the other angles and the area. Free and private.",
+      "keywords": [
+        "law of cosines calculator",
+        "law of sines calculator",
+        "solve triangle SAS",
+        "triangle solver",
+        "find third side of triangle"
+      ],
+      "targetQueries": [
+        "how to use the law of cosines",
+        "solve a triangle with two sides and an angle",
+        "SAS triangle area"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Trigonometry",
+      "bestFor": "Students and builders solving non-right triangles",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Third side, angles A and B, area"
+        },
+        {
+          "label": "Input",
+          "value": "Side a, side b and the included angle C"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses the law of cosines for the third side, then finds the remaining angles and the area.",
+      "whoShouldUseIt": "Trigonometry students, surveyors and engineers.",
+      "whenToUseIt": "When two sides and the angle between them are known.",
+      "whyItIsUseful": "Right-triangle formulas do not work for general triangles; the law of cosines does."
+    },
+    "keyFeatures": [
+      {
+        "title": "SAS solution",
+        "description": "Third side, both remaining angles and area.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Angles sum to 180°",
+        "description": "Consistent triangle results.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Two-decimal output",
+        "description": "Rounded for display.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter sides a and b",
+          "instruction": "Type the two known side lengths.",
+          "tip": "Use the same unit."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the included angle C",
+          "instruction": "Type the angle between sides a and b in degrees.",
+          "tip": "It must be between 0 and 180."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read side c",
+          "instruction": "The third side comes from the law of cosines.",
+          "tip": "Check it is shorter than a + b."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read angles and area",
+          "instruction": "Angles A and B and the area appear.",
+          "tip": "The three angles add to 180°."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Solves a triangle from two sides and the included angle.",
+    "calculationMethodology": "Side c = √(a² + b² − 2ab cos C). Angle A = arccos((b² + c² − a²) ÷ 2bc). Angle B = 180° − A − C. Area = ½ ab sin C. With three sides (SSS) the angles come from the law of cosines and the area from Heron's formula.",
+    "formula": {
+      "equationText": "c² = a² + b² − 2ab cos C",
+      "latexExpression": "c^2 = a^2 + b^2 - 2ab\\cos C",
+      "variables": [
+        {
+          "symbol": "a, b",
+          "name": "Known sides",
+          "description": "Sides enclosing the angle",
+          "unit": "length"
+        },
+        {
+          "symbol": "C",
+          "name": "Included angle",
+          "description": "Angle between a and b",
+          "unit": "degrees"
+        },
+        {
+          "symbol": "c",
+          "name": "Third side",
+          "description": "Opposite C",
+          "unit": "length"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Sides 5 and 7 with 60° between them",
+      "scenarioDescription": "A triangle has sides 5 and 7 enclosing a 60° angle.",
+      "inputs": [
+        {
+          "name": "sideA",
+          "label": "Side a",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "sideB",
+          "label": "Side b",
+          "sampleValue": "7",
+          "unit": ""
+        },
+        {
+          "name": "angleC",
+          "label": "Angle C",
+          "sampleValue": "60",
+          "unit": "degrees"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Third side",
+          "calculation": "√(25 + 49 − 70 × cos 60°)",
+          "result": "6.24"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Angle A",
+          "calculation": "arccos((49 + 38.9 − 25) ÷ (2 × 7 × 6.24))",
+          "result": "43.9°"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Angle B",
+          "calculation": "180 − 43.9 − 60",
+          "result": "76.1°"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Area",
+          "calculation": "½ × 5 × 7 × sin 60°",
+          "result": "15.16"
+        }
+      ],
+      "finalResult": {
+        "label": "Third side",
+        "value": "6.24 (angles 43.9°, 76.1°, 60°; area 15.16)"
+      },
+      "interpretation": "The third side is about 6.24, the largest angle is opposite the longest side and the three angles total 180°."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Any two sides and an included angle between 0° and 180° define a unique triangle.",
+      "goodVsBadBenchmarks": "The third side lies between |a − b| and a + b.",
+      "actionableGuidance": "Check the result with the law of sines."
+    },
+    "assumptionsAndLimitations": [
+      "Supports SAS (and SSS) only, not SSA.",
+      "Angle must be in degrees.",
+      "Results rounded to two decimals.",
+      "Triangle inequality must hold."
+    ],
+    "faqs": [
+      {
+        "question": "What is the law of cosines?",
+        "directAnswer": "c² = a² + b² − 2ab cos C, relating the sides and an angle of any triangle."
+      },
+      {
+        "question": "When do I use it?",
+        "directAnswer": "When you know two sides and the included angle, or all three sides."
+      },
+      {
+        "question": "How is it different from the Pythagorean theorem?",
+        "directAnswer": "It reduces to it when C = 90°."
+      },
+      {
+        "question": "What is SAS?",
+        "directAnswer": "Side-angle-side: two sides and the angle between them."
+      },
+      {
+        "question": "What about the ambiguous case?",
+        "directAnswer": "SSA can have two solutions and is not supported here."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "pythagorean-theorem-calculator",
+      "triangle-area-solver",
+      "trigonometry-calculator",
+      "distance-midpoint-calculator",
+      "vector-math-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

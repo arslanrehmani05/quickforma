@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "permutation-combination-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_permutation-combination-calculator",
+    "recordKey": "content/tools/calculator/permutation-combination-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.346Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PermutationCombinationCalculator.tsx",
+        "fingerprintSha256": "ff58ae854ededfe6fdf35bcd013167922e29a9bccf9cc51aa98e82c0e4c813c5",
+        "charCount": 4684,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/statisticsEngine.ts",
+        "fingerprintSha256": "01c626fdbb553eca7ca4fa9ef7ad9a705668a5354f58102bd1afebea73435b1e",
+        "charCount": 6376,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "permutation-combination-calculator",
+    "name": "Permutation & Combination Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_permutation-combination-calculator",
+    "recordKey": "content/tools/calculator/permutation-combination-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:probability-distributions",
+    "pillar": "math-stats",
+    "primaryTopic": "Permutations and combinations for choosing r items from n, with factorial of n",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "permutation",
+      "combination",
+      "nPr",
+      "nCr",
+      "factorial",
+      "counting",
+      "arrangements"
+    ],
+    "summaryDirectAnswer": "Enter the total number of objects n and the number chosen r, and the calculator returns permutations (order matters), combinations (order does not matter) and n!. Choosing 5 cards from a 52-card deck gives 311,875,200 ordered hands and 2,598,960 unordered hands.",
+    "seo": {
+      "title": "Permutation and Combination Calculator | nPr nCr",
+      "description": "Calculate permutations nPr and combinations nCr for choosing r objects from n, plus n factorial. Free, private and instant.",
+      "keywords": [
+        "permutation and combination calculator",
+        "nPr calculator",
+        "nCr calculator",
+        "combinations calculator",
+        "counting calculator"
+      ],
+      "targetQueries": [
+        "how many 5-card hands are there",
+        "permutation vs combination",
+        "nCr formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Probability",
+      "bestFor": "Students and puzzle or card-game enthusiasts counting arrangements",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "nPr, nCr, n!"
+        },
+        {
+          "label": "Input",
+          "value": "Total objects n and sample size r"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the number of ordered and unordered selections of r objects from n.",
+      "whoShouldUseIt": "Probability students, teachers and game designers.",
+      "whenToUseIt": "Counting hands, committees, passwords or seating orders.",
+      "whyItIsUseful": "Counting problems explode quickly; the formulas give exact answers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Permutations and combinations",
+        "description": "Ordered and unordered counts together.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Factorial",
+        "description": "n! for n up to 20 shown exactly.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Input checks",
+        "description": "Rejects invalid inputs unless n ≥ r ≥ 0.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter n",
+          "instruction": "Type the total number of objects.",
+          "tip": "Use a whole number."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter r",
+          "instruction": "Type how many you choose.",
+          "tip": "r cannot exceed n."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Decide on order",
+          "instruction": "Use permutations if order matters and combinations if it does not.",
+          "tip": "Hands of cards use combinations."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the counts",
+          "instruction": "Large results are shown in full.",
+          "tip": "Compare nPr and nCr: nPr = nCr × r!."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Counts selections and arrangements.",
+    "calculationMethodology": "nPr = n! ÷ (n − r)!. nCr = n! ÷ (r!(n − r)!). n and r are rounded down to whole numbers. n! is shown for n up to 20.",
+    "formula": {
+      "equationText": "nPr = n! ÷ (n − r)!     nCr = n! ÷ (r!(n − r)!)",
+      "latexExpression": "\\binom{n}{r} = \\frac{n!}{r!(n-r)!}",
+      "variables": [
+        {
+          "symbol": "n",
+          "name": "Total objects",
+          "description": "Size of the set",
+          "unit": "count"
+        },
+        {
+          "symbol": "r",
+          "name": "Chosen",
+          "description": "Number selected",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A five-card poker hand",
+      "scenarioDescription": "How many five-card hands can be dealt from a standard 52-card deck, and how many ordered deals are there?",
+      "inputs": [
+        {
+          "name": "valN",
+          "label": "Total objects (n)",
+          "sampleValue": "52",
+          "unit": ""
+        },
+        {
+          "name": "valR",
+          "label": "Sample size (r)",
+          "sampleValue": "5",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Ordered deals",
+          "calculation": "52 × 51 × 50 × 49 × 48",
+          "result": "311,875,200"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Orderings of 5 cards",
+          "calculation": "5!",
+          "result": "120"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Unordered hands",
+          "calculation": "311,875,200 ÷ 120",
+          "result": "2,598,960"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Probability of one specific hand",
+          "calculation": "1 ÷ 2,598,960",
+          "result": "about 0.00004%"
+        }
+      ],
+      "finalResult": {
+        "label": "Combinations",
+        "value": "2,598,960 distinct five-card hands"
+      },
+      "interpretation": "Each hand can be dealt in 120 different orders, which is why ordered deals outnumber hands by a factor of 120."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Counts grow very fast: 52 choose 5 is about 2.6 million; 52 choose 26 is over 4 × 10^14.",
+      "goodVsBadBenchmarks": "nCr = nC(n − r).",
+      "actionableGuidance": "Pick permutations only when the order of selection matters."
+    },
+    "assumptionsAndLimitations": [
+      "n and r are whole numbers.",
+      "Requires n ≥ r ≥ 0.",
+      "Very large values lose precision as floating-point numbers.",
+      "No repetition allowed."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a permutation and a combination?",
+        "directAnswer": "Permutations count ordered selections; combinations count unordered ones."
+      },
+      {
+        "question": "How many 5-card poker hands are there?",
+        "directAnswer": "There are 2,598,960 possible five-card hands."
+      },
+      {
+        "question": "What is nCr?",
+        "directAnswer": "The number of ways to choose r items from n without regard to order."
+      },
+      {
+        "question": "What if r is larger than n?",
+        "directAnswer": "The inputs are invalid; r must not exceed n."
+      },
+      {
+        "question": "Where can I read more about factorials?",
+        "directAnswer": "See the factorial calculator for n! up to 100."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "factorial-calculator",
+      "probability-calculator",
+      "poisson-distribution-calculator",
+      "bayes-theorem-calculator",
+      "probability-distributions-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "triangle-area-solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_triangle-area-solver",
+    "recordKey": "content/tools/calculator/triangle-area-solver.json",
+    "generatedAt": "2026-12-01T04:03:09.314Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TriangleAreaSolver.tsx",
+        "fingerprintSha256": "bb217cfc134e02695118e031c45b220dea3156f06ec5c3358cb3f604cacb9afa",
+        "charCount": 3042,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "triangle-area-solver",
+    "name": "Triangle Area & Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_triangle-area-solver",
+    "recordKey": "content/tools/calculator/triangle-area-solver.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Area of a triangle from its base and height",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "triangle area",
+      "base",
+      "height",
+      "half base times height",
+      "area formula",
+      "right triangle",
+      "geometry"
+    ],
+    "summaryDirectAnswer": "Enter the base and the height of a triangle and the calculator returns its area. Area = ½ × base × height. A triangle with a base of 10 and a height of 6 has an area of 30 square units.",
+    "seo": {
+      "title": "Triangle Area Calculator | Base and Height",
+      "description": "Calculate the area of a triangle from its base and height with the formula one half base times height. Free and instant.",
+      "keywords": [
+        "triangle area calculator",
+        "area of a triangle",
+        "triangle area formula",
+        "base and height triangle",
+        "half base times height"
+      ],
+      "targetQueries": [
+        "how to find the area of a triangle",
+        "triangle area formula",
+        "area of triangle with base and height"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Geometry",
+      "bestFor": "Students and builders who know a triangle's base and height",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Area of the triangle"
+        },
+        {
+          "label": "Input",
+          "value": "Base and height"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies base by height and halves the result.",
+      "whoShouldUseIt": "Students, carpenters, designers and gardeners.",
+      "whenToUseIt": "Finding the area of a gable, a garden bed or a triangular panel.",
+      "whyItIsUseful": "It is the quickest way to get triangle area when the perpendicular height is known."
+    },
+    "keyFeatures": [
+      {
+        "title": "Simple formula",
+        "description": "Half base times height.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Any unit",
+        "description": "The result is in square units of your input.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Three-decimal result",
+        "description": "Rounded for display.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the base",
+          "instruction": "Type the length of any side chosen as the base.",
+          "tip": "Use any unit."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the height",
+          "instruction": "Type the perpendicular distance from the base to the opposite vertex.",
+          "tip": "It is not the slanted side."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the area",
+          "instruction": "The area appears in square units.",
+          "tip": "Check units: a base in meters gives square meters."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Use the result",
+          "instruction": "Multiply by cost per area for materials.",
+          "tip": "Allow for waste in real projects."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes triangle area from base and height.",
+    "calculationMethodology": "Area = 0.5 × base × height, with negative inputs treated as zero. The result is rounded to three decimals.",
+    "formula": {
+      "equationText": "A = ½ b h",
+      "latexExpression": "A = \\tfrac{1}{2}bh",
+      "variables": [
+        {
+          "symbol": "b",
+          "name": "Base",
+          "description": "Length of the base",
+          "unit": "length"
+        },
+        {
+          "symbol": "h",
+          "name": "Height",
+          "description": "Perpendicular height",
+          "unit": "length"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A triangular garden bed",
+      "scenarioDescription": "A triangular garden bed has a base of 10 m and a perpendicular height of 6 m.",
+      "inputs": [
+        {
+          "name": "base",
+          "label": "Base (b)",
+          "sampleValue": "10",
+          "unit": "m"
+        },
+        {
+          "name": "height",
+          "label": "Height (h)",
+          "sampleValue": "6",
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Multiply base and height",
+          "calculation": "10 × 6",
+          "result": "60"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Halve it",
+          "calculation": "60 ÷ 2",
+          "result": "30"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Units",
+          "calculation": "meters squared",
+          "result": "30 m²"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check with a rectangle",
+          "calculation": "the triangle is half of a 10 by 6 rectangle",
+          "result": "60 ÷ 2 = 30"
+        }
+      ],
+      "finalResult": {
+        "label": "Area",
+        "value": "30 square meters"
+      },
+      "interpretation": "The triangle covers half the area of the 10 m by 6 m rectangle that contains it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Area grows in proportion to both base and height.",
+      "goodVsBadBenchmarks": "Doubling the base doubles the area.",
+      "actionableGuidance": "For three known sides use Heron's formula or the law of cosines."
+    },
+    "assumptionsAndLimitations": [
+      "Requires the perpendicular height.",
+      "Negative values are treated as zero.",
+      "Result rounded to three decimals.",
+      "Does not solve triangles from three sides."
+    ],
+    "faqs": [
+      {
+        "question": "What is the area formula for a triangle?",
+        "directAnswer": "Area equals one half times base times height."
+      },
+      {
+        "question": "Which side is the base?",
+        "directAnswer": "Any side can be, if the height is measured perpendicular to it."
+      },
+      {
+        "question": "What if I know three sides?",
+        "directAnswer": "Use Heron's formula or the law of sines and cosines page."
+      },
+      {
+        "question": "Does it work for right triangles?",
+        "directAnswer": "Yes; the two legs are the base and height."
+      },
+      {
+        "question": "What are the units?",
+        "directAnswer": "Square units of the length unit used."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "law-of-sines-cosines-calculator",
+      "pythagorean-theorem-calculator",
+      "circle-calculator",
+      "geometry-area-volume-calculator",
+      "trigonometry-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

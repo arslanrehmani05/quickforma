@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "exponent-logarithm-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_exponent-logarithm-calculator",
+    "recordKey": "content/tools/calculator/exponent-logarithm-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.295Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ExponentLogarithmCalculator.tsx",
+        "fingerprintSha256": "084b0c3dc57b51ae0e159bc9b48e367b24b1da28a6d415a4de1cfdac9772581a",
+        "charCount": 4802,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "exponent-logarithm-calculator",
+    "name": "Exponent & Logarithm Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_exponent-logarithm-calculator",
+    "recordKey": "content/tools/calculator/exponent-logarithm-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:algebra-calculus",
+    "pillar": "math-stats",
+    "primaryTopic": "Common logarithm, natural logarithm, logarithm to any base and a power of a base",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "logarithm",
+      "natural log",
+      "common log",
+      "exponent",
+      "base",
+      "power",
+      "inverse function"
+    ],
+    "summaryDirectAnswer": "Enter a value x and a base b, and the calculator returns log₁₀(x), ln(x), log base b of x and b raised to x. For x = 100 and b = 10, log₁₀(100) = 2, ln(100) = 4.6052 and 10^100 is a googol, 1 × 10^100.",
+    "seo": {
+      "title": "Exponent and Logarithm Calculator | log, ln, b^x",
+      "description": "Calculate log base 10, natural log, log to any base and b to the power x for any positive value. Free and private.",
+      "keywords": [
+        "logarithm calculator",
+        "natural log calculator",
+        "log base 10 calculator",
+        "exponent calculator",
+        "ln calculator"
+      ],
+      "targetQueries": [
+        "how to calculate a logarithm",
+        "ln vs log",
+        "log base 2 of a number"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Math",
+      "bestFor": "Students and anyone working with exponential growth, decibels or pH",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "log₁₀(x), ln(x), log_b(x), b^x"
+        },
+        {
+          "label": "Input",
+          "value": "A value x and a base b"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the logarithm of x in base 10, base e and your chosen base, and raises the base to the power x.",
+      "whoShouldUseIt": "Algebra and calculus students, scientists and engineers.",
+      "whenToUseIt": "Solving exponential equations or converting between exponential and logarithmic form.",
+      "whyItIsUseful": "Logarithms turn multiplication into addition and make huge ranges manageable."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three logarithms",
+        "description": "Common, natural and any base.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Power of the base",
+        "description": "Compute b^x directly.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Domain checks",
+        "description": "Non-positive x is reported as undefined.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter x",
+          "instruction": "Type a positive number.",
+          "tip": "Logarithms of zero or negatives are undefined."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the base",
+          "instruction": "Type a base above zero that is not 1.",
+          "tip": "Base 10 is the common log."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the logarithms",
+          "instruction": "log₁₀, ln and log base b appear rounded to four decimals.",
+          "tip": "Natural log uses base e ≈ 2.71828."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the power",
+          "instruction": "b^x shows the exponential result.",
+          "tip": "Very large results use scientific notation."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Evaluates logarithms and exponentials in common bases.",
+    "calculationMethodology": "log₁₀(x) = log(x) ÷ log(10). ln(x) is the natural logarithm. log_b(x) = ln(x) ÷ ln(b), defined for b > 0, b ≠ 1. b^x is computed directly. Values are rounded to four decimals, and x must be positive.",
+    "formula": {
+      "equationText": "log_b(x) = ln(x) ÷ ln(b)",
+      "latexExpression": "\\log_b x = \\frac{\\ln x}{\\ln b}",
+      "variables": [
+        {
+          "symbol": "x",
+          "name": "Argument",
+          "description": "Positive number",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Base",
+          "description": "Positive, not 1",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Logarithms of 100",
+      "scenarioDescription": "Find the logarithms of 100 and the power of base 10.",
+      "inputs": [
+        {
+          "name": "inputX",
+          "label": "Value x",
+          "sampleValue": "100",
+          "unit": ""
+        },
+        {
+          "name": "baseVal",
+          "label": "Base b",
+          "sampleValue": "10",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Common logarithm",
+          "calculation": "log₁₀(100)",
+          "result": "2"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Natural logarithm",
+          "calculation": "ln(100)",
+          "result": "4.6052"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Log base 10 of 100",
+          "calculation": "ln(100) ÷ ln(10)",
+          "result": "2"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Another case: log₂(64)",
+          "calculation": "ln(64) ÷ ln(2)",
+          "result": "6"
+        }
+      ],
+      "finalResult": {
+        "label": "log₁₀(100)",
+        "value": "2 (ln 100 = 4.6052)"
+      },
+      "interpretation": "Because 10² = 100, the common logarithm of 100 is exactly 2. The natural logarithm is about 4.6 since e^4.6052 ≈ 100."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "log₁₀ of 1 is 0; each increase of 1 means ten times larger.",
+      "goodVsBadBenchmarks": "ln(x) ≈ 2.3026 × log₁₀(x).",
+      "actionableGuidance": "Use the change-of-base page for other bases."
+    },
+    "assumptionsAndLimitations": [
+      "x must be positive.",
+      "Base must be above zero and not equal to 1.",
+      "Results rounded to four decimals.",
+      "Large powers switch to scientific notation."
+    ],
+    "faqs": [
+      {
+        "question": "What is a logarithm?",
+        "directAnswer": "The exponent to which a base must be raised to get a number."
+      },
+      {
+        "question": "What is the difference between log and ln?",
+        "directAnswer": "log usually means base 10; ln is base e."
+      },
+      {
+        "question": "Why can't I take the log of zero?",
+        "directAnswer": "No power of a positive base equals zero."
+      },
+      {
+        "question": "How do I find a log with another base?",
+        "directAnswer": "Divide the natural logarithm of x by the natural logarithm of the base b."
+      },
+      {
+        "question": "What is e?",
+        "directAnswer": "About 2.71828, the base of natural logarithms."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "logarithm-change-of-base-tool",
+      "scientific-notation-calculator",
+      "half-life-calculator",
+      "ph-poh-calculator",
+      "exponential-distribution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

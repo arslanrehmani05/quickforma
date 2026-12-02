@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "trigonometry-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_trigonometry-calculator",
+    "recordKey": "content/tools/calculator/trigonometry-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.329Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TrigonometryCalculator.tsx",
+        "fingerprintSha256": "4a2d8c90f0d981dad5eb0433c8a1f4598b1d2fcf5eb5e5d506bddf966cb9c9bd",
+        "charCount": 4448,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "trigonometry-calculator",
+    "name": "Trigonometry Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_trigonometry-calculator",
+    "recordKey": "content/tools/calculator/trigonometry-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:geometry-conics",
+    "pillar": "math-stats",
+    "primaryTopic": "Sine, cosine and tangent of an angle in degrees or radians",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "sine",
+      "cosine",
+      "tangent",
+      "degrees",
+      "radians",
+      "unit circle",
+      "trigonometric functions"
+    ],
+    "summaryDirectAnswer": "Enter an angle in degrees or radians and the calculator returns its sine, cosine, tangent and the angle in radians. At 45° sin = 0.7071, cos = 0.7071, tan = 1 and the angle is 0.7854 radians.",
+    "seo": {
+      "title": "Trigonometry Calculator | Sin, Cos, Tan",
+      "description": "Calculate sine, cosine and tangent of any angle in degrees or radians, with the radian conversion. Free and private.",
+      "keywords": [
+        "trigonometry calculator",
+        "sin cos tan calculator",
+        "sine calculator",
+        "degrees to radians",
+        "tangent calculator"
+      ],
+      "targetQueries": [
+        "how to calculate sin cos tan",
+        "sin 45 degrees",
+        "convert degrees to radians"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Trigonometry",
+      "bestFor": "Students working with angles and right triangles",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "sin, cos, tan and radians"
+        },
+        {
+          "label": "Input",
+          "value": "Angle and its unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts the angle to radians if needed and evaluates the three basic trigonometric functions.",
+      "whoShouldUseIt": "Trigonometry and physics students, engineers and surveyors.",
+      "whenToUseIt": "Resolving components, solving triangles or checking calculator work.",
+      "whyItIsUseful": "Mode errors (degrees vs radians) cause most trigonometry mistakes; the unit is explicit here."
+    },
+    "keyFeatures": [
+      {
+        "title": "Degrees or radians",
+        "description": "Choose the unit of your angle.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "All three functions",
+        "description": "sin, cos and tan together.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Undefined values flagged",
+        "description": "tan at 90° is reported as undefined.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the unit",
+          "instruction": "Select degrees or radians.",
+          "tip": "Match your problem."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the angle",
+          "instruction": "Type the angle value.",
+          "tip": "Negative angles are fine."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read sin, cos and tan",
+          "instruction": "Values are rounded to four decimals.",
+          "tip": "tan is undefined where cosine is zero."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the radian value",
+          "instruction": "The angle in radians is shown.",
+          "tip": "π radians equal 180°."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Evaluates basic trigonometric functions.",
+    "calculationMethodology": "If the unit is degrees the angle is converted: radians = degrees × π ÷ 180. sin, cos and tan are evaluated and rounded to four decimals. tan is shown as undefined when |cos| is below 10⁻¹².",
+    "formula": {
+      "equationText": "tan θ = sin θ ÷ cos θ     rad = deg × π ÷ 180",
+      "latexExpression": "\\tan\\theta = \\frac{\\sin\\theta}{\\cos\\theta}",
+      "variables": [
+        {
+          "symbol": "θ",
+          "name": "Angle",
+          "description": "Input angle",
+          "unit": "degrees or radians"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 45° angle",
+      "scenarioDescription": "Find the trigonometric values of 45 degrees.",
+      "inputs": [
+        {
+          "name": "angle",
+          "label": "Angle",
+          "sampleValue": "45",
+          "unit": "degrees"
+        },
+        {
+          "name": "unit",
+          "label": "Unit",
+          "sampleValue": "degrees",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Convert to radians",
+          "calculation": "45 × π ÷ 180",
+          "result": "0.7854 rad"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Sine and cosine",
+          "calculation": "sin 45°; cos 45°",
+          "result": "0.7071; 0.7071"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Tangent",
+          "calculation": "sin ÷ cos",
+          "result": "1"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Another angle: 30°",
+          "calculation": "sin 30°",
+          "result": "0.5"
+        }
+      ],
+      "finalResult": {
+        "label": "sin, cos, tan of 45°",
+        "value": "0.7071, 0.7071, 1"
+      },
+      "interpretation": "At 45° the opposite and adjacent sides are equal, so tan = 1 and sin = cos = √2 ÷ 2."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "sin and cos always lie between −1 and 1; tan can be any real number.",
+      "goodVsBadBenchmarks": "sin²θ + cos²θ = 1 for every angle.",
+      "actionableGuidance": "Check that your calculator mode matches the unit."
+    },
+    "assumptionsAndLimitations": [
+      "Only the three basic functions.",
+      "Results rounded to four decimals.",
+      "Very large angles may lose precision.",
+      "Inverse functions are not included."
+    ],
+    "faqs": [
+      {
+        "question": "What are sin, cos and tan?",
+        "directAnswer": "The ratios of sides in a right triangle: opposite ÷ hypotenuse, adjacent ÷ hypotenuse and opposite ÷ adjacent."
+      },
+      {
+        "question": "How do I convert degrees to radians?",
+        "directAnswer": "Multiply the angle in degrees by π ÷ 180."
+      },
+      {
+        "question": "Why is tan 90° undefined?",
+        "directAnswer": "cos 90° is zero so the ratio divides by zero."
+      },
+      {
+        "question": "What is sin 30°?",
+        "directAnswer": "The sine of 30 degrees is exactly 0.5."
+      },
+      {
+        "question": "Should I use degrees or radians?",
+        "directAnswer": "Use the unit your problem states; calculus usually uses radians."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "law-of-sines-cosines-calculator",
+      "pythagorean-theorem-calculator",
+      "triangle-area-solver",
+      "circle-calculator",
+      "complex-numbers-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

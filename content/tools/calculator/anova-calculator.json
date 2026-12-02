@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "anova-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_anova-calculator",
+    "recordKey": "content/tools/calculator/anova-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.362Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AnovaCalculator.tsx",
+        "fingerprintSha256": "2c15432607843c31690322a8eb0f36f779e64f6db4223c4ca23ae2257b096d3a",
+        "charCount": 7209,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "anova-calculator",
+    "name": "One-Way & Two-Way ANOVA F-Test Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_anova-calculator",
+    "recordKey": "content/tools/calculator/anova-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:inferential-statistics",
+    "pillar": "math-stats",
+    "primaryTopic": "One-way ANOVA comparing the means of three groups with an F-ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ANOVA",
+      "F-ratio",
+      "between-group variance",
+      "within-group variance",
+      "sum of squares",
+      "degrees of freedom",
+      "group means"
+    ],
+    "summaryDirectAnswer": "Enter three groups of numbers and the calculator returns the group means, the sums of squares, the mean squares and the F-ratio. For groups with means of 85.8, 76.4 and 92.2 the F-ratio is 37.595 with 2 and 12 degrees of freedom, strong evidence that at least one mean differs.",
+    "seo": {
+      "title": "One-Way ANOVA Calculator | Compare 3 Groups",
+      "description": "Run a one-way ANOVA on three groups: group means, sums of squares, mean squares and the F-ratio. Free and private.",
+      "keywords": [
+        "ANOVA calculator",
+        "one way ANOVA",
+        "F ratio calculator",
+        "compare three means",
+        "analysis of variance"
+      ],
+      "targetQueries": [
+        "how to calculate one-way ANOVA",
+        "what is the F ratio",
+        "compare means of three groups"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Statistics",
+      "bestFor": "Students and researchers comparing the means of three groups",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Group means, SSB, SSW, mean squares, F-ratio"
+        },
+        {
+          "label": "Input",
+          "value": "Three lists of numbers, at least two values each"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Splits total variation into between-group and within-group parts and compares their mean squares.",
+      "whoShouldUseIt": "Statistics students, researchers and analysts.",
+      "whenToUseIt": "Testing whether several groups share the same mean.",
+      "whyItIsUseful": "Comparing many groups with repeated t-tests inflates errors; ANOVA tests them together."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three groups",
+        "description": "Enter each as a list of numbers.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "ANOVA table pieces",
+        "description": "SSB, SSW, degrees of freedom and mean squares.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "F-ratio",
+        "description": "The test statistic for comparing the groups.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter group 1",
+          "instruction": "Type the values for the first group.",
+          "tip": "Use at least two values."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter groups 2 and 3",
+          "instruction": "Type the other two groups.",
+          "tip": "Group sizes may differ."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the group means",
+          "instruction": "Each mean and n is shown.",
+          "tip": "Look for large differences."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the F-ratio",
+          "instruction": "Compare it with a critical value for your degrees of freedom.",
+          "tip": "A large F suggests a real difference."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether group means differ more than chance explains.",
+    "calculationMethodology": "Grand mean = all values ÷ total n. SSB = Σ nᵢ(meanᵢ − grand mean)². SSW = Σ(x − group mean)². df between = k − 1 = 2 and df within = N − k. MS = SS ÷ df. F = MSB ÷ MSW.",
+    "formula": {
+      "equationText": "F = MS_between ÷ MS_within",
+      "latexExpression": "F = \\frac{SSB/(k-1)}{SSW/(N-k)}",
+      "variables": [
+        {
+          "symbol": "SSB",
+          "name": "Between-group SS",
+          "description": "Variation between groups",
+          "unit": ""
+        },
+        {
+          "symbol": "SSW",
+          "name": "Within-group SS",
+          "description": "Variation inside groups",
+          "unit": ""
+        },
+        {
+          "symbol": "k",
+          "name": "Groups",
+          "description": "Number of groups",
+          "unit": "3"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Three teaching methods",
+      "scenarioDescription": "Three classes of five students scored: 82, 85, 90, 88, 84; 75, 78, 80, 72, 77; and 91, 94, 89, 95, 92.",
+      "inputs": [
+        {
+          "name": "group1Text",
+          "label": "Group 1",
+          "sampleValue": "82, 85, 90, 88, 84",
+          "unit": ""
+        },
+        {
+          "name": "group2Text",
+          "label": "Group 2",
+          "sampleValue": "75, 78, 80, 72, 77",
+          "unit": ""
+        },
+        {
+          "name": "group3Text",
+          "label": "Group 3",
+          "sampleValue": "91, 94, 89, 95, 92",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Group means and grand mean",
+          "calculation": "means 85.8, 76.4 and 92.2",
+          "result": "grand mean 84.8"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Between-group SS",
+          "calculation": "Σ 5 × (mean − 84.8)²",
+          "result": "631.6 (MS 315.8)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Within-group SS",
+          "calculation": "Σ (x − group mean)²",
+          "result": "100.8 (MS 8.4)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "F-ratio",
+          "calculation": "315.8 ÷ 8.4",
+          "result": "37.595"
+        }
+      ],
+      "finalResult": {
+        "label": "F-ratio",
+        "value": "37.595 with df = 2 and 12"
+      },
+      "interpretation": "The critical F at 0.05 for 2 and 12 degrees of freedom is about 3.89, so an F of 37.6 is highly significant: the class means differ."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "F values near 1 suggest no difference between groups.",
+      "goodVsBadBenchmarks": "Critical F at 0.05 for (2, 12) df is about 3.89.",
+      "actionableGuidance": "Follow a significant ANOVA with post-hoc tests."
+    },
+    "assumptionsAndLimitations": [
+      "Exactly three groups.",
+      "Assumes normality and equal variances.",
+      "Does not show which groups differ.",
+      "No p-value is computed; compare F with a table."
+    ],
+    "faqs": [
+      {
+        "question": "What is ANOVA?",
+        "directAnswer": "Analysis of variance, a test for differences among group means."
+      },
+      {
+        "question": "What does the F-ratio mean?",
+        "directAnswer": "The ratio of variation between groups to variation within groups."
+      },
+      {
+        "question": "How many groups can I compare?",
+        "directAnswer": "This tool compares three groups."
+      },
+      {
+        "question": "What are degrees of freedom here?",
+        "directAnswer": "k − 1 between groups and N − k within groups."
+      },
+      {
+        "question": "What after a significant result?",
+        "directAnswer": "Use a post-hoc test such as Tukey's HSD."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "t-test-calculator",
+      "variance-calculator",
+      "hypothesis-test-calculator",
+      "chi-square-calculator",
+      "descriptive-statistics-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

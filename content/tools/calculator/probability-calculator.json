@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "probability-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_probability-calculator",
+    "recordKey": "content/tools/calculator/probability-calculator.json",
+    "generatedAt": "2026-12-01T04:03:09.341Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ProbabilityCalculator.tsx",
+        "fingerprintSha256": "cbb5399bf74534f143a707a9f2dc2332830cdc9bf259508b4f17c2f9cd7c73d4",
+        "charCount": 4396,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "probability-calculator",
+    "name": "Probability Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_probability-calculator",
+    "recordKey": "content/tools/calculator/probability-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:probability-distributions",
+    "pillar": "math-stats",
+    "primaryTopic": "Probability of two independent events: both, either, and the complement",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "probability",
+      "independent events",
+      "joint probability",
+      "union",
+      "complement",
+      "P(A and B)",
+      "P(A or B)"
+    ],
+    "summaryDirectAnswer": "Enter the probabilities of two independent events A and B between 0 and 1, and the calculator returns the probability that both happen, that at least one happens and the complement of A. With P(A) = 0.5 and P(B) = 0.4, P(A and B) = 0.2, P(A or B) = 0.7 and P(not A) = 0.5.",
+    "seo": {
+      "title": "Probability Calculator | Independent Events",
+      "description": "Calculate the probability of A and B, A or B and not A for two independent events from their individual probabilities. Free.",
+      "keywords": [
+        "probability calculator",
+        "independent events probability",
+        "P(A and B) calculator",
+        "P(A or B) calculator",
+        "joint probability"
+      ],
+      "targetQueries": [
+        "how to calculate the probability of two independent events",
+        "P(A or B) formula",
+        "probability of A and B"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Probability",
+      "bestFor": "Students learning basic probability rules",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "P(A and B), P(A or B), P(not A)"
+        },
+        {
+          "label": "Input",
+          "value": "P(A) and P(B), each between 0 and 1"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the multiplication rule for independent events and the addition rule for unions.",
+      "whoShouldUseIt": "Probability and statistics students, and anyone reasoning about chance.",
+      "whenToUseIt": "Combining the chances of two unrelated events.",
+      "whyItIsUseful": "The rules are simple but easy to mix up; the calculator keeps them straight."
+    },
+    "keyFeatures": [
+      {
+        "title": "Joint probability",
+        "description": "The chance both events occur.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Union probability",
+        "description": "The chance at least one occurs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Complement",
+        "description": "The chance event A does not occur.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter P(A)",
+          "instruction": "Type a probability between 0 and 1.",
+          "tip": "Use 0.5 for a fair coin flip."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter P(B)",
+          "instruction": "Type the probability of the second event.",
+          "tip": "Events must be independent."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read P(A and B)",
+          "instruction": "It is the product of the two probabilities.",
+          "tip": "It is never larger than either one."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read P(A or B)",
+          "instruction": "It is P(A) + P(B) − P(A and B).",
+          "tip": "It is never smaller than either one."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Combines probabilities of independent events.",
+    "calculationMethodology": "Inputs are limited to the range 0 to 1. P(A and B) = P(A) × P(B). P(A or B) = P(A) + P(B) − P(A and B). P(not A) = 1 − P(A). Results are rounded to four decimals. The events are assumed independent.",
+    "formula": {
+      "equationText": "P(A∩B) = P(A)P(B)     P(A∪B) = P(A) + P(B) − P(A∩B)",
+      "latexExpression": "P(A\\cap B) = P(A)P(B)",
+      "variables": [
+        {
+          "symbol": "P(A), P(B)",
+          "name": "Event probabilities",
+          "description": "Between 0 and 1",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A coin and a card",
+      "scenarioDescription": "Event A has probability 0.5 and an independent event B has probability 0.4.",
+      "inputs": [
+        {
+          "name": "probA",
+          "label": "P(A)",
+          "sampleValue": "0.5",
+          "unit": ""
+        },
+        {
+          "name": "probB",
+          "label": "P(B)",
+          "sampleValue": "0.4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Both happen",
+          "calculation": "0.5 × 0.4",
+          "result": "0.2"
+        },
+        {
+          "stepIndex": 2,
+          "label": "At least one happens",
+          "calculation": "0.5 + 0.4 − 0.2",
+          "result": "0.7"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Complement of A",
+          "calculation": "1 − 0.5",
+          "result": "0.5"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Neither happens",
+          "calculation": "(1 − 0.5) × (1 − 0.4)",
+          "result": "0.3"
+        }
+      ],
+      "finalResult": {
+        "label": "P(A and B)",
+        "value": "0.2 (P(A or B) = 0.7)"
+      },
+      "interpretation": "There is a 20% chance both happen and a 70% chance at least one does."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Probabilities range from 0 (impossible) to 1 (certain).",
+      "goodVsBadBenchmarks": "P(A and B) is at most min(P(A), P(B)).",
+      "actionableGuidance": "Check independence before using the multiplication rule."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes independent events.",
+      "Only two events.",
+      "Inputs are clamped between 0 and 1.",
+      "Rounded to four decimals."
+    ],
+    "faqs": [
+      {
+        "question": "What does independent mean?",
+        "directAnswer": "Knowing one event happened does not change the probability of the other."
+      },
+      {
+        "question": "How do I find P(A and B)?",
+        "directAnswer": "Multiply P(A) by P(B) for independent events."
+      },
+      {
+        "question": "How do I find P(A or B)?",
+        "directAnswer": "Add the two and subtract P(A and B)."
+      },
+      {
+        "question": "What is the complement?",
+        "directAnswer": "The probability the event does not happen: 1 minus P."
+      },
+      {
+        "question": "What if the events are not independent?",
+        "directAnswer": "Use conditional probability; see the Bayes theorem page."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "bayes-theorem-calculator",
+      "permutation-combination-calculator",
+      "poisson-distribution-calculator",
+      "factorial-calculator",
+      "probability-distributions-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

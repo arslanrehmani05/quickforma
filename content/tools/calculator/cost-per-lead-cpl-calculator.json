@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-per-lead-cpl-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-per-lead-cpl-calculator",
+    "recordKey": "content/tools/calculator/cost-per-lead-cpl-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.523Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostPerLeadCplCalculator.tsx",
+        "fingerprintSha256": "9e6702d0e2321222bcd30ca5ec00e168d6454c039d4ac2359a26bc0d60f3780c",
+        "charCount": 4678,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cost-per-lead-cpl-calculator",
+    "name": "Lead Generation Campaign Cost Per Lead Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-per-lead-cpl-calculator",
+    "recordKey": "content/tools/calculator/cost-per-lead-cpl-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Cost per lead (CPL), customer acquisition cost, pipeline revenue and campaign ROI from spend, leads and close rate",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "cost per lead",
+      "CPL",
+      "close rate",
+      "CAC",
+      "deal value",
+      "pipeline revenue",
+      "campaign ROI"
+    ],
+    "summaryDirectAnswer": "Enter campaign spend, leads generated, your lead-to-deal close rate and average deal value, and the calculator returns cost per lead, closed deals, customer acquisition cost, revenue and campaign ROI. Spending 6,000 for 140 leads is a 42.86 CPL; at a 12% close rate and 2,400 deals the CAC is 357.14 and the ROI is 572%.",
+    "seo": {
+      "title": "Cost Per Lead Calculator | CPL, CAC & ROI",
+      "description": "Calculate cost per lead, CAC, revenue and ROI of a lead generation campaign from spend, leads, close rate and deal value. Free.",
+      "keywords": [
+        "cost per lead calculator",
+        "CPL calculator",
+        "lead generation ROI",
+        "how to calculate CPL",
+        "customer acquisition cost from leads"
+      ],
+      "targetQueries": [
+        "how to calculate cost per lead",
+        "what is a good cost per lead",
+        "lead generation campaign ROI"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Lead generation",
+      "bestFor": "B2B marketers and sales teams evaluating lead campaigns",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "CPL, closed deals, CAC, pipeline revenue, net profit, ROI"
+        },
+        {
+          "label": "Input",
+          "value": "Campaign spend, leads, close rate %, average deal value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides spend by leads for CPL, applies the close rate to find deals, and compares revenue with spend.",
+      "whoShouldUseIt": "B2B marketers, agencies, sales managers and founders.",
+      "whenToUseIt": "After a campaign, or when deciding how much you can pay for a lead.",
+      "whyItIsUseful": "A cheap lead is only good if it closes. CAC and ROI show the true economics."
+    },
+    "keyFeatures": [
+      {
+        "title": "CPL and CAC",
+        "description": "Cost per lead and per closed deal.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Pipeline revenue",
+        "description": "Expected revenue from the leads.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Campaign ROI",
+        "description": "Net profit as a percentage of spend.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter spend and leads",
+          "instruction": "Type campaign cost and the leads it produced.",
+          "tip": "Include all campaign costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the close rate",
+          "instruction": "Type the share of leads that become customers.",
+          "tip": "Use your historical rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter average deal value",
+          "instruction": "Type revenue per closed deal.",
+          "tip": "Use first-year contract value."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the economics",
+          "instruction": "Compare CAC with deal value and check the ROI.",
+          "tip": "Test a lower close rate to be safe."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Evaluates lead generation spending from lead to revenue.",
+    "calculationMethodology": "CPL = spend ÷ leads. Closed deals = leads × close rate. CAC = spend ÷ closed deals. Pipeline revenue = closed deals × average deal value. Net profit = revenue − spend and ROI = net profit ÷ spend × 100.",
+    "formula": {
+      "equationText": "CPL = Spend ÷ Leads     CAC = CPL ÷ Close rate",
+      "latexExpression": "CAC = \\frac{CPL}{\\text{close rate}}",
+      "variables": [
+        {
+          "symbol": "CPL",
+          "name": "Cost per lead",
+          "description": "Spend per lead",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CAC",
+          "name": "Acquisition cost",
+          "description": "Spend per closed deal",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 6,000 campaign",
+      "scenarioDescription": "A campaign spends 6,000 and generates 140 leads. 12% close and the average deal is worth 2,400.",
+      "inputs": [
+        {
+          "name": "campaignSpend",
+          "label": "Campaign spend",
+          "sampleValue": "6,000",
+          "unit": ""
+        },
+        {
+          "name": "leadsGenerated",
+          "label": "Leads generated",
+          "sampleValue": "140",
+          "unit": ""
+        },
+        {
+          "name": "closeRatePercent",
+          "label": "Close rate",
+          "sampleValue": "12",
+          "unit": "%"
+        },
+        {
+          "name": "averageDealValue",
+          "label": "Average deal value",
+          "sampleValue": "2,400",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Cost per lead",
+          "calculation": "6,000 ÷ 140",
+          "result": "42.86"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Closed deals",
+          "calculation": "140 × 12%",
+          "result": "16.8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "CAC",
+          "calculation": "6,000 ÷ 16.8",
+          "result": "357.14"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Revenue, profit and ROI",
+          "calculation": "16.8 × 2,400 = 40,320; − 6,000",
+          "result": "34,320 net profit; ROI 572%"
+        }
+      ],
+      "finalResult": {
+        "label": "Cost per lead",
+        "value": "42.86 (CAC 357.14; revenue 40,320; ROI 572%)"
+      },
+      "interpretation": "Each closed deal costs about 357 to acquire and brings 2,400 in revenue, a strong return. Revenue is gross; subtract delivery costs for true profit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "CPL varies from a few dollars for simple forms to hundreds for B2B enterprise leads.",
+      "goodVsBadBenchmarks": "CAC should be well below first-year gross margin per customer.",
+      "actionableGuidance": "Improve the close rate or reduce CPL; either lowers CAC."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant close rate.",
+      "Revenue is not net of costs of delivery.",
+      "Does not account for the time lag from lead to deal.",
+      "Lead quality varies by source."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate cost per lead?",
+        "directAnswer": "Divide the campaign spend by the number of leads."
+      },
+      {
+        "question": "What is CAC?",
+        "directAnswer": "Customer acquisition cost: spend divided by customers won."
+      },
+      {
+        "question": "What is a good CPL?",
+        "directAnswer": "One that gives a CAC well below customer value."
+      },
+      {
+        "question": "How do I lower CPL?",
+        "directAnswer": "Improve targeting, ad creative and landing page conversion."
+      },
+      {
+        "question": "Why does close rate matter?",
+        "directAnswer": "It converts leads into customers and drives CAC."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "cost-per-acquisition-cpa-calculator",
+      "cost-per-click-cpc-calculator",
+      "roas-calculator",
+      "marketing-qualified-lead-mql-conversion",
+      "roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

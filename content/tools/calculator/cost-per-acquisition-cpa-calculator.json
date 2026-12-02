@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-per-acquisition-cpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-per-acquisition-cpa-calculator",
+    "recordKey": "content/tools/calculator/cost-per-acquisition-cpa-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.527Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostPerAcquisitionCpaCalculator.tsx",
+        "fingerprintSha256": "f994cbc64158fba28fcfad0f2209c9d38b02479f8c54a665be6d522b1083b000",
+        "charCount": 4038,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cost-per-acquisition-cpa-calculator",
+    "name": "Ecommerce Customer CPA & LTV:CAC Ratio",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-per-acquisition-cpa-calculator",
+    "recordKey": "content/tools/calculator/cost-per-acquisition-cpa-calculator.json",
+    "category": "ecommerce",
+    "subcategory": "ecommerce:discounts-returns",
+    "pillar": "ecommerce",
+    "primaryTopic": "Cost per acquisition (CPA) and the LTV to CPA ratio of a marketing channel",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "CPA",
+      "cost per acquisition",
+      "customer lifetime value",
+      "LTV:CAC",
+      "unit economics",
+      "conversions",
+      "marketing spend"
+    ],
+    "summaryDirectAnswer": "Enter total marketing spend, the customers acquired and the customer lifetime value, and the calculator returns the cost per acquisition and the LTV:CPA ratio. Spending 12,500 for 250 customers is a CPA of 50; with a lifetime value of 185 the ratio is 3.7:1, above the common 3:1 benchmark.",
+    "seo": {
+      "title": "CPA Calculator | Cost Per Acquisition & LTV Ratio",
+      "description": "Calculate cost per acquisition and the LTV to CPA ratio to see if your marketing unit economics are healthy. Free and private.",
+      "keywords": [
+        "CPA calculator",
+        "cost per acquisition calculator",
+        "LTV to CAC ratio",
+        "how to calculate CPA",
+        "customer acquisition cost"
+      ],
+      "targetQueries": [
+        "how to calculate cost per acquisition",
+        "what is a good LTV to CAC ratio",
+        "CPA formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Ecommerce and subscription marketers checking if paid acquisition is profitable",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "CPA, LTV:CPA ratio, LTV surplus per customer, total capital deployed"
+        },
+        {
+          "label": "Input",
+          "value": "Total spend, customers acquired, customer lifetime value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides spend by acquired customers and compares the result with the value each customer brings over their lifetime.",
+      "whoShouldUseIt": "Performance marketers, ecommerce owners, founders and analysts.",
+      "whenToUseIt": "When evaluating a channel, setting budgets or judging payback.",
+      "whyItIsUseful": "CPA alone says nothing about profit; the ratio to lifetime value does."
+    },
+    "keyFeatures": [
+      {
+        "title": "CPA",
+        "description": "Spend per acquired customer.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "LTV to CPA ratio",
+        "description": "Value returned per unit of acquisition cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Status label",
+        "description": "A plain label for the ratio.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter total spend",
+          "instruction": "Type all marketing spend for the period.",
+          "tip": "Include creative and agency costs."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter customers acquired",
+          "instruction": "Type the conversions or customers won.",
+          "tip": "Use the same period as spend."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter lifetime value",
+          "instruction": "Type the average revenue or margin per customer over their life.",
+          "tip": "Use margin for true economics."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ratio",
+          "instruction": "A ratio of 3:1 or higher is usually considered healthy.",
+          "tip": "Below 2:1 acquisition is costly."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows whether acquisition spending creates value.",
+    "calculationMethodology": "CPA = total spend ÷ customers acquired. LTV:CPA ratio = customer LTV ÷ CPA. Ratios of 3.0 or more are labelled excellent, 2.0 to 3.0 healthy and below 2.0 marginal. LTV surplus per customer = LTV − CPA.",
+    "formula": {
+      "equationText": "CPA = Spend ÷ Customers     Ratio = LTV ÷ CPA",
+      "latexExpression": "\\frac{LTV}{CPA}",
+      "variables": [
+        {
+          "symbol": "LTV",
+          "name": "Lifetime value",
+          "description": "Value per customer over their life",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CPA",
+          "name": "Cost per acquisition",
+          "description": "Spend per customer",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "12,500 spent for 250 customers",
+      "scenarioDescription": "A store spends 12,500 on advertising and wins 250 customers. Each customer is worth 185 over their lifetime.",
+      "inputs": [
+        {
+          "name": "totalSpend",
+          "label": "Total marketing spend",
+          "sampleValue": "12,500",
+          "unit": ""
+        },
+        {
+          "name": "conversions",
+          "label": "Customers acquired",
+          "sampleValue": "250",
+          "unit": ""
+        },
+        {
+          "name": "customerLtv",
+          "label": "Customer lifetime value",
+          "sampleValue": "185",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "CPA",
+          "calculation": "12,500 ÷ 250",
+          "result": "50"
+        },
+        {
+          "stepIndex": 2,
+          "label": "LTV:CPA ratio",
+          "calculation": "185 ÷ 50",
+          "result": "3.7:1"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Surplus per customer",
+          "calculation": "185 − 50",
+          "result": "135"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Rating",
+          "calculation": "3.7 is at least 3.0",
+          "result": "Excellent unit economics"
+        }
+      ],
+      "finalResult": {
+        "label": "CPA",
+        "value": "50 (LTV:CPA 3.7:1; 135 surplus per customer)"
+      },
+      "interpretation": "Each customer returns 3.7 times the cost of acquiring them, so there is room to spend more to scale. Check that LTV is net of costs."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A 3:1 LTV to CAC ratio is a common SaaS and ecommerce benchmark.",
+      "goodVsBadBenchmarks": "A very high ratio may mean you are underinvesting in growth.",
+      "actionableGuidance": "Scale channels with a strong ratio and fix or cut those below 2:1."
+    },
+    "assumptionsAndLimitations": [
+      "LTV estimates are uncertain.",
+      "Attribution of customers to channels is imperfect.",
+      "Does not include time to payback.",
+      "Ratio benchmarks vary by industry."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate CPA?",
+        "directAnswer": "Divide total marketing spend by the number of customers acquired."
+      },
+      {
+        "question": "What is a good LTV to CPA ratio?",
+        "directAnswer": "A ratio of 3:1 or higher is usually considered healthy."
+      },
+      {
+        "question": "What is the difference between CPA and CAC?",
+        "directAnswer": "They are often used interchangeably; CAC may include sales costs too."
+      },
+      {
+        "question": "Should LTV use revenue or profit?",
+        "directAnswer": "Profit (margin) gives a truer picture."
+      },
+      {
+        "question": "How can I reduce CPA?",
+        "directAnswer": "Improve targeting and conversion rates."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "cost-per-click-cpc-calculator",
+      "cost-per-lead-cpl-calculator",
+      "roas-calculator",
+      "customer-acquisition-payback-months",
+      "cost-per-acquisition-target-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

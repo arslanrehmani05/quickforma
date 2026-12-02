@@ -1,0 +1,264 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "cost-per-click-cpc-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_cost-per-click-cpc-calculator",
+    "recordKey": "content/tools/calculator/cost-per-click-cpc-calculator.json",
+    "generatedAt": "2026-11-30T16:03:45.521Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CostPerClickCpcCalculator.tsx",
+        "fingerprintSha256": "fef50b72054e07aeae702173be9c250280aa16af881a9733d20ccf80e6497268",
+        "charCount": 4586,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "cost-per-click-cpc-calculator",
+    "name": "Ad Budget & Clicks CPC Target Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_cost-per-click-cpc-calculator",
+    "recordKey": "content/tools/calculator/cost-per-click-cpc-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Cost per click (CPC), cost per acquisition, ROAS and the maximum break-even CPC from ad spend and clicks",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "CPC",
+      "cost per click",
+      "conversion rate",
+      "CPA",
+      "ROAS",
+      "break-even CPC",
+      "ad spend",
+      "customer value"
+    ],
+    "summaryDirectAnswer": "Enter ad spend, clicks, the click-to-customer conversion rate and the average customer value, and the calculator returns CPC, customers acquired, cost per acquisition, campaign ROAS and the maximum CPC you can pay and still break even. 3,500 spent on 2,800 clicks is a 1.25 CPC; at 3.5% conversion and 120 per customer the break-even CPC is 4.20.",
+    "seo": {
+      "title": "CPC Calculator | Cost Per Click & Break-Even",
+      "description": "Calculate cost per click, CPA, ROAS and the maximum break-even CPC from ad spend, clicks and conversion rate. Free and private.",
+      "keywords": [
+        "CPC calculator",
+        "cost per click calculator",
+        "break-even CPC",
+        "how to calculate CPC",
+        "maximum CPC bid"
+      ],
+      "targetQueries": [
+        "how to calculate cost per click",
+        "what is a good CPC",
+        "maximum CPC to break even"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Advertising",
+      "bestFor": "Advertisers setting bids and checking whether paid traffic is profitable",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "CPC, customers acquired, CPA, revenue, ROAS, break-even CPC"
+        },
+        {
+          "label": "Input",
+          "value": "Ad spend, total clicks, click-to-customer conversion %, average customer value"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides spend by clicks for CPC, applies the conversion rate to find customers and costs, and computes the highest CPC at which the campaign breaks even.",
+      "whoShouldUseIt": "PPC managers, ecommerce owners, agencies and marketers.",
+      "whenToUseIt": "When setting bid caps, reviewing a campaign or planning a budget.",
+      "whyItIsUseful": "A low CPC is meaningless if clicks do not convert; the break-even CPC links bids to the value of a customer."
+    },
+    "keyFeatures": [
+      {
+        "title": "CPC and CPA",
+        "description": "Cost per click and cost per customer.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "ROAS",
+        "description": "Revenue returned per unit of spend.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Break-even CPC",
+        "description": "The bid ceiling that keeps the campaign at zero profit.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter ad spend and clicks",
+          "instruction": "Type the total spend and the clicks it bought.",
+          "tip": "Use the same period for both."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the conversion rate",
+          "instruction": "Type the percentage of clicks that become customers.",
+          "tip": "Use your landing page conversion rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter customer value",
+          "instruction": "Type the average revenue or margin per customer.",
+          "tip": "Use margin if you want true profitability."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare CPC with break-even",
+          "instruction": "Your CPC should be well below the break-even CPC.",
+          "tip": "Bid below the ceiling to leave profit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Connects click prices to what customers are worth.",
+    "calculationMethodology": "CPC = ad spend ÷ clicks. Customers = clicks × conversion rate. CPA = ad spend ÷ customers. Revenue = customers × average customer value. ROAS = revenue ÷ ad spend. Break-even CPC = conversion rate × average customer value.",
+    "formula": {
+      "equationText": "CPC = Spend ÷ Clicks     Break-even CPC = Conversion rate × Customer value",
+      "latexExpression": "CPC_{max} = CR \\times V",
+      "variables": [
+        {
+          "symbol": "CR",
+          "name": "Conversion rate",
+          "description": "Clicks that become customers",
+          "unit": "%"
+        },
+        {
+          "symbol": "V",
+          "name": "Customer value",
+          "description": "Average revenue per customer",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "3,500 on 2,800 clicks",
+      "scenarioDescription": "A campaign spends 3,500 and receives 2,800 clicks. 3.5% of clicks become customers worth 120 each.",
+      "inputs": [
+        {
+          "name": "adSpend",
+          "label": "Ad spend",
+          "sampleValue": "3,500",
+          "unit": ""
+        },
+        {
+          "name": "totalClicks",
+          "label": "Total clicks",
+          "sampleValue": "2,800",
+          "unit": ""
+        },
+        {
+          "name": "clickToCustomerConversionPercent",
+          "label": "Conversion rate",
+          "sampleValue": "3.5",
+          "unit": "%"
+        },
+        {
+          "name": "averageCustomerValue",
+          "label": "Average customer value",
+          "sampleValue": "120",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "CPC",
+          "calculation": "3,500 ÷ 2,800",
+          "result": "1.25"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Customers and CPA",
+          "calculation": "2,800 × 3.5% = 98; 3,500 ÷ 98",
+          "result": "98 customers; CPA 35.71"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Revenue and ROAS",
+          "calculation": "98 × 120 = 11,760; 11,760 ÷ 3,500",
+          "result": "ROAS 3.36"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Break-even CPC",
+          "calculation": "3.5% × 120",
+          "result": "4.20"
+        }
+      ],
+      "finalResult": {
+        "label": "CPC",
+        "value": "1.25 (CPA 35.71; ROAS 3.36; break-even CPC 4.20)"
+      },
+      "interpretation": "The campaign pays 1.25 per click against a ceiling of 4.20, leaving room to raise bids to win more traffic. If customer value were gross margin rather than revenue the ceiling would be lower."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Average CPC varies enormously by industry and keyword, from cents to tens of dollars.",
+      "goodVsBadBenchmarks": "Your CPC must stay below break-even CPC to be profitable.",
+      "actionableGuidance": "Raise conversion rate or customer value to afford higher bids."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant conversion rate across all clicks.",
+      "Customer value should be margin for true profit.",
+      "Ignores repeat purchases and lifetime value.",
+      "Platform-reported clicks may differ from tracked sessions."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate CPC?",
+        "directAnswer": "Divide total ad spend by the number of clicks."
+      },
+      {
+        "question": "What is break-even CPC?",
+        "directAnswer": "The highest cost per click at which the campaign earns zero profit: conversion rate times customer value."
+      },
+      {
+        "question": "What is a good CPC?",
+        "directAnswer": "One comfortably below your break-even CPC."
+      },
+      {
+        "question": "How is CPC different from CPA?",
+        "directAnswer": "CPC is per click; CPA is per customer or conversion."
+      },
+      {
+        "question": "How can I lower CPC?",
+        "directAnswer": "Improve ad relevance and quality score, and refine targeting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or legal advice. Results depend on the numbers you enter; benchmarks vary by industry and company."
+    ],
+    "relatedEntityIds": [
+      "cost-per-acquisition-cpa-calculator",
+      "roas-calculator",
+      "pay-per-click-ppc-budget-calculator",
+      "ecommerce-conversion-rate-calculator",
+      "cost-per-lead-cpl-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

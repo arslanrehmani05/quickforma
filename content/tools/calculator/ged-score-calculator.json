@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ged-score-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ged-score-calculator",
+    "recordKey": "content/tools/calculator/ged-score-calculator.json",
+    "generatedAt": "2026-12-02T04:15:04.091Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GedScoreCalculator.tsx",
+        "fingerprintSha256": "8571d322350d0afd4276130bf468b6c0d0b6d23d869c7c2502afccd6de68a433",
+        "charCount": 4034,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "ged-score-calculator",
+    "name": "GED Subject Score Percentile & Passing Status Checker",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ged-score-calculator",
+    "recordKey": "content/tools/calculator/ged-score-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "GED scores: the four subject scores, composite total, average, passing status and college readiness tiers",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "GED score",
+      "passing score",
+      "college ready",
+      "GED subjects",
+      "high school equivalency",
+      "composite score",
+      "college credit"
+    ],
+    "summaryDirectAnswer": "Enter your scores for Math, Language Arts, Science and Social Studies (100 to 200 each), and the calculator returns the total, the average and your credential status. Scores of 158, 162, 168 and 154 total 642 with an average of 160.5, a pass because every subject is at least 145.",
+    "seo": {
+      "title": "GED Score Calculator | Pass & College Ready",
+      "description": "Enter your GED subject scores to see your total, average and whether you pass, are college ready or earn college credit. Free.",
+      "keywords": [
+        "GED score calculator",
+        "GED passing score",
+        "GED college ready score",
+        "GED total score",
+        "GED score 145"
+      ],
+      "targetQueries": [
+        "what is a passing GED score",
+        "GED college ready 165",
+        "GED honors score 175"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Test prep",
+      "bestFor": "GED test takers checking their results",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Total score, average, credential status, college readiness"
+        },
+        {
+          "label": "Input",
+          "value": "Math, Reasoning through Language Arts, Science and Social Studies scores"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the four scores and checks them against the 145, 165 and 175 benchmarks.",
+      "whoShouldUseIt": "GED test takers, adult educators and counselors.",
+      "whenToUseIt": "After receiving your GED scores, to see where you stand.",
+      "whyItIsUseful": "The thresholds decide whether you pass and whether college placement can be waived."
+    },
+    "keyFeatures": [
+      {
+        "title": "Total and average",
+        "description": "Composite across four subjects.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Pass check",
+        "description": "Each subject must be at least 145.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "College tiers",
+        "description": "165 for college ready and 175 for college credit.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your four scores",
+          "instruction": "Type each subject score from 100 to 200.",
+          "tip": "Use your score report."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the total and average",
+          "instruction": "See the composite and the mean.",
+          "tip": "Average is shown to one decimal."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check your status",
+          "instruction": "Every subject needs at least 145 to pass.",
+          "tip": "The status updates automatically."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check college readiness",
+          "instruction": "Scores of 165 or more are college ready; 175 or more may earn credit.",
+          "tip": "Confirm with your college."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Interprets GED scores against standard thresholds.",
+    "calculationMethodology": "Total = sum of the four subject scores. Average = total ÷ 4. Pass if all four are at least 145. College ready if all four are at least 165. College credit tier if all pass and at least one score is 175 or higher.",
+    "formula": {
+      "equationText": "Pass if every subject ≥ 145",
+      "latexExpression": "\\min(s_i) \\ge 145",
+      "variables": [
+        {
+          "symbol": "si",
+          "name": "Subject score",
+          "description": "Each of four subjects",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A passing GED result",
+      "scenarioDescription": "A test taker scores 158 in Math, 162 in Language Arts, 168 in Science and 154 in Social Studies.",
+      "inputs": [
+        {
+          "name": "mathScore",
+          "label": "Math",
+          "sampleValue": "158",
+          "unit": ""
+        },
+        {
+          "name": "rlaScore",
+          "label": "Language Arts",
+          "sampleValue": "162",
+          "unit": ""
+        },
+        {
+          "name": "scienceScore",
+          "label": "Science",
+          "sampleValue": "168",
+          "unit": ""
+        },
+        {
+          "name": "socialScore",
+          "label": "Social Studies",
+          "sampleValue": "154",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total score",
+          "calculation": "158 + 162 + 168 + 154",
+          "result": "642"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Average score",
+          "calculation": "642 ÷ 4",
+          "result": "160.5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Pass check",
+          "calculation": "Lowest score 154 ≥ 145",
+          "result": "Pass"
+        },
+        {
+          "stepIndex": 4,
+          "label": "College readiness",
+          "calculation": "Not all scores ≥ 165; none ≥ 175",
+          "result": "High school equivalency pass"
+        }
+      ],
+      "finalResult": {
+        "label": "Credential status",
+        "value": "Pass: high school equivalency (average 160.5)"
+      },
+      "interpretation": "The scores pass every subject. Reaching 165 in Math and Social Studies would make the result college ready."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "GED scores range from 100 to 200 per subject; 145 is passing.",
+      "goodVsBadBenchmarks": "165 to 174 is college ready; 175 and above may earn college credit.",
+      "actionableGuidance": "Ask your college how it uses GED scores."
+    },
+    "assumptionsAndLimitations": [
+      "Thresholds are as built into the tool.",
+      "Policies vary by college and state.",
+      "Does not predict scores.",
+      "Not an official score report."
+    ],
+    "faqs": [
+      {
+        "question": "What is a passing GED score?",
+        "directAnswer": "At least 145 in each of the four subjects."
+      },
+      {
+        "question": "What is college ready?",
+        "directAnswer": "A score of 165 or higher in each subject."
+      },
+      {
+        "question": "What does 175 mean?",
+        "directAnswer": "It may earn college credit at some institutions."
+      },
+      {
+        "question": "Is the total the pass criterion?",
+        "directAnswer": "No, each subject must be at least 145."
+      },
+      {
+        "question": "Where do I get my official scores?",
+        "directAnswer": "Your official scores are in your GED account and score report."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "gpa-calculator",
+      "high-school-credit-calculator",
+      "sat-act-concordance-calculator",
+      "clep-credit-calculator",
+      "final-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

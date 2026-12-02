@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "canonical-tag-generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_canonical-tag-generator",
+    "recordKey": "content/tools/calculator/canonical-tag-generator.json",
+    "generatedAt": "2026-12-02T04:15:04.068Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CanonicalTagGenerator.tsx",
+        "fingerprintSha256": "8c55fc0f13cbce27f2d7475e913382623fdb0717e79602ad31cdfca568d7d52e",
+        "charCount": 5479,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "canonical-tag-generator",
+    "name": "Canonical URL Tag & Cross-Domain Link Builder",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_canonical-tag-generator",
+    "recordKey": "content/tools/calculator/canonical-tag-generator.json",
+    "category": "marketing",
+    "subcategory": "marketing:seo-analytics",
+    "pillar": "marketing",
+    "primaryTopic": "Canonical URL tags: the rel=canonical link element and HTTP header for a page, with optional hreflang tags",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "canonical tag",
+      "rel canonical",
+      "duplicate content",
+      "hreflang",
+      "trailing slash",
+      "query parameters",
+      "HTTP header"
+    ],
+    "summaryDirectAnswer": "Enter your domain and page path, choose whether to strip query parameters or enforce a trailing slash, and the generator outputs the canonical link tag and the matching HTTP header, with optional hreflang tags. For https://quickforma.com and /tools/business-valuation-calculator it produces <link rel=\"canonical\" href=\"https://quickforma.com/tools/business-valuation-calculator\" />.",
+    "seo": {
+      "title": "Canonical Tag Generator | Link Rel Canonical",
+      "description": "Generate a canonical link tag and HTTP header for any page, with options for trailing slash, query stripping and hreflang. Free.",
+      "keywords": [
+        "canonical tag generator",
+        "rel canonical generator",
+        "canonical url generator",
+        "hreflang tag generator",
+        "canonical link header"
+      ],
+      "targetQueries": [
+        "how to write a canonical tag",
+        "canonical tag example",
+        "canonical http header"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SEO tools",
+      "bestFor": "Developers and SEOs adding canonical tags",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Canonical URL, HTML link tag, HTTP Link header, optional hreflang tags"
+        },
+        {
+          "label": "Input",
+          "value": "Domain, page path, trailing slash, strip query parameters, hreflang, language"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Builds a clean absolute URL and wraps it in the canonical markup.",
+      "whoShouldUseIt": "SEO specialists, web developers and content managers.",
+      "whenToUseIt": "Fixing duplicate content or setting up new pages.",
+      "whyItIsUseful": "A canonical tag tells search engines which URL is the preferred version."
+    },
+    "keyFeatures": [
+      {
+        "title": "HTML and header output",
+        "description": "Link tag and HTTP Link header.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "URL cleanup",
+        "description": "Strips query strings and fragments, and sets trailing slash behavior.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Optional hreflang",
+        "description": "Adds alternate language and x-default tags.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the domain",
+          "instruction": "Type the protocol and host, such as https://quickforma.com.",
+          "tip": "Use the preferred version."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the page path",
+          "instruction": "Type the path of the page.",
+          "tip": "No domain needed."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set the options",
+          "instruction": "Choose trailing slash, query stripping and hreflang.",
+          "tip": "Stay consistent site-wide."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Copy the output",
+          "instruction": "Paste the tag into the page head or use the header.",
+          "tip": "Test with a crawler."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Creates correct canonical markup.",
+    "calculationMethodology": "Base = domain without trailing slashes. Path = path without leading slashes; if stripping is on, remove everything after ? or #. URL = base + \"/\" + path. A trailing slash is added or removed according to your choice. The HTML is <link rel=\"canonical\" href=\"URL\" /> and the header is Link: <URL>; rel=\"canonical\". With hreflang, alternate and x-default tags with the same URL are added.",
+    "formula": {
+      "equationText": "Canonical URL = Base + \"/\" + Path (cleaned)",
+      "latexExpression": "U = B + / + P",
+      "variables": [
+        {
+          "symbol": "B",
+          "name": "Base",
+          "description": "Protocol and host",
+          "unit": "URL"
+        },
+        {
+          "symbol": "P",
+          "name": "Path",
+          "description": "Page route",
+          "unit": "path"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A tool page",
+      "scenarioDescription": "The domain is https://quickforma.com and the page path is /tools/business-valuation-calculator, with query stripping on and no trailing slash.",
+      "inputs": [
+        {
+          "name": "domainUrl",
+          "label": "Domain",
+          "sampleValue": "https://quickforma.com",
+          "unit": ""
+        },
+        {
+          "name": "pagePath",
+          "label": "Page path",
+          "sampleValue": "/tools/business-valuation-calculator",
+          "unit": ""
+        },
+        {
+          "name": "stripQueryParams",
+          "label": "Strip query parameters",
+          "sampleValue": "On",
+          "unit": ""
+        },
+        {
+          "name": "enforceTrailingSlash",
+          "label": "Trailing slash",
+          "sampleValue": "Off",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Clean base and path",
+          "calculation": "Remove extra slashes",
+          "result": "https://quickforma.com and tools/business-valuation-calculator"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Canonical URL",
+          "calculation": "base + / + path",
+          "result": "https://quickforma.com/tools/business-valuation-calculator"
+        },
+        {
+          "stepIndex": 3,
+          "label": "HTML tag",
+          "calculation": "Wrap in link element",
+          "result": "<link rel=\"canonical\" href=\"https://quickforma.com/tools/business-valuation-calculator\" />"
+        },
+        {
+          "stepIndex": 4,
+          "label": "HTTP header",
+          "calculation": "Link header form",
+          "result": "Link: <https://quickforma.com/tools/business-valuation-calculator>; rel=\"canonical\""
+        }
+      ],
+      "finalResult": {
+        "label": "Canonical URL",
+        "value": "https://quickforma.com/tools/business-valuation-calculator"
+      },
+      "interpretation": "Place the tag in the page head, and make sure the same URL appears in your sitemap and internal links."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Each page should have one self-referencing canonical.",
+      "goodVsBadBenchmarks": "Keep trailing slash and www consistent site-wide.",
+      "actionableGuidance": "Check canonicals in a crawler after deployment."
+    },
+    "assumptionsAndLimitations": [
+      "Does not verify the page exists.",
+      "Canonical is a hint, not a directive.",
+      "hreflang needs reciprocal tags on every version.",
+      "One URL at a time."
+    ],
+    "faqs": [
+      {
+        "question": "What is a canonical tag?",
+        "directAnswer": "A tag that names the preferred URL when similar pages exist."
+      },
+      {
+        "question": "Where do I place it?",
+        "directAnswer": "In the head of the page, or as an HTTP header."
+      },
+      {
+        "question": "Should I strip query parameters?",
+        "directAnswer": "Usually, if they do not change the content."
+      },
+      {
+        "question": "Do I need a trailing slash?",
+        "directAnswer": "Pick one style and stay consistent."
+      },
+      {
+        "question": "What is hreflang?",
+        "directAnswer": "Tags that point to alternate language versions of a page."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "meta-tag-generator",
+      "schema-markup-generator",
+      "slug-generator",
+      "anchor-text-ratio-planner",
+      "meta-description-length-tool"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

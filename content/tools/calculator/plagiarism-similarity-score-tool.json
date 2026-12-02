@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "plagiarism-similarity-score-tool",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_plagiarism-similarity-score-tool",
+    "recordKey": "content/tools/calculator/plagiarism-similarity-score-tool.json",
+    "generatedAt": "2026-12-02T04:15:04.116Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PlagiarismSimilarityScoreTool.tsx",
+        "fingerprintSha256": "ca95b81593777c040fbe1f363b0e72e39cb89f622afab3faa90c6e28fc0f6708",
+        "charCount": 6730,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "plagiarism-similarity-score-tool",
+    "name": "Text Matching & Similarity Ratio Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_plagiarism-similarity-score-tool",
+    "recordKey": "content/tools/calculator/plagiarism-similarity-score-tool.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "Text similarity between a source and a draft: Jaccard vocabulary overlap and 3-word phrase matches",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "text similarity",
+      "Jaccard similarity",
+      "n-gram matching",
+      "plagiarism check",
+      "lexical overlap",
+      "paraphrase",
+      "originality"
+    ],
+    "summaryDirectAnswer": "Paste an original text and a suspect text and the tool measures their vocabulary overlap (Jaccard similarity) and the share of the original's 3-word phrases that reappear. In the sample, the two passages share 14 of 22 distinct words, a 63.6% Jaccard score, and 9 of 15 three-word phrases, a 60.0% phrase match.",
+    "seo": {
+      "title": "Text Similarity Checker | Jaccard & 3-Gram",
+      "description": "Compare two texts for vocabulary overlap and shared 3-word phrases. A client-side similarity score; not a full plagiarism scanner.",
+      "keywords": [
+        "text similarity checker",
+        "jaccard similarity calculator",
+        "plagiarism similarity score",
+        "compare two texts",
+        "phrase overlap checker"
+      ],
+      "targetQueries": [
+        "how similar are two texts",
+        "jaccard similarity of text",
+        "check overlap between essay and source"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing tools",
+      "bestFor": "Writers and teachers comparing a draft with a known source",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Jaccard similarity, 3-gram phrase match, counts of shared words and phrases"
+        },
+        {
+          "label": "Input",
+          "value": "Original text, suspect text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares the sets of words and of three-word phrases in the two texts.",
+      "whoShouldUseIt": "Students, teachers, editors and writers.",
+      "whenToUseIt": "Checking how closely a draft follows a source you already have.",
+      "whyItIsUseful": "High overlap, especially in phrases, suggests close copying or weak paraphrase."
+    },
+    "keyFeatures": [
+      {
+        "title": "Jaccard vocabulary score",
+        "description": "Shared distinct words over all distinct words.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "3-gram phrase match",
+        "description": "Share of the original's three-word sequences that reappear.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Private",
+        "description": "Both texts stay in your browser.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste the original",
+          "instruction": "Paste the source text.",
+          "tip": "Use the passage you want to compare against."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Paste the suspect text",
+          "instruction": "Paste the draft or student text.",
+          "tip": "Similar length works best."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the scores",
+          "instruction": "Compare the Jaccard and phrase-match scores.",
+          "tip": "Phrase matches matter more."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review the passages",
+          "instruction": "Read both texts to judge whether the overlap is acceptable.",
+          "tip": "Quotes and common phrases overlap legitimately."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates how closely two texts overlap.",
+    "calculationMethodology": "Both texts are lowercased, stripped of punctuation and split into words. Jaccard similarity = distinct shared words ÷ distinct words in either text × 100. Three-word sequences (3-grams) are built for each text; the phrase match = shared 3-grams ÷ 3-grams in the original × 100.",
+    "formula": {
+      "equationText": "Jaccard = |A ∩ B| ÷ |A ∪ B| × 100",
+      "latexExpression": "J=\\frac{|A\\cap B|}{|A\\cup B|}\\times 100",
+      "variables": [
+        {
+          "symbol": "A, B",
+          "name": "Word sets",
+          "description": "Distinct words in each text",
+          "unit": "sets"
+        },
+        {
+          "symbol": "∩, ∪",
+          "name": "Intersection and union",
+          "description": "Shared and combined words",
+          "unit": "sets"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A lightly reworded sentence",
+      "scenarioDescription": "An original sentence about ecommerce supply chains (17 words) is compared with a reworded version (20 words).",
+      "inputs": [
+        {
+          "name": "originalText",
+          "label": "Original text",
+          "sampleValue": "17 words",
+          "unit": ""
+        },
+        {
+          "name": "suspectText",
+          "label": "Suspect text",
+          "sampleValue": "20 words",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Shared distinct words",
+          "calculation": "Words appearing in both texts",
+          "result": "14"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Distinct words in either text",
+          "calculation": "Union of both word sets",
+          "result": "22"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Jaccard similarity",
+          "calculation": "14 ÷ 22",
+          "result": "63.6%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "3-word phrase match",
+          "calculation": "9 of 15 original phrases reappear",
+          "result": "60.0%"
+        }
+      ],
+      "finalResult": {
+        "label": "Similarity",
+        "value": "Jaccard 63.6%; phrase match 60.0%"
+      },
+      "interpretation": "Swapping a few words leaves most phrases intact. Such overlap would normally be flagged for a closer read."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "There is no universal threshold; overlap above about 40% to 50% usually deserves review.",
+      "goodVsBadBenchmarks": "Common phrases and quotations overlap naturally.",
+      "actionableGuidance": "Review flagged passages yourself."
+    },
+    "assumptionsAndLimitations": [
+      "Not a plagiarism detector: it compares only the two texts you paste.",
+      "Word order beyond 3-grams is ignored.",
+      "No synonym or semantic matching.",
+      "English-style tokenization."
+    ],
+    "faqs": [
+      {
+        "question": "What is Jaccard similarity?",
+        "directAnswer": "The share of distinct words that two texts have in common."
+      },
+      {
+        "question": "What is a 3-gram?",
+        "directAnswer": "A sequence of three consecutive words."
+      },
+      {
+        "question": "Is this a plagiarism checker?",
+        "directAnswer": "No, it only compares two texts you provide."
+      },
+      {
+        "question": "What score is concerning?",
+        "directAnswer": "There is no fixed number; high phrase matches deserve a closer read."
+      },
+      {
+        "question": "Does it catch paraphrasing?",
+        "directAnswer": "Only partly, since it matches exact words."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "This is a simple overlap tool, not a plagiarism detection service. A similarity score is not proof of plagiarism; review the texts and context before drawing conclusions."
+    ],
+    "relatedEntityIds": [
+      "text-diff-checker",
+      "word-counter",
+      "keyword-density-analyzer",
+      "academic-readability-analyzer",
+      "citation-formatter"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

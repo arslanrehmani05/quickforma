@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "homework-time-estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_homework-time-estimator",
+    "recordKey": "content/tools/calculator/homework-time-estimator.json",
+    "generatedAt": "2026-12-02T04:15:04.102Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HomeworkTimeEstimator.tsx",
+        "fingerprintSha256": "90cbebb4bf2e02eef39b2e0ad808143092e061a915b01c629b03adbdaed8a09b",
+        "charCount": 8041,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "homework-time-estimator",
+    "name": "Daily Assignment & Reading Workload Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_homework-time-estimator",
+    "recordKey": "content/tools/calculator/homework-time-estimator.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "Estimating study time from reading pages, problem sets and writing words, with Pomodoro blocks and break time",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "homework time",
+      "study time estimate",
+      "reading pace",
+      "problem sets",
+      "writing speed",
+      "Pomodoro",
+      "assignment planning"
+    ],
+    "summaryDirectAnswer": "List your assignments with pages to read, problems to solve and words to write, set your pace for each, and the estimator totals the time and the Pomodoro blocks and breaks. Three tasks with 40 pages, 27 problems and 750 words at 3 minutes a page, 6 minutes a problem and 12 words a minute take 344.5 minutes, about 5.7 hours, or 409.5 minutes with breaks.",
+    "seo": {
+      "title": "Homework Time Estimator | Study Planner",
+      "description": "Estimate how long homework will take from pages, problems and words, with Pomodoro blocks and breaks. Free and private.",
+      "keywords": [
+        "homework time estimator",
+        "study time calculator",
+        "assignment time planner",
+        "how long will my homework take",
+        "pomodoro study planner"
+      ],
+      "targetQueries": [
+        "how long will my homework take",
+        "estimate time for reading and problem sets",
+        "pomodoro blocks for homework"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Study planning",
+      "bestFor": "Students planning an evening of homework",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Time per task, total minutes and hours, Pomodoro blocks, break time, total with breaks"
+        },
+        {
+          "label": "Input",
+          "value": "Tasks with reading pages, problems and writing words; pace for each"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies each quantity by your pace and adds the totals.",
+      "whoShouldUseIt": "High school and college students.",
+      "whenToUseIt": "Planning a study session or week.",
+      "whyItIsUseful": "A realistic time estimate prevents over-committing."
+    },
+    "keyFeatures": [
+      {
+        "title": "Per-task and total time",
+        "description": "Minutes for each assignment and the sum.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Editable pace",
+        "description": "Minutes per page, per problem and words per minute.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Pomodoro and breaks",
+        "description": "25-minute blocks with 5-minute breaks.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your tasks",
+          "instruction": "Enter each subject with pages, problems and words.",
+          "tip": "Use zero where it does not apply."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set your pace",
+          "instruction": "Enter minutes per page, minutes per problem and words per minute.",
+          "tip": "Use your honest speed."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the time",
+          "instruction": "Check each task and the total.",
+          "tip": "Total is in minutes and hours."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Plan your blocks",
+          "instruction": "Use the Pomodoro count and break time to schedule.",
+          "tip": "Take the breaks."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates total study time.",
+    "calculationMethodology": "Task minutes = pages × minutes per page + problems × minutes per problem + words ÷ words per minute. Total = sum of tasks. Pomodoro blocks = ceil(total ÷ 25). Break minutes = (blocks − 1) × 5. Total with breaks = total + breaks.",
+    "formula": {
+      "equationText": "Time = Pages × Pace₁ + Problems × Pace₂ + Words ÷ Pace₃",
+      "latexExpression": "T = p\\,r_1 + q\\,r_2 + \\frac{w}{r_3}",
+      "variables": [
+        {
+          "symbol": "p, q, w",
+          "name": "Pages, problems, words",
+          "description": "Workload",
+          "unit": "count"
+        },
+        {
+          "symbol": "r",
+          "name": "Pace",
+          "description": "Minutes per unit",
+          "unit": "min"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Three assignments",
+      "scenarioDescription": "A student has Organic Chemistry (15 pages, 12 problems), a History Essay (20 pages, 750 words) and Calculus III (5 pages, 15 problems), with paces of 3 minutes a page, 6 minutes a problem and 12 words a minute.",
+      "inputs": [
+        {
+          "name": "readingPaceMinPerPage",
+          "label": "Reading pace",
+          "sampleValue": "3",
+          "unit": "min/page"
+        },
+        {
+          "name": "problemPaceMinPerProblem",
+          "label": "Problem pace",
+          "sampleValue": "6",
+          "unit": "min/problem"
+        },
+        {
+          "name": "writingWordsPerMin",
+          "label": "Writing pace",
+          "sampleValue": "12",
+          "unit": "words/min"
+        },
+        {
+          "name": "tasks",
+          "label": "Tasks",
+          "sampleValue": "3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Organic Chemistry",
+          "calculation": "15 × 3 + 12 × 6",
+          "result": "117 minutes"
+        },
+        {
+          "stepIndex": 2,
+          "label": "History Essay",
+          "calculation": "20 × 3 + 750 ÷ 12",
+          "result": "122.5 minutes"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Calculus III",
+          "calculation": "5 × 3 + 15 × 6",
+          "result": "105 minutes"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total and Pomodoro blocks",
+          "calculation": "344.5 minutes = 5.74 hours; ceil(344.5 ÷ 25)",
+          "result": "14 blocks"
+        }
+      ],
+      "finalResult": {
+        "label": "Total time",
+        "value": "344.5 minutes (5.7 hours); 409.5 minutes with 65 minutes of breaks"
+      },
+      "interpretation": "The workload needs about seven hours with breaks. Splitting it across two evenings keeps each session manageable."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Reading paces vary widely by difficulty.",
+      "goodVsBadBenchmarks": "Track your real pace for a week to improve estimates.",
+      "actionableGuidance": "Add a buffer for harder tasks."
+    },
+    "assumptionsAndLimitations": [
+      "Constant pace assumed.",
+      "Does not account for difficulty differences.",
+      "Pomodoro blocks assume 25 minutes.",
+      "Estimates, not guarantees."
+    ],
+    "faqs": [
+      {
+        "question": "How is time estimated?",
+        "directAnswer": "Each quantity is multiplied by your pace and added up."
+      },
+      {
+        "question": "What is a Pomodoro?",
+        "directAnswer": "A 25-minute focused work block followed by a 5-minute break."
+      },
+      {
+        "question": "How do I find my pace?",
+        "directAnswer": "Time yourself on a few pages and problems."
+      },
+      {
+        "question": "Are breaks included?",
+        "directAnswer": "The total with breaks adds 5 minutes between blocks."
+      },
+      {
+        "question": "Can I add more tasks?",
+        "directAnswer": "Yes, add as many as you need."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "study-schedule-time-calculator",
+      "pomodoro-timer",
+      "study-hours-per-credit-calculator",
+      "exam-assignment-countdown",
+      "reading-presentation-time-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

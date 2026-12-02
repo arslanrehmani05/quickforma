@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "academic-readability-analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_academic-readability-analyzer",
+    "recordKey": "content/tools/calculator/academic-readability-analyzer.json",
+    "generatedAt": "2026-12-02T04:15:04.048Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AcademicReadabilityAnalyzer.tsx",
+        "fingerprintSha256": "ecb9dca16ab3f9aac7ac1e41b833f8b182f70efcfec2e6a61f82ee7acbb8f98b",
+        "charCount": 3987,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/formatting/textEngine.ts",
+        "fingerprintSha256": "c70f090cd3a0e09f2eda6c51abf3fb8b0878e379ca5587bf096d912adf05c70f",
+        "charCount": 7083,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "academic-readability-analyzer",
+    "name": "Academic Readability Analyzer",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_academic-readability-analyzer",
+    "recordKey": "content/tools/calculator/academic-readability-analyzer.json",
+    "category": "writing",
+    "subcategory": "writing:text-analysis",
+    "pillar": "writing",
+    "primaryTopic": "Four readability indexes for an essay or abstract: Flesch Reading Ease, Flesch-Kincaid grade, Gunning Fog and Coleman-Liau, with reading and speaking time",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "readability indexes",
+      "Gunning Fog",
+      "Coleman-Liau",
+      "Flesch-Kincaid",
+      "academic writing",
+      "grade level",
+      "complex words"
+    ],
+    "summaryDirectAnswer": "Paste an essay or abstract and the analyzer returns the Flesch Reading Ease, the Flesch-Kincaid grade, the Gunning Fog index and the Coleman-Liau index, plus word, sentence and syllable counts and reading and speaking time. A 26-word sentence about quantum mechanics scores 27.5 for reading ease and a Flesch-Kincaid grade of 15.9.",
+    "seo": {
+      "title": "Academic Readability Analyzer | Fog & Coleman-Liau",
+      "description": "Check essay readability with Flesch-Kincaid, Gunning Fog and Coleman-Liau grade levels plus reading and speaking time. Free.",
+      "keywords": [
+        "readability analyzer",
+        "gunning fog index calculator",
+        "coleman liau calculator",
+        "academic writing grade level",
+        "essay readability checker"
+      ],
+      "targetQueries": [
+        "what grade level is my essay",
+        "gunning fog index formula",
+        "coleman liau index calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing and readability",
+      "bestFor": "Students and researchers checking the reading level of academic writing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Flesch Reading Ease, Flesch-Kincaid grade, Gunning Fog, Coleman-Liau, counts, reading and speaking time"
+        },
+        {
+          "label": "Input",
+          "value": "Essay or abstract text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes four standard readability indexes from sentence length, syllables and letters.",
+      "whoShouldUseIt": "Students, researchers, editors and teachers.",
+      "whenToUseIt": "Revising an essay, abstract or report for its audience.",
+      "whyItIsUseful": "Different indexes agree on whether the text is too dense for its readers."
+    },
+    "keyFeatures": [
+      {
+        "title": "Four indexes",
+        "description": "Flesch, Flesch-Kincaid, Gunning Fog and Coleman-Liau.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Counts and times",
+        "description": "Words, sentences, syllables, reading and speaking time.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Instant results",
+        "description": "Updates as you edit.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste your text",
+          "instruction": "Paste an abstract, paragraph or essay.",
+          "tip": "More text gives steadier results."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the indexes",
+          "instruction": "Compare the four scores.",
+          "tip": "Grade-level indexes should be similar."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check complexity",
+          "instruction": "A high Fog index signals long sentences and complex words.",
+          "tip": "Aim for your audience's grade."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Revise and retest",
+          "instruction": "Split long sentences and simplify wording.",
+          "tip": "Recheck after each edit."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the reading difficulty of academic text.",
+    "calculationMethodology": "Words are whitespace-separated; sentences are split at . ! ?; complex words have three or more syllables. Flesch Reading Ease = 206.835 − 1.015(W/S) − 84.6(Y/W). Flesch-Kincaid = 0.39(W/S) + 11.8(Y/W) − 15.59. Gunning Fog = 0.4[(W/S) + 100(C/W)]. Coleman-Liau = 0.0588L − 0.296S₁₀₀ − 15.8 where L is letters per 100 words and S₁₀₀ is sentences per 100 words. Reading time uses 225 wpm and speaking time 130 wpm.",
+    "formula": {
+      "equationText": "Gunning Fog = 0.4 × [(words ÷ sentences) + 100 × (complex words ÷ words)]",
+      "latexExpression": "FOG = 0.4\\left[\\frac{W}{S}+100\\frac{C}{W}\\right]",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Words",
+          "description": "Total words",
+          "unit": "count"
+        },
+        {
+          "symbol": "S",
+          "name": "Sentences",
+          "description": "Total sentences",
+          "unit": "count"
+        },
+        {
+          "symbol": "C",
+          "name": "Complex words",
+          "description": "Three or more syllables",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A one-sentence abstract",
+      "scenarioDescription": "The sample is a single 26-word sentence on quantum mechanics with 47 estimated syllables.",
+      "inputs": [
+        {
+          "name": "inputText",
+          "label": "Text",
+          "sampleValue": "26 words, 1 sentence",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Flesch Reading Ease",
+          "calculation": "206.835 − 1.015 × 26 − 84.6 × 1.81",
+          "result": "27.5 (difficult)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Flesch-Kincaid grade",
+          "calculation": "0.39 × 26 + 11.8 × 1.81 − 15.59",
+          "result": "15.9"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Gunning Fog",
+          "calculation": "0.4 × [26 + 100 × complex ÷ 26]",
+          "result": "19.6"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Coleman-Liau",
+          "calculation": "0.0588 × letters per 100 words − 0.296 × 3.85 − 15.8",
+          "result": "14.3"
+        }
+      ],
+      "finalResult": {
+        "label": "Flesch-Kincaid grade",
+        "value": "15.9 (Fog 19.6, Coleman-Liau 14.3)"
+      },
+      "interpretation": "All indexes put the sentence at college level or above. Splitting it into two shorter sentences would lower every score."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Grades 13 to 16 are college level; academic journals often score 14 or higher.",
+      "goodVsBadBenchmarks": "Pick the index your audience or institution expects.",
+      "actionableGuidance": "Match the grade level to your readers."
+    },
+    "assumptionsAndLimitations": [
+      "English text only.",
+      "Syllable counts are estimates.",
+      "Indexes ignore content and accuracy.",
+      "One sentence gives unstable results."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Gunning Fog index?",
+        "directAnswer": "A readability index that rises with sentence length and the share of complex words."
+      },
+      {
+        "question": "What is Coleman-Liau?",
+        "directAnswer": "An index based on letters per word and sentences per 100 words."
+      },
+      {
+        "question": "Which index should I use?",
+        "directAnswer": "Use whichever your reader or institution expects, or compare several."
+      },
+      {
+        "question": "What counts as a complex word?",
+        "directAnswer": "A word with three or more syllables."
+      },
+      {
+        "question": "Why do scores differ?",
+        "directAnswer": "Each index uses a different formula and inputs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "reading-ease-score-calculator",
+      "word-counter",
+      "essay-page-count-calculator",
+      "reading-presentation-time-calculator",
+      "text-diff-checker"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

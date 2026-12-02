@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "spaced-repetition-scheduler",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_spaced-repetition-scheduler",
+    "recordKey": "content/tools/calculator/spaced-repetition-scheduler.json",
+    "generatedAt": "2026-12-02T04:15:04.130Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SpacedRepetitionScheduler.tsx",
+        "fingerprintSha256": "11ff26a8939b108bac38267c535a583519dc32f0e5256c3d0d3b6cfeae7a0a27",
+        "charCount": 5578,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "spaced-repetition-scheduler",
+    "name": "SuperMemo SM-2 Flashcard Revision Scheduler",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_spaced-repetition-scheduler",
+    "recordKey": "content/tools/calculator/spaced-repetition-scheduler.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "The SM-2 spaced repetition algorithm: the next review interval and updated easiness factor after a flashcard review",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "spaced repetition",
+      "SM-2",
+      "easiness factor",
+      "review interval",
+      "flashcards",
+      "recall quality",
+      "memory"
+    ],
+    "summaryDirectAnswer": "Enter the repetition number, the easiness factor and how well you recalled the card (0 to 5), and the scheduler applies the SM-2 algorithm to return the new easiness factor, the next repetition count and the number of days until the next review. A card on its 2nd repetition with an easiness factor of 2.5 and a quality of 4 is next reviewed in 15 days.",
+    "seo": {
+      "title": "Spaced Repetition Scheduler | SM-2",
+      "description": "Calculate the next flashcard review interval with the SM-2 spaced repetition algorithm from repetition, easiness and recall quality.",
+      "keywords": [
+        "spaced repetition calculator",
+        "SM-2 algorithm calculator",
+        "flashcard review scheduler",
+        "anki interval calculator",
+        "easiness factor"
+      ],
+      "targetQueries": [
+        "how does the SM-2 algorithm work",
+        "how to schedule flashcard reviews",
+        "easiness factor formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Study tools",
+      "bestFor": "Learners scheduling flashcard reviews",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "New easiness factor, next repetition count, next interval in days"
+        },
+        {
+          "label": "Input",
+          "value": "Repetition number, easiness factor, review quality 0–5"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Updates the easiness factor and computes the next review interval from the SM-2 rules.",
+      "whoShouldUseIt": "Students, language learners and anyone memorizing facts.",
+      "whenToUseIt": "Right after reviewing a flashcard, to schedule the next review.",
+      "whyItIsUseful": "Reviewing just before you forget builds memory most efficiently."
+    },
+    "keyFeatures": [
+      {
+        "title": "SM-2 interval",
+        "description": "Days until the next review.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Easiness factor update",
+        "description": "Adjusts card difficulty by recall quality.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Lapse handling",
+        "description": "Quality below 3 resets the card.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the repetition number",
+          "instruction": "Type how many times the card has been reviewed successfully.",
+          "tip": "Start at 0 for a new card."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the easiness factor",
+          "instruction": "Type the card's current factor, 2.5 by default.",
+          "tip": "It cannot go below 1.3."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Rate your recall",
+          "instruction": "Enter a quality from 0 (blackout) to 5 (perfect).",
+          "tip": "Below 3 counts as a lapse."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the schedule",
+          "instruction": "See the new factor and days until the next review.",
+          "tip": "Review on that date."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Schedules the next review of a flashcard.",
+    "calculationMethodology": "New EF = max(1.3, EF + 0.1 − (5 − q)(0.08 + (5 − q) × 0.02)). If q < 3 (a lapse) the card restarts at repetition 1 with a 1-day interval. Otherwise the next repetition n+1: interval 1 day for n+1 ≤ 1, 6 days for n+1 = 2, and for later repetitions interval = round(previous interval × EF), starting from 6 days.",
+    "formula": {
+      "equationText": "EF′ = EF + (0.1 − (5 − q)(0.08 + 0.02(5 − q)))",
+      "latexExpression": "EF' = EF + 0.1 - (5-q)(0.08 + 0.02(5-q))",
+      "variables": [
+        {
+          "symbol": "EF",
+          "name": "Easiness factor",
+          "description": "Card difficulty",
+          "unit": "factor"
+        },
+        {
+          "symbol": "q",
+          "name": "Quality",
+          "description": "Recall rating 0–5",
+          "unit": "score"
+        },
+        {
+          "symbol": "n",
+          "name": "Repetition",
+          "description": "Successful reviews",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A card on repetition 2",
+      "scenarioDescription": "A flashcard has been reviewed twice, has an easiness factor of 2.5, and you rate this recall 4 out of 5.",
+      "inputs": [
+        {
+          "name": "repetitionNumber",
+          "label": "Repetition number",
+          "sampleValue": "2",
+          "unit": ""
+        },
+        {
+          "name": "easinessFactor",
+          "label": "Easiness factor",
+          "sampleValue": "2.5",
+          "unit": ""
+        },
+        {
+          "name": "reviewQuality",
+          "label": "Review quality",
+          "sampleValue": "4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Updated easiness factor",
+          "calculation": "2.5 + (0.1 − 1 × (0.08 + 0.02))",
+          "result": "2.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Lapse?",
+          "calculation": "Quality 4 is not below 3",
+          "result": "No"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Next repetition",
+          "calculation": "2 + 1",
+          "result": "3"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Next interval",
+          "calculation": "round(6 × 2.5)",
+          "result": "15 days"
+        }
+      ],
+      "finalResult": {
+        "label": "Next review",
+        "value": "In 15 days (easiness factor stays 2.5)"
+      },
+      "interpretation": "The following review would be after round(15 × 2.5) = 38 days if you again recall it with quality 4."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Quality 5 raises the factor, 4 keeps it, and 3 or lower lowers it.",
+      "goodVsBadBenchmarks": "The minimum easiness factor is 1.3.",
+      "actionableGuidance": "Be honest about your recall rating."
+    },
+    "assumptionsAndLimitations": [
+      "One card at a time.",
+      "Intervals are whole days.",
+      "SM-2 is a simple model of memory.",
+      "No due-date tracking."
+    ],
+    "faqs": [
+      {
+        "question": "What is spaced repetition?",
+        "directAnswer": "Reviewing material at increasing intervals to strengthen memory."
+      },
+      {
+        "question": "What is SM-2?",
+        "directAnswer": "A classic spaced repetition algorithm used by many flashcard apps."
+      },
+      {
+        "question": "What is the easiness factor?",
+        "directAnswer": "A number that scales how fast intervals grow for a card."
+      },
+      {
+        "question": "What happens if I forget a card?",
+        "directAnswer": "A quality below 3 resets it to a 1-day interval."
+      },
+      {
+        "question": "Why does the factor have a minimum?",
+        "directAnswer": "It keeps intervals from shrinking too much; the minimum is 1.3."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "cornell-notes-template-generator",
+      "study-schedule-time-calculator",
+      "pomodoro-timer",
+      "homework-time-estimator",
+      "exam-assignment-countdown"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

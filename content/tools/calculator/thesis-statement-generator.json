@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "thesis-statement-generator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_thesis-statement-generator",
+    "recordKey": "content/tools/calculator/thesis-statement-generator.json",
+    "generatedAt": "2026-12-02T04:15:04.153Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ThesisStatementGenerator.tsx",
+        "fingerprintSha256": "c3c58b10850cca9ff4865cfc02f1f0dcc913296fb94aa6349d62a3a4adbd55f2",
+        "charCount": 4355,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "thesis-statement-generator",
+    "name": "Academic Essay Thesis Statement Builder",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_thesis-statement-generator",
+    "recordKey": "content/tools/calculator/thesis-statement-generator.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "A one-sentence thesis built from a topic, a claim, an opposing view and three pieces of evidence",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "thesis statement",
+      "essay",
+      "counterargument",
+      "claim",
+      "evidence",
+      "argumentative writing",
+      "academic writing"
+    ],
+    "summaryDirectAnswer": "Enter your paper topic, your main claim, the opposing view and three pieces of supporting evidence, and the generator builds a thesis in the form \"Although [opposing view], [topic] [claim] because it relies on [evidence 1], [evidence 2], and [evidence 3].\" The sample about client-side web architecture yields a single balanced sentence that acknowledges the counterargument.",
+    "seo": {
+      "title": "Thesis Statement Generator | Essay Builder",
+      "description": "Build a clear thesis statement from your topic, claim, counterargument and three pieces of evidence. Free and private.",
+      "keywords": [
+        "thesis statement generator",
+        "thesis builder",
+        "essay thesis maker",
+        "argumentative thesis template",
+        "thesis with counterargument"
+      ],
+      "targetQueries": [
+        "how to write a thesis statement",
+        "thesis statement with counterargument",
+        "thesis template although because"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Academic writing",
+      "bestFor": "Students drafting an argumentative thesis",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "A single thesis sentence"
+        },
+        {
+          "label": "Input",
+          "value": "Topic, primary claim, opposing view, three pieces of evidence"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Fills a proven thesis template with your own ideas.",
+      "whoShouldUseIt": "High school and college students and writing tutors.",
+      "whenToUseIt": "Starting an argumentative essay.",
+      "whyItIsUseful": "A thesis that names a counterargument and evidence gives the essay a clear structure."
+    },
+    "keyFeatures": [
+      {
+        "title": "Counterargument built in",
+        "description": "Starts with \"Although\" to acknowledge the other side.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Three evidence slots",
+        "description": "Previews the supporting points.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Editable inputs",
+        "description": "Revise any part and see the sentence update.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your topic",
+          "instruction": "Type the specific subject of your paper.",
+          "tip": "Be specific, not broad."
+        },
+        {
+          "stepNumber": 2,
+          "title": "State your claim",
+          "instruction": "Type the argument you will defend.",
+          "tip": "It should be debatable."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add the opposing view",
+          "instruction": "Type the strongest counterargument.",
+          "tip": "Starting with a concession strengthens credibility."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Add three pieces of evidence",
+          "instruction": "Type your three main supporting points.",
+          "tip": "Make each one concrete, then revise the sentence."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Drafts a structured thesis sentence.",
+    "calculationMethodology": "The thesis is assembled from the template: \"Although [opposing view], [topic] [claim] because it relies on [evidence 1], [evidence 2], and [evidence 3].\" The sentence updates as you edit any field.",
+    "formula": {
+      "equationText": "Thesis = Although [opposing view], [topic] [claim] because it relies on [E1], [E2], and [E3].",
+      "latexExpression": "\\text{Although } O,\\ T\\ C \\text{ because it relies on } E_1, E_2, E_3.",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Topic",
+          "description": "Paper subject",
+          "unit": "text"
+        },
+        {
+          "symbol": "C",
+          "name": "Claim",
+          "description": "Your argument",
+          "unit": "text"
+        },
+        {
+          "symbol": "O",
+          "name": "Opposing view",
+          "description": "Counterargument",
+          "unit": "text"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A thesis about web architecture",
+      "scenarioDescription": "A student writes about client-side web architecture in business applications.",
+      "inputs": [
+        {
+          "name": "essayTopic",
+          "label": "Topic",
+          "sampleValue": "Client-Side Web Architecture in Business Applications",
+          "unit": ""
+        },
+        {
+          "name": "primaryClaim",
+          "label": "Claim",
+          "sampleValue": "provides superior enterprise data privacy and eliminates operational cloud hosting costs",
+          "unit": ""
+        },
+        {
+          "name": "opposingView",
+          "label": "Opposing view",
+          "sampleValue": "some engineers argue serverless cloud functions offer simpler developer ergonomics",
+          "unit": ""
+        },
+        {
+          "name": "evidence1",
+          "label": "Evidence 1",
+          "sampleValue": "executing computation inside user browser memory",
+          "unit": ""
+        },
+        {
+          "name": "evidence2",
+          "label": "Evidence 2",
+          "sampleValue": "guaranteeing zero telemetry crosses third-party networks",
+          "unit": ""
+        },
+        {
+          "name": "evidence3",
+          "label": "Evidence 3",
+          "sampleValue": "enabling deterministic offline operational capabilities",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Concession",
+          "calculation": "\"Although \" + opposing view",
+          "result": "Although some engineers argue serverless cloud functions offer simpler developer ergonomics,"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Claim",
+          "calculation": "topic + claim",
+          "result": "Client-Side Web Architecture in Business Applications provides superior enterprise data privacy and eliminates operational cloud hosting costs"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Evidence",
+          "calculation": "\"because it relies on\" + three points",
+          "result": "because it relies on executing computation inside user browser memory, guaranteeing zero telemetry crosses third-party networks, and enabling deterministic offline operational capabilities."
+        },
+        {
+          "stepIndex": 4,
+          "label": "Result",
+          "calculation": "Join the parts",
+          "result": "One sentence with concession, claim and evidence"
+        }
+      ],
+      "finalResult": {
+        "label": "Thesis statement",
+        "value": "Although some engineers argue serverless cloud functions offer simpler developer ergonomics, Client-Side Web Architecture in Business Applications provides superior enterprise data privacy and eliminates operational cloud hosting costs because it relies on executing computation inside user browser memory, guaranteeing zero telemetry crosses third-party networks, and enabling deterministic offline operational capabilities."
+      },
+      "interpretation": "The result is a long but complete thesis. Edit it for grammar and consider lowercasing the topic phrase so the sentence reads smoothly."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A thesis is usually one or two sentences.",
+      "goodVsBadBenchmarks": "A strong thesis is specific and arguable.",
+      "actionableGuidance": "Revise the generated sentence so it fits your voice."
+    },
+    "assumptionsAndLimitations": [
+      "Uses one fixed template.",
+      "Does not check grammar or argument quality.",
+      "Phrases may need rewording to read smoothly.",
+      "Not suitable for every essay type."
+    ],
+    "faqs": [
+      {
+        "question": "What is a thesis statement?",
+        "directAnswer": "A sentence that states the main argument of an essay."
+      },
+      {
+        "question": "Why start with \"Although\"?",
+        "directAnswer": "It acknowledges the opposing view and shows balance."
+      },
+      {
+        "question": "How long should a thesis be?",
+        "directAnswer": "A thesis is usually one or two clear sentences."
+      },
+      {
+        "question": "Does it write my essay?",
+        "directAnswer": "No, it only structures a thesis from your ideas."
+      },
+      {
+        "question": "Can I use a different template?",
+        "directAnswer": "Not here; edit the sentence after generating it."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "cornell-notes-template-generator",
+      "citation-formatter",
+      "bibliography-generator",
+      "essay-page-count-calculator",
+      "academic-readability-analyzer"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

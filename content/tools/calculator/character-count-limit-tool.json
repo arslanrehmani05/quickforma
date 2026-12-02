@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "character-count-limit-tool",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_character-count-limit-tool",
+    "recordKey": "content/tools/calculator/character-count-limit-tool.json",
+    "generatedAt": "2026-12-02T04:15:04.072Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CharacterCountLimitTool.tsx",
+        "fingerprintSha256": "52dca7b67d800599b9398169b3bfc1963b89224385978a527ec146df2b5dc90e",
+        "charCount": 3833,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "character-count-limit-tool",
+    "name": "Social Media Post Length Checker",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_character-count-limit-tool",
+    "recordKey": "content/tools/calculator/character-count-limit-tool.json",
+    "category": "writing",
+    "subcategory": "writing:text-analysis",
+    "pillar": "writing",
+    "primaryTopic": "Platform character limits: your text length against Twitter/X, LinkedIn, Instagram, Pinterest, Google and SMS limits",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "character count",
+      "character limit",
+      "Twitter limit",
+      "meta description length",
+      "SMS segment",
+      "Instagram bio",
+      "social media copy"
+    ],
+    "summaryDirectAnswer": "Paste or type your copy and the tool shows its character and word count against eight platform limits, with how many characters remain or are over for each. A 167-character, 23-word post fits Twitter/X (280) and LinkedIn but is over the Instagram bio (150), SERP title (60), meta description (160) and SMS (160) limits.",
+    "seo": {
+      "title": "Character Count & Platform Limit Checker",
+      "description": "Check text against Twitter/X, LinkedIn, Instagram, Pinterest, Google title and meta description and SMS character limits. Free.",
+      "keywords": [
+        "character count tool",
+        "twitter character limit checker",
+        "meta description character count",
+        "social media character counter",
+        "instagram bio limit"
+      ],
+      "targetQueries": [
+        "how many characters in my text",
+        "twitter x character limit",
+        "meta description length limit"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing tools",
+      "bestFor": "Social media and SEO writers checking copy against limits",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Character count, word count, remaining or over for each platform"
+        },
+        {
+          "label": "Input",
+          "value": "Text"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Counts characters and words and subtracts from each platform limit.",
+      "whoShouldUseIt": "Social media managers, SEO writers and marketers.",
+      "whenToUseIt": "Writing posts, titles and descriptions.",
+      "whyItIsUseful": "Text over a limit is cut off or rejected."
+    },
+    "keyFeatures": [
+      {
+        "title": "Eight platform limits",
+        "description": "X, LinkedIn, Instagram caption and bio, Pinterest, SERP title, meta description and SMS.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Live counts",
+        "description": "Characters and words update as you type.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Remaining or over",
+        "description": "Shows how many characters are left or over.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste your copy",
+          "instruction": "Type or paste the text.",
+          "tip": "Counts include spaces."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Read the counts",
+          "instruction": "Check characters and words.",
+          "tip": "Characters include spaces and emoji."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check each limit",
+          "instruction": "See remaining or over for every platform.",
+          "tip": "Over limits are marked negative."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Trim as needed",
+          "instruction": "Edit until you fit the target platform.",
+          "tip": "Keep key words near the start."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Checks copy against platform character limits.",
+    "calculationMethodology": "Characters = length of the text including spaces. Words = whitespace-separated tokens. Remaining = platform limit − characters; a negative value means the text is over. Limits: X post 280; LinkedIn post 3,000; Instagram caption 2,200; Instagram bio 150; Pinterest description 500; Google SERP title 60; Google meta description 160; SMS segment 160.",
+    "formula": {
+      "equationText": "Remaining = Limit − Characters",
+      "latexExpression": "R = L - c",
+      "variables": [
+        {
+          "symbol": "L",
+          "name": "Platform limit",
+          "description": "Maximum characters",
+          "unit": "characters"
+        },
+        {
+          "symbol": "c",
+          "name": "Characters",
+          "description": "Length of your text",
+          "unit": "characters"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 167-character post",
+      "scenarioDescription": "A draft post reads \"QuickForma empowers modern businesses and developers with instant, 100% client-side calculators…\" and has 167 characters and 23 words.",
+      "inputs": [
+        {
+          "name": "text",
+          "label": "Text",
+          "sampleValue": "167 characters, 23 words",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "X post (280)",
+          "calculation": "280 − 167",
+          "result": "+113 remaining"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Instagram bio (150)",
+          "calculation": "150 − 167",
+          "result": "−17 (over)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "SERP title (60)",
+          "calculation": "60 − 167",
+          "result": "−107 (over)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Meta description and SMS (160)",
+          "calculation": "160 − 167",
+          "result": "−7 (over)"
+        }
+      ],
+      "finalResult": {
+        "label": "Fits",
+        "value": "X, LinkedIn, Instagram caption and Pinterest; over for bio, SERP title, meta description and SMS"
+      },
+      "interpretation": "The text works as a social post but must be cut by at least 7 characters for a meta description or SMS."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Limits differ by platform and change over time.",
+      "goodVsBadBenchmarks": "Search engines may truncate before the limit.",
+      "actionableGuidance": "Check the platform's current limits before publishing."
+    },
+    "assumptionsAndLimitations": [
+      "Limits are built-in and may change.",
+      "Platforms count some characters differently (links, emoji).",
+      "No pixel-width check here.",
+      "Spaces count as characters."
+    ],
+    "faqs": [
+      {
+        "question": "Do spaces count?",
+        "directAnswer": "Yes, spaces are included in the count."
+      },
+      {
+        "question": "What is the X (Twitter) limit?",
+        "directAnswer": "280 characters for standard posts."
+      },
+      {
+        "question": "How long should a meta description be?",
+        "directAnswer": "Around 150 to 160 characters."
+      },
+      {
+        "question": "Do emojis count as one character?",
+        "directAnswer": "This tool counts by text length; platforms may count emoji differently."
+      },
+      {
+        "question": "Are limits up to date?",
+        "directAnswer": "They are built into the tool; confirm with the platform."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "meta-description-length-tool",
+      "headline-analyzer",
+      "email-subject-line-tester",
+      "word-counter",
+      "text-cleaner-sanitizer"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

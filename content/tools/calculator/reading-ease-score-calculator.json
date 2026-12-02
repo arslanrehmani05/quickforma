@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "reading-ease-score-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_reading-ease-score-calculator",
+    "recordKey": "content/tools/calculator/reading-ease-score-calculator.json",
+    "generatedAt": "2026-12-02T04:15:04.125Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ReadingEaseScoreCalculator.tsx",
+        "fingerprintSha256": "30b239921632b7a982fcbfe4b8a4b7278b8cbabe4e9fb4f380008a702ea64df2",
+        "charCount": 6528,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "reading-ease-score-calculator",
+    "name": "Flesch-Kincaid & Gunning Fog Score Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_reading-ease-score-calculator",
+    "recordKey": "content/tools/calculator/reading-ease-score-calculator.json",
+    "category": "writing",
+    "subcategory": "writing:text-analysis",
+    "pillar": "writing",
+    "primaryTopic": "The Flesch Reading Ease score and Flesch-Kincaid grade level of a passage, with word, sentence and syllable counts and reading time",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Flesch reading ease",
+      "Flesch-Kincaid grade",
+      "readability",
+      "syllables",
+      "sentence length",
+      "plain English",
+      "reading level"
+    ],
+    "summaryDirectAnswer": "Paste or type any English text and the calculator counts the words, sentences and syllables, then returns the Flesch Reading Ease score, the Flesch-Kincaid grade level and the reading time. The 25-word sample passage scores 2.1 for reading ease (very difficult) with a grade level of 15.0 and takes about 8 seconds to read.",
+    "seo": {
+      "title": "Flesch Reading Ease Calculator | Grade Level",
+      "description": "Paste text to get its Flesch Reading Ease score, Flesch-Kincaid grade level, word and syllable counts and reading time. Free.",
+      "keywords": [
+        "flesch reading ease calculator",
+        "flesch kincaid grade level calculator",
+        "readability score checker",
+        "reading level calculator",
+        "text readability"
+      ],
+      "targetQueries": [
+        "how to calculate Flesch reading ease",
+        "what is a good readability score",
+        "check reading level of my text"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing and readability",
+      "bestFor": "Writers checking how easy their text is to read",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Flesch Reading Ease, Flesch-Kincaid grade, word, sentence and syllable counts, reading time, readability tier"
+        },
+        {
+          "label": "Input",
+          "value": "Text to analyze"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Counts words, sentences and syllables and applies the Flesch formulas.",
+      "whoShouldUseIt": "Writers, marketers, teachers and students.",
+      "whenToUseIt": "Editing web copy, essays or instructions for clarity.",
+      "whyItIsUseful": "Shorter sentences and simpler words make text easier to understand."
+    },
+    "keyFeatures": [
+      {
+        "title": "Reading Ease score",
+        "description": "A 0 to 100 score; higher is easier.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Grade level",
+        "description": "Flesch-Kincaid US grade estimate.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Counts and reading time",
+        "description": "Words, sentences, syllables and time at 200 words a minute.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Paste your text",
+          "instruction": "Type or paste the passage into the box.",
+          "tip": "Longer samples give steadier scores."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check the counts",
+          "instruction": "Review words, sentences and syllables.",
+          "tip": "Abbreviations can distort sentence counts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the scores",
+          "instruction": "Compare the reading ease and grade level.",
+          "tip": "60 to 70 is plain English."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Edit and retest",
+          "instruction": "Shorten sentences and swap long words, then check again.",
+          "tip": "Aim for your audience's level."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how easy a text is to read.",
+    "calculationMethodology": "Words are letter and digit runs; sentences are split at . ! ?; syllables use a vowel-group heuristic with silent-e adjustments. Reading Ease = 206.835 − 1.015 × (words ÷ sentences) − 84.6 × (syllables ÷ words), limited to 0–100. Grade = 0.39 × (words ÷ sentences) + 11.8 × (syllables ÷ words) − 15.59. Reading time = words ÷ 200 words per minute.",
+    "formula": {
+      "equationText": "Reading Ease = 206.835 − 1.015(W/S) − 84.6(Y/W)",
+      "latexExpression": "RE = 206.835 - 1.015\\frac{W}{S} - 84.6\\frac{Y}{W}",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Words",
+          "description": "Total words",
+          "unit": "count"
+        },
+        {
+          "symbol": "S",
+          "name": "Sentences",
+          "description": "Total sentences",
+          "unit": "count"
+        },
+        {
+          "symbol": "Y",
+          "name": "Syllables",
+          "description": "Total syllables",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 25-word passage",
+      "scenarioDescription": "The sample text has 25 words in 3 sentences and an estimated 58 syllables.",
+      "inputs": [
+        {
+          "name": "text",
+          "label": "Text",
+          "sampleValue": "25 words, 3 sentences",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Average sentence length",
+          "calculation": "25 ÷ 3",
+          "result": "8.33 words"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Syllables per word",
+          "calculation": "58 ÷ 25",
+          "result": "2.32"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Reading Ease",
+          "calculation": "206.835 − 1.015 × 8.33 − 84.6 × 2.32",
+          "result": "2.1 (very difficult)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Grade level and time",
+          "calculation": "0.39 × 8.33 + 11.8 × 2.32 − 15.59; 25 ÷ 200 × 60",
+          "result": "15.0; 8 seconds"
+        }
+      ],
+      "finalResult": {
+        "label": "Flesch Reading Ease",
+        "value": "2.1 (grade level 15.0)"
+      },
+      "interpretation": "Short sentences do not help much when the words are long. Replacing words like \"confidentiality\" with simpler ones would raise the score quickly."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "90+ very easy; 60 to 70 plain English; 30 to 50 difficult; below 30 very difficult.",
+      "goodVsBadBenchmarks": "Most web copy aims for 60 or higher.",
+      "actionableGuidance": "Shorten sentences and prefer one- and two-syllable words."
+    },
+    "assumptionsAndLimitations": [
+      "Designed for English only.",
+      "Syllable counting is an estimate.",
+      "Does not judge accuracy or style.",
+      "Very short samples give unstable scores."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Flesch Reading Ease score?",
+        "directAnswer": "A formula that rates text from 0 to 100 using sentence length and syllables per word."
+      },
+      {
+        "question": "What is a good score?",
+        "directAnswer": "About 60 to 70 is plain English; higher is easier."
+      },
+      {
+        "question": "What is the Flesch-Kincaid grade level?",
+        "directAnswer": "An estimate of the US school grade needed to understand the text."
+      },
+      {
+        "question": "Why does a long word lower the score?",
+        "directAnswer": "More syllables per word reduce the reading ease."
+      },
+      {
+        "question": "Is the syllable count exact?",
+        "directAnswer": "No, it uses a heuristic and can be off for unusual words."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "academic-readability-analyzer",
+      "word-counter",
+      "reading-presentation-time-calculator",
+      "essay-page-count-calculator",
+      "headline-analyzer"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

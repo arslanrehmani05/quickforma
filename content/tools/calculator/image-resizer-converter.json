@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "image-resizer-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_image-resizer-converter",
+    "recordKey": "content/tools/calculator/image-resizer-converter.json",
+    "generatedAt": "2026-12-02T04:15:04.106Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ImageResizerConverter.tsx",
+        "fingerprintSha256": "45e6be1c49c49fee745858dccf40694751d48dc94d005e285e2c5f246f7997ca",
+        "charCount": 4917,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "image-resizer-converter",
+    "name": "Image Resizer & Format Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_image-resizer-converter",
+    "recordKey": "content/tools/calculator/image-resizer-converter.json",
+    "category": "converters",
+    "subcategory": "converters:media-digital",
+    "pillar": "converters",
+    "primaryTopic": "Resizing an image to a target width and height in the browser and downloading it as a PNG, with no upload to a server",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "image resizer",
+      "resize image",
+      "image dimensions",
+      "PNG",
+      "canvas",
+      "pixels",
+      "client-side"
+    ],
+    "summaryDirectAnswer": "Choose a PNG, JPG or WebP file, set the target width and height in pixels, and the tool redraws the image at that size in your browser and downloads it as a PNG. Resizing a 4,000 × 3,000 photo to the default 800 × 600 keeps the 4:3 shape and cuts the pixel count from 12,000,000 to 480,000, a 25-fold reduction.",
+    "seo": {
+      "title": "Image Resizer | Resize to Any Size in Browser",
+      "description": "Resize PNG, JPG or WebP images to any width and height in your browser and download the result. Private: images are never uploaded.",
+      "keywords": [
+        "image resizer",
+        "resize image online",
+        "change image dimensions",
+        "resize image to 800x600",
+        "private image resizer"
+      ],
+      "targetQueries": [
+        "how to resize an image without uploading",
+        "resize photo to specific pixels",
+        "reduce image dimensions"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Image tools",
+      "bestFor": "Anyone who needs an image at specific pixel dimensions without uploading it",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "A resized PNG download"
+        },
+        {
+          "label": "Input",
+          "value": "Image file, target width, target height"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Draws the image onto a canvas of your chosen size and exports it as a PNG.",
+      "whoShouldUseIt": "Bloggers, ecommerce sellers, designers and anyone preparing images.",
+      "whenToUseIt": "Preparing photos for a website, email or form with size limits.",
+      "whyItIsUseful": "Smaller dimensions load faster and meet upload requirements."
+    },
+    "keyFeatures": [
+      {
+        "title": "Custom width and height",
+        "description": "Set the exact pixel size of the output.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "PNG, JPG and WebP input",
+        "description": "Accepts common image formats.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Download",
+        "description": "Saves the result as resized-filename.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Select an image",
+          "instruction": "Click the upload area and choose a PNG, JPG or WebP file.",
+          "tip": "The file stays on your device."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the size",
+          "instruction": "Type the target width and height in pixels.",
+          "tip": "Keep the original proportions to avoid stretching."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Preview",
+          "instruction": "Check the image shows as you expect.",
+          "tip": "Change the size if needed."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Download",
+          "instruction": "Click download to save the resized PNG.",
+          "tip": "The file is named resized-plus your file name."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Resizes an image to target pixel dimensions.",
+    "calculationMethodology": "The image is drawn onto an HTML canvas with width and height equal to your inputs, then exported as a PNG with canvas.toDataURL. Width and height are set independently, so choosing a different aspect ratio stretches the image. Pixel count = width × height.",
+    "formula": {
+      "equationText": "Pixels = Width × Height; scale factor = Target width ÷ Original width",
+      "latexExpression": "k = \\frac{w_t}{w_o}",
+      "variables": [
+        {
+          "symbol": "wt",
+          "name": "Target width",
+          "description": "Output width",
+          "unit": "px"
+        },
+        {
+          "symbol": "ht",
+          "name": "Target height",
+          "description": "Output height",
+          "unit": "px"
+        },
+        {
+          "symbol": "wo",
+          "name": "Original width",
+          "description": "Input width",
+          "unit": "px"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 4,000 × 3,000 photo",
+      "scenarioDescription": "A photographer resizes a 4,000 × 3,000 pixel photo to the default 800 × 600 pixels.",
+      "inputs": [
+        {
+          "name": "width",
+          "label": "Target width",
+          "sampleValue": "800",
+          "unit": "px"
+        },
+        {
+          "name": "height",
+          "label": "Target height",
+          "sampleValue": "600",
+          "unit": "px"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Scale factor",
+          "calculation": "800 ÷ 4,000",
+          "result": "0.2 (20%)"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Aspect ratio kept?",
+          "calculation": "4,000 ÷ 3,000 = 800 ÷ 600",
+          "result": "Yes (4:3)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Pixels before and after",
+          "calculation": "4,000 × 3,000; 800 × 600",
+          "result": "12,000,000; 480,000"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Pixel reduction",
+          "calculation": "12,000,000 ÷ 480,000",
+          "result": "25 times fewer pixels"
+        }
+      ],
+      "finalResult": {
+        "label": "Output size",
+        "value": "800 × 600 pixels, PNG"
+      },
+      "interpretation": "Because the width and height shrink by the same factor, the picture keeps its shape. Entering 800 × 800 would stretch it."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Web images are often 800 to 1,600 pixels wide.",
+      "goodVsBadBenchmarks": "Keep the same aspect ratio as the original.",
+      "actionableGuidance": "Calculate matching width and height before resizing."
+    },
+    "assumptionsAndLimitations": [
+      "No aspect ratio lock, so unequal ratios stretch the image.",
+      "Output is always PNG.",
+      "Large images may be slow on old devices.",
+      "No quality or compression setting."
+    ],
+    "faqs": [
+      {
+        "question": "Is my image uploaded?",
+        "directAnswer": "No, the resizing happens in your browser."
+      },
+      {
+        "question": "What format is the download?",
+        "directAnswer": "PNG, regardless of the input format."
+      },
+      {
+        "question": "Will it keep the proportions?",
+        "directAnswer": "Only if you enter matching proportions; it does not lock the ratio."
+      },
+      {
+        "question": "What file types can I use?",
+        "directAnswer": "PNG, JPG and WebP images."
+      },
+      {
+        "question": "Can I make an image larger?",
+        "directAnswer": "Yes, but enlarging makes it look soft or blurry."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General image information. Always keep your original file; resizing cannot restore detail that is lost."
+    ],
+    "relatedEntityIds": [
+      "qr-code-generator",
+      "alt-text-accessibility-checker",
+      "volumetric-weight-calculator",
+      "text-cleaner-sanitizer",
+      "meta-tag-generator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

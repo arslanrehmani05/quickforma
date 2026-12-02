@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "gmat-score-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_gmat-score-calculator",
+    "recordKey": "content/tools/calculator/gmat-score-calculator.json",
+    "generatedAt": "2026-12-02T04:15:04.094Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GmatScoreCalculator.tsx",
+        "fingerprintSha256": "352662593a88035e4620dbc4e84a377759cf6c5e287ed2fbc3bc7a3059e23bea",
+        "charCount": 3628,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "gmat-score-calculator",
+    "name": "GMAT Focus Edition Section & Percentile Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_gmat-score-calculator",
+    "recordKey": "content/tools/calculator/gmat-score-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "GMAT Focus Edition: estimated total score and MBA percentile from the Quantitative, Verbal and Data Insights section scores",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "GMAT Focus",
+      "GMAT score",
+      "section scores",
+      "data insights",
+      "MBA percentile",
+      "total score",
+      "business school"
+    ],
+    "summaryDirectAnswer": "Enter your Quantitative, Verbal and Data Insights section scores (60 to 90 each), and the estimator returns an approximate GMAT Focus total (205 to 805) and a percentile band. Section scores of 82, 83 and 81 give an estimated total of 645, in the 83rd percentile band for competitive MBA programs.",
+    "seo": {
+      "title": "GMAT Focus Score Calculator | Total & Percentile",
+      "description": "Estimate your GMAT Focus total score and percentile from Quant, Verbal and Data Insights section scores. Free and private.",
+      "keywords": [
+        "GMAT Focus score calculator",
+        "GMAT score estimator",
+        "GMAT focus total score",
+        "GMAT percentile calculator",
+        "GMAT section scores to total"
+      ],
+      "targetQueries": [
+        "how to calculate GMAT focus score",
+        "what is a good GMAT focus score",
+        "GMAT section score to total"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Test prep",
+      "bestFor": "MBA applicants estimating a GMAT Focus total",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Estimated total score, percentile band, section average"
+        },
+        {
+          "label": "Input",
+          "value": "Quantitative, Verbal and Data Insights scores"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts the average of the three section scores into the 205 to 805 total scale.",
+      "whoShouldUseIt": "MBA applicants and admissions advisers.",
+      "whenToUseIt": "After a practice test or to compare section results.",
+      "whyItIsUseful": "A quick estimate shows roughly where a set of section scores lands."
+    },
+    "keyFeatures": [
+      {
+        "title": "Estimated total",
+        "description": "On the 205 to 805 scale.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Percentile band",
+        "description": "Rough percentile and program tier.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Equal weighting",
+        "description": "The three sections count equally.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the Quant score",
+          "instruction": "Type the Quantitative section score from 60 to 90.",
+          "tip": "From your score report."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the Verbal score",
+          "instruction": "Type the Verbal section score from 60 to 90.",
+          "tip": "From your score report."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter Data Insights",
+          "instruction": "Type the Data Insights score from 60 to 90.",
+          "tip": "From your score report."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the estimate",
+          "instruction": "Check the estimated total and percentile.",
+          "tip": "Official scores may differ."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates a GMAT Focus total from section scores.",
+    "calculationMethodology": "Sum of sections = Q + V + DI. Offset = (sum − 180) ÷ 90. Estimated total = 205 + round(offset × 60) × 10, limited to 205–805, and adjusted so it ends in 5. Percentile bands: 715+ 99th; 675+ 93rd; 645+ 83rd; 605+ 66th; otherwise about 40th to 50th.",
+    "formula": {
+      "equationText": "Total ≈ 205 + round(60 × (Q + V + DI − 180) ÷ 90) × 10",
+      "latexExpression": "T\\approx 205+10\\cdot\\text{round}\\!\\left(60\\,\\frac{Q+V+DI-180}{90}\\right)",
+      "variables": [
+        {
+          "symbol": "Q, V, DI",
+          "name": "Section scores",
+          "description": "60–90 each",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Three strong sections",
+      "scenarioDescription": "A candidate scores 82 in Quant, 83 in Verbal and 81 in Data Insights.",
+      "inputs": [
+        {
+          "name": "quantScore",
+          "label": "Quantitative",
+          "sampleValue": "82",
+          "unit": ""
+        },
+        {
+          "name": "verbalScore",
+          "label": "Verbal",
+          "sampleValue": "83",
+          "unit": ""
+        },
+        {
+          "name": "dataInsightsScore",
+          "label": "Data Insights",
+          "sampleValue": "81",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Sum of sections",
+          "calculation": "82 + 83 + 81",
+          "result": "246"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Offset",
+          "calculation": "(246 − 180) ÷ 90",
+          "result": "0.733"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Estimated total",
+          "calculation": "205 + round(0.733 × 60) × 10 = 205 + 44 × 10",
+          "result": "645"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Percentile band",
+          "calculation": "645 ≥ 645",
+          "result": "83rd (competitive MBA)"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated GMAT Focus total",
+        "value": "645 (about the 83rd percentile)"
+      },
+      "interpretation": "The estimate is at the lower edge of the 83rd percentile band, so a single point more per section would move it into the next tier."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "GMAT Focus totals run from 205 to 805; section scores from 60 to 90.",
+      "goodVsBadBenchmarks": "Check target schools' median scores.",
+      "actionableGuidance": "Use official GMAC scoring tools for application decisions."
+    },
+    "assumptionsAndLimitations": [
+      "An estimate, not the official scoring algorithm.",
+      "Percentile bands are approximate.",
+      "Official scores depend on question difficulty.",
+      "Does not predict admission."
+    ],
+    "faqs": [
+      {
+        "question": "What is the GMAT Focus Edition?",
+        "directAnswer": "The current GMAT with Quantitative, Verbal and Data Insights sections."
+      },
+      {
+        "question": "Is this the official score?",
+        "directAnswer": "No, it is an estimate; official scores come from GMAC."
+      },
+      {
+        "question": "Why do totals end in 5?",
+        "directAnswer": "The Focus Edition totals end in 5."
+      },
+      {
+        "question": "What is a good GMAT Focus score?",
+        "directAnswer": "Around 645 to 675 is competitive for many MBA programs."
+      },
+      {
+        "question": "Are sections weighted equally?",
+        "directAnswer": "Yes, the three sections are weighted equally in this estimate."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Check results independently before relying on them for graded work, safety-critical or professional decisions."
+    ],
+    "relatedEntityIds": [
+      "gre-score-percentile-calculator",
+      "toefl-ielts-score-converter",
+      "exam-prep-score-predictor",
+      "sat-act-concordance-calculator",
+      "graduate-school-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

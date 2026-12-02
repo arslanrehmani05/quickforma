@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "alt-text-accessibility-checker",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_alt-text-accessibility-checker",
+    "recordKey": "content/tools/calculator/alt-text-accessibility-checker.json",
+    "generatedAt": "2026-12-02T04:15:04.055Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AltTextAccessibilityChecker.tsx",
+        "fingerprintSha256": "02087951c48b1d0049a9b61461997e351267c5ce80470f01b3484e7eb115faac",
+        "charCount": 6118,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "alt-text-accessibility-checker",
+    "name": "Image Alt Text Character & Descriptive Audit",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_alt-text-accessibility-checker",
+    "recordKey": "content/tools/calculator/alt-text-accessibility-checker.json",
+    "category": "writing",
+    "subcategory": "writing:content-optimization",
+    "pillar": "writing",
+    "primaryTopic": "Image alt text checking: character and word counts, redundant phrases, file extensions, length and an accessibility score",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "alt text",
+      "image accessibility",
+      "WCAG",
+      "screen reader",
+      "redundant phrases",
+      "decorative images",
+      "SEO images"
+    ],
+    "summaryDirectAnswer": "Type an image's alt text and choose whether the image is informative, decorative or functional, and the checker returns the character and word counts, flags redundant prefixes, file extensions and length problems, and gives an accessibility score. \"Chart showing quarterly EBITDA profit margin growth comparing fiscal year 2025 against 2026\" is 91 characters, 13 words and scores 100.",
+    "seo": {
+      "title": "Alt Text Checker | WCAG Image Accessibility",
+      "description": "Check image alt text for length, redundant phrases and file names, and get an accessibility score. Free and private.",
+      "keywords": [
+        "alt text checker",
+        "image alt text accessibility",
+        "alt text length",
+        "WCAG alt text",
+        "alt text best practices"
+      ],
+      "targetQueries": [
+        "how long should alt text be",
+        "what makes good alt text",
+        "do I need alt text for decorative images"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accessibility and SEO",
+      "bestFor": "Web editors writing alt text",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Character count, word count, redundant phrases, score"
+        },
+        {
+          "label": "Input",
+          "value": "Alt text, image type"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies simple rules to the alt text and deducts points for common problems.",
+      "whoShouldUseIt": "Web editors, developers, content writers and accessibility reviewers.",
+      "whenToUseIt": "Publishing images on web pages.",
+      "whyItIsUseful": "Good alt text helps screen reader users and gives search engines context."
+    },
+    "keyFeatures": [
+      {
+        "title": "Rule checks",
+        "description": "Redundant prefixes, file extensions, too short or too long.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Counts",
+        "description": "Characters and words.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Image type",
+        "description": "Informative, decorative or functional.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the alt text",
+          "instruction": "Type the description of the image.",
+          "tip": "Describe what matters in context."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the image type",
+          "instruction": "Select informative, decorative or functional.",
+          "tip": "Decorative images usually need empty alt."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Check the flags",
+          "instruction": "Look for redundant phrases, file extensions and length issues.",
+          "tip": "Aim for 30 to 125 characters."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Fix and retest",
+          "instruction": "Edit until the score is 100.",
+          "tip": "Read it aloud to check it makes sense."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Improves image alt text quality.",
+    "calculationMethodology": "Start at 100. −25 if it begins with \"image of\", \"picture of\", \"photo of\" or \"graphic of\". −35 if it ends in an image extension (.jpg, .png, .jpeg, .webp, .gif, .svg). −30 if an informative image has fewer than 15 characters. −20 if over 125 characters. Minimum 0.",
+    "formula": {
+      "equationText": "Score = 100 − penalties",
+      "latexExpression": "S = 100 - \\sum p_i",
+      "variables": [
+        {
+          "symbol": "p",
+          "name": "Penalty",
+          "description": "Per issue found",
+          "unit": "points"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A chart description",
+      "scenarioDescription": "The alt text is \"Chart showing quarterly EBITDA profit margin growth comparing fiscal year 2025 against 2026\" for an informative image.",
+      "inputs": [
+        {
+          "name": "altText",
+          "label": "Alt text",
+          "sampleValue": "Chart showing quarterly EBITDA profit margin growth comparing fiscal year 2025 against 2026",
+          "unit": ""
+        },
+        {
+          "name": "imageType",
+          "label": "Image type",
+          "sampleValue": "Informative",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Length and words",
+          "calculation": "Count characters and words",
+          "result": "91 characters, 13 words"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Redundant prefix?",
+          "calculation": "Starts with \"Chart showing\"",
+          "result": "No penalty"
+        },
+        {
+          "stepIndex": 3,
+          "label": "File extension or too short/long?",
+          "calculation": "91 characters, no extension",
+          "result": "None"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Score",
+          "calculation": "100 − 0",
+          "result": "100"
+        }
+      ],
+      "finalResult": {
+        "label": "Accessibility score",
+        "value": "100 (91 characters, 13 words)"
+      },
+      "interpretation": "The description is specific and within the recommended length. Make sure it also states the key takeaway if the chart supports an argument."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Aim for roughly 30 to 125 characters for informative images.",
+      "goodVsBadBenchmarks": "Decorative images should have empty alt text.",
+      "actionableGuidance": "Describe the purpose of the image, not just its appearance."
+    },
+    "assumptionsAndLimitations": [
+      "A heuristic, not a full WCAG audit.",
+      "Cannot judge whether the description is accurate.",
+      "Context decides the best alt text.",
+      "English phrases only for redundancy checks."
+    ],
+    "faqs": [
+      {
+        "question": "What is alt text?",
+        "directAnswer": "A text description of an image for screen readers and when images fail to load."
+      },
+      {
+        "question": "How long should alt text be?",
+        "directAnswer": "Usually 30 to 125 characters."
+      },
+      {
+        "question": "Should I start with \"image of\"?",
+        "directAnswer": "No, screen readers already announce an image."
+      },
+      {
+        "question": "What about decorative images?",
+        "directAnswer": "Use empty alt text so screen readers skip them."
+      },
+      {
+        "question": "Does alt text help SEO?",
+        "directAnswer": "It gives search engines context about the image."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "meta-description-length-tool",
+      "character-count-limit-tool",
+      "schema-markup-generator",
+      "image-resizer-converter",
+      "keyword-density-analyzer"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

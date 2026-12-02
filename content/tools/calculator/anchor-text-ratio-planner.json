@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "anchor-text-ratio-planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_anchor-text-ratio-planner",
+    "recordKey": "content/tools/calculator/anchor-text-ratio-planner.json",
+    "generatedAt": "2026-12-02T04:15:04.059Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AnchorTextRatioPlanner.tsx",
+        "fingerprintSha256": "51787e7c2a3dd8c6eee3cd83ddff9ce3e79371289f1710ea0f75712fa6b4fb2b",
+        "charCount": 5519,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "anchor-text-ratio-planner",
+    "name": "SEO Internal Anchor Text Distribution Planner",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_anchor-text-ratio-planner",
+    "recordKey": "content/tools/calculator/anchor-text-ratio-planner.json",
+    "category": "writing",
+    "subcategory": "writing:content-optimization",
+    "pillar": "writing",
+    "primaryTopic": "Backlink anchor text distribution: exact match, partial match, branded, naked URL and generic anchors, with an over-optimization check",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "anchor text",
+      "anchor text ratio",
+      "exact match",
+      "branded anchors",
+      "backlink profile",
+      "over-optimization",
+      "link building"
+    ],
+    "summaryDirectAnswer": "Enter how many links use exact-match, partial-match, branded, naked URL and generic anchors, and the planner returns each type's share of the profile and a risk check. A profile of 8, 24, 55, 28 and 15 links (130 in total) has 6.2% exact match and 42.3% branded anchors, a healthy natural mix.",
+    "seo": {
+      "title": "Anchor Text Ratio Planner | Backlink Profile",
+      "description": "Check your anchor text mix of keyword, partial, branded, URL and generic anchors and spot over-optimization. Free.",
+      "keywords": [
+        "anchor text ratio calculator",
+        "anchor text distribution",
+        "backlink anchor text checker",
+        "exact match anchor percentage",
+        "natural link profile"
+      ],
+      "targetQueries": [
+        "what is a healthy anchor text ratio",
+        "how much exact match anchor text is safe",
+        "anchor text distribution for SEO"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "SEO tools",
+      "bestFor": "SEO specialists auditing a backlink profile",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Share of each anchor type, exact-match risk flag, profile health"
+        },
+        {
+          "label": "Input",
+          "value": "Counts of exact, partial, branded, naked URL and generic anchors"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides each anchor count by the total number of links.",
+      "whoShouldUseIt": "SEO specialists, link builders and site owners.",
+      "whenToUseIt": "Auditing backlinks or planning outreach.",
+      "whyItIsUseful": "Too many exact-match anchors can look manipulative to search engines."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five anchor types",
+        "description": "Exact, partial, branded, naked URL and generic.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Ratio percentages",
+        "description": "Each type's share of all links.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Risk check",
+        "description": "Flags exact match above 10% or branded below 35%.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Count your anchors",
+          "instruction": "Group your links by anchor type.",
+          "tip": "Use a backlink export."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the counts",
+          "instruction": "Type the number of links of each type.",
+          "tip": "Include internal and external if sampling."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the ratios",
+          "instruction": "Compare each percentage with the guide.",
+          "tip": "Branded should be 35% to 50%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Adjust your plan",
+          "instruction": "Build more branded and natural anchors if exact match is high.",
+          "tip": "Vary anchors naturally."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows whether anchor text looks natural.",
+    "calculationMethodology": "Total = sum of the five counts (at least 1). Each share = count ÷ total × 100. The profile is flagged risky if exact-match share exceeds 10%; it is healthy if exact match ≤ 10% and branded ≥ 35%.",
+    "formula": {
+      "equationText": "Share = Anchors of a type ÷ Total anchors × 100",
+      "latexExpression": "s_i=\\frac{n_i}{N}\\times 100",
+      "variables": [
+        {
+          "symbol": "ni",
+          "name": "Anchors of type i",
+          "description": "Count",
+          "unit": "links"
+        },
+        {
+          "symbol": "N",
+          "name": "Total anchors",
+          "description": "All sampled links",
+          "unit": "links"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 130-link profile",
+      "scenarioDescription": "A site has 8 exact-match, 24 partial-match, 55 branded, 28 naked URL and 15 generic anchors.",
+      "inputs": [
+        {
+          "name": "exactMatchCount",
+          "label": "Exact match",
+          "sampleValue": "8",
+          "unit": ""
+        },
+        {
+          "name": "partialMatchCount",
+          "label": "Partial match",
+          "sampleValue": "24",
+          "unit": ""
+        },
+        {
+          "name": "brandedCount",
+          "label": "Branded",
+          "sampleValue": "55",
+          "unit": ""
+        },
+        {
+          "name": "nakedUrlCount",
+          "label": "Naked URL",
+          "sampleValue": "28",
+          "unit": ""
+        },
+        {
+          "name": "genericCount",
+          "label": "Generic",
+          "sampleValue": "15",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total links",
+          "calculation": "8 + 24 + 55 + 28 + 15",
+          "result": "130"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Exact and partial share",
+          "calculation": "8 ÷ 130; 24 ÷ 130",
+          "result": "6.2%; 18.5%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Branded and naked URL share",
+          "calculation": "55 ÷ 130; 28 ÷ 130",
+          "result": "42.3%; 21.5%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Health check",
+          "calculation": "Exact ≤ 10% and branded ≥ 35%",
+          "result": "Healthy profile"
+        }
+      ],
+      "finalResult": {
+        "label": "Profile",
+        "value": "Healthy: exact match 6.2%, branded 42.3%"
+      },
+      "interpretation": "Exact match is well below 10% and branded anchors dominate, which is the natural pattern for an established brand."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many SEOs target exact match under 10% and branded 35% to 50%.",
+      "goodVsBadBenchmarks": "These are rules of thumb, not Google rules.",
+      "actionableGuidance": "Keep building varied, natural anchors."
+    },
+    "assumptionsAndLimitations": [
+      "Thresholds are heuristics, not official limits.",
+      "Depends on accurate anchor classification.",
+      "Does not assess link quality.",
+      "A single snapshot."
+    ],
+    "faqs": [
+      {
+        "question": "What is anchor text?",
+        "directAnswer": "The clickable words of a link."
+      },
+      {
+        "question": "What is exact-match anchor text?",
+        "directAnswer": "An anchor that equals your target keyword."
+      },
+      {
+        "question": "What is a safe exact-match percentage?",
+        "directAnswer": "Many SEOs keep it under about 10%."
+      },
+      {
+        "question": "Why branded anchors?",
+        "directAnswer": "They are natural and signal brand authority."
+      },
+      {
+        "question": "Are these rules from Google?",
+        "directAnswer": "No, they are community heuristics."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General writing and SEO information. Scores here are simple heuristics, not guarantees of search ranking, readability for every reader or compliance; always review the content yourself."
+    ],
+    "relatedEntityIds": [
+      "keyword-density-analyzer",
+      "canonical-tag-generator",
+      "meta-tag-generator",
+      "slug-generator",
+      "content-marketing-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

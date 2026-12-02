@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "overhead-rate-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_overhead-rate-calculator",
+    "recordKey": "content/tools/calculator/overhead-rate-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.183Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/OverheadRateCalculator.tsx",
+        "fingerprintSha256": "eec53f84b1605ff021173d4ea7936de7213ab481407de2d3b60f55b9f9efb520",
+        "charCount": 4165,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "overhead-rate-calculator",
+    "name": "Manufacturing & Service Overhead Rate Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_overhead-rate-calculator",
+    "recordKey": "content/tools/calculator/overhead-rate-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:taxes-accounting",
+    "pillar": "finance",
+    "primaryTopic": "Predetermined overhead rate per direct labor hour, per machine hour and as a percentage of labor cost",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "overhead rate",
+      "predetermined overhead rate",
+      "direct labor hours",
+      "machine hours",
+      "overhead absorption",
+      "indirect costs",
+      "cost allocation"
+    ],
+    "summaryDirectAnswer": "Enter total indirect overhead and the direct labor hours, machine hours and direct labor cost, and the calculator returns the overhead rate per direct labor hour, per machine hour and as a percentage of labor cost. With 240,000 of overhead the rates are 30.00 per labor hour, 60.00 per machine hour and 133.3% of labor cost.",
+    "seo": {
+      "title": "Overhead Rate Calculator | Absorption Rates",
+      "description": "Calculate the predetermined overhead rate per labor hour, per machine hour and as a percent of labor cost. Free and private.",
+      "keywords": [
+        "overhead rate calculator",
+        "predetermined overhead rate",
+        "overhead absorption rate",
+        "overhead per labor hour",
+        "manufacturing overhead"
+      ],
+      "targetQueries": [
+        "how to calculate overhead rate",
+        "predetermined overhead rate formula",
+        "overhead per machine hour"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Cost accounting",
+      "bestFor": "Manufacturers and service firms allocating indirect costs to jobs and products",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Rate per labor hour, rate per machine hour, overhead as % of labor cost"
+        },
+        {
+          "label": "Input",
+          "value": "Total overhead, direct labor hours, machine hours, direct labor cost"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides total indirect overhead by three common allocation bases.",
+      "whoShouldUseIt": "Cost accountants, manufacturers, job-shop owners and students.",
+      "whenToUseIt": "When setting budgets, pricing jobs or allocating overhead.",
+      "whyItIsUseful": "Overhead must be spread across products fairly to know the true cost of each job."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three allocation bases",
+        "description": "Labor hours, machine hours and labor cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Percentage of labor",
+        "description": "Overhead as a share of direct labor cost.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Fast comparison",
+        "description": "See the rate under each base.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter total overhead",
+          "instruction": "Type the expected total indirect costs for the period.",
+          "tip": "Include rent, utilities and supervision."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the activity bases",
+          "instruction": "Type direct labor hours, machine hours and direct labor cost.",
+          "tip": "Use budgeted values for a predetermined rate."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Compare the rates",
+          "instruction": "See the overhead per labor hour, per machine hour and per labor dollar.",
+          "tip": "Choose the base that best matches how overhead is driven."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Apply the rate",
+          "instruction": "Multiply the rate by each job's actual base to allocate overhead.",
+          "tip": "Review under- or over-applied overhead at period-end."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Allocates indirect costs to products or jobs.",
+    "calculationMethodology": "Rate per direct labor hour = total overhead ÷ direct labor hours. Rate per machine hour = total overhead ÷ machine hours. Percentage of labor cost = total overhead ÷ direct labor cost × 100.",
+    "formula": {
+      "equationText": "Overhead rate = Total overhead ÷ Allocation base",
+      "latexExpression": "OH = \\frac{\\text{Overhead}}{\\text{Base}}",
+      "variables": [
+        {
+          "symbol": "OH",
+          "name": "Overhead",
+          "description": "Total indirect cost",
+          "unit": "currency"
+        },
+        {
+          "symbol": "Base",
+          "name": "Allocation base",
+          "description": "Labor hours, machine hours or labor cost",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "240,000 of overhead",
+      "scenarioDescription": "A shop expects 240,000 of overhead, 8,000 direct labor hours, 4,000 machine hours and 180,000 of direct labor cost.",
+      "inputs": [
+        {
+          "name": "totalIndirectOverhead",
+          "label": "Total indirect overhead",
+          "sampleValue": "240,000",
+          "unit": ""
+        },
+        {
+          "name": "directLaborHours",
+          "label": "Direct labor hours",
+          "sampleValue": "8,000",
+          "unit": "hours"
+        },
+        {
+          "name": "machineHours",
+          "label": "Machine hours",
+          "sampleValue": "4,000",
+          "unit": "hours"
+        },
+        {
+          "name": "directLaborCost",
+          "label": "Direct labor cost",
+          "sampleValue": "180,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Per labor hour",
+          "calculation": "240,000 ÷ 8,000",
+          "result": "30.00"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Per machine hour",
+          "calculation": "240,000 ÷ 4,000",
+          "result": "60.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Percent of labor cost",
+          "calculation": "240,000 ÷ 180,000 × 100",
+          "result": "133.3%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Applying to a 50-hour job",
+          "calculation": "50 × 30.00",
+          "result": "1,500 of overhead"
+        }
+      ],
+      "finalResult": {
+        "label": "Overhead rate",
+        "value": "30.00 per direct labor hour (60.00 per machine hour; 133.3% of labor cost)"
+      },
+      "interpretation": "A job using 50 direct labor hours would absorb 1,500 of overhead. Machine-heavy jobs would be better costed on the machine-hour rate."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Overhead rates vary widely by industry and automation level.",
+      "goodVsBadBenchmarks": "Choose the base that drives overhead: machine hours for automated shops, labor hours for manual ones.",
+      "actionableGuidance": "Review the rate each period as costs and volumes change."
+    },
+    "assumptionsAndLimitations": [
+      "A single plant-wide rate may distort product costs.",
+      "Based on estimates for the period.",
+      "Activity-based costing is more precise.",
+      "Not for tax or statutory reporting without review."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate the overhead rate?",
+        "directAnswer": "Divide total overhead by the allocation base such as direct labor hours."
+      },
+      {
+        "question": "What is a predetermined overhead rate?",
+        "directAnswer": "A rate set in advance from budgeted overhead and activity."
+      },
+      {
+        "question": "Which base should I use?",
+        "directAnswer": "The one that best reflects what drives overhead costs."
+      },
+      {
+        "question": "What is under-applied overhead?",
+        "directAnswer": "When actual overhead exceeds the amount allocated to jobs."
+      },
+      {
+        "question": "Can I use several rates?",
+        "directAnswer": "Yes, activity-based costing uses multiple rates."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "manufacturing-overhead-allocation",
+      "standard-cost-variance-calculator",
+      "labor-efficiency-variance-calculator",
+      "break-even-revenue-calculator",
+      "cost-benefit-analysis-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

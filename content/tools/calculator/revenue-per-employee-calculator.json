@@ -1,0 +1,268 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "revenue-per-employee-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_revenue-per-employee-calculator",
+    "recordKey": "content/tools/calculator/revenue-per-employee-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.180Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RevenuePerEmployeeCalculator.tsx",
+        "fingerprintSha256": "1b25cf27dd9bc4cf5c83f24172604078a3437af2ac0acb5cd77796806ae4226b",
+        "charCount": 5138,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "revenue-per-employee-calculator",
+    "name": "Labor Productivity & Revenue Per FTE Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_revenue-per-employee-calculator",
+    "recordKey": "content/tools/calculator/revenue-per-employee-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:compensation-retention",
+    "pillar": "hr",
+    "primaryTopic": "Revenue per employee and revenue per full-time equivalent (FTE)",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "revenue per employee",
+      "revenue per FTE",
+      "labor productivity",
+      "full-time equivalent",
+      "headcount",
+      "part-time hours"
+    ],
+    "summaryDirectAnswer": "Enter annual revenue, full-time employees, part-time workers and their average weekly hours, and the calculator returns revenue per FTE and revenue per head. With 5,000,000 of revenue, 20 full-time staff and 5 part-timers at 20 hours, FTEs are 22.5, revenue per FTE is 222,222 and revenue per head is 200,000.",
+    "seo": {
+      "title": "Revenue Per Employee Calculator | FTE Productivity",
+      "description": "Calculate revenue per employee and per full-time equivalent to measure labor productivity, including part-time staff. Free and private.",
+      "keywords": [
+        "revenue per employee calculator",
+        "revenue per FTE",
+        "labor productivity calculator",
+        "employee productivity ratio",
+        "sales per employee"
+      ],
+      "targetQueries": [
+        "how to calculate revenue per employee",
+        "what is a good revenue per employee",
+        "revenue per FTE"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "HR and productivity",
+      "bestFor": "Owners and managers benchmarking workforce productivity",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Revenue per FTE, total FTE, revenue per headcount"
+        },
+        {
+          "label": "Input",
+          "value": "Annual revenue, full-time employees, part-time workers, average part-time weekly hours"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Converts part-time hours into FTEs, adds full-time staff and divides revenue by the result and by raw headcount.",
+      "whoShouldUseIt": "Business owners, HR leaders, investors and analysts.",
+      "whenToUseIt": "Benchmarking productivity or planning hiring.",
+      "whyItIsUseful": "It shows how much revenue each unit of labor supports."
+    },
+    "keyFeatures": [
+      {
+        "title": "Revenue per FTE",
+        "description": "Normalizes part-time staff to full-time equivalents.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Revenue per head",
+        "description": "A simple headcount-based measure.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "FTE total",
+        "description": "Total full-time equivalents.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter annual revenue",
+          "instruction": "Type total revenue for the year.",
+          "tip": "Use the same period as headcount."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter full-time employees",
+          "instruction": "Type the number of full-time staff.",
+          "tip": "Count average headcount in the year."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter part-time staff and hours",
+          "instruction": "Type the part-timers and their average weekly hours.",
+          "tip": "Hours are compared with a 40-hour week."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare the measures",
+          "instruction": "Revenue per FTE is fairer when part-time staff are numerous.",
+          "tip": "Benchmark against peers."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures how productively a workforce generates revenue.",
+    "calculationMethodology": "Part-time FTE = part-time workers × average weekly hours ÷ 40. Total FTE = full-time employees + part-time FTE. Revenue per FTE = revenue ÷ total FTE. Revenue per head = revenue ÷ (full-time + part-time headcount).",
+    "formula": {
+      "equationText": "Revenue per FTE = Revenue ÷ (Full-time + Part-time hours ÷ 40)",
+      "latexExpression": "RPE = \\frac{R}{N_{ft} + N_{pt}h/40}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Revenue",
+          "description": "Annual revenue",
+          "unit": "currency"
+        },
+        {
+          "symbol": "Nft",
+          "name": "Full-time employees",
+          "description": "Headcount",
+          "unit": "count"
+        },
+        {
+          "symbol": "h",
+          "name": "Weekly hours",
+          "description": "Average part-time hours",
+          "unit": "hours"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "5 million, 20 full-time and 5 part-time",
+      "scenarioDescription": "A company has 5,000,000 of annual revenue, 20 full-time employees and 5 part-time workers averaging 20 hours a week.",
+      "inputs": [
+        {
+          "name": "totalAnnualRevenue",
+          "label": "Annual revenue",
+          "sampleValue": "5,000,000",
+          "unit": ""
+        },
+        {
+          "name": "fullTimeEmployees",
+          "label": "Full-time employees",
+          "sampleValue": "20",
+          "unit": ""
+        },
+        {
+          "name": "partTimeEmployees",
+          "label": "Part-time workers",
+          "sampleValue": "5",
+          "unit": ""
+        },
+        {
+          "name": "partTimeAvgHoursPerWeek",
+          "label": "Part-time weekly hours",
+          "sampleValue": "20",
+          "unit": "hours"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Part-time FTE",
+          "calculation": "5 × 20 ÷ 40",
+          "result": "2.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total FTE",
+          "calculation": "20 + 2.5",
+          "result": "22.5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Revenue per FTE",
+          "calculation": "5,000,000 ÷ 22.5",
+          "result": "222,222"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Revenue per head",
+          "calculation": "5,000,000 ÷ 25",
+          "result": "200,000"
+        }
+      ],
+      "finalResult": {
+        "label": "Revenue per FTE",
+        "value": "222,222 (revenue per head 200,000)"
+      },
+      "interpretation": "Counting heads understates productivity because part-timers work half a week; per FTE the figure is about 11% higher."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Revenue per employee varies enormously: low in labor-intensive services and very high in software and finance.",
+      "goodVsBadBenchmarks": "Compare only with similar companies.",
+      "actionableGuidance": "Track the trend as the business scales."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue differs from profit.",
+      "Contractors and outsourced work are not counted.",
+      "Assumes a 40-hour full-time week.",
+      "Industry mix drives the number."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate revenue per employee?",
+        "directAnswer": "Divide revenue by the number of employees or FTEs."
+      },
+      {
+        "question": "Why use FTEs?",
+        "directAnswer": "They adjust for part-time work."
+      },
+      {
+        "question": "What is a good revenue per employee?",
+        "directAnswer": "It depends on the industry."
+      },
+      {
+        "question": "Does it include contractors?",
+        "directAnswer": "No, contractors are not counted in this calculator."
+      },
+      {
+        "question": "Should I use profit instead?",
+        "directAnswer": "Profit per employee is another useful measure."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "full-time-equivalent-fte-calculator",
+      "asset-turnover-ratio-calculator",
+      "employee-retention-rate-calculator",
+      "overhead-rate-calculator",
+      "internal-pay-equity-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

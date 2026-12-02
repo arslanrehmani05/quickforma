@@ -1,0 +1,262 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "accounts-receivable-turnover-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_accounts-receivable-turnover-calculator",
+    "recordKey": "content/tools/calculator/accounts-receivable-turnover-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.082Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AccountsReceivableTurnoverCalculator.tsx",
+        "fingerprintSha256": "9519610a18a6f105e3521bddf01d480811940e4f3bcdcc45cb9ff25497244b93",
+        "charCount": 3896,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "accounts-receivable-turnover-calculator",
+    "name": "Days Sales Outstanding (DSO) Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_accounts-receivable-turnover-calculator",
+    "recordKey": "content/tools/calculator/accounts-receivable-turnover-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Accounts receivable turnover ratio and days sales outstanding (DSO)",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "accounts receivable turnover",
+      "DSO",
+      "days sales outstanding",
+      "credit sales",
+      "average receivables",
+      "collection period"
+    ],
+    "summaryDirectAnswer": "Enter net credit sales, beginning and ending accounts receivable and the period length, and the calculator returns the receivables turnover ratio and days sales outstanding. Turnover = net credit sales ÷ average receivables. With 1,200,000 of sales and average receivables of 120,000 the turnover is 10.0 and DSO is 36.5 days.",
+    "seo": {
+      "title": "Accounts Receivable Turnover Calculator | DSO",
+      "description": "Calculate accounts receivable turnover and days sales outstanding (DSO) from credit sales and average receivables. Free and private.",
+      "keywords": [
+        "accounts receivable turnover calculator",
+        "DSO calculator",
+        "days sales outstanding",
+        "receivables turnover ratio",
+        "collection period"
+      ],
+      "targetQueries": [
+        "how to calculate accounts receivable turnover",
+        "how to calculate DSO",
+        "what is a good DSO"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Accounting",
+      "bestFor": "Finance teams and owners tracking how quickly customers pay",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "AR turnover ratio, DSO, average AR balance"
+        },
+        {
+          "label": "Input",
+          "value": "Net credit sales, beginning AR, ending AR, period in days"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Averages opening and closing receivables, divides credit sales by that average and converts the turnover into days.",
+      "whoShouldUseIt": "Accountants, controllers, small-business owners and lenders.",
+      "whenToUseIt": "Monthly or annual reviews of collections, or before applying for credit.",
+      "whyItIsUseful": "Slow collections tie up cash. DSO shows how long, on average, you wait to be paid."
+    },
+    "keyFeatures": [
+      {
+        "title": "Turnover and DSO",
+        "description": "How often receivables are collected and how long it takes.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Average balance",
+        "description": "Uses the average of opening and closing receivables.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Custom period",
+        "description": "Annual, quarterly or monthly.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter net credit sales",
+          "instruction": "Type the sales made on credit for the period.",
+          "tip": "Exclude cash sales."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter beginning and ending AR",
+          "instruction": "Type receivables at the start and end of the period.",
+          "tip": "Take them from the balance sheet."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the period",
+          "instruction": "Type the number of days in the period.",
+          "tip": "Use 365 for a year."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read turnover and DSO",
+          "instruction": "Higher turnover and lower DSO mean faster collection.",
+          "tip": "Compare with your payment terms."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Measures the efficiency of credit collection.",
+    "calculationMethodology": "Average AR = (beginning AR + ending AR) ÷ 2. Turnover = net credit sales ÷ average AR. DSO = days in period ÷ turnover.",
+    "formula": {
+      "equationText": "Turnover = Net credit sales ÷ Average AR     DSO = Days ÷ Turnover",
+      "latexExpression": "DSO = \\frac{365}{\\text{AR turnover}}",
+      "variables": [
+        {
+          "symbol": "Sales",
+          "name": "Net credit sales",
+          "description": "Credit sales for the period",
+          "unit": "currency"
+        },
+        {
+          "symbol": "AR",
+          "name": "Average receivables",
+          "description": "(Opening + closing) ÷ 2",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "1.2 million of credit sales",
+      "scenarioDescription": "A company has 1,200,000 of annual credit sales, opening receivables of 110,000 and closing receivables of 130,000.",
+      "inputs": [
+        {
+          "name": "netCreditSales",
+          "label": "Net annual credit sales",
+          "sampleValue": "1,200,000",
+          "unit": ""
+        },
+        {
+          "name": "begAr",
+          "label": "Beginning AR",
+          "sampleValue": "110,000",
+          "unit": ""
+        },
+        {
+          "name": "endAr",
+          "label": "Ending AR",
+          "sampleValue": "130,000",
+          "unit": ""
+        },
+        {
+          "name": "periodDays",
+          "label": "Period",
+          "sampleValue": "365",
+          "unit": "days"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Average AR",
+          "calculation": "(110,000 + 130,000) ÷ 2",
+          "result": "120,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Turnover",
+          "calculation": "1,200,000 ÷ 120,000",
+          "result": "10.0"
+        },
+        {
+          "stepIndex": 3,
+          "label": "DSO",
+          "calculation": "365 ÷ 10",
+          "result": "36.5 days"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compare with terms",
+          "calculation": "36.5 days against 30-day terms",
+          "result": "About a week late on average"
+        }
+      ],
+      "finalResult": {
+        "label": "DSO",
+        "value": "36.5 days (turnover 10.0)"
+      },
+      "interpretation": "Customers take about 36.5 days to pay. With 30-day terms, collections lag by about a week, which is typical but worth monitoring."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "DSO is often compared with payment terms; many businesses aim for DSO within 10 days of terms.",
+      "goodVsBadBenchmarks": "A rising DSO is an early warning of collection problems.",
+      "actionableGuidance": "Invoice promptly, follow up overdue accounts and consider early-payment discounts."
+    },
+    "assumptionsAndLimitations": [
+      "Use credit sales only; cash sales inflate turnover.",
+      "Averages hide seasonal swings.",
+      "Industry norms differ widely.",
+      "Uses the days you enter for the period."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate receivables turnover?",
+        "directAnswer": "Divide net credit sales by average accounts receivable."
+      },
+      {
+        "question": "What is DSO?",
+        "directAnswer": "Days sales outstanding: the average number of days to collect payment."
+      },
+      {
+        "question": "What is a good DSO?",
+        "directAnswer": "One close to your payment terms; lower is generally better."
+      },
+      {
+        "question": "Should I use total sales or credit sales?",
+        "directAnswer": "Credit sales, for accuracy."
+      },
+      {
+        "question": "What does a falling turnover mean?",
+        "directAnswer": "Customers are paying more slowly."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "accounts-payable-turnover-calculator",
+      "quick-ratio-acid-test-calculator",
+      "working-capital-cycle-calculator",
+      "accounts-receivable-aging-calculator",
+      "invoice-factoring-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

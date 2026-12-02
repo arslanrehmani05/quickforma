@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "solvency-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_solvency-ratio-calculator",
+    "recordKey": "content/tools/calculator/solvency-ratio-calculator.json",
+    "generatedAt": "2026-11-30T17:04:32.168Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SolvencyRatioCalculator.tsx",
+        "fingerprintSha256": "e1fb40ad57ace60f034f95f454afae75754777a181789d625d652dbb9c471c86",
+        "charCount": 5745,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "solvency-ratio-calculator",
+    "name": "Debt-to-Equity & Interest Coverage Ratio",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_solvency-ratio-calculator",
+    "recordKey": "content/tools/calculator/solvency-ratio-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:financial-ratios",
+    "pillar": "finance",
+    "primaryTopic": "Solvency ratios: debt-to-equity, debt-to-assets and interest coverage",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "solvency",
+      "debt-to-equity",
+      "debt ratio",
+      "interest coverage",
+      "times interest earned",
+      "leverage",
+      "financial risk"
+    ],
+    "summaryDirectAnswer": "Enter total debt, shareholders' equity, total assets, EBIT and interest expense, and the calculator returns debt-to-equity, debt-to-assets and interest coverage. With 850,000 of debt, 1,200,000 of equity and 2,400,000 of assets, D/E is 0.71, the debt ratio is 35.4% and interest coverage is 5.82×.",
+    "seo": {
+      "title": "Solvency Ratio Calculator | Debt-to-Equity & Coverage",
+      "description": "Calculate debt-to-equity, debt-to-assets and interest coverage ratios to assess long-term financial risk. Free and private.",
+      "keywords": [
+        "solvency ratio calculator",
+        "debt to equity calculator",
+        "interest coverage ratio",
+        "times interest earned",
+        "debt ratio"
+      ],
+      "targetQueries": [
+        "how to calculate debt to equity ratio",
+        "what is a good interest coverage ratio",
+        "solvency ratios explained"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Corporate finance",
+      "bestFor": "Lenders, investors and owners checking long-term financial health",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Debt-to-equity, debt ratio, interest coverage, safety rating"
+        },
+        {
+          "label": "Input",
+          "value": "Total debt, equity, total assets, annual EBIT, annual interest"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compares debt with equity and assets, and EBIT with interest costs.",
+      "whoShouldUseIt": "Lenders, credit analysts, investors and CFOs.",
+      "whenToUseIt": "Before lending or investing, or when planning new debt.",
+      "whyItIsUseful": "Solvency ratios show whether a company can meet its long-term obligations."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three leverage measures",
+        "description": "D/E, debt ratio and interest coverage.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Safety rating",
+        "description": "A plain label for overall safety.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Percent and multiple views",
+        "description": "Ratios shown in standard form.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter debt and equity",
+          "instruction": "Type total debt and shareholders' equity.",
+          "tip": "Use balance sheet values."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter total assets",
+          "instruction": "Type the total assets shown on the balance sheet.",
+          "tip": "Assets equal liabilities plus equity."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter EBIT and interest",
+          "instruction": "Type annual EBIT and interest expense.",
+          "tip": "Use the same year."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the ratios",
+          "instruction": "Lower leverage and higher coverage are safer.",
+          "tip": "Compare with industry norms."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Assesses long-term ability to meet debt obligations.",
+    "calculationMethodology": "Debt-to-equity = total debt ÷ equity. Debt ratio = total debt ÷ total assets. Interest coverage = EBIT ÷ interest expense.",
+    "formula": {
+      "equationText": "D/E = Debt ÷ Equity     TIE = EBIT ÷ Interest",
+      "latexExpression": "TIE = \\frac{EBIT}{I}",
+      "variables": [
+        {
+          "symbol": "D",
+          "name": "Total debt",
+          "description": "Borrowings",
+          "unit": "currency"
+        },
+        {
+          "symbol": "E",
+          "name": "Equity",
+          "description": "Shareholders' equity",
+          "unit": "currency"
+        },
+        {
+          "symbol": "I",
+          "name": "Interest",
+          "description": "Annual interest expense",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "850,000 of debt",
+      "scenarioDescription": "A company has 850,000 of debt, 1,200,000 of equity, 2,400,000 of assets, EBIT of 320,000 and interest expense of 55,000.",
+      "inputs": [
+        {
+          "name": "totalDebt",
+          "label": "Total debt",
+          "sampleValue": "850,000",
+          "unit": ""
+        },
+        {
+          "name": "totalShareholdersEquity",
+          "label": "Equity",
+          "sampleValue": "1,200,000",
+          "unit": ""
+        },
+        {
+          "name": "totalAssets",
+          "label": "Total assets",
+          "sampleValue": "2,400,000",
+          "unit": ""
+        },
+        {
+          "name": "annualEbit",
+          "label": "EBIT",
+          "sampleValue": "320,000",
+          "unit": ""
+        },
+        {
+          "name": "annualInterestExpense",
+          "label": "Interest",
+          "sampleValue": "55,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Debt-to-equity",
+          "calculation": "850,000 ÷ 1,200,000",
+          "result": "0.71"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Debt ratio",
+          "calculation": "850,000 ÷ 2,400,000",
+          "result": "35.4%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Interest coverage",
+          "calculation": "320,000 ÷ 55,000",
+          "result": "5.82×"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Reading",
+          "calculation": "D/E below 1 and coverage above 3",
+          "result": "Moderate leverage, comfortable coverage"
+        }
+      ],
+      "finalResult": {
+        "label": "Solvency",
+        "value": "D/E 0.71; debt ratio 35.4%; coverage 5.82×"
+      },
+      "interpretation": "Earnings cover interest almost six times, and debt is about 35% of assets, indicating a sound position."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "D/E below 1 and interest coverage above 3 are often viewed as comfortable, though norms vary.",
+      "goodVsBadBenchmarks": "Coverage below 1.5 signals difficulty paying interest.",
+      "actionableGuidance": "Watch coverage most closely when rates or profits change."
+    },
+    "assumptionsAndLimitations": [
+      "Book values may differ from market values.",
+      "Leasing and off-balance-sheet items are not included.",
+      "Industry norms differ.",
+      "Single-year snapshot."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate debt-to-equity?",
+        "directAnswer": "Divide total debt by shareholders' equity."
+      },
+      {
+        "question": "What is interest coverage?",
+        "directAnswer": "EBIT divided by interest expense."
+      },
+      {
+        "question": "What is a good D/E ratio?",
+        "directAnswer": "Often below 1 to 2, depending on the industry."
+      },
+      {
+        "question": "What does a low coverage mean?",
+        "directAnswer": "The company may struggle to pay interest."
+      },
+      {
+        "question": "Is more debt always bad?",
+        "directAnswer": "No, moderate debt can increase returns, but it adds risk."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General business information, not financial or accounting advice. Results depend on the numbers you enter; benchmarks vary by industry."
+    ],
+    "relatedEntityIds": [
+      "dscr-calculator",
+      "quick-ratio-acid-test-calculator",
+      "altman-z-score-calculator",
+      "wacc-calculator",
+      "roce-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

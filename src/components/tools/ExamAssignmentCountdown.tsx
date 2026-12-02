@@ -1,11 +1,19 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { Sparkles, Clock, AlertCircle } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
 
 export const ExamAssignmentCountdown: React.FC = () => {
-  const [examDate, setExamDate] = useState<string>('2026-09-01');
+  // Default to 30 days after the visitor opens the page. Set after mount so the
+  // server-rendered HTML and the first client render agree (no hydration mismatch).
+  const [examDate, setExamDate] = useState<string>('');
+  useEffect(() => {
+    const d = new Date();
+    d.setDate(d.getDate() + 30);
+    const pad = (n: number) => String(n).padStart(2, '0');
+    setExamDate((prev) => prev || `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`);
+  }, []);
   const [targetStudyHours, setTargetStudyHours] = useState<number>(30);
 
   const result = useMemo(() => {

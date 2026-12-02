@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "college-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_college-gpa-calculator",
+    "recordKey": "content/tools/calculator/college-gpa-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.480Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/CollegeGpaCalculator.tsx",
+        "fingerprintSha256": "e02b87c8573fbf8b4ce202787cdebf44bf0fd70905800017d7a8ae56f2e3b20a",
+        "charCount": 6753,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "college-gpa-calculator",
+    "name": "University Credit Hour GPA Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_college-gpa-calculator",
+    "recordKey": "content/tools/calculator/college-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Semester GPA for college courses from credit hours and letter grades",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "college GPA",
+      "credit hours",
+      "quality points",
+      "semester GPA",
+      "letter grade",
+      "grade points",
+      "credit-weighted GPA"
+    ],
+    "summaryDirectAnswer": "Add each course with its credit hours and letter grade and the calculator returns your credit-weighted GPA, total quality points and credit hours. A semester of four courses with 15 credits (A, B+, A-, A) earns 56.3 quality points, a 3.75 GPA.",
+    "seo": {
+      "title": "College GPA Calculator | Semester GPA by Credits",
+      "description": "Calculate your college semester GPA from credit hours and letter grades, with total quality points. Free and private.",
+      "keywords": [
+        "college GPA calculator",
+        "university GPA calculator",
+        "semester GPA calculator",
+        "credit hour GPA",
+        "how to calculate GPA"
+      ],
+      "targetQueries": [
+        "how to calculate college GPA",
+        "GPA with credit hours",
+        "what is my semester GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "College students calculating a semester or term GPA",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Credit-weighted GPA, total quality points, total credit hours"
+        },
+        {
+          "label": "Input",
+          "value": "Course names, credit hours and letter grades"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies each grade's points by the course credits, adds them up and divides by total credits.",
+      "whoShouldUseIt": "Undergraduate students and advisors.",
+      "whenToUseIt": "At the end of a term or when planning courses.",
+      "whyItIsUseful": "Credits matter: an A in a 4-credit course counts more than an A in a 1-credit course."
+    },
+    "keyFeatures": [
+      {
+        "title": "Credit-weighted",
+        "description": "Courses count in proportion to their credit hours.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Quality points shown",
+        "description": "See the points behind the GPA.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Add and remove courses",
+        "description": "Fit any course load.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your courses",
+          "instruction": "Type each course name and its credit hours.",
+          "tip": "Use the credits on your schedule."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose each grade",
+          "instruction": "Pick the letter grade you received or expect.",
+          "tip": "Pass/fail courses are usually excluded."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the GPA",
+          "instruction": "The credit-weighted GPA updates as you change grades.",
+          "tip": "Check total credit hours."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Plan",
+          "instruction": "Change a grade to see its effect.",
+          "tip": "Combine with prior credits using the cumulative GPA calculator."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates a semester GPA the way registrars do.",
+    "calculationMethodology": "Grade points: A 4.0, A- 3.7, B+ 3.3, B 3.0, B- 2.7, C+ 2.3, C 2.0, C- 1.7, D+ 1.3, D 1.0, F 0.0. Quality points = credits × grade points. GPA = Σ quality points ÷ Σ credit hours.",
+    "formula": {
+      "equationText": "GPA = Σ(credits × grade points) ÷ Σcredits",
+      "latexExpression": "GPA = \\frac{\\sum c_i g_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "cᵢ",
+          "name": "Credits",
+          "description": "Credit hours of course i",
+          "unit": "credits"
+        },
+        {
+          "symbol": "gᵢ",
+          "name": "Grade points",
+          "description": "Points for the grade",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 15-credit semester",
+      "scenarioDescription": "Organic Chemistry I (4 credits, A), Calculus II (4 credits, B+), Macroeconomics (3 credits, A-) and Computer Science I (4 credits, A).",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses (credits, grade)",
+          "sampleValue": "4 A; 4 B+; 3 A-; 4 A",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Organic Chemistry and Computer Science",
+          "calculation": "4 × 4.0 + 4 × 4.0",
+          "result": "32.0"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Calculus II",
+          "calculation": "4 × 3.3",
+          "result": "13.2"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Macroeconomics",
+          "calculation": "3 × 3.7",
+          "result": "11.1"
+        },
+        {
+          "stepIndex": 4,
+          "label": "GPA",
+          "calculation": "(32.0 + 13.2 + 11.1) ÷ 15 = 56.3 ÷ 15",
+          "result": "3.75"
+        }
+      ],
+      "finalResult": {
+        "label": "Semester GPA",
+        "value": "3.75 (56.3 quality points over 15 credits)"
+      },
+      "interpretation": "The B+ in Calculus II is the only grade below an A- and it pulls the GPA from 4.0 to about 3.75."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A 3.5 or higher is often required for honors; 3.0 is a B average.",
+      "goodVsBadBenchmarks": "Many scholarships require 3.0 or higher.",
+      "actionableGuidance": "Use the target GPA planner to set a goal."
+    },
+    "assumptionsAndLimitations": [
+      "Standard 4.0 scale without A+ or D- grades.",
+      "Weighted or honors points are not added.",
+      "Repeated course rules are not modelled.",
+      "Your registrar's figure is official."
+    ],
+    "faqs": [
+      {
+        "question": "How is college GPA calculated?",
+        "directAnswer": "Multiply grade points by credit hours, add them and divide by total credit hours."
+      },
+      {
+        "question": "Do all courses count equally?",
+        "directAnswer": "No, they count in proportion to their credit hours."
+      },
+      {
+        "question": "What is an A- worth?",
+        "directAnswer": "3.7 on the standard scale."
+      },
+      {
+        "question": "Does this include my previous semesters?",
+        "directAnswer": "No, use the cumulative GPA calculator for that."
+      },
+      {
+        "question": "Are pass/fail courses included?",
+        "directAnswer": "They are usually excluded from GPA."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "gpa-calculator",
+      "high-school-gpa-calculator",
+      "target-gpa-planner-calculator",
+      "semester-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

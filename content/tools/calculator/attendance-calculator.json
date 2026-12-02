@@ -1,0 +1,280 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "attendance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_attendance-calculator",
+    "recordKey": "content/tools/calculator/attendance-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.462Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/AttendanceCalculator.tsx",
+        "fingerprintSha256": "e7903ac0771fbb18be35b1598dcfe4439e0eb0b463aff0210b85fbbcbdaf47a9",
+        "charCount": 4367,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/gradeEngine.ts",
+        "fingerprintSha256": "58c0b602055472d2f5ce59f2ccb5935e394fc08f9ab6ad6073cef1532777751d",
+        "charCount": 8514,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/components/templates/ComplexDashboardTemplate.tsx",
+        "fingerprintSha256": "02157ea1ee0e0119520af519383f5e241815e36d8eafea451a2f3af7cbd1ac65",
+        "charCount": 883,
+        "role": "template_dependency"
+      }
+    ]
+  },
+  "content": {
+    "id": "attendance-calculator",
+    "name": "Attendance & Absence Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_attendance-calculator",
+    "recordKey": "content/tools/calculator/attendance-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:study-research",
+    "pillar": "academic",
+    "primaryTopic": "Attendance percentage, how many classes you can skip and how many you must attend to reach a target",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "attendance percentage",
+      "classes attended",
+      "target attendance",
+      "skip classes",
+      "recovery classes",
+      "semester attendance"
+    ],
+    "summaryDirectAnswer": "Enter the classes you attended, the classes held so far and your required attendance percentage, and the calculator returns your current attendance, how many more classes you can skip and how many you must attend to recover. Attending 34 of 40 classes is 85.0%; with an 80% target you can still skip 2 classes.",
+    "seo": {
+      "title": "Attendance Calculator | Percentage & Classes to Skip",
+      "description": "Find your attendance percentage, how many classes you can miss and how many you need to attend to reach your target. Free.",
+      "keywords": [
+        "attendance calculator",
+        "attendance percentage calculator",
+        "how many classes can I miss",
+        "attendance shortage",
+        "75% attendance calculator"
+      ],
+      "targetQueries": [
+        "how to calculate attendance percentage",
+        "how many classes can I skip",
+        "how many classes to attend to reach 75%"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students with a minimum attendance requirement",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Current attendance %, classes you can skip, recovery classes needed, projected attendance"
+        },
+        {
+          "label": "Input",
+          "value": "Classes attended, classes held, target attendance %, total classes in the semester"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides classes attended by classes held and works out how many further absences or attendances keep you at or above your target.",
+      "whoShouldUseIt": "School, college and training-course students.",
+      "whenToUseIt": "Mid-term, when attendance is close to the minimum required for exams.",
+      "whyItIsUseful": "A small shortfall can bar you from an exam; knowing the exact number of classes avoids surprises."
+    },
+    "keyFeatures": [
+      {
+        "title": "Current attendance",
+        "description": "Percentage of classes attended so far.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Skippable classes",
+        "description": "How many you can miss and stay above the target.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Recovery plan",
+        "description": "Classes you must attend in a row to reach the target.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter classes attended",
+          "instruction": "Type the number of classes you were present for.",
+          "tip": "Count only classes held, not scheduled ones."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter classes held",
+          "instruction": "Type the number of classes conducted so far.",
+          "tip": "This is your denominator."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set the target",
+          "instruction": "Type the minimum attendance percentage required.",
+          "tip": "Check your institution's rule."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "See the current percentage, skippable classes and recovery classes.",
+          "tip": "Optionally add the full-semester total for a projection."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Helps you stay above a minimum attendance requirement.",
+    "calculationMethodology": "Current % = attended ÷ held × 100. Skippable classes = floor(attended ÷ target − held), not below 0. If below target, classes needed = ceil((target × held − attended) ÷ (1 − target)), assuming you attend every class from now. Projected % = (attended + remaining classes) ÷ total semester classes, if all remaining classes are attended.",
+    "formula": {
+      "equationText": "Attendance % = Attended ÷ Held × 100",
+      "latexExpression": "A = \\frac{a}{h} \\times 100",
+      "variables": [
+        {
+          "symbol": "a",
+          "name": "Attended",
+          "description": "Classes attended",
+          "unit": "count"
+        },
+        {
+          "symbol": "h",
+          "name": "Held",
+          "description": "Classes conducted",
+          "unit": "count"
+        },
+        {
+          "symbol": "t",
+          "name": "Target",
+          "description": "Required attendance fraction",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "34 of 40 classes",
+      "scenarioDescription": "A student attended 34 of 40 classes. The course requires 80% attendance and has 45 classes in total.",
+      "inputs": [
+        {
+          "name": "attendedClasses",
+          "label": "Classes attended",
+          "sampleValue": "34",
+          "unit": ""
+        },
+        {
+          "name": "totalClassesHeld",
+          "label": "Classes held",
+          "sampleValue": "40",
+          "unit": ""
+        },
+        {
+          "name": "targetAttendancePct",
+          "label": "Target attendance",
+          "sampleValue": "80",
+          "unit": "%"
+        },
+        {
+          "name": "totalSemesterClasses",
+          "label": "Classes in the semester",
+          "sampleValue": "45",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Current attendance",
+          "calculation": "34 ÷ 40 × 100",
+          "result": "85.0%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Classes you can skip",
+          "calculation": "floor(34 ÷ 0.80 − 40) = floor(42.5 − 40)",
+          "result": "2"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Projected if you attend all remaining",
+          "calculation": "(34 + 5) ÷ 45 × 100",
+          "result": "86.7%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Recovery example: 30 of 40 at 85%",
+          "calculation": "ceil((0.85 × 40 − 30) ÷ 0.15)",
+          "result": "27 classes in a row"
+        }
+      ],
+      "finalResult": {
+        "label": "Attendance",
+        "value": "85.0% (can skip 2; projected 86.7% if no more absences)"
+      },
+      "interpretation": "The student is five points above the 80% requirement and can miss two more classes. A student at 30 of 40 who needs 85% would have to attend 27 classes in a row."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many institutions require 75% to 85% attendance.",
+      "goodVsBadBenchmarks": "Falling below the minimum can mean exam ineligibility; check your rules.",
+      "actionableGuidance": "Plan absences ahead and keep a buffer for illness."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes every future class counts equally.",
+      "Does not consider excused absences or condonation rules.",
+      "Percentages are rounded to one decimal.",
+      "The skip figure is a floor to whole classes."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate attendance percentage?",
+        "directAnswer": "Divide classes attended by classes held and multiply by 100."
+      },
+      {
+        "question": "How many classes can I miss?",
+        "directAnswer": "Enter your attendance and target; the calculator shows the number you can skip."
+      },
+      {
+        "question": "How many classes to reach 75%?",
+        "directAnswer": "Set the target to 75; if you are below it the tool gives the classes you must attend."
+      },
+      {
+        "question": "Does it count medical leave?",
+        "directAnswer": "No, enter classes as counted by your institution."
+      },
+      {
+        "question": "What is the projected attendance?",
+        "directAnswer": "Your attendance at the end of the semester if you attend every remaining class."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "study-schedule-time-calculator",
+      "semester-grade-calculator",
+      "cumulative-gpa-calculator",
+      "weighted-grade-calculator",
+      "test-score-percentage-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

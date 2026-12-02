@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "test-score-percentage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_test-score-percentage-calculator",
+    "recordKey": "content/tools/calculator/test-score-percentage-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.435Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TestScorePercentageCalculator.tsx",
+        "fingerprintSha256": "5185000486ad2ddb60fd824a886a1d3bf79b5ecbf9ee40304b02602894adfc15",
+        "charCount": 4652,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "test-score-percentage-calculator",
+    "name": "Raw Quiz / Exam Test Score Percentage Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_test-score-percentage-calculator",
+    "recordKey": "content/tools/calculator/test-score-percentage-calculator.json",
+    "category": "math-stats",
+    "subcategory": "math-stats:basic-arithmetic",
+    "pillar": "math-stats",
+    "primaryTopic": "Test score percentage, letter grade and GPA equivalent from the number of wrong answers",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "test score",
+      "percentage",
+      "wrong answers",
+      "extra credit",
+      "letter grade",
+      "grade point",
+      "exam"
+    ],
+    "summaryDirectAnswer": "Enter the total number of questions, how many you missed and any extra credit, and the calculator returns your percentage, letter grade and GPA equivalent. On a 50-question test with 6 wrong, you answered 44 correctly: 88%, a B+ (3.3).",
+    "seo": {
+      "title": "Test Score Percentage Calculator | Grade",
+      "description": "Convert the number of wrong answers on a test into a percentage, letter grade and GPA equivalent, with extra credit. Free.",
+      "keywords": [
+        "test score percentage calculator",
+        "test grade calculator",
+        "exam percentage",
+        "how to calculate test score",
+        "percentage correct calculator"
+      ],
+      "targetQueries": [
+        "how to calculate a test score percentage",
+        "what grade is 44 out of 50",
+        "test grade with extra credit"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students and teachers converting a raw test result into a grade",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Final score %, letter grade, GPA equivalent, status"
+        },
+        {
+          "label": "Input",
+          "value": "Total questions, wrong or missed questions, extra credit questions"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts the wrong answers from the total, adds extra credit and divides by the total number of questions to give a percentage.",
+      "whoShouldUseIt": "Students, teachers and parents.",
+      "whenToUseIt": "After a test, to turn a count of mistakes into a grade.",
+      "whyItIsUseful": "You often know how many you missed before you know the grade."
+    },
+    "keyFeatures": [
+      {
+        "title": "From wrong answers",
+        "description": "Enter what you missed instead of what you got right.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Extra credit included",
+        "description": "Bonus questions raise the score.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Letter grade and GPA",
+        "description": "See the equivalent grade and grade point.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the total questions",
+          "instruction": "Type the number of questions on the test.",
+          "tip": "Use at least 1."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the wrong answers",
+          "instruction": "Type how many you missed.",
+          "tip": "Count blank answers as wrong."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add extra credit",
+          "instruction": "Type the number of bonus questions answered correctly.",
+          "tip": "Leave at 0 if there is none."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the grade",
+          "instruction": "The percentage, letter grade and GPA equivalent appear.",
+          "tip": "Check your teacher's own scale."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Turns a count of correct answers into a percentage and grade.",
+    "calculationMethodology": "Correct = total − wrong + extra credit (not below 0). Percentage = correct ÷ total × 100. Letter grades: 93+ A (4.0), 90+ A- (3.7), 87+ B+ (3.3), 83+ B (3.0), 80+ B- (2.7), 77+ C+ (2.3), 73+ C (2.0), 70+ C- (1.7), 60+ D (1.0), otherwise F.",
+    "formula": {
+      "equationText": "Score % = (Total − Wrong + Extra credit) ÷ Total × 100",
+      "latexExpression": "\\% = \\frac{T - W + E}{T} \\times 100",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Total questions",
+          "description": "Questions on the test",
+          "unit": "count"
+        },
+        {
+          "symbol": "W",
+          "name": "Wrong",
+          "description": "Missed questions",
+          "unit": "count"
+        },
+        {
+          "symbol": "E",
+          "name": "Extra credit",
+          "description": "Bonus questions correct",
+          "unit": "count"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "6 wrong out of 50",
+      "scenarioDescription": "A test has 50 questions. A student misses 6 and also answers 2 extra credit questions in a second attempt.",
+      "inputs": [
+        {
+          "name": "totalQuestions",
+          "label": "Total exam questions",
+          "sampleValue": "50",
+          "unit": ""
+        },
+        {
+          "name": "wrongQuestions",
+          "label": "Wrong / missed questions",
+          "sampleValue": "6",
+          "unit": ""
+        },
+        {
+          "name": "extraCredit",
+          "label": "Extra credit questions",
+          "sampleValue": "0",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Correct answers",
+          "calculation": "50 − 6 + 0",
+          "result": "44"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentage",
+          "calculation": "44 ÷ 50 × 100",
+          "result": "88%"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Letter grade",
+          "calculation": "88% is in the 87 to 89 band",
+          "result": "B+ (GPA 3.3)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "With 2 extra credit",
+          "calculation": "(44 + 2) ÷ 50 × 100",
+          "result": "92% (A-)"
+        }
+      ],
+      "finalResult": {
+        "label": "Test score",
+        "value": "88% (B+, 3.3)"
+      },
+      "interpretation": "Two extra credit points would lift the score to 92%, crossing into the A- band."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Common cut-offs are 90% for an A and 80% for a B, but they vary by teacher.",
+      "goodVsBadBenchmarks": "Check whether your teacher rounds up near a boundary.",
+      "actionableGuidance": "Compare with the grading scale in your syllabus."
+    },
+    "assumptionsAndLimitations": [
+      "Letter-grade cut-offs vary by school.",
+      "Partial credit is not modelled.",
+      "Extra credit can raise the score above 100%.",
+      "The GPA equivalent uses a standard 4.0 scale."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate a test percentage?",
+        "directAnswer": "Divide the number of correct answers by the total and multiply by 100."
+      },
+      {
+        "question": "What is 44 out of 50?",
+        "directAnswer": "88%, which is a B+ on a standard scale."
+      },
+      {
+        "question": "How does extra credit work?",
+        "directAnswer": "Extra credit questions add to the correct count without increasing the total."
+      },
+      {
+        "question": "Are blank answers wrong?",
+        "directAnswer": "Normally yes; count them as missed."
+      },
+      {
+        "question": "Is the letter grade official?",
+        "directAnswer": "No, your teacher sets the official scale."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "marks-percentage-converter",
+      "weighted-grade-calculator",
+      "final-grade-calculator",
+      "cumulative-gpa-calculator",
+      "curved-grade-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

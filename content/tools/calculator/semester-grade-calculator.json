@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "semester-grade-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_semester-grade-calculator",
+    "recordKey": "content/tools/calculator/semester-grade-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.469Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SemesterGradeCalculator.tsx",
+        "fingerprintSha256": "e9fa539f69b4ebf879cbbe1aa1b82b7ae358cf659fc6c86e7a3b112f39fc3d85",
+        "charCount": 6351,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "semester-grade-calculator",
+    "name": "Midterm, Final Exam & Assignment Weight Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_semester-grade-calculator",
+    "recordKey": "content/tools/calculator/semester-grade-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "The score needed on the final exam to reach a target semester grade",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "semester grade",
+      "final exam",
+      "target grade",
+      "midterm",
+      "homework weight",
+      "weighted standing",
+      "required score"
+    ],
+    "summaryDirectAnswer": "Enter your midterm, homework and quiz scores with their weights, the final exam weight and your target grade, and the calculator returns the score you need on the final. With 88% on a 25% midterm, 95% on 20% homework and 84% on 15% quizzes, you need 91.0% on a 40% final to finish with 90%.",
+    "seo": {
+      "title": "Semester Grade Calculator | Final Exam Score Needed",
+      "description": "Find the final exam score you need to reach your target course grade from midterm, homework and quiz scores and weights. Free.",
+      "keywords": [
+        "semester grade calculator",
+        "final exam grade calculator",
+        "what do I need on the final",
+        "grade needed on final",
+        "final grade needed"
+      ],
+      "targetQueries": [
+        "what do I need on my final to get an A",
+        "how to calculate final exam score needed",
+        "semester grade calculator"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students deciding how hard to study for a final exam",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Required final exam score, current weighted standing, completed course weight"
+        },
+        {
+          "label": "Input",
+          "value": "Midterm, homework and quiz scores and weights, final exam weight, target grade"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds the weighted points you have already earned and solves for the score the final must supply to reach your target.",
+      "whoShouldUseIt": "High school and college students.",
+      "whenToUseIt": "Before the final exam, to set a realistic study target.",
+      "whyItIsUseful": "It turns a vague worry into one number: the percentage you need."
+    },
+    "keyFeatures": [
+      {
+        "title": "Required final score",
+        "description": "The exact percentage to aim for.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Current standing",
+        "description": "Your weighted grade on the work completed.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Feasibility message",
+        "description": "Warns when the target needs more than 100%.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your scores and weights",
+          "instruction": "Type scores and weights for the midterm, homework and quizzes.",
+          "tip": "Use your syllabus weights."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the final exam weight",
+          "instruction": "Type the final's share of the course grade.",
+          "tip": "All weights should add up to 100%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set your target grade",
+          "instruction": "Type the course percentage you want, such as 90.",
+          "tip": "Check your school's grade bands."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the requirement",
+          "instruction": "The required final score is shown; above 100% means the target needs extra credit.",
+          "tip": "Plan your revision around this number."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates the final exam score that gets you to a goal.",
+    "calculationMethodology": "Contribution so far = Σ(score × weight) ÷ 100 across completed work. Required final score = (target − contribution) ÷ (final weight ÷ 100). If the result exceeds 100% the target cannot be reached without extra credit.",
+    "formula": {
+      "equationText": "Required final = (Target − Σ(score × weight) ÷ 100) ÷ (Final weight ÷ 100)",
+      "latexExpression": "F = \\frac{T - \\sum s_i w_i/100}{w_f/100}",
+      "variables": [
+        {
+          "symbol": "T",
+          "name": "Target grade",
+          "description": "Desired course percentage",
+          "unit": "%"
+        },
+        {
+          "symbol": "sᵢ, wᵢ",
+          "name": "Score and weight",
+          "description": "Completed work",
+          "unit": ""
+        },
+        {
+          "symbol": "wf",
+          "name": "Final weight",
+          "description": "Share of the final exam",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Aiming for 90%",
+      "scenarioDescription": "A student has 88% on the midterm (25%), 95% on homework (20%) and 84% on quizzes (15%). The final is worth 40% and the goal is 90%.",
+      "inputs": [
+        {
+          "name": "midtermScore",
+          "label": "Midterm score / weight",
+          "sampleValue": "88 / 25",
+          "unit": "%"
+        },
+        {
+          "name": "homeworkScore",
+          "label": "Homework score / weight",
+          "sampleValue": "95 / 20",
+          "unit": "%"
+        },
+        {
+          "name": "quizzesScore",
+          "label": "Quizzes score / weight",
+          "sampleValue": "84 / 15",
+          "unit": "%"
+        },
+        {
+          "name": "finalExamWeight",
+          "label": "Final exam weight",
+          "sampleValue": "40",
+          "unit": "%"
+        },
+        {
+          "name": "targetSemesterGrade",
+          "label": "Desired class grade",
+          "sampleValue": "90",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Points so far",
+          "calculation": "(88 × 25 + 95 × 20 + 84 × 15) ÷ 100",
+          "result": "53.6"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Points still needed",
+          "calculation": "90 − 53.6",
+          "result": "36.4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Divide by the final weight",
+          "calculation": "36.4 ÷ 0.40",
+          "result": "91.0%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Current standing on completed work",
+          "calculation": "5,360 ÷ 60",
+          "result": "89.3%"
+        }
+      ],
+      "finalResult": {
+        "label": "Required final exam score",
+        "value": "91.0%"
+      },
+      "interpretation": "The completed work averages 89.3%, so the student needs a slightly higher score on the final than their current average to reach exactly 90%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A required score above 100% means the target is out of reach without extra credit.",
+      "goodVsBadBenchmarks": "A requirement within about 5 points of your current average is realistic.",
+      "actionableGuidance": "Plan study time around the requirement, and have a fallback target."
+    },
+    "assumptionsAndLimitations": [
+      "Only three completed categories plus a final.",
+      "Weights must reflect your syllabus.",
+      "Does not model dropped scores or extra credit.",
+      "Official rounding is up to your instructor."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate the score I need on the final?",
+        "directAnswer": "Subtract your weighted points so far from the target and divide by the final weight."
+      },
+      {
+        "question": "What if the result is above 100?",
+        "directAnswer": "The target is out of reach without extra credit."
+      },
+      {
+        "question": "Do the weights need to add to 100?",
+        "directAnswer": "Yes, they should match your syllabus."
+      },
+      {
+        "question": "Can I use it before the midterm?",
+        "directAnswer": "Enter 0 weight for work not yet done, or use the weighted grade calculator."
+      },
+      {
+        "question": "What if the result is negative?",
+        "directAnswer": "You have already secured the target."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "final-grade-calculator",
+      "weighted-grade-calculator",
+      "target-gpa-planner-calculator",
+      "test-score-percentage-calculator",
+      "cumulative-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

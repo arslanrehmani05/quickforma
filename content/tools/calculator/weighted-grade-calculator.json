@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "weighted-grade-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_weighted-grade-calculator",
+    "recordKey": "content/tools/calculator/weighted-grade-calculator.json",
+    "generatedAt": "2026-11-30T15:53:15.428Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WeightedGradeCalculator.tsx",
+        "fingerprintSha256": "b3945620acc810fd1060805286be062894a10cd69f17d375bb7657cd72c0b871",
+        "charCount": 9492,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "weighted-grade-calculator",
+    "name": "Weighted Grade Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_weighted-grade-calculator",
+    "recordKey": "content/tools/calculator/weighted-grade-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Weighted course grade from category weights and scores, with the matching letter grade",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "weighted grade",
+      "category weight",
+      "course grade",
+      "syllabus",
+      "letter grade",
+      "percentage score",
+      "final exam"
+    ],
+    "summaryDirectAnswer": "Enter each assessment category with its weight and your score, and the calculator returns your weighted course grade and letter grade. With homework at 20% (92), quizzes and midterm at 30% (84), a project at 20% (88) and a final exam at 30% (90), the course grade is 88.2%, a B+.",
+    "seo": {
+      "title": "Weighted Grade Calculator | Course Grade by Weight",
+      "description": "Calculate your weighted course grade from category weights and scores, with a letter grade and total weight check. Free and private.",
+      "keywords": [
+        "weighted grade calculator",
+        "course grade calculator",
+        "how to calculate weighted grade",
+        "grade weights",
+        "class grade calculator"
+      ],
+      "targetQueries": [
+        "how to calculate a weighted grade",
+        "what is my grade with weighted categories",
+        "weighted average grade formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students whose syllabus assigns different weights to homework, exams and projects",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Course grade %, letter grade, total weight, weighted points"
+        },
+        {
+          "label": "Input",
+          "value": "Category names, weights (%) and scores (%)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies each category score by its weight, adds the results and divides by the total weight entered.",
+      "whoShouldUseIt": "High school and college students, teachers and tutors.",
+      "whenToUseIt": "During the term to see where you stand, or to test what a final exam score would do.",
+      "whyItIsUseful": "A syllabus grade is not a simple average: a 30% final counts far more than a 5% quiz."
+    },
+    "keyFeatures": [
+      {
+        "title": "Any number of categories",
+        "description": "Add or remove assessment categories.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total weight check",
+        "description": "Shows whether your weights add up to 100%.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Letter grade",
+        "description": "A standard letter grade for the percentage.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "List the categories",
+          "instruction": "Enter the name and weight from your syllabus.",
+          "tip": "Weights should add up to 100%."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your scores",
+          "instruction": "Type the percentage score in each category.",
+          "tip": "For ungraded work enter an estimate, not 0, because zeros count."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the course grade",
+          "instruction": "The percentage and letter grade update as you type.",
+          "tip": "Check the total weight matches 100%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Test scenarios",
+          "instruction": "Change the final exam score to see its effect.",
+          "tip": "Aim for the score you need rather than hoping."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes a weighted average so you know your real standing.",
+    "calculationMethodology": "For each category, weighted points = weight × score ÷ 100. The course grade = Σ weighted points ÷ Σ weights × 100. Letter grades: 93+ A, 90+ A-, 87+ B+, 83+ B, 80+ B-, 77+ C+, 73+ C, 70+ C-, 60+ D, otherwise F.",
+    "formula": {
+      "equationText": "Grade = Σ(weightᵢ × scoreᵢ) ÷ Σweightᵢ",
+      "latexExpression": "G = \\frac{\\sum w_i s_i}{\\sum w_i}",
+      "variables": [
+        {
+          "symbol": "wᵢ",
+          "name": "Weight",
+          "description": "Share of the course grade",
+          "unit": "%"
+        },
+        {
+          "symbol": "sᵢ",
+          "name": "Score",
+          "description": "Percentage earned in category i",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four categories",
+      "scenarioDescription": "Homework is 20% (score 92), quizzes and midterm 30% (84), the final project 20% (88) and the final exam 30% (90).",
+      "inputs": [
+        {
+          "name": "categories",
+          "label": "Categories (weight, score)",
+          "sampleValue": "20% 92; 30% 84; 20% 88; 30% 90",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Homework",
+          "calculation": "0.20 × 92",
+          "result": "18.4"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quizzes and midterm",
+          "calculation": "0.30 × 84",
+          "result": "25.2"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Project",
+          "calculation": "0.20 × 88",
+          "result": "17.6"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Final exam and total",
+          "calculation": "0.30 × 90 = 27.0; 18.4 + 25.2 + 17.6 + 27.0",
+          "result": "88.2%"
+        }
+      ],
+      "finalResult": {
+        "label": "Course grade",
+        "value": "88.2% (B+)"
+      },
+      "interpretation": "Before the final, the other categories add up to 61.2 points. To reach 90% overall the student would need 96% on the final; to reach 87% (B+) an 86%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many courses use 90 to 100 for an A, 80 to 89 for a B and so on, but cut-offs vary by school.",
+      "goodVsBadBenchmarks": "If categories do not sum to 100%, the tool divides by the total entered.",
+      "actionableGuidance": "Use your syllabus weights and update scores as grades are posted."
+    },
+    "assumptionsAndLimitations": [
+      "Scores of 0 count as zeros; enter estimates for ungraded work.",
+      "Drop-lowest and extra-credit rules are not modelled.",
+      "Letter-grade cut-offs vary by school.",
+      "Rounding rules differ between instructors."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate a weighted grade?",
+        "directAnswer": "Multiply each score by its weight, add the results and divide by the total weight."
+      },
+      {
+        "question": "What if my weights do not add to 100?",
+        "directAnswer": "The calculator divides by the total weight you entered."
+      },
+      {
+        "question": "How do I find the final exam score I need?",
+        "directAnswer": "Use the semester grade or final grade calculator, or test final scores here."
+      },
+      {
+        "question": "Does a zero hurt my grade?",
+        "directAnswer": "Yes, a zero is counted as a score. Enter an estimate for unfinished work."
+      },
+      {
+        "question": "Are letter grades the same everywhere?",
+        "directAnswer": "No, schools set their own cut-offs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "final-grade-calculator",
+      "semester-grade-calculator",
+      "test-score-percentage-calculator",
+      "cumulative-gpa-calculator",
+      "target-gpa-planner-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

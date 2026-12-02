@@ -1,0 +1,256 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "break-even-revenue-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_break-even-revenue-calculator",
+    "recordKey": "content/tools/calculator/break-even-revenue-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.480Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/BreakEvenRevenueCalculator.tsx",
+        "fingerprintSha256": "7fcd6a33ca3b32faec44a52eb200ee4f6d3e59bb0358a0cb21fb9f872916e4cc",
+        "charCount": 4266,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "break-even-revenue-calculator",
+    "name": "Break-Even Sales Volume Revenue Dollar Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_break-even-revenue-calculator",
+    "recordKey": "content/tools/calculator/break-even-revenue-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:profitability-margins",
+    "pillar": "finance",
+    "primaryTopic": "Break-even revenue from fixed costs and contribution margin ratio, with margin of safety",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "break-even revenue",
+      "fixed costs",
+      "contribution margin ratio",
+      "margin of safety",
+      "variable costs",
+      "break-even point"
+    ],
+    "summaryDirectAnswer": "Enter your total fixed costs, projected revenue and contribution margin ratio, and the calculator returns the revenue you need to break even, your margin of safety and the monthly revenue needed. Break-even revenue = fixed costs ÷ contribution margin ratio: 45,000 ÷ 40% = 112,500.",
+    "seo": {
+      "title": "Break-Even Revenue Calculator | Margin of Safety",
+      "description": "Find the revenue you need to cover your costs from fixed costs and contribution margin ratio, with margin of safety and monthly target. Free.",
+      "keywords": [
+        "break-even revenue calculator",
+        "break even point in dollars",
+        "contribution margin ratio",
+        "margin of safety calculator",
+        "break even sales"
+      ],
+      "targetQueries": [
+        "how to calculate break-even revenue",
+        "break even point formula",
+        "what is margin of safety"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Business finance",
+      "bestFor": "Founders, small-business owners and students working out the sales needed to cover costs",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Break-even revenue, margin of safety (amount and percentage), monthly run rate, variable costs at break-even"
+        },
+        {
+          "label": "Input",
+          "value": "Fixed costs, projected revenue, contribution margin ratio"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides fixed costs by the contribution margin ratio to find the revenue at which profit is zero, then compares it with your projected revenue to show how much sales can fall before you lose money.",
+      "whoShouldUseIt": "Small-business owners, startup founders, accountants and business students.",
+      "whenToUseIt": "Before launching a product, setting a sales target, or deciding whether a new fixed cost is affordable.",
+      "whyItIsUseful": "It tells you the minimum sales needed to survive and how much cushion your forecast gives you."
+    },
+    "keyFeatures": [
+      {
+        "title": "Break-even in revenue terms",
+        "description": "The sales amount at which profit is zero, useful when you sell many products at different prices.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Margin of safety",
+        "description": "How far projected revenue can fall, in currency and percent, before you lose money.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Monthly target",
+        "description": "Break-even revenue spread over twelve months.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter fixed costs",
+          "instruction": "Add the costs that do not change with sales over the period: rent, salaries, insurance, software.",
+          "tip": "Use annual costs if you want an annual break-even."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the contribution margin ratio",
+          "instruction": "This is the share of each sales dollar left after variable costs: (price − variable cost) ÷ price.",
+          "tip": "If your variable costs are 60% of revenue, the ratio is 40%."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter projected revenue",
+          "instruction": "Type the revenue you expect for the same period.",
+          "tip": "Be conservative: use a realistic forecast, not a target."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "Break-even revenue, the margin of safety and the monthly figure appear.",
+          "tip": "A small margin of safety means a modest sales dip would cause a loss."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Break-even analysis sets the minimum level of sales a business needs. It also guides pricing and cost decisions: a higher contribution margin or lower fixed costs both reduce break-even.",
+    "calculationMethodology": "Break-even revenue = fixed costs ÷ contribution margin ratio. Margin of safety = projected revenue − break-even revenue (zero if negative). Margin of safety % = margin of safety ÷ projected revenue × 100. Variable costs at break-even = break-even revenue × (1 − contribution margin ratio). Monthly run rate = break-even revenue ÷ 12.",
+    "formula": {
+      "equationText": "Break-even revenue = Fixed costs ÷ Contribution margin ratio",
+      "latexExpression": "R_{BE} = \\frac{F}{CMR}",
+      "variables": [
+        {
+          "symbol": "F",
+          "name": "Fixed costs",
+          "description": "Costs that do not vary with sales",
+          "unit": "currency"
+        },
+        {
+          "symbol": "CMR",
+          "name": "Contribution margin ratio",
+          "description": "(Revenue − variable costs) ÷ revenue",
+          "unit": "fraction"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "45,000 in fixed costs and a 40% margin",
+      "scenarioDescription": "A business has 45,000 of annual fixed costs and a 40% contribution margin ratio. It forecasts 120,000 of revenue.",
+      "inputs": [
+        {
+          "name": "fixedCosts",
+          "label": "Total fixed costs",
+          "sampleValue": "45,000",
+          "unit": ""
+        },
+        {
+          "name": "revenue",
+          "label": "Projected revenue",
+          "sampleValue": "120,000",
+          "unit": ""
+        },
+        {
+          "name": "cmr",
+          "label": "Contribution margin ratio",
+          "sampleValue": "40",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Break-even revenue",
+          "calculation": "45,000 ÷ 0.40",
+          "result": "112,500"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Margin of safety",
+          "calculation": "120,000 − 112,500",
+          "result": "7,500"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Margin of safety %",
+          "calculation": "7,500 ÷ 120,000",
+          "result": "6.25%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Monthly run rate and variable costs",
+          "calculation": "112,500 ÷ 12; 112,500 × 60%",
+          "result": "9,375 per month; 67,500 variable costs"
+        }
+      ],
+      "finalResult": {
+        "label": "Break-even revenue",
+        "value": "112,500 (margin of safety 7,500 or 6.25%)"
+      },
+      "interpretation": "The forecast clears break-even by only 6.25%, so a small sales shortfall would cause a loss. Raising the contribution margin to 50% would cut break-even to 90,000 and widen the cushion to 25%."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A margin of safety of 20% or more is usually considered comfortable. Under 10% suggests the business is exposed to small drops in sales.",
+      "goodVsBadBenchmarks": "Lower fixed costs or a higher contribution margin reduce break-even revenue; the other direction raises it.",
+      "actionableGuidance": "Test price changes and cost cuts against break-even, and track actual monthly revenue against the monthly run rate."
+    },
+    "assumptionsAndLimitations": [
+      "It assumes a constant contribution margin ratio, which may change with discounts or product mix.",
+      "Fixed costs are assumed to stay fixed across the range of sales.",
+      "It does not include taxes or financing costs unless you add them to fixed costs.",
+      "It gives a break-even in revenue, not in units; use a unit-based break-even when you sell a single product."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate break-even revenue?",
+        "directAnswer": "Divide fixed costs by the contribution margin ratio. For 45,000 of fixed costs and a 40% ratio: 45,000 ÷ 0.40 = 112,500."
+      },
+      {
+        "question": "What is the contribution margin ratio?",
+        "directAnswer": "The share of each sales dollar that remains after variable costs, available to cover fixed costs and profit."
+      },
+      {
+        "question": "What is the margin of safety?",
+        "directAnswer": "How much revenue can fall below the forecast before the business reaches break-even."
+      },
+      {
+        "question": "What is the difference between break-even units and break-even revenue?",
+        "directAnswer": "Break-even units divides fixed costs by the contribution margin per unit. Break-even revenue divides by the contribution margin ratio and works across products."
+      },
+      {
+        "question": "How can I lower my break-even point?",
+        "directAnswer": "Cut fixed costs, raise prices, or reduce variable costs so that the contribution margin ratio rises."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "break-even-calculator",
+      "roi-calculator",
+      "overhead-rate-calculator",
+      "payback-period-calculator",
+      "cost-benefit-analysis-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "roas-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_roas-calculator",
+    "recordKey": "content/tools/calculator/roas-calculator.json",
+    "generatedAt": "2026-11-30T15:21:01.476Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RoasCalculator.tsx",
+        "fingerprintSha256": "2649281022685f373bcb002f63aa65290326bbe4e335b6f8cf3c579cb69bd3c1",
+        "charCount": 4799,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "roas-calculator",
+    "name": "ROAS & Blended Marketing Return Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_roas-calculator",
+    "recordKey": "content/tools/calculator/roas-calculator.json",
+    "category": "marketing",
+    "subcategory": "marketing:advertising-media",
+    "pillar": "marketing",
+    "primaryTopic": "Return on ad spend (ROAS), breakeven ROAS, blended marketing efficiency and profit after ad costs",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "ROAS",
+      "return on ad spend",
+      "breakeven ROAS",
+      "gross margin",
+      "MER",
+      "POAS",
+      "ad spend",
+      "contribution"
+    ],
+    "summaryDirectAnswer": "Enter ad spend, revenue from ads, gross margin and other marketing costs, and the calculator returns your ROAS, the breakeven ROAS for your margin, blended marketing efficiency (MER) and net profit contribution. ROAS = revenue ÷ ad spend: 22,500 of revenue from 5,000 of spend is a 4.5× ROAS.",
+    "seo": {
+      "title": "ROAS Calculator | Return on Ad Spend & Breakeven",
+      "description": "Calculate ROAS, breakeven ROAS from your gross margin, blended MER and profit after ads. Know if your campaigns actually make money.",
+      "keywords": [
+        "ROAS calculator",
+        "return on ad spend",
+        "breakeven ROAS",
+        "how to calculate ROAS",
+        "MER calculator"
+      ],
+      "targetQueries": [
+        "how to calculate ROAS",
+        "what is a good ROAS",
+        "breakeven ROAS formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Marketing",
+      "bestFor": "Advertisers and ecommerce owners who need to know whether ads are profitable, not just whether they bring revenue",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "ROAS, breakeven ROAS, blended MER, gross profit, net profit contribution"
+        },
+        {
+          "label": "Input",
+          "value": "Ad spend, revenue from ads, gross margin %, other marketing costs"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides revenue by ad spend to give ROAS, compares it with the breakeven ROAS set by your gross margin, and then adds other marketing costs to show blended efficiency and profit after marketing.",
+      "whoShouldUseIt": "Ecommerce owners, performance marketers, agencies and founders reviewing campaign results.",
+      "whenToUseIt": "When judging a campaign, setting a target ROAS for bidding, or deciding whether to scale spend.",
+      "whyItIsUseful": "A high ROAS can still lose money if margins are thin. Comparing ROAS with breakeven ROAS shows whether each ad dollar earns a profit."
+    },
+    "keyFeatures": [
+      {
+        "title": "ROAS and breakeven side by side",
+        "description": "See the return and the minimum return needed to cover your product costs.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Blended MER",
+        "description": "Total revenue divided by total marketing spend, including agency fees and other costs.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Profit after marketing",
+        "description": "Gross profit minus all marketing spend.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter ad spend and revenue",
+          "instruction": "Type the direct ad spend and the revenue attributed to those ads.",
+          "tip": "Use the same period for both."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter gross margin",
+          "instruction": "Type your product gross margin as a percentage of price.",
+          "tip": "Gross margin excludes ad costs, so use product cost and fulfilment only."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Add other marketing costs",
+          "instruction": "Enter agency fees, tools and creative costs related to the same period.",
+          "tip": "These do not change ROAS but they reduce profit."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Compare ROAS with breakeven",
+          "instruction": "If ROAS is above the breakeven ROAS the ads cover product cost and ad spend.",
+          "tip": "Net profit contribution also deducts other marketing costs."
+        }
+      ]
+    },
+    "purposeAndUseCases": "ROAS measures revenue per unit of ad spend. Used together with margin, it tells you if advertising is profitable and what target to set for bidding.",
+    "calculationMethodology": "ROAS = ad revenue ÷ ad spend. Breakeven ROAS = 100 ÷ gross margin %. Total marketing spend = ad spend + other marketing costs. Blended MER = ad revenue ÷ total marketing spend. Gross profit = revenue × gross margin. Net profit contribution = gross profit − total marketing spend. POAS = gross profit ÷ ad spend.",
+    "formula": {
+      "equationText": "ROAS = Revenue ÷ Ad spend     Breakeven ROAS = 1 ÷ Gross margin",
+      "latexExpression": "\\text{ROAS} = \\frac{R}{A}, \\qquad \\text{Breakeven ROAS} = \\frac{1}{m}",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Revenue from ads",
+          "description": "Sales attributed to the campaign",
+          "unit": "currency"
+        },
+        {
+          "symbol": "A",
+          "name": "Ad spend",
+          "description": "Money spent on ads",
+          "unit": "currency"
+        },
+        {
+          "symbol": "m",
+          "name": "Gross margin",
+          "description": "Share of price left after product costs",
+          "unit": "fraction"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A campaign with a 4.5× ROAS",
+      "scenarioDescription": "A store spent 5,000 on ads, earned 22,500 in revenue from them, has a 65% gross margin and spent another 1,000 on agency and tool costs.",
+      "inputs": [
+        {
+          "name": "adSpend",
+          "label": "Direct ad spend",
+          "sampleValue": "5,000",
+          "unit": ""
+        },
+        {
+          "name": "adRevenue",
+          "label": "Revenue from ads",
+          "sampleValue": "22,500",
+          "unit": ""
+        },
+        {
+          "name": "grossMargin",
+          "label": "Product gross margin",
+          "sampleValue": "65",
+          "unit": "%"
+        },
+        {
+          "name": "otherSpend",
+          "label": "Other marketing costs",
+          "sampleValue": "1,000",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "ROAS",
+          "calculation": "22,500 ÷ 5,000",
+          "result": "4.50×"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Breakeven ROAS",
+          "calculation": "100 ÷ 65",
+          "result": "1.54×"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Blended MER",
+          "calculation": "22,500 ÷ (5,000 + 1,000)",
+          "result": "3.75×"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Profit after marketing",
+          "calculation": "22,500 × 65% = 14,625 gross profit; 14,625 − 6,000",
+          "result": "8,625 net profit contribution"
+        }
+      ],
+      "finalResult": {
+        "label": "Net profit contribution",
+        "value": "8,625 (ROAS 4.50× against a breakeven of 1.54×)"
+      },
+      "interpretation": "The campaign earns almost three times the minimum return needed, so there is room to scale spend. Each ad dollar returns 2.93 in gross profit (POAS). The real limit is how ROAS changes as you spend more: it usually falls."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many ecommerce advertisers aim for 3× to 5× ROAS, but the right target depends entirely on margin. A business with 80% margins breaks even at 1.25×, while one with 20% margins needs 5×.",
+      "goodVsBadBenchmarks": "ROAS above breakeven means profit on the ad dollar. ROAS below breakeven means each sale loses money after product cost and ad spend.",
+      "actionableGuidance": "Set bid targets from your breakeven ROAS plus the profit you want, and evaluate campaigns on profit, not revenue. Also track new customers separately, since repeat sales hide poor acquisition."
+    },
+    "assumptionsAndLimitations": [
+      "Revenue attribution depends on the ad platform and is often over- or under-counted.",
+      "Gross margin must exclude ad costs; use product, shipping and payment costs.",
+      "It does not model lifetime value or repeat purchases.",
+      "ROAS usually declines as spend increases, so a past result may not hold at higher spend."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate ROAS?",
+        "directAnswer": "Divide the revenue from ads by the ad spend. 22,500 ÷ 5,000 = 4.5, usually written 4.5× or 450%."
+      },
+      {
+        "question": "What is breakeven ROAS?",
+        "directAnswer": "The ROAS at which ad revenue just covers product costs and ad spend. It equals 1 divided by your gross margin: 1 ÷ 0.65 = 1.54."
+      },
+      {
+        "question": "What is a good ROAS?",
+        "directAnswer": "It depends on margin. A ROAS above your breakeven ROAS is profitable, and the higher the margin the lower the ROAS you need."
+      },
+      {
+        "question": "What is the difference between ROAS and MER?",
+        "directAnswer": "ROAS uses only ad spend and ad-attributed revenue. MER (marketing efficiency ratio) divides revenue by total marketing spend including other costs."
+      },
+      {
+        "question": "Is ROAS the same as ROI?",
+        "directAnswer": "No. ROAS is revenue divided by ad spend. ROI measures profit relative to cost, so it accounts for product costs."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results depend on the numbers you enter, and ad-platform attribution may differ from your own sales data."
+    ],
+    "relatedEntityIds": [
+      "roi-calculator",
+      "cost-per-acquisition-cpa-calculator",
+      "google-shopping-roas-calculator",
+      "cost-per-click-cpc-calculator",
+      "break-even-revenue-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "molar-mass-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_molar-mass-calculator",
+    "recordKey": "content/tools/calculator/molar-mass-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.135Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MolarMassCalculator.tsx",
+        "fingerprintSha256": "fe914f1f5cec2c2608c1bb865e0508ef33e3dd420677a98c0f60eefada51a64d",
+        "charCount": 3444,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/chemistryEngine.ts",
+        "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
+        "charCount": 7025,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "molar-mass-calculator",
+    "name": "Molar Mass & Composition Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_molar-mass-calculator",
+    "recordKey": "content/tools/calculator/molar-mass-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Molar mass and mass percent composition of a chemical formula",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "molar mass",
+      "molecular weight",
+      "chemical formula",
+      "atomic mass",
+      "mass percent",
+      "composition",
+      "g/mol"
+    ],
+    "summaryDirectAnswer": "Enter a chemical formula such as H2SO4 or Ca(NO3)2 and the calculator returns its molar mass in g/mol and the mass percent of each element. Sulfuric acid, H2SO4, has a molar mass of 98.072 g/mol: hydrogen 2.06%, sulfur 32.69% and oxygen 65.25%.",
+    "seo": {
+      "title": "Molar Mass Calculator | Molecular Weight",
+      "description": "Calculate molar mass and mass percent composition from any chemical formula, including parentheses. Free and private.",
+      "keywords": [
+        "molar mass calculator",
+        "molecular weight calculator",
+        "molar mass of H2SO4",
+        "mass percent composition",
+        "formula weight"
+      ],
+      "targetQueries": [
+        "how to calculate molar mass",
+        "molar mass of sulfuric acid",
+        "mass percent of each element"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Chemistry students and lab workers who need molar mass for stoichiometry",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Molar mass (g/mol) and mass percent of each element"
+        },
+        {
+          "label": "Input",
+          "value": "A chemical formula, with optional parentheses"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Parses the formula, counts each element (including groups in parentheses) and adds up the atomic masses.",
+      "whoShouldUseIt": "Chemistry students, teachers and laboratory staff.",
+      "whenToUseIt": "Before converting between grams and moles, or preparing solutions.",
+      "whyItIsUseful": "Molar mass is the bridge between the mass you weigh and the moles you need."
+    },
+    "keyFeatures": [
+      {
+        "title": "Parentheses supported",
+        "description": "Handles groups such as Ca(NO3)2.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Percent composition",
+        "description": "Mass share of every element.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Clear errors",
+        "description": "Unknown symbols are reported.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Type the formula",
+          "instruction": "Use element symbols with capital letters, such as H2SO4.",
+          "tip": "Symbols are case-sensitive: Co is cobalt, CO is carbon monoxide."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Check the formula",
+          "instruction": "Subscripts are written as plain numbers.",
+          "tip": "Use parentheses for groups."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the molar mass",
+          "instruction": "The total in g/mol is shown to three decimals.",
+          "tip": "Use it for moles = mass ÷ molar mass."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Review composition",
+          "instruction": "Mass percent of each element is listed.",
+          "tip": "The percentages add to about 100."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the mass of one mole of a compound.",
+    "calculationMethodology": "The formula is parsed into element counts, with multipliers applied for parentheses. The molar mass is Σ(count × atomic mass) using standard atomic weights (for example H 1.008, C 12.011, O 15.999, S 32.06). Mass percent = element total ÷ molar mass × 100.",
+    "formula": {
+      "equationText": "M = Σ(nᵢ × Aᵢ)     Mass % = (n × A) ÷ M × 100",
+      "latexExpression": "M = \\sum n_i A_i",
+      "variables": [
+        {
+          "symbol": "nᵢ",
+          "name": "Atom count",
+          "description": "Number of atoms of element i",
+          "unit": ""
+        },
+        {
+          "symbol": "Aᵢ",
+          "name": "Atomic mass",
+          "description": "Standard atomic weight",
+          "unit": "g/mol"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Sulfuric acid, H2SO4",
+      "scenarioDescription": "A student needs the molar mass of H2SO4 to prepare a solution.",
+      "inputs": [
+        {
+          "name": "formula",
+          "label": "Chemical formula",
+          "sampleValue": "H2SO4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Count atoms",
+          "calculation": "H2SO4",
+          "result": "2 H, 1 S, 4 O"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Add atomic masses",
+          "calculation": "2 × 1.008 + 32.06 + 4 × 15.999",
+          "result": "98.072 g/mol"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Mass of oxygen",
+          "calculation": "4 × 15.999 = 63.996",
+          "result": "65.25% of the total"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Hydrogen and sulfur",
+          "calculation": "2.016 and 32.06",
+          "result": "2.06% and 32.69%"
+        }
+      ],
+      "finalResult": {
+        "label": "Molar mass",
+        "value": "98.072 g/mol"
+      },
+      "interpretation": "One mole of sulfuric acid weighs about 98.07 g, and oxygen makes up about two thirds of it by mass."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Molar masses range from 2 g/mol for hydrogen gas to thousands for polymers.",
+      "goodVsBadBenchmarks": "Check that the percentages add to about 100.",
+      "actionableGuidance": "Use the molar mass to convert grams to moles in stoichiometry."
+    },
+    "assumptionsAndLimitations": [
+      "Only a limited list of common elements is supported.",
+      "Hydrates written with a dot (such as CuSO4·5H2O) are not supported.",
+      "Uses standard atomic weights, which may differ slightly from your textbook.",
+      "Charges and isotopes are not handled."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate molar mass?",
+        "directAnswer": "Add the atomic masses of every atom in the formula."
+      },
+      {
+        "question": "What is the molar mass of H2SO4?",
+        "directAnswer": "The molar mass of H2SO4 is about 98.07 grams per mole."
+      },
+      {
+        "question": "How are parentheses handled?",
+        "directAnswer": "The group is multiplied by the number after the closing parenthesis."
+      },
+      {
+        "question": "Why does my textbook give a slightly different value?",
+        "directAnswer": "Different editions use slightly different atomic masses."
+      },
+      {
+        "question": "What is mass percent?",
+        "directAnswer": "The share of the molar mass contributed by one element."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "moles-molarity-calculator",
+      "stoichiometry-percent-yield-calculator",
+      "empirical-formula-calculator",
+      "solution-concentration-converter",
+      "dilution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

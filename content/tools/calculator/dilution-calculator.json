@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "dilution-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_dilution-calculator",
+    "recordKey": "content/tools/calculator/dilution-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.142Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DilutionCalculator.tsx",
+        "fingerprintSha256": "b76049d3442d596ed3c8b12273364e93f744d69aa72f193c1d393c1796fcd83e",
+        "charCount": 4355,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/chemistryEngine.ts",
+        "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
+        "charCount": 7025,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "dilution-calculator",
+    "name": "Solution Dilution Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_dilution-calculator",
+    "recordKey": "content/tools/calculator/dilution-calculator.json",
+    "category": "science",
+    "subcategory": "science:chemistry-solutions",
+    "pillar": "science",
+    "primaryTopic": "Dilution with C₁V₁ = C₂V₂: final volume and the amount of solvent to add",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "dilution",
+      "C1V1 = C2V2",
+      "stock solution",
+      "final volume",
+      "solvent",
+      "concentration",
+      "molarity"
+    ],
+    "summaryDirectAnswer": "Enter the stock concentration, the stock volume and the target concentration, and the calculator returns the final volume and the volume of solvent to add. C₁V₁ = C₂V₂. Diluting 50 mL of a 6 M stock to 1 M gives a final volume of 300 mL, so you add 250 mL of solvent.",
+    "seo": {
+      "title": "Dilution Calculator | C1V1 = C2V2",
+      "description": "Find the final volume and the solvent to add when diluting a stock solution with C1V1 = C2V2. Free and private.",
+      "keywords": [
+        "dilution calculator",
+        "C1V1=C2V2 calculator",
+        "solution dilution",
+        "how to dilute a solution",
+        "stock solution dilution"
+      ],
+      "targetQueries": [
+        "how to calculate a dilution",
+        "C1V1 = C2V2 example",
+        "how much water to add to dilute"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry",
+      "bestFor": "Students and lab staff preparing a diluted solution from a stock",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Final volume V₂ and solvent volume to add"
+        },
+        {
+          "label": "Input",
+          "value": "Stock concentration C₁, stock volume V₁, target concentration C₂"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses the dilution equation to find the final volume, then subtracts the stock volume to give the solvent to add.",
+      "whoShouldUseIt": "Chemistry students, lab technicians, and anyone mixing concentrates.",
+      "whenToUseIt": "Preparing working solutions from a concentrated stock.",
+      "whyItIsUseful": "It avoids over- or under-diluting and wasting reagents."
+    },
+    "keyFeatures": [
+      {
+        "title": "Final volume",
+        "description": "Total volume to make up to.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Solvent to add",
+        "description": "The volume of diluent to combine with the stock.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Any concentration unit",
+        "description": "Use the same unit for C₁ and C₂.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the stock concentration",
+          "instruction": "Type C₁, the concentration you have.",
+          "tip": "Use any unit, as long as C₂ matches."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the stock volume",
+          "instruction": "Type V₁, the amount of stock you will use.",
+          "tip": "Use mL or L consistently."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the target concentration",
+          "instruction": "Type C₂, the concentration you need.",
+          "tip": "It must be below C₁."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the recipe",
+          "instruction": "Add the stock to the solvent and make up to the final volume.",
+          "tip": "Mix well."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Calculates how to dilute a concentrated solution to a lower concentration.",
+    "calculationMethodology": "C₁ × V₁ = C₂ × V₂, so V₂ = C₁ × V₁ ÷ C₂. Solvent to add = V₂ − V₁. The target concentration cannot be zero.",
+    "formula": {
+      "equationText": "C₁V₁ = C₂V₂     V₂ = C₁V₁ ÷ C₂",
+      "latexExpression": "C_1 V_1 = C_2 V_2",
+      "variables": [
+        {
+          "symbol": "C₁",
+          "name": "Stock concentration",
+          "description": "Starting concentration",
+          "unit": "M"
+        },
+        {
+          "symbol": "V₁",
+          "name": "Stock volume",
+          "description": "Volume of stock used",
+          "unit": "mL"
+        },
+        {
+          "symbol": "C₂",
+          "name": "Final concentration",
+          "description": "Target concentration",
+          "unit": "M"
+        },
+        {
+          "symbol": "V₂",
+          "name": "Final volume",
+          "description": "Total volume after dilution",
+          "unit": "mL"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "6 M stock to 1 M",
+      "scenarioDescription": "A lab has a 6 M stock and wants a 1 M solution using 50 mL of the stock.",
+      "inputs": [
+        {
+          "name": "c1",
+          "label": "Stock concentration C₁",
+          "sampleValue": "6.0",
+          "unit": "M"
+        },
+        {
+          "name": "v1",
+          "label": "Stock volume V₁",
+          "sampleValue": "50",
+          "unit": "mL"
+        },
+        {
+          "name": "c2",
+          "label": "Target concentration C₂",
+          "sampleValue": "1.0",
+          "unit": "M"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Equation",
+          "calculation": "C₁V₁ = C₂V₂",
+          "result": "6 × 50 = 1 × V₂"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Final volume",
+          "calculation": "6 × 50 ÷ 1",
+          "result": "300 mL"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Solvent to add",
+          "calculation": "300 − 50",
+          "result": "250 mL"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "1 × 300",
+          "result": "300 = 6 × 50"
+        }
+      ],
+      "finalResult": {
+        "label": "Dilution recipe",
+        "value": "Add 250 mL of solvent to 50 mL of stock for 300 mL of 1 M solution"
+      },
+      "interpretation": "The solution is diluted sixfold. When diluting strong acids always add acid to water, not water to acid."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical working dilutions range from 2-fold to 1,000-fold or more, often done in steps.",
+      "goodVsBadBenchmarks": "Large dilution factors are more accurate in serial steps.",
+      "actionableGuidance": "Make up to the final volume in volumetric glassware."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes volumes are additive, which is not exact for all mixtures.",
+      "C₂ must be non-zero.",
+      "Units must be consistent.",
+      "Does not solve for C₁ or V₁ in this tool."
+    ],
+    "faqs": [
+      {
+        "question": "What is the dilution formula?",
+        "directAnswer": "The dilution formula is C₁V₁ = C₂V₂, so V₂ = C₁V₁ ÷ C₂."
+      },
+      {
+        "question": "How much solvent do I add?",
+        "directAnswer": "Subtract the stock volume from the final volume."
+      },
+      {
+        "question": "Do concentration units matter?",
+        "directAnswer": "Use the same unit for C₁ and C₂."
+      },
+      {
+        "question": "What is a dilution factor?",
+        "directAnswer": "The ratio C₁ ÷ C₂, here 6."
+      },
+      {
+        "question": "Is volume exactly additive?",
+        "directAnswer": "Not always, so make up to the final volume mark."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "moles-molarity-calculator",
+      "solution-concentration-converter",
+      "ph-poh-calculator",
+      "molar-mass-calculator",
+      "buffer-solution-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

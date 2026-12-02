@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "half-life-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_half-life-calculator",
+    "recordKey": "content/tools/calculator/half-life-calculator.json",
+    "generatedAt": "2026-11-30T15:58:32.131Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HalfLifeCalculator.tsx",
+        "fingerprintSha256": "c2fc1ebca754f138da9ca9ba9feedd5591faaa45981e4b9da7147f6e6323bc99",
+        "charCount": 7019,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "half-life-calculator",
+    "name": "Radioactive & Chemical Half-Life Decay Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_half-life-calculator",
+    "recordKey": "content/tools/calculator/half-life-calculator.json",
+    "category": "science",
+    "subcategory": "science:thermodynamics-equilibrium",
+    "pillar": "science",
+    "primaryTopic": "Radioactive decay: remaining quantity after a number of half-lives, decay constant and percentage remaining",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "half-life",
+      "radioactive decay",
+      "decay constant",
+      "exponential decay",
+      "isotope",
+      "remaining quantity",
+      "cobalt-60"
+    ],
+    "summaryDirectAnswer": "Enter an initial quantity, the half-life and the elapsed time, and the calculator returns the quantity remaining, the amount decayed, the number of half-lives elapsed and the decay constant. Cobalt-60 has a half-life of 5.27 years, so 100 units decay to 12.5 after 15.81 years, exactly three half-lives.",
+    "seo": {
+      "title": "Half-Life Calculator | Radioactive Decay & Remaining",
+      "description": "Calculate remaining quantity, decayed amount and decay constant from initial amount, half-life and elapsed time. Free and private.",
+      "keywords": [
+        "half-life calculator",
+        "radioactive decay calculator",
+        "exponential decay",
+        "decay constant",
+        "how to calculate half life"
+      ],
+      "targetQueries": [
+        "how to calculate half-life",
+        "how much is left after n half-lives",
+        "decay constant formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Chemistry and physics",
+      "bestFor": "Students and technicians working with radioactive or exponentially decaying quantities",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Remaining quantity, decayed amount, half-lives elapsed, decay constant"
+        },
+        {
+          "label": "Input",
+          "value": "Initial quantity, half-life, elapsed time and unit"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies N(t) = N₀ × (½)^(t ÷ half-life) to give the amount left and the amount that has decayed.",
+      "whoShouldUseIt": "Chemistry and physics students, lab technicians, geologists and nuclear-medicine staff.",
+      "whenToUseIt": "When you need to know how much of a substance remains after some time, or how long it takes to fall to a level.",
+      "whyItIsUseful": "Radioactive decay is exponential, so intuition fails. The formula gives exact amounts."
+    },
+    "keyFeatures": [
+      {
+        "title": "Remaining and decayed amounts",
+        "description": "See what is left and what has transformed.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Half-lives elapsed",
+        "description": "The elapsed time expressed in half-lives.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Decay constant",
+        "description": "λ = ln 2 ÷ half-life for further calculations.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the initial quantity",
+          "instruction": "Type the starting amount in any unit.",
+          "tip": "The result is in the same unit."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the half-life",
+          "instruction": "Type the isotope's half-life.",
+          "tip": "Use presets for common isotopes if available."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the elapsed time",
+          "instruction": "Type the time passed, in the same unit as the half-life.",
+          "tip": "Match the unit exactly."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "Remaining quantity, percentage remaining and decay constant appear.",
+          "tip": "After 10 half-lives less than 0.1% remains."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts how much of a decaying substance remains over time.",
+    "calculationMethodology": "Number of half-lives = elapsed time ÷ half-life. Remaining = N₀ × 0.5^(number of half-lives). Decayed = N₀ − remaining. Percent remaining = remaining ÷ N₀ × 100. Decay constant λ = ln 2 ÷ half-life. Half-life must be positive and the time must not be negative.",
+    "formula": {
+      "equationText": "N(t) = N₀ × (1/2)^(t ÷ t½)     λ = ln 2 ÷ t½",
+      "latexExpression": "N(t) = N_0 \\left(\\tfrac{1}{2}\\right)^{t/t_{1/2}}, \\quad \\lambda = \\frac{\\ln 2}{t_{1/2}}",
+      "variables": [
+        {
+          "symbol": "N₀",
+          "name": "Initial quantity",
+          "description": "Starting amount",
+          "unit": "any"
+        },
+        {
+          "symbol": "t½",
+          "name": "Half-life",
+          "description": "Time for half to decay",
+          "unit": "time"
+        },
+        {
+          "symbol": "t",
+          "name": "Elapsed time",
+          "description": "Time passed",
+          "unit": "same as half-life"
+        },
+        {
+          "symbol": "λ",
+          "name": "Decay constant",
+          "description": "Decay rate",
+          "unit": "1/time"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Cobalt-60 over 15.81 years",
+      "scenarioDescription": "A sample contains 100 units of Cobalt-60 (half-life 5.27 years). How much remains after 15.81 years?",
+      "inputs": [
+        {
+          "name": "initialQuantity",
+          "label": "Initial quantity (N₀)",
+          "sampleValue": "100",
+          "unit": "units"
+        },
+        {
+          "name": "halfLife",
+          "label": "Half-life",
+          "sampleValue": "5.27",
+          "unit": "years"
+        },
+        {
+          "name": "elapsedTime",
+          "label": "Elapsed time",
+          "sampleValue": "15.81",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Half-lives elapsed",
+          "calculation": "15.81 ÷ 5.27",
+          "result": "3.00"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Remaining quantity",
+          "calculation": "100 × 0.5³",
+          "result": "12.500"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Decayed amount",
+          "calculation": "100 − 12.5",
+          "result": "87.500 (87.5% transformed)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Decay constant",
+          "calculation": "ln 2 ÷ 5.27",
+          "result": "0.1315 per year"
+        }
+      ],
+      "finalResult": {
+        "label": "Remaining quantity",
+        "value": "12.5 units (12.5% of the original)"
+      },
+      "interpretation": "After three half-lives, one eighth of the original sample is left. Each half-life halves what remains: 100, 50, 25, 12.5."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Half-lives range from fractions of a second to billions of years depending on the isotope.",
+      "goodVsBadBenchmarks": "After 7 half-lives less than 1% remains.",
+      "actionableGuidance": "Keep the time unit consistent with the half-life unit."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes simple exponential decay of a single isotope.",
+      "Does not include decay chains or daughter products.",
+      "Half-life and time must use the same unit.",
+      "Results are rounded for display."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate half-life decay?",
+        "directAnswer": "Raise one half to the power of elapsed time divided by half-life and multiply by the initial quantity."
+      },
+      {
+        "question": "What is the decay constant?",
+        "directAnswer": "The rate λ = ln 2 divided by the half-life."
+      },
+      {
+        "question": "How many half-lives until 1% remains?",
+        "directAnswer": "It takes about 6.6 half-lives for 1% of the original amount to remain."
+      },
+      {
+        "question": "Does temperature affect half-life?",
+        "directAnswer": "For radioactive decay, essentially not."
+      },
+      {
+        "question": "Can I use it for drug half-life?",
+        "directAnswer": "Yes, biological half-life follows the same exponential formula."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow laboratory safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "moles-molarity-calculator",
+      "dilution-calculator",
+      "activation-energy-calculator",
+      "significant-figures-calculator",
+      "scientific-notation-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

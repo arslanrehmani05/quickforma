@@ -1,0 +1,250 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "price-to-rent-ratio-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_price-to-rent-ratio-calculator",
+    "recordKey": "content/tools/calculator/price-to-rent-ratio-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.630Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PriceToRentRatioCalculator.tsx",
+        "fingerprintSha256": "cdf1c1ae0971b0e56008397ce6871d093f5b1cc9ed5643a8a47bfddf8b2f73c3",
+        "charCount": 3835,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "price-to-rent-ratio-calculator",
+    "name": "Buy vs Rent Price-to-Rent Ratio Metric Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_price-to-rent-ratio-calculator",
+    "recordKey": "content/tools/calculator/price-to-rent-ratio-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Price-to-rent ratio: home price divided by annual rent, to compare buying with renting",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "price-to-rent ratio",
+      "buy vs rent",
+      "annual rent",
+      "median home price",
+      "housing market",
+      "rent equivalent"
+    ],
+    "summaryDirectAnswer": "Enter a home price and the monthly rent for a comparable home, and the calculator returns the price-to-rent ratio and a buy or rent signal. Ratio = price ÷ annual rent. A 430,000 home that rents for 2,300 a month has a ratio of 15.58. Below 16 the tool labels buying favorable, and 16 to 20 leans toward renting.",
+    "seo": {
+      "title": "Price-to-Rent Ratio Calculator | Buy or Rent",
+      "description": "Calculate the price-to-rent ratio of a home to see whether buying or renting looks better in your market. Free and private.",
+      "keywords": [
+        "price to rent ratio calculator",
+        "buy vs rent calculator",
+        "rent or buy",
+        "price to rent ratio formula",
+        "home price to rent"
+      ],
+      "targetQueries": [
+        "how to calculate price to rent ratio",
+        "is it better to rent or buy",
+        "good price to rent ratio"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "People deciding whether to rent or buy in a given market",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Price-to-rent ratio, annual rent, verdict"
+        },
+        {
+          "label": "Input",
+          "value": "Median home price and monthly market rent"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the purchase price by twelve months of rent and maps the result to a common rule of thumb.",
+      "whoShouldUseIt": "Home buyers, renters, agents and analysts.",
+      "whenToUseIt": "Comparing markets or deciding whether to buy.",
+      "whyItIsUseful": "A high ratio means buying is expensive relative to renting."
+    },
+    "keyFeatures": [
+      {
+        "title": "One simple ratio",
+        "description": "Price divided by annual rent.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Verdict bands",
+        "description": "Favorable to buy, leaning rent, or better to rent.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annual rent shown",
+        "description": "Twelve months of rent for comparison.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the home price",
+          "instruction": "Type the purchase price or local median.",
+          "tip": "Use a comparable home."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the monthly rent",
+          "instruction": "Type the rent for an equivalent home.",
+          "tip": "Use the same neighborhood and size."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the ratio",
+          "instruction": "The ratio and verdict update.",
+          "tip": "Compare with other markets."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Go deeper",
+          "instruction": "Check mortgage rates, taxes and how long you will stay.",
+          "tip": "The ratio is only a first filter."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives a quick sense of whether owning or renting is cheaper in a market.",
+    "calculationMethodology": "Annual rent = monthly rent × 12. Ratio = home price ÷ annual rent. A ratio of 1 to 15 is labelled favorable to buy, 16 to 20 leaning toward renting, and 21 or more much better to rent.",
+    "formula": {
+      "equationText": "Price-to-rent = Price ÷ (Monthly rent × 12)",
+      "latexExpression": "P/R = \\frac{P}{12 r}",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Price",
+          "description": "Home price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "r",
+          "name": "Monthly rent",
+          "description": "Rent for a comparable home",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "430,000 home, 2,300 rent",
+      "scenarioDescription": "A home costs 430,000 and a similar one rents for 2,300 a month.",
+      "inputs": [
+        {
+          "name": "medianHomePrice",
+          "label": "Median home price",
+          "sampleValue": "430,000",
+          "unit": ""
+        },
+        {
+          "name": "monthlyMarketRent",
+          "label": "Monthly market rent",
+          "sampleValue": "2,300",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Annual rent",
+          "calculation": "2,300 × 12",
+          "result": "27,600"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Ratio",
+          "calculation": "430,000 ÷ 27,600",
+          "result": "15.58"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Band",
+          "calculation": "15.58 is below 16",
+          "result": "Favorable to buy (1 to 15 band as labelled)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Sensitivity",
+          "calculation": "rent of 2,000 gives 430,000 ÷ 24,000",
+          "result": "17.92, leaning toward renting"
+        }
+      ],
+      "finalResult": {
+        "label": "Price-to-rent ratio",
+        "value": "15.58"
+      },
+      "interpretation": "This market is close to the line between buying and renting. A small change in rent or price moves it into the leaning-rent band."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Ratios of 15 or below usually favor buying; 21 or above favor renting.",
+      "goodVsBadBenchmarks": "Interest rates and expected time in the home can outweigh the ratio.",
+      "actionableGuidance": "Combine the ratio with a full rent-versus-buy cost comparison."
+    },
+    "assumptionsAndLimitations": [
+      "A rule of thumb, not a full cost comparison.",
+      "Ignores mortgage rates, taxes and maintenance.",
+      "Rent and price must be for comparable homes.",
+      "Does not include appreciation or investing the down payment."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate the price-to-rent ratio?",
+        "directAnswer": "Divide the home price by annual rent."
+      },
+      {
+        "question": "What is a good price-to-rent ratio?",
+        "directAnswer": "Below about 15 favors buying and above about 20 favors renting."
+      },
+      {
+        "question": "Does it account for mortgage rates?",
+        "directAnswer": "No, the ratio ignores mortgage rates, taxes and maintenance."
+      },
+      {
+        "question": "Why are ratios high in expensive cities?",
+        "directAnswer": "Prices rise faster than rents."
+      },
+      {
+        "question": "Is renting throwing money away?",
+        "directAnswer": "Not necessarily; owning has costs too."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "gross-rent-multiplier-grm",
+      "real-estate-appreciation-calculator",
+      "cap-rate-calculator",
+      "lease-vs-buy-calculator",
+      "roommate-rent-split-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

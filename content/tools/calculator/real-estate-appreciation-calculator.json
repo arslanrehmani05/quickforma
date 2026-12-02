@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "real-estate-appreciation-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_real-estate-appreciation-calculator",
+    "recordKey": "content/tools/calculator/real-estate-appreciation-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.628Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RealEstateAppreciationCalculator.tsx",
+        "fingerprintSha256": "dbbf1e1c140b9e157dd5fa691dcf553fffda4512909b79135f97ea4618a48fde",
+        "charCount": 4723,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "real-estate-appreciation-calculator",
+    "name": "Compound Property Value Growth & Equity",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_real-estate-appreciation-calculator",
+    "recordKey": "content/tools/calculator/real-estate-appreciation-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:property-management",
+    "pillar": "real-estate",
+    "primaryTopic": "Home value growth from annual appreciation and the leveraged return on the down payment",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "appreciation",
+      "property value",
+      "down payment",
+      "leverage",
+      "equity",
+      "capital gain",
+      "return on equity"
+    ],
+    "summaryDirectAnswer": "Enter the purchase price, down payment percentage, annual appreciation and holding period, and the calculator returns the future value, the gain and the return on your down payment. A 400,000 home at 4.5% a year for 10 years is worth about 621,188, a gain of 221,188, or 276% on the 80,000 down payment.",
+    "seo": {
+      "title": "Real Estate Appreciation Calculator | Leverage",
+      "description": "Project home value growth and the return on your down payment from price, appreciation rate and years. Free and private.",
+      "keywords": [
+        "real estate appreciation calculator",
+        "home value growth calculator",
+        "property appreciation",
+        "return on down payment",
+        "leveraged return real estate"
+      ],
+      "targetQueries": [
+        "how much will my home be worth in 10 years",
+        "how to calculate property appreciation",
+        "return on down payment"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Buyers and investors projecting future property value",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Future value, capital gain, return on initial equity, annualized leveraged ROE"
+        },
+        {
+          "label": "Input",
+          "value": "Purchase price, down payment %, annual appreciation %, holding years"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Compounds the property value at the appreciation rate and measures the gain against the cash you put down.",
+      "whoShouldUseIt": "Home buyers, real estate investors and students.",
+      "whenToUseIt": "Evaluating a purchase or the effect of leverage.",
+      "whyItIsUseful": "Leverage magnifies returns on your down payment, for better or worse."
+    },
+    "keyFeatures": [
+      {
+        "title": "Future value",
+        "description": "Property value after compounding.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Return on equity",
+        "description": "Gain as a percentage of the down payment.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Annualized return",
+        "description": "The compound yearly rate on invested cash.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the purchase price",
+          "instruction": "Type the price you pay for the property.",
+          "tip": "Use the contract price."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the down payment",
+          "instruction": "Type the percentage you pay up front.",
+          "tip": "A smaller down payment increases leverage."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter appreciation and years",
+          "instruction": "Type an expected annual rate and holding period.",
+          "tip": "Use cautious local figures."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Compare the gain with your initial equity.",
+          "tip": "Remember costs and mortgage interest are excluded."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Illustrates appreciation and the leverage effect on equity.",
+    "calculationMethodology": "Future value = price × (1 + rate)^years. Gain = future value − price. Initial equity = price × down payment %. Return on initial equity = gain ÷ equity × 100. Annualized leveraged ROE = ((1 + gain ÷ equity)^(1 ÷ years) − 1) × 100.",
+    "formula": {
+      "equationText": "FV = P × (1 + g)^t     ROE = Gain ÷ Equity",
+      "latexExpression": "FV = P(1+g)^t",
+      "variables": [
+        {
+          "symbol": "P",
+          "name": "Price",
+          "description": "Purchase price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "g",
+          "name": "Appreciation",
+          "description": "Annual rate",
+          "unit": "%"
+        },
+        {
+          "symbol": "t",
+          "name": "Years",
+          "description": "Holding period",
+          "unit": "years"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 400,000 home",
+      "scenarioDescription": "A buyer pays 400,000 with 20% down. The home appreciates 4.5% a year for 10 years.",
+      "inputs": [
+        {
+          "name": "purchasePrice",
+          "label": "Purchase price",
+          "sampleValue": "400,000",
+          "unit": ""
+        },
+        {
+          "name": "downPaymentPercent",
+          "label": "Down payment",
+          "sampleValue": "20",
+          "unit": "%"
+        },
+        {
+          "name": "annualAppreciationPercent",
+          "label": "Annual appreciation",
+          "sampleValue": "4.5",
+          "unit": "%"
+        },
+        {
+          "name": "holdingYears",
+          "label": "Holding period",
+          "sampleValue": "10",
+          "unit": "years"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Initial equity",
+          "calculation": "400,000 × 20%",
+          "result": "80,000"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Future value",
+          "calculation": "400,000 × 1.045^10",
+          "result": "621,188"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Capital gain",
+          "calculation": "621,188 − 400,000",
+          "result": "221,188"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Return on equity",
+          "calculation": "221,188 ÷ 80,000",
+          "result": "276% total; 14.2% a year"
+        }
+      ],
+      "finalResult": {
+        "label": "Future value",
+        "value": "621,188 (gain 221,188; 276% on the down payment, 14.2% a year)"
+      },
+      "interpretation": "A 4.5% yearly price gain becomes a much larger return on the 80,000 down payment because the loan finances the rest. Leverage also magnifies losses if prices fall."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Long-run home price growth varies by market, often in the range of 3% to 5% a year, with periods of decline.",
+      "goodVsBadBenchmarks": "Compare with the cost of ownership, which the appreciation must also cover.",
+      "actionableGuidance": "Include mortgage interest, taxes, maintenance and selling costs for a full picture."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a constant appreciation rate.",
+      "Excludes mortgage interest, taxes, fees and rental income.",
+      "Past appreciation does not predict future values.",
+      "Equity is the down payment only, not principal repaid."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate property appreciation?",
+        "directAnswer": "Multiply the price by (1 + rate) raised to the number of years."
+      },
+      {
+        "question": "What is leverage?",
+        "directAnswer": "Using borrowed money to buy an asset, which magnifies gains and losses on your own cash."
+      },
+      {
+        "question": "Does the calculator include the mortgage?",
+        "directAnswer": "No, only the appreciation and the down payment."
+      },
+      {
+        "question": "What appreciation rate should I use?",
+        "directAnswer": "A conservative local long-run figure."
+      },
+      {
+        "question": "Can home values fall?",
+        "directAnswer": "Yes, and leverage amplifies the loss."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "cap-rate-calculator",
+      "price-to-rent-ratio-calculator",
+      "cash-on-cash-return-calculator",
+      "real-estate-irr-calculator",
+      "compound-annual-growth-rate-cagr"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "roommate-rent-split-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_roommate-rent-split-calculator",
+    "recordKey": "content/tools/calculator/roommate-rent-split-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.617Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/RoommateRentSplitCalculator.tsx",
+        "fingerprintSha256": "21753f5d07aac2d83b9f82b2cb6668cbf3e4b3a36b8f2b8e0daf40547023fbea",
+        "charCount": 6587,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/finance/studentFinanceEngine.ts",
+        "fingerprintSha256": "e91a0dc8e7e258c5fb88146bfde0cf4a6f336c28b0b7e381c7259d73685740fa",
+        "charCount": 5205,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "roommate-rent-split-calculator",
+    "name": "Roommate Rent & Expense Splitter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_roommate-rent-split-calculator",
+    "recordKey": "content/tools/calculator/roommate-rent-split-calculator.json",
+    "category": "finance",
+    "subcategory": "finance:cash-flow-budgeting",
+    "pillar": "finance",
+    "primaryTopic": "Splitting rent between roommates by room size with a private bathroom adjustment",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "rent split",
+      "roommates",
+      "room size",
+      "square feet",
+      "private bathroom",
+      "fair rent",
+      "shared housing"
+    ],
+    "summaryDirectAnswer": "Enter the total rent and each roommate's room size and whether they have a private bathroom, and the calculator returns each person's share. Rent is split in proportion to square footage, with a 15% weighting for a private bathroom. On 2,400 a month Alex pays 1,063.81, Jordan 719.49 and Taylor 616.70.",
+    "seo": {
+      "title": "Roommate Rent Split Calculator | Fair by Room Size",
+      "description": "Split rent fairly by room size with a private bathroom adjustment instead of dividing equally. Free and private.",
+      "keywords": [
+        "roommate rent split calculator",
+        "split rent by room size",
+        "fair rent split",
+        "rent calculator for roommates",
+        "private bathroom rent adjustment"
+      ],
+      "targetQueries": [
+        "how to split rent fairly by room size",
+        "roommate rent calculator",
+        "how much more should I pay for a bigger room"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Housing",
+      "bestFor": "Roommates who want a fair split rather than an equal one",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Each roommate's rent share and percentage of the total"
+        },
+        {
+          "label": "Input",
+          "value": "Total rent, and each roommate's name, room size (sq ft) and private bathroom"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Weights each room by size, adds 15% for a private bathroom, and splits the rent in proportion.",
+      "whoShouldUseIt": "Roommates, students and house-share organizers.",
+      "whenToUseIt": "Moving in together, or when rooms of different sizes are rented.",
+      "whyItIsUseful": "An equal split is unfair when one person has a bigger room or private bath."
+    },
+    "keyFeatures": [
+      {
+        "title": "Size-based split",
+        "description": "Shares follow room square footage.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Private bathroom weighting",
+        "description": "A 15% uplift for a private bathroom.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Any number of roommates",
+        "description": "Add or remove people.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the total rent",
+          "instruction": "Type the monthly rent for the whole home.",
+          "tip": "Include only rent to be split."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter each roommate",
+          "instruction": "Type the name and room size in square feet.",
+          "tip": "Measure rooms for accuracy."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Mark private bathrooms",
+          "instruction": "Tick the box for anyone with a private bathroom.",
+          "tip": "It raises that person's share by 15%."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the shares",
+          "instruction": "Each person's amount and percentage appears.",
+          "tip": "Agree on the split before signing."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Produces a fair, transparent rent split.",
+    "calculationMethodology": "Each room's weight = square feet, multiplied by 1.15 if it has a private bathroom. Share = weight ÷ total weight × total rent, rounded to cents. Percentage = weight ÷ total weight.",
+    "formula": {
+      "equationText": "Share = Weightᵢ ÷ ΣWeight × Rent",
+      "latexExpression": "S_i = \\frac{w_i}{\\sum w}R",
+      "variables": [
+        {
+          "symbol": "wᵢ",
+          "name": "Weight",
+          "description": "Square feet, ×1.15 with a private bath",
+          "unit": ""
+        },
+        {
+          "symbol": "R",
+          "name": "Total rent",
+          "description": "Monthly rent",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 2,400 three-bedroom",
+      "scenarioDescription": "Alex has a 180 sq ft room with a private bathroom, Jordan 140 sq ft and Taylor 120 sq ft. Rent is 2,400.",
+      "inputs": [
+        {
+          "name": "totalRent",
+          "label": "Total monthly rent",
+          "sampleValue": "2,400",
+          "unit": ""
+        },
+        {
+          "name": "roommates",
+          "label": "Roommates (sq ft, private bath)",
+          "sampleValue": "Alex 180 yes; Jordan 140 no; Taylor 120 no",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Weights",
+          "calculation": "180 × 1.15; 140; 120",
+          "result": "207; 140; 120"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total weight",
+          "calculation": "207 + 140 + 120",
+          "result": "467"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Shares",
+          "calculation": "weight ÷ 467 × 2,400",
+          "result": "1,063.81; 719.49; 616.70"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Percentages",
+          "calculation": "weight ÷ 467",
+          "result": "44.3%; 30.0%; 25.7%"
+        }
+      ],
+      "finalResult": {
+        "label": "Rent shares",
+        "value": "Alex 1,063.81; Jordan 719.49; Taylor 616.70"
+      },
+      "interpretation": "An equal split would be 800 each. Alex pays about 264 more for the largest room and private bath, while Taylor pays about 183 less."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Any weighting is a negotiation; some groups also adjust for light, noise or parking.",
+      "goodVsBadBenchmarks": "The 15% bathroom uplift is a common starting point, not a rule.",
+      "actionableGuidance": "Agree on the method as a group and write it down."
+    },
+    "assumptionsAndLimitations": [
+      "Uses only room size and private bathroom.",
+      "Utilities are not split here.",
+      "The 15% weighting is fixed.",
+      "Shares are rounded to cents."
+    ],
+    "faqs": [
+      {
+        "question": "How do you split rent by room size?",
+        "directAnswer": "Divide each room's square footage by the total and multiply by the rent."
+      },
+      {
+        "question": "Is an equal split fairer?",
+        "directAnswer": "Only when rooms are similar."
+      },
+      {
+        "question": "How much more for a private bathroom?",
+        "directAnswer": "This tool adds 15% to the room weight."
+      },
+      {
+        "question": "Should I split utilities equally?",
+        "directAnswer": "Often yes, unless usage differs a lot."
+      },
+      {
+        "question": "Is the result binding?",
+        "directAnswer": "No, it is a suggestion for discussion."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "student-budget-planner",
+      "study-group-expense-splitter",
+      "budget-50-30-20-calculator",
+      "price-to-rent-ratio-calculator",
+      "personal-cash-flow-savings-rate"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

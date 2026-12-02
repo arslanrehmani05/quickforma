@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "401k-employer-match-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_401k-employer-match-calculator",
+    "recordKey": "content/tools/calculator/401k-employer-match-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.621Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/FourZeroOneKEmployerMatchCalculator.tsx",
+        "fingerprintSha256": "4b40cbcb82c1e6a1eece72be249be124b98b8ab4f8ec20871d0ba99cce473ab1",
+        "charCount": 4818,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "401k-employer-match-calculator",
+    "name": "Employer 401k Match Contribution & Max Limit",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_401k-employer-match-calculator",
+    "recordKey": "content/tools/calculator/401k-employer-match-calculator.json",
+    "category": "hr",
+    "subcategory": "hr:benefits-leave",
+    "pillar": "hr",
+    "primaryTopic": "Employer 401(k) match: how much free money you earn from your contribution rate, match rate and cap",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "401(k) match",
+      "employer match",
+      "contribution rate",
+      "match cap",
+      "free money",
+      "retirement savings",
+      "vesting"
+    ],
+    "summaryDirectAnswer": "Enter your salary, your contribution rate, the employer match rate and the match cap, and the calculator returns your contribution, the employer match, the total added to your account and whether you capture the full match. On an 85,000 salary contributing 8% with a 50% match up to 6% of salary, you add 6,800 and your employer adds 2,550.",
+    "seo": {
+      "title": "401(k) Employer Match Calculator | Free Money",
+      "description": "Calculate your employer 401(k) match from salary, contribution rate, match percentage and cap, and see if you capture it all. Free.",
+      "keywords": [
+        "401k match calculator",
+        "employer match calculator",
+        "401k contribution calculator",
+        "how does 401k match work",
+        "free money 401k"
+      ],
+      "targetQueries": [
+        "how does a 401k match work",
+        "how much should I contribute to get the full match",
+        "50% match up to 6% example"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Retirement",
+      "bestFor": "Employees deciding how much to contribute to capture the full match",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Employee contribution, employer match, total saved, match as % of salary, capture status"
+        },
+        {
+          "label": "Input",
+          "value": "Salary, contribution %, match rate %, match cap % of salary"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Finds the part of your contribution that is eligible for matching, applies the match rate and adds it to your own contribution.",
+      "whoShouldUseIt": "Employees with a 401(k) and HR or benefits staff.",
+      "whenToUseIt": "Choosing a contribution rate or reviewing benefits.",
+      "whyItIsUseful": "Not contributing enough to earn the full match leaves part of your pay on the table."
+    },
+    "keyFeatures": [
+      {
+        "title": "Match amount",
+        "description": "The employer contribution in currency and as a share of salary.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total saved",
+        "description": "Your contribution plus the match.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Capture status",
+        "description": "Tells you if you receive the full match.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your salary",
+          "instruction": "Type your annual salary.",
+          "tip": "Use gross pay."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your contribution rate",
+          "instruction": "Type the percentage of salary you contribute.",
+          "tip": "Check your payroll settings."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the match rules",
+          "instruction": "Type the match percentage and the cap as a percentage of salary.",
+          "tip": "Your plan documents list both."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "Compare your rate with the cap to see if you capture the full match.",
+          "tip": "Increase to the cap if you are below it."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies the value of employer matching contributions.",
+    "calculationMethodology": "Employee contribution = salary × contribution rate. Matched basis = the smaller of the contribution and salary × cap. Employer match = matched basis × match rate. Total added = contribution + match.",
+    "formula": {
+      "equationText": "Match = min(Contribution, Cap × Salary) × Match rate",
+      "latexExpression": "M = \\min(C, cS) \\times m",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Contribution",
+          "description": "Employee annual contribution",
+          "unit": "currency"
+        },
+        {
+          "symbol": "c",
+          "name": "Cap",
+          "description": "Maximum matched share of salary",
+          "unit": "%"
+        },
+        {
+          "symbol": "m",
+          "name": "Match rate",
+          "description": "Employer match percentage",
+          "unit": "%"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "85,000 salary, 8% contribution",
+      "scenarioDescription": "An employee earns 85,000, contributes 8%, and the employer matches 50% of contributions up to 6% of salary.",
+      "inputs": [
+        {
+          "name": "employeeAnnualSalary",
+          "label": "Annual salary",
+          "sampleValue": "85,000",
+          "unit": ""
+        },
+        {
+          "name": "employeeContributionPercent",
+          "label": "Contribution rate",
+          "sampleValue": "8",
+          "unit": "%"
+        },
+        {
+          "name": "employerMatchPercentage",
+          "label": "Match rate",
+          "sampleValue": "50",
+          "unit": "%"
+        },
+        {
+          "name": "employerMatchCapPercent",
+          "label": "Match cap",
+          "sampleValue": "6",
+          "unit": "% of salary"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Employee contribution",
+          "calculation": "85,000 × 8%",
+          "result": "6,800"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Matched basis",
+          "calculation": "min(6,800, 85,000 × 6% = 5,100)",
+          "result": "5,100"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Employer match",
+          "calculation": "5,100 × 50%",
+          "result": "2,550"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Total added",
+          "calculation": "6,800 + 2,550",
+          "result": "9,350"
+        }
+      ],
+      "finalResult": {
+        "label": "Employer match",
+        "value": "2,550 a year (total saved 9,350; match is 3.0% of salary)"
+      },
+      "interpretation": "The employee exceeds the 6% cap, so the full match is captured. Contributing 6% would earn the same 2,550 match with 1,700 less of their own money."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Common matches are 50% of the first 6% or 100% of the first 3%, but plans differ.",
+      "goodVsBadBenchmarks": "Contribute at least enough to get the full match before other goals.",
+      "actionableGuidance": "Check your vesting schedule and the annual contribution limit."
+    },
+    "assumptionsAndLimitations": [
+      "Does not apply IRS contribution limits.",
+      "Ignores vesting schedules.",
+      "Assumes a flat contribution through the year.",
+      "Match formulas vary by employer."
+    ],
+    "faqs": [
+      {
+        "question": "How does a 401(k) match work?",
+        "directAnswer": "Your employer adds money based on what you contribute, up to a cap."
+      },
+      {
+        "question": "How much should I contribute?",
+        "directAnswer": "At least enough to capture the full match."
+      },
+      {
+        "question": "What is a 50% match up to 6%?",
+        "directAnswer": "The employer adds 50 cents per dollar on contributions up to 6% of your salary."
+      },
+      {
+        "question": "Is the match taxed?",
+        "directAnswer": "It is typically pre-tax and taxed on withdrawal."
+      },
+      {
+        "question": "What is vesting?",
+        "directAnswer": "The period before employer contributions fully belong to you."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not financial advice. Results are estimates based on the numbers you enter; consider speaking with a qualified adviser before making a major financial decision."
+    ],
+    "relatedEntityIds": [
+      "retirement-nest-egg-calculator",
+      "roth-ira-growth-calculator",
+      "fire-financial-independence-calculator",
+      "personal-cash-flow-savings-rate",
+      "simple-savings-goal-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

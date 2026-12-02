@@ -1,0 +1,270 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "house-flipping-profit-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_house-flipping-profit-calculator",
+    "recordKey": "content/tools/calculator/house-flipping-profit-calculator.json",
+    "generatedAt": "2026-11-30T17:11:34.632Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HouseFlippingProfitCalculator.tsx",
+        "fingerprintSha256": "0fcde8a43cdb203fdbc91a81c6f726887f6d224e254570c6f72c3bea066d7668",
+        "charCount": 5313,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "house-flipping-profit-calculator",
+    "name": "70% Rule Flip Purchase & ARV Profit Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_house-flipping-profit-calculator",
+    "recordKey": "content/tools/calculator/house-flipping-profit-calculator.json",
+    "category": "real-estate",
+    "subcategory": "real-estate:investment-returns",
+    "pillar": "real-estate",
+    "primaryTopic": "House flipping profit, ROI and the 70% rule maximum allowable offer",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "house flipping",
+      "70% rule",
+      "after repair value",
+      "ARV",
+      "maximum allowable offer",
+      "rehab costs",
+      "holding costs",
+      "net profit"
+    ],
+    "summaryDirectAnswer": "Enter the after-repair value, purchase price, rehab, holding and financing costs and selling fees, and the calculator returns the net profit, ROI and the 70% rule maximum offer. Buying at 195,000 with 55,000 of rehab and an ARV of 380,000 leaves 89,200 profit (30.7% ROI), and the 70% rule allows up to 211,000.",
+    "seo": {
+      "title": "House Flipping Calculator | 70% Rule & Profit",
+      "description": "Calculate flip profit, ROI and the 70% rule maximum offer from ARV, purchase price, rehab, holding costs and fees. Free and private.",
+      "keywords": [
+        "house flipping calculator",
+        "70% rule calculator",
+        "flip profit calculator",
+        "maximum allowable offer",
+        "ARV calculator"
+      ],
+      "targetQueries": [
+        "how to calculate house flip profit",
+        "what is the 70 percent rule",
+        "maximum allowable offer formula"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Real estate",
+      "bestFor": "Flippers and investors evaluating a deal before they bid",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Net profit, ROI, total project cost, 70% rule MAO, rule check"
+        },
+        {
+          "label": "Input",
+          "value": "ARV, rehab cost, purchase price, holding and financing costs, selling fee %"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Totals all project costs, subtracts them from the resale value and compares your price with the 70% rule limit.",
+      "whoShouldUseIt": "House flippers, real estate investors, lenders and agents.",
+      "whenToUseIt": "Before making an offer, and when updating a budget.",
+      "whyItIsUseful": "Thin margins disappear with a few cost overruns; the 70% rule builds in a cushion."
+    },
+    "keyFeatures": [
+      {
+        "title": "Net profit and ROI",
+        "description": "Profit and return on total cost.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "70% rule offer",
+        "description": "Maximum price under the rule of thumb.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Full cost stack",
+        "description": "Purchase, rehab, holding and selling costs.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the ARV",
+          "instruction": "Type the expected sale price after repairs.",
+          "tip": "Base it on recent comparable sales."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter purchase and rehab costs",
+          "instruction": "Type the price you will pay and the renovation budget.",
+          "tip": "Add a contingency to the rehab."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter holding and selling costs",
+          "instruction": "Type interest, utilities and taxes while you hold, and the agent fee percentage.",
+          "tip": "Time on market adds cost."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the 70% rule",
+          "instruction": "See whether your price is under the maximum allowable offer.",
+          "tip": "Walk away if the margin is thin."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Judges whether a flip leaves enough profit.",
+    "calculationMethodology": "Maximum allowable offer = ARV × 70% − rehab cost. Selling commission = ARV × fee %. Total project cost = purchase + rehab + holding and financing + commission. Net profit = ARV − total cost. ROI = net profit ÷ total cost × 100.",
+    "formula": {
+      "equationText": "MAO = 0.70 × ARV − Rehab     Profit = ARV − Total costs",
+      "latexExpression": "MAO = 0.7 \\times ARV - R",
+      "variables": [
+        {
+          "symbol": "ARV",
+          "name": "After repair value",
+          "description": "Expected resale price",
+          "unit": "currency"
+        },
+        {
+          "symbol": "R",
+          "name": "Rehab cost",
+          "description": "Renovation budget",
+          "unit": "currency"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 380,000 ARV flip",
+      "scenarioDescription": "A flipper buys at 195,000, spends 55,000 on rehab and 18,000 on holding and finance costs, and sells at 380,000 paying a 6% fee.",
+      "inputs": [
+        {
+          "name": "arv",
+          "label": "After repair value",
+          "sampleValue": "380,000",
+          "unit": ""
+        },
+        {
+          "name": "rehabCost",
+          "label": "Rehab cost",
+          "sampleValue": "55,000",
+          "unit": ""
+        },
+        {
+          "name": "actualPurchasePrice",
+          "label": "Purchase price",
+          "sampleValue": "195,000",
+          "unit": ""
+        },
+        {
+          "name": "holdingAndFinanceCosts",
+          "label": "Holding and finance costs",
+          "sampleValue": "18,000",
+          "unit": ""
+        },
+        {
+          "name": "realtorSellingFeesPercent",
+          "label": "Selling fees",
+          "sampleValue": "6",
+          "unit": "%"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Selling commission",
+          "calculation": "380,000 × 6%",
+          "result": "22,800"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total project cost",
+          "calculation": "195,000 + 55,000 + 18,000 + 22,800",
+          "result": "290,800"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Net profit",
+          "calculation": "380,000 − 290,800",
+          "result": "89,200"
+        },
+        {
+          "stepIndex": 4,
+          "label": "70% rule offer",
+          "calculation": "380,000 × 0.70 − 55,000",
+          "result": "211,000 (price is 16,000 under)"
+        }
+      ],
+      "finalResult": {
+        "label": "Net flip profit",
+        "value": "89,200 (30.7% ROI)"
+      },
+      "interpretation": "The purchase price is 16,000 below the 70% rule limit, leaving room for overruns. A 10% rehab overrun and two extra months of holding costs would still leave profit."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many flippers target at least 15% to 20% of ARV as profit or about 20% to 30% ROI.",
+      "goodVsBadBenchmarks": "The 70% rule is a rule of thumb that varies by market and risk.",
+      "actionableGuidance": "Verify ARV with recent comparable sales and add a rehab contingency."
+    },
+    "assumptionsAndLimitations": [
+      "ARV and rehab estimates are uncertain.",
+      "Taxes on profit are not included.",
+      "Holding costs depend on how long the flip takes.",
+      "The 70% rule is not suitable for all markets."
+    ],
+    "faqs": [
+      {
+        "question": "What is the 70% rule?",
+        "directAnswer": "Pay no more than 70% of ARV minus rehab costs."
+      },
+      {
+        "question": "How do you calculate flip profit?",
+        "directAnswer": "Subtract all costs from the after-repair value."
+      },
+      {
+        "question": "What is ARV?",
+        "directAnswer": "The expected value after repairs, based on comparable sales."
+      },
+      {
+        "question": "What is a good ROI on a flip?",
+        "directAnswer": "Often 20% or more, depending on risk."
+      },
+      {
+        "question": "Do I include taxes?",
+        "directAnswer": "Add income tax separately."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "General information, not investment, tax or legal advice. Property values and returns can fall as well as rise."
+    ],
+    "relatedEntityIds": [
+      "brrrr-strategy-calculator",
+      "cash-on-cash-return-calculator",
+      "seller-net-sheet-calculator",
+      "real-estate-appreciation-calculator",
+      "rental-property-roi-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

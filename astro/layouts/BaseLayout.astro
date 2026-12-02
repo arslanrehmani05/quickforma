@@ -55,13 +55,14 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
     </>)}
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="manifest" href={chrome ? '/site.webmanifest' : '/studio.webmanifest'} />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-    <meta name="apple-mobile-web-app-title" content="Studio" />
+    <meta name="apple-mobile-web-app-status-bar-style" content={chrome ? 'default' : 'black'} />
+    <meta name="apple-mobile-web-app-title" content={chrome ? 'QuickForma' : 'Studio'} />
     <link rel="apple-touch-icon" href="/branding/apple-touch-icon.png" />
-    <meta name="theme-color" content="#0f172a" />
+    <meta name="theme-color" content={chrome ? '#4f46e5' : '#0f172a'} />
 
     <title>{title}</title>
     <meta name="description" content={description} />
@@ -98,6 +99,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
       <slot />
     )}
     {chrome && <script>import '../scripts/search';</script>}
+    {chrome && <script>import '../scripts/install';</script>}
     <script is:inline>
       if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
         window.addEventListener('load', () => {
@@ -107,3 +109,13 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
     </script>
   </body>
 </html>
+
+<style is:global>
+  /* Install affordances: hidden once the site runs as an installed app. The recommended platform's steps on /app come first and get a ring. */
+  .qf-installed [data-install], .qf-installed .qf-hide-when-installable { display: none !important; }
+  .qf-installed .qf-installed-note { display: block !important; }
+  .qf-can-install .qf-hide-when-installable { display: none; }
+  html[data-platform="ios"] [data-steps] [data-plat="ios"] { order: -1; box-shadow: 0 0 0 2px rgb(165 180 252); }
+  html[data-platform="android"] [data-steps] [data-plat="android"] { order: -1; box-shadow: 0 0 0 2px rgb(165 180 252); }
+  html[data-platform="desktop"] [data-steps] [data-plat="desktop"] { order: -1; box-shadow: 0 0 0 2px rgb(165 180 252); }
+</style>

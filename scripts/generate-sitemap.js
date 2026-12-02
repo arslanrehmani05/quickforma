@@ -107,7 +107,22 @@ async function generateSitemap() {
     xml += `  </url>\n`;
   });
 
-  // 3. Add dynamic Sanity documents (Encyclopedia entries & E-Categories)
+  // 3. Add Mind Suite game pages (/mind/<game>), only games the readiness report marks ready
+  const readinessPath = path.join(__dirname, '../astro/registry/content-readiness.generated.json');
+  const gameIds = JSON.parse(fs.readFileSync(readinessPath, 'utf-8')).games
+    .filter((g) => g.tier === 'ready')
+    .map((g) => g.id);
+  console.log(`🧠 Found ${gameIds.length} ready Mind Suite games`);
+  gameIds.forEach((gameId) => {
+    xml += `  <url>\n`;
+    xml += `    <loc>${DOMAIN}/mind/${gameId}</loc>\n`;
+    xml += `    <lastmod>${TODAY}</lastmod>\n`;
+    xml += `    <changefreq>monthly</changefreq>\n`;
+    xml += `    <priority>0.6</priority>\n`;
+    xml += `  </url>\n`;
+  });
+
+  // 4. Add dynamic Sanity documents (Encyclopedia entries & E-Categories)
   sanityDocs.forEach((doc) => {
     const lastModDate = doc.publishedAt
       ? doc.publishedAt.split('T')[0]
@@ -132,7 +147,7 @@ async function generateSitemap() {
   const outputPath = path.join(__dirname, '../public/sitemap.xml');
   fs.writeFileSync(outputPath, xml, 'utf-8');
 
-  console.log(`✅ Successfully generated sitemap.xml with ${STATIC_ROUTES.length + toolList.length + sanityDocs.length} total URLs!`);
+  console.log(`✅ Successfully generated sitemap.xml with ${STATIC_ROUTES.length + toolList.length + gameIds.length + sanityDocs.length} total URLs!`);
   console.log(`📍 Saved to: ${outputPath}`);
 }
 

@@ -1,6 +1,13 @@
 import React from 'react';
 import { Shield, Lock, Eye, CheckCircle2 } from 'lucide-react';
 
+/**
+ * Privacy policy. Every statement here is checked against what the site actually does (2026-11-30):
+ *  - no tool or game makes a network request (no fetch/XHR in src/components), so what is typed into a tool is not sent anywhere by our code;
+ *  - the pages load Google Tag (GA4), Microsoft Clarity and Google Fonts; Vercel hosts the site; a service worker caches pages on the visitor's device;
+ *  - no advertising is shown.
+ * If any of that changes (ads, new third-party scripts, accounts), this page must change first.
+ */
 export const PrivacyPolicy: React.FC = () => {
   return (
     <div className="max-w-4xl mx-auto py-8 px-4 sm:px-6">
@@ -14,7 +21,7 @@ export const PrivacyPolicy: React.FC = () => {
           Privacy Policy
         </h1>
         <p className="text-slate-600 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
-          QuickForma is built on a 100% client-side zero-server architecture. Your documents, calculations, and data never leave your web browser.
+          QuickForma tools run in your browser. What you type into a tool is not uploaded to our servers. This page also explains the analytics and other services the site does use.
         </p>
       </div>
 
@@ -22,54 +29,91 @@ export const PrivacyPolicy: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
         <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs">
           <Lock className="w-6 h-6 text-indigo-600 mb-3" />
-          <h3 className="text-slate-900 font-bold text-base mb-1">Local Browser Processing</h3>
-          <p className="text-slate-600 text-sm">All calculations, PDF generation, and image conversions occur inside your local browser memory.</p>
+          <h3 className="text-slate-900 font-bold text-base mb-1">Processed on your device</h3>
+          <p className="text-slate-600 text-sm">Calculations, PDF generation and conversions happen in your browser. Our tools send nothing you enter to any server.</p>
         </div>
         <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs">
           <Eye className="w-6 h-6 text-emerald-600 mb-3" />
-          <h3 className="text-slate-900 font-bold text-base mb-1">Zero File Storage</h3>
-          <p className="text-slate-600 text-sm">We operate zero backend databases or file storage servers. Your uploads and inputs disappear on tab close.</p>
+          <h3 className="text-slate-900 font-bold text-base mb-1">Analytics, disclosed</h3>
+          <p className="text-slate-600 text-sm">We measure visits with Google Analytics and Microsoft Clarity. Section 2 lists what they collect and how to opt out.</p>
         </div>
         <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs">
           <CheckCircle2 className="w-6 h-6 text-blue-600 mb-3" />
-          <h3 className="text-slate-900 font-bold text-base mb-1">No Sign-Up Required</h3>
-          <p className="text-slate-600 text-sm">We do not collect names, emails, credit cards, or account credentials to access any of our utilities.</p>
+          <h3 className="text-slate-900 font-bold text-base mb-1">No account, no ads</h3>
+          <p className="text-slate-600 text-sm">We do not ask for your name, email or payment details to use a tool, and we do not currently show advertising.</p>
         </div>
       </div>
 
       {/* Policy Content */}
       <div className="space-y-8 text-slate-700 leading-relaxed text-sm sm:text-base border-t border-slate-200 pt-8">
         <section>
-          <h2 className="text-xl font-bold text-slate-900 mb-3">1. Information We Do Not Collect</h2>
+          <h2 className="text-xl font-bold text-slate-900 mb-3">1. What you enter into a tool</h2>
           <p>
-            QuickForma (`quickforma.com`) does not collect, record, or transmit personal data entered into any of our tool widgets. Information such as invoice details, passwords generated, text pasted into counters, uploaded images, or financial figures are processed locally in your browser RAM using client-side JavaScript.
+            The calculators, generators, converters and games on quickforma.com run in your browser. Invoice details, text you paste, passwords you generate, images you choose and the figures you calculate are processed on your device. Our code does not send them to QuickForma or to anyone else, and we do not store them. Closing or reloading the page clears them.
+          </p>
+          <p className="mt-3">
+            Please do not enter information you are not comfortable having on your own device. Browser extensions, shared computers and other software on your device can see what you type, and that is outside our control.
           </p>
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-slate-900 mb-3">2. Cookies and Analytics</h2>
-          <p>
-            We use privacy-respecting analytics (such as Google Tag and Microsoft Clarity) to monitor website performance, page load times, and aggregated traffic volumes. These tools collect anonymized browser technical data (screen resolution, general country location, browser type) to help us improve site accessibility. You may disable cookies at any time in your browser settings.
+          <h2 className="text-xl font-bold text-slate-900 mb-3">2. Analytics and cookies</h2>
+          <p>We use two analytics services to understand how the site is used and to improve it:</p>
+          <ul className="list-disc pl-6 mt-3 space-y-2">
+            <li>
+              <strong>Google Analytics 4 (Google Tag).</strong> Collects page views, the pages you visit, your approximate location derived from your IP address, device and browser type, language and how you arrived (for example a search result). It uses cookies such as <code>_ga</code>.
+            </li>
+            <li>
+              <strong>Microsoft Clarity.</strong> Provides heatmaps and session replays. It may record how you interact with a page (clicks, taps, scrolling, mouse movement) and which pages you view, and it uses cookies such as <code>_clck</code> and <code>_clsk</code>. Which on-page content Clarity masks is controlled in our Clarity settings, so avoid typing sensitive information into any website you do not need to.
+            </li>
+          </ul>
+          <p className="mt-3">
+            These services are operated by Google and Microsoft under their own privacy policies. We use the data to see aggregate trends, not to identify individual visitors, and we do not combine it with a name, email address or account because we do not collect those.
+          </p>
+          <p className="mt-3">
+            <strong>Your choices.</strong> You can block or delete cookies in your browser settings, use a tracking-protection or content-blocking extension, or install the{' '}
+            <a className="text-indigo-600 underline" href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer" target="_blank">Google Analytics Opt-out Browser Add-on</a>. The tools work the same with analytics blocked.
           </p>
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-slate-900 mb-3">3. Advertising Partners</h2>
+          <h2 className="text-xl font-bold text-slate-900 mb-3">3. Fonts and hosting</h2>
           <p>
-            We support our zero-cost free tools model through third-party advertising networks (including Google AdSense). These ad partners may use cookies to serve non-intrusive ads based on your visit to this and other websites on the Internet. Users can opt out of personalized advertising by visiting Google’s Ads Settings.
+            The pages load fonts from Google Fonts, so your browser contacts Google when a page loads, and Google receives your IP address as part of that request. The site is hosted by Vercel, which processes standard request logs (for example IP address, browser type and the page requested) to deliver the site and keep it secure.
           </p>
         </section>
 
         <section>
-          <h2 className="text-xl font-bold text-slate-900 mb-3">4. Security</h2>
+          <h2 className="text-xl font-bold text-slate-900 mb-3">4. Using QuickForma offline (the installed app)</h2>
           <p>
-            Because no user data is ever uploaded to or stored on our servers, there is zero risk of server-side data leaks or database breaches regarding your documents or generated files.
+            When you visit or install QuickForma, your browser may store copies of pages and files on your device (a service worker and browser cache) so that tools you have opened keep working without a connection. This data stays on your device. You can remove it by clearing the site data for quickforma.com in your browser, or by uninstalling the app.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-bold text-slate-900 mb-3">5. Advertising</h2>
+          <p>
+            QuickForma does not currently show advertising. If that changes, we will update this page before any advertising starts, name the advertising partners and explain your choices, including consent where the law requires it.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-bold text-slate-900 mb-3">6. Security</h2>
+          <p>
+            Because our tools process what you enter on your own device, that content is not exposed to our servers. No website or device is risk-free: keep your browser and operating system up to date, and use the same care you would with any online tool.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-xl font-bold text-slate-900 mb-3">7. Your rights and contact</h2>
+          <p>
+            Depending on where you live, you may have rights to access, correct or delete personal data, or to object to its use. We do not hold your tool inputs and we do not collect names or email addresses from visitors, so the data that can relate to you is mostly the analytics data held by Google and Microsoft; you can use their tools to manage it. For any request or question about this policy, write to support@quickforma.com.
           </p>
         </section>
 
         <section className="pt-4 border-t border-slate-200">
           <p className="text-slate-500 text-xs sm:text-sm">
-            Last updated: August 4, 2026. For questions regarding our privacy practices, please contact us at support@quickforma.com.
+            Last updated: November 30, 2026. We will change this page when the way the site handles data changes.
           </p>
         </section>
       </div>

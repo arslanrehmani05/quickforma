@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "torque-rotational-motion-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_torque-rotational-motion-calculator",
+    "recordKey": "content/tools/calculator/torque-rotational-motion-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.187Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TorqueRotationalMotionCalculator.tsx",
+        "fingerprintSha256": "9e0403100fae085598cf6a8dffe151488d7a37886b1479beb513849b1457c997",
+        "charCount": 3518,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "torque-rotational-motion-calculator",
+    "name": "Torque, Moment of Inertia & Rotational Kinematics",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_torque-rotational-motion-calculator",
+    "recordKey": "content/tools/calculator/torque-rotational-motion-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Torque from force, lever arm and angle, and the resulting angular acceleration",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "torque",
+      "lever arm",
+      "moment of inertia",
+      "angular acceleration",
+      "rotational motion",
+      "newton-meter",
+      "perpendicular force"
+    ],
+    "summaryDirectAnswer": "Enter the lever arm length, the applied force, the angle of the force and the moment of inertia, and the calculator returns the torque and the angular acceleration. τ = r × F × sin θ and α = τ ÷ I. A 120 N force applied perpendicular to a 0.45 m lever arm produces 54 N·m; with a moment of inertia of 0.80 kg·m² that gives 67.5 rad/s².",
+    "seo": {
+      "title": "Torque Calculator | Rotational Motion",
+      "description": "Calculate torque from force, lever arm and angle and the angular acceleration from moment of inertia. Free and private.",
+      "keywords": [
+        "torque calculator",
+        "torque formula",
+        "angular acceleration calculator",
+        "lever arm torque",
+        "moment of inertia calculator"
+      ],
+      "targetQueries": [
+        "how to calculate torque",
+        "torque formula r F sin theta",
+        "angular acceleration from torque"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics and engineering students working with rotation",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Torque (N·m), angular acceleration (rad/s²), effective lever arm"
+        },
+        {
+          "label": "Input",
+          "value": "Lever arm (m), force (N), angle (degrees), moment of inertia (kg·m²)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the turning effect of a force about a pivot and the angular acceleration it gives an object.",
+      "whoShouldUseIt": "Physics and mechanical-engineering students, mechanics and DIY enthusiasts.",
+      "whenToUseIt": "Tightening bolts, analyzing levers and wheels, or solving rotational dynamics problems.",
+      "whyItIsUseful": "Torque depends on how far from the pivot and at what angle the force acts."
+    },
+    "keyFeatures": [
+      {
+        "title": "Torque from three inputs",
+        "description": "Lever arm, force and angle.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Angular acceleration",
+        "description": "Torque divided by moment of inertia.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Angle handled",
+        "description": "Only the perpendicular component produces torque.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the lever arm",
+          "instruction": "Type the distance from the pivot to where the force acts, in meters.",
+          "tip": "A longer arm gives more torque."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the force and the angle",
+          "instruction": "Type the force in newtons and its angle to the lever arm in degrees.",
+          "tip": "90° means the force is perpendicular."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the moment of inertia",
+          "instruction": "Type the object's moment of inertia in kg·m².",
+          "tip": "It measures resistance to rotation."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the results",
+          "instruction": "Torque and angular acceleration are shown.",
+          "tip": "Check units: N·m and rad/s²."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies rotational force and the resulting spin-up.",
+    "calculationMethodology": "Torque τ = r × F × sin θ. Angular acceleration α = τ ÷ I, with I at least 0.0001 kg·m². The angle is the angle between the lever arm and the force.",
+    "formula": {
+      "equationText": "τ = r F sin θ     α = τ ÷ I",
+      "latexExpression": "\\tau = rF\\sin\\theta, \\quad \\alpha = \\frac{\\tau}{I}",
+      "variables": [
+        {
+          "symbol": "r",
+          "name": "Lever arm",
+          "description": "Distance from the pivot",
+          "unit": "m"
+        },
+        {
+          "symbol": "F",
+          "name": "Force",
+          "description": "Applied force",
+          "unit": "N"
+        },
+        {
+          "symbol": "θ",
+          "name": "Angle",
+          "description": "Angle between lever arm and force",
+          "unit": "degrees"
+        },
+        {
+          "symbol": "I",
+          "name": "Moment of inertia",
+          "description": "Resistance to rotation",
+          "unit": "kg·m²"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 120 N push on a 0.45 m arm",
+      "scenarioDescription": "A 120 N force is applied perpendicular to a lever arm of 0.45 m on an object with a moment of inertia of 0.80 kg·m².",
+      "inputs": [
+        {
+          "name": "leverArmR",
+          "label": "Lever arm",
+          "sampleValue": "0.45",
+          "unit": "m"
+        },
+        {
+          "name": "appliedForceF",
+          "label": "Force",
+          "sampleValue": "120",
+          "unit": "N"
+        },
+        {
+          "name": "angleDegrees",
+          "label": "Angle",
+          "sampleValue": "90",
+          "unit": "degrees"
+        },
+        {
+          "name": "momentOfInertiaI",
+          "label": "Moment of inertia",
+          "sampleValue": "0.80",
+          "unit": "kg·m²"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Perpendicular factor",
+          "calculation": "sin 90°",
+          "result": "1"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Torque",
+          "calculation": "0.45 × 120 × 1",
+          "result": "54 N·m"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Angular acceleration",
+          "calculation": "54 ÷ 0.80",
+          "result": "67.5 rad/s²"
+        },
+        {
+          "stepIndex": 4,
+          "label": "At a 30° angle",
+          "calculation": "0.45 × 120 × sin 30°",
+          "result": "27 N·m (half the torque)"
+        }
+      ],
+      "finalResult": {
+        "label": "Torque",
+        "value": "54 N·m (angular acceleration 67.5 rad/s²)"
+      },
+      "interpretation": "Pushing perpendicular gives the most torque. At 30° only half the force contributes, so the torque halves."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A typical wrench applies tens of N·m; car wheel nuts are tightened to around 100 N·m.",
+      "goodVsBadBenchmarks": "Maximum torque occurs at 90° to the lever arm.",
+      "actionableGuidance": "Use a longer lever arm to get more torque for the same force."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a rigid object and a fixed pivot.",
+      "Moment of inertia must be known.",
+      "Angle is in degrees between 0 and 180.",
+      "Friction and other torques are ignored."
+    ],
+    "faqs": [
+      {
+        "question": "What is the torque formula?",
+        "directAnswer": "Torque equals the lever arm times the force times the sine of the angle: τ = r × F × sin θ."
+      },
+      {
+        "question": "Why does the angle matter?",
+        "directAnswer": "Only the component of force perpendicular to the lever arm turns the object."
+      },
+      {
+        "question": "What is moment of inertia?",
+        "directAnswer": "A measure of how hard it is to change an object's rotation."
+      },
+      {
+        "question": "What units does torque use?",
+        "directAnswer": "Torque is measured in newton-meters (N·m)."
+      },
+      {
+        "question": "How do I get angular acceleration?",
+        "directAnswer": "Divide torque by the moment of inertia."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "centripetal-force-calculator",
+      "force-friction-momentum-calculator",
+      "work-energy-power-calculator",
+      "pendulum-harmonic-motion-calculator",
+      "kinematics-motion-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

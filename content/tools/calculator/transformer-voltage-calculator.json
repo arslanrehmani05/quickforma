@@ -1,0 +1,270 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "transformer-voltage-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_transformer-voltage-calculator",
+    "recordKey": "content/tools/calculator/transformer-voltage-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.225Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TransformerVoltageCalculator.tsx",
+        "fingerprintSha256": "162010ce408dd870b2ff9d8fd8fee75bf461e1756c8d5214d868ced42313df3f",
+        "charCount": 3490,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "transformer-voltage-calculator",
+    "name": "Electrical Transformer Turns Ratio & Voltage Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_transformer-voltage-calculator",
+    "recordKey": "content/tools/calculator/transformer-voltage-calculator.json",
+    "category": "science",
+    "subcategory": "science:physics-waves-fields",
+    "pillar": "science",
+    "primaryTopic": "Transformer secondary voltage and current from the turns ratio",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "transformer",
+      "turns ratio",
+      "primary voltage",
+      "secondary voltage",
+      "step-down",
+      "step-up",
+      "secondary current"
+    ],
+    "summaryDirectAnswer": "Enter the primary voltage, the primary and secondary turns and the primary current, and the calculator returns the secondary voltage and current. Vs = Vp × Ns ÷ Np and Is = Ip × Np ÷ Ns for an ideal transformer. A 120 V primary with 500 primary turns and 50 secondary turns gives 12 V, and a 2 A primary current becomes 20 A on the secondary.",
+    "seo": {
+      "title": "Transformer Calculator | Turns Ratio & Voltage",
+      "description": "Calculate secondary voltage and current of an ideal transformer from the turns ratio and primary voltage and current. Free.",
+      "keywords": [
+        "transformer calculator",
+        "turns ratio calculator",
+        "transformer voltage calculator",
+        "step down transformer calculation",
+        "secondary current calculator"
+      ],
+      "targetQueries": [
+        "how to calculate transformer secondary voltage",
+        "turns ratio formula",
+        "step-up vs step-down transformer"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Electronics",
+      "bestFor": "Electronics students and hobbyists designing power supplies",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Turns ratio, secondary voltage, secondary current, step-up or step-down"
+        },
+        {
+          "label": "Input",
+          "value": "Primary voltage, primary turns, secondary turns, primary current"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Uses the turns ratio to scale voltage and, inversely, current for an ideal transformer.",
+      "whoShouldUseIt": "Electronics and electrical students, makers and technicians.",
+      "whenToUseIt": "Designing or analyzing a power transformer.",
+      "whyItIsUseful": "The turns ratio sets the voltage conversion, and the power stays the same for an ideal transformer."
+    },
+    "keyFeatures": [
+      {
+        "title": "Secondary voltage",
+        "description": "Voltage on the output winding.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Secondary current",
+        "description": "Current scaled inversely to the turns ratio.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Step-up or step-down",
+        "description": "Identified from the voltages.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the primary voltage",
+          "instruction": "Type the input voltage in volts.",
+          "tip": "For example mains 120 V."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the turns",
+          "instruction": "Type the number of primary and secondary turns.",
+          "tip": "Only the ratio matters."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the primary current",
+          "instruction": "Type the primary current in amperes.",
+          "tip": "Used for the secondary current."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the secondary values",
+          "instruction": "Voltage scales with the turns ratio, current inversely.",
+          "tip": "Power in equals power out for an ideal transformer."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Finds the output voltage and current of an ideal transformer.",
+    "calculationMethodology": "Turns ratio = Ns ÷ Np. Vs = Vp × (Ns ÷ Np). Is = Ip ÷ (Ns ÷ Np). The transformer is a step-down if Vs is less than Vp. The model is ideal, so power in equals power out.",
+    "formula": {
+      "equationText": "Vs ÷ Vp = Ns ÷ Np     Is ÷ Ip = Np ÷ Ns",
+      "latexExpression": "\\frac{V_s}{V_p} = \\frac{N_s}{N_p}",
+      "variables": [
+        {
+          "symbol": "Vp, Vs",
+          "name": "Voltages",
+          "description": "Primary and secondary",
+          "unit": "V"
+        },
+        {
+          "symbol": "Np, Ns",
+          "name": "Turns",
+          "description": "Primary and secondary windings",
+          "unit": "turns"
+        },
+        {
+          "symbol": "Ip, Is",
+          "name": "Currents",
+          "description": "Primary and secondary",
+          "unit": "A"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "120 V to 12 V",
+      "scenarioDescription": "A transformer has 500 primary turns, 50 secondary turns and a 120 V, 2 A primary.",
+      "inputs": [
+        {
+          "name": "primaryVoltageVp",
+          "label": "Primary voltage",
+          "sampleValue": "120",
+          "unit": "V"
+        },
+        {
+          "name": "primaryTurnsNp",
+          "label": "Primary turns",
+          "sampleValue": "500",
+          "unit": ""
+        },
+        {
+          "name": "secondaryTurnsNs",
+          "label": "Secondary turns",
+          "sampleValue": "50",
+          "unit": ""
+        },
+        {
+          "name": "primaryCurrentIp",
+          "label": "Primary current",
+          "sampleValue": "2.0",
+          "unit": "A"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Turns ratio",
+          "calculation": "50 ÷ 500",
+          "result": "0.1"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Secondary voltage",
+          "calculation": "120 × 0.1",
+          "result": "12 V"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Secondary current",
+          "calculation": "2.0 ÷ 0.1",
+          "result": "20 A"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check power",
+          "calculation": "120 × 2 and 12 × 20",
+          "result": "240 W in and 240 W out"
+        }
+      ],
+      "finalResult": {
+        "label": "Secondary voltage and current",
+        "value": "12 V and 20 A (step-down)"
+      },
+      "interpretation": "A ten-to-one step-down cuts the voltage to a tenth and raises the current tenfold, keeping power constant in the ideal case. Real transformers lose a few percent."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Real transformers are 90% to 99% efficient depending on size.",
+      "goodVsBadBenchmarks": "Power in equals power out for an ideal transformer.",
+      "actionableGuidance": "Add losses and regulation for a real design."
+    },
+    "assumptionsAndLimitations": [
+      "Ideal transformer: no losses.",
+      "AC operation only.",
+      "Does not model load or regulation.",
+      "Core saturation is ignored."
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate secondary voltage?",
+        "directAnswer": "Multiply the primary voltage by the secondary-to-primary turns ratio."
+      },
+      {
+        "question": "What is a step-down transformer?",
+        "directAnswer": "One with fewer secondary turns than primary, lowering the voltage."
+      },
+      {
+        "question": "Why does current rise when voltage falls?",
+        "directAnswer": "Power is conserved, so lower voltage means higher current."
+      },
+      {
+        "question": "Do transformers work on DC?",
+        "directAnswer": "No, they need changing current."
+      },
+      {
+        "question": "Are real transformers ideal?",
+        "directAnswer": "No, they have copper and core losses."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work.",
+      "Do not use this tool as the only check when working with mains voltage."
+    ],
+    "relatedEntityIds": [
+      "ohms-law-electrical-calculator",
+      "capacitance-rc-circuit-calculator",
+      "work-energy-power-calculator",
+      "wave-frequency-speed-calculator",
+      "energy-consumption-cost-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "pendulum-harmonic-motion-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_pendulum-harmonic-motion-calculator",
+    "recordKey": "content/tools/calculator/pendulum-harmonic-motion-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.221Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/PendulumHarmonicMotionCalculator.tsx",
+        "fingerprintSha256": "66ae4a9101fbeaebeb91ecb1fcedca42471a3a2b87e4b5cb02d047d8d7da0de8",
+        "charCount": 2749,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "pendulum-harmonic-motion-calculator",
+    "name": "Simple Harmonic Motion & Oscillation Period",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_pendulum-harmonic-motion-calculator",
+    "recordKey": "content/tools/calculator/pendulum-harmonic-motion-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Simple pendulum period, frequency and angular frequency from length and gravity",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "simple pendulum",
+      "period",
+      "frequency",
+      "angular frequency",
+      "harmonic motion",
+      "pendulum length",
+      "gravitational acceleration"
+    ],
+    "summaryDirectAnswer": "Enter the pendulum length and the gravitational acceleration, and the calculator returns the period, the frequency and the angular frequency. T = 2π√(L ÷ g). A 1.2 m pendulum on Earth (g = 9.80665 m/s²) has a period of 2.198 s, a frequency of 0.455 Hz and an angular frequency of 2.859 rad/s.",
+    "seo": {
+      "title": "Pendulum Calculator | Period & Frequency",
+      "description": "Calculate the period, frequency and angular frequency of a simple pendulum from its length and local gravity. Free and private.",
+      "keywords": [
+        "pendulum calculator",
+        "pendulum period calculator",
+        "simple pendulum formula",
+        "pendulum length calculator",
+        "harmonic motion calculator"
+      ],
+      "targetQueries": [
+        "how to calculate pendulum period",
+        "pendulum period formula",
+        "length of a pendulum for 1 second"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and clock or experiment builders",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Period, frequency, angular frequency"
+        },
+        {
+          "label": "Input",
+          "value": "Pendulum length (m), gravitational acceleration (m/s²)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the small-angle pendulum formula to find how long one swing takes.",
+      "whoShouldUseIt": "Physics students, teachers and hobbyists.",
+      "whenToUseIt": "Designing a pendulum clock or experiment, or checking lab data.",
+      "whyItIsUseful": "The period depends only on length and gravity, not on mass."
+    },
+    "keyFeatures": [
+      {
+        "title": "Period and frequency",
+        "description": "Time per swing and swings per second.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Angular frequency",
+        "description": "The rate of oscillation in radians per second.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Adjustable gravity",
+        "description": "Use other planets or local values.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the length",
+          "instruction": "Type the length from pivot to the center of the bob in meters.",
+          "tip": "Measure carefully."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter gravity",
+          "instruction": "Type g in m/s²; 9.80665 is the standard value on Earth.",
+          "tip": "Use 1.62 for the Moon."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the period",
+          "instruction": "The period is the time for one full back-and-forth swing.",
+          "tip": "Frequency is its reciprocal."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the assumptions",
+          "instruction": "The formula assumes small swing angles.",
+          "tip": "Keep swings under about 15°."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Predicts the timing of a simple pendulum.",
+    "calculationMethodology": "Period T = 2π √(L ÷ g). Frequency f = 1 ÷ T. Angular frequency ω = √(g ÷ L). Length is limited to at least 0.01 m and gravity to at least 0.1 m/s².",
+    "formula": {
+      "equationText": "T = 2π √(L ÷ g)",
+      "latexExpression": "T = 2\\pi\\sqrt{\\frac{L}{g}}",
+      "variables": [
+        {
+          "symbol": "L",
+          "name": "Length",
+          "description": "Pendulum length",
+          "unit": "m"
+        },
+        {
+          "symbol": "g",
+          "name": "Gravity",
+          "description": "Gravitational acceleration",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "T",
+          "name": "Period",
+          "description": "Time for one swing",
+          "unit": "s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1.2 m pendulum",
+      "scenarioDescription": "A simple pendulum is 1.2 m long and swings on Earth with g = 9.80665 m/s².",
+      "inputs": [
+        {
+          "name": "pendulumLengthL",
+          "label": "Pendulum length",
+          "sampleValue": "1.2",
+          "unit": "m"
+        },
+        {
+          "name": "gravityG",
+          "label": "Gravity",
+          "sampleValue": "9.80665",
+          "unit": "m/s²"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Ratio L ÷ g",
+          "calculation": "1.2 ÷ 9.80665",
+          "result": "0.12237"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Square root",
+          "calculation": "√0.12237",
+          "result": "0.34981"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Period",
+          "calculation": "2π × 0.34981",
+          "result": "2.198 s"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Frequency and angular frequency",
+          "calculation": "1 ÷ 2.198; √(9.80665 ÷ 1.2)",
+          "result": "0.455 Hz; 2.859 rad/s"
+        }
+      ],
+      "finalResult": {
+        "label": "Period",
+        "value": "2.198 s (frequency 0.455 Hz)"
+      },
+      "interpretation": "A 1.2 m pendulum takes just over two seconds per swing. A pendulum about 0.994 m long has a period of 2 s on Earth."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A one-second-per-swing half-period \"seconds pendulum\" is about 0.994 m long.",
+      "goodVsBadBenchmarks": "Quadrupling the length doubles the period.",
+      "actionableGuidance": "Use small angles for accuracy and measure the length to the bob's center."
+    },
+    "assumptionsAndLimitations": [
+      "Small-angle approximation.",
+      "Ideal point-mass bob and massless string.",
+      "Ignores air resistance and pivot friction.",
+      "Uses a single gravity value."
+    ],
+    "faqs": [
+      {
+        "question": "What is the formula for a pendulum period?",
+        "directAnswer": "The period is T = 2π√(L ÷ g) for small swings."
+      },
+      {
+        "question": "Does mass affect the period?",
+        "directAnswer": "No, the period of a simple pendulum does not depend on the mass of the bob."
+      },
+      {
+        "question": "Does amplitude matter?",
+        "directAnswer": "Only slightly for small angles."
+      },
+      {
+        "question": "How long is a seconds pendulum?",
+        "directAnswer": "About 0.994 m, with a two-second full period."
+      },
+      {
+        "question": "How does gravity change the period?",
+        "directAnswer": "Lower gravity lengthens the period."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "kinematics-motion-calculator",
+      "wave-frequency-speed-calculator",
+      "centripetal-force-calculator",
+      "work-energy-power-calculator",
+      "torque-rotational-motion-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

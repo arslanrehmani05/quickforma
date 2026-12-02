@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "wave-frequency-speed-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_wave-frequency-speed-calculator",
+    "recordKey": "content/tools/calculator/wave-frequency-speed-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.218Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WaveFrequencySpeedCalculator.tsx",
+        "fingerprintSha256": "56f3ee483758dbf5c468add5169dc8228bd3df80df1327de8c550233bc9150c7",
+        "charCount": 4245,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/physicsEngine.ts",
+        "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
+        "charCount": 5129,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "wave-frequency-speed-calculator",
+    "name": "Wave, Frequency & Light Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_wave-frequency-speed-calculator",
+    "recordKey": "content/tools/calculator/wave-frequency-speed-calculator.json",
+    "category": "science",
+    "subcategory": "science:physics-waves-fields",
+    "pillar": "science",
+    "primaryTopic": "Wave speed from frequency and wavelength, with period and photon energy",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "wave speed",
+      "frequency",
+      "wavelength",
+      "period",
+      "v = fλ",
+      "photon energy",
+      "hertz"
+    ],
+    "summaryDirectAnswer": "Enter a frequency and a wavelength and the calculator returns the wave speed, the period and the photon energy. Wave speed = frequency × wavelength. A 500 Hz wave with a 0.686 m wavelength travels at 343 m/s, the speed of sound in air, with a period of 0.002 s.",
+    "seo": {
+      "title": "Wave Speed Calculator | Frequency & Wavelength",
+      "description": "Calculate wave speed from frequency and wavelength, plus the wave period and photon energy for light. Free and private.",
+      "keywords": [
+        "wave speed calculator",
+        "frequency wavelength calculator",
+        "v = f lambda",
+        "wave period calculator",
+        "photon energy calculator"
+      ],
+      "targetQueries": [
+        "how to calculate wave speed",
+        "frequency and wavelength relationship",
+        "speed of sound from frequency"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students working with sound and light waves",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Wave speed, period, photon energy"
+        },
+        {
+          "label": "Input",
+          "value": "Frequency (Hz) and wavelength (m)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Multiplies frequency by wavelength for the speed and derives the period and photon energy.",
+      "whoShouldUseIt": "Physics students and teachers.",
+      "whenToUseIt": "Analyzing sound, light or any periodic wave.",
+      "whyItIsUseful": "Frequency, wavelength and speed are tied by one equation."
+    },
+    "keyFeatures": [
+      {
+        "title": "Wave speed",
+        "description": "Speed equals frequency times wavelength.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Period",
+        "description": "The time for one complete cycle of the wave.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Photon energy",
+        "description": "E = h f, meaningful for electromagnetic waves.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the frequency",
+          "instruction": "Type the frequency in hertz.",
+          "tip": "For example 500 Hz."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the wavelength",
+          "instruction": "Type the wavelength in meters.",
+          "tip": "Use meters, not centimeters."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the speed",
+          "instruction": "Wave speed is the product of the two.",
+          "tip": "Compare with the speed in your medium."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the period and energy",
+          "instruction": "Period is 1 ÷ f; photon energy is Planck's constant times f.",
+          "tip": "Photon energy applies to light, not sound."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Links the basic properties of a wave.",
+    "calculationMethodology": "Wave speed v = f × λ. Period T = 1 ÷ f. Photon energy E = h × f with h = 6.62607015 × 10⁻³⁴ J·s. Frequency and wavelength must both be above zero.",
+    "formula": {
+      "equationText": "v = f λ     T = 1 ÷ f     E = h f",
+      "latexExpression": "v = f\\lambda, \\quad T = \\frac{1}{f}, \\quad E = hf",
+      "variables": [
+        {
+          "symbol": "f",
+          "name": "Frequency",
+          "description": "Cycles per second",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "λ",
+          "name": "Wavelength",
+          "description": "Length of one cycle",
+          "unit": "m"
+        },
+        {
+          "symbol": "v",
+          "name": "Speed",
+          "description": "Wave speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "h",
+          "name": "Planck constant",
+          "description": "6.626 × 10⁻³⁴",
+          "unit": "J·s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 500 Hz sound wave",
+      "scenarioDescription": "A sound wave in air has a frequency of 500 Hz and a wavelength of 0.686 m.",
+      "inputs": [
+        {
+          "name": "frequency",
+          "label": "Frequency",
+          "sampleValue": "500",
+          "unit": "Hz"
+        },
+        {
+          "name": "wavelength",
+          "label": "Wavelength",
+          "sampleValue": "0.686",
+          "unit": "m"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Wave speed",
+          "calculation": "500 × 0.686",
+          "result": "343 m/s"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Period",
+          "calculation": "1 ÷ 500",
+          "result": "0.002 s"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Photon energy",
+          "calculation": "6.626 × 10⁻³⁴ × 500",
+          "result": "3.31e-31 J (not meaningful for sound)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Check",
+          "calculation": "343 m/s",
+          "result": "the speed of sound in air at about 20 °C"
+        }
+      ],
+      "finalResult": {
+        "label": "Wave speed",
+        "value": "343 m/s (period 0.002 s)"
+      },
+      "interpretation": "The computed speed matches the speed of sound in air. For light the same equation gives about 3 × 10⁸ m/s."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Sound in air travels at about 343 m/s; light at about 299,792,458 m/s in vacuum.",
+      "goodVsBadBenchmarks": "Higher frequency means shorter wavelength at the same speed.",
+      "actionableGuidance": "Match the speed to the medium."
+    },
+    "assumptionsAndLimitations": [
+      "The tool solves speed from frequency and wavelength.",
+      "Photon energy applies only to electromagnetic waves.",
+      "Speed depends on medium and temperature.",
+      "Values are rounded for display."
+    ],
+    "faqs": [
+      {
+        "question": "What is the wave equation?",
+        "directAnswer": "Wave speed equals frequency times wavelength."
+      },
+      {
+        "question": "How do I find the period?",
+        "directAnswer": "Take 1 divided by the frequency."
+      },
+      {
+        "question": "What is photon energy?",
+        "directAnswer": "The energy of one photon of light, E = h × f."
+      },
+      {
+        "question": "Does the speed change with frequency?",
+        "directAnswer": "Not for sound in air or light in vacuum."
+      },
+      {
+        "question": "What units should I use?",
+        "directAnswer": "Use hertz for frequency and meters for wavelength."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "doppler-effect-calculator",
+      "refraction-snells-law-calculator",
+      "pendulum-harmonic-motion-calculator",
+      "special-relativity-time-dilation-calculator",
+      "capacitance-rc-circuit-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

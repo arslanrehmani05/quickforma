@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "work-energy-power-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_work-energy-power-calculator",
+    "recordKey": "content/tools/calculator/work-energy-power-calculator.json",
+    "generatedAt": "2026-11-30T17:32:18.066Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/WorkEnergyPowerCalculator.tsx",
+        "fingerprintSha256": "166e4e9a067acf29ae9a650952e100c6524ad8ad4f957d4ee5c8aa4061d920eb",
+        "charCount": 5589,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/science/physicsEngine.ts",
+        "fingerprintSha256": "4d38c67ac4d9d912ec8b49006d4b4df48550f6bf11834f1aacfd74a3a7416cf1",
+        "charCount": 5129,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "work-energy-power-calculator",
+    "name": "Work, Energy & Power Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_work-energy-power-calculator",
+    "recordKey": "content/tools/calculator/work-energy-power-calculator.json",
+    "category": "science",
+    "subcategory": "science:classical-mechanics",
+    "pillar": "science",
+    "primaryTopic": "Kinetic energy, gravitational potential energy, total mechanical energy and average power",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "kinetic energy",
+      "potential energy",
+      "mechanical energy",
+      "power",
+      "joules",
+      "watts",
+      "work"
+    ],
+    "summaryDirectAnswer": "Enter mass, velocity, height and the time taken, and the calculator returns the kinetic energy, the potential energy, the total mechanical energy and the average power. KE = ½mv² and PE = mgh. A 50 kg object moving at 10 m/s at a height of 20 m has 2,500 J of kinetic energy, 9,806.65 J of potential energy and, over 10 s, 1,230.67 W of power.",
+    "seo": {
+      "title": "Work Energy Power Calculator | KE, PE & Power",
+      "description": "Calculate kinetic energy, potential energy, total mechanical energy and average power from mass, velocity, height and time. Free.",
+      "keywords": [
+        "work energy power calculator",
+        "kinetic energy calculator",
+        "potential energy calculator",
+        "power calculator",
+        "mechanical energy"
+      ],
+      "targetQueries": [
+        "how to calculate kinetic energy",
+        "potential energy formula mgh",
+        "how to calculate power from energy"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and anyone working with energy and power",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Kinetic energy, potential energy, total energy, power"
+        },
+        {
+          "label": "Input",
+          "value": "Mass (kg), velocity (m/s), height (m), time (s)"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the kinetic and potential energy formulas, adds them and divides by time for average power.",
+      "whoShouldUseIt": "Physics students, teachers and engineers.",
+      "whenToUseIt": "Analyzing moving or raised objects, or power needed to deliver energy over time.",
+      "whyItIsUseful": "Energy and power are the currency of mechanics: how much work is available and how fast it is done."
+    },
+    "keyFeatures": [
+      {
+        "title": "Kinetic and potential energy",
+        "description": "Both forms of mechanical energy.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Total energy",
+        "description": "Their sum in joules.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Average power",
+        "description": "Total energy divided by time.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the mass",
+          "instruction": "Type the mass in kilograms.",
+          "tip": "Use SI units."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter velocity and height",
+          "instruction": "Type the speed in m/s and the height above the reference in meters.",
+          "tip": "Height is measured from your chosen zero level."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the time",
+          "instruction": "Type the time over which the energy is delivered, in seconds.",
+          "tip": "Power is energy per second."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the energies",
+          "instruction": "Kinetic, potential, total energy and power appear.",
+          "tip": "Check units: joules and watts."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Quantifies mechanical energy and the power needed to deliver it.",
+    "calculationMethodology": "KE = ½ m v². PE = m g h with g = 9.80665 m/s². Total mechanical energy = KE + PE. Average power = total energy ÷ time (when time is above zero). Results are rounded to two decimals.",
+    "formula": {
+      "equationText": "KE = ½mv²     PE = mgh     P = E ÷ t",
+      "latexExpression": "KE = \\tfrac{1}{2}mv^2, \\quad PE = mgh, \\quad P = \\frac{E}{t}",
+      "variables": [
+        {
+          "symbol": "m",
+          "name": "Mass",
+          "description": "Object mass",
+          "unit": "kg"
+        },
+        {
+          "symbol": "v",
+          "name": "Velocity",
+          "description": "Speed",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "h",
+          "name": "Height",
+          "description": "Height above reference",
+          "unit": "m"
+        },
+        {
+          "symbol": "t",
+          "name": "Time",
+          "description": "Elapsed time",
+          "unit": "s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 50 kg object",
+      "scenarioDescription": "A 50 kg object moves at 10 m/s at a height of 20 m. The energy is delivered over 10 seconds.",
+      "inputs": [
+        {
+          "name": "mass",
+          "label": "Mass",
+          "sampleValue": "50",
+          "unit": "kg"
+        },
+        {
+          "name": "velocity",
+          "label": "Velocity",
+          "sampleValue": "10",
+          "unit": "m/s"
+        },
+        {
+          "name": "height",
+          "label": "Height",
+          "sampleValue": "20",
+          "unit": "m"
+        },
+        {
+          "name": "time",
+          "label": "Time",
+          "sampleValue": "10",
+          "unit": "s"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Kinetic energy",
+          "calculation": "½ × 50 × 10²",
+          "result": "2,500 J"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Potential energy",
+          "calculation": "50 × 9.80665 × 20",
+          "result": "9,806.65 J"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total mechanical energy",
+          "calculation": "2,500 + 9,806.65",
+          "result": "12,306.65 J"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Average power",
+          "calculation": "12,306.65 ÷ 10",
+          "result": "1,230.67 W"
+        }
+      ],
+      "finalResult": {
+        "label": "Total mechanical energy",
+        "value": "12,306.65 J (average power 1,230.67 W)"
+      },
+      "interpretation": "Raising the object 20 m stores almost four times as much energy as its motion at 10 m/s. Delivering it over 10 seconds needs roughly 1.2 kW."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A person can sustain about 100 W; a household appliance may use 1,000 W.",
+      "goodVsBadBenchmarks": "Doubling speed quadruples kinetic energy.",
+      "actionableGuidance": "Use SI units throughout."
+    },
+    "assumptionsAndLimitations": [
+      "Ignores friction and air resistance.",
+      "Uses a constant gravitational acceleration.",
+      "Power is an average over the time given.",
+      "Rotational energy is not included."
+    ],
+    "faqs": [
+      {
+        "question": "What is the kinetic energy formula?",
+        "directAnswer": "Kinetic energy is KE = ½ m v², half the mass times velocity squared."
+      },
+      {
+        "question": "What is gravitational potential energy?",
+        "directAnswer": "PE = m g h, the energy due to height in a gravitational field."
+      },
+      {
+        "question": "How is power calculated?",
+        "directAnswer": "Power is energy divided by time."
+      },
+      {
+        "question": "What is a joule?",
+        "directAnswer": "The unit of energy: one newton-meter."
+      },
+      {
+        "question": "What is a watt?",
+        "directAnswer": "A watt is one joule of energy per second."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "kinematics-motion-calculator",
+      "projectile-motion-calculator",
+      "torque-rotational-motion-calculator",
+      "ohms-law-electrical-calculator",
+      "centripetal-force-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "doppler-effect-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_doppler-effect-calculator",
+    "recordKey": "content/tools/calculator/doppler-effect-calculator.json",
+    "generatedAt": "2026-11-30T17:30:44.192Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DopplerEffectCalculator.tsx",
+        "fingerprintSha256": "754e4cd2410bf657dea112c4049a644048c63aaa18584104a9ee8f83fd223920",
+        "charCount": 4308,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "doppler-effect-calculator",
+    "name": "Sound & Light Wave Frequency Doppler Shift",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_doppler-effect-calculator",
+    "recordKey": "content/tools/calculator/doppler-effect-calculator.json",
+    "category": "science",
+    "subcategory": "science:physics-waves-fields",
+    "pillar": "science",
+    "primaryTopic": "Doppler effect for sound: observed frequency when a source moves toward or away from a listener",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "Doppler effect",
+      "observed frequency",
+      "source frequency",
+      "speed of sound",
+      "pitch shift",
+      "Mach number",
+      "approaching source"
+    ],
+    "summaryDirectAnswer": "Enter the source frequency, the wave speed and the source velocity, and the calculator returns the frequency the observer hears for a source approaching or receding. Approaching: f′ = f × v ÷ (v − vₛ). A 440 Hz source moving at 30 m/s toward a listener in air (343 m/s) is heard at 482.2 Hz, 9.6% higher; receding, it drops to 404.6 Hz.",
+    "seo": {
+      "title": "Doppler Effect Calculator | Observed Frequency",
+      "description": "Calculate the observed frequency and pitch shift when a sound source approaches or recedes from a stationary listener. Free.",
+      "keywords": [
+        "Doppler effect calculator",
+        "observed frequency",
+        "Doppler shift",
+        "siren pitch calculator",
+        "Doppler formula"
+      ],
+      "targetQueries": [
+        "how to calculate the Doppler effect",
+        "Doppler effect formula moving source",
+        "why does a siren change pitch"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Physics",
+      "bestFor": "Physics students and anyone curious about pitch changes from moving sources",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Observed frequency, pitch shift %, Mach number"
+        },
+        {
+          "label": "Input",
+          "value": "Source frequency, wave speed, source velocity, direction"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the Doppler formula for a moving source and a stationary observer, for approach or recession.",
+      "whoShouldUseIt": "Physics students, teachers and sound engineers.",
+      "whenToUseIt": "Analyzing sirens, passing vehicles or moving sound sources.",
+      "whyItIsUseful": "Motion compresses or stretches wavefronts, changing the pitch you hear."
+    },
+    "keyFeatures": [
+      {
+        "title": "Approach and recede",
+        "description": "Choose the direction of motion.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Pitch shift",
+        "description": "Percentage change in frequency.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Mach number",
+        "description": "Source speed relative to wave speed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the source frequency",
+          "instruction": "Type the frequency emitted by the source in hertz.",
+          "tip": "For example 440 Hz."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the wave speed",
+          "instruction": "Type the wave speed, 343 m/s for sound in air at about 20 °C.",
+          "tip": "Speed depends on the medium."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the source speed",
+          "instruction": "Type how fast the source moves in m/s.",
+          "tip": "It must be below the wave speed."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Choose the direction",
+          "instruction": "Select approaching or receding and read the frequency.",
+          "tip": "Approaching raises pitch; receding lowers it."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Shows how motion changes the observed frequency of a wave.",
+    "calculationMethodology": "Approaching: f′ = f × v ÷ (v − vₛ), with the denominator limited to at least 1. Receding: f′ = f × v ÷ (v + vₛ). Pitch shift % = (f′ − f) ÷ f × 100. Mach number = vₛ ÷ v. The observer is stationary.",
+    "formula": {
+      "equationText": "f' = f × v ÷ (v ∓ vₛ)",
+      "latexExpression": "f' = f\\,\\frac{v}{v \\mp v_s}",
+      "variables": [
+        {
+          "symbol": "f",
+          "name": "Source frequency",
+          "description": "Emitted frequency",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "v",
+          "name": "Wave speed",
+          "description": "Speed in the medium",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "vₛ",
+          "name": "Source speed",
+          "description": "Speed of the source",
+          "unit": "m/s"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 440 Hz source at 30 m/s",
+      "scenarioDescription": "A 440 Hz tone is emitted by a source moving at 30 m/s through air (343 m/s).",
+      "inputs": [
+        {
+          "name": "sourceFrequency",
+          "label": "Source frequency",
+          "sampleValue": "440",
+          "unit": "Hz"
+        },
+        {
+          "name": "waveSpeed",
+          "label": "Wave speed",
+          "sampleValue": "343",
+          "unit": "m/s"
+        },
+        {
+          "name": "sourceVelocity",
+          "label": "Source velocity",
+          "sampleValue": "30",
+          "unit": "m/s"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Approaching denominator",
+          "calculation": "343 − 30",
+          "result": "313"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Observed frequency approaching",
+          "calculation": "440 × 343 ÷ 313",
+          "result": "482.2 Hz (+9.6%)"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Receding denominator",
+          "calculation": "343 + 30",
+          "result": "373"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Observed frequency receding",
+          "calculation": "440 × 343 ÷ 373",
+          "result": "404.6 Hz (-8.0%)"
+        }
+      ],
+      "finalResult": {
+        "label": "Observed frequency",
+        "value": "482.2 Hz approaching and 404.6 Hz receding (Mach 0.087)"
+      },
+      "interpretation": "The pitch rises by about 10% as the source approaches and falls by about 8% as it leaves, the familiar drop in a passing siren."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Pitch shifts become large as the source speed approaches the wave speed.",
+      "goodVsBadBenchmarks": "At 30 m/s the shift is about a semitone.",
+      "actionableGuidance": "Use the wave speed for your medium and temperature."
+    },
+    "assumptionsAndLimitations": [
+      "Only a moving source with a stationary observer.",
+      "The source must be slower than the wave.",
+      "Assumes straight-line motion along the line to the observer.",
+      "Does not model relativistic effects for light."
+    ],
+    "faqs": [
+      {
+        "question": "What is the Doppler effect?",
+        "directAnswer": "The change in observed frequency when a source and observer move relative to each other."
+      },
+      {
+        "question": "Why does a siren sound lower when it passes?",
+        "directAnswer": "The source stops approaching and starts receding, lowering the observed frequency."
+      },
+      {
+        "question": "What is the formula for an approaching source?",
+        "directAnswer": "The observed frequency is f′ = f × v ÷ (v − vₛ) for a source moving toward you."
+      },
+      {
+        "question": "Does it apply to light?",
+        "directAnswer": "Yes, but a relativistic formula is needed at high speeds."
+      },
+      {
+        "question": "What is Mach number?",
+        "directAnswer": "The source speed divided by the wave speed."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational tool. Verify results independently and follow safety procedures; do not rely on it alone for safety-critical or regulated work."
+    ],
+    "relatedEntityIds": [
+      "wave-frequency-speed-calculator",
+      "kinematics-motion-calculator",
+      "special-relativity-time-dilation-calculator",
+      "pendulum-harmonic-motion-calculator",
+      "refraction-snells-law-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

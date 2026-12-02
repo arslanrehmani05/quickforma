@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "sat-act-concordance-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_sat-act-concordance-calculator",
+    "recordKey": "content/tools/calculator/sat-act-concordance-calculator.json",
+    "generatedAt": "2026-12-01T04:27:58.826Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/SatActConcordanceCalculator.tsx",
+        "fingerprintSha256": "f46c203e1300998761fced092c27248b7b8b4a49c22b79699ca0d0fb086c1fc8",
+        "charCount": 8292,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "sat-act-concordance-calculator",
+    "name": "SAT to ACT Score Equivalence Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_sat-act-concordance-calculator",
+    "recordKey": "content/tools/calculator/sat-act-concordance-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:exam-test-prep",
+    "pillar": "academic",
+    "primaryTopic": "SAT to ACT concordance with percentile and competitiveness tier",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "SAT",
+      "ACT",
+      "concordance",
+      "composite score",
+      "percentile",
+      "college admissions",
+      "score conversion"
+    ],
+    "summaryDirectAnswer": "Choose SAT or ACT, enter your score, and the calculator returns the equivalent score on the other test, with a percentile and competitiveness tier from a concordance table. An SAT of 1350 maps to an ACT of 29 (about the 90th percentile), and an ACT of 29 corresponds to an SAT range of 1330 to 1350.",
+    "seo": {
+      "title": "SAT to ACT Concordance Calculator | Percentile",
+      "description": "Convert SAT scores to ACT composite scores and back using a concordance table, with percentile and competitiveness tier. Free.",
+      "keywords": [
+        "SAT to ACT converter",
+        "ACT to SAT conversion",
+        "SAT ACT concordance",
+        "SAT percentile",
+        "ACT percentile"
+      ],
+      "targetQueries": [
+        "what is a 1350 SAT in ACT",
+        "ACT 29 to SAT",
+        "SAT ACT conversion chart"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "College applicants comparing SAT and ACT scores",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Equivalent score, range, percentile, tier"
+        },
+        {
+          "label": "Input",
+          "value": "Test (SAT or ACT) and score"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Looks up your score in a concordance table that maps SAT bands to ACT composite scores.",
+      "whoShouldUseIt": "High school students, parents and counselors.",
+      "whenToUseIt": "Deciding which test to submit or comparing scores.",
+      "whyItIsUseful": "The two tests use different scales; concordance puts them side by side."
+    },
+    "keyFeatures": [
+      {
+        "title": "Both directions",
+        "description": "SAT to ACT and ACT to SAT.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Percentile",
+        "description": "Approximate national percentile.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Competitiveness tier",
+        "description": "A rough admissions context.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose the source test",
+          "instruction": "Pick SAT or ACT as the test you took.",
+          "tip": "Use your official score from the score report."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your score",
+          "instruction": "Type the SAT total (400 to 1600) or the ACT composite (1 to 36).",
+          "tip": "Use total scores, not sections."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the equivalent",
+          "instruction": "The matching score on the other test is shown.",
+          "tip": "SAT results are ranges."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the percentile",
+          "instruction": "Compare with college score ranges.",
+          "tip": "Colleges publish middle 50% ranges."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Translates between SAT and ACT scores.",
+    "calculationMethodology": "A table of ACT composite scores 9 to 36, each with an SAT minimum, maximum and midpoint, percentile and tier. For an SAT score the first table row whose SAT minimum is at or below the score is used; for an ACT score the matching row is shown.",
+    "formula": {
+      "equationText": "ACT ↔ SAT via concordance table",
+      "latexExpression": "ACT \\leftrightarrow SAT",
+      "variables": [
+        {
+          "symbol": "SAT",
+          "name": "SAT total",
+          "description": "Score 400 to 1600",
+          "unit": ""
+        },
+        {
+          "symbol": "ACT",
+          "name": "ACT composite",
+          "description": "Score 1 to 36",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1350 SAT",
+      "scenarioDescription": "A student scored 1350 on the SAT and wants the ACT equivalent, and also checks an ACT 29.",
+      "inputs": [
+        {
+          "name": "sourceTest",
+          "label": "Source test",
+          "sampleValue": "SAT",
+          "unit": ""
+        },
+        {
+          "name": "satScore",
+          "label": "SAT score",
+          "sampleValue": "1350",
+          "unit": ""
+        },
+        {
+          "name": "actScore",
+          "label": "ACT score",
+          "sampleValue": "29",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Find the SAT band",
+          "calculation": "1330 to 1350 is the band for ACT 29",
+          "result": "ACT 29"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentile",
+          "calculation": "ACT 29",
+          "result": "about the 90th percentile"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Tier",
+          "calculation": "ACT 29",
+          "result": "Competitive"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Reverse: ACT 29",
+          "calculation": "band midpoint",
+          "result": "SAT 1330 to 1350 (midpoint 1340)"
+        }
+      ],
+      "finalResult": {
+        "label": "Equivalent score",
+        "value": "SAT 1350 ≈ ACT 29 (about the 90th percentile)"
+      },
+      "interpretation": "A 1350 SAT and a 29 ACT sit at about the same percentile, so a student can submit whichever is higher on the school's scale."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "SAT 1200 is about ACT 25; SAT 1500 is about ACT 34.",
+      "goodVsBadBenchmarks": "Percentiles are approximate.",
+      "actionableGuidance": "Check each college's published score ranges."
+    },
+    "assumptionsAndLimitations": [
+      "Concordance tables are approximate.",
+      "Percentiles change from year to year.",
+      "Scores below the table map to a basic band.",
+      "Superscores and section scores are not handled."
+    ],
+    "faqs": [
+      {
+        "question": "How do I convert SAT to ACT?",
+        "directAnswer": "Use a concordance table; 1350 SAT is about a 29 ACT."
+      },
+      {
+        "question": "Is the concordance official?",
+        "directAnswer": "It follows the published SAT and ACT concordance approach, but percentiles are approximate."
+      },
+      {
+        "question": "Which test should I submit?",
+        "directAnswer": "Whichever gives the stronger relative score."
+      },
+      {
+        "question": "Why is the SAT a range?",
+        "directAnswer": "Several SAT scores map to the same ACT score."
+      },
+      {
+        "question": "Are tiers official?",
+        "directAnswer": "No, they are rough guides."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "gre-score-percentile-calculator",
+      "gmat-score-calculator",
+      "toefl-ielts-score-converter",
+      "ged-score-calculator",
+      "class-rank-percentile-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

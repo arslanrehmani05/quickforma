@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "nursing-school-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_nursing-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/nursing-school-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.579Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NursingSchoolGpaCalculator.tsx",
+        "fingerprintSha256": "e895d39ed3584ec01c1b9dcd9e8c01f46d6a1348bcbc4683c824be0b6229e978",
+        "charCount": 7702,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "nursing-school-gpa-calculator",
+    "name": "Nursing Prerequisite & Science GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_nursing-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/nursing-school-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Nursing school prerequisite GPA: core science GPA and overall prerequisite GPA",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "nursing prerequisites",
+      "science GPA",
+      "BSN",
+      "ABSN",
+      "anatomy and physiology",
+      "microbiology",
+      "prerequisite GPA"
+    ],
+    "summaryDirectAnswer": "Enter grade points for Anatomy and Physiology I and II, Microbiology, Chemistry, Statistics and Psychology, and the calculator returns your core science GPA and overall prerequisite GPA. With A, A-, B+, A-, A and A the science GPA is 3.67 and the overall prerequisite GPA is 3.76.",
+    "seo": {
+      "title": "Nursing School GPA Calculator | Prerequisites",
+      "description": "Calculate your nursing prerequisite science GPA and overall GPA from A&P, microbiology, chemistry, statistics and psychology. Free.",
+      "keywords": [
+        "nursing school GPA calculator",
+        "nursing prerequisite GPA",
+        "BSN prerequisite GPA",
+        "ABSN science GPA",
+        "nursing admissions GPA"
+      ],
+      "targetQueries": [
+        "what GPA do I need for nursing school",
+        "how is nursing prerequisite GPA calculated",
+        "science GPA for nursing"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Pre-nursing students checking admissions GPAs",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Core science GPA, overall prerequisite GPA, competitiveness"
+        },
+        {
+          "label": "Input",
+          "value": "Grade points for six prerequisite courses"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Averages the four science courses at 4 credits each and then the statistics and psychology courses at 3 credits.",
+      "whoShouldUseIt": "Pre-nursing students and advisers.",
+      "whenToUseIt": "Applying to BSN or accelerated BSN programs.",
+      "whyItIsUseful": "Nursing programs weigh science prerequisites heavily."
+    },
+    "keyFeatures": [
+      {
+        "title": "Science GPA",
+        "description": "A&P I and II, microbiology and chemistry.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Overall prerequisite GPA",
+        "description": "Adds statistics and psychology.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Credit-weighted",
+        "description": "Four-credit sciences, three-credit others.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter science grades",
+          "instruction": "Select grades for A&P I and II, microbiology and chemistry.",
+          "tip": "Use the grade points on your transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter statistics and psychology",
+          "instruction": "Select the grades for those two courses.",
+          "tip": "Each is three credits."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the GPAs",
+          "instruction": "Core science GPA and overall prerequisite GPA appear.",
+          "tip": "Compare with program averages."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Plan retakes if needed",
+          "instruction": "Retaking a science course can lift the GPA.",
+          "tip": "Check each program's policy."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates the GPAs nursing programs examine.",
+    "calculationMethodology": "Science GPA = (A&P I × 4 + A&P II × 4 + Micro × 4 + Chem × 4) ÷ 16. Overall prerequisite GPA = (science points + Statistics × 3 + Psychology × 3) ÷ 22. Grades use the 4.0 scale (A 4.0, A- 3.7, B+ 3.3).",
+    "formula": {
+      "equationText": "Science GPA = Σ(points × 4) ÷ 16",
+      "latexExpression": "GPA_{sci} = \\frac{4\\sum g_i}{16}",
+      "variables": [
+        {
+          "symbol": "gᵢ",
+          "name": "Grade points",
+          "description": "For each science course",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Six prerequisites",
+      "scenarioDescription": "A student earns A in A&P I, A- in A&P II, B+ in Microbiology, A- in Chemistry, A in Statistics and A in Developmental Psychology.",
+      "inputs": [
+        {
+          "name": "ap1Grade",
+          "label": "A&P I",
+          "sampleValue": "4.0",
+          "unit": ""
+        },
+        {
+          "name": "ap2Grade",
+          "label": "A&P II",
+          "sampleValue": "3.7",
+          "unit": ""
+        },
+        {
+          "name": "microGrade",
+          "label": "Microbiology",
+          "sampleValue": "3.3",
+          "unit": ""
+        },
+        {
+          "name": "chemGrade",
+          "label": "Chemistry",
+          "sampleValue": "3.7",
+          "unit": ""
+        },
+        {
+          "name": "statsGrade",
+          "label": "Statistics",
+          "sampleValue": "4.0",
+          "unit": ""
+        },
+        {
+          "name": "psychGrade",
+          "label": "Psychology",
+          "sampleValue": "4.0",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Science quality points",
+          "calculation": "4×4.0 + 4×3.7 + 4×3.3 + 4×3.7",
+          "result": "58.8 over 16 credits"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Science GPA",
+          "calculation": "58.8 ÷ 16",
+          "result": "3.67"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total points",
+          "calculation": "58.8 + 3×4.0 + 3×4.0",
+          "result": "82.8 over 22 credits"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Overall prerequisite GPA",
+          "calculation": "82.8 ÷ 22",
+          "result": "3.76"
+        }
+      ],
+      "finalResult": {
+        "label": "Prerequisite GPAs",
+        "value": "science 3.67; overall 3.76"
+      },
+      "interpretation": "Both GPAs are above 3.5, a competitive range for many programs. The Microbiology B+ is the weakest course."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Competitive programs often see science GPAs of 3.5 and above.",
+      "goodVsBadBenchmarks": "Accelerated programs may expect 3.5 or higher.",
+      "actionableGuidance": "Check each program's required courses and GPA policy."
+    },
+    "assumptionsAndLimitations": [
+      "Fixed course credits (4, 4, 4, 4, 3, 3).",
+      "Programs differ in which courses count.",
+      "Does not handle repeated courses.",
+      "An estimate, not an official calculation."
+    ],
+    "faqs": [
+      {
+        "question": "What is a nursing prerequisite GPA?",
+        "directAnswer": "The GPA in required courses such as A&P, microbiology and chemistry."
+      },
+      {
+        "question": "What GPA do I need for nursing school?",
+        "directAnswer": "Many programs expect 3.0 minimum; competitive programs often expect 3.5 or more."
+      },
+      {
+        "question": "Which courses count?",
+        "directAnswer": "It depends on the program; the tool uses six common ones."
+      },
+      {
+        "question": "Do retakes count?",
+        "directAnswer": "Policies differ; some replace, some average."
+      },
+      {
+        "question": "Is science GPA more important?",
+        "directAnswer": "Often yes, because it predicts success in the program."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "medical-school-gpa-calculator",
+      "cumulative-gpa-calculator",
+      "college-gpa-calculator",
+      "gpa-boost-calculator",
+      "stem-major-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

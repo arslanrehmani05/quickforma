@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "marks-to-gpa-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_marks-to-gpa-converter",
+    "recordKey": "content/tools/calculator/marks-to-gpa-converter.json",
+    "generatedAt": "2026-12-01T04:25:04.505Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/MarksToGpaConverter.tsx",
+        "fingerprintSha256": "b2e408c17e9ccc1d10075ad536677c88c0d05af71eb9ff5d9ca26f580e6c95ce",
+        "charCount": 3986,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/gradeEngine.ts",
+        "fingerprintSha256": "58c0b602055472d2f5ce59f2ccb5935e394fc08f9ab6ad6073cef1532777751d",
+        "charCount": 8514,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "marks-to-gpa-converter",
+    "name": "Marks to GPA Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_marks-to-gpa-converter",
+    "recordKey": "content/tools/calculator/marks-to-gpa-converter.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Converting marks out of any total to a percentage, letter grade and 4.0 grade point",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "marks to GPA",
+      "percentage",
+      "letter grade",
+      "grade point",
+      "total marks",
+      "GPA conversion",
+      "4.0 scale"
+    ],
+    "summaryDirectAnswer": "Enter the marks you scored and the total marks, and the calculator returns the percentage, the letter grade and the grade point on a 4.0 scale. 88 out of 100 is 88.0%, a B+ worth 3.3 grade points; 44 out of 50 gives the same result.",
+    "seo": {
+      "title": "Marks to GPA Converter | Percentage & Grade Point",
+      "description": "Convert marks out of any total to a percentage, letter grade and 4.0 GPA grade point. Free, private and instant.",
+      "keywords": [
+        "marks to GPA converter",
+        "percentage to grade point",
+        "marks to letter grade",
+        "convert marks to 4.0",
+        "GPA from marks"
+      ],
+      "targetQueries": [
+        "how to convert marks to GPA",
+        "what GPA is 88 percent",
+        "marks to 4.0 scale"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students whose results are given as marks out of a total",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Percentage, letter grade, grade point"
+        },
+        {
+          "label": "Input",
+          "value": "Marks scored and total marks"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides marks by the total for a percentage and maps it to a letter and a grade point.",
+      "whoShouldUseIt": "Students in marks-based systems applying abroad, and parents.",
+      "whenToUseIt": "Translating exam results into a GPA-style grade.",
+      "whyItIsUseful": "Applications often require a 4.0-style grade point."
+    },
+    "keyFeatures": [
+      {
+        "title": "Any total",
+        "description": "Works for marks out of 20, 50, 100 or others.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Letter and points",
+        "description": "B+ and 3.3, for example.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Rounded percentage",
+        "description": "Shown to one decimal place.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter marks scored",
+          "instruction": "Type the marks you obtained.",
+          "tip": "Use your result sheet."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the total marks",
+          "instruction": "Type the maximum possible marks.",
+          "tip": "It must be above zero."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the percentage",
+          "instruction": "The percentage is rounded to one decimal.",
+          "tip": "Check it against your own calculation."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the grade point",
+          "instruction": "The letter grade and 4.0 equivalent are shown.",
+          "tip": "Your school may use its own scale."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Maps raw marks to a 4.0 grade point.",
+    "calculationMethodology": "Percentage = marks ÷ total × 100, rounded to one decimal. Grade bands: 93+ A (4.0), 90+ A- (3.7), 87+ B+ (3.3), 83+ B (3.0), 80+ B- (2.7), 77+ C+ (2.3), 73+ C (2.0), 70+ C- (1.7), 67+ D+ (1.3), 63+ D (1.0), 60+ D- (0.7), otherwise F.",
+    "formula": {
+      "equationText": "Percentage = Marks ÷ Total × 100",
+      "latexExpression": "\\% = \\frac{M}{T}\\times 100",
+      "variables": [
+        {
+          "symbol": "M",
+          "name": "Marks scored",
+          "description": "Marks obtained",
+          "unit": ""
+        },
+        {
+          "symbol": "T",
+          "name": "Total marks",
+          "description": "Maximum possible",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "88 out of 100",
+      "scenarioDescription": "A student scored 88 out of 100.",
+      "inputs": [
+        {
+          "name": "marks",
+          "label": "Marks scored",
+          "sampleValue": "88",
+          "unit": ""
+        },
+        {
+          "name": "totalMarks",
+          "label": "Total marks",
+          "sampleValue": "100",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Percentage",
+          "calculation": "88 ÷ 100 × 100",
+          "result": "88.0%"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Band",
+          "calculation": "87 to 89.9",
+          "result": "B+"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Grade point",
+          "calculation": "B+ on the 4.0 scale",
+          "result": "3.3"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Same result on 50 marks",
+          "calculation": "44 ÷ 50 × 100",
+          "result": "88.0%, B+, 3.3"
+        }
+      ],
+      "finalResult": {
+        "label": "Result",
+        "value": "88.0%, B+, 3.3 grade points"
+      },
+      "interpretation": "The result is the same for 44 out of 50 because only the percentage matters."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "93% and above is an A on this scale; below 60% is an F.",
+      "goodVsBadBenchmarks": "Some institutions use different bands.",
+      "actionableGuidance": "Use your institution's official scale for applications."
+    },
+    "assumptionsAndLimitations": [
+      "Uses a standard US-style grading scale.",
+      "Marks above the total give a percentage above 100.",
+      "One decimal place of precision.",
+      "Not an official conversion."
+    ],
+    "faqs": [
+      {
+        "question": "How do I convert marks to GPA?",
+        "directAnswer": "Find the percentage, map it to a letter and then to grade points."
+      },
+      {
+        "question": "What GPA is 88%?",
+        "directAnswer": "A B+, which is 3.3 on a 4.0 scale."
+      },
+      {
+        "question": "Does the total matter?",
+        "directAnswer": "Only through the percentage."
+      },
+      {
+        "question": "Is it accepted by universities?",
+        "directAnswer": "Many use their own conversion, so check requirements."
+      },
+      {
+        "question": "What is the pass mark?",
+        "directAnswer": "Here anything below 60% is an F."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "marks-percentage-converter",
+      "grade-point-average-scale-converter",
+      "test-score-percentage-calculator",
+      "college-gpa-calculator",
+      "cumulative-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

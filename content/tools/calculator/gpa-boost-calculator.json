@@ -1,0 +1,275 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "gpa-boost-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_gpa-boost-calculator",
+    "recordKey": "content/tools/calculator/gpa-boost-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.224Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GpaBoostCalculator.tsx",
+        "fingerprintSha256": "e189f957362ceaa6e0c1bc4bef21fefadd29e0001ef4a20a2c314aca216fb18a",
+        "charCount": 5716,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "gpa-boost-calculator",
+    "name": "Minimum Grade Needed to Raise GPA to Target",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_gpa-boost-calculator",
+    "recordKey": "content/tools/calculator/gpa-boost-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "The GPA needed over future credits to raise a cumulative GPA to a target",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "GPA boost",
+      "target GPA",
+      "required GPA",
+      "future credits",
+      "cumulative GPA",
+      "completed credits",
+      "achievability"
+    ],
+    "summaryDirectAnswer": "Enter your current GPA and completed credits, a target GPA and the credits you still plan to take, and the calculator returns the average GPA you need. Moving from 3.20 over 60 credits to 3.50 with 30 more credits needs a 4.10, which is above 4.0 and impossible; with 60 more credits the requirement falls to 3.80.",
+    "seo": {
+      "title": "GPA Boost Calculator | Raise Your GPA",
+      "description": "Find the GPA you need over future credits to raise your cumulative GPA to a target, and whether it is achievable. Free and private.",
+      "keywords": [
+        "GPA boost calculator",
+        "raise GPA calculator",
+        "what GPA do I need",
+        "GPA improvement planner",
+        "required GPA calculator"
+      ],
+      "targetQueries": [
+        "how to raise my GPA",
+        "what GPA do I need to reach 3.5",
+        "can I still raise my GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students planning how to improve a low cumulative GPA",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Required future GPA, total credits, letter benchmark, achievability"
+        },
+        {
+          "label": "Input",
+          "value": "Current GPA, completed credits, target GPA, future credits"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Solves for the future-term GPA that brings the cumulative GPA to the target.",
+      "whoShouldUseIt": "College students on or near probation, scholarship holders and transfer applicants.",
+      "whenToUseIt": "Planning courses to reach a GPA threshold.",
+      "whyItIsUseful": "It shows whether a target is realistic and how many credits you need."
+    },
+    "keyFeatures": [
+      {
+        "title": "Required future GPA",
+        "description": "The average needed on remaining credits.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Achievability",
+        "description": "Flags targets above 4.0.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Letter benchmark",
+        "description": "The grade level the requirement implies.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your current GPA and credits",
+          "instruction": "Type your cumulative GPA and credits completed.",
+          "tip": "Use your transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the target GPA",
+          "instruction": "Type the GPA you want.",
+          "tip": "Targets above 4.0 are capped."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter planned future credits",
+          "instruction": "Type credits you will still take.",
+          "tip": "More credits make it easier."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the requirement",
+          "instruction": "If it is above 4.0 the target is not reachable with those credits.",
+          "tip": "Add credits or lower the target."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether a GPA target is reachable and what it takes.",
+    "calculationMethodology": "Total credits = completed + future. Required future GPA = (target × total credits − current GPA × completed credits) ÷ future credits. The target is achievable if the requirement is between 0 and 4.0.",
+    "formula": {
+      "equationText": "Required GPA = (T × (C + F) − G × C) ÷ F",
+      "latexExpression": "G_{req} = \\frac{T(C+F) - GC}{F}",
+      "variables": [
+        {
+          "symbol": "G",
+          "name": "Current GPA",
+          "description": "Cumulative GPA",
+          "unit": ""
+        },
+        {
+          "symbol": "C",
+          "name": "Completed credits",
+          "description": "Credits earned",
+          "unit": "credits"
+        },
+        {
+          "symbol": "T",
+          "name": "Target GPA",
+          "description": "Goal",
+          "unit": ""
+        },
+        {
+          "symbol": "F",
+          "name": "Future credits",
+          "description": "Credits still to take",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "From 3.20 to 3.50",
+      "scenarioDescription": "A student has a 3.20 GPA over 60 credits and wants a 3.50. They can take 30 more credits, or 60.",
+      "inputs": [
+        {
+          "name": "currentGpa",
+          "label": "Current GPA",
+          "sampleValue": "3.20",
+          "unit": ""
+        },
+        {
+          "name": "completedCredits",
+          "label": "Completed credits",
+          "sampleValue": "60",
+          "unit": "credits"
+        },
+        {
+          "name": "targetGpa",
+          "label": "Target GPA",
+          "sampleValue": "3.50",
+          "unit": ""
+        },
+        {
+          "name": "futureCredits",
+          "label": "Future credits",
+          "sampleValue": "30",
+          "unit": "credits"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Points needed in total",
+          "calculation": "3.50 × 90",
+          "result": "315"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Points already earned",
+          "calculation": "3.20 × 60",
+          "result": "192"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Required GPA on 30 credits",
+          "calculation": "(315 − 192) ÷ 30",
+          "result": "4.10 (impossible)"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Required GPA on 60 credits",
+          "calculation": "(3.5 × 120 − 192) ÷ 60",
+          "result": "3.80"
+        }
+      ],
+      "finalResult": {
+        "label": "Required future GPA",
+        "value": "4.10 on 30 credits (not achievable); 3.80 on 60 credits"
+      },
+      "interpretation": "The target is out of reach with 30 more credits but possible with 60 if nearly all grades are A-. Planning more credit hours is the lever."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Required GPA above 4.0 means impossible; near 4.0 means nearly all A grades.",
+      "goodVsBadBenchmarks": "Realistic targets need a requirement at or below about 3.7.",
+      "actionableGuidance": "Choose a target that is achievable or plan additional credits."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes a 4.0 maximum.",
+      "Ignores grade replacement policies.",
+      "Uses a single average GPA for all future credits.",
+      "Does not account for pass/fail credits."
+    ],
+    "faqs": [
+      {
+        "question": "How do I raise my GPA?",
+        "directAnswer": "Earn higher grades across more credits; heavy credit loads move it faster."
+      },
+      {
+        "question": "Why is my target impossible?",
+        "directAnswer": "The required GPA exceeds 4.0."
+      },
+      {
+        "question": "Do more credits help?",
+        "directAnswer": "Yes, more future credits dilute the old GPA."
+      },
+      {
+        "question": "Does retaking courses help?",
+        "directAnswer": "It can, depending on your school's replacement policy."
+      },
+      {
+        "question": "What if the requirement is negative?",
+        "directAnswer": "Your target is already met."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "target-gpa-planner-calculator",
+      "cumulative-gpa-calculator",
+      "college-gpa-calculator",
+      "academic-forgiveness-gpa-calculator",
+      "pass-fail-gpa-impact-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

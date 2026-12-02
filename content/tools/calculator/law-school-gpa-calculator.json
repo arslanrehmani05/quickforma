@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "law-school-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_law-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/law-school-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.551Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/LawSchoolGpaCalculator.tsx",
+        "fingerprintSha256": "38a81b9d33a8c47c6b46d9243472e82c0a4a7744311ae7189ac469e448ec89dc",
+        "charCount": 7129,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "law-school-gpa-calculator",
+    "name": "LSAC Law School Admission GPA Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_law-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/law-school-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "LSAC-style GPA with A+ = 4.33 compared with a standard 4.0 GPA",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "LSAC GPA",
+      "law school admissions",
+      "A+ 4.33",
+      "undergraduate GPA",
+      "credit-weighted GPA",
+      "grade scale",
+      "LSDAS"
+    ],
+    "summaryDirectAnswer": "Enter your undergraduate courses with credits and grades, and the calculator estimates your GPA on the LSAC scale (where A+ counts as 4.33) alongside your standard 4.0 GPA. Five courses graded A+, A, A-, B+ and A give an estimated LSAC GPA of 3.895 versus 3.813 on the standard scale, an advantage of 0.082.",
+    "seo": {
+      "title": "LSAC GPA Calculator | Law School Admission GPA",
+      "description": "Estimate your LSAC GPA with the A+ = 4.33 scale and compare it with your standard 4.0 GPA. Free, private and instant.",
+      "keywords": [
+        "LSAC GPA calculator",
+        "law school GPA calculator",
+        "LSAT GPA conversion",
+        "A+ 4.33 GPA",
+        "LSDAS GPA"
+      ],
+      "targetQueries": [
+        "how is LSAC GPA calculated",
+        "does A+ count as 4.33 for law school",
+        "law school admissions GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Prospective law students estimating their admissions GPA",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Estimated LSAC GPA, standard GPA, LSAC advantage"
+        },
+        {
+          "label": "Input",
+          "value": "Course names, credits and grades"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Calculates GPA twice, using LSAC grade points and standard grade points, and shows the difference.",
+      "whoShouldUseIt": "Pre-law students and advisers.",
+      "whenToUseIt": "Preparing law school applications.",
+      "whyItIsUseful": "LSAC recalculates your GPA with its own scale and counts all undergraduate coursework."
+    },
+    "keyFeatures": [
+      {
+        "title": "LSAC scale",
+        "description": "A+ counts as 4.33 and minus grades use thirds.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Standard scale",
+        "description": "On the standard scale A+ counts as 4.0.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Difference shown",
+        "description": "The LSAC advantage over the standard GPA.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your courses",
+          "instruction": "Enter each course with its credits.",
+          "tip": "Include all undergraduate courses."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose grades",
+          "instruction": "Select each letter grade, including A+.",
+          "tip": "Use the grade on your transcript."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read both GPAs",
+          "instruction": "Compare the LSAC and standard figures.",
+          "tip": "The LSAC figure is the one that matters for law schools."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check with LSAC",
+          "instruction": "Your official GPA comes from your LSAC report.",
+          "tip": "Their calculation rules govern."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Approximates the GPA that law schools see.",
+    "calculationMethodology": "LSAC points: A+ 4.33, A 4.00, A- 3.67, B+ 3.33, B 3.00, B- 2.67, C+ 2.33, C 2.00, C- 1.67, D+ 1.33, D 1.00, D- 0.67, F 0. Standard points: A+ 4.00, A- 3.70, B+ 3.30, B- 2.70 and so on. Each GPA = Σ(points × credits) ÷ Σcredits.",
+    "formula": {
+      "equationText": "GPA = Σ(points × credits) ÷ Σcredits",
+      "latexExpression": "GPA = \\frac{\\sum g_i c_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "g",
+          "name": "Grade points",
+          "description": "On the chosen scale",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Credits",
+          "description": "Course credits",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Five courses",
+      "scenarioDescription": "A student earned A+ in a 4-credit Constitutional Law course, A in Legal Writing (3), A- in Economics of Public Policy (3), B+ in Philosophy of Logic (3) and A in American History (3).",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses (grade, credits)",
+          "sampleValue": "A+ 4; A 3; A- 3; B+ 3; A 3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "LSAC quality points",
+          "calculation": "4.33×4 + 4×3 + 3.67×3 + 3.33×3 + 4×3",
+          "result": "62.32"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Standard quality points",
+          "calculation": "4×4 + 4×3 + 3.7×3 + 3.3×3 + 4×3",
+          "result": "61.00"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Credits",
+          "calculation": "4 + 3 + 3 + 3 + 3",
+          "result": "16"
+        },
+        {
+          "stepIndex": 4,
+          "label": "GPAs",
+          "calculation": "62.32 ÷ 16 and 61 ÷ 16",
+          "result": "LSAC 3.895; standard 3.813"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated LSAC GPA",
+        "value": "3.895 (standard 3.813; advantage 0.082)"
+      },
+      "interpretation": "The A+ and the thirds-based minus grades lift the LSAC figure by about 0.08."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Median GPAs at competitive law schools are often above 3.7.",
+      "goodVsBadBenchmarks": "LSAC GPA can exceed 4.0 on some courses but is capped in reporting.",
+      "actionableGuidance": "Review your official LSAC academic summary."
+    },
+    "assumptionsAndLimitations": [
+      "An estimate; LSAC uses its own rules for transfers and repeats.",
+      "Course-level grade policies may differ.",
+      "Pass/fail courses are not handled.",
+      "Thirds-based scale only."
+    ],
+    "faqs": [
+      {
+        "question": "What is the LSAC GPA?",
+        "directAnswer": "The GPA LSAC calculates from your transcripts for law school applications."
+      },
+      {
+        "question": "Does A+ count as 4.33?",
+        "directAnswer": "Yes, on the LSAC scale used here an A+ is worth 4.33."
+      },
+      {
+        "question": "Do all courses count?",
+        "directAnswer": "LSAC includes all undergraduate coursework."
+      },
+      {
+        "question": "Will law schools use my school's GPA?",
+        "directAnswer": "They usually use the LSAC-calculated GPA."
+      },
+      {
+        "question": "Can I change my GPA?",
+        "directAnswer": "Not after graduation; focus on the LSAT and personal statement."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "graduate-school-gpa-calculator",
+      "medical-school-gpa-calculator",
+      "college-gpa-calculator",
+      "gre-score-percentile-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

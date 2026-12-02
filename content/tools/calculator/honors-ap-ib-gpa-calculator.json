@@ -1,0 +1,257 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "honors-ap-ib-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_honors-ap-ib-gpa-calculator",
+    "recordKey": "content/tools/calculator/honors-ap-ib-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.229Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/HonorsApIbGpaCalculator.tsx",
+        "fingerprintSha256": "c7ccd9755ffe16883680dbd302f5e90ccb8b6773937b5a9692cee86a9f01ad1c",
+        "charCount": 10744,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "honors-ap-ib-gpa-calculator",
+    "name": "AP / IB / Honors Course Grade Weighting Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_honors-ap-ib-gpa-calculator",
+    "recordKey": "content/tools/calculator/honors-ap-ib-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Weighted and unweighted GPA with honors and AP/IB weight policies",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "weighted GPA",
+      "AP",
+      "IB",
+      "honors",
+      "weight policy",
+      "unweighted GPA",
+      "high school GPA"
+    ],
+    "summaryDirectAnswer": "Add courses with a type, letter grade and credits, choose a weight policy, and the calculator returns your unweighted and weighted GPA. Under the standard policy (honors +0.5, AP/IB +1.0), AP A, honors B, AP A and regular A courses give 3.75 unweighted and 4.375 weighted.",
+    "seo": {
+      "title": "Honors AP IB GPA Calculator | Weighted GPA",
+      "description": "Calculate unweighted and weighted GPA with honors and AP/IB weights, including custom district policies. Free and private.",
+      "keywords": [
+        "AP GPA calculator",
+        "honors GPA calculator",
+        "IB GPA calculator",
+        "weighted GPA calculator",
+        "unweighted vs weighted GPA"
+      ],
+      "targetQueries": [
+        "how do AP classes affect GPA",
+        "honors weight 0.5 GPA",
+        "how to calculate weighted GPA with AP"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "High school students and counselors using district-specific weighting",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Unweighted GPA, weighted GPA, credits"
+        },
+        {
+          "label": "Input",
+          "value": "Courses with type, grade and credits, weight policy"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Adds a policy-based boost to the grade points of honors and AP/IB courses and averages by credits.",
+      "whoShouldUseIt": "High school students, parents and counselors.",
+      "whenToUseIt": "Planning courses or applying to colleges.",
+      "whyItIsUseful": "Districts weight advanced courses differently, so policy matters."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three weight policies",
+        "description": "Standard, equal or custom boosts.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Credit-weighted",
+        "description": "Courses count by credit.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Both GPAs",
+        "description": "Weighted and unweighted shown together.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your courses",
+          "instruction": "Enter each course name, type, grade and credits.",
+          "tip": "Use the types your school assigns."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose the weight policy",
+          "instruction": "Pick standard, equal or custom.",
+          "tip": "Check your district handbook."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Set custom weights if needed",
+          "instruction": "Type the honors and AP/IB boosts.",
+          "tip": "Typical values are 0.5 and 1.0."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the GPAs",
+          "instruction": "Compare weighted and unweighted results.",
+          "tip": "F grades do not receive a boost."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Computes a district-style weighted GPA.",
+    "calculationMethodology": "Base points: A 4.0, B 3.0, C 2.0, D 1.0, F 0. Weight boost: standard honors 0.5 and AP/IB 1.0; equal gives 1.0 to both; custom uses your values. No boost for an F. Unweighted GPA = Σ(base × credits) ÷ Σcredits; weighted GPA = Σ((base + boost) × credits) ÷ Σcredits.",
+    "formula": {
+      "equationText": "Weighted GPA = Σ((points + boost) × credits) ÷ Σcredits",
+      "latexExpression": "GPA_w = \\frac{\\sum (g_i + b_i)c_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "g",
+          "name": "Grade points",
+          "description": "Base points",
+          "unit": ""
+        },
+        {
+          "symbol": "b",
+          "name": "Boost",
+          "description": "Honors or AP/IB weight",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Credits",
+          "description": "Course credits",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four courses",
+      "scenarioDescription": "AP Calculus BC (A), Honors Chemistry (B), AP English Literature (A) and US History (A), each worth 1 credit.",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses (type, grade, credits)",
+          "sampleValue": "AP A 1; Honors B 1; AP A 1; Regular A 1",
+          "unit": ""
+        },
+        {
+          "name": "weightPolicy",
+          "label": "Weight policy",
+          "sampleValue": "standard",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Unweighted points",
+          "calculation": "4 + 3 + 4 + 4",
+          "result": "15"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Unweighted GPA",
+          "calculation": "15 ÷ 4",
+          "result": "3.75"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Weighted points",
+          "calculation": "5.0 + 3.5 + 5.0 + 4.0",
+          "result": "17.5"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Weighted GPA",
+          "calculation": "17.5 ÷ 4",
+          "result": "4.375"
+        }
+      ],
+      "finalResult": {
+        "label": "GPA",
+        "value": "3.75 unweighted; 4.375 weighted"
+      },
+      "interpretation": "The advanced courses lift the weighted GPA above 4.0. Colleges usually consider both, and often recalculate."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Weighted GPAs can reach 5.0 under a standard policy.",
+      "goodVsBadBenchmarks": "Policies differ widely by district.",
+      "actionableGuidance": "Check your school's official policy before relying on the figure."
+    },
+    "assumptionsAndLimitations": [
+      "Letter grades only, without plus or minus.",
+      "Assumes F earns no boost.",
+      "Colleges may recalculate GPA.",
+      "Only the three listed policies are supported."
+    ],
+    "faqs": [
+      {
+        "question": "How do AP classes change GPA?",
+        "directAnswer": "Most districts add 1.0 to an AP grade."
+      },
+      {
+        "question": "What is an honors boost?",
+        "directAnswer": "Often 0.5 added to the grade points."
+      },
+      {
+        "question": "What is unweighted GPA?",
+        "directAnswer": "The GPA on a plain 4.0 scale."
+      },
+      {
+        "question": "Do all schools weight the same?",
+        "directAnswer": "No, each district sets its own policy."
+      },
+      {
+        "question": "Is an F boosted?",
+        "directAnswer": "No, a failing grade receives no boost."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "high-school-gpa-calculator",
+      "cumulative-gpa-calculator",
+      "college-gpa-calculator",
+      "gpa-boost-calculator",
+      "high-school-credit-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

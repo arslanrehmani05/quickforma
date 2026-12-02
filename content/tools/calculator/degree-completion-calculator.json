@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "degree-completion-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_degree-completion-calculator",
+    "recordKey": "content/tools/calculator/degree-completion-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.562Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/DegreeCompletionCalculator.tsx",
+        "fingerprintSha256": "af01b5064597d04a8fa7f66d8cdb5f04c05b74e48f066c0fa4bb734971144675",
+        "charCount": 5256,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "degree-completion-calculator",
+    "name": "Degree Credit Progress & Remaining Semester Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_degree-completion-calculator",
+    "recordKey": "content/tools/calculator/degree-completion-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Remaining credits, semesters and years to finish a degree at a planned pace",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "degree completion",
+      "credits remaining",
+      "semesters remaining",
+      "credit load",
+      "graduation timeline",
+      "summer term",
+      "degree progress"
+    ],
+    "summaryDirectAnswer": "Enter the credits your degree requires, the credits you have completed, the credits you are taking now and the credits you plan per semester, and the calculator returns the credits remaining, the semesters left and your progress. With 78 credits done plus 15 in progress toward 120, 27 credits remain, which is 2 more semesters at 15 credits, and you are 77.5% complete.",
+    "seo": {
+      "title": "Degree Completion Calculator | Semesters Left",
+      "description": "Estimate the remaining credits, semesters and years to finish your degree from credits completed and your planned credit load. Free.",
+      "keywords": [
+        "degree completion calculator",
+        "credits remaining",
+        "how many semesters until graduation",
+        "graduation timeline calculator",
+        "degree progress"
+      ],
+      "targetQueries": [
+        "how many semesters do I have left",
+        "how long until I graduate",
+        "credits left to graduate"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "College students planning their graduation date",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Completion %, credits remaining, semesters remaining, years remaining"
+        },
+        {
+          "label": "Input",
+          "value": "Required credits, credits completed, credits this term, planned credits per semester, summer credits"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Subtracts completed and in-progress credits from the requirement and divides by your planned load.",
+      "whoShouldUseIt": "College students and advisers.",
+      "whenToUseIt": "Planning courses or deciding whether to add summer terms.",
+      "whyItIsUseful": "It turns a credit requirement into a calendar."
+    },
+    "keyFeatures": [
+      {
+        "title": "Remaining credits",
+        "description": "After counting current enrollment.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Semesters and years",
+        "description": "At your planned pace.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Summer option",
+        "description": "Add summer credits to accelerate.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter the degree requirement",
+          "instruction": "Type the total credits needed, such as 120.",
+          "tip": "Use your catalog."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter credits completed and in progress",
+          "instruction": "Type earned credits and the credits you are enrolled in now.",
+          "tip": "Include transfer credit."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter the planned load",
+          "instruction": "Type credits per semester.",
+          "tip": "Full time is usually 12 to 15."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Add summer credits",
+          "instruction": "Tick the box and enter summer credits to see the faster pace.",
+          "tip": "Read semesters and years left."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates how long it will take to finish a degree.",
+    "calculationMethodology": "Effective completed = completed + in progress. Remaining credits = required − effective completed. Semesters remaining = ⌈remaining ÷ planned credits per semester⌉. Years remaining = remaining ÷ (2 × credits per semester + summer credits if included). Completion % = effective completed ÷ required × 100.",
+    "formula": {
+      "equationText": "Semesters = ⌈(Required − Completed − Current) ÷ Load⌉",
+      "latexExpression": "n = \\left\\lceil \\frac{R - C - E}{L} \\right\\rceil",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Required credits",
+          "description": "Degree total",
+          "unit": "credits"
+        },
+        {
+          "symbol": "C, E",
+          "name": "Completed and enrolled",
+          "description": "Credits",
+          "unit": "credits"
+        },
+        {
+          "symbol": "L",
+          "name": "Load",
+          "description": "Credits per semester",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "78 credits completed",
+      "scenarioDescription": "A student needs 120 credits, has completed 78, is taking 15 now and plans 15 credits a semester.",
+      "inputs": [
+        {
+          "name": "totalDegreeRequired",
+          "label": "Degree requirement",
+          "sampleValue": "120",
+          "unit": "credits"
+        },
+        {
+          "name": "creditsCompleted",
+          "label": "Credits completed",
+          "sampleValue": "78",
+          "unit": ""
+        },
+        {
+          "name": "currentEnrolledCredits",
+          "label": "Current term credits",
+          "sampleValue": "15",
+          "unit": ""
+        },
+        {
+          "name": "plannedCreditsPerSemester",
+          "label": "Planned credits per semester",
+          "sampleValue": "15",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Effective completed",
+          "calculation": "78 + 15",
+          "result": "93"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Remaining credits",
+          "calculation": "120 − 93",
+          "result": "27"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Semesters remaining",
+          "calculation": "27 ÷ 15 rounded up",
+          "result": "2"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Years and completion",
+          "calculation": "27 ÷ 30; 93 ÷ 120",
+          "result": "0.9 years; 77.5%"
+        }
+      ],
+      "finalResult": {
+        "label": "Remaining",
+        "value": "27 credits (about 2 semesters)"
+      },
+      "interpretation": "Two more full semesters finish the degree. Adding 6 summer credits would not shorten the semester count here but would add flexibility."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "A standard bachelor's degree is 120 credits.",
+      "goodVsBadBenchmarks": "15 credits a semester finishes 120 credits in eight semesters.",
+      "actionableGuidance": "Check prerequisite sequences and course availability."
+    },
+    "assumptionsAndLimitations": [
+      "Assumes all credits apply to the degree.",
+      "Course availability and prerequisites are not modelled.",
+      "Constant credit load assumed.",
+      "Years assume two semesters a year."
+    ],
+    "faqs": [
+      {
+        "question": "How many credits do I need to graduate?",
+        "directAnswer": "A bachelor's degree is commonly 120 credits."
+      },
+      {
+        "question": "How many semesters is that?",
+        "directAnswer": "Eight at 15 credits each."
+      },
+      {
+        "question": "Do summer terms help?",
+        "directAnswer": "They can reduce the total time if you add credits."
+      },
+      {
+        "question": "Do transfer credits count?",
+        "directAnswer": "Include accepted transfer credits in credits completed."
+      },
+      {
+        "question": "What if I fail a course?",
+        "directAnswer": "Remove those credits from completed."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "quarter-to-semester-gpa-calculator",
+      "study-hours-per-credit-calculator",
+      "high-school-credit-calculator",
+      "cost-per-credit-hour-calculator",
+      "transfer-credit-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "class-rank-percentile-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_class-rank-percentile-calculator",
+    "recordKey": "content/tools/calculator/class-rank-percentile-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.528Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/ClassRankPercentileCalculator.tsx",
+        "fingerprintSha256": "bbc00396b8dc6a6a4787cee86756958002af3c0370cfd44bae5d90526dcaa0bd",
+        "charCount": 3029,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "class-rank-percentile-calculator",
+    "name": "High School & Class Rank Percentile Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_class-rank-percentile-calculator",
+    "recordKey": "content/tools/calculator/class-rank-percentile-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Class rank percentile and decile tier from your rank and class size",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "class rank",
+      "percentile",
+      "top percent",
+      "decile",
+      "class size",
+      "valedictorian",
+      "college admissions"
+    ],
+    "summaryDirectAnswer": "Enter your class rank and the class size, and the calculator returns your percentile rank, the share of the class you are ahead of and your tier. Rank 14 in a class of 380 is the 96.4 percentile, in the top 3.7%, which falls in the top 5% tier.",
+    "seo": {
+      "title": "Class Rank Percentile Calculator | Top %",
+      "description": "Convert your class rank and class size to a percentile and top-percent tier for college applications. Free, private and instant.",
+      "keywords": [
+        "class rank percentile calculator",
+        "top percent of class",
+        "class rank calculator",
+        "percentile rank",
+        "what percent is my class rank"
+      ],
+      "targetQueries": [
+        "what percentile is rank 14 of 380",
+        "class rank to top percent",
+        "is top 5 percent good"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "High school students and parents interpreting rank",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Percentile rank, top percent, tier"
+        },
+        {
+          "label": "Input",
+          "value": "Class rank and class size"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Computes the percentile using the midpoint formula and the top-percent share.",
+      "whoShouldUseIt": "High school students, parents and counselors.",
+      "whenToUseIt": "Preparing applications or interpreting a transcript.",
+      "whyItIsUseful": "Colleges often compare students by percentile rather than raw rank."
+    },
+    "keyFeatures": [
+      {
+        "title": "Percentile rank",
+        "description": "The share of the class you outrank.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Top percent",
+        "description": "Rank divided by class size.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Tier label",
+        "description": "Top 1%, 5%, 10% or 25%.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your rank",
+          "instruction": "Type your class rank, where 1 is the top.",
+          "tip": "Use your latest transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter the class size",
+          "instruction": "Type the number of students ranked.",
+          "tip": "It must be at least your rank."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the percentile",
+          "instruction": "The percentile uses the midpoint formula.",
+          "tip": "Higher is better."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the tier",
+          "instruction": "The tier shows which top percentage you are in.",
+          "tip": "Top 10% is often an admissions threshold."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Expresses class rank as a percentile.",
+    "calculationMethodology": "Percentile = (1 − (rank − 0.5) ÷ class size) × 100. Top percentage = rank ÷ class size × 100. Tiers: top 1%, top 5%, top 10%, top 25% and otherwise second quartile or lower.",
+    "formula": {
+      "equationText": "Percentile = (1 − (R − 0.5) ÷ N) × 100",
+      "latexExpression": "P = \\left(1 - \\frac{R - 0.5}{N}\\right)\\times 100",
+      "variables": [
+        {
+          "symbol": "R",
+          "name": "Rank",
+          "description": "Class rank",
+          "unit": ""
+        },
+        {
+          "symbol": "N",
+          "name": "Class size",
+          "description": "Number of students",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Rank 14 of 380",
+      "scenarioDescription": "A student ranks 14th in a class of 380.",
+      "inputs": [
+        {
+          "name": "classRank",
+          "label": "Class rank",
+          "sampleValue": "14",
+          "unit": ""
+        },
+        {
+          "name": "classSize",
+          "label": "Class size",
+          "sampleValue": "380",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Midpoint adjustment",
+          "calculation": "14 − 0.5",
+          "result": "13.5"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentile",
+          "calculation": "(1 − 13.5 ÷ 380) × 100",
+          "result": "96.4"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Top percent",
+          "calculation": "14 ÷ 380 × 100",
+          "result": "3.7%"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Tier",
+          "calculation": "3.7% is at most 5%",
+          "result": "Top 5% (Highest Honors)"
+        }
+      ],
+      "finalResult": {
+        "label": "Percentile rank",
+        "value": "96.4 (top 3.7%)"
+      },
+      "interpretation": "The student outranks more than 96% of classmates, a strong position for selective admissions."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Top 10% is a common benchmark for automatic admission at some universities.",
+      "goodVsBadBenchmarks": "Rank is relative to the size of the class.",
+      "actionableGuidance": "Report both rank and percentile where asked."
+    },
+    "assumptionsAndLimitations": [
+      "Ties in rank are not handled.",
+      "Percentile conventions differ.",
+      "Does not consider course difficulty.",
+      "Schools may not report rank."
+    ],
+    "faqs": [
+      {
+        "question": "How do I calculate class rank percentile?",
+        "directAnswer": "Use (1 − (rank − 0.5) ÷ class size) × 100."
+      },
+      {
+        "question": "What is top 10%?",
+        "directAnswer": "Rank at most one tenth of the class size."
+      },
+      {
+        "question": "Is rank 1 the 100th percentile?",
+        "directAnswer": "It is just under 100 with this formula."
+      },
+      {
+        "question": "Do colleges care about rank?",
+        "directAnswer": "Many consider it, though fewer schools report it."
+      },
+      {
+        "question": "What if there are ties?",
+        "directAnswer": "Schools handle ties differently."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "high-school-gpa-calculator",
+      "honors-ap-ib-gpa-calculator",
+      "sat-act-concordance-calculator",
+      "gre-score-percentile-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

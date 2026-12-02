@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "transfer-credit-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_transfer-credit-gpa-calculator",
+    "recordKey": "content/tools/calculator/transfer-credit-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.246Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/TransferCreditGpaCalculator.tsx",
+        "fingerprintSha256": "ebead99fff39633806bb171ebe75b76d3c336fab852769fd6b7dcc7a0c3f25bd",
+        "charCount": 7804,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "transfer-credit-gpa-calculator",
+    "name": "Community College Transfer Credit GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_transfer-credit-gpa-calculator",
+    "recordKey": "content/tools/calculator/transfer-credit-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Combined GPA across several institutions using credits and GPA from each",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "transfer GPA",
+      "combined GPA",
+      "credits",
+      "institutions",
+      "quality points",
+      "cumulative GPA",
+      "community college"
+    ],
+    "summaryDirectAnswer": "Enter the credits and GPA for each school you attended, and the calculator returns a combined credit-weighted GPA and total credits. 45 credits at 3.40 from a community college plus 30 credits at 3.75 at a university give a combined GPA of 3.54 over 75 credits. Many schools calculate GPA only from their own courses, so check their policy.",
+    "seo": {
+      "title": "Transfer Credit GPA Calculator | Combined GPA",
+      "description": "Combine GPAs from multiple colleges into one credit-weighted GPA and total credits. Free, private and instant.",
+      "keywords": [
+        "transfer GPA calculator",
+        "combined GPA calculator",
+        "GPA from multiple colleges",
+        "community college GPA",
+        "cumulative GPA transfer"
+      ],
+      "targetQueries": [
+        "how to combine GPAs from two colleges",
+        "transfer GPA calculation",
+        "does transfer GPA combine"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Transfer students and applicants to graduate programs",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Combined GPA, total credits"
+        },
+        {
+          "label": "Input",
+          "value": "Credits and GPA for each institution"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Weights each institution's GPA by its credits and averages.",
+      "whoShouldUseIt": "Transfer students and admissions applicants.",
+      "whenToUseIt": "Applications that ask for an overall GPA.",
+      "whyItIsUseful": "Applicants often need one overall figure, though schools may calculate it differently."
+    },
+    "keyFeatures": [
+      {
+        "title": "Any number of colleges",
+        "description": "Add one row per institution.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Credit-weighted",
+        "description": "Larger histories count more.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Total credits",
+        "description": "The sum of credits across all schools.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add each college",
+          "instruction": "Enter a name for each institution.",
+          "tip": "Include every school attended."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter credits",
+          "instruction": "Type the credits attempted at each college.",
+          "tip": "Use transcripts."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter GPA",
+          "instruction": "Type the cumulative GPA at each college.",
+          "tip": "Use a 4.0 scale."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the combined GPA",
+          "instruction": "It is the credit-weighted average.",
+          "tip": "Official GPA may differ by school policy."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives one overall GPA from several transcripts.",
+    "calculationMethodology": "Quality points = credits × GPA for each institution. Combined GPA = total quality points ÷ total credits. GPAs are limited to 0 to 4.0.",
+    "formula": {
+      "equationText": "Combined GPA = Σ(credits × GPA) ÷ Σcredits",
+      "latexExpression": "GPA = \\frac{\\sum c_i g_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "cᵢ",
+          "name": "Credits",
+          "description": "At institution i",
+          "unit": "credits"
+        },
+        {
+          "symbol": "gᵢ",
+          "name": "GPA",
+          "description": "At institution i",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Two institutions",
+      "scenarioDescription": "A student earned 45 credits at a 3.40 GPA at a community college and 30 credits at a 3.75 at a university.",
+      "inputs": [
+        {
+          "name": "institutions",
+          "label": "Institutions",
+          "sampleValue": "College A: 45 credits, 3.40; College B: 30 credits, 3.75",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "College A quality points",
+          "calculation": "45 × 3.40",
+          "result": "153.0"
+        },
+        {
+          "stepIndex": 2,
+          "label": "College B quality points",
+          "calculation": "30 × 3.75",
+          "result": "112.5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total quality points",
+          "calculation": "153.0 + 112.5",
+          "result": "265.5"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Combined GPA",
+          "calculation": "265.5 ÷ 75",
+          "result": "3.54"
+        }
+      ],
+      "finalResult": {
+        "label": "Combined GPA",
+        "value": "3.54 over 75 credits"
+      },
+      "interpretation": "The higher university GPA lifts the overall figure above the community college GPA, but the larger credit count at the first school keeps it below 3.75."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Combined GPAs lie between the lowest and highest GPA entered.",
+      "goodVsBadBenchmarks": "More credits at a school give it more weight.",
+      "actionableGuidance": "Ask each program how it computes GPA for transfer applicants."
+    },
+    "assumptionsAndLimitations": [
+      "Many schools do not combine GPAs.",
+      "Uses a 4.0 scale.",
+      "Grade replacement is not modelled.",
+      "Plus/minus scale differences are ignored."
+    ],
+    "faqs": [
+      {
+        "question": "Do transfer GPAs combine?",
+        "directAnswer": "At many schools your GPA restarts, but applications often ask for an overall figure."
+      },
+      {
+        "question": "How is combined GPA calculated?",
+        "directAnswer": "Divide total quality points by total credits."
+      },
+      {
+        "question": "Do credits at each school weigh equally?",
+        "directAnswer": "Yes, each credit counts the same."
+      },
+      {
+        "question": "What if GPA scales differ?",
+        "directAnswer": "Convert to a 4.0 scale first."
+      },
+      {
+        "question": "Where can I confirm the official GPA?",
+        "directAnswer": "Ask the registrar or admissions office."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "quarter-to-semester-gpa-calculator",
+      "college-gpa-calculator",
+      "gpa-boost-calculator",
+      "degree-completion-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

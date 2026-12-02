@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "graduate-school-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_graduate-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/graduate-school-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.544Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GraduateSchoolGpaCalculator.tsx",
+        "fingerprintSha256": "3e832d9697722191a89b6bbcf242b577c9ea14a72b054bb3fea82bb94e3dd878",
+        "charCount": 6130,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "graduate-school-gpa-calculator",
+    "name": "Graduate Master's Program GPA Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_graduate-school-gpa-calculator",
+    "recordKey": "content/tools/calculator/graduate-school-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Graduate program GPA from course grades and credits, with academic standing",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "graduate GPA",
+      "master's GPA",
+      "PhD coursework",
+      "graduate credits",
+      "academic standing",
+      "probation",
+      "B grade"
+    ],
+    "summaryDirectAnswer": "Enter each graduate course with its credits and grade, and the calculator returns the credit-weighted graduate GPA and your standing. Four 3-credit courses graded A, A-, B+ and A give a graduate GPA of 3.750 and good academic standing. Graduate programs usually require a 3.0 to stay in good standing.",
+    "seo": {
+      "title": "Graduate School GPA Calculator | Master's & PhD",
+      "description": "Calculate your graduate school GPA from course grades and credits and see academic standing and credits below B-. Free and private.",
+      "keywords": [
+        "graduate school GPA calculator",
+        "master's GPA calculator",
+        "PhD GPA calculator",
+        "grad school GPA",
+        "graduate academic standing"
+      ],
+      "targetQueries": [
+        "how to calculate graduate GPA",
+        "minimum GPA for graduate school",
+        "grad school probation GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Graduate students tracking GPA and good standing",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Graduate GPA, standing, credits below degree threshold"
+        },
+        {
+          "label": "Input",
+          "value": "Course names, credits and letter grades"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Averages grade points by credit and flags grades below B- that may not count toward a degree.",
+      "whoShouldUseIt": "Master's and doctoral students.",
+      "whenToUseIt": "After each term or when planning coursework.",
+      "whyItIsUseful": "Most graduate programs require at least a 3.0 GPA."
+    },
+    "keyFeatures": [
+      {
+        "title": "Credit-weighted GPA",
+        "description": "Calculated to three decimals.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Standing label",
+        "description": "Distinction, good standing or probation risk.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Low-grade credits",
+        "description": "Credits below B- flagged.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Add your courses",
+          "instruction": "Enter each graduate course and its credits.",
+          "tip": "Include thesis credits if graded."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose each grade",
+          "instruction": "Select the letter grade earned.",
+          "tip": "Plus and minus grades are supported."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the GPA",
+          "instruction": "The GPA is weighted by credits.",
+          "tip": "Compare with your program's minimum."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check the standing",
+          "instruction": "See whether you are at risk.",
+          "tip": "Contact your adviser if close to 3.0."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tracks graduate GPA against typical program rules.",
+    "calculationMethodology": "Grade points: A+ and A 4.0, A- 3.7, B+ 3.3, B 3.0, B- 2.7, C+ 2.3, C 2.0, F 0. GPA = Σ(points × credits) ÷ Σcredits. Credits with grade points below 2.7 are flagged as not degree-eligible. Standing: 3.90+ distinction, below 3.00 probation risk, otherwise good.",
+    "formula": {
+      "equationText": "GPA = Σ(points × credits) ÷ Σcredits",
+      "latexExpression": "GPA = \\frac{\\sum g_i c_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "g",
+          "name": "Grade points",
+          "description": "For the letter grade",
+          "unit": ""
+        },
+        {
+          "symbol": "c",
+          "name": "Credits",
+          "description": "Course credits",
+          "unit": "credits"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Four 3-credit courses",
+      "scenarioDescription": "A graduate student earns A in Advanced Econometrics, A- in Quantitative Research Methods, B+ in Macroeconomic Theory and A in a thesis proposal course, each 3 credits.",
+      "inputs": [
+        {
+          "name": "courses",
+          "label": "Courses (grade, credits)",
+          "sampleValue": "A 3; A- 3; B+ 3; A 3",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Quality points",
+          "calculation": "12 + 11.1 + 9.9 + 12",
+          "result": "45.0"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Total credits",
+          "calculation": "4 × 3",
+          "result": "12"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Graduate GPA",
+          "calculation": "45 ÷ 12",
+          "result": "3.750"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Standing",
+          "calculation": "3.750 is between 3.00 and 3.90",
+          "result": "Good academic standing"
+        }
+      ],
+      "finalResult": {
+        "label": "Graduate GPA",
+        "value": "3.750 (good standing)"
+      },
+      "interpretation": "The student is comfortably above the usual 3.0 requirement. A single B- would lower the GPA by about 0.1."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Most programs require at least 3.0 for good standing.",
+      "goodVsBadBenchmarks": "3.5 or higher is often expected for funding and competitive programs.",
+      "actionableGuidance": "Check your program handbook for the exact rules."
+    },
+    "assumptionsAndLimitations": [
+      "Grade point scale is fixed.",
+      "Programs may treat C grades differently.",
+      "Thesis and pass/fail credits need separate handling.",
+      "No D grades are offered."
+    ],
+    "faqs": [
+      {
+        "question": "What GPA do I need in grad school?",
+        "directAnswer": "Usually at least 3.0 to remain in good standing."
+      },
+      {
+        "question": "Do C grades count?",
+        "directAnswer": "Many programs do not count C grades toward the degree."
+      },
+      {
+        "question": "How is graduate GPA calculated?",
+        "directAnswer": "Credit-weighted average of grade points."
+      },
+      {
+        "question": "Is A+ higher than A?",
+        "directAnswer": "It is 4.0, the same as A, in most graduate systems."
+      },
+      {
+        "question": "What if I fall below 3.0?",
+        "directAnswer": "You may be placed on probation."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "cumulative-gpa-calculator",
+      "college-gpa-calculator",
+      "law-school-gpa-calculator",
+      "medical-school-gpa-calculator",
+      "academic-standing-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

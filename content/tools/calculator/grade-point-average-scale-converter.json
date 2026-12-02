@@ -1,0 +1,245 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "grade-point-average-scale-converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_grade-point-average-scale-converter",
+    "recordKey": "content/tools/calculator/grade-point-average-scale-converter.json",
+    "generatedAt": "2026-12-01T04:25:04.226Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/GradePointAverageScaleConverter.tsx",
+        "fingerprintSha256": "edf225364998e29fb86ea39a3e73463b794ce9a9f34994a4510a059b9fddc2fb",
+        "charCount": 7654,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "grade-point-average-scale-converter",
+    "name": "International 10-Point to 4.0 GPA Converter",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_grade-point-average-scale-converter",
+    "recordKey": "content/tools/calculator/grade-point-average-scale-converter.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "Estimating a US 4.0 GPA from a 10-point scale, a percentage or a German grade",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "GPA conversion",
+      "10-point scale",
+      "percentage to GPA",
+      "German grade",
+      "international GPA",
+      "US 4.0 scale",
+      "grade equivalence"
+    ],
+    "summaryDirectAnswer": "Choose a grading scale, enter your grade, and the calculator estimates a US 4.0 GPA using bracket formulas. An 8.4 on a 10-point scale gives 3.50, 88% gives 3.43 and a German grade of 1.7 gives 3.53. These are estimates; official evaluations use credential services.",
+    "seo": {
+      "title": "GPA Scale Converter | 10-Point, %, German to 4.0",
+      "description": "Estimate your US 4.0 GPA from a 10-point scale, a percentage or a German grade. A guide only, not an official evaluation.",
+      "keywords": [
+        "GPA scale converter",
+        "10 point to 4.0 GPA",
+        "percentage to GPA converter",
+        "German grade to GPA",
+        "international GPA conversion"
+      ],
+      "targetQueries": [
+        "how to convert a 10 point GPA to 4.0",
+        "convert percentage to US GPA",
+        "German grades to US GPA"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "International students estimating a US-equivalent GPA",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Estimated US 4.0 GPA, method used, standing"
+        },
+        {
+          "label": "Input",
+          "value": "Grading scale and your grade"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies a bracket formula for the scale you pick and interpolates within each bracket.",
+      "whoShouldUseIt": "International applicants, students applying abroad and advisers.",
+      "whenToUseIt": "Preparing applications that ask for a US-equivalent GPA.",
+      "whyItIsUseful": "Scales differ widely; an estimate helps you see where you stand."
+    },
+    "keyFeatures": [
+      {
+        "title": "Three scales",
+        "description": "10-point, percentage and German scales.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Interpolated within brackets",
+        "description": "Smooth estimates, not step functions.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Method shown",
+        "description": "The formula family is displayed.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Choose your scale",
+          "instruction": "Pick 10-point, percentage or German.",
+          "tip": "Use the scale on your transcript."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter your grade",
+          "instruction": "Type your average on that scale.",
+          "tip": "The ranges are 0 to 10, 0 to 100 or 1.0 to 5.0."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Read the estimate",
+          "instruction": "The US 4.0 equivalent is shown.",
+          "tip": "It is only an estimate."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Check with the school",
+          "instruction": "Admissions offices often require an official evaluation.",
+          "tip": "Services such as WES are common."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Gives a rough US GPA equivalent for international grades.",
+    "calculationMethodology": "10-point: 9.0 and above = 3.8 + 0.2 × (g − 9); 8.0 to 9.0 = 3.3 + 0.5 × (g − 8); 7.0 to 8.0 = 2.8 + 0.5 × (g − 7); and so on. Percentage: bands of the US collegiate scale with interpolation (for example 87 to 90 = 3.3 + 0.4 × (p − 87) ÷ 3). German: GPA = 4.0 − (grade − 1) ÷ 3 × 2 for grades 1.0 to 4.0.",
+    "formula": {
+      "equationText": "German: GPA = 4.0 − 2 × (g − 1) ÷ 3",
+      "latexExpression": "GPA_{DE} = 4 - \\frac{2(g-1)}{3}",
+      "variables": [
+        {
+          "symbol": "g",
+          "name": "Grade",
+          "description": "Grade on the source scale",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "Three scales",
+      "scenarioDescription": "A student wants a US-equivalent GPA for an 8.4 on a 10-point scale, 88% and a German 1.7.",
+      "inputs": [
+        {
+          "name": "scaleType",
+          "label": "Scale",
+          "sampleValue": "10-point",
+          "unit": ""
+        },
+        {
+          "name": "inputValue",
+          "label": "Grade",
+          "sampleValue": "8.4",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "10-point 8.4",
+          "calculation": "3.3 + (8.4 − 8.0) × 0.5",
+          "result": "3.50"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Percentage 88%",
+          "calculation": "3.3 + (88 − 87) ÷ 3 × 0.4",
+          "result": "3.43"
+        },
+        {
+          "stepIndex": 3,
+          "label": "German 1.7",
+          "calculation": "4.0 − (1.7 − 1.0) ÷ 3 × 2",
+          "result": "3.53"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Compare",
+          "calculation": "all three are in the B+ to A- range",
+          "result": "about 3.4 to 3.5"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated GPA",
+        "value": "3.50 (10-point 8.4)"
+      },
+      "interpretation": "Different scales can map to similar US GPAs, but each institution may convert differently."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "The mappings are approximate and vary by evaluator.",
+      "goodVsBadBenchmarks": "A GPA of 3.0 or above is typically considered solid.",
+      "actionableGuidance": "Use an accredited credential evaluation for official purposes."
+    },
+    "assumptionsAndLimitations": [
+      "Estimates only; not an official evaluation.",
+      "Grades above the maximum are capped.",
+      "German grades above 4.0 map to 0.",
+      "Methods differ between evaluation services."
+    ],
+    "faqs": [
+      {
+        "question": "How do I convert a 10-point GPA to 4.0?",
+        "directAnswer": "Use a bracket formula; 8.4 on 10 gives about 3.5 here."
+      },
+      {
+        "question": "Is the result official?",
+        "directAnswer": "No, universities may use their own methods."
+      },
+      {
+        "question": "How is a German grade converted?",
+        "directAnswer": "Lower German numbers are better; 1.0 maps to 4.0."
+      },
+      {
+        "question": "Why do estimates differ?",
+        "directAnswer": "Evaluators use different scales."
+      },
+      {
+        "question": "Should I list the converted GPA?",
+        "directAnswer": "Follow each university's instructions."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "marks-percentage-converter",
+      "marks-to-gpa-converter",
+      "cumulative-gpa-calculator",
+      "gpa-calculator",
+      "high-school-gpa-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

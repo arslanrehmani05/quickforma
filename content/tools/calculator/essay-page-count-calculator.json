@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "essay-page-count-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_essay-page-count-calculator",
+    "recordKey": "content/tools/calculator/essay-page-count-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.572Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/EssayPageCountCalculator.tsx",
+        "fingerprintSha256": "8ac07e415a6eca967bb9d1fa212900f69ab6efd6884e03c7259f1a36a99480e5",
+        "charCount": 5350,
+        "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/formatting/textEngine.ts",
+        "fingerprintSha256": "c70f090cd3a0e09f2eda6c51abf3fb8b0878e379ca5587bf096d912adf05c70f",
+        "charCount": 7083,
+        "role": "secondary_utility"
+      }
+    ]
+  },
+  "content": {
+    "id": "essay-page-count-calculator",
+    "name": "Essay Page Count Calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_essay-page-count-calculator",
+    "recordKey": "content/tools/calculator/essay-page-count-calculator.json",
+    "category": "writing",
+    "subcategory": "writing:editorial-utilities",
+    "pillar": "writing",
+    "primaryTopic": "Estimating printed pages from a word count with font size, spacing and font family",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "page count",
+      "word count to pages",
+      "double spaced",
+      "font size",
+      "Times New Roman",
+      "essay length",
+      "words per page"
+    ],
+    "summaryDirectAnswer": "Enter a word count and choose font size, line spacing and font, and the calculator estimates the number of printed pages. A 1,250-word essay in 12-point Times New Roman is 5 pages double spaced and 2.5 pages single spaced, at 250 and 500 words per page.",
+    "seo": {
+      "title": "Essay Page Count Calculator | Words to Pages",
+      "description": "Convert a word count to estimated printed pages by font size, line spacing and font. 250 words per double-spaced page. Free.",
+      "keywords": [
+        "words to pages calculator",
+        "essay page count calculator",
+        "how many pages is 1250 words",
+        "word count to page count",
+        "double spaced pages"
+      ],
+      "targetQueries": [
+        "how many pages is 1250 words",
+        "words per page double spaced",
+        "essay length in pages"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Writing",
+      "bestFor": "Students converting a page requirement into a word target or vice versa",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Estimated pages, words per page"
+        },
+        {
+          "label": "Input",
+          "value": "Word count, font size, line spacing, font family"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Divides the word count by an estimated words-per-page figure for your formatting.",
+      "whoShouldUseIt": "Students, writers and teachers.",
+      "whenToUseIt": "Meeting a page requirement or planning an assignment.",
+      "whyItIsUseful": "Page limits are set in pages, but writing is measured in words."
+    },
+    "keyFeatures": [
+      {
+        "title": "Formatting options",
+        "description": "Font size, spacing and font family.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Words per page",
+        "description": "The estimate behind the result.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Tenth-of-a-page precision",
+        "description": "Rounded to one decimal.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter your word count",
+          "instruction": "Type the total words.",
+          "tip": "Use your word processor's count."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Choose spacing",
+          "instruction": "Pick single, 1.5 or double.",
+          "tip": "Most essays are double spaced."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Choose font size and family",
+          "instruction": "Pick 10, 11 or 12 point and a font.",
+          "tip": "12-point Times New Roman is the standard."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the page estimate",
+          "instruction": "The estimated pages appear.",
+          "tip": "Margins and headings change the real count."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Translates word counts into page counts.",
+    "calculationMethodology": "Words per page: double spacing 250, 1.5 spacing 375, single 500. Font adjustment: 10-point × 1.2, 11-point × 1.1, and Arial × 0.95. Estimated pages = word count ÷ words per page, rounded to one decimal.",
+    "formula": {
+      "equationText": "Pages = Words ÷ Words per page",
+      "latexExpression": "P = \\frac{W}{w}",
+      "variables": [
+        {
+          "symbol": "W",
+          "name": "Word count",
+          "description": "Total words",
+          "unit": "words"
+        },
+        {
+          "symbol": "w",
+          "name": "Words per page",
+          "description": "Depends on formatting",
+          "unit": "words"
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 1,250-word essay",
+      "scenarioDescription": "An essay is 1,250 words in 12-point Times New Roman. How many pages is it double spaced and single spaced?",
+      "inputs": [
+        {
+          "name": "wordCount",
+          "label": "Word count",
+          "sampleValue": "1,250",
+          "unit": "words"
+        },
+        {
+          "name": "fontSize",
+          "label": "Font size",
+          "sampleValue": "12",
+          "unit": "pt"
+        },
+        {
+          "name": "spacing",
+          "label": "Spacing",
+          "sampleValue": "double",
+          "unit": ""
+        },
+        {
+          "name": "fontFamily",
+          "label": "Font",
+          "sampleValue": "Times New Roman",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Words per page, double spaced",
+          "calculation": "12 pt Times New Roman",
+          "result": "250"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Pages, double spaced",
+          "calculation": "1,250 ÷ 250",
+          "result": "5"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Pages, single spaced",
+          "calculation": "1,250 ÷ 500",
+          "result": "2.5"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Arial 11 pt, 1.5 spacing",
+          "calculation": "375 × 1.1 × 0.95 = 392 words per page",
+          "result": "3.2 pages"
+        }
+      ],
+      "finalResult": {
+        "label": "Estimated pages",
+        "value": "5 pages double spaced"
+      },
+      "interpretation": "A 5-page double-spaced essay is about 1,250 words. Changing to 11-point Arial 1.5-spaced shrinks the same text to about 3.2 pages."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Typical double-spaced pages hold 250 to 300 words.",
+      "goodVsBadBenchmarks": "Title pages, headings and references change the printed length.",
+      "actionableGuidance": "Check your assignment's formatting rules."
+    },
+    "assumptionsAndLimitations": [
+      "An estimate; real pages depend on margins and headings.",
+      "Standard margins assumed.",
+      "Three fonts only.",
+      "Images and tables are not counted."
+    ],
+    "faqs": [
+      {
+        "question": "How many words is a page?",
+        "directAnswer": "About 250 words double spaced and 500 single spaced."
+      },
+      {
+        "question": "How many pages is 1,250 words?",
+        "directAnswer": "Five pages double spaced."
+      },
+      {
+        "question": "Does font matter?",
+        "directAnswer": "Yes, smaller fonts fit more words."
+      },
+      {
+        "question": "Do references count?",
+        "directAnswer": "Page limits often exclude them; check instructions."
+      },
+      {
+        "question": "Is the estimate exact?",
+        "directAnswer": "No, it is an average based on standard formatting."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "reading-presentation-time-calculator",
+      "study-schedule-time-calculator",
+      "academic-readability-analyzer",
+      "reading-ease-score-calculator",
+      "character-count-limit-tool"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

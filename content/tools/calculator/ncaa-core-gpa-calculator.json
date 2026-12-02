@@ -1,0 +1,269 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "ncaa-core-gpa-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_ncaa-core-gpa-calculator",
+    "recordKey": "content/tools/calculator/ncaa-core-gpa-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.542Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/NcaaCoreGpaCalculator.tsx",
+        "fingerprintSha256": "b7d14a1323cd021406c8ccf5cbe56a7b14516af26550f4515bd05c0810e7b400",
+        "charCount": 8537,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "ncaa-core-gpa-calculator",
+    "name": "NCAA Student-Athlete Core Course GPA Solver",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_ncaa-core-gpa-calculator",
+    "recordKey": "content/tools/calculator/ncaa-core-gpa-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:gpa-grading",
+    "pillar": "academic",
+    "primaryTopic": "NCAA core-course GPA from English, math, science, social science and additional core credits",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "NCAA core GPA",
+      "Division I",
+      "Division II",
+      "core courses",
+      "eligibility",
+      "credit units",
+      "athletics"
+    ],
+    "summaryDirectAnswer": "Enter credits and GPA for each of the five core subject groups, and the calculator returns the weighted NCAA core GPA and whether you meet the Division I and II minimums as modelled here. With 16 core credits and an average of 3.488, the Division I and II checks are both met. Always confirm with the NCAA Eligibility Center.",
+    "seo": {
+      "title": "NCAA Core GPA Calculator | Division I & II",
+      "description": "Calculate your NCAA core-course GPA from subject credits and check the 16-core-course and minimum GPA thresholds. Free.",
+      "keywords": [
+        "NCAA core GPA calculator",
+        "NCAA eligibility GPA",
+        "Division I core GPA",
+        "core course GPA",
+        "NCAA 16 core courses"
+      ],
+      "targetQueries": [
+        "how to calculate NCAA core GPA",
+        "minimum GPA for NCAA Division 1",
+        "what are NCAA core courses"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Student-athletes estimating core-course eligibility",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "Core GPA, total core credits, Division I and II status"
+        },
+        {
+          "label": "Input",
+          "value": "Credits and GPA for English, math, science, social science and additional core courses"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Weights each subject group's GPA by its credits and compares the total with eligibility thresholds.",
+      "whoShouldUseIt": "High school athletes, coaches and parents.",
+      "whenToUseIt": "Planning courses or checking eligibility.",
+      "whyItIsUseful": "Only approved core courses count toward NCAA eligibility."
+    },
+    "keyFeatures": [
+      {
+        "title": "Five subject groups",
+        "description": "English, math, science, social science and additional core.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Core GPA to three decimals",
+        "description": "A credit-weighted average across subject groups.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Division checks",
+        "description": "Minimum GPA and 16-credit tests.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter English credits and GPA",
+          "instruction": "Type the core English credits and the GPA in them.",
+          "tip": "Four years are required."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Enter math, science and social science",
+          "instruction": "Type credits and GPA for each group.",
+          "tip": "Use only NCAA-approved core courses."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter additional core courses",
+          "instruction": "Type the remaining core credits and GPA.",
+          "tip": "These can come from several subjects."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the core GPA",
+          "instruction": "Check the totals and thresholds.",
+          "tip": "Confirm with the NCAA Eligibility Center."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Estimates whether core-course credits and GPA meet NCAA minimums.",
+    "calculationMethodology": "Core GPA = Σ(credits × GPA) ÷ Σcredits over the five groups. Total core credits = sum of credits. Division I check: core GPA ≥ 2.300 and at least 16 credits. Division II check: core GPA ≥ 2.200 and at least 16 credits.",
+    "formula": {
+      "equationText": "Core GPA = Σ(credits × GPA) ÷ Σcredits",
+      "latexExpression": "GPA_{core} = \\frac{\\sum c_i g_i}{\\sum c_i}",
+      "variables": [
+        {
+          "symbol": "cᵢ",
+          "name": "Credits",
+          "description": "Core credits in group i",
+          "unit": "credits"
+        },
+        {
+          "symbol": "gᵢ",
+          "name": "GPA",
+          "description": "Group GPA",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "16 core credits",
+      "scenarioDescription": "English 4 credits at 3.5, math 3 at 3.2, science 2 at 3.4, social science 2 at 3.7 and additional core 5 at 3.6.",
+      "inputs": [
+        {
+          "name": "englishCredits",
+          "label": "English credits / GPA",
+          "sampleValue": "4 / 3.5",
+          "unit": ""
+        },
+        {
+          "name": "mathCredits",
+          "label": "Math credits / GPA",
+          "sampleValue": "3 / 3.2",
+          "unit": ""
+        },
+        {
+          "name": "scienceCredits",
+          "label": "Science credits / GPA",
+          "sampleValue": "2 / 3.4",
+          "unit": ""
+        },
+        {
+          "name": "socialScienceCredits",
+          "label": "Social science credits / GPA",
+          "sampleValue": "2 / 3.7",
+          "unit": ""
+        },
+        {
+          "name": "additionalCoreCredits",
+          "label": "Additional core credits / GPA",
+          "sampleValue": "5 / 3.6",
+          "unit": ""
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Total credits",
+          "calculation": "4 + 3 + 2 + 2 + 5",
+          "result": "16"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Quality points",
+          "calculation": "14.0 + 9.6 + 6.8 + 7.4 + 18.0",
+          "result": "55.8"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Core GPA",
+          "calculation": "55.8 ÷ 16",
+          "result": "3.488"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Eligibility check",
+          "calculation": "3.488 ≥ 2.300 and 16 credits",
+          "result": "Division I and II minimums met"
+        }
+      ],
+      "finalResult": {
+        "label": "NCAA core GPA",
+        "value": "3.488 with 16 core credits"
+      },
+      "interpretation": "The core GPA clears the minimum comfortably. Eligibility also depends on test or other current NCAA requirements, so verify with the Eligibility Center."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "This tool uses 16 core courses with minimum core GPAs of 2.300 (Division I) and 2.200 (Division II); official rules change, so verify the current requirements.",
+      "goodVsBadBenchmarks": "Rules change; check the latest NCAA guidance.",
+      "actionableGuidance": "Confirm each course appears on your school's NCAA-approved list."
+    },
+    "assumptionsAndLimitations": [
+      "Based on a simplified threshold model.",
+      "Does not apply other NCAA requirements such as course-timing rules.",
+      "Only approved core courses count.",
+      "NCAA rules change over time."
+    ],
+    "faqs": [
+      {
+        "question": "What is an NCAA core GPA?",
+        "directAnswer": "The GPA in NCAA-approved core courses only."
+      },
+      {
+        "question": "How many core courses are required?",
+        "directAnswer": "Sixteen for Divisions I and II."
+      },
+      {
+        "question": "What is the minimum core GPA?",
+        "directAnswer": "The tool uses 2.300 for Division I and 2.200 for Division II."
+      },
+      {
+        "question": "Do all courses count?",
+        "directAnswer": "Only courses on the school's approved list."
+      },
+      {
+        "question": "Where do I verify eligibility?",
+        "directAnswer": "With the NCAA Eligibility Center."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "high-school-gpa-calculator",
+      "honors-ap-ib-gpa-calculator",
+      "high-school-credit-calculator",
+      "cumulative-gpa-calculator",
+      "class-rank-percentile-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

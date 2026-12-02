@@ -1,0 +1,263 @@
+{
+  "provenance": {
+    "schemaVersion": "1.0.0",
+    "entityId": "study-hours-per-credit-calculator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "generationId": "gen_tool_calculator_study-hours-per-credit-calculator",
+    "recordKey": "content/tools/calculator/study-hours-per-credit-calculator.json",
+    "generatedAt": "2026-12-01T04:25:04.240Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
+    "provider": "antigravity_agent",
+    "isDevelopmentMock": false,
+    "validationStatus": "valid",
+    "sourceFingerprints": [
+      {
+        "filePath": "src/components/tools/StudyHoursPerCreditCalculator.tsx",
+        "fingerprintSha256": "d061d15a11f64b6c059d0d45f5b48bf5a5c27b710ae7b8c282290cd332c8b720",
+        "charCount": 6089,
+        "role": "primary_component"
+      }
+    ]
+  },
+  "content": {
+    "id": "study-hours-per-credit-calculator",
+    "name": "Credit Hour Workload & Study Hour Estimator",
+    "entityKind": "tool",
+    "contentType": "calculator",
+    "schemaVersion": "1.0.0",
+    "generationStatus": "generated",
+    "generationId": "gen_tool_calculator_study-hours-per-credit-calculator",
+    "recordKey": "content/tools/calculator/study-hours-per-credit-calculator.json",
+    "category": "academic",
+    "subcategory": "academic:planning-records",
+    "pillar": "academic",
+    "primaryTopic": "Weekly time budget for a course load: class hours, study hours per credit, sleep and work against 168 hours",
+    "searchIntent": "informational",
+    "relevantTerminology": [
+      "study hours per credit",
+      "Carnegie unit",
+      "time budget",
+      "credit hours",
+      "workload",
+      "weekly hours",
+      "overcommitment"
+    ],
+    "summaryDirectAnswer": "Enter your credit hours, the study ratio per credit, weekly work hours and nightly sleep, and the calculator totals your week against 168 hours. 15 credits at a 2:1 study ratio means 15 hours in class plus 30 outside, which with 15 work hours and 8 hours of sleep a night commits 116 hours and leaves 52 free.",
+    "seo": {
+      "title": "Study Hours per Credit Calculator | Weekly Budget",
+      "description": "Estimate weekly study time from credit hours and a study ratio and see how class, work and sleep fit in 168 hours. Free.",
+      "keywords": [
+        "study hours per credit hour",
+        "college workload calculator",
+        "study time calculator",
+        "Carnegie unit",
+        "weekly time budget student"
+      ],
+      "targetQueries": [
+        "how many hours should I study per credit",
+        "is my course load too heavy",
+        "2 hours of study per credit hour"
+      ]
+    },
+    "atAGlance": {
+      "categoryLabel": "Education",
+      "bestFor": "Students planning a course load alongside work and sleep",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "November 2026",
+      "customMetrics": [
+        {
+          "label": "Outputs",
+          "value": "In-class hours, outside study hours, total academic hours, committed hours, free hours, overload alert"
+        },
+        {
+          "label": "Input",
+          "value": "Credit hours, study ratio, weekly work hours, sleep per night"
+        }
+      ]
+    },
+    "overview": {
+      "whatItDoes": "Applies the study-per-credit rule and subtracts everything from the 168 hours in a week.",
+      "whoShouldUseIt": "College students, advisers and working students.",
+      "whenToUseIt": "Choosing how many credits to take.",
+      "whyItIsUseful": "Many students underestimate the outside study time a credit requires."
+    },
+    "keyFeatures": [
+      {
+        "title": "Study ratio choices",
+        "description": "Light 1:1, standard 2:1 or rigorous 3:1.",
+        "iconName": "Percent"
+      },
+      {
+        "title": "Weekly time budget",
+        "description": "All commitments against 168 hours.",
+        "iconName": "TrendingUp"
+      },
+      {
+        "title": "Overload alert",
+        "description": "Warns if you are over 168 hours.",
+        "iconName": "FileText"
+      },
+      {
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded.",
+        "iconName": "Shield"
+      }
+    ],
+    "howToUse": {
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Enter credit hours",
+          "instruction": "Type the credits you plan to take.",
+          "tip": "Each credit is about one class hour."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Set the study ratio",
+          "instruction": "Pick hours of study per credit hour.",
+          "tip": "The standard rule is 2:1."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Enter work and sleep",
+          "instruction": "Type weekly work hours and sleep per night.",
+          "tip": "Use realistic numbers."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the budget",
+          "instruction": "See free hours or the shortfall.",
+          "tip": "Reduce credits or work hours if you are over."
+        }
+      ]
+    },
+    "purposeAndUseCases": "Tests whether a course load is realistic.",
+    "calculationMethodology": "In-class hours = credit hours. Outside study = credit hours × ratio. Total academic = in-class + outside. Sleep = nightly hours × 7. Committed = academic + sleep + work. Free hours = 168 − committed; overload if committed exceeds 168.",
+    "formula": {
+      "equationText": "Study hours = Credits × Ratio",
+      "latexExpression": "H = C(1 + r)",
+      "variables": [
+        {
+          "symbol": "C",
+          "name": "Credit hours",
+          "description": "Credits enrolled",
+          "unit": "credits"
+        },
+        {
+          "symbol": "r",
+          "name": "Study ratio",
+          "description": "Hours of study per credit hour",
+          "unit": ""
+        }
+      ]
+    },
+    "workedExample": {
+      "title": "A 15-credit semester",
+      "scenarioDescription": "A student takes 15 credits, studies 2 hours per credit, works 15 hours a week and sleeps 8 hours a night.",
+      "inputs": [
+        {
+          "name": "creditHours",
+          "label": "Credit hours",
+          "sampleValue": "15",
+          "unit": ""
+        },
+        {
+          "name": "studyRatio",
+          "label": "Study ratio",
+          "sampleValue": "2",
+          "unit": "hours per credit"
+        },
+        {
+          "name": "workHours",
+          "label": "Work hours",
+          "sampleValue": "15",
+          "unit": "per week"
+        },
+        {
+          "name": "sleepHoursPerDay",
+          "label": "Sleep",
+          "sampleValue": "8",
+          "unit": "per night"
+        }
+      ],
+      "steps": [
+        {
+          "stepIndex": 1,
+          "label": "Outside study",
+          "calculation": "15 × 2",
+          "result": "30 hours"
+        },
+        {
+          "stepIndex": 2,
+          "label": "Academic total",
+          "calculation": "15 + 30",
+          "result": "45 hours"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Sleep and work",
+          "calculation": "56 + 15",
+          "result": "71 hours"
+        },
+        {
+          "stepIndex": 4,
+          "label": "Committed and free",
+          "calculation": "45 + 71; 168 − 116",
+          "result": "116 and 52 free hours"
+        }
+      ],
+      "finalResult": {
+        "label": "Free hours",
+        "value": "52 hours a week (116 committed)"
+      },
+      "interpretation": "The schedule fits with room for meals, commuting and rest. With a 3:1 ratio the academic load would rise to 60 hours."
+    },
+    "interpretResults": {
+      "typicalIndustryRanges": "Many colleges recommend 2 hours of study per credit hour.",
+      "goodVsBadBenchmarks": "Full-time students typically spend 30 to 45 academic hours a week.",
+      "actionableGuidance": "Reduce the load if free time falls near zero."
+    },
+    "assumptionsAndLimitations": [
+      "Does not include commuting or meals.",
+      "Rules of thumb vary by course.",
+      "Sleep is assumed constant.",
+      "Individual study speed differs."
+    ],
+    "faqs": [
+      {
+        "question": "How many hours should I study per credit?",
+        "directAnswer": "A common rule is 2 hours per credit hour each week."
+      },
+      {
+        "question": "What is the Carnegie unit?",
+        "directAnswer": "The standard that one class hour needs about two hours of outside work."
+      },
+      {
+        "question": "What if I exceed 168 hours?",
+        "directAnswer": "Your schedule is not feasible; reduce credits, work or sleep."
+      },
+      {
+        "question": "Is 3:1 realistic?",
+        "directAnswer": "It suits rigorous STEM courses."
+      },
+      {
+        "question": "Does lab time count?",
+        "directAnswer": "Count lab hours as class hours."
+      }
+    ],
+    "limitationsAndDisclaimers": [
+      "Educational estimate. Your school or institution decides official grades, GPA policies and thresholds; confirm with them."
+    ],
+    "relatedEntityIds": [
+      "study-schedule-time-calculator",
+      "attendance-calculator",
+      "student-budget-planner",
+      "degree-completion-calculator",
+      "cost-per-credit-hour-calculator"
+    ],
+    "lastUpdated": "November 2026"
+  }
+}

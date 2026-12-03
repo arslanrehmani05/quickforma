@@ -3,7 +3,7 @@
     "src/data/toolsCatalog.ts",
     "src/data/toolComponentMap.json"
   ],
-  "count": 511,
+  "count": 478,
   "tools": [
     {
       "id": "freelance-hourly-rate-calculator",
@@ -15,12 +15,6 @@
       "id": "break-even-calculator",
       "component": "BreakEvenPointCalculator",
       "file": "src/components/tools/BreakEvenPointCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "payroll-tax-estimator",
-      "component": "PayrollTaxEstimator",
-      "file": "src/components/tools/PayrollTaxEstimator.tsx",
       "ownH1": false
     },
     {
@@ -141,12 +135,6 @@
       "id": "unit-converter",
       "component": "UnitConverter",
       "file": "src/components/tools/UnitConverter.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "currency-converter",
-      "component": "CurrencyConverter",
-      "file": "src/components/tools/CurrencyConverter.tsx",
       "ownH1": false
     },
     {
@@ -288,18 +276,6 @@
       "ownH1": false
     },
     {
-      "id": "shopify-fee-calculator",
-      "component": "ShopifyFeeCalculator",
-      "file": "src/components/tools/ShopifyFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "stripe-fee-calculator",
-      "component": "StripeFeeCalculator",
-      "file": "src/components/tools/StripeFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
       "id": "eoq-calculator",
       "component": "EoqCalculator",
       "file": "src/components/tools/EoqCalculator.tsx",
@@ -327,18 +303,6 @@
       "id": "utm-builder",
       "component": "UtmBuilder",
       "file": "src/components/tools/UtmBuilder.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "paypal-fee-calculator",
-      "component": "PaypalFeeCalculator",
-      "file": "src/components/tools/PaypalFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "etsy-fee-calculator",
-      "component": "EtsyFeeCalculator",
-      "file": "src/components/tools/EtsyFeeCalculator.tsx",
       "ownH1": false
     },
     {
@@ -834,18 +798,6 @@
       "ownH1": false
     },
     {
-      "id": "ebay-final-value-fee-calculator",
-      "component": "EbayFinalValueFeeCalculator",
-      "file": "src/components/tools/EbayFinalValueFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "tiktok-shop-fee-calculator",
-      "component": "TiktokShopFeeCalculator",
-      "file": "src/components/tools/TiktokShopFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
       "id": "cost-per-acquisition-cpa-calculator",
       "component": "CostPerAcquisitionCpaCalculator",
       "file": "src/components/tools/CostPerAcquisitionCpaCalculator.tsx",
@@ -954,12 +906,6 @@
       "ownH1": false
     },
     {
-      "id": "employee-cost-to-employer-calculator",
-      "component": "EmployeeCostToEmployerCalculator",
-      "file": "src/components/tools/EmployeeCostToEmployerCalculator.tsx",
-      "ownH1": false
-    },
-    {
       "id": "contractor-vs-employee-cost-calculator",
       "component": "ContractorVsEmployeeCostCalculator",
       "file": "src/components/tools/ContractorVsEmployeeCostCalculator.tsx",
@@ -993,18 +939,6 @@
       "id": "bibliography-generator",
       "component": "BibliographyGenerator",
       "file": "src/components/tools/BibliographyGenerator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "amazon-fba-calculator",
-      "component": "AmazonFbaCalculator",
-      "file": "src/components/tools/AmazonFbaCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "take-home-pay-paycheck-calculator",
-      "component": "TakeHomePayCalculator",
-      "file": "src/components/tools/TakeHomePayCalculator.tsx",
       "ownH1": false
     },
     {
@@ -1089,12 +1023,6 @@
       "id": "churn-rate-impact-calculator",
       "component": "ChurnRateImpactCalculator",
       "file": "src/components/tools/ChurnRateImpactCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "sba-7a-loan-calculator",
-      "component": "Sba7aLoanCalculator",
-      "file": "src/components/tools/Sba7aLoanCalculator.tsx",
       "ownH1": false
     },
     {
@@ -1527,12 +1455,6 @@
       "id": "typing-speed-wpm-calculator",
       "component": "TypingSpeedWpmCalculator",
       "file": "src/components/tools/TypingSpeedWpmCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "walmart-marketplace-fee-calculator",
-      "component": "WalmartMarketplaceFeeCalculator",
-      "file": "src/components/tools/WalmartMarketplaceFeeCalculator.tsx",
       "ownH1": false
     },
     {
@@ -2166,18 +2088,6 @@
       "ownH1": false
     },
     {
-      "id": "mercari-seller-fee-calculator",
-      "component": "MercariSellerFeeCalculator",
-      "file": "src/components/tools/MercariSellerFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "poshmark-fee-calculator",
-      "component": "PoshmarkFeeCalculator",
-      "file": "src/components/tools/PoshmarkFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
       "id": "return-rate-profit-impact-calculator",
       "component": "ReturnRateProfitImpactCalculator",
       "file": "src/components/tools/ReturnRateProfitImpactCalculator.tsx",
@@ -2220,51 +2130,9 @@
       "ownH1": false
     },
     {
-      "id": "chargeback-fee-loss-calculator",
-      "component": "ChargebackFeeLossCalculator",
-      "file": "src/components/tools/ChargebackFeeLossCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "klarna-afterpay-fee-calculator",
-      "component": "KlarnaAfterpayFeeCalculator",
-      "file": "src/components/tools/KlarnaAfterpayFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "square-pos-processing-fee-calculator",
-      "component": "SquarePosProcessingFeeCalculator",
-      "file": "src/components/tools/SquarePosProcessingFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "kickstarter-indiegogo-fee-calculator",
-      "component": "KickstarterIndiegogoFeeCalculator",
-      "file": "src/components/tools/KickstarterIndiegogoFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "amazon-storage-fee-calculator",
-      "component": "AmazonStorageFeeCalculator",
-      "file": "src/components/tools/AmazonStorageFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "cross-border-currency-conversion-fee",
-      "component": "CrossBorderCurrencyConversionFee",
-      "file": "src/components/tools/CrossBorderCurrencyConversionFee.tsx",
-      "ownH1": false
-    },
-    {
       "id": "product-packaging-dimensional-calculator",
       "component": "ProductPackagingDimensionalCalculator",
       "file": "src/components/tools/ProductPackagingDimensionalCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "print-on-demand-pod-margin-calculator",
-      "component": "PrintOnDemandPodMarginCalculator",
-      "file": "src/components/tools/PrintOnDemandPodMarginCalculator.tsx",
       "ownH1": false
     },
     {
@@ -2316,12 +2184,6 @@
       "ownH1": false
     },
     {
-      "id": "amazon-repricing-margin-calculator",
-      "component": "AmazonRepricingMarginCalculator",
-      "file": "src/components/tools/AmazonRepricingMarginCalculator.tsx",
-      "ownH1": false
-    },
-    {
       "id": "ecommerce-refund-loss-recovery-calculator",
       "component": "EcommerceRefundLossRecoveryCalculator",
       "file": "src/components/tools/EcommerceRefundLossRecoveryCalculator.tsx",
@@ -2337,24 +2199,6 @@
       "id": "multi-channel-inventory-allocation",
       "component": "MultiChannelInventoryAllocation",
       "file": "src/components/tools/MultiChannelInventoryAllocation.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "shopify-pos-fee-calculator",
-      "component": "ShopifyPosFeeCalculator",
-      "file": "src/components/tools/ShopifyPosFeeCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "etsy-listing-renewal-calculator",
-      "component": "EtsyListingRenewalCalculator",
-      "file": "src/components/tools/EtsyListingRenewalCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "woocommerce-profit-calculator",
-      "component": "WoocommerceProfitCalculator",
-      "file": "src/components/tools/WoocommerceProfitCalculator.tsx",
       "ownH1": false
     },
     {
@@ -2868,12 +2712,6 @@
       "ownH1": false
     },
     {
-      "id": "severance-pay-calculator",
-      "component": "SeverancePayCalculator",
-      "file": "src/components/tools/SeverancePayCalculator.tsx",
-      "ownH1": false
-    },
-    {
       "id": "overtime-pay-calculator",
       "component": "OvertimePayCalculator",
       "file": "src/components/tools/OvertimePayCalculator.tsx",
@@ -2904,27 +2742,9 @@
       "ownH1": false
     },
     {
-      "id": "pto-payout-upon-termination",
-      "component": "PtoPayoutUponTermination",
-      "file": "src/components/tools/PtoPayoutUponTermination.tsx",
-      "ownH1": false
-    },
-    {
       "id": "employee-absence-rate-calculator",
       "component": "EmployeeAbsenceRateCalculator",
       "file": "src/components/tools/EmployeeAbsenceRateCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "stock-option-exercise-calculator",
-      "component": "StockOptionExerciseCalculator",
-      "file": "src/components/tools/StockOptionExerciseCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "annual-bonus-tax-withholding-calculator",
-      "component": "AnnualBonusTaxWithholdingCalculator",
-      "file": "src/components/tools/AnnualBonusTaxWithholdingCalculator.tsx",
       "ownH1": false
     },
     {
@@ -2961,12 +2781,6 @@
       "id": "employee-retention-rate-calculator",
       "component": "EmployeeRetentionRateCalculator",
       "file": "src/components/tools/EmployeeRetentionRateCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "roth-ira-growth-calculator",
-      "component": "RothIraGrowthCalculator",
-      "file": "src/components/tools/RothIraGrowthCalculator.tsx",
       "ownH1": false
     },
     {
@@ -3009,18 +2823,6 @@
       "id": "subscription-cost-analyzer",
       "component": "SubscriptionCostAnalyzer",
       "file": "src/components/tools/SubscriptionCostAnalyzer.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "hsa-triple-tax-advantage-calculator",
-      "component": "HsaTripleTaxAdvantageCalculator",
-      "file": "src/components/tools/HsaTripleTaxAdvantageCalculator.tsx",
-      "ownH1": false
-    },
-    {
-      "id": "side-hustle-tax-calculator",
-      "component": "SideHustleTaxCalculator",
-      "file": "src/components/tools/SideHustleTaxCalculator.tsx",
       "ownH1": false
     },
     {

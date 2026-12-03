@@ -48,9 +48,9 @@ QuickForma targets **businesses, business owners, freelancers, e-commerce operat
 
 ## 🏛️ The 6 Strategic Business Pillars
 
-1. **Pillar 1 — Business Finance**: Profit, Margin, Markup, ROI, ROAS, CAC, LTV, Burn Rate, Runway, EBITDA, Cash Flow, Budget, Taxes, Loans, Discounts, Pricing, Depreciation.
+1. **Pillar 1 — Business Finance**: Profit, Margin, Markup, ROI, ROAS, CAC, LTV, Burn Rate, Runway, EBITDA, Cash Flow, Budget, Loans, Discounts, Pricing, Depreciation.
 2. **Pillar 2 — Business Documents**: Invoices, Receipts, Quotes, Estimates, Purchase Orders, Delivery Notes, Packing Slips, Bills of Sale, Credit Notes, Debit Notes, Expense Reports, NDAs, Offer Letters, Service Agreements.
-3. **Pillar 3 — Ecommerce Operations**: Shopify, Stripe, PayPal, Etsy, Amazon FBA, Selling Price, Profit, Bundle Pricing, Inventory Turnover, Stock Valuation.
+3. **Pillar 3 — Ecommerce Operations**: Selling Price, Profit, Margins, Bundle Pricing, Inventory Turnover, Stock Valuation, Fulfillment, Returns.
 4. **Pillar 4 — Operations & Manufacturing (Unfair Advantage)**: EOQ, Reorder Point, Safety Stock, OEE, Machine Utilization, Production Capacity, Throughput, Cycle Time, Takt Time, Scrap Rate, Yield, Lead Time, Volumetric Weight.
 5. **Pillar 5 — Developer & Technical**: JSON, XML, YAML, JWT, UUID, Regex, SQL, HTML, CSS, Cron, Unix Time, MIME Types, Encoders, Hashing.
 6. **Pillar 6 — Professional Productivity**: Word Count, Case Converter, Reading Time, Markdown, Meeting Agendas, Decision Matrix, SWOT, Time Zones.
@@ -60,7 +60,8 @@ QuickForma targets **businesses, business owners, freelancers, e-commerce operat
 ## ⚡ Non-Negotiable Core Principles
 
 1. **Zero-API Cost Architecture**: Every tool must execute 100% locally inside the user's web browser using client-side JavaScript/React logic. No external LLM or AI API calls.
-2. **Automated Verification Pipeline**: `npm run verify` (`python3 scripts/verify_tool_templates.py`) audits that every catalog tool is registered; CI (`.github/workflows/ci.yml`) runs the type check, the production build (`npm run build`: sitemap, sitemap guard, Astro build), this audit and the full test suite on every pull request and push to `main`. The site is Astro 5 + React islands (live since 2026-11-29); the old Vite SPA scripts survive only as `*:legacy`.
+2. **No volatile-figure tools**: Do not add tools whose answers depend on figures that change often or are hard to keep complete: platform or marketplace fee schedules (Amazon, eBay, Etsy, PayPal, Stripe, Shopify, Square, Walmart, BNPL and similar), tax tables, IRS or SSA limits and withholding rules, government fee schedules, or exchange rates. Tools must rest on stable formulas, with any rate entered by the visitor. 33 such tools were retired on 2026-12-03; their URLs answer 410 Gone through `middleware.js` (do not reuse those slugs, and do not add redirects for them).
+3. **Automated Verification Pipeline**: `npm run verify` (`python3 scripts/verify_tool_templates.py`) audits that every catalog tool is registered; CI (`.github/workflows/ci.yml`) runs the type check, the production build (`npm run build`: sitemap, sitemap guard, Astro build), this audit and the full test suite on every pull request and push to `main`. The site is Astro 5 + React islands (live since 2026-11-29); the old Vite SPA scripts survive only as `*:legacy`.
 
 ---
 

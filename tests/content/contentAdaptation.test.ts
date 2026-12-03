@@ -349,10 +349,10 @@ describe('CIS Content Adaptation Engine (Prompt 8)', () => {
   });
 
   describe('Catalog-Wide Adaptation Status', () => {
-    it('audits adaptation status across all 543 entities accurately', () => {
+    it('audits adaptation status across all 510 entities accurately', () => {
       const audit = auditAdaptationStatus();
-      expect(audit.totalEntities).toBe(543);
-      expect(audit.upToDateCount + audit.noRecordCount).toBe(543);
+      expect(audit.totalEntities).toBe(510);
+      expect(audit.upToDateCount + audit.noRecordCount).toBe(510);
       expect(audit.upToDateCount).toBeGreaterThanOrEqual(64);
       expect(audit.adaptationRequiredCount).toBe(0);
       expect(audit.reviewRequiredCount).toBe(0);

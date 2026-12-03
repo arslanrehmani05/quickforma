@@ -395,22 +395,22 @@ const mockCognitiveGame: CognitiveGameContent = {
 };
 
 describe('Content Architecture & Entity Registry Verification', () => {
-  describe('Authoritative Entity Registry (543 Entities)', () => {
-    it('contains exactly 543 registered entities with 100% catalog coverage', () => {
+  describe('Authoritative Entity Registry (510 Entities)', () => {
+    it('contains exactly 510 registered entities with 100% catalog coverage', () => {
       const stats = getEntityRegistryStats();
-      expect(stats.totalEntities).toBe(543);
-      expect(stats.totalTools).toBe(511);
+      expect(stats.totalEntities).toBe(510);
+      expect(stats.totalTools).toBe(478);
       expect(stats.totalGames).toBe(32);
-      expect(stats.byContentType.calculator).toBe(438);
+      expect(stats.byContentType.calculator).toBe(405);
       expect(stats.byContentType.developer_utility).toBe(40);
       expect(stats.byContentType.generator).toBe(33);
       expect(stats.byContentType.cognitive_game).toBe(32);
     });
 
-    it('enforces unique stable IDs across all 543 entities with zero duplicates', () => {
+    it('enforces unique stable IDs across all 510 entities with zero duplicates', () => {
       const ids = ENTITY_REGISTRY_LIST.map((e) => e.id);
       const uniqueIds = new Set(ids);
-      expect(uniqueIds.size).toBe(543);
+      expect(uniqueIds.size).toBe(510);
     });
 
     it('provides deterministic generation IDs and record keys for every entity', () => {
@@ -433,7 +433,7 @@ describe('Content Architecture & Entity Registry Verification', () => {
       expect(game?.contentType).toBe('cognitive_game');
       expect(game?.entityKind).toBe('game');
 
-      expect(getEntitiesByKind('tool').length).toBe(511);
+      expect(getEntitiesByKind('tool').length).toBe(478);
       expect(getEntitiesByKind('game').length).toBe(32);
       expect(getEntitiesByContentType('generator').length).toBe(33);
       expect(getEntitiesByContentType('developer_utility').length).toBe(40);
@@ -533,10 +533,10 @@ describe('Content Architecture & Entity Registry Verification', () => {
         'nda-template-generator': mockGenerator,
       };
       const coverage = validateCatalogCoverage(sampleRecords);
-      expect(coverage.total).toBe(543);
+      expect(coverage.total).toBe(510);
       expect(coverage.covered).toBe(2);
-      expect(coverage.missingIds.length).toBe(541);
-      expect(coverage.coveragePercentage).toBeCloseTo((2 / 543) * 100, 2);
+      expect(coverage.missingIds.length).toBe(508);
+      expect(coverage.coveragePercentage).toBeCloseTo((2 / 510) * 100, 2);
     });
   });
 

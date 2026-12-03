@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 /**
- * Build-time rendering smoke test for ALL 511 tools (Node, no browser globals = same as Astro SSR).
+ * Build-time rendering smoke test for ALL 478 tools (Node, no browser globals = same as Astro SSR).
  * A tool that throws here cannot use SSR (`client:load`) and must be listed as "only" in
  * astro/registry/island-policy.json (client-only render). Any other failure fails this test.
  */
@@ -20,7 +20,7 @@ const gameLoaders = import.meta.glob('../../src/components/mind/*.tsx') as Recor
 const h1Count = (html: string) => [...html.matchAll(/<h1[\s>]/g)].length;
 
 describe('SSR smoke: every tool renders to HTML in Node', () => {
-  it('renders all 511 tools (except those declared client-only)', async () => {
+  it('renders all 478 tools (except those declared client-only)', async () => {
     const failures: { id: string; error: string }[] = [];
     let rendered = 0;
     const measuredOwnH1: string[] = [];
@@ -40,7 +40,7 @@ describe('SSR smoke: every tool renders to HTML in Node', () => {
       }
     } finally { console.error = quiet; }
     if (failures.length) console.log('SSR FAILURES (' + failures.length + '):\n' + failures.map((f) => `  ${f.id}: ${f.error}`).join('\n'));
-    expect(rendered + clientOnly.size + failures.length).toBe(511);
+    expect(rendered + clientOnly.size + failures.length).toBe(478);
     expect(failures).toEqual([]);
     if (process.env.DUMP_H1) fs.writeFileSync(process.env.DUMP_H1 + '.tools.json', JSON.stringify(measuredOwnH1.sort())); // maintainers: DUMP_H1=/tmp/x npx vitest run tests/astro/ssrSmoke.test.ts
     // The page shell adds a visually hidden <h1> only for tools that do not render their own.

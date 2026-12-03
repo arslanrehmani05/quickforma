@@ -4,7 +4,7 @@
  *   npx vite-node scripts/astro_content_readiness.ts          # write generated artifacts + print summary
  *   npx vite-node scripts/astro_content_readiness.ts --check  # verify the committed artifacts are up to date
  *
- * For every tool (511) and game (32) it decides whether the page has enough real, page-specific content to be
+ * For every tool and game (32) it decides whether the page has enough real, page-specific content to be
  * INDEXED, using only measurable facts. It writes:
  *   astro/registry/content-readiness.generated.json        per-page tier, reasons and metrics
  *   astro/registry/sitemap-candidate-all.generated.xml     every page that exists in the Astro build
@@ -196,7 +196,7 @@ if (checkOnly) {
 for (const [f, c] of Object.entries(files)) fs.writeFileSync(path.join(root, f), c);
 
 const bucket = (rows: PageRow[], tier: string) => rows.filter((r) => r.tier === tier).length;
-console.log('TOOLS (511):', JSON.stringify(report.counts.tools));
+console.log(`TOOLS (${report.counts.tools ? Object.values(report.counts.tools).reduce((a, b) => a + b, 0) : 0}):`, JSON.stringify(report.counts.tools));
 console.log('GAMES (32):', JSON.stringify(report.counts.games));
 console.log('by source:', JSON.stringify(toolRows.reduce((a: any, r) => ((a[r.source] = (a[r.source] ?? 0) + 1), a), {})));
 console.log(`ready=${bucket(toolRows, 'ready')} ready-fix-meta=${bucket(toolRows, 'ready-fix-meta')} hold-generic=${bucket(toolRows, 'hold-generic')} hold-broken=${bucket(toolRows, 'hold-broken')} hold-mock=${bucket(toolRows, 'hold-mock')}`);

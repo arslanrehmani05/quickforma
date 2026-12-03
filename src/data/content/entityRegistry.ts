@@ -2,7 +2,7 @@ import { EntityRegistration, EntityRegistryStats } from '../../types/content/reg
 import { ContentType, EntityKind } from '../../types/content/base.ts';
 
 /**
- * Authoritative Entity Registry mapping all 543 QuickForma entities (511 tools + 32 games)
+ * Authoritative Entity Registry mapping all 510 QuickForma entities (478 tools + 32 games)
  * to their deterministic content contract, generation IDs, and record keys.
  */
 export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
@@ -29,18 +29,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "finance",
     "subcategory": "finance:profitability-margins",
     "pillar": "finance"
-  },
-  {
-    "id": "payroll-tax-estimator",
-    "name": "Payroll Tax Estimator (US)",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_payroll-tax-estimator",
-    "recordKey": "content/tools/calculator/payroll-tax-estimator.json",
-    "category": "hr",
-    "subcategory": "hr:payroll-taxes",
-    "pillar": "hr"
   },
   {
     "id": "roi-calculator",
@@ -278,18 +266,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "schemaVersion": "1.0.0",
     "generationId": "gen_tool_calculator_unit-converter",
     "recordKey": "content/tools/calculator/unit-converter.json",
-    "category": "converters",
-    "subcategory": "converters:measurement-units",
-    "pillar": "converters"
-  },
-  {
-    "id": "currency-converter",
-    "name": "Currency Converter",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_currency-converter",
-    "recordKey": "content/tools/calculator/currency-converter.json",
     "category": "converters",
     "subcategory": "converters:measurement-units",
     "pillar": "converters"
@@ -571,30 +547,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "developer"
   },
   {
-    "id": "shopify-fee-calculator",
-    "name": "Shopify Fee & Margin Calculator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_shopify-fee-calculator",
-    "recordKey": "content/tools/calculator/shopify-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "stripe-fee-calculator",
-    "name": "Stripe Fee Calculator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_stripe-fee-calculator",
-    "recordKey": "content/tools/calculator/stripe-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
     "id": "eoq-calculator",
     "name": "Economic Order Quantity (EOQ) Calculator",
     "entityKind": "tool",
@@ -653,30 +605,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "developer",
     "subcategory": "developer:networking-devops",
     "pillar": "developer"
-  },
-  {
-    "id": "paypal-fee-calculator",
-    "name": "PayPal Merchant Fee Calculator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_paypal-fee-calculator",
-    "recordKey": "content/tools/calculator/paypal-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "etsy-fee-calculator",
-    "name": "Etsy Fee & Profit Calculator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_etsy-fee-calculator",
-    "recordKey": "content/tools/calculator/etsy-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
   },
   {
     "id": "volumetric-weight-calculator",
@@ -1663,30 +1591,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "science"
   },
   {
-    "id": "ebay-final-value-fee-calculator",
-    "name": "eBay Seller Fee & Store Subscription Profit",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_ebay-final-value-fee-calculator",
-    "recordKey": "content/tools/calculator/ebay-final-value-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "tiktok-shop-fee-calculator",
-    "name": "TikTok Shop Commission & Creator Affiliate Margin",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_tiktok-shop-fee-calculator",
-    "recordKey": "content/tools/calculator/tiktok-shop-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
     "id": "cost-per-acquisition-cpa-calculator",
     "name": "Ecommerce Customer CPA & LTV:CAC Ratio",
     "entityKind": "tool",
@@ -1903,18 +1807,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "hr"
   },
   {
-    "id": "employee-cost-to-employer-calculator",
-    "name": "FUTA, SUTA, FICA & Benefits Full Burden Rate",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_employee-cost-to-employer-calculator",
-    "recordKey": "content/tools/calculator/employee-cost-to-employer-calculator.json",
-    "category": "hr",
-    "subcategory": "hr:compensation-retention",
-    "pillar": "hr"
-  },
-  {
     "id": "contractor-vs-employee-cost-calculator",
     "name": "1099 Contractor vs W-2 Employee Cost",
     "entityKind": "tool",
@@ -1923,7 +1815,7 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "generationId": "gen_tool_calculator_contractor-vs-employee-cost-calculator",
     "recordKey": "content/tools/calculator/contractor-vs-employee-cost-calculator.json",
     "category": "hr",
-    "subcategory": "hr:payroll-taxes",
+    "subcategory": "hr:compensation-retention",
     "pillar": "hr"
   },
   {
@@ -1985,30 +1877,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "academic",
     "subcategory": "academic:study-research",
     "pillar": "academic"
-  },
-  {
-    "id": "amazon-fba-calculator",
-    "name": "Amazon FBA Fee & Net Profit Margin per ASIN",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_amazon-fba-calculator",
-    "recordKey": "content/tools/calculator/amazon-fba-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "take-home-pay-paycheck-calculator",
-    "name": "US Gross to Net Paycheck Tax Estimator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_take-home-pay-paycheck-calculator",
-    "recordKey": "content/tools/calculator/take-home-pay-paycheck-calculator.json",
-    "category": "hr",
-    "subcategory": "hr:payroll-taxes",
-    "pillar": "hr"
   },
   {
     "id": "time-card-hours-calculator",
@@ -2179,18 +2047,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "marketing"
   },
   {
-    "id": "sba-7a-loan-calculator",
-    "name": "SBA 7(a) Loan Amortization Calculator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_sba-7a-loan-calculator",
-    "recordKey": "content/tools/calculator/sba-7a-loan-calculator.json",
-    "category": "finance",
-    "subcategory": "finance:loans-debt",
-    "pillar": "finance"
-  },
-  {
     "id": "saas-rule-of-40-calculator",
     "name": "SaaS Rule of 40 Benchmark Calculator",
     "entityKind": "tool",
@@ -2235,7 +2091,7 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "generationId": "gen_tool_calculator_credit-card-processing-savings-calculator",
     "recordKey": "content/tools/calculator/credit-card-processing-savings-calculator.json",
     "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
+    "subcategory": "ecommerce:pricing-profitability",
     "pillar": "ecommerce"
   },
   {
@@ -3053,18 +2909,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "productivity",
     "subcategory": "productivity:task-performance",
     "pillar": "productivity"
-  },
-  {
-    "id": "walmart-marketplace-fee-calculator",
-    "name": "Walmart Seller Referral Fee & Profit Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_walmart-marketplace-fee-calculator",
-    "recordKey": "content/tools/calculator/walmart-marketplace-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
   },
   {
     "id": "google-shopping-roas-calculator",
@@ -4327,30 +4171,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "academic"
   },
   {
-    "id": "mercari-seller-fee-calculator",
-    "name": "Mercari Selling & Direct Deposit Fee Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_mercari-seller-fee-calculator",
-    "recordKey": "content/tools/calculator/mercari-seller-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "poshmark-fee-calculator",
-    "name": "Poshmark Flat vs 20% Seller Commission Calculator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_poshmark-fee-calculator",
-    "recordKey": "content/tools/calculator/poshmark-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
     "id": "return-rate-profit-impact-calculator",
     "name": "Customer Return Rate & Restock Cost Loss",
     "entityKind": "tool",
@@ -4435,78 +4255,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "ecommerce"
   },
   {
-    "id": "chargeback-fee-loss-calculator",
-    "name": "Merchant Chargeback Ratio & Fine Risk Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_chargeback-fee-loss-calculator",
-    "recordKey": "content/tools/calculator/chargeback-fee-loss-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "klarna-afterpay-fee-calculator",
-    "name": "Buy Now Pay Later (BNPL) Merchant Fee Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_klarna-afterpay-fee-calculator",
-    "recordKey": "content/tools/calculator/klarna-afterpay-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "square-pos-processing-fee-calculator",
-    "name": "Square Point of Sale In-Person vs Online Fee",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_square-pos-processing-fee-calculator",
-    "recordKey": "content/tools/calculator/square-pos-processing-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "kickstarter-indiegogo-fee-calculator",
-    "name": "Crowdfunding Platform Commission & Profit",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_kickstarter-indiegogo-fee-calculator",
-    "recordKey": "content/tools/calculator/kickstarter-indiegogo-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "amazon-storage-fee-calculator",
-    "name": "Amazon Q4 Peak vs Standard Storage Fee Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_amazon-storage-fee-calculator",
-    "recordKey": "content/tools/calculator/amazon-storage-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "cross-border-currency-conversion-fee",
-    "name": "International Merchant FX Fee & Markup",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_cross-border-currency-conversion-fee",
-    "recordKey": "content/tools/calculator/cross-border-currency-conversion-fee.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
     "id": "product-packaging-dimensional-calculator",
     "name": "Box Size & DIM Freight Cost Solver",
     "entityKind": "tool",
@@ -4517,18 +4265,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "operations",
     "subcategory": "operations:logistics-freight",
     "pillar": "operations"
-  },
-  {
-    "id": "print-on-demand-pod-margin-calculator",
-    "name": "Printify / Printful Merch Profit Margin Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_print-on-demand-pod-margin-calculator",
-    "recordKey": "content/tools/calculator/print-on-demand-pod-margin-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:pricing-profitability",
-    "pillar": "ecommerce"
   },
   {
     "id": "inventory-shrinkage-loss-calculator",
@@ -4627,18 +4363,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "ecommerce"
   },
   {
-    "id": "amazon-repricing-margin-calculator",
-    "name": "Automated Amazon Repricer Minimum Floor Price Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_amazon-repricing-margin-calculator",
-    "recordKey": "content/tools/calculator/amazon-repricing-margin-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
     "id": "ecommerce-refund-loss-recovery-calculator",
     "name": "Return Logistics & Restocking Net Recovery",
     "entityKind": "tool",
@@ -4673,42 +4397,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "operations",
     "subcategory": "operations:logistics-freight",
     "pillar": "operations"
-  },
-  {
-    "id": "shopify-pos-fee-calculator",
-    "name": "Shopify POS In-Person Card Rate Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_shopify-pos-fee-calculator",
-    "recordKey": "content/tools/calculator/shopify-pos-fee-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "etsy-listing-renewal-calculator",
-    "name": "Etsy Listing Fee & Auto-Renewal Expense",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_etsy-listing-renewal-calculator",
-    "recordKey": "content/tools/calculator/etsy-listing-renewal-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
-  },
-  {
-    "id": "woocommerce-profit-calculator",
-    "name": "WooCommerce Gateway & Hosting Cost Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_woocommerce-profit-calculator",
-    "recordKey": "content/tools/calculator/woocommerce-profit-calculator.json",
-    "category": "ecommerce",
-    "subcategory": "ecommerce:marketplace-fees",
-    "pillar": "ecommerce"
   },
   {
     "id": "first-pass-yield-calculator",
@@ -5731,18 +5419,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "hr"
   },
   {
-    "id": "severance-pay-calculator",
-    "name": "Years of Service Severance Pay & Tax Withholding",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_severance-pay-calculator",
-    "recordKey": "content/tools/calculator/severance-pay-calculator.json",
-    "category": "hr",
-    "subcategory": "hr:benefits-leave",
-    "pillar": "hr"
-  },
-  {
     "id": "overtime-pay-calculator",
     "name": "Fair Labor Standards Act FLSA 1.5x Overtime Solver",
     "entityKind": "tool",
@@ -5803,18 +5479,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "hr"
   },
   {
-    "id": "pto-payout-upon-termination",
-    "name": "Accrued Unused Vacation PTO Payout Estimator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_pto-payout-upon-termination",
-    "recordKey": "content/tools/calculator/pto-payout-upon-termination.json",
-    "category": "hr",
-    "subcategory": "hr:benefits-leave",
-    "pillar": "hr"
-  },
-  {
     "id": "employee-absence-rate-calculator",
     "name": "Bradford Factor & Absenteeism Rate Solver",
     "entityKind": "tool",
@@ -5824,30 +5488,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "recordKey": "content/tools/calculator/employee-absence-rate-calculator.json",
     "category": "hr",
     "subcategory": "hr:compensation-retention",
-    "pillar": "hr"
-  },
-  {
-    "id": "stock-option-exercise-calculator",
-    "name": "ISO / NSO Stock Option Strike Price & Tax",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_stock-option-exercise-calculator",
-    "recordKey": "content/tools/calculator/stock-option-exercise-calculator.json",
-    "category": "hr",
-    "subcategory": "hr:benefits-leave",
-    "pillar": "hr"
-  },
-  {
-    "id": "annual-bonus-tax-withholding-calculator",
-    "name": "Supplemental Wage Flat 22% Tax Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_annual-bonus-tax-withholding-calculator",
-    "recordKey": "content/tools/calculator/annual-bonus-tax-withholding-calculator.json",
-    "category": "hr",
-    "subcategory": "hr:payroll-taxes",
     "pillar": "hr"
   },
   {
@@ -5921,18 +5561,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "category": "hr",
     "subcategory": "hr:compensation-retention",
     "pillar": "hr"
-  },
-  {
-    "id": "roth-ira-growth-calculator",
-    "name": "Tax-Free Roth IRA Compound Interest Growth",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_roth-ira-growth-calculator",
-    "recordKey": "content/tools/calculator/roth-ira-growth-calculator.json",
-    "category": "finance",
-    "subcategory": "finance:taxes-accounting",
-    "pillar": "finance"
   },
   {
     "id": "simple-savings-goal-calculator",
@@ -6014,30 +5642,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "schemaVersion": "1.0.0",
     "generationId": "gen_tool_calculator_subscription-cost-analyzer",
     "recordKey": "content/tools/calculator/subscription-cost-analyzer.json",
-    "category": "finance",
-    "subcategory": "finance:taxes-accounting",
-    "pillar": "finance"
-  },
-  {
-    "id": "hsa-triple-tax-advantage-calculator",
-    "name": "HSA Investment Growth & Tax Savings Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_hsa-triple-tax-advantage-calculator",
-    "recordKey": "content/tools/calculator/hsa-triple-tax-advantage-calculator.json",
-    "category": "finance",
-    "subcategory": "finance:taxes-accounting",
-    "pillar": "finance"
-  },
-  {
-    "id": "side-hustle-tax-calculator",
-    "name": "Self-Employment Schedule C Tax Estimator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_side-hustle-tax-calculator",
-    "recordKey": "content/tools/calculator/side-hustle-tax-calculator.json",
     "category": "finance",
     "subcategory": "finance:taxes-accounting",
     "pillar": "finance"

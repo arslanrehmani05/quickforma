@@ -34,7 +34,6 @@ export type FunctionalSubcategoryId =
   | 'finance:loans-debt'
   | 'finance:taxes-accounting'
   // Ecommerce
-  | 'ecommerce:marketplace-fees'
   | 'ecommerce:pricing-profitability'
   | 'ecommerce:inventory-fulfillment'
   | 'ecommerce:discounts-returns'
@@ -44,7 +43,6 @@ export type FunctionalSubcategoryId =
   | 'marketing:funnel-conversion'
   | 'marketing:seo-analytics'
   // HR
-  | 'hr:payroll-taxes'
   | 'hr:wages-salary'
   | 'hr:overtime-shifts'
   | 'hr:benefits-leave'

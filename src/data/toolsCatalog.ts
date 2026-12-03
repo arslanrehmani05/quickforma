@@ -3,7 +3,7 @@ import { CANONICAL_CATEGORIES } from './categories';
 
 export const VERTICALS = [
   { id: 'business', name: 'Business Hub', description: 'Financial statements, accounting, loans, valuation & corporate legal' },
-  { id: 'ecommerce', name: 'Ecommerce Hub', description: 'Shopify, Amazon, Etsy, marketplace fees, retail margins & stock' },
+  { id: 'ecommerce', name: 'Ecommerce Hub', description: 'Retail pricing, profit margins, inventory, fulfillment & returns' },
   { id: 'marketing', name: 'Marketing Hub', description: 'Paid ad spend, ROAS, CAC, LTV, conversion, SEO & growth' },
   { id: 'operations', name: 'Operations Hub', description: 'OEE, capacity, takt time, supply chain, Six Sigma & logistics' },
   { id: 'students', name: 'Students Hub', description: 'GPA, grading scales, exams, coursework planning & academic tools' },
@@ -69,27 +69,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Find your break-even point in units and revenue instantly.",
     "subcategory": "finance:profitability-margins",
     "subcategoryLabel": "Profitability & Margins"
-  },
-  {
-    "id": "payroll-tax-estimator",
-    "verticals": [
-      "business"
-    ],
-    "name": "Payroll Tax Estimator (US)",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Estimate federal income tax withholding, Social Security, Medicare, and net paycheck amount.",
-    "iconName": "Receipt",
-    "keywords": [
-      "payroll tax estimator",
-      "paycheck calculator",
-      "net pay",
-      "tax withholding"
-    ],
-    "metaTitle": "US Payroll Tax & Paycheck Estimator \u2014 QuickForma",
-    "metaDescription": "Estimate federal payroll tax withholding and net take-home pay.",
-    "subcategory": "hr:payroll-taxes",
-    "subcategoryLabel": "Payroll & Paycheck Taxes"
   },
   {
     "id": "roi-calculator",
@@ -518,27 +497,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     ],
     "metaTitle": "Multi-Unit Converter \u2014 QuickForma",
     "metaDescription": "Convert length, weight, volume, and temperature units instantly.",
-    "subcategory": "converters:measurement-units",
-    "subcategoryLabel": "Unit & Metric Measurements"
-  },
-  {
-    "id": "currency-converter",
-    "verticals": [
-      "business"
-    ],
-    "name": "Currency Converter",
-    "category": "converters",
-    "categoryLabel": "Converters & Measurement",
-    "description": "Convert between major world currencies with static reference rates.",
-    "iconName": "Globe",
-    "keywords": [
-      "currency converter",
-      "exchange rate",
-      "usd to eur",
-      "gbp converter"
-    ],
-    "metaTitle": "Free Currency Converter \u2014 QuickForma",
-    "metaDescription": "Convert major global currencies with instant calculation.",
     "subcategory": "converters:measurement-units",
     "subcategoryLabel": "Unit & Metric Measurements"
   },
@@ -1046,54 +1004,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Cryptography & Hashing"
   },
   {
-    "id": "shopify-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Shopify Fee & Margin Calculator",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate Shopify plan monthly costs, credit card processing rates, and net seller payout.",
-    "iconName": "ShoppingBag",
-    "popular": true,
-    "badge": "New",
-    "keywords": [
-      "shopify fee calculator",
-      "shopify transaction cost",
-      "shopify payments fee",
-      "ecommerce margin"
-    ],
-    "metaTitle": "Shopify Fee & Payout Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate monthly Shopify plan costs and credit card processing fees to see net profit.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "stripe-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Stripe Fee Calculator",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate standard Stripe payment processing fees and exact amount to invoice for net payout.",
-    "iconName": "CreditCard",
-    "popular": true,
-    "badge": "New",
-    "keywords": [
-      "stripe fee calculator",
-      "stripe transaction fee",
-      "invoice fee calculator",
-      "stripe payout"
-    ],
-    "metaTitle": "Stripe Fee & Net Invoice Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate standard Stripe payment fees or exact invoice amount needed for target payout.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
     "id": "eoq-calculator",
     "verticals": [
       "business",
@@ -1207,52 +1117,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Create Google Analytics campaign tracking URLs with custom UTM parameters.",
     "subcategory": "developer:networking-devops",
     "subcategoryLabel": "Networking, CIDR & DevOps"
-  },
-  {
-    "id": "paypal-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "PayPal Merchant Fee Calculator",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate PayPal standard domestic and international seller fees or invoice amount needed for target payout.",
-    "iconName": "CreditCard",
-    "badge": "New",
-    "keywords": [
-      "paypal fee calculator",
-      "paypal fee",
-      "paypal merchant fees",
-      "paypal invoice calculator"
-    ],
-    "metaTitle": "PayPal Merchant Fee & Net Invoice Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate PayPal seller transaction fees and exact invoice amount needed for target net payout.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "etsy-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Etsy Fee & Profit Calculator",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate listing, transaction, payment processing, and offsite ads fees for Etsy shop sellers.",
-    "iconName": "ShoppingCart",
-    "badge": "New",
-    "keywords": [
-      "etsy fee calculator",
-      "etsy transaction fee",
-      "etsy seller profit",
-      "etsy offsite ads"
-    ],
-    "metaTitle": "Etsy Fee & Seller Profit Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate total Etsy shop fees and net profit margin per sale.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
   },
   {
     "id": "volumetric-weight-calculator",
@@ -3123,52 +2987,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Classical Mechanics & Motion"
   },
   {
-    "id": "ebay-final-value-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "eBay Seller Fee & Store Subscription Profit",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculates eBay final value fees, insertion fees, store subscription discount tiers, and profit.",
-    "iconName": "ShoppingBag",
-    "badge": "New",
-    "keywords": [
-      "ebay final value fee calculator",
-      "ebay seller fee & store subscription profit",
-      "ecommerce tool",
-      "online calculator"
-    ],
-    "metaTitle": "eBay Seller Fee & Store Subscription Profit \u2014 QuickForma",
-    "metaDescription": "Free online eBay Seller Fee & Store Subscription Profit. Calculates eBay final value fees, insertion fees, store subscription discount tiers, and profit. Fast, private, client-side execution.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "tiktok-shop-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "TikTok Shop Commission & Creator Affiliate Margin",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Solves TikTok Shop referral commissions, payment processing fees, and creator affiliate payouts.",
-    "iconName": "ShoppingBag",
-    "badge": "New",
-    "keywords": [
-      "tiktok shop fee calculator",
-      "tiktok shop commission & creator affiliate margin",
-      "ecommerce tool",
-      "online calculator"
-    ],
-    "metaTitle": "TikTok Shop Commission & Creator Affiliate Margin \u2014 QuickForma",
-    "metaDescription": "Free online TikTok Shop Commission & Creator Affiliate Margin. Solves TikTok Shop referral commissions, payment processing fees, and creator affiliate payouts. Fast, private, client-side execution.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
     "id": "cost-per-acquisition-cpa-calculator",
     "verticals": [
       "business",
@@ -3577,28 +3395,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Compensation & Retention"
   },
   {
-    "id": "employee-cost-to-employer-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "FUTA, SUTA, FICA & Benefits Full Burden Rate",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Calculates full employer labor burden (typically 1.25x to 1.4x base salary) including payroll taxes and insurance.",
-    "iconName": "Briefcase",
-    "badge": "New",
-    "keywords": [
-      "employee cost to employer calculator",
-      "futa, suta, fica & benefits full burden rate",
-      "hr tool",
-      "online calculator"
-    ],
-    "metaTitle": "FUTA, SUTA, FICA & Benefits Full Burden Rate \u2014 QuickForma",
-    "metaDescription": "Free online FUTA, SUTA, FICA & Benefits Full Burden Rate. Calculates full employer labor burden (typically 1.25x to 1.4x base salary) including payroll taxes and insurance. Fast, private, client-side execution.",
-    "subcategory": "hr:compensation-retention",
-    "subcategoryLabel": "Compensation & Retention"
-  },
-  {
     "id": "contractor-vs-employee-cost-calculator",
     "verticals": [
       "business"
@@ -3617,8 +3413,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     ],
     "metaTitle": "1099 Contractor vs W-2 Employee Cost \u2014 QuickForma",
     "metaDescription": "Free online 1099 Contractor vs W-2 Employee Cost. Side-by-side cost comparison between hiring a 1099 independent contractor vs a full-time W-2 employee. Fast, private, client-side execution.",
-    "subcategory": "hr:payroll-taxes",
-    "subcategoryLabel": "Payroll & Paycheck Taxes"
+    "subcategory": "hr:compensation-retention",
+    "subcategoryLabel": "Compensation & Retention"
   },
   {
     "id": "emergency-fund-calculator",
@@ -3731,53 +3527,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Free online APA 7, MLA 9, Chicago Manual Style Builder. Generates formatted academic citations and full bibliography entries for books, journals, and websites. Fast, private, client-side execution.",
     "subcategory": "academic:study-research",
     "subcategoryLabel": "Study & Research Utilities"
-  },
-  {
-    "id": "amazon-fba-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Amazon FBA Fee & Net Profit Margin per ASIN",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculates Amazon referral fees, FBA fulfillment fees, monthly storage, and net margin per product ASIN.",
-    "iconName": "ShoppingBag",
-    "badge": "New",
-    "keywords": [
-      "amazon fba calculator",
-      "amazon fba fee & net profit margin per asin",
-      "ecommerce & operations",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "Amazon FBA Fee & Net Profit Margin per ASIN \u2014 QuickForma",
-    "metaDescription": "Free online Amazon FBA Fee & Net Profit Margin per ASIN. Calculates Amazon referral fees, FBA fulfillment fees, monthly storage, and net margin per product ASIN. Fast, private, client-side execution.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "take-home-pay-paycheck-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "US Gross to Net Paycheck Tax Estimator",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Calculates net take-home pay after Federal income tax, FICA (Social Security & Medicare), and state withholding.",
-    "iconName": "Receipt",
-    "badge": "New",
-    "keywords": [
-      "take home pay paycheck calculator",
-      "us gross to net paycheck tax estimator",
-      "career & hr",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "US Gross to Net Paycheck Tax Estimator \u2014 QuickForma",
-    "metaDescription": "Free online US Gross to Net Paycheck Tax Estimator. Calculates net take-home pay after Federal income tax, FICA (Social Security & Medicare), and state withholding. Fast, private, client-side execution.",
-    "subcategory": "hr:payroll-taxes",
-    "subcategoryLabel": "Payroll & Paycheck Taxes"
   },
   {
     "id": "time-card-hours-calculator",
@@ -4105,29 +3854,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
   {
-    "id": "sba-7a-loan-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "SBA 7(a) Loan Amortization Calculator",
-    "category": "finance",
-    "categoryLabel": "Business Finance & Accounting",
-    "description": "Calculates SBA guarantee fees, interest caps, and monthly principal/interest payments.",
-    "iconName": "Building",
-    "badge": "New",
-    "keywords": [
-      "sba 7a loan calculator",
-      "sba 7(a) loan amortization calculator",
-      "financial calculators",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "SBA 7(a) Loan Amortization Calculator \u2014 QuickForma",
-    "metaDescription": "Free online SBA 7(a) Loan Amortization Calculator. Calculates SBA guarantee fees, interest caps, and monthly principal/interest payments. Fast, private, client-side execution.",
-    "subcategory": "finance:loans-debt",
-    "subcategoryLabel": "Loans, Debt & Payoff"
-  },
-  {
     "id": "saas-rule-of-40-calculator",
     "verticals": [
       "business"
@@ -4217,8 +3943,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     ],
     "metaTitle": "Interchange Plus vs Flat Rate Savings Calculator \u2014 QuickForma",
     "metaDescription": "Free online Interchange Plus vs Flat Rate Savings Calculator. Audits credit card processor statements to calculate true interchange savings. Fast, private, client-side execution.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
+    "subcategory": "ecommerce:pricing-profitability",
+    "subcategoryLabel": "Retail Pricing & Margins"
   },
   {
     "id": "merchant-cash-advance-calculator",
@@ -5818,30 +5544,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Free online Words Per Minute & Accuracy Test Tool. Tests typing speed in net Words Per Minute (WPM) and accuracy percentage over 1-minute to 5-minute tests. Fast, private, client-side execution.",
     "subcategory": "productivity:task-performance",
     "subcategoryLabel": "Typing & Performance Tests"
-  },
-  {
-    "id": "walmart-marketplace-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Walmart Seller Referral Fee & Profit Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculates Walmart Marketplace referral fees by product category and net seller payout.",
-    "iconName": "ShoppingBag",
-    "badge": "New",
-    "keywords": [
-      "walmart marketplace fee calculator",
-      "walmart seller referral fee & profit solver",
-      "ecommerce & operations",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "Walmart Seller Referral Fee & Profit Solver \u2014 QuickForma",
-    "metaDescription": "Free online Walmart Seller Referral Fee & Profit Solver. Calculates Walmart Marketplace referral fees by product category and net seller payout. Fast, private, client-side execution.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
   },
   {
     "id": "google-shopping-roas-calculator",
@@ -8297,54 +7999,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Exams & Standardized Tests"
   },
   {
-    "id": "mercari-seller-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Mercari Selling & Direct Deposit Fee Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculates Mercari's 10% selling fee, seller-paid shipping and cash-out fees to show your payout and net profit.",
-    "iconName": "ShoppingBag",
-    "badge": "New",
-    "keywords": [
-      "mercari seller fee calculator",
-      "mercari selling & direct deposit fee solver",
-      "ecommerce & operations",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "Mercari Selling & Direct Deposit Fee Solver \u2014 QuickForma",
-    "metaDescription": "Free Mercari fee calculator. Apply the 10% selling fee, seller-paid shipping and cash-out fees to see your payout and net profit.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "poshmark-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Poshmark Flat vs 20% Seller Commission Calculator",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Online client-side Poshmark Flat vs 20% Seller Commission Calculator tool.",
-    "iconName": "Tag",
-    "badge": "New",
-    "keywords": [
-      "poshmark fee calculator",
-      "poshmark flat vs 20% seller commission calculator",
-      "ecommerce & operations",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "Poshmark Flat vs 20% Seller Commission Calculator \u2014 QuickForma",
-    "metaDescription": "Free online Poshmark Flat vs 20% Seller Commission Calculator. Online client-side Poshmark Flat vs 20% Seller Commission Calculator tool. Fast, private, client-side execution.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
     "id": "return-rate-profit-impact-calculator",
     "verticals": [
       "business",
@@ -8498,138 +8152,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Retail Pricing & Margins"
   },
   {
-    "id": "chargeback-fee-loss-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Merchant Chargeback Ratio & Fine Risk Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze merchant chargeback ratio & fine risk solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "chargeback fee loss calculator",
-      "merchant chargeback ratio & fine risk solver",
-      "ecommerce calculator",
-      "chargeback calculator"
-    ],
-    "metaTitle": "Merchant Chargeback Ratio & Fine Risk Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side merchant chargeback ratio & fine risk solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "klarna-afterpay-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Buy Now Pay Later (BNPL) Merchant Fee Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze buy now pay later (bnpl) merchant fee solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "klarna afterpay fee calculator",
-      "buy now pay later (bnpl) merchant fee solver",
-      "ecommerce calculator",
-      "klarna calculator"
-    ],
-    "metaTitle": "Buy Now Pay Later (BNPL) Merchant Fee Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side buy now pay later (bnpl) merchant fee solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "square-pos-processing-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Square Point of Sale In-Person vs Online Fee",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze square point of sale in-person vs online fee with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "square pos processing fee calculator",
-      "square point of sale in-person vs online fee",
-      "ecommerce calculator",
-      "square calculator"
-    ],
-    "metaTitle": "Square Point of Sale In-Person vs Online Fee \u2014 QuickForma",
-    "metaDescription": "Free client-side square point of sale in-person vs online fee with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "kickstarter-indiegogo-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Crowdfunding Platform Commission & Profit",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze crowdfunding platform commission & profit with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "kickstarter indiegogo fee calculator",
-      "crowdfunding platform commission & profit",
-      "ecommerce calculator",
-      "kickstarter calculator"
-    ],
-    "metaTitle": "Crowdfunding Platform Commission & Profit \u2014 QuickForma",
-    "metaDescription": "Free client-side crowdfunding platform commission & profit with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "amazon-storage-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Amazon Q4 Peak vs Standard Storage Fee Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze amazon q4 peak vs standard storage fee solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "amazon storage fee calculator",
-      "amazon q4 peak vs standard storage fee solver",
-      "ecommerce calculator",
-      "amazon calculator"
-    ],
-    "metaTitle": "Amazon Q4 Peak vs Standard Storage Fee Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side amazon q4 peak vs standard storage fee solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "cross-border-currency-conversion-fee",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "International Merchant FX Fee & Markup",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze international merchant fx fee & markup with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "cross border currency conversion fee",
-      "international merchant fx fee & markup",
-      "ecommerce calculator",
-      "cross calculator"
-    ],
-    "metaTitle": "International Merchant FX Fee & Markup \u2014 QuickForma",
-    "metaDescription": "Free client-side international merchant fx fee & markup with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
     "id": "product-packaging-dimensional-calculator",
     "verticals": [
       "business",
@@ -8650,28 +8172,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Free client-side box size & dim freight cost solver with zero cloud tracking and instant results.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
-  },
-  {
-    "id": "print-on-demand-pod-margin-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Printify / Printful Merch Profit Margin Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze printify / printful merch profit margin solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "print on demand pod margin calculator",
-      "printify / printful merch profit margin solver",
-      "ecommerce calculator",
-      "print calculator"
-    ],
-    "metaTitle": "Printify / Printful Merch Profit Margin Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side printify / printful merch profit margin solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:pricing-profitability",
-    "subcategoryLabel": "Retail Pricing & Margins"
   },
   {
     "id": "inventory-shrinkage-loss-calculator",
@@ -8849,28 +8349,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Retail Pricing & Margins"
   },
   {
-    "id": "amazon-repricing-margin-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Automated Amazon Repricer Minimum Floor Price Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze automated amazon repricer minimum floor price solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "amazon repricing margin calculator",
-      "automated amazon repricer minimum floor price solver",
-      "ecommerce calculator",
-      "amazon calculator"
-    ],
-    "metaTitle": "Automated Amazon Repricer Minimum Floor Price Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side automated amazon repricer minimum floor price solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
     "id": "ecommerce-refund-loss-recovery-calculator",
     "verticals": [
       "business",
@@ -8935,72 +8413,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Free client-side multi-warehouse reorder allocation solver with zero cloud tracking and instant results.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
-  },
-  {
-    "id": "shopify-pos-fee-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Shopify POS In-Person Card Rate Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze shopify pos in-person card rate solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "shopify pos fee calculator",
-      "shopify pos in-person card rate solver",
-      "ecommerce calculator",
-      "shopify calculator"
-    ],
-    "metaTitle": "Shopify POS In-Person Card Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side shopify pos in-person card rate solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "etsy-listing-renewal-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "Etsy Listing Fee & Auto-Renewal Expense",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze etsy listing fee & auto-renewal expense with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "etsy listing renewal calculator",
-      "etsy listing fee & auto-renewal expense",
-      "ecommerce calculator",
-      "etsy calculator"
-    ],
-    "metaTitle": "Etsy Listing Fee & Auto-Renewal Expense \u2014 QuickForma",
-    "metaDescription": "Free client-side etsy listing fee & auto-renewal expense with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
-  },
-  {
-    "id": "woocommerce-profit-calculator",
-    "verticals": [
-      "business",
-      "ecommerce"
-    ],
-    "name": "WooCommerce Gateway & Hosting Cost Solver",
-    "category": "ecommerce",
-    "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze woocommerce gateway & hosting cost solver with instant client-side business precision.",
-    "iconName": "ShoppingCart",
-    "keywords": [
-      "woocommerce profit calculator",
-      "woocommerce gateway & hosting cost solver",
-      "ecommerce calculator",
-      "woocommerce calculator"
-    ],
-    "metaTitle": "WooCommerce Gateway & Hosting Cost Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side woocommerce gateway & hosting cost solver with zero cloud tracking and instant results.",
-    "subcategory": "ecommerce:marketplace-fees",
-    "subcategoryLabel": "Marketplace & Platform Fees"
   },
   {
     "id": "first-pass-yield-calculator",
@@ -10852,27 +10264,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Benefits, Leave & Retirement"
   },
   {
-    "id": "severance-pay-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "Years of Service Severance Pay & Tax Withholding",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Calculate and analyze years of service severance pay & tax withholding with instant client-side business precision.",
-    "iconName": "Briefcase",
-    "keywords": [
-      "severance pay calculator",
-      "years of service severance pay & tax withholding",
-      "hr calculator",
-      "severance calculator"
-    ],
-    "metaTitle": "Years of Service Severance Pay & Tax Withholding \u2014 QuickForma",
-    "metaDescription": "Free client-side years of service severance pay & tax withholding with zero cloud tracking and instant results.",
-    "subcategory": "hr:benefits-leave",
-    "subcategoryLabel": "Benefits, Leave & Retirement"
-  },
-  {
     "id": "overtime-pay-calculator",
     "verticals": [
       "business"
@@ -10978,27 +10369,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Benefits, Leave & Retirement"
   },
   {
-    "id": "pto-payout-upon-termination",
-    "verticals": [
-      "business"
-    ],
-    "name": "Accrued Unused Vacation PTO Payout Estimator",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Calculate and analyze accrued unused vacation pto payout estimator with instant client-side business precision.",
-    "iconName": "Calendar",
-    "keywords": [
-      "pto payout upon termination",
-      "accrued unused vacation pto payout estimator",
-      "hr calculator",
-      "pto calculator"
-    ],
-    "metaTitle": "Accrued Unused Vacation PTO Payout Estimator \u2014 QuickForma",
-    "metaDescription": "Free client-side accrued unused vacation pto payout estimator with zero cloud tracking and instant results.",
-    "subcategory": "hr:benefits-leave",
-    "subcategoryLabel": "Benefits, Leave & Retirement"
-  },
-  {
     "id": "employee-absence-rate-calculator",
     "verticals": [
       "business"
@@ -11018,48 +10388,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Free client-side bradford factor & absenteeism rate solver with zero cloud tracking and instant results.",
     "subcategory": "hr:compensation-retention",
     "subcategoryLabel": "Compensation & Retention"
-  },
-  {
-    "id": "stock-option-exercise-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "ISO / NSO Stock Option Strike Price & Tax",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Calculate and analyze iso / nso stock option strike price & tax with instant client-side business precision.",
-    "iconName": "TrendingUp",
-    "keywords": [
-      "stock option exercise calculator",
-      "iso / nso stock option strike price & tax",
-      "hr calculator",
-      "stock calculator"
-    ],
-    "metaTitle": "ISO / NSO Stock Option Strike Price & Tax \u2014 QuickForma",
-    "metaDescription": "Free client-side iso / nso stock option strike price & tax with zero cloud tracking and instant results.",
-    "subcategory": "hr:benefits-leave",
-    "subcategoryLabel": "Benefits, Leave & Retirement"
-  },
-  {
-    "id": "annual-bonus-tax-withholding-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "Supplemental Wage Flat 22% Tax Solver",
-    "category": "hr",
-    "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Calculate and analyze supplemental wage flat 22% tax solver with instant client-side business precision.",
-    "iconName": "FileText",
-    "keywords": [
-      "annual bonus tax withholding calculator",
-      "supplemental wage flat 22% tax solver",
-      "hr calculator",
-      "annual calculator"
-    ],
-    "metaTitle": "Supplemental Wage Flat 22% Tax Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side supplemental wage flat 22% tax solver with zero cloud tracking and instant results.",
-    "subcategory": "hr:payroll-taxes",
-    "subcategoryLabel": "Payroll & Paycheck Taxes"
   },
   {
     "id": "shift-differential-pay-calculator",
@@ -11186,27 +10514,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Free client-side employee retention rate & average tenure solver with zero cloud tracking and instant results.",
     "subcategory": "hr:compensation-retention",
     "subcategoryLabel": "Compensation & Retention"
-  },
-  {
-    "id": "roth-ira-growth-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "Tax-Free Roth IRA Compound Interest Growth",
-    "category": "finance",
-    "categoryLabel": "Business Finance & Accounting",
-    "description": "Calculate and analyze tax-free roth ira compound interest growth with instant client-side business precision.",
-    "iconName": "DollarSign",
-    "keywords": [
-      "roth ira growth calculator",
-      "tax-free roth ira compound interest growth",
-      "finance calculator",
-      "roth calculator"
-    ],
-    "metaTitle": "Tax-Free Roth IRA Compound Interest Growth \u2014 QuickForma",
-    "metaDescription": "Free client-side tax-free roth ira compound interest growth with zero cloud tracking and instant results.",
-    "subcategory": "finance:taxes-accounting",
-    "subcategoryLabel": "Taxes & Accounting"
   },
   {
     "id": "simple-savings-goal-calculator",
@@ -11352,48 +10659,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     ],
     "metaTitle": "Monthly & Annual Recurring Subscription Tracker \u2014 QuickForma",
     "metaDescription": "Free client-side monthly & annual recurring subscription tracker with zero cloud tracking and instant results.",
-    "subcategory": "finance:taxes-accounting",
-    "subcategoryLabel": "Taxes & Accounting"
-  },
-  {
-    "id": "hsa-triple-tax-advantage-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "HSA Investment Growth & Tax Savings Solver",
-    "category": "finance",
-    "categoryLabel": "Business Finance & Accounting",
-    "description": "Calculate and analyze hsa investment growth & tax savings solver with instant client-side business precision.",
-    "iconName": "ShieldCheck",
-    "keywords": [
-      "hsa triple tax advantage calculator",
-      "hsa investment growth & tax savings solver",
-      "finance calculator",
-      "hsa calculator"
-    ],
-    "metaTitle": "HSA Investment Growth & Tax Savings Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side hsa investment growth & tax savings solver with zero cloud tracking and instant results.",
-    "subcategory": "finance:taxes-accounting",
-    "subcategoryLabel": "Taxes & Accounting"
-  },
-  {
-    "id": "side-hustle-tax-calculator",
-    "verticals": [
-      "business"
-    ],
-    "name": "Self-Employment Schedule C Tax Estimator",
-    "category": "finance",
-    "categoryLabel": "Business Finance & Accounting",
-    "description": "Calculate and analyze self-employment schedule c tax estimator with instant client-side business precision.",
-    "iconName": "Briefcase",
-    "keywords": [
-      "side hustle tax calculator",
-      "self-employment schedule c tax estimator",
-      "finance calculator",
-      "side calculator"
-    ],
-    "metaTitle": "Self-Employment Schedule C Tax Estimator \u2014 QuickForma",
-    "metaDescription": "Free client-side self-employment schedule c tax estimator with zero cloud tracking and instant results.",
     "subcategory": "finance:taxes-accounting",
     "subcategoryLabel": "Taxes & Accounting"
   },

@@ -11,28 +11,33 @@ export const OrderCancellationRateCalculator: React.FC = () => {
   const [sellerCancelled, setSellerCancelled] = useState<number>(48); // Out of stock / pricing error
   const [buyerCancelled, setBuyerCancelled] = useState<number>(95); // Buyer changed mind
   const [avgOrderValue, setAvgOrderValue] = useState<number>(68.00);
+  // Both depend on the visitor's own marketplace policy and payment processor, so they are inputs with example defaults.
+  const [cancelLimitPct, setCancelLimitPct] = useState<number>(2.5);
+  const [lostFeePerOrder, setLostFeePerOrder] = useState<number>(0.30);
 
   const handleReset = () => {
     setTotalOrdersPlaced(4500);
     setSellerCancelled(48);
     setBuyerCancelled(95);
     setAvgOrderValue(68.00);
+    setCancelLimitPct(2.5);
+    setLostFeePerOrder(0.30);
   };
 
   const sellerCancellationRate = totalOrdersPlaced > 0 ? (sellerCancelled / totalOrdersPlaced) * 100 : 0;
   const totalCancellationRate = totalOrdersPlaced > 0 ? ((sellerCancelled + buyerCancelled) / totalOrdersPlaced) * 100 : 0;
   const lostGrossRevenue = (sellerCancelled + buyerCancelled) * avgOrderValue;
-  // Non-refundable payment processor fixed fees: Stripe/Shopify keeps fixed ~0.30 per canceled card authorization
-  const nonRefundableFeesWasted = (sellerCancelled + buyerCancelled) * 0.30;
+  // Fixed processing fee that is not returned when a paid order is canceled (enter your processor's figure).
+  const nonRefundableFeesWasted = (sellerCancelled + buyerCancelled) * lostFeePerOrder;
 
-  // Amazon Pre-Fulfillment Cancellation Rate threshold is 2.5% strictly on seller-fault cancellations
-  const isAmazonCompliant = sellerCancellationRate < 2.5;
+  // Seller-fault cancellations measured against the limit set by your marketplace (enter your own).
+  const withinLimit = sellerCancellationRate < cancelLimitPct;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <ToolHeader
         title="Order Defect Rate & Cancellation Risk Solver"
-        description="Calculate pre-fulfillment order cancellation rates against Amazon / Walmart seller performance SLAs."
+        description="Calculate seller-fault and total cancellation rates, the revenue they cost, and whether you are within your marketplace's cancellation limit."
       />
 
       <div className="bg-white border border-slate-200 rounded-xl p-6 shadow-xs">
@@ -66,7 +71,27 @@ export const OrderCancellationRateCalculator: React.FC = () => {
             type="number"
             min={0}
           />
+          <InputField
+            label="Your Marketplace's Seller Cancellation Limit (%)"
+            value={cancelLimitPct}
+            onValueChange={(val) => setCancelLimitPct(Math.min(100, Math.max(0, Number(val) || 0)))}
+            type="number"
+            min={0}
+            max={100}
+            step={0.1}
+            suffix="%"
+          />
+          <InputField
+            label="Fee Not Refunded per Canceled Order ($)"
+            value={lostFeePerOrder}
+            onValueChange={(val) => setLostFeePerOrder(Math.max(0, Number(val) || 0))}
+            type="number"
+            min={0}
+            step={0.01}
+            prefix="$"
+          />
         </div>
+        <p className="mt-3 text-xs text-slate-500">Defaults are examples. Check your marketplace's current performance policy and your payment processor's refund terms, and enter your own figures.</p>
 
         <div className="mt-6 flex justify-end">
           <ResetButton onReset={handleReset} />
@@ -77,33 +102,33 @@ export const OrderCancellationRateCalculator: React.FC = () => {
         <ResultCard
           title="Seller Cancel Rate"
           value={`${sellerCancellationRate.toFixed(2)}%`}
-          subtitle="Amazon threshold: < 2.50%"
+          subtitle={`Your limit: under ${fmt(cancelLimitPct)}%`}
           variant="indigo"
         />
         <ResultCard
-          title="Account Health SLA"
-          value={isAmazonCompliant ? "COMPLIANT" : "SUSPENSION RISK"}
-          subtitle={isAmazonCompliant ? "Below 2.5% policy limit" : "Exceeds Amazon 2.5% max"}
+          title="Against Your Limit"
+          value={withinLimit ? "Within limit" : "Over limit"}
+          subtitle={withinLimit ? `Below your ${fmt(cancelLimitPct)}% limit` : `Above your ${fmt(cancelLimitPct)}% limit`}
           variant="light"
         />
         <ResultCard
           title="Lost Gross Revenue"
-          value={`$${lostGrossRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={usd(lostGrossRevenue, 0)}
           subtitle={`${sellerCancelled + buyerCancelled} canceled sales`}
           variant="light"
         />
         <ResultCard
           title="Processor Fees Lost"
-          value={`-${usd(nonRefundableFeesWasted)}`}
-          subtitle="Unreturned card swipe fees"
+          value={usd(-nonRefundableFeesWasted)}
+          subtitle={`${sellerCancelled + buyerCancelled} orders × ${usd(lostFeePerOrder)}`}
           variant="light"
         />
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Marketplace Risk Assessment</h4>
+        <h4 className="font-semibold text-slate-800">What this means</h4>
         <p className="text-slate-600">
-          Your seller-fault cancellation rate is <strong className="text-slate-800">{sellerCancellationRate.toFixed(2)}%</strong>. {isAmazonCompliant ? "Your metrics are healthy and protect buy-box eligibility." : "Warning: Seller cancellations exceed 2.5%, putting your account under pre-fulfillment cancellation review."}
+          Your seller-fault cancellation rate is <strong className="text-slate-800">{sellerCancellationRate.toFixed(2)}%</strong>. {withinLimit ? `That is under the ${fmt(cancelLimitPct)}% limit you entered.` : `That is above the ${fmt(cancelLimitPct)}% limit you entered. Marketplaces can review or restrict accounts that stay above their limit, so reduce out-of-stock cancellations first.`}
         </p>
       </div>
     </div>

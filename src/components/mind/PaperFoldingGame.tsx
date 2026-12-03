@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
 import { ArrowLeft, Play, RotateCcw, FoldVertical, CheckCircle2, XCircle, Award } from 'lucide-react';
 
 interface PaperFoldingGameProps {
@@ -206,20 +207,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <FoldVertical className="w-3.5 h-3.5" />
-          Paper Folding &amp; Punching
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<FoldVertical className="w-3.5 h-3.5" />} label="Paper Folding &amp; Punching" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">

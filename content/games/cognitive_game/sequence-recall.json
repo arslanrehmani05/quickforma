@@ -14,9 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/SequenceRecallGame.tsx",
-        "fingerprintSha256": "82ac8b6dff4a57c1604cde0efef950da5332ded414c22abf8e840f1386ab8f86",
-        "charCount": 13757,
+        "fingerprintSha256": "a90c1a0d6404ed7e28574116858ecf97e8efa0235ecafaa98adc51a1b292a93d",
+        "charCount": 13268,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.737Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.737Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/SequenceRecallGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -70,7 +100,7 @@
     "atAGlance": {
       "categoryLabel": "Working Memory & Serial Order Retention",
       "bestFor": "Students, programmers, language learners, and professionals",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",

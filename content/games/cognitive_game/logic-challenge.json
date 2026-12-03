@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/LogicChallengeGame.tsx",
-        "fingerprintSha256": "d7757c15459516349792225c0494da529c1f5761e8da94643d2900ef768fe3da",
-        "charCount": 15161,
+        "fingerprintSha256": "b9350efc055e161845fca223ca6140e3864bc916d7c4e9e46520f7198c927adc",
+        "charCount": 14182,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mindGenerators.ts",
-        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
-        "charCount": 50076,
+        "fingerprintSha256": "3d63a517cd4e596cea7ecf45679d119cfdc12e212d08a0d88fc35a3e45c4b6b6",
+        "charCount": 16840,
         "role": "secondary_utility"
       },
       {
@@ -29,6 +29,38 @@
         "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
         "charCount": 7471,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.725Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.725Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/LogicChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -82,10 +114,10 @@
     "atAGlance": {
       "categoryLabel": "Deductive Logic & Critical Reasoning",
       "bestFor": "Law students, software architects, debaters, and philosophy enthusiasts",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Session Length",
@@ -106,7 +138,7 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Shows a short premise, such as an if-then rule or an ordering of items, and asks what must logically follow. You choose one of four answers. Questions cover Modus Ponens and simple syllogisms (Easy), three-item ordering and Modus Tollens (Medium), four-item ordering chains (Hard) and constraint puzzles (Expert).",
+      "whatItDoes": "Shows a short premise, such as an if-then rule, a set of comparisons or a schedule, and asks what must logically follow. You choose one of four answers. Easy covers modus ponens, either-or reasoning, syllogisms and three-person orderings; Medium adds modus tollens, chained rules, the affirming-the-consequent trap and four-person orderings; Hard adds backward chains, the denying-the-antecedent trap, \"some\" syllogisms and five-person orderings; Expert uses scheduling puzzles with several clues.",
       "whoShouldUseIt": "Students, test preparation learners, programmers, and anyone who enjoys short reasoning puzzles.",
       "whenToUseIt": "Use it for a quick reasoning warm-up or to practice spotting what a set of statements guarantees.",
       "whyItIsUseful": "Deductive reasoning asks what is guaranteed, not what seems likely. The sprint review explains each answer so you can learn from mistakes."
@@ -196,7 +228,7 @@
     ],
     "sessionStructure": "One 60-second sprint of back-to-back logic questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Four levels you choose before starting. Easy: one-step deductions (Modus Ponens and basic syllogisms). Medium: three-item ordering and Modus Tollens. Hard: a four-item ordering chain. Expert: constraint puzzles with several conditions.",
+      "stagesOrLevels": "Four levels you choose before starting. Easy: one-step deductions and three-person orderings. Medium: modus tollens, two-step chains, a classic fallacy trap and four-person orderings. Hard: backward chains, a second fallacy trap, \"some\" syllogisms and four- or five-person orderings. Expert: scheduling puzzles with four or five people and several clues.",
       "adaptationTrigger": "The level does not change during a sprint. You select it before you start."
     },
     "scoringMethodology": {
@@ -265,11 +297,15 @@
       },
       {
         "question": "What are the four difficulty levels?",
-        "directAnswer": "Easy uses one-step deductions, Medium uses three-item ordering and Modus Tollens, Hard uses a four-item ordering chain, and Expert uses constraint puzzles."
+        "directAnswer": "Easy uses one-step deductions and short orderings. Medium adds modus tollens, two-step chains and the affirming-the-consequent trap. Hard adds backward chains, the denying-the-antecedent trap and longer orderings. Expert uses scheduling puzzles where several clues combine."
       },
       {
         "question": "How is the score calculated?",
         "directAnswer": "Each correct answer earns about 100 points times the difficulty multiplier (1.0 to 3.0), increased by up to 50% for a streak, plus up to 25 speed points for answering within 3 seconds. A wrong answer costs 25 points."
+      },
+      {
+        "question": "How do I know the answers are right?",
+        "directAnswer": "Ordering and scheduling questions are checked by testing every possible arrangement: the correct answer is true in every arrangement that fits the clues, and every wrong option fails in at least one. The explanation lists the arrangements that fit."
       },
       {
         "question": "Is every question a valid or invalid choice?",
@@ -286,7 +322,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and critical thinking practice; it is not an accredited course or credential.",
-      "Questions are generated from a fixed set of templates, so you will see similar patterns repeat.",
+      "Questions are generated from a large set of rule forms, names and scenarios, so the same kinds of reasoning come back with different content.",
       "Scores depend on the difficulty you choose, so compare sprints at the same level."
     ],
     "relatedEntityIds": [

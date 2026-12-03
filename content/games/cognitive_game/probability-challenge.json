@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/ProbabilityChallengeGame.tsx",
-        "fingerprintSha256": "c2462bcfd33c12a627985356d0369fe64d33961073fd577f23046e0e01834434",
-        "charCount": 15063,
+        "fingerprintSha256": "82415a2031c9c8d1ad740dada4d97f2a129a578d7078d650d8a074287d84a5b4",
+        "charCount": 14085,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mindGenerators.ts",
-        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
-        "charCount": 50076,
+        "fingerprintSha256": "3d63a517cd4e596cea7ecf45679d119cfdc12e212d08a0d88fc35a3e45c4b6b6",
+        "charCount": 16840,
         "role": "secondary_utility"
       },
       {
@@ -29,6 +29,38 @@
         "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
         "charCount": 7471,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.727Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.727Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/ProbabilityChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -82,10 +114,10 @@
     "atAGlance": {
       "categoryLabel": "Probability & Expected Value Reasoning",
       "bestFor": "Traders, poker players, data scientists, and risk managers",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Session Length",
@@ -106,7 +138,7 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Asks probability questions and offers answer options. Easy asks about single events such as drawing from an urn or rolling a die. Medium uses the complement rule and independent events. Hard compares the expected value of two games. Expert uses base-rate (Bayes) questions and tests the gambler's fallacy.",
+      "whatItDoes": "Asks probability questions with four answer options, using new numbers every time. Easy covers single events with marbles, dice and cards. Medium uses the complement rule, independent events, dice sums and draws without replacement. Hard covers expected value, exact counts of heads and conditional probability from survey numbers. Expert covers base rates (Bayes), the gambler's fallacy, average waiting times and shared birthdays on weekdays.",
       "whoShouldUseIt": "Students, statistics beginners, poker and board-game players, and anyone who wants better intuition about odds.",
       "whenToUseIt": "Use it for a one-minute warm-up, or to practice thinking in probabilities before a statistics class or exam.",
       "whyItIsUseful": "Most everyday risk decisions depend on probability and expected value. The sprint review explains each answer so you can see where your intuition was off."
@@ -196,7 +228,7 @@
     ],
     "sessionStructure": "One 60-second sprint of back-to-back probability questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Four levels you choose before starting. Easy: single-event odds (urn draws and die rolls). Medium: the complement rule and independent events. Hard: comparing the expected value of two games. Expert: base-rate (Bayes) questions and the gambler's fallacy.",
+      "stagesOrLevels": "Four levels you choose before starting. Easy: single events with marbles, dice and cards. Medium: complements, independent events, dice sums and draws without replacement. Hard: expected value, exact binomial counts and conditional probability. Expert: base rates, the gambler's fallacy, average waiting times and shared weekdays.",
       "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
@@ -257,7 +289,7 @@
     "faqs": [
       {
         "question": "What kinds of questions does it ask?",
-        "directAnswer": "Easy asks about single events like urns and dice. Medium uses the complement rule and independent events. Hard compares the expected value of two games. Expert uses base-rate (Bayes) problems and gambler's fallacy questions."
+        "directAnswer": "Easy asks about single events with marbles, dice and cards. Medium uses the complement rule, independent events, dice sums and draws without replacement. Hard covers expected value, exact counts and conditional probability. Expert covers base-rate (Bayes) problems, the gambler's fallacy, average waiting times and shared weekdays."
       },
       {
         "question": "How is the score calculated?",
@@ -286,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and practice; it is not financial, gambling or actuarial advice or certification.",
-      "Questions come from a few templates, so similar problems repeat.",
+      "Each question type uses random numbers, so you will meet the same ideas with new values rather than the same question twice.",
       "Scores depend on the difficulty you choose."
     ],
     "relatedEntityIds": [

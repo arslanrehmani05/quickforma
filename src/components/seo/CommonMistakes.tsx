@@ -23,7 +23,7 @@ export const CommonMistakes: React.FC<CommonMistakesProps> = ({ data }) => {
               <XCircle className="w-4 h-4 shrink-0" />
               <span>{item.mistake}</span>
             </div>
-            <p className="text-slate-600 text-xs sm:text-sm leading-relaxed pl-6">{item.whyItHappens}</p>
+            <p className="text-slate-600 text-sm sm:text-sm leading-relaxed pl-6">{item.whyItHappens}</p>
             <div className="flex items-start gap-2 text-xs text-emerald-800 bg-emerald-50 p-3 rounded-xl border border-emerald-200 font-medium">
               <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
               <span><strong>How to Avoid:</strong> {item.howToAvoid}</span>

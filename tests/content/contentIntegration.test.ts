@@ -35,7 +35,7 @@ describe('CIS Content Integration & UI Resolution', () => {
       // 10-Section frozen layout compliance
       expect(toolData.atAGlance).toBeDefined();
       expect(toolData.atAGlance.cost).toBe('Free Forever');
-      expect(toolData.atAGlance.privacy).toContain('RAM');
+      expect(toolData.atAGlance.privacy).toContain('nothing you enter is uploaded');
 
       expect(toolData.overview).toBeDefined();
       expect(toolData.overview.whatItDoes.toLowerCase()).toContain('freelance');
@@ -81,7 +81,7 @@ describe('CIS Content Integration & UI Resolution', () => {
       expect(toolData).not.toBeNull();
       if (!toolData) return;
 
-      expect(toolData.atAGlance.privacy).toContain('Zero network transmission');
+      expect(toolData.atAGlance.privacy).toContain('nothing you enter is uploaded');
       expect(toolData.workedExample?.heading).toBe('Worked Transformation Example');
       expect(toolData.howItWorks?.type).toBe('technical');
       expect(toolData.howItWorks?.explanation).toContain('RFC 8259');

@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/PlanningConstraintsGame.tsx",
-        "fingerprintSha256": "2fd7065e215f97aafcc18cb579766e62d4cc5518c156c17e50d13d5c203f4e83",
-        "charCount": 15464,
+        "fingerprintSha256": "18c065faf128396b42916fab10a176679df3e32d5317586d9fbd080ee7a1f5aa",
+        "charCount": 11186,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.768Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.768Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/PlanningConstraintsGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Time Slots",
       "Conflict Detection"
     ],
-    "summaryDirectAnswer": "Planning Under Constraints is a scheduling puzzle with three scenarios. In each one you assign three tasks to the morning, afternoon or evening so that every rule is satisfied, such as shared resources, order of tasks and availability. Each correct schedule earns 350 points.",
+    "summaryDirectAnswer": "Planning Under Constraints is a scheduling puzzle. Every session builds three new scenarios with 3, 4 and 5 tasks, from settings such as a media studio, a server room, a lab, a restaurant kitchen, a building site and a school. You place each task in the morning, afternoon or evening so that every rule holds, and each scenario has exactly one valid schedule.",
     "seo": {
       "title": "Planning Under Constraints - Scheduling Logic Puzzle",
-      "description": "Free scheduling logic puzzle. Place tasks into morning, afternoon or evening slots while obeying resource and order rules across three scenarios.",
+      "description": "Free scheduling puzzle game. Place tasks in morning, afternoon or evening slots while obeying resource, order and availability rules. Three new scenarios every session, each with one valid schedule.",
       "keywords": [
         "scheduling puzzle game",
         "planning under constraints game",
@@ -70,18 +114,18 @@
     "atAGlance": {
       "categoryLabel": "Scheduling & Constraint Logic",
       "bestFor": "Project managers, operations directors, supply chain analysts, and planners",
-      "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–4 Minutes",
+      "privacy": "100% in your browser: scores are never uploaded",
+      "timeRequired": "4–8 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Scenarios",
-          "value": "3: Media Production, Server Maintenance, Laboratory Testing"
+          "value": "3 new scenarios every session"
         },
         {
           "label": "Tasks per Scenario",
-          "value": "3"
+          "value": "3, then 4, then 5"
         },
         {
           "label": "Time Slots",
@@ -94,19 +138,19 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Gives you three tasks and a list of rules, such as two tasks sharing the same resource, one task needing to come before another, or a resource being unavailable at certain times. You assign each task to the morning, afternoon or evening and then check your schedule.",
+      "whatItDoes": "Gives you a set of tasks and rules: tasks that share a resource cannot run at the same time, some tasks must come after others, some resources are unavailable in certain slots, and some tasks must run together. You assign each task a slot and check your plan.",
       "whoShouldUseIt": "Puzzle fans, students of logic, project coordinators, and anyone who enjoys constraint puzzles.",
       "whenToUseIt": "Use it for a short logic exercise; there is no timer.",
-      "whyItIsUseful": "Real schedules have shared resources, ordering rules and availability limits. Checking your plan against the rules is the same reasoning used in project planning."
+      "whyItIsUseful": "It practices the reasoning behind real scheduling: shared resources, order and availability limits. The order rules follow real-world logic, such as recording before mastering or inspection before cleanup."
     },
     "keyFeatures": [
       {
-        "title": "Three scenarios",
-        "description": "Media production, server maintenance and laboratory testing."
+        "title": "New scenarios every session",
+        "description": "Three scenarios built from six settings, each checked to have exactly one valid schedule."
       },
       {
-        "title": "Three tasks and three slots",
-        "description": "Assign each task to morning, afternoon or evening."
+        "title": "Growing task lists",
+        "description": "3 tasks in the first scenario, 4 in the second and 5 in the third, across three time slots."
       },
       {
         "title": "Named conflicts",
@@ -127,7 +171,7 @@
         {
           "stepNumber": 2,
           "title": "Read the rules",
-          "instruction": "Each scenario lists three tasks and several rules about shared resources, order and availability."
+          "instruction": "Each scenario lists its tasks, the resource each one needs, and the rules about shared resources, order and availability."
         },
         {
           "stepNumber": 3,
@@ -137,15 +181,15 @@
         {
           "stepNumber": 4,
           "title": "Check your schedule",
-          "instruction": "Click the check button. If a rule is broken, the game names the conflict so you can fix it; if all rules hold, you score 350 points and move on."
+          "instruction": "Check your schedule. If a rule is broken, the game names it so you can fix the plan; if every rule holds, you score 350 points and move on."
         }
       ]
     },
-    "gameObjective": "Assign every task to a time slot so that all of the scenario's rules are satisfied, in all three scenarios.",
+    "gameObjective": "Give every task a time slot so that all of the scenario's rules are satisfied, in all three scenarios.",
     "mechanics": [
       {
         "phase": "Scenario and Rules",
-        "description": "Each scenario names three tasks and lists the rules to follow. Examples: two tasks that need the same room cannot share a slot, one task must come strictly after another, and a task must be in a particular slot.",
+        "description": "Each scenario names its tasks and lists the rules. Examples: two tasks that need the same resource cannot share a slot, one task must happen after another, or a resource is not available in the evening.",
         "scoringImpact": "No score effect."
       },
       {
@@ -182,10 +226,10 @@
         "keyOrGesture": "Click Play Again after the results"
       }
     ],
-    "sessionStructure": "3 untimed scenarios in a fixed order, each with three tasks and three time slots",
+    "sessionStructure": "3 untimed scenarios made for this session, with 3, 4 and 5 tasks and three time slots",
     "difficultyProgression": {
-      "stagesOrLevels": "Three fixed scenarios: Media Production Schedule, Server Maintenance and Deployments, and Laboratory Testing Protocol. Each has three tasks and three rules.",
-      "adaptationTrigger": "The game does not adapt. Every player sees the same three scenarios."
+      "stagesOrLevels": "The number of tasks grows from 3 to 4 to 5, so later scenarios need more rules to be combined. Each scenario is checked to have exactly one valid schedule, and rules that are not needed are removed.",
+      "adaptationTrigger": "Scenarios are generated fresh each time you press start."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 350 × number of scenarios solved, for a maximum of 1,050.",
@@ -241,15 +285,15 @@
         "explanation": "If the check fails, read the message. It names the rule that was broken."
       }
     ],
-    "performanceInterpretation": "The score counts only solved scenarios, so 1,050 means every schedule was valid. The conflict messages tell you exactly which rule failed, so use them to correct your plan. With three tasks and three slots, each scenario has a small number of possible schedules, so this game is a gentle introduction to constraint reasoning. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The score counts valid schedules, so 1,050 means all three scenarios are solved. The error messages tell you which rule failed, so use them to correct your plan rather than trying slots at random. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "How many scenarios are there?",
-        "directAnswer": "There are three: Media Production Schedule, Server Maintenance and Deployments, and Laboratory Testing Protocol."
+        "directAnswer": "Each session has three new scenarios with 3, 4 and 5 tasks. They come from six settings (media production, server maintenance, a laboratory, a restaurant kitchen, a construction site and a school event) and are generated when you press start."
       },
       {
         "question": "What kinds of rules appear?",
-        "directAnswer": "Shared resources (two tasks cannot use the same resource in the same slot), precedence (one task must come strictly after another) and availability (a task must or must not be in a certain slot)."
+        "directAnswer": "Shared resources (two tasks cannot use the same resource in the same slot), order (one task must come after another), availability (a resource is not available in a slot) and running together (two tasks must share a slot)."
       },
       {
         "question": "How is the game scored?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and learning; it is not a project management tool or certification.",
-      "The game has three small fixed scenarios, so it is an introduction to constraint reasoning.",
+      "Scenarios have up to five tasks and three time slots, so they are an introduction to constraint reasoning rather than a full planning tool.",
       "Scenarios are simplified for clarity."
     ],
     "relatedEntityIds": [

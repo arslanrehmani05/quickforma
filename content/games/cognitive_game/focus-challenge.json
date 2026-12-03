@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/FocusChallengeGame.tsx",
-        "fingerprintSha256": "dc4ce63f53e559432038e7814bf2e29a775fbdb4ed2fd2ae6a69fca055e19bbf",
-        "charCount": 16013,
+        "fingerprintSha256": "aea29a157837a8392261adda8107427f966da33a7dabaa2e1008d487ae7a3aa8",
+        "charCount": 15046,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mindGenerators.ts",
-        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
-        "charCount": 50076,
+        "fingerprintSha256": "3d63a517cd4e596cea7ecf45679d119cfdc12e212d08a0d88fc35a3e45c4b6b6",
+        "charCount": 16840,
         "role": "secondary_utility"
       },
       {
@@ -29,6 +29,38 @@
         "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
         "charCount": 7471,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.729Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.729Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/FocusChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -82,7 +114,7 @@
     "atAGlance": {
       "categoryLabel": "Selective Attention & Cognitive Flexibility",
       "bestFor": "Students, gamers, and anyone who wants a quick attention exercise",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",

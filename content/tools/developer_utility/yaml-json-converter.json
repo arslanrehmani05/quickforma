@@ -100,7 +100,7 @@
     "atAGlance": {
       "categoryLabel": "Developer Configuration & DevOps Utilities",
       "bestFor": "DevOps engineers, cloud architects, site reliability engineers (SREs), and full-stack developers",
-      "privacy": "100% Client-Side RAM (Zero cloud storage of configuration manifests)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 5 ms execution)",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
@@ -136,11 +136,6 @@
         "title": "Instant Syntax Validation",
         "description": "Catches invalid JSON tokens and malformed YAML indentation immediately with inline error feedback.",
         "benefit": "Fix configuration bugs before committing files to Git repositories or deploying to production."
-      },
-      {
-        "title": "Complete Local Privacy",
-        "description": "Executes 100% client-side in the browser; sensitive environment variables, secrets, and server names never leave your machine.",
-        "benefit": "Safely convert proprietary cloud infrastructure manifests without violating security compliance."
       }
     ],
     "howToUse": {

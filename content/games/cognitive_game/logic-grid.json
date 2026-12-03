@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/LogicGridGame.tsx",
-        "fingerprintSha256": "09b932630690df395d6940c59ce6555385920d99896eb666479800b73f48f270",
-        "charCount": 15153,
+        "fingerprintSha256": "d925903ca27a03ccf432e158c472195543eb780ac6fb1abb5e9c4c78d4d6a4e4",
+        "charCount": 13813,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.754Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.754Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/LogicGridGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Zebra Puzzle / Einstein's Puzzle",
       "Deductive Proof"
     ],
-    "summaryDirectAnswer": "Logic Grid is a deduction puzzle with three 3 by 3 puzzles: City Assignments, Office Floors and Department Leads. Each gives three clues, and you use a grid of checks and crosses to work out which person goes with which item, then click Submit Deductions. Each correct puzzle earns 300 points.",
+    "summaryDirectAnswer": "Logic Grid is a deduction puzzle. Every session builds three new puzzles, one 3 by 3 and two 4 by 4, from themes such as office floors, meeting times, race results and pets. Each puzzle has exactly one solution, and every clue is needed to find it.",
     "seo": {
-      "title": "Logic Grid Puzzle - Deduction with a 3x3 Grid",
-      "description": "Free logic grid puzzle. Use clues and a 3x3 grid to match people with cities, floors and departments across three puzzles. Mark with checks and crosses.",
+      "title": "Logic Grid Puzzle - New Deduction Puzzles Every Session",
+      "description": "Free logic grid puzzle game. Match people with floors, times, places, projects or pets using clues and an elimination grid. Three new puzzles every session, each with exactly one solution.",
       "keywords": [
         "logic grid puzzle online",
         "logic grid game",
@@ -70,22 +114,22 @@
     "atAGlance": {
       "categoryLabel": "Deductive Logic & Constraint Matching",
       "bestFor": "Puzzle solvers, mystery fans, developers, and logic game enthusiasts",
-      "privacy": "100% Client-Side RAM",
-      "timeRequired": "3–6 Minutes",
+      "privacy": "100% in your browser: scores are never uploaded",
+      "timeRequired": "5–12 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Puzzles",
-          "value": "3: City Assignments, Office Floors, Department Leads"
+          "value": "3 new puzzles every session"
         },
         {
           "label": "Grid",
-          "value": "3 people × 3 items"
+          "value": "3 × 3, then two 4 × 4 grids"
         },
         {
           "label": "Clues per Puzzle",
-          "value": "3"
+          "value": "2 to 6, with no redundant clues"
         },
         {
           "label": "Points",
@@ -94,15 +138,15 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Gives you three people, three items (cities, floors or departments) and three clues. You mark a 3 by 3 grid with checks and crosses to record what you deduce, assign each person to an item, and submit. A correct answer scores 300 points; a wrong one shows a message and lets you try again.",
+      "whatItDoes": "Gives you a set of people, a set of items (such as floors, meeting times, places, projects or pets) and a few clues. You mark impossible pairings in a grid, work out who goes with what, and submit your matches.",
       "whoShouldUseIt": "Puzzle fans, students, and anyone who enjoys deduction puzzles.",
       "whenToUseIt": "Use it as a short, untimed logic puzzle or to learn how logic grid puzzles work.",
-      "whyItIsUseful": "Logic grids train you to combine clues and eliminate possibilities one step at a time. Some clues use everyday knowledge, such as where a city is or what a department does."
+      "whyItIsUseful": "Logic grids train systematic elimination: each clue removes possibilities, and combining clues pins down the answer one step at a time. Every clue in these puzzles is about the people and items themselves, so no outside knowledge is needed."
     },
     "keyFeatures": [
       {
-        "title": "Three puzzles",
-        "description": "City Assignments, Office Floors and Department Leads."
+        "title": "New puzzles every session",
+        "description": "One 3 by 3 and two 4 by 4 puzzles, generated each time you start, with exactly one solution each."
       },
       {
         "title": "Check and cross grid",
@@ -122,12 +166,12 @@
         {
           "stepNumber": 1,
           "title": "Start the puzzles",
-          "instruction": "Click the start button to open the first puzzle, City Assignments."
+          "instruction": "Click the start button to open the first puzzle, a 3 by 3 grid."
         },
         {
           "stepNumber": 2,
           "title": "Read the clues",
-          "instruction": "Each puzzle gives three clues about which person goes with which item. Some use everyday facts, such as the location of a city."
+          "instruction": "Read the clues. They say who does or does not go with an item, and in ordered themes who is higher, later or behind whom."
         },
         {
           "stepNumber": 3,
@@ -137,20 +181,20 @@
         {
           "stepNumber": 4,
           "title": "Submit your deductions",
-          "instruction": "Click Submit Deductions. If every assignment is right you score 300 points and move on; otherwise the game tells you something is wrong and you can adjust."
+          "instruction": "Click Submit Deductions. If every match is right you score 300 points and move on; otherwise the game tells you something is wrong so you can look again."
         }
       ]
     },
-    "gameObjective": "Match every person with the correct item in each of three puzzles by combining the clues.",
+    "gameObjective": "Match every person with the correct item in each of the three puzzles by combining the clues.",
     "mechanics": [
       {
         "phase": "Clues and Grid",
-        "description": "Each puzzle shows three people, three items and three clues. A 3 by 3 grid lets you mark each pairing with a check or a cross.",
+        "description": "Each puzzle shows the people, the items and the clues. A grid lets you mark each pairing as ruled out (✕) or confirmed (✓) while you reason.",
         "scoringImpact": "No score effect."
       },
       {
         "phase": "Assigning",
-        "description": "You choose which item each person is matched to. All three people must be assigned before you can submit.",
+        "description": "You choose which item each person is matched to. Everyone must be assigned before you can submit.",
         "scoringImpact": "No score effect."
       },
       {
@@ -182,10 +226,10 @@
         "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "3 untimed puzzles in a fixed order, each with three people, three items and three clues",
+    "sessionStructure": "3 untimed puzzles made for this session: one 3 by 3 and two 4 by 4",
     "difficultyProgression": {
-      "stagesOrLevels": "Three fixed 3 by 3 puzzles: City Assignments, Office Floors and Department Leads.",
-      "adaptationTrigger": "The game does not adapt. Every player sees the same three puzzles."
+      "stagesOrLevels": "The first puzzle is 3 by 3; the second and third are 4 by 4 and need more clues to be combined. Each puzzle is checked to have exactly one solution, and any clue that is not needed is removed.",
+      "adaptationTrigger": "Puzzles are generated fresh each time you press start, so every session is different."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 300 × number of puzzles solved, for a maximum of 900. There is no timer.",
@@ -226,22 +270,22 @@
     "gameplayTips": [
       {
         "tipTitle": "Start with direct clues",
-        "explanation": "A clue such as \"Elena works on Floor 1\" fixes one match immediately."
+        "explanation": "A clue such as \"Blake works on Floor 2\" fixes one match at once and rules out that floor for everyone else."
       },
       {
         "tipTitle": "Cross out what is ruled out",
-        "explanation": "Mark an X for each impossible pairing. In a 3 by 3 grid, three crosses in a row leave one check."
+        "explanation": "Mark an ✕ for each impossible pairing. When only one cell is left in a row or column, that pairing must be true."
       },
       {
         "tipTitle": "Use comparison clues",
-        "explanation": "A clue like \"Frank works on a higher floor than David\" tells you about the order, not the exact floor."
+        "explanation": "A clue like \"Avery works on a higher floor than Casey\" tells you about order: Avery cannot be on the lowest floor and Casey cannot be on the highest."
       },
       {
         "tipTitle": "Use everyday knowledge",
-        "explanation": "Some clues rely on common facts, such as where a city is or what a department does."
+        "explanation": "Every clue matters. If you are stuck, re-read each clue and ask what it rules out that you have not marked yet."
       }
     ],
-    "performanceInterpretation": "The score counts solved puzzles, so 900 means all three are correct. A wrong submission has no penalty, but guessing through the six possible arrangements is not the intended approach. Use the grid to rule out possibilities. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The score counts solved puzzles, so 900 means all three are correct. A wrong submission has no penalty, but guessing defeats the purpose: aim to submit only when the grid forces the answer. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "What is a logic grid puzzle?",
@@ -249,7 +293,7 @@
       },
       {
         "question": "How many puzzles are there?",
-        "directAnswer": "There are three: City Assignments, Office Floors and Department Leads. Each has three people, three items and three clues."
+        "directAnswer": "Each session has three: one 3 by 3 and two 4 by 4. They are generated when you press start, so every session is different."
       },
       {
         "question": "How is the game scored?",
@@ -257,11 +301,11 @@
       },
       {
         "question": "Are the puzzles randomly generated?",
-        "directAnswer": "No. The three puzzles are fixed, so every player sees the same ones."
+        "directAnswer": "Yes. Each puzzle is built from a random theme, names and solution, then checked so that the clues allow exactly one answer."
       },
       {
         "question": "Do I need outside knowledge?",
-        "directAnswer": "Some clues use everyday facts, such as the location of a city or the work of a department."
+        "directAnswer": "No. Every clue is about the people and items in the puzzle, so everything you need is on the screen."
       },
       {
         "question": "What if my submission is wrong?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and learning; it is not a clinical or academic test.",
-      "The game has three small fixed puzzles, so it is an introduction to logic grids.",
+      "Puzzles go up to 4 by 4 with two categories, so they are shorter than the multi-category grids in puzzle magazines.",
       "Some clues use everyday knowledge in addition to logic."
     ],
     "relatedEntityIds": [

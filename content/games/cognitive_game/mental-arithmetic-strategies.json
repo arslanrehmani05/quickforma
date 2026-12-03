@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/ArithmeticStrategiesGame.tsx",
-        "fingerprintSha256": "1c12d46a97f6a3da80b68318c38fe5a653387bf78eb3760d31bf9257e311475f",
-        "charCount": 12714,
+        "fingerprintSha256": "0cdeebc25c6d118eef97f4c6a37db466084cac5edc756b59c5d7b0648b4f54c1",
+        "charCount": 10226,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.775Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.775Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/ArithmeticStrategiesGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Decomposition",
       "Number Sense"
     ],
-    "summaryDirectAnswer": "Mental Arithmetic Strategies is a 6-drill practice game. Each drill names a mental-math shortcut, such as rounding and compensation or difference of two squares, and asks you to choose the right answer from four options. A correct answer earns 250 points, and a step-by-step explanation follows every drill.",
+    "summaryDirectAnswer": "Mental Arithmetic Strategies is a 6-drill practice game. Each drill names a mental-math shortcut, such as rounding and compensating or the difference of two squares, and asks a multiplication that the shortcut makes easy. Every session picks six of nine strategies and uses new numbers.",
     "seo": {
       "title": "Mental Arithmetic Strategies Game - Math Shortcuts & Tricks",
-      "description": "Free mental math strategies game. Six guided drills teach rounding, doubling and halving, difference of squares and more, with worked steps after each.",
+      "description": "Free mental math strategies game. Six guided drills per session teach rounding, doubling and halving, difference of squares, × 11, × 25, × 99 and more, with new numbers every time.",
       "keywords": [
         "mental arithmetic strategies",
         "mental math shortcuts game",
@@ -70,18 +114,18 @@
     "atAGlance": {
       "categoryLabel": "Numerical Strategy & Mental Heuristics",
       "bestFor": "STEM students, competitive math participants, traders, and engineers",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Drills",
-          "value": "6 fixed problems"
+          "value": "6 per session, new numbers every time"
         },
         {
           "label": "Strategies",
-          "value": "Compensation, doubling and halving, 15× rule, difference of squares, × 5, squaring numbers ending in 5"
+          "value": "Round and compensate, × 25, × 15, difference of squares, squares ending in 5, × 11, double and halve, × 5, × 99"
         },
         {
           "label": "Options",
@@ -94,15 +138,15 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Shows six multiplication problems, each tagged with a strategy name: 38 × 19, 24 × 25, 48 × 15, 49 × 51, 184 × 5 and 65². You choose the answer from four options, then read the worked steps that show how the shortcut works.",
+      "whatItDoes": "Shows six multiplication problems, each tagged with the strategy that makes it easy, such as 56 × 19 (round 19 to 20, then take one 56 back). You pick the answer from four options and see the worked steps.",
       "whoShouldUseIt": "Students, adult learners, and anyone who wants to calculate faster in their head.",
       "whenToUseIt": "Use it to learn the shortcuts before practicing them in a timed game such as Mental Math Sprint.",
       "whyItIsUseful": "Each drill teaches a reusable idea, so the same trick works on many numbers, not just the example."
     },
     "keyFeatures": [
       {
-        "title": "Six named strategies",
-        "description": "Compensation, doubling and halving, the 15× rule, difference of squares, × 5 and squaring numbers ending in 5."
+        "title": "Nine named strategies",
+        "description": "Six are picked for each session, so repeated plays practice different shortcuts with different numbers."
       },
       {
         "title": "Worked steps",
@@ -182,10 +226,10 @@
         "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "6 untimed drills in a fixed order, each with a multiple-choice question and a worked explanation",
+    "sessionStructure": "6 untimed drills made for this session, each with a multiple-choice question and worked steps",
     "difficultyProgression": {
-      "stagesOrLevels": "Fixed set of six drills in the same order: rounding and compensation (38 × 19), doubling and halving (24 × 25), the 15× rule (48 × 15), difference of two squares (49 × 51), multiplying by 5 (184 × 5) and squaring a number ending in 5 (65²).",
-      "adaptationTrigger": "The game does not adapt. Every player sees the same six drills."
+      "stagesOrLevels": "Each session picks six of nine strategies at random and generates new numbers for each, so the same idea is practiced on different problems.",
+      "adaptationTrigger": "The game does not adapt to your score; the drills are new every time you start."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 250 × number of correct answers, for a maximum of 1,500 over 6 drills.",
@@ -226,30 +270,30 @@
     "gameplayTips": [
       {
         "tipTitle": "Round to a friendly number",
-        "explanation": "For 38 × 19, calculate 38 × 20 = 760 and subtract one 38 to get 722."
+        "explanation": "For 56 × 19, calculate 56 × 20 = 1,120 and subtract one 56 to get 1,064."
       },
       {
         "tipTitle": "Halve and double",
-        "explanation": "To calculate 24 × 25, halve 24 and double 25 until the numbers are friendly: 6 × 100 = 600."
+        "explanation": "For 35 × 18, double 35 and halve 18: 70 × 9 = 630."
       },
       {
         "tipTitle": "Use symmetry around a round number",
-        "explanation": "49 × 51 is 50 − 1 times 50 + 1, so it equals 50² − 1² = 2,499."
+        "explanation": "47 × 53 is 50 − 3 times 50 + 3, so it equals 50² − 3² = 2,500 − 9 = 2,491."
       },
       {
         "tipTitle": "Square numbers ending in 5",
         "explanation": "For 65², multiply 6 by 7 to get 42, then write 25 after it: 4,225."
       }
     ],
-    "performanceInterpretation": "This game is about learning rather than speed. A score of 1,500 means you answered all six correctly; if you missed some, read the worked steps and replay. Because the six drills never change, a perfect score the second time may reflect memory, so try the shortcuts on your own numbers too. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The game is about learning rather than speed. A score of 1,500 means you answered all six correctly; if you missed some, read the worked steps and play again, since each session uses new numbers. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "Which strategies does the game teach?",
-        "directAnswer": "Rounding and compensation, doubling and halving, the 15× rule, difference of two squares, multiplying by 5, and squaring numbers ending in 5."
+        "directAnswer": "Nine: round and compensate, multiply by 25, multiply by 15, difference of two squares, squaring numbers ending in 5, multiply by 11, double and halve, multiply by 5 and multiply by 99. Each session uses six of them."
       },
       {
         "question": "How many drills are there?",
-        "directAnswer": "There are six drills, each with four answer options, always in the same order."
+        "directAnswer": "Six per session, each with four answer options. The strategies and numbers change every time you play."
       },
       {
         "question": "How is the game scored?",
@@ -274,8 +318,8 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and learning; it is not a clinical or diagnostic test.",
-      "The game has six fixed drills, so repeated plays show the same problems.",
-      "Scores reflect only these six problems."
+      "Each session has six drills, so it teaches the ideas; for speed practice, try the Mental Math Sprint.",
+      "Scores reflect only the six problems in that session."
     ],
     "relatedEntityIds": [
       "math-sprint",

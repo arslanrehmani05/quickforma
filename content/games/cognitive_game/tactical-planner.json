@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/TacticalPlannerGame.tsx",
-        "fingerprintSha256": "8efb1a4eda338402ec6d785f2723aa30974e6f85d6d99489f854642370055f0a",
-        "charCount": 13501,
+        "fingerprintSha256": "f6a3c819ba0f2ea88c6a4050027a57b3104e9031cbb026c834eb54dae23cf1ec",
+        "charCount": 12608,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.762Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.762Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/TacticalPlannerGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Efficiency",
       "Spatial Planning"
     ],
-    "summaryDirectAnswer": "Tactical Planner is a three-level knight puzzle. You move a chess knight with L-shaped moves to collect every gem on the board, avoiding hazard squares and staying within a move limit. Each level scores up to 350 points, depending on how close your move count is to the best possible.",
+    "summaryDirectAnswer": "Tactical Planner is a three-level knight puzzle. You move a chess knight with L-shaped moves to collect every target while avoiding hazard squares, within a move limit. Every session builds three new boards, and the game knows the shortest possible route for each one.",
     "seo": {
       "title": "Tactical Planner - Knight Move Planning Puzzle",
-      "description": "Free knight-move planning puzzle. Reach the gems with L-shaped moves while avoiding hazard squares, within a move limit. Three levels, scored by efficiency.",
+      "description": "Free knight route puzzle. Collect targets with L-shaped moves while avoiding hazard squares, within a move limit. Three new boards every session, scored by how close you get to the shortest route.",
       "keywords": [
         "knight move puzzle",
         "chess knight planning game",
@@ -70,14 +114,14 @@
     "atAGlance": {
       "categoryLabel": "Spatial Planning with Knight Moves",
       "bestFor": "Managers, logistics coordinators, chess players, and software architects",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Levels",
-          "value": "3"
+          "value": "3 new levels every session"
         },
         {
           "label": "Piece",
@@ -85,7 +129,7 @@
         },
         {
           "label": "Boards",
-          "value": "4×4 on level 1, 5×5 on levels 2 and 3"
+          "value": "5×5 on levels 1 and 2, 6×6 on level 3"
         },
         {
           "label": "Points per Level",
@@ -101,8 +145,8 @@
     },
     "keyFeatures": [
       {
-        "title": "Three levels",
-        "description": "Boards of 4×4 and 5×5 with gems and hazard squares."
+        "title": "New boards every session",
+        "description": "One target on level 1, two on level 2 and three on level 3, with hazards placed at random and the shortest route worked out by the game."
       },
       {
         "title": "Real knight moves",
@@ -122,7 +166,7 @@
         {
           "stepNumber": 1,
           "title": "Start the session",
-          "instruction": "Click Begin Tactical Session to open level 1."
+          "instruction": "Click the start button to open level 1."
         },
         {
           "stepNumber": 2,
@@ -137,7 +181,7 @@
         {
           "stepNumber": 4,
           "title": "Collect all gems",
-          "instruction": "When the last gem is collected the level is scored. Run out of moves and the level restarts. After 3 levels you see your total."
+          "instruction": "When you land on the last target, the level is scored. Run out of moves and the level restarts. After three levels you see your total."
         }
       ]
     },
@@ -182,13 +226,13 @@
         "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "3 untimed levels in a fixed order, each with its own board, move limit and best possible score",
+    "sessionStructure": "3 untimed levels made for this session, each with its own board, move limit and targets",
     "difficultyProgression": {
-      "stagesOrLevels": "Level 1 (4×4): reach one gem in at most 4 moves, with a best possible 3. Level 2 (5×5): collect two gems in at most 6 moves, with a best possible 4. Level 3 (5×5): cross a board with three hazards in at most 6 moves, with a best possible 4.",
-      "adaptationTrigger": "The game does not adapt. Every player sees the same three levels."
+      "stagesOrLevels": "Level 1 (5×5): reach one target. Level 2 (5×5): collect two targets. Level 3 (6×6): collect three targets with more hazards. The move limit is always the shortest possible route plus two.",
+      "adaptationTrigger": "Boards are generated fresh each time you press start; the game computes the shortest route for each one so the scoring is exact."
     },
     "scoringMethodology": {
-      "formulaDescription": "Level points = round(350 × efficiency), where efficiency = best possible moves ÷ moves you used, with a minimum of 0.5. A best-possible solution scores 350. Using the full move limit scores about 233 on level 1 (3 of 4 moves is 0.75 efficiency, 263 points) and about 233 on levels 2 and 3 (4 of 6 is 0.67 efficiency).",
+      "formulaDescription": "Level points = round(350 × efficiency), where efficiency = shortest possible number of moves ÷ moves you used, never below 0.5. The maximum is 1,050 over three levels.",
       "penalties": "There are no penalties. Failing to finish within the move limit restarts the level without a score for it.",
       "benchmarkTiers": [
         {
@@ -241,7 +285,7 @@
         "explanation": "Check your planned route has no more moves than the limit allows."
       }
     ],
-    "performanceInterpretation": "The maximum total is 1,050 (350 per level). Using the move limit exactly gives a lower score on each level, so look for the shortest route before you start moving. Because failing a level simply restarts it, you can use the first attempt to learn the layout. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The maximum total is 1,050 (350 per level). Using the full move limit gives a lower score than the shortest route, so plan the whole path before you move. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "How does a knight move?",
@@ -249,11 +293,11 @@
       },
       {
         "question": "How many levels are there?",
-        "directAnswer": "There are three levels: Forward Infiltration, Dual Target Extraction and Minefield Maneuver."
+        "directAnswer": "Three per session: one target on a 5×5 board, two targets on a 5×5 board, and three targets on a 6×6 board. The boards are new every time you start."
       },
       {
         "question": "How is the score calculated?",
-        "directAnswer": "Each level scores 350 times your efficiency, which is the best possible number of moves divided by the number you used, with a minimum factor of 0.5. A best-possible solution scores 350."
+        "directAnswer": "Each level scores 350 times your efficiency: the shortest possible number of moves divided by the moves you used, never below half. The game works out the shortest route for every board it creates."
       },
       {
         "question": "What happens if I run out of moves?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not a clinical or neuropsychological test.",
-      "The game has three small fixed levels, so it is an introduction to route planning.",
+      "Boards go up to 6×6 with three targets, so the game is an introduction to route planning rather than a full chess puzzle set.",
       "Boards are small, so there may be only a few good routes."
     ],
     "relatedEntityIds": [

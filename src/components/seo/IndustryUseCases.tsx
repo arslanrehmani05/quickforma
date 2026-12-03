@@ -24,7 +24,7 @@ export const IndustryUseCases: React.FC<IndustryUseCasesProps> = ({ data }) => {
                 <Building2 className="w-4 h-4" />
                 <span>{item.industry}</span>
               </div>
-              <p className="text-slate-600 text-xs sm:text-sm leading-relaxed">{item.description}</p>
+              <p className="text-slate-600 text-sm sm:text-sm leading-relaxed">{item.description}</p>
             </div>
             <div className="pt-2 border-t border-slate-100 text-[11px] font-bold text-slate-700">
               💡 Benefit: <span className="font-normal text-slate-600">{item.benefit}</span>

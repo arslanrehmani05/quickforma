@@ -1,4 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateLabExperiments, type LabExperiment } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, PieChart, Sparkles, CheckCircle2, Award, RefreshCw } from 'lucide-react';
 
 interface ProbabilityLabGameProps {
@@ -7,52 +10,9 @@ interface ProbabilityLabGameProps {
 
 type LabPhase = 'predict' | 'simulating' | 'results';
 
-interface LabExperiment {
-  title: string;
-  description: string;
-  theoreticalPct: number;
-  explanation: string;
-  runTrial: () => boolean; // returns true if event occurred
-}
-
-const EXPERIMENTS: LabExperiment[] = [
-  {
-    title: 'Two Dice Sum of 7',
-    description: 'When rolling two fair 6-sided dice, what is the probability that their sum equals exactly 7?',
-    theoreticalPct: 16.67, // 6 out of 36 = 16.67%
-    explanation: 'There are 6 winning combinations: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) out of 36 total outcomes (6/36 = 16.67%).',
-    runTrial: () => {
-      const d1 = Math.floor(Math.random() * 6) + 1;
-      const d2 = Math.floor(Math.random() * 6) + 1;
-      return d1 + d2 === 7;
-    },
-  },
-  {
-    title: 'At Least 4 Heads in 5 Coin Tosses',
-    description: 'When flipping a fair coin 5 times, what is the probability of getting 4 or 5 Heads?',
-    theoreticalPct: 18.75, // (5 + 1) / 32 = 6/32 = 18.75%
-    explanation: 'There are 32 outcomes (2^5). 5 outcomes with exactly 4 heads + 1 outcome with 5 heads = 6/32 = 18.75%.',
-    runTrial: () => {
-      let heads = 0;
-      for (let i = 0; i < 5; i++) {
-        if (Math.random() < 0.5) heads++;
-      }
-      return heads >= 4;
-    },
-  },
-  {
-    title: 'Two Red Marbles Without Replacement',
-    description: 'An urn contains 5 Red and 5 Blue marbles. What is the probability of drawing 2 Red marbles consecutively?',
-    theoreticalPct: 22.22, // (5/10) * (4/9) = 20/90 = 22.22%
-    explanation: 'P(First Red) = 5/10. P(Second Red | First Red) = 4/9. Total = (5/10) × (4/9) = 2/9 ≈ 22.22%.',
-    runTrial: () => {
-      const d1 = Math.random() < 5 / 10;
-      if (!d1) return false;
-      const d2 = Math.random() < 4 / 9;
-      return d2;
-    },
-  },
-];
+// Three experiments per session, drawn from eight families with random parameters (dice sums, coin runs, draws without
+// replacement, shared weekdays, card draws...). The stated percentage is exact and the simulation runs live.
+const makeExperiments = (rng?: Rng): LabExperiment[] => generateLabExperiments(3, rng);
 
 export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }) => {
   const [experimentIdx, setExperimentIdx] = useState<number>(0);
@@ -64,6 +24,9 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
   const [successCount, setSuccessCount] = useState<number>(0);
   const [score, setScore] = useState<number>(0);
 
+  // Server render uses a fixed set; the browser swaps in a fresh random set as soon as the game loads.
+  const [EXPERIMENTS, setExperiments] = useState<LabExperiment[]>(() => makeExperiments(seeded(1)));
+  useEffect(() => { setExperiments(makeExperiments()); }, []);
   const currentExp = EXPERIMENTS[experimentIdx];
 
   const handleRunSimulation = () => {
@@ -111,20 +74,7 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <PieChart className="w-3.5 h-3.5" />
-          Probability &amp; Monte Carlo Lab
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<PieChart className="w-3.5 h-3.5" />} label="Probability &amp; Monte Carlo Lab" />
 
       <div className="space-y-6 max-w-2xl mx-auto">
         {/* Header */}
@@ -219,12 +169,14 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
                   ) : (
                     <button
                       onClick={() => {
+                        setExperiments(makeExperiments());
                         setExperimentIdx(0);
+                        setUserPrediction(20);
                         setPhase('predict');
                       }}
                       className="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                     >
-                      Restart Lab Protocol
+                      Run 3 new experiments
                     </button>
                   )}
                 </div>

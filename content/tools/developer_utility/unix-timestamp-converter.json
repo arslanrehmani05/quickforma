@@ -73,7 +73,7 @@
     "atAGlance": {
       "categoryLabel": "Developer Date & Time Utilities",
       "bestFor": "Backend developers, systems architects, database engineers, and API integration specialists",
-      "privacy": "100% Client-Side RAM (Zero remote logging of timestamp queries)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 1 ms calculation)",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
@@ -109,11 +109,6 @@
         "title": "Comprehensive Date Representations",
         "description": "Renders ISO 8601 format, UTC GMT string, and local browser time simultaneously.",
         "benefit": "Cross-reference server UTC time against your local office timezone instantly."
-      },
-      {
-        "title": "Zero Server Telemetry",
-        "description": "All date math executes inside local browser memory via native JavaScript Date objects.",
-        "benefit": "Safely decode timestamps containing sensitive transaction or authentication log metadata."
       }
     ],
     "howToUse": {

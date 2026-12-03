@@ -1,4 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateNonogram, nonogramMatches, type NonogramPuzzle } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, Grid3X3, CheckCircle2, Award, Eraser, Check } from 'lucide-react';
 
 interface NonogramGameProps {
@@ -8,62 +11,13 @@ interface NonogramGameProps {
 type GameState = 'idle' | 'playing' | 'puzzle-solved' | 'results';
 type CellState = 'empty' | 'filled' | 'crossed';
 
-interface NonogramPuzzle {
-  title: string;
-  size: number;
-  rowClues: number[][];
-  colClues: number[][];
-  solution: boolean[][]; // true = filled, false = empty
-}
-
-const PUZZLES: NonogramPuzzle[] = [
-  // 1. Heart (5x5)
-  {
-    title: 'Heart',
-    size: 5,
-    rowClues: [[1, 1], [5], [5], [3], [1]],
-    colClues: [[2], [4], [4], [4], [2]],
-    solution: [
-      [false, true, false, true, false],
-      [true, true, true, true, true],
-      [true, true, true, true, true],
-      [false, true, true, true, false],
-      [false, false, true, false, false],
-    ],
-  },
-  // 2. Coffee Cup (5x5)
-  {
-    title: 'Tea Cup',
-    size: 5,
-    rowClues: [[4], [1, 2], [1, 1], [3], [5]],
-    colClues: [[4], [2], [2], [2], [1]],
-    solution: [
-      [true, true, true, true, false],
-      [true, false, false, true, true],
-      [true, false, false, true, false],
-      [true, true, true, false, false],
-      [true, true, true, true, true],
-    ],
-  },
-  // 3. Arrow Up (5x5)
-  {
-    title: 'Arrow',
-    size: 5,
-    rowClues: [[1], [3], [5], [1], [1]],
-    colClues: [[1], [2], [5], [2], [1]],
-    solution: [
-      [false, false, true, false, false],
-      [false, true, true, true, false],
-      [true, true, true, true, true],
-      [false, false, true, false, false],
-      [false, false, true, false, false],
-    ],
-  },
-];
+// A new set every session: 5×5, 6×6 and 7×7 pictures, each proven solvable by row and column logic alone.
+const makePuzzles = (rng?: Rng): NonogramPuzzle[] => [5, 6, 7].map((n) => generateNonogram(n, rng));
 
 export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
   const [puzzleIndex, setPuzzleIndex] = useState<number>(0);
+  const [PUZZLES, setPuzzles] = useState<NonogramPuzzle[]>(() => makePuzzles(seeded(1)));
   const [score, setScore] = useState<number>(0);
 
   // Active mode: 'fill' or 'cross'
@@ -71,8 +25,8 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
   const [grid, setGrid] = useState<CellState[][]>([]);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const startPuzzle = (index: number) => {
-    const p = PUZZLES[index];
+  const startPuzzle = (index: number, set: NonogramPuzzle[] = PUZZLES) => {
+    const p = set[index];
     const initialGrid: CellState[][] = Array.from({ length: p.size }, () =>
       Array(p.size).fill('empty')
     );
@@ -83,9 +37,11 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
   };
 
   const handleStartGame = () => {
+    const fresh = makePuzzles();
+    setPuzzles(fresh);
     setPuzzleIndex(0);
     setScore(0);
-    startPuzzle(0);
+    startPuzzle(0, fresh);
   };
 
   const handleCellClick = (r: number, c: number) => {
@@ -108,24 +64,14 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
 
   const handleVerify = () => {
     const p = PUZZLES[puzzleIndex];
-    let isCorrect = true;
-
-    for (let r = 0; r < p.size; r++) {
-      for (let c = 0; c < p.size; c++) {
-        const isFilled = grid[r][c] === 'filled';
-        if (isFilled !== p.solution[r][c]) {
-          isCorrect = false;
-          break;
-        }
-      }
-      if (!isCorrect) break;
-    }
+    // Any grid that satisfies every row and column clue counts as solved.
+    const isCorrect = nonogramMatches(p, grid.map((row) => row.map((cell) => cell === 'filled')));
 
     if (isCorrect) {
-      setScore((s) => s + 350);
+      setScore((s) => s + 250 + 50 * (p.size - 4));
       setGameState('puzzle-solved');
     } else {
-      setErrorMessage('One or more cells do not match the row/column clue constraints.');
+      setErrorMessage('Some rows or columns do not match their clues yet.');
     }
   };
 
@@ -143,20 +89,7 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <Grid3X3 className="w-3.5 h-3.5" />
-          Nonogram (Picross) Logic
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<Grid3X3 className="w-3.5 h-3.5" />} label="Nonogram (Picross) Logic" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">
@@ -170,7 +103,7 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
             </h1>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on Japanese picture logic puzzles. Use number clues along rows and columns to deduce which cells to fill
-              and which to cross out, revealing the hidden pixel image.
+              and which to cross out. Every puzzle is new and can be solved by logic alone.
             </p>
           </div>
 
@@ -240,7 +173,7 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
                 {currentPuzzle.colClues.map((clueArr, c) => (
                   <div
                     key={c}
-                    className="w-10 h-14 sm:w-12 sm:h-16 flex flex-col justify-end items-center pb-1 text-[11px] font-extrabold text-slate-600"
+                    className="w-9 h-14 sm:w-12 sm:h-16 flex flex-col justify-end items-center pb-1 text-[11px] font-extrabold text-slate-600"
                   >
                     {clueArr.map((n, i) => (
                       <span key={i}>{n}</span>
@@ -253,7 +186,7 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
               {grid.map((row, r) => (
                 <div key={r} className="flex items-center">
                   {/* Left Row Clue */}
-                  <div className="w-16 h-10 sm:w-20 sm:h-12 flex justify-end items-center pr-2 text-[11px] font-extrabold text-slate-600 gap-1.5">
+                  <div className="w-16 h-9 sm:w-20 sm:h-12 flex justify-end items-center pr-2 text-[11px] font-extrabold text-slate-600 gap-1.5">
                     {currentPuzzle.rowClues[r].map((n, i) => (
                       <span key={i}>{n}</span>
                     ))}
@@ -271,7 +204,7 @@ export const NonogramGame: React.FC<NonogramGameProps> = ({ onBack }) => {
                           key={c}
                           disabled={gameState !== 'playing'}
                           onClick={() => handleCellClick(r, c)}
-                          className={`w-10 h-10 sm:w-12 sm:h-12 border-2 flex items-center justify-center text-sm font-black transition-all ${cellClass}`}
+                          className={`w-9 h-9 sm:w-12 sm:h-12 border-2 flex items-center justify-center text-sm font-black transition-all ${cellClass}`}
                         >
                           {cell === 'crossed' && '✕'}
                         </button>

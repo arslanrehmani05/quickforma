@@ -23,7 +23,7 @@ export const RelatedQuestions: React.FC<RelatedQuestionsProps> = ({ data }) => {
               <MessageSquareText className="w-4 h-4 text-indigo-600 shrink-0 mt-1" />
               <span>{item.question}</span>
             </h3>
-            <p className="text-slate-600 text-xs sm:text-sm leading-relaxed pl-6">{item.answer}</p>
+            <p className="text-slate-600 text-sm sm:text-sm leading-relaxed pl-6">{item.answer}</p>
           </div>
         ))}
       </div>

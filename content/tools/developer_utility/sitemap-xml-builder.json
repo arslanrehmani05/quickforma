@@ -14,15 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SitemapXmlBuilder.tsx",
-        "fingerprintSha256": "40fc1a265b64e3ca3fcc15dcd6dbc7879608c2f13f2807056458d64ab4ea6bce",
+        "fingerprintSha256": "ed4c61e9c69b97bc45037cfef858f3170746599e40cf1f4acc7d43a0816689e8",
         "charCount": 7383,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:19.210Z",
+    "lastAdaptedAt": "2026-12-03T06:46:14.703Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:19.210Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/SitemapXmlBuilder.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T06:46:14.703Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -100,7 +124,7 @@
     "atAGlance": {
       "categoryLabel": "Developer SEO & Data Formats",
       "bestFor": "SEO professionals, webmasters, full-stack developers, and content architects",
-      "privacy": "100% Client-Side RAM (Zero remote logging of site URLs)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms state updates)",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
@@ -136,11 +160,6 @@
         "title": "Automated ISO Date Stamping",
         "description": "Automatically inserts current W3C ISO 8601 timestamps (YYYY-MM-DD) into <lastmod> tags upon entry.",
         "benefit": "Notifies search engine spiders when fresh content has been published or updated."
-      },
-      {
-        "title": "Complete Client-Side Privacy",
-        "description": "All XML generation runs strictly in local browser memory without transmitting your URL inventory.",
-        "benefit": "Safely build sitemaps for unreleased commercial products and confidential staging pages."
       }
     ],
     "howToUse": {

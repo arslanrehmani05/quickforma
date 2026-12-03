@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
 import { Zap, RotateCcw, ArrowLeft, Target, Clock, CheckCircle2, XCircle, Flame, Play, Sparkles } from 'lucide-react';
 import { MindDifficulty, MIND_DIFFICULTIES, MathSprintQuestion, SprintHistoryItem } from '../../types/mind';
 import { generateMathSprintQuestion } from '../../utils/mindGenerators';
@@ -143,30 +144,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Mind Header Bar */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
-            <Zap className="w-4 h-4 fill-white" />
-          </span>
-          <div>
-            <h1 className="text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-              Mental Math Sprint
-              <span className="text-[10px] uppercase tracking-wider font-extrabold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-100">
-                QuickForma Mind
-              </span>
-            </h1>
-            <p className="text-xs text-slate-500">Train your mental math speed & calculation fluency</p>
-          </div>
-        </div>
-
-        <button
-          onClick={onBack}
-          className="text-xs font-bold text-slate-500 hover:text-slate-900 transition-colors flex items-center gap-1"
-        >
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to Mind
-        </button>
-      </div>
+      <GameTopBar onBack={onBack} icon={<Zap className="w-3.5 h-3.5" />} label="Mental Math" />
 
       {/* VIEW STATE 1: IDLE / LANDING SCREEN */}
       {gameState === 'idle' && (
@@ -177,9 +155,9 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
             </div>
 
             <div className="space-y-3 max-w-xl mx-auto">
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+              <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
                 Mental Math Sprint
-              </h2>
+              </h1>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 60 seconds. Solve mental arithmetic questions as fast and accurately as you can.
               </p>

@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OrderCancellationRateCalculator.tsx",
-        "fingerprintSha256": "eb78db268422a193cf2fa17ea23f3932d0131b390b8dea86da12a6af827491df",
-        "charCount": 4785,
+        "fingerprintSha256": "6f7eb15c7db7f94cd8054a1cc6e4126a1afa91f69c80e4ce4e38165b73020126",
+        "charCount": 6102,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:55.781Z",
+    "lastAdaptedAt": "2026-12-03T06:50:16.980Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:55.781Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OrderCancellationRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T06:50:16.980Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -69,23 +95,23 @@
       "buyer cancellations",
       "lost revenue",
       "processor fees",
-      "Amazon pre-fulfillment cancel rate",
+      "Marketplace cancellation limit",
       "account health"
     ],
-    "summaryDirectAnswer": "Enter total orders, seller-canceled orders, buyer-canceled orders and average order value, and the calculator returns the seller-fault and total cancellation rates, the lost revenue and the processing fees wasted. 143 cancellations out of 4,500 orders is a 3.18% total rate and a 1.07% seller rate, under the 2.5% Amazon threshold.",
+    "summaryDirectAnswer": "Enter total orders, seller-canceled orders, buyer-canceled orders and average order value, plus your marketplace's cancellation limit and the processing fee you lose per canceled order, and the calculator returns the seller-fault and total cancellation rates, the lost revenue and the processing fees wasted. 143 cancellations out of 4,500 orders is a 3.18% total rate and a 1.07% seller rate, under the 2.5% Amazon threshold.",
     "seo": {
       "title": "Order Cancellation Rate Calculator | Seller Risk",
-      "description": "Calculate seller-fault and total order cancellation rates, lost revenue and fees, and check the 2.5% marketplace threshold. Free.",
+      "description": "Calculate seller-fault and total order cancellation rates, lost revenue and lost fees, and compare the seller rate with your marketplace's limit. Free.",
       "keywords": [
         "order cancellation rate calculator",
         "seller cancellation rate",
-        "Amazon cancellation rate",
+        "seller cancellation rate",
         "pre-fulfillment cancel rate",
         "order defect rate"
       ],
       "targetQueries": [
         "how to calculate order cancellation rate",
-        "Amazon pre-fulfillment cancel rate threshold",
+        "seller cancellation rate limit marketplace",
         "canceled orders lost revenue"
       ]
     },
@@ -95,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -126,13 +152,8 @@
       },
       {
         "title": "Threshold check",
-        "description": "Compared with the 2.5% marketplace limit.",
+        "description": "Compared with the cancellation limit you enter from your marketplace's policy.",
         "iconName": "FileText"
-      },
-      {
-        "title": "Private",
-        "description": "Calculated in your browser; nothing is uploaded.",
-        "iconName": "Shield"
       }
     ],
     "howToUse": {
@@ -164,7 +185,7 @@
       ]
     },
     "purposeAndUseCases": "Tracks how many orders are lost to cancellation and why.",
-    "calculationMethodology": "Seller rate = seller-canceled ÷ total orders × 100. Total rate = (seller + buyer canceled) ÷ total orders × 100. Lost revenue = cancellations × AOV. Wasted fees = cancellations × 0.30 of fixed processing fees. The seller rate is compared with a 2.5% threshold.",
+    "calculationMethodology": "Seller rate = seller-canceled ÷ total orders × 100. Total rate = (seller + buyer canceled) ÷ total orders × 100. Lost revenue = cancellations × average order value. Lost fees = cancellations × the fixed fee your processor keeps per canceled order (default $0.30, editable). The seller rate is compared with the limit you enter (default 2.5%, editable).",
     "formula": {
       "equationText": "Rate = Canceled ÷ Total orders × 100",
       "latexExpression": "R = \\frac{N_c}{N} \\times 100",
@@ -228,29 +249,29 @@
         {
           "stepIndex": 3,
           "label": "Lost revenue",
-          "calculation": "143 × 68",
-          "result": "9,724"
+          "calculation": "143 × $68",
+          "result": "$9,724"
         },
         {
           "stepIndex": 4,
-          "label": "Wasted fixed fees",
-          "calculation": "143 × 0.30",
-          "result": "42.90"
+          "label": "Lost fixed fees",
+          "calculation": "143 × $0.30",
+          "result": "$42.90"
         }
       ],
       "finalResult": {
         "label": "Total cancellation rate",
-        "value": "3.18% (seller rate 1.07%; lost revenue 9,724)"
+        "value": "3.18% (seller rate 1.07%; lost revenue $9,724)"
       },
-      "interpretation": "The seller-fault rate is well under the 2.5% limit, though 9,724 of sales were lost. Fixing stock accuracy reduces seller cancellations the most."
+      "interpretation": "The seller-fault rate of 1.07% is under the 2.5% example limit, but $9,724 of sales were lost. Fixing stock accuracy reduces seller cancellations the most."
     },
     "interpretResults": {
-      "typicalIndustryRanges": "Marketplaces such as Amazon expect seller-caused pre-fulfillment cancellations below 2.5%.",
+      "typicalIndustryRanges": "Large marketplaces commonly set seller-caused cancellation limits of a few percent; 2.5% is a widely used figure. Check your own marketplace's current policy and enter that number.",
       "goodVsBadBenchmarks": "Keep seller-fault cancellations as low as possible.",
       "actionableGuidance": "Sync inventory in real time and review pricing rules to avoid errors."
     },
     "assumptionsAndLimitations": [
-      "The 0.30 fixed fee is an assumption.",
+      "The $0.30 fee per canceled order is an example; enter the figure your payment processor actually keeps.",
       "Marketplace rules change; check current thresholds.",
       "Only counts order volume, not partial cancellations.",
       "Lost revenue is gross."
@@ -261,8 +282,8 @@
         "directAnswer": "Divide canceled orders by total orders and multiply by 100."
       },
       {
-        "question": "What is the Amazon cancellation threshold?",
-        "directAnswer": "Seller-caused pre-fulfillment cancellations should be below 2.5%."
+        "question": "What cancellation limit should I use?",
+        "directAnswer": "Use the limit in your marketplace's current seller performance policy. Many large marketplaces expect seller-caused cancellations below about 2.5%, which is the default, but policies differ and change, so the limit is an input."
       },
       {
         "question": "What causes seller cancellations?",

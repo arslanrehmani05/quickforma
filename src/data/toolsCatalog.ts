@@ -8332,19 +8332,19 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business",
       "ecommerce"
     ],
-    "name": "Amazon vs Shopify vs Wholesale Margin Comparison",
+    "name": "Online Store vs Marketplace vs Wholesale Margin Comparison",
     "category": "ecommerce",
     "categoryLabel": "Ecommerce & Retail",
-    "description": "Calculate and analyze amazon vs shopify vs wholesale margin comparison with instant client-side business precision.",
+    "description": "Compare profit per unit and margin across your own online store, a marketplace and wholesale, using your own fees.",
     "iconName": "ShoppingCart",
     "keywords": [
       "omnichannel channel margin compare",
-      "amazon vs shopify vs wholesale margin comparison",
+      "marketplace vs online store vs wholesale margin comparison",
       "ecommerce calculator",
       "omnichannel calculator"
     ],
-    "metaTitle": "Amazon vs Shopify vs Wholesale Margin Comparison \u2014 QuickForma",
-    "metaDescription": "Free client-side amazon vs shopify vs wholesale margin comparison with zero cloud tracking and instant results.",
+    "metaTitle": "Channel Margin Comparison: Store vs Marketplace vs Wholesale",
+    "metaDescription": "Compare profit per unit across your online store, a marketplace and wholesale using your own processing, commission and wholesale fees. Free.",
     "subcategory": "ecommerce:pricing-profitability",
     "subcategoryLabel": "Retail Pricing & Margins"
   },

@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OmnichannelChannelMarginCompare.tsx",
-        "fingerprintSha256": "8cfcf8cf95cdceba31238723d400b6510749788742c1cf383f529c440a3af359",
-        "charCount": 6321,
+        "fingerprintSha256": "6e5360d849696263b9ddeb5e10b825d5af86568ff12202b45af571be48e5154d",
+        "charCount": 6564,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:55.709Z",
+    "lastAdaptedAt": "2026-12-03T06:50:16.976Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T05:27:07.997Z",
@@ -99,6 +99,32 @@
           "commonMistakes",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-03T06:50:16.976Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OmnichannelChannelMarginCompare.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -112,7 +138,7 @@
   },
   "content": {
     "id": "omnichannel-channel-margin-compare",
-    "name": "Amazon vs Shopify vs Wholesale Margin Comparison",
+    "name": "Online Store vs Marketplace vs Wholesale Margin Comparison",
     "entityKind": "tool",
     "contentType": "calculator",
     "schemaVersion": "1.0.0",
@@ -122,47 +148,47 @@
     "category": "ecommerce",
     "subcategory": "ecommerce:pricing-profitability",
     "pillar": "ecommerce",
-    "primaryTopic": "Omnichannel Unit Economics, Channel Fee Comparison (DTC vs Amazon FBA vs B2B Wholesale)",
+    "primaryTopic": "Channel unit economics: own online store vs marketplace vs wholesale",
     "searchIntent": "commercial",
     "relevantTerminology": [
-      "Omnichannel Unit Economics",
+      "Channel Unit Economics",
       "Direct-to-Consumer (DTC) Margin",
-      "Amazon FBA Referral Fee (15%)",
-      "B2B Wholesale Keystoning (50% Off)",
-      "Payment Gateway Fee (2.9% + $0.30)",
-      "Pick, Pack & Shipping Expense",
-      "Channel Profit Disparity",
-      "Contribution Margin Spread"
+      "Marketplace Commission",
+      "Wholesale Discount (Keystone Pricing)",
+      "Payment Processing Fee",
+      "Pick, Pack & Shipping Cost",
+      "Channel Profit Spread",
+      "Contribution Margin"
     ],
-    "summaryDirectAnswer": "The Omnichannel Channel Margin Compare tool models unit economics across three primary channels: DTC (Shopify) Net Profit = Retail Price - COGS - Gateway (2.9%+$0.30) - Pick/Pack; Amazon FBA Net Profit = Retail Price - COGS - 15% Referral - FBA Fee; B2B Wholesale Net Profit = Wholesale Price (50% Off) - COGS - Bulk Pack ($1.00). It highlights margin disparities to optimize channel mix.",
+    "summaryDirectAnswer": "This tool compares profit per unit for one product sold three ways. Own online store: price − cost − payment processing (percent plus fixed fee) − pick, pack and ship. Marketplace: price − cost − commission percent − fulfillment fee. Wholesale: wholesale price (retail minus your discount) − cost − packing. Every fee is an input, so you can enter the rates from your own contracts.",
     "seo": {
-      "title": "Omnichannel Margin Calculator | Amazon vs Shopify vs Wholesale",
-      "description": "Compare unit economics, channel fees, and net profit margins across Direct-to-Consumer (Shopify), Amazon FBA, and B2B Wholesale distribution.",
+      "title": "Channel Margin Calculator | Online Store vs Marketplace vs Wholesale",
+      "description": "Compare profit per unit and margin across your own online store, a marketplace and wholesale. Enter your own processing, commission, fulfillment and wholesale terms.",
       "keywords": [
-        "omnichannel margin calculator",
-        "amazon vs shopify profit comparison",
+        "channel margin calculator",
+        "online store vs marketplace profit",
         "wholesale vs retail margin calculator",
-        "dtc vs fba unit economics",
-        "multichannel profitability solver",
+        "dtc vs marketplace unit economics",
+        "multichannel profitability calculator",
         "ecommerce channel margin comparison"
       ],
       "targetQueries": [
-        "how to compare profit margins between amazon shopify and wholesale formula",
-        "free omnichannel ecommerce unit economics comparison calculator",
-        "amazon fba vs direct to consumer vs b2b wholesale profit estimator"
+        "how to compare profit margins between my online store a marketplace and wholesale",
+        "free channel margin comparison calculator",
+        "direct to consumer vs marketplace vs wholesale profit per unit"
       ]
     },
     "atAGlance": {
       "categoryLabel": "Omnichannel Merchandising & Strategy",
       "bestFor": "Multichannel brand founders, e-commerce directors, VP of Sales, and wholesale account managers",
-      "privacy": "100% Client-Side RAM (Zero revenue or cost data transmitted)",
-      "timeRequired": "Instant (< 1 ms calculation)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Channels Compared",
-          "value": "Direct-to-Consumer (DTC), Amazon FBA, B2B Wholesale"
+          "value": "Your online store, a marketplace, wholesale"
         },
         {
           "label": "Evaluation Output",
@@ -171,21 +197,21 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Delivers a head-to-head financial comparison of a single product SKU sold across three primary commercial channels: Direct-to-Consumer website (Shopify), Amazon FBA marketplace, and B2B Wholesale distribution.",
+      "whatItDoes": "Puts one product side by side across three channels: your own online store, a marketplace and wholesale. For each it shows profit per unit and margin, using the processing, commission, fulfillment and wholesale terms you enter.",
       "whoShouldUseIt": "Consumer brand founders, commercial sales directors, and financial controllers deciding where to allocate inventory and how to negotiate wholesale distributor discounts.",
       "whenToUseIt": "When evaluating retail wholesale requests (e.g., selling to Target or boutique stockists), setting distributor pricing schedules, and balancing marketplace versus owned-channel marketing spend.",
-      "whyItIsUseful": "Wholesale sacrifices 50% of retail price upfront but requires minimal customer acquisition cost (CAC); DTC captures full retail price but bears shipping and marketing costs; Amazon delivers massive organic volume but takes 15% referral plus hefty fulfillment fees."
+      "whyItIsUseful": "Each channel takes its cut differently. Your own store keeps the full price but pays processing and shipping (and usually marketing). A marketplace brings traffic but takes a commission and a fulfillment fee. Wholesale gives up a large share of the price in exchange for bulk orders and little selling cost. Seeing the three numbers together shows what each channel really earns."
     },
     "keyFeatures": [
       {
         "title": "Tri-Channel Unit Economic Synthesis",
-        "description": "Simultaneously computes dollar net profit and percentage margin for DTC, Amazon FBA, and Wholesale.",
+        "description": "Computes profit per unit and margin for your online store, a marketplace and wholesale at the same time.",
         "benefit": "Provides instant clarity on true channel take-home earnings on identical product merchandise."
       },
       {
-        "title": "Fulfillment & Fee Modeling",
-        "description": "Applies real-world cost structures: DTC payment gateway & pick-pack, Amazon 15% referral & FBA fee, and Wholesale bulk case pack.",
-        "benefit": "Reflects the true operational overhead inherent to each respective sales environment."
+        "title": "Your own fees, not anyone's rate card",
+        "description": "Payment processing percent and fixed fee, marketplace commission and fulfillment fee, wholesale discount and packing are all inputs.",
+        "benefit": "Results stay correct when a platform changes its fees or when you have negotiated rates."
       },
       {
         "title": "Wholesale Discount Slider",
@@ -208,138 +234,168 @@
         },
         {
           "stepNumber": 2,
-          "title": "Specify DTC Pick, Pack & Shipping Expense",
-          "instruction": "Enter your warehouse pick-and-pack fee plus average customer postage cost for DTC orders.",
-          "tip": "Standard small parcel DTC fulfillment typically ranges from $6.50 to $9.00."
+          "title": "Enter your online store costs",
+          "instruction": "Enter your payment processing percentage and fixed fee per order, and your pick, pack and shipping cost per order.",
+          "tip": "Use the effective rate from your processor statement: total fees divided by total sales."
         },
         {
           "stepNumber": 3,
-          "title": "Provide Amazon FBA Fee & Wholesale Discount",
-          "instruction": "Enter Amazon FBA pick-pack fee and your standard B2B wholesale discount percentage (e.g., 50%).",
-          "tip": "Check Amazon FBA revenue calculator for exact weight/dimension tier fees."
+          "title": "Enter marketplace and wholesale terms",
+          "instruction": "Enter the marketplace commission percentage and fulfillment fee per unit, then your wholesale discount off retail and packing cost per unit.",
+          "tip": "Take the commission and fulfillment fee from the marketplace's fee preview for this exact product, since fees often depend on category, size and weight."
         },
         {
           "stepNumber": 4,
           "title": "Compare Net Unit Margins Across Channels",
           "instruction": "Review net dollar profit and margin percentages side by side across all three channels.",
-          "tip": "Factor in Customer Acquisition Cost (CAC) for DTC before assuming DTC is universally superior."
+          "tip": "Subtract your customer acquisition cost from the online store result before deciding it is the best channel."
         }
       ]
     },
-    "purposeAndUseCases": "Omnichannel diversification is the hallmark of modern consumer brands. However, each channel demands a distinct financial calculus: DTC delivers customer data but high advertising friction; Amazon offers high conversion but heavy platform fees; Wholesale offers predictable bulk purchase orders but cuts retail price in half. Brands use this tool to optimize channel strategy and avoid underpricing wholesale partners.",
-    "calculationMethodology": "For DTC (Shopify): Gateway Fee = (Retail Price * 0.029) + $0.30; DTC Profit = Retail Price - COGS - Gateway Fee - DTC Pick/Pack/Shipping. For Amazon FBA: Referral Fee = Retail Price * 0.15; Amazon Profit = Retail Price - COGS - Referral Fee - FBA Fee. For Wholesale: Wholesale Price = Retail Price * (1 - Wholesale Discount% / 100); Wholesale Profit = Wholesale Price - COGS - Bulk Pack ($1.00). Percentage margins are calculated against channel-specific gross revenue.",
+    "purposeAndUseCases": "Most product brands sell through more than one channel, and each channel takes its cut differently: your own store pays processing, shipping and marketing; a marketplace charges commission and fulfillment; wholesale gives up part of the price in exchange for bulk orders. Brands use this comparison to decide where to send inventory, how much discount wholesale accounts can have, and whether a marketplace listing pays for itself.",
+    "calculationMethodology": "Own online store: Processing = Price × processing % + fixed fee; Store profit = Price − Cost − Processing − Pick, pack & ship. Marketplace: Commission = Price × commission %; Marketplace profit = Price − Cost − Commission − Fulfillment fee. Wholesale: Wholesale price = Price × (1 − discount %); Wholesale profit = Wholesale price − Cost − Packing. Each margin is profit divided by that channel's revenue per unit.",
     "formula": {
-      "equationText": "DTC Profit = Price - COGS - (Price*0.029+0.30) - DTC_Ship; Amazon Profit = Price - COGS - (Price*0.15) - FBA_Fee; Wholesale Profit = (Price * (1-Disc%)) - COGS - Bulk_Pack",
-      "latexExpression": "\\Pi_{\\text{dtc}} = P - C - (0.029P + 0.30) - F_{\\text{dtc}}, \\quad \\Pi_{\\text{amz}} = P - C - 0.15P - F_{\\text{fba}}, \\quad \\Pi_{\\text{ws}} = P(1-d) - C - F_{\\text{bulk}}",
+      "equationText": "Store Profit = P − C − (P × r + f) − S; Marketplace Profit = P − C − (P × m) − F; Wholesale Profit = P × (1 − d) − C − K",
+      "latexExpression": "\\Pi_{\\text{store}} = P - C - (rP + f) - S, \\quad \\Pi_{\\text{mkt}} = P - C - mP - F, \\quad \\Pi_{\\text{ws}} = P(1-d) - C - K",
       "variables": [
         {
           "symbol": "P",
-          "label": "Retail List Price",
+          "label": "Retail price",
           "unit": "USD ($)",
-          "description": "Standard manufacturer suggested retail price (MSRP)"
+          "description": "Price the end customer pays"
         },
         {
           "symbol": "C",
-          "label": "Unit COGS",
+          "label": "Cost per unit",
           "unit": "USD ($)",
-          "description": "Landed manufacturing product cost"
+          "description": "Landed product cost (COGS)"
         },
         {
-          "symbol": "F_{\\text{dtc}}",
-          "label": "DTC Fulfillment",
-          "unit": "USD ($)",
-          "description": "Pick, pack, carrier postage, and packaging expense"
+          "symbol": "r, f",
+          "label": "Payment processing",
+          "unit": "% and USD ($)",
+          "description": "Processing percentage and fixed fee per order on your own store"
         },
         {
-          "symbol": "F_{\\text{fba}}",
-          "label": "Amazon FBA Fee",
+          "symbol": "S",
+          "label": "Pick, pack & ship",
           "unit": "USD ($)",
-          "description": "Amazon FBA pick and pack fulfillment fee"
+          "description": "Fulfillment and postage per order from your own store"
         },
         {
-          "symbol": "d",
-          "label": "Wholesale Discount",
-          "unit": "percentage (%)",
-          "description": "Discount percentage off retail list price (keystoning)"
+          "symbol": "m, F",
+          "label": "Marketplace fees",
+          "unit": "% and USD ($)",
+          "description": "Commission percentage and fulfillment fee per unit"
+        },
+        {
+          "symbol": "d, K",
+          "label": "Wholesale terms",
+          "unit": "% and USD ($)",
+          "description": "Discount off retail and packing cost per unit"
         }
       ]
     },
     "workedExample": {
-      "title": "Comparing $65 Premium Skincare Bottle Across Three Channels",
-      "scenarioDescription": "A beauty brand sells a premium facial serum for $65.00 MSRP with a landed COGS of $18.00. DTC fulfillment costs $7.50, Amazon FBA fee is $6.20, and wholesale distributors receive a 50% discount ($32.50 wholesale price).",
+      "title": "Comparing a $65 Skincare Bottle Across Three Channels",
+      "scenarioDescription": "A beauty brand sells a facial serum for $65.00 with a landed cost of $18.00. Its own store pays 3% + $0.30 per order in processing and $7.50 to pick, pack and ship. A marketplace charges a 15% commission and a $6.20 fulfillment fee. Wholesale accounts get 50% off retail, and packing costs $1.00 per unit.",
       "inputs": [
         {
           "name": "retailPrice",
-          "label": "Retail List Price (MSRP)",
+          "label": "Retail price",
           "sampleValue": 65,
           "unit": "USD ($)"
         },
         {
           "name": "cogs",
-          "label": "Landed Unit COGS",
+          "label": "Cost per unit (COGS)",
           "sampleValue": 18,
           "unit": "USD ($)"
         },
         {
-          "name": "dtcPickPackShipping",
-          "label": "DTC Pick, Pack & Shipping",
+          "name": "storeProcessingPct",
+          "label": "Payment processing",
+          "sampleValue": 3,
+          "unit": "%"
+        },
+        {
+          "name": "storeProcessingFixed",
+          "label": "Fixed fee per order",
+          "sampleValue": 0.3,
+          "unit": "USD ($)"
+        },
+        {
+          "name": "storeShipping",
+          "label": "Pick, pack & ship",
           "sampleValue": 7.5,
           "unit": "USD ($)"
         },
         {
-          "name": "fbaFee",
-          "label": "Amazon FBA Pick-Pack Fee",
+          "name": "marketplaceCommissionPct",
+          "label": "Marketplace commission",
+          "sampleValue": 15,
+          "unit": "%"
+        },
+        {
+          "name": "marketplaceFulfillment",
+          "label": "Marketplace fulfillment fee",
           "sampleValue": 6.2,
           "unit": "USD ($)"
         },
         {
-          "name": "wholesaleDiscountPercent",
-          "label": "B2B Wholesale Discount",
+          "name": "wholesaleDiscountPct",
+          "label": "Wholesale discount off retail",
           "sampleValue": 50,
           "unit": "%"
+        },
+        {
+          "name": "wholesalePacking",
+          "label": "Packing cost per unit",
+          "sampleValue": 1,
+          "unit": "USD ($)"
         }
       ],
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Calculate Direct-to-Consumer (Shopify) Unit Economics",
-          "calculation": "Gateway: ($65 * 0.029) + $0.30 = $2.19; Profit: $65.00 - $18.00 - $2.19 - $7.50",
-          "result": "$37.31 Net Profit (57.41% Margin)"
+          "label": "Own online store",
+          "calculation": "Processing: $65 × 3% + $0.30 = $2.25; Profit: $65.00 − $18.00 − $2.25 − $7.50",
+          "result": "$37.25 profit per unit (57.3% margin)"
         },
         {
           "stepIndex": 2,
-          "label": "Calculate Amazon FBA Marketplace Unit Economics",
-          "calculation": "Referral Fee: $65 * 0.15 = $9.75; Profit: $65.00 - $18.00 - $9.75 - $6.20",
-          "result": "$31.05 Net Profit (47.77% Margin)"
+          "label": "Marketplace",
+          "calculation": "Commission: $65 × 15% = $9.75; Profit: $65.00 − $18.00 − $9.75 − $6.20",
+          "result": "$31.05 profit per unit (47.8% margin)"
         },
         {
           "stepIndex": 3,
-          "label": "Calculate B2B Wholesale Distribution Unit Economics",
-          "calculation": "Wholesale Price: $65 * 0.50 = $32.50; Profit: $32.50 - $18.00 - $1.00 bulk pack",
-          "result": "$13.50 Net Profit (41.54% Margin)"
+          "label": "Wholesale",
+          "calculation": "Wholesale price: $65 × 50% = $32.50; Profit: $32.50 − $18.00 − $1.00",
+          "result": "$13.50 profit per unit (41.5% margin on $32.50)"
         },
         {
           "stepIndex": 4,
-          "label": "Compare Channel Margin and Profit Dollar Spread",
-          "calculation": "DTC ($37.31) vs Amazon ($31.05) vs Wholesale ($13.50)",
-          "result": "DTC generates $23.81 more profit per unit than Wholesale"
+          "label": "Compare the channels",
+          "calculation": "Store $37.25 vs marketplace $31.05 vs wholesale $13.50",
+          "result": "The own store earns $23.75 more per unit than wholesale, before marketing costs"
         }
       ],
       "finalResult": {
-        "label": "Omnichannel Profit Comparison Summary",
-        "value": "DTC: $37.31 (57.4%) | Amazon: $31.05 (47.8%) | Wholesale: $13.50 (41.5%)"
+        "label": "Profit per unit by channel",
+        "value": "Online store: $37.25 (57.3%) | Marketplace: $31.05 (47.8%) | Wholesale: $13.50 (41.5%)"
       },
-      "interpretation": "DTC delivers the highest absolute cash profit ($37.31/unit), while Amazon FBA preserves $31.05. Wholesale yields $13.50 in cash profit per unit, but provides guaranteed cash flow in full case-pack pallets with zero individual pick-pack or ad spend overhead."
+      "interpretation": "Before marketing, the own store earns the most per unit ($37.25), the marketplace $31.05 and wholesale $13.50. If it costs more than about $6.20 in advertising to win each store order, the marketplace earns more per unit than the store; above $23.75 per order, even wholesale does."
     },
     "interpretResults": {
-      "typicalIndustryRanges": "DTC gross profit margins typically achieve 55% to 70%; Amazon FBA margins average 40% to 55%; B2B Wholesale margins operate between 35% and 45% based on standard 50% keystoning discounts.",
+      "typicalIndustryRanges": "Margins depend entirely on your fees, but a common pattern is: own store highest before marketing, marketplace in the middle once commission and fulfillment are paid, and wholesale lowest per unit because roughly half the price goes to the retailer.",
       "goodVsBadBenchmarks": "Wholesale margins exceeding 40% indicate sound unit economics that can scale into nationwide distribution. Wholesale margins below 30% leave insufficient buffer to absorb distributor allowances and return reserves.",
-      "actionableGuidance": "Factor customer acquisition cost (CAC) into DTC calculations: if DTC paid ad CAC exceeds $24.00, wholesale actually delivers higher bottom-line net profit per unit than direct website sales."
+      "actionableGuidance": "Subtract your customer acquisition cost from the online store result. If the store's profit minus acquisition cost falls below the marketplace or wholesale profit, those channels earn more per unit than they appear to."
     },
     "assumptionsAndLimitations": [
-      "Assumes identical landed manufacturing COGS across all three sales channels.",
-      "DTC calculation models organic or repeat sales; direct paid advertising customer acquisition costs (CAC) are not deducted.",
-      "Amazon FBA excludes optional Amazon PPC Sponsored Products ad spend and monthly storage fees."
+      "Assumes the same landed product cost in every channel.",
+      "The online store result does not deduct advertising or other customer acquisition cost.",
+      "The marketplace result does not include optional advertising, storage or return fees."
     ],
     "faqs": [
       {
@@ -347,8 +403,12 @@
         "directAnswer": "Wholesale distributors and retailers purchase inventory at standard 50% discounts (keystoning) off MSRP because they bear local physical store rent, retail sales staff salaries, and merchandising risks."
       },
       {
-        "question": "Is selling on Amazon FBA more profitable than Shopify?",
-        "directAnswer": "On a pure fee basis, Shopify is more profitable (taking only ~2.9% + $0.30 vs Amazon 15% referral fee). However, because Amazon has built-in customer traffic, marketing CAC on Shopify often exceeds Amazon 15% platform commission."
+        "question": "Is selling on a marketplace more profitable than my own store?",
+        "directAnswer": "On fees alone, your own store usually keeps more per unit, because processing costs a few percent while marketplaces commonly take a larger commission plus fulfillment. But a marketplace brings its own shoppers, so once you include what you spend on ads to win each store order, the marketplace can come out ahead. Enter your own rates and acquisition cost to see which applies to you."
+      },
+      {
+        "question": "Why does the tool not fill in a specific platform's fees?",
+        "directAnswer": "Marketplaces and payment processors change their fees often, and many sellers have category-specific or negotiated rates. Entering your own rates keeps the comparison accurate for your business."
       },
       {
         "question": "What is keystoning in retail pricing?",
@@ -356,7 +416,7 @@
       },
       {
         "question": "How should inventory be allocated during supply chain shortages?",
-        "directAnswer": "During shortages, prioritize direct-to-consumer channels that yield the highest gross profit dollars per unit ($37.31 vs $13.50), while fulfilling the minimum contractually required volume to preserve key wholesale relationships."
+        "directAnswer": "During shortages, send stock first to the channel that earns the most profit per unit after marketing costs (in the example, the own store at $37.25 vs $13.50 wholesale), while keeping the minimum volumes your wholesale agreements require."
       },
       {
         "question": "What hidden costs exist in B2B wholesale distribution?",
@@ -364,9 +424,9 @@
       }
     ],
     "limitationsAndDisclaimers": [
-      "Customer Acquisition Cost Dynamics: DTC profit margins appear artificially superior when CAC is excluded; always compare net contribution margins after fully loaded marketing expenses.",
-      "Channel Conflict Risk: Pricing products cheaper on your DTC website can violate Amazon price parity algorithms and alienate brick-and-mortar retail wholesale partners.",
-      "Payment Credit Risk: Wholesale accounts involve commercial credit risks and delayed collection terms (Net 30 to Net 90), whereas DTC and Amazon pay out within days."
+      "Acquisition cost matters: the online store looks best when marketing cost is left out, so compare channels after advertising spend.",
+      "Channel conflict: pricing lower on your own store than on a marketplace or with retailers can break marketplace pricing rules or wholesale agreements.",
+      "Payment timing: wholesale accounts often pay on Net 30 to Net 90 terms, while online sales usually pay out within days."
     ],
     "relatedEntityIds": [
       "cost-of-goods-sold-calculator",

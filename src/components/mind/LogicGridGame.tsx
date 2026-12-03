@@ -1,4 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateLogicGrid, type LogicGridPuzzle } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, Table, CheckCircle2, XCircle, Award, Check, X } from 'lucide-react';
 
 interface LogicGridGameProps {
@@ -7,81 +10,36 @@ interface LogicGridGameProps {
 
 type GameState = 'idle' | 'playing' | 'puzzle-solved' | 'results';
 
-interface LogicGridPuzzle {
-  title: string;
-  itemsA: string[]; // e.g. People: Alice, Bob, Carol
-  itemsB: string[]; // e.g. City: London, Paris, Tokyo
-  clues: string[];
-  // Solution maps index of itemsA to index of itemsB
-  solution: number[];
-}
-
-const PUZZLES: LogicGridPuzzle[] = [
-  {
-    title: 'City Assignments',
-    itemsA: ['Alice', 'Bob', 'Carol'],
-    itemsB: ['London', 'Paris', 'Tokyo'],
-    clues: [
-      '1. Carol has never visited Europe (Tokyo is in Asia).',
-      '2. Alice does not live in Paris.',
-      '3. Bob speaks fluent French and lives in France.',
-    ],
-    solution: [0, 1, 2], // Alice -> London (0), Bob -> Paris (1), Carol -> Tokyo (2)
-  },
-  {
-    title: 'Office Floors',
-    itemsA: ['David', 'Elena', 'Frank'],
-    itemsB: ['Floor 1', 'Floor 2', 'Floor 3'],
-    clues: [
-      '1. Frank works on a higher floor than David.',
-      '2. Elena works on Floor 1.',
-      '3. David does not work on Floor 3.',
-    ],
-    solution: [1, 0, 2], // David -> Floor 2 (1), Elena -> Floor 1 (0), Frank -> Floor 3 (2)
-  },
-  {
-    title: 'Department Leads',
-    itemsA: ['Grace', 'Henry', 'Iris'],
-    itemsB: ['Design', 'Finance', 'Engineering'],
-    clues: [
-      '1. Henry manages the department responsible for software code.',
-      '2. Grace works directly with UI/UX mockups, not budgets.',
-      '3. Iris approves financial ledgers and payroll.',
-    ],
-    solution: [0, 2, 1], // Grace -> Design (0), Henry -> Engineering (2), Iris -> Finance (1)
-  },
-];
+// A new set every session: one 3×3 and two 4×4 grids, each with exactly one solution and no redundant clues.
+const makePuzzles = (rng?: Rng): LogicGridPuzzle[] => [3, 4, 4].map((n) => generateLogicGrid(n, rng));
+const emptyGrid = (n: number) => Array.from({ length: n }, () => Array<null | 'x' | 'check'>(n).fill(null));
 
 export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
   const [puzzleIndex, setPuzzleIndex] = useState<number>(0);
+  const [PUZZLES, setPuzzles] = useState<LogicGridPuzzle[]>(() => makePuzzles(seeded(1)));
   const [score, setScore] = useState<number>(0);
 
   // 3x3 grid state: null | 'x' | 'check'
-  const [gridState, setGridState] = useState<(null | 'x' | 'check')[][]>([
-    [null, null, null],
-    [null, null, null],
-    [null, null, null],
-  ]);
+  const [gridState, setGridState] = useState<(null | 'x' | 'check')[][]>(emptyGrid(3));
 
   const [assignments, setAssignments] = useState<(number | null)[]>([null, null, null]);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const startPuzzle = (index: number) => {
-    setGridState([
-      [null, null, null],
-      [null, null, null],
-      [null, null, null],
-    ]);
-    setAssignments([null, null, null]);
+  const startPuzzle = (index: number, set: LogicGridPuzzle[] = PUZZLES) => {
+    const n = set[index].itemsA.length;
+    setGridState(emptyGrid(n));
+    setAssignments(Array(n).fill(null));
     setErrorMessage(null);
     setGameState('playing');
   };
 
   const handleStartGame = () => {
+    const fresh = makePuzzles();
+    setPuzzles(fresh);
     setPuzzleIndex(0);
     setScore(0);
-    startPuzzle(0);
+    startPuzzle(0, fresh);
   };
 
   const toggleGridCell = (r: number, c: number) => {
@@ -107,7 +65,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
   const handleVerifySolution = () => {
     const cur = PUZZLES[puzzleIndex];
     if (assignments.some((a) => a === null)) {
-      setErrorMessage('Please assign a destination for all 3 people before submitting.');
+      setErrorMessage(`Please make an assignment for all ${cur.itemsA.length} people before submitting.`);
       return;
     }
 
@@ -135,20 +93,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <Table className="w-3.5 h-3.5" />
-          Deductive Logic Grid
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<Table className="w-3.5 h-3.5" />} label="Deductive Logic Grid" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">
@@ -204,7 +149,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
             {/* Clues List */}
             <div className="bg-indigo-50/50 border border-indigo-100 rounded-2xl p-5 space-y-2">
               <span className="text-xs font-black uppercase text-indigo-900 block">Deductive Clues:</span>
-              <ul className="space-y-1.5 text-xs text-slate-700 font-medium">
+              <ul className="space-y-1.5 text-sm text-slate-700 font-medium">
                 {currentPuzzle.clues.map((clue, idx) => (
                   <li key={idx} className="bg-white px-3 py-1.5 rounded-lg border border-indigo-100/60">
                     {clue}
@@ -264,7 +209,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
                 Final Deductive Solution:
               </span>
 
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <div className={`grid grid-cols-2 gap-3 ${currentPuzzle.itemsA.length > 3 ? 'sm:grid-cols-4' : 'sm:grid-cols-3'}`}>
                 {currentPuzzle.itemsA.map((person, pIdx) => (
                   <div key={pIdx} className="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-1 text-center">
                     <span className="text-xs font-bold text-slate-600 block">{person}</span>

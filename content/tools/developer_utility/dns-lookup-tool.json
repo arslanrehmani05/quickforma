@@ -100,7 +100,7 @@
     "atAGlance": {
       "categoryLabel": "Developer Networking & DNS Utilities",
       "bestFor": "DevOps engineers, domain administrators, webmasters, and email deliverability specialists",
-      "privacy": "100% Client-Side RAM (Zero remote logging of domain configurations)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms state calculation)",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
@@ -136,11 +136,6 @@
         "title": "Dedicated Mail Priority Configuration",
         "description": "Includes dedicated MX priority weight controls (e.g. 10, 20) essential for mail server failover ordering.",
         "benefit": "Ensures primary and secondary mail exchange servers are routed in correct priority sequence."
-      },
-      {
-        "title": "Complete Client-Side Privacy",
-        "description": "All string formatting operates strictly within local browser memory without querying live DNS servers.",
-        "benefit": "Safely draft unannounced domain migrations and private staging subdomain records without leaking plans."
       }
     ],
     "howToUse": {

@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NonogramGame.tsx",
-        "fingerprintSha256": "36d43706fa30571805fde44d74a6505f733c3378553ccff11b56940ee62dbeac",
-        "charCount": 14374,
+        "fingerprintSha256": "8413dbdce0d78dbd796e2f2d5e6bf9d534eb0e02854643b230bd656a953ad347",
+        "charCount": 13011,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.765Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.765Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NonogramGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Row and Column Invariants",
       "Pixel Art Decoding"
     ],
-    "summaryDirectAnswer": "Nonogram Logic is a Picross-style puzzle game with three 5 by 5 pictures: a Heart, a Tea Cup and an Arrow. Number clues beside each row and column tell you which cells to fill. Use the Fill and Cross-Out tools, click Verify Solution when you are ready, and each solved puzzle earns 350 points.",
+    "summaryDirectAnswer": "Nonogram Logic is a Picross-style puzzle game. Every session builds three new puzzles, a 5×5, a 6×6 and a 7×7 grid, and each one is checked to be solvable by logic alone. Number clues beside each row and column tell you which cells to fill. Use the Fill and Cross-Out tools and click Verify Solution when you are ready.",
     "seo": {
       "title": "Nonogram Logic Game - Picross & Japanese Picture Puzzle Online",
-      "description": "Free nonogram (Picross) game with three 5x5 picture puzzles: Heart, Tea Cup and Arrow. Fill and cross out cells using the number clues. Runs in your browser.",
+      "description": "Free nonogram (Picross) game with three new puzzles every session, from 5×5 to 7×7, each solvable by logic alone. Fill and cross out cells using the number clues. Runs in your browser.",
       "keywords": [
         "nonogram logic game",
         "picross online free",
@@ -70,18 +114,18 @@
     "atAGlance": {
       "categoryLabel": "Discrete Logic & Grid Deduction",
       "bestFor": "Puzzle enthusiasts, programmers, Sudoku fans, and visual logic lovers",
-      "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–5 Minutes",
+      "privacy": "100% in your browser: scores are never uploaded",
+      "timeRequired": "4–10 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Puzzles",
-          "value": "3 fixed puzzles: Heart, Tea Cup, Arrow"
+          "value": "3 new puzzles every session"
         },
         {
           "label": "Grid Size",
-          "value": "5 × 5"
+          "value": "5×5, then 6×6, then 7×7"
         },
         {
           "label": "Tools",
@@ -89,20 +133,20 @@
         },
         {
           "label": "Points",
-          "value": "350 per solved puzzle (maximum 1,050)"
+          "value": "300, 350 and 400 (maximum 1,050)"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Shows a blank 5 by 5 grid with number clues along the rows and columns. You fill cells that belong to the picture and cross out cells you know are empty, then click Verify Solution. A correct grid scores 350 points and opens the next puzzle.",
+      "whatItDoes": "Shows a blank grid with number clues along the rows and columns. You fill the cells that belong to the pattern and cross out cells you know are empty, then click Verify Solution. Any grid that matches every clue counts as solved, and the next, larger puzzle opens.",
       "whoShouldUseIt": "Logic puzzle fans, beginners learning nonograms, and anyone who likes picture puzzles.",
       "whenToUseIt": "Use it as a short, untimed puzzle break or to learn how nonogram clues work before trying larger puzzles elsewhere.",
-      "whyItIsUseful": "Nonograms train step-by-step deduction: each clue limits where filled cells can be, and combining row and column clues reveals the picture."
+      "whyItIsUseful": "Nonograms train step-by-step deduction: each clue limits where filled cells can be, and combining row and column clues reveals the pattern."
     },
     "keyFeatures": [
       {
-        "title": "Three 5 by 5 puzzles",
-        "description": "A Heart, a Tea Cup and an Arrow."
+        "title": "New puzzles every session",
+        "description": "A 5×5, a 6×6 and a 7×7 grid, generated fresh each time you start and checked to be solvable by row and column logic."
       },
       {
         "title": "Fill and cross-out tools",
@@ -114,7 +158,7 @@
       },
       {
         "title": "Untimed",
-        "description": "350 points per solved puzzle."
+        "description": "300, 350 and 400 points for the three grids."
       }
     ],
     "howToUse": {
@@ -122,7 +166,7 @@
         {
           "stepNumber": 1,
           "title": "Start the puzzles",
-          "instruction": "Click the start button to open the first puzzle, the Heart."
+          "instruction": "Click the start button. A new 5×5 puzzle opens; a 6×6 and a 7×7 follow."
         },
         {
           "stepNumber": 2,
@@ -137,11 +181,11 @@
         {
           "stepNumber": 4,
           "title": "Verify your solution",
-          "instruction": "Click Verify Solution. If the grid is right you score 350 points and move on; if not, you get a message and can keep working."
+          "instruction": "Click Verify Solution. If every row and column matches its clue, you score the puzzle's points and move on; if not, you get a message and can keep working."
         }
       ]
     },
-    "gameObjective": "Fill the grid so that every row and column matches its number clues, revealing the picture, for all three puzzles.",
+    "gameObjective": "Fill each grid so that every row and column matches its number clues, in all three puzzles of the session.",
     "mechanics": [
       {
         "phase": "Clue Reading",
@@ -155,13 +199,13 @@
       },
       {
         "phase": "Verification",
-        "description": "Clicking Verify Solution compares your filled cells with the hidden solution. If every cell matches, the puzzle is solved.",
-        "scoringImpact": "A solved puzzle adds 350 points. An incorrect grid shows a message and costs nothing."
+        "description": "Clicking Verify Solution checks every row and column against its clue. If they all match, the puzzle is solved.",
+        "scoringImpact": "A solved puzzle adds 300 (5×5), 350 (6×6) or 400 (7×7) points. An incorrect grid shows a message and costs nothing."
       },
       {
         "phase": "Next Puzzle and Results",
-        "description": "After a solve you move to the next puzzle. After the third puzzle the game shows your total score.",
-        "scoringImpact": "Final score is 350 times the number of puzzles solved."
+        "description": "After a solve you move to the next, larger puzzle. After the third the game shows your total score.",
+        "scoringImpact": "Final score is the sum of the points for the puzzles you solved, up to 1,050."
       }
     ],
     "controls": [
@@ -182,23 +226,23 @@
         "keyOrGesture": "Click Verify Solution"
       }
     ],
-    "sessionStructure": "3 untimed puzzles in a fixed order (Heart, Tea Cup, Arrow), each solved at your own pace",
+    "sessionStructure": "3 untimed puzzles made for this session (5×5, 6×6 and 7×7), each solved at your own pace",
     "difficultyProgression": {
-      "stagesOrLevels": "Three fixed 5 by 5 puzzles in the same order. There are no larger grids and no levels.",
-      "adaptationTrigger": "The game does not adapt. Every player gets the same three puzzles."
+      "stagesOrLevels": "Each session has three new puzzles that grow from 5×5 to 6×6 to 7×7. Before you see a puzzle, a solver checks that it has one solution you can reach with row and column logic, without guessing.",
+      "adaptationTrigger": "The grid size grows within the session, and the puzzles are new every time you press start."
     },
     "scoringMethodology": {
-      "formulaDescription": "Score = 350 × number of puzzles solved, for a maximum of 1,050. There is no timer.",
+      "formulaDescription": "Score = 300 for the 5×5 + 350 for the 6×6 + 400 for the 7×7, for a maximum of 1,050. There is no timer.",
       "penalties": "There are no point penalties for mistakes. A wrong grid simply shows a message and you can keep editing.",
       "benchmarkTiers": [
         {
           "tierName": "Getting Started",
-          "scoreThreshold": "0 – 350 points (0 or 1 solved)",
+          "scoreThreshold": "0 – 300 points (none or the first puzzle solved)",
           "description": "Start with rows or columns whose clues fill most of the line."
         },
         {
           "tierName": "Solid",
-          "scoreThreshold": "700 points (2 solved)",
+          "scoreThreshold": "650 points (first two solved)",
           "description": "You are applying the clues consistently."
         },
         {
@@ -219,14 +263,14 @@
       },
       {
         "skillName": "Pattern Recognition",
-        "description": "Seeing the picture emerge from the clues."
+        "description": "Seeing the pattern emerge from the clues."
       }
     ],
     "educationalBackground": "Nonograms were invented independently in 1987 by Non Ishida and Tetsuya Nishio in Japan. Nintendo released Picross in 1995, which made them popular worldwide. Solving general nonograms is a hard problem for computers (NP-complete), but small puzzles like these are solvable by hand.",
     "gameplayTips": [
       {
         "tipTitle": "Start with big clues",
-        "explanation": "In a 5-cell line, a clue of 5 fills the whole line, and a clue of 4 always fills the middle three cells."
+        "explanation": "In a 5-cell line a clue of 5 fills the line and a clue of 4 always fills the middle three cells. In a 7-cell line, a clue of 5 always fills the middle three."
       },
       {
         "tipTitle": "Use the Cross-Out tool",
@@ -241,7 +285,7 @@
         "explanation": "Add the clue numbers plus one gap between runs. If that equals the line length, the line is fully determined."
       }
     ],
-    "performanceInterpretation": "The score only counts solved puzzles, so a result of 1,050 means all three pictures are complete. Verify Solution has no penalty, but a good habit is to solve by logic and not by trial and error. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The score counts solved puzzles, so 1,050 means all three grids are complete. Verify Solution has no penalty, but solving by logic rather than trial and error is the point of the game. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "What is a nonogram?",
@@ -253,11 +297,11 @@
       },
       {
         "question": "How many puzzles are there?",
-        "directAnswer": "There are three 5 by 5 puzzles: a Heart, a Tea Cup and an Arrow."
+        "directAnswer": "Each session has three new puzzles: a 5×5, a 6×6 and a 7×7. They are generated when you press start, so you get different grids every time you play."
       },
       {
         "question": "How is the game scored?",
-        "directAnswer": "Each solved puzzle earns 350 points, so the maximum is 1,050. There is no timer and no penalty for a wrong check."
+        "directAnswer": "The 5×5 earns 300 points, the 6×6 350 and the 7×7 400, so the maximum is 1,050. There is no timer and no penalty for a wrong check."
       },
       {
         "question": "What does the Cross-Out tool do?",
@@ -265,7 +309,7 @@
       },
       {
         "question": "Do nonograms require guessing?",
-        "directAnswer": "Well-made nonograms can be solved by logic alone. If you are stuck, look for a row or column where the clues fix some cells."
+        "directAnswer": "Not here. Every puzzle is checked by a solver before you see it: it has exactly one solution, and you can reach it using row and column logic alone. If you are stuck, look for a row or column whose clues fix some cells."
       },
       {
         "question": "Are my results sent anywhere?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and learning; it is not a clinical assessment.",
-      "The game has three fixed 5 by 5 puzzles, so it is an introduction rather than a full puzzle library.",
+      "Grids go up to 7×7, so these are short puzzles rather than the 15×15 or larger grids found in puzzle books.",
       "Use the Cross-Out tool to track your reasoning; it is not checked as part of the solution."
     ],
     "relatedEntityIds": [

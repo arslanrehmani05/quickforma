@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
 import { Hash, RotateCcw, ArrowLeft, Target, Clock, CheckCircle2, XCircle, Flame, Play } from 'lucide-react';
 import { MindDifficulty, MIND_DIFFICULTIES, NumberSenseQuestion, SprintHistoryItem } from '../../types/mind';
 import { generateNumberSenseQuestion } from '../../utils/mindGenerators';
@@ -124,30 +125,7 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Header Bar */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
-            <Hash className="w-4 h-4" />
-          </span>
-          <div>
-            <h1 className="text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-              Number Sense
-              <span className="text-[10px] uppercase tracking-wider font-extrabold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-100">
-                QuickForma Mind
-              </span>
-            </h1>
-            <p className="text-xs text-slate-500">Test numerical intuition, magnitude estimation, & structural relationships</p>
-          </div>
-        </div>
-
-        <button
-          onClick={onBack}
-          className="text-xs font-bold text-slate-500 hover:text-slate-900 transition-colors flex items-center gap-1"
-        >
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to Mind Hub
-        </button>
-      </div>
+      <GameTopBar onBack={onBack} icon={<Hash className="w-3.5 h-3.5" />} label="Number Sense" />
 
       {/* IDLE SCREEN */}
       {gameState === 'idle' && (
@@ -157,9 +135,9 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3 max-w-xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Number Sense Challenge
-            </h2>
+            </h1>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               60 seconds. Rapidly evaluate fraction sizes, percentage estimates, structural relationships, and order of magnitude without multi-step paper calculations.
             </p>

@@ -24,7 +24,7 @@ export const HowToUse: React.FC<HowToUseProps> = ({ data }) => {
                 {step.stepNumber}
               </div>
               <h3 className="text-slate-900 font-bold text-sm mb-1">{step.title}</h3>
-              <p className="text-slate-600 text-xs leading-relaxed">{step.description}</p>
+              <p className="text-slate-600 text-sm leading-relaxed">{step.description}</p>
             </div>
           </div>
         ))}

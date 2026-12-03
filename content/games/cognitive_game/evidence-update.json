@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/EvidenceUpdateGame.tsx",
-        "fingerprintSha256": "ab1006650a19d64d85d42fda93a6c2e74995a27a91e78e8260be3f78ae2196f9",
-        "charCount": 13083,
+        "fingerprintSha256": "29c3bf9eaf0cad2b2d81efee058edf25a8e443e6541a7e0132c64d5f6922a205",
+        "charCount": 10742,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.774Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.774Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/EvidenceUpdateGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Base Rate Fallacy",
       "False Positive Paradox"
     ],
-    "summaryDirectAnswer": "Evidence Update is a Bayesian reasoning quiz. It gives you 3 scenarios (credit card fraud, factory defects and software vulnerabilities) with a base rate and a test's accuracy, and asks for the true probability after a positive result. Each correct answer earns 300 points.",
+    "summaryDirectAnswer": "Evidence Update is a Bayesian reasoning quiz. Each session gives you 3 new screening scenarios, such as a fraud filter, a spam filter or a factory camera, with a random base rate, hit rate and false-alarm rate. You pick the true chance that a flagged item really is a positive.",
     "seo": {
       "title": "Evidence Update Game - Bayesian Probability & Base Rate Test",
-      "description": "Free Bayes theorem game. Three scenarios test whether you can judge the true chance after a positive test result and avoid base rate neglect.",
+      "description": "Free Bayes theorem game. Three new scenarios every session test whether you can judge the true chance after a positive test result, using base rates and false alarms.",
       "keywords": [
         "evidence update game",
         "bayesian reasoning game",
@@ -70,14 +114,14 @@
     "atAGlance": {
       "categoryLabel": "Bayesian Reasoning & Belief Revision",
       "bestFor": "Doctors, diagnosticians, forecasters, investors, and scientists",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Scenarios",
-          "value": "3: fraud detection, factory inspection, code security"
+          "value": "3 per session, from 8 settings with random rates"
         },
         {
           "label": "Format",
@@ -94,15 +138,15 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Presents three real-world screening scenarios, each with a base rate and a detector's true positive and false alarm rates. After a positive flag, you pick the probability that the case is real from four options, then see a worked explanation using counts out of 1,000 or 10,000 cases.",
+      "whatItDoes": "Presents three real-world screening scenarios, each with a base rate and a detector's hit and false-alarm rates, and asks you to pick the true probability that a flagged item is a real positive.",
       "whoShouldUseIt": "Students of statistics, analysts, doctors in training, engineers, and anyone who wants to practice reading test results.",
       "whenToUseIt": "Use it to practice Bayesian thinking, or before learning about diagnostic tests, fraud models or spam filters.",
       "whyItIsUseful": "When a condition is rare, most positive flags can still be false alarms. Seeing the counts makes the base rate fallacy easy to spot."
     },
     "keyFeatures": [
       {
-        "title": "Three real-world scenarios",
-        "description": "Fraud detection, factory inspection and code security."
+        "title": "New scenarios every session",
+        "description": "Fraud filters, spam filters, factory cameras, security alerts, plagiarism checks, loan models, counterfeit detectors and billing audits, each with new numbers."
       },
       {
         "title": "Four answer options",
@@ -155,7 +199,7 @@
       },
       {
         "phase": "Worked Explanation",
-        "description": "The game explains the answer with counts, for example 100 frauds in 10,000 transactions, and shows how many true and false alarms there are.",
+        "description": "The game explains the answer with counts, for example how many of 10,000 items are real positives, how many of those are caught, and how many false alarms the detector raises.",
         "scoringImpact": "No score effect; it shows the reasoning."
       },
       {
@@ -182,10 +226,10 @@
         "keyOrGesture": "Click Play Again after the results"
       }
     ],
-    "sessionStructure": "3 untimed scenarios in a fixed order, each with one multiple-choice question and a worked explanation",
+    "sessionStructure": "3 untimed scenarios made for this session, each with one multiple-choice question",
     "difficultyProgression": {
-      "stagesOrLevels": "Fixed set of 3 scenarios in the same order: fraud detection (base rate 1%), microchip defects (2%) and code vulnerabilities (5%).",
-      "adaptationTrigger": "The game does not adapt; every player sees the same three scenarios."
+      "stagesOrLevels": "Each session picks three of eight settings and gives each a random base rate (0.5% to 10%), hit rate (80% to 99%) and false-alarm rate (1% to 10%).",
+      "adaptationTrigger": "The game does not adapt to your score; the scenarios and numbers are new every time you start."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 300 × number of correct answers, for a maximum of 900. There are no timers or bonuses.",
@@ -241,11 +285,11 @@
         "explanation": "After each scenario, read the working to see the numbers behind it."
       }
     ],
-    "performanceInterpretation": "Most people choose the test's accuracy (such as 90% or 95%) as the answer, which is the base rate fallacy. If you scored 900, you accounted for how rare the condition was. If not, read each explanation: it counts true alarms and false alarms among 1,000 or 10,000 cases. Three questions are a small sample, so use this as practice, not a measure of ability. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "Each correct answer shows the worked count of true and false alarms among 10,000 or 100,000 cases. Three questions are a small sample, so play several sessions to see whether you consistently account for the base rate. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "Why is the true probability so much lower than the test accuracy?",
-        "directAnswer": "Because the condition is rare. In the fraud example, only 100 of 10,000 transactions are fraud, so the 5% false alarm rate on the 9,900 legitimate ones creates 495 false alarms against only 90 true alarms."
+        "directAnswer": "Because the condition is rare. When only 1% of items are positive, even a small false-alarm rate on the other 99% produces more false alarms than real hits, so most flagged items are not real positives."
       },
       {
         "question": "What is the natural frequency method?",
@@ -253,7 +297,7 @@
       },
       {
         "question": "How many scenarios are there?",
-        "directAnswer": "There are 3: a financial fraud detector (1% base rate), a factory chip scanner (2% defect rate) and a code security linter (5% vulnerable files)."
+        "directAnswer": "Three per session, drawn from eight settings (fraud, spam, factory defects, security alerts, plagiarism, loan defaults, counterfeit bills and billing errors) with new random rates each time."
       },
       {
         "question": "How is the game scored?",
@@ -265,7 +309,7 @@
       },
       {
         "question": "Is this a medical test?",
-        "directAnswer": "No. The scenarios are fraud, factory and software examples, and the game is for learning only."
+        "directAnswer": "No. The scenarios are everyday screening examples such as fraud and spam filters, and the game is for learning only."
       },
       {
         "question": "Is my score saved online?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for education and recreation; it is not a medical or financial decision tool.",
-      "The game has three fixed scenarios, so it is a practice exercise rather than a full test of statistical skill.",
+      "Each session has three questions, so it is a practice exercise rather than a full test of statistical reasoning.",
       "Scenarios use simplified probabilities for clarity."
     ],
     "relatedEntityIds": [

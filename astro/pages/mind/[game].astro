@@ -32,7 +32,7 @@ const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro
 ---
 <BaseLayout title={title} description={description} canonicalPath={`/mind/${game}`} current="mind" robots={robotsFor('game', game)}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'QuickForma Mind', href: '/mind' }, { name: meta.title }]} />
-  <div class="space-y-12 py-4 max-w-5xl mx-auto">
+  <div class="space-y-8 py-4 max-w-5xl mx-auto">
     {!entry.ownH1 && <h1 class="sr-only">{meta.title}</h1>}
     <div data-game-island={game}><GameIsland /></div>
     <GameEducationalSection gameId={game} canonicalUrl={`https://www.quickforma.com/mind/${game}`} />

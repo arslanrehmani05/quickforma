@@ -1,5 +1,5 @@
 // Astro configuration for the QuickForma migration (Stage 10-20%).
-// The legacy Vite SPA (index.html + src/main.tsx) is untouched and still builds with `vite`.
+// The legacy Vite SPA shell (index.html, src/main.tsx, src/App.tsx) was removed on 2026-12-03; vite.config.ts remains for vitest.
 // This config uses a SEPARATE source directory (./astro) and a SEPARATE output directory
 // (./dist-astro) so the two builds never overwrite each other. public/ is shared (read-only copy).
 import { defineConfig } from 'astro/config';

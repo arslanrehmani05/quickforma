@@ -24,19 +24,19 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
   };
 
   // Amazon FBA Monthly Storage Rates (per cubic foot):
-  // Standard Size: Jan-Sep $0.87 | Oct-Dec (Q4 Peak) $2.40
+  // Standard Size: Jan-Sep $0.78 | Oct-Dec (Q4 Peak) $2.40 (Amazon Seller Central monthly inventory storage fees; checked 2026-12-03)
   // Oversize: Jan-Sep $0.56 | Oct-Dec (Q4 Peak) $1.40
   const cubicFeetPerUnit = (lengthInches * widthInches * heightInches) / 1728;
   const totalCubicFeet = cubicFeetPerUnit * unitsStored;
 
   const ratePerCuFt = isOversize
     ? (isQ4Peak ? 1.40 : 0.56)
-    : (isQ4Peak ? 2.40 : 0.87);
+    : (isQ4Peak ? 2.40 : 0.78);
 
   const monthlyFee = totalCubicFeet * ratePerCuFt;
   const costPerUnit = unitsStored > 0 ? monthlyFee / unitsStored : 0;
   const peakDifference = isQ4Peak
-    ? monthlyFee - (totalCubicFeet * (isOversize ? 0.56 : 0.87))
+    ? monthlyFee - (totalCubicFeet * (isOversize ? 0.56 : 0.78))
     : (totalCubicFeet * (isOversize ? 1.40 : 2.40)) - monthlyFee;
 
   return (
@@ -143,7 +143,7 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Storage Optimization Strategy</h4>
         <p className="text-slate-600">
-          In Q4 peak season, standard-size storage costs jump by <strong className="text-slate-800">175%</strong> (from $0.87 to $2.40 per cu ft). For {unitsStored} units, storage increases from <strong className="text-slate-800">${fmt((totalCubicFeet * 0.87))}</strong> to <strong className="text-slate-800">${fmt((totalCubicFeet * 2.40))}</strong> monthly. Maintain a 30-day inventory buffer to avoid aged inventory surcharges.
+          In Q4 peak season, standard-size storage costs jump by <strong className="text-slate-800">208%</strong> (from $0.78 to $2.40 per cu ft). For {unitsStored} units, storage increases from <strong className="text-slate-800">${fmt((totalCubicFeet * 0.87))}</strong> to <strong className="text-slate-800">${fmt((totalCubicFeet * 2.40))}</strong> monthly. Maintain a 30-day inventory buffer to avoid aged inventory surcharges.
         </p>
       </div>
     </div>

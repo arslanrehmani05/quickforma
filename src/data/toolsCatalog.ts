@@ -8305,7 +8305,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Mercari Selling & Direct Deposit Fee Solver",
     "category": "ecommerce",
     "categoryLabel": "Ecommerce & Retail",
-    "description": "Online client-side Mercari Selling & Direct Deposit Fee Solver tool.",
+    "description": "Calculates Mercari's 10% selling fee, seller-paid shipping and cash-out fees to show your payout and net profit.",
     "iconName": "ShoppingBag",
     "badge": "New",
     "keywords": [
@@ -8316,7 +8316,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Mercari Selling & Direct Deposit Fee Solver \u2014 QuickForma",
-    "metaDescription": "Free online Mercari Selling & Direct Deposit Fee Solver. Online client-side Mercari Selling & Direct Deposit Fee Solver tool. Fast, private, client-side execution.",
+    "metaDescription": "Free Mercari fee calculator. Apply the 10% selling fee, seller-paid shipping and cash-out fees to see your payout and net profit.",
     "subcategory": "ecommerce:marketplace-fees",
     "subcategoryLabel": "Marketplace & Platform Fees"
   },

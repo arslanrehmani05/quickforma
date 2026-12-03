@@ -1,54 +1,57 @@
+"""Template audit (npm run verify).
+
+Checks that every tool in the catalog is mapped to a React component in src/data/toolComponentMap.json,
+that the component file exists and exports that component, and that the Astro tool page renders the
+shared SEO sections for every tool.
+"""
+import json
+import os
 import re
 import sys
-import os
 
 script_dir = os.path.dirname(os.path.abspath(__file__))
 project_root = os.path.dirname(script_dir)
 
 catalog_file = os.path.join(project_root, "src", "data", "toolsCatalog.ts")
-app_file = os.path.join(project_root, "src", "App.tsx")
+map_file = os.path.join(project_root, "src", "data", "toolComponentMap.json")
+tool_page = os.path.join(project_root, "astro", "pages", "tools", "[id].astro")
 
-# 1. Read catalog tool IDs
 with open(catalog_file, "r") as f:
     catalog_content = f.read()
-
-# Extract tool IDs from TOOLS_CATALOG array
-tool_ids = re.findall(r'["\']?id["\']?:\s*["\']([a-z0-9-]+)["\']', catalog_content)
-
-# Filter out non-tool category and vertical IDs
-category_ids = {
-    'all', 'finance', 'ecommerce', 'marketing', 'hr', 'operations',
-    'real-estate', 'documents', 'academic', 'math-stats', 'science',
-    'developer', 'writing', 'productivity', 'converters',
-    'business', 'students', 'developers', 'healthcare', 'content'
-}
-tool_ids = [t for t in tool_ids if t not in category_ids]
-
+tool_ids = re.findall(r'^ {4}"id": "([a-z0-9-]+)"', catalog_content, re.M)
 print(f"🔍 Auditing {len(tool_ids)} tools in TOOLS_CATALOG...")
 
-# 2. Read App.tsx
-with open(app_file, "r") as f:
-    app_content = f.read()
+with open(map_file, "r") as f:
+    component_map = json.load(f)
 
-# Check that App.tsx imports ToolSeoWrapper and renders it centrally for activeTool
-if "import { ToolSeoWrapper }" not in app_content:
-    print("❌ ERROR: App.tsx does not import ToolSeoWrapper!")
+with open(tool_page, "r") as f:
+    page = f.read()
+if "import ToolSeoSections" not in page or "<ToolSeoSections" not in page:
+    print("❌ ERROR: astro/pages/tools/[id].astro does not render ToolSeoSections!")
     sys.exit(1)
 
-if "<ToolSeoWrapper" not in app_content:
-    print("❌ ERROR: App.tsx does not render ToolSeoWrapper!")
-    sys.exit(1)
-
-# Check that every tool ID in catalog has a corresponding case in App.tsx
-missing_switch_cases = []
+problems = []
 for tid in tool_ids:
-    if f"case '{tid}'" not in app_content:
-        missing_switch_cases.append(tid)
+    component = component_map.get(tid)
+    if not component:
+        problems.append(f"{tid}: not in src/data/toolComponentMap.json")
+        continue
+    path = os.path.join(project_root, "src", "components", "tools", f"{component}.tsx")
+    if not os.path.exists(path):
+        problems.append(f"{tid}: missing file src/components/tools/{component}.tsx")
+        continue
+    with open(path, "r") as f:
+        if not re.search(rf"export (const|function) {component}\b", f.read()):
+            problems.append(f"{tid}: {component}.tsx does not export {component}")
 
-if missing_switch_cases:
-    print(f"❌ ERROR: {len(missing_switch_cases)} tools are missing from switch(activeView) in App.tsx:")
-    for m in missing_switch_cases:
-        print(f"   - {m}")
+extra = [k for k in component_map if k not in set(tool_ids)]
+if extra:
+    problems.append(f"mapped but not in catalog: {', '.join(extra)}")
+
+if problems:
+    print(f"❌ ERROR: {len(problems)} problems:")
+    for p in problems:
+        print(f"   - {p}")
     sys.exit(1)
 
-print(f"✅ SUCCESS: All {len(tool_ids)} tools in catalog are registered in App.tsx and 100% guaranteed to render ToolSeoWrapper!")
+print(f"✅ SUCCESS: All {len(tool_ids)} catalog tools map to an existing component, and the tool page renders the SEO sections.")

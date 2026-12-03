@@ -44,35 +44,20 @@ function getProjectRoot(): string {
 }
 
 /**
- * Scans App.tsx or MindPage.tsx to discover the exact component source file for an entity ID.
+ * Uses src/data/toolComponentMap.json (tools) or MindPage.tsx (games) to find the component source file for an entity ID.
  */
 export function resolveComponentFilePath(entityId: string, entityKind: EntityKind): string | null {
   const root = getProjectRoot();
 
   if (entityKind === 'tool') {
-    const appPath = path.join(root, 'src', 'App.tsx');
-    if (!fs.existsSync(appPath)) return null;
-    const appText = fs.readFileSync(appPath, 'utf8');
-
-    // Find: case 'entityId': return <ComponentName
-    const caseRegex = new RegExp(`case\\s+['"]${entityId}['"]:\\s*return\\s*<([A-Za-z0-9_]+)`, 'm');
-    const caseMatch = appText.match(caseRegex);
-    if (!caseMatch) return null;
-
-    const componentName = caseMatch[1];
-
-    // Find import: import { ComponentName } from './components/tools/FileName'
-    const importRegex = new RegExp(`import\\s*\\{[^}]*\\b${componentName}\\b[^}]*\\}\\s*from\\s*['"]\\./components/tools/([^'"]+)['"]`, 'm');
-    const importMatch = appText.match(importRegex);
-    if (!importMatch) {
-      const directPath = path.join(root, 'src', 'components', 'tools', `${componentName}.tsx`);
-      if (fs.existsSync(directPath)) return directPath;
-      return null;
-    }
-
-    const fileName = importMatch[1];
-    const resolvedPath = path.join(root, 'src', 'components', 'tools', fileName.endsWith('.tsx') ? fileName : `${fileName}.tsx`);
-    if (fs.existsSync(resolvedPath)) return resolvedPath;
+    const mapPath = path.join(root, 'src', 'data', 'toolComponentMap.json');
+    if (!fs.existsSync(mapPath)) return null;
+    const componentMap = JSON.parse(fs.readFileSync(mapPath, 'utf8')) as Record<string, string>;
+    const componentName = componentMap[entityId];
+    if (!componentName) return null;
+    const directPath = path.join(root, 'src', 'components', 'tools', `${componentName}.tsx`);
+    if (fs.existsSync(directPath)) return directPath;
+    return null;
   } else if (entityKind === 'game') {
     const mindPagePath = path.join(root, 'src', 'pages', 'MindPage.tsx');
     if (!fs.existsSync(mindPagePath)) return null;

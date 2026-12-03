@@ -35,11 +35,10 @@ describe('Astro tool registry (generated)', () => {
     }
   });
 
-  it('matches the legacy App.tsx switch exactly (no drift between the two registries)', () => {
-    const app = fs.readFileSync(path.join(root, 'src/App.tsx'), 'utf8');
-    const legacy = new Map<string, string>();
-    for (const m of app.matchAll(/case '([a-z0-9:-]+)':\s*return <([A-Za-z0-9]+)/g)) legacy.set(m[1], m[2]);
-    for (const e of registry.tools) expect(legacy.get(e.id), `${e.id}`).toBe(e.component);
+  it('matches src/data/toolComponentMap.json exactly (no drift between the map and the generated registry)', () => {
+    const map = JSON.parse(fs.readFileSync(path.join(root, 'src/data/toolComponentMap.json'), 'utf8')) as Record<string, string>;
+    expect(Object.keys(map).length).toBe(registry.tools.length);
+    for (const e of registry.tools) expect(map[e.id], `${e.id}`).toBe(e.component);
   });
 
   it('includes the three pilot tools', () => {

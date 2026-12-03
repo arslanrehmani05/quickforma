@@ -5,7 +5,7 @@
  *   astro/registry/game-registry.generated.json   (32 Mind Suite games)
  *
  * Sources of truth (read-only here):
- *   - tools: src/data/toolsCatalog.ts (which tools exist) + the legacy switch in src/App.tsx (slug -> component)
+ *   - tools: src/data/toolsCatalog.ts (which tools exist) + src/data/toolComponentMap.json (slug -> component)
  *   - games: src/data/mindGamesCatalog.ts (which games exist) + the legacy switch in src/pages/MindPage.tsx
  *
  * It also writes GENERATED (gitignored) island wrappers:
@@ -37,16 +37,12 @@ const modeFor = (id, defaultMode, overrides) => (overrides && overrides[id]) || 
 
 // ---------------------------------------------------------------- tools
 const catalogSrc = read('src/data/toolsCatalog.ts');
-const appSrc = read('src/App.tsx');
+const componentMap = JSON.parse(read('src/data/toolComponentMap.json'));
 const toolIds = [...catalogSrc.matchAll(/^ {4}"id": "([a-z0-9-]+)"/gm)].map((m) => m[1]);
 const toolSet = new Set(toolIds);
 if (toolIds.length !== toolSet.size) problems.push('catalog contains duplicate tool ids');
 
-const toolCases = new Map();
-for (const m of appSrc.matchAll(/case '([a-z0-9:-]+)':\s*return <([A-Za-z0-9]+)/g)) {
-  if (toolCases.has(m[1])) problems.push(`duplicate switch case: ${m[1]}`);
-  toolCases.set(m[1], m[2]);
-}
+const toolCases = new Map(Object.entries(componentMap));
 
 const toolEntries = [];
 for (const id of toolIds) {
@@ -104,7 +100,7 @@ if (checkOnly) process.exit(0);
 
 // ---------------------------------------------------------------- write
 const write = (rel, content) => { const p = path.join(root, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); fs.writeFileSync(p, content); };
-write('astro/registry/tool-registry.generated.json', JSON.stringify({ generatedFrom: ['src/data/toolsCatalog.ts', 'src/App.tsx'], count: toolEntries.length, tools: toolEntries }, null, 2) + '\n');
+write('astro/registry/tool-registry.generated.json', JSON.stringify({ generatedFrom: ['src/data/toolsCatalog.ts', 'src/data/toolComponentMap.json'], count: toolEntries.length, tools: toolEntries }, null, 2) + '\n');
 write('astro/registry/game-registry.generated.json', JSON.stringify({ generatedFrom: ['src/data/mindGamesCatalog.ts', 'src/pages/MindPage.tsx'], count: gameEntries.length, games: gameEntries }, null, 2) + '\n');
 
 // Legacy URL aliases that the old client-side router accepted. NOT applied anywhere yet: this is the reviewed

@@ -2,7 +2,7 @@
 
 > The migration is finished: this is the production site. See `MIGRATION-CLOSEOUT.md` for the final state, rollback and backlog. Commands: `npm run dev`, `npm run build` (the production build Vercel runs), `npm run preview`, `npm run typecheck`, `npx vitest run`. The old SPA scripts are kept as `dev:legacy`, `build:legacy`, `preview:legacy` until `src/App.tsx` is decoupled from the tool registry.
 
-Static-first Astro site that will replace the legacy Vite SPA (`index.html`, `src/main.tsx`, `src/App.tsx`).
+Static-first Astro site. It replaced the legacy Vite SPA, whose shell (`index.html`, `src/main.tsx`, `src/App.tsx`) was removed on 2026-12-03; the tool slug to component map is `src/data/toolComponentMap.json`.
 The legacy app is untouched and still builds with `npx vite build`; both share `src/` components and `public/`.
 
 | Item | Location |

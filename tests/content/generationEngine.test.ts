@@ -281,10 +281,19 @@ describe('Antigravity Agent Content Intelligence System', () => {
     });
 
     it('verifies client browser entry points do not import generation engine', () => {
-      const mainApp = fs.readFileSync(path.join(process.cwd(), 'src', 'App.tsx'), 'utf8');
-      expect(mainApp).not.toContain('generatorEngine');
-      expect(mainApp).not.toContain('agentBridge');
-      expect(mainApp).not.toContain('promptBuilder');
+      // The browser entry points are the Astro pages and the React tool and game components they hydrate.
+      const files = [
+        path.join(process.cwd(), 'astro', 'pages', 'tools', '[id].astro'),
+        path.join(process.cwd(), 'astro', 'pages', 'mind', '[game].astro'),
+        ...fs.readdirSync(path.join(process.cwd(), 'src', 'components', 'tools')).map((f) => path.join(process.cwd(), 'src', 'components', 'tools', f)),
+        ...fs.readdirSync(path.join(process.cwd(), 'src', 'components', 'mind')).map((f) => path.join(process.cwd(), 'src', 'components', 'mind', f)),
+      ];
+      for (const f of files) {
+        const text = fs.readFileSync(f, 'utf8');
+        expect(text, f).not.toContain('generatorEngine');
+        expect(text, f).not.toContain('agentBridge');
+        expect(text, f).not.toContain('promptBuilder');
+      }
     });
   });
 

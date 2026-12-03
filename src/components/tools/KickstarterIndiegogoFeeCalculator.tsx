@@ -19,9 +19,9 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
   };
 
   // Kickstarter: 5% platform + Stripe (3% + $0.20 per pledge)
-  // Indiegogo: 5% platform + Stripe (3% + $0.30 per pledge)
+  // Indiegogo: 5% platform + payment processing 3% + $0.20 per transaction (Indiegogo help center "Fees"; checked 2026-12-03)
   const platformFee = fundsRaised * 0.05;
-  const paymentFixedFee = platform === "kickstarter" ? 0.20 : 0.30;
+  const paymentFixedFee = 0.20; // same per-transaction fee on both platforms
   const paymentPctFee = fundsRaised * 0.03;
   const totalPaymentProcessing = paymentPctFee + (backerCount * paymentFixedFee);
 
@@ -46,7 +46,7 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
             className="w-full text-sm border border-slate-300 rounded-lg p-2.5 bg-white text-slate-800 focus:outline-indigo-500 font-medium"
           >
             <option value="kickstarter">Kickstarter (5% platform + 3% + $0.20 Stripe)</option>
-            <option value="indiegogo">Indiegogo (5% platform + 3% + $0.30 Stripe)</option>
+            <option value="indiegogo">Indiegogo (5% platform + 3% + $0.20 processing)</option>
           </select>
         </div>
 

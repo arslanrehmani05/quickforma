@@ -7,7 +7,6 @@
     "dev": "npm run astro:dev",
     "dev:legacy": "vite",
     "build": "npm run build:sitemap && node scripts/check-sitemap.mjs && npm run astro:build",
-    "build:legacy": "npm run build:sitemap && tsc && vite build",
     "build:sitemap": "node scripts/generate-sitemap.js",
     "preview": "astro preview",
     "preview:legacy": "vite preview",

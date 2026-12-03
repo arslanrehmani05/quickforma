@@ -9,8 +9,8 @@ const TIERS = new Set(['ready', 'ready-fix-meta', 'hold-generic', 'hold-broken',
 const locs = (f: string) => [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<loc>https:\/\/www\.quickforma\.com([^<]*)<\/loc>/g)].map((m) => m[1]);
 
 describe('content readiness classification', () => {
-  it('classifies all 511 tools and 32 games with a known tier', () => {
-    expect(rd.tools).toHaveLength(511);
+  it('classifies all 478 tools and 32 games with a known tier', () => {
+    expect(rd.tools).toHaveLength(478);
     expect(rd.games).toHaveLength(32);
     for (const r of [...rd.tools, ...rd.games]) expect(TIERS.has(r.tier), `${r.id}: ${r.tier}`).toBe(true);
   });
@@ -45,7 +45,7 @@ describe('content readiness classification', () => {
       expect(all.has(`/tools/${r.id}`), r.id).toBe(true);
       expect(gated.has(`/tools/${r.id}`), r.id).toBe(!r.tier.startsWith('hold'));
     }
-    expect(all.size).toBe(1 + 7 + 4 + 1 + 511 + 32);
+    expect(all.size).toBe(1 + 7 + 4 + 1 + 478 + 32);
     expect([...gated].some((u) => u.includes('/tools/science') || u.includes('/tools/developers'))).toBe(false);
   });
 });

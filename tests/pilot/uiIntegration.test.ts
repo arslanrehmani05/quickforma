@@ -41,7 +41,7 @@ describe('Phase 3 Controlled UI Integration Verification Suite', () => {
     });
 
     it('returns undefined for non-pilot tools without throwing or defaulting to another tool', () => {
-      const nonPilotToolIds = ['payroll-tax-estimator', 'mortgage-loan-calculator', 'roi-calculator', 'fake-nonexistent-tool'];
+      const nonPilotToolIds = ['break-even-calculator', 'mortgage-loan-calculator', 'roi-calculator', 'fake-nonexistent-tool'];
       for (const id of nonPilotToolIds) {
         expect(getPilotToolContent(id)).toBeUndefined();
       }
@@ -149,7 +149,7 @@ describe('Phase 3 Controlled UI Integration Verification Suite', () => {
   // =========================================================================
   describe('Sanity Section 10 & App Template Compliance', () => {
     it('ensures toolsCatalog and mindGamesCatalog lengths remain strictly unchanged', () => {
-      expect(TOOLS_CATALOG.length).toBe(511);
+      expect(TOOLS_CATALOG.length).toBe(478);
       expect(MIND_GAMES_CATALOG.length).toBe(32);
     });
 

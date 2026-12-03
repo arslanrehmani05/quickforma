@@ -1,7 +1,0 @@
-import { fedTax, B2026_SINGLE, STD_DED_2026_SINGLE, ficaSS, ficaMedicare } from './_ref.mjs';
-// Tax year 2026, Single (the corrected tool): IRS Rev. Proc. 2025-32 Table 3 + $16,100 standard deduction; SS 6.2% to 184,500; Medicare 1.45% + 0.9% over 200,000.
-const c = (name, gross, state, pre, note) => { const fed = fedTax(Math.max(0, gross - pre - STD_DED_2026_SINGLE), B2026_SINGLE); const fica = ficaSS(gross, 2026) + ficaMedicare(gross) + 0.009 * Math.max(0, gross - 200000); const stateTax = Math.max(0, gross - pre) * state / 100;
-  return { name, note, inputs: { 'Gross Annual Salary': gross, 'State Income Tax Rate': state, 'Annual Pre-Tax Deductions': pre }, expect: [{ near: 'Federal Tax (yr):', value: fed, tol: 1 }, { near: 'State Tax (yr):', value: stateTax, tol: 1 }, { near: 'FICA (SS & Medicare):', value: fica, tol: 1 }] }; };
-export default { id: 'take-home-pay-paycheck-calculator', tier: 'A1', sources: ['IRS Rev. Proc. 2025-32 (tax year 2026 Single: Table 3 brackets, standard deduction $16,100); IRS Publication 15 (2026): Social Security 6.2% to $184,500, Medicare 1.45%; IRC 3101(b)(2): Additional Medicare 0.9% over $200,000'],
-  cases: [c('60,000 / 0% state', 60000, 0, 0), c('85,000 / 4.5% / 4,000 pre-tax (default)', 85000, 4.5, 4000), c('120,000: 22% bracket', 120000, 5, 0), c('150,000 with 10,000 pre-tax', 150000, 0, 10000),
-    c('250,000: 32% bracket, SS cap, additional Medicare', 250000, 0, 0), c('30,000: 12% bracket', 30000, 3, 0), c('700,000: 37% bracket', 700000, 0, 0)] };

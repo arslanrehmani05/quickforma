@@ -4,14 +4,14 @@ import { CANONICAL_CATEGORIES, CANONICAL_SUBCATEGORIES, getCategoriesForVertical
 import { FunctionalCategoryId, FunctionalSubcategoryId, VerticalId } from '../../src/types';
 
 describe('Taxonomy Architecture & Catalog Integrity', () => {
-  it('has exactly 511 active registered tools in the production catalog', () => {
-    expect(TOOLS_CATALOG.length).toBe(511);
+  it('has exactly 478 active registered tools in the production catalog', () => {
+    expect(TOOLS_CATALOG.length).toBe(478);
   });
 
   it('guarantees 100% unique tool IDs with zero duplicates', () => {
     const ids = TOOLS_CATALOG.map(t => t.id);
     const uniqueIds = new Set(ids);
-    expect(uniqueIds.size).toBe(511);
+    expect(uniqueIds.size).toBe(478);
     expect(ids.length).toBe(uniqueIds.size);
   });
 
@@ -34,7 +34,7 @@ describe('Taxonomy Architecture & Catalog Integrity', () => {
     }
 
     expect(validSubcategories.size).toBe(CANONICAL_SUBCATEGORIES.length);
-    expect(validSubcategories.size).toBe(58);
+    expect(validSubcategories.size).toBe(56);
 
     for (const tool of TOOLS_CATALOG) {
       expect(tool.subcategory).toBeDefined();
@@ -117,8 +117,8 @@ describe('Audience Hub Memberships & Dynamic Counts', () => {
     const scienceTools = getVerticalTools('science');
     const developerTools = getVerticalTools('developers');
 
-    expect(businessTools.length).toBeGreaterThanOrEqual(300);
-    expect(ecommerceTools.length).toBeGreaterThanOrEqual(30);
+    expect(businessTools.length).toBeGreaterThanOrEqual(290);
+    expect(ecommerceTools.length).toBeGreaterThanOrEqual(20);
     expect(marketingTools.length).toBeGreaterThanOrEqual(30);
     expect(operationsTools.length).toBeGreaterThanOrEqual(30);
     expect(studentTools.length).toBeGreaterThanOrEqual(100);
@@ -153,7 +153,7 @@ describe('Dynamic Category and Subcategory Filtering within Hubs', () => {
     // 1 "all" item + 14 categories = 15 pills
     expect(categories.length).toBe(15);
     expect(categories[0].id).toBe('all');
-    expect(categories[0].count).toBe(511);
+    expect(categories[0].count).toBe(478);
 
     const categoryIds = categories.slice(1).map(c => c.id);
     expect(categoryIds).toEqual(CANONICAL_CATEGORIES.map(c => c.id));

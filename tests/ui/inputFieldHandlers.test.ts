@@ -36,5 +36,5 @@ describe('InputField handlers', () => {
     visit(sf);
   }
   it('no InputField onChange handler treats the React event as a value', () => { expect(offenders, offenders.slice(0, 8).join('\n')).toEqual([]); });
-  it('the diagnosed handlers were migrated to onValueChange (sanity check on the scan itself)', () => { expect(valueHandlers).toBeGreaterThanOrEqual(600); expect(inputFieldHandlers).toBeGreaterThan(700); });
+  it('the diagnosed handlers were migrated to onValueChange (sanity check on the scan itself)', () => { expect(valueHandlers).toBeGreaterThanOrEqual(500); expect(inputFieldHandlers).toBeGreaterThan(700); });
 });

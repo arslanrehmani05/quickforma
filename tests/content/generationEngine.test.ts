@@ -137,10 +137,10 @@ describe('Antigravity Agent Content Intelligence System', () => {
 
     it('audits progress dashboard correctly across library', () => {
       const progress = auditGenerationProgress(TEST_DIR);
-      expect(progress.totalEntities).toBe(543);
+      expect(progress.totalEntities).toBe(510);
       expect(progress.completedProduction).toBe(0);
-      expect(progress.pending).toBe(543);
-      expect(progress.byKind.tools.total).toBe(511);
+      expect(progress.pending).toBe(510);
+      expect(progress.byKind.tools.total).toBe(478);
       expect(progress.byKind.games.total).toBe(32);
     });
   });
@@ -297,9 +297,9 @@ describe('Antigravity Agent Content Intelligence System', () => {
     });
   });
 
-  describe('Full 543-Entity Implementation Coverage & Batch Runner', () => {
-    it('successfully resolves implementation context for all 543 catalog entities (100% rate)', () => {
-      expect(ENTITY_REGISTRY_LIST.length).toBe(543);
+  describe('Full 510-Entity Implementation Coverage & Batch Runner', () => {
+    it('successfully resolves implementation context for all 510 catalog entities (100% rate)', () => {
+      expect(ENTITY_REGISTRY_LIST.length).toBe(510);
 
       let resolvedCount = 0;
       for (const entity of ENTITY_REGISTRY_LIST) {
@@ -308,7 +308,7 @@ describe('Antigravity Agent Content Intelligence System', () => {
         expect(ctx.primaryComponentSource.length).toBeGreaterThan(100);
         resolvedCount++;
       }
-      expect(resolvedCount).toBe(543);
+      expect(resolvedCount).toBe(510);
     });
 
     it('batch runner executes without any API keys or network requests', async () => {
@@ -405,8 +405,8 @@ describe('Antigravity Agent Content Intelligence System', () => {
 
     it('auditLibraryDrift runs across all entities accurately', () => {
       const audit = auditLibraryDrift({ baseDir: TEST_DIR });
-      expect(audit.totalChecked).toBe(543);
-      expect(audit.withoutRecord).toBe(543);
+      expect(audit.totalChecked).toBe(510);
+      expect(audit.withoutRecord).toBe(510);
       expect(audit.withRecord).toBe(0);
       expect(audit.drifted).toBe(0);
     });

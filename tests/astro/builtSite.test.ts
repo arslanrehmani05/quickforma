@@ -34,7 +34,7 @@ describe.skipIf(!built && !process.env.CI)('Built site: every page meets the SEO
   const indexable = pages.filter((p) => !NOT_INDEXED.has(p.url));
 
   it('has the expected page counts', () => {
-    expect(pages.filter((p) => p.url.startsWith('/tools/') && !ALIASES.has(p.url))).toHaveLength(511);
+    expect(pages.filter((p) => p.url.startsWith('/tools/') && !ALIASES.has(p.url))).toHaveLength(478);
     for (const a of ALIASES.keys()) expect(pages.some((p) => p.url === a), a).toBe(true);
     expect(pages.filter((p) => /^\/mind\/[^/]+$/.test(p.url))).toHaveLength(32);
     expect(pages.some((p) => p.url === '/mind')).toBe(true);
@@ -127,9 +127,9 @@ describe.skipIf(!built && !process.env.CI)('Built site: every page meets the SEO
     expect(weakGames).toEqual([]);
   });
 
-  it('homepage links to all 511 tools', () => {
+  it('homepage links to all 478 tools', () => {
     const home = pages.find((p) => p.url === '/')!.html;
     const links = new Set([...home.matchAll(/href="\/tools\/([a-z0-9-]+)"/g)].map((m) => m[1]));
-    expect(links.size).toBe(511);
+    expect(links.size).toBe(478);
   });
 });

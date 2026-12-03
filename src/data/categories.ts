@@ -28,9 +28,9 @@ export interface CanonicalSubcategoryDefinition {
 
 export const CANONICAL_CATEGORIES: readonly CanonicalCategoryDefinition[] = [
   { id: 'finance', name: 'Business Finance & Accounting', description: 'Financial statements, accounting calculations, working capital, cash flow, valuation, and financial ratios' },
-  { id: 'ecommerce', name: 'Ecommerce & Retail', description: 'Marketplace fees, payment processing, retail pricing, product profitability, and merchant economics' },
+  { id: 'ecommerce', name: 'Ecommerce & Retail', description: 'Retail pricing, product profitability, payment processing costs, inventory, fulfillment, and returns' },
   { id: 'marketing', name: 'Sales & Growth Marketing', description: 'Customer acquisition, paid advertising, campaign performance, conversion, retention, and sales growth' },
-  { id: 'hr', name: 'HR, Payroll & Compensation', description: 'Payroll, wages, compensation, benefits, employee calculations, and labor-cost analysis' },
+  { id: 'hr', name: 'HR, Payroll & Compensation', description: 'Wages, overtime, compensation, benefits, leave, and labor-cost analysis' },
   { id: 'operations', name: 'Operations, Logistics & Manufacturing', description: 'Inventory, production, supply chains, manufacturing, capacity, logistics, and industrial performance' },
   { id: 'real-estate', name: 'Real Estate & Property Finance', description: 'Mortgages, property investment, rental economics, real estate lending, and property underwriting' },
   { id: 'documents', name: 'Business & Legal Documents', description: 'Business forms, invoices, agreements, purchase orders, proposals, and document generation' },
@@ -49,11 +49,10 @@ export const CANONICAL_SUBCATEGORIES: readonly CanonicalSubcategoryDefinition[] 
   { id: 'finance:cash-flow-budgeting', name: 'Cash Flow & Working Capital', category: 'finance', description: 'Runway, burn rate, working capital, cash conversion cycle, and liquidity' },
   { id: 'finance:valuation-investment', name: 'Investment & Valuation', category: 'finance', description: 'DCF, NPV, IRR, WACC, business valuation multiples, and CapEx' },
   { id: 'finance:financial-ratios', name: 'Financial Ratios & Analysis', category: 'finance', description: 'EBITDA, DuPont analysis, CAGR, leverage, and liquidity ratios' },
-  { id: 'finance:loans-debt', name: 'Loans, Debt & Payoff', category: 'finance', description: 'Amortization, loan payoff, debt snowball/avalanche, and SBA loans' },
+  { id: 'finance:loans-debt', name: 'Loans, Debt & Payoff', category: 'finance', description: 'Amortization, loan payoff, debt snowball/avalanche, and business loans' },
   { id: 'finance:taxes-accounting', name: 'Taxes & Accounting', category: 'finance', description: 'Asset depreciation, sales tax, accounts receivable/payable, and retained earnings' },
 
   // 2. Ecommerce
-  { id: 'ecommerce:marketplace-fees', name: 'Marketplace & Platform Fees', category: 'ecommerce', description: 'Shopify, Stripe, PayPal, Etsy, Amazon FBA, eBay, and Walmart seller fees' },
   { id: 'ecommerce:pricing-profitability', name: 'Retail Pricing & Margins', category: 'ecommerce', description: 'Product bundles, dropshipping margins, MAP pricing, and unit economics' },
   { id: 'ecommerce:inventory-fulfillment', name: 'Inventory & Fulfillment', category: 'ecommerce', description: 'Reorder points, GMROI, inventory velocity, and fulfillment costs' },
   { id: 'ecommerce:discounts-returns', name: 'Discounts & Returns', category: 'ecommerce', description: 'Free shipping thresholds, return loss, restocking fees, and markdowns' },
@@ -65,7 +64,6 @@ export const CANONICAL_SUBCATEGORIES: readonly CanonicalSubcategoryDefinition[] 
   { id: 'marketing:seo-analytics', name: 'SEO & Marketing Analytics', category: 'marketing', description: 'Click-through rates (CTR), headline quality, and search analytics' },
 
   // 4. HR
-  { id: 'hr:payroll-taxes', name: 'Payroll & Paycheck Taxes', category: 'hr', description: 'US gross-to-net paychecks, FICA, FUTA, SUTA, and bonus tax withholding' },
   { id: 'hr:wages-salary', name: 'Wages & Salary Conversion', category: 'hr', description: 'Hourly to salary converter, minimum wage, and freelance hourly rates' },
   { id: 'hr:overtime-shifts', name: 'Overtime, Shifts & Hours', category: 'hr', description: 'FLSA 1.5x overtime, time card hours, and shift differentials' },
   { id: 'hr:benefits-leave', name: 'Benefits, Leave & Retirement', category: 'hr', description: '401(k) match, PTO accrual, FMLA leave, and remote work stipends' },

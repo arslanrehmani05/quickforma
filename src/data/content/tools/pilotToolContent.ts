@@ -186,7 +186,7 @@ export const PILOT_TOOL_CONTENT: ToolContent[] = [
     ],
     relatedTools: [
       { toolId: "invoice-generator", workflowRationale: "Generate professional client invoices once billable hourly rates are established." },
-      { toolId: "payroll-tax-estimator", workflowRationale: "Estimate payroll tax and withholdings when transitioning from sole proprietorship to S-Corp." },
+      { toolId: "markup-margin-calculator", workflowRationale: "Check the margin each hourly rate leaves once your costs are covered." },
       { toolId: "break-even-calculator", workflowRationale: "Determine total fixed operational costs before pricing service packages." },
     ],
   },

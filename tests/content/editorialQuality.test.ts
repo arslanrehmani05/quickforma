@@ -293,10 +293,10 @@ describe('QuickForma CIS — Editorial Quality & Review System (Prompt 9)', () =
   });
 
   describe('5. Catalog-Wide Editorial Audit', () => {
-    it('audits all 543 entities accurately across all editorial statuses', () => {
+    it('audits all 510 entities accurately across all editorial statuses', () => {
       const audit = auditEditorialQuality({ baseDir: tempDir });
-      expect(audit.totalEntities).toBe(543);
-      expect(audit.readyForEditorialReviewCount + audit.pendingGenerationCount).toBe(543);
+      expect(audit.totalEntities).toBe(510);
+      expect(audit.readyForEditorialReviewCount + audit.pendingGenerationCount).toBe(510);
       expect(audit.readyForEditorialReviewCount).toBeGreaterThanOrEqual(64);
       expect(audit.approvedForPublishingCount).toBe(0);
       expect(audit.needsRevisionCount).toBe(0);

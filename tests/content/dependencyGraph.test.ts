@@ -16,16 +16,16 @@ describe('CIS Dependency Graph & Affected-Content Mapping', () => {
   const graph = buildDependencyGraph();
 
   describe('Graph Construction & Entity Coverage', () => {
-    it('builds complete dependency graph across all 543 registered entities', () => {
+    it('builds complete dependency graph across all 510 registered entities', () => {
       expect(graph).toBeDefined();
-      expect(graph.entityMaps.size).toBe(543);
+      expect(graph.entityMaps.size).toBe(510);
       expect(graph.nodes.size).toBeGreaterThan(30);
       expect(graph.fileToEntitiesIndex.size).toBeGreaterThan(30);
     });
 
     it('generates an accurate system-wide audit summary', () => {
       const audit = auditDependencyGraph();
-      expect(audit.totalEntities).toBe(543);
+      expect(audit.totalEntities).toBe(510);
       expect(audit.totalEdges).toBeGreaterThan(2000);
       expect(audit.sharedDependencyFiles).toBeGreaterThan(25);
       expect(audit.isolatedDependencyFiles).toBeGreaterThanOrEqual(0);

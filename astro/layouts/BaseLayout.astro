@@ -35,14 +35,22 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
 <html lang="en">
   <head>
     {analytics && (<>
-    <!-- Google tag (gtag.js) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-YF1E8G3EDE"></script>
+    <!-- Google tag (gtag.js): the page view is queued at once, and the library loads once the page has finished loading and the
+         browser is idle (or on the first interaction), so it does not compete with the page and the tool while they start.
+         Search Console ownership is verified by DNS, not by this tag. -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
       gtag('config', 'G-YF1E8G3EDE');
+      (function(){
+        var done=false, ev=['scroll','pointerdown','keydown','touchstart'];
+        function go(){ if(done) return; done=true; ev.forEach(function(e){removeEventListener(e,go,true)});
+          var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-YF1E8G3EDE'; document.head.appendChild(s); }
+        ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true,once:true})});
+        addEventListener('load',function(){ (window.requestIdleCallback||function(f){setTimeout(f,1)})(go,{timeout:2000}); });
+      })();
     </script>
     <!-- Microsoft Clarity: queued immediately, but the recorder script loads only after the visitor's first scroll, tap or key press,
          or 3.5 s after load, so it no longer competes with the page and the tool for the main thread while the page starts. -->

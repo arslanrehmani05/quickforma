@@ -1,3 +1,4 @@
+import { RateSourceNote } from '../ui/RateSourceNote';
 import React, { useState } from "react";
 import { ShoppingBag, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
@@ -5,7 +6,7 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { ebayFinalValueFee } from "../../utils/calculators/ebayFees";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const EbayFinalValueFeeCalculator: React.FC = () => {
   const [itemPrice, setItemPrice] = useState<number>(85);
@@ -18,7 +19,7 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
 
   const totalOrderPaid = (itemPrice || 0) + (shippingCharged || 0);
   // eBay US "most categories" schedule as read on eBay's fee page 2026-11-21: 13.6% up to $7,500 + 2.35% above, plus $0.30 (order <= $10) or $0.40 (order > $10).
-  // See src/utils/calculators/ebayFees.ts for the source, date and what is not modelled (category exceptions, surcharges).
+  // See src/utils/calculators/ebayFees.ts for the source, date and what is not modeled (category exceptions, surcharges).
   // eBay's fee base is the total amount of the sale: item + shipping + any sales tax eBay collects (source: ebayFees.ts).
   let finalValueFee = ebayFinalValueFee(totalOrderPaid + Math.max(0, salesTax || 0)).total;
   if (isTopRated) {
@@ -82,21 +83,21 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Net Take-Home Profit</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${fmt(netProfit)}
+                    {usd(netProfit)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Net Profit Margin: <strong className="text-white">{netMargin.toFixed(1)}%</strong> of buyer payment (${fmt(totalOrderPaid)}).
+                    Net Profit Margin: <strong className="text-white">{netMargin.toFixed(1)}%</strong> of buyer payment ({usd(totalOrderPaid)}).
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Total eBay Fees</span>
-                    <span className="text-base font-bold text-white">${fmt(totalEbayFees)}</span>
+                    <span className="text-base font-bold text-white">{usd(totalEbayFees)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Final Value Fee (FVF)</span>
-                    <span className="text-base font-bold text-white">${fmt(finalValueFee)}</span>
+                    <span className="text-base font-bold text-white">{usd(finalValueFee)}</span>
                   </div>
                 </div>
               </div>
@@ -104,6 +105,12 @@ export const EbayFinalValueFeeCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <RateSourceNote
+        checked="2026-11-21"
+        editable={false}
+        sources={[{ label: "eBay's selling fees page", url: 'https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822' }]}
+        note="Most categories: 13.6% of the total sale up to $7,500 plus $0.30 or $0.40 per order. Some categories and seller performance levels pay different rates; the promoted listing rate above is editable."
+      />
     </div>
   );
 };

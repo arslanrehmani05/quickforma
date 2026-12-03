@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/VacationRentalShortTermOccupancy.tsx",
-        "fingerprintSha256": "e190e7ba5f68bedd62a0869ddc28b757a9494a71bfcc0d81e59a86669dc1d8d7",
-        "charCount": 5338,
+        "fingerprintSha256": "a668cc7afabd01d6daa1c69676ff015e4d3e84f48e9c9ccd6971545e0a3304ed",
+        "charCount": 5341,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.185Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.185Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/VacationRentalShortTermOccupancy.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -230,7 +259,7 @@
       "Annual figures use a constant occupancy.",
       "Operating costs are not included.",
       "Platform fees may vary.",
-      "Seasonality not modelled."
+      "Seasonality not modeled."
     ],
     "faqs": [
       {

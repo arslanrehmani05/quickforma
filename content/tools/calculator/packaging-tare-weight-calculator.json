@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PackagingTareWeightCalculator.tsx",
-        "fingerprintSha256": "1f1062891c3434b03c8e7b052eb49550a26335f3299888b396f4d7ad6a09f126",
-        "charCount": 5244,
+        "fingerprintSha256": "a8c9fe3bf93246137d58595c9f45401bd975660a18966229c8b0c061888af29e",
+        "charCount": 5248,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.482Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.482Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PackagingTareWeightCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -233,7 +262,7 @@
       "actionableGuidance": "Test lighter pallets and stretch wrap."
     },
     "assumptionsAndLimitations": [
-      "Only weight-based freight is modelled.",
+      "Only weight-based freight is modeled.",
       "Packaging protects product; savings must not raise damage.",
       "Assumes uniform pallets.",
       "Dimensional weight is not included."

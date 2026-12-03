@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const MerchantCashAdvanceCalculator: React.FC = () => {
   const [advanceAmount, setAdvanceAmount] = useState<number>(50000);
@@ -64,11 +64,11 @@ export const MerchantCashAdvanceCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Est. Daily Payment (M-F):</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${fmt(estimatedDailyPayment)}/day</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(estimatedDailyPayment)}/day</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Cash Cost Ratio:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">{((totalFinancingFee / advanceAmount) * 100).toFixed(1)}%</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{advanceAmount > 0 ? `${((totalFinancingFee / advanceAmount) * 100).toFixed(1)}%` : "\u2013"}</p>
                   </div>
                 </div>
               </div>

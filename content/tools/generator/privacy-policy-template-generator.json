@@ -14,15 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PrivacyPolicyTemplateGenerator.tsx",
-        "fingerprintSha256": "7464e9e20d29595cb0c00c1968ccc6e0ec265e62936067f3ba94b296b15480d0",
-        "charCount": 4851,
+        "fingerprintSha256": "da713e0813d876c2f6f35d198c44c58314997d3d06d08a76b01d9223cb557c34",
+        "charCount": 5070,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:18.642Z",
+    "lastAdaptedAt": "2026-12-03T04:32:54.751Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:18.642Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PrivacyPolicyTemplateGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:54.751Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -108,7 +132,7 @@
         },
         {
           "label": "Integration",
-          "value": "HTML & Markdown Ready"
+          "value": "Plain Text, Print or PDF"
         }
       ]
     },
@@ -156,7 +180,7 @@
         {
           "stepNumber": 4,
           "title": "Publish Privacy Statement on Website",
-          "instruction": "Copy the generated policy in Markdown or HTML format and link it prominently in your global website footer."
+          "instruction": "Copy the generated policy (or print it to PDF), publish it as a page on your site, and link it prominently in your global website footer."
         }
       ]
     },
@@ -189,9 +213,9 @@
       }
     ],
     "exportFormats": [
-      "HTML Web Page Code",
-      "Formatted Markdown (.md)",
-      "Browser Print to PDF"
+      "Plain Text (copy into your website, CMS or app store listing)",
+      "Browser Print to PDF",
+      "US Letter (8.5\" x 11\") Printout"
     ],
     "sampleDocument": {
       "title": "Website Privacy Policy Statement",

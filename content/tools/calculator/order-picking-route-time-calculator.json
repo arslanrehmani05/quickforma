@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OrderPickingRouteTimeCalculator.tsx",
-        "fingerprintSha256": "8669511898362bb6d1cf26bbee492530899db568181df099ff2409bcbb10c71b",
-        "charCount": 5314,
+        "fingerprintSha256": "de498558010b50aa4d39a50713719d41366a6d62cb9819781422ea1153cddbe5",
+        "charCount": 5317,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.279Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.279Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OrderPickingRouteTimeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -234,7 +263,7 @@
     },
     "assumptionsAndLimitations": [
       "Average distance per pick is a simplification.",
-      "No congestion or breaks modelled.",
+      "No congestion or breaks modeled.",
       "Excludes travel to the packing area.",
       "Walking speed varies with load."
     ],

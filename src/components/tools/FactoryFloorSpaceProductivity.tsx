@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const FactoryFloorSpaceProductivity: React.FC = () => {
   const [floorAreaSqFt, setFloorAreaSqFt] = useState<number>(25000);
@@ -75,7 +75,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Revenue per Sq Ft"
-          value={`$${fmt(revenuePerSqFt)}/sq ft`}
+          value={`${usd(revenuePerSqFt)}/sq ft`}
           subtitle="Annual sales density"
           variant="indigo"
         />
@@ -93,7 +93,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
         />
         <ResultCard
           title="Net Margin Density"
-          value={`$${fmt(profitDensityPerSqFt)}/sq ft`}
+          value={`${usd(profitDensityPerSqFt)}/sq ft`}
           subtitle="After facility overhead"
           variant="light"
         />
@@ -102,7 +102,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Shop Floor Density Benchmark</h4>
         <p className="text-slate-600">
-          Generating <strong className="text-slate-800">${fmt(revenuePerSqFt)} in revenue per square foot</strong> against an occupancy cost of ${fmt(rentAndFacilityCostSqFt)}/sq ft represents a healthy <strong className="text-slate-800">{(revenuePerSqFt / (rentAndFacilityCostSqFt || 1)).toFixed(1)}x multiple</strong> on facility space overhead. Cellular manufacturing layouts typically boost revenue density by 20–35% by eliminating dead aisle footprint.
+          Generating <strong className="text-slate-800">{usd(revenuePerSqFt)} in revenue per square foot</strong> against an occupancy cost of {usd(rentAndFacilityCostSqFt)}/sq ft represents a healthy <strong className="text-slate-800">{(revenuePerSqFt / (rentAndFacilityCostSqFt || 1)).toFixed(1)}x multiple</strong> on facility space overhead. Cellular manufacturing layouts typically boost revenue density by 20–35% by eliminating dead aisle footprint.
         </p>
       </div>
     </div>

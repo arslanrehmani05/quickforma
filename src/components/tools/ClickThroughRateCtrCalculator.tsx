@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const ClickThroughRateCtrCalculator: React.FC = () => {
   const [impressions, setImpressions] = useState<number>(450000);
@@ -58,11 +58,11 @@ export const ClickThroughRateCtrCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2 font-mono">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Cost Per Click (CPC)</span>
-                    <span className="text-base font-bold text-white">${fmt(cpc)}</span>
+                    <span className="text-base font-bold text-white">{usd(cpc)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Cost Per Mille (CPM)</span>
-                    <span className="text-base font-bold text-white">${fmt(cpm)}</span>
+                    <span className="text-base font-bold text-white">{usd(cpm)}</span>
                   </div>
                 </div>
               </div>

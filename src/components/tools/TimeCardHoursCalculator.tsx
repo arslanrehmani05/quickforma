@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 interface DayRow {
   day: string;
@@ -130,11 +130,11 @@ export const TimeCardHoursCalculator: React.FC = () => {
             </div>
             <div className="bg-white/10 p-3 rounded-xl border border-white/10">
               <span className="text-[11px] text-slate-400">Regular (40h Max)</span>
-              <p className="text-xl font-extrabold text-white mt-1">{regularHours.toFixed(2)}h (${fmt(regularPay, 0)})</p>
+              <p className="text-xl font-extrabold text-white mt-1">{regularHours.toFixed(2)}h ({usd(regularPay, 0)})</p>
             </div>
             <div className="bg-white/10 p-3 rounded-xl border border-white/10">
               <span className="text-[11px] text-slate-400">Overtime Hours</span>
-              <p className="text-xl font-extrabold text-amber-300 mt-1">{overtimeHours.toFixed(2)}h (${fmt(overtimePay, 0)})</p>
+              <p className="text-xl font-extrabold text-amber-300 mt-1">{overtimeHours.toFixed(2)}h ({usd(overtimePay, 0)})</p>
             </div>
             <div className="bg-white/10 p-3 rounded-xl border border-white/10">
               <span className="text-[11px] text-slate-400">Gross Payroll Pay</span>

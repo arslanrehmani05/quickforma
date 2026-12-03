@@ -3,7 +3,7 @@ import { TrendingUp } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const CompoundInterestCalculator: React.FC = () => {
   const [principal, setPrincipal] = useState<number>(10000);
@@ -65,11 +65,11 @@ export const CompoundInterestCalculator: React.FC = () => {
           <div className="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md">
             <div>
               <span className="text-xs font-bold  text-indigo-200">Future Balance ({years} Yrs)</span>
-              <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">${fmt(compoundAmount)}</div>
+              <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">{usd(compoundAmount)}</div>
             </div>
             <div className="pt-4 border-t border-indigo-500/80 flex justify-between text-xs text-indigo-100">
               <span>Total Interest Earned:</span>
-              <span className="font-bold text-white">${fmt(totalInterest)}</span>
+              <span className="font-bold text-white">{usd(totalInterest)}</span>
             </div>
           </div>
         </div>

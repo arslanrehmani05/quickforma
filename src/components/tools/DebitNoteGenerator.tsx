@@ -3,6 +3,7 @@ import { FileSpreadsheet, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const DebitNoteGenerator: React.FC = () => {
   const [buyerName, setBuyerName] = useState("Nexus Industrial Supplies Inc.");
@@ -76,7 +77,10 @@ Signature & Date: ______________________________
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Formatted Debit Note Document</span>
-            <CopyButton textToCopy={formattedDebitNote} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedDebitNote} documentTitle="Debit Note" />
+              <CopyButton textToCopy={formattedDebitNote} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted debit note" readOnly rows={10} value={formattedDebitNote} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

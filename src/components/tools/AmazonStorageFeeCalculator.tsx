@@ -1,10 +1,11 @@
+import { FeeRatesPanel } from '../ui/FeeRatesPanel';
 import React, { useState } from "react";
 import { Package, Calendar, DollarSign, Layers } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const AmazonStorageFeeCalculator: React.FC = () => {
   const [lengthInches, setLengthInches] = useState<number>(10);
@@ -29,15 +30,19 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
   const cubicFeetPerUnit = (lengthInches * widthInches * heightInches) / 1728;
   const totalCubicFeet = cubicFeetPerUnit * unitsStored;
 
+  const [stdOffPeak, setStdOffPeak] = useState<number>(0.78);
+  const [stdPeak, setStdPeak] = useState<number>(2.40);
+  const [overOffPeak, setOverOffPeak] = useState<number>(0.56);
+  const [overPeak, setOverPeak] = useState<number>(1.40);
   const ratePerCuFt = isOversize
-    ? (isQ4Peak ? 1.40 : 0.56)
-    : (isQ4Peak ? 2.40 : 0.78);
+    ? (isQ4Peak ? overPeak : overOffPeak)
+    : (isQ4Peak ? stdPeak : stdOffPeak);
 
   const monthlyFee = totalCubicFeet * ratePerCuFt;
   const costPerUnit = unitsStored > 0 ? monthlyFee / unitsStored : 0;
   const peakDifference = isQ4Peak
-    ? monthlyFee - (totalCubicFeet * (isOversize ? 0.56 : 0.78))
-    : (totalCubicFeet * (isOversize ? 1.40 : 2.40)) - monthlyFee;
+    ? monthlyFee - (totalCubicFeet * (isOversize ? overOffPeak : stdOffPeak))
+    : (totalCubicFeet * (isOversize ? overPeak : stdPeak)) - monthlyFee;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -116,8 +121,8 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly FBA Storage"
-          value={`$${fmt(monthlyFee)}`}
-          subtitle={`$${fmt(ratePerCuFt)} / cu ft`}
+          value={`${usd(monthlyFee)}`}
+          subtitle={`${usd(ratePerCuFt)} / cu ft`}
           variant="indigo"
         />
         <ResultCard
@@ -143,9 +148,20 @@ export const AmazonStorageFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Storage Optimization Strategy</h4>
         <p className="text-slate-600">
-          In Q4 peak season, standard-size storage costs jump by <strong className="text-slate-800">208%</strong> (from $0.78 to $2.40 per cu ft). For {unitsStored} units, storage increases from <strong className="text-slate-800">${fmt((totalCubicFeet * 0.87))}</strong> to <strong className="text-slate-800">${fmt((totalCubicFeet * 2.40))}</strong> monthly. Maintain a 30-day inventory buffer to avoid aged inventory surcharges.
+          In Q4 peak season, standard-size storage costs jump by <strong className="text-slate-800">{stdOffPeak > 0 ? Math.round((stdPeak / stdOffPeak - 1) * 100) : 0}%</strong> (from ${stdOffPeak.toFixed(2)} to ${stdPeak.toFixed(2)} per cu ft). For {unitsStored} units, storage increases from <strong className="text-slate-800">{usd((totalCubicFeet * stdOffPeak))}</strong> to <strong className="text-slate-800">{usd((totalCubicFeet * stdPeak))}</strong> monthly. Maintain a 30-day inventory buffer to avoid aged inventory surcharges.
         </p>
       </div>
+      <FeeRatesPanel
+        fields={[
+          { label: 'Standard Jan–Sep ($/cu ft)', value: stdOffPeak, onChange: setStdOffPeak, step: 0.01, prefix: '$' },
+          { label: 'Standard Oct–Dec ($/cu ft)', value: stdPeak, onChange: setStdPeak, step: 0.01, prefix: '$' },
+          { label: 'Oversize Jan–Sep ($/cu ft)', value: overOffPeak, onChange: setOverOffPeak, step: 0.01, prefix: '$' },
+          { label: 'Oversize Oct–Dec ($/cu ft)', value: overPeak, onChange: setOverPeak, step: 0.01, prefix: '$' },
+        ]}
+        checked="2026-12-03"
+        sources={[{ label: "Amazon Seller Central's monthly storage fees page", url: 'https://sellercentral.amazon.com/gp/help/external/53921' }]}
+        note='Dangerous goods and aged inventory surcharges are not included.'
+      />
     </div>
   );
 };

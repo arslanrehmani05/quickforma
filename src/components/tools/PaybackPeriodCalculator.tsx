@@ -20,7 +20,7 @@ export const PaybackPeriodCalculator: React.FC = () => {
     const pv = (annualCashFlow || 0) / Math.pow(1 + rate, y);
     if (cumulativePV + pv >= (initialInvestment || 0)) {
       const needed = (initialInvestment || 0) - cumulativePV;
-      discountedYears = (y - 1) + (needed / pv);
+      discountedYears = pv > 0 ? (y - 1) + (needed / pv) : y - 1;
       break;
     }
     cumulativePV += pv;

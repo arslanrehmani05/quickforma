@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SideHustleTaxCalculator.tsx",
-        "fingerprintSha256": "c3d9b5d8a9e775504bac17f08c608f1d1f74eecad93ba04f7b23e6f44af220d6",
-        "charCount": 6355,
+        "fingerprintSha256": "666cb7cf9380144669265876085a807c52b7dea38680c668829ddd8dea8a6d99",
+        "charCount": 6359,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T06:03:47.457Z",
+    "lastAdaptedAt": "2026-12-03T04:32:57.980Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:35:20.603Z",
@@ -87,6 +87,33 @@
       },
       {
         "adaptedAt": "2026-11-30T06:03:47.457Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/SideHustleTaxCalculator.tsx",
+          "src/utils/calculators/selfEmploymentTax.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:57.980Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -346,7 +373,7 @@
       "Self-employment tax follows Schedule SE (2026): 12.4% Social Security on SE earnings up to the $184,500 wage base (less Social Security wages from your regular job) plus 2.9% Medicare on all SE earnings, on 92.35% of net profit, and none below $400 of SE earnings.",
       "Deducts half of the self-employment tax (not the Additional Medicare Tax) from income before the income-tax rates are applied.",
       "Assumes standard Schedule C sole proprietorship or single-member LLC tax reporting.",
-      "The Additional Medicare Tax uses the Single threshold of $200,000; joint ($250,000) and separate ($125,000) filers, a spouse's wages, net operating losses and farm optional methods are not modelled. Federal and state income tax use one marginal rate on all adjusted profit (no standard deduction, bracket progression or QBI deduction).",
+      "The Additional Medicare Tax uses the Single threshold of $200,000; joint ($250,000) and separate ($125,000) filers, a spouse's wages, net operating losses and farm optional methods are not modeled. Federal and state income tax use one marginal rate on all adjusted profit (no standard deduction, bracket progression or QBI deduction).",
       "Tax year: 2026 is the default until January 1, 2027. The 2027 option uses the SSA wage base of $192,300 (it replaces $184,500 in the Social Security part of the calculation); every other Schedule SE parameter is the same."
     ],
     "faqs": [

@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const HourlyToSalaryCalculator: React.FC = () => {
   const [hourlyRate, setHourlyRate] = useState<number>(38.50);
@@ -83,7 +83,7 @@ export const HourlyToSalaryCalculator: React.FC = () => {
           />
           <ResultCard
             title="Daily Earnings"
-            value={`$${fmt(dailyPay)}`}
+            value={`${usd(dailyPay)}`}
             subtitle="Based on standard 5-day week"
             variant="light"
           />

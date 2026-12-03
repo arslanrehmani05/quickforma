@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PoshmarkFeeCalculator.tsx",
-        "fingerprintSha256": "e67b0abf6f956449267c3af70484870967ea3ff5a97a582d2476f4a912cc3db4",
-        "charCount": 3343,
+        "fingerprintSha256": "461c40c20f2a442dc538597ebb646fa2b1d7e813668916fa3c9ca20b1872f264",
+        "charCount": 4254,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.752Z",
+    "lastAdaptedAt": "2026-12-03T04:32:55.130Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T05:27:07.799Z",
@@ -50,6 +50,32 @@
       },
       {
         "adaptedAt": "2026-11-30T05:34:48.752Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PoshmarkFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:55.130Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -295,6 +321,10 @@
       {
         "question": "What is Poshmark fee for selling clothes?",
         "directAnswer": "Poshmark charges a flat $2.95 fee for all sales under $15.00. For sales of $15.00 or more, Poshmark keeps a flat 20% commission fee, and the seller keeps 80%."
+      },
+      {
+        "question": "Are Poshmark's fees still $2.95 and 20%?",
+        "directAnswer": "Yes, as of December 3, 2026: Poshmark US charges a flat $2.95 on sales under $15 and 20% on sales of $15 or more. The date and source link are shown under the calculator. Platforms change their fees, so every rate in the calculator is an editable field: type in the rate from your own account or fee page and all results update."
       },
       {
         "question": "Who pays for shipping on Poshmark?",

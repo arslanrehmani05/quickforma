@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const LaborEfficiencyVarianceCalculator: React.FC = () => {
   const [standardRatePerHour, setStandardRatePerHour] = useState<number>(24.00);
@@ -93,7 +93,7 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Cost Accounting Interpretation</h4>
         <p className="text-slate-600">
-          Working {actualHoursWorked} hours instead of the standard {standardHoursAllowed} hours creates a <strong className="text-slate-800">{Math.abs(hoursVariance)} hour discrepancy</strong>, resulting in a <strong className="text-slate-800">{isFavorable ? "favorable savings of" : "unfavorable cost overrun of"} ${fmt(Math.abs(laborEfficiencyVariance))}</strong> at standard wage rates.
+          Working {actualHoursWorked} hours instead of the standard {standardHoursAllowed} hours creates a <strong className="text-slate-800">{Math.abs(hoursVariance)} hour discrepancy</strong>, resulting in a <strong className="text-slate-800">{isFavorable ? "favorable savings of" : "unfavorable cost overrun of"} {usd(Math.abs(laborEfficiencyVariance))}</strong> at standard wage rates.
         </p>
       </div>
     </div>

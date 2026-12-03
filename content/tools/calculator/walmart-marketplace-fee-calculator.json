@@ -6,77 +6,24 @@
     "contentType": "calculator",
     "generationId": "gen_tool_calculator_walmart-marketplace-fee-calculator",
     "recordKey": "content/tools/calculator/walmart-marketplace-fee-calculator.json",
-    "generatedAt": "2026-11-19T16:01:49.371Z",
-    "model": "antigravity-gemini",
+    "generatedAt": "2026-12-03T04:17:27.455Z",
+    "model": "claude-sonnet-5-5 (Claude Code)",
     "provider": "antigravity_agent",
     "isDevelopmentMock": false,
     "validationStatus": "valid",
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/WalmartMarketplaceFeeCalculator.tsx",
-        "fingerprintSha256": "d2ec01e50eb083c258ecfc04d78295abc85ec8dd65cb981a9ea214f1ad35af15",
-        "charCount": 7442,
+        "fingerprintSha256": "b909798c98c9c88d74da02b98ee01d482f17172a838d175b5cc3e303fb88af01",
+        "charCount": 8347,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.449Z",
+    "lastAdaptedAt": "2026-12-03T04:32:54.330Z",
     "adaptationHistory": [
       {
-        "adaptedAt": "2026-11-30T04:56:18.351Z",
-        "model": "antigravity-gemini",
-        "provider": "antigravity_agent",
-        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
-        "modifiedFiles": [
-          "src/components/tools/WalmartMarketplaceFeeCalculator.tsx"
-        ],
-        "adaptedSections": [],
-        "preservedSections": [
-          "summaryDirectAnswer",
-          "seo",
-          "atAGlance",
-          "overview",
-          "keyFeatures",
-          "howToUse",
-          "purposeAndUseCases",
-          "calculationMethodology",
-          "formula",
-          "workedExample",
-          "interpretResults",
-          "assumptionsAndLimitations",
-          "commonMistakes",
-          "faqs"
-        ]
-      },
-      {
-        "adaptedAt": "2026-11-30T05:27:07.614Z",
-        "model": "antigravity-gemini",
-        "provider": "antigravity_agent",
-        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
-        "modifiedFiles": [
-          "src/components/tools/WalmartMarketplaceFeeCalculator.tsx",
-          "src/utils/formatNumber.ts"
-        ],
-        "adaptedSections": [],
-        "preservedSections": [
-          "summaryDirectAnswer",
-          "seo",
-          "atAGlance",
-          "overview",
-          "keyFeatures",
-          "howToUse",
-          "purposeAndUseCases",
-          "calculationMethodology",
-          "formula",
-          "workedExample",
-          "interpretResults",
-          "assumptionsAndLimitations",
-          "commonMistakes",
-          "faqs"
-        ]
-      },
-      {
-        "adaptedAt": "2026-11-30T05:34:48.449Z",
-        "model": "antigravity-gemini",
+        "adaptedAt": "2026-12-03T04:32:54.330Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
@@ -100,15 +47,7 @@
           "faqs"
         ]
       }
-    ],
-    "editorialReview": {
-      "status": "ready_for_editorial_review",
-      "reviewedAt": "2026-11-19T16:01:49.370Z",
-      "reviewer": "antigravity-gemini-agent",
-      "deterministicScore": 100,
-      "passedDeterministic": true,
-      "notes": "Initial production generation passing 100% of deterministic checks."
-    }
+    ]
   },
   "content": {
     "id": "walmart-marketplace-fee-calculator",
@@ -122,259 +61,244 @@
     "category": "ecommerce",
     "subcategory": "ecommerce:marketplace-fees",
     "pillar": "ecommerce",
-    "primaryTopic": "Walmart Marketplace Category Referral Fees, WFS Fulfillment & Net Merchant Profit",
-    "searchIntent": "commercial",
+    "primaryTopic": "Walmart Marketplace referral fees by category, WFS fulfillment fees and net profit per unit",
+    "searchIntent": "informational",
     "relevantTerminology": [
-      "Walmart Referral Fee",
-      "Category Commission Tier",
-      "Walmart Fulfillment Services (WFS)",
-      "Total Customer Revenue",
-      "Apparel 15% Referral Rate",
-      "Tiered Beauty & Grocery Fees",
-      "Return on Investment (ROI)",
-      "Net Marketplace Profit Margin"
+      "Walmart referral fee",
+      "Walmart Marketplace fees",
+      "WFS fees",
+      "contract category",
+      "tiered referral fee",
+      "net margin",
+      "ROI"
     ],
-    "summaryDirectAnswer": "The Walmart Marketplace Fee Calculator models category referral rates and WFS fulfillment: Referral Fee = Total Revenue * Category Rate (e.g., 15% Apparel, 8% Electronics, tiered 8%/15% Beauty/Grocery). Net Profit = Total Revenue - COGS - Referral Fee - WFS Fulfillment Fee.",
+    "summaryDirectAnswer": "Enter the price, shipping charged, item cost, category and WFS fee, and the calculator applies Walmart's referral fee for that category and price band to show fees, profit, margin and ROI. A $45 apparel item pays 15% ($6.75) plus a $4.25 WFS fee, leaving $19.50 profit on a $14.50 cost: a 43.3% margin.",
     "seo": {
-      "title": "Walmart Seller Fee Calculator | Marketplace Referral Fees & Profit",
-      "description": "Calculate Walmart Marketplace referral fees by product category, WFS fulfillment charges, seller net profit, and ROI percentages.",
+      "title": "Walmart Seller Fee Calculator | Referral & WFS",
+      "description": "Calculate Walmart Marketplace referral fees by category and price band, WFS fees, net profit, margin and ROI. Editable rates. Free.",
       "keywords": [
         "walmart seller fee calculator",
-        "walmart marketplace fee calculator",
-        "walmart referral fee rates",
-        "walmart fulfillment services wfs calculator",
-        "walmart profit margin calculator",
-        "walmart seller commission estimator"
+        "walmart referral fee calculator",
+        "walmart marketplace fees",
+        "walmart wfs fee calculator",
+        "walmart apparel referral fee"
       ],
       "targetQueries": [
-        "how to calculate walmart marketplace referral fees by category formula",
-        "walmart seller profit and wfs fulfillment fee calculator",
-        "free walmart marketplace commission and net margin estimator"
+        "how much does walmart charge sellers",
+        "walmart referral fee by category",
+        "walmart marketplace profit calculator"
       ]
     },
     "atAGlance": {
-      "categoryLabel": "Enterprise Marketplace Fees",
-      "bestFor": "Walmart Marketplace sellers, omnichannel retail brands, and multiplatform e-commerce merchants",
-      "privacy": "100% Client-Side RAM (Zero catalog or cost data transmitted)",
-      "timeRequired": "Instant (< 1 ms calculation)",
-      "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "categoryLabel": "Ecommerce fees",
+      "bestFor": "Walmart Marketplace sellers pricing products",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
+      "cost": "Free",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
-          "label": "Category Referral Rates",
-          "value": "6% Computers, 8% Electronics, 15% Apparel"
+          "label": "Outputs",
+          "value": "Referral fee, total fees, net profit, margin, ROI"
         },
         {
-          "label": "Tiered Fee Support",
-          "value": "Beauty & Grocery (8% on first $10/$15, 15% balance)"
+          "label": "Input",
+          "value": "Price, shipping charged, item cost, category, WFS fee, referral rate"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Calculates exact Walmart Marketplace referral fees based on item category (including tiered threshold logic for beauty and grocery), integrates Walmart Fulfillment Services (WFS) charges, and computes net profit and seller ROI.",
-      "whoShouldUseIt": "Third-party sellers approved on Walmart Marketplace, brands expanding from Amazon to Walmart, and retail arbitrage operators evaluating SKU viability.",
-      "whenToUseIt": "When onboarding new SKUs onto Walmart.com, when choosing between merchant fulfillment and WFS, and during quarterly category margin reviews.",
-      "whyItIsUseful": "Walmart charges differing referral rates across categories (from 6% on computers to 15% on apparel) and features tiered rates where portions of the price are taxed at 8% and the rest at 15%."
+      "whatItDoes": "Finds the referral rate for the category and total price band, applies it to the whole total, and subtracts WFS and item cost.",
+      "whoShouldUseIt": "Walmart Marketplace sellers and brands planning to sell on Walmart.",
+      "whenToUseIt": "Pricing a listing or checking profit per unit.",
+      "whyItIsUseful": "Some categories change rate with price, so a small price change can move an item into a higher fee band."
     },
     "keyFeatures": [
       {
-        "title": "Category-Specific Referral Matrix",
-        "description": "Implements accurate commission rates for apparel (15%), electronics (8%), computers (6%), auto (12%), and others.",
-        "benefit": "Avoids one-size-fits-all commission assumptions that distort product profitability."
+        "title": "Category rates",
+        "description": "Apparel, electronics, computers, automotive, beauty, grocery and everything else.",
+        "iconName": "Percent"
       },
       {
-        "title": "Tiered Threshold Fee Modeling",
-        "description": "Applies 8% on items under $10 (beauty) or $15 (grocery) and 15% on the portion above.",
-        "benefit": "Reflects the exact graduated fee structure published in Walmart official seller agreements."
+        "title": "Price bands",
+        "description": "Apparel, beauty and grocery rates change with the total price.",
+        "iconName": "TrendingUp"
       },
       {
-        "title": "Walmart Fulfillment Services (WFS) Integration",
-        "description": "Incorporates WFS pick-pack fulfillment fees directly alongside platform commission deductions.",
-        "benefit": "Enables head-to-head comparison between WFS and Amazon FBA cost structures."
+        "title": "Editable referral rate",
+        "description": "Override the rate to match the category Walmart assigned.",
+        "iconName": "FileText"
       },
       {
-        "title": "Dual Margin & ROI Reporting",
-        "description": "Reports both top-line net margin percentage and return on inventory investment (ROI).",
-        "benefit": "Provides clear capital efficiency metrics for inventory purchasing decisions."
+        "title": "Private",
+        "description": "Calculated in your browser; nothing is uploaded or stored.",
+        "iconName": "Shield"
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Enter Listing Price & Customer Shipping",
-          "instruction": "Input your listed retail price and any shipping fee charged to the buyer on Walmart.com.",
-          "tip": "Walmart rewards free 2-day shipping with higher Buy Box placement."
+          "title": "Enter price and shipping",
+          "instruction": "Type the item price and any shipping you charge.",
+          "tip": "Walmart's fee base includes shipping."
         },
         {
           "stepNumber": 2,
-          "title": "Select Product Category",
-          "instruction": "Choose the appropriate category (e.g., Apparel, Consumer Electronics, Tiered Beauty, Tiered Grocery).",
-          "tip": "Tiered categories lower referral fees on lower-priced daily essentials."
+          "title": "Enter costs",
+          "instruction": "Type your landed item cost and WFS or postage fee.",
+          "tip": "Use your real per-unit costs."
         },
         {
           "stepNumber": 3,
-          "title": "Enter Item Cost & WFS Fulfillment",
-          "instruction": "Input your landed wholesale unit cost (COGS) and WFS or merchant fulfillment expense.",
-          "tip": "Standard WFS fulfillment for small apparel items under 1 lb is typically $4.00–$4.50."
+          "title": "Choose the category",
+          "instruction": "Pick the referral category to fill in the rate.",
+          "tip": "Seller Center shows the category assigned to your item."
         },
         {
           "stepNumber": 4,
-          "title": "Review Net Profit & ROI",
-          "instruction": "Examine effective referral percentage, total fees deducted, net dollar profit, and ROI.",
-          "tip": "Aim for at least 100% ROI on wholesale cost for scalable marketplace operations."
+          "title": "Read the results",
+          "instruction": "Check the referral fee, profit, margin and ROI.",
+          "tip": "Edit the rate if your item is in another category."
         }
       ]
     },
-    "purposeAndUseCases": "Walmart Marketplace is one of the fastest-growing channels for US retail sellers. This calculator enables merchants to verify whether their pricing complies with Walmart marketplace parity standards while ensuring healthy contribution margins. It is used to compare Walmart fulfillment fees against Amazon FBA, plan promotions for Walmart Deals events, and audit monthly settlement statements.",
-    "calculationMethodology": "The calculator sums Sale Price and Shipping Charged to find Total Revenue. It determines the referral fee by category: Computers (6%), Electronics (8%), Auto (12%), Apparel/Default (15%), Beauty Tiered (8% up to $10, 15% thereafter), and Grocery Tiered (8% up to $15, 15% thereafter). Total fees equal referral fee + WFS fee. Net profit is Total Revenue - COGS - Total Fees. Net margin is (Net Profit / Total Revenue) * 100, and ROI is (Net Profit / COGS) * 100.",
+    "purposeAndUseCases": "Shows Walmart fees and profit per unit.",
+    "calculationMethodology": "Total = price + shipping charged. Referral rate by category: Apparel 5% if the total is $15 or less, 10% from $15 to $20, 15% above $20; Beauty, Health & Personal Care 8% up to $10, 15% above; Grocery 8% up to $15, 15% above; Consumer Electronics 8%; Personal Computers 6%; Automotive & Powersports 12%; everything else 15%. The rate applies to the whole total. Referral fee = total × rate. Net profit = total − item cost − referral fee − WFS fee. Margin = profit ÷ total × 100; ROI = profit ÷ cost × 100.",
     "formula": {
-      "equationText": "Total Revenue = Sale Price + Shipping Charged; Referral Fee = calculateByCat(Total Revenue, Category); Total Fees = Referral Fee + WFS Fee; Net Profit = Total Revenue - Item Cost - Total Fees; ROI = (Net Profit / Item Cost) * 100",
-      "latexExpression": "\\text{Net Profit} = (P + S) - C - \\left[ f_{\\text{cat}}(P + S) + F_{\\text{wfs}} \\right], \\quad \\text{ROI} = \\frac{\\text{Net Profit}}{C} \\times 100\\%",
+      "equationText": "Profit = Total − Cost − Total × Rate − WFS",
+      "latexExpression": "\\pi = T - C - T r - W",
       "variables": [
         {
-          "symbol": "P",
-          "label": "Sale Price",
-          "unit": "USD ($)",
-          "description": "Listed sales price on Walmart.com"
+          "symbol": "T",
+          "name": "Total",
+          "description": "Price + shipping",
+          "unit": "$"
         },
         {
-          "symbol": "S",
-          "label": "Shipping Charged",
-          "unit": "USD ($)",
-          "description": "Customer-paid shipping fee"
+          "symbol": "r",
+          "name": "Referral rate",
+          "description": "By category and price band",
+          "unit": "%"
         },
         {
-          "symbol": "C",
-          "label": "Item Cost",
-          "unit": "USD ($)",
-          "description": "Wholesale acquisition cost of product"
-        },
-        {
-          "symbol": "f_{\\text{cat}}",
-          "label": "Referral Fee Function",
-          "unit": "USD ($)",
-          "description": "Category-specific referral calculation"
-        },
-        {
-          "symbol": "F_{\\text{wfs}}",
-          "label": "WFS Fee",
-          "unit": "USD ($)",
-          "description": "Walmart Fulfillment Services fee per unit"
+          "symbol": "W",
+          "name": "WFS fee",
+          "description": "Fulfillment per unit",
+          "unit": "$"
         }
       ]
     },
     "workedExample": {
-      "title": "Apparel Product Fulfilled via Walmart Fulfillment Services (WFS)",
-      "scenarioDescription": "A merchant sells a branded hoodie on Walmart Marketplace for $45.00 with free customer shipping. The landed unit cost is $14.50, WFS fulfillment fee is $4.25, and apparel carries a standard 15% referral fee.",
+      "title": "A $45 apparel item",
+      "scenarioDescription": "A seller lists an apparel item at $45 with free shipping, a $14.50 landed cost and a $4.25 WFS fee.",
       "inputs": [
         {
           "name": "salePrice",
-          "label": "Listed Sale Price",
-          "sampleValue": 45,
-          "unit": "USD ($)"
+          "label": "Listing price",
+          "sampleValue": "$45.00",
+          "unit": ""
         },
         {
           "name": "shippingCharged",
-          "label": "Customer Shipping Fee",
-          "sampleValue": 0,
-          "unit": "USD ($)"
+          "label": "Shipping charged",
+          "sampleValue": "$0.00",
+          "unit": ""
         },
         {
           "name": "itemCost",
-          "label": "Unit Acquisition COGS",
-          "sampleValue": 14.5,
-          "unit": "USD ($)"
+          "label": "Landed cost",
+          "sampleValue": "$14.50",
+          "unit": ""
         },
         {
           "name": "category",
-          "label": "Merchandise Category",
-          "sampleValue": "apparel",
-          "unit": "15% Referral"
+          "label": "Category",
+          "sampleValue": "Apparel",
+          "unit": ""
         },
         {
           "name": "wfsFulfillmentFee",
-          "label": "WFS Pick-Pack Fee",
-          "sampleValue": 4.25,
-          "unit": "USD ($)"
+          "label": "WFS fee",
+          "sampleValue": "$4.25",
+          "unit": ""
         }
       ],
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Calculate Total Revenue",
-          "calculation": "$45.00 sale price + $0.00 shipping charged",
-          "result": "$45.00 Total Revenue"
+          "label": "Referral rate",
+          "calculation": "Apparel total over $20",
+          "result": "15%"
         },
         {
           "stepIndex": 2,
-          "label": "Compute Category Referral Fee (Apparel at 15%)",
-          "calculation": "$45.00 total revenue * 0.15 referral rate",
-          "result": "$6.75 Referral Fee (15.0% Effective Rate)"
+          "label": "Referral fee",
+          "calculation": "$45.00 × 15%",
+          "result": "$6.75"
         },
         {
           "stepIndex": 3,
-          "label": "Calculate Total Marketplace Fees",
-          "calculation": "$6.75 referral fee + $4.25 WFS fulfillment fee",
-          "result": "$11.00 Total Fees"
+          "label": "Net profit",
+          "calculation": "$45.00 − $14.50 − $6.75 − $4.25",
+          "result": "$19.50"
         },
         {
           "stepIndex": 4,
-          "label": "Compute Net Profit, Margin, and ROI",
-          "calculation": "Net Profit: $45.00 - $14.50 - $11.00 = $19.50; Margin: ($19.50 / $45.00) * 100; ROI: ($19.50 / $14.50) * 100",
-          "result": "$19.50 Net Profit"
+          "label": "Margin and ROI",
+          "calculation": "$19.50 ÷ $45; ÷ $14.50",
+          "result": "43.3%; 134.5%"
         }
       ],
       "finalResult": {
-        "label": "Net Profit and Return on Investment",
-        "value": "$19.50 Net Profit (43.33% Margin, 134.48% ROI)"
+        "label": "Net profit per unit",
+        "value": "$19.50 (43.3% margin)"
       },
-      "interpretation": "The SKU demonstrates outstanding financial performance, yielding a 43.33% net profit margin and more than doubling invested product capital with a 134.48% ROI after all Walmart platform and WFS fulfillment costs."
+      "interpretation": "An apparel item at $15 or less pays only 5%, but most apparel priced above $20 pays 15%. Check Seller Center for the category Walmart actually assigned."
     },
     "interpretResults": {
-      "typicalIndustryRanges": "Proprietary apparel and home goods achieve 30% to 45% net margins on WFS; wholesale consumer electronics operate between 15% and 25%; commodity media and household items yield 8% to 14%.",
-      "goodVsBadBenchmarks": "Targeting net margins above 25% with ROI exceeding 80% ensures sufficient cushion to absorb seasonal price markdowns and peak-period WFS storage surcharges.",
-      "actionableGuidance": "Leverage WFS over merchant fulfillment to qualify automatically for the Walmart+ 2-day delivery badge and capitalize on tiered fee categories like beauty ($10 threshold) and grocery ($15 threshold) to lock in lower 8% referral rates."
+      "typicalIndustryRanges": "Walmart referral fees run from about 5% to 15% depending on category and price.",
+      "goodVsBadBenchmarks": "Aim for a margin that still covers returns and advertising.",
+      "actionableGuidance": "Confirm your item's contract category and price your listing with the fee band in mind."
     },
     "assumptionsAndLimitations": [
-      "Assumes standard Walmart Marketplace published referral rates (6% to 15%) as of the current fee schedule.",
-      "Excludes monthly WFS inventory storage fees ($0.75/cu ft/month off-peak, $2.25/cu ft peak) and removal disposal fees.",
-      "Does not model Walmart Sponsored Products PPC advertising spend."
+      "Covers the most common categories; others may differ (some use a rate on the portion above a threshold).",
+      "Excludes advertising, returns and storage.",
+      "WFS fee is an input.",
+      "Rates as published in Walmart's schedule; promotions can lower them."
     ],
     "faqs": [
       {
-        "question": "Does Walmart charge a monthly seller subscription fee?",
-        "directAnswer": "No. Unlike Amazon ($39.99/mo Professional plan), Walmart Marketplace charges zero monthly account subscription fees. Sellers only pay referral fees when an item sells."
+        "question": "How much does Walmart charge sellers?",
+        "directAnswer": "Walmart charges a referral fee on each sale, usually 6% to 15% depending on category and price, and no monthly fee. WFS fulfillment is extra if you use it."
       },
       {
-        "question": "What is the standard referral fee on Walmart Marketplace?",
-        "directAnswer": "Referral fees range from 6% to 15% depending on category. Most consumer goods (apparel, home, toys) are charged 15%, while consumer electronics are 8%, and personal computers are 6%."
+        "question": "How do Walmart's tiered fees work?",
+        "directAnswer": "For apparel, beauty and grocery, the total sales price sets one rate for the whole sale. For example, apparel over $20 pays 15% of the full price."
       },
       {
-        "question": "How does Walmart tiered referral pricing work for beauty and grocery?",
-        "directAnswer": "For beauty products, Walmart charges 8% on the first $10.00 of total revenue and 15% on any amount above $10.00. For grocery, 8% applies up to $15.00, and 15% on the remaining balance."
+        "question": "Does the referral fee include shipping?",
+        "directAnswer": "Yes. Walmart applies the fee to the total sales price, including shipping you charge."
       },
       {
-        "question": "What is Walmart Fulfillment Services (WFS)?",
-        "directAnswer": "WFS is Walmart comprehensive fulfillment service where merchants store inventory in Walmart fulfillment centers, and Walmart handles storage, 2-day pick-pack shipping, and customer service."
+        "question": "Why might my fee differ?",
+        "directAnswer": "Walmart assigns each item a contract category, and new-seller promotions can lower rates. Seller Center shows your actual rate."
       },
       {
-        "question": "Can I sell the same products on Amazon and Walmart at different prices?",
-        "directAnswer": "Walmart strictly enforces price parity rules. If your item is listed cheaper on Amazon or another channel (including shipping), Walmart automated crawlers may unpublish your listing."
+        "question": "Can I change the rate?",
+        "directAnswer": "Yes. The referral rate is editable; changing the category resets it to that category's published rate."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Marketplace Policy Parity: Walmart automated systems suppress buy box eligibility or delist items found cheaper on competing retail websites.",
-      "Storage Fee Timing: WFS charges additional cubic storage fees that scale significantly during Q4 holiday peak periods (October–December).",
-      "Categorization Rules: Ensure items are mapped to exact Walmart taxonomy categories to ensure the correct referral fee percentage is applied."
+      "Fees are the published US rates checked on December 3, 2026 and can change. Every rate in the tool can be edited to match your account; general information, not financial advice."
     ],
     "relatedEntityIds": [
+      "amazon-fba-calculator",
       "ebay-final-value-fee-calculator",
-      "shopify-fee-calculator",
-      "stripe-fee-calculator",
-      "warehouse-storage-cbm-calculator",
-      "inventory-turnover-ratio-calculator"
+      "ecommerce-net-profit-margin-calculator",
+      "tiktok-shop-fee-calculator",
+      "sku-profitability-analyzer"
     ],
-    "lastUpdated": "November 2026"
+    "lastUpdated": "December 2026"
   }
 }

@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BrrrrStrategyCalculator.tsx",
-        "fingerprintSha256": "6912a661e06a435ef6ca8f51ab0e74c6189cbf60d94321707b74cd2855bc816d",
-        "charCount": 5919,
+        "fingerprintSha256": "1193f8a3ed1d2294ce938c5f6b270b0c41e808cc96a501e778b04a6940ad7afc",
+        "charCount": 5922,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.898Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.898Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BrrrrStrategyCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -62,7 +91,7 @@
     },
     "atAGlance": {
       "categoryLabel": "Real estate",
-      "bestFor": "Investors modelling a buy, rehab, rent, refinance, repeat deal",
+      "bestFor": "Investors modeling a buy, rehab, rent, refinance, repeat deal",
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
@@ -242,7 +271,7 @@
       "Ignores refinance closing costs and holding costs.",
       "Depends on the appraisal.",
       "Cash-on-cash is undefined when no cash remains.",
-      "No taxes modelled."
+      "No taxes modeled."
     ],
     "faqs": [
       {

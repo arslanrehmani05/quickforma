@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ValueStreamMappingLeadTime.tsx",
-        "fingerprintSha256": "5968c63956590297c66ee31f0e8c3384076568383e6cea40fecda9b655051cf5",
-        "charCount": 4369,
+        "fingerprintSha256": "6ad1de4820b6a50a4cb33297b83bfae3f40a422149566b4847d1d426e9663eac",
+        "charCount": 4633,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.395Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.395Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ValueStreamMappingLeadTime.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -216,7 +245,7 @@
     },
     "assumptionsAndLimitations": [
       "Uses a single average queue time.",
-      "No variation modelled.",
+      "No variation modeled.",
       "Excludes transport and inspection steps unless included in value-added time.",
       "Single product path."
     ],

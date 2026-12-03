@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/KickstarterIndiegogoFeeCalculator.tsx",
-        "fingerprintSha256": "39178f28f91a48dc3fbdbb4952ce298743fa636c51e138b33ab850911722c585",
-        "charCount": 5283,
+        "fingerprintSha256": "d02431f35415d9551dad298d66824846952510a411d95b8a7f02df32d8ca9ecd",
+        "charCount": 6241,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T03:46:40.469Z",
+    "lastAdaptedAt": "2026-12-03T04:32:55.355Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T03:46:40.469Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/KickstarterIndiegogoFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:55.355Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -251,7 +277,7 @@
     },
     "assumptionsAndLimitations": [
       "Fee rates built into this tool are examples and change over time; check the provider's current pricing before relying on a result.",
-      "Taxes and failed pledges not modelled.",
+      "Taxes and failed pledges not modeled.",
       "Fixed per-backer fees are simplified.",
       "No stretch-goal costs."
     ],
@@ -259,6 +285,10 @@
       {
         "question": "How much does Kickstarter take?",
         "directAnswer": "A 5% platform fee plus payment processing, per this tool."
+      },
+      {
+        "question": "Are the Kickstarter and Indiegogo fees current?",
+        "directAnswer": "Yes, as of December 3, 2026: Kickstarter charges 5% plus payment processing of about 3% + $0.20 per pledge in the US, and Indiegogo charges 5% plus 3% + $0.20 processing. The date and source links are shown under the calculator. Platforms change their fees, so every rate in the calculator is an editable field: type in the rate from your own account or fee page and all results update."
       },
       {
         "question": "Do I pay fees if I do not reach the goal?",

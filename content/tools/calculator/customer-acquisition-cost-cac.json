@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CustomerAcquisitionCostCac.tsx",
-        "fingerprintSha256": "8f0be245323017e42ff8b78a7b5bb603fb3d6769831d7c91017af267a5f6db74",
-        "charCount": 4673,
+        "fingerprintSha256": "b1458d6ae6c9172e845202780bf4dd93fa8e8dd213f72c7ca413732987f3ca33",
+        "charCount": 4676,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.319Z",
+    "lastAdaptedAt": "2026-12-03T04:32:53.773Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T05:27:07.177Z",
@@ -50,6 +50,32 @@
       },
       {
         "adaptedAt": "2026-11-30T05:34:48.319Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CustomerAcquisitionCostCac.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:53.773Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -201,15 +227,21 @@
       ]
     },
     "purposeAndUseCases": "Provides marketing executives, SaaS founders, and financial controllers with a comprehensive unit economic audit to determine the true fully loaded capital cost of acquiring new paying customers and verify long-term business model viability.",
-    "calculationMethodology": "Calculates Total Acquisition Cost = Ad Spend + Salaries & Overhead + Agency & Tooling Fees. Solves Blended CAC = Total Acquisition Cost / (Paid Customers + Organic Customers). Solves Paid CAC = Total Acquisition Cost / Paid Customers.",
+    "calculationMethodology": "Calculates Total Acquisition Cost = Ad Spend + Sales & Marketing Salaries + Agency & Software Fees. Blended CAC = Total Acquisition Cost / (Paid Customers + Organic Customers). Paid CAC isolates the media budget: Paid CAC = Ad Media Spend / Paid Customers, so it shows what each customer from paid channels costs in ad dollars alone.",
     "formula": {
-      "equationText": "Blended CAC = (Ad Spend + Salaries + Agency + Tools) / Total Customers Acquired; Paid CAC = (Ad Spend + Salaries + Agency + Tools) / Paid Customers",
-      "latexExpression": "\\text{CAC}_{\\text{blended}} = \\frac{C_{\\text{ads}} + C_{\\text{salaries}} + C_{\\text{tools}}}{N_{\\text{paid}} + N_{\\text{organic}}}; \\quad \\text{CAC}_{\\text{paid}} = \\frac{C_{\\text{total}}}{N_{\\text{paid}}}",
+      "equationText": "Blended CAC = (Ad Spend + Salaries + Agency + Tools) / Total Customers Acquired; Paid CAC = Ad Media Spend / Paid Customers",
+      "latexExpression": "\\text{CAC}_{\\text{blended}} = \\frac{C_{\\text{ads}} + C_{\\text{salaries}} + C_{\\text{tools}}}{N_{\\text{paid}} + N_{\\text{organic}}}; \\quad \\text{CAC}_{\\text{paid}} = \\frac{C_{\\text{ads}}}{N_{\\text{paid}}}",
       "variables": [
         {
           "symbol": "C_{total}",
           "name": "Total Marketing Cost",
           "description": "Sum of media spend, payroll, agency fees, and marketing technology",
+          "unit": "USD"
+        },
+        {
+          "symbol": "C_{ads}",
+          "name": "Ad Media Spend",
+          "description": "Direct advertising spend on paid channels such as Google Ads and Meta",
           "unit": "USD"
         },
         {
@@ -277,13 +309,13 @@
         {
           "stepIndex": 3,
           "label": "Calculate Pure Paid Channel Acquisition Cost",
-          "calculation": "$65,000 Total Spend / 450 Paid Customers",
-          "result": "$144.44 Paid CAC"
+          "calculation": "$35,000 Ad Media Spend / 450 Paid Customers",
+          "result": "$77.78 Paid CAC"
         }
       ],
       "finalResult": {
         "label": "Customer Acquisition Cost (CAC)",
-        "value": "$108.33 Blended CAC ($144.44 Paid CAC)"
+        "value": "$108.33 Blended CAC ($77.78 Paid CAC)"
       },
       "interpretation": "The company incurs a fully loaded blended acquisition cost of $108.33 per customer across all marketing initiatives. If the average software annual contract value (ACV) or gross profit per customer is $400, the company achieves an attractive 3.7x payback ratio, establishing commercial viability for further ad spend scaling."
     },

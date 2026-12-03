@@ -25,7 +25,7 @@ export const AltmanZScoreCalculator: React.FC = () => {
 
   const getZone = () => {
     if (zScore >= 2.99) return { label: "Safe Zone (Low Bankruptcy Risk)", color: "text-emerald-400" };
-    if (zScore >= 1.81) return { label: "Grey Zone (Caution / Moderate Default Risk)", color: "text-amber-300" };
+    if (zScore >= 1.81) return { label: "Gray Zone (Caution / Moderate Default Risk)", color: "text-amber-300" };
     return { label: "Distress Zone (High Bankruptcy Probability)", color: "text-rose-400" };
   };
 
@@ -77,7 +77,7 @@ export const AltmanZScoreCalculator: React.FC = () => {
                     <span className="font-bold text-emerald-300">&gt; 2.99</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Grey Zone Range:</span>
+                    <span>Gray Zone Range:</span>
                     <span className="font-bold text-amber-300">1.81 - 2.99</span>
                   </div>
                   <div className="flex justify-between">

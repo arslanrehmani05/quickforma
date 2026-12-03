@@ -42,7 +42,7 @@ export const CustomerChurnRateCalculator: React.FC = () => {
             min={1}
           />
           <InputField
-            label="Customers Cancelled / Lost in Month"
+            label="Customers Canceled / Lost in Month"
             value={cancelledCustomersMonthly}
             onValueChange={(val) => setCancelledCustomersMonthly(Math.max(0, Number(val) || 0))}
             type="number"

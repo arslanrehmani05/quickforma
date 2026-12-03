@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EcommerceConversionRateCalculator.tsx",
-        "fingerprintSha256": "d60589d576caa326ceb4fc7acabcc248416ef1776f660a36b7768d0a037500c3",
-        "charCount": 4350,
+        "fingerprintSha256": "b636c9c7dc1299d3b9c4e50affd7031452fbe31d15f1f4773e4fc8baf9018dce",
+        "charCount": 4354,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:53.586Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:53.586Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/EcommerceConversionRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -118,7 +147,7 @@
           "stepNumber": 2,
           "title": "Enter orders",
           "instruction": "Type completed orders in the period.",
-          "tip": "Exclude cancelled orders."
+          "tip": "Exclude canceled orders."
         },
         {
           "stepNumber": 3,

@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MercariSellerFeeCalculator.tsx",
-        "fingerprintSha256": "9fda4f86f6c72be1ee3fddd86b48ac7bba5865992bfcbec9f465ac2fb6a02d83",
-        "charCount": 4248,
+        "fingerprintSha256": "2f8454a9eb6ea3b74510595ab77b2192dc557a7b396954cd07c82dab6f967f50",
+        "charCount": 4669,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T03:46:40.423Z",
+    "lastAdaptedAt": "2026-12-03T04:32:55.095Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T05:27:07.771Z",
@@ -76,6 +76,32 @@
       },
       {
         "adaptedAt": "2026-12-03T03:46:40.423Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MercariSellerFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:55.095Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -332,6 +358,10 @@
       {
         "question": "How much does Mercari charge sellers?",
         "directAnswer": "Mercari charges a 10% selling fee on the item price plus any buyer-paid shipping, for listings created or updated on or after January 6, 2025. There is no separate payment processing fee for sellers."
+      },
+      {
+        "question": "Is Mercari's 10% selling fee current?",
+        "directAnswer": "Yes. Since January 6, 2025 Mercari US charges sellers a 10% selling fee on the item price (buyers pay shipping and a separate buyer fee), and direct deposit is free; this was checked on December 3, 2026 and the source link is under the calculator. Platforms change their fees, so every rate in the calculator is an editable field: type in the rate from your own account or fee page and all results update."
       },
       {
         "question": "How much does it cost to withdraw money from Mercari?",

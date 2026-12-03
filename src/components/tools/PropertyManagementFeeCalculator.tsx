@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const PropertyManagementFeeCalculator: React.FC = () => {
   const [monthlyRent, setMonthlyRent] = useState<number>(3200);
@@ -79,13 +79,13 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Ongoing Fee"
-          value={`$${fmt(monthlyManagementFee)}/mo`}
+          value={`${usd(monthlyManagementFee)}/mo`}
           subtitle={`${managementFeePercent}% of collected rent`}
           variant="indigo"
         />
         <ResultCard
           title="Net Monthly Disbursement"
-          value={`$${fmt((monthlyRent - monthlyManagementFee))}`}
+          value={`${usd((monthlyRent - monthlyManagementFee))}`}
           subtitle="Direct deposit to owner"
           variant="light"
         />
@@ -106,7 +106,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Property Management Cost Breakdown</h4>
         <p className="text-slate-600">
-          While the base contract quotes {managementFeePercent}% ($${fmt(monthlyManagementFee)}/mo), factoring in placement fees ($${tenantPlacementFee}) and repair coordination markups raises your true annual management burden to <strong className="text-slate-800">${totalAnnualManagementCosts.toLocaleString()} ({effectiveFeePercent.toFixed(1)}% of gross rent)</strong>.
+          While the base contract quotes {managementFeePercent}% (${usd(monthlyManagementFee)}/mo), factoring in placement fees ($${tenantPlacementFee}) and repair coordination markups raises your true annual management burden to <strong className="text-slate-800">${totalAnnualManagementCosts.toLocaleString()} ({effectiveFeePercent.toFixed(1)}% of gross rent)</strong>.
         </p>
       </div>
     </div>

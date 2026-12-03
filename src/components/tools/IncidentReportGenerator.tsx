@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const IncidentReportGenerator: React.FC = () => {
   const [reportNumber, setReportNumber] = useState<string>("IR-2026-0042");
@@ -183,7 +184,10 @@ Facility General Manager: _______________________   Date: ____________
             <h3 className="text-sm font-semibold text-slate-900 uppercase tracking-wider flex items-center gap-2">
               <FileText className="w-4 h-4 text-amber-600" /> Formatted Safety Documentation
             </h3>
-            <CopyButton textToCopy={reportDoc} />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={reportDoc} documentTitle="Incident Report" />
+              <CopyButton textToCopy={reportDoc} />
+            </div>
           </div>
           <div className="p-4 bg-slate-900 text-slate-100 rounded-2xl font-mono text-xs leading-relaxed max-h-80 overflow-y-auto whitespace-pre-wrap select-all">
             {reportDoc}

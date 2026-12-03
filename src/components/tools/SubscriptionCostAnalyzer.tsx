@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const SubscriptionCostAnalyzer: React.FC = () => {
   const [streamingEntertainmentMonthly, setStreamingEntertainmentMonthly] = useState<number>(68);
@@ -74,7 +74,7 @@ export const SubscriptionCostAnalyzer: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Monthly Recurring Drain"
-            value={`$${fmt(totalMonthlySubscriptions)}/mo`}
+            value={`${usd(totalMonthlySubscriptions)}/mo`}
             subtitle="Monthly automated outflow"
             variant="light"
           />

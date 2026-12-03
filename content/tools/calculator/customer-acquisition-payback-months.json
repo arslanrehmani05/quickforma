@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CustomerAcquisitionPaybackMonths.tsx",
-        "fingerprintSha256": "87834987a16d3dcde1231171f86908aa883aa0ef236b975d9bb3424b958c1bd9",
-        "charCount": 3560,
+        "fingerprintSha256": "95256833d42947872fbf7be016f68f1217fe6313d53f273a8c2e30ef4bc31223",
+        "charCount": 3563,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:58.059Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:58.059Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CustomerAcquisitionPaybackMonths.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -135,7 +164,7 @@
       ]
     },
     "purposeAndUseCases": "Shows how fast customer acquisition spend returns as gross profit.",
-    "calculationMethodology": "Monthly gross margin per customer = ARPU × gross margin %. CAC payback months = CAC ÷ monthly gross margin. Annual gross margin per user = monthly × 12. Payback of 12 months or less is labelled healthy.",
+    "calculationMethodology": "Monthly gross margin per customer = ARPU × gross margin %. CAC payback months = CAC ÷ monthly gross margin. Annual gross margin per user = monthly × 12. Payback of 12 months or less is labeled healthy.",
     "formula": {
       "equationText": "Payback = CAC ÷ (ARPU × Gross margin)",
       "latexExpression": "P = \\frac{CAC}{ARPU \\cdot m}",

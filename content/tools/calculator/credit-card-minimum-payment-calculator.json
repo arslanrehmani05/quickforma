@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CreditCardMinimumPaymentCalculator.tsx",
-        "fingerprintSha256": "c44ce85f1f9b143304430ed59455308d4fd506f1d549f3dccd068d4a1a9ca08e",
-        "charCount": 4068,
+        "fingerprintSha256": "c7591f1fd5b55f07720702f13da20fdc16114f5f45110e0bd066a6302f44281e",
+        "charCount": 4072,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.893Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.893Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CreditCardMinimumPaymentCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -220,7 +249,7 @@
     },
     "assumptionsAndLimitations": [
       "APR is assumed constant and no new purchases are added.",
-      "Fees, late charges and promotional rates are not modelled.",
+      "Fees, late charges and promotional rates are not modeled.",
       "Real issuers calculate daily interest, so results differ slightly.",
       "Payoff is capped at 360 months."
     ],

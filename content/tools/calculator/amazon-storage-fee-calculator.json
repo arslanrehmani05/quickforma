@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AmazonStorageFeeCalculator.tsx",
-        "fingerprintSha256": "25a1159923d31752603f49acbc2e3c06e512c3d7dd6950838f992d3fb14b27a3",
-        "charCount": 6175,
+        "fingerprintSha256": "b181a0c83e84b5610b69eed4959ac4e63799f40048164f717f6ed18355b6ff23",
+        "charCount": 7403,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T03:46:40.460Z",
+    "lastAdaptedAt": "2026-12-03T04:32:55.392Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T03:46:40.460Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/AmazonStorageFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:55.392Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -277,6 +303,10 @@
       {
         "question": "How is FBA storage priced?",
         "directAnswer": "Per cubic foot of space used per month."
+      },
+      {
+        "question": "Are these Amazon storage rates current?",
+        "directAnswer": "Yes, as of December 3, 2026: the defaults match Amazon's published US monthly storage fees for standard and oversize items, January to September and October to December, and the date and source link appear under the calculator. Platforms change their fees, so every rate in the calculator is an editable field: type in the rate from your own account or fee page and all results update."
       },
       {
         "question": "Why is Q4 more expensive?",

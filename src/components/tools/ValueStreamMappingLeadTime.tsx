@@ -20,7 +20,10 @@ export const ValueStreamMappingLeadTime: React.FC = () => {
   const totalQueueMinutes = queueTimeDays * operatingHoursPerDay * 60;
   const totalLeadTimeMinutes = totalQueueMinutes + valueAddMinutes;
   const processCycleEfficiency = totalLeadTimeMinutes > 0 ? (valueAddMinutes / totalLeadTimeMinutes) * 100 : 0;
-  const leadTimeDaysExact = totalLeadTimeMinutes / (operatingHoursPerDay * 60);
+  const minutesPerDay = operatingHoursPerDay * 60;
+  const leadTimeDaysExact = minutesPerDay > 0 ? totalLeadTimeMinutes / minutesPerDay : 0;
+  // Halving queue time removes half of the queue minutes; value-added time is unchanged.
+  const leadTimeDaysHalfQueue = minutesPerDay > 0 ? (totalQueueMinutes / 2 + valueAddMinutes) / minutesPerDay : 0;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -94,7 +97,7 @@ export const ValueStreamMappingLeadTime: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Lean VSM Assessment</h4>
         <p className="text-slate-600">
-          In typical manufacturing environments, Process Cycle Efficiency is below 5%. Here, pure value-adding work takes only <strong className="text-slate-800">{valueAddMinutes} minutes</strong>, yet the order spends <strong className="text-slate-800">{queueTimeDays} days</strong> waiting in batch queues. Eliminating WIP queue delays by half slashes lead time to <strong className="text-slate-800">{(leadTimeDaysExact / 2).toFixed(1)} days</strong> without adding equipment.
+          In typical manufacturing environments, Process Cycle Efficiency is below 5%. Here, pure value-adding work takes only <strong className="text-slate-800">{valueAddMinutes} minutes</strong>, yet the order spends <strong className="text-slate-800">{queueTimeDays} days</strong> waiting in batch queues. Eliminating WIP queue delays by half slashes lead time to <strong className="text-slate-800">{leadTimeDaysHalfQueue.toFixed(1)} days</strong> without adding equipment.
         </p>
       </div>
     </div>

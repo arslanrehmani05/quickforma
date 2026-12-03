@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CostPerAcquisitionCpaCalculator.tsx",
-        "fingerprintSha256": "f994cbc64158fba28fcfad0f2209c9d38b02479f8c54a665be6d522b1083b000",
-        "charCount": 4038,
+        "fingerprintSha256": "44fd944c2f0fd1f20f2865273e1a4c1a44b8ed95b24bfb90fd81007f5e8e3e2c",
+        "charCount": 4041,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:53.531Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:53.531Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CostPerAcquisitionCpaCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -135,7 +164,7 @@
       ]
     },
     "purposeAndUseCases": "Shows whether acquisition spending creates value.",
-    "calculationMethodology": "CPA = total spend ÷ customers acquired. LTV:CPA ratio = customer LTV ÷ CPA. Ratios of 3.0 or more are labelled excellent, 2.0 to 3.0 healthy and below 2.0 marginal. LTV surplus per customer = LTV − CPA.",
+    "calculationMethodology": "CPA = total spend ÷ customers acquired. LTV:CPA ratio = customer LTV ÷ CPA. Ratios of 3.0 or more are labeled excellent, 2.0 to 3.0 healthy and below 2.0 marginal. LTV surplus per customer = LTV − CPA.",
     "formula": {
       "equationText": "CPA = Spend ÷ Customers     Ratio = LTV ÷ CPA",
       "latexExpression": "\\frac{LTV}{CPA}",

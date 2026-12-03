@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ShiftDifferentialPayCalculator.tsx",
-        "fingerprintSha256": "c69e10889bd5181624a8bf369b01a8f35d9867862f61fd5f900ce7438bee6765",
+        "fingerprintSha256": "c90139874b139ae3beb5641c339cab37bc2d8f2ab8634c58fcde9901471cb830",
         "charCount": 4096,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.801Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.801Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ShiftDifferentialPayCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -227,7 +256,7 @@
       "actionableGuidance": "Compare total pay across shifts, not just hourly rates."
     },
     "assumptionsAndLimitations": [
-      "Overtime is not modelled.",
+      "Overtime is not modeled.",
       "Taxes are excluded.",
       "Single premium rate.",
       "Gross pay only."

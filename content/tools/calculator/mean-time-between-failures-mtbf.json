@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MeanTimeBetweenFailuresMtbf.tsx",
-        "fingerprintSha256": "0c8a19a1177c3d609f79d7c8cc1f86cb19d0c126bce3bb478191f8c934085ed9",
-        "charCount": 4378,
+        "fingerprintSha256": "0cec6640fcd6119ac8276d5c0638144859d4e464b1eeb4174cb87806058cae41",
+        "charCount": 4430,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.040Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.040Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MeanTimeBetweenFailuresMtbf.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -216,7 +245,7 @@
     },
     "assumptionsAndLimitations": [
       "Assumes a constant failure rate.",
-      "Uses averages; wear-out is not modelled.",
+      "Uses averages; wear-out is not modeled.",
       "Inherent availability ignores planned maintenance.",
       "Small failure counts give uncertain estimates."
     ],

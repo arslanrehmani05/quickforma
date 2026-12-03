@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const YieldLossPercentageCalculator: React.FC = () => {
   const [startingMassKg, setStartingMassKg] = useState<number>(1200);
@@ -84,8 +84,8 @@ export const YieldLossPercentageCalculator: React.FC = () => {
         />
         <ResultCard
           title="Effective Finished Cost"
-          value={`$${fmt(effectiveCostPerFinishedKg)}/kg`}
-          subtitle={`vs $${fmt(rawMaterialCostPerKg)} input cost`}
+          value={`${usd(effectiveCostPerFinishedKg)}/kg`}
+          subtitle={`vs ${usd(rawMaterialCostPerKg)} input cost`}
           variant="light"
         />
       </div>
@@ -93,7 +93,7 @@ export const YieldLossPercentageCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Processing Yield Insight</h4>
         <p className="text-slate-600">
-          Losing {lossMassKg.toFixed(1)} kg ({yieldLossPercent.toFixed(1)}%) through evaporation, filtration, or residue inflates the real unit cost of your finished output from <strong className="text-slate-800">${fmt(rawMaterialCostPerKg)} to ${fmt(effectiveCostPerFinishedKg)} per kg</strong>. Tightening batch recovery by 2% saves <strong className="text-slate-800">${fmt((startingMassKg * 0.02 * rawMaterialCostPerKg), 0)}</strong> on every single production run.
+          Losing {lossMassKg.toFixed(1)} kg ({yieldLossPercent.toFixed(1)}%) through evaporation, filtration, or residue inflates the real unit cost of your finished output from <strong className="text-slate-800">{usd(rawMaterialCostPerKg)} to {usd(effectiveCostPerFinishedKg)} per kg</strong>. Tightening batch recovery by 2% saves <strong className="text-slate-800">{usd((startingMassKg * 0.02 * rawMaterialCostPerKg), 0)}</strong> on every single production run.
         </p>
       </div>
     </div>

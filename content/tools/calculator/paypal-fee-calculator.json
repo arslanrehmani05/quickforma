@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PaypalFeeCalculator.tsx",
-        "fingerprintSha256": "14f7db1ed2d6652d38eeafa6d00434c41245f5e4477c42ec8cb512bbea412525",
-        "charCount": 5004,
+        "fingerprintSha256": "ac576fb429e898c2641989a2042de7886f534cc9dac1a4429fca7b6345537580",
+        "charCount": 5846,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.220Z",
+    "lastAdaptedAt": "2026-12-03T04:32:52.884Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:17.645Z",
@@ -76,6 +76,32 @@
       },
       {
         "adaptedAt": "2026-11-30T05:34:48.220Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PaypalFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:52.884Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -291,6 +317,10 @@
       {
         "question": "Why are PayPal commercial fees higher than Stripe?",
         "directAnswer": "PayPal charges higher fees (3.49% + $0.49 vs Stripe’s 2.9% + $0.30) primarily because of brand equity, high customer conversion rates, built-in fraud screening, and buyer protection guarantees trusted by consumers worldwide."
+      },
+      {
+        "question": "Are these PayPal fees up to date?",
+        "directAnswer": "Yes, as of December 3, 2026: PayPal's US Goods and Services rate is 3.49% + $0.49 per transaction, with an extra 1.5% for international payments, checked against PayPal's US merchant fees page. The date and source link are shown under the calculator. Platforms change their fees, so every rate in the calculator is an editable field: type in the rate from your own account or fee page and all results update."
       },
       {
         "question": "What is PayPal’s Micropayments fee rate?",

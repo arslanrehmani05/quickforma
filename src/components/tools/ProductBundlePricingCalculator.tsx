@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 interface BundleItem {
   id: string;
@@ -136,20 +136,20 @@ export const ProductBundlePricingCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Recommended Bundle Price</span>
-              <p className="text-4xl font-extrabold text-emerald-400 mt-1">${fmt(bundleSalePrice)}</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Separately: ${fmt(totalRetailPrice)}</span>
+              <p className="text-4xl font-extrabold text-emerald-400 mt-1">{usd(bundleSalePrice)}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Separately: {usd(totalRetailPrice)}</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Buyer Savings</span>
-              <p className="text-4xl font-extrabold text-white mt-1">${fmt(dollarSavings)}</p>
+              <p className="text-4xl font-extrabold text-white mt-1">{usd(dollarSavings)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">{bundleDiscountPct}% perceived discount</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Bundle Gross Profit</span>
-              <p className="text-4xl font-extrabold text-indigo-300 mt-1">${fmt(bundleGrossProfit)}</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Total COGS: ${fmt(totalCogs)}</span>
+              <p className="text-4xl font-extrabold text-indigo-300 mt-1">{usd(bundleGrossProfit)}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Total COGS: {usd(totalCogs)}</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OrderCancellationRateCalculator.tsx",
-        "fingerprintSha256": "9eaff29d38bf3540da20e1771db03fde9fb40f4c47ddd667ac22beb0a5a4054b",
-        "charCount": 4783,
+        "fingerprintSha256": "eb78db268422a193cf2fa17ea23f3932d0131b390b8dea86da12a6af827491df",
+        "charCount": 4785,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:55.781Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:55.781Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OrderCancellationRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -43,7 +72,7 @@
       "Amazon pre-fulfillment cancel rate",
       "account health"
     ],
-    "summaryDirectAnswer": "Enter total orders, seller-cancelled orders, buyer-cancelled orders and average order value, and the calculator returns the seller-fault and total cancellation rates, the lost revenue and the processing fees wasted. 143 cancellations out of 4,500 orders is a 3.18% total rate and a 1.07% seller rate, under the 2.5% Amazon threshold.",
+    "summaryDirectAnswer": "Enter total orders, seller-canceled orders, buyer-canceled orders and average order value, and the calculator returns the seller-fault and total cancellation rates, the lost revenue and the processing fees wasted. 143 cancellations out of 4,500 orders is a 3.18% total rate and a 1.07% seller rate, under the 2.5% Amazon threshold.",
     "seo": {
       "title": "Order Cancellation Rate Calculator | Seller Risk",
       "description": "Calculate seller-fault and total order cancellation rates, lost revenue and fees, and check the 2.5% marketplace threshold. Free.",
@@ -57,7 +86,7 @@
       "targetQueries": [
         "how to calculate order cancellation rate",
         "Amazon pre-fulfillment cancel rate threshold",
-        "cancelled orders lost revenue"
+        "canceled orders lost revenue"
       ]
     },
     "atAGlance": {
@@ -74,7 +103,7 @@
         },
         {
           "label": "Input",
-          "value": "Total orders, seller-cancelled, buyer-cancelled, average order value"
+          "value": "Total orders, seller-canceled, buyer-canceled, average order value"
         }
       ]
     },
@@ -117,13 +146,13 @@
         {
           "stepNumber": 2,
           "title": "Enter seller cancellations",
-          "instruction": "Type orders you cancelled, such as stock-outs.",
+          "instruction": "Type orders you canceled, such as stock-outs.",
           "tip": "These affect marketplace metrics."
         },
         {
           "stepNumber": 3,
           "title": "Enter buyer cancellations",
-          "instruction": "Type orders customers cancelled.",
+          "instruction": "Type orders customers canceled.",
           "tip": "They count in the total but not the seller rate."
         },
         {
@@ -135,14 +164,14 @@
       ]
     },
     "purposeAndUseCases": "Tracks how many orders are lost to cancellation and why.",
-    "calculationMethodology": "Seller rate = seller-cancelled ÷ total orders × 100. Total rate = (seller + buyer cancelled) ÷ total orders × 100. Lost revenue = cancellations × AOV. Wasted fees = cancellations × 0.30 of fixed processing fees. The seller rate is compared with a 2.5% threshold.",
+    "calculationMethodology": "Seller rate = seller-canceled ÷ total orders × 100. Total rate = (seller + buyer canceled) ÷ total orders × 100. Lost revenue = cancellations × AOV. Wasted fees = cancellations × 0.30 of fixed processing fees. The seller rate is compared with a 2.5% threshold.",
     "formula": {
-      "equationText": "Rate = Cancelled ÷ Total orders × 100",
+      "equationText": "Rate = Canceled ÷ Total orders × 100",
       "latexExpression": "R = \\frac{N_c}{N} \\times 100",
       "variables": [
         {
           "symbol": "Nc",
-          "name": "Cancelled orders",
+          "name": "Canceled orders",
           "description": "Seller plus buyer cancellations",
           "unit": "count"
         },
@@ -156,7 +185,7 @@
     },
     "workedExample": {
       "title": "4,500 orders",
-      "scenarioDescription": "A seller had 4,500 orders, cancelled 48 because of stock-outs and pricing errors, and customers cancelled 95. AOV is 68.",
+      "scenarioDescription": "A seller had 4,500 orders, canceled 48 because of stock-outs and pricing errors, and customers canceled 95. AOV is 68.",
       "inputs": [
         {
           "name": "totalOrdersPlaced",
@@ -166,13 +195,13 @@
         },
         {
           "name": "sellerCancelled",
-          "label": "Seller-cancelled",
+          "label": "Seller-canceled",
           "sampleValue": "48",
           "unit": ""
         },
         {
           "name": "buyerCancelled",
-          "label": "Buyer-cancelled",
+          "label": "Buyer-canceled",
           "sampleValue": "95",
           "unit": ""
         },
@@ -229,7 +258,7 @@
     "faqs": [
       {
         "question": "How do you calculate cancellation rate?",
-        "directAnswer": "Divide cancelled orders by total orders and multiply by 100."
+        "directAnswer": "Divide canceled orders by total orders and multiply by 100."
       },
       {
         "question": "What is the Amazon cancellation threshold?",

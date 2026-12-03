@@ -6,7 +6,7 @@ import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { calculateSelfEmploymentTax, CURRENT_SE_TAX_YEAR, SELECTABLE_SE_TAX_YEARS, type SeTaxYear } from '../../utils/calculators/selfEmploymentTax';
 import { TaxYearSelect } from '../ui/TaxYearSelect';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const SideHustleTaxCalculator: React.FC = () => {
   const [gross1099Income, setGross1099Income] = useState<number>(36000);
@@ -112,7 +112,7 @@ export const SideHustleTaxCalculator: React.FC = () => {
           <ResultCard
             title="Net Take-Home Profit"
             value={`$${netTakeHomeAfterTaxes.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-            subtitle={`$${fmt((netTakeHomeAfterTaxes / 12), 0)}/month in your pocket`}
+            subtitle={`${usd((netTakeHomeAfterTaxes / 12), 0)}/month in your pocket`}
             variant="indigo"
           />
           <ResultCard

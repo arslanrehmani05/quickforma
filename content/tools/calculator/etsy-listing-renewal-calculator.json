@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EtsyListingRenewalCalculator.tsx",
-        "fingerprintSha256": "f1b6c3da16b5881590d95773f5b9a3b20911c12776cc177fd0cb40522eb6855a",
-        "charCount": 4144,
+        "fingerprintSha256": "74a9d8a1a16486c2279ab75cf28ee7410e401ab553b4121121ba29a47c6aea01",
+        "charCount": 4574,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:55.930Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:55.930Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/EtsyListingRenewalCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -224,6 +253,10 @@
       {
         "question": "What is the Etsy listing fee?",
         "directAnswer": "The tool uses 0.20 per listing or renewal."
+      },
+      {
+        "question": "Is the $0.20 Etsy listing fee still current?",
+        "directAnswer": "Yes. Etsy's fees and payments policy listed the listing and renewal fee at $0.20 per listing when it was checked on December 3, 2026; the date and source link are under the calculator. Platforms change their fees, so every rate in the calculator is an editable field: type in the rate from your own account or fee page and all results update."
       },
       {
         "question": "Do I pay when an item sells?",

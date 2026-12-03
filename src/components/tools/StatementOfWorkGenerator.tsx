@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const StatementOfWorkGenerator: React.FC = () => {
   const [clientName, setClientName] = useState("Acme Global Enterprises");
@@ -99,7 +100,10 @@ Printed Name: ${serviceProvider}
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Generated Statement of Work</span>
-            <CopyButton textToCopy={formattedDoc} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedDoc} documentTitle="Statement of Work" />
+              <CopyButton textToCopy={formattedDoc} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted doc" readOnly rows={12} value={formattedDoc} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

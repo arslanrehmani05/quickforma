@@ -1,10 +1,11 @@
+import { RateSourceNote } from '../ui/RateSourceNote';
 import React, { useState } from "react";
 import { Video, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const TiktokShopFeeCalculator: React.FC = () => {
   const [productPrice, setProductPrice] = useState<number>(45);
@@ -63,7 +64,7 @@ export const TiktokShopFeeCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Merchant Net Profit per Order</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netSellerProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${fmt(netSellerProfit)}
+                    {usd(netSellerProfit)}
                   </div>
                   <p className="text-xs text-slate-400">
                     Net Margin: <strong className="text-white">{netMargin.toFixed(1)}%</strong> of gross cart revenue.
@@ -73,11 +74,11 @@ export const TiktokShopFeeCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">TikTok Platform Fee</span>
-                    <span className="text-base font-bold text-white">${fmt(tiktokPlatformFee)}</span>
+                    <span className="text-base font-bold text-white">{usd(tiktokPlatformFee)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Creator Affiliate Fee</span>
-                    <span className="text-base font-bold text-white">${fmt(affiliatePayout)}</span>
+                    <span className="text-base font-bold text-white">{usd(affiliatePayout)}</span>
                   </div>
                 </div>
               </div>
@@ -85,6 +86,11 @@ export const TiktokShopFeeCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <RateSourceNote
+        checked="2026-12-03"
+        sources={[{ label: "Printful's TikTok Shop fee guide", url: 'https://www.printful.com/blog/tiktok-shop-fees' }]}
+        note="TikTok publishes 6% for most categories; some seller sites report a higher rate since August 2026, so check Seller Center."
+      />
     </div>
   );
 };

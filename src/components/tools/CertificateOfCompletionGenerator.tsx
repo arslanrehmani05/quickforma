@@ -3,6 +3,7 @@ import { CheckCircle2, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const CertificateOfCompletionGenerator: React.FC = () => {
   const [recipientName, setRecipientName] = useState("Alexandre Moreau");
@@ -71,7 +72,10 @@ Dean of Professional Studies, ${issuingEntity}
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Official Certificate Text</span>
-            <CopyButton textToCopy={formattedCert} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedCert} documentTitle="Certificate of Completion" />
+              <CopyButton textToCopy={formattedCert} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted cert" readOnly rows={10} value={formattedCert} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

@@ -3,6 +3,7 @@ import { Building2, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const CommercialLeaseSummaryGenerator: React.FC = () => {
   const [propertyAddress, setPropertyAddress] = useState("Suite 400, 1200 Avenue of the Americas, New York, NY");
@@ -83,7 +84,10 @@ CRITICAL DATES & OPTIONS:
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Commercial Lease Abstract</span>
-            <CopyButton textToCopy={formattedAbstract} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedAbstract} documentTitle="Commercial Lease Summary" />
+              <CopyButton textToCopy={formattedAbstract} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted abstract" readOnly rows={10} value={formattedAbstract} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

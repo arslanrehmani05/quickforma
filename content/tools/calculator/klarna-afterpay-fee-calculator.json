@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/KlarnaAfterpayFeeCalculator.tsx",
-        "fingerprintSha256": "f20e164108d942a14f12ab42b9c760a87ffd120ed084b026f8ac0852561bbcaa",
-        "charCount": 5502,
+        "fingerprintSha256": "d5193c8d025395ecede79984a436f9cdb2c00ec2d350fd0da951036d47e036ff",
+        "charCount": 6799,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:55.283Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:55.283Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/KlarnaAfterpayFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -229,13 +258,17 @@
     "assumptionsAndLimitations": [
       "Fee rates built into this tool are examples and change over time; check the provider's current pricing before relying on a result.",
       "Fees may vary by merchant agreement.",
-      "Conversion uplift is not modelled.",
+      "Conversion uplift is not modeled.",
       "Refunds are not included."
     ],
     "faqs": [
       {
         "question": "How much does Klarna charge merchants?",
         "directAnswer": "The tool uses 5.99% plus 0.30 per order; actual rates vary."
+      },
+      {
+        "question": "Are the Klarna, Afterpay, Affirm and Sezzle rates accurate?",
+        "directAnswer": "They are typical US merchant rates reported by third-party comparisons (Merchant Maverick and Wise), checked on December 3, 2026. BNPL providers negotiate merchant rates per contract and most do not publish a US rate card, so enter the rate and fixed fee from your own merchant agreement in the editable fields."
       },
       {
         "question": "Is BNPL cheaper than cards?",

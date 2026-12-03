@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const PtoPayoutUponTermination: React.FC = () => {
   const [hourlyWage, setHourlyWage] = useState<number>(36.00);
@@ -73,13 +73,13 @@ export const PtoPayoutUponTermination: React.FC = () => {
           />
           <ResultCard
             title="Federal Tax (22%)"
-            value={`-$${fmt(federalSupplementalWithholding)}`}
+            value={`-${usd(federalSupplementalWithholding)}`}
             subtitle="IRS supplemental wage withholding"
             variant="light"
           />
           <ResultCard
             title="FICA & State Taxes"
-            value={`-$${fmt((ficaTaxes + stateWithholding))}`}
+            value={`-${usd((ficaTaxes + stateWithholding))}`}
             subtitle="Social Security, Medicare, State"
             variant="light"
           />

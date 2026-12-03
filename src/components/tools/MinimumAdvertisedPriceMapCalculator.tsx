@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
   const [msrp, setMsrp] = useState<number>(199.99);
@@ -77,7 +77,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Floor MAP Price"
-          value={`$${fmt(minimumAdvertisedPrice)}`}
+          value={`${usd(minimumAdvertisedPrice)}`}
           subtitle={`${mapDiscountPercent}% below MSRP`}
           variant="indigo"
         />
@@ -90,13 +90,13 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
         <ResultCard
           title="Margin at MAP Floor"
           value={`${resellerMarginAtMap.toFixed(1)}%`}
-          subtitle={`$${fmt((minimumAdvertisedPrice - wholesaleCost))} profit/unit`}
+          subtitle={`${usd((minimumAdvertisedPrice - wholesaleCost))} profit/unit`}
           variant="light"
         />
         <ResultCard
           title="Current Listed Margin"
           value={`${currentMargin.toFixed(1)}%`}
-          subtitle={`$${fmt((currentListedPrice - wholesaleCost))} profit/unit`}
+          subtitle={`${usd((currentListedPrice - wholesaleCost))} profit/unit`}
           variant="light"
         />
       </div>

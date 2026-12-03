@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const SupplierVolumeDiscountBreakEven: React.FC = () => {
   const [standardPrice, setStandardPrice] = useState<number>(25.00);
@@ -108,7 +108,7 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
         <ResultCard
           title="Gross Purchase Savings"
           value={`$${annualPurchaseSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`$${fmt((standardPrice - discountedPrice))} unit discount`}
+          subtitle={`${usd((standardPrice - discountedPrice))} unit discount`}
           variant="light"
         />
         <ResultCard

@@ -116,7 +116,7 @@ export const TpmPlannedMaintenanceScheduler: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Preventive Maintenance Schedule</h4>
         <p className="text-slate-600">
-          At an operating pace of {weeklyOperatingHours} hours per week, technicians must perform basic lubrication every <strong className="text-slate-800">{(lubricationIntervalHours / weeklyOperatingHours).toFixed(1)} weeks</strong> and plan a complete teardown overhaul every <strong className="text-slate-800">{(majorOverhaulIntervalHours / weeklyOperatingHours).toFixed(1)} weeks</strong> ({Math.round(daysBetweenMajorOverhauls)} calendar days) to eliminate unexpected catastrophic failures.
+          At an operating pace of {weeklyOperatingHours} hours per week, technicians must perform basic lubrication every <strong className="text-slate-800">{weeklyOperatingHours > 0 ? (lubricationIntervalHours / weeklyOperatingHours).toFixed(1) : "\u2013"} weeks</strong> and plan a complete teardown overhaul every <strong className="text-slate-800">{weeklyOperatingHours > 0 ? (majorOverhaulIntervalHours / weeklyOperatingHours).toFixed(1) : "\u2013"} weeks</strong> ({Math.round(daysBetweenMajorOverhauls)} calendar days) to eliminate unexpected catastrophic failures.
         </p>
       </div>
     </div>

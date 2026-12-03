@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const EnergyConsumptionCostCalculator: React.FC = () => {
   const [motorPowerKw, setMotorPowerKw] = useState<number>(45); // 45 kW electric motor
@@ -97,7 +97,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Hourly Energy Cost"
-          value={`$${fmt(hourlyOperatingCost)}/hr`}
+          value={`${usd(hourlyOperatingCost)}/hr`}
           subtitle={`${effectiveKwDraw.toFixed(1)} kW effective draw`}
           variant="light"
         />
@@ -118,7 +118,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Energy Efficiency Insight</h4>
         <p className="text-slate-600">
-          Drawing {effectiveKwDraw.toFixed(1)} kW for {dailyRunHours} hours daily costs <strong className="text-slate-800">${fmt(hourlyOperatingCost)} every running hour</strong>. Upgrading to an IE4 Super Premium efficiency motor typically shaves 3–5% off power draw, saving <strong className="text-slate-800">${fmt((annualEnergyCost * 0.04), 0)} annually</strong> on this single machine.
+          Drawing {effectiveKwDraw.toFixed(1)} kW for {dailyRunHours} hours daily costs <strong className="text-slate-800">{usd(hourlyOperatingCost)} every running hour</strong>. Upgrading to an IE4 Super Premium efficiency motor typically shaves 3–5% off power draw, saving <strong className="text-slate-800">{usd((annualEnergyCost * 0.04), 0)} annually</strong> on this single machine.
         </p>
       </div>
     </div>

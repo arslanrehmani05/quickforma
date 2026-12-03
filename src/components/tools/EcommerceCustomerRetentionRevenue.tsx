@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const EcommerceCustomerRetentionRevenue: React.FC = () => {
   const [totalCustomers, setTotalCustomers] = useState<number>(10000);
@@ -108,7 +108,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
         />
         <ResultCard
           title="Average LTV Expansion"
-          value={`+$${fmt(ltvExpansionPerCustomer)}`}
+          value={`+${usd(ltvExpansionPerCustomer)}`}
           subtitle="Per customer in database"
           variant="light"
         />

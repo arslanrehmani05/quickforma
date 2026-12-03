@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PropertyManagementFeeCalculator.tsx",
-        "fingerprintSha256": "e00b8daf0e0deade3d7109d163343dc0ac39a779acad38ca4b3a4b291bd7a672",
-        "charCount": 4916,
+        "fingerprintSha256": "9833b4f639c3e33f048545a0384ce49e2cb122ab8b1e2bad0a3c2d20c45ec2b4",
+        "charCount": 4918,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.949Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.949Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PropertyManagementFeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -230,7 +259,7 @@
       "Assumes one placement fee per year.",
       "Other fees (renewals, inspections) are not included.",
       "Rent is assumed fully collected.",
-      "Vacancy is not modelled."
+      "Vacancy is not modeled."
     ],
     "faqs": [
       {

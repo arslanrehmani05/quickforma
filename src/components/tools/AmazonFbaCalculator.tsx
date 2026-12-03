@@ -1,10 +1,11 @@
+import { RateSourceNote } from '../ui/RateSourceNote';
 import React, { useState } from "react";
 import { Package, DollarSign, Percent, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const AmazonFbaCalculator: React.FC = () => {
   const [sellingPrice, setSellingPrice] = useState<number>(29.99);
@@ -100,7 +101,7 @@ export const AmazonFbaCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Net Profit per Unit</div>
                   <div className={`text-4xl font-extrabold ${netProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${fmt(netProfit)}
+                    {usd(netProfit)}
                   </div>
                   <div className="text-xs text-slate-300 mt-1">
                     Net Profit Margin: <span className="font-bold text-white">{profitMargin.toFixed(1)}%</span> | ROI: <span className="font-bold text-white">{roi.toFixed(1)}%</span>
@@ -110,19 +111,19 @@ export const AmazonFbaCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Amazon Referral Fee</div>
-                    <div className="text-base font-bold text-white mt-0.5">${fmt(referralFee)}</div>
+                    <div className="text-base font-bold text-white mt-0.5">{usd(referralFee)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Total Amazon Take</div>
-                    <div className="text-base font-bold text-rose-300 mt-0.5">${fmt(totalAmazonFees)}</div>
+                    <div className="text-base font-bold text-rose-300 mt-0.5">{usd(totalAmazonFees)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Landed Product Cost</div>
-                    <div className="text-base font-bold text-white mt-0.5">${fmt(totalCogs)}</div>
+                    <div className="text-base font-bold text-white mt-0.5">{usd(totalCogs)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Break-Even Price</div>
-                    <div className="text-base font-bold text-indigo-300 mt-0.5">${fmt(breakEvenPrice)}</div>
+                    <div className="text-base font-bold text-indigo-300 mt-0.5">{usd(breakEvenPrice)}</div>
                   </div>
                 </div>
               </div>
@@ -130,6 +131,11 @@ export const AmazonFbaCalculator: React.FC = () => {
           </div>
         </div>
       </div>
+      <RateSourceNote
+        checked="2026-12-03"
+        sources={[{ label: "Amazon's selling fees page", url: 'https://sell.amazon.com/pricing' }]}
+        note="Most categories have a 15% referral fee; FBA fulfillment and storage fees depend on size and weight."
+      />
     </div>
   );
 };

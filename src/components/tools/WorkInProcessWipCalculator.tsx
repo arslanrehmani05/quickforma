@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const WorkInProcessWipCalculator: React.FC = () => {
   const [wipUnits, setWipUnits] = useState<number>(350);
@@ -93,7 +93,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
         />
         <ResultCard
           title="Value per WIP Unit"
-          value={`$${fmt(valuePerWipUnit)}`}
+          value={`${usd(valuePerWipUnit)}`}
           subtitle={`At ${stageCompletionPercent}% completion`}
           variant="light"
         />
@@ -105,7 +105,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
         />
         <ResultCard
           title="Daily Cost of WIP Delay"
-          value={`$${fmt(dailyCarryingCost)}/day`}
+          value={`${usd(dailyCarryingCost)}/day`}
           subtitle="Carrying cost burn"
           variant="light"
         />

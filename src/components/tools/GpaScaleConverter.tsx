@@ -112,7 +112,7 @@ export const GpaScaleConverter: React.FC = () => {
             </div>
             <div className="bg-black/20 p-3 rounded-xl border border-white/5">
               <div className="text-[11px] text-indigo-200 mb-0.5">Arithmetic Ratio</div>
-              <div className="text-lg font-bold font-mono text-indigo-300">{result.proportionalPercentage}%</div>
+              <div className="text-lg font-bold font-mono text-indigo-300">{Number.isFinite(Number(result.proportionalPercentage)) ? `${result.proportionalPercentage}%` : "\u2013"}</div>
             </div>
           </div>
         </div>

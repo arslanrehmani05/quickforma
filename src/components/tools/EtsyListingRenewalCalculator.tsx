@@ -1,10 +1,11 @@
+import { FeeRatesPanel } from '../ui/FeeRatesPanel';
 import React, { useState } from "react";
 import { Tag, DollarSign, Calendar, ShoppingBag } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const EtsyListingRenewalCalculator: React.FC = () => {
   const [activeListings, setActiveListings] = useState<number>(150);
@@ -20,8 +21,9 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
   // Etsy Listing fees:
   // $0.20 per listing for 4 months (or $0.05/month per active listing on average)
   // Plus $0.20 auto-renewal every time an item sells from a multi-quantity listing
-  const listingExpirationFeeMonthly = (activeListings * 0.20) / 4;
-  const autoRenewalSaleFeeMonthly = monthlySalesUnits * 0.20;
+  const [listingFee, setListingFee] = useState<number>(0.20);
+  const listingExpirationFeeMonthly = (activeListings * listingFee) / 4;
+  const autoRenewalSaleFeeMonthly = monthlySalesUnits * listingFee;
   const totalMonthlyListingFees = listingExpirationFeeMonthly + autoRenewalSaleFeeMonthly;
   const annualizedListingCost = totalMonthlyListingFees * 12;
   const listingFeePercentOfRevenue = monthlyGrossRevenue > 0 ? (totalMonthlyListingFees / monthlyGrossRevenue) * 100 : 0;
@@ -67,13 +69,13 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Listing Fees"
-          value={`$${fmt(totalMonthlyListingFees)}`}
+          value={`${usd(totalMonthlyListingFees)}`}
           subtitle="Fixed catalog cost"
           variant="indigo"
         />
         <ResultCard
           title="Annualized Listing Fees"
-          value={`$${fmt(annualizedListingCost)}`}
+          value={`${usd(annualizedListingCost)}`}
           subtitle="12-month overhead"
           variant="light"
         />
@@ -85,7 +87,7 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
         />
         <ResultCard
           title="Sales Auto-Renewals"
-          value={`$${fmt(autoRenewalSaleFeeMonthly)}`}
+          value={`${usd(autoRenewalSaleFeeMonthly)}`}
           subtitle={`${monthlySalesUnits} sales x $0.20`}
           variant="light"
         />
@@ -94,9 +96,16 @@ export const EtsyListingRenewalCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Etsy Fee Optimization</h4>
         <p className="text-slate-600">
-          Etsy charges $0.20 when creating/renewing every 4 months ($${fmt(listingExpirationFeeMonthly)}/mo) plus an additional $0.20 each time a quantity item sells ($${fmt(autoRenewalSaleFeeMonthly)}/mo). Retiring non-performing listings with 0 views saves $0.60 per item annually.
+          Etsy charges $0.20 when creating/renewing every 4 months (${usd(listingExpirationFeeMonthly)}/mo) plus an additional $0.20 each time a quantity item sells (${usd(autoRenewalSaleFeeMonthly)}/mo). Retiring non-performing listings with 0 views saves $0.60 per item annually.
         </p>
       </div>
+      <FeeRatesPanel
+        fields={[
+          { label: 'Listing Fee ($)', value: listingFee, onChange: setListingFee, step: 0.05, prefix: '$' },
+        ]}
+        checked="2026-12-03"
+        sources={[{ label: "Etsy's fees and payments policy", url: 'https://www.etsy.com/legal/fees/' }]}
+      />
     </div>
   );
 };

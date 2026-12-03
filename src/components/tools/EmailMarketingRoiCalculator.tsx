@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const EmailMarketingRoiCalculator: React.FC = () => {
   const [campaignRevenue, setCampaignRevenue] = useState<number>(14500);
@@ -85,13 +85,13 @@ export const EmailMarketingRoiCalculator: React.FC = () => {
         />
         <ResultCard
           title="Revenue / Email Sent"
-          value={`$${fmt(revenuePerSubscriber)}`}
+          value={`${usd(revenuePerSubscriber)}`}
           subtitle="Per subscriber in list"
           variant="light"
         />
         <ResultCard
           title="Revenue / Click"
-          value={`$${fmt(revenuePerClick)}`}
+          value={`${usd(revenuePerClick)}`}
           subtitle="Per interested clicker"
           variant="light"
         />
@@ -100,7 +100,7 @@ export const EmailMarketingRoiCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Email Marketing Benchmark</h4>
         <p className="text-slate-600">
-          Generating <strong className="text-slate-800">${(campaignRevenue / (totalEspSoftwareAndCopyCost || 1)).toFixed(1)} for every $1.00 spent</strong> aligns with the direct marketing industry standard of 36:1 to 42:1 email ROI, monetizing each subscriber at <strong className="text-slate-800">${fmt(revenuePerSubscriber)} per send</strong>.
+          Generating <strong className="text-slate-800">${(campaignRevenue / (totalEspSoftwareAndCopyCost || 1)).toFixed(1)} for every $1.00 spent</strong> aligns with the direct marketing industry standard of 36:1 to 42:1 email ROI, monetizing each subscriber at <strong className="text-slate-800">{usd(revenuePerSubscriber)} per send</strong>.
         </p>
       </div>
     </div>

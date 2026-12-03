@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/HomeEquityLineOfCreditHeloc.tsx",
-        "fingerprintSha256": "9e92a2cd3bed29a100422d8c79aaa94aefb19368356f493de1d06f0daf3fa736",
-        "charCount": 5714,
+        "fingerprintSha256": "648e1d590ed70890e9e64afcbd656b4701598087b21c635cc05bfd4ba6bd96db",
+        "charCount": 5715,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.050Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.050Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/HomeEquityLineOfCreditHeloc.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -230,7 +259,7 @@
       "Assumes a fixed rate for the example.",
       "Repayment period fixed at 20 years.",
       "Fees and closing costs not included.",
-      "Lender criteria beyond CLTV are not modelled."
+      "Lender criteria beyond CLTV are not modeled."
     ],
     "faqs": [
       {

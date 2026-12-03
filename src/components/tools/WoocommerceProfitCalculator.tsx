@@ -1,3 +1,4 @@
+import { RateSourceNote } from '../ui/RateSourceNote';
 import React, { useState } from "react";
 import { ShoppingCart, Server, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
@@ -132,6 +133,11 @@ export const WoocommerceProfitCalculator: React.FC = () => {
           Unlike closed platforms that levy a 0.5%–2.0% transaction penalty for using third-party payment gateways, WooCommerce charges 0% platform commission on transactions. On ${monthlyRevenue.toLocaleString()} in revenue, avoiding a 1% Shopify third-party fee saves <strong className="text-slate-800">${(monthlyRevenue * 0.01).toLocaleString()}</strong> each month.
         </p>
       </div>
+      <RateSourceNote
+        checked="2026-12-03"
+        sources={[{ label: "Stripe's pricing page", url: 'https://stripe.com/pricing' }, { label: "Shopify's pricing page", url: 'https://www.shopify.com/pricing' }]}
+        note="Payment fees depend on the gateway you use with WooCommerce."
+      />
     </div>
   );
 };

@@ -4,7 +4,7 @@ import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
 import { SimpleCalculatorTemplate } from '../templates/SimpleCalculatorTemplate';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const DiscountCalculator: React.FC = () => {
   const [originalPrice, setOriginalPrice] = useState<number>(100);
@@ -49,8 +49,8 @@ export const DiscountCalculator: React.FC = () => {
         <ResultCard
           variant="indigo"
           title="Final Sale Price"
-          value={`$${fmt(finalPrice)}`}
-          subtitle={`You save $${fmt(discountAmount)} (${discountPercent}% off).`}
+          value={`${usd(finalPrice)}`}
+          subtitle={`You save ${usd(discountAmount)} (${discountPercent}% off).`}
         />
       }
     />

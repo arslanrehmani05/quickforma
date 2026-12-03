@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const FireFinancialIndependenceCalculator: React.FC = () => {
   const [annualLivingExpenses, setAnnualLivingExpenses] = useState<number>(65000);
@@ -113,7 +113,7 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
           />
           <ResultCard
             title="Monthly Passive Budget"
-            value={`$${fmt((annualLivingExpenses / 12), 0)}/mo`}
+            value={`${usd((annualLivingExpenses / 12), 0)}/mo`}
             subtitle="Safe withdrawal monthly cash"
             variant="light"
           />

@@ -293,20 +293,20 @@
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Calculate Mandatory Employer Payroll Taxes",
-          "calculation": "$4,960 (FICA SS 6.2%) + $1,160 (FICA Med 1.45%) + $42 (FUTA 0.6% on $7k) + $320 (SUTA 3.2% on an assumed $10k)",
-          "result": "$6,482 Mandatory Payroll Taxes"
+          "label": "Calculate Employer Payroll Taxes and Workers' Comp",
+          "calculation": "$4,960 (FICA SS 6.2%) + $1,160 (FICA Med 1.45%) + $42 (FUTA 0.6% on $7k) + $320 (SUTA 3.2% on an assumed $10k) + $960 (Workers' Comp 1.2%)",
+          "result": "$7,442 Employer Taxes & Workers' Comp"
         },
         {
           "stepIndex": 2,
-          "label": "Calculate Insurance and Retirement Overhead",
-          "calculation": "$960 (Workers Comp 1.2%) + $7,500 (Healthcare) + $3,200 (401k 4%)",
-          "result": "$11,660 Benefits & Insurance Overhead"
+          "label": "Calculate Health and Retirement Benefits",
+          "calculation": "$7,500 (Healthcare) + $3,200 (401(k) 4%)",
+          "result": "$10,700 Health & 401(k) Benefits"
         },
         {
           "stepIndex": 3,
           "label": "Compute True Total Annual Cost to Employer",
-          "calculation": "$80,000 Base Salary + $6,482 Taxes + $11,660 Benefits",
+          "calculation": "$80,000 Base Salary + $7,442 Taxes & Workers' Comp + $10,700 Benefits",
           "result": "$98,142 Total Cost to Employer"
         },
         {
@@ -331,7 +331,7 @@
       "Models US statutory tax caps based on federal parameters (2026 Social Security wage base $184,500 per IRS Publication 15 (2026), FUTA wage base $7,000).",
       "The state unemployment (SUTA) taxable wage base is an unverified assumption of $10,000. Real state wage bases range from roughly $7,000 to over $70,000 and rates depend on each employer's experience rating, so SUTA is likely understated in states with a higher base. Check your state's notice for the actual base and rate.",
       "Does not model local municipal payroll taxes (e.g., NYC, Philadelphia, San Francisco local transit taxes).",
-      "FUTA is taken at the 0.6% net rate (full state credit); employers in credit-reduction states pay more. State-specific payroll taxes (such as paid family leave) and the employee-only 0.9% Additional Medicare Tax are not modelled.",
+      "FUTA is taken at the 0.6% net rate (full state credit); employers in credit-reduction states pay more. State-specific payroll taxes (such as paid family leave) and the employee-only 0.9% Additional Medicare Tax are not modeled.",
       "Tax year: the tool uses the 2026 rules by default (until January 1, 2027) and lets you switch to 2027. The 2027 figures come from IRS Revenue Procedure 2026-35 (standard deduction $16,600 single, $33,200 married filing jointly, $24,925 head of household, and the 2027 rate tables) and the Social Security Administration's 2027 wage base of $192,300."
     ],
     "faqs": [

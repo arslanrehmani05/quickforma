@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const RealEstateEquityMultipleCalculator: React.FC = () => {
   const [initialEquityInvested, setInitialEquityInvested] = useState<number>(100000);
@@ -103,7 +103,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Syndication Performance Benchmark</h4>
         <p className="text-slate-600">
-          An Equity Multiple of <strong className="text-slate-800">{equityMultiple.toFixed(2)}x</strong> means that for every $1.00 invested, the investor receives <strong className="text-slate-800">${fmt(equityMultiple)} in total distributions</strong>. Commercial real estate private equity targets 1.8x to 2.2x on 5-year investment horizons.
+          An Equity Multiple of <strong className="text-slate-800">{equityMultiple.toFixed(2)}x</strong> means that for every $1.00 invested, the investor receives <strong className="text-slate-800">{usd(equityMultiple)} in total distributions</strong>. Commercial real estate private equity targets 1.8x to 2.2x on 5-year investment horizons.
         </p>
       </div>
     </div>

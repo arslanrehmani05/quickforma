@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 interface ExpenseItem {
   description: string;
@@ -60,7 +60,7 @@ export const StudyGroupExpenseSplitter: React.FC = () => {
           <ResultCard
             variant="light"
             title="Total Group Bill"
-            value={`$${fmt(totalExpense)}`}
+            value={`${usd(totalExpense)}`}
             subtitle="Aggregated team expenses"
           />
           <ResultCard

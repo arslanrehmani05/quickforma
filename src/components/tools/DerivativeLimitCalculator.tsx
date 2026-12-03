@@ -13,7 +13,7 @@ export const DerivativeLimitCalculator: React.FC = () => {
 
   const result = useMemo(() => {
     const deriv = calculatePolynomialDerivative(coefficient, power);
-    const slopeAtX = deriv.coefficient * Math.pow(evalX, deriv.power);
+    const slopeAtX = deriv.coefficient === 0 ? 0 : deriv.coefficient * Math.pow(evalX, deriv.power);
 
     return {
       derivativeStr: deriv.derivativeStr,
@@ -83,7 +83,7 @@ export const DerivativeLimitCalculator: React.FC = () => {
           </div>
           <div className="bg-white/5 p-4 rounded-2xl border border-white/10">
             <div className="text-xs text-indigo-200 mb-1">Tangent Slope f'({evalX})</div>
-            <div className="text-3xl font-extrabold text-emerald-400 font-mono">{result.slopeAtX}</div>
+            <div className="text-3xl font-extrabold text-emerald-400 font-mono">{Number.isFinite(result.slopeAtX) ? result.slopeAtX : 'Undefined'}</div>
           </div>
         </div>
       </div>

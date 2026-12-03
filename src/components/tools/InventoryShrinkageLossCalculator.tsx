@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const InventoryShrinkageLossCalculator: React.FC = () => {
   const [recordedBookInventory, setRecordedBookInventory] = useState<number>(285000);
@@ -81,7 +81,7 @@ export const InventoryShrinkageLossCalculator: React.FC = () => {
         />
         <ResultCard
           title="Daily Financial Bleed"
-          value={`$${fmt(dailyLoss)} / day`}
+          value={`${usd(dailyLoss)} / day`}
           subtitle="Loss per calendar day"
           variant="light"
         />

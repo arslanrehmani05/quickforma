@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const SimpleSavingsGoalCalculator: React.FC = () => {
   const [savingsTarget, setSavingsTarget] = useState<number>(30000);
@@ -81,8 +81,8 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Required Monthly Deposit"
-            value={`$${fmt(monthlyDepositRequired)}/mo`}
-            subtitle={`$${fmt((monthlyDepositRequired / 4.33))}/week`}
+            value={`${usd(monthlyDepositRequired)}/mo`}
+            subtitle={`${usd((monthlyDepositRequired / 4.33))}/week`}
             variant="indigo"
           />
           <ResultCard
@@ -93,7 +93,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           />
           <ResultCard
             title="Interest Earned (HYSA)"
-            value={`+$${fmt(Math.max(0, savingsTarget - (currentSavings + monthlyDepositRequired * targetTimeMonths)), 0)}`}
+            value={`+${usd(Math.max(0, savingsTarget - (currentSavings + monthlyDepositRequired * targetTimeMonths)), 0)}`}
             subtitle="Free APY cash contribution"
             variant="indigo"
           />

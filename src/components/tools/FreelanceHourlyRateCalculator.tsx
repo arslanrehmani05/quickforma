@@ -3,7 +3,7 @@ import { DollarSign, ShieldAlert } from 'lucide-react';
 import { CopyButton } from '../common/CopyButton';
 import { ResetButton } from '../common/ResetButton';
 import { calculateFreelanceRate } from '../../utils/calculators/freelanceRate';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const FreelanceHourlyRateCalculator: React.FC = () => {
   const [targetSalary, setTargetSalary] = useState(80000);
@@ -134,16 +134,16 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
               <div className="p-5 rounded-2xl bg-indigo-600 text-white shadow-sm flex items-center justify-between">
                 <div>
                   <span className="text-[10px] uppercase font-bold text-indigo-200 block mb-0.5">Minimum Hourly Rate</span>
-                  <span className="text-3xl font-extrabold">${fmt(requiredHourlyRate)}</span>
+                  <span className="text-3xl font-extrabold">{usd(requiredHourlyRate)}</span>
                   <span className="text-xs text-indigo-200 block mt-0.5">/ hour</span>
                 </div>
-                <CopyButton textToCopy={`$${fmt(requiredHourlyRate)}/hr`} variant="secondary" />
+                <CopyButton textToCopy={`${usd(requiredHourlyRate)}/hr`} variant="secondary" />
               </div>
 
               <div className="grid grid-cols-2 gap-3 text-xs font-mono">
                 <div className="p-3 rounded-xl bg-white border border-slate-200">
                   <span className="text-slate-500 block text-[10px] uppercase">Daily Rate</span>
-                  <span className="text-slate-900 font-bold text-sm">${fmt(requiredDailyRate)}</span>
+                  <span className="text-slate-900 font-bold text-sm">{usd(requiredDailyRate)}</span>
                 </div>
                 <div className="p-3 rounded-xl bg-white border border-slate-200">
                   <span className="text-slate-500 block text-[10px] uppercase">Gross Revenue</span>

@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const OverheadRateCalculator: React.FC = () => {
   const [totalIndirectOverhead, setTotalIndirectOverhead] = useState<number>(240000);
@@ -46,16 +46,16 @@ export const OverheadRateCalculator: React.FC = () => {
               <div className="space-y-4">
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Overhead per Direct Labor Hour</div>
-                  <div className="text-4xl font-extrabold text-white">${fmt(ratePerLaborHour)}/DLH</div>
+                  <div className="text-4xl font-extrabold text-white">{usd(ratePerLaborHour)}/DLH</div>
                   <div className="text-xs text-indigo-200 mt-1">
-                    Apply ${fmt(ratePerLaborHour)} to product costs for every worker labor hour
+                    Apply {usd(ratePerLaborHour)} to product costs for every worker labor hour
                   </div>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Rate per Machine Hour:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${fmt(ratePerMachineHour)}/MH</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(ratePerMachineHour)}/MH</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Overhead as % of Labor $:</span>

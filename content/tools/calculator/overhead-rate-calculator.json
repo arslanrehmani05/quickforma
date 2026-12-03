@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OverheadRateCalculator.tsx",
-        "fingerprintSha256": "eec53f84b1605ff021173d4ea7936de7213ab481407de2d3b60f55b9f9efb520",
-        "charCount": 4165,
+        "fingerprintSha256": "a36ef5a28cb1be46e46e0ac725aa013d6ae42b5294a0056e265e83071a69802f",
+        "charCount": 4167,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:54.179Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:54.179Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OverheadRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

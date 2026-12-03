@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const GrossMarginStandaloneCalculator: React.FC = () => {
   const [sellingPrice, setSellingPrice] = useState<number>(150);
@@ -48,7 +48,7 @@ export const GrossMarginStandaloneCalculator: React.FC = () => {
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Gross Profit Margin</div>
                   <div className="text-4xl font-extrabold text-white">{grossMarginPercent.toFixed(1)}%</div>
                   <div className="text-xs text-indigo-200 mt-1">
-                    Gross Profit: <span className="font-bold text-white">${fmt(grossProfit)}/unit</span>
+                    Gross Profit: <span className="font-bold text-white">{usd(grossProfit)}/unit</span>
                   </div>
                 </div>
 
@@ -59,7 +59,7 @@ export const GrossMarginStandaloneCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Target Price for {targetMargin}% Margin:</span>
-                    <p className="text-indigo-200 font-bold text-sm mt-0.5">${fmt(targetSellingPrice)}</p>
+                    <p className="text-indigo-200 font-bold text-sm mt-0.5">{usd(targetSellingPrice)}</p>
                   </div>
                 </div>
               </div>

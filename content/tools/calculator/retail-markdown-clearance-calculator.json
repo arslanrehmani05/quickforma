@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RetailMarkdownClearanceCalculator.tsx",
-        "fingerprintSha256": "b5ee11c22108bd11b2ff10b4a9604b7db32f5bf2648f510d04ede0b67336345c",
-        "charCount": 4671,
+        "fingerprintSha256": "3971f7118587824a2f6923f8f95f583492cf5a33c61f6095253cea186d826573",
+        "charCount": 4710,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:55.531Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:55.531Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RetailMarkdownClearanceCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -223,7 +252,7 @@
     "assumptionsAndLimitations": [
       "Assumes all units sell at the clearance price.",
       "Ignores holding and handling costs.",
-      "Demand response to discounts is not modelled.",
+      "Demand response to discounts is not modeled.",
       "Excludes sales tax."
     ],
     "faqs": [

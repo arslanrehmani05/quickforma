@@ -3,6 +3,7 @@ import { UserMinus, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const TerminationLetterGenerator: React.FC = () => {
   const [employeeName, setEmployeeName] = useState("Jordan Miller");
@@ -81,7 +82,10 @@ ${companyName}
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Official Separation Letter</span>
-            <CopyButton textToCopy={formattedLetter} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedLetter} documentTitle="Termination Letter" />
+              <CopyButton textToCopy={formattedLetter} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted letter" readOnly rows={10} value={formattedLetter} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

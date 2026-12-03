@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PropertyCapRateSensitivityCalculator.tsx",
-        "fingerprintSha256": "6b1dc60d7410060fc888eed4a2b0ea9ed6e83ecd501d0f1babcd0e510cfa8f40",
-        "charCount": 5974,
+        "fingerprintSha256": "341941085616531fba69150c5fe6b67d47f37346f248d3eaebd8a82bc1ad17b2",
+        "charCount": 6192,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.150Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.150Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PropertyCapRateSensitivityCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -81,7 +110,7 @@
     "overview": {
       "whatItDoes": "Divides NOI by each cap rate in a small matrix.",
       "whoShouldUseIt": "Real estate investors, appraisers and lenders.",
-      "whenToUseIt": "Underwriting a purchase or modelling exit value.",
+      "whenToUseIt": "Underwriting a purchase or modeling exit value.",
       "whyItIsUseful": "Small changes in cap rates cause large changes in value."
     },
     "keyFeatures": [

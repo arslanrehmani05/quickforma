@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const TenantTurnoverCostCalculator: React.FC = () => {
   const [monthlyRent, setMonthlyRent] = useState<number>(2400);
@@ -104,7 +104,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Retention Breakeven"
-          value={`$${fmt((totalTurnoverFinancialLoss / 12))}/mo`}
+          value={`${usd((totalTurnoverFinancialLoss / 12))}/mo`}
           subtitle="Concession buffer to renew"
           variant="light"
         />
@@ -113,7 +113,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Tenant Retention ROI</h4>
         <p className="text-slate-600">
-          Losing a tenant burns <strong className="text-slate-800">${totalTurnoverFinancialLoss.toLocaleString()}</strong> in uncollected rent and turnover labor. Offering an existing tenant a $100/month rent concession costs only $1,200 annually—saving <strong className="text-slate-800">${(totalTurnoverFinancialLoss - 1200).toLocaleString()}</strong> compared to turnover downtime.
+          Losing a tenant burns <strong className="text-slate-800">${totalTurnoverFinancialLoss.toLocaleString()}</strong> in uncollected rent and turnover labor. Offering an existing tenant a $100/month rent concession costs $1,200 a year, which {totalTurnoverFinancialLoss > 1200 ? <>saves <strong className="text-slate-800">${(totalTurnoverFinancialLoss - 1200).toLocaleString()}</strong> compared with a turnover.</> : <>is more than this turnover costs, so a concession that size would not pay for itself.</>}
         </p>
       </div>
     </div>

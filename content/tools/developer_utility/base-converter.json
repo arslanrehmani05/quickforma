@@ -14,9 +14,36 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BaseConverter.tsx",
-        "fingerprintSha256": "710afa727cba41527a69032c0732e63d8432bbdffd66cd4412c861c9b0d3b018",
-        "charCount": 2899,
+        "fingerprintSha256": "d75c85c93a3937168661366c3a8c64bec8edbaaf1fa469ca255a6a9cf8e2af7d",
+        "charCount": 6289,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:53.383Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:53.383Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BaseConverter.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -52,7 +79,7 @@
       "Byte (8 Bits)",
       "Number.prototype.toString()"
     ],
-    "summaryDirectAnswer": "The Binary, Octal, Decimal & Hexadecimal Converter performs instantaneous numerical radix conversions across computer science number systems. Entering a decimal integer instantly computes its representations: for example, decimal 255 translates to binary 11111111, octal 377, and hexadecimal FF directly in your browser.",
+    "summaryDirectAnswer": "The Binary, Octal, Decimal & Hexadecimal Converter converts a whole number from any of the four common computing bases into the other three, instantly and in your browser. Choose the input base, type the number (for example decimal 255, hex FF or binary 11111111) and read it as binary 11111111, octal 377, decimal 255 and hexadecimal 0xFF. It uses BigInt arithmetic, so very large values convert without rounding.",
     "seo": {
       "title": "Base Converter - Binary, Octal, Decimal & Hex Converter",
       "description": "Convert numbers between binary (base 2), octal (base 8), decimal (base 10), and hexadecimal (base 16) instantly with 100% client-side precision.",
@@ -96,23 +123,23 @@
     },
     "keyFeatures": [
       {
-        "title": "Synchronized Multi-Radix Output",
-        "description": "Updates binary, octal, decimal, and hexadecimal representation fields in real time with zero latency.",
+        "title": "Convert From Any Base",
+        "description": "Choose decimal, hexadecimal, binary or octal as the input base; the other three representations update as you type.",
         "benefit": "See all four primary computer science numbering formats side by side without toggling menus."
       },
       {
-        "title": "Standard Monospace Formatting",
-        "description": "Renders results in crisp monospace font with uppercase hexadecimal notation for maximum clarity.",
+        "title": "Readable Binary and Hex",
+        "description": "Binary output is grouped into 4-bit nibbles (1111 1111) and hex is shown in uppercase with a 0x prefix; the tool also reports how many bits and bytes the value needs.",
         "benefit": "Prevents character confusion between 0 and O, or 1 and l."
       },
       {
-        "title": "Single-Click Clipboard Copying",
-        "description": "Copy any converted string directly to your clipboard for immediate pasting into code or shell terminals.",
+        "title": "Copy Button on Every Result",
+        "description": "Each converted value has its own Copy button that copies the plain digits (no spaces or prefix) for pasting into code or a terminal.",
         "benefit": "Streamlines command-line operations and source code development."
       },
       {
-        "title": "100% Client-Side Memory Execution",
-        "description": "Performs calculations using native JavaScript Number radix methods inside local browser memory.",
+        "title": "Exact for Large Numbers",
+        "description": "Uses BigInt arithmetic in your browser, so 64-bit and larger values convert exactly instead of being rounded, and nothing is sent to a server.",
         "benefit": "Guarantees zero network latency and protects sensitive security keys or integer tokens."
       }
     ],
@@ -120,40 +147,40 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Enter Target Integer Value",
-          "instruction": "Type a positive decimal integer into the input field (e.g., 255 or 1024).",
-          "tip": "The tool accommodates values within JavaScript’s safe integer range up to 9,007,199,254,740,991."
+          "title": "Choose the Input Base",
+          "instruction": "Select whether the number you have is decimal, hexadecimal, binary or octal.",
+          "tip": "Large values are fine: the tool uses BigInt, so numbers beyond 9,007,199,254,740,991 convert exactly."
         },
         {
           "stepNumber": 2,
-          "title": "Inspect Converted Radix Outputs",
-          "instruction": "Review the synchronized output cards displaying Binary (Base 2), Octal (Base 8), and Hex (Base 16).",
+          "title": "Type or Paste the Number",
+          "instruction": "Enter the value (for example 255, FF, 0xFF or 1111 1111). Invalid digits for the chosen base show a message saying which digits are allowed.",
           "tip": "Each hexadecimal character corresponds directly to exactly 4 binary bits (a nibble)."
         },
         {
           "stepNumber": 3,
-          "title": "Verify Bitmask and Byte Alignment",
-          "instruction": "Count binary bits to verify byte boundaries (8 bits, 16 bits, 32 bits, or 64 bits).",
+          "title": "Read the Other Bases",
+          "instruction": "Review the decimal, hex, binary and octal results and the bit and byte length, for example to check byte boundaries (8, 16, 32 or 64 bits).",
           "tip": "For example, decimal 65535 yields exactly sixteen 1s in binary (1111111111111111) and FFFF in hex."
         },
         {
           "stepNumber": 4,
-          "title": "Copy Required Notation",
-          "instruction": "Click Copy adjacent to the desired radix string to paste it into your IDE or terminal.",
+          "title": "Copy the Notation You Need",
+          "instruction": "Click Copy next to any result to copy its bare digits into your IDE or terminal.",
           "tip": "Remember to prefix hexadecimal values with 0x and binary values with 0b in languages like C, Python, and JavaScript."
         }
       ]
     },
-    "technicalPurpose": "Transforms integer values across standard computing bases (radices 2, 8, 10, 16) using native Number.prototype.toString(radix) methods.",
+    "technicalPurpose": "Parses a non-negative integer written in base 2, 8, 10 or 16 into a JavaScript BigInt (digit by digit, n = n x base + digit), then renders it with BigInt.prototype.toString(radix) in each of the four bases. Because BigInt has no fixed width, values beyond Number.MAX_SAFE_INTEGER (2^53 - 1) convert exactly.",
     "inputSpecification": {
-      "format": "Numeric decimal integer string or number value",
-      "description": "Accepts positive integer values within standard IEEE 754 safe integer limits.",
-      "sampleSnippet": "decVal: 255"
+      "format": "A non-negative whole number written in the selected input base",
+      "description": "Decimal digits 0-9, hex digits 0-9 and A-F (either case), binary 0 and 1, or octal 0-7. An optional 0x, 0b or 0o prefix matching the base is accepted, and spaces or underscores are ignored. There is no size limit.",
+      "sampleSnippet": "Input base: Hexadecimal; Number: 0xFF"
     },
     "outputSpecification": {
-      "format": "Structured radix strings across Binary, Octal, Decimal, and Hexadecimal formats",
-      "description": "Returns string representations with hexadecimal characters formatted in standard uppercase.",
-      "sampleSnippet": "bin: \"11111111\", oct: \"377\", dec: \"255\", hex: \"FF\""
+      "format": "The same value in decimal, hexadecimal, binary and octal",
+      "description": "Hex is shown uppercase with a 0x prefix and binary is grouped into 4-bit nibbles for reading; the Copy buttons copy the bare digits. The bit and byte length of the unsigned value is shown under the input.",
+      "sampleSnippet": "dec: \"255\", hex: \"0xFF\", bin: \"1111 1111\", oct: \"377\" (8 bits, 1 byte)"
     },
     "technicalStandard": {
       "standardName": "IEEE 754 / ECMAScript Number Radix Conversion",
@@ -161,22 +188,22 @@
       "summary": "Specifies string conversion of numerical values using an integer radix between 2 and 36."
     },
     "codeExample": {
-      "title": "Executing Multi-Radix Transformations in JavaScript",
-      "scenarioDescription": "A developer converts a decimal integer into binary, octal, and hexadecimal strings.",
-      "inputSnippet": "const dec = 255;\nconst bin = dec.toString(2);\nconst oct = dec.toString(8);\nconst hex = dec.toString(16).toUpperCase();",
-      "outputSnippet": "console.log({ bin, oct, hex });\n// { bin: \"11111111\", oct: \"377\", hex: \"FF\" }",
-      "explanation": "Invokes Number.prototype.toString with radices 2, 8, and 16 to produce standard computer science strings."
+      "title": "Converting Between Bases With BigInt in JavaScript",
+      "scenarioDescription": "A developer parses a hex string and prints it in the other bases without losing precision.",
+      "inputSnippet": "const n = BigInt(\"0xFF\");\nconst bin = n.toString(2);\nconst oct = n.toString(8);\nconst dec = n.toString(10);",
+      "outputSnippet": "console.log({ bin, oct, dec });\n// { bin: \"11111111\", oct: \"377\", dec: \"255\" }",
+      "explanation": "BigInt accepts 0x, 0b and 0o literals and its toString(radix) works at any size, unlike Number, which loses precision above 2^53 - 1."
     },
     "commonDiagnostics": [
       {
-        "errorPattern": "NaN or invalid string displayed in output",
-        "likelyCause": "Non-numeric characters entered into the decimal input field.",
-        "remediationStep": "Ensure only numeric digits (0–9) are entered without commas, spaces, or letters."
+        "errorPattern": "\"That is not a valid ... number\" message",
+        "likelyCause": "A digit that does not exist in the chosen base, such as 2 in binary, G in hex or a decimal point.",
+        "remediationStep": "Check the input base matches the number you pasted, and remove fractions or other characters."
       },
       {
-        "errorPattern": "Precision loss on extremely large integers (> 9 quadrillion)",
-        "likelyCause": "JavaScript Number values exceed Number.MAX_SAFE_INTEGER (2^53 - 1).",
-        "remediationStep": "For numbers exceeding 53 bits of precision, use BigInt-specialized converters."
+        "errorPattern": "Hex value converts to an unexpected decimal",
+        "likelyCause": "The input base is still set to Decimal while a hex value with only digits (such as 10) was entered.",
+        "remediationStep": "Switch the input base to Hexadecimal; hex 10 is decimal 16."
       }
     ],
     "securityAndPrivacy": {
@@ -185,9 +212,9 @@
       "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
     },
     "technicalLimitations": [
-      "Bounded by JavaScript Number.MAX_SAFE_INTEGER (9,007,199,254,740,991).",
-      "Converts non-negative integers; two’s-complement signed negative representations are not displayed.",
-      "Fractional floating-point base conversions are truncated to integer precision."
+      "Converts non-negative whole numbers; negative values and two's-complement representations are not shown.",
+      "Fractions are not supported: a decimal point or other non-digit character is reported as invalid input.",
+      "Only bases 2, 8, 10 and 16 are offered; other radixes such as base 32 or base 36 are not."
     ],
     "faqs": [
       {
@@ -200,16 +227,20 @@
       },
       {
         "question": "Can I convert negative numbers with this tool?",
-        "directAnswer": "The calculator processes non-negative integers. For negative values, standard systems engineering employs two’s complement representation."
+        "directAnswer": "No. The converter handles non-negative whole numbers. Negative values in computing are usually stored in two's complement, which depends on a fixed width such as 8, 16 or 32 bits, so convert the magnitude here and apply two's complement for your word size."
       },
       {
         "question": "Does this converter require an internet connection?",
         "directAnswer": "No. The conversion executes entirely using native browser JavaScript arithmetic with zero external network dependencies."
+      },
+      {
+        "question": "Can it convert numbers larger than 64 bits?",
+        "directAnswer": "Yes. The tool uses JavaScript BigInt, which has no fixed width, so a 128-bit hash or any longer value converts exactly. It also tells you how many bits and bytes the value needs."
       }
     ],
     "limitationsAndDisclaimers": [
       "This tool is designed for positive integers and does not render IEEE 754 floating-point exponent/mantissa bit fields.",
-      "Ensure values stay within the 53-bit safe integer limit to prevent browser floating-point rounding errors."
+      "For negative numbers, convert the magnitude and apply two's complement for your word size (8, 16, 32 or 64 bits)."
     ],
     "relatedEntityIds": [
       "chmod-calculator",

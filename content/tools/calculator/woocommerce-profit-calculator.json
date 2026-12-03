@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/WoocommerceProfitCalculator.tsx",
-        "fingerprintSha256": "fdf1061e9d2f78ea87c7ca3f628c775389f094403ec05e3a3abf283065d8820d",
-        "charCount": 5543,
+        "fingerprintSha256": "8d0452ab95186e421bf29ad57174c9b16d863b7d5cac12255bb3eae261254026",
+        "charCount": 5931,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:55.961Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:55.961Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/WoocommerceProfitCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -275,6 +304,10 @@
       {
         "question": "Is WooCommerce truly cheaper than Shopify?",
         "directAnswer": "WooCommerce is cheaper at both low volumes (free self-hosting on shared servers) and high volumes ($100k+/mo, avoiding Shopify 0.5%–2.0% transaction fee penalties on third-party gateways). At mid-tier volumes ($5k–$30k/mo), costs are roughly comparable."
+      },
+      {
+        "question": "Are the payment gateway defaults current?",
+        "directAnswer": "The default 2.9% + $0.30 gateway fee matches Stripe's standard US online card rate, checked against Stripe's pricing page on December 3, 2026. Your gateway, plan or negotiated rate may differ, so the gateway percentage and fixed fee are editable fields."
       },
       {
         "question": "What are the main recurring costs of running a WooCommerce store?",

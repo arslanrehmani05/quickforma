@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BillOfMaterialsCostCalculator.tsx",
-        "fingerprintSha256": "2a75532c8a0d350550261911ac3ab591d76f1aaaab3efd4982ec43c1523e86bb",
-        "charCount": 5748,
+        "fingerprintSha256": "00b8ab6c78bee5caad6b07dbcb7ae16dc7447adced9abe0c6d49e064c7dba795",
+        "charCount": 5746,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:55.997Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:55.997Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BillOfMaterialsCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

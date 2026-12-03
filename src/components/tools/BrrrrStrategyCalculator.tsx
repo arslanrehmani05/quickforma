@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const BrrrrStrategyCalculator: React.FC = () => {
   const [purchasePrice, setPurchasePrice] = useState<number>(140000);
@@ -115,7 +115,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
         />
         <ResultCard
           title="Net Monthly Cash Flow"
-          value={`$${fmt(cashFlowMonthly)}/mo`}
+          value={`${usd(cashFlowMonthly)}/mo`}
           subtitle={`$${cashFlowAnnual.toLocaleString()}/year net`}
           variant="light"
         />
@@ -130,7 +130,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">BRRRR Execution Verdict</h4>
         <p className="text-slate-600">
-          Total all-in investment was ${totalAllInCost.toLocaleString()} (purchase + rehab). The 75% cash-out refinance returns <strong className="text-slate-800">${cashRecoveredAtRefinance.toLocaleString()} in tax-free debt proceeds</strong>, leaving {isInfiniteReturn ? "zero dollars" : `$${cashLeftInDeal.toLocaleString()}`} trapped in the deal while generating <strong className="text-slate-800">${fmt(cashFlowMonthly)} monthly passive cash flow</strong>.
+          Total all-in investment was ${totalAllInCost.toLocaleString()} (purchase + rehab). The 75% cash-out refinance returns <strong className="text-slate-800">${cashRecoveredAtRefinance.toLocaleString()} in tax-free debt proceeds</strong>, leaving {isInfiniteReturn ? "zero dollars" : `$${cashLeftInDeal.toLocaleString()}`} trapped in the deal while generating <strong className="text-slate-800">{usd(cashFlowMonthly)} monthly passive cash flow</strong>.
         </p>
       </div>
     </div>

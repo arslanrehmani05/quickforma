@@ -5,7 +5,7 @@ import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 import { sbaUpfrontFee } from '../../utils/calculators/sbaFees';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const Sba7aLoanCalculator: React.FC = () => {
   const [loanAmount, setLoanAmount] = useState<number>(500000);
@@ -37,7 +37,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
           <ToolHeader
             icon={Building2}
             title="SBA 7(a) Small Business Loan Calculator"
-            description="Calculate monthly amortization payments, the estimated SBA upfront guaranty fee (FY2027 schedule, on the guaranteed portion), and total cost of borrowing. Fee waivers are not modelled; confirm with your lender."
+            description="Calculate monthly amortization payments, the estimated SBA upfront guaranty fee (FY2027 schedule, on the guaranteed portion), and total cost of borrowing. Fee waivers are not modeled; confirm with your lender."
           />
           <ResetButton onReset={() => {
             setLoanAmount(500000);
@@ -66,7 +66,7 @@ export const Sba7aLoanCalculator: React.FC = () => {
               <div className="space-y-4">
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Monthly Payment (P&I)</div>
-                  <div className="text-4xl font-extrabold text-white">${fmt(monthlyPayment)}/mo</div>
+                  <div className="text-4xl font-extrabold text-white">{usd(monthlyPayment)}/mo</div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Combined Rate: {interestRate.toFixed(2)}% over {termYears} years
                   </div>

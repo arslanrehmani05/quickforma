@@ -1,10 +1,11 @@
+import { FeeRatesPanel } from '../ui/FeeRatesPanel';
 import React, { useState } from "react";
 import { ShoppingBag, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const MercariSellerFeeCalculator: React.FC = () => {
   const [salePrice, setSalePrice] = useState<number>(45.0);
@@ -15,8 +16,8 @@ export const MercariSellerFeeCalculator: React.FC = () => {
   // plus any buyer-paid shipping for listings created or updated on or after 2025-01-06; no separate seller processing fee;
   // Direct Deposit is free per completed deposit (2 dollars only if a deposit fails); Instant Pay costs 3 dollars per cash-out.
   // This tool models the seller-pays-shipping case, so buyer-paid shipping is 0 and the fee base is the item price.
-  const MERCARI_SELLING_FEE_RATE = 0.10;
-  const sellingFee = Math.max(0, salePrice) * MERCARI_SELLING_FEE_RATE;
+  const [sellingFeePct, setSellingFeePct] = useState<number>(10);
+  const sellingFee = Math.max(0, salePrice) * (sellingFeePct / 100);
   const grossProceeds = Math.max(0, salePrice - sellingFee - shippingPaidBySeller);
   const netEarnings = grossProceeds - directDepositFee - itemCost;
   const netMarginPct = salePrice > 0 ? ((netEarnings / salePrice) * 100).toFixed(1) : "0.0";
@@ -74,23 +75,30 @@ export const MercariSellerFeeCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Net Take-Home Profit"
-            value={`$${fmt(netEarnings)}`}
+            value={`${usd(netEarnings)}`}
             subtitle={`Net margin: ${netMarginPct}%`}
           />
           <ResultCard
             variant="light"
             title="Mercari Payout Balance"
-            value={`$${fmt((grossProceeds - directDepositFee))}`}
+            value={`${usd((grossProceeds - directDepositFee))}`}
             subtitle="After the 10% fee, shipping and cash-out; before item cost"
           />
           <ResultCard
             variant="light"
             title="Mercari Fees & Shipping"
-            value={`$${fmt((sellingFee + shippingPaidBySeller + directDepositFee))}`}
-            subtitle={`10% selling fee $${fmt(sellingFee)} + shipping + cash-out`}
+            value={`${usd((sellingFee + shippingPaidBySeller + directDepositFee))}`}
+            subtitle={`${sellingFeePct}% selling fee ${usd(sellingFee)} + shipping + cash-out`}
           />
         </div>
       </div>
+      <FeeRatesPanel
+        fields={[
+          { label: 'Selling Fee (%)', value: sellingFeePct, onChange: setSellingFeePct, step: 0.5, suffix: '%' },
+        ]}
+        checked="2026-12-03"
+        sources={[{ label: "Mercari's Fees on Mercari help page", url: 'https://www.mercari.com/us/help_center/article/169/' }]}
+      />
     </div>
   );
 };

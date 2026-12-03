@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const CrossDockingCostSavingsCalculator: React.FC = () => {
   const [annualPallets, setAnnualPallets] = useState<number>(14000);
@@ -91,20 +91,20 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
         />
         <ResultCard
           title="Savings per Pallet"
-          value={`$${fmt((traditionalCostPerPallet - crossDockFeePerPallet))}`}
+          value={`${usd((traditionalCostPerPallet - crossDockFeePerPallet))}`}
           subtitle="Direct transfer dividend"
           variant="light"
         />
         <ResultCard
           title="Traditional Total Cost"
           value={`$${traditionalTotalAnnual.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
-          subtitle={`$${fmt(traditionalCostPerPallet)} blended`}
+          subtitle={`${usd(traditionalCostPerPallet)} blended`}
           variant="light"
         />
         <ResultCard
           title="Cross-Dock Total Cost"
           value={`$${crossDockTotalAnnual.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
-          subtitle={`$${fmt(crossDockFeePerPallet)} blended`}
+          subtitle={`${usd(crossDockFeePerPallet)} blended`}
           variant="light"
         />
       </div>

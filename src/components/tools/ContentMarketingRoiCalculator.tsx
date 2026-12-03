@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const ContentMarketingRoiCalculator: React.FC = () => {
   const [contentCreationCost, setContentCreationCost] = useState<number>(6000);
@@ -93,7 +93,7 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
           <ResultCard
             title="Customers Won"
             value={`${customersAcquired}`}
-            subtitle={`Cost per acquisition: $${fmt(costPerAcquiredCustomer, 0)}`}
+            subtitle={`Cost per acquisition: ${usd(costPerAcquiredCustomer, 0)}`}
             variant="light"
           />
           <ResultCard

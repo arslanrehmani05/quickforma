@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const HomeEquityLineOfCreditHeloc: React.FC = () => {
   const [propertyAppraisedValue, setPropertyAppraisedValue] = useState<number>(550000);
@@ -103,13 +103,13 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
         />
         <ResultCard
           title="Draw Period Payment"
-          value={`$${fmt(monthlyInterestOnlyPayment)}/mo`}
+          value={`${usd(monthlyInterestOnlyPayment)}/mo`}
           subtitle="Interest-only payment"
           variant="light"
         />
         <ResultCard
           title="Repayment Reset Payment"
-          value={`$${fmt(monthlyPrincipalAndInterest)}/mo`}
+          value={`${usd(monthlyPrincipalAndInterest)}/mo`}
           subtitle="20-year P&I amortization"
           variant="light"
         />
@@ -124,7 +124,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Payment Shock Warning</h4>
         <p className="text-slate-600">
-          Borrowing ${actualDraw.toLocaleString()} requires only <strong className="text-slate-800">${fmt(monthlyInterestOnlyPayment)} monthly</strong> during the 10-year draw period. Once the draw period closes and repayment begins, monthly payments jump by <strong className="text-slate-800">${fmt((monthlyPrincipalAndInterest - monthlyInterestOnlyPayment))}/mo</strong> to satisfy mandatory 20-year principal amortization.
+          Borrowing ${actualDraw.toLocaleString()} requires only <strong className="text-slate-800">{usd(monthlyInterestOnlyPayment)} monthly</strong> during the 10-year draw period. Once the draw period closes and repayment begins, monthly payments jump by <strong className="text-slate-800">{usd((monthlyPrincipalAndInterest - monthlyInterestOnlyPayment))}/mo</strong> to satisfy mandatory 20-year principal amortization.
         </p>
       </div>
     </div>

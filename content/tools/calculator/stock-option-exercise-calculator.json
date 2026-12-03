@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/StockOptionExerciseCalculator.tsx",
-        "fingerprintSha256": "25b3c5325e16bfb7b6de1b9b64146b9af127e7a77cefdb21c45319d112db4edb",
-        "charCount": 6927,
+        "fingerprintSha256": "d72a999b59408f0e253352d97cfa7dd65615bec74acffaa1558537b50e17bd7c",
+        "charCount": 6926,
         "role": "primary_component"
       },
       {
@@ -29,6 +29,37 @@
         "fingerprintSha256": "fa97ee9fdd5dc4b3e7110d0e472fffdaa3d04fa2ff039a657875a16ae5e000f4",
         "charCount": 13266,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.767Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.767Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/StockOptionExerciseCalculator.tsx",
+          "src/utils/calculators/optionTax.ts",
+          "src/utils/calculators/payrollTax.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -252,7 +283,7 @@
     },
     "assumptionsAndLimitations": [
       "Federal tax only; no state tax or payroll tax.",
-      "AMT credits and holding period outcomes are not modelled.",
+      "AMT credits and holding period outcomes are not modeled.",
       "Tax tables are the tool's built-in 2026 figures.",
       "Not tax or financial advice."
     ],

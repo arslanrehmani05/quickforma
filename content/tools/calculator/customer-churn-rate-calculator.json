@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CustomerChurnRateCalculator.tsx",
-        "fingerprintSha256": "97b082650e1646b96268067b9eae1ff853a07edb7591512f220162e3f3edb156",
-        "charCount": 4504,
+        "fingerprintSha256": "9f781a2c16bf0a16005e3ca27178193f6be68fb5319d1b9a1721f7022aeff63c",
+        "charCount": 4503,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:57.399Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:57.399Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CustomerChurnRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -117,7 +146,7 @@
         {
           "stepNumber": 2,
           "title": "Enter customers lost",
-          "instruction": "Type the customers who cancelled in the month.",
+          "instruction": "Type the customers who canceled in the month.",
           "tip": "Exclude customers acquired during the month."
         },
         {

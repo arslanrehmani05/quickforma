@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const CrossBorderCurrencyConversionFee: React.FC = () => {
   const [transactionAmount, setTransactionAmount] = useState<number>(2500);
@@ -79,19 +79,19 @@ export const CrossBorderCurrencyConversionFee: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Payout in Base Currency"
-          value={`$${fmt(netReceived)}`}
+          value={`${usd(netReceived)}`}
           subtitle="Deposited in bank"
           variant="indigo"
         />
         <ResultCard
           title="Total FX & Border Cost"
-          value={`-$${fmt(totalFxLoss)}`}
+          value={`-${usd(totalFxLoss)}`}
           subtitle={`${effectiveLossPercent.toFixed(2)}% total take`}
           variant="light"
         />
         <ResultCard
           title="Mid-Market Benchmark"
-          value={`$${fmt(trueMarketValue)}`}
+          value={`${usd(trueMarketValue)}`}
           subtitle="Without bank spread"
           variant="light"
         />
@@ -106,7 +106,7 @@ export const CrossBorderCurrencyConversionFee: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Cross-Border Banking Insight</h4>
         <p className="text-slate-600">
-          Payment processors frequently quote a "free" or low payment fee while adding a hidden <strong className="text-slate-800">{fxMarkupPercent}%</strong> markup on the interbank exchange rate alongside a <strong className="text-slate-800">{crossBorderFlatFee}%</strong> cross-border card assessment. On this sale, you lose <strong className="text-slate-800">${fmt(totalFxLoss)}</strong> to international conversion spreads.
+          Payment processors frequently quote a "free" or low payment fee while adding a hidden <strong className="text-slate-800">{fxMarkupPercent}%</strong> markup on the interbank exchange rate alongside a <strong className="text-slate-800">{crossBorderFlatFee}%</strong> cross-border card assessment. On this sale, you lose <strong className="text-slate-800">{usd(totalFxLoss)}</strong> to international conversion spreads.
         </p>
       </div>
     </div>

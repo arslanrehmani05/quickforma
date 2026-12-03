@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const OrderCancellationRateCalculator: React.FC = () => {
   const [totalOrdersPlaced, setTotalOrdersPlaced] = useState<number>(4500);
@@ -22,7 +22,7 @@ export const OrderCancellationRateCalculator: React.FC = () => {
   const sellerCancellationRate = totalOrdersPlaced > 0 ? (sellerCancelled / totalOrdersPlaced) * 100 : 0;
   const totalCancellationRate = totalOrdersPlaced > 0 ? ((sellerCancelled + buyerCancelled) / totalOrdersPlaced) * 100 : 0;
   const lostGrossRevenue = (sellerCancelled + buyerCancelled) * avgOrderValue;
-  // Non-refundable payment processor fixed fees: Stripe/Shopify keeps fixed ~0.30 per cancelled card authorization
+  // Non-refundable payment processor fixed fees: Stripe/Shopify keeps fixed ~0.30 per canceled card authorization
   const nonRefundableFeesWasted = (sellerCancelled + buyerCancelled) * 0.30;
 
   // Amazon Pre-Fulfillment Cancellation Rate threshold is 2.5% strictly on seller-fault cancellations
@@ -89,12 +89,12 @@ export const OrderCancellationRateCalculator: React.FC = () => {
         <ResultCard
           title="Lost Gross Revenue"
           value={`$${lostGrossRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`${sellerCancelled + buyerCancelled} cancelled sales`}
+          subtitle={`${sellerCancelled + buyerCancelled} canceled sales`}
           variant="light"
         />
         <ResultCard
           title="Processor Fees Lost"
-          value={`-$${fmt(nonRefundableFeesWasted)}`}
+          value={`-${usd(nonRefundableFeesWasted)}`}
           subtitle="Unreturned card swipe fees"
           variant="light"
         />

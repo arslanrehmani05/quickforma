@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const CostPerAcquisitionCpaCalculator: React.FC = () => {
   const [totalSpend, setTotalSpend] = useState<number>(12500);
@@ -51,7 +51,7 @@ export const CostPerAcquisitionCpaCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Cost Per Acquisition (CPA)</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-white">
-                    ${fmt(cpa)}
+                    {usd(cpa)}
                   </div>
                   <p className={`text-xs font-bold ${status.color}`}>
                     LTV:CPA Ratio: {ltvCpaRatio.toFixed(2)}:1 ({status.label})
@@ -66,7 +66,7 @@ export const CostPerAcquisitionCpaCalculator: React.FC = () => {
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">LTV Surplus per Customer</span>
                     <span className="text-base font-bold text-emerald-400">
-                      ${fmt(Math.max(0, (customerLtv || 0) - cpa))}
+                      {usd(Math.max(0, (customerLtv || 0) - cpa))}
                     </span>
                   </div>
                 </div>

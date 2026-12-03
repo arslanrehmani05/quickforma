@@ -1,3 +1,4 @@
+import { FeeRatesPanel } from '../ui/FeeRatesPanel';
 import React, { useState } from 'react';
 import { CopyButton } from '../common/CopyButton';
 import { ResetButton } from '../common/ResetButton';
@@ -6,7 +7,7 @@ import { ToolSeoWrapper } from '../seo/ToolSeoWrapper';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const PaypalFeeCalculator: React.FC = () => {
   const [amount, setAmount] = useState<number>(250);
@@ -14,8 +15,10 @@ export const PaypalFeeCalculator: React.FC = () => {
 
   // Standard PayPal Goods & Services rate: 3.49% + $0.49 (US Domestic)
   // International: 4.99% + $0.49
-  const ratePct = transactionType === 'domestic' ? 3.49 : 4.99;
-  const fixedFee = 0.49;
+  const [domesticPct, setDomesticPct] = useState<number>(3.49);
+  const [internationalExtraPct, setInternationalExtraPct] = useState<number>(1.5);
+  const [fixedFee, setFixedFee] = useState<number>(0.49);
+  const ratePct = transactionType === 'domestic' ? domesticPct : domesticPct + internationalExtraPct;
   const rateDecimal = ratePct / 100;
 
   // Standard Fee when receiving `amount`
@@ -79,30 +82,39 @@ export const PaypalFeeCalculator: React.FC = () => {
         {/* Outputs */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
           <div className="p-5 bg-zinc-50 border border-zinc-200 rounded-xl space-y-3">
-            <span className="text-xs font-bold text-zinc-900 ">If customer pays ${fmt(amount)}</span>
+            <span className="text-xs font-bold text-zinc-900 ">If customer pays {usd(amount)}</span>
             <div className="space-y-1">
               <div className="text-xs text-zinc-500">PayPal Fee:</div>
-              <div className="text-lg font-extrabold text-black">${fmt(feeAmount)}</div>
+              <div className="text-lg font-extrabold text-black">{usd(feeAmount)}</div>
             </div>
             <div className="space-y-1 pt-2 border-t border-zinc-200">
               <div className="text-xs text-zinc-500">You take home:</div>
-              <div className="text-xl font-black text-zinc-900">${fmt(netAmount)}</div>
+              <div className="text-xl font-black text-zinc-900">{usd(netAmount)}</div>
             </div>
           </div>
 
           <div className="p-5 bg-black text-white border border-black rounded-xl space-y-3 shadow-md">
-            <span className="text-xs font-bold text-zinc-300 ">To receive exact ${fmt(amount)} net</span>
+            <span className="text-xs font-bold text-zinc-300 ">To receive exact {usd(amount)} net</span>
             <div className="space-y-1">
               <div className="text-xs text-zinc-400">Total amount to invoice customer:</div>
-              <div className="text-2xl font-black text-white">${fmt(grossInvoiceAmount)}</div>
+              <div className="text-2xl font-black text-white">{usd(grossInvoiceAmount)}</div>
             </div>
             <div className="space-y-1 pt-2 border-t border-zinc-800">
               <div className="text-xs text-zinc-400">PayPal Fee:</div>
-              <div className="text-sm font-bold text-zinc-300">${fmt(totalFeeToAsk)}</div>
+              <div className="text-sm font-bold text-zinc-300">{usd(totalFeeToAsk)}</div>
             </div>
           </div>
         </div>
       </div>
+      <FeeRatesPanel
+        fields={[
+          { label: 'Goods & Services Rate (%)', value: domesticPct, onChange: setDomesticPct, step: 0.01, suffix: '%' },
+          { label: 'International Extra (%)', value: internationalExtraPct, onChange: setInternationalExtraPct, step: 0.01, suffix: '%' },
+          { label: 'Fixed Fee ($)', value: fixedFee, onChange: setFixedFee, step: 0.01, prefix: '$' },
+        ]}
+        checked="2026-12-03"
+        sources={[{ label: "PayPal's US merchant fees page", url: 'https://www.paypal.com/webapps/mpp/merchant-fees' }]}
+      />
     </div>
   );
 };

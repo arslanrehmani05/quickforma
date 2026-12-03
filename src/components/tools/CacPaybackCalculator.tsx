@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const CacPaybackCalculator: React.FC = () => {
   const [cac, setCac] = useState<number>(1800);
@@ -58,7 +58,7 @@ export const CacPaybackCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Monthly Gross Profit / User:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${fmt(monthlyGrossProfit)}/mo</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(monthlyGrossProfit)}/mo</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">LTV to CAC Ratio:</span>

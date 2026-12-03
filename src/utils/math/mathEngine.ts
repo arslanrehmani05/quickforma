@@ -262,7 +262,8 @@ export function calculatePolynomialDerivative(a: number, n: number): {
   const coef = a * n;
   const pwr = n - 1;
   let str = '';
-  if (pwr === 0) str = `${coef}`;
+  if (coef === 0) str = '0'; // derivative of a constant (a = 0 or n = 0)
+  else if (pwr === 0) str = `${coef}`;
   else if (pwr === 1) str = `${coef}x`;
   else str = `${coef}x^${pwr}`;
 

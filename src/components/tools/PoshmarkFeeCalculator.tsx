@@ -1,10 +1,11 @@
+import { FeeRatesPanel } from '../ui/FeeRatesPanel';
 import React, { useState } from "react";
 import { ShoppingBag, Tag, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const PoshmarkFeeCalculator: React.FC = () => {
   const [salePrice, setSalePrice] = useState<number>(38.0);
@@ -14,7 +15,10 @@ export const PoshmarkFeeCalculator: React.FC = () => {
   // Poshmark Fee Schedule:
   // Under $15: Flat fee of $2.95
   // $15 and above: 20% commission fee
-  const poshmarkFee = salePrice < 15 ? 2.95 : salePrice * 0.20;
+  const [flatFee, setFlatFee] = useState<number>(2.95);
+  const [flatFeeLimit, setFlatFeeLimit] = useState<number>(15);
+  const [commissionPct, setCommissionPct] = useState<number>(20);
+  const poshmarkFee = salePrice < flatFeeLimit ? flatFee : salePrice * (commissionPct / 100);
   const netPayout = Math.max(0, salePrice - poshmarkFee - sellerShippingDiscount);
   const netProfit = netPayout - itemCost;
   const profitMarginPct = salePrice > 0 ? ((netProfit / salePrice) * 100).toFixed(1) : "0.0";
@@ -64,23 +68,33 @@ export const PoshmarkFeeCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Net Take-Home Profit"
-            value={`$${fmt(netProfit)}`}
+            value={`${usd(netProfit)}`}
             subtitle={`Net profit margin: ${profitMarginPct}%`}
           />
           <ResultCard
             variant="light"
             title="Poshmark Commission"
-            value={`$${fmt(poshmarkFee)}`}
+            value={`${usd(poshmarkFee)}`}
             subtitle={salePrice < 15 ? "Flat $2.95 fee (<$15)" : "Standard 20% platform commission"}
           />
           <ResultCard
             variant="light"
             title="Poshmark Net Deposit"
-            value={`$${fmt(netPayout)}`}
+            value={`${usd(netPayout)}`}
             subtitle="Credited directly to Poshmark balance"
           />
         </div>
       </div>
+      <FeeRatesPanel
+        fields={[
+          { label: 'Flat Fee ($)', value: flatFee, onChange: setFlatFee, step: 0.05, prefix: '$' },
+          { label: 'Flat Fee Applies Under ($)', value: flatFeeLimit, onChange: setFlatFeeLimit, step: 1, prefix: '$' },
+          { label: 'Commission (%)', value: commissionPct, onChange: setCommissionPct, step: 1, suffix: '%' },
+        ]}
+        checked="2026-12-03"
+        sources={[{ label: 'Poshmark fee guides (Vendoo)', url: 'https://blog.vendoo.co/everything-you-need-to-know-about-poshmark-selling-fees' }]}
+        note='US rates shown; Poshmark Canada uses different amounts.'
+      />
     </div>
   );
 };

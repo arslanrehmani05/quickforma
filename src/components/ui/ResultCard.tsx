@@ -1,5 +1,6 @@
 import React from 'react';
 import { Sparkles, ShieldCheck } from 'lucide-react';
+import { cleanResultText } from '../../utils/formatNumber';
 
 export interface ResultCardProps {
   variant?: 'indigo' | 'dark' | 'light';
@@ -20,6 +21,9 @@ export const ResultCard: React.FC<ResultCardProps> = ({
   className = '',
   children,
 }) => {
+  // A cleared divisor field must never show "NaN%" or "Infinity" to a visitor.
+  if (typeof value === 'string') value = cleanResultText(value);
+  if (subtitle) subtitle = cleanResultText(subtitle);
   if (variant === 'dark') {
     return (
       <div className={`bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 p-6 sm:p-8 rounded-3xl text-white shadow-xl space-y-6 ${className}`}>

@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const PayPerClickPpcBudgetCalculator: React.FC = () => {
   const [revenueTarget, setRevenueTarget] = useState<number>(50000);
@@ -77,7 +77,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <ResultCard
             title="Required Monthly Ad Spend"
             value={`$${totalMonthlyBudget.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-            subtitle={`Daily budget: $${fmt(dailySpend, 0)}/day`}
+            subtitle={`Daily budget: ${usd(dailySpend, 0)}/day`}
             variant="light"
           />
           <ResultCard
@@ -89,12 +89,12 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
           <ResultCard
             title="Projected ROAS"
             value={`${targetRoas.toFixed(2)}x`}
-            subtitle={`$${fmt((targetRoas * 100), 0)}% return on spend`}
+            subtitle={`${usd((targetRoas * 100), 0)}% return on spend`}
             variant="light"
           />
           <ResultCard
             title="Cost per Acquisition (CPA)"
-            value={`$${fmt((ordersRequired > 0 ? totalMonthlyBudget / ordersRequired : 0))}`}
+            value={`${usd((ordersRequired > 0 ? totalMonthlyBudget / ordersRequired : 0))}`}
             subtitle="Ad spend per paying customer"
             variant="light"
           />

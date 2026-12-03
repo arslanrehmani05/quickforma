@@ -3,7 +3,7 @@ import { DollarSign } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const SalesTaxCalculator: React.FC = () => {
   const [amount, setAmount] = useState<number>(250);
@@ -53,11 +53,11 @@ export const SalesTaxCalculator: React.FC = () => {
           <div className="p-6 rounded-2xl bg-indigo-600 text-white flex flex-col justify-between shadow-md">
             <div>
               <span className="text-xs font-bold  text-indigo-200">Total Total Including Tax</span>
-              <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">${fmt(totalAmount)}</div>
+              <div className="my-4 text-4xl sm:text-5xl font-extrabold text-white tracking-tight">{usd(totalAmount)}</div>
             </div>
             <div className="pt-4 border-t border-indigo-500/80 flex justify-between text-xs text-indigo-100">
               <span>Sales Tax Added:</span>
-              <span className="font-bold text-white">${fmt(taxAmount)}</span>
+              <span className="font-bold text-white">{usd(taxAmount)}</span>
             </div>
           </div>
         </div>

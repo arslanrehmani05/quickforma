@@ -19,7 +19,7 @@ export const WorkingCapitalCalculator: React.FC = () => {
 
   const netWorkingCapital = totalCurrentAssets - totalCurrentLiabilities;
   const currentRatio = totalCurrentLiabilities > 0 ? (totalCurrentAssets / totalCurrentLiabilities) : 0;
-  const quickRatio = totalCurrentLiabilities > 0 ? ((totalCurrentAssets - (inventory || 0)) / totalCurrentLiabilities) : 0;
+  const quickRatio = totalCurrentLiabilities > 0 ? (((cash || 0) + (accountsReceivable || 0)) / totalCurrentLiabilities) : 0;
 
   const getLiquidityStatus = () => {
     if (currentRatio >= 1.5 && quickRatio >= 1.0) {

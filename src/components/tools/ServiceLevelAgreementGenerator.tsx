@@ -3,6 +3,7 @@ import { ShieldCheck, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const ServiceLevelAgreementGenerator: React.FC = () => {
   const [providerName, setProviderName] = useState("CloudScale Hosting Solutions LLC");
@@ -72,7 +73,10 @@ Downtime caused by Customer's upstream internet service providers, unauthorized 
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Generated SLA Contract Terms</span>
-            <CopyButton textToCopy={formattedSla} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedSla} documentTitle="Service Level Agreement" />
+              <CopyButton textToCopy={formattedSla} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted sla" readOnly rows={10} value={formattedSla} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const WarehouseStorageCbmCalculator: React.FC = () => {
   const [palletCount, setPalletCount] = useState<number>(45);
@@ -87,7 +87,7 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
         />
         <ResultCard
           title="Cost / Pallet / Mo"
-          value={`$${fmt(costPerPalletPerMonth)}`}
+          value={`${usd(costPerPalletPerMonth)}`}
           subtitle="Blended pallet rate"
           variant="light"
         />
@@ -102,7 +102,7 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">3PL Warehousing Analysis</h4>
         <p className="text-slate-600">
-          Stowing {palletCount} pallets occupies <strong className="text-slate-800">{totalCbm.toFixed(1)} cubic meters</strong> of warehouse racking. Your effective storage cost is <strong className="text-slate-800">${fmt(costPerPalletPerMonth)}</strong> per pallet monthly, plus a one-time turnover fee of <strong className="text-slate-800">${fmt(oneTimeHandling)}</strong> for dock receiving and putaway.
+          Stowing {palletCount} pallets occupies <strong className="text-slate-800">{totalCbm.toFixed(1)} cubic meters</strong> of warehouse racking. Your effective storage cost is <strong className="text-slate-800">{usd(costPerPalletPerMonth)}</strong> per pallet monthly, plus a one-time turnover fee of <strong className="text-slate-800">{usd(oneTimeHandling)}</strong> for dock receiving and putaway.
         </p>
       </div>
     </div>

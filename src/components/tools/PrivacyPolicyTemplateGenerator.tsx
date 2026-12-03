@@ -3,6 +3,7 @@ import { Shield, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const PrivacyPolicyTemplateGenerator: React.FC = () => {
   const [businessName, setBusinessName] = useState("Vanguard Operations LLC");
@@ -70,7 +71,10 @@ Depending on your jurisdiction, you have the right to request access, correction
         <div className="space-y-2">
           <div className="flex items-center justify-between">
             <span className="text-xs font-bold uppercase tracking-wider text-slate-700">Generated Privacy Statement</span>
-            <CopyButton textToCopy={formattedPolicy} variant="ghost" />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={formattedPolicy} documentTitle="Privacy Policy" />
+              <CopyButton textToCopy={formattedPolicy} variant="ghost" />
+            </div>
           </div>
           <textarea aria-label="Formatted policy" readOnly rows={10} value={formattedPolicy} className="w-full p-4 font-mono text-xs bg-slate-900 text-emerald-400 rounded-2xl outline-none border border-slate-800" />
         </div>

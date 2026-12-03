@@ -1,3 +1,4 @@
+import { FeeRatesPanel } from '../ui/FeeRatesPanel';
 import React, { useState } from "react";
 import { Sparkles, DollarSign, PieChart, Users } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
@@ -20,9 +21,11 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
 
   // Kickstarter: 5% platform + Stripe (3% + $0.20 per pledge)
   // Indiegogo: 5% platform + payment processing 3% + $0.20 per transaction (Indiegogo help center "Fees"; checked 2026-12-03)
-  const platformFee = fundsRaised * 0.05;
-  const paymentFixedFee = 0.20; // same per-transaction fee on both platforms
-  const paymentPctFee = fundsRaised * 0.03;
+  const [platformPct, setPlatformPct] = useState<number>(5);
+  const [processingPct, setProcessingPct] = useState<number>(3);
+  const [paymentFixedFee, setPaymentFixedFee] = useState<number>(0.20); // same per-transaction fee on both platforms
+  const platformFee = fundsRaised * (platformPct / 100);
+  const paymentPctFee = fundsRaised * (processingPct / 100);
   const totalPaymentProcessing = paymentPctFee + (backerCount * paymentFixedFee);
 
   const totalDeductions = platformFee + totalPaymentProcessing;
@@ -111,9 +114,18 @@ export const KickstarterIndiegogoFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Fee Structure Breakdown</h4>
         <p className="text-slate-600">
-          Payment processing takes approximately <strong className="text-slate-800">${totalPaymentProcessing.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong> (3% + ${paymentFixedFee}/backer) on top of the 5% platform cut of <strong className="text-slate-800">${platformFee.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong>. Expect ~8.3% total leakage before manufacturing costs.
+          Payment processing takes approximately <strong className="text-slate-800">${totalPaymentProcessing.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong> ({processingPct}% + ${paymentFixedFee.toFixed(2)} per backer) on top of the {platformPct}% platform fee of <strong className="text-slate-800">${platformFee.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong>. Together that is {effectiveDeductionRate.toFixed(1)}% of the funds raised, before production costs.
         </p>
       </div>
+      <FeeRatesPanel
+        fields={[
+          { label: 'Platform Fee (%)', value: platformPct, onChange: setPlatformPct, step: 0.5, suffix: '%' },
+          { label: 'Processing (%)', value: processingPct, onChange: setProcessingPct, step: 0.1, suffix: '%' },
+          { label: 'Fixed Fee per Backer ($)', value: paymentFixedFee, onChange: setPaymentFixedFee, step: 0.05, prefix: '$' },
+        ]}
+        checked="2026-12-03"
+        sources={[{ label: "Kickstarter's fees", url: 'https://www.kickstarter.com/help/fees' }, { label: "Indiegogo's fees", url: 'https://help.indiegogo.com/article/596-fees' }]}
+      />
     </div>
   );
 };

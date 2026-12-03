@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const FulfillmentCostPerOrderCalculator: React.FC = () => {
   const [pickPackFee, setPickPackFee] = useState<number>(2.75); // 3PL base pick & pack
@@ -99,14 +99,14 @@ export const FulfillmentCostPerOrderCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Fulfillment / Order</span>
-              <p className="text-4xl font-extrabold text-emerald-400 mt-1">${fmt(totalFulfillmentCost)}</p>
+              <p className="text-4xl font-extrabold text-emerald-400 mt-1">{usd(totalFulfillmentCost)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Landed shipping expense</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">% of Order Value</span>
               <p className="text-4xl font-extrabold text-white mt-1">{fulfillmentCostRatioPct.toFixed(1)}%</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">of ${fmt(orderSalePrice)} basket</span>
+              <span className="text-[11px] text-slate-300 mt-1 block">of {usd(orderSalePrice)} basket</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

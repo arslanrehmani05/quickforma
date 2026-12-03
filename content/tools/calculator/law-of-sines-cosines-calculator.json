@@ -20,9 +20,39 @@
       },
       {
         "filePath": "src/utils/math/mathEngine.ts",
-        "fingerprintSha256": "376e4035e14a02418049fa1779c734d1c3185ac8ebda9405d190d91a782c3abd",
-        "charCount": 8171,
+        "fingerprintSha256": "7326e7e91ab27e35d4f439ac97626807673f4124ad2926ad28c1da19e262a8a1",
+        "charCount": 8250,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:53.109Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:53.109Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/LawOfSinesCosinesCalculator.tsx",
+          "src/utils/math/mathEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

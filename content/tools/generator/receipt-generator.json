@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ReceiptGenerator.tsx",
-        "fingerprintSha256": "83a2eba541794edff625dbab711c2336a3d4db550d32c5f1997206cd7685a671",
-        "charCount": 4774,
+        "fingerprintSha256": "c7fa4ff345eefdd35f419f0557202239ca792b1f6a6f63311c796cfa470642d2",
+        "charCount": 4778,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T06:00:18.900Z",
+    "lastAdaptedAt": "2026-12-03T04:32:52.516Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.506Z",
@@ -121,6 +121,30 @@
           "faqs"
         ],
         "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:52.516Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ReceiptGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
       }
     ]
   },

@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const DropshippingProfitMarginCalculator: React.FC = () => {
   const [retailPrice, setRetailPrice] = useState<number>(49.99);
@@ -24,10 +24,10 @@ export const DropshippingProfitMarginCalculator: React.FC = () => {
   const totalExpenses = totalLandedCost + safeAdSpend + gatewayFee;
   const netProfit = safePrice - totalExpenses;
   const netMarginPct = safePrice > 0 ? (netProfit / safePrice) * 100 : 0;
-  const roas = safeAdSpend > 0 ? safePrice / safeAdSpend : 0;
-
   // Maximum CPA allowable to break even (profit = $0)
   const maxAllowableCpa = Math.max(0, safePrice - totalLandedCost - gatewayFee);
+  // Break-even ROAS: the revenue each ad dollar must return for profit to reach $0 (price / contribution before ads)
+  const breakEvenRoas = maxAllowableCpa > 0 ? safePrice / maxAllowableCpa : 0;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -88,7 +88,7 @@ export const DropshippingProfitMarginCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Profit / Order</span>
               <p className={`text-4xl font-extrabold mt-1 ${netProfit >= 0 ? 'text-emerald-400' : 'text-rose-400'}`}>
-                ${fmt(netProfit)}
+                {usd(netProfit)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">In your pocket</span>
             </div>
@@ -101,14 +101,14 @@ export const DropshippingProfitMarginCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Expenses</span>
-              <p className="text-4xl font-extrabold text-amber-300 mt-1">${fmt(totalExpenses)}</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Supplier + Ads + Gateway (${fmt(gatewayFee)})</span>
+              <p className="text-4xl font-extrabold text-amber-300 mt-1">{usd(totalExpenses)}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Supplier + Ads + Gateway ({usd(gatewayFee)})</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
-              <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Required ROAS</span>
-              <p className="text-2xl font-bold text-indigo-300 mt-1">{roas.toFixed(2)}×</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Price / CPA</span>
+              <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Break-Even ROAS</span>
+              <p className="text-2xl font-bold text-indigo-300 mt-1">{breakEvenRoas > 0 ? `${breakEvenRoas.toFixed(2)}×` : 'n/a'}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Price / profit before ads</span>
             </div>
           </div>
         </ResultCard>

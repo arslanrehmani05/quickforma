@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
   const [employeeAnnualSalary, setEmployeeAnnualSalary] = useState<number>(85000);
@@ -77,7 +77,7 @@ export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
           <ResultCard
             title="Employee Contribution"
             value={`$${employeeAnnualContribution.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}/yr`}
-            subtitle={`$${fmt((employeeAnnualContribution / 12), 0)}/mo deduction`}
+            subtitle={`${usd((employeeAnnualContribution / 12), 0)}/mo deduction`}
             variant="light"
           />
           <ResultCard

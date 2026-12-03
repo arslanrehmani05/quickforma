@@ -114,7 +114,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">CapEx Replacement Verdict</h4>
         <p className="text-slate-600">
-          Replacing the legacy asset requires <strong className="text-slate-800">${netInitialCapEx.toLocaleString()}</strong> in net capital but eliminates <strong className="text-slate-800">${annualMaintenanceSavings.toLocaleString()}</strong> in repair bills and saves <strong className="text-slate-800">${annualEnergyAndLaborSavings.toLocaleString()}</strong> in efficiency. The investment pays for itself in <strong className="text-slate-800">{simplePaybackYears.toFixed(1)} years</strong> and yields <strong className="text-slate-800">${fiveYearNetSavings.toLocaleString()}</strong> in cumulative 5-year cash gain.
+          Replacing the legacy asset requires <strong className="text-slate-800">${netInitialCapEx.toLocaleString()}</strong> in net capital but eliminates <strong className="text-slate-800">${annualMaintenanceSavings.toLocaleString()}</strong> in repair bills and saves <strong className="text-slate-800">${annualEnergyAndLaborSavings.toLocaleString()}</strong> in efficiency. The investment pays for itself in <strong className="text-slate-800">{simplePaybackYears.toFixed(1)} years</strong> and yields <strong className="text-slate-800">{fiveYearNetSavings < 0 ? "-" : ""}${Math.abs(fiveYearNetSavings).toLocaleString()}</strong> in cumulative 5-year cash {fiveYearNetSavings < 0 ? "loss" : "gain"}.
         </p>
       </div>
     </div>

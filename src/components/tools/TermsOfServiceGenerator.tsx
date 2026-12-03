@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResetButton } from "../common/ResetButton";
 import { CopyButton } from "../common/CopyButton";
+import { PrintButton } from "../common/PrintButton";
 
 export const TermsOfServiceGenerator: React.FC = () => {
   const [companyName, setCompanyName] = useState<string>("Acme Technologies Inc.");
@@ -40,7 +41,7 @@ Unless otherwise indicated, the Services, source code, databases, software, webs
 
 ${hasPaidSubscriptions ? `4. SUBSCRIPTIONS, BILLING & REFUNDS
 If you purchase paid subscription tiers or licenses:
-- Billing: Subscriptions renew automatically unless cancelled prior to the end of the current billing cycle.
+- Billing: Subscriptions renew automatically unless canceled prior to the end of the current billing cycle.
 - Fees & Taxes: You agree to provide current, complete, and accurate purchase information.
 - Refund Policy: We offer a ${refundPeriodDays}-day satisfaction refund policy from the initial transaction date upon written request to ${supportEmail}.` : `4. PRICING & PAYMENT TERMS
 Any fee schedules for customized enterprise deployments or ancillary services shall be agreed upon via separate statements of work.`}
@@ -168,7 +169,10 @@ Website: ${websiteUrl}
             <h3 className="text-sm font-semibold text-slate-900 uppercase tracking-wider flex items-center gap-2">
               <FileText className="w-4 h-4 text-indigo-600" /> Generated Legal Agreement
             </h3>
-            <CopyButton textToCopy={termsText} />
+            <div className="flex items-center gap-2">
+              <PrintButton textToPrint={termsText} documentTitle="Terms of Service" />
+              <CopyButton textToCopy={termsText} />
+            </div>
           </div>
           <div className="p-4 bg-slate-900 text-slate-100 rounded-2xl font-mono text-xs leading-relaxed max-h-96 overflow-y-auto whitespace-pre-wrap select-all">
             {termsText}

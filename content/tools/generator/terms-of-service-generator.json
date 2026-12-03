@@ -14,15 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TermsOfServiceGenerator.tsx",
-        "fingerprintSha256": "e04c8d19ea90c51bc86362f488d1b36d64b52fb94ade10dbffe843420bc76089",
-        "charCount": 9642,
+        "fingerprintSha256": "29c7806dc22ada3dc543dc1e247ea0ab915cb91293a636ffacc54475ff06249f",
+        "charCount": 9856,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:18.670Z",
+    "lastAdaptedAt": "2026-12-03T04:32:54.795Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:18.670Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/TermsOfServiceGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:54.795Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -156,7 +180,7 @@
         {
           "stepNumber": 4,
           "title": "Publish Terms of Service",
-          "instruction": "Export the generated terms in Markdown or HTML and link them conspicuously in your application footer and signup forms."
+          "instruction": "Copy the generated terms (or print them to PDF), publish them as a page on your site, and link them conspicuously in your application footer and signup forms."
         }
       ]
     },
@@ -189,9 +213,9 @@
       }
     ],
     "exportFormats": [
-      "HTML Web Page Code",
-      "Formatted Markdown (.md)",
-      "Browser Print to PDF"
+      "Plain Text (copy into your website, CMS or app)",
+      "Browser Print to PDF",
+      "US Letter (8.5\" x 11\") Printout"
     ],
     "sampleDocument": {
       "title": "Website Terms of Service & User Agreement",

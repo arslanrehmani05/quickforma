@@ -129,7 +129,7 @@ export const StockOptionExerciseCalculator: React.FC = () => {
             variant="indigo"
           />
         </div>
-        <p className="mt-4 text-xs text-slate-500">{taxYear} federal estimate ({taxYear === 2027 ? 'IRS Rev. Proc. 2026-35' : 'IRS Rev. Proc. 2025-32'}, Form 6251). Not modelled: capital gains rates, AMT credit, itemised deductions, state tax, FICA on NSO spread. Educational estimate, not tax advice.</p>
+        <p className="mt-4 text-xs text-slate-500">{taxYear} federal estimate ({taxYear === 2027 ? 'IRS Rev. Proc. 2026-35' : 'IRS Rev. Proc. 2025-32'}, Form 6251). Not modeled: capital gains rates, AMT credit, itemised deductions, state tax, FICA on NSO spread. Educational estimate, not tax advice.</p>
       </div>
     </div>
   );

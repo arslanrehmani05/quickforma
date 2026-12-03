@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MerchantCashAdvanceCalculator.tsx",
-        "fingerprintSha256": "3560631292eab2fecbccccb1124537b2f645797c9353135ad905e588e68e6d23",
-        "charCount": 4658,
+        "fingerprintSha256": "93ba50fab35102429f0dfbc996c403aa5a5b418f6b1e25496ada9e320f45aaed",
+        "charCount": 4698,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:54.148Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:54.148Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MerchantCashAdvanceCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

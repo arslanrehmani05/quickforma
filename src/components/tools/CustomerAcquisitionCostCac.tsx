@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const CustomerAcquisitionCostCac: React.FC = () => {
   const [adSpend, setAdSpend] = useState<number>(35000);
@@ -57,14 +57,14 @@ export const CustomerAcquisitionCostCac: React.FC = () => {
                   <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                     <span className="text-[11px] text-slate-400 block uppercase font-bold">Blended CAC</span>
                     <div className="text-3xl font-extrabold text-white font-mono">
-                      ${fmt(blendedCac)}
+                      {usd(blendedCac)}
                     </div>
                     <span className="text-[10px] text-slate-400 block">All costs / Total customers</span>
                   </div>
                   <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                     <span className="text-[11px] text-slate-400 block uppercase font-bold">Pure Paid CAC</span>
                     <div className="text-3xl font-extrabold text-indigo-300 font-mono">
-                      ${fmt(paidCac)}
+                      {usd(paidCac)}
                     </div>
                     <span className="text-[10px] text-slate-400 block">Ad media / Paid customers</span>
                   </div>

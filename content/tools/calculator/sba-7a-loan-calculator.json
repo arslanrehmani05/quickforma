@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/Sba7aLoanCalculator.tsx",
-        "fingerprintSha256": "963ba69ec3b793777cfa03a7099793d4c63eb77a1900dba0588bfce3bac0e2ed",
-        "charCount": 5982,
+        "fingerprintSha256": "fa768812ff6203613522979740b2babc671feea06eddebe6ea126ed9cb4ccc2c",
+        "charCount": 5985,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.374Z",
+    "lastAdaptedAt": "2026-12-03T04:32:54.086Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:34:53.801Z",
@@ -86,6 +86,33 @@
       },
       {
         "adaptedAt": "2026-11-30T05:34:48.374Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/Sba7aLoanCalculator.tsx",
+          "src/utils/calculators/sbaFees.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:54.086Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -340,7 +367,7 @@
       "The upfront guaranty fee follows the FY2027 schedule (SBA Information Notice 5000-881797, effective October 1, 2026) on the guaranteed portion: 2% up to $150,000, 3% from $150,001 to $700,000, 3.5% (first $1,000,000 guaranteed) plus 3.75% above. The schedule changes each fiscal year.",
       "All closing packaging fees and the upfront SBA guaranty fee are capitalized into the total financed loan amount.",
       "Interest rate remains fixed or represents an effective average throughout the modeled amortization life.",
-      "Not modelled: fee waivers or reductions (for example veteran SBA Express loans and other relief), the actual guaranty percentage (assumed 85% or 75%, the maximum), Export and Working Capital Pilot loans, the 90-day combined-loan rule, and whether your lender finances the fee."
+      "Not modeled: fee waivers or reductions (for example veteran SBA Express loans and other relief), the actual guaranty percentage (assumed 85% or 75%, the maximum), Export and Working Capital Pilot loans, the 90-day combined-loan rule, and whether your lender finances the fee."
     ],
     "faqs": [
       {

@@ -1,3 +1,4 @@
+import { RateSourceNote } from '../ui/RateSourceNote';
 import React, { useState } from 'react';
 import { CopyButton } from '../common/CopyButton';
 import { ResetButton } from '../common/ResetButton';
@@ -7,7 +8,7 @@ import { STRIPE_FEE_SEO } from '../../data/sampleToolSeoData';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
 import { ResultCard } from '../ui/ResultCard';
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const StripeFeeCalculator: React.FC = () => {
   const [amount, setAmount] = useState<number>(100);
@@ -16,7 +17,9 @@ export const StripeFeeCalculator: React.FC = () => {
   const [fixedFee, setFixedFee] = useState<number>(0.30);
 
   // Additional 1% for international cards
-  const effectiveRate = isInternational ? feeRate + 1.0 : feeRate;
+  // Stripe US standard pricing (stripe.com/pricing, checked 2026-12-03): 2.9% + 30c domestic cards; +1.5% for international cards;
+  // +1% more if a currency conversion is needed (not modeled here).
+  const effectiveRate = isInternational ? feeRate + 1.5 : feeRate;
 
   // Amount to charge customer so you receive exact target amount:
   // Target = (Charge * (1 - rate/100)) - fixedFee  =>  Charge = (Target + fixedFee) / (1 - rate/100)
@@ -61,7 +64,7 @@ export const StripeFeeCalculator: React.FC = () => {
                 onChange={(e) => setIsInternational(e.target.checked)}
                 className="w-4 h-4 rounded border-zinc-300 text-black focus:ring-black"
               />
-              <span>International Card (+1.0% fee)</span>
+              <span>International Card (+1.5% fee)</span>
             </label>
           </div>
         </div>
@@ -70,30 +73,35 @@ export const StripeFeeCalculator: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
           {/* Option A: If customer pays exact amount */}
           <div className="p-5 bg-zinc-50 border border-zinc-200 rounded-xl space-y-3">
-            <span className="text-xs font-bold text-zinc-900 ">If you charge ${fmt(amount)}</span>
+            <span className="text-xs font-bold text-zinc-900 ">If you charge {usd(amount)}</span>
             <div className="space-y-1">
               <div className="text-xs text-zinc-500">Stripe Fee deducted:</div>
-              <div className="text-lg font-extrabold text-black">${fmt(standardFee)}</div>
+              <div className="text-lg font-extrabold text-black">{usd(standardFee)}</div>
             </div>
             <div className="space-y-1 pt-2 border-t border-zinc-200">
               <div className="text-xs text-zinc-500">You take home:</div>
-              <div className="text-xl font-black text-zinc-900">${fmt(netReceived)}</div>
+              <div className="text-xl font-black text-zinc-900">{usd(netReceived)}</div>
             </div>
           </div>
 
           {/* Option B: To take home exact amount */}
           <div className="p-5 bg-black text-white border border-black rounded-xl space-y-3 shadow-md">
-            <span className="text-xs font-bold text-zinc-300 ">To receive exact ${fmt(amount)} net</span>
+            <span className="text-xs font-bold text-zinc-300 ">To receive exact {usd(amount)} net</span>
             <div className="space-y-1">
               <div className="text-xs text-zinc-400">Total amount to invoice customer:</div>
-              <div className="text-2xl font-black text-white">${fmt(chargeAmount)}</div>
+              <div className="text-2xl font-black text-white">{usd(chargeAmount)}</div>
             </div>
             <div className="space-y-1 pt-2 border-t border-zinc-800">
               <div className="text-xs text-zinc-400">Total Stripe Fee:</div>
-              <div className="text-sm font-bold text-zinc-300">${fmt(stripeFee)}</div>
+              <div className="text-sm font-bold text-zinc-300">{usd(stripeFee)}</div>
             </div>
           </div>
         </div>
+        <RateSourceNote
+          checked="2026-12-03"
+          sources={[{ label: "Stripe's pricing page", url: 'https://stripe.com/pricing' }]}
+          note="A further 1% applies when Stripe converts currency."
+        />
       </div>
     </div>
   );

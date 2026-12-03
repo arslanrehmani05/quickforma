@@ -97,7 +97,7 @@ export const NetPromoterScoreNpsCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Customer Advocacy Verdict</h4>
         <p className="text-slate-600">
-          An NPS of <strong className="text-slate-800">{npsScore > 0 ? "+" : ""}{npsScore}</strong> indicates <strong className="text-slate-800">{npsTier}</strong> across {totalRespondents.toLocaleString()} survey responses. Converting just 20 detractors into passives would raise your score by +{( (20/totalRespondents)*100 ).toFixed(0)} points.
+          An NPS of <strong className="text-slate-800">{npsScore > 0 ? "+" : ""}{npsScore}</strong> indicates <strong className="text-slate-800">{npsTier}</strong> across {totalRespondents.toLocaleString()} survey responses. Converting just {Math.min(20, detractorsCount)} detractors into passives would raise your score by +{totalRespondents > 0 ? ((Math.min(20, detractorsCount) / totalRespondents) * 100).toFixed(0) : 0} points.
         </p>
       </div>
     </div>

@@ -123,7 +123,7 @@
         {
           "stepNumber": 3,
           "title": "Enter contraction and churn",
-          "instruction": "Type downgrades and cancelled ARR.",
+          "instruction": "Type downgrades and canceled ARR.",
           "tip": "Both reduce retention."
         },
         {
@@ -135,7 +135,7 @@
       ]
     },
     "purposeAndUseCases": "Measures revenue retention of an existing customer cohort.",
-    "calculationMethodology": "Ending ARR = starting + expansion − contraction − churn. NRR = ending ÷ starting × 100. GRR = (starting − contraction − churn) ÷ starting × 100. NRR of 120% or more is labelled elite, 100% to 120% good.",
+    "calculationMethodology": "Ending ARR = starting + expansion − contraction − churn. NRR = ending ÷ starting × 100. GRR = (starting − contraction − churn) ÷ starting × 100. NRR of 120% or more is labeled elite, 100% to 120% good.",
     "formula": {
       "equationText": "NRR = (Start + Expansion − Contraction − Churn) ÷ Start",
       "latexExpression": "NRR = \\frac{S + E - C - X}{S}",

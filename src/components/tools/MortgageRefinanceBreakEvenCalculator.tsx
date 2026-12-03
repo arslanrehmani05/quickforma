@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt } from '../../utils/formatNumber';
+import { fmt, usd } from '../../utils/formatNumber';
 
 export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
   const [currentMonthlyPayment, setCurrentMonthlyPayment] = useState<number>(2450);
@@ -71,7 +71,7 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
         />
         <ResultCard
           title="Monthly Cash Savings"
-          value={`$${fmt(monthlySavings)}/mo`}
+          value={`${usd(monthlySavings)}/mo`}
           subtitle="Monthly payment drop"
           variant="light"
         />
@@ -92,7 +92,7 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Refinance Decision Rule</h4>
         <p className="text-slate-600">
-          Saving ${fmt(monthlySavings)} each month fully recoups the ${totalClosingCosts.toLocaleString()} closing fee in <strong className="text-slate-800">{Math.ceil(breakEvenMonths)} months ({breakEvenYears.toFixed(1)} years)</strong>. If you intend to hold the property longer than {Math.ceil(breakEvenMonths)} months, refinancing yields <strong className="text-slate-800">${fiveYearNetSavings.toLocaleString()} in clean cash gain</strong> over 5 years.
+          Saving {usd(monthlySavings)} each month fully recoups the ${totalClosingCosts.toLocaleString()} closing fee in <strong className="text-slate-800">{Math.ceil(breakEvenMonths)} months ({breakEvenYears.toFixed(1)} years)</strong>. If you intend to hold the property longer than {Math.ceil(breakEvenMonths)} months, refinancing yields <strong className="text-slate-800">${fiveYearNetSavings.toLocaleString()} in clean cash gain</strong> over 5 years.
         </p>
       </div>
     </div>

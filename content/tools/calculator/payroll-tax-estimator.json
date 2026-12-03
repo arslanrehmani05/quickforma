@@ -14,7 +14,7 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PayrollTaxEstimator.tsx",
-        "fingerprintSha256": "823bf533ef8c04db76e50faeaa405335ba42158ca9a4d7d8f875a4dbe871492a",
+        "fingerprintSha256": "ec393fa6b49a61303155901d033f8139979cd5aaf019a2977a363a51f42ac044",
         "charCount": 10064,
         "role": "primary_component"
       },
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T05:34:48.081Z",
+    "lastAdaptedAt": "2026-12-03T04:32:52.288Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:36:41.092Z",
@@ -145,6 +145,33 @@
       },
       {
         "adaptedAt": "2026-11-30T05:34:48.081Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PayrollTaxEstimator.tsx",
+          "src/utils/calculators/payrollTax.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T04:32:52.288Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

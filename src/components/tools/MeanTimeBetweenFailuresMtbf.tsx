@@ -95,7 +95,7 @@ export const MeanTimeBetweenFailuresMtbf: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Reliability Engineering Interpretation</h4>
         <p className="text-slate-600">
-          The equipment runs for an average of <strong className="text-slate-800">{mtbfHours.toFixed(0)} operating hours</strong> between unexpected stops, and technicians require <strong className="text-slate-800">{mttrHours.toFixed(1)} hours</strong> to restore service. Reducing MTTR by 30% through rapid spare parts staging would boost uptime availability to <strong className="text-slate-800">{((mtbfHours / (mtbfHours + (mttrHours * 0.7))) * 100).toFixed(2)}%</strong>.
+          The equipment runs for an average of <strong className="text-slate-800">{mtbfHours.toFixed(0)} operating hours</strong> between unexpected stops, and technicians require <strong className="text-slate-800">{mttrHours.toFixed(1)} hours</strong> to restore service. Reducing MTTR by 30% through rapid spare parts staging would boost uptime availability to <strong className="text-slate-800">{(mtbfHours + mttrHours * 0.7) > 0 ? `${((mtbfHours / (mtbfHours + (mttrHours * 0.7))) * 100).toFixed(2)}%` : "\u2013"}</strong>.
         </p>
       </div>
     </div>

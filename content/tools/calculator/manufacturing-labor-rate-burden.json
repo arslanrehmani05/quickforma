@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ManufacturingLaborRateBurden.tsx",
-        "fingerprintSha256": "e19cd254c76954f3b522b96f072c427a7a5fea782e9a4ab161384c002449098d",
-        "charCount": 5312,
+        "fingerprintSha256": "0f95a73e4afb74184d2c199d40ca1719cfd5e2741c211ac7b16c71533011ba67",
+        "charCount": 5313,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T04:32:56.581Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T04:32:56.581Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ManufacturingLaborRateBurden.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -228,7 +257,7 @@
     },
     "assumptionsAndLimitations": [
       "Uses 2,080 paid hours a year.",
-      "Overtime is not modelled.",
+      "Overtime is not modeled.",
       "Percentages are inputs.",
       "Overhead beyond burden is excluded."
     ],

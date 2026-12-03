@@ -32,16 +32,21 @@ const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro
 ---
 <BaseLayout title={title} description={description} canonicalPath={`/mind/${game}`} current="mind" robots={robotsFor('game', game)}>
   <Breadcrumbs items={[{ name: 'Home', href: '/' }, { name: 'QuickForma Mind', href: '/mind' }, { name: meta.title }]} />
-  <div class="space-y-12 py-4 max-w-5xl mx-auto">
+  <div class="space-y-8 py-4 max-w-5xl mx-auto">
     {!entry.ownH1 && <h1 class="sr-only">{meta.title}</h1>}
     <div data-game-island={game}><GameIsland /></div>
     <GameEducationalSection gameId={game} canonicalUrl={`https://www.quickforma.com/mind/${game}`} />
-    <section class="space-y-4" aria-labelledby="more-games-h">
-      <h2 id="more-games-h" class="text-xl font-extrabold text-slate-900 tracking-tight">More Mind Suite challenges</h2>
-      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-sm">
-        {more.map((g) => <li><a href={`/mind/${g.id}`} class="text-slate-700 hover:text-indigo-600 hover:underline font-semibold">{g.title}</a><span class="text-xs text-slate-500"> — {g.badge}</span></li>)}
-        <li><a href="/mind" class="text-indigo-600 hover:underline font-semibold">All 32 challenges</a></li>
+    <section class="space-y-6" aria-labelledby="more-games-h">
+      <div class="flex items-center gap-2 border-b border-slate-200 pb-3">
+        <svg viewBox="0 0 24 24" class="w-5 h-5 text-indigo-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5" /><rect x="14" y="3" width="7" height="7" rx="1.5" /><rect x="3" y="14" width="7" height="7" rx="1.5" /><rect x="14" y="14" width="7" height="7" rx="1.5" /></svg>
+        <h2 id="more-games-h" class="text-xl sm:text-2xl font-bold text-slate-900">More Mind Suite challenges</h2>
+      </div>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+        {more.map((g) => (
+          <li><a href={`/mind/${g.id}`} class="flex flex-col h-full p-4 rounded-2xl bg-white border border-slate-200 shadow-xs hover:border-indigo-500 transition-colors"><span class="text-sm font-bold text-slate-900">{g.title}</span><span class="text-xs text-slate-500 mt-1">{g.badge}</span></a></li>
+        ))}
       </ul>
+      <p><a href="/mind" class="inline-flex items-center min-h-11 text-sm font-semibold text-indigo-600 hover:underline">See all {MIND_GAMES_CATALOG.length} challenges</a></p>
     </section>
   </div>
 </BaseLayout>

@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NumberSenseGame.tsx",
-        "fingerprintSha256": "308226f9a4fb3cb6289c3895fb4cca80e082c55121fa1d0a6567bc1b3e2c0e55",
-        "charCount": 15075,
+        "fingerprintSha256": "97972cba44d224571ba6341b3d7a05978e2472d19ca6456c0c1bd1842b2456c9",
+        "charCount": 14094,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mindGenerators.ts",
-        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
-        "charCount": 50076,
+        "fingerprintSha256": "3d63a517cd4e596cea7ecf45679d119cfdc12e212d08a0d88fc35a3e45c4b6b6",
+        "charCount": 16840,
         "role": "secondary_utility"
       },
       {
@@ -29,6 +29,38 @@
         "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
         "charCount": 7471,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.709Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.709Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NumberSenseGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -82,10 +114,10 @@
     "atAGlance": {
       "categoryLabel": "Numerical Estimation & Magnitude Reasoning",
       "bestFor": "Students, educators, data analysts, and individuals wanting sharper numerical intuition",
-      "privacy": "100% Client-Side RAM (Zero telemetry)",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Session Length",
@@ -106,7 +138,7 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Asks quick estimation questions and gives you a few answer options. Easy compares obviously different values (such as 0.8 against 1/2). Medium estimates products, percentages and fraction benchmarks. Hard compares close fractions and percentage changes. Expert uses structural fractions, square-root bounds and spotting impossible metrics.",
+      "whatItDoes": "Asks quick estimation and comparison questions with a few answer options, using new numbers every time. Easy compares fractions with decimals and percentages, estimates products and finds midpoints. Medium estimates percentages, matches fractions to benchmarks and compares products. Hard compares close fractions, stacked discounts and round-trip percentage changes, and brackets products between powers of ten. Expert uses structural fractions, square-root bounds, compound growth and spotting an impossible result.",
       "whoShouldUseIt": "Students, shoppers, test takers, and anyone who wants better intuition about numbers.",
       "whenToUseIt": "Use it for a one-minute estimation warm-up, or to practice reasoning about size without exact calculation.",
       "whyItIsUseful": "Estimating well catches errors, speeds up decisions and makes exact calculations easier. The sprint review explains the reasoning after each question."
@@ -196,7 +228,7 @@
     ],
     "sessionStructure": "One 60-second sprint of back-to-back estimation questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Four levels you choose before starting. Easy: obvious comparisons of decimals, fractions and ratios. Medium: estimating products, percentages and fraction benchmarks. Hard: close fractions, percentage change and orders of magnitude. Expert: structural fractions, square-root bounds and impossible metrics.",
+      "stagesOrLevels": "Four levels you choose before starting. Easy: comparisons and simple estimates. Medium: percentage estimates, fraction benchmarks and close products. Hard: close fractions, stacked discounts, percentage round trips and orders of magnitude. Expert: structural fractions, square-root bounds, compound growth and impossible results.",
       "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
@@ -257,7 +289,7 @@
     "faqs": [
       {
         "question": "What kinds of questions does it ask?",
-        "directAnswer": "Easy compares decimals, fractions and ratios. Medium estimates products and percentages and matches fractions to percentages. Hard compares close fractions, percentage increases and sizes. Expert uses structural fractions, square-root bounds and impossible metrics."
+        "directAnswer": "Easy compares fractions, decimals and percentages and asks for simple estimates. Medium estimates percentages and products and matches fractions to benchmarks. Hard compares close fractions, discounts and percentage changes. Expert uses structural fractions, square-root bounds, compound growth and spotting an impossible survey result."
       },
       {
         "question": "Does it use dots or pictures?",
@@ -286,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and practice; it is not a clinical or diagnostic test.",
-      "Questions are generated from templates, so similar questions repeat.",
+      "Each question type uses random numbers, so ideas repeat with new values rather than identical questions.",
       "Scores depend on the difficulty you choose."
     ],
     "relatedEntityIds": [

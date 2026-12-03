@@ -22,7 +22,7 @@ export const BestPractices: React.FC<BestPracticesProps> = ({ data }) => {
             <CheckCircle className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
             <div>
               <h3 className="text-slate-900 font-bold text-sm mb-1">{item.title}</h3>
-              <p className="text-slate-600 text-xs leading-relaxed">{item.description}</p>
+              <p className="text-slate-600 text-sm leading-relaxed">{item.description}</p>
             </div>
           </div>
         ))}

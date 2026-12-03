@@ -100,7 +100,7 @@
     "atAGlance": {
       "categoryLabel": "Developer Database & Data Utilities",
       "bestFor": "Database administrators (DBAs), backend engineers, data analysts, and analytics engineers",
-      "privacy": "100% Client-Side RAM (Zero database queries uploaded to external servers)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 5 ms per query)",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
@@ -136,11 +136,6 @@
         "title": "Single-Click SQL Minifier",
         "description": "Strips unnecessary whitespace, line breaks, and comment tokens into a compact single-line string.",
         "benefit": "Reduces payload size when embedding inline SQL strings in production backend microservices."
-      },
-      {
-        "title": "Zero Server Telemetry",
-        "description": "All string manipulation runs exclusively in browser memory; proprietary schema names and database logic remain confidential.",
-        "benefit": "Safely format proprietary enterprise queries without risking intellectual property leakage."
       }
     ],
     "howToUse": {

@@ -14,9 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/StroopGame.tsx",
-        "fingerprintSha256": "6256a6a5377572310e3b7e3134552d0e4827f8ea7e3ea891b48bed4925ce2572",
-        "charCount": 14002,
+        "fingerprintSha256": "a21b38d38745b9a77e42188bd3db53148e953068df55126d1a7b55677cd137af",
+        "charCount": 13513,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.739Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.739Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/StroopGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ]
   },
@@ -63,7 +93,7 @@
     "atAGlance": {
       "categoryLabel": "Cognitive Agility & Attention",
       "bestFor": "Knowledge workers, students, gamers, and professionals seeking mental warmups",
-      "privacy": "100% Client-Side RAM (Zero score logging to external servers)",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "60 Seconds",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",

@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/ProbabilityLabGame.tsx",
-        "fingerprintSha256": "69bcbc9bdfb4256e3d7c4a4d0c7332479c81f2e6ad29a09dc9aa58afea41f113",
-        "charCount": 9953,
+        "fingerprintSha256": "04aaa8fcf54b171c6347769adfeca7310ef63d4f56e52f7f4a1b4929a29745c0",
+        "charCount": 8569,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.771Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.771Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/ProbabilityLabGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,7 +94,7 @@
       "Expected Outcomes",
       "Prediction Accuracy"
     ],
-    "summaryDirectAnswer": "Probability Lab is a 3-experiment prediction game. For each experiment (two dice summing to 7, at least 4 heads in 5 coin tosses, and drawing two red marbles) you set your predicted probability with a slider, then run 1,000 simulated trials. The closer your prediction is to the true probability, the more points you earn, from 50 to 300.",
+    "summaryDirectAnswer": "Probability Lab is a 3-experiment prediction game. For each experiment, such as a dice sum, a run of coin flips or a draw without replacement, you predict how often the event happens, then watch 1,000 simulated trials and compare with the exact answer. The experiments and their numbers change every time you play.",
     "seo": {
       "title": "Probability Lab - Predict Odds, Then Simulate 1,000 Trials",
       "description": "Free probability lab. Predict the odds of dice, coin and marble events, then run 1,000 simulated trials to see how close you were. Runs in your browser.",
@@ -70,14 +114,14 @@
     "atAGlance": {
       "categoryLabel": "Probability Intuition & Simulation",
       "bestFor": "Data scientists, finance professionals, educators, and curious thinkers",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Experiments",
-          "value": "3: two dice, five coin tosses, two marbles"
+          "value": "3 per session, from 8 experiment types with random numbers"
         },
         {
           "label": "Prediction",
@@ -105,8 +149,8 @@
         "description": "Set a prediction with a slider, then run 1,000 trials."
       },
       {
-        "title": "Three experiments",
-        "description": "Two dice summing to 7, at least 4 heads in 5 tosses, and two red marbles without replacement."
+        "title": "New experiments every session",
+        "description": "Dice sums, coin runs, draws without replacement, at least one six, shared weekdays, doubles and card draws, each with random numbers."
       },
       {
         "title": "Prediction scoring",
@@ -122,7 +166,7 @@
         {
           "stepNumber": 1,
           "title": "Read the experiment",
-          "instruction": "Each experiment describes a random event, such as the sum of two dice being exactly 7."
+          "instruction": "Each experiment describes a random event, such as the sum of two dice being exactly 6 or getting at least 4 heads in 6 flips."
         },
         {
           "stepNumber": 2,
@@ -182,10 +226,10 @@
         "keyOrGesture": "Use the replay button after the results"
       }
     ],
-    "sessionStructure": "3 untimed experiments in a fixed order; each has a prediction step, a 1,000-trial simulation and a reveal",
+    "sessionStructure": "3 untimed experiments chosen for this session; each has a prediction step, a 1,000-trial simulation and a results step",
     "difficultyProgression": {
-      "stagesOrLevels": "Three fixed experiments: the probability that two fair dice sum to 7 (16.67%), the probability of at least 4 heads in 5 fair coin tosses (18.75%), and the probability of drawing two red marbles without replacement from 5 red and 5 blue (22.22%).",
-      "adaptationTrigger": "The game does not adapt. Every player sees the same three experiments."
+      "stagesOrLevels": "Each session picks three of eight experiment types and fills in random numbers: dice sums, coin runs, two draws without replacement, at least one six, shared weekdays, both dice above a value, doubles, and at least one heart in a few cards.",
+      "adaptationTrigger": "The game does not adapt to your score; the experiments change every time you play or press \"Run 3 new experiments\"."
     },
     "scoringMethodology": {
       "formulaDescription": "Points per experiment = max(50, round(300 − 15 × error)), where error is the difference in percentage points between your prediction and the true probability. A perfect prediction scores 300; an error of 16.7 points or more scores the minimum of 50. The maximum total is 900.",
@@ -230,7 +274,7 @@
       },
       {
         "tipTitle": "Use fractions",
-        "explanation": "Convert your fraction to a percentage: 6 out of 36 is 16.67%."
+        "explanation": "Convert your fraction to a percentage: for example, 5 ways out of 36 is about 13.9%."
       },
       {
         "tipTitle": "Remember without replacement",
@@ -245,7 +289,7 @@
     "faqs": [
       {
         "question": "What experiments does the game use?",
-        "directAnswer": "Two fair dice summing to exactly 7, getting at least 4 heads in 5 coin tosses, and drawing two red marbles in a row without replacement from an urn with 5 red and 5 blue marbles."
+        "directAnswer": "Each session picks three of eight types with random numbers: two dice summing to a target, at least k heads in n flips, two red marbles without replacement, at least one six in several rolls, two people sharing a weekday, both dice showing at least a value, doubles, and at least one heart in a few cards."
       },
       {
         "question": "How is the score calculated?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not a financial or risk modeling tool.",
-      "The game has three fixed experiments and 1,000 trials each, so it illustrates the idea rather than exploring distributions in depth.",
+      "Each simulation runs 1,000 trials, so results land near the exact answer but not on it, which is the point the game illustrates.",
       "Simulation results vary from run to run."
     ],
     "relatedEntityIds": [

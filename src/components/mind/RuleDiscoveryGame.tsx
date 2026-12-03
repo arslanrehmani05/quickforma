@@ -1,4 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateRuleTrials, type RuleTrial } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, HelpCircle, CheckCircle2, XCircle, Award, Lightbulb } from 'lucide-react';
 
 interface RuleDiscoveryGameProps {
@@ -7,86 +10,13 @@ interface RuleDiscoveryGameProps {
 
 type GameState = 'idle' | 'playing' | 'round-feedback' | 'results';
 
-interface RuleTrial {
-  categoryName: string;
-  ruleExplanation: string;
-  positiveExamples: string[];
-  negativeExamples: string[];
-  testItem: string;
-  satisfiesRule: boolean;
-}
-
+// Eight rounds per session, each a different rule (numbers or words) with freshly generated examples.
 const TOTAL_ROUNDS = 8;
-
-const RULE_BANK: RuleTrial[] = [
-  {
-    categoryName: 'Number Sequences',
-    ruleExplanation: 'The numbers strictly increase by multiples of 3.',
-    positiveExamples: ['3, 6, 9', '12, 15, 18', '21, 24, 27'],
-    negativeExamples: ['2, 4, 6', '5, 8, 12', '10, 15, 20'],
-    testItem: '15, 18, 21',
-    satisfiesRule: true,
-  },
-  {
-    categoryName: 'Arithmetic Parity',
-    ruleExplanation: 'The sum of all three digits in the triple is strictly an even number.',
-    positiveExamples: ['2, 4, 6 (Sum: 12)', '1, 3, 4 (Sum: 8)', '5, 5, 2 (Sum: 12)'],
-    negativeExamples: ['1, 2, 4 (Sum: 7)', '3, 4, 6 (Sum: 13)', '2, 2, 3 (Sum: 7)'],
-    testItem: '7, 3, 2 (Sum: 12)',
-    satisfiesRule: true,
-  },
-  {
-    categoryName: 'Geometric Sides',
-    ruleExplanation: 'All listed polygons have 4 or more sides (Quadrilaterals & above).',
-    positiveExamples: ['Square, Rectangle, Pentagon', 'Trapezoid, Hexagon, Octagon', 'Rhombus, Square, Decagon'],
-    negativeExamples: ['Triangle, Square, Pentagon', 'Triangle, Circle, Hexagon', 'Triangle, Equilateral, Pentagon'],
-    testItem: 'Triangle, Rectangle, Square',
-    satisfiesRule: false,
-  },
-  {
-    categoryName: 'Divisibility & Multiples',
-    ruleExplanation: 'Every number in the list is divisible by 4 without remainder.',
-    positiveExamples: ['8, 16, 24', '12, 28, 40', '4, 20, 36'],
-    negativeExamples: ['4, 14, 20', '8, 18, 24', '12, 22, 32'],
-    testItem: '16, 32, 44',
-    satisfiesRule: true,
-  },
-  {
-    categoryName: 'String Length Induction',
-    ruleExplanation: 'Words strictly increase in character count from left to right.',
-    positiveExamples: ['cat (3), frog (4), tiger (5)', 'ox (2), dog (3), bear (4)', 'a (1), to (2), run (3)'],
-    negativeExamples: ['horse (5), dog (3), cat (3)', 'bird (4), hawk (4), crow (4)', 'elephant (8), ant (3), bee (3)'],
-    testItem: 'go (2), tree (4), monkey (6)',
-    satisfiesRule: true,
-  },
-  {
-    categoryName: 'Vowel Frequency',
-    ruleExplanation: 'The word contains exactly two distinct vowels.',
-    positiveExamples: ['Boat (o, a)', 'Lion (i, o)', 'Rain (a, i)'],
-    negativeExamples: ['Tree (only e = 1 vowel)', 'Audio (a, u, i, o = 4 vowels)', 'Sky (0 vowels)'],
-    testItem: 'Cloud (o, u)',
-    satisfiesRule: true,
-  },
-  {
-    categoryName: 'Mathematical Extremes',
-    ruleExplanation: 'The middle number is strictly the arithmetic mean (average) of the first and last numbers.',
-    positiveExamples: ['2, 4, 6 ((2+6)/2 = 4)', '10, 15, 20 ((10+20)/2 = 15)', '1, 5, 9 ((1+9)/2 = 5)'],
-    negativeExamples: ['2, 5, 6', '4, 8, 10', '1, 3, 7'],
-    testItem: '3, 7, 11 ((3+11)/2 = 7)',
-    satisfiesRule: true,
-  },
-  {
-    categoryName: 'Prime Factors',
-    ruleExplanation: 'All numbers are prime numbers (have no positive divisors other than 1 and itself).',
-    positiveExamples: ['2, 3, 5', '7, 11, 13', '17, 19, 23'],
-    negativeExamples: ['3, 5, 9 (9 is composite)', '7, 14, 21', '2, 4, 6'],
-    testItem: '11, 13, 15',
-    satisfiesRule: false,
-  },
-];
+const make = (rng?: Rng): RuleTrial[] => generateRuleTrials(8, rng);
 
 export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
+  const [RULE_BANK, setSet] = useState<RuleTrial[]>(() => make(seeded(1)));
   const [roundIndex, setRoundIndex] = useState<number>(0);
   const [score, setScore] = useState<number>(0);
   const [correctCount, setCorrectCount] = useState<number>(0);
@@ -98,13 +28,15 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
   const timerRef = useRef<NodeJS.Timeout | null>(null);
 
   const handleStartGame = () => {
+    const fresh = make();
+    setSet(fresh);
     setRoundIndex(0);
     setScore(0);
     setCorrectCount(0);
     setUserChoice(null);
     setLastCorrect(null);
 
-    setCurrentTrial(RULE_BANK[0]);
+    setCurrentTrial(fresh[0]);
     setGameState('playing');
   };
 
@@ -142,20 +74,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <HelpCircle className="w-3.5 h-3.5" />
-          Rule Discovery &amp; Induction
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<HelpCircle className="w-3.5 h-3.5" />} label="Rule Discovery &amp; Induction" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">

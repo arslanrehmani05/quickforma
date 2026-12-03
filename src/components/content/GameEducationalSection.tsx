@@ -16,6 +16,7 @@ import {
   Flame,
 } from 'lucide-react';
 import { getGeneratedGameSeoData } from '../../engine/content/contentLoader';
+import { AtAGlance } from '../seo/AtAGlance';
 import { MIND_GAMES_CATALOG } from '../../data/mindGamesCatalog';
 import { GameSeoData } from '../../types/content/index';
 
@@ -53,7 +54,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
     atAGlance: {
       categoryLabel: catalogMeta?.badge || 'Cognitive Agility',
       bestFor: 'Knowledge workers, students, and professionals seeking mental warmups',
-      privacy: '100% Client-Side RAM (Zero score logging to external servers)',
+      privacy: '100% in your browser: scores are never uploaded',
       timeRequired: catalogMeta?.format || '60 Seconds',
       cost: 'Free Forever ($0 No Signup)',
       lastUpdated: 'November 2026',
@@ -203,48 +204,20 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
   };
 
   return (
-    <article className="mt-16 pt-12 border-t border-slate-200 space-y-16 max-w-5xl mx-auto text-slate-800">
+    <article className="pt-10 border-t border-slate-200 space-y-14 max-w-5xl mx-auto text-slate-800">
       {/* Dynamic Schema.org JSON-LD Injections */}
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webAppSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      {/* Section 1: At a Glance Card */}
-      <section className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
-        <div className="flex items-center gap-2 border-b border-slate-100 pb-3">
-          <Sparkles className="w-5 h-5 text-indigo-600" />
-          <h2 className="text-xl font-black text-slate-900 tracking-tight">Challenge at a Glance</h2>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Focus</span>
-            <p className="text-xs font-bold text-slate-900 line-clamp-2">{activeData.atAGlance.categoryLabel}</p>
-          </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Best For</span>
-            <p className="text-xs font-bold text-slate-900 line-clamp-2">{activeData.atAGlance.bestFor}</p>
-          </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Privacy</span>
-            <p className="text-xs font-bold text-emerald-600">{activeData.atAGlance.privacy}</p>
-          </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Duration</span>
-            <p className="text-xs font-bold text-indigo-600">{activeData.atAGlance.timeRequired}</p>
-          </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Cost</span>
-            <p className="text-xs font-bold text-slate-900">{activeData.atAGlance.cost}</p>
-          </div>
-          <div className="bg-slate-50 border border-slate-200 rounded-2xl p-3.5 space-y-1">
-            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">Verified</span>
-            <p className="text-xs font-bold text-slate-900">{activeData.atAGlance.lastUpdated}</p>
-          </div>
-        </div>
-      </section>
+      {/* Section 1: At a Glance (shared component, same look as tool pages) */}
+      <AtAGlance
+        data={{ heading: 'Challenge at a Glance', categoryLabel: activeData.atAGlance.categoryLabel, bestFor: activeData.atAGlance.bestFor, privacy: activeData.atAGlance.privacy, timeRequired: activeData.atAGlance.timeRequired, cost: activeData.atAGlance.cost, lastUpdated: activeData.atAGlance.lastUpdated } as any}
+        labels={{ category: 'Focus', time: 'Duration', updated: 'Verified' }}
+      />
 
       {/* Section 2: Objective & Session Structure */}
-      <section className="space-y-4">
+      <section className="space-y-6">
         <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
           <Target className="w-5 h-5 text-indigo-600" />
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Task Objective & Session Structure</h2>
@@ -262,7 +235,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
       </section>
 
       {/* Section 3: How to Play (Step-by-Step) */}
-      <section className="space-y-4">
+      <section className="space-y-6">
         <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
           <Gamepad2 className="w-5 h-5 text-indigo-600" />
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">How to Play (Step-by-Step)</h2>
@@ -274,7 +247,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
                 {step.stepNumber}
               </span>
               <h3 className="text-sm font-bold text-slate-900">{step.title}</h3>
-              <p className="text-xs text-slate-600 leading-relaxed">{step.instruction}</p>
+              <p className="text-sm text-slate-600 leading-relaxed">{step.instruction}</p>
             </div>
           ))}
         </div>
@@ -282,7 +255,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
 
       {/* Section 4: Interactive Controls Mapping */}
       {activeData.controls && activeData.controls.length > 0 && (
-        <section className="space-y-4">
+        <section className="space-y-6">
           <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
             <Sliders className="w-5 h-5 text-indigo-600" />
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Supported Input Controls</h2>
@@ -310,7 +283,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
 
       {/* Section 5: Concrete Mechanics & Trial Lifecycle */}
       {activeData.mechanics && activeData.mechanics.length > 0 && (
-        <section className="space-y-4">
+        <section className="space-y-6">
           <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
             <Clock className="w-5 h-5 text-indigo-600" />
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Trial Mechanics & Lifecycle</h2>
@@ -324,7 +297,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
                     Scoring Impact
                   </span>
                 </div>
-                <p className="text-xs text-slate-600 leading-relaxed">{mech.description}</p>
+                <p className="text-sm text-slate-600 leading-relaxed">{mech.description}</p>
                 <p className="text-[11px] text-slate-500 font-medium italic border-t border-slate-100 pt-2">
                   {mech.scoringImpact}
                 </p>
@@ -335,7 +308,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
       )}
 
       {/* Section 6: Scoring Methodology & Benchmark Tiers */}
-      <section className="space-y-4">
+      <section className="space-y-6">
         <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
           <Trophy className="w-5 h-5 text-indigo-600" />
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Scoring & Benchmark Tiers</h2>
@@ -365,7 +338,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
       </section>
 
       {/* Section 7: Defensible Cognitive Skills & Scientific Foundations */}
-      <section className="space-y-4">
+      <section className="space-y-6">
         <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
           <Brain className="w-5 h-5 text-indigo-600" />
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Cognitive Faculties Exercised</h2>
@@ -377,7 +350,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
                 <CheckCircle2 className="w-4 h-4 text-indigo-600" />
                 <h3 className="text-sm font-bold text-slate-900">{skill.skillName}</h3>
               </div>
-              <p className="text-xs text-slate-600 leading-relaxed">{skill.description}</p>
+              <p className="text-sm text-slate-600 leading-relaxed">{skill.description}</p>
             </div>
           ))}
         </div>
@@ -388,14 +361,14 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
               <Lightbulb className="w-4 h-4 text-indigo-700" />
               <h3 className="text-sm font-extrabold text-indigo-900">Scientific Background & Paradigm</h3>
             </div>
-            <p className="text-xs text-indigo-950/80 leading-relaxed">{activeData.educationalBackground}</p>
+            <p className="text-sm text-indigo-950/80 leading-relaxed">{activeData.educationalBackground}</p>
           </div>
         )}
       </section>
 
       {/* Section 8: Practical Gameplay Strategy Tips */}
       {activeData.gameplayTips && activeData.gameplayTips.length > 0 && (
-        <section className="space-y-4">
+        <section className="space-y-6">
           <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
             <Flame className="w-5 h-5 text-amber-500" />
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Gameplay Strategy & High-Score Tips</h2>
@@ -404,7 +377,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
             {activeData.gameplayTips.map((tip, idx) => (
               <div key={idx} className="bg-white border border-slate-200 rounded-3xl p-5 shadow-xs space-y-2">
                 <h3 className="text-sm font-bold text-slate-900">{tip.tipTitle}</h3>
-                <p className="text-xs text-slate-600 leading-relaxed">{tip.explanation}</p>
+                <p className="text-sm text-slate-600 leading-relaxed">{tip.explanation}</p>
               </div>
             ))}
           </div>
@@ -427,7 +400,7 @@ export const GameEducationalSection: React.FC<GameEducationalSectionProps> = ({ 
       )}
 
       {/* Section 10: Frequently Asked Questions (Accordion) */}
-      <section className="space-y-4">
+      <section className="space-y-6">
         <div className="flex items-center gap-2 border-b border-slate-200 pb-3">
           <HelpCircle className="w-5 h-5 text-indigo-600" />
           <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>

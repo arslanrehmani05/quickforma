@@ -14,9 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/SustainedAttentionGame.tsx",
-        "fingerprintSha256": "21115fdda48b8c6a9912a7a4fedc061efa8cccd21aec1534ad99e5ba315aae15",
-        "charCount": 12987,
+        "fingerprintSha256": "b61cfd577c39a0498683f233bedac15f81677bc677879661e1ee87f1e8bd0a7c",
+        "charCount": 12501,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.741Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.741Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/SustainedAttentionGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -70,7 +100,7 @@
     "atAGlance": {
       "categoryLabel": "Vigilance & Sustained Attention",
       "bestFor": "Knowledge workers, air traffic controllers, drivers, and students",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",

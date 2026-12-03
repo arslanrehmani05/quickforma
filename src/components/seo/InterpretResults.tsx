@@ -20,21 +20,21 @@ export const InterpretResults: React.FC<InterpretResultsProps> = ({ data }) => {
         {data.typicalRanges && (
           <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
             <span className="text-xs font-bold text-indigo-600 uppercase tracking-wider block">Typical Benchmarks</span>
-            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">{data.typicalRanges}</p>
+            <p className="text-sm sm:text-sm text-slate-700 leading-relaxed">{data.typicalRanges}</p>
           </div>
         )}
 
         {data.goodVsBadOutput && (
           <div className="p-5 rounded-2xl bg-white border border-slate-200 shadow-xs space-y-2">
             <span className="text-xs font-bold text-indigo-600 uppercase tracking-wider block">Evaluating Your Output</span>
-            <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">{data.goodVsBadOutput}</p>
+            <p className="text-sm sm:text-sm text-slate-700 leading-relaxed">{data.goodVsBadOutput}</p>
           </div>
         )}
 
         {data.nextStepsGuidance && (
           <div className="p-5 rounded-2xl bg-indigo-50 border border-indigo-100 text-indigo-950 shadow-xs space-y-2">
             <span className="text-xs font-bold text-indigo-700 uppercase tracking-wider block">Recommended Next Action</span>
-            <p className="text-xs sm:text-sm text-indigo-900 leading-relaxed">{data.nextStepsGuidance}</p>
+            <p className="text-sm sm:text-sm text-indigo-900 leading-relaxed">{data.nextStepsGuidance}</p>
           </div>
         )}
       </div>

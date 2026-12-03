@@ -37,7 +37,7 @@ export const WorkflowProgression: React.FC<WorkflowProgressionProps> = ({ data }
               <h3 className="text-slate-900 font-bold text-sm mb-1 group-hover:text-indigo-600 transition-colors">
                 {step.toolName}
               </h3>
-              <p className="text-slate-600 text-xs leading-relaxed line-clamp-2">{step.description}</p>
+              <p className="text-slate-600 text-sm leading-relaxed line-clamp-2">{step.description}</p>
             </div>
             <div className="pt-3 mt-3 border-t border-slate-100 flex items-center justify-end text-xs font-bold text-indigo-600 group-hover:translate-x-1 transition-transform">
               <span>{step.actionPrompt || 'Open Tool'}</span>

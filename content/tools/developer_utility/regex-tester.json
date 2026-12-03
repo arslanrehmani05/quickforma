@@ -100,7 +100,7 @@
     "atAGlance": {
       "categoryLabel": "Developer Utilities & String Engineering",
       "bestFor": "Software developers, data engineers, QA testers, and DevOps engineers",
-      "privacy": "100% Client-Side RAM (Zero remote server transmission of test payloads)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms evaluation)",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
@@ -136,11 +136,6 @@
         "title": "Dynamic Regex Flags",
         "description": "Configure standard flags including global (g), case-insensitive (i), and multiline (m) dynamically.",
         "benefit": "Replicate exact production runtime execution flags accurately."
-      },
-      {
-        "title": "Secure Client-Side Sandboxing",
-        "description": "Evaluates patterns strictly inside local browser memory; confidential logs and tokens never touch a network.",
-        "benefit": "Safely test production logs containing sensitive customer data without violating compliance."
       }
     ],
     "howToUse": {

@@ -1,4 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateOrdering, type OrderingPuzzle } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, ArrowDownUp, CheckCircle2, XCircle, Award, MoveUp, MoveDown } from 'lucide-react';
 
 interface SequenceOrderingGameProps {
@@ -7,69 +10,20 @@ interface SequenceOrderingGameProps {
 
 type GameState = 'idle' | 'playing' | 'puzzle-solved' | 'results';
 
-interface OrderingPuzzle {
-  title: string;
-  tasks: string[]; // original unordered list
-  dependencies: string[]; // human readable rules
-  // valid prerequisite pairs: [prereq, dependent] where prereq must appear before dependent
-  constraints: [string, string][];
-}
-
-const ORDERING_PUZZLES: OrderingPuzzle[] = [
-  {
-    title: 'Software Deployment Pipeline',
-    tasks: ['Deploy to Production', 'Run Unit Tests', 'Write Code', 'Code Review'],
-    dependencies: [
-      '• Code Review must happen after Writing Code.',
-      '• Run Unit Tests must happen after Writing Code and before Code Review.',
-      '• Deploy to Production must be the very last step.',
-    ],
-    constraints: [
-      ['Write Code', 'Run Unit Tests'],
-      ['Run Unit Tests', 'Code Review'],
-      ['Code Review', 'Deploy to Production'],
-    ],
-  },
-  {
-    title: 'Customer Onboarding Workflow',
-    tasks: ['Activate Account', 'Identity Verification', 'Welcome Call', 'Submit Application'],
-    dependencies: [
-      '• Submit Application is the first step.',
-      '• Identity Verification must occur before Account Activation.',
-      '• Welcome Call occurs after Account Activation.',
-    ],
-    constraints: [
-      ['Submit Application', 'Identity Verification'],
-      ['Identity Verification', 'Activate Account'],
-      ['Activate Account', 'Welcome Call'],
-    ],
-  },
-  {
-    title: 'Manufacturing Assembly',
-    tasks: ['Quality Inspection', 'Component Machining', 'Final Packaging', 'Sub-Assembly'],
-    dependencies: [
-      '• Component Machining must precede Sub-Assembly.',
-      '• Quality Inspection must happen after Sub-Assembly.',
-      '• Final Packaging cannot happen until Quality Inspection passes.',
-    ],
-    constraints: [
-      ['Component Machining', 'Sub-Assembly'],
-      ['Sub-Assembly', 'Quality Inspection'],
-      ['Quality Inspection', 'Final Packaging'],
-    ],
-  },
-];
+// A new set every session: 4, 5 and 6 steps drawn from real workflows; the rules shown are the true dependencies between them.
+const makePuzzles = (rng?: Rng): OrderingPuzzle[] => [4, 5, 6].map((k) => generateOrdering(k, rng));
 
 export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
   const [puzzleIndex, setPuzzleIndex] = useState<number>(0);
+  const [ORDERING_PUZZLES, setPuzzles] = useState<OrderingPuzzle[]>(() => makePuzzles(seeded(1)));
   const [score, setScore] = useState<number>(0);
 
   const [currentOrder, setCurrentOrder] = useState<string[]>([]);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const startPuzzle = (index: number) => {
-    const puzzle = ORDERING_PUZZLES[index];
+  const startPuzzle = (index: number, set: OrderingPuzzle[] = ORDERING_PUZZLES) => {
+    const puzzle = set[index];
     // Shuffle tasks
     const shuffled = [...puzzle.tasks].sort(() => Math.random() - 0.5);
     setCurrentOrder(shuffled);
@@ -78,9 +32,11 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
   };
 
   const handleStartGame = () => {
+    const fresh = makePuzzles();
+    setPuzzles(fresh);
     setPuzzleIndex(0);
     setScore(0);
-    startPuzzle(0);
+    startPuzzle(0, fresh);
   };
 
   const moveTask = (fromIndex: number, toIndex: number) => {
@@ -103,7 +59,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
       const dIdx = currentOrder.indexOf(dependent);
 
       if (pIdx > dIdx) {
-        setErrorMessage(`Dependency violation: "${prereq}" must occur BEFORE "${dependent}".`);
+        setErrorMessage(`Not yet: one of the rules is broken. Check where "${dependent}" sits.`);
         return;
       }
     }
@@ -127,20 +83,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <ArrowDownUp className="w-3.5 h-3.5" />
-          Topological Sequence Ordering
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<ArrowDownUp className="w-3.5 h-3.5" />} label="Topological Sequence Ordering" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">

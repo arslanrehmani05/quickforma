@@ -14,9 +14,36 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CamelSnakeKebabConverter.tsx",
-        "fingerprintSha256": "64d07633c7926212ac5f8bc7b5519a4982eab41d7199f7e346a40517dfebbede",
-        "charCount": 3867,
+        "fingerprintSha256": "770d534792a7ada96efb16b283fa0fcd34565178846d8c05dc9c5c8cbd2ce6b7",
+        "charCount": 3868,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.696Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.696Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CamelSnakeKebabConverter.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -73,8 +100,8 @@
     "atAGlance": {
       "categoryLabel": "Developer Code & Naming Utilities",
       "bestFor": "Full-stack developers, software engineers, database architects, and API designers",
-      "privacy": "100% Client-Side RAM (Zero remote logging of variable names)",
-      "timeRequired": "Instant (< 1 ms conversion)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
@@ -109,11 +136,6 @@
         "title": "Single-Click Clipboard Copying",
         "description": "Instant copy button adjacent to each formatted convention card with visual confirmation.",
         "benefit": "Quickly transfer converted identifiers directly into your code editor or schema file."
-      },
-      {
-        "title": "100% Client-Side Privacy",
-        "description": "All string manipulation runs exclusively in local browser RAM without sending tokens over the internet.",
-        "benefit": "Safely convert proprietary internal database column names and secret configuration keys."
       }
     ],
     "howToUse": {

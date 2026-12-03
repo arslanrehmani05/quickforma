@@ -4352,7 +4352,7 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
   },
   {
     "id": "omnichannel-channel-margin-compare",
-    "name": "Amazon vs Shopify vs Wholesale Margin Comparison",
+    "name": "Online Store vs Marketplace vs Wholesale Margin Comparison",
     "entityKind": "tool",
     "contentType": "calculator",
     "schemaVersion": "1.0.0",

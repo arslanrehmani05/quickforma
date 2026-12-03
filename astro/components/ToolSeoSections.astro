@@ -17,7 +17,7 @@ import FaqStatic from './FaqStatic.astro';
 
 const { seo, toolId, toolName, category } = Astro.props;
 ---
-<article class="mt-16 pt-12 border-t border-slate-200 space-y-16 max-w-5xl mx-auto">
+<article class="mt-10 pt-10 border-t border-slate-200 space-y-14 max-w-5xl mx-auto">
   {seo.atAGlance && <AtAGlance data={seo.atAGlance} />}
   {seo.overview && <ToolOverview data={seo.overview} />}
   {seo.keyFeatures && <KeyFeatures data={seo.keyFeatures} />}

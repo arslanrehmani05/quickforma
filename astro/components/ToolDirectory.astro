@@ -1,66 +1,67 @@
 ---
 /**
- * Tool directory grouped by category, rendered as real links in the static HTML.
- *  variant "cards": full cards (hub pages)   |   variant "links": compact link list (homepage, all 511 tools)
- * Includes a no-framework filter input (tiny inline script) and in-page jump links.
+ * Tool directory grouped by category, rendered as real links in the static HTML (crawlable even when collapsed).
+ * Every category is a dropdown (<details>), closed by default, with its tool count in the header.
+ *  variant "cards": each tool shows its name and a one-line description (hub pages)
+ *  variant "links": compact name-only link list (homepage "All tools")
+ * Includes a no-framework filter input and in-page jump links; both open the matching dropdowns.
  */
-import ToolCardLink from './ToolCardLink.astro';
 import { CANONICAL_CATEGORIES } from '../../src/data/categories';
-const { tools, variant = 'cards', placeholder = 'Filter tools…', idPrefix = 'dir', showFilter = true, collapsible = false } = Astro.props;
+const { tools, variant = 'cards', placeholder = 'Filter tools…', idPrefix = 'dir', showFilter = true } = Astro.props;
 const groups = CANONICAL_CATEGORIES
-  .map((c) => ({ id: c.id as string, name: c.name, tools: tools.filter((t: any) => t.category === c.id) }))
+  .map((c) => ({ id: c.id as string, name: c.name, description: (c as any).description as string, tools: tools.filter((t: any) => t.category === c.id) }))
   .filter((g) => g.tools.length > 0);
 const searchText = (t: any) => `${t.name} ${t.description} ${t.keywords.join(' ')}`.toLowerCase();
 ---
-<div data-directory={idPrefix} class="space-y-8">
+<div data-directory={idPrefix} class="space-y-6">
   <div class="space-y-4">
     {showFilter && (
     <div class="relative w-full max-w-xl mx-auto">
       <svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-500 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
-      <input type="search" data-filter-input aria-label={placeholder} placeholder={placeholder} class="w-full bg-white border border-slate-200 rounded-2xl pl-10 pr-4 py-3 text-xs sm:text-sm text-slate-900 placeholder-slate-400 outline-none focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10 transition-all font-sans shadow-xs" />
+      <input type="search" data-filter-input aria-label={placeholder} placeholder={placeholder} class="w-full bg-white border border-slate-200 rounded-2xl pl-10 pr-4 py-3 text-sm text-slate-900 placeholder-slate-400 outline-none focus:border-indigo-600 focus:ring-4 focus:ring-indigo-600/10 transition-all font-sans shadow-xs" />
     </div>
     )}
-    <nav aria-label="Jump to category" class="flex flex-nowrap sm:flex-wrap items-center sm:justify-center gap-2 text-xs overflow-x-auto sm:overflow-visible -mx-4 px-4 sm:mx-0 sm:px-0 pb-1 [scrollbar-width:none] snap-x">
-      {groups.map((g) => (
-        <a href={`#${idPrefix}-${g.id}`} class="shrink-0 snap-start px-3.5 py-2.5 sm:py-1.5 min-h-11 sm:min-h-0 inline-flex items-center rounded-xl bg-white border border-slate-200 text-slate-600 hover:text-slate-900 hover:bg-slate-50 font-semibold">{g.name} <span class="text-slate-500">({g.tools.length})</span></a>
-      ))}
-    </nav>
-    <p data-filter-status class="text-center text-xs text-slate-500" aria-live="polite"></p>
+    <p data-filter-status class="text-center text-xs text-slate-500 empty:hidden" aria-live="polite"></p>
   </div>
 
-  {groups.map((g) => {
-    const Tag = collapsible ? 'details' : 'section';
-    return (
-    <Tag data-group data-collapsible={collapsible ? '' : undefined} open={collapsible ? true : undefined} id={`${idPrefix}-${g.id}`} class="group space-y-4 scroll-mt-24" aria-labelledby={`${idPrefix}-${g.id}-h`}>
-      {collapsible ? (
-        <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer select-none flex items-center justify-between gap-3 min-h-12 border-b border-slate-200 pb-2">
-          <h2 id={`${idPrefix}-${g.id}-h`} class="text-lg sm:text-2xl font-bold text-slate-900">{g.name} <span class="text-sm font-normal text-slate-500">({g.tools.length})</span></h2>
-          <svg viewBox="0 0 24 24" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform sm:hidden" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
-        </summary>
-      ) : (
-        <h2 id={`${idPrefix}-${g.id}-h`} class="text-xl sm:text-2xl font-bold text-slate-900 border-b border-slate-200 pb-2">{g.name} <span class="text-sm font-mono text-slate-500">({g.tools.length})</span></h2>
-      )}
+  <div class="space-y-3">
+  {groups.map((g) => (
+    <details data-group id={`${idPrefix}-${g.id}`} class="group rounded-2xl bg-white border border-slate-200/90 shadow-xs open:shadow-sm open:border-slate-300 scroll-mt-24 transition-shadow">
+      <summary class="list-none [&::-webkit-details-marker]:hidden cursor-pointer select-none grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-3 px-4 sm:px-6 py-4 min-h-14 rounded-2xl hover:bg-slate-50/70 focus-visible:outline-2 focus-visible:outline-indigo-600">
+        <h2 class="col-start-1 text-base sm:text-lg font-bold text-slate-900 leading-snug">{g.name}</h2>
+        <span class="col-start-2 row-start-1 row-span-2 px-2.5 py-0.5 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-semibold tabular-nums" data-count>{g.tools.length}</span>
+        <svg viewBox="0 0 24 24" class="col-start-3 row-start-1 row-span-2 w-5 h-5 text-slate-400 group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+        {g.description && <span class="col-start-1 hidden sm:block text-xs text-slate-500 mt-0.5 truncate">{g.description}</span>}
+      </summary>
+      <div class="px-4 sm:px-6 pb-5 pt-1 border-t border-slate-100">
       {variant === 'cards' ? (
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-          {g.tools.map((t: any) => <div data-item data-q={searchText(t)}><ToolCardLink tool={t} /></div>)}
-        </div>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 sm:gap-3 pt-4">
+          {g.tools.map((t: any) => (
+            <li data-item data-q={searchText(t)}>
+              <a href={`/tools/${t.id}`} class="group/t flex flex-col h-full p-3 sm:p-4 rounded-xl border border-slate-200/80 hover:border-indigo-500 hover:bg-indigo-50/30 transition-colors">
+                <span class="text-sm font-semibold text-slate-900 group-hover/t:text-indigo-700 leading-snug">{t.name}</span>
+                <span class="text-xs text-slate-500 leading-relaxed mt-1 line-clamp-2">{t.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
       ) : (
-        <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1.5 text-sm">
-          {g.tools.map((t: any) => <li data-item data-q={searchText(t)}><a href={`/tools/${t.id}`} class="flex items-center min-h-11 sm:min-h-0 text-slate-700 hover:text-indigo-600 hover:underline">{t.name}</a></li>)}
+        <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-0.5 pt-3 text-sm">
+          {g.tools.map((t: any) => <li data-item data-q={searchText(t)}><a href={`/tools/${t.id}`} class="flex items-center min-h-11 sm:min-h-9 text-slate-700 hover:text-indigo-600 hover:underline">{t.name}</a></li>)}
         </ul>
       )}
-    </Tag>
-    );
-  })}
+      </div>
+    </details>
+  ))}
+  </div>
 </div>
 
 <script is:inline>
   (function () {
     function openTarget() { var id = location.hash && location.hash.slice(1); var el = id && document.getElementById(id); if (el && el.tagName === 'DETAILS') el.setAttribute('open', ''); }
+    openTarget();
     window.addEventListener('hashchange', openTarget);
     document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="#"]'); if (!a) return; var el = document.getElementById(a.getAttribute('href').slice(1)); if (el && el.tagName === 'DETAILS') el.setAttribute('open', ''); });
-    var mq = window.matchMedia('(max-width: 639px)');
-    document.querySelectorAll('[data-collapsible]').forEach(function (d) { if (mq.matches) d.removeAttribute('open'); });
     document.querySelectorAll('[data-directory]').forEach(function (root) {
       var input = root.querySelector('[data-filter-input]');
       var status = root.querySelector('[data-filter-status]');
@@ -68,14 +69,17 @@ const searchText = (t: any) => `${t.name} ${t.description} ${t.keywords.join(' '
       input.addEventListener('input', function () {
         var q = input.value.trim().toLowerCase(), shown = 0;
         root.querySelectorAll('[data-group]').forEach(function (g) {
-          var any = false;
+          var n = 0;
           g.querySelectorAll('[data-item]').forEach(function (i) {
             var ok = !q || i.getAttribute('data-q').indexOf(q) !== -1;
-            i.hidden = !ok; if (ok) { any = true; shown++; }
+            i.hidden = !ok; if (ok) n++;
           });
-          g.hidden = !any;
+          shown += n;
+          g.hidden = n === 0;
+          var c = g.querySelector('[data-count]'); if (c) c.textContent = String(n);
+          if (q) g.setAttribute('open', ''); else g.removeAttribute('open');
         });
-        status.textContent = q ? 'Showing ' + shown + ' matching tools' : '';
+        status.textContent = q ? (shown ? 'Showing ' + shown + ' matching tools' : 'No tools match "' + input.value.trim() + '". Try a shorter word.') : '';
       });
     });
   })();

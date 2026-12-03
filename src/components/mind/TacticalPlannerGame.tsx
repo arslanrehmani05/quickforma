@@ -1,4 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateTacticalLevel, type TacticalLevel, type Coord } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, Swords, CheckCircle2, Award, RefreshCw } from 'lucide-react';
 
 interface TacticalPlannerGameProps {
@@ -7,54 +10,13 @@ interface TacticalPlannerGameProps {
 
 type GameState = 'idle' | 'playing' | 'puzzle-solved' | 'results';
 
-interface Coord {
-  r: number;
-  c: number;
-}
-
-interface TacticalLevel {
-  title: string;
-  gridSize: number;
-  start: Coord;
-  targets: Coord[]; // Gems to collect in order or total
-  hazards: Coord[]; // Forbidden squares
-  maxMoves: number;
-  optimalMoves: number;
-}
-
-const TACTICAL_LEVELS: TacticalLevel[] = [
-  {
-    title: 'Level 1: Forward Infiltration',
-    gridSize: 4,
-    start: { r: 0, c: 0 },
-    targets: [{ r: 3, c: 3 }],
-    hazards: [{ r: 1, c: 2 }],
-    maxMoves: 4,
-    optimalMoves: 3,
-  },
-  {
-    title: 'Level 2: Dual Target Extraction',
-    gridSize: 5,
-    start: { r: 0, c: 0 },
-    targets: [{ r: 2, c: 1 }, { r: 4, c: 4 }],
-    hazards: [{ r: 1, c: 2 }, { r: 3, c: 3 }],
-    maxMoves: 6,
-    optimalMoves: 4,
-  },
-  {
-    title: 'Level 3: Minefield Maneuver',
-    gridSize: 5,
-    start: { r: 4, c: 0 },
-    targets: [{ r: 0, c: 4 }],
-    hazards: [{ r: 2, c: 1 }, { r: 3, c: 2 }, { r: 1, c: 3 }],
-    maxMoves: 6,
-    optimalMoves: 4,
-  },
-];
+// A new set every session: three knight levels on random boards; the move limit is the proven minimum plus 2.
+const makeLevels = (rng?: Rng): TacticalLevel[] => [0, 1, 2].map((lv) => generateTacticalLevel(lv, rng));
 
 export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
   const [levelIndex, setLevelIndex] = useState<number>(0);
+  const [TACTICAL_LEVELS, setLevels] = useState<TacticalLevel[]>(() => makeLevels(seeded(1)));
   const [score, setScore] = useState<number>(0);
 
   const [knightPos, setKnightPos] = useState<Coord>({ r: 0, c: 0 });
@@ -62,8 +24,8 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
   const [movesUsed, setMovesUsed] = useState<number>(0);
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const startLevel = (index: number) => {
-    const level = TACTICAL_LEVELS[index];
+  const startLevel = (index: number, set: TacticalLevel[] = TACTICAL_LEVELS) => {
+    const level = set[index];
     setKnightPos({ ...level.start });
     setRemainingTargets([...level.targets]);
     setMovesUsed(0);
@@ -72,9 +34,11 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
   };
 
   const handleStartGame = () => {
+    const fresh = makeLevels();
+    setLevels(fresh);
     setLevelIndex(0);
     setScore(0);
-    startLevel(0);
+    startLevel(0, fresh);
   };
 
   const isLegalKnightMove = (from: Coord, to: Coord): boolean => {
@@ -134,20 +98,7 @@ export const TacticalPlannerGame: React.FC<TacticalPlannerGameProps> = ({ onBack
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <Swords className="w-3.5 h-3.5" />
-          Tactical Planner
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<Swords className="w-3.5 h-3.5" />} label="Tactical Planner" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">

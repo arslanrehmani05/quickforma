@@ -92,8 +92,8 @@
     "atAGlance": {
       "categoryLabel": "Developer Web Standards & API Integration",
       "bestFor": "Web developers, API engineers, technical SEOs, QA testers, and data pipeline builders",
-      "privacy": "100% Client-Side RAM (Zero server telemetry or logging)",
-      "timeRequired": "Instantaneous (< 5 ms)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
@@ -121,10 +121,6 @@
       {
         "title": "RFC 3986 UTF-8 Multi-Byte Support",
         "description": "Correctly encodes multi-byte international Unicode characters and emojis into multiple sequential percent triplets (e.g. `✓` becomes `%E2%9C%93`)."
-      },
-      {
-        "title": "100% Private Client-Side Memory",
-        "description": "Confidential API authorization tokens, webhook endpoints, and proprietary query parameters never leave your local browser."
       },
       {
         "title": "Robust Malformed URI Error Trapping",

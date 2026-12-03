@@ -108,7 +108,7 @@ ${entries
           <div className="max-h-60 overflow-y-auto space-y-2">
             {entries.map((entry, idx) => (
               <div key={idx} className="flex items-center justify-between p-2.5 bg-slate-50 rounded-xl border border-slate-200 text-xs gap-2">
-                <span className="font-mono text-slate-700 truncate max-w-xs">{entry.path}</span>
+                <span className="font-mono text-slate-700 break-all min-w-0">{entry.path}</span>
                 <div className="flex items-center gap-2">
                   <select aria-label={`Changefreq, row ${idx + 1}`}
                     value={entry.changefreq}

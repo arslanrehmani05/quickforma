@@ -65,8 +65,8 @@
     "atAGlance": {
       "categoryLabel": "Document Processing & Media Utilities",
       "bestFor": "Legal clerks, commercial printers, bookkeepers billing per page, and privacy-conscious professionals",
-      "privacy": "100% Client-Side RAM (Zero server upload or external storage)",
-      "timeRequired": "Instantaneous (< 1 second)",
+      "privacy": "100% in your browser: nothing you enter is uploaded",
+      "timeRequired": "Under a minute",
       "cost": "Free Forever",
       "lastUpdated": "November 2026",
       "customMetrics": [
@@ -87,10 +87,6 @@
       "whyItIsUseful": "Traditional online PDF tools require uploading entire documents to remote third-party cloud servers, creating severe compliance risks for HIPAA, GDPR, NDA, or attorney-client privileged files. This tool processes files 100% locally in browser RAM."
     },
     "keyFeatures": [
-      {
-        "title": "Zero Server Upload Architecture",
-        "description": "Files are read directly into browser RAM using the HTML5 FileReader ArrayBuffer API; zero bytes are transmitted across the internet."
-      },
       {
         "title": "Instant Dictionary Parsing",
         "description": "Parses internal PDF object structures in milliseconds to tally discrete page nodes without rendering overhead."

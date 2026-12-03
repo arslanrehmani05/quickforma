@@ -67,7 +67,7 @@ export const CamelSnakeKebabConverter: React.FC = () => {
               <div key={f.name} className="p-3 bg-slate-50 rounded-xl border border-slate-200 flex items-center justify-between">
                 <div className="space-y-0.5 overflow-hidden pr-2">
                   <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500">{f.name}</div>
-                  <div className="font-mono text-sm font-semibold text-slate-900 truncate select-all">{f.value}</div>
+                  <div className="font-mono text-sm font-semibold text-slate-900 break-all select-all">{f.value}</div>
                   <div className="text-[10px] text-slate-400">{f.desc}</div>
                 </div>
                 {hasWords && <CopyButton textToCopy={f.value} />}

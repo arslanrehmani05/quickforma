@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
+import { GameTopBar } from './GameTopBar';
 import { Eye, RotateCcw, ArrowLeft, Target, Clock, CheckCircle2, XCircle, Flame, Play } from 'lucide-react';
 import { MindDifficulty, MIND_DIFFICULTIES, FocusQuestion, SprintHistoryItem } from '../../types/mind';
 import { generateFocusQuestion } from '../../utils/mindGenerators';
@@ -127,30 +128,7 @@ export const FocusChallengeGame: React.FC<FocusChallengeGameProps> = ({ onBack }
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Header Bar */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="w-8 h-8 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
-            <Eye className="w-4 h-4" />
-          </span>
-          <div>
-            <h1 className="text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-              Focus Challenge
-              <span className="text-[10px] uppercase tracking-wider font-extrabold bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-100">
-                QuickForma Mind
-              </span>
-            </h1>
-            <p className="text-xs text-slate-500">Attention control, Stroop interference, and dynamic rule switching</p>
-          </div>
-        </div>
-
-        <button
-          onClick={onBack}
-          className="text-xs font-bold text-slate-500 hover:text-slate-900 transition-colors flex items-center gap-1"
-        >
-          <ArrowLeft className="w-3.5 h-3.5" /> Back to Mind Hub
-        </button>
-      </div>
+      <GameTopBar onBack={onBack} icon={<Eye className="w-3.5 h-3.5" />} label="Attention &amp; Focus" />
 
       {/* IDLE SCREEN */}
       {gameState === 'idle' && (
@@ -160,9 +138,9 @@ export const FocusChallengeGame: React.FC<FocusChallengeGameProps> = ({ onBack }
           </div>
 
           <div className="space-y-3 max-w-xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Focus & Attention Challenge
-            </h2>
+            </h1>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               60 seconds. Resist Stroop cognitive interference, process visual signals, and switch focus rapidly between text, ink color, and shape.
             </p>

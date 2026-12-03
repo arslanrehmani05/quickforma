@@ -1,4 +1,7 @@
 import React, { useState, useEffect } from 'react';
+import { GameTopBar } from './GameTopBar';
+import { generateSchedule, type SchedulePuzzle, type TimeSlot } from '../../utils/mind/puzzleGenerators';
+import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, CalendarCheck, CheckCircle2, XCircle, Award } from 'lucide-react';
 
 interface PlanningConstraintsGameProps {
@@ -6,121 +9,27 @@ interface PlanningConstraintsGameProps {
 }
 
 type GameState = 'idle' | 'playing' | 'puzzle-solved' | 'results';
-type TimeSlot = 'morning' | 'afternoon' | 'evening';
-
-interface TaskDef {
-  id: string;
-  name: string;
-  requiredResource: string; // e.g. "Lab", "Server", "Studio"
-}
-
-interface SchedulePuzzle {
-  title: string;
-  tasks: TaskDef[];
-  rules: string[];
-  // Validation function returns null if valid, or error message string if invalid
-  validate: (assignment: Record<string, TimeSlot>) => string | null;
-}
-
-const PUZZLES: SchedulePuzzle[] = [
-  {
-    title: 'Media Production Schedule',
-    tasks: [
-      { id: 'T1', name: 'Podcast Recording', requiredResource: 'Audio Studio' },
-      { id: 'T2', name: 'Audio Mastering', requiredResource: 'Audio Studio' },
-      { id: 'T3', name: 'Client Presentation', requiredResource: 'Boardroom' },
-    ],
-    rules: [
-      '• Podcast Recording (T1) and Audio Mastering (T2) both require the Audio Studio; they cannot be scheduled in the same time slot.',
-      '• Audio Mastering (T2) must happen strictly after Podcast Recording (T1).',
-      '• The Boardroom is booked for renovations in the Morning (Client Presentation cannot be in the Morning).',
-    ],
-    validate: (assignment) => {
-      const t1 = assignment['T1'];
-      const t2 = assignment['T2'];
-      const t3 = assignment['T3'];
-
-      if (!t1 || !t2 || !t3) return 'Please schedule all three tasks.';
-      // Rule 1: T1 & T2 cannot share slot
-      if (t1 === t2) return 'Resource Conflict: Podcast Recording and Audio Mastering cannot share the Audio Studio at the same time.';
-      // Rule 2: T2 strictly after T1
-      const order = { morning: 1, afternoon: 2, evening: 3 };
-      if (order[t2] <= order[t1]) return 'Precedence Conflict: Audio Mastering must occur strictly after Podcast Recording.';
-      // Rule 3: T3 not in morning
-      if (t3 === 'morning') return 'Availability Conflict: Boardroom is unavailable in the Morning.';
-
-      return null; // Valid!
-    },
-  },
-  {
-    title: 'Server Maintenance & Deployments',
-    tasks: [
-      { id: 'S1', name: 'Database Migration', requiredResource: 'Main Cluster' },
-      { id: 'S2', name: 'Load Testing', requiredResource: 'Main Cluster' },
-      { id: 'S3', name: 'Frontend Release', requiredResource: 'CDN Edge' },
-    ],
-    rules: [
-      '• Database Migration (S1) and Load Testing (S2) cannot share the Main Cluster in the same slot.',
-      '• Frontend Release (S3) must occur in the Evening after testing completes.',
-      '• Database Migration (S1) must be completed in the Morning.',
-    ],
-    validate: (assignment) => {
-      const s1 = assignment['S1'];
-      const s2 = assignment['S2'];
-      const s3 = assignment['S3'];
-
-      if (!s1 || !s2 || !s3) return 'Please schedule all three tasks.';
-      if (s1 !== 'morning') return 'Scheduling Conflict: Database Migration must be completed in the Morning.';
-      if (s2 === 'morning') return 'Resource Conflict: Load Testing cannot run on the Main Cluster during Database Migration.';
-      if (s3 !== 'evening') return 'Timing Conflict: Frontend Release must occur in the Evening.';
-
-      return null;
-    },
-  },
-  {
-    title: 'Laboratory Testing Protocol',
-    tasks: [
-      { id: 'L1', name: 'Centrifuge Separation', requiredResource: 'Lab Suite A' },
-      { id: 'L2', name: 'Spectrometry Analysis', requiredResource: 'Lab Suite A' },
-      { id: 'L3', name: 'Results Documentation', requiredResource: 'Office Desk' },
-    ],
-    rules: [
-      '• Centrifuge (L1) and Spectrometry (L2) both require Lab Suite A (cannot overlap).',
-      '• Centrifuge Separation must precede Spectrometry Analysis.',
-      '• Documentation must be completed in the Evening as the final step.',
-    ],
-    validate: (assignment) => {
-      const l1 = assignment['L1'];
-      const l2 = assignment['L2'];
-      const l3 = assignment['L3'];
-
-      if (!l1 || !l2 || !l3) return 'Please schedule all three tasks.';
-      const order = { morning: 1, afternoon: 2, evening: 3 };
-      if (l1 === l2) return 'Resource Conflict: Centrifuge and Spectrometry cannot occupy Lab Suite A at the same time.';
-      if (order[l2] <= order[l1]) return 'Precedence Conflict: Spectrometry must occur after Centrifuge.';
-      if (l3 !== 'evening') return 'Scheduling Conflict: Results Documentation must be in the Evening.';
-
-      return null;
-    },
-  },
-];
+// A new set every session: scenarios with 3, 4 and 5 tasks, each with exactly one valid schedule.
+const makePuzzles = (rng?: Rng): SchedulePuzzle[] => [3, 4, 5].map((n) => generateSchedule(n, rng));
 
 export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
   const [puzzleIndex, setPuzzleIndex] = useState<number>(0);
+  const [PUZZLES, setPuzzles] = useState<SchedulePuzzle[]>(() => makePuzzles(seeded(1)));
   const [score, setScore] = useState<number>(0);
 
   // Task assignments: taskId -> TimeSlot
   const [schedule, setSchedule] = useState<Record<string, TimeSlot>>({});
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
 
-  const startPuzzle = (index: number) => {
+  const startPuzzle = (_index: number) => {
     setSchedule({});
     setErrorMessage(null);
     setGameState('playing');
   };
 
   const handleStartGame = () => {
+    setPuzzles(makePuzzles());
     setPuzzleIndex(0);
     setScore(0);
     startPuzzle(0);
@@ -160,20 +69,7 @@ export const PlanningConstraintsGame: React.FC<PlanningConstraintsGameProps> = (
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
-      {/* Top Nav */}
-      <div className="flex items-center justify-between">
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-2 text-sm font-bold text-slate-600 hover:text-slate-900 transition-colors"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Back to Mind Suite
-        </button>
-        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-50 border border-indigo-100 text-indigo-700 text-xs font-extrabold uppercase tracking-wider">
-          <CalendarCheck className="w-3.5 h-3.5" />
-          Planning Under Constraints
-        </div>
-      </div>
+      <GameTopBar onBack={onBack} icon={<CalendarCheck className="w-3.5 h-3.5" />} label="Planning Under Constraints" />
 
       {gameState === 'idle' && (
         <div className="bg-white border border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xs space-y-8 text-center max-w-2xl mx-auto">

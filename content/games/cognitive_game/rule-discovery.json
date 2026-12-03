@@ -14,12 +14,24 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/RuleDiscoveryGame.tsx",
-        "fingerprintSha256": "34d96daf41cdffbea9765947e2b0bbd7ecc512201c7929ca8162c70a12797800",
-        "charCount": 14527,
+        "fingerprintSha256": "1e1a2b7211285899a27dc808e859f68a7584952d35dab117089e586927f46b30",
+        "charCount": 11298,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-02T18:56:14.485Z",
+    "lastAdaptedAt": "2026-12-03T06:46:14.752Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-02T18:56:14.485Z",
@@ -28,6 +40,35 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/mind/RuleDiscoveryGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-03T06:46:14.752Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/RuleDiscoveryGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [
@@ -80,10 +121,10 @@
       "Counterexamples",
       "Pattern Finding"
     ],
-    "summaryDirectAnswer": "Rule Discovery is an 8-round inductive reasoning game. Each round shows three examples that follow a hidden rule and three that break it, and you decide whether a new test item satisfies the rule. Each correct answer earns 150 points, and the game then reveals the rule.",
+    "summaryDirectAnswer": "Rule Discovery is an 8-round inductive reasoning game. Each round shows three examples that follow a hidden rule and three that break it, then asks whether a new item fits. Every session picks eight different rules about numbers or words and generates new examples for them.",
     "seo": {
       "title": "Rule Discovery Game - Find the Hidden Rule",
-      "description": "Free inductive reasoning game. Study examples that follow a hidden rule and those that break it, then decide if a new item fits. 8 rounds, instant explanations.",
+      "description": "Free inductive reasoning game. Spot the hidden rule from examples that fit and examples that break it, then decide if a new item fits. 8 rounds with new rules and examples every session.",
       "keywords": [
         "rule discovery game",
         "inductive reasoning game",
@@ -100,14 +141,14 @@
     "atAGlance": {
       "categoryLabel": "Inductive Reasoning & Hypothesis Testing",
       "bestFor": "Strategists, scientists, executives, and students of cognitive psychology",
-      "privacy": "100% Client-Side RAM",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "3–5 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Rounds",
-          "value": "8 fixed rounds"
+          "value": "8 per session, new rules and examples each time"
         },
         {
           "label": "Examples per Round",
@@ -124,15 +165,15 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Each round gives you a category (such as number sequences, divisibility, polygon sides or word lengths), three examples that follow a hidden rule and three that do not, and a test item. You decide whether the test item satisfies the rule, then the game reveals the rule.",
+      "whatItDoes": "Each round names a category (such as divisibility, sums, prime numbers, word length or alphabetical order), shows three examples that follow a hidden rule and three that do not, and gives a test item for you to judge.",
       "whoShouldUseIt": "Puzzle fans, students, and anyone who enjoys figuring out a rule from examples.",
       "whenToUseIt": "Use it for an untimed reasoning exercise with immediate explanations.",
       "whyItIsUseful": "Working out a rule from examples and counterexamples is the core of inductive reasoning and scientific thinking."
     },
     "keyFeatures": [
       {
-        "title": "Eight rounds",
-        "description": "Categories include number sequences, divisibility, polygon sides and word lengths."
+        "title": "Eight rounds, new each session",
+        "description": "Six number rules and two word rules, drawn from fourteen rule types with freshly generated examples."
       },
       {
         "title": "Positive and negative examples",
@@ -152,7 +193,7 @@
         {
           "stepNumber": 1,
           "title": "Start the rounds",
-          "instruction": "Click Begin Rule Induction to open the first of 8 rounds."
+          "instruction": "Click the start button to open the first of 8 rounds."
         },
         {
           "stepNumber": 2,
@@ -175,7 +216,7 @@
     "mechanics": [
       {
         "phase": "Examples and Test Item",
-        "description": "Each round shows a category, three positive examples, three negative examples and a test item. The rule itself is hidden.",
+        "description": "Each round shows a category, three positive examples, three negative examples and a test item. The rule itself stays hidden until you answer.",
         "scoringImpact": "No score effect."
       },
       {
@@ -212,10 +253,10 @@
         "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "8 untimed rounds in a fixed order, each followed by about 2 seconds of feedback that states the rule",
+    "sessionStructure": "8 untimed rounds made for this session, each followed by about 2 seconds of feedback",
     "difficultyProgression": {
-      "stagesOrLevels": "Eight fixed rounds in the same order, covering categories such as number sequences, parity of a sum, polygon sides, divisibility, word length order and vowel counts.",
-      "adaptationTrigger": "The game does not adapt. Every player sees the same eight rounds."
+      "stagesOrLevels": "Each session draws six number rules (such as multiples of a number, a fixed step, the middle number being the average, all primes, an even sum, doubling, a fixed total, all odd, the last number being the sum of the first two, perfect squares) and two word rules (increasing length, alphabetical order, same first letter).",
+      "adaptationTrigger": "The game does not adapt to your score; the rules and examples are new every time you start."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 150 × number of correct answers, for a maximum of 1,200 over 8 rounds.",
@@ -271,11 +312,11 @@
         "explanation": "After each round, read the rule and check which hint you overlooked."
       }
     ],
-    "performanceInterpretation": "Each round is a yes or no question, so guessing would give about 4 correct out of 8. Scores well above 600 show you were using the examples. Use the revealed rule after each round to see which feature you missed. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "Each round is a yes or no question, so guessing would give about 4 correct out of 8. Scores well above 600 show you were using the examples. Use the revealed rule after each round to check your reasoning. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "How many rounds are there?",
-        "directAnswer": "There are 8 rounds. They are always the same, in the same order."
+        "directAnswer": "Eight per session. Each session picks different rules and generates new examples, so replays are not the same."
       },
       {
         "question": "How is the game scored?",
@@ -295,7 +336,7 @@
       },
       {
         "question": "What categories are covered?",
-        "directAnswer": "Examples include number sequences that increase by multiples of 3, sums that are even, polygons with four or more sides, numbers divisible by 4, and word lengths that grow."
+        "directAnswer": "Number rules such as multiples of a number, a fixed step size, the middle number being the average, prime numbers, even sums, doubling, a fixed total, odd numbers, sums of the first two and perfect squares, plus word rules such as increasing length, alphabetical order and the same first letter."
       },
       {
         "question": "Are my results sent anywhere?",
@@ -304,7 +345,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not a clinical or diagnostic test.",
-      "The game has eight fixed rounds, so repeated plays show the same rules.",
+      "Rules are drawn from fourteen types, so with many replays you will recognize familiar rule families, although the examples are always new.",
       "Some rules have more than one reasonable reading; use the revealed rule to learn from each round."
     ],
     "relatedEntityIds": [

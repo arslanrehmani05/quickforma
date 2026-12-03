@@ -35,21 +35,34 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
 <html lang="en">
   <head>
     {analytics && (<>
-    <!-- Google tag (gtag.js) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-YF1E8G3EDE"></script>
+    <!-- Google tag (gtag.js): the page view is queued at once, and the library loads once the page has finished loading and the
+         browser is idle (or on the first interaction), so it does not compete with the page and the tool while they start.
+         Search Console ownership is verified by DNS, not by this tag. -->
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
       gtag('config', 'G-YF1E8G3EDE');
+      (function(){
+        var done=false, ev=['scroll','pointerdown','keydown','touchstart'];
+        function go(){ if(done) return; done=true; ev.forEach(function(e){removeEventListener(e,go,true)});
+          var s=document.createElement('script'); s.async=true; s.src='https://www.googletagmanager.com/gtag/js?id=G-YF1E8G3EDE'; document.head.appendChild(s); }
+        ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true,once:true})});
+        addEventListener('load',function(){ (window.requestIdleCallback||function(f){setTimeout(f,1)})(go,{timeout:2000}); });
+      })();
     </script>
-    <!-- Microsoft Clarity -->
+    <!-- Microsoft Clarity: queued immediately, but the recorder script loads only after the visitor's first scroll, tap or key press,
+         or 3.5 s after load, so it no longer competes with the page and the tool for the main thread while the page starts. -->
     <script is:inline type="text/javascript">
-      (function(c,l,a,r,i,t,y){
+      (function(c,l,a,r,i){
           c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+          var done=false, ev=['scroll','pointerdown','keydown','touchstart'];
+          function go(){ if(done) return; done=true; ev.forEach(function(e){removeEventListener(e,go,true)});
+            var t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            var y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y); }
+          ev.forEach(function(e){addEventListener(e,go,{capture:true,passive:true,once:true})});
+          addEventListener('load',function(){ setTimeout(go,3500); });
       })(window, document, "clarity", "script", "xx23wojkqo");
     </script>
     </>)}
@@ -80,9 +93,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={shareImg} />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
     {jsonLd.map((data) => <JsonLd data={data} />)}
   </head>

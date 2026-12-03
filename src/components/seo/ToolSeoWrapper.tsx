@@ -102,7 +102,7 @@ export const ToolSeoWrapper: React.FC<ToolSeoWrapperProps> = ({
       heading: "At a Glance",
       categoryLabel: cat.toUpperCase() + " Utility",
       bestFor: "Business Owners, Operations Managers & Freelancers",
-      privacy: "100% Client-Side RAM (Zero Data Uploads)",
+      privacy: "100% in your browser: nothing you enter is uploaded",
       timeRequired: "Instant (Sub-50ms Execution)",
       cost: "Free Forever ($0 No Signup)",
       lastUpdated: "August 2026"

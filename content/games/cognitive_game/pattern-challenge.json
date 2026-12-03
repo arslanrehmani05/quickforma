@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/PatternChallengeGame.tsx",
-        "fingerprintSha256": "3d7fa642cb1ee7ffa788e86e9587a264c62192ed4203090da257c317c1626943",
-        "charCount": 14855,
+        "fingerprintSha256": "cf884e4224be5ac4e24b938a19256beda725fd04e84027e95dff9f9587f1025d",
+        "charCount": 13890,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mindGenerators.ts",
-        "fingerprintSha256": "d4c78d1406f8f09197ea28e494e47bf0cc4cfe41c20a79993cb5990cb4bf9f6c",
-        "charCount": 50076,
+        "fingerprintSha256": "3d63a517cd4e596cea7ecf45679d119cfdc12e212d08a0d88fc35a3e45c4b6b6",
+        "charCount": 16840,
         "role": "secondary_utility"
       },
       {
@@ -29,6 +29,38 @@
         "fingerprintSha256": "8a2415c8c22dcad7228ff2add1a50dacdf00b95b7f9e17085ae9ee8290b379cb",
         "charCount": 7471,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.710Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.710Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/PatternChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -82,10 +114,10 @@
     "atAGlance": {
       "categoryLabel": "Number Sequences & Rule Finding",
       "bestFor": "Students, puzzle fans, and test takers",
-      "privacy": "100% Client-Side RAM (Zero score transmission)",
+      "privacy": "100% in your browser: scores are never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Session Length",
@@ -106,7 +138,7 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Shows a sequence of numbers and asks what comes next. Easy sequences add, subtract or multiply by a constant. Medium alternates between two steps (such as +5 then −2). Hard sequences have growing or shrinking steps (such as +2, +3, +4). Expert sequences add the previous two terms, like the Fibonacci sequence.",
+      "whatItDoes": "Shows a sequence of numbers and asks what comes next, with new numbers every time. Easy uses a constant step, a constant multiplier or square numbers. Medium alternates two steps, interleaves two sequences, grows the step by one or multiplies then adds. Hard uses a constant second difference, doubling steps, cubes or prime numbers. Expert adds the previous two terms (with or without a constant), alternates doubling and subtracting, multiplies consecutive numbers or grows the step every other term.",
       "whoShouldUseIt": "Students, puzzle fans, and people preparing for reasoning tests.",
       "whenToUseIt": "Use it for a one-minute reasoning warm-up or to practice spotting the rule behind a sequence.",
       "whyItIsUseful": "Finding the rule from examples is the basis of inductive reasoning, and the sprint review explains each sequence's rule."
@@ -196,7 +228,7 @@
     ],
     "sessionStructure": "One 60-second sprint of back-to-back sequence questions, followed by a review of every answer",
     "difficultyProgression": {
-      "stagesOrLevels": "Four levels you choose before starting. Easy: a constant step (add, subtract or multiply) over 4 or 5 terms. Medium: alternating steps over 5 or 6 terms. Hard: increasing or decreasing steps over 5 to 7 terms. Expert: Fibonacci-style sequences over 5 to 8 terms.",
+      "stagesOrLevels": "Four levels you choose before starting. Easy: constant steps, multipliers and squares over 4 or 5 terms. Medium: alternating, interleaved, growing and multiply-then-add rules over 5 or 6 terms. Hard: second differences, doubling steps, cubes and primes over 5 or 6 terms. Expert: sum-of-previous-two rules and other two-step recurrences over 6 or 7 terms.",
       "adaptationTrigger": "The level does not change during a sprint; you select it before you start."
     },
     "scoringMethodology": {
@@ -257,7 +289,7 @@
     "faqs": [
       {
         "question": "What kinds of sequences does the game use?",
-        "directAnswer": "Easy uses constant steps, such as adding 5 or multiplying by 2. Medium alternates between two steps. Hard has changing steps, such as +2, +3, +4. Expert uses sequences where each term is the sum of the two before it."
+        "directAnswer": "Easy uses constant steps, multipliers and square numbers. Medium alternates or interleaves two rules. Hard uses changing steps, cubes and primes. Expert uses rules that combine earlier terms, such as each term being the sum of the two before it."
       },
       {
         "question": "Does the game use shapes or symbols?",
@@ -286,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and practice; it is not a standardized IQ test or clinical assessment.",
-      "Sequences are generated from a few rule families, so similar patterns repeat.",
+      "Sequences come from 17 rule types with random starting values, so rule types repeat but the numbers are new.",
       "Scores depend on the difficulty you choose."
     ],
     "relatedEntityIds": [

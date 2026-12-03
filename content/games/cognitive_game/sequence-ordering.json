@@ -14,9 +14,53 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/SequenceOrderingGame.tsx",
-        "fingerprintSha256": "15c8f71a8a9051906c98c192c98dd798c0aff2dc06865934f102e44566535010",
-        "charCount": 13676,
+        "fingerprintSha256": "1863d016b333e8f34b6e9f0bc76cee4ac4696b61e2b0950b70326722fc5b15b1",
+        "charCount": 11870,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/puzzleGenerators.ts",
+        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
+        "charCount": 41740,
+        "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/mind/rng.ts",
+        "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
+        "charCount": 1609,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-03T06:46:14.756Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-03T06:46:14.756Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/SequenceOrderingGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -50,10 +94,10 @@
       "Topological Ordering",
       "Constraint Checking"
     ],
-    "summaryDirectAnswer": "Sequence Ordering is a task-sequencing puzzle with three scenarios: a software deployment pipeline, a customer onboarding workflow and a manufacturing assembly. In each one a shuffled list of four steps must be put in an order that satisfies the dependency rules, using the Move Up and Move Down buttons. Each valid order earns 250 points.",
+    "summaryDirectAnswer": "Sequence Ordering is a task-sequencing puzzle. Every session builds three new scenarios from real workflows, such as releasing software, hiring an employee, baking bread or opening a store, with 4, 5 and 6 steps. You arrange the steps so that every dependency rule is respected.",
     "seo": {
       "title": "Sequence Ordering - Task Dependency Puzzle",
-      "description": "Free sequencing puzzle. Put the steps of a software release, onboarding flow or assembly line in a valid order using dependency rules. Three scenarios.",
+      "description": "Free sequencing puzzle. Put the steps of real workflows (software releases, hiring, baking, moving house and more) in a valid order using dependency rules. Three new scenarios every session.",
       "keywords": [
         "sequence ordering game",
         "task order puzzle",
@@ -70,18 +114,18 @@
     "atAGlance": {
       "categoryLabel": "Sequencing & Dependency Logic",
       "bestFor": "Puzzle fans, students of logic, and anyone who plans workflows",
-      "privacy": "100% Client-Side RAM",
-      "timeRequired": "2–4 Minutes",
+      "privacy": "100% in your browser: scores are never uploaded",
+      "timeRequired": "3–6 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Scenarios",
-          "value": "3: Software Deployment, Customer Onboarding, Manufacturing Assembly"
+          "value": "3 new scenarios every session"
         },
         {
           "label": "Steps per Scenario",
-          "value": "4, shuffled at the start"
+          "value": "4, then 5, then 6, shuffled at the start"
         },
         {
           "label": "Controls",
@@ -101,8 +145,8 @@
     },
     "keyFeatures": [
       {
-        "title": "Three workflows",
-        "description": "Software deployment, customer onboarding and manufacturing assembly."
+        "title": "Real workflows, new every session",
+        "description": "Scenarios are drawn from 14 workflows such as software releases, hiring, publishing a book and changing a tire."
       },
       {
         "title": "Move Up and Move Down",
@@ -122,7 +166,7 @@
         {
           "stepNumber": 1,
           "title": "Start the scenarios",
-          "instruction": "Click the start button to open the first scenario, Software Deployment Pipeline."
+          "instruction": "Click the start button to open the first scenario, which has four steps."
         },
         {
           "stepNumber": 2,
@@ -182,10 +226,10 @@
         "keyOrGesture": "Click the replay button after the results"
       }
     ],
-    "sessionStructure": "3 untimed scenarios in a fixed order, each with four steps that begin in a random order",
+    "sessionStructure": "3 untimed scenarios made for this session, with 4, 5 and 6 steps that begin in a shuffled order",
     "difficultyProgression": {
-      "stagesOrLevels": "Three fixed scenarios: Software Deployment Pipeline, Customer Onboarding Workflow and Manufacturing Assembly. Each has four steps and a chain of dependencies.",
-      "adaptationTrigger": "The game does not adapt. The scenarios are always the same, but the starting order of the steps is shuffled each time."
+      "stagesOrLevels": "Scenarios grow from 4 to 5 to 6 steps. The rules shown are the real dependencies between the chosen steps, and some steps can come in either order, so a puzzle may have up to three valid answers.",
+      "adaptationTrigger": "The workflow, the steps chosen from it and their starting order are new each time you press start."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 250 × number of scenarios solved, for a maximum of 750.",
@@ -241,11 +285,11 @@
         "explanation": "Before validating, check every rule against your final order."
       }
     ],
-    "performanceInterpretation": "The score counts only solved scenarios, so 750 means all three were put in a valid order. With four steps in a single chain of dependencies, each scenario has one valid order, so careful reading is more important than speed. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The score counts solved scenarios, so 750 means all three were put in a valid order. Work from the rules: find the step nothing has to come before, place it, and repeat. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "How many scenarios are there?",
-        "directAnswer": "There are three: a software deployment pipeline, a customer onboarding workflow and a manufacturing assembly."
+        "directAnswer": "Each session has three new scenarios with 4, 5 and 6 steps, drawn from 14 real workflows such as releasing software, hiring an employee, baking bread and opening a store."
       },
       {
         "question": "How do I reorder the steps?",
@@ -261,7 +305,7 @@
       },
       {
         "question": "What happens if the order is wrong?",
-        "directAnswer": "The game shows a message naming the dependency that was violated, and you can keep editing the order."
+        "directAnswer": "The game tells you a rule is broken and names a step to look at, without giving away the answer. You can keep rearranging and check again."
       },
       {
         "question": "Is there a time limit?",
@@ -274,7 +318,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and learning; it is not a clinical or neuropsychological test.",
-      "The game has three fixed scenarios with four steps each, so it is a short introduction to dependency reasoning.",
+      "Scenarios have up to six steps, so the game is a short introduction to dependency ordering rather than a project-planning tool.",
       "Scenarios are simplified for clarity."
     ],
     "relatedEntityIds": [

@@ -14,6 +14,7 @@ import { HowItWorks } from '../../src/components/seo/HowItWorks';
 import { InterpretResults } from '../../src/components/seo/InterpretResults';
 import { RelatedTools } from '../../src/components/seo/RelatedTools';
 import FaqStatic from './FaqStatic.astro';
+import AdSlot from './AdSlot.astro';
 
 const { seo, toolId, toolName, category } = Astro.props;
 ---
@@ -25,6 +26,7 @@ const { seo, toolId, toolName, category } = Astro.props;
   {seo.workedExample && <WorkedExample data={seo.workedExample} />}
   {seo.howItWorks && <HowItWorks data={seo.howItWorks} />}
   {seo.interpretResults && <InterpretResults data={seo.interpretResults} />}
+  <AdSlot name="inContent" />
   <FaqStatic data={seo.faqs} toolName={toolName} />
   <RelatedTools toolIds={seo.relatedToolIds} currentCategory={category} currentToolId={toolId} />
 </article>

@@ -1,4 +1,5 @@
 ---
+import AdSlot from '../../components/AdSlot.astro';
 /**
  * Tool page template. Generates static HTML for every registry tool (ASTRO_PILOT_ONLY=1 limits to 3 for dev).
  *
@@ -90,6 +91,7 @@ if (seo.howToUse?.steps?.length) {
     <div data-tool-island={id}>
       <ToolIsland />
     </div>
+    <AdSlot name="belowTool" />
     <ToolSeoSections seo={seo} toolId={id} toolName={tool.name} category={tool.category} />
     <ToolRelatedGuides guides={guides} />
   </div>

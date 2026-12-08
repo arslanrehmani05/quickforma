@@ -1,4 +1,5 @@
 ---
+import AdSlot from '../../ads/AdSlot.astro';
 /**
  * Game page template: one page per Mind Suite game at /mind/<id> (canonical, decided with the owner).
  * Legacy /mind?game=<id> URLs redirect here. Each game is the existing React component, rendered via a
@@ -35,6 +36,7 @@ const { default: GameIsland } = await (islands[`../../game-islands/${game}.astro
   <div class="space-y-8 py-4 max-w-5xl mx-auto">
     {!entry.ownH1 && <h1 class="sr-only">{meta.title}</h1>}
     <div data-game-island={game}><GameIsland /></div>
+    <AdSlot name="belowGame" />
     <GameEducationalSection gameId={game} canonicalUrl={`https://www.quickforma.com/mind/${game}`} />
     <section class="space-y-6" aria-labelledby="more-games-h">
       <div class="flex items-center gap-2 border-b border-slate-200 pb-3">

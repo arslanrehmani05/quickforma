@@ -11,6 +11,7 @@ import '../../src/index.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import JsonLd from '../components/JsonLd.astro';
+import AdLoader from '../ads/AdLoader.astro';
 
 interface Props {
   title: string;
@@ -96,6 +97,7 @@ const shareImg = `${SITE}/branding/Logo%20PNG.png`;
     <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin />
 
     {jsonLd.map((data) => <JsonLd data={data} />)}
+    <AdLoader allowed={analytics} />
   </head>
   <body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-indigo-600 selection:text-white min-h-screen">
     {chrome ? (

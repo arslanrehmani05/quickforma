@@ -3,6 +3,7 @@
 > See [AGENTS.md](./AGENTS.md) for full project specs, zero-API cost architecture, directory layout, frozen v2.0 page standards, content ownership rules, and tool expansion guidelines.
 > See [STRATEGY.md](./STRATEGY.md) for monetization strategy, 90-day execution plan, AdSense checklist, RPM math, and traffic growth playbooks.
 > See [BRAND_LEGAL_PLAYBOOK.md](./BRAND_LEGAL_PLAYBOOK.md) for QuickForma verified legal clearance records and due diligence proofs.
+> **Before any advertising work** (AdSense, Mediavine, ads.txt, ad slots, privacy ad text) read [astro/ads/PLAYBOOK.md](./astro/ads/PLAYBOOK.md) and update its status and log afterwards.
 
 ## Quick Reference Commands
 

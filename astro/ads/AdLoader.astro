@@ -1,0 +1,29 @@
+---
+/**
+ * Loads the AdSense library, and only when ads are switched on in ./config.ts and the page allows it
+ * (never the Studio). Used once, in the head of BaseLayout.
+ */
+import { ADSENSE, adsEnabled } from './config';
+interface Props { allowed: boolean }
+const adClient = Astro.props.allowed && adsEnabled() ? ADSENSE.client : '';
+---
+{adClient && (
+  <script is:inline define:vars={{ adClient }}>
+    // AdSense: fill every reserved slot, but load the library only after the page has loaded and the browser is idle,
+    // or on the first interaction, so ads never delay the tool. Slots reserve their height, so nothing jumps.
+    (function () {
+      var done = false, ev = ['scroll', 'pointerdown', 'keydown', 'touchstart'];
+      function go() {
+        if (done) return; done = true;
+        ev.forEach(function (e) { removeEventListener(e, go, true); });
+        var s = document.createElement('script');
+        s.async = true; s.crossOrigin = 'anonymous';
+        s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adClient;
+        document.head.appendChild(s);
+        document.querySelectorAll('ins.adsbygoogle').forEach(function () { (window.adsbygoogle = window.adsbygoogle || []).push({}); });
+      }
+      ev.forEach(function (e) { addEventListener(e, go, { capture: true, passive: true, once: true }); });
+      addEventListener('load', function () { (window.requestIdleCallback || function (f) { setTimeout(f, 1); })(go, { timeout: 2500 }); });
+    })();
+  </script>
+)}

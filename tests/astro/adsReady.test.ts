@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import fs from 'node:fs';
 import path from 'node:path';
-import { ADSENSE, adsEnabled } from '../../astro/registry/ads';
+import { ADSENSE, adsEnabled } from '../../astro/ads/config';
 
 const root = path.resolve(__dirname, '../..');
 const read = (p: string) => fs.readFileSync(path.join(root, p), 'utf8');
@@ -33,15 +33,16 @@ describe('AdSense readiness', () => {
   });
 
   it('every ad slot reserves its height so the page does not jump when an ad loads', () => {
-    const slot = read('astro/components/AdSlot.astro');
+    const slot = read('astro/ads/AdSlot.astro');
     expect(slot).toMatch(/min-height: 280px/);
     expect(slot).toMatch(/min-height: 250px/);
     expect(slot).toMatch(/aria-label="Advertisement"/);
   });
 
   it('the AdSense library is loaded late and never on the Studio', () => {
-    const layout = read('astro/layouts/BaseLayout.astro');
-    expect(layout).toMatch(/const adClient = analytics && adsEnabled\(\)/);
-    expect(layout).toMatch(/requestIdleCallback/);
+    expect(read('astro/layouts/BaseLayout.astro')).toMatch(/<AdLoader allowed=\{analytics\} \/>/);
+    const loader = read('astro/ads/AdLoader.astro');
+    expect(loader).toMatch(/Astro\.props\.allowed && adsEnabled\(\)/);
+    expect(loader).toMatch(/requestIdleCallback/);
   });
 });

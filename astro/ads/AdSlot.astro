@@ -1,10 +1,10 @@
 ---
 /**
- * One AdSense display slot. Renders nothing until ads are switched on in astro/registry/ads.ts.
+ * One AdSense display slot. Renders nothing until ads are switched on in astro/ads/config.ts.
  * The box reserves its height before the ad arrives (280px on phones, 250px on wider screens), so the page never jumps
- * when the ad loads (Cumulative Layout Shift). The AdSense script itself is loaded late by BaseLayout.
+ * when the ad loads (Cumulative Layout Shift). The AdSense script itself is loaded late by AdLoader.astro.
  */
-import { ADSENSE, adsEnabled, type AdSlotName } from '../registry/ads';
+import { ADSENSE, adsEnabled, type AdSlotName } from './config';
 interface Props { name: AdSlotName }
 const { name } = Astro.props;
 const slotId = ADSENSE.slots[name];

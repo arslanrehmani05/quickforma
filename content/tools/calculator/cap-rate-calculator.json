@@ -96,7 +96,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -277,23 +277,27 @@
     "faqs": [
       {
         "question": "How do you calculate cap rate?",
-        "directAnswer": "Divide net operating income by the purchase price. NOI is rent minus operating expenses. With 30,860 of NOI on a 450,000 property: 30,860 ÷ 450,000 = 6.86%."
+        "directAnswer": "Cap rate = net operating income ÷ purchase price. NOI is rent minus operating expenses. A 450,000 property with 48,000 of annual rent and 17,140 of operating costs has NOI of 30,860, so the cap rate is 30,860 ÷ 450,000 = 6.86%."
       },
       {
         "question": "What is a good cap rate?",
-        "directAnswer": "It depends on the market and risk. Compare properties in the same area and type rather than using one number everywhere."
+        "directAnswer": "It depends on the market, property type and risk. Many US rental markets fall roughly between 4% and 10%, with lower rates in high-demand cities and higher rates in smaller or riskier markets. Compare properties of the same type in the same area instead of using one target."
+      },
+      {
+        "question": "How can I use cap rate to estimate a property’s value?",
+        "directAnswer": "Divide NOI by the cap rate you expect for that market. With 30,860 of NOI, a 7% market cap rate implies a value of about 440,857, while a 6% rate implies about 514,333. Small changes in the cap rate move the value a lot."
       },
       {
         "question": "Does cap rate include the mortgage?",
-        "directAnswer": "No. It is calculated as if you paid all cash. Use a cash-on-cash return calculator to include financing."
+        "directAnswer": "No. It treats the purchase as all cash, so financing does not affect it. To see the return on the cash you actually put in after the mortgage, use the cash-on-cash return calculator."
       },
       {
-        "question": "What expenses are included in NOI?",
-        "directAnswer": "Property tax, insurance, maintenance, management and vacancy. Mortgage payments, depreciation and income taxes are excluded."
+        "question": "What expenses are in operating costs?",
+        "directAnswer": "Property tax, insurance, maintenance, management and a vacancy allowance. Mortgage payments, depreciation and income tax are excluded. Large one-off repairs such as a new roof are not operating costs either, so build them into your maintenance figure if you want to be careful."
       },
       {
         "question": "Can a high cap rate be a bad sign?",
-        "directAnswer": "It can be. A high cap rate may indicate higher risk, such as a weak location, older building or unstable tenants."
+        "directAnswer": "Yes. A high cap rate can mean higher risk, such as a weaker location, older building, unstable tenants or expenses that are understated. Check what drives the number before assuming it is a bargain."
       }
     ],
     "limitationsAndDisclaimers": [

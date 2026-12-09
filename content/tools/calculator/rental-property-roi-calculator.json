@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -297,23 +297,27 @@
     "faqs": [
       {
         "question": "How do you calculate rental cash flow?",
-        "directAnswer": "Subtract mortgage, taxes, insurance, HOA and reserves from monthly rent."
+        "directAnswer": "Subtract all monthly costs from the rent: mortgage, taxes, insurance, HOA and a repair reserve. With 2,900 of rent and 2,595 of costs, cash flow is 305 a month, or 3,660 a year."
       },
       {
         "question": "What is cash-on-cash return?",
-        "directAnswer": "Annual cash flow divided by the cash invested."
+        "directAnswer": "Annual cash flow divided by the cash you invested. The calculator assumes your cash invested (down payment plus closing costs) is 25% of the price, so on a 380,000 property that is 95,000, and 3,660 ÷ 95,000 is a 3.85% return. It does not include appreciation or loan paydown."
       },
       {
-        "question": "How much should I reserve for repairs?",
-        "directAnswer": "Many investors set aside 5% to 10% of rent."
+        "question": "How much should I set aside for repairs?",
+        "directAnswer": "Many investors reserve 5% to 10% of the rent. At 2,900 of rent that is 145 to 290 a month. Older properties and those with deferred maintenance justify the higher end."
       },
       {
         "question": "Does it include vacancy?",
-        "directAnswer": "No, add a vacancy allowance to your costs."
+        "directAnswer": "No. Add a vacancy allowance yourself, for example in the maintenance reserve. An 8% vacancy rate on 2,900 of monthly rent is 2,784 a year, which would cut the 3,660 of annual cash flow to 876 and the return from 3.85% to about 0.9%."
       },
       {
-        "question": "Why a 25% down payment?",
-        "directAnswer": "It is a common assumption for investment loans."
+        "question": "Why does cash flow ignore the principal I pay down?",
+        "directAnswer": "Part of each mortgage payment reduces your loan balance, which builds equity rather than costing you money. The calculator counts the full payment as an expense, so the true return including equity build-up is higher than cash flow alone suggests."
+      },
+      {
+        "question": "Why does it assume 25% of the price as cash invested?",
+        "directAnswer": "It is a simple stand-in for a typical down payment (lenders often require 20% to 25% on investment properties) plus closing costs. If your cash invested is different, use the cash-on-cash return calculator, where you can enter your own down payment, closing and renovation costs."
       }
     ],
     "limitationsAndDisclaimers": [

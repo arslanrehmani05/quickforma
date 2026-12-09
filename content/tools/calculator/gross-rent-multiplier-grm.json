@@ -92,7 +92,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -243,24 +243,28 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate GRM?",
-        "directAnswer": "Divide the price by annual gross rent."
+        "question": "How do you calculate gross rent multiplier?",
+        "directAnswer": "GRM = price ÷ annual gross rent. A 450,000 property earning 4,200 a month has annual rent of 50,400, so GRM is 450,000 ÷ 50,400 = 8.93."
       },
       {
         "question": "What is a good GRM?",
-        "directAnswer": "Lower than comparable properties, all else equal."
+        "directAnswer": "Lower than comparable properties in the same area, all else equal, because you pay fewer years of rent to buy the property. Typical GRMs vary widely by market, so only compare similar properties nearby."
       },
       {
-        "question": "GRM vs cap rate?",
-        "directAnswer": "GRM uses gross rent; cap rate uses NOI after expenses."
+        "question": "How is a benchmark GRM used to value a property?",
+        "directAnswer": "Multiply annual rent by the market GRM. At a benchmark of 8.5, the 50,400 of rent implies a value of 428,400, which is 21,600 below the 450,000 asking price, a sign it may be overpriced against its neighborhood."
       },
       {
-        "question": "Why use a benchmark?",
-        "directAnswer": "GRM only means something compared with similar properties."
+        "question": "How is GRM different from cap rate?",
+        "directAnswer": "GRM uses gross rent and ignores expenses, while cap rate uses net operating income after expenses. Two buildings with the same GRM can have very different returns if one has higher taxes, repairs or vacancy, so use cap rate for the closer look."
+      },
+      {
+        "question": "Where do I find a benchmark GRM?",
+        "directAnswer": "Calculate it from recent sales of similar rental properties in the same neighborhood, dividing each sale price by its annual rent, and use the average or median. Local agents and investor groups can also provide typical figures."
       },
       {
         "question": "Should I buy based on GRM?",
-        "directAnswer": "No, use it as a first filter."
+        "directAnswer": "No. It is a quick screening tool because it ignores vacancy, expenses and financing. Use it to shortlist properties, then check cap rate, cash flow and cash-on-cash return before making an offer."
       }
     ],
     "limitationsAndDisclaimers": [

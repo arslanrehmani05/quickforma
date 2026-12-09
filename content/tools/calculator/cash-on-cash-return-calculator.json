@@ -93,7 +93,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -269,23 +269,27 @@
     "faqs": [
       {
         "question": "How do you calculate cash-on-cash return?",
-        "directAnswer": "Divide annual pre-tax cash flow by total cash invested."
+        "directAnswer": "Annual pre-tax cash flow divided by the total cash you invested. If you invest 117,000 and the property produces 10,000 a year after operating costs and mortgage payments, the return is 10,000 ÷ 117,000 = 8.55%."
+      },
+      {
+        "question": "What counts as cash invested?",
+        "directAnswer": "Your down payment plus closing costs and any renovation costs paid in cash. For example, 100,000 down plus 12,000 of closing costs and 5,000 of repairs is 117,000. Leaving out closing costs makes the return look better than it is."
       },
       {
         "question": "What is a good cash-on-cash return?",
-        "directAnswer": "Often 8% to 12%, depending on market and risk."
+        "directAnswer": "Many investors look for 8% to 12%, but it depends on the market, the risk and how much work the property needs. Compare the result with what the same money could earn in other investments."
       },
       {
         "question": "How is it different from cap rate?",
-        "directAnswer": "Cap rate ignores financing; cash-on-cash includes mortgage payments."
+        "directAnswer": "Cap rate ignores financing and treats the purchase as all cash. Cash-on-cash includes mortgage payments and measures the return on the cash you actually put in, so the two can differ a lot on the same property."
       },
       {
-        "question": "Does it include appreciation?",
-        "directAnswer": "No. It measures only annual cash flow, so appreciation and loan paydown are excluded."
+        "question": "Can financing raise or lower the return?",
+        "directAnswer": "Yes. If the property’s cap rate is higher than the loan’s interest rate, borrowing generally increases cash-on-cash return. If the loan rate is higher than the cap rate, leverage works against you, and the return can fall below the cap rate."
       },
       {
-        "question": "Should I include closing costs?",
-        "directAnswer": "Yes, they are part of the cash you invest."
+        "question": "Does it include appreciation and loan paydown?",
+        "directAnswer": "No. It counts only annual cash flow. Property appreciation and the principal you repay add to your total return but are not in this number, so the calculator understates the full return on a growing property."
       }
     ],
     "limitationsAndDisclaimers": [

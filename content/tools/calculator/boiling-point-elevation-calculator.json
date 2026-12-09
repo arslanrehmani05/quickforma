@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -271,23 +271,31 @@
     "faqs": [
       {
         "question": "What is boiling point elevation?",
-        "directAnswer": "The rise in boiling point caused by dissolving a solute."
+        "directAnswer": "It is the rise in a liquid’s boiling point when a solute is dissolved in it: ΔTb = i × Kb × m. For a 1.5 molal salt solution (i = 2) in water, the rise is 2 × 0.512 × 1.5 = 1.536 °C, so it boils at 101.536 °C."
       },
       {
-        "question": "What is the van't Hoff factor?",
-        "directAnswer": "The number of particles a solute produces per formula unit."
+        "question": "How is freezing point depression calculated?",
+        "directAnswer": "ΔTf = i × Kf × m. With Kf = 1.86 for water, the same solution freezes 2 × 1.86 × 1.5 = 5.58 °C lower, at −5.58 °C."
       },
       {
-        "question": "Why does salt lower the freezing point?",
-        "directAnswer": "Dissolved particles disrupt ice formation."
+        "question": "What is the van’t Hoff factor?",
+        "directAnswer": "The number of particles a solute splits into per formula unit: about 1 for sugar, 2 for NaCl and 3 for CaCl₂. In real solutions it is slightly lower than the ideal whole number because ions pair up."
+      },
+      {
+        "question": "Why do road crews use CaCl₂ or salt?",
+        "directAnswer": "Dissolved particles lower the freezing point. At 1.5 molal, sugar (i = 1) lowers it by 2.79 °C, NaCl (i = 2) by 5.58 °C and CaCl₂ (i = 3) by 8.37 °C, which is why salts that give more particles melt ice better."
+      },
+      {
+        "question": "Does salting pasta water make it boil hotter?",
+        "directAnswer": "Only by a tiny amount. Dissolving 20 g of NaCl in 2 kg of water is about 0.17 molal, which raises the boiling point by roughly 0.18 °C, not enough to change cooking time."
       },
       {
         "question": "What are Kb and Kf for water?",
-        "directAnswer": "0.512 and 1.86 °C·kg/mol."
+        "directAnswer": "0.512 and 1.86 °C·kg/mol. Other solvents have different constants, so enter the right values for them. The properties depend on the number of dissolved particles, not on which substance they are."
       },
       {
-        "question": "Does it depend on the type of solute?",
-        "directAnswer": "Only through the number of particles, not identity."
+        "question": "When is this calculation accurate?",
+        "directAnswer": "For dilute solutions of non-volatile solutes behaving ideally. At high concentrations, interactions between particles make the real change differ from the formula."
       }
     ],
     "limitationsAndDisclaimers": [

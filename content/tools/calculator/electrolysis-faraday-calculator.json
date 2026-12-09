@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -241,24 +241,28 @@
     ],
     "faqs": [
       {
-        "question": "What is Faraday's law of electrolysis?",
-        "directAnswer": "The mass deposited is proportional to the charge passed."
+        "question": "What is Faraday’s law of electrolysis?",
+        "directAnswer": "The mass deposited at an electrode is proportional to the electric charge passed: m = (Q × M) ÷ (z × F). In the example, 5.0 A for 30 minutes passes 9,000 C and deposits 2.964 g of copper."
+      },
+      {
+        "question": "How is the charge calculated?",
+        "directAnswer": "Charge Q = current × time in seconds. 5.0 A for 30 minutes (1,800 s) is 9,000 C. The calculator converts the minutes you enter to seconds first."
+      },
+      {
+        "question": "How long to deposit a given mass?",
+        "directAnswer": "Rearrange the formula: t = m × z × F ÷ (I × M). To plate 10 g of copper at 5.0 A takes 10 × 2 × 96,485 ÷ (5 × 63.55) ≈ 6,073 s, or about 101 minutes."
       },
       {
         "question": "What is the Faraday constant?",
-        "directAnswer": "About 96,485 coulombs per mole of electrons."
+        "directAnswer": "About 96,485 coulombs per mole of electrons. It is the charge carried by one mole of electrons, and it links the charge you pass to the number of moles of metal deposited."
       },
       {
-        "question": "What is z?",
-        "directAnswer": "The number of electrons transferred per ion."
+        "question": "What is z for common metals?",
+        "directAnswer": "z is the electrons per ion: 1 for silver (Ag⁺), 2 for copper (Cu²⁺) and zinc (Zn²⁺), and 3 for aluminum (Al³⁺). A higher z means less mass per coulomb."
       },
       {
         "question": "Is the efficiency 100%?",
-        "directAnswer": "The calculator assumes so; real cells are less efficient."
-      },
-      {
-        "question": "How is charge calculated?",
-        "directAnswer": "Current times time in seconds."
+        "directAnswer": "The calculator assumes so. Real cells lose some current to side reactions such as gas evolution, so the actual mass is lower. Divide the actual mass by the calculated mass to find the current efficiency."
       }
     ],
     "limitationsAndDisclaimers": [

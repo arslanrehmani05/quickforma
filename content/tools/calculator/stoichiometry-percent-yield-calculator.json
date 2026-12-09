@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "What is percent yield?",
-        "directAnswer": "Actual yield divided by theoretical yield, times 100."
-      },
-      {
-        "question": "What is theoretical yield?",
-        "directAnswer": "The maximum product predicted by stoichiometry."
-      },
-      {
-        "question": "Can percent yield exceed 100%?",
-        "directAnswer": "Only through impurities, solvent or weighing error."
-      },
-      {
-        "question": "Why is yield less than 100%?",
-        "directAnswer": "Side reactions, incomplete reactions and losses during purification."
+        "directAnswer": "Percent yield = actual yield ÷ theoretical yield × 100. If a reaction should produce 50.0 g and you collect 42.5 g, the percent yield is 85.0%."
       },
       {
         "question": "How do I find the theoretical yield?",
-        "directAnswer": "Use the balanced equation and the limiting reagent."
+        "directAnswer": "Use the balanced equation and the limiting reagent. For a 1:1 reaction where 0.5 mol of the limiting reagent forms a product with a molar mass of 100 g/mol, the theoretical yield is 0.5 × 100 = 50.0 g."
+      },
+      {
+        "question": "Why is percent yield usually below 100%?",
+        "directAnswer": "Reactions may be incomplete or reversible, side reactions use up reactants, and product is lost during transfers, filtering and purification. Even careful work rarely reaches 100%."
+      },
+      {
+        "question": "Can percent yield exceed 100%?",
+        "directAnswer": "Only because of an error or contamination: the product may still contain solvent or water, include impurities, or have been weighed incorrectly. A yield over 100% usually means the sample needs drying or purifying."
+      },
+      {
+        "question": "What is a good percent yield?",
+        "directAnswer": "It depends on the reaction. Many single-step lab syntheses are considered good at 70% to 90% or higher, while multi-step syntheses compound the losses, so a lower yield per step can still be acceptable."
+      },
+      {
+        "question": "Which mass should I use as the actual yield?",
+        "directAnswer": "The mass of pure, dry product you isolated. Subtract the container’s mass and make sure the product is free of solvent so the figure reflects the compound you wanted."
       }
     ],
     "limitationsAndDisclaimers": [

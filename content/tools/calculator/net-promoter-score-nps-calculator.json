@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "How is NPS calculated?",
-        "directAnswer": "Percent promoters minus percent detractors."
+        "directAnswer": "NPS = the percentage of promoters minus the percentage of detractors. With 450 promoters, 220 passives and 80 detractors out of 750 responses, promoters are 60% and detractors 10.7%, so NPS is 49. The result runs from −100 to +100."
       },
       {
-        "question": "Who counts as a promoter?",
-        "directAnswer": "Respondents scoring 9 or 10."
+        "question": "Who counts as a promoter, passive or detractor?",
+        "directAnswer": "On the standard 0 to 10 scale, promoters score 9 or 10, passives score 7 or 8, and detractors score 0 to 6. Passives count in the total number of responses but do not add to or subtract from the score."
       },
       {
         "question": "What is a good NPS?",
-        "directAnswer": "Above 30 is good and above 50 is excellent, depending on industry."
+        "directAnswer": "This calculator labels 30 to 49 as good, 50 to 69 as excellent and 70 or more as world-class. Benchmarks vary a lot by industry, so compare with companies in your own sector and with your own past scores."
       },
       {
-        "question": "Do passives count?",
-        "directAnswer": "They count in the total but not in the score."
+        "question": "How many responses do I need?",
+        "directAnswer": "Enough that a few answers do not swing the score. With 50 responses, 3 extra detractors move NPS by 6 points; with 500, the same 3 move it by about 0.6. Aim for a few hundred responses where you can."
       },
       {
-        "question": "How often should I survey?",
-        "directAnswer": "Quarterly or after key interactions."
+        "question": "How often should I run an NPS survey?",
+        "directAnswer": "Relationship surveys are often sent quarterly or twice a year, and transactional ones right after a key interaction such as a purchase or support ticket. Keep the question, scale and audience the same so changes in score are meaningful."
+      },
+      {
+        "question": "Does NPS tell me what to fix?",
+        "directAnswer": "Not by itself. Add an open follow-up question, such as “What is the main reason for your score?”, and read the detractor answers. The score tells you whether things are getting better; the comments tell you why."
       }
     ],
     "limitationsAndDisclaimers": [

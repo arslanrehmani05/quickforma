@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -258,24 +258,32 @@
     ],
     "faqs": [
       {
-        "question": "What is net revenue retention?",
-        "directAnswer": "The share of starting revenue kept after expansion, contraction and churn."
+        "question": "What is net revenue retention (NRR)?",
+        "directAnswer": "The share of starting recurring revenue you still have after a period, counting upgrades, downgrades and cancellations from the same customers. Starting at 500,000 with 85,000 of expansion, 15,000 of contraction and 25,000 of churn ends at 545,000, an NRR of 109%."
       },
       {
         "question": "What is the difference between NRR and GRR?",
-        "directAnswer": "GRR excludes expansion and cannot exceed 100%."
+        "directAnswer": "Gross revenue retention ignores expansion: (500,000 − 15,000 − 25,000) ÷ 500,000 = 92%. It can never exceed 100%, and it shows how leaky the base is, while NRR shows whether upgrades make up for it."
       },
       {
         "question": "What is a good NRR?",
-        "directAnswer": "100% or more is good; 120%+ is elite."
+        "directAnswer": "This calculator labels 100% to 120% as good and 120% or more as elite. Above 100% the existing customers grow your revenue on their own. Typical levels differ by segment: enterprise products usually retain and expand more than small-business ones."
       },
       {
         "question": "How do I calculate it?",
-        "directAnswer": "Divide ending cohort ARR by starting ARR."
+        "directAnswer": "Ending ARR from the starting cohort ÷ starting ARR × 100, where ending ARR = starting + expansion − contraction − churn. Use the same customers throughout, normally over 12 months."
       },
       {
         "question": "Should new customers be included?",
-        "directAnswer": "No, only the starting cohort."
+        "directAnswer": "No. NRR follows only customers who were there at the start of the period. New customers added during the period belong in growth metrics, not retention."
+      },
+      {
+        "question": "What does an NRR below 100% mean?",
+        "directAnswer": "Existing customers are shrinking in value overall, so you need new customers just to stay level. With no expansion at all, the example would fall to 460,000, an NRR of 92%, the same as the GRR."
+      },
+      {
+        "question": "How can I raise NRR?",
+        "directAnswer": "Cut churn and grow expansion: upsell, add seats, usage-based pricing and tier upgrades. Halving churn in the example, from 25,000 to 12,500, lifts ending ARR to 557,500 and NRR to 111.5%."
       }
     ],
     "limitationsAndDisclaimers": [

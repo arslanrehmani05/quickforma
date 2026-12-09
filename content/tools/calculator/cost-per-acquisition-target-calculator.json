@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "What is a good LTV to CAC ratio?",
-        "directAnswer": "Three to one is a common target."
+        "directAnswer": "Three to one is a common target: a customer should bring in about three times what it cost to win them. The calculator turns that into a maximum CAC; with a 1,800 LTV the 3:1 target allows 600."
       },
       {
         "question": "What is breakeven CAC?",
-        "directAnswer": "The maximum you can spend before the customer loses money."
+        "directAnswer": "The most you can spend per customer before they lose you money after overhead. With a 1,800 LTV and 25% overhead, LTV after overhead is 1,350, so any CAC above 1,350 loses money. The gap between that and your target CAC (1,350 − 600 = 750) is the cash buffer."
+      },
+      {
+        "question": "How does using margin LTV change the answer?",
+        "directAnswer": "Substantially. If your 1,800 of lifetime revenue has a 60% gross margin, the margin LTV is 1,080 and a 3:1 target allows a CAC of 360 rather than 600."
+      },
+      {
+        "question": "What if I want a different ratio?",
+        "directAnswer": "Divide LTV by the ratio. At 5:1 the 1,800 LTV allows a CAC of 360, at 3:1 it is 600 and at 2:1 it is 900. A higher ratio is safer, but a ratio that is too high can mean you are underinvesting in growth."
       },
       {
         "question": "Why subtract overhead?",
-        "directAnswer": "Overhead reduces the profit available to pay for acquisition."
-      },
-      {
-        "question": "Should I use revenue or margin LTV?",
-        "directAnswer": "Margin LTV is more accurate."
+        "directAnswer": "Overhead such as rent, tools and salaries has to be paid from the same customer profits, so only what is left after overhead can fund acquisition and return a profit."
       },
       {
         "question": "How do I lower CAC?",
-        "directAnswer": "Improve conversion rates and targeting."
+        "directAnswer": "Improve conversion rates and targeting, lean on referrals and organic channels, and shorten the sales cycle. Cutting CAC has the same effect on the ratio as raising LTV."
       }
     ],
     "limitationsAndDisclaimers": [

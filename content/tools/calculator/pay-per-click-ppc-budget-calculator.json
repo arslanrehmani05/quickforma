@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,31 @@
     "faqs": [
       {
         "question": "How do I calculate a PPC budget?",
-        "directAnswer": "Work back from revenue to orders to clicks and multiply by CPC."
+        "directAnswer": "Work backwards from the revenue target. 50,000 at a 250 average order value needs 200 orders; at a 2.5% conversion rate that needs 8,000 clicks; at 1.85 per click the monthly budget is 14,800, or about 487 a day."
+      },
+      {
+        "question": "How does a better conversion rate change the budget?",
+        "directAnswer": "It lowers it a lot. At 3.5% instead of 2.5%, the same 200 orders need 5,715 clicks, so the budget falls from 14,800 to 10,572.75 and ROAS rises from 3.38× to 4.73×."
+      },
+      {
+        "question": "What if the cost per click rises?",
+        "directAnswer": "The budget rises in proportion. At 2.50 per click instead of 1.85, the same 8,000 clicks cost 20,000 and ROAS drops from 3.38× to 2.50×, so check the CPC your campaigns really pay."
+      },
+      {
+        "question": "Is a 3.38× ROAS profitable?",
+        "directAnswer": "It depends on your margin. Break-even ROAS = 1 ÷ margin. At a 40% margin the break-even is 2.5×, so 3.38× leaves 50,000 × 40% − 14,800 = 5,200 of profit. At a 25% margin the break-even is 4×, and the same campaign would lose money."
+      },
+      {
+        "question": "What is the cost per order here?",
+        "directAnswer": "Budget ÷ orders: 14,800 ÷ 200 = 74 per order, against a 250 order value. Compare it with your margin per order to see whether acquiring a customer at that price makes sense."
+      },
+      {
+        "question": "Why is daily spend divided by 30.4?",
+        "directAnswer": "It is the average number of days in a month (365 ÷ 12). Use it to set a daily cap that spends the monthly budget evenly across the year."
       },
       {
         "question": "What is a good conversion rate?",
-        "directAnswer": "Often 2% to 5% depending on the industry."
-      },
-      {
-        "question": "Does CPC stay constant?",
-        "directAnswer": "Not necessarily; competition changes it."
-      },
-      {
-        "question": "How is daily spend calculated?",
-        "directAnswer": "Monthly budget divided by 30.4."
-      },
-      {
-        "question": "What if ROAS is too low?",
-        "directAnswer": "Improve conversion, raise AOV or lower CPC."
+        "directAnswer": "Often 2% to 5% for landing pages, depending on industry, price and traffic quality. Use your own recent conversion data, since it has the biggest effect on the budget you need."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -279,23 +279,27 @@
     "faqs": [
       {
         "question": "How do you calculate cost per lead?",
-        "directAnswer": "Divide the campaign spend by the number of leads."
+        "directAnswer": "Divide campaign spend by the leads it generated. Spending 6,000 to get 140 leads is a CPL of 42.86."
       },
       {
-        "question": "What is CAC?",
-        "directAnswer": "Customer acquisition cost: spend divided by customers won."
+        "question": "How do close rate and deal value turn leads into revenue?",
+        "directAnswer": "Closed deals = leads × close rate: 140 × 12% = 16.8 deals. At 2,400 each that is 40,320 of revenue, a CAC of 6,000 ÷ 16.8 = 357.14 and an ROI of 572%. The tool uses fractional deals, which represent the expected number over many campaigns."
+      },
+      {
+        "question": "Is the lowest CPL always the best channel?",
+        "directAnswer": "No. A channel with a CPL of 25 and a 4% close rate has a CAC of 625, while one with a CPL of 60 and a 20% close rate has a CAC of 300. Compare the cost per customer, not the cost per lead."
+      },
+      {
+        "question": "How sensitive is the result to close rate?",
+        "directAnswer": "Very. At an 8% close rate instead of 12%, the same campaign wins 11.2 deals, the CAC rises to 535.71 and the ROI falls to 348%."
       },
       {
         "question": "What is a good CPL?",
-        "directAnswer": "One that gives a CAC well below customer value."
+        "directAnswer": "One that leaves your CAC well below the value of a customer. Typical CPLs differ widely across industries and channels, so judge it against your close rate and deal value rather than a generic figure."
       },
       {
         "question": "How do I lower CPL?",
-        "directAnswer": "Improve targeting, ad creative and landing page conversion."
-      },
-      {
-        "question": "Why does close rate matter?",
-        "directAnswer": "It converts leads into customers and drives CAC."
+        "directAnswer": "Sharpen targeting, test ad creative and offers, simplify the form, and speed up the landing page. Improving lead quality matters too, because cheap leads that never close raise your CAC."
       }
     ],
     "limitationsAndDisclaimers": [

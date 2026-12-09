@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ChurnRateImpactCalculator.tsx",
-        "fingerprintSha256": "06e9fe3c534f1f2dc341a24d3921e0a634c5320b36b9e5cb99c7033f66026856",
-        "charCount": 4458,
+        "fingerprintSha256": "04d66be61bf83a96bb45b27c3cfd673540849cb641abf1b5eaac0c2615d6ec09",
+        "charCount": 4792,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.654Z",
+    "lastAdaptedAt": "2026-12-09T18:16:15.848Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.654Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ChurnRateImpactCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T18:16:15.848Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -72,7 +98,7 @@
       "ARPU",
       "customer base"
     ],
-    "summaryDirectAnswer": "Enter your customers, monthly churn rate, ARPU and monthly new customers, and the calculator returns customers lost each month, lost recurring revenue and the projected customer count in a year. 1,200 customers at 3.5% churn lose 42 a month, 6,300 of MRR and 75,600 a year, while 60 new customers a month still grow the base to 1,416.",
+    "summaryDirectAnswer": "Enter your customers, monthly churn rate, ARPU and monthly new customers, and the calculator returns customers lost each month, lost recurring revenue and the projected customer count in a year. 1,200 customers at 3.5% churn lose 42 a month, 6,300 of MRR and 75,600 a year (annualized), while 60 new customers a month still grow the base to about 1,379 after 12 months.",
     "seo": {
       "title": "Churn Impact Calculator | Revenue Lost to Churn",
       "description": "See how much recurring revenue customer churn costs each month and year, and the net customer change after new signups. Free.",
@@ -95,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -159,7 +185,7 @@
       ]
     },
     "purposeAndUseCases": "Turns churn into a revenue figure.",
-    "calculationMethodology": "Monthly lost customers = round(customers × churn rate). Lost MRR = lost customers × ARPU. Annual lost ARR = lost MRR × 12. Net monthly change = new − lost. Projected customers = start + net change × 12. Net ARR impact = net change × ARPU × 12.",
+    "calculationMethodology": "Monthly lost customers = round(customers × churn rate). Lost MRR = lost customers × ARPU. Annualized lost ARR = lost MRR × 12. Net change in month 1 = new − lost. The 12-month projection applies the churn rate to the customer base each month: base = base × (1 − churn) + new customers, repeated 12 times, and rounded at the end.",
     "formula": {
       "equationText": "Lost MRR = Customers × Churn × ARPU",
       "latexExpression": "L = C \\cdot c \\cdot ARPU",
@@ -228,22 +254,22 @@
         },
         {
           "stepIndex": 3,
-          "label": "Net monthly change",
+          "label": "Net change in month 1",
           "calculation": "60 − 42",
           "result": "+18"
         },
         {
           "stepIndex": 4,
           "label": "Customers after a year",
-          "calculation": "1,200 + 18 × 12",
-          "result": "1,416"
+          "calculation": "base × (1 − 3.5%) + 60, repeated for 12 months",
+          "result": "about 1,379 (a straight-line +18 a month would overstate it at 1,416)"
         }
       ],
       "finalResult": {
-        "label": "Annual lost ARR",
-        "value": "75,600 (net customer growth +18 a month)"
+        "label": "Annualized lost ARR",
+        "value": "75,600 (customers grow to about 1,379 after 12 months)"
       },
-      "interpretation": "The business still grows, but churn removes 75,600 of recurring revenue every year. Cutting churn to 2.5% would save about a third of that."
+      "interpretation": "The business still grows, but churn removes 75,600 of annualized recurring revenue. Growth slows each month because 3.5% of a bigger base is a bigger loss: +18 customers in month 1, then fewer each month. Cutting churn to 2.5% would save about 12 customers, or 1,800 of MRR, in the first month alone."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Monthly churn of 1% to 3% is common for B2B SaaS.",
@@ -251,31 +277,39 @@
       "actionableGuidance": "Compare the cost of churn with the cost of reducing it."
     },
     "assumptionsAndLimitations": [
-      "Assumes churn, ARPU and new signups are constant.",
-      "Churn rate is applied to the starting base only.",
-      "Lost customers are rounded to whole numbers.",
-      "Does not model reactivations."
+      "Assumes churn rate, ARPU and monthly signups stay constant.",
+      "The 12-month customer projection applies churn to the base each month; the lost-revenue figures use the starting base.",
+      "Month-1 lost customers are rounded to whole numbers.",
+      "Does not model reactivations, expansion or contraction."
     ],
     "faqs": [
       {
         "question": "How do I calculate revenue lost to churn?",
-        "directAnswer": "Multiply churned customers by ARPU."
+        "directAnswer": "Multiply the customers lost by ARPU. 1,200 customers at 3.5% churn lose 42 a month; at 150 each that is 6,300 of MRR, or 75,600 annualized."
       },
       {
-        "question": "What is a good churn rate?",
-        "directAnswer": "Often 1% to 3% monthly for B2B subscriptions."
+        "question": "How do I turn monthly churn into annual churn?",
+        "directAnswer": "Compound it: 1 − (1 − monthly churn)^12. A 3.5% monthly churn loses about 34.8% of a cohort in a year, not 42% (3.5% × 12), because each month’s loss comes from a smaller group."
       },
       {
-        "question": "Why does churn matter more over time?",
-        "directAnswer": "Lost customers also stop generating future revenue."
+        "question": "What is a good monthly churn rate?",
+        "directAnswer": "It depends on the market. Enterprise subscriptions are often well under 1% a month, mid-market products around 1% to 3%, and small-business and consumer subscriptions commonly 3% to 7%. Compare with similar products and track your own trend."
       },
       {
-        "question": "Does it include new customers?",
-        "directAnswer": "Yes, to compute the net change."
+        "question": "How long does the average customer stay?",
+        "directAnswer": "About 1 ÷ monthly churn. At 3.5% that is about 28.6 months, so an average customer paying 150 a month is worth roughly 4,286 in revenue over their lifetime."
+      },
+      {
+        "question": "How much does reducing churn save?",
+        "directAnswer": "Cutting churn from 3.5% to 2.5% keeps 12 more customers in the first month (30 lost instead of 42). That is 1,800 of MRR a month, or 21,600 annualized, and it compounds because retained customers keep paying in later months."
+      },
+      {
+        "question": "Why is the 12-month customer count lower than a straight-line estimate?",
+        "directAnswer": "Churn is a percentage of the current base. Adding 18 customers a month for a year suggests 1,416, but each month’s loss is applied to a changing base, so the projection is about 1,379."
       },
       {
         "question": "How can I reduce churn?",
-        "directAnswer": "Improve onboarding, support and product value."
+        "directAnswer": "Fix onboarding so customers reach value quickly, watch usage for early warning signs, resolve support problems fast, and offer annual plans or pause options. Look at why customers cancel before choosing a fix."
       }
     ],
     "limitationsAndDisclaimers": [

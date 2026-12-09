@@ -265,27 +265,27 @@
     "faqs": [
       {
         "question": "How do I find the score I need on a final?",
-        "directAnswer": "Subtract the points you have from your target and divide by the final's weight."
+        "directAnswer": "Required final = (target − current grade × completed weight) ÷ final weight. With 86.5% earned on 75% of the course and a 25% final, a 90% target needs (90 − 64.875) ÷ 0.25 = 100.5%, which is out of reach, while an 88% target needs 92.5%."
+      },
+      {
+        "question": "What score do I need for a B or C?",
+        "directAnswer": "In the same example, an 85% target needs (85 − 64.875) ÷ 0.25 = 80.5% on the final, and an 80% target needs 60.5%. Try several targets to see which grades are realistic."
       },
       {
         "question": "What if the result is over 100%?",
-        "directAnswer": "The target cannot be reached without extra credit."
+        "directAnswer": "The target cannot be reached without extra credit. The calculator marks it as not achievable, so set a lower target or look for other ways to earn points before the exam."
       },
       {
-        "question": "What if it is negative?",
-        "directAnswer": "The target is already secured."
+        "question": "What if the result is negative?",
+        "directAnswer": "The target is already secured: even a zero on the final would not pull your grade below it. You can still prepare normally if you want to improve the grade further."
+      },
+      {
+        "question": "What if there are other assignments left besides the final?",
+        "directAnswer": "If the completed work and the final total less than 100%, the rest is assumed to be graded at your current average. With 60% complete at 85%, 15% still to come and a 25% final, an 85% target needs exactly 85% on the final, because every remaining piece is assumed to match your average."
       },
       {
         "question": "Does it include curves?",
-        "directAnswer": "No, it uses raw percentages."
-      },
-      {
-        "question": "Do I need the weights?",
-        "directAnswer": "Yes, check your syllabus."
-      },
-      {
-        "question": "What if other assignments are still left besides the final?",
-        "directAnswer": "If the completed work and the final add up to less than 100%, the rest is assumed to be graded at your current average. For example, with 60% completed at 85% and a 25% final, the other 15% is counted at 85%."
+        "directAnswer": "No. It uses raw percentages. If your instructor curves the exam or the course grade, your real result may be higher, so treat the answer as a conservative estimate."
       }
     ],
     "limitationsAndDisclaimers": [

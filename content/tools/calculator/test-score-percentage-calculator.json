@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "How do I calculate a test percentage?",
-        "directAnswer": "Divide the number of correct answers by the total and multiply by 100."
-      },
-      {
-        "question": "What is 44 out of 50?",
-        "directAnswer": "88%, which is a B+ on a standard scale."
+        "directAnswer": "Divide the number of correct answers by the total number of questions and multiply by 100. On a 50-question test with 6 wrong, you answered 44 correctly: 44 ÷ 50 = 88%, a B+ (3.3)."
       },
       {
         "question": "How does extra credit work?",
-        "directAnswer": "Extra credit questions add to the correct count without increasing the total."
+        "directAnswer": "Extra credit questions add to your correct count without adding to the total. If you get 44 of 50 plus 2 bonus questions right, the score is 46 ÷ 50 = 92%, an A-. Enter the bonus as extra credit rather than subtracting fewer wrong answers."
       },
       {
-        "question": "Are blank answers wrong?",
-        "directAnswer": "Normally yes; count them as missed."
+        "question": "What letter grade is each score?",
+        "directAnswer": "This calculator uses 93+ for an A, 90+ for an A-, 87+ for a B+, 83+ for a B, 80+ for a B-, 77+ for a C+, 73+ for a C, 70+ for a C-, 60+ for a D and below that an F. Your school may use a different scale."
+      },
+      {
+        "question": "Should I count blank answers as wrong?",
+        "directAnswer": "Yes, in most tests an unanswered question earns no points, so count it as missed. The exception is a test with negative marking, which this calculator does not handle."
+      },
+      {
+        "question": "Can I use it for tests with different point values?",
+        "directAnswer": "This calculator counts whole questions. If questions have different point values or give partial credit, add up the points instead and use the marks percentage converter with your total points."
       },
       {
         "question": "Is the letter grade official?",
-        "directAnswer": "No, your teacher sets the official scale."
+        "directAnswer": "No. Your teacher or school sets the official grading scale, and it may round differently or use other cutoffs. Treat the letter grade as an estimate."
       }
     ],
     "limitationsAndDisclaimers": [

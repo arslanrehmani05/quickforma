@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -272,23 +272,27 @@
     "faqs": [
       {
         "question": "How do I find the GPA I need?",
-        "directAnswer": "Divide the quality points you still need by the remaining credits."
+        "directAnswer": "Take the quality points you need for the target, subtract the points you already have, and divide by the remaining credits. From a 2.95 over 45 credits to 3.30 with 60 more credits: (3.30 × 105 − 2.95 × 45) ÷ 60 = 3.56."
+      },
+      {
+        "question": "How does the number of remaining credits change the answer?",
+        "directAnswer": "More remaining credits make a target easier. For the same goal, you would need 3.83 over only 30 more credits, 3.56 over 60 and 3.48 over 90. Fewer credits left means less room to move the average."
       },
       {
         "question": "Why is my target impossible?",
-        "directAnswer": "The required average exceeds the highest GPA on your scale."
+        "directAnswer": "The required average is above the highest GPA on your scale. When that happens, set a lower target, or check whether retaking courses or grade forgiveness at your school can raise your starting point."
       },
       {
-        "question": "Does it matter how many credits remain?",
-        "directAnswer": "Yes, more credits remaining make it easier to move your GPA."
+        "question": "Can I use a 4.3 or 5.0 scale?",
+        "directAnswer": "Yes. Change the scale maximum to match your school, and the calculator compares the required GPA with that maximum. Weighted scales such as 5.0 only apply if your GPA is reported on one."
       },
       {
-        "question": "Can I use a 4.3 scale?",
-        "directAnswer": "Set the scale maximum to match your institution."
+        "question": "Should I aim above the required GPA?",
+        "directAnswer": "Yes. The result is the average you need, not a guarantee. Aim for at least a few tenths higher so one weak semester does not put the target out of reach."
       },
       {
-        "question": "Should I aim above the requirement?",
-        "directAnswer": "Yes, build in a margin for a weak semester."
+        "question": "Does a grade forgiveness policy change the result?",
+        "directAnswer": "It can. If an old course will be removed or replaced, remove it from your completed credits and GPA before you calculate, or recalculate your current GPA with the replacement grade, and then enter those numbers here."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -100,7 +100,7 @@ function createCandidateQuestion(difficulty: MindDifficulty): MathSprintQuestion
       } else if (pat === 'add_sub_three') {
         const a = Math.floor(Math.random() * 80) + 20;
         const b = Math.floor(Math.random() * 50) + 10;
-        const c = Math.floor(Math.random() * 35) + 5;
+        const c = Math.floor(Math.random() * Math.min(35, a + b - 6)) + 5; // keep the answer positive (a + b is at least 30)
         return { text: `${a} + ${b} - ${c}`, answer: a + b - c, explanation: `Sequencing: (${a} + ${b}) - ${c} = ${a + b} - ${c} = ${a + b - c}` };
       } else {
         const divisor = Math.floor(Math.random() * 10) + 2;

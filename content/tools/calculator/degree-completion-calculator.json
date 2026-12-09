@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,27 @@
     "faqs": [
       {
         "question": "How many credits do I need to graduate?",
-        "directAnswer": "A bachelor's degree is commonly 120 credits."
+        "directAnswer": "A bachelor’s degree is commonly 120 semester credits and an associate degree 60, while some programs such as engineering require 128 or more. Check your degree audit for the exact requirement and enter it as the credits required."
       },
       {
-        "question": "How many semesters is that?",
-        "directAnswer": "Eight at 15 credits each."
+        "question": "How many semesters will I have left?",
+        "directAnswer": "Divide the credits remaining by the credits you plan to take each term and round up. With 78 credits completed and 15 in progress toward 120, 27 credits remain: 27 ÷ 15 = 1.8, so 2 more semesters. At 12 credits a term, 27 ÷ 12 = 2.25, so 3 semesters."
       },
       {
-        "question": "Do summer terms help?",
-        "directAnswer": "They can reduce the total time if you add credits."
+        "question": "Do credits I am taking now count?",
+        "directAnswer": "Yes, the calculator adds credits in progress to your completed credits, assuming you pass them. If you might fail or withdraw from one, lower the in-progress number to see the effect on your graduation date."
       },
       {
-        "question": "Do transfer credits count?",
-        "directAnswer": "Include accepted transfer credits in credits completed."
+        "question": "Can summer terms shorten my time to graduate?",
+        "directAnswer": "Yes. Taking credits in summer lets you finish in fewer regular semesters. Turn on the summer option and enter the credits you will take per summer to see the shorter timeline."
       },
       {
-        "question": "What if I fail a course?",
-        "directAnswer": "Remove those credits from completed."
+        "question": "Do transfer and AP credits count?",
+        "directAnswer": "Add transfer, AP, IB and dual-enrollment credits that your school has accepted to your completed credits. Credits that were not accepted should be left out, since they will not reduce what you still need."
+      },
+      {
+        "question": "What if I fail or withdraw from a course?",
+        "directAnswer": "Credits for a failed or withdrawn course do not count toward your degree, so remove them from completed or in-progress credits. If the course was required, you will also need to retake it."
       }
     ],
     "limitationsAndDisclaimers": [

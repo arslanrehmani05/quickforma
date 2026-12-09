@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { UserMinus, DollarSign, Percent, TrendingDown } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -50,10 +51,10 @@ export const ChurnRateImpactCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Annual Lost ARR from Churn</div>
                   <div className="text-4xl font-extrabold text-rose-300">
-                    -${annualLostArr.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    -{usd(annualLostArr, 0)}
                   </div>
                   <div className="text-xs text-slate-300 mt-1">
-                    Monthly MRR bleeding: -${monthlyLostMrr.toLocaleString(undefined, { maximumFractionDigits: 0 })}/mo ({monthlyLostCustomers} customers/mo)
+                    Monthly MRR bleeding: -{usd(monthlyLostMrr, 0)}/mo ({monthlyLostCustomers} customers/mo)
                   </div>
                 </div>
 

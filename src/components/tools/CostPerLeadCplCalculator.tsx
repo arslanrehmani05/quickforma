@@ -90,14 +90,14 @@ export const CostPerLeadCplCalculator: React.FC = () => {
         />
         <ResultCard
           title="Pipeline Revenue"
-          value={`$${totalPipelineRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalPipelineRevenue, 0)}`}
           subtitle="Gross sales generated"
           variant="light"
         />
         <ResultCard
           title="Lead Campaign ROI"
           value={`${campaignRoiPercent.toFixed(0)}%`}
-          subtitle={`$${netProfit.toLocaleString()} net profit`}
+          subtitle={`${usd(netProfit, 2)} net profit`}
           variant="light"
         />
       </div>
@@ -105,7 +105,7 @@ export const CostPerLeadCplCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Funnel Economics</h4>
         <p className="text-slate-600">
-          Paying <strong className="text-slate-800">{usd(cpl)} per lead</strong> converts into <strong className="text-slate-800">{usd(customerAcquisitionCost)} per paying customer</strong> at your {closeRatePercent}% close rate. Against an average deal size of ${averageDealValue.toLocaleString()}, every customer generates <strong className="text-slate-800">${(averageDealValue - customerAcquisitionCost).toLocaleString()} in net margin</strong> after marketing.
+          Paying <strong className="text-slate-800">{usd(cpl)} per lead</strong> converts into <strong className="text-slate-800">{usd(customerAcquisitionCost)} per paying customer</strong> at your {closeRatePercent}% close rate. Against an average deal size of {usd(averageDealValue, 2)}, {averageDealValue >= customerAcquisitionCost ? <>each customer leaves <strong className="text-slate-800">{usd(averageDealValue - customerAcquisitionCost, 2)}</strong> after the cost of winning them.</> : <>each customer costs <strong className="text-rose-700">{usd(customerAcquisitionCost - averageDealValue, 2)} more</strong> to win than the deal is worth.</>}
         </p>
       </div>
     </div>

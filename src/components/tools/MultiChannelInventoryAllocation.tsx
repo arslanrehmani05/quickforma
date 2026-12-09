@@ -32,6 +32,10 @@ export const MultiChannelInventoryAllocation: React.FC = () => {
   const shopifyAllocated = Math.round(totalStock * shopifyShare);
   const wholesaleAllocated = totalStock - amazonAllocated - shopifyAllocated;
 
+  // Stock needed to cover the target number of days at current sales, and the gap to what is on hand.
+  const unitsForTarget = Math.round(totalDailyVelocity * Math.max(0, targetDaysBuffer));
+  const gap = totalStock - unitsForTarget;
+
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <ToolHeader
@@ -112,9 +116,14 @@ export const MultiChannelInventoryAllocation: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">Replenishment Priority</h4>
+        <h4 className="font-semibold text-slate-800">Against your {targetDaysBuffer}-day target</h4>
         <p className="text-slate-600">
-          At current sales velocities, your total inventory will last <strong className="text-slate-800">{daysOfSupplyTotal.toFixed(0)} days</strong> across all channels. If supplier lead time exceeds {daysOfSupplyTotal.toFixed(0)} days, initiate emergency purchase orders now.
+          Covering {targetDaysBuffer} days at {totalDailyVelocity.toLocaleString()} units a day takes <strong className="text-slate-800">{unitsForTarget.toLocaleString()} units</strong>.{' '}
+          {totalDailyVelocity <= 0
+            ? 'Enter daily sales to compare stock with the target.'
+            : gap >= 0
+              ? <>You have <strong className="text-emerald-700">{gap.toLocaleString()} units more</strong> than the target, so stock lasts about {daysOfSupplyTotal.toFixed(0)} days.</>
+              : <>You are <strong className="text-rose-700">{Math.abs(gap).toLocaleString()} units short</strong>: stock lasts about {daysOfSupplyTotal.toFixed(0)} days. If your supplier lead time is longer than that, reorder now.</>}
         </p>
       </div>
     </div>

@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const InfluencerMarketingRoiCalculator: React.FC = () => {
   const [sponsorshipFee, setSponsorshipFee] = useState<number>(2500);
@@ -102,7 +102,7 @@ export const InfluencerMarketingRoiCalculator: React.FC = () => {
         />
         <ResultCard
           title="Net Campaign Profit"
-          value={`+$${netCampaignProfit.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(netCampaignProfit, 0)}`}
           subtitle="After influencer fees"
           variant="light"
         />
@@ -111,7 +111,7 @@ export const InfluencerMarketingRoiCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Creator Collaboration Performance</h4>
         <p className="text-slate-600">
-          The creator achieved a <strong className="text-slate-800">{engagementRatePercent.toFixed(2)}% engagement rate</strong> with a Cost Per Engagement of {usd(costPerEngagement)}. The campaign delivered a <strong className="text-slate-800">{directRoas.toFixed(2)}x direct return</strong>, netting <strong className="text-slate-800">${netCampaignProfit.toLocaleString()}</strong> in profit plus permanent brand impression equity.
+          The creator achieved a <strong className="text-slate-800">{engagementRatePercent.toFixed(2)}% engagement rate</strong> with a Cost Per Engagement of {usd(costPerEngagement)}. The campaign delivered a <strong className="text-slate-800">{directRoas.toFixed(2)}x direct return</strong>, netting <strong className="text-slate-800">{usd(netCampaignProfit, 2)}</strong> in profit plus permanent brand impression equity.
         </p>
       </div>
     </div>

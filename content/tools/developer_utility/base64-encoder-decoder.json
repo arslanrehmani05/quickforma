@@ -92,7 +92,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Specification",
@@ -184,11 +184,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "clientSideExecution": true,
-      "zeroTransmissionGuarantee": true,
-      "executionEnvironment": "Client-side JavaScript engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
-      "memorySanitization": "Data exists exclusively in ephemeral component state and is never persisted to disk or sent over network sockets."
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "Base64 is an encoding format, NOT an encryption algorithm. Never treat Base64 as secure protection for sensitive passwords."
@@ -205,6 +203,18 @@
       {
         "question": "How much does Base64 encoding increase file size?",
         "directAnswer": "Base64 increases data size by approximately 33%. Every 3 bytes (24 bits) of raw data are represented using 4 ASCII characters (32 bits)."
+      },
+      {
+        "question": "What is Base64 used for?",
+        "directAnswer": "Base64 turns binary data into plain text so it can travel through systems built for text: email attachments, data URLs in HTML and CSS, JSON payloads, HTTP Basic authentication headers and JWT tokens. It is an encoding, not encryption."
+      },
+      {
+        "question": "What is the difference between Base64 and Base64URL?",
+        "directAnswer": "Base64URL swaps the two characters that cause trouble in URLs and file names: + becomes - and / becomes _, and the = padding is often dropped. JWT tokens use Base64URL. Standard Base64 is used in email and data URLs."
+      },
+      {
+        "question": "Why does decoding give garbled characters?",
+        "directAnswer": "The decoded data may be binary (such as an image) rather than text, or text in a different character encoding. Base64 of UTF-8 text decodes cleanly; Base64 of a file is meant to be saved as that file, not read as text."
       }
     ],
     "limitationsAndDisclaimers": [

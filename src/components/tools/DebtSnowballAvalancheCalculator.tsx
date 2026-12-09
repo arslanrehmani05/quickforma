@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { CreditCard, DollarSign, TrendingDown } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -77,7 +78,7 @@ export const DebtSnowballAvalancheCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Total Interest Dollars Saved</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">
-                    ${Math.round(interestSaved).toLocaleString()}
+                    {usd(Math.round(interestSaved), 2)}
                   </div>
                   <p className="text-xs text-slate-400">
                     Debt-free in <strong className="text-white">{months} months</strong> ({(months / 12).toFixed(1)} years), saving {monthsSaved} months off debt.
@@ -87,11 +88,11 @@ export const DebtSnowballAvalancheCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2 font-mono">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Total Monthly Budget</span>
-                    <span className="text-base font-bold text-white">${totalMonthly.toLocaleString()}/mo</span>
+                    <span className="text-base font-bold text-white">{usd(totalMonthly, 2)}/mo</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Total Interest Paid</span>
-                    <span className="text-base font-bold text-white">${Math.round(totalInterestPaid).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(totalInterestPaid), 2)}</span>
                   </div>
                 </div>
               </div>

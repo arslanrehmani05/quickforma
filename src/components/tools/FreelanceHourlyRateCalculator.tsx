@@ -147,7 +147,7 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
                 </div>
                 <div className="p-3 rounded-xl bg-white border border-slate-200">
                   <span className="text-slate-500 block text-[10px] uppercase">Gross Revenue</span>
-                  <span className="text-slate-900 font-bold text-sm">${Math.round(grossRevenueNeeded).toLocaleString()}</span>
+                  <span className="text-slate-900 font-bold text-sm">{usd(Math.round(grossRevenueNeeded), 2)}</span>
                 </div>
               </div>
 
@@ -162,7 +162,7 @@ export const FreelanceHourlyRateCalculator: React.FC = () => {
             <div className="space-y-1.5 text-xs text-slate-600 border-t border-slate-200 pt-4">
               <div className="flex justify-between"><span>Annual Billable Hours:</span><span className="font-bold text-slate-900">{Math.round(annualBillableHours)} hrs</span></div>
               <div className="flex justify-between"><span>Working Weeks / Year:</span><span className="font-bold text-slate-900">{workingWeeksPerYear} weeks</span></div>
-              <div className="flex justify-between"><span>Taxable Profit Needed:</span><span className="font-bold text-slate-900">${Math.round(taxableProfitNeeded).toLocaleString()}</span></div>
+              <div className="flex justify-between"><span>Taxable Profit Needed:</span><span className="font-bold text-slate-900">{usd(Math.round(taxableProfitNeeded), 2)}</span></div>
               <p className="text-[11px] text-slate-400 pt-2 leading-relaxed">
                 * Business expenses ($5,000) are deductible pre-tax under US tax rules, so tax is applied only to net business profit, not gross revenue.
               </p>

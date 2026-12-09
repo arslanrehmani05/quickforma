@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Scale, CheckCircle, AlertTriangle, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -88,10 +89,10 @@ export const WorkingCapitalCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Net Working Capital</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netWorkingCapital >= 0 ? "text-white" : "text-rose-400"}`}>
-                    ${netWorkingCapital.toLocaleString()}
+                    {usd(netWorkingCapital, 2)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Total Assets: ${totalCurrentAssets.toLocaleString()} | Total Liabilities: ${totalCurrentLiabilities.toLocaleString()}
+                    Total Assets: {usd(totalCurrentAssets, 2)} | Total Liabilities: {usd(totalCurrentLiabilities, 2)}
                   </p>
                 </div>
 

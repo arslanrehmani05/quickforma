@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms per conversion)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Entity Modes",
@@ -202,9 +202,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "HTML entity encoding prevents HTML injection into body text, but does not sanitize attributes or JavaScript contexts.",
@@ -226,7 +226,15 @@
       },
       {
         "question": "Does this tool send my code snippets to an external server?",
-        "directAnswer": "No. All encoding and decoding occurs strictly inside your web browser’s local memory with zero network requests."
+        "directAnswer": "No. All encoding and decoding occurs in your browser, and what you enter is not sent to a server."
+      },
+      {
+        "question": "What is &nbsp; used for?",
+        "directAnswer": "&nbsp; is a non-breaking space: it adds a space that will not collapse or wrap, so words joined by it stay on the same line, such as 10&nbsp;km. Use CSS for layout spacing instead of many &nbsp; characters."
+      },
+      {
+        "question": "Do I need to encode quotes in HTML?",
+        "directAnswer": "Inside an attribute value wrapped in double quotes, a double quote must be written as &quot; (and a single quote as &#39; in single-quoted attributes). In normal text quotes can usually be left as they are."
       }
     ],
     "limitationsAndDisclaimers": [

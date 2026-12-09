@@ -14,14 +14,17 @@ export const ExamPrepScorePredictor: React.FC = () => {
   // CurrentPoints = CurrentWeightedGrade * (CurrentCompletedWeight / 100)
   // TargetGrade = CurrentPoints + RequiredFinal * (FinalExamWeight / 100)
   // RequiredFinal = (TargetGrade - CurrentPoints) / (FinalExamWeight / 100)
-  const currentPoints = currentWeightedGrade * (currentCompletedWeight / 100);
-  const neededFromFinal = targetGoalGrade - currentPoints;
+  // Course grade = current average × completed weight + final score × final weight + any other remaining work
+  // (assumed to be graded at your current average). Weights are percentages of the whole course.
+  const currentPoints = (currentWeightedGrade * currentCompletedWeight) / 100;
+  const overWeighted = currentCompletedWeight + finalExamWeight > 100;
+  const otherRemaining = Math.max(0, 100 - currentCompletedWeight - finalExamWeight);
+  const lockedInPoints = (currentWeightedGrade * (currentCompletedWeight + otherRemaining)) / 100;
+  const neededFromFinal = targetGoalGrade - lockedInPoints;
   const safeWeight = Math.max(1, finalExamWeight) / 100;
   const requiredFinalScore = (neededFromFinal / safeWeight).toFixed(1);
-
-  const isAchievable = parseFloat(requiredFinalScore) <= 100.0;
-  const isAlreadyLocked = parseFloat(requiredFinalScore) <= 0.0;
-
+  const isAchievable = !overWeighted && parseFloat(requiredFinalScore) <= 100.0;
+  const isAlreadyLocked = !overWeighted && parseFloat(requiredFinalScore) <= 0.0;
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-xs space-y-6">
@@ -85,7 +88,7 @@ export const ExamPrepScorePredictor: React.FC = () => {
             variant="light"
             title="Feasibility Assessment"
             value={isAlreadyLocked ? "Grade Locked" : isAchievable ? "Achievable Target" : "Mathematically Out of Reach"}
-            subtitle={isAchievable ? "Score is under 100%" : "Requires extra credit"}
+            subtitle={overWeighted ? `Completed work (${currentCompletedWeight}%) and the final (${finalExamWeight}%) add up to more than 100%: check the weights` : otherRemaining > 0 ? `Assumes the other ${otherRemaining}% of remaining work is graded at your current ${currentWeightedGrade}%` : isAchievable ? "A score of 100% or less is enough" : "Above 100%: only possible with extra credit"}
           />
           <ResultCard
             variant="light"

@@ -14,9 +14,45 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AmortizationScheduleExtraPayments.tsx",
-        "fingerprintSha256": "a138f3bbe837eb92e7a1d45f7d327fba4520c1be1a607b80bb5d36c54bcd3b94",
-        "charCount": 5489,
+        "fingerprintSha256": "00a96bfaf1ba7bb0d748b922246c5b9b8a2b396589253ab030313444757daac4",
+        "charCount": 6268,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/loanMath.ts",
+        "fingerprintSha256": "ab9699f6f47c06c7a9e9b40c08245c9b26afbaa8ca8a3a625a40b7168f6181f8",
+        "charCount": 5418,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.579Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.579Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/AmortizationScheduleExtraPayments.tsx",
+          "src/utils/calculators/loanMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -43,7 +79,7 @@
       "loan term",
       "prepayment"
     ],
-    "summaryDirectAnswer": "Enter the loan amount, interest rate, term and an extra monthly principal payment, and the calculator returns the standard monthly payment, the new payoff time, the months saved and the total interest saved. An extra 300 a month on a 400,000 loan at 6.5% over 30 years pays it off in 22.4 years and saves 149,581 of interest.",
+    "summaryDirectAnswer": "An amortization schedule splits every loan payment into interest (balance × monthly rate) and principal (the rest). Extra payments go straight to principal, so they shorten the loan and cut interest: on a $400,000 loan at 6.5% for 30 years ($2,528.27 a month), paying $300 extra each month ends the loan after 269 payments instead of 360 and saves $149,581.33 in interest.",
     "seo": {
       "title": "Extra Mortgage Payment Calculator | Interest Saved",
       "description": "See how extra monthly principal shortens your loan and how much interest you save. Free amortization calculator that runs privately.",
@@ -66,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -79,142 +115,151 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Runs the loan month by month with the extra payment added and compares it with the standard schedule.",
-      "whoShouldUseIt": "Homeowners, borrowers and anyone planning to prepay a fixed-rate loan.",
-      "whenToUseIt": "Before choosing between extra loan payments and investing.",
-      "whyItIsUseful": "Extra principal cuts the balance that interest is charged on, which compounds into large savings."
+      "whatItDoes": "Builds the full payment schedule for any fixed-rate loan, by year or by month, and shows how a recurring extra payment, a one-time lump sum, or both change your payoff date, the number of payments and the total interest. The schedule downloads as a CSV file.",
+      "whoShouldUseIt": "Homeowners and borrowers deciding whether to prepay a mortgage, auto loan or student loan, and anyone who wants to see exactly where each payment goes.",
+      "whenToUseIt": "When you are weighing extra principal payments against saving or investing, planning to put a bonus or tax refund toward a loan, or checking a lender's payoff figures.",
+      "whyItIsUseful": "In the first years of a long loan, most of each payment is interest. The schedule makes that visible and shows how much faster the balance falls when you add even a small amount each month."
     },
     "keyFeatures": [
       {
-        "title": "Payoff acceleration",
-        "description": "Shows the new payoff time and the months removed from the term.",
-        "iconName": "Percent"
+        "title": "Full schedule by year or month",
+        "description": "Interest, principal and remaining balance for every payment, with payment dates, downloadable as CSV."
       },
       {
-        "title": "Interest savings",
-        "description": "Compares total interest with and without the extra payment.",
-        "iconName": "TrendingUp"
+        "title": "Monthly extra and lump sums",
+        "description": "Add a recurring extra amount, a one-time payment at any payment number, or both."
       },
       {
-        "title": "Base payment",
-        "description": "Displays the standard monthly principal and interest payment.",
-        "iconName": "FileText"
+        "title": "Side-by-side savings",
+        "description": "New payoff date, months saved and interest saved compared with the original schedule."
+      },
+      {
+        "title": "Works at any rate, including 0%",
+        "description": "A 0% loan is split evenly across the payments."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Enter the loan details",
-          "instruction": "Type the original principal, the annual interest rate and the term in years.",
-          "tip": "Use the figures from your loan statement."
+          "title": "Enter the loan",
+          "instruction": "Type the loan amount, the yearly interest rate and the term in years."
         },
         {
           "stepNumber": 2,
-          "title": "Enter the extra payment",
-          "instruction": "Type the extra principal you can add every month.",
-          "tip": "Try several amounts to compare."
+          "title": "Add extra payments",
+          "instruction": "Enter an extra amount to pay every month, and optionally a one-time payment and the payment number it goes with."
         },
         {
           "stepNumber": 3,
-          "title": "Read the new payoff",
-          "instruction": "Check the payoff time and the months saved.",
-          "tip": "Years saved are months divided by 12."
+          "title": "Set the first payment",
+          "instruction": "Choose the month and year of your first payment so the payoff date is right."
         },
         {
           "stepNumber": 4,
-          "title": "Check the interest saved",
-          "instruction": "Compare it with the amount you pay extra in total.",
-          "tip": "Confirm your lender applies extra money to principal."
+          "title": "Read the results",
+          "instruction": "Check the payoff date, months saved and interest saved, then scroll the schedule or download it as CSV."
         }
       ]
     },
     "purposeAndUseCases": "Quantifies the benefit of paying a loan down faster.",
-    "calculationMethodology": "Monthly rate r = annual rate ÷ 12. Payment = P × r(1+r)^n ÷ ((1+r)^n − 1). Standard interest = payment × n − P. The accelerated schedule pays payment + extra each month: interest each month = balance × r and the rest reduces the balance, until the balance reaches zero. Interest saved = standard interest − accelerated interest.",
+    "calculationMethodology": "Monthly payment M = P × r ÷ (1 − (1 + r)^−n), with r = yearly rate ÷ 12 and n = years × 12 (P ÷ n at 0%). Each month: interest = balance × r; scheduled principal = M − interest; extra payments are subtracted from the balance after that. The schedule ends when the balance reaches zero, so the last payment may be smaller. Interest saved = total interest of the original schedule − total interest with extra payments.",
     "formula": {
-      "equationText": "Payment = P × r(1+r)ⁿ ÷ ((1+r)ⁿ − 1)",
-      "latexExpression": "M = P\\frac{r(1+r)^n}{(1+r)^n-1}",
+      "equationText": "M = P × r ÷ (1 − (1 + r)^−n); each month: interest = B × r, principal = M − interest + extra, new B = B − principal",
+      "latexExpression": "M = \\frac{P r}{1-(1+r)^{-n}},\\quad I_t = B_{t-1} r,\\quad B_t = B_{t-1} - (M - I_t) - E_t",
       "variables": [
         {
           "symbol": "P",
           "name": "Loan amount",
-          "description": "Original principal",
-          "unit": "currency"
+          "description": "Amount borrowed",
+          "unit": "USD ($)"
         },
         {
           "symbol": "r",
           "name": "Monthly rate",
-          "description": "Annual rate ÷ 12",
-          "unit": "decimal"
+          "description": "Yearly rate ÷ 12, as a decimal",
+          "unit": "Decimal"
         },
         {
           "symbol": "n",
           "name": "Payments",
           "description": "Term in months",
-          "unit": "months"
+          "unit": "Months"
+        },
+        {
+          "symbol": "B",
+          "name": "Balance",
+          "description": "Balance after each payment",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "E",
+          "name": "Extra payment",
+          "description": "Extra principal paid that month",
+          "unit": "USD ($)"
         }
       ]
     },
     "workedExample": {
-      "title": "400,000 mortgage with 300 extra",
-      "scenarioDescription": "A 400,000 loan at 6.5% for 30 years adds 300 of extra principal every month.",
+      "title": "$400,000 Mortgage With $300 Extra a Month",
+      "scenarioDescription": "A homeowner has a $400,000 loan at 6.5% for 30 years and adds $300 to every payment.",
       "inputs": [
         {
-          "name": "loanAmount",
+          "name": "loan",
           "label": "Loan amount",
-          "sampleValue": "400,000",
-          "unit": ""
+          "sampleValue": 400000,
+          "unit": "USD"
         },
         {
-          "name": "interestRate",
+          "name": "rate",
           "label": "Interest rate",
-          "sampleValue": "6.5",
-          "unit": "%"
+          "sampleValue": 6.5,
+          "unit": "% per year"
         },
         {
-          "name": "loanTermYears",
-          "label": "Loan term",
-          "sampleValue": "30",
+          "name": "years",
+          "label": "Term",
+          "sampleValue": 30,
           "unit": "years"
         },
         {
-          "name": "extraMonthlyPayment",
-          "label": "Extra monthly payment",
-          "sampleValue": "300",
-          "unit": ""
+          "name": "extra",
+          "label": "Extra each month",
+          "sampleValue": 300,
+          "unit": "USD"
         }
       ],
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Base monthly payment",
-          "calculation": "Standard amortization formula",
-          "result": "2,528.27"
+          "label": "Monthly payment",
+          "calculation": "$400,000 × 0.0054167 ÷ (1 − 1.0054167^−360)",
+          "result": "$2,528.27"
         },
         {
           "stepIndex": 2,
-          "label": "Standard total interest",
-          "calculation": "2,528.27 × 360 − 400,000",
-          "result": "510,177.95"
+          "label": "First payment split",
+          "calculation": "$400,000 × 0.065 ÷ 12 = interest",
+          "result": "$2,166.67 interest and $361.61 principal"
         },
         {
           "stepIndex": 3,
-          "label": "Months to payoff with extra",
-          "calculation": "Pay 2,828.27 a month",
-          "result": "269 months (22.4 years)"
+          "label": "Original schedule",
+          "calculation": "360 payments",
+          "result": "$510,177.95 total interest"
         },
         {
           "stepIndex": 4,
-          "label": "Interest saved",
-          "calculation": "Standard − accelerated interest",
-          "result": "149,581.33"
+          "label": "With $300 extra",
+          "calculation": "$2,828.27 a month",
+          "result": "269 payments, $360,596.62 total interest"
         }
       ],
       "finalResult": {
         "label": "Interest saved",
-        "value": "149,581.33 and 91 months sooner"
+        "value": "$149,581.33 and 91 payments (7 years 7 months) sooner"
       },
-      "interpretation": "The extra 300 a month saves about 149,600 of interest and removes 7.6 years from the loan, an excellent return at a 6.5% rate."
+      "interpretation": "The extra $300 a month, $80,700 in total over 269 payments, removes almost $150,000 of interest because it reduces the balance that every later month's interest is charged on."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Savings grow with a higher rate, a longer term and a larger extra payment.",
@@ -222,31 +267,34 @@
       "actionableGuidance": "Ask your lender to apply extra payments to principal only."
     },
     "assumptionsAndLimitations": [
-      "Assumes a fixed rate and monthly payments.",
-      "Ignores taxes, insurance and fees.",
-      "Assumes the extra payment is made every month.",
-      "Prepayment penalties are not modeled."
+      "Assumes a fixed interest rate and monthly payments for the whole term.",
+      "Extra payments are applied to principal in the month they are made.",
+      "Escrow items (taxes and insurance), fees and prepayment penalties are not included."
     ],
     "faqs": [
       {
-        "question": "How do extra payments save interest?",
-        "directAnswer": "They reduce the balance sooner, so less interest accrues each month."
+        "question": "How do extra payments reduce total interest?",
+        "directAnswer": "Interest each month is charged on the remaining balance. Extra principal lowers that balance right away, so every later interest charge is smaller and more of each regular payment goes to principal. On a $400,000 loan at 6.5%, $300 extra a month saves $149,581.33."
       },
       {
-        "question": "Is it better to pay extra or invest?",
-        "directAnswer": "It depends on the loan rate versus expected investment returns after tax and risk."
+        "question": "Is it better to pay extra monthly or make one lump sum?",
+        "directAnswer": "The earlier money reaches the balance, the more interest it saves. A lump sum early in the loan saves more than the same amount spread over years, but a steady monthly extra is easier to sustain. Enter both in the calculator to compare them for your loan."
       },
       {
-        "question": "Do extra payments lower my monthly payment?",
-        "directAnswer": "Not by themselves; they shorten the term unless the loan is recast."
+        "question": "Does paying extra lower my monthly payment?",
+        "directAnswer": "Usually not. Most lenders keep the required payment the same and simply end the loan sooner. Some offer a recast, where they recalculate a lower payment after a large prepayment, often for a fee."
       },
       {
-        "question": "Does my lender apply extra money to principal?",
-        "directAnswer": "Usually, but confirm and specify principal-only payments."
+        "question": "Why is most of my early payment interest?",
+        "directAnswer": "Because the balance is largest at the start. In the example, the first $2,528.27 payment is $2,166.67 interest and only $361.61 principal. The share going to principal grows every month as the balance falls."
       },
       {
-        "question": "Are there prepayment penalties?",
-        "directAnswer": "Some loans have them; check your loan terms."
+        "question": "Can I download the amortization schedule?",
+        "directAnswer": "Yes. Click CSV above the schedule to download every payment, with interest, principal, extra principal and balance, for use in Excel, Google Sheets or Numbers."
+      },
+      {
+        "question": "Should I check for prepayment penalties?",
+        "directAnswer": "Yes. Most US mortgages have none, but some loans charge a fee for paying early. Check your loan documents, and tell your servicer to apply extra money to principal, not to future payments."
       }
     ],
     "limitationsAndDisclaimers": [

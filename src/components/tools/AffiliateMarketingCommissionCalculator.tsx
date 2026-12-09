@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Percent, DollarSign, ShoppingCart, Award } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -77,19 +78,19 @@ export const AffiliateMarketingCommissionCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Affiliate Payout"
-            value={`$${affiliatePayout.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(affiliatePayout, 0)}`}
             subtitle="Partner payout obligations"
             variant="light"
           />
           <ResultCard
             title="Total Acquisition Cost"
-            value={`$${totalAffiliateProgramCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(totalAffiliateProgramCost, 0)}`}
             subtitle="Commissions + platform network fee"
             variant="light"
           />
           <ResultCard
             title="Net Business Profit"
-            value={`$${netContributionMargin.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(netContributionMargin, 0)}`}
             subtitle="Net profit after program costs"
             variant="indigo"
           />

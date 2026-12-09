@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const PropertyCapRateSensitivityCalculator: React.FC = () => {
   const [netOperatingIncome, setNetOperatingIncome] = useState<number>(140000); // NOI
@@ -62,25 +62,25 @@ export const PropertyCapRateSensitivityCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Baseline Property Value"
-          value={`$${baselineValuation.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(baselineValuation, 0)}`}
           subtitle={`At ${baselineCapRatePercent.toFixed(2)}% Cap Rate`}
           variant="indigo"
         />
         <ResultCard
           title="-50 bps Compression"
-          value={`$${getValuation(capMinus05).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`+$${(getValuation(capMinus05) - baselineValuation).toLocaleString()} upside`}
+          value={`${usd(getValuation(capMinus05), 0)}`}
+          subtitle={`${usdSigned((getValuation(capMinus05) - baselineValuation), 2)} upside`}
           variant="light"
         />
         <ResultCard
           title="+50 bps Expansion"
-          value={`$${getValuation(capPlus05).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`-$${(baselineValuation - getValuation(capPlus05)).toLocaleString()} downside`}
+          value={`${usd(getValuation(capPlus05), 0)}`}
+          subtitle={`-${usd((baselineValuation - getValuation(capPlus05)), 2)} downside`}
           variant="light"
         />
         <ResultCard
           title="Annual NOI"
-          value={`$${netOperatingIncome.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netOperatingIncome, 0)}`}
           subtitle="Net rental cash flow"
           variant="light"
         />

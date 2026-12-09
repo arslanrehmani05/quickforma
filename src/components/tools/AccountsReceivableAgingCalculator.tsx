@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { ArrowUpRight, DollarSign, Clock, ShieldAlert } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -78,25 +79,25 @@ export const AccountsReceivableAgingCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Total Outstanding AR"
-            value={`$${totalOutstandingAr.toLocaleString()}`}
+            value={`${usd(totalOutstandingAr, 2)}`}
             subtitle="Gross uncollected invoices"
             variant="light"
           />
           <ResultCard
             title="Bad Debt Reserve Needed"
-            value={`$${badDebtAllowance.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(badDebtAllowance, 0)}`}
             subtitle="Allowance for doubtful accounts"
             variant="light"
           />
           <ResultCard
             title="Delinquency Ratio"
             value={`${delinquencyRate.toFixed(1)}%`}
-            subtitle={`$${totalDelinquentAr.toLocaleString()} past due >30 days`}
+            subtitle={`${usd(totalDelinquentAr, 2)} past due >30 days`}
             variant="light"
           />
           <ResultCard
             title="Net Collectible AR"
-            value={`$${(totalOutstandingAr - badDebtAllowance).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd((totalOutstandingAr - badDebtAllowance), 0)}`}
             subtitle="Conservative cash realization value"
             variant="indigo"
           />

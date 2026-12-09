@@ -69,14 +69,14 @@ export const RentalPropertyRoiCalculator: React.FC = () => {
                     {usd(monthlyCashFlow, 0)}/mo
                   </div>
                   <p className="text-xs text-slate-400">
-                    Annual Net Pre-Tax Cash Flow: <strong className="text-white">${annualCashFlow.toLocaleString()}/yr</strong>
+                    Annual Net Pre-Tax Cash Flow: <strong className="text-white">{usd(annualCashFlow, 2)}/yr</strong>
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Total Monthly Expenses</span>
-                    <span className="text-base font-bold text-white">${totalMonthlyOutflow.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(totalMonthlyOutflow, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Estimated Cash-on-Cash</span>

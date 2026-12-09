@@ -99,7 +99,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
         />
         <ResultCard
           title="Annual Net Nightly Payout"
-          value={`$${netOwnerNightlyPayout.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netOwnerNightlyPayout, 0)}`}
           subtitle="After platform commissions"
           variant="light"
         />
@@ -112,7 +112,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
         <ResultCard
           title="Total Turnovers / Stays"
           value={`${Math.round(bookingsCount)} guest stays`}
-          subtitle={`$${annualCleaningCollected.toLocaleString()} cleaning collected`}
+          subtitle={`${usd(annualCleaningCollected, 2)} cleaning collected`}
           variant="light"
         />
       </div>
@@ -120,7 +120,7 @@ export const VacationRentalShortTermOccupancy: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Short-Term Rental Performance</h4>
         <p className="text-slate-600">
-          Booking {bookedNights} nights at an ADR of ${adr} produces a RevPAN of <strong className="text-slate-800">{usd(revPan)} per night</strong> across all 365 calendar days. After deducting ${platformFees.toLocaleString()} in booking host commissions, your property nets <strong className="text-slate-800">${netOwnerNightlyPayout.toLocaleString()} in room revenue</strong> annually.
+          Booking {bookedNights} nights at an ADR of ${adr} produces a RevPAN of <strong className="text-slate-800">{usd(revPan)} per night</strong> across all 365 calendar days. After deducting {usd(platformFees, 2)} in booking host commissions, your property nets <strong className="text-slate-800">{usd(netOwnerNightlyPayout, 2)} in room revenue</strong> annually.
         </p>
       </div>
     </div>

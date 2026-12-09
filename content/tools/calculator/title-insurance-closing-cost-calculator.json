@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TitleInsuranceClosingCostCalculator.tsx",
-        "fingerprintSha256": "02b228b997baa631095f5a4158183912adbc4a3df6da4028ca4ae9fc57a99e4b",
-        "charCount": 5431,
+        "fingerprintSha256": "bea75b5fb159b535e0cf90e88e5b49edfed4cb0100e3dfedd02aa4c9329c93ff",
+        "charCount": 5686,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:57.084Z",
+    "lastAdaptedAt": "2026-12-09T05:39:41.155Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:57.084Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/TitleInsuranceClosingCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:41.155Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -95,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -159,7 +185,7 @@
       ]
     },
     "purposeAndUseCases": "Estimates title and settlement costs at closing.",
-    "calculationMethodology": "Owner's policy premium = purchase price ÷ 1,000 × rate per thousand. Total title and escrow cost = owner's premium + lender's simultaneous fee + settlement fee + title search fee. Ratio = total ÷ purchase price × 100.",
+    "calculationMethodology": "Owner's policy premium = purchase price ÷ 1,000 × rate per thousand. A lender's policy is added only when there is a loan (a cash purchase has none); it is entered as the simultaneous-issue fee your title company quotes. Total = owner's premium + lender's policy + settlement fee + title search fee. Ratio = total ÷ purchase price × 100.",
     "formula": {
       "equationText": "Owner's premium = Price ÷ 1,000 × Rate",
       "latexExpression": "P = \\frac{Price}{1000} r",
@@ -270,6 +296,10 @@
       {
         "question": "Can I shop for title insurance?",
         "directAnswer": "In many states, yes, though in some states title rates are fixed by regulation."
+      },
+      {
+        "question": "Do I need a lender's policy on a cash purchase?",
+        "directAnswer": "No. A lender's policy protects the mortgage lender, so it is only needed when you borrow. Enter a loan amount of 0 and the calculator leaves it out of the total."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -85,7 +85,7 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Annual Logistics Savings"
-          value={`$${netAnnualSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netAnnualSavings, 0)}`}
           subtitle={`${savingsPercent.toFixed(0)}% cost reduction`}
           variant="indigo"
         />
@@ -97,13 +97,13 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
         />
         <ResultCard
           title="Traditional Total Cost"
-          value={`$${traditionalTotalAnnual.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usd(traditionalTotalAnnual, 0)}/yr`}
           subtitle={`${usd(traditionalCostPerPallet)} blended`}
           variant="light"
         />
         <ResultCard
           title="Cross-Dock Total Cost"
-          value={`$${crossDockTotalAnnual.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usd(crossDockTotalAnnual, 0)}/yr`}
           subtitle={`${usd(crossDockFeePerPallet)} blended`}
           variant="light"
         />
@@ -112,7 +112,7 @@ export const CrossDockingCostSavingsCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Supply Chain Velocity Dividend</h4>
         <p className="text-slate-600">
-          Transferring incoming freight directly from receiving to shipping docks eliminates putaway and racking rent, saving <strong className="text-slate-800">${netAnnualSavings.toLocaleString()} annually</strong> while speeding delivery to retail stores by <strong className="text-slate-800">{transitDaysSaved} full days</strong>.
+          Transferring incoming freight directly from receiving to shipping docks eliminates putaway and racking rent, saving <strong className="text-slate-800">{usd(netAnnualSavings, 2)} annually</strong> while speeding delivery to retail stores by <strong className="text-slate-800">{transitDaysSaved} full days</strong>.
         </p>
       </div>
     </div>

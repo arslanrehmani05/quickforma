@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { RotateCcw, AlertTriangle, TrendingDown, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -94,7 +95,7 @@ export const ReturnRateProfitImpactCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Total Monthly Profit Loss"
-            value={`$${Math.round(totalMonthlyReturnLoss).toLocaleString()}`}
+            value={`${usd(Math.round(totalMonthlyReturnLoss), 2)}`}
             subtitle={`${revenueLossPct}% of gross sales eroded by returns`}
           />
           <ResultCard
@@ -106,7 +107,7 @@ export const ReturnRateProfitImpactCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Annualized Erosion"
-            value={`$${Math.round(totalMonthlyReturnLoss * 12).toLocaleString()}`}
+            value={`${usd(Math.round(totalMonthlyReturnLoss * 12), 2)}`}
             subtitle="Annual bottom-line EBITDA drain"
           />
         </div>

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Hammer, DollarSign, TrendingUp, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -88,13 +89,13 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Flip Profit"
-          value={`$${netFlipProfit.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netFlipProfit, 0)}`}
           subtitle="Cash profit on exit"
           variant="indigo"
         />
         <ResultCard
           title="70% Rule Target (MAO)"
-          value={`$${mao70PercentRule.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(mao70PercentRule, 0)}`}
           subtitle={isWithin70Rule ? "Within 70% rule safe margin" : "Exceeds 70% rule guidance"}
           variant="light"
         />
@@ -106,7 +107,7 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Outlay Costs"
-          value={`$${totalProjectCosts.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalProjectCosts, 0)}`}
           subtitle="Acquisition + rehab + carry"
           variant="light"
         />
@@ -115,7 +116,12 @@ export const HouseFlippingProfitCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Flipping Margin Assessment</h4>
         <p className="text-slate-600">
-          The 70% rule suggests a maximum purchase offer of <strong className="text-slate-800">${mao70PercentRule.toLocaleString()}</strong>. At an agreed price of ${actualPurchasePrice.toLocaleString()}, the deal generates <strong className="text-slate-800">${netFlipProfit.toLocaleString()} in net profit ({returnOnTotalInvestment.toFixed(1)}% ROI)</strong> after all construction, interest, and agent commissions are paid.
+          {mao70PercentRule > 0
+            ? <>The 70% rule suggests a maximum purchase offer of <strong className="text-slate-800">{usd(mao70PercentRule, 0)}</strong>. </>
+            : <>The 70% rule gives <strong className="text-slate-800">no workable offer</strong>: 70% of the after-repair value does not cover the repairs. </>}
+          At an agreed price of {usd(actualPurchasePrice, 0)}, the deal {netFlipProfit >= 0
+            ? <>makes <strong className="text-slate-800">{usd(netFlipProfit, 0)} in net profit ({returnOnTotalInvestment.toFixed(1)}% ROI)</strong></>
+            : <>loses <strong className="text-rose-700">{usd(Math.abs(netFlipProfit), 0)} ({returnOnTotalInvestment.toFixed(1)}% ROI)</strong></>} after repairs, holding costs and agent commissions.
         </p>
       </div>
     </div>

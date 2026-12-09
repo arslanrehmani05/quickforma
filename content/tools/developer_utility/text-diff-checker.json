@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Comparison Mode",
@@ -187,10 +187,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "Standard DOM sandbox"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "CRITICAL TECHNICAL FACT: Uses positional line-by-line matching (`lines1[i] === lines2[i]`). It does not compute the Longest Common Subsequence (LCS) or Myers Graph Diff algorithm used by Git.",
@@ -211,6 +210,18 @@
         "question": "Why do two lines that look identical get flagged as different?",
         "directAnswer": "The most common cause is invisible whitespace differences: Windows carriage returns (`\\r\\n`) vs Unix linefeeds (`\\n`), trailing spaces at the end of a line, or a non-breaking space (`\\u00A0`) copied from a web page.",
         "contextOrTip": "A single invisible space character causes a strict equality (`===`) check to fail."
+      },
+      {
+        "question": "Can I compare two Word or PDF documents?",
+        "directAnswer": "Copy the text from each document and paste it into the two boxes. The comparison works on plain text, so formatting such as bold or fonts is not compared, only the words and lines."
+      },
+      {
+        "question": "Why does a small change mark the whole line?",
+        "directAnswer": "The comparison is line by line, so changing one word marks that whole line as changed. Splitting long paragraphs into one sentence per line makes changes easier to pinpoint."
+      },
+      {
+        "question": "Does it ignore extra spaces?",
+        "directAnswer": "No. Trailing spaces, tabs and different line endings count as differences, which is why two lines that look the same can still be flagged."
       }
     ],
     "limitationsAndDisclaimers": [

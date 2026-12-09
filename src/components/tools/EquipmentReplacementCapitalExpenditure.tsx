@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { Wrench, DollarSign, TrendingUp, Cpu } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -93,19 +94,19 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
         />
         <ResultCard
           title="Annual Cash Flow Savings"
-          value={`+$${totalAnnualOperatingSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usdSigned(totalAnnualOperatingSavings, 0)}/yr`}
           subtitle="Operating cost reduction"
           variant="light"
         />
         <ResultCard
           title="Net Initial CapEx"
-          value={`$${netInitialCapEx.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netInitialCapEx, 0)}`}
           subtitle="After trade-in credit"
           variant="light"
         />
         <ResultCard
           title="5-Year Net Payoff"
-          value={`${fiveYearNetSavings >= 0 ? "+" : ""}$${fiveYearNetSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${fiveYearNetSavings >= 0 ? "+" : ""}${usd(fiveYearNetSavings, 0)}`}
           subtitle={`${returnOnCapitalPercent.toFixed(1)}% annual ROCE`}
           variant="light"
         />
@@ -114,7 +115,7 @@ export const EquipmentReplacementCapitalExpenditure: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">CapEx Replacement Verdict</h4>
         <p className="text-slate-600">
-          Replacing the legacy asset requires <strong className="text-slate-800">${netInitialCapEx.toLocaleString()}</strong> in net capital but eliminates <strong className="text-slate-800">${annualMaintenanceSavings.toLocaleString()}</strong> in repair bills and saves <strong className="text-slate-800">${annualEnergyAndLaborSavings.toLocaleString()}</strong> in efficiency. The investment pays for itself in <strong className="text-slate-800">{simplePaybackYears.toFixed(1)} years</strong> and yields <strong className="text-slate-800">{fiveYearNetSavings < 0 ? "-" : ""}${Math.abs(fiveYearNetSavings).toLocaleString()}</strong> in cumulative 5-year cash {fiveYearNetSavings < 0 ? "loss" : "gain"}.
+          Replacing the legacy asset requires <strong className="text-slate-800">{usd(netInitialCapEx, 2)}</strong> in net capital but eliminates <strong className="text-slate-800">{usd(annualMaintenanceSavings, 2)}</strong> in repair bills and saves <strong className="text-slate-800">{usd(annualEnergyAndLaborSavings, 2)}</strong> in efficiency. The investment pays for itself in <strong className="text-slate-800">{simplePaybackYears.toFixed(1)} years</strong> and yields <strong className="text-slate-800">{fiveYearNetSavings < 0 ? "-" : ""}{usd(Math.abs(fiveYearNetSavings), 2)}</strong> in cumulative 5-year cash {fiveYearNetSavings < 0 ? "loss" : "gain"}.
         </p>
       </div>
     </div>

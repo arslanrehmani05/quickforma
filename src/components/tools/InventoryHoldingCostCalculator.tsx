@@ -51,7 +51,7 @@ export const InventoryHoldingCostCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Total Annual Holding Cost</div>
                   <div className="text-4xl font-extrabold text-rose-300">
-                    ${annualHoldingCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usd(annualHoldingCost, 0)}
                   </div>
                   <div className="text-xs text-slate-300 mt-1">
                     Carrying Cost Rate: <span className="font-bold text-white">{totalCarryingRate.toFixed(1)}%</span> of inventory value
@@ -61,7 +61,7 @@ export const InventoryHoldingCostCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Monthly Holding Cost:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${monthlyHoldingCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}/mo</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(monthlyHoldingCost, 0)}/mo</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Daily Cash Burn Drag:</span>

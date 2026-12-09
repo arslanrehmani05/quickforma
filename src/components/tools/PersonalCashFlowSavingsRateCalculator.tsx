@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Wallet, DollarSign, ArrowUpRight, ArrowDownRight } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -56,7 +57,7 @@ export const PersonalCashFlowSavingsRateCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Net Monthly Surplus</div>
                   <div className={`text-4xl font-extrabold ${netSurplus >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${netSurplus.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usd(netSurplus, 0)}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Personal Savings Rate: <span className="font-bold text-white">{savingsRate.toFixed(1)}%</span>
@@ -66,11 +67,11 @@ export const PersonalCashFlowSavingsRateCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Monthly Expenses:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${totalExpenses.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(totalExpenses, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Annual Net Capital Added:</span>
-                    <p className="text-emerald-300 font-bold text-sm mt-0.5">${annualSurplus.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-emerald-300 font-bold text-sm mt-0.5">{usd(annualSurplus, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Housing Expense Ratio:</span>

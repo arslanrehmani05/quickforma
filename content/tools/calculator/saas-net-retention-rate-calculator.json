@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SaasNetRetentionRateCalculator.tsx",
-        "fingerprintSha256": "837c289f1d774956585906f5c24bd28078a5e85ca7f284f519893184ba0204ac",
-        "charCount": 5172,
+        "fingerprintSha256": "a4f412ccfd5204bc32af661614e28a42e1a666e84061d82e431d33dd4273be5c",
+        "charCount": 5200,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.542Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.542Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/SaasNetRetentionRateCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

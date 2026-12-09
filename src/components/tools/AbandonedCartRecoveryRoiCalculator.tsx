@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { ShoppingCart, RefreshCw, Mail, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -88,7 +89,7 @@ export const AbandonedCartRecoveryRoiCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Recovered Revenue</span>
               <p className="text-4xl font-extrabold text-emerald-400 mt-1">
-                ${Math.round(recoveredGrossRevenue).toLocaleString()}
+                {usd(Math.round(recoveredGrossRevenue), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">/ month in saved orders</span>
             </div>
@@ -102,7 +103,7 @@ export const AbandonedCartRecoveryRoiCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Annualized Saved ARR</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">
-                ${Math.round(recoveredGrossRevenue * 12).toLocaleString()}
+                {usd(Math.round(recoveredGrossRevenue * 12), 2)}
               </p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Full-year run rate</span>
             </div>
@@ -110,7 +111,7 @@ export const AbandonedCartRecoveryRoiCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Email Stack ROI</span>
               <p className="text-2xl font-bold text-emerald-400 mt-1">{recoveryRoiMultiplier.toFixed(1)}×</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">${Math.round(netRecoveredRevenue).toLocaleString()} net profit</span>
+              <span className="text-[11px] text-slate-300 mt-1 block">{usd(Math.round(netRecoveredRevenue), 2)} net profit</span>
             </div>
           </div>
         </ResultCard>

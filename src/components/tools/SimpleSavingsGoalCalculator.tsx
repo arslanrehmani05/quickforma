@@ -87,7 +87,7 @@ export const SimpleSavingsGoalCalculator: React.FC = () => {
           />
           <ResultCard
             title="Principal Needed"
-            value={`$${remainingPrincipalNeeded.toLocaleString()}`}
+            value={`${usd(remainingPrincipalNeeded, 2)}`}
             subtitle="Goal minus initial seed"
             variant="light"
           />

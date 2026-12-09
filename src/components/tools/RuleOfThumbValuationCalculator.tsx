@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Calculator, Store, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
+import { usd } from "../../utils/formatNumber";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 
@@ -25,9 +26,13 @@ export const RuleOfThumbValuationCalculator: React.FC = () => {
   const safeInventory = Math.max(0, inventoryAtCost);
   const safeEquipment = Math.max(0, equipmentValue);
 
-  const lowValuation = safeSde * selectedRule.min + safeInventory;
-  const midValuation = safeSde * ((selectedRule.min + selectedRule.max) / 2) + safeInventory;
-  const highValuation = safeSde * selectedRule.max + safeInventory;
+  // The SDE multiple already includes the equipment (FF&E) needed to run the business; inventory is added on top.
+  // Tangible assets set a floor: a buyer would not normally pay less than equipment plus inventory.
+  const assetFloor = safeEquipment + safeInventory;
+  const lowValuation = Math.max(assetFloor, safeSde * selectedRule.min + safeInventory);
+  const midValuation = Math.max(assetFloor, safeSde * ((selectedRule.min + selectedRule.max) / 2) + safeInventory);
+  const highValuation = Math.max(assetFloor, safeSde * selectedRule.max + safeInventory);
+  const floorBinds = safeSde * selectedRule.min + safeInventory < assetFloor;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -94,22 +99,26 @@ export const RuleOfThumbValuationCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Conservative Range</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${Math.round(lowValuation).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(lowValuation, 0)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">{selectedRule.min}× SDE + Inventory</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Mid-Market Target</span>
-              <p className="text-4xl font-extrabold text-emerald-400 mt-2">${Math.round(midValuation).toLocaleString()}</p>
+              <p className="text-4xl font-extrabold text-emerald-400 mt-2">{usd(midValuation, 0)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Expected listing price</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Premium Valuation</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${Math.round(highValuation).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(highValuation, 0)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">{selectedRule.max}× SDE + Inventory</span>
             </div>
           </div>
+          <p className="mt-4 text-xs text-slate-300 text-center">
+            Equipment and fixtures ({usd(safeEquipment, 0)}) are included in the SDE multiple; inventory ({usd(safeInventory, 0)}) is added on top.
+            {floorBinds ? ` Earnings are low relative to assets, so the conservative figure is set to the asset value of ${usd(assetFloor, 0)}.` : ` Asset value floor: ${usd(assetFloor, 0)}.`}
+          </p>
         </ResultCard>
       </div>
     </div>

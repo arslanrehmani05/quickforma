@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Package, Calendar, RefreshCw, BarChart3 } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -91,13 +92,13 @@ export const InventoryTurnsDaysSalesCalculator: React.FC = () => {
         />
         <ResultCard
           title="Average Inventory"
-          value={`$${avgInventory.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(avgInventory, 0)}`}
           subtitle="Capital tied up"
           variant="light"
         />
         <ResultCard
           title="Daily Cost of Sales"
-          value={`$${dailyCogs.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(dailyCogs, 0)}`}
           subtitle={velocityRating}
           variant="light"
         />
@@ -106,7 +107,7 @@ export const InventoryTurnsDaysSalesCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Operational Interpretation</h4>
         <p className="text-slate-600">
-          At an inventory turnover of <strong className="text-slate-800">{turns.toFixed(2)} times</strong> per period, your working capital is converted back into cash every <strong className="text-slate-800">{dio.toFixed(0)} days</strong>. Reducing DIO by just 5 days frees up approximately <strong className="text-slate-800">${(dailyCogs * 5).toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong> in liquid cash flow.
+          At an inventory turnover of <strong className="text-slate-800">{turns.toFixed(2)} times</strong> per period, your working capital is converted back into cash every <strong className="text-slate-800">{dio.toFixed(0)} days</strong>. Reducing DIO by just 5 days frees up approximately <strong className="text-slate-800">{usd((dailyCogs * 5), 0)}</strong> in liquid cash flow.
         </p>
       </div>
     </div>

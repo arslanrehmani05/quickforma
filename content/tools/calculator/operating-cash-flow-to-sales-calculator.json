@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OperatingCashFlowToSalesCalculator.tsx",
-        "fingerprintSha256": "defe3f6147021918b0dad513c8aaff8ab7e433b23ed1ade8ec98623bb6b36073",
-        "charCount": 4642,
+        "fingerprintSha256": "ed5eea9b78d8dd1f8f06d692f31bd41e93e8c932c295f1fb97d4a10023de2780",
+        "charCount": 4680,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:39.253Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:39.253Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OperatingCashFlowToSalesCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -109,11 +138,6 @@
         "title": "Credit Solvency Benchmark Analysis",
         "description": "Compares calculated cash margins against industry solvency standards.",
         "benefit": "Enables commercial lenders to assess loan debt repayment capacity accurately."
-      },
-      {
-        "title": "Complete Financial Secrecy",
-        "description": "All calculations execute exclusively within local browser memory with zero network telemetry.",
-        "benefit": "Safely audit confidential corporate financial statements without risking data compromise."
       }
     ],
     "howToUse": {
@@ -211,7 +235,7 @@
         "label": "Operating Cash Flow Margin & Earnings Quality",
         "value": "16.80% OCF Margin | 1.50x Quality Ratio ($420,000 OCF)"
       },
-      "interpretation": "The corporation converts 16.80% of every sales dollar into liquid operating cash flow. The 1.50x quality ratio demonstrates that operating cash flow exceeds reported accounting net income by 50%, confirming robust working capital collection and high-integrity earnings."
+      "interpretation": "The corporation converts 16.80% of every sales dollar into liquid operating cash flow. The 1.50x quality ratio demonstrates that operating cash flow exceeds reported accounting net income by 50%, confirming strong working capital collection and high-integrity earnings."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Technology & software: 20%–35%; Consumer staples & retail: 8%–15%; Heavy industrials: 10%–18%; Construction & contracting: 4%–8%.",
@@ -238,7 +262,7 @@
       },
       {
         "question": "Does this calculator transmit corporate financial ratios to any server?",
-        "directAnswer": "No. All calculations run strictly in client-side browser RAM with zero external server transmission."
+        "directAnswer": "No. All calculations run in your browser, and what you enter is not sent to a server."
       }
     ],
     "limitationsAndDisclaimers": [

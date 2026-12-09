@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { DollarSign, BarChart3, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -46,7 +47,7 @@ export const FreeCashFlowCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Free Cash Flow to Firm (FCFF)</div>
                   <div className="text-4xl font-extrabold text-white">
-                    ${fcff.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usd(fcff, 0)}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Conversion Rate: <span className="font-bold text-white">{fcfConversionRatio.toFixed(1)}%</span> of GAAP Net Income
@@ -56,7 +57,7 @@ export const FreeCashFlowCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Free Cash Flow to Equity (FCFE):</span>
-                    <p className="text-emerald-400 font-bold text-sm mt-0.5">${fcfe.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-emerald-400 font-bold text-sm mt-0.5">{usd(fcfe, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">CapEx Reinvestment Ratio:</span>

@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TenantTurnoverCostCalculator.tsx",
-        "fingerprintSha256": "f6240655022fc97a955edc78d00b452e859f11442a0081a2e030283e3f9b6249",
-        "charCount": 5377,
+        "fingerprintSha256": "e4ad7f8e52415a0a10231410bef010a1b9187c1ad3b40b014f9638b0f88a5b71",
+        "charCount": 5210,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:56.988Z",
+    "lastAdaptedAt": "2026-12-09T05:39:41.070Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:56.988Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/TenantTurnoverCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:41.070Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

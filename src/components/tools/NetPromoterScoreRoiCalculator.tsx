@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Smile, Users, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -95,7 +96,7 @@ export const NetPromoterScoreRoiCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">At-Risk Annual Revenue</span>
-              <p className="text-3xl font-extrabold text-rose-400 mt-2">${Math.round(atRiskAnnualRevenue).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-rose-400 mt-2">{usd(Math.round(atRiskAnnualRevenue), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">From expected detractor churn</span>
             </div>
 

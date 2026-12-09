@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { DollarSign, Landmark, Tag, CheckCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -86,19 +87,19 @@ export const SellerNetSheetCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Wire at Closing"
-          value={`$${netProceedsAtClosing.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netProceedsAtClosing, 0)}`}
           subtitle="Estimated check to seller"
           variant="indigo"
         />
         <ResultCard
           title="Total Closing Deductions"
-          value={`-$${totalDeductions.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`-${usd(totalDeductions, 0)}`}
           subtitle="Mortgage + commissions + fees"
           variant="light"
         />
         <ResultCard
           title="Broker Commission"
-          value={`$${commissionCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(commissionCost, 0)}`}
           subtitle={`${brokerCommissionPercent}% total brokerage fee`}
           variant="light"
         />
@@ -113,7 +114,7 @@ export const SellerNetSheetCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Seller Equity Payout</h4>
         <p className="text-slate-600">
-          From a gross contract price of ${salePrice.toLocaleString()}, settling your ${existingMortgageBalance.toLocaleString()} loan and paying ${commissionCost.toLocaleString()} in agent fees leaves an estimated <strong className="text-slate-800">${netProceedsAtClosing.toLocaleString()} wired to your bank account</strong> at title escrow closing.
+          From a gross contract price of {usd(salePrice, 2)}, settling your {usd(existingMortgageBalance, 2)} loan and paying {usd(commissionCost, 2)} in agent fees {netProceedsAtClosing >= 0 ? <>leaves an estimated <strong className="text-slate-800">{usd(netProceedsAtClosing, 2)}</strong> paid to you at closing.</> : <>leaves a shortfall: you would need to bring about <strong className="text-rose-700">{usd(Math.abs(netProceedsAtClosing), 2)}</strong> to closing (or negotiate a short sale with your lender).</>}
         </p>
       </div>
     </div>

@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OverdueMaintenanceRiskCalculator.tsx",
-        "fingerprintSha256": "c0378beeb4348be494de4c883d8ca86226d4b1821ad33acfddb571336826cf89",
-        "charCount": 6349,
+        "fingerprintSha256": "1590e09b4afa78009dbc05a153b3bd0f9ceebde5ce53a9458335c279f0ccdc88",
+        "charCount": 6279,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:40.642Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:40.642Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OverdueMaintenanceRiskCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

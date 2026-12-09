@@ -20,6 +20,9 @@ export const SvgPathFormatter: React.FC = () => {
   };
 
   const optimizedPath = cleanSvgPath(inputPath, precisionDecimals);
+  // SVG path data may only contain command letters, numbers, signs, dots, commas, exponents and whitespace,
+  // and must start with a moveto (M or m). Anything else would be rejected by the browser, so the preview is skipped.
+  const pathValid = /^\s*[Mm]/.test(optimizedPath) && /^[MmLlHhVvCcSsQqTtAaZz0-9eE.,+\-\s]*$/.test(optimizedPath);
   const originalLen = inputPath.length;
   const optimizedLen = optimizedPath.length;
   const reductionPct = originalLen > 0 ? (((originalLen - optimizedLen) / originalLen) * 100).toFixed(1) : "0.0";
@@ -86,8 +89,9 @@ export const SvgPathFormatter: React.FC = () => {
           <h4 className="text-xs font-bold text-slate-700 uppercase tracking-wider">Visual Path Render Preview</h4>
           <div className="h-28 bg-white border border-slate-200 rounded-xl flex items-center justify-center p-2">
             <svg viewBox="0 0 200 100" className="h-full w-auto stroke-indigo-600 fill-none stroke-2">
-              <path d={optimizedPath} />
+              {pathValid && <path d={optimizedPath} />}
             </svg>
+            {!pathValid && <p className="text-xs text-rose-600 text-center">Not valid SVG path data: it must start with M and contain only path commands and numbers.</p>}
           </div>
         </div>
       </div>

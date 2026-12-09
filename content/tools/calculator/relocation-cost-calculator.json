@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RelocationCostCalculator.tsx",
-        "fingerprintSha256": "912765284f7ebff379a8f8eb5c6514127a1ed074cae28ba0bd55621d61106afd",
-        "charCount": 4209,
+        "fingerprintSha256": "b9dd774a6043b3bea1d5845fd49c016f52b9fed484f7e632de35b7698eae94ab",
+        "charCount": 4227,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:41.665Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:41.665Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RelocationCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

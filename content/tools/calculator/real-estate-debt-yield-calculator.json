@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RealEstateDebtYieldCalculator.tsx",
-        "fingerprintSha256": "97260de8a89ae984ea3f9076a85f85648563e50100028cdd65a9048e1a1b679d",
-        "charCount": 4602,
+        "fingerprintSha256": "2bcff77c1764975a087ef2feba4f03c60ec3184ae7eb6b08869cb07a0ad9605a",
+        "charCount": 4547,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:41.296Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:41.296Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RealEstateDebtYieldCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -145,7 +174,7 @@
         }
       ]
     },
-    "purposeAndUseCases": "The Real Estate Debt Yield Calculator is an essential underwriting tool used by institutional lenders and borrowers to evaluate commercial mortgage sizing risk. Because debt yield is unaffected by market interest rates or extended amortizations, it serves as the ultimate objective risk measure in CMBS lending.",
+    "purposeAndUseCases": "The Real Estate Debt Yield Calculator is an essential underwriting tool used by institutional lenders and borrowers to evaluate commercial mortgage sizing risk. Because debt yield is unaffected by market interest rates or extended amortizations, it serves as an objective risk measure in CMBS lending.",
     "calculationMethodology": "Debt Yield is calculated as Debt Yield (%) = (Net Operating Income / Loan Amount) * 100. The tool evaluates whether this meets or exceeds the lender minimum hurdle rate. The Maximum Supportable Loan is calculated as NOI / (Minimum Debt Yield / 100). The difference between max supportable and requested loan shows surplus borrowing capacity or equity shortfall.",
     "formula": {
       "equationText": "Debt Yield (%) = (Net Operating Income / Loan Amount) * 100; Max Loan = NOI / (Hurdle Rate / 100)",

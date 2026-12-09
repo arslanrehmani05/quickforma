@@ -59,21 +59,21 @@ export const ContractorVsEmployeeCostCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 font-mono">
                   <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                     <span className="text-[11px] text-slate-400 block font-sans uppercase">W-2 Total Cost</span>
-                    <div className="text-2xl font-extrabold text-white">${Math.round(totalEmployeeCost).toLocaleString()}</div>
-                    <span className="text-[10px] text-slate-400 block font-sans">${Math.round(totalEmployeeCost / 12).toLocaleString()}/mo</span>
+                    <div className="text-2xl font-extrabold text-white">{usd(Math.round(totalEmployeeCost), 2)}</div>
+                    <span className="text-[10px] text-slate-400 block font-sans">{usd(Math.round(totalEmployeeCost / 12), 2)}/mo</span>
                   </div>
                   <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                     <span className="text-[11px] text-slate-400 block font-sans uppercase">1099 Contractor</span>
-                    <div className="text-2xl font-extrabold text-white">${Math.round(totalContractorCost).toLocaleString()}</div>
-                    <span className="text-[10px] text-slate-400 block font-sans">${Math.round(totalContractorCost / 12).toLocaleString()}/mo</span>
+                    <div className="text-2xl font-extrabold text-white">{usd(Math.round(totalContractorCost), 2)}</div>
+                    <span className="text-[10px] text-slate-400 block font-sans">{usd(Math.round(totalContractorCost / 12), 2)}/mo</span>
                   </div>
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-white/5 border border-white/10 text-xs text-slate-300">
                   {isEmployeeCheaper ? (
-                    <>W-2 employee saves <strong>${Math.round(costDifference).toLocaleString()}/year</strong> compared to contractor.</>
+                    <>W-2 employee saves <strong>{usd(Math.round(costDifference), 2)}/year</strong> compared to contractor.</>
                   ) : (
-                    <>1099 contractor saves <strong>${Math.round(costDifference).toLocaleString()}/year</strong> due to zero payroll tax/benefit burden.</>
+                    <>1099 contractor saves <strong>{usd(Math.round(costDifference), 2)}/year</strong> due to zero payroll tax/benefit burden.</>
                   )}
                   <div className="text-[11px] text-indigo-300 mt-1">
                     Break-even contractor rate: <strong>{usd(breakEvenContractorRate)}/hour</strong>

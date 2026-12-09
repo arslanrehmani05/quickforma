@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { TrendingUp, Building, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -79,20 +80,20 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Future Property Value"
-          value={`$${futureValue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(futureValue, 0)}`}
           subtitle={`After ${holdingYears} years`}
           variant="indigo"
         />
         <ResultCard
           title="Total Capital Gain"
-          value={`+$${totalCapitalGain.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(totalCapitalGain, 0)}`}
           subtitle="Net appreciation equity"
           variant="light"
         />
         <ResultCard
           title="Total Return on Cash"
           value={`${returnOnInitialEquity.toFixed(0)}%`}
-          subtitle={`On $${initialEquity.toLocaleString()} down payment`}
+          subtitle={`On ${usd(initialEquity, 2)} down payment`}
           variant="light"
         />
         <ResultCard
@@ -106,7 +107,7 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Mortgage Leverage Multiplier</h4>
         <p className="text-slate-600">
-          Because mortgage leverage controls a ${purchasePrice.toLocaleString()} asset with only ${initialEquity.toLocaleString()} down, a moderate {annualAppreciationPercent}% annual property growth produces an outsized <strong className="text-slate-800">{annualizedLeveragedRoe.toFixed(1)}% annualized return</strong> on your original invested cash equity.
+          Because mortgage leverage controls a {usd(purchasePrice, 2)} asset with only {usd(initialEquity, 2)} down, a moderate {annualAppreciationPercent}% annual property growth produces an outsized <strong className="text-slate-800">{annualizedLeveragedRoe.toFixed(1)}% annualized return</strong> on your original invested cash equity.
         </p>
       </div>
     </div>

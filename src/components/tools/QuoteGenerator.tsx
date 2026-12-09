@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { FileSpreadsheet, Printer, Plus, Trash2 } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -121,11 +122,11 @@ export const QuoteGenerator: React.FC = () => {
             <InputField label="Promotional Discount (%)" type="number" suffix="%" value={discountPercent} onChange={(e) => setDiscountPercent(Number(e.target.value))} />
           </div>
           <div className="text-right space-y-1">
-            <div className="text-xs text-slate-500">Gross Subtotal: <span className="font-bold text-slate-900">${subtotal.toLocaleString()}</span></div>
+            <div className="text-xs text-slate-500">Gross Subtotal: <span className="font-bold text-slate-900">{usd(subtotal, 2)}</span></div>
             {discountAmount > 0 && (
-              <div className="text-xs text-emerald-600">Discount Savings: -${discountAmount.toLocaleString()}</div>
+              <div className="text-xs text-emerald-600">Discount Savings: -{usd(discountAmount, 2)}</div>
             )}
-            <div className="text-xl font-extrabold text-indigo-600">Total Quote: ${quoteTotal.toLocaleString()}</div>
+            <div className="text-xl font-extrabold text-indigo-600">Total Quote: {usd(quoteTotal, 2)}</div>
           </div>
         </div>
 

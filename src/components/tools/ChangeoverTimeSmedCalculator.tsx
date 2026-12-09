@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Wrench, Clock, TrendingUp, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -83,7 +84,7 @@ export const ChangeoverTimeSmedCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Annual Savings"
-          value={`$${annualCostSaved.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(annualCostSaved, 0)}`}
           subtitle="Downtime cost eliminated"
           variant="indigo"
         />
@@ -110,7 +111,7 @@ export const ChangeoverTimeSmedCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">SMED ROI Benchmark</h4>
         <p className="text-slate-600">
-          Shrinking setup times from {currentChangeoverMinutes} minutes down to single-digits ({targetSmedMinutes} mins) liberates <strong className="text-slate-800">{hoursRecoveredAnnual.toFixed(0)} hours</strong> of productive press time, worth <strong className="text-slate-800">${annualCostSaved.toLocaleString()}</strong> in recovered manufacturing capacity annually.
+          Shrinking setup times from {currentChangeoverMinutes} minutes down to single-digits ({targetSmedMinutes} mins) liberates <strong className="text-slate-800">{hoursRecoveredAnnual.toFixed(0)} hours</strong> of productive press time, worth <strong className="text-slate-800">{usd(annualCostSaved, 2)}</strong> in recovered manufacturing capacity annually.
         </p>
       </div>
     </div>

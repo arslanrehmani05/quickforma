@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { RefreshCw, DollarSign, Scale, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -77,7 +78,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Cash Recovered"
-          value={`$${netSalvageRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netSalvageRevenue, 0)}`}
           subtitle="After logistics hauling fee"
           variant="indigo"
         />
@@ -89,13 +90,13 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
         />
         <ResultCard
           title="Effective Rate / lb"
-          value={`$${netValuePerLb.toFixed(3)}/lb`}
+          value={`${usd(netValuePerLb, 3)}/lb`}
           subtitle="Net realized price"
           variant="light"
         />
         <ResultCard
           title="Virgin Material Loss"
-          value={`-$${(originalPurchaseValue - netSalvageRevenue).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`-${usd((originalPurchaseValue - netSalvageRevenue), 0)}`}
           subtitle="Unrecovered material deficit"
           variant="light"
         />
@@ -104,7 +105,7 @@ export const ScrapRecyclingSalvageCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Scrap Monetization Summary</h4>
         <p className="text-slate-600">
-          Recycling {scrapWeightLbs.toLocaleString()} lbs of offcuts converts waste into <strong className="text-slate-800">${netSalvageRevenue.toLocaleString()} in liquid cash</strong>, recouping <strong className="text-slate-800">{materialCostRecoveryPercent.toFixed(1)}%</strong> of your original ${originalPurchaseValue.toLocaleString()} raw material expenditure.
+          Recycling {scrapWeightLbs.toLocaleString()} lbs of offcuts converts waste into <strong className="text-slate-800">{usd(netSalvageRevenue, 2)} in liquid cash</strong>, recouping <strong className="text-slate-800">{materialCostRecoveryPercent.toFixed(1)}%</strong> of your original {usd(originalPurchaseValue, 2)} raw material expenditure.
         </p>
       </div>
     </div>

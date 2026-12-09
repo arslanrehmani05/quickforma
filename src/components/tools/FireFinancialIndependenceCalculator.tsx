@@ -95,14 +95,14 @@ export const FireFinancialIndependenceCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Target FIRE Number"
-            value={`$${fireNumber.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(fireNumber, 0)}`}
             subtitle={`${(100 / safeWithdrawalRatePercent).toFixed(1)}x annual expenses`}
             variant="indigo"
           />
           <ResultCard
             title="FIRE Progress"
             value={`${fireProgressPercent.toFixed(1)}%`}
-            subtitle={`$${remainingWealthNeeded.toLocaleString(undefined, { maximumFractionDigits: 0 })} remaining to goal`}
+            subtitle={`${usd(remainingWealthNeeded, 0)} remaining to goal`}
             variant="light"
           />
           <ResultCard

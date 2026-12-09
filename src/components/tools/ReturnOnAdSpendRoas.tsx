@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Megaphone, TrendingUp, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -64,12 +65,12 @@ export const ReturnOnAdSpendRoas: React.FC = () => {
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Net Campaign Profit</span>
                     <span className={`text-base font-bold font-mono ${netAdProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                      ${Math.round(netAdProfit).toLocaleString()}
+                      {usd(Math.round(netAdProfit), 2)}
                     </span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Gross Profit Generated</span>
-                    <span className="text-base font-bold text-white font-mono">${Math.round(rev * margin).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white font-mono">{usd(Math.round(rev * margin), 2)}</span>
                   </div>
                 </div>
               </div>

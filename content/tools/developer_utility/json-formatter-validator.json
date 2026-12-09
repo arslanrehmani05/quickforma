@@ -93,7 +93,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Standard",
@@ -112,10 +112,6 @@
       "whyItIsUseful": "Many online JSON formatters send your sensitive payload to remote web servers for processing, posing severe security and compliance risks when working with proprietary tokens, customer data, or internal API schemas. QuickForma parses JSON 100% locally within your browser engine, providing total data isolation."
     },
     "keyFeatures": [
-      {
-        "title": "Zero-Telemetry Privacy",
-        "description": "Executes strictly within the client browser’s V8/JavaScript engine. No payloads, tokens, or data structures are ever sent across a network."
-      },
       {
         "title": "Dual Formatting Modes",
         "description": "Switch between 2-space structured beautification for human readability and compact minification for reduced payload bytes."
@@ -194,9 +190,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, IndexedDB, or cookie retention",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Maximum input size is governed by client browser heap memory (typically handles up to 50MB–100MB payloads smoothly).",
@@ -206,7 +202,7 @@
     "faqs": [
       {
         "question": "Is it safe to paste confidential production API tokens and database records here?",
-        "directAnswer": "Yes. Unlike traditional online tools that transmit inputs to remote servers, QuickForma executes all parsing and formatting locally inside your browser’s JavaScript engine. You can inspect the Network tab in Developer Tools to confirm that zero outbound HTTP requests are dispatched."
+        "directAnswer": "Yes. Unlike traditional online tools that transmit inputs to remote servers, QuickForma executes all parsing and formatting locally inside your browser’s JavaScript engine. Nothing you paste is sent to QuickForma or anyone else; the page's only network requests are standard site analytics, which never include your input."
       },
       {
         "question": "Why does the validator reject JSON that contains comments?",
@@ -219,6 +215,18 @@
       {
         "question": "Can this utility validate JSON Schema files?",
         "directAnswer": "This utility validates whether a document is syntactically well-formed JSON according to RFC 8259. To validate data against a formal JSON Schema draft (draft-07, 2020-12), use a schema validation engine."
+      },
+      {
+        "question": "Why is my JSON invalid?",
+        "directAnswer": "The most common causes are a trailing comma after the last item, single quotes instead of double quotes, keys without quotes, comments, and unescaped quotes or line breaks inside strings. The validator shows the parser's error message so you can find the line to fix."
+      },
+      {
+        "question": "Does JSON allow single quotes?",
+        "directAnswer": "No. The JSON standard (RFC 8259) requires double quotes around every key and every string value. Single quotes work in JavaScript object literals but make a JSON document invalid."
+      },
+      {
+        "question": "What is the difference between JSON and a JavaScript object?",
+        "directAnswer": "JSON is a text format with strict rules: double-quoted keys, no functions, no comments, no trailing commas and no undefined. A JavaScript object can contain any of those. JSON.parse turns valid JSON text into an object, and JSON.stringify does the reverse."
       }
     ],
     "limitationsAndDisclaimers": [

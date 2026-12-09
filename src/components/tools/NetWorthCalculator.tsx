@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Wallet, DollarSign, TrendingUp, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -78,17 +79,17 @@ export const NetWorthCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Total Net Worth</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netWorth >= 0 ? "text-emerald-400" : "text-rose-400"} font-mono`}>
-                    ${netWorth.toLocaleString()}
+                    {usd(netWorth, 2)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Total Assets: ${totalAssets.toLocaleString()} | Total Liabilities: ${totalLiabilities.toLocaleString()}
+                    Total Assets: {usd(totalAssets, 2)} | Total Liabilities: {usd(totalLiabilities, 2)}
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2 font-mono">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Liquid Net Worth</span>
-                    <span className="text-base font-bold text-white">${liquidNetWorth.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(liquidNetWorth, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Debt-to-Asset Ratio</span>

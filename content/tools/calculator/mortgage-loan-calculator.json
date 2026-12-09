@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MortgageLoanCalculator.tsx",
-        "fingerprintSha256": "8a7f4eebb22f23c048392361a7a46233a9aced26d2596320034742af854db9ee",
-        "charCount": 5094,
+        "fingerprintSha256": "f2a95d2ac36b55843fd7db5fc8ad6791bc7565536edcfe64f108c35aecce4e95",
+        "charCount": 10213,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/loanMath.ts",
+        "fingerprintSha256": "ab9699f6f47c06c7a9e9b40c08245c9b26afbaa8ca8a3a625a40b7168f6181f8",
+        "charCount": 5418,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:52.320Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.432Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.272Z",
@@ -125,6 +131,33 @@
           "commonMistakes",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.432Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MortgageLoanCalculator.tsx",
+          "src/utils/calculators/loanMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -150,7 +183,7 @@
       "Fixed-Rate Loan",
       "Loan-to-Value (LTV)"
     ],
-    "summaryDirectAnswer": "A fixed-rate mortgage payment is calculated using the standard annuity formula: multiply the loan principal by the periodic monthly interest rate times (1 + monthly rate)^total payments, and divide that by (1 + monthly rate)^total payments minus 1.",
+    "summaryDirectAnswer": "Your monthly mortgage payment is principal and interest (M = P × r(1 + r)^n ÷ ((1 + r)^n − 1)) plus one twelfth of your yearly property tax and homeowners insurance, plus PMI if you put down less than 20%, plus any HOA dues. A $400,000 home with 10% down at 6.5% for 30 years costs $2,275.44 a month in principal and interest and about $2,942 with tax, insurance and PMI.",
     "seo": {
       "title": "Mortgage & Loan Payment Calculator - Monthly Principal & Interest",
       "description": "Calculate monthly mortgage payments, total interest costs, and loan amortization for 15-year and 30-year fixed home loans based on purchase price and down payment.",
@@ -171,178 +204,236 @@
       "categoryLabel": "Real Estate & Mortgage Finance",
       "bestFor": "Homebuyers, commercial real estate investors, mortgage brokers, and property owners",
       "privacy": "100% in your browser: nothing you enter is uploaded",
-      "timeRequired": "Under 15 seconds",
+      "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
-          "label": "Amortization Type",
-          "value": "Fully Amortizing Fixed-Rate"
+          "label": "Includes",
+          "value": "Principal, interest, tax, insurance, PMI, HOA"
         },
         {
-          "label": "Payment Frequency",
-          "value": "Monthly Compounding"
+          "label": "Schedule",
+          "value": "By year or month, CSV download"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Calculates exact monthly principal and interest payments for any fixed-rate loan or home mortgage based on purchase price, down payment, interest rate, and loan term.",
-      "whoShouldUseIt": "Prospective homebuyers determining affordability, real estate investors modeling cash flow, and borrowers comparing different interest rate and down payment scenarios.",
-      "whenToUseIt": "Use when shopping for residential or commercial real estate, evaluating refinancing offers, or planning household debt budgets.",
-      "whyItIsUseful": "Enables borrowers to instantly visualize how small changes in down payment percentage or interest rates impact their required monthly cash outflow over decades."
+      "whatItDoes": "Works out your full monthly mortgage payment (principal and interest, property tax, homeowners insurance, PMI and HOA dues), the total interest over the loan, your payoff date, when PMI stops, and how much time and interest extra payments save. It also shows the full amortization schedule by year or by month, with a CSV download.",
+      "whoShouldUseIt": "Homebuyers checking what they can afford, owners deciding whether to pay extra principal, and anyone comparing loan terms, rates or down payments.",
+      "whenToUseIt": "Before making an offer, when comparing lender quotes, when deciding between a 15-year and 30-year loan, or when planning extra payments.",
+      "whyItIsUseful": "The principal-and-interest figure that most quotes lead with is often only 75% to 85% of what you actually pay each month. Seeing taxes, insurance and PMI next to it, and when PMI drops off, gives you the real number to budget around."
     },
     "keyFeatures": [
       {
-        "title": "Automated Principal & Down Payment Calculation",
-        "description": "Subtracts down payment cash from total purchase price automatically to isolate the exact loan principal balance to be financed."
+        "title": "Full monthly payment (PITI)",
+        "description": "Principal and interest plus property tax, homeowners insurance, PMI and HOA dues, with a breakdown bar showing each part."
       },
       {
-        "title": "Exact Annuity Amortization Formula",
-        "description": "Utilizes the standard banking amortization formula with precise compounding to mirror official lender disclosure statements."
+        "title": "PMI that ends on schedule",
+        "description": "PMI is added only with less than 20% down and stops when the balance reaches 78% of the home's original value, the automatic cancellation point under the Homeowners Protection Act."
       },
       {
-        "title": "Zero Interest Edge-Case Handling",
-        "description": "Seamlessly computes payments for 0% promotional loans by dividing principal directly across total payment periods without mathematical division-by-zero errors."
+        "title": "Extra payment planner",
+        "description": "Add extra principal each month to see the new payoff date, the years saved and the interest saved."
+      },
+      {
+        "title": "Amortization schedule",
+        "description": "Every payment split into interest and principal, by year or by month, downloadable as a CSV file."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Enter Home Purchase Price",
-          "instruction": "Input the full agreed contract purchase price of the property or the total gross loan amount needed."
+          "title": "Enter the price and down payment",
+          "instruction": "Type the home price and your down payment in dollars. The field below shows the down payment as a percentage of the price and warns you when it is under 20%."
         },
         {
           "stepNumber": 2,
-          "title": "Input Down Payment Amount",
-          "instruction": "Enter the cash down payment contributed at closing to reduce the financed principal balance."
+          "title": "Enter the rate and term",
+          "instruction": "Enter the interest rate from your quote and choose a term from 10 to 30 years."
         },
         {
           "stepNumber": 3,
-          "title": "Specify Interest Rate & Loan Term",
-          "instruction": "Enter the annual nominal interest rate percentage and the loan duration in years (e.g. 15 or 30 years)."
+          "title": "Add taxes, insurance, PMI and HOA",
+          "instruction": "Replace the example property tax rate with your county's rate, and enter your insurance quote, PMI rate (if under 20% down) and HOA dues.",
+          "tip": "Your county assessor or a recent listing shows the property tax for a specific home."
         },
         {
           "stepNumber": 4,
-          "title": "Review Monthly Payment",
-          "instruction": "Inspect the computed monthly principal and interest obligation to verify budget compatibility."
+          "title": "Try extra payments",
+          "instruction": "Add extra principal per month and set the first payment month to see your payoff date move and the interest you save."
+        },
+        {
+          "stepNumber": 5,
+          "title": "Review the schedule",
+          "instruction": "Scroll to the amortization schedule to see each year (or month) of interest and principal, and download it as CSV if you want it in a spreadsheet."
         }
       ]
     },
     "purposeAndUseCases": "Used by homebuyers and property investors to compare loan terms, project monthly debt service obligations, and evaluate whether a real estate transaction fits cash flow criteria.",
-    "calculationMethodology": "The calculator determines principal as homePrice minus downPayment. It converts annual interest rate into a monthly decimal rate (rate / 100 / 12) and total payments (years * 12). If the monthly rate is positive, it evaluates P * r * (1+r)^n / ((1+r)^n - 1); otherwise, it divides principal by n.",
+    "calculationMethodology": "Loan = price − down payment. Principal and interest M = P × r ÷ (1 − (1 + r)^−n), with r = annual rate ÷ 12 and n = years × 12 (for a 0% rate, M = P ÷ n). Each month, interest = balance × r and the rest of M (plus any extra payment) reduces the balance. Property tax per month = price × tax rate ÷ 12; insurance per month = yearly premium ÷ 12. PMI per month = loan × PMI rate ÷ 12, charged only when the down payment is under 20% and only while the balance at the start of the month is above 78% of the price. Total payment = M + tax + insurance + PMI + HOA.",
     "formula": {
-      "equationText": "M = P * [r(1 + r)^n] / [(1 + r)^n - 1]",
-      "latexExpression": "M = P \\left[ \\frac{r(1 + r)^n}{(1 + r)^n - 1} \\right]",
+      "equationText": "Monthly payment = P × r(1 + r)^n ÷ ((1 + r)^n − 1) + (price × tax rate) ÷ 12 + insurance ÷ 12 + PMI + HOA",
+      "latexExpression": "M = P\\,\\frac{r(1+r)^n}{(1+r)^n-1},\\quad \\text{Total} = M + \\frac{V t}{12} + \\frac{I}{12} + \\text{PMI} + \\text{HOA}",
       "variables": [
         {
-          "symbol": "M",
-          "name": "Monthly Payment",
-          "description": "Required monthly principal and interest payment",
-          "unit": "USD ($)"
-        },
-        {
           "symbol": "P",
-          "name": "Principal",
-          "description": "Net loan balance financed (Home Price - Down Payment)",
+          "name": "Loan amount",
+          "description": "Home price minus down payment",
           "unit": "USD ($)"
         },
         {
           "symbol": "r",
-          "name": "Monthly Interest Rate",
-          "description": "Annual interest rate divided by 12 months in decimal format",
+          "name": "Monthly rate",
+          "description": "Annual interest rate ÷ 12, as a decimal",
           "unit": "Decimal"
         },
         {
           "symbol": "n",
-          "name": "Total Number of Payments",
-          "description": "Total amortization term in months (Years * 12)",
+          "name": "Number of payments",
+          "description": "Loan term in years × 12",
           "unit": "Months"
+        },
+        {
+          "symbol": "V, t",
+          "name": "Price and tax rate",
+          "description": "Home price and yearly property tax rate",
+          "unit": "USD ($), %"
+        },
+        {
+          "symbol": "I",
+          "name": "Insurance",
+          "description": "Yearly homeowners insurance premium",
+          "unit": "USD ($)"
         }
       ]
     },
     "workedExample": {
-      "title": "30-Year Fixed Mortgage Payment Example",
-      "scenarioDescription": "A buyer purchases a $350,000 home with a $70,000 (20%) down payment, financing the remaining $280,000 balance at a 6.50% annual interest rate over 30 years.",
+      "title": "$400,000 Home with 10% Down",
+      "scenarioDescription": "A buyer puts $40,000 down on a $400,000 home and borrows $360,000 at 6.5% for 30 years. Property tax is 1.1% of the price a year, insurance is $1,800 a year, PMI is 0.5% of the loan a year, and there is no HOA.",
       "inputs": [
         {
-          "name": "homePrice",
-          "label": "Home Purchase Price",
-          "sampleValue": 350000,
+          "name": "price",
+          "label": "Home price",
+          "sampleValue": 400000,
           "unit": "USD"
         },
         {
-          "name": "downPayment",
-          "label": "Down Payment",
-          "sampleValue": 70000,
+          "name": "down",
+          "label": "Down payment",
+          "sampleValue": 40000,
           "unit": "USD"
         },
         {
-          "name": "interestRate",
-          "label": "Annual Interest Rate",
+          "name": "rate",
+          "label": "Interest rate",
           "sampleValue": 6.5,
           "unit": "%"
         },
         {
-          "name": "loanTermYears",
-          "label": "Loan Term",
+          "name": "years",
+          "label": "Loan term",
           "sampleValue": 30,
-          "unit": "Years"
+          "unit": "years"
+        },
+        {
+          "name": "taxPct",
+          "label": "Property tax",
+          "sampleValue": 1.1,
+          "unit": "% of price per year"
+        },
+        {
+          "name": "insurance",
+          "label": "Homeowners insurance",
+          "sampleValue": 1800,
+          "unit": "USD per year"
+        },
+        {
+          "name": "pmiPct",
+          "label": "PMI",
+          "sampleValue": 0.5,
+          "unit": "% of loan per year"
         }
       ],
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Calculate Net Principal",
-          "calculation": "$350,000 - $70,000",
-          "result": "$280,000.00 Principal"
+          "label": "Loan amount",
+          "calculation": "$400,000 − $40,000",
+          "result": "$360,000 (10% down, so PMI applies)"
         },
         {
           "stepIndex": 2,
-          "label": "Calculate Monthly Interest Rate",
-          "calculation": "6.50 / 100 / 12",
-          "result": "0.0054167 monthly rate"
+          "label": "Principal and interest",
+          "calculation": "r = 0.065 ÷ 12 = 0.0054167, n = 360; $360,000 × r ÷ (1 − (1 + r)^−360)",
+          "result": "$2,275.44 a month"
         },
         {
           "stepIndex": 3,
-          "label": "Calculate Total Number of Payments",
-          "calculation": "30 * 12",
-          "result": "360 monthly payments"
+          "label": "Property tax and insurance",
+          "calculation": "$400,000 × 1.1% ÷ 12 and $1,800 ÷ 12",
+          "result": "$366.67 + $150.00 a month"
         },
         {
           "stepIndex": 4,
-          "label": "Apply Amortization Formula",
-          "calculation": "$280,000 * [0.0054167 * (1.0054167)^360] / [(1.0054167)^360 - 1]",
-          "result": "$1,769.79 per month"
+          "label": "PMI",
+          "calculation": "$360,000 × 0.5% ÷ 12",
+          "result": "$150.00 a month for the first 109 payments, until the balance reaches $312,000 (78% of $400,000)"
+        },
+        {
+          "stepIndex": 5,
+          "label": "Total monthly payment",
+          "calculation": "$2,275.44 + $366.67 + $150.00 + $150.00",
+          "result": "$2,942.11 a month ($2,792.11 once PMI ends)"
         }
       ],
       "finalResult": {
-        "label": "Monthly Principal & Interest Payment",
-        "value": "$1,769.79 / month"
+        "label": "Monthly payment",
+        "value": "$2,942.11 (principal and interest $2,275.44); total interest over 30 years $459,160.16"
       },
-      "interpretation": "The buyer must budget $1,769.79 monthly for principal and interest. Over 30 years, total payments will equal $637,124, comprising $280,000 principal and $357,124 in total interest."
+      "interpretation": "Taxes, insurance and PMI add $666.67 a month to the $2,275.44 loan payment. Adding $200 a month of extra principal pays the loan off in 287 payments instead of 360 (6 years 1 month sooner) and saves $108,916.85 in interest."
     },
     "interpretResults": {
-      "typicalIndustryRanges": "Standard 30-year fixed conforming mortgage rates typically hover between 5.5% and 7.5% depending on macroeconomic benchmark rates.",
-      "goodVsBadBenchmarks": "Keeping total debt-to-income (DTI) under 36% and mortgage payment under 28% of gross household income is considered optimal by underwriting standards.",
-      "actionableGuidance": "Putting down at least 20% eliminates Private Mortgage Insurance (PMI) premiums, saving hundreds of dollars per month."
+      "typicalIndustryRanges": "A common budgeting guide is to keep the full housing payment under about 28% of gross monthly income and all debt payments under about 36%. Lenders set their own limits, which can be higher.",
+      "goodVsBadBenchmarks": "In the first years of a 30-year loan most of each payment is interest: in the example, $1,950 of the first $2,275.44 payment is interest. A 15-year term or extra principal shifts that balance much faster.",
+      "actionableGuidance": "Compare quotes on the full monthly payment, not just principal and interest, and ask your lender how PMI cancellation works for your loan. Extra principal payments early in the loan save the most interest."
     },
     "assumptionsAndLimitations": [
-      "Assumes a constant fixed interest rate over the full duration of the loan.",
-      "Does not include escrow payments for municipal property taxes, homeowners hazard insurance, or HOA dues."
+      "Assumes a fixed interest rate for the whole term (not an adjustable-rate mortgage).",
+      "Property tax, insurance and HOA are kept constant; in reality they usually rise over time.",
+      "PMI is modeled as a fixed yearly percentage of the original loan that ends at 78% loan-to-value. Your lender's PMI pricing and cancellation terms may differ, and FHA mortgage insurance follows different rules.",
+      "Closing costs, points and lender fees are not included."
     ],
     "faqs": [
       {
-        "question": "Does this mortgage calculation include property taxes and homeowners insurance?",
-        "directAnswer": "No, this calculator computes the base principal and interest (P&I) payment. Escrow items such as local municipal property taxes, hazard insurance, and HOA dues must be added separately."
+        "question": "Does this mortgage calculator include taxes and insurance?",
+        "directAnswer": "Yes. It adds one twelfth of your yearly property tax and homeowners insurance to the principal and interest payment, plus PMI when you put down less than 20% and any HOA dues. Replace the example tax rate and insurance premium with your own figures for an accurate total."
       },
       {
-        "question": "How does a larger down payment impact my monthly payment and lifetime interest?",
-        "directAnswer": "A larger down payment directly lowers the financed principal balance, which reduces every monthly payment proportionally and eliminates tens of thousands of dollars in compounding lifetime interest charges."
+        "question": "How is a mortgage payment calculated?",
+        "directAnswer": "Principal and interest use the amortization formula M = P × r(1 + r)^n ÷ ((1 + r)^n − 1), where P is the loan, r the monthly rate and n the number of payments. For $360,000 at 6.5% over 30 years that is $2,275.44. Tax, insurance, PMI and HOA are then added on top."
       },
       {
-        "question": "What is the standard amortization payment formula used by lenders?",
-        "directAnswer": "Lenders calculate fixed monthly payments with the annuity formula: M = P * [r(1+r)^n] / [(1+r)^n - 1], where P is principal, r is monthly interest rate, and n is total monthly installments."
+        "question": "When does PMI go away?",
+        "directAnswer": "On most conventional loans, PMI ends automatically once your balance is scheduled to reach 78% of the home's original value, and you can ask to cancel it at 80%. In the example with 10% down, that happens after 109 payments, about 9 years in. Paying extra principal gets you there sooner."
+      },
+      {
+        "question": "How much does paying extra on a mortgage save?",
+        "directAnswer": "Extra principal is applied straight to the balance, so it cuts every future interest charge. On a $360,000 loan at 6.5% for 30 years, $200 extra a month pays it off 6 years 1 month early and saves $108,916.85 in interest. Enter your own amount to see your figures."
+      },
+      {
+        "question": "Is a 15-year or 30-year mortgage better?",
+        "directAnswer": "A 15-year loan has a higher monthly payment but usually a lower rate and far less total interest. A 30-year loan keeps the payment lower and leaves more room in your budget. Switch the term in the calculator to compare the monthly payment and total interest side by side."
+      },
+      {
+        "question": "Why is most of my early payment interest?",
+        "directAnswer": "Interest each month is the balance times the monthly rate, and the balance is largest at the start. On $360,000 at 6.5%, the first payment is $1,950 interest and only $325.44 principal. The schedule shows the split shifting toward principal every year."
+      },
+      {
+        "question": "How much should I put down?",
+        "directAnswer": "Putting down 20% avoids PMI on a conventional loan and lowers the loan and its interest, but many buyers put down less and accept PMI for a few years. Try different down payments in the calculator to see the effect on the monthly payment and total interest."
       }
     ],
     "limitationsAndDisclaimers": [

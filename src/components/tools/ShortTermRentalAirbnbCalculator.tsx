@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Key, DollarSign, Calendar } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -63,21 +64,21 @@ export const ShortTermRentalAirbnbCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Net Monthly Cash Flow</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netMonthlyRevenue >= 0 ? "text-emerald-400" : "text-rose-400"} font-mono`}>
-                    ${Math.round(netMonthlyRevenue).toLocaleString()}/mo
+                    {usd(Math.round(netMonthlyRevenue), 2)}/mo
                   </div>
                   <p className="text-xs text-slate-400">
-                    Gross Monthly Bookings: <strong className="text-white">${Math.round(grossMonthlyRevenue).toLocaleString()}</strong> ({daysBooked} nights booked/mo).
+                    Gross Monthly Bookings: <strong className="text-white">{usd(Math.round(grossMonthlyRevenue), 2)}</strong> ({daysBooked} nights booked/mo).
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Annual Net Earnings</span>
-                    <span className="text-base font-bold text-white">${Math.round(annualNetIncome).toLocaleString()}/yr</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(annualNetIncome), 2)}/yr</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Host Channel Fee</span>
-                    <span className="text-base font-bold text-white">${Math.round(hostPlatformFee).toLocaleString()}/mo</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(hostPlatformFee), 2)}/mo</span>
                   </div>
                 </div>
               </div>

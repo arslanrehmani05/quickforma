@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Share2, DollarSign, Users, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -79,7 +80,7 @@ export const AffiliateCommissionPayoutCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total Program Expense"
-          value={`$${totalAffiliateExpense.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalAffiliateExpense, 0)}`}
           subtitle="Commissions + platform"
           variant="indigo"
         />
@@ -91,13 +92,13 @@ export const AffiliateCommissionPayoutCalculator: React.FC = () => {
         />
         <ResultCard
           title="Publisher Payouts"
-          value={`$${baseCommission.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(baseCommission, 0)}`}
           subtitle="Net commissions paid"
           variant="light"
         />
         <ResultCard
           title="SaaS / Network Fee"
-          value={`$${networkFee.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(networkFee, 0)}`}
           subtitle="Network platform cut"
           variant="light"
         />

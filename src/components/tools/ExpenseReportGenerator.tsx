@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Receipt, Printer, Plus, Trash2 } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -125,7 +126,7 @@ export const ExpenseReportGenerator: React.FC = () => {
           <div>
             <span className="text-xs text-slate-400">Total Reimbursement Claim:</span>
             <p className="text-2xl font-extrabold text-emerald-400">
-              ${totalExpenseAmount.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+              {usd(totalExpenseAmount, 2)}
             </p>
           </div>
           <Button variant="primary" onClick={() => window.print()} className="flex items-center gap-1.5">

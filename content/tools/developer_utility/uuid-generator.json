@@ -92,7 +92,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Specification",
@@ -189,11 +189,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "clientSideExecution": true,
-      "zeroTransmissionGuarantee": true,
-      "executionEnvironment": "Client-side V8 / Web Crypto engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
-      "memorySanitization": "Generated IDs exist only in component state and are cleared when the browser tab is closed."
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "Generates Version 4 (random) UUIDs only. Version 1 (time-based) and Version 5 (SHA-1 namespace) are not supported by this tool."
@@ -210,6 +208,18 @@
       {
         "question": "Are UUIDs generated on QuickForma secure for production databases?",
         "directAnswer": "Yes, QuickForma uses standard JavaScript random bitwise algorithms and the browser’s Web Crypto engine to construct canonical RFC 4122 compliant identifiers suitable for test fixtures and primary keys."
+      },
+      {
+        "question": "What is a version 4 UUID?",
+        "directAnswer": "A version 4 UUID is a 128-bit identifier made almost entirely of random bits, written as 32 hexadecimal digits in five groups (8-4-4-4-12). The 13th digit is always 4, marking the version."
+      },
+      {
+        "question": "Should I use UUIDs as database primary keys?",
+        "directAnswer": "They work well when IDs are created in many places (apps, services, offline clients) without a central counter. Random version 4 UUIDs can slow inserts on some indexes; time-ordered UUIDs (version 7) avoid that if your database supports them."
+      },
+      {
+        "question": "Are UUIDs case-sensitive?",
+        "directAnswer": "No. The standard says UUIDs should be generated in lowercase and compared without regard to case, so 0F8FAD5B-... and 0f8fad5b-... are the same UUID."
       }
     ],
     "limitationsAndDisclaimers": [

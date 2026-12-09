@@ -98,7 +98,7 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Total Event Outlay"
-            value={`$${totalEventCost.toLocaleString()}`}
+            value={`${usd(totalEventCost, 2)}`}
             subtitle="Fees, travel, and logistics"
             variant="light"
           />
@@ -110,14 +110,14 @@ export const EventSponsorshipRoiCalculator: React.FC = () => {
           />
           <ResultCard
             title="Closed Deals Margin"
-            value={`$${grossMarginGenerated.toLocaleString()}`}
+            value={`${usd(grossMarginGenerated, 2)}`}
             subtitle={`${closedDeals.toFixed(1)} closed customer accounts`}
             variant="indigo"
           />
           <ResultCard
             title="Event Sponsorship ROI"
             value={`${eventRoi.toFixed(1)}%`}
-            subtitle={`Net outcome: $${netProfit.toLocaleString()}`}
+            subtitle={`Net outcome: ${usd(netProfit, 2)}`}
             variant="light"
           />
         </div>

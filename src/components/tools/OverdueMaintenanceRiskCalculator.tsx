@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { AlertOctagon, Clock, DollarSign, ShieldAlert } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -110,13 +111,13 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
         />
         <ResultCard
           title="Expected Risk Exposure"
-          value={`$${expectedMonetaryValueLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(expectedMonetaryValueLoss, 0)}`}
           subtitle="Probability-weighted loss"
           variant="light"
         />
         <ResultCard
           title="Worst-Case Catastrophe"
-          value={`$${totalExposureCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalExposureCost, 0)}`}
           subtitle="Rebuild + 48hr outage"
           variant="light"
         />
@@ -125,7 +126,7 @@ export const OverdueMaintenanceRiskCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Reliability Engineering Directive</h4>
         <p className="text-slate-600">
-          Running {hoursOverdue} hours past the manufacturer service interval elevates breakdown probability to <strong className="text-slate-800">{failureProbabilityPercent.toFixed(1)}%</strong>, exposing the business to <strong className="text-slate-800">${expectedMonetaryValueLoss.toLocaleString()} in expected failure costs</strong>. Schedule service within 24 hours to avert an unbudgeted ${totalExposureCost.toLocaleString()} breakdown.
+          Running {hoursOverdue} hours past the manufacturer service interval elevates breakdown probability to <strong className="text-slate-800">{failureProbabilityPercent.toFixed(1)}%</strong>, exposing the business to <strong className="text-slate-800">{usd(expectedMonetaryValueLoss, 2)} in expected failure costs</strong>. Schedule service within 24 hours to avert an unbudgeted {usd(totalExposureCost, 2)} breakdown.
         </p>
       </div>
     </div>

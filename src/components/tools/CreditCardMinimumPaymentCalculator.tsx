@@ -87,13 +87,13 @@ export const CreditCardMinimumPaymentCalculator: React.FC = () => {
           />
           <ResultCard
             title="Total Interest Paid"
-            value={isPaymentSufficient ? `$${totalInterest.toLocaleString(undefined, { maximumFractionDigits: 0 })}` : "Infinite"}
+            value={isPaymentSufficient ? `${usd(totalInterest, 0)}` : "Infinite"}
             subtitle="Financing charge on debt"
             variant="light"
           />
           <ResultCard
             title="Total Cash Paid"
-            value={isPaymentSufficient ? `$${(currentBalance + totalInterest).toLocaleString(undefined, { maximumFractionDigits: 0 })}` : "Infinite"}
+            value={isPaymentSufficient ? `${usd((currentBalance + totalInterest), 0)}` : "Infinite"}
             subtitle="Principal + cumulative interest"
             variant="light"
           />

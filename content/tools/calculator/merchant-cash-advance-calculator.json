@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MerchantCashAdvanceCalculator.tsx",
-        "fingerprintSha256": "93ba50fab35102429f0dfbc996c403aa5a5b418f6b1e25496ada9e320f45aaed",
-        "charCount": 4698,
+        "fingerprintSha256": "bb6d9b7ba2df2667853d35e8c73b52be731437dd777783faa78c93589f47dba8",
+        "charCount": 4631,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:54.148Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.896Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:54.148Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MerchantCashAdvanceCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.896Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

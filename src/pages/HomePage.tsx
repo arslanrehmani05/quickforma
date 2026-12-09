@@ -89,7 +89,7 @@ export const HomePage: React.FC<HomePageProps> = ({ tools, onSelectTool }) => {
         </h1>
 
         <p className="text-slate-600 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-          Zero sign-ups, zero email paywalls, and zero server uploads. Every invoice generator, GPA calculator, code formatter, and financial estimator executes 100% locally in browser RAM.
+          No sign-up, no email gate and nothing to install. Every calculator, generator and formatter runs in your browser, so what you type stays on your device.
         </p>
 
         {/* Trust Badges with Interactive Tooltips */}

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { GraduationCap, DollarSign, TrendingUp, Users } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -73,13 +74,13 @@ export const TrainingRoiCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Total Training Outlay"
-            value={`$${totalTrainingInvestment.toLocaleString()}`}
+            value={`${usd(totalTrainingInvestment, 2)}`}
             subtitle="Tuition + employee wage time"
             variant="light"
           />
           <ResultCard
             title="First-Year Net Return"
-            value={`$${netBenefit.toLocaleString()}`}
+            value={`${usd(netBenefit, 2)}`}
             subtitle="Annual benefit minus total cost"
             variant="indigo"
           />

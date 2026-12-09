@@ -92,7 +92,7 @@ export const CostPerClickCpcCalculator: React.FC = () => {
         <ResultCard
           title="Direct Campaign ROAS"
           value={`${roas.toFixed(2)}x`}
-          subtitle={`$${totalRevenueGenerated.toLocaleString()} revenue`}
+          subtitle={`${usd(totalRevenueGenerated, 2)} revenue`}
           variant="light"
         />
         <ResultCard

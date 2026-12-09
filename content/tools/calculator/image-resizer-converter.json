@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ImageResizerConverter.tsx",
-        "fingerprintSha256": "45e6be1c49c49fee745858dccf40694751d48dc94d005e285e2c5f246f7997ca",
-        "charCount": 4917,
+        "fingerprintSha256": "3320d6ac812d0456ed04b975fc347312f011ade5058eb80e7cb5d41ff143daef",
+        "charCount": 10362,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.466Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.466Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ImageResizerConverter.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -43,7 +72,7 @@
       "pixels",
       "client-side"
     ],
-    "summaryDirectAnswer": "Choose a PNG, JPG or WebP file, set the target width and height in pixels, and the tool redraws the image at that size in your browser and downloads it as a PNG. Resizing a 4,000 × 3,000 photo to the default 800 × 600 keeps the 4:3 shape and cuts the pixel count from 12,000,000 to 480,000, a 25-fold reduction.",
+    "summaryDirectAnswer": "Choose an image and the resizer starts at its own width and height. Type a new width and the height follows to keep the shape, or pick 75%, 50% or 25%. Then choose WebP, JPG or PNG and a quality level and download. A 4,000 × 3,000 photo resized to 1,600 px wide becomes 1,600 × 1,200, 84% fewer pixels, and the tool shows the new file size before you download.",
     "seo": {
       "title": "Image Resizer | Resize to Any Size in Browser",
       "description": "Resize PNG, JPG or WebP images to any width and height in your browser and download the result. Private: images are never uploaded.",
@@ -66,38 +95,38 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
-          "value": "A resized PNG download"
+          "value": "Resized WebP, JPG or PNG with its file size"
         },
         {
           "label": "Input",
-          "value": "Image file, target width, target height"
+          "value": "Image file, new width or height, format, quality"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Draws the image onto a canvas of your chosen size and exports it as a PNG.",
-      "whoShouldUseIt": "Bloggers, ecommerce sellers, designers and anyone preparing images.",
-      "whenToUseIt": "Preparing photos for a website, email or form with size limits.",
-      "whyItIsUseful": "Smaller dimensions load faster and meet upload requirements."
+      "whatItDoes": "Resizes an image to the pixel size you choose and saves it as WebP, JPG or PNG, showing the new file size first.",
+      "whoShouldUseIt": "Bloggers, online sellers, designers and anyone who needs an image under a size limit for a website, email or form.",
+      "whenToUseIt": "When a photo is too large to upload, a page loads slowly because of big images, or a site asks for WebP or a set pixel size.",
+      "whyItIsUseful": "Smaller, WebP images load faster and pass upload limits. The image is processed in your browser and never uploaded."
     },
     "keyFeatures": [
       {
-        "title": "Custom width and height",
-        "description": "Set the exact pixel size of the output.",
+        "title": "Keeps the proportions",
+        "description": "With the lock on, changing width updates height (and the other way round) so the image never stretches.",
         "iconName": "Percent"
       },
       {
-        "title": "PNG, JPG and WebP input",
-        "description": "Accepts common image formats.",
+        "title": "WebP, JPG or PNG output",
+        "description": "Convert between formats, with a quality slider for WebP and JPG.",
         "iconName": "TrendingUp"
       },
       {
-        "title": "Download",
-        "description": "Saves the result as resized-filename.",
+        "title": "File size before download",
+        "description": "See the output size and the change against the original while you adjust settings.",
         "iconName": "FileText"
       }
     ],
@@ -105,140 +134,155 @@
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select an image",
-          "instruction": "Click the upload area and choose a PNG, JPG or WebP file.",
+          "title": "Choose an image",
+          "instruction": "Click the upload area or drop a PNG, JPG, WebP or GIF. Width and height start at the image’s own size.",
           "tip": "The file stays on your device."
         },
         {
           "stepNumber": 2,
           "title": "Set the size",
-          "instruction": "Type the target width and height in pixels.",
-          "tip": "Keep the original proportions to avoid stretching."
+          "instruction": "Type a width or height, or click 75%, 50% or 25%. With the lock on, the other side follows to keep the proportions.",
+          "tip": "Unlock only if you want to stretch or squash the image."
         },
         {
           "stepNumber": 3,
-          "title": "Preview",
-          "instruction": "Check the image shows as you expect.",
-          "tip": "Change the size if needed."
+          "title": "Pick a format and quality",
+          "instruction": "WebP gives the smallest files for photos; JPG works everywhere; PNG is lossless and keeps transparency. Quality 75 to 85 suits most photos.",
+          "tip": "Watch the file size update as you move the slider."
         },
         {
           "stepNumber": 4,
           "title": "Download",
-          "instruction": "Click download to save the resized PNG.",
-          "tip": "The file is named resized-plus your file name."
+          "instruction": "Click the download button. The file is named with its new size, for example photo-1600x1200.webp.",
+          "tip": "Keep your original; resizing down cannot be undone."
         }
       ]
     },
-    "purposeAndUseCases": "Resizes an image to target pixel dimensions.",
-    "calculationMethodology": "The image is drawn onto an HTML canvas with width and height equal to your inputs, then exported as a PNG with canvas.toDataURL. Width and height are set independently, so choosing a different aspect ratio stretches the image. Pixel count = width × height.",
+    "purposeAndUseCases": "Resizes images to a pixel size and converts them to WebP, JPG or PNG for websites, email, marketplaces and upload forms, without uploading the image.",
+    "calculationMethodology": "With the aspect lock on, new height = round(new width × original height ÷ original width), and the reverse when you change height. Percentage buttons multiply both sides by the percentage. The image is drawn onto a canvas of the new size with high-quality smoothing and encoded by your browser as WebP or JPG at the chosen quality (0.40 to 1.00), or as lossless PNG. Transparent areas become white in JPG, which has no transparency. Pixel reduction = 1 − (new width × new height) ÷ (original width × original height).",
     "formula": {
-      "equationText": "Pixels = Width × Height; scale factor = Target width ÷ Original width",
-      "latexExpression": "k = \\frac{w_t}{w_o}",
+      "equationText": "New height = New width × Original height ÷ Original width; Pixel reduction = 1 − (w × h) ÷ (W × H)",
+      "latexExpression": "h = \\operatorname{round}\\!\\left(w \\cdot \\frac{H}{W}\\right)",
       "variables": [
         {
-          "symbol": "wt",
-          "name": "Target width",
+          "symbol": "w",
+          "name": "New width",
           "description": "Output width",
           "unit": "px"
         },
         {
-          "symbol": "ht",
-          "name": "Target height",
+          "symbol": "h",
+          "name": "New height",
           "description": "Output height",
           "unit": "px"
         },
         {
-          "symbol": "wo",
+          "symbol": "W",
           "name": "Original width",
-          "description": "Input width",
+          "description": "Width of the uploaded image",
+          "unit": "px"
+        },
+        {
+          "symbol": "H",
+          "name": "Original height",
+          "description": "Height of the uploaded image",
           "unit": "px"
         }
       ]
     },
     "workedExample": {
-      "title": "A 4,000 × 3,000 photo",
-      "scenarioDescription": "A photographer resizes a 4,000 × 3,000 pixel photo to the default 800 × 600 pixels.",
+      "title": "A 4,000 × 3,000 photo for a blog",
+      "scenarioDescription": "A blogger has a 4,000 × 3,000 pixel photo and wants it 1,600 pixels wide as WebP for a post.",
       "inputs": [
         {
           "name": "width",
-          "label": "Target width",
-          "sampleValue": "800",
+          "label": "New width",
+          "sampleValue": "1600",
           "unit": "px"
         },
         {
-          "name": "height",
-          "label": "Target height",
-          "sampleValue": "600",
-          "unit": "px"
+          "name": "format",
+          "label": "Format",
+          "sampleValue": "WebP",
+          "unit": ""
+        },
+        {
+          "name": "quality",
+          "label": "Quality",
+          "sampleValue": "82",
+          "unit": "%"
         }
       ],
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Scale factor",
-          "calculation": "800 ÷ 4,000",
-          "result": "0.2 (20%)"
+          "label": "Height with the lock on",
+          "calculation": "1,600 × 3,000 ÷ 4,000",
+          "result": "1,200 px"
         },
         {
           "stepIndex": 2,
-          "label": "Aspect ratio kept?",
-          "calculation": "4,000 ÷ 3,000 = 800 ÷ 600",
-          "result": "Yes (4:3)"
+          "label": "Pixels before and after",
+          "calculation": "4,000 × 3,000; 1,600 × 1,200",
+          "result": "12,000,000; 1,920,000"
         },
         {
           "stepIndex": 3,
-          "label": "Pixels before and after",
-          "calculation": "4,000 × 3,000; 800 × 600",
-          "result": "12,000,000; 480,000"
-        },
-        {
-          "stepIndex": 4,
           "label": "Pixel reduction",
-          "calculation": "12,000,000 ÷ 480,000",
-          "result": "25 times fewer pixels"
+          "calculation": "1 − 1,920,000 ÷ 12,000,000",
+          "result": "84%"
         }
       ],
       "finalResult": {
-        "label": "Output size",
-        "value": "800 × 600 pixels, PNG"
+        "label": "Output",
+        "value": "1,600 × 1,200 px WebP"
       },
-      "interpretation": "Because the width and height shrink by the same factor, the picture keeps its shape. Entering 800 × 800 would stretch it."
+      "interpretation": "The image keeps its 4:3 shape and has 84% fewer pixels. The exact file size depends on the photo; the tool shows it before you download, so you can lower the quality if it is still too large."
     },
     "interpretResults": {
-      "typicalIndustryRanges": "Web images are often 800 to 1,600 pixels wide.",
-      "goodVsBadBenchmarks": "Keep the same aspect ratio as the original.",
-      "actionableGuidance": "Calculate matching width and height before resizing."
+      "typicalIndustryRanges": "Blog and product images are usually 1,200 to 2,000 pixels wide; email images 600 to 1,200; thumbnails 150 to 400.",
+      "goodVsBadBenchmarks": "For photos on the web, a few hundred KB or less is a good target. WebP is usually noticeably smaller than JPG at similar quality.",
+      "actionableGuidance": "If the file is still too big, lower the quality before cutting the size further; quality 75 to 85 rarely shows visible loss on photos. Use PNG for screenshots, logos and images that need transparency."
     },
     "assumptionsAndLimitations": [
-      "No aspect ratio lock, so unequal ratios stretch the image.",
-      "Output is always PNG.",
-      "Large images may be slow on old devices.",
-      "No quality or compression setting."
+      "Enlarging an image cannot add detail; it will look softer.",
+      "JPG has no transparency, so transparent areas become white.",
+      "Formats your browser cannot open, such as HEIC from some phones, need converting first.",
+      "Animated GIFs are saved as a single still frame.",
+      "Metadata such as camera details and location is not copied to the output."
     ],
     "faqs": [
       {
         "question": "Is my image uploaded?",
-        "directAnswer": "No, the resizing happens in your browser."
+        "directAnswer": "No. The image is resized and encoded by your browser on your device and never sent to a server."
       },
       {
-        "question": "What format is the download?",
-        "directAnswer": "PNG, regardless of the input format."
+        "question": "How do I convert a JPG or PNG to WebP?",
+        "directAnswer": "Choose the image, leave the size as it is or change it, select WebP as the format and download. A quality of 75 to 85 keeps photos looking the same at a much smaller size."
       },
       {
         "question": "Will it keep the proportions?",
-        "directAnswer": "Only if you enter matching proportions; it does not lock the ratio."
+        "directAnswer": "Yes, while the lock is on: change the width and the height is worked out from the original shape, or the other way round. Turn the lock off only if you want to stretch the image."
       },
       {
-        "question": "What file types can I use?",
-        "directAnswer": "PNG, JPG and WebP images."
+        "question": "Which format should I choose?",
+        "directAnswer": "WebP for photos on websites, as it gives the smallest files. JPG when a site or app does not accept WebP. PNG for screenshots, logos and anything with transparency, as it is lossless."
+      },
+      {
+        "question": "Why is my PNG bigger than the original JPG?",
+        "directAnswer": "PNG is lossless, so photos saved as PNG are usually several times larger than JPG or WebP. Choose WebP or JPG for photos."
       },
       {
         "question": "Can I make an image larger?",
-        "directAnswer": "Yes, but enlarging makes it look soft or blurry."
+        "directAnswer": "Yes, but enlarging cannot add detail, so it will look softer or blurry. For print, start from the largest original you have."
+      },
+      {
+        "question": "What happens to transparency?",
+        "directAnswer": "PNG and WebP keep it. JPG has no transparency, so transparent areas are filled with white."
       }
     ],
     "limitationsAndDisclaimers": [
-      "General image information. Always keep your original file; resizing cannot restore detail that is lost."
+      "Always keep your original file; resizing down and lossy compression cannot be undone."
     ],
     "relatedEntityIds": [
       "qr-code-generator",

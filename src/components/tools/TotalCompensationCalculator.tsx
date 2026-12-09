@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Gift, DollarSign, Award } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -56,17 +57,17 @@ export const TotalCompensationCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">All-In Total Compensation</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">
-                    ${totalComp.toLocaleString()}
+                    {usd(totalComp, 2)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Provides an extra <strong className="text-white">${(totalComp - (baseSalary || 0)).toLocaleString()}</strong> above nominal base salary.
+                    Provides an extra <strong className="text-white">{usd((totalComp - (baseSalary || 0)), 2)}</strong> above nominal base salary.
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Employer Benefits Total</span>
-                    <span className="text-base font-bold text-white">${benefitsTotal.toLocaleString()}/yr</span>
+                    <span className="text-base font-bold text-white">{usd(benefitsTotal, 2)}/yr</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Benefits to Salary Ratio</span>

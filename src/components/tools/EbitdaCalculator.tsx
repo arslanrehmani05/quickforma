@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Calculator, DollarSign, TrendingUp, Percent, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -105,7 +106,7 @@ export const EbitdaCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Normalized EBITDA</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-white">
-                    ${ebitda.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}
+                    {usd(ebitda, 0)}
                   </div>
                   <p className="text-xs text-slate-400">
                     EBITDA Margin: <span className="text-indigo-300 font-bold">{ebitdaMargin.toFixed(1)}%</span> of annual gross revenue.
@@ -115,15 +116,15 @@ export const EbitdaCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Gross Profit</span>
-                    <span className="text-base font-bold text-white">${grossProfit.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(grossProfit, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Operating Income (EBIT)</span>
-                    <span className="text-base font-bold text-white">${ebit.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(ebit, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Net Income</span>
-                    <span className="text-base font-bold text-white">${netIncome.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(netIncome, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Net Profit Margin</span>

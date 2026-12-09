@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building, DollarSign, Calculator, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -70,20 +71,20 @@ export const GrossRentMultiplierGrm: React.FC = () => {
         />
         <ResultCard
           title="Benchmark Fair Value"
-          value={`$${benchmarkFairMarketValue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(benchmarkFairMarketValue, 0)}`}
           subtitle={`At ${targetMarketGrm}x market GRM`}
           variant="light"
         />
         <ResultCard
           title="Valuation Spread"
-          value={`${valuationSpread >= 0 ? "+" : ""}$${valuationSpread.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${valuationSpread >= 0 ? "+" : ""}${usd(valuationSpread, 0)}`}
           subtitle={valuationSpread >= 0 ? "Undervalued / Discount" : "Priced at Premium"}
           variant="light"
         />
         <ResultCard
           title="Annual Gross Rent"
-          value={`$${annualGrossRent.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`$${monthlyGrossRent.toLocaleString()} monthly`}
+          value={`${usd(annualGrossRent, 0)}`}
+          subtitle={`${usd(monthlyGrossRent, 2)} monthly`}
           variant="light"
         />
       </div>

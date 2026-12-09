@@ -87,7 +87,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total WIP Balance Sheet Value"
-          value={`$${totalWipValuation.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalWipValuation, 0)}`}
           subtitle="Working capital tied up"
           variant="indigo"
         />
@@ -99,7 +99,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
         />
         <ResultCard
           title="Annual Carrying Cost"
-          value={`$${annualCarryingCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(annualCarryingCost, 0)}`}
           subtitle={`${holdingCostPercentAnnual}% holding rate`}
           variant="light"
         />
@@ -114,7 +114,7 @@ export const WorkInProcessWipCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Working Capital Impact</h4>
         <p className="text-slate-600">
-          Unfinished parts waiting on the factory floor tie up <strong className="text-slate-800">${totalWipValuation.toLocaleString()}</strong> in unliquidated capital. Trimming WIP cycle time by half frees <strong className="text-slate-800">${(totalWipValuation * 0.5).toLocaleString()}</strong> in liquid cash flow while accelerating plant customer response times.
+          Unfinished parts waiting on the factory floor tie up <strong className="text-slate-800">{usd(totalWipValuation, 2)}</strong> in unliquidated capital. Trimming WIP cycle time by half frees <strong className="text-slate-800">{usd((totalWipValuation * 0.5), 2)}</strong> in liquid cash flow while accelerating plant customer response times.
         </p>
       </div>
     </div>

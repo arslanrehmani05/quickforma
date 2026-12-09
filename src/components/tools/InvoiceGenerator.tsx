@@ -70,7 +70,7 @@ export const InvoiceGenerator: React.FC = () => {
             <FileText className="w-5 h-5 text-indigo-600" />
             Instant Invoice Generator
           </h2>
-          <p className="text-xs text-slate-500">100% Client-Side. No account required. Download & Print PDF instantly.</p>
+          <p className="text-xs text-slate-500">No account needed. Runs in your browser; print or save as PDF.</p>
         </div>
         <div className="flex items-center gap-3">
           <button

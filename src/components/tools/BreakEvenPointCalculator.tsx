@@ -73,7 +73,7 @@ export const BreakEvenPointCalculator: React.FC = () => {
             </div>
             <div className="pt-6 border-t border-indigo-500/80 flex justify-between text-xs text-indigo-100">
               <span>Gross Break-Even Revenue:</span>
-              <span className="font-bold text-white">${breakEvenRevenue.toLocaleString()}</span>
+              <span className="font-bold text-white">{usd(breakEvenRevenue, 2)}</span>
             </div>
           </div>
         </div>

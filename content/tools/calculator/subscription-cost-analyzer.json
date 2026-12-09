@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SubscriptionCostAnalyzer.tsx",
-        "fingerprintSha256": "edefc272ad6ef9d6182ef79396d1ee468f13e654433028d0de12989640727dd8",
-        "charCount": 3943,
+        "fingerprintSha256": "96747c3c050ca23b3098ba5b7ec31e9354c5dbab54b138bbf00f3064931f173f",
+        "charCount": 3884,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:57.951Z",
+    "lastAdaptedAt": "2026-12-09T05:39:42.120Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:57.951Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/SubscriptionCostAnalyzer.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:42.120Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

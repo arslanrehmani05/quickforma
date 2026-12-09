@@ -23,7 +23,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectView }) => {
             </p>
             <div className="inline-flex items-center gap-1.5 text-[11px] text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-200 font-medium">
               <Shield className="w-3.5 h-3.5 text-emerald-600" />
-              <span>Zero Server Uploads • 100% Client-Side</span>
+              <span>Runs in your browser</span>
             </div>
           </div>
 
@@ -68,7 +68,7 @@ export const Footer: React.FC<FooterProps> = ({ onSelectView }) => {
         <hr className="border-slate-200" />
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-slate-500 text-[11px]">
-          <p>© {new Date().getFullYear()} QuickForma (`quickforma.com`). All utility tools process 100% in your local browser memory.</p>
+          <p>© {new Date().getFullYear()} QuickForma (`quickforma.com`). All tools run in your browser.</p>
           <div className="flex items-center gap-4 text-slate-500">
             <span className="flex items-center gap-1.5">
               <Lock className="w-3.5 h-3.5 text-emerald-600" /> Guaranteed Privacy

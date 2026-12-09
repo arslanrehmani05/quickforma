@@ -79,13 +79,13 @@ export const OvertimePayCalculator: React.FC = () => {
           <ResultCard
             title="Regular Base Earnings"
             value={`${usd(regularGrossPay)}`}
-            subtitle={`${regularHours} hrs @ $${regularHourlyWage.toFixed(2)}/hr`}
+            subtitle={`${regularHours} hrs @ ${usd(regularHourlyWage, 2)}/hr`}
             variant="light"
           />
           <ResultCard
             title="Overtime Premium Pay"
             value={`${usd(overtimeGrossPay)}`}
-            subtitle={`${overtimeHours} OT hrs @ $${overtimeHourlyRate.toFixed(2)}/hr`}
+            subtitle={`${overtimeHours} OT hrs @ ${usd(overtimeHourlyRate, 2)}/hr`}
             variant="indigo"
           />
           <ResultCard

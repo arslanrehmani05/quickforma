@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, Calendar, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -88,21 +89,21 @@ export const RetirementNestEggCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Projected Nest Egg @ Age {retirementAge}</div>
                   <div className="text-4xl font-extrabold text-white">
-                    ${nominalNestEgg.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usd(nominalNestEgg, 0)}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
-                    Inflation-adjusted purchasing power: <span className="font-bold text-white">${realNestEgg.toLocaleString(undefined, { maximumFractionDigits: 0 })}</span>
+                    Inflation-adjusted purchasing power: <span className="font-bold text-white">{usd(realNestEgg, 0)}</span>
                   </div>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Monthly Safe Withdrawal:</span>
-                    <p className="text-emerald-400 font-bold text-base mt-0.5">${monthlySafeIncomeNominal.toLocaleString(undefined, { maximumFractionDigits: 0 })}/mo</p>
+                    <p className="text-emerald-400 font-bold text-base mt-0.5">{usd(monthlySafeIncomeNominal, 0)}/mo</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Today's Purchasing Power:</span>
-                    <p className="text-indigo-300 font-bold text-base mt-0.5">${monthlySafeIncomeReal.toLocaleString(undefined, { maximumFractionDigits: 0 })}/mo</p>
+                    <p className="text-indigo-300 font-bold text-base mt-0.5">{usd(monthlySafeIncomeReal, 0)}/mo</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Years to Accumulate:</span>

@@ -76,7 +76,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 1 ms state calculation)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Syntax Standard",
@@ -175,9 +175,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Generates standard 5-field POSIX crontab strings; does not include non-standard 6-field (seconds) Quartz formats.",
@@ -199,7 +199,19 @@
       },
       {
         "question": "Does this tool transmit my cron schedule or server details over the network?",
-        "directAnswer": "No. The builder operates 100% client-side inside your browser tab memory with zero network requests."
+        "directAnswer": "No. The builder operates 100% client-side in your browser, and what you enter is not sent to a server."
+      },
+      {
+        "question": "How do I run a cron job every day at midnight?",
+        "directAnswer": "Use 0 0 * * *: minute 0, hour 0, every day of the month, every month, every day of the week. Cron uses the server's time zone, so check which time zone your server or scheduler runs in."
+      },
+      {
+        "question": "How do I run a job only on weekdays?",
+        "directAnswer": "Put 1-5 in the day-of-week field, which is Monday to Friday. For example, 0 9 * * 1-5 runs at 9:00 every weekday. Sunday is 0 (and 7 on many systems)."
+      },
+      {
+        "question": "What does */5 mean in a cron expression?",
+        "directAnswer": "A slash sets a step: */5 in the minute field means every 5 minutes (0, 5, 10 and so on). 10-30/5 means every 5 minutes from minute 10 to 30."
       }
     ],
     "limitationsAndDisclaimers": [

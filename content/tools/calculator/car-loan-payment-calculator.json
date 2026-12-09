@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CarLoanPaymentCalculator.tsx",
-        "fingerprintSha256": "d1e22307202c924f0ff6af6d7ebae5b0e6ce3fcc67bd53f674efc4dfeb5c83d2",
-        "charCount": 6939,
+        "fingerprintSha256": "fe6753e28ce3fc9e8579e0df1d5a40f2bbb090a6e53381dfb5e1ed16fcb3fc6e",
+        "charCount": 6743,
         "role": "primary_component"
       },
       {
@@ -25,10 +25,37 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:53.968Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.611Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:53.968Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CarLoanPaymentCalculator.tsx",
+          "src/utils/calculators/autoLoan.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.611Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

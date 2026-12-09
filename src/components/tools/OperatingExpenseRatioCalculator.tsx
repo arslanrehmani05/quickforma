@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -106,13 +107,13 @@ export const OperatingExpenseRatioCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Operating Income (NOI)</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${Math.round(netOperatingIncomeNoi).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(netOperatingIncomeNoi), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Annual pre-debt cash</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Operating Outlays</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${Math.round(totalOpex).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">{usd(Math.round(totalOpex), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Annual OPEX total</span>
             </div>
 

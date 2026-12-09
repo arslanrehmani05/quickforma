@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Calendar, DollarSign, Layers } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -66,19 +67,19 @@ export const DeferredRevenueCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Recognized to Date</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${Math.round(recognizedRevenueToDate).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(Math.round(recognizedRevenueToDate), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Earned on Income Statement</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Deferred Revenue (Liability)</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${Math.round(remainingDeferredRevenue).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">{usd(Math.round(remainingDeferredRevenue), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Unearned Balance Sheet liability</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Ratable Monthly Run-Rate</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${Math.round(monthlyRecognizedRevenue).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(monthlyRecognizedRevenue), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Per month recognition</span>
             </div>
 

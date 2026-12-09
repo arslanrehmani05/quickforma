@@ -85,7 +85,7 @@ export const ScrapRatePercentageCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Financial Scrap Loss"
-          value={`$${totalScrapFinancialLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalScrapFinancialLoss, 0)}`}
           subtitle="Materials + disposal fee"
           variant="light"
         />
@@ -106,7 +106,7 @@ export const ScrapRatePercentageCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Scrap Financial Burden</h4>
         <p className="text-slate-600">
-          Scrapping {scrappedUnits} defective units wastes <strong className="text-slate-800">${totalScrapFinancialLoss.toLocaleString()}</strong> in purchased materials. Every good unit shipped carries an invisible penalty of <strong className="text-slate-800">{usd(scrapCostPerGoodUnit)}</strong> to cover the cost of discarded parts.
+          Scrapping {scrappedUnits} defective units wastes <strong className="text-slate-800">{usd(totalScrapFinancialLoss, 2)}</strong> in purchased materials. Every good unit shipped carries an invisible penalty of <strong className="text-slate-800">{usd(scrapCostPerGoodUnit)}</strong> to cover the cost of discarded parts.
         </p>
       </div>
     </div>

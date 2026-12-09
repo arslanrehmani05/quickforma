@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Sparkles, DollarSign, TrendingUp, Gauge } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -59,7 +60,7 @@ export const SaasMagicNumberCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Net New ARR Generated:</span>
-                    <p className="text-emerald-300 font-bold text-sm mt-0.5">${netNewArr.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-emerald-300 font-bold text-sm mt-0.5">{usd(netNewArr, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">CAC Payback Implied:</span>

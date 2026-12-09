@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Users, Gauge, Award, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -120,7 +121,7 @@ export const OverallLaborEffectivenessOle: React.FC = () => {
         />
         <ResultCard
           title="Unproductive Labor Cost"
-          value={`$${financialLaborWaste.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(financialLaborWaste, 0)}`}
           subtitle={`${lostLaborHours.toFixed(1)} lost hours`}
           variant="light"
         />
@@ -129,7 +130,7 @@ export const OverallLaborEffectivenessOle: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Workforce Productivity Benchmark</h4>
         <p className="text-slate-600">
-          At an OLE of <strong className="text-slate-800">{ole.toFixed(1)}%</strong>, your workforce operates at <strong className="text-slate-800">{(qualityRate * 100).toFixed(1)}%</strong> quality yield and <strong className="text-slate-800">{(performanceRate * 100).toFixed(1)}%</strong> standard pace. Eliminating attendance and pacing gaps could recover <strong className="text-slate-800">${financialLaborWaste.toLocaleString()}</strong> in payroll productivity.
+          At an OLE of <strong className="text-slate-800">{ole.toFixed(1)}%</strong>, your workforce operates at <strong className="text-slate-800">{(qualityRate * 100).toFixed(1)}%</strong> quality yield and <strong className="text-slate-800">{(performanceRate * 100).toFixed(1)}%</strong> standard pace. Eliminating attendance and pacing gaps could recover <strong className="text-slate-800">{usd(financialLaborWaste, 2)}</strong> in payroll productivity.
         </p>
       </div>
     </div>

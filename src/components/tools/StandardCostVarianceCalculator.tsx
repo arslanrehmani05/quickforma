@@ -75,26 +75,26 @@ export const StandardCostVarianceCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total Cost Variance"
-          value={`${totalVariance >= 0 ? "+" : ""}$${totalVariance.toFixed(2)}`}
+          value={`${totalVariance >= 0 ? "+" : ""}${usd(totalVariance, 2)}`}
           subtitle={totalVariance <= 0 ? "Favorable (Under budget)" : "Unfavorable (Over budget)"}
           variant="indigo"
         />
         <ResultCard
           title="Price Variance (MPV)"
-          value={`${priceVariance >= 0 ? "+" : ""}$${priceVariance.toFixed(2)}`}
+          value={`${priceVariance >= 0 ? "+" : ""}${usd(priceVariance, 2)}`}
           subtitle={priceVariance <= 0 ? "Favorable purchase price" : "Unfavorable premium paid"}
           variant="light"
         />
         <ResultCard
           title="Usage Variance (MQV)"
-          value={`${quantityVariance >= 0 ? "+" : ""}$${quantityVariance.toFixed(2)}`}
+          value={`${quantityVariance >= 0 ? "+" : ""}${usd(quantityVariance, 2)}`}
           subtitle={quantityVariance <= 0 ? "Favorable efficiency" : "Unfavorable scrap/waste"}
           variant="light"
         />
         <ResultCard
           title="Standard Budget Target"
-          value={`$${(standardPrice * standardQuantity).toLocaleString()}`}
-          subtitle={`vs $${(actualPricePaid * actualQuantityUsed).toLocaleString()} actual`}
+          value={`${usd((standardPrice * standardQuantity), 2)}`}
+          subtitle={`vs ${usd((actualPricePaid * actualQuantityUsed), 2)} actual`}
           variant="light"
         />
       </div>

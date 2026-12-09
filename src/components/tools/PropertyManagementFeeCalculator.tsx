@@ -91,13 +91,13 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Annual Manager Cost"
-          value={`$${totalAnnualManagementCosts.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalAnnualManagementCosts, 0)}`}
           subtitle={`${effectiveFeePercent.toFixed(1)}% effective take`}
           variant="light"
         />
         <ResultCard
           title="Net Annual Owner Payout"
-          value={`$${netAnnualPayoutToOwner.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netAnnualPayoutToOwner, 0)}`}
           subtitle="Net cash to property owner"
           variant="light"
         />
@@ -106,7 +106,7 @@ export const PropertyManagementFeeCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Property Management Cost Breakdown</h4>
         <p className="text-slate-600">
-          While the base contract quotes {managementFeePercent}% (${usd(monthlyManagementFee)}/mo), factoring in placement fees ($${tenantPlacementFee}) and repair coordination markups raises your true annual management burden to <strong className="text-slate-800">${totalAnnualManagementCosts.toLocaleString()} ({effectiveFeePercent.toFixed(1)}% of gross rent)</strong>.
+          While the base contract quotes {managementFeePercent}% (${usd(monthlyManagementFee)}/mo), factoring in placement fees ($${tenantPlacementFee}) and repair coordination markups raises your true annual management burden to <strong className="text-slate-800">{usd(totalAnnualManagementCosts, 2)} ({effectiveFeePercent.toFixed(1)}% of gross rent)</strong>.
         </p>
       </div>
     </div>

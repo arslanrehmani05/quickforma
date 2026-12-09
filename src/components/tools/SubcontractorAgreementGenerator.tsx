@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Handshake, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
@@ -23,7 +24,7 @@ PROJECT SITE: ${projectLocation}
 Subcontractor agrees to furnish all necessary labor, materials, equipment, and supervision to perform the trade scope in accordance with prime contract specifications.
 
 2. COMPENSATION & RETAINAGE:
-Total Subcontract Value: $${Number(compensationRate).toLocaleString()} USD.
+Total Subcontract Value: ${usd(Number(compensationRate), 2)} USD.
 Prime Contractor shall retain ${retainagePct}% of each progress billing ("Retainage") until final owner inspection and unconditional lien waiver execution.
 
 3. INDEPENDENT CONTRACTOR STATUS:

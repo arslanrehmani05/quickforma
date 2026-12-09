@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MarkdownToHtmlConverter.tsx",
-        "fingerprintSha256": "ea0d3634745d070228a2697d3f7e72c5e9411ea84921d1abc13356c4cf949b0c",
-        "charCount": 4405,
+        "fingerprintSha256": "52bd955dcd69c5322413e6ab4ae88cdf6d24e7f9ae0c4bb9b5a3d771ec23b177",
+        "charCount": 3933,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/markdown.ts",
+        "fingerprintSha256": "86e92bf98c200d85054b7262772e09428fe8251b2940d6556af8727921b0dd37",
+        "charCount": 6161,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:18.234Z",
+    "lastAdaptedAt": "2026-12-09T05:39:38.649Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:18.234Z",
@@ -28,6 +34,31 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/tools/MarkdownToHtmlConverter.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:38.649Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MarkdownToHtmlConverter.tsx",
+          "src/utils/markdown.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [
@@ -103,7 +134,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms per keystroke)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Syntax",
@@ -202,9 +233,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Uses client-side regex replacement which may not handle deeply nested multi-level Markdown lists.",
@@ -214,7 +245,7 @@
     "faqs": [
       {
         "question": "Does this converter support GitHub Flavored Markdown (GFM)?",
-        "directAnswer": "Yes. It supports standard CommonMark and core GFM features including fenced code blocks, strikethrough, and task lists."
+        "directAnswer": "It supports the parts of GitHub Flavored Markdown people use most: headings, paragraphs, bold, italic, strikethrough, links, images, ordered, unordered and nested lists, task lists, block quotes, fenced code blocks with a language and pipe tables with column alignment. Footnotes are not supported."
       },
       {
         "question": "Can I copy the formatted text directly into a rich text editor?",
@@ -227,6 +258,18 @@
       {
         "question": "How does it handle code snippets with language tags?",
         "directAnswer": "Fenced code blocks are converted into <pre><code> blocks suitable for syntax highlighting libraries like Prism.js or Highlight.js."
+      },
+      {
+        "question": "What happens to raw HTML in my Markdown?",
+        "directAnswer": "It is escaped and shown as text, not run as HTML. That keeps the output safe to paste into a page, and links that start with javascript: or data: are blocked. If you need custom HTML, add it to the converted output yourself."
+      },
+      {
+        "question": "How do I make a table in Markdown?",
+        "directAnswer": "Write the header row with pipes between cells, then a separator row of dashes, then one row per line: | Name | Qty | then |---|---:| then | Pen | 2 |. A colon on the right of the dashes right-aligns that column, on the left left-aligns it, and on both sides centers it."
+      },
+      {
+        "question": "How do I add a line break without a new paragraph?",
+        "directAnswer": "End the line with two spaces before pressing Enter. A blank line between lines starts a new paragraph instead. Single line breaks without trailing spaces are kept inside the same paragraph."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { PiggyBank, ShieldCheck, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -77,10 +78,10 @@ export const EmergencyFundCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Target Fund Size ({targetMonths} Months)</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-white font-mono">
-                    ${targetFund.toLocaleString()}
+                    {usd(targetFund, 2)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Monthly Burn Rate: <strong className="text-white">${monthlyEssentialTotal.toLocaleString()}/month</strong>
+                    Monthly Burn Rate: <strong className="text-white">{usd(monthlyEssentialTotal, 2)}/month</strong>
                   </p>
                 </div>
 
@@ -92,7 +93,7 @@ export const EmergencyFundCalculator: React.FC = () => {
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[10px] text-slate-400 block font-sans">Remaining Savings Gap</span>
                     <span className={`text-base font-bold ${shortfall === 0 ? "text-emerald-400" : "text-amber-400"}`}>
-                      {shortfall === 0 ? "Fully Funded" : `$${shortfall.toLocaleString()}`}
+                      {shortfall === 0 ? "Fully Funded" : `${usd(shortfall, 2)}`}
                     </span>
                   </div>
                 </div>

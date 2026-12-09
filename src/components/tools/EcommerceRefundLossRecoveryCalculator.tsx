@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { RotateCcw, DollarSign, RefreshCw, AlertCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -86,19 +87,19 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Monthly Return Loss"
-          value={`$${netReturnLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netReturnLoss, 0)}`}
           subtitle="After liquidation recovery"
           variant="indigo"
         />
         <ResultCard
           title="Recovered Liquid Cash"
-          value={`+$${secondaryMarketCashRecovered.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(secondaryMarketCashRecovered, 0)}`}
           subtitle="From open-box resale"
           variant="light"
         />
         <ResultCard
           title="Reverse Logistics Expense"
-          value={`-$${reverseLogisticsCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`-${usd(reverseLogisticsCost, 0)}`}
           subtitle="Shipping + restocking fees"
           variant="light"
         />
@@ -113,7 +114,7 @@ export const EcommerceRefundLossRecoveryCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Reverse Logistics Optimization</h4>
         <p className="text-slate-600">
-          Secondary market resale recoups <strong className="text-slate-800">${secondaryMarketCashRecovered.toLocaleString()}</strong> every month, offsetting <strong className="text-slate-800">{((secondaryMarketCashRecovered / (grossRefundRevenueLost || 1)) * 100).toFixed(0)}%</strong> of gross refund value. Reducing return rate from {returnRatePercent}% to {(returnRatePercent - 2).toFixed(0)}% would preserve an additional <strong className="text-slate-800">${(monthlyOrders * 0.02 * (averageOrderValue + returnShippingAndLabor)).toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong> monthly.
+          Secondary market resale recoups <strong className="text-slate-800">{usd(secondaryMarketCashRecovered, 2)}</strong> every month, offsetting <strong className="text-slate-800">{((secondaryMarketCashRecovered / (grossRefundRevenueLost || 1)) * 100).toFixed(0)}%</strong> of gross refund value. Reducing return rate from {returnRatePercent}% to {(returnRatePercent - 2).toFixed(0)}% would preserve an additional <strong className="text-slate-800">{usd((monthlyOrders * 0.02 * (averageOrderValue + returnShippingAndLabor)), 0)}</strong> monthly.
         </p>
       </div>
     </div>

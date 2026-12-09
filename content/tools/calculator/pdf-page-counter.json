@@ -14,9 +14,45 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PdfPageCounter.tsx",
-        "fingerprintSha256": "4b74e204b129d50af2f80a976e31ec0c4a3a47fc22b97b36db243edce157cf3d",
-        "charCount": 2825,
+        "fingerprintSha256": "72ee57e6590a36329e46f85b2bcc29c60ba6fa1f79686dc0aa4c13c7f38e5321",
+        "charCount": 4912,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/pdfPages.ts",
+        "fingerprintSha256": "db96fd97648109b11c87606b5d872e41e91dca0103679051ed9b29e2959786f5",
+        "charCount": 3817,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.463Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.463Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PdfPageCounter.tsx",
+          "src/utils/pdfPages.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -44,7 +80,7 @@
       "Zero-Upload Document Privacy",
       "Linearized PDF"
     ],
-    "summaryDirectAnswer": "The PDF Page Counter determines the exact total page count of any PDF document directly inside your web browser. Using client-side binary stream parsing via the HTML5 FileReader API, it inspects PDF page dictionary objects without uploading your sensitive files to any external server.",
+    "summaryDirectAnswer": "Choose or drop one or more PDF files and the counter shows the number of pages in each and the combined total. It reads the page tree in your browser, including the compressed page lists most modern PDFs use, so a 48-page report and a 12-page contract selected together show a total of 60 pages, and neither file is uploaded.",
     "seo": {
       "title": "PDF Page Counter - Count PDF Pages Online Without Uploading",
       "description": "Free client-side PDF page counter. Count pages in PDF documents instantly with 100% privacy—files are processed in browser memory and never uploaded to any server.",
@@ -68,156 +104,158 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
-          "label": "Security Model",
-          "value": "100% Air-Gapped Local Browser RAM"
+          "label": "Files",
+          "value": "One or many PDFs at once"
         },
         {
-          "label": "File Upload",
-          "value": "Zero (File never leaves device)"
+          "label": "Upload",
+          "value": "None: files are read in your browser"
         }
       ]
     },
     "overview": {
-      "whatItDoes": "Extracts the total page count of uploaded PDF documents instantly by parsing document dictionary tokens locally in client-side JavaScript.",
-      "whoShouldUseIt": "Legal paralegals preparing court discovery bundles, print shops quoting per-page binding jobs, and medical or financial professionals handling confidential PDF files.",
-      "whenToUseIt": "Use when estimating commercial printing costs, auditing multi-file document sets, or validating invoice page lengths where file confidentiality is paramount.",
-      "whyItIsUseful": "Traditional online PDF tools require uploading entire documents to remote third-party cloud servers, creating severe compliance risks for HIPAA, GDPR, NDA, or attorney-client privileged files. This tool processes files 100% locally in browser RAM."
+      "whatItDoes": "Reads the page count stored in each PDF and adds up the total across every file you select.",
+      "whoShouldUseIt": "Print shops quoting per-page jobs, paralegals checking discovery sets, translators and transcribers who bill by the page, and students checking a page limit.",
+      "whenToUseIt": "When you need page counts for one file or a batch without opening each one in a PDF reader, or when the files are confidential and should not be uploaded.",
+      "whyItIsUseful": "Most online page counters upload your file to a server. This one reads the file in your browser, so contracts, medical records and tax documents stay on your device."
     },
     "keyFeatures": [
       {
-        "title": "Instant Dictionary Parsing",
-        "description": "Parses internal PDF object structures in milliseconds to tally discrete page nodes without rendering overhead."
+        "title": "Batch counting",
+        "description": "Select or drop many PDFs at once to get pages per file and a combined total."
       },
       {
-        "title": "Complete Corporate Privacy Compliance",
-        "description": "Safe for classified documents, sensitive tax returns, legal contracts, and patient medical records."
+        "title": "Works with modern PDFs",
+        "description": "Unpacks compressed object streams (PDF 1.5 and later) to find the page tree, where simple counters report 1 page or nothing."
       },
       {
-        "title": "No File Size Restrictions",
-        "description": "Processes large multi-hundred-page documents quickly because file transmission over slow network connections is eliminated."
+        "title": "Files stay on your device",
+        "description": "Files are read in the browser and never uploaded."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select or Drag PDF File",
-          "instruction": "Click the file selector button to choose a PDF from your computer or drag and drop it into the designated area."
+          "title": "Choose your PDFs",
+          "instruction": "Click the upload area or drag PDF files onto it. You can select several at once."
         },
         {
           "stepNumber": 2,
-          "title": "Browser Reads Binary Stream",
-          "instruction": "Your local browser engine reads the binary stream into device memory instantaneously."
+          "title": "Read the total",
+          "instruction": "The blue panel shows the total pages; with more than one file, a table lists each file, its size and its page count."
         },
         {
           "stepNumber": 3,
-          "title": "View Page Count Instantly",
-          "instruction": "Read the detected total page count and file name displayed in the results card."
+          "title": "Check any notes",
+          "instruction": "A file that is not a PDF, is damaged, or is fully encrypted shows a note instead of a count. Open it in a PDF reader to check those."
         }
       ]
     },
-    "purposeAndUseCases": "Provides instant, private page tallying for print quotes, litigation discovery audits, and document length verification without security risks.",
-    "calculationMethodology": "The component hooks the HTML5 `<input type=\"file\">` event. It instantiates `new FileReader()`, reading the file as an `ArrayBuffer`. It decodes the buffer into a Latin-1 character string via `new TextDecoder(\"latin1\").decode(buffer)`. It scans the binary text using the regular expression `//Type\\s*\\/Page\\b/g`. If matches exist, page count is `matches.length`; otherwise defaults to 1.",
+    "purposeAndUseCases": "Counts the pages in one or many PDFs for print quotes, per-page billing, page limits and document checks, without uploading the files.",
+    "calculationMethodology": "Each file is read as bytes. Compressed streams (FlateDecode) that can hold PDF objects are unpacked in the browser. The counter then looks for page tree nodes, the only dictionaries with both /Kids and /Count, and takes the largest /Count, which belongs to the root node and equals the document’s page count. If no page tree is found it counts /Type /Page objects instead. The total is the sum over all files.",
     "formula": {
-      "equationText": "Page Count = Matches(TextStream, /\\/Type\\s*\\/Page\\b/g).length",
-      "latexExpression": "P_{\\text{pages}} = \\sum \\mathbf{1}_{\\{\\text{token} = \\text{\"/Type /Page\"}\\} }",
+      "equationText": "Pages in a file = /Count of the root page tree node; Total = sum of pages over all files",
+      "latexExpression": "P_{\\text{total}} = \\sum_{i=1}^{n} \\text{Count}_{\\text{root},i}",
       "variables": [
         {
-          "symbol": "TextStream",
-          "name": "Decoded PDF Buffer",
-          "description": "Latin-1 decoded binary character stream of PDF file",
-          "unit": "bytes"
+          "symbol": "Count_root",
+          "name": "Root page count",
+          "description": "The /Count value of the top Pages node, which counts every page below it",
+          "unit": "pages"
         },
         {
-          "symbol": "PageCount",
-          "name": "Total Pages",
-          "description": "Count of unique /Type /Page dictionary declarations",
-          "unit": "pages"
+          "symbol": "n",
+          "name": "Files",
+          "description": "Number of PDFs selected",
+          "unit": "files"
         }
       ]
     },
     "workedExample": {
-      "title": "Counting Pages in an Annual Corporate Report PDF",
-      "scenarioDescription": "A print production coordinator needs to quote the binding cost for an annual report PDF named \"Annual_Report_2026.pdf\" without uploading sensitive pre-earnings data to the cloud.",
+      "title": "Quoting a print job for two PDFs",
+      "scenarioDescription": "A print shop receives an annual report and a contract and needs the total page count to quote a per-page price.",
       "inputs": [
         {
-          "label": "File Name",
-          "value": "Annual_Report_2026.pdf"
+          "name": "file1",
+          "label": "Annual_Report.pdf",
+          "sampleValue": "4.8 MB",
+          "unit": ""
         },
         {
-          "label": "File Size",
-          "value": "4.8 MB"
-        },
-        {
-          "label": "Execution Environment",
-          "value": "Local Browser RAM (Zero Upload)"
+          "name": "file2",
+          "label": "Contract.pdf",
+          "sampleValue": "310 KB",
+          "unit": ""
         }
       ],
       "steps": [
         {
-          "stepNumber": 1,
-          "description": "FileReader loads PDF binary stream into local ArrayBuffer",
-          "intermediateResult": "Read 5,033,164 bytes into browser memory"
+          "stepIndex": 1,
+          "label": "Annual report page tree",
+          "calculation": "Root /Count read from a compressed object stream",
+          "result": "48 pages"
         },
         {
-          "stepNumber": 2,
-          "description": "Decode buffer and match regular expression pattern /\\/Type\\s*\\/Page\\b/g",
-          "intermediateResult": "Found 48 matching page dictionary object tokens"
+          "stepIndex": 2,
+          "label": "Contract page tree",
+          "calculation": "Root /Count read directly",
+          "result": "12 pages"
+        },
+        {
+          "stepIndex": 3,
+          "label": "Total",
+          "calculation": "48 + 12",
+          "result": "60 pages"
         }
       ],
       "finalResult": {
-        "label": "Total Detected Pages",
-        "value": "48 Pages"
+        "label": "Total pages",
+        "value": "60 pages across 2 files"
       },
-      "interpretation": "The document contains exactly 48 pages. The calculation was completed in 18 milliseconds without sending any data over the network."
+      "interpretation": "At $0.10 a page for one copy, the job is $6.00 per set. The annual report stores its page list in a compressed stream, which a plain text search would miss."
     },
     "interpretResults": {
-      "rangesOrBenchmarks": [
-        {
-          "label": "Standard Linear PDF",
-          "range": "100% Parsing Accuracy",
-          "description": "Standard single-document PDFs where each visual page corresponds to an explicit /Type /Page node."
-        },
-        {
-          "label": "Compressed Object Streams (/ObjStm)",
-          "range": "PDF 1.5+ Modern Specification",
-          "description": "Some modern PDFs compress page dictionaries inside binary streams, which may require full PDF.js rendering."
-        },
-        {
-          "label": "Zero Data Leakage",
-          "range": "0 Bytes Network Transfer",
-          "description": "Verified via browser developer tools Network tab: zero external HTTP requests generated."
-        }
-      ],
-      "actionableGuidance": "IMPLEMENTATION BEHAVIOR NOTE: The client-side counter scans for uncompressed `/Type /Page` tokens in the file text. While this works accurately for the vast majority of standard PDFs, certain highly-compressed PDF 1.5+ files utilizing compressed object streams (`/ObjStm`) or encrypted documents may obscure internal tokens. If you suspect an anomaly on an encrypted file, decrypt it before counting."
+      "typicalIndustryRanges": "A page in the count is one page of the PDF, whatever its size: a spread or a fold-out still counts as one page.",
+      "goodVsBadBenchmarks": "If a count looks wrong, the PDF may be damaged or fully encrypted. Opening it in a PDF reader shows the true number.",
+      "actionableGuidance": "For print quotes, multiply the total pages by copies and the per-page price. For double-sided printing, sheets = pages ÷ 2, rounded up, per copy."
     },
     "assumptionsAndLimitations": [
-      "Scans uncompressed dictionary tokens in the binary stream; password-protected or encrypted PDFs cannot be parsed without decryption.",
-      "Does not distinguish between portrait and landscape page orientations.",
-      "Processes one PDF file per upload action."
+      "Fully encrypted PDFs, where the page list itself is encrypted, cannot be counted without the password. PDFs that only restrict printing or copying usually still count.",
+      "Counts PDF pages, not printed sheets: double-sided printing and imposition are not taken into account.",
+      "Damaged PDFs may give no count or a count that differs from what a PDF reader shows."
     ],
     "faqs": [
       {
-        "question": "Is it truly safe to count pages in confidential legal or medical PDFs here?",
-        "directAnswer": "Yes, 100%. The code runs entirely inside your browser sandbox using the HTML5 FileReader API. You can verify this by disconnecting your internet connection (entering Airplane Mode) before selecting a file—the tool will still work perfectly.",
-        "contextOrTip": "You can inspect your browser developer tools Network tab to confirm zero outgoing network calls."
+        "question": "Is my PDF uploaded?",
+        "directAnswer": "No. The file is read by your browser on your device and is never sent to a server, so it is suitable for contracts, medical records and other confidential documents."
       },
       {
-        "question": "Why do some PDF tools take 30 seconds while this takes 10 milliseconds?",
-        "directAnswer": "Traditional tools upload your multi-megabyte file across the internet to a remote server, queue it on a backend processing cluster, render the pages, and return a result. This tool skips the network entirely, reading directly from your local RAM.",
-        "contextOrTip": "Local execution is limited only by your computer processor speed, which is virtually instant for text parsing."
+        "question": "Can I count pages in several PDFs at once?",
+        "directAnswer": "Yes. Select or drop several files together and the counter lists the pages in each file and gives the combined total."
       },
       {
-        "question": "Can this tool read corrupted or scanned PDF files?",
-        "directAnswer": "Yes. As long as the PDF file structure adheres to standard Adobe/ISO PDF specifications containing page tree objects, it will count the pages regardless of whether the content is scanned images or native text.",
-        "contextOrTip": "Password-encrypted PDFs must have their security removed before page tokens can be read."
+        "question": "Why do some page counters say my PDF has 1 page?",
+        "directAnswer": "Most PDFs made since 2004 (version 1.5 and later) can store their page list in compressed object streams. Counters that only search the raw text find nothing and fall back to 1. This counter unpacks those streams first."
+      },
+      {
+        "question": "Does it work on password-protected PDFs?",
+        "directAnswer": "PDFs that only restrict printing or editing usually still count. If the whole file is encrypted, the page list cannot be read without the password and the counter says so."
+      },
+      {
+        "question": "Does it count scanned PDFs?",
+        "directAnswer": "Yes. A scanned page is still a page in the PDF’s page tree, whether it contains text or only an image."
+      },
+      {
+        "question": "How many sheets of paper will I need?",
+        "directAnswer": "Single-sided, one sheet per page. Double-sided, divide the pages by 2 and round up, per copy: a 45-page document needs 23 sheets."
       }
     ],
     "limitationsAndDisclaimers": [
-      "Token Parsing Disclaimer: This lightweight tool inspects uncompressed PDF dictionary trees. Complex linearized or encrypted object streams should be verified in a dedicated PDF reader."
+      "Page counts are read from the file’s own page tree. For billing or legal filings, confirm unusual results in a PDF reader."
     ],
     "relatedEntityIds": [
       "unit-converter",

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Mail, Printer, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -22,7 +23,7 @@ Dear ${candidateName},
 On behalf of ${companyName}, we are pleased to offer you the position of ${jobTitle}, reporting directly to our ${reportingTo}.
 
 1. COMPENSATION & SCHEDULE
-Your starting annualized base salary will be $${annualSalary.toLocaleString()} per year, paid in accordance with the company's regular payroll schedule. This is a full-time, exempt position.
+Your starting annualized base salary will be ${usd(annualSalary, 2)} per year, paid in accordance with the company's regular payroll schedule. This is a full-time, exempt position.
 
 2. START DATE
 Your anticipated start date will be ${startDate}.

@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CreditCardMinimumPaymentCalculator.tsx",
-        "fingerprintSha256": "c7591f1fd5b55f07720702f13da20fdc16114f5f45110e0bd066a6302f44281e",
-        "charCount": 4072,
+        "fingerprintSha256": "6d474de50d2cda71efa9fc1523fa92090ac4109690bd7f27ab572e155067e0c6",
+        "charCount": 3974,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:57.893Z",
+    "lastAdaptedAt": "2026-12-09T05:39:41.789Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T04:32:57.893Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CreditCardMinimumPaymentCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:41.789Z",
         "model": "claude-sonnet-5-5 (Claude Code)",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

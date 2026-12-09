@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { AlertTriangle, Clock, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -53,21 +54,21 @@ export const MachineDowntimeCostCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Total Financial Loss</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-rose-400 font-mono">
-                    ${Math.round(totalDowntimeLoss).toLocaleString()}
+                    {usd(Math.round(totalDowntimeLoss), 2)}
                   </div>
                   <p className="text-xs text-slate-400">
-                    Hourly Outage Burn Rate: <strong className="text-white">${Math.round(costPerHour).toLocaleString()}/hour</strong>
+                    Hourly Outage Burn Rate: <strong className="text-white">{usd(Math.round(costPerHour), 2)}/hour</strong>
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Lost Profit Output</span>
-                    <span className="text-base font-bold text-white">${Math.round(lostProductionProfit).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(lostProductionProfit), 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Idle Labor Wages</span>
-                    <span className="text-base font-bold text-white">${Math.round(lostLabor).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(lostLabor), 2)}</span>
                   </div>
                 </div>
               </div>

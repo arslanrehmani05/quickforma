@@ -20,7 +20,7 @@ export const AboutUs: React.FC = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
         <div className="p-6 rounded-2xl bg-white border border-slate-200 shadow-xs">
           <Zap className="w-8 h-8 text-amber-500 mb-4" />
-          <h3 className="text-slate-900 font-bold text-lg mb-2">Instant Sub-50ms Execution</h3>
+          <h3 className="text-slate-900 font-bold text-lg mb-2">Instant Results</h3>
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
             Every tool on QuickForma runs 100% inside your browser using modern Web APIs. No waiting for server responses, no spinning loaders.
           </p>

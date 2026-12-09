@@ -79,13 +79,13 @@ export const RemoteWorkStipendCalculator: React.FC = () => {
           />
           <ResultCard
             title="Annual Recurring Package"
-            value={`$${annualRecurringAllowance.toLocaleString()}/yr`}
+            value={`${usd(annualRecurringAllowance, 2)}/yr`}
             subtitle="Ongoing monthly + annual wellness"
             variant="light"
           />
           <ResultCard
             title="First-Year Total Investment"
-            value={`$${firstYearTotalPackage.toLocaleString()}`}
+            value={`${usd(firstYearTotalPackage, 2)}`}
             subtitle="Includes one-time desk setup"
             variant="indigo"
           />

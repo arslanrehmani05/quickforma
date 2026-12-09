@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AccountsReceivableAgingCalculator.tsx",
-        "fingerprintSha256": "0fc4eee253e22000a42598bdc72d09783f0fcba00eb9b26e2e7b38984413e8ec",
-        "charCount": 4136,
+        "fingerprintSha256": "da59284194bd34788e17fcb6d75d1441ecc60eb2d4d2126190704fd058664f59",
+        "charCount": 4066,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:42.180Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:42.180Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/AccountsReceivableAgingCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

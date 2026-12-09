@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { markdownToHtml } from "../../utils/markdown";
 import { FileCode, Eye, Copy, Check } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
@@ -23,23 +24,8 @@ const computeRoi = (gain, cost) => ((gain - cost) / cost) * 100;
 `);
   const [viewTab, setViewTab] = useState<"html" | "preview">("html");
 
-  // Pure client-side regex Markdown to HTML compiler
-  const convertMd = (md: string) => {
-    let html = md
-      .replace(/^### (.*$)/gim, "<h3>$1</h3>")
-      .replace(/^## (.*$)/gim, "<h2>$1</h2>")
-      .replace(/^# (.*$)/gim, "<h1>$1</h1>")
-      .replace(/^\> (.*$)/gim, "<blockquote>$1</blockquote>")
-      .replace(/\*\*(.*?)\*\*/gim, "<strong>$1</strong>")
-      .replace(/\*(.*?)\*/gim, "<em>$1</em>")
-      .replace(/\`\`\`([\s\S]*?)\`\`\`/gim, "<pre><code>$1</code></pre>")
-      .replace(/\`([^`]+)\`/gim, "<code>$1</code>")
-      .replace(/^\- (.*$)/gim, "<li>$1</li>")
-      .replace(/\n$/gim, "<br />");
-    return html.trim();
-  };
-
-  const htmlOutput = convertMd(markdown);
+  // CommonMark basics plus GitHub tables, task lists and strikethrough (see utils/markdown.ts). Input HTML is escaped.
+  const htmlOutput = markdownToHtml(markdown);
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

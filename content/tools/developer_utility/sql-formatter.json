@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 5 ms per query)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported SQL Dialects",
@@ -202,9 +202,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Uses regex-based parsing rather than an exhaustive full dialect SQL Abstract Syntax Tree (AST).",
@@ -225,8 +225,16 @@
         "directAnswer": "The formatter targets universal ANSI SQL clauses, making it compatible with PostgreSQL, MySQL, SQLite, SQL Server (T-SQL), Oracle, and Snowflake."
       },
       {
-        "question": "Why does formatting SQL improve application performance?",
-        "directAnswer": "While database query planners execute beautified and unformatted queries identically, clean formatting enables developers to spot missing indexes and Cartesian joins."
+        "question": "Does formatting SQL make queries run faster?",
+        "directAnswer": "No. The database parses formatted and unformatted SQL the same way, so speed does not change. Clean formatting helps people read and review queries, which makes problems such as a missing join condition or an unindexed filter easier to spot."
+      },
+      {
+        "question": "What is the difference between formatting and minifying SQL?",
+        "directAnswer": "Formatting puts each clause (SELECT, FROM, WHERE, JOIN) on its own line with indentation so a query is easy to read. Minifying puts the whole query on one line, which is handy for log files or embedding in code. Both produce the same query."
+      },
+      {
+        "question": "Should SQL keywords be uppercase?",
+        "directAnswer": "SQL keywords are not case-sensitive, but writing them in uppercase (SELECT, WHERE, ORDER BY) is a common convention that separates them from table and column names. Most style guides and formatters follow it."
       }
     ],
     "limitationsAndDisclaimers": [

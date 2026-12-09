@@ -73,7 +73,7 @@ export const AssetTurnoverRatioCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Average Total Assets</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${Math.round(averageTotalAssets).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(averageTotalAssets), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">(Beg + End) / 2</span>
             </div>
 

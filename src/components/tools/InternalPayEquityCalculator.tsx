@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Scale, Users, DollarSign, AlertCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -72,7 +73,7 @@ export const InternalPayEquityCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Cohort Wage Disparity"
-            value={`${wageDisparity >= 0 ? "+" : ""}$${wageDisparity.toLocaleString()}`}
+            value={`${wageDisparity >= 0 ? "+" : ""}${usd(wageDisparity, 2)}`}
             subtitle={`${percentageVariance.toFixed(1)}% variance from cohort mean`}
             variant="light"
           />

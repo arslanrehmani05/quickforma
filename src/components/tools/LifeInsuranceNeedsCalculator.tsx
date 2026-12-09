@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Umbrella, DollarSign, Shield, Heart } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -85,19 +86,19 @@ export const LifeInsuranceNeedsCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Recommended Term Coverage"
-            value={`$${netTermLifeInsuranceRecommended.toLocaleString()}`}
+            value={`${usd(netTermLifeInsuranceRecommended, 2)}`}
             subtitle="D.I.M.E. total policy target"
             variant="indigo"
           />
           <ResultCard
             title="Total Financial Obligations"
-            value={`$${grossNeeds.toLocaleString()}`}
+            value={`${usd(grossNeeds, 2)}`}
             subtitle="Debts, income, and education"
             variant="light"
           />
           <ResultCard
             title="Existing Asset Offset"
-            value={`-$${existingSavingsAndInsurance.toLocaleString()}`}
+            value={`-${usd(existingSavingsAndInsurance, 2)}`}
             subtitle="Current portfolio and safety cushion"
             variant="light"
           />

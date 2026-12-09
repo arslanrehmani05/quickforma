@@ -50,7 +50,7 @@ export const ToolCard: React.FC<ToolCardProps> = ({ tool, onSelect }) => {
 
       <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-xs font-semibold text-slate-500 group-hover:text-indigo-600">
         <span>Launch Tool</span>
-        <span className="text-[11px] font-mono text-slate-400">100% Client-Side</span>
+        <span className="text-[11px] font-mono text-slate-400">Runs in your browser</span>
       </div>
     </div>
   );

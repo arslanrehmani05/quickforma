@@ -121,19 +121,19 @@ export const CarLoanPaymentCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Financed Amount:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${loanPrincipal.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(loanPrincipal, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Interest Paid:</span>
-                    <p className="text-rose-300 font-bold text-sm mt-0.5">${totalInterest.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-rose-300 font-bold text-sm mt-0.5">{usd(totalInterest, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Sales Tax:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${salesTax.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(salesTax, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Vehicle Cost:</span>
-                    <p className="text-indigo-200 font-bold text-sm mt-0.5">${totalOutOfPocket.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-indigo-200 font-bold text-sm mt-0.5">{usd(totalOutOfPocket, 0)}</p>
                   </div>
                 </div>
               </div>

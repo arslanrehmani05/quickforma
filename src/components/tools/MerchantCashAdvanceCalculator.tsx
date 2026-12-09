@@ -38,7 +38,7 @@ export const MerchantCashAdvanceCalculator: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
           <div className="space-y-4">
             <InputField label="Cash Advance Funded Amount ($)" type="number" prefix="$" value={advanceAmount} onChange={(e) => setAdvanceAmount(Number(e.target.value))} />
-            <InputField label="Factor Rate (e.g. 1.20 - 1.45)" type="number" step="0.01" value={factorRate} onChange={(e) => setFactorRate(Number(e.target.value))} />
+            <InputField label="Factor Rate (e.g. 1.20 - 1.45)" type="number" step="0.01" value={factorRate} onChange={(e) => setFactorRate(Math.min(3, Math.max(1, Number(e.target.value) || 1)))} />
             <InputField label="Expected Repayment Horizon (Months)" type="number" value={estimatedTermMonths} onChange={(e) => setEstimatedTermMonths(Number(e.target.value))} />
           </div>
 
@@ -56,11 +56,11 @@ export const MerchantCashAdvanceCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Dollar Repayment:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${totalPayback.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(totalPayback, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Finance Charge:</span>
-                    <p className="text-rose-300 font-bold text-sm mt-0.5">${totalFinancingFee.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-rose-300 font-bold text-sm mt-0.5">{usd(totalFinancingFee, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Est. Daily Payment (M-F):</span>

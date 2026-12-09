@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const EcommerceConversionRateCalculator: React.FC = () => {
   const [visitors, setVisitors] = useState<number>(35000);
@@ -64,12 +64,12 @@ export const EcommerceConversionRateCalculator: React.FC = () => {
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Gross Sales Revenue</span>
-                    <span className="text-base font-bold text-white">${grossRevenue.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(grossRevenue, 2)}</span>
                   </div>
                   <div className="col-span-2 p-3 rounded-xl bg-indigo-500/20 border border-indigo-500/30">
                     <span className="text-[11px] text-indigo-300 block font-semibold">+0.5% Conversion Lift Opportunity</span>
                     <span className="text-sm font-bold text-white block mt-0.5">
-                      +${Math.round(revenueLift).toLocaleString()} additional monthly revenue
+                      {usdSigned(Math.round(revenueLift), 2)} additional monthly revenue
                     </span>
                   </div>
                 </div>

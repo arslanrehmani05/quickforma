@@ -103,20 +103,20 @@ export const BrrrrStrategyCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Cash Left in Deal"
-          value={isInfiniteReturn ? "$0.00" : `$${cashLeftInDeal.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={isInfiniteReturn ? "$0.00" : `${usd(cashLeftInDeal, 0)}`}
           subtitle={isInfiniteReturn ? "100% Capital Recycled!" : "Unrecovered equity"}
           variant="indigo"
         />
         <ResultCard
           title="Refinance Cash Out"
-          value={`$${cashRecoveredAtRefinance.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`${refinanceLtvPercent}% of $${arvAfterRepair.toLocaleString()} ARV`}
+          value={`${usd(cashRecoveredAtRefinance, 0)}`}
+          subtitle={`${refinanceLtvPercent}% of ${usd(arvAfterRepair, 2)} ARV`}
           variant="light"
         />
         <ResultCard
           title="Net Monthly Cash Flow"
           value={`${usd(cashFlowMonthly)}/mo`}
-          subtitle={`$${cashFlowAnnual.toLocaleString()}/year net`}
+          subtitle={`${usd(cashFlowAnnual, 2)}/year net`}
           variant="light"
         />
         <ResultCard
@@ -130,7 +130,7 @@ export const BrrrrStrategyCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">BRRRR Execution Verdict</h4>
         <p className="text-slate-600">
-          Total all-in investment was ${totalAllInCost.toLocaleString()} (purchase + rehab). The 75% cash-out refinance returns <strong className="text-slate-800">${cashRecoveredAtRefinance.toLocaleString()} in tax-free debt proceeds</strong>, leaving {isInfiniteReturn ? "zero dollars" : `$${cashLeftInDeal.toLocaleString()}`} trapped in the deal while generating <strong className="text-slate-800">{usd(cashFlowMonthly)} monthly passive cash flow</strong>.
+          Total all-in investment was ${totalAllInCost.toLocaleString()} (purchase + rehab). The 75% cash-out refinance returns <strong className="text-slate-800">${cashRecoveredAtRefinance.toLocaleString()} in tax-free debt proceeds</strong>, leaving {isInfiniteReturn ? "zero dollars" : `${usd(cashLeftInDeal, 2)}`} trapped in the deal while generating <strong className="text-slate-800">{usd(cashFlowMonthly)} monthly passive cash flow</strong>.
         </p>
       </div>
     </div>

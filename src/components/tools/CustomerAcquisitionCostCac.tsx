@@ -71,7 +71,7 @@ export const CustomerAcquisitionCostCac: React.FC = () => {
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-white/5 border border-white/10 text-xs text-slate-300">
-                  Total Monthly Growth Expenditure: <strong>${totalMarketingCost.toLocaleString()}</strong> across <strong>{totalCustomers} total new customers</strong>.
+                  Total Monthly Growth Expenditure: <strong>{usd(totalMarketingCost, 2)}</strong> across <strong>{totalCustomers} total new customers</strong>.
                 </div>
               </div>
             </ResultCard>

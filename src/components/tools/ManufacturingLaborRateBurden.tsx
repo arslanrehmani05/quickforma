@@ -103,14 +103,14 @@ export const ManufacturingLaborRateBurden: React.FC = () => {
         />
         <ResultCard
           title="Annual Cost per Worker"
-          value={`$${annualFullyBurdenedCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(annualFullyBurdenedCost, 0)}`}
           subtitle="2,080 standard hours"
           variant="light"
         />
         <ResultCard
           title="Base Payroll Share"
           value={`${((baseHourlyWage / fullyBurdenedHourlyRate) * 100).toFixed(0)}%`}
-          subtitle={`$${annualBaseSalary.toLocaleString()} take-home`}
+          subtitle={`${usd(annualBaseSalary, 2)} take-home`}
           variant="light"
         />
       </div>

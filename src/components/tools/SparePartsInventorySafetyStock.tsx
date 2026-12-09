@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Layers, ShieldCheck, DollarSign, Package } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -103,7 +104,7 @@ export const SparePartsInventorySafetyStock: React.FC = () => {
         />
         <ResultCard
           title="Capital Committed"
-          value={`$${safetyStockCapitalTiedUp.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(safetyStockCapitalTiedUp, 0)}`}
           subtitle="MRO safety investment"
           variant="light"
         />

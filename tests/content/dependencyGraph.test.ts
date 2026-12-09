@@ -73,17 +73,16 @@ describe('CIS Dependency Graph & Affected-Content Mapping', () => {
   });
 
   describe('Shared Dependency Impact & Content Section Mapping', () => {
-    it('identifies all 6 tools dependent on statisticsEngine.ts with calculation_engine impact', () => {
+    it('identifies all 5 tools dependent on statisticsEngine.ts with calculation_engine impact', () => {
       const impact = findDependentEntities('src/utils/math/statisticsEngine.ts');
       expect(impact.isShared).toBe(true);
       expect(impact.category).toBe('calculation_engine');
-      expect(impact.dependentCount).toBe(6);
+      expect(impact.dependentCount).toBe(5);
 
       const dependentIds = impact.dependentEntities.map((d) => d.entityId);
       expect(dependentIds).toContain('average-calculator');
       expect(dependentIds).toContain('descriptive-statistics-calculator');
       expect(dependentIds).toContain('z-score-calculator');
-      expect(dependentIds).toContain('permutation-combination-calculator');
       expect(dependentIds).toContain('probability-distributions-calculator');
       expect(dependentIds).toContain('confidence-interval-calculator');
 
@@ -129,10 +128,10 @@ describe('CIS Dependency Graph & Affected-Content Mapping', () => {
     });
 
     it('identifies SimpleCalculatorTemplate.tsx as shared_template affecting howToUse and keyFeatures', () => {
+      // Only the discount calculator still uses this template (loan payoff now has its own layout), so it is not "shared".
       const impact = findDependentEntities('src/components/templates/SimpleCalculatorTemplate.tsx');
-      expect(impact.isShared).toBe(true);
       expect(impact.category).toBe('shared_template');
-      expect(impact.dependentCount).toBeGreaterThanOrEqual(2);
+      expect(impact.dependentCount).toBeGreaterThanOrEqual(1);
 
       impact.dependentEntities.forEach((dep) => {
         expect(dep.recommendedAction).toBe('review_and_regenerate');

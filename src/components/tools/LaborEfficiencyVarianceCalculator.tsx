@@ -66,7 +66,7 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Labor Efficiency Variance"
-          value={`${laborEfficiencyVariance >= 0 ? "+" : ""}$${laborEfficiencyVariance.toFixed(2)}`}
+          value={`${laborEfficiencyVariance >= 0 ? "+" : ""}${usd(laborEfficiencyVariance, 2)}`}
           subtitle={isFavorable ? "Favorable (Under budget)" : "Unfavorable (Cost overrun)"}
           variant="indigo"
         />
@@ -84,8 +84,8 @@ export const LaborEfficiencyVarianceCalculator: React.FC = () => {
         />
         <ResultCard
           title="Standard Labor Budget"
-          value={`$${(standardHoursAllowed * standardRatePerHour).toLocaleString()}`}
-          subtitle={`vs $${(actualHoursWorked * standardRatePerHour).toLocaleString()} standard value`}
+          value={`${usd((standardHoursAllowed * standardRatePerHour), 2)}`}
+          subtitle={`vs ${usd((actualHoursWorked * standardRatePerHour), 2)} standard value`}
           variant="light"
         />
       </div>

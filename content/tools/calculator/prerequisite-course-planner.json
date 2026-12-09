@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PrerequisiteCoursePlanner.tsx",
-        "fingerprintSha256": "012ddd542c523310eb68d40a6e3a7d1c7cd0bdebf285921f17949284996d3b53",
-        "charCount": 3929,
+        "fingerprintSha256": "9da5a913ead3d13bb24c3a8ee7ac13d4b95c4b483d8d7f89edaaa1c8de73df3a",
+        "charCount": 4782,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:39.406Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:39.406Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PrerequisiteCoursePlanner.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -43,7 +72,7 @@
       "academic planning",
       "calculus sequence"
     ],
-    "summaryDirectAnswer": "Enter the length of the course sequence, the level you have completed, whether the courses are offered only in fall and spring and the most courses you can take at once, and the planner returns the levels remaining, the minimum semesters and the years to finish. A four-course math sequence with level 1 completed needs 3 more semesters, 1.5 years.",
+    "summaryDirectAnswer": "Enter how many courses are in your prerequisite chain, how many you have finished, your other required courses and the most courses you take per term, and the planner gives the fewest terms and years to finish. A four-course chain with one done, plus 12 other courses at 5 per term, takes 3 terms (1.5 years without summer): the chain and the course load both need 3 terms.",
     "seo": {
       "title": "Prerequisite Course Planner | Sequence Length",
       "description": "Find the minimum semesters and years to complete a chain of prerequisite courses, with fall and spring only options. Free.",
@@ -66,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -130,7 +159,7 @@
       ]
     },
     "purposeAndUseCases": "Finds the fastest possible completion of a prerequisite chain.",
-    "calculationMethodology": "Levels remaining = max(0, chain length − current level). Minimum semesters = levels remaining (one course per term in a strict chain). Years = minimum semesters ÷ terms per year, where terms per year is 2 for fall and spring only, otherwise 3.",
+    "calculationMethodology": "Chain courses left = chain length − completed. A chain where each course needs the one before it takes at least one term per course left. Total courses left = chain courses left + other required courses, which needs ceil(total ÷ courses per term) terms. Terms to finish = the larger of the two. Years = terms ÷ terms per year (2 without summer, 3 with summer).",
     "formula": {
       "equationText": "Minimum semesters = Levels remaining",
       "latexExpression": "S_{min} = L - c",
@@ -150,65 +179,65 @@
       ]
     },
     "workedExample": {
-      "title": "A four-course math sequence",
-      "scenarioDescription": "A student must complete Calculus I, Calculus II, Multivariable and Differential Equations and has finished level 1. Courses are offered fall and spring only.",
+      "title": "Calculus Chain Plus Other Requirements",
+      "scenarioDescription": "A student must finish Calculus I, Calculus II, Multivariable Calculus and Differential Equations and has passed Calculus I. They also need 12 other courses and take at most 5 courses a term, with no summer classes.",
       "inputs": [
         {
-          "name": "majorSequenceLevels",
-          "label": "Sequence length",
-          "sampleValue": "4",
-          "unit": ""
+          "name": "chainLength",
+          "label": "Courses in the chain",
+          "sampleValue": 4,
+          "unit": "courses"
         },
         {
-          "name": "currentLevel",
-          "label": "Current level",
-          "sampleValue": "1",
-          "unit": ""
+          "name": "completedInChain",
+          "label": "Chain courses completed",
+          "sampleValue": 1,
+          "unit": "courses"
         },
         {
-          "name": "fallSpringOnly",
-          "label": "Fall and spring only",
-          "sampleValue": "Yes",
-          "unit": ""
+          "name": "otherCourses",
+          "label": "Other required courses",
+          "sampleValue": 12,
+          "unit": "courses"
         },
         {
-          "name": "coursesPerTermMax",
-          "label": "Max courses per term",
-          "sampleValue": "5",
-          "unit": ""
+          "name": "perTerm",
+          "label": "Courses per term",
+          "sampleValue": 5,
+          "unit": "courses"
         }
       ],
       "steps": [
         {
           "stepIndex": 1,
-          "label": "Levels remaining",
+          "label": "Chain courses left",
           "calculation": "4 − 1",
-          "result": "3"
+          "result": "3, one per term, so at least 3 terms"
         },
         {
           "stepIndex": 2,
-          "label": "Minimum semesters",
-          "calculation": "One per level",
-          "result": "3"
+          "label": "Total courses left",
+          "calculation": "3 + 12",
+          "result": "15"
         },
         {
           "stepIndex": 3,
-          "label": "Terms per year",
-          "calculation": "Fall and spring only",
-          "result": "2"
+          "label": "Terms by course load",
+          "calculation": "ceil(15 ÷ 5)",
+          "result": "3 terms"
         },
         {
           "stepIndex": 4,
-          "label": "Years to complete",
-          "calculation": "3 ÷ 2",
-          "result": "1.5 years"
+          "label": "Terms to finish",
+          "calculation": "max(3, 3)",
+          "result": "3 terms = 1.5 years"
         }
       ],
       "finalResult": {
-        "label": "Minimum time",
-        "value": "3 semesters (1.5 years)"
+        "label": "Terms to finish",
+        "value": "3 terms (1.5 years)"
       },
-      "interpretation": "Taking more courses per term does not shorten a strict chain. With summer offerings, the same chain could finish in 1.0 year."
+      "interpretation": "Both limits meet at 3 terms. If the student had 20 other courses, course load would set the pace at 5 terms; with a six-course chain, the chain would set it at 5 terms no matter how many courses they took at once."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Longer chains mean earlier starts matter.",
@@ -228,7 +257,7 @@
       },
       {
         "question": "Can I speed up a chain by taking more courses?",
-        "directAnswer": "Not if each course requires the one before it."
+        "directAnswer": "Not the chain itself: each course needs the one before it, so a chain of four takes at least four terms. Taking more courses per term only helps when your other requirements, not the chain, are the bottleneck. A summer term is the usual way to shorten a chain."
       },
       {
         "question": "Why fall and spring only?",

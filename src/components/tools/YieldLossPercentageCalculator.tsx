@@ -78,7 +78,7 @@ export const YieldLossPercentageCalculator: React.FC = () => {
         />
         <ResultCard
           title="Financial Waste per Batch"
-          value={`$${totalFinancialLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalFinancialLoss, 0)}`}
           subtitle="Discarded ingredient cost"
           variant="light"
         />

@@ -221,32 +221,45 @@ export function calculateAttendance(
   currentPct: number;
   classesCanSkip: number;
   classesNeededToAttend: number;
+  /** false when the target can never be reached by attending more classes (a 100% target after any absence). */
+  recoveryPossible: boolean;
   projectedPctIfNoMoreSkips: number;
+  /** Only when a semester total larger than the classes held so far is given. */
+  semester: null | { remaining: number; canMissRemaining: number; bestPossiblePct: number; reachable: boolean };
 } {
   const attended = Math.max(0, attendedClasses || 0);
-  const held = Math.max(1, totalClassesHeld || 1);
-  const targetPct = Math.max(0, Math.min(100, targetAttendancePct || 80)) / 100;
+  const held = Math.max(1, totalClassesHeld || 1, attended);
+  const targetPct = Math.max(0, Math.min(100, targetAttendancePct ?? 80)) / 100;
 
   const currentPct = Math.round((attended / held) * 1000) / 10;
+  // Skips allowed now: largest s with attended / (held + s) >= target.
+  const classesCanSkip = targetPct > 0 ? Math.max(0, Math.floor(attended / targetPct - held + 1e-9)) : Infinity;
 
-  const classesCanSkip = Math.max(0, Math.floor((attended / targetPct) - held));
-
+  // Consecutive classes needed: smallest k with (attended + k) / (held + k) >= target. Impossible for a 100% target after an absence.
   let classesNeededToAttend = 0;
-  if (currentPct < targetAttendancePct) {
-    classesNeededToAttend = Math.ceil((targetPct * held - attended) / (1 - targetPct));
+  let recoveryPossible = true;
+  if (attended / held < targetPct) {
+    if (targetPct >= 1) recoveryPossible = false;
+    else classesNeededToAttend = Math.ceil((targetPct * held - attended) / (1 - targetPct) - 1e-9);
   }
 
   let projectedPctIfNoMoreSkips = currentPct;
+  let semester = null as null | { remaining: number; canMissRemaining: number; bestPossiblePct: number; reachable: boolean };
   if (totalSemesterClasses && totalSemesterClasses > held) {
-    const remainingSemester = totalSemesterClasses - held;
-    projectedPctIfNoMoreSkips = Math.round(((attended + remainingSemester) / totalSemesterClasses) * 1000) / 10;
+    const remaining = Math.round(totalSemesterClasses - held);
+    const best = (attended + remaining) / totalSemesterClasses;
+    projectedPctIfNoMoreSkips = Math.round(best * 1000) / 10;
+    const canMiss = Math.floor(attended + remaining - targetPct * totalSemesterClasses + 1e-9);
+    semester = { remaining, canMissRemaining: Math.max(0, Math.min(remaining, canMiss)), bestPossiblePct: projectedPctIfNoMoreSkips, reachable: best + 1e-9 >= targetPct };
   }
 
   return {
     currentPct,
-    classesCanSkip,
+    classesCanSkip: Number.isFinite(classesCanSkip) ? classesCanSkip : 0,
     classesNeededToAttend: Math.max(0, classesNeededToAttend),
+    recoveryPossible,
     projectedPctIfNoMoreSkips,
+    semester,
   };
 }
 

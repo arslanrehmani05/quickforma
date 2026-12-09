@@ -88,7 +88,7 @@ export const FactoryFloorSpaceProductivity: React.FC = () => {
         <ResultCard
           title="Facility Occupancy Drag"
           value={`${facilityCostRatioPercent.toFixed(1)}%`}
-          subtitle={`$${facilityCostTotal.toLocaleString()} total rent`}
+          subtitle={`${usd(facilityCostTotal, 2)} total rent`}
           variant="light"
         />
         <ResultCard

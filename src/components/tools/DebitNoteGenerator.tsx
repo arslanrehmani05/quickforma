@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { FileSpreadsheet, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
@@ -25,7 +26,7 @@ ISSUED TO (VENDOR):
 ${vendorName}
 
 REFERENCE ORIGINAL INVOICE: ${originalInvoiceNo}
-TOTAL DEBIT REQUESTED: $${Number(debitAmount).toFixed(2)} USD
+TOTAL DEBIT REQUESTED: ${usd(Number(debitAmount), 2)} USD
 
 REASON FOR DEBIT ADJUSTMENT:
 ${reason}

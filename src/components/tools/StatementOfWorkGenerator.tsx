@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { FileText, Copy, Printer } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
@@ -37,7 +38,7 @@ ${scopeDetails}
 ${deliverables}
 
 3. PROFESSIONAL FEES & PAYMENT TERMS:
-Total Project Fee: $${Number(totalFixedFee).toLocaleString()} USD
+Total Project Fee: ${usd(Number(totalFixedFee), 2)} USD
 - 30% Mobilization Deposit upon SOW signature
 - 40% Milestone progress billing upon Deliverables Staging acceptance
 - 30% Final release upon production verification and handoff

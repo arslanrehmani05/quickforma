@@ -61,7 +61,7 @@ export const CostPerAcquisitionCpaCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Total Capital Deployed</span>
-                    <span className="text-base font-bold text-white">${totalSpend.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(totalSpend, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">LTV Surplus per Customer</span>

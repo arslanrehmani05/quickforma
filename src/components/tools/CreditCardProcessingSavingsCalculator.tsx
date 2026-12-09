@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const CreditCardProcessingSavingsCalculator: React.FC = () => {
   const [monthlyVolume, setMonthlyVolume] = useState<number>(75000);
@@ -62,7 +62,7 @@ export const CreditCardProcessingSavingsCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Annual Bottom-Line Savings</div>
                   <div className="text-4xl font-extrabold text-emerald-400">
-                    +${annualSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usdSigned(annualSavings, 0)}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Monthly savings: <span className="font-bold text-white">+{usd(monthlySavings)}/mo</span>

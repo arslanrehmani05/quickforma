@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Layers, Package, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -56,7 +57,7 @@ export const CostOfGoodsSoldCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Cost of Goods Sold (COGS)</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-white">
-                    ${cogs.toLocaleString()}
+                    {usd(cogs, 2)}
                   </div>
                   <p className="text-xs text-slate-400">
                     Represents {cogsPercentOfRevenue.toFixed(1)}% of total revenue.
@@ -66,11 +67,11 @@ export const CostOfGoodsSoldCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Goods Available for Sale</span>
-                    <span className="text-base font-bold text-white">${totalGoodsAvailable.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(totalGoodsAvailable, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Gross Profit</span>
-                    <span className="text-base font-bold text-white">${grossProfit.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(grossProfit, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Gross Profit Margin</span>
@@ -78,7 +79,7 @@ export const CostOfGoodsSoldCalculator: React.FC = () => {
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Ending Inventory</span>
-                    <span className="text-base font-bold text-white">${endingInventory.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(endingInventory, 2)}</span>
                   </div>
                 </div>
               </div>

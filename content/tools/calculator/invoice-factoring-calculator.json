@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/InvoiceFactoringCalculator.tsx",
-        "fingerprintSha256": "00078ea226c9c2418c58041f4f71bd93285cceec976dab8a127ada51150666e1",
-        "charCount": 5421,
+        "fingerprintSha256": "834246f0186d02f64aca5b1caa6f5ca7dd3f4c87cc0747a252a0cf53989e514d",
+        "charCount": 5439,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:38.977Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:38.977Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/InvoiceFactoringCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Rendering Engine",
@@ -186,10 +186,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 / Canvas 2D engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network requests or image uploads",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "Standard HTML5 Canvas sandbox"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "CRITICAL TECHNICAL LIMITATION: Generates visual mockups on Canvas for design and prototyping. It does NOT compute official GS1/EAN/UPC check digits (Modulo 10) or Code 128 start/stop/checksum characters (Modulo 103).",
@@ -211,6 +210,14 @@
         "question": "What is the difference between 1D barcodes and 2D QR codes?",
         "directAnswer": "1D linear barcodes encode data in one horizontal direction using alternating vertical lines, typically holding 10 to 30 alphanumeric characters. 2D QR codes encode data both horizontally and vertically in a matrix grid, allowing them to store up to 7,089 numeric characters or 4,296 alphanumeric characters including URLs.",
         "contextOrTip": "Use 1D barcodes for inventory part numbers and retail SKUs; use 2D QR codes for website URLs and mobile scanning."
+      },
+      {
+        "question": "What is Code 128 used for?",
+        "directAnswer": "Code 128 is a compact barcode that can hold letters, numbers and symbols, so it is widely used for shipping labels, inventory, asset tags and internal product codes."
+      },
+      {
+        "question": "Can I use this barcode on products sold in stores?",
+        "directAnswer": "Retail checkouts in the US expect UPC or EAN codes with a number registered through GS1. A Code 128 barcode is fine for internal use, but products sold through retailers need a GS1-assigned UPC."
       }
     ],
     "limitationsAndDisclaimers": [

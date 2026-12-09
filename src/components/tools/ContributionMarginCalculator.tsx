@@ -86,17 +86,17 @@ export const ContributionMarginCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3">
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Contribution Margin ($)</div>
-                    <div className="text-lg font-bold text-white mt-0.5">${cmDollars.toLocaleString(undefined, { maximumFractionDigits: 0 })}</div>
+                    <div className="text-lg font-bold text-white mt-0.5">{usd(cmDollars, 0)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Net Operating Profit ($)</div>
                     <div className={`text-lg font-bold mt-0.5 ${netOperatingProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                      ${netOperatingProfit.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                      {usd(netOperatingProfit, 0)}
                     </div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Break-Even Revenue</div>
-                    <div className="text-lg font-bold text-indigo-300 mt-0.5">${breakEvenRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}</div>
+                    <div className="text-lg font-bold text-indigo-300 mt-0.5">{usd(breakEvenRevenue, 0)}</div>
                   </div>
                   <div className="bg-white/5 p-3.5 rounded-xl border border-white/10">
                     <div className="text-[11px] text-slate-400 font-medium">Break-Even Units</div>

@@ -1,118 +1,87 @@
-import React, { useState } from "react";
-import { Calendar, DollarSign, TrendingDown } from "lucide-react";
+import React, { useEffect, useMemo, useState } from "react";
+import { CalendarClock } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
-import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { AmortizationTable } from "../ui/AmortizationTable";
+import { amortize, paymentDate } from "../../utils/calculators/loanMath";
+import { usd } from "../../utils/formatNumber";
+
+/**
+ * Amortization schedule with extra payments: full monthly schedule for any fixed-rate loan, with a recurring extra payment
+ * and an optional one-time lump sum, compared with the original schedule (payoff date, months saved, interest saved).
+ */
+const DEFAULTS = { loan: 400000, rate: 6.5, years: 30, extra: 300, lump: 0, lumpMonth: 12 };
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 export const AmortizationScheduleExtraPayments: React.FC = () => {
-  const [loanAmount, setLoanAmount] = useState<number>(400000);
-  const [interestRate, setInterestRate] = useState<number>(6.5);
-  const [loanTermYears, setLoanTermYears] = useState<number>(30);
-  const [extraMonthlyPayment, setExtraMonthlyPayment] = useState<number>(300);
+  const [v, setV] = useState(DEFAULTS);
+  const [start, setStart] = useState({ month: 0, year: 2027 });
+  useEffect(() => { const d = new Date(); d.setMonth(d.getMonth() + 1); setStart({ month: d.getMonth(), year: d.getFullYear() }); }, []);
+  const num = (k: keyof typeof DEFAULTS, max = Infinity, int = false) => (val: string) =>
+    setV((p) => ({ ...p, [k]: Math.min(max, Math.max(0, int ? Math.round(Number(val) || 0) : Number(val) || 0)) }));
 
-  const calculateAmortization = () => {
-    const P = loanAmount || 0;
-    const r = ((interestRate || 0) / 100) / 12;
-    const n = (loanTermYears || 30) * 12;
-    if (P <= 0 || r <= 0 || n <= 0) return null;
-
-    const baseMonthlyPayment = (P * (r * Math.pow(1 + r, n))) / (Math.pow(1 + r, n) - 1);
-    const standardTotalInterest = (baseMonthlyPayment * n) - P;
-
-    // Accelerated schedule with extra payment
-    let balance = P;
-    let acceleratedInterest = 0;
-    let monthsPaid = 0;
-    const acceleratedPayment = baseMonthlyPayment + (extraMonthlyPayment || 0);
-
-    while (balance > 0 && monthsPaid < n) {
-      monthsPaid++;
-      const interestForMonth = balance * r;
-      acceleratedInterest += interestForMonth;
-      const principalForMonth = Math.min(balance, acceleratedPayment - interestForMonth);
-      balance -= principalForMonth;
-    }
-
-    const monthsSaved = Math.max(0, n - monthsPaid);
-    const interestSaved = Math.max(0, standardTotalInterest - acceleratedInterest);
-
-    return {
-      baseMonthlyPayment,
-      standardTotalInterest,
-      monthsSaved,
-      yearsSaved: (monthsSaved / 12).toFixed(1),
-      interestSaved,
-      payoffYears: (monthsPaid / 12).toFixed(1),
-    };
-  };
-
-  const res = calculateAmortization();
+  const months = Math.max(1, Math.round(v.years * 12));
+  const base = useMemo(() => amortize({ principal: v.loan, annualRatePct: v.rate, months }), [v.loan, v.rate, months]);
+  const plan = useMemo(() => amortize({ principal: v.loan, annualRatePct: v.rate, months, extraMonthly: v.extra, lumpSums: v.lump > 0 ? [{ month: Math.max(1, v.lumpMonth), amount: v.lump }] : [] }), [v, months]);
+  const monthsSaved = base.months - plan.months;
+  const interestSaved = base.totalInterest - plan.totalInterest;
+  const hasExtra = v.extra > 0 || v.lump > 0;
 
   return (
-    <div className="max-w-4xl mx-auto space-y-6">
-      <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-xs space-y-6">
-        <div className="flex items-center justify-between pb-4 border-b border-slate-100">
-          <ToolHeader
-            icon={Calendar}
-            title="Mortgage Payoff Acceleration & Interest Saved"
-            description="Calculate how extra monthly principal payments reduce your mortgage payoff timeline and save thousands in interest."
-          />
-          <ResetButton onReset={() => {
-            setLoanAmount(400000);
-            setInterestRate(6.5);
-            setLoanTermYears(30);
-            setExtraMonthlyPayment(300);
-          }} />
+    <div className="max-w-5xl mx-auto space-y-6">
+      <div className="bg-white p-5 sm:p-8 rounded-3xl border border-slate-200 shadow-xs space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+          <ToolHeader icon={CalendarClock} title="Amortization Schedule with Extra Payments"
+            description="See every payment's interest and principal, and how extra monthly payments or a lump sum change your payoff date and total interest." />
+          <ResetButton onReset={() => setV(DEFAULTS)} />
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
-          <div className="space-y-4">
-            <InputField label="Original Mortgage Principal ($)" type="number" prefix="$" value={loanAmount} onChange={(e) => setLoanAmount(Number(e.target.value))} />
-            <div className="grid grid-cols-2 gap-3">
-              <InputField label="Interest Rate (%)" type="number" suffix="%" value={interestRate} onChange={(e) => setInterestRate(Number(e.target.value))} />
-              <InputField label="Loan Term (Years)" type="number" suffix="yrs" value={loanTermYears} onChange={(e) => setLoanTermYears(Number(e.target.value))} />
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <InputField label="Loan amount" type="number" min={0} prefix="$" value={v.loan} onValueChange={num('loan')} />
+          <InputField label="Interest rate (yearly)" type="number" min={0} max={40} step={0.01} suffix="%" value={v.rate} onValueChange={num('rate', 40)} />
+          <InputField label="Loan term" type="number" min={1} max={40} suffix="years" value={v.years} onValueChange={num('years', 40)} />
+          <InputField label="Extra payment every month" type="number" min={0} prefix="$" value={v.extra} onValueChange={num('extra')} />
+          <InputField label="One-time extra payment" type="number" min={0} prefix="$" value={v.lump} onValueChange={num('lump')} />
+          <InputField label="Make the one-time payment with payment number" type="number" min={1} max={months} value={v.lumpMonth} onValueChange={num('lumpMonth', months, true)} />
+        </div>
+        <div className="flex flex-wrap items-end gap-2">
+          <span className="text-slate-700 text-xs font-semibold w-full">First payment</span>
+          <select aria-label="First payment month" value={start.month} onChange={(e) => setStart((s) => ({ ...s, month: Number(e.target.value) }))}
+            className="px-3 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm">
+            {MONTHS.map((m, i) => <option key={m} value={i}>{m}</option>)}
+          </select>
+          <input aria-label="First payment year" type="number" min={1990} max={2100} value={start.year}
+            onChange={(e) => setStart((s) => ({ ...s, year: Math.min(2100, Math.max(1990, Number(e.target.value) || s.year)) }))}
+            className="w-28 px-3 py-2.5 rounded-xl bg-white border border-slate-300 text-slate-900 text-sm" />
+        </div>
+
+        {v.loan > 0 && (
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+            <div className="p-5 rounded-2xl bg-indigo-600 text-white space-y-1">
+              <span className="text-xs font-bold text-indigo-200">Monthly payment</span>
+              <div className="text-3xl sm:text-4xl font-extrabold">{usd(plan.scheduledPayment)}</div>
+              <p className="text-xs text-indigo-100">{v.extra > 0 ? `${usd(plan.scheduledPayment + v.extra)} with your ${usd(v.extra)} extra` : 'Principal and interest'}</p>
             </div>
-            <InputField
-              label="Extra Monthly Principal Payment ($)"
-              type="number"
-              prefix="$"
-              value={extraMonthlyPayment}
-              onChange={(e) => setExtraMonthlyPayment(Number(e.target.value))}
-              helpText="Additional amount applied directly to principal reduction each month."
-            />
+            <div className="p-5 rounded-2xl border border-slate-200 space-y-1">
+              <span className="text-xs font-semibold text-slate-500">Payoff date</span>
+              <div className="text-2xl font-extrabold text-slate-900">{paymentDate(plan.months, start.year, start.month)}</div>
+              <p className="text-xs text-slate-500">{hasExtra ? `instead of ${paymentDate(base.months, start.year, start.month)}: ${Math.floor(monthsSaved / 12)} yr ${monthsSaved % 12} mo sooner` : `${plan.months} payments`}</p>
+            </div>
+            <div className="p-5 rounded-2xl border border-slate-200 space-y-1">
+              <span className="text-xs font-semibold text-slate-500">Total interest</span>
+              <div className="text-2xl font-extrabold text-slate-900">{usd(plan.totalInterest, 0)}</div>
+              <p className={`text-xs ${hasExtra ? 'text-emerald-700 font-semibold' : 'text-slate-500'}`}>{hasExtra ? `You save ${usd(interestSaved, 0)} in interest` : `Total paid ${usd(plan.totalPaid, 0)}`}</p>
+            </div>
           </div>
-
-          <div className="space-y-4">
-            <ResultCard variant="dark" title="Accelerated Payoff Impact">
-              {res ? (
-                <div className="space-y-4">
-                  <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
-                    <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Total Interest Dollars Saved</span>
-                    <div className="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">
-                      ${Math.round(res.interestSaved).toLocaleString()}
-                    </div>
-                    <p className="text-xs text-slate-400">
-                      Loan paid off in <strong className="text-white">{res.payoffYears} years</strong> instead of {loanTermYears} years ({res.yearsSaved} years early).
-                    </p>
-                  </div>
-
-                  <div className="grid grid-cols-2 gap-3 pt-2">
-                    <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-                      <span className="text-[11px] text-slate-400 block">Base Monthly Payment</span>
-                      <span className="text-base font-bold text-white">${Math.round(res.baseMonthlyPayment).toLocaleString()}</span>
-                    </div>
-                    <div className="p-3 rounded-xl bg-white/5 border border-white/10">
-                      <span className="text-[11px] text-slate-400 block">Months Shaved Off Term</span>
-                      <span className="text-base font-bold text-emerald-400">{res.monthsSaved} Months</span>
-                    </div>
-                  </div>
-                </div>
-              ) : null}
-            </ResultCard>
-          </div>
-        </div>
+        )}
       </div>
+
+      {v.loan > 0 && (
+        <div className="bg-white p-5 sm:p-8 rounded-3xl border border-slate-200 shadow-xs">
+          <AmortizationTable rows={plan.rows} startMonth={start.month} startYear={start.year} />
+        </div>
+      )}
     </div>
   );
 };

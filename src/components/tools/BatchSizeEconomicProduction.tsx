@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Package, TrendingUp, DollarSign, RefreshCw } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -86,7 +87,7 @@ export const BatchSizeEconomicProduction: React.FC = () => {
         />
         <ResultCard
           title="Annual Setup & Holding Cost"
-          value={`$${totalAnnualCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalAnnualCost, 0)}`}
           subtitle="Combined minimum cost"
           variant="light"
         />
@@ -107,7 +108,7 @@ export const BatchSizeEconomicProduction: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Production Lot Feasibility</h4>
         <p className="text-slate-600">
-          Producing in runs of <strong className="text-slate-800">{optimalBatchUnits.toLocaleString()} units</strong> perfectly balances setup changeovers ($${annualSetupCosts.toLocaleString()}/yr) with warehouse carrying costs ($${annualHoldingCosts.toLocaleString()}/yr), saving money compared to smaller or larger lot sizes.
+          Producing in runs of <strong className="text-slate-800">{optimalBatchUnits.toLocaleString()} units</strong> perfectly balances setup changeovers (${usd(annualSetupCosts, 2)}/yr) with warehouse carrying costs (${usd(annualHoldingCosts, 2)}/yr), saving money compared to smaller or larger lot sizes.
         </p>
       </div>
     </div>

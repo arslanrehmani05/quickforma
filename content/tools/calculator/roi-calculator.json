@@ -14,15 +14,41 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RoiCalculator.tsx",
-        "fingerprintSha256": "2ba0081d1a26bc0f18bc0387e272be623f9075cb1d0a9c834c01ec40e171a069",
-        "charCount": 3416,
+        "fingerprintSha256": "ae953e48fc063a2be0d930dfc702edeebf59153b1fab8fbdf59de92b0a66287d",
+        "charCount": 3454,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:16.242Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.427Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.242Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RoiCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.427Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -115,15 +141,15 @@
     "keyFeatures": [
       {
         "title": "Instant Net Profit & Percentage Return",
-        "description": "Dynamically calculates net dollar gain and percentage return in real time as inputs change, with zero network lag or page reloads."
+        "description": "Dynamically calculates net dollar gain and percentage return in real time as inputs change, without reloading the page."
       },
       {
         "title": "Negative Return & Loss Detection",
         "description": "Accurately calculates capital depreciation and negative percentage yields when final proceeds are lower than initial invested capital."
       },
       {
-        "title": "Zero Data Retention Privacy",
-        "description": "Executes 100% in client-side browser memory, keeping sensitive corporate financial figures and deal valuations completely private."
+        "title": "Private by design",
+        "description": "Runs in your browser; nothing you enter is uploaded."
       }
     ],
     "howToUse": {

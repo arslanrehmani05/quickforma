@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { usd } from '../../utils/formatNumber';
 import { FileText, Printer } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { Button } from '../ui/Button';
@@ -51,7 +52,7 @@ export const BillOfSaleGenerator: React.FC = () => {
         <div className="text-center border-b border-slate-200 pb-4">
           <h1 className="text-2xl font-bold text-slate-900 uppercase tracking-tight">BILL OF SALE</h1>
         </div>
-        <p>For valuable consideration of <strong>${(salePrice || 0).toLocaleString()} USD</strong>, the undersigned Seller (<strong>{sellerName}</strong>) hereby sells and transfers to Buyer (<strong>{buyerName}</strong>) the following personal property: <strong>{itemDescription}</strong>.</p>
+        <p>For valuable consideration of <strong>{usd((salePrice || 0), 2)} USD</strong>, the undersigned Seller (<strong>{sellerName}</strong>) hereby sells and transfers to Buyer (<strong>{buyerName}</strong>) the following personal property: <strong>{itemDescription}</strong>.</p>
         <p>Seller warrants that the property is sold 'AS IS' without warranty express or implied, and that Seller holds full legal title.</p>
         <div className="pt-8 grid grid-cols-2 gap-8 text-xs font-sans">
           <div className="border-t border-slate-400 pt-2"><p className="font-bold">{sellerName} (Seller)</p></div>

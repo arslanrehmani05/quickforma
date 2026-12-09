@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { BookOpen, DollarSign, TrendingUp, Award } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -79,25 +80,25 @@ export const CollegeSavingsFiveTwoNineCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Total College Fund at Age 18"
-            value={`$${totalProjectedCollegeFund.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(totalProjectedCollegeFund, 0)}`}
             subtitle={`In ${yearsUntilCollege} years`}
             variant="indigo"
           />
           <ResultCard
             title="Tax-Free Compound Growth"
-            value={`+$${taxFreeGrowthEarnings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usdSigned(taxFreeGrowthEarnings, 0)}`}
             subtitle="100% tax-exempt for qualified tuition"
             variant="indigo"
           />
           <ResultCard
             title="Your Cash Contributions"
-            value={`$${totalOutOfPocketSaved.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(totalOutOfPocketSaved, 0)}`}
             subtitle="Total principal invested"
             variant="light"
           />
           <ResultCard
             title="Annual Tuition Power (4 Yrs)"
-            value={`$${(totalProjectedCollegeFund / 4).toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+            value={`${usd((totalProjectedCollegeFund / 4), 0)}/yr`}
             subtitle="Available budget per academic year"
             variant="light"
           />

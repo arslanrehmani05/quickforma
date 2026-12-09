@@ -82,19 +82,19 @@ export const RetailMarkdownClearanceCalculator: React.FC = () => {
         />
         <ResultCard
           title="Profit / Loss Per Unit"
-          value={`${grossProfitPerUnit >= 0 ? "+" : ""}$${grossProfitPerUnit.toFixed(2)}`}
+          value={`${grossProfitPerUnit >= 0 ? "+" : ""}${usd(grossProfitPerUnit, 2)}`}
           subtitle={`${clearanceMarginPercent.toFixed(1)}% margin`}
           variant="light"
         />
         <ResultCard
           title="Cash Capital Recovered"
-          value={`$${totalCashRecovered.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalCashRecovered, 0)}`}
           subtitle="Liquidation revenue"
           variant="light"
         />
         <ResultCard
           title="Total Margin Contribution"
-          value={`${totalProfitOrLoss >= 0 ? "+" : ""}$${totalProfitOrLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${totalProfitOrLoss >= 0 ? "+" : ""}${usd(totalProfitOrLoss, 0)}`}
           subtitle={totalProfitOrLoss >= 0 ? "Above cost recovery" : "Operating loss on stock"}
           variant="light"
         />

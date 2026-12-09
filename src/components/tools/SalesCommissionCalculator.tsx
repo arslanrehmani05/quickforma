@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { BadgePercent, DollarSign, Target, Award } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -60,7 +61,7 @@ export const SalesCommissionCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Total Commission Earned</div>
                   <div className="text-4xl font-extrabold text-emerald-400">
-                    ${commission.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usd(commission, 0)}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Quota Attainment: <span className="font-bold text-white">{quotaAttainment.toFixed(1)}%</span>
@@ -70,7 +71,7 @@ export const SalesCommissionCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Take-Home (Base + Comm):</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${totalOte.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(totalOte, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Effective Commission Rate:</span>

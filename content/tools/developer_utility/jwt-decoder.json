@@ -71,7 +71,7 @@
       "Token Expiration (exp timestamp)",
       "Air-Gapped Client-Side Debugging"
     ],
-    "summaryDirectAnswer": "The JWT Decoder decodes and formats JSON Web Tokens (RFC 7519) into human-readable JSON header and payload structures directly inside your web browser. Using client-side Base64URL deserialization, it inspects token claims (`sub`, `iss`, `exp`, `iat`) in local browser RAM without sending your sensitive authentication tokens to any external server.",
+    "summaryDirectAnswer": "The JWT Decoder decodes and formats JSON Web Tokens (RFC 7519) into human-readable JSON header and payload structures directly inside your web browser. Using client-side Base64URL deserialization, it inspects token claims (`sub`, `iss`, `exp`, `iat`) in your browser without sending your sensitive authentication tokens to any external server.",
     "seo": {
       "title": "JWT Decoder - Decode JSON Web Tokens Online (100% Client-Side)",
       "description": "Free client-side JWT decoder. Inspect JSON Web Token headers, payload claims, and expiration timestamps with 100% privacy—tokens are never transmitted to any server.",
@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Token Standard",
@@ -111,7 +111,7 @@
       "whatItDoes": "Splits 3-part JSON Web Tokens into their Header, Payload, and Signature segments, deserializing the Base64URL-encoded strings into formatted, indented JSON trees for inspection.",
       "whoShouldUseIt": "Web developers debugging OAuth 2.0 / OpenID Connect authorization flows, engineers verifying Auth0 or Firebase token claims, and security auditors inspecting token expiration.",
       "whenToUseIt": "Use when troubleshooting authentication errors (e.g. 401 Unauthorized or 403 Forbidden), verifying user role permissions, checking token expiration timestamps, or debugging API integrations.",
-      "whyItIsUseful": "Third-party cloud JWT debuggers transmit entered tokens across the public internet to remote servers, exposing active corporate session credentials and user identity data to server logs. This tool decodes tokens 100% locally in your browser RAM with zero network traffic."
+      "whyItIsUseful": "Third-party cloud JWT debuggers transmit entered tokens across the public internet to remote servers, exposing active corporate session credentials and user identity data to server logs. This tool decodes tokens 100% locally in your browser, and what you enter is not sent to a server."
     },
     "keyFeatures": [
       {
@@ -186,10 +186,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "Standard DOM sandbox"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "CRITICAL SECURITY FACT: This tool DECODES token contents for inspection; it DOES NOT VERIFY cryptographic signatures. Never trust an unverified token in a security context.",
@@ -211,6 +210,18 @@
         "question": "Why is it dangerous to paste production JWTs into third-party cloud websites?",
         "directAnswer": "A JWT often serves as an active session credential or Bearer token granting complete account access. Pasting an active token into third-party websites exposes it to remote server logs, analytics trackers, and potential proxy interception. QuickForma executes 100% in your local browser RAM with zero server communication.",
         "contextOrTip": "You can verify our zero-server architecture by using this tool in Airplane Mode."
+      },
+      {
+        "question": "What are the three parts of a JWT?",
+        "directAnswer": "A JWT has a header, a payload and a signature, separated by dots and each Base64URL-encoded. The header names the signing algorithm, the payload holds the claims (such as sub, exp and iat), and the signature lets the server check the token was not changed."
+      },
+      {
+        "question": "How do I check whether a JWT has expired?",
+        "directAnswer": "Look at the exp claim in the payload: it is a Unix timestamp in seconds. If it is earlier than the current time, the token has expired. The iat claim shows when it was issued and nbf, if present, when it becomes valid."
+      },
+      {
+        "question": "Is the data in a JWT encrypted?",
+        "directAnswer": "Usually not. A standard signed JWT (JWS) is only encoded, so anyone who has the token can read the payload. Do not put secrets in it. Encrypted tokens (JWE) exist but are less common."
       }
     ],
     "limitationsAndDisclaimers": [

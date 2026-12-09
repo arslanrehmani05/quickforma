@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp } from 'lucide-react';
 import { ToolSeoWrapper } from '../seo/ToolSeoWrapper';
 import { ROI_CALCULATOR_SEO } from '../../data/sampleToolSeoData';
@@ -58,7 +59,7 @@ export const RoiCalculator: React.FC = () => {
             </div>
             <div className="pt-4 border-t border-indigo-500/80 flex justify-between text-xs text-indigo-100">
               <span>Net Profit Amount:</span>
-              <span className="font-bold text-white">${netProfit.toLocaleString()}</span>
+              <span className="font-bold text-white">{usd(netProfit, 2)}</span>
             </div>
           </div>
         </div>

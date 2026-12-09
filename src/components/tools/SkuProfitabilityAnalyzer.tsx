@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { BarChart3, Plus, Trash2, Tag, TrendingUp, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
@@ -132,7 +133,7 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Gross Profit</span>
               <p className="text-4xl font-extrabold text-emerald-400 mt-1">
-                ${Math.round(totalGrossProfit).toLocaleString()}
+                {usd(Math.round(totalGrossProfit), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">From {totalUnits} total units</span>
             </div>
@@ -142,14 +143,14 @@ export const SkuProfitabilityAnalyzer: React.FC = () => {
               <p className="text-4xl font-extrabold text-white mt-1">
                 {totalRevenue > 0 ? `${blendedMarginPct.toFixed(1)}%` : "—"}
               </p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Revenue: ${Math.round(totalRevenue).toLocaleString()}</span>
+              <span className="text-[11px] text-slate-300 mt-1 block">Revenue: {usd(Math.round(totalRevenue), 2)}</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Top Profit Driver</span>
               <p className="text-2xl font-mono font-bold text-indigo-300 mt-2">{topSku?.sku || "—"}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">
-                ${Math.round((topSku?.unitsSold || 0) * ((topSku?.price || 0) - (topSku?.cogs || 0))).toLocaleString()} profit
+                {usd(Math.round((topSku?.unitsSold || 0) * ((topSku?.price || 0) - (topSku?.cogs || 0))), 2)} profit
               </span>
             </div>
 

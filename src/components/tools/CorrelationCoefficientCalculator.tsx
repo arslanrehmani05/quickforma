@@ -86,7 +86,7 @@ export const CorrelationCoefficientCalculator: React.FC = () => {
           </div>
         )}
 
-        <ResultCard variant="dark" title="Correlation Metrics (n = {n} pairs)">
+        <ResultCard variant="dark" title={`Correlation Metrics (n = ${n} pairs)`}>
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Pearson r</span>

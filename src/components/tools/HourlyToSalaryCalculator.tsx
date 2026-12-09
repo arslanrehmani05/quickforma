@@ -65,19 +65,19 @@ export const HourlyToSalaryCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Annual Equivalent Salary"
-            value={`$${annualSalary.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(annualSalary, 0)}`}
             subtitle="Full-year gross compensation"
             variant="indigo"
           />
           <ResultCard
             title="Monthly Equivalent"
-            value={`$${monthlySalary.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(monthlySalary, 0)}`}
             subtitle="Monthly gross pay"
             variant="light"
           />
           <ResultCard
             title="Bi-Weekly Paycheck"
-            value={`$${biWeeklySalary.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(biWeeklySalary, 0)}`}
             subtitle="Every 2 weeks (26 pay periods)"
             variant="light"
           />

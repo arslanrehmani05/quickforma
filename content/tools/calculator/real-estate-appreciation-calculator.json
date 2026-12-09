@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RealEstateAppreciationCalculator.tsx",
-        "fingerprintSha256": "dbbf1e1c140b9e157dd5fa691dcf553fffda4512909b79135f97ea4618a48fde",
-        "charCount": 4723,
+        "fingerprintSha256": "974800dc23f433fffca9a97502388d8867d019f48ed5aab01398073d5fe8b550",
+        "charCount": 4659,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:40.758Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:40.758Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RealEstateAppreciationCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

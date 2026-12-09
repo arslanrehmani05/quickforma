@@ -101,26 +101,26 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Net Annual Savings"
-          value={`$${netAnnualSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(netAnnualSavings, 0)}`}
           subtitle={netAnnualSavings >= 0 ? "Profitable bulk discount" : "Holding costs exceed savings"}
           variant="indigo"
         />
         <ResultCard
           title="Gross Purchase Savings"
-          value={`$${annualPurchaseSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(annualPurchaseSavings, 0)}`}
           subtitle={`${usd((standardPrice - discountedPrice))} unit discount`}
           variant="light"
         />
         <ResultCard
           title="Extra Holding Cost"
-          value={`-$${incrementalHoldingCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`-${usd(incrementalHoldingCost, 0)}`}
           subtitle={`${annualHoldingCostPercent}% carrying rate`}
           variant="light"
         />
         <ResultCard
           title="ROI on Extra Capital"
           value={`${roiOnExtraCapital.toFixed(1)}%`}
-          subtitle={`On $${extraCapitalRequired.toLocaleString()} capital`}
+          subtitle={`On ${usd(extraCapitalRequired, 2)} capital`}
           variant="light"
         />
       </div>
@@ -129,8 +129,8 @@ export const SupplierVolumeDiscountBreakEven: React.FC = () => {
         <h4 className="font-semibold text-slate-800">Purchasing Feasibility Verdict</h4>
         <p className="text-slate-600">
           {netAnnualSavings > 0
-            ? `Taking the supplier's volume discount yields an extra $${netAnnualSavings.toLocaleString()} in net profit per year after factoring in insurance, storage, and financing costs. It delivers a ${roiOnExtraCapital.toFixed(1)}% return on the incremental $${extraCapitalRequired.toLocaleString()} invested.`
-            : `Caution: Although unit price drops by $${(standardPrice - discountedPrice).toFixed(2)}, the added inventory holding cost of $${incrementalHoldingCost.toLocaleString()} erodes your savings. Stick with the standard order size of ${standardMoq} units.`}
+            ? `Taking the supplier's volume discount yields an extra ${usd(netAnnualSavings, 2)} in net profit per year after factoring in insurance, storage, and financing costs. ${extraCapitalRequired > 0 ? `It delivers a ${roiOnExtraCapital.toFixed(1)}% return on the extra ${usd(extraCapitalRequired, 2)} tied up in stock.` : 'It does not tie up any extra cash in stock.'}`
+            : `Caution: Although unit price drops by ${usd((standardPrice - discountedPrice), 2)}, the added inventory holding cost of ${usd(incrementalHoldingCost, 2)} erodes your savings. Stick with the standard order size of ${standardMoq} units.`}
         </p>
       </div>
     </div>

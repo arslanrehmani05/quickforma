@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { DollarSign, ShieldCheck, TrendingUp, AlertTriangle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -66,13 +67,13 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Break-Even Revenue"
-          value={`$${breakEvenRevenue.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+          value={`${usd(breakEvenRevenue, 0)}`}
           subtitle="Zero profit threshold"
           variant="indigo"
         />
         <ResultCard
           title="Margin of Safety ($)"
-          value={`$${marginOfSafetyDollars.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+          value={`${usd(marginOfSafetyDollars, 0)}`}
           subtitle="Revenue buffer"
           variant="light"
         />
@@ -84,7 +85,7 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
         />
         <ResultCard
           title="Monthly Run Rate Needed"
-          value={`$${(breakEvenRevenue / 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd((breakEvenRevenue / 12), 0)}`}
           subtitle="Per month to breakeven"
           variant="light"
         />
@@ -93,7 +94,7 @@ export const BreakEvenRevenueCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Financial Breakdown</h4>
         <p className="text-slate-600">
-          At break-even revenue of <strong className="text-slate-800">${breakEvenRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong>, your variable costs will absorb <strong className="text-slate-800">${variableCostsAtBreakeven.toLocaleString(undefined, { maximumFractionDigits: 0 })}</strong> and your fixed costs of <strong className="text-slate-800">${fixedCosts.toLocaleString()}</strong> are 100% covered.
+          At break-even revenue of <strong className="text-slate-800">{usd(breakEvenRevenue, 0)}</strong>, your variable costs will absorb <strong className="text-slate-800">{usd(variableCostsAtBreakeven, 0)}</strong> and your fixed costs of <strong className="text-slate-800">{usd(fixedCosts, 2)}</strong> are 100% covered.
         </p>
       </div>
     </div>

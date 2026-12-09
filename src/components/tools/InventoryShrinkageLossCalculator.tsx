@@ -69,7 +69,7 @@ export const InventoryShrinkageLossCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Shrinkage Dollar Loss"
-          value={`$${dollarShrinkage.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(dollarShrinkage, 0)}`}
           subtitle="Missing inventory value"
           variant="indigo"
         />
@@ -96,7 +96,7 @@ export const InventoryShrinkageLossCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Loss Prevention Assessment</h4>
         <p className="text-slate-600">
-          According to the National Retail Federation (NRF), average retail shrinkage sits at 1.4% to 1.6% of sales. Your shrinkage rate is <strong className="text-slate-800">{shrinkagePercentOfSales.toFixed(2)}%</strong>. Implementing cycle counts and RFID tagging can recover up to 40% of this annual <strong className="text-slate-800">${dollarShrinkage.toLocaleString()}</strong> loss.
+          According to the National Retail Federation (NRF), average retail shrinkage sits at 1.4% to 1.6% of sales. Your shrinkage rate is <strong className="text-slate-800">{shrinkagePercentOfSales.toFixed(2)}%</strong>. Implementing cycle counts and RFID tagging can recover up to 40% of this annual <strong className="text-slate-800">{usd(dollarShrinkage, 2)}</strong> loss.
         </p>
       </div>
     </div>

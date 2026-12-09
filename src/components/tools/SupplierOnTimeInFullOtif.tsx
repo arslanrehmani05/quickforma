@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { CheckCircle2, AlertOctagon, TrendingUp, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -118,7 +119,7 @@ export const SupplierOnTimeInFullOtif: React.FC = () => {
         />
         <ResultCard
           title="Retailer Fine Chargeback"
-          value={`-$${penaltyChargeback.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`-${usd(penaltyChargeback, 0)}`}
           subtitle={`${retailerPenaltyRatePercent}% fine on failed lines`}
           variant="light"
         />
@@ -127,7 +128,7 @@ export const SupplierOnTimeInFullOtif: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Big-Box Vendor Compliance</h4>
         <p className="text-slate-600">
-          Tier 1 retailers (Walmart, Target, Home Depot) mandate a minimum 98% OTIF benchmark. With an OTIF of <strong className="text-slate-800">{otifPercent.toFixed(1)}%</strong>, you face <strong className="text-slate-800">${penaltyChargeback.toLocaleString()}</strong> in automatic invoice deduction fines across {defectLines} non-compliant order lines.
+          Tier 1 retailers (Walmart, Target, Home Depot) mandate a minimum 98% OTIF benchmark. With an OTIF of <strong className="text-slate-800">{otifPercent.toFixed(1)}%</strong>, you face <strong className="text-slate-800">{usd(penaltyChargeback, 2)}</strong> in automatic invoice deduction fines across {defectLines} non-compliant order lines.
         </p>
       </div>
     </div>

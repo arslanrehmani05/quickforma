@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { PieChart, Plus, Trash2, ShieldAlert } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
@@ -150,12 +151,12 @@ export const CapTableCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Post-Money Valuation</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${postMoneyValuation.toLocaleString()}</p>
-              <span className="text-[11px] text-slate-300 mt-1 block">Pre (${preMoneyValuation.toLocaleString()}) + Raised</span>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(postMoneyValuation, 2)}</p>
+              <span className="text-[11px] text-slate-300 mt-1 block">Pre ({usd(preMoneyValuation, 2)}) + Raised</span>
             </div>
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Share Price</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${pricePerShare.toFixed(3)}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(pricePerShare, 3)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Per common share</span>
             </div>
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building, TrendingDown, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -20,7 +21,7 @@ export const VacancyRateLossCalculator: React.FC = () => {
 
   const grossPotentialAnnualRent = totalUnits * monthlyRentPerUnit * 12;
   const vacancyLossRent = (grossPotentialAnnualRent / 365) * unoccupiedDaysPerYear;
-  const totalEconomicLoss = vacancyLossRent + uncollectedBadDebt;
+  const totalEconomicLoss = Math.min(grossPotentialAnnualRent, vacancyLossRent + uncollectedBadDebt);
   const effectiveGrossIncome = grossPotentialAnnualRent - totalEconomicLoss;
   const economicVacancyRatePercent = grossPotentialAnnualRent > 0 ? (totalEconomicLoss / grossPotentialAnnualRent) * 100 : 0;
 
@@ -81,19 +82,19 @@ export const VacancyRateLossCalculator: React.FC = () => {
         />
         <ResultCard
           title="Effective Gross Income (EGI)"
-          value={`$${effectiveGrossIncome.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(effectiveGrossIncome, 0)}`}
           subtitle="Actual realized cash"
           variant="light"
         />
         <ResultCard
           title="Total Vacancy & Credit Loss"
-          value={`-$${totalEconomicLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`-${usd(totalEconomicLoss, 0)}`}
           subtitle="Downtime + skipped rent"
           variant="light"
         />
         <ResultCard
           title="Gross Potential Rent (100%)"
-          value={`$${grossPotentialAnnualRent.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(grossPotentialAnnualRent, 0)}`}
           subtitle="Theoretical max rent"
           variant="light"
         />
@@ -102,7 +103,7 @@ export const VacancyRateLossCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Underwriting Assessment</h4>
         <p className="text-slate-600">
-          At an economic vacancy of <strong className="text-slate-800">{economicVacancyRatePercent.toFixed(1)}%</strong>, the building loses <strong className="text-slate-800">${totalEconomicLoss.toLocaleString()} annually</strong> from physical empty days and uncollected bad debt, delivering <strong className="text-slate-800">${effectiveGrossIncome.toLocaleString()} in Effective Gross Income</strong> into operations.
+          At an economic vacancy of <strong className="text-slate-800">{economicVacancyRatePercent.toFixed(1)}%</strong>, the building loses <strong className="text-slate-800">{usd(totalEconomicLoss, 2)} annually</strong> from physical empty days and uncollected bad debt, delivering <strong className="text-slate-800">{usd(effectiveGrossIncome, 2)} in Effective Gross Income</strong> into operations.
         </p>
       </div>
     </div>

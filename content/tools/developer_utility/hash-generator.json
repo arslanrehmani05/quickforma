@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Hash Algorithms",
@@ -111,7 +111,7 @@
       "whatItDoes": "Computes mathematical message digests of input text using federal standard SHA-256 and SHA-512 algorithms directly through native browser assembly.",
       "whoShouldUseIt": "Developers verifying data integrity checksums, security engineers generating API authentication signatures (HMAC baselines), and database administrators hashing unique keys.",
       "whenToUseIt": "Use when verifying downloaded package checksums, constructing content-addressable storage keys, validating password hash structures, or debugging API request signatures.",
-      "whyItIsUseful": "Third-party cloud hash generators frequently log entered text strings into server databases, presenting severe security hazards if developers enter API tokens, passwords, or sensitive keys. This tool uses the local browser Web Crypto API with zero network exposure."
+      "whyItIsUseful": "Third-party cloud hash generators frequently log entered text strings into server databases, presenting severe security hazards if developers enter API tokens, passwords, or sensitive keys. This tool uses the local browser Web Crypto API so what you enter is not sent to a server."
     },
     "keyFeatures": [
       {
@@ -196,10 +196,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 / Web Crypto engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "W3C Secure Context Web Worker / Main Thread RAM isolation"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "Hashing is strictly one-way (irreversible); you cannot recover the original plaintext from the digest.",
@@ -221,6 +220,18 @@
         "question": "Why are SHA-256 and SHA-512 considered secure while MD5 is not?",
         "directAnswer": "MD5 has been mathematically broken since 2004 because researchers discovered practical methods to generate \"collisions\" (two different inputs producing the exact same hash). SHA-256 has 2^256 possible outputs—more than the number of atoms in the observable universe—making collision attacks physically impossible with current computing technology.",
         "contextOrTip": "Never use MD5 or SHA-1 for digital signatures or security certificates."
+      },
+      {
+        "question": "Can a hash be reversed to get the original text?",
+        "directAnswer": "No. A hash function is one-way: there is no formula to get the input back from the output. Short or common inputs can still be found by guessing and comparing, which is why passwords need a slow, salted algorithm such as bcrypt or Argon2."
+      },
+      {
+        "question": "Should I use SHA-256 to store passwords?",
+        "directAnswer": "Not on its own. SHA-256 is designed to be fast, which helps attackers try billions of guesses. Passwords should be stored with a slow, salted password-hashing function such as Argon2, bcrypt or scrypt."
+      },
+      {
+        "question": "How do I check a file or download against a published hash?",
+        "directAnswer": "Hash the exact same data with the same algorithm and compare the result with the published value character by character. If even one character differs, the data is not identical to the original."
       }
     ],
     "limitationsAndDisclaimers": [

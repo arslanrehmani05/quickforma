@@ -3,6 +3,9 @@ import { Grid, Calculator, Layers, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fmtReal } from "../../utils/calculators/bigMath";
+
+const f = (v: number) => fmtReal(v, 6);
 
 export const MatrixAlgebraCalculator: React.FC = () => {
   const [a11, setA11] = useState<number>(3);
@@ -19,7 +22,7 @@ export const MatrixAlgebraCalculator: React.FC = () => {
   const detA = a11 * a22 - a12 * a21;
 
   // Inverse of A (if det != 0)
-  const isSingular = detA === 0;
+  const isSingular = Math.abs(detA) < 1e-12;
   const invA = !isSingular ? {
     i11: a22 / detA,
     i12: -a12 / detA,
@@ -64,7 +67,7 @@ export const MatrixAlgebraCalculator: React.FC = () => {
               <input aria-label="A22" type="number" value={a22} onChange={(e) => setA22(Number(e.target.value))} className="px-3 py-2 text-center text-sm font-semibold rounded-lg border border-slate-200 bg-white" />
             </div>
             <p className="text-xs text-slate-500 text-center font-mono">
-              det(A) = ({a11} × {a22}) - ({a12} × {a21}) = {detA}
+              det(A) = ({a11} × {a22}) - ({a12} × {a21}) = {f(detA)}
             </p>
           </div>
 
@@ -91,20 +94,20 @@ export const MatrixAlgebraCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Product (A × B)</span>
               <div className="grid grid-cols-2 gap-1 text-sm font-mono font-bold text-emerald-400 mt-2">
-                <span className="bg-black/20 py-1 rounded">{prod11}</span>
-                <span className="bg-black/20 py-1 rounded">{prod12}</span>
-                <span className="bg-black/20 py-1 rounded">{prod21}</span>
-                <span className="bg-black/20 py-1 rounded">{prod22}</span>
+                <span className="bg-black/20 py-1 rounded">{f(prod11)}</span>
+                <span className="bg-black/20 py-1 rounded">{f(prod12)}</span>
+                <span className="bg-black/20 py-1 rounded">{f(prod21)}</span>
+                <span className="bg-black/20 py-1 rounded">{f(prod22)}</span>
               </div>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Addition (A + B)</span>
               <div className="grid grid-cols-2 gap-1 text-sm font-mono font-bold text-indigo-300 mt-2">
-                <span className="bg-black/20 py-1 rounded">{sum11}</span>
-                <span className="bg-black/20 py-1 rounded">{sum12}</span>
-                <span className="bg-black/20 py-1 rounded">{sum21}</span>
-                <span className="bg-black/20 py-1 rounded">{sum22}</span>
+                <span className="bg-black/20 py-1 rounded">{f(sum11)}</span>
+                <span className="bg-black/20 py-1 rounded">{f(sum12)}</span>
+                <span className="bg-black/20 py-1 rounded">{f(sum21)}</span>
+                <span className="bg-black/20 py-1 rounded">{f(sum22)}</span>
               </div>
             </div>
 
@@ -112,10 +115,10 @@ export const MatrixAlgebraCalculator: React.FC = () => {
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Inverse A⁻¹</span>
               {invA ? (
                 <div className="grid grid-cols-2 gap-1 text-xs font-mono font-bold text-white mt-2">
-                  <span className="bg-black/20 py-1 rounded">{invA.i11.toFixed(2)}</span>
-                  <span className="bg-black/20 py-1 rounded">{invA.i12.toFixed(2)}</span>
-                  <span className="bg-black/20 py-1 rounded">{invA.i21.toFixed(2)}</span>
-                  <span className="bg-black/20 py-1 rounded">{invA.i22.toFixed(2)}</span>
+                  <span className="bg-black/20 py-1 rounded">{f(invA.i11)}</span>
+                  <span className="bg-black/20 py-1 rounded">{f(invA.i12)}</span>
+                  <span className="bg-black/20 py-1 rounded">{f(invA.i21)}</span>
+                  <span className="bg-black/20 py-1 rounded">{f(invA.i22)}</span>
                 </div>
               ) : (
                 <p className="text-xs text-rose-300 mt-3 font-semibold">Singular (No Inverse)</p>

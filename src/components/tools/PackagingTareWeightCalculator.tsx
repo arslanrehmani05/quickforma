@@ -113,7 +113,7 @@ export const PackagingTareWeightCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Packaging Lightweighting Opportunity</h4>
         <p className="text-slate-600">
-          Empty pallets and corrugated cardboard constitute <strong className="text-slate-800">{tareWeightPercent.toFixed(1)}% of your gross freight bill</strong>. On {annualPalletsShipped} pallets, you spend <strong className="text-slate-800">{usd(totalAnnualTareFreightCost, 2)} per year</strong> transporting dead tare weight. Switching to lightweight composite pallets (saving 10 kg/pallet) would save <strong className="text-slate-800">{usd((10 * freightRatePerKg * annualPalletsShipped), 2)}</strong> annually.
+          Empty pallets and corrugated cardboard constitute <strong className="text-slate-800">{tareWeightPercent.toFixed(1)}% of the weight you ship</strong>. On {annualPalletsShipped} pallets, you spend <strong className="text-slate-800">{usd(totalAnnualTareFreightCost, 2)} per year</strong> transporting dead tare weight. Switching to lightweight composite pallets (saving 10 kg/pallet) would save <strong className="text-slate-800">{usd((10 * freightRatePerKg * annualPalletsShipped), 2)}</strong> annually.
         </p>
       </div>
     </div>

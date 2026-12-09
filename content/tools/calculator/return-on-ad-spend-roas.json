@@ -105,7 +105,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Evaluation Metrics",
@@ -269,6 +269,22 @@
       {
         "question": "How should iOS 14+ tracking limitations be factored into ROAS?",
         "directAnswer": "Pixel tracking often under-reports conversions due to browser privacy restrictions. Compare in-platform reported ROAS with server-side conversion API (CAPI) data and overall store Marketing Efficiency Ratio (MER) to establish true commercial ad performance."
+      },
+      {
+        "question": "What is a good ROAS?",
+        "directAnswer": "It depends on your margin. With a 65% product margin, break-even ROAS is 1.54×, so a 4.00× ROAS is well above it. With a 20% margin, break-even is 5.0×, and a 4.00× ROAS loses money. Compare ROAS with your own break-even, not a generic target."
+      },
+      {
+        "question": "How is ROAS shown as a percentage?",
+        "directAnswer": "A ROAS of 4.00× is 400%. It means 4.00 of revenue for every 1.00 spent on ads, so 34,000 of revenue on 8,500 of ad spend."
+      },
+      {
+        "question": "What costs does the net profit figure leave out?",
+        "directAnswer": "It subtracts only ad spend from gross profit (revenue × margin). Shipping, payment fees, software and staff are not deducted unless your gross margin already includes them. In the example, gross profit is 22,100 and net profit after ads is 13,600."
+      },
+      {
+        "question": "Why does ROAS often fall as I spend more?",
+        "directAnswer": "Platforms first reach the people most likely to buy, and each extra dollar reaches colder audiences. Compare your overall ROAS with the return on the next dollar, and scale only while that marginal return stays above break-even."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -208,7 +208,7 @@
       },
       {
         "question": "Why is it dangerous to paste production JWTs into third-party cloud websites?",
-        "directAnswer": "A JWT often serves as an active session credential or Bearer token granting complete account access. Pasting an active token into third-party websites exposes it to remote server logs, analytics trackers, and potential proxy interception. QuickForma executes 100% in your local browser RAM with zero server communication.",
+        "directAnswer": "A JWT is often a live session credential, and a site that sends it to its own server could expose it in server logs or to third parties. QuickForma decodes the token in your browser, so the token is not sent to our servers. Even so, use test tokens where possible, and revoke or rotate any production token you have pasted into a website.",
         "contextOrTip": "You can verify our zero-server architecture by using this tool in Airplane Mode."
       },
       {

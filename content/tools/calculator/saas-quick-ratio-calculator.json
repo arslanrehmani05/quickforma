@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -253,23 +253,31 @@
     "faqs": [
       {
         "question": "What is the SaaS quick ratio?",
-        "directAnswer": "MRR gained divided by MRR lost."
+        "directAnswer": "MRR gained divided by MRR lost: (new + expansion) ÷ (churned + contraction). With 18,000 new, 7,500 expansion, 4,200 churned and 1,800 contraction, that is 25,500 ÷ 6,000 = 4.25, with net new MRR of 19,500."
       },
       {
         "question": "What is a good SaaS quick ratio?",
-        "directAnswer": "A SaaS quick ratio of 4 or higher is generally considered strong."
+        "directAnswer": "A ratio of 4 or higher is widely seen as strong, meaning you add four dollars of MRR for every dollar you lose. Between 1 and 4 you are growing but with a leaky base, and below 1 recurring revenue is shrinking."
+      },
+      {
+        "question": "What happens if churn gets worse?",
+        "directAnswer": "The ratio falls quickly. If churned plus contraction MRR doubled from 6,000 to 12,000, the ratio would drop from 4.25 to 2.13 even with the same new and expansion MRR."
       },
       {
         "question": "Is it the same as the accounting quick ratio?",
-        "directAnswer": "No, it is a growth metric, not a liquidity ratio."
+        "directAnswer": "No. The accounting quick ratio compares liquid assets with current liabilities to measure short-term solvency. The SaaS quick ratio is a growth-efficiency metric based on recurring revenue."
       },
       {
         "question": "What counts as contraction?",
-        "directAnswer": "Downgrades from existing customers."
+        "directAnswer": "Downgrades from existing customers: fewer seats, a cheaper plan or reduced usage. Cancellations are churn. Both reduce MRR, so both go in the denominator."
+      },
+      {
+        "question": "Why can the ratio be misleading for early-stage companies?",
+        "directAnswer": "With few customers, a single large signup or cancellation can swing it widely from month to month. Look at a trailing three-month figure and read it alongside net new MRR, which here is 19,500 a month, or 234,000 of annualized recurring revenue added."
       },
       {
         "question": "How often should I measure it?",
-        "directAnswer": "Review it monthly or quarterly alongside net MRR growth."
+        "directAnswer": "Monthly, using the same definitions each time, and look at the trend over a quarter. A falling ratio is an early warning that churn or slowing sales is starting to outweigh growth."
       }
     ],
     "limitationsAndDisclaimers": [

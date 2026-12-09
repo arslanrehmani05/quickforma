@@ -17,7 +17,12 @@ export const ChurnRateImpactCalculator: React.FC = () => {
   const annualLostArr = monthlyLostMrr * 12;
 
   const netMonthlyGrowth = (monthlyNewCustomers || 0) - monthlyLostCustomers;
-  const annualProjectedCustomers = Math.max(0, (startingCustomers || 0) + netMonthlyGrowth * 12);
+  // 12-month projection: churn is applied to the customer base each month, since the base changes as customers join and leave
+  let projectedBase = Math.max(0, startingCustomers || 0);
+  for (let m = 0; m < 12; m++) {
+    projectedBase = Math.max(0, projectedBase * (1 - Math.min(100, Math.max(0, monthlyChurnRate || 0)) / 100) + (monthlyNewCustomers || 0));
+  }
+  const annualProjectedCustomers = Math.round(projectedBase);
   const netArrImpact = netMonthlyGrowth * (arpuMonthly || 0) * 12;
 
   return (
@@ -49,7 +54,7 @@ export const ChurnRateImpactCalculator: React.FC = () => {
             <ResultCard variant="dark" title="Revenue Attrition Drag">
               <div className="space-y-4">
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
-                  <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Annual Lost ARR from Churn</div>
+                  <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Annualized Lost ARR from Churn</div>
                   <div className="text-4xl font-extrabold text-rose-300">
                     -{usd(annualLostArr, 0)}
                   </div>
@@ -60,7 +65,7 @@ export const ChurnRateImpactCalculator: React.FC = () => {
 
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
-                    <span className="text-slate-400">Net Monthly Customer Delta:</span>
+                    <span className="text-slate-400">Net Customer Change, Month 1:</span>
                     <p className={`font-bold text-sm mt-0.5 ${netMonthlyGrowth >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
                       {netMonthlyGrowth >= 0 ? `+${netMonthlyGrowth}` : netMonthlyGrowth} accounts/mo
                     </p>

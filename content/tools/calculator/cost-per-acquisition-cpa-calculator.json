@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -273,23 +273,31 @@
     "faqs": [
       {
         "question": "How do you calculate CPA?",
-        "directAnswer": "Divide total marketing spend by the number of customers acquired."
+        "directAnswer": "Divide total marketing spend by the customers you acquired. Spending 12,500 to win 250 customers is a CPA of 50. Use the same period for both numbers."
       },
       {
         "question": "What is a good LTV to CPA ratio?",
-        "directAnswer": "A ratio of 3:1 or higher is usually considered healthy."
+        "directAnswer": "This calculator labels 3.0 or higher as excellent, 2.0 to 3.0 as healthy and below 2.0 as marginal. With a lifetime value of 185 and a CPA of 50, the ratio is 3.7:1, leaving a 135 surplus per customer."
+      },
+      {
+        "question": "What happens if CPA rises?",
+        "directAnswer": "The ratio falls fast. If CPA climbed from 50 to 75 with the same 185 lifetime value, the ratio would drop to 2.47:1 and the surplus per customer to 110."
       },
       {
         "question": "What is the difference between CPA and CAC?",
-        "directAnswer": "They are often used interchangeably; CAC may include sales costs too."
+        "directAnswer": "They are often used interchangeably. CAC usually also includes sales salaries and tooling, while CPA often refers to the cost of a campaign or channel. Pick one definition and use it consistently."
       },
       {
         "question": "Should LTV use revenue or profit?",
-        "directAnswer": "Profit (margin) gives a truer picture."
+        "directAnswer": "Profit. Revenue LTV flatters the ratio because it ignores the cost of serving the customer. With a 185 revenue LTV and a 60% margin, the gross-profit LTV is 111, so the ratio against a CPA of 50 is 2.2:1, not 3.7:1."
+      },
+      {
+        "question": "What spend should I include?",
+        "directAnswer": "Ad spend plus the costs of getting those customers: creative, agency fees, tools and, for CAC, the time of the people who sell. Leaving costs out makes CPA look better than it is."
       },
       {
         "question": "How can I reduce CPA?",
-        "directAnswer": "Improve targeting and conversion rates."
+        "directAnswer": "Improve targeting, landing pages and offers to lift conversion, cut spend on the weakest campaigns, and use retargeting and referrals, which usually cost less per customer than cold traffic."
       }
     ],
     "limitationsAndDisclaimers": [

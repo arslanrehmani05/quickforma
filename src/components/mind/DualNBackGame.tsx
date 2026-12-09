@@ -177,9 +177,11 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
   const totalPosMatches = trialsRef.current.slice(nLevel).filter((item, i) => item.position === trialsRef.current[i].position).length;
   const totalLetterMatches = trialsRef.current.slice(nLevel).filter((item, i) => item.letter === trialsRef.current[i].letter).length;
   const totalScoredTrials = Math.max(1, TOTAL_TRIALS - nLevel);
-  const totalHits = posHits + letterHits;
-  const totalOpportunities = Math.max(1, totalPosMatches + totalLetterMatches);
-  const accuracyPct = Math.min(100, Math.round((totalHits / totalOpportunities) * 100));
+  // Accuracy counts every decision: a hit on a match or a correct non-press on a non-match is right; a miss or a false alarm is wrong.
+  // (Hits alone would let someone score 100% by pressing both keys on every trial.)
+  const posCorrect = posHits + Math.max(0, totalScoredTrials - totalPosMatches - posFalseAlarms);
+  const letterCorrect = letterHits + Math.max(0, totalScoredTrials - totalLetterMatches - letterFalseAlarms);
+  const accuracyPct = Math.max(0, Math.min(100, Math.round(((posCorrect + letterCorrect) / (2 * totalScoredTrials)) * 100)));
 
   return (
     <div className="space-y-8 py-4 max-w-4xl mx-auto">
@@ -381,7 +383,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
 
           <div className="p-4 rounded-2xl bg-indigo-50/60 border border-indigo-100 flex items-center justify-between text-left">
             <div>
-              <span className="text-xs font-extrabold text-indigo-700 uppercase tracking-wider">Overall Match Accuracy</span>
+              <span className="text-xs font-extrabold text-indigo-700 uppercase tracking-wider">Overall Accuracy (hits and correct passes)</span>
               <p className="text-xs text-slate-600">Correct target identifications</p>
             </div>
             <div className="text-2xl font-black text-indigo-700">{accuracyPct}%</div>

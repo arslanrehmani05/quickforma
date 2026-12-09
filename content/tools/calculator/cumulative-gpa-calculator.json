@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -260,23 +260,31 @@
     "faqs": [
       {
         "question": "How do you calculate cumulative GPA?",
-        "directAnswer": "Add all quality points (grade points × credits) and divide by total credits."
+        "directAnswer": "Multiply each course’s grade points by its credits to get quality points, add them all up, and divide by the total credits. With a prior 3.20 over 45 credits (144 quality points) and a new semester worth 40.3 quality points over 11 credits, the cumulative GPA is (144 + 40.3) ÷ 56 = 3.29."
       },
       {
-        "question": "Does every course count equally?",
-        "directAnswer": "No, courses with more credits count more."
+        "question": "Why does one semester barely change my cumulative GPA?",
+        "directAnswer": "Every credit you have already earned carries weight, so the more credits behind your GPA, the less a single term moves it. A perfect 4.0 over 15 credits lifts a 3.20 over 45 credits to (144 + 60) ÷ 60 = 3.40, but the same semester on 90 prior credits only gets you to (288 + 60) ÷ 105 = 3.31."
       },
       {
-        "question": "How many credits move GPA most?",
-        "directAnswer": "The more prior credits you have, the less one semester changes the average."
+        "question": "What semester GPA do I need to reach my target cumulative GPA?",
+        "directAnswer": "Work backwards: needed GPA = (target × total credits after the term − current quality points) ÷ credits you will take. To reach 3.50 from 3.20 over 45 credits with 15 new credits, you would need (3.5 × 60 − 144) ÷ 15 = 4.4, which is impossible in one semester, so plan the climb over two or more terms."
       },
       {
         "question": "Do plus and minus grades count?",
-        "directAnswer": "Yes on the scale used here, for example A- is 3.7."
+        "directAnswer": "Yes. On the usual 4.0 scale A is 4.0, A- is 3.7, B+ is 3.3, B is 3.0 and B- is 2.7. Some schools give an A+ 4.3 or ignore plus and minus entirely, so check your registrar’s scale if your transcript GPA differs slightly from the calculator."
+      },
+      {
+        "question": "How do repeated or retaken courses affect it?",
+        "directAnswer": "Many schools replace the old grade with the new one, others average both. If yours replaces it, remove the old course from your prior GPA and credits first, and then add the retake as a new course. Your registrar’s grade replacement policy decides which applies."
+      },
+      {
+        "question": "Are pass/fail and withdrawn courses included?",
+        "directAnswer": "No. Pass/fail (P/NP) and withdrawn (W) courses do not carry grade points, so leave them out of both the prior credits and this semester’s course list. They may still count toward credits needed to graduate."
       },
       {
         "question": "Can I use it for a weighted GPA?",
-        "directAnswer": "This tool uses the standard 4.0 scale; weighted GPAs need a weighted scale."
+        "directAnswer": "This calculator uses the standard unweighted 4.0 scale, which is what most colleges report. For honors and AP classes that add extra points, use the high school GPA calculator or the honors, AP and IB calculator."
       }
     ],
     "limitationsAndDisclaimers": [

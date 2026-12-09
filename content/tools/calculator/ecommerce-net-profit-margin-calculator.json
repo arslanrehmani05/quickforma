@@ -157,7 +157,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms per adjustment)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Comprehensive Cost Stack",
@@ -367,7 +367,23 @@
       },
       {
         "question": "Is my store revenue data uploaded or stored by this tool?",
-        "directAnswer": "No. All P&L math executes 100% locally in your browser memory. No financial numbers are ever transmitted or tracked."
+        "directAnswer": "No. The calculations run in your browser, so the numbers you enter are not sent to our servers or stored."
+      },
+      {
+        "question": "What happens to profit if ad spend rises 20%?",
+        "directAnswer": "Ad spend of 18,000 becomes 21,600, which is 3,600 more, so profit falls from 19,525 to 15,925, a net margin of 21.2% instead of 26.0%, unless sales rise to pay for it."
+      },
+      {
+        "question": "Does the calculator include the fixed fee on each payment?",
+        "directAnswer": "No. It applies only the percentage rate to gross sales: 2.9% of 75,000 is 2,175. A per-transaction fee, such as 30 cents, is extra. On 1,000 orders that would add about 300 a month."
+      },
+      {
+        "question": "What costs are not included?",
+        "directAnswer": "Returns and refunds, taxes, rent, staff and owner pay are not in the model unless you include them in the inputs. Subtract those from net profit to see what is left for you."
+      },
+      {
+        "question": "How can I improve my net margin?",
+        "directAnswer": "Look at the biggest cost lines first. In the example, COGS is 32% of sales, ads 24%, shipping 12.7%, merchant fees 2.9% and software 2.4%, so a 10% cut in COGS would add 2,400 a month while the same cut in software would add only 180."
       }
     ],
     "limitationsAndDisclaimers": [

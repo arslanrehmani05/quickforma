@@ -206,7 +206,7 @@
       },
       {
         "question": "Is my text sent to any external server during case conversion?",
-        "directAnswer": "No. All string processing executes 100% within your local browser memory using JavaScript native string replacement methods. Zero bytes are transmitted to any server.",
+        "directAnswer": "No. The conversion runs in your browser, so the text you enter is not sent to our servers.",
         "contextOrTip": "You can safely clean private databases, customer emails, and confidential documents."
       },
       {

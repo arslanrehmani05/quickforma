@@ -199,7 +199,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 15 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Analysis Model",
@@ -357,6 +357,22 @@
       {
         "question": "What happens if variable cost per unit exceeds the selling price?",
         "directAnswer": "If variable costs exceed selling price, the contribution margin is negative, meaning the business loses money on every unit sold. Under this condition, breaking even is mathematically impossible regardless of volume."
+      },
+      {
+        "question": "How many units do I need to sell to reach a profit target?",
+        "directAnswer": "Add the target to fixed costs before dividing. With 5,000 of fixed costs, a 30 margin per unit and a 2,000 profit goal, you need (5,000 + 2,000) ÷ 30 = 233.3, so 234 units."
+      },
+      {
+        "question": "How does raising my price change break-even?",
+        "directAnswer": "A higher price raises the margin per unit and lowers the break-even point. At 55 instead of 50, margin per unit is 35 and break-even falls from 167 to 5,000 ÷ 35 = 142.9, so 143 units."
+      },
+      {
+        "question": "What is margin of safety?",
+        "directAnswer": "How far sales can fall before you lose money: (forecast − break-even) ÷ forecast. If you expect to sell 250 units and break even at 167, the margin of safety is 83 ÷ 250 = 33.2%."
+      },
+      {
+        "question": "What does break-even analysis assume?",
+        "directAnswer": "A constant price, constant variable cost per unit, fixed costs that stay fixed, and a single product. Real businesses with several products or step-up costs should run it per product or per scenario."
       }
     ],
     "limitationsAndDisclaimers": [

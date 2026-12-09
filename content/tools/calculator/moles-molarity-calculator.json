@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,31 @@
     "faqs": [
       {
         "question": "How do you calculate molarity?",
-        "directAnswer": "Divide moles of solute by liters of solution."
+        "directAnswer": "Molarity (M) = moles of solute ÷ liters of solution. If you dissolve 5.844 g of NaCl (0.1000 mol) and make the solution up to 0.5 L, the molarity is 0.1000 ÷ 0.5 = 0.2000 M."
       },
       {
         "question": "How do I convert grams to moles?",
-        "directAnswer": "Divide the mass by the molar mass."
+        "directAnswer": "Divide the mass by the molar mass. 58.44 g of NaCl divided by 58.44 g/mol is exactly 1.0000 mol, since 58.44 g/mol is the molar mass of NaCl."
+      },
+      {
+        "question": "How much solute do I need for a given molarity?",
+        "directAnswer": "Mass = molarity × volume (L) × molar mass. For 250 mL of 0.5 M NaCl: 0.5 × 0.25 × 58.44 = 7.305 g. Dissolve it in some water and then fill to the 250 mL mark."
+      },
+      {
+        "question": "Why use the final volume of the solution?",
+        "directAnswer": "Molarity is defined per liter of solution, not per liter of solvent. The solute adds to the volume, so dissolve it first, then add solvent up to the final volume in a volumetric flask."
       },
       {
         "question": "Is molarity the same as molality?",
-        "directAnswer": "No, molality uses kilograms of solvent."
+        "directAnswer": "No. Molarity is moles per liter of solution and changes with temperature as the volume expands. Molality is moles per kilogram of solvent and does not change with temperature, so it is used for properties like boiling point elevation."
       },
       {
         "question": "What is a 1 M solution?",
-        "directAnswer": "One mole of solute per liter of solution."
+        "directAnswer": "One mole of solute per liter of solution. A 1 M NaCl solution contains 58.44 g of salt in each liter, and a 0.1 M solution contains one tenth of that."
       },
       {
-        "question": "Why use the final volume?",
-        "directAnswer": "Molarity refers to the total solution volume, not the solvent alone."
+        "question": "How do I dilute a solution to a lower molarity?",
+        "directAnswer": "Use C₁V₁ = C₂V₂. To make 500 mL of 0.1 M from a 1 M stock, you need V₁ = 0.1 × 500 ÷ 1 = 50 mL of stock, then add water to reach 500 mL. The dilution calculator does this for you."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -242,23 +242,31 @@
     "faqs": [
       {
         "question": "What is the area of a circle?",
-        "directAnswer": "π times the radius squared."
+        "directAnswer": "Area = π × r². With a radius of 5, the area is π × 25 = 78.54 square units. Area is always in squared units, so a radius in meters gives an area in square meters."
       },
       {
         "question": "What is the circumference formula?",
-        "directAnswer": "The circumference is 2 × π × radius."
+        "directAnswer": "Circumference = 2 × π × r, or π × d. A circle with radius 5 has a circumference of 31.416, which is the distance around its edge."
       },
       {
         "question": "How do I find the radius from the diameter?",
-        "directAnswer": "Divide the diameter by 2."
+        "directAnswer": "Divide the diameter by 2. A diameter of 10 gives a radius of 5. Going the other way, the diameter is twice the radius."
+      },
+      {
+        "question": "How do I find the radius from the area or circumference?",
+        "directAnswer": "From the area, r = √(A ÷ π): √(78.54 ÷ π) = 5. From the circumference, r = C ÷ (2π): 31.416 ÷ 6.2832 = 5."
+      },
+      {
+        "question": "Why does the area quadruple when the radius doubles?",
+        "directAnswer": "Area depends on the radius squared. Doubling the radius from 5 to 10 gives an area of 314.16, which is four times 78.54, while the circumference only doubles."
+      },
+      {
+        "question": "Why is a 16-inch pizza so much bigger than a 12-inch pizza?",
+        "directAnswer": "Because area grows with the square of the diameter. A 12-inch pizza has an area of 113.1 square inches and a 16-inch one 201.1, which is 1.78 times as much food for an increase of only a third in width."
       },
       {
         "question": "What is pi?",
-        "directAnswer": "The ratio of a circle's circumference to its diameter, about 3.14159."
-      },
-      {
-        "question": "Why does area quadruple when radius doubles?",
-        "directAnswer": "Area depends on the radius squared."
+        "directAnswer": "Pi is the ratio of any circle’s circumference to its diameter, about 3.14159. It is irrational, so its decimals never end or repeat, and 22/7 is only a rough approximation."
       }
     ],
     "limitationsAndDisclaimers": [

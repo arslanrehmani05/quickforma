@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,32 @@
     ],
     "faqs": [
       {
-        "question": "What angle gives maximum range?",
-        "directAnswer": "45° from level ground without air resistance."
-      },
-      {
-        "question": "How is time of flight calculated?",
-        "directAnswer": "From the vertical component, gravity and initial height."
-      },
-      {
-        "question": "Does mass matter?",
-        "directAnswer": "Not without air resistance."
+        "question": "What angle gives the maximum range?",
+        "directAnswer": "45° on level ground without air resistance. At 25 m/s that is 63.73 m. If you launch from a height, the best angle is a little lower: from 10 m, 40° reaches 73.01 m while 45° reaches 72.52 m."
       },
       {
         "question": "Why is the range the same at 30° and 60°?",
-        "directAnswer": "Complementary angles give the same range on level ground."
+        "directAnswer": "Complementary angles (adding to 90°) give the same range on level ground. At 25 m/s both reach 55.19 m, but the 60° throw is much higher (23.90 m against 7.97 m) and stays up longer (4.42 s against 2.55 s)."
       },
       {
-        "question": "How does initial height change the result?",
-        "directAnswer": "It increases flight time and range."
+        "question": "How is time of flight calculated?",
+        "directAnswer": "From the vertical speed, gravity and starting height: t = (vy + √(vy² + 2gh₀)) ÷ g. For 25 m/s at 45° from the ground, vy is 17.68 m/s and the flight lasts 3.61 s."
+      },
+      {
+        "question": "How does launch speed affect range?",
+        "directAnswer": "Range grows with the square of speed. Doubling the launch speed from 25 to 50 m/s at 45° multiplies the range by four, from 63.73 m to 254.93 m, and the peak height also by four."
+      },
+      {
+        "question": "How does starting height change the result?",
+        "directAnswer": "A higher start adds flight time and range. Launching 25 m/s at 45° from 10 m instead of the ground raises the range from 63.73 m to 72.52 m and the flight time from 3.61 s to 4.10 s."
+      },
+      {
+        "question": "Does mass matter?",
+        "directAnswer": "Not without air resistance, because gravity accelerates every mass equally. A shot put and a tennis ball launched with the same speed and angle follow the same path in a vacuum."
+      },
+      {
+        "question": "How accurate is this for real throws?",
+        "directAnswer": "It ignores air resistance and spin, so real balls, especially light or fast ones, travel shorter distances and the best angle is lower than 45°. Gravity is fixed at 9.80665 m/s², so it does not model other planets."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,31 @@
     "faqs": [
       {
         "question": "What is the formula for density?",
-        "directAnswer": "Density equals mass divided by volume."
+        "directAnswer": "Density = mass ÷ volume. A 193 g sample that occupies 10 cm³ has a density of 19.3 g/cm³, which matches gold. The same formula rearranges to mass = density × volume and volume = mass ÷ density."
       },
       {
-        "question": "How do I find mass from density?",
-        "directAnswer": "Multiply density by volume."
+        "question": "How do I find mass from density and volume?",
+        "directAnswer": "Multiply density by volume. At 19.3 g/cm³, a 10 cm³ piece of gold has a mass of 193 g. Make sure the volume is in cm³ if the density is in g/cm³."
+      },
+      {
+        "question": "What are the densities of common materials?",
+        "directAnswer": "In g/cm³: water 1.00, aluminum 2.70, iron 7.87, copper 8.96, lead 11.34 and gold 19.3. Comparing a measured density with a table like this helps identify an unknown metal."
+      },
+      {
+        "question": "How do I convert g/cm³ to kg/m³?",
+        "directAnswer": "Multiply by 1,000. Water at 1.00 g/cm³ is 1,000 kg/m³ and gold at 19.3 g/cm³ is 19,300 kg/m³."
       },
       {
         "question": "What is 1 mL in cm³?",
-        "directAnswer": "One milliliter is exactly equal to one cubic centimeter."
+        "directAnswer": "They are exactly the same volume: 1 mL = 1 cm³. That is why liquid densities are often given in g/mL."
+      },
+      {
+        "question": "Will an object float in water?",
+        "directAnswer": "If its density is below water’s 1.00 g/cm³, yes. An object of 0.9 g/cm³ floats with about 90% of its volume submerged. One above 1.00 g/cm³ sinks unless it is hollow or air-filled enough to lower its average density."
       },
       {
         "question": "Why does density change with temperature?",
-        "directAnswer": "Most materials expand when heated, increasing volume and lowering density."
-      },
-      {
-        "question": "Will an object with density 0.9 float in water?",
-        "directAnswer": "Yes, because water's density is 1.0 g/cm³."
+        "directAnswer": "Most materials expand when heated, so the same mass takes up more volume and the density falls. Water is unusual: it is densest at about 4 °C."
       }
     ],
     "limitationsAndDisclaimers": [

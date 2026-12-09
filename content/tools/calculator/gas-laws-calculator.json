@@ -73,7 +73,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -243,23 +243,31 @@
     "faqs": [
       {
         "question": "What is the ideal gas law?",
-        "directAnswer": "PV = nRT, relating pressure, volume, amount and temperature of a gas."
+        "directAnswer": "PV = nRT, linking pressure, volume, amount (moles) and absolute temperature. This calculator solves it for temperature: T = PV ÷ nR. For 1 atm, 22.414 L and 1 mol, T = 22.414 ÷ 0.08206 = 273.14 K, about 0 °C."
       },
       {
-        "question": "What is the value of R?",
-        "directAnswer": "0.08206 L·atm/(mol·K) is used here."
+        "question": "Why must temperature be in kelvin?",
+        "directAnswer": "Gas laws need an absolute scale where zero means no thermal motion. Convert from Celsius by adding 273.15, so 25 °C is 298.15 K. The calculator’s result is in kelvin; subtract 273.15 to get °C."
       },
       {
-        "question": "Why kelvin?",
-        "directAnswer": "Gas laws use absolute temperature."
+        "question": "What value of R does it use?",
+        "directAnswer": "0.08206 L·atm/(mol·K), so pressure must be in atmospheres and volume in liters. To use other units, convert first: 1 atm = 101.325 kPa = 760 mmHg."
       },
       {
-        "question": "What is STP?",
-        "directAnswer": "Standard temperature and pressure: 0 °C and 1 atm."
+        "question": "How do I find the volume or pressure instead?",
+        "directAnswer": "Rearrange PV = nRT. One mole at 25 °C (298.15 K) and 1 atm occupies V = nRT ÷ P = 0.08206 × 298.15 = 24.47 L. At the same temperature, pressure is P = nRT ÷ V."
       },
       {
-        "question": "When does the law fail?",
-        "directAnswer": "For real gases at high pressure or low temperature."
+        "question": "What is STP and the molar volume?",
+        "directAnswer": "Standard temperature and pressure is 0 °C and 1 atm, where one mole of ideal gas occupies 22.414 L. Some definitions use 1 bar instead of 1 atm, which gives 22.711 L."
+      },
+      {
+        "question": "Can you give another example?",
+        "directAnswer": "2.0 mol of gas in a 5.0 L container at 4.0 atm has T = (4.0 × 5.0) ÷ (2.0 × 0.08206) = 121.9 K, or about −151 °C, which is cold enough that a real gas would be starting to deviate from the ideal model."
+      },
+      {
+        "question": "When does the ideal gas law fail?",
+        "directAnswer": "For real gases at high pressure or low temperature, where molecules take up space and attract one another. It works well for common gases near room temperature and normal pressure."
       }
     ],
     "limitationsAndDisclaimers": [

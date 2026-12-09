@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { amortizeByPayment } from '../../utils/calculators/loanMath';
 import { usd } from '../../utils/formatNumber';
 import { CreditCard, DollarSign, TrendingDown } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
@@ -15,35 +16,16 @@ export const DebtSnowballAvalancheCalculator: React.FC = () => {
   const totalMonthly = (minimumPayment || 0) + (extraPayment || 0);
   const monthlyRate = ((avgApr || 0) / 100) / 12;
 
-  // Simulate payoff with extra payments
-  let balance = totalDebtBalance || 0;
-  let totalInterestPaid = 0;
-  let months = 0;
-
-  while (balance > 0 && months < 360) {
-    months++;
-    const interest = balance * monthlyRate;
-    totalInterestPaid += interest;
-    const principal = Math.min(balance, totalMonthly - interest);
-    if (principal <= 0) break; // Negative amortization guard
-    balance -= principal;
-  }
-
-  // Base simulation without extra payment
-  let baseBalance = totalDebtBalance || 0;
-  let baseInterest = 0;
-  let baseMonths = 0;
-  while (baseBalance > 0 && baseMonths < 360) {
-    baseMonths++;
-    const interest = baseBalance * monthlyRate;
-    baseInterest += interest;
-    const principal = Math.min(baseBalance, (minimumPayment || 0) - interest);
-    if (principal <= 0) break;
-    baseBalance -= principal;
-  }
-
-  const interestSaved = Math.max(0, baseInterest - totalInterestPaid);
-  const monthsSaved = Math.max(0, baseMonths - months);
+  // Payoff schedules from the tested loan engine: no silent 30-year cap, and null when the payment does not cover the interest
+  const withExtra = amortizeByPayment(totalDebtBalance || 0, avgApr || 0, totalMonthly);
+  const baseSchedule = amortizeByPayment(totalDebtBalance || 0, avgApr || 0, minimumPayment || 0);
+  const canPayOff = withExtra !== null;
+  const months = withExtra ? withExtra.months : 0;
+  const totalInterestPaid = withExtra ? withExtra.totalInterest : 0;
+  const interestSaved = withExtra && baseSchedule ? Math.max(0, baseSchedule.totalInterest - withExtra.totalInterest) : 0;
+  const monthsSaved = withExtra && baseSchedule ? Math.max(0, baseSchedule.months - withExtra.months) : 0;
+  const firstMonthInterest = (totalDebtBalance || 0) * monthlyRate;
+  const baseNeverPaysOff = canPayOff && baseSchedule === null;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -80,9 +62,15 @@ export const DebtSnowballAvalancheCalculator: React.FC = () => {
                   <div className="text-3xl sm:text-4xl font-extrabold text-emerald-400 font-mono">
                     {usd(Math.round(interestSaved), 2)}
                   </div>
-                  <p className="text-xs text-slate-400">
-                    Debt-free in <strong className="text-white">{months} months</strong> ({(months / 12).toFixed(1)} years), saving {monthsSaved} months off debt.
-                  </p>
+                  {canPayOff ? (
+                    <p className="text-xs text-slate-400">
+                      Debt-free in <strong className="text-white">{months} months</strong> ({(months / 12).toFixed(1)} years){baseNeverPaysOff ? ". The minimum payment alone would never clear this debt, since it does not cover the interest." : `, saving ${monthsSaved} months off debt.`}
+                    </p>
+                  ) : (
+                    <p className="text-xs text-amber-300">
+                      A total payment of {usd(totalMonthly, 2)} does not cover the {usd(firstMonthInterest, 2)} of interest added each month, so the balance never goes down. Pay more than that each month.
+                    </p>
+                  )}
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2 font-mono">

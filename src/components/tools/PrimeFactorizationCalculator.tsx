@@ -76,10 +76,10 @@ export const PrimeFactorizationCalculator: React.FC = () => {
               label="Integer to Factorize"
               type="number"
               min="2"
-              max="100000000"
+              max="1000000000000"
               value={num}
-              onChange={(e) => setNum(Number(e.target.value))}
-              helpText="Enter a positive whole number greater than 1."
+              onChange={(e) => setNum(Math.min(1000000000000, Math.max(0, Math.floor(Number(e.target.value) || 0))))}
+              helpText="Enter a whole number from 2 up to 1,000,000,000,000."
             />
           </div>
 

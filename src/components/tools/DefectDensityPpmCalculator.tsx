@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { sigmaLevelFromDpmo } from '../../utils/math/distributions';
 import { AlertTriangle, ShieldCheck, Gauge, CheckCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -23,13 +24,11 @@ export const DefectDensityPpmCalculator: React.FC = () => {
   const ppmUnits = unitsProduced > 0 ? (totalDefectsFound / unitsProduced) * 1000000 : 0;
   const yieldPercent = unitsProduced > 0 ? ((unitsProduced - totalDefectsFound) / unitsProduced) * 100 : 0;
 
-  // Approximate Sigma level based on DPMO with 1.5 sigma shift
-  let sigmaLevel = "3.8σ";
-  if (dpmo <= 3.4) sigmaLevel = "6.0σ (Six Sigma Standard)";
-  else if (dpmo <= 233) sigmaLevel = "5.0σ";
-  else if (dpmo <= 6210) sigmaLevel = "4.0σ";
-  else if (dpmo <= 66807) sigmaLevel = "3.0σ";
-  else sigmaLevel = "2.0σ or below";
+  // Sigma level from DPMO with the conventional 1.5-sigma shift (3.4 DPMO = 6.0, 66,807 DPMO = 3.0), continuous between the table rows
+  const sigmaValue = sigmaLevelFromDpmo(dpmo);
+  const sigmaLevel = !Number.isFinite(sigmaValue)
+    ? (sigmaValue > 0 ? "6σ or better (no defects found)" : "Below 0σ")
+    : `${sigmaValue.toFixed(2)}σ${sigmaValue >= 6 ? " (Six Sigma standard or better)" : ""}`;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

@@ -20,9 +20,39 @@
       },
       {
         "filePath": "src/utils/math/statisticsEngine.ts",
-        "fingerprintSha256": "01c626fdbb553eca7ca4fa9ef7ad9a705668a5354f58102bd1afebea73435b1e",
-        "charCount": 6376,
+        "fingerprintSha256": "168a3747559c59907ea0947d56fecb59089781928707293fe7e161de6f37fcdb",
+        "charCount": 6398,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T18:38:46.294Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T18:38:46.294Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ZScoreCalculator.tsx",
+          "src/utils/math/statisticsEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

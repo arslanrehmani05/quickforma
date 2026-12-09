@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { normalTwoTailedP } from '../../utils/math/distributions';
 import { Split, CheckCircle2, AlertCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -23,10 +24,17 @@ export const AbTestSignificanceCalculator: React.FC = () => {
 
   const zScore = sePool > 0 ? Math.abs(pB - pA) / sePool : 0;
 
-  // Approximate normal CDF p-value
-  const isSignificant95 = zScore >= 1.96;
-  const isSignificant99 = zScore >= 2.576;
-  const confidence = isSignificant99 ? "99%+" : isSignificant95 ? "95%" : "<90%";
+  // Exact two-sided p-value from the standard normal distribution, and the confidence that the variants really differ
+  const inputsValid = controlVisitors > 0 && variantVisitors > 0 && controlConversions >= 0 && variantConversions >= 0 && controlConversions <= controlVisitors && variantConversions <= variantVisitors;
+  const pValue = inputsValid && sePool > 0 ? normalTwoTailedP(zScore) : 1;
+  const isSignificant95 = inputsValid && pValue < 0.05;
+  const confidenceValue = (1 - pValue) * 100;
+  const confidence = !inputsValid ? "—" : `${confidenceValue.toFixed(2)}%`;
+  // 95% confidence interval for the absolute difference in conversion rate (unpooled standard error)
+  const seDiff = inputsValid ? Math.sqrt((pA * (1 - pA)) / controlVisitors + (pB * (1 - pB)) / variantVisitors) : 0;
+  const diffPts = (pB - pA) * 100;
+  const diffLow = diffPts - 1.959964 * seDiff * 100;
+  const diffHigh = diffPts + 1.959964 * seDiff * 100;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -85,6 +93,13 @@ export const AbTestSignificanceCalculator: React.FC = () => {
                     <span className="text-base font-bold text-white font-mono">{confidence}</span>
                   </div>
                 </div>
+                {!inputsValid ? (
+                  <p className="text-xs text-amber-300">Enter visitors above 0 and conversions between 0 and the visitors for each variant.</p>
+                ) : (
+                  <p className="text-xs text-slate-300">
+                    p-value {pValue < 0.0001 ? "< 0.0001" : pValue.toFixed(4)} (two-sided, z = {zScore.toFixed(2)}). Difference in conversion rate: {diffPts >= 0 ? "+" : ""}{diffPts.toFixed(2)} points, 95% interval {diffLow.toFixed(2)} to {diffHigh.toFixed(2)}.
+                  </p>
+                )}
               </div>
             </ResultCard>
           </div>

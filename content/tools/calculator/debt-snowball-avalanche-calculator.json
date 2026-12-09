@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/DebtSnowballAvalancheCalculator.tsx",
-        "fingerprintSha256": "1d2b363926d96e5aa3b9f350bafbd22eac2fc6f7e52caee87df9e39df61c52ea",
-        "charCount": 5062,
+        "fingerprintSha256": "4a3bdca62f9b650189ec70e98824a1c3578f1a3424b02ba40f5f3fa653adcc5d",
+        "charCount": 5497,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/loanMath.ts",
+        "fingerprintSha256": "ab9699f6f47c06c7a9e9b40c08245c9b26afbaa8ca8a3a625a40b7168f6181f8",
+        "charCount": 5418,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.600Z",
+    "lastAdaptedAt": "2026-12-09T19:01:14.689Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.600Z",
@@ -28,6 +34,33 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/tools/DebtSnowballAvalancheCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T19:01:14.689Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/DebtSnowballAvalancheCalculator.tsx",
+          "src/utils/calculators/loanMath.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [

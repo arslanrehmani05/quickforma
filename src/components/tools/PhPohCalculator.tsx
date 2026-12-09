@@ -39,7 +39,7 @@ export const PhPohCalculator: React.FC = () => {
             min="0"
             max="14"
             value={phInput}
-            onChange={(e) => setPhInput(parseFloat(e.target.value) || 0)}
+            onChange={(e) => setPhInput(Math.min(14, Math.max(0, parseFloat(e.target.value) || 0)))}
             className="w-full bg-slate-50 border border-slate-300 rounded-xl px-3.5 py-2.5 text-sm font-mono text-center outline-none focus:ring-2 focus:ring-indigo-600"
           />
         </div>

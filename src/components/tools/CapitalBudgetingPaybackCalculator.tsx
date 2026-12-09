@@ -23,10 +23,13 @@ export const CapitalBudgetingPaybackCalculator: React.FC = () => {
   let discountedPaybackYears = 0;
   let isDiscountedPaidOff = false;
 
-  for (let year = 1; year <= assetUsefulLifeYears * 2; year++) {
+  for (let year = 1; year <= Math.min(200, Math.max(1, Math.floor(assetUsefulLifeYears || 1)) * 2); year++) { // at most 200 years
     const discountedInflow = safeCashFlow / Math.pow(1 + r, year);
     if (!isDiscountedPaidOff) {
-      if (cumulativeDcf + discountedInflow >= safeCapex) {
+      if (safeCapex <= 0) {
+        discountedPaybackYears = 0; // nothing to recover
+        isDiscountedPaidOff = true;
+      } else if (discountedInflow > 0 && cumulativeDcf + discountedInflow >= safeCapex) {
         const remaining = safeCapex - cumulativeDcf;
         discountedPaybackYears = (year - 1) + (remaining / discountedInflow);
         isDiscountedPaidOff = true;

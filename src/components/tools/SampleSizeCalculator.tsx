@@ -14,8 +14,9 @@ export const SampleSizeCalculator: React.FC = () => {
   // Z-scores for confidence levels
   const zScores: Record<number, number> = { 90: 1.645, 95: 1.96, 99: 2.576 };
   const z = zScores[confidenceLevel] ?? 1.96;
-  const p = (proportion || 50) / 100;
-  const e = (marginOfError || 5) / 100;
+  // Keep inputs in a valid range instead of silently replacing 0 with a default: proportion 0.1% to 99.9%, margin of error 0.1% to 50%
+  const p = Math.min(0.999, Math.max(0.001, (Number.isFinite(proportion) ? proportion : 50) / 100));
+  const e = Math.min(0.5, Math.max(0.001, (Number.isFinite(marginOfError) ? marginOfError : 5) / 100));
 
   // Cochran's sample size formula for infinite population: n0 = (Z^2 * p * (1-p)) / e^2
   const n0 = (Math.pow(z, 2) * p * (1 - p)) / Math.pow(e, 2);

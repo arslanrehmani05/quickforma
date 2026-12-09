@@ -152,3 +152,55 @@ export function formatP(p: number): string {
   if (p < 0.0001) return '< 0.0001';
   return p.toFixed(4);
 }
+
+/** Inverse of the standard normal CDF: the z with Φ(z) = p, for 0 < p < 1. */
+export function normalQuantile(p: number): number {
+  if (!(p > 0 && p < 1)) return p <= 0 ? -Infinity : Infinity;
+  let lo = -40, hi = 40;
+  for (let i = 0; i < 200; i++) {
+    const mid = (lo + hi) / 2;
+    if (normalCdf(mid) < p) lo = mid; else hi = mid;
+    if (hi - lo < 1e-13) break;
+  }
+  return (lo + hi) / 2;
+}
+
+/**
+ * Process sigma level for a defect rate in defects per million opportunities, using the conventional 1.5-sigma shift:
+ * sigma = Φ⁻¹(1 − DPMO / 1,000,000) + 1.5. (3.4 DPMO is 6.0 sigma; 66,807 DPMO is 3.0 sigma.)
+ */
+export function sigmaLevelFromDpmo(dpmo: number): number {
+  if (!(dpmo > 0)) return Infinity;
+  if (dpmo >= 1e6) return -Infinity;
+  return normalQuantile(1 - dpmo / 1e6) + 1.5;
+}
+
+/** Poisson probability mass P(X = k), computed in log space so large k and λ do not overflow. */
+export function poissonPmf(k: number, lambda: number): number {
+  if (lambda <= 0) return k === 0 ? 1 : 0;
+  return Math.exp(-lambda + k * Math.log(lambda) - lnGamma(k + 1));
+}
+
+/** Poisson cumulative P(X ≤ k) = Q(k + 1, λ), the regularized upper incomplete gamma function. */
+export function poissonCdf(k: number, lambda: number): number {
+  if (k < 0) return 0;
+  if (lambda <= 0) return 1;
+  return gammaQ(k + 1, lambda);
+}
+
+/** Binomial probability mass P(X = k) for n trials, computed in log space (any n). */
+export function binomialPmf(n: number, k: number, p: number): number {
+  if (k < 0 || k > n) return 0;
+  if (p <= 0) return k === 0 ? 1 : 0;
+  if (p >= 1) return k === n ? 1 : 0;
+  return Math.exp(lnGamma(n + 1) - lnGamma(k + 1) - lnGamma(n - k + 1) + k * Math.log(p) + (n - k) * Math.log(1 - p));
+}
+
+/** Binomial cumulative P(X ≤ k) = I_{1−p}(n − k, k + 1). */
+export function binomialCdf(n: number, k: number, p: number): number {
+  if (k < 0) return 0;
+  if (k >= n) return 1;
+  if (p <= 0) return 1;
+  if (p >= 1) return 0;
+  return betaI(1 - p, n - k, k + 1);
+}

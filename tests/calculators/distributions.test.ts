@@ -64,3 +64,50 @@ describe('formatting', () => {
     expect(formatP(0.0316)).toBe('0.0316');
   });
 });
+
+import { normalQuantile, sigmaLevelFromDpmo, poissonPmf, poissonCdf, binomialPmf, binomialCdf } from '../../src/utils/math/distributions';
+
+describe('normal quantile and sigma level', () => {
+  it('inverts the normal CDF', () => {
+    expect(normalQuantile(0.975)).toBeCloseTo(1.959964, 5);
+    expect(normalQuantile(0.5)).toBeCloseTo(0, 10);
+    expect(normalQuantile(0.001)).toBeCloseTo(-3.090232, 5);
+  });
+  it('sigma level matches the standard Six Sigma table (1.5 sigma shift) and is continuous between rows', () => {
+    expect(sigmaLevelFromDpmo(3.4)).toBeCloseTo(6.0, 2);
+    expect(sigmaLevelFromDpmo(233)).toBeCloseTo(5.0, 2);
+    expect(sigmaLevelFromDpmo(6210)).toBeCloseTo(4.0, 2);
+    expect(sigmaLevelFromDpmo(66807)).toBeCloseTo(3.0, 2);
+    expect(sigmaLevelFromDpmo(308538)).toBeCloseTo(2.0, 2);
+    expect(sigmaLevelFromDpmo(70)).toBeGreaterThan(5.2);
+    expect(sigmaLevelFromDpmo(70)).toBeLessThan(5.4);
+    expect(sigmaLevelFromDpmo(0)).toBe(Infinity);
+  });
+});
+
+describe('Poisson distribution', () => {
+  it('matches known values and is exact for large k and λ', () => {
+    expect(poissonPmf(3, 4.5)).toBeCloseTo(0.1687, 4);
+    expect(poissonCdf(3, 4.5)).toBeCloseTo(0.3423, 4);
+    expect(poissonPmf(0, 2)).toBeCloseTo(Math.exp(-2), 12);
+    expect(poissonCdf(25, 25)).toBeCloseTo(0.5529, 3);
+    expect(poissonPmf(500, 500)).toBeCloseTo(0.017840, 5);
+    expect(poissonCdf(1000, 500)).toBeCloseTo(1, 10);
+    // cumulative equals the sum of the masses
+    let s = 0; for (let k = 0; k <= 30; k++) s += poissonPmf(k, 12.5);
+    expect(poissonCdf(30, 12.5)).toBeCloseTo(s, 10);
+  });
+});
+
+describe('binomial distribution', () => {
+  it('matches known values and works for large n', () => {
+    expect(binomialPmf(10, 3, 0.5)).toBeCloseTo(0.1171875, 10);
+    expect(binomialCdf(10, 3, 0.5)).toBeCloseTo(0.171875, 10);
+    expect(binomialPmf(5, 0, 0.3)).toBeCloseTo(0.16807, 10);
+    expect(binomialPmf(1000, 500, 0.5)).toBeCloseTo(0.025225, 5);
+    expect(Number.isFinite(binomialPmf(5000, 2500, 0.5))).toBe(true);
+    expect(binomialCdf(1000, 500, 0.5)).toBeCloseTo(0.5126, 3);
+    let s = 0; for (let k = 0; k <= 40; k++) s += binomialPmf(100, k, 0.4);
+    expect(binomialCdf(100, 40, 0.4)).toBeCloseTo(s, 10);
+  });
+});

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "How do I calculate what I need on the final?",
-        "directAnswer": "Subtract earned points from the target and divide by the final's weight."
+        "directAnswer": "Add up the points you have earned (score × weight for each finished category), subtract that from your target, and divide by the final’s weight. Earned points here are 18.4 + 21 + 19.5 = 58.9, so for an 85% course grade you need (85 − 58.9) ÷ 30 × 100 = 87%."
       },
       {
-        "question": "What if the needed score is over 100?",
-        "directAnswer": "The target cannot be reached without extra credit."
+        "question": "How is my current grade worked out?",
+        "directAnswer": "Earned points divided by the weight completed so far. With 58.9 points earned on 70% of the course, your grade so far is 58.9 ÷ 70 × 100 = 84.1%. It describes only the work already graded, not your projected final grade."
       },
       {
-        "question": "Do weights have to add up to 100?",
-        "directAnswer": "They should match your syllabus."
+        "question": "What if the score needed is over 100%?",
+        "directAnswer": "The target cannot be reached on the final alone, unless extra credit is offered. In the example, a 90% course grade would need (90 − 58.9) ÷ 30 × 100 = 103.7% on the final, while an 80% target needs only 70.3%."
       },
       {
-        "question": "Why leave the final at 0?",
-        "directAnswer": "It is treated as not yet completed."
+        "question": "Do the weights have to add up to 100?",
+        "directAnswer": "They should match your syllabus. The categories you enter and the final should total 100% of the course grade. If your syllabus has another category you have not entered, add it so the numbers are right."
       },
       {
-        "question": "Can I test different targets?",
-        "directAnswer": "Yes, change the target and read the new requirement."
+        "question": "Why leave the final’s score blank?",
+        "directAnswer": "The last row is treated as the unfinished work. Its weight is the share of the grade still to be decided, and the calculator solves for the score that row needs to reach your target."
+      },
+      {
+        "question": "Can I try different targets?",
+        "directAnswer": "Yes. Change the target grade and the required final score updates straight away, so you can see what an A, B or C would take and whether each is realistic."
       }
     ],
     "limitationsAndDisclaimers": [

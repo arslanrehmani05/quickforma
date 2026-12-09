@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -235,24 +235,28 @@
     ],
     "faqs": [
       {
-        "question": "How do I calculate the score I need on the final?",
-        "directAnswer": "Subtract your weighted points so far from the target and divide by the final weight."
+        "question": "How do I calculate the score I need on the final exam?",
+        "directAnswer": "Multiply each score by its weight, add them up, subtract that from your target, and divide by the final’s weight. With 88% on a 25% midterm, 95% on 20% homework and 84% on 15% quizzes, you have 53.6 points; a 90% target needs (90 − 53.6) ÷ 0.40 = 91.0% on the final."
       },
       {
-        "question": "What if the result is above 100?",
-        "directAnswer": "The target is out of reach without extra credit."
+        "question": "What score do I need for lower targets?",
+        "directAnswer": "In the same example, an 85% course grade needs (85 − 53.6) ÷ 0.40 = 78.5% on the final, and an 80% needs 66.0%. A 92% target needs 96.0%, which shows how steeply the requirement climbs near the top of the scale."
       },
       {
-        "question": "Do the weights need to add to 100?",
-        "directAnswer": "Yes, they should match your syllabus."
-      },
-      {
-        "question": "Can I use it before the midterm?",
-        "directAnswer": "Enter 0 weight for work not yet done, or use the weighted grade calculator."
+        "question": "What if the result is above 100%?",
+        "directAnswer": "The target is out of reach with the final alone unless there is extra credit. Lower the target to the next grade, or look for other ways to earn points before the final."
       },
       {
         "question": "What if the result is negative?",
-        "directAnswer": "You have already secured the target."
+        "directAnswer": "You have already secured the target. For example, with 53.6 points earned and a 50% target, the result is (50 − 53.6) ÷ 0.40 = −9%, so even a zero on the final keeps you above it."
+      },
+      {
+        "question": "Do the weights need to add up to 100%?",
+        "directAnswer": "Yes. Here 25% + 20% + 15% + 40% for the final is 100%. If your syllabus has other categories, add them or the required score will be wrong."
+      },
+      {
+        "question": "Do I have to round my grade?",
+        "directAnswer": "Check your syllabus. Some instructors round 89.5 up to 90 and others do not, so aim a point or so above the requirement when your target is right at a grade cutoff."
       }
     ],
     "limitationsAndDisclaimers": [

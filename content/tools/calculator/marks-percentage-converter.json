@@ -101,7 +101,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -246,24 +246,28 @@
     ],
     "faqs": [
       {
-        "question": "How do I convert marks to percentage?",
-        "directAnswer": "Divide the marks scored by the maximum marks and multiply by 100."
-      },
-      {
-        "question": "What is 42 out of 50 in percent?",
-        "directAnswer": "42 out of 50 is 84 percent, which is a B on the standard scale."
-      },
-      {
-        "question": "What letter grade is 85%?",
-        "directAnswer": "A B on the standard scale used here."
+        "question": "How do I convert marks to a percentage?",
+        "directAnswer": "Divide the marks you scored by the maximum marks and multiply by 100. 85 out of 100 is 85%, a B (3.0 on a 4.0 scale), and 42 out of 50 is 84%, also a B."
       },
       {
         "question": "What if the maximum is not 100?",
-        "directAnswer": "The calculator scales it to a percentage."
+        "directAnswer": "The calculator scales it to a percentage for you. For example, 135 out of 180 is 75%, a C on the scale used here, and 33 out of 40 is 82.5%, a B-."
       },
       {
-        "question": "Can I convert to GPA?",
-        "directAnswer": "The grade point shown is on a 4.0 scale."
+        "question": "What letter grade is 85%?",
+        "directAnswer": "A B on the standard scale used here, which gives 83% to 86.9% a B (3.0). A B+ starts at 87% and an A- at 90%."
+      },
+      {
+        "question": "How does the grade point conversion work?",
+        "directAnswer": "It uses the common US 4.0 scale: 93+ is 4.0, 90+ is 3.7, 87+ is 3.3, 83+ is 3.0, 80+ is 2.7, and so on down to 0.0 below 60%. It is an estimate; a school’s own conversion table takes priority."
+      },
+      {
+        "question": "Can it convert a CGPA to a percentage?",
+        "directAnswer": "No, this tool converts marks to a percentage. Some boards publish a CGPA multiplier for the conversion (CBSE uses 9.5, for example), so check your board’s official formula if you are converting a CGPA."
+      },
+      {
+        "question": "Why is the percentage rounded?",
+        "directAnswer": "It is shown to one decimal place so that borderline marks are clear. 82.5% is a B- and not a B, since a B starts at 83%, so check the exact figure when you are close to a grade boundary."
       }
     ],
     "limitationsAndDisclaimers": [

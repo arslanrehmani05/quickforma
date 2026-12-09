@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -235,24 +235,28 @@
     ],
     "faqs": [
       {
-        "question": "How do I raise my GPA?",
-        "directAnswer": "Earn higher grades across more credits; heavy credit loads move it faster."
+        "question": "How do I raise my GPA to a target?",
+        "directAnswer": "Work out the average GPA you need from now on: (target × total credits − current GPA × completed credits) ÷ future credits. Moving from 3.20 over 60 credits to 3.50 with 30 more credits needs (3.5 × 90 − 192) ÷ 30 = 4.10, so it is out of reach in that window."
       },
       {
-        "question": "Why is my target impossible?",
-        "directAnswer": "The required GPA exceeds 4.0."
+        "question": "Why do more future credits help?",
+        "directAnswer": "New credits dilute the old GPA, so the requirement falls as the number of future credits grows. For the same 3.20 to 3.50 goal, you need 4.10 over 30 credits, 3.80 over 60 credits and 3.70 over 90 credits."
       },
       {
-        "question": "Do more credits help?",
-        "directAnswer": "Yes, more future credits dilute the old GPA."
+        "question": "Why does the calculator say my target is impossible?",
+        "directAnswer": "The required GPA is above 4.0 (or your scale’s maximum). In that case, either lower the target, plan for more credits, or look at grade replacement for old low grades, which can raise your GPA without more courses."
       },
       {
-        "question": "Does retaking courses help?",
-        "directAnswer": "It can, depending on your school's replacement policy."
+        "question": "Does retaking a course help?",
+        "directAnswer": "It can, if your school replaces the old grade. Replacing a D (1.0) with a B (3.0) in a 3-credit course adds 6 quality points, which lifts 3.20 over 60 credits to (192 + 6) ÷ 60 = 3.30. If your school averages both attempts instead, the gain is smaller."
       },
       {
-        "question": "What if the requirement is negative?",
-        "directAnswer": "Your target is already met."
+        "question": "What does a result below my current GPA mean?",
+        "directAnswer": "Your target is already safe even if your grades dip. For example, to hold a 3.00 starting from 3.20 over 60 credits, a student taking 30 more credits can average as low as (3.0 × 90 − 192) ÷ 30 = 2.6 and still finish at 3.00."
+      },
+      {
+        "question": "How much can one semester change my GPA?",
+        "directAnswer": "Less than most people expect once you have many credits. A perfect 4.0 over 15 credits lifts 3.20 over 60 credits to (192 + 60) ÷ 75 = 3.36, a gain of 0.16."
       }
     ],
     "limitationsAndDisclaimers": [

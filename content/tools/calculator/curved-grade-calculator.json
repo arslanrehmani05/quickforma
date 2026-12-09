@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -223,24 +223,28 @@
     ],
     "faqs": [
       {
-        "question": "How does a square root curve work?",
-        "directAnswer": "The curved score is 10 times the square root of the raw percentage."
+        "question": "How does a square-root curve work?",
+        "directAnswer": "The curved score is 10 times the square root of the raw percentage. A raw 64 becomes 10 × √64 = 80, a raw 49 becomes 70 and a raw 36 becomes 60. It helps low scores most: 36 gains 24 points while 81 (which becomes 90) gains only 9."
       },
       {
-        "question": "What is a linear curve?",
-        "directAnswer": "A fixed number of points added to every score."
+        "question": "What is a linear (flat points) curve?",
+        "directAnswer": "A fixed number of points is added to every score. With +10, a raw 64 becomes 74. Everyone gains the same amount, so it does not change the order of scores."
       },
       {
         "question": "What is top-score scaling?",
-        "directAnswer": "Scores are multiplied so the best raw score becomes 100%."
+        "directAnswer": "Scores are multiplied by 100 ÷ the highest score in the class, so the best raw score becomes 100%. If the top score was 85, a raw 64 becomes 64 × 100 ÷ 85 = 75.3. It cannot lower anyone’s grade."
       },
       {
-        "question": "Will my teacher curve my grade?",
-        "directAnswer": "Only if they decide to; this tool is an estimate."
+        "question": "Which curve will my teacher use?",
+        "directAnswer": "It depends on the instructor, and many do not curve at all. Use this calculator to compare the methods and see which result is plausible, but only the syllabus or your teacher can tell you what will actually be applied."
       },
       {
-        "question": "Can a curved grade exceed 100?",
-        "directAnswer": "Not here; results are capped at 100."
+        "question": "Can a curved grade go over 100?",
+        "directAnswer": "Not here. Results are capped at 100, so a raw 95 with +10 points shows 100, not 105. Some instructors allow scores above 100, so check how yours handles it."
+      },
+      {
+        "question": "Does a curve ever lower my grade?",
+        "directAnswer": "The three methods here do not. The square-root curve gives the same score at 0 and 100 and raises everything in between, flat points add, and top-score scaling multiplies by a factor of at least 1 when the top score is 100 or below."
       }
     ],
     "limitationsAndDisclaimers": [

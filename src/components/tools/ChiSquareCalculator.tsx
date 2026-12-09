@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { Button } from "../ui/Button";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { chiSquareCritical, chiSquareP, formatP } from "../../utils/math/distributions";
 
 interface ChiRow {
   id: string;
@@ -30,11 +31,9 @@ export const ChiSquareCalculator: React.FC = () => {
     return acc + Math.pow(o - e, 2) / e;
   }, 0) : null;
 
-  // Critical values for alpha = 0.05
-  const critValues05: { [df: number]: number } = {
-    1: 3.841, 2: 5.991, 3: 7.815, 4: 9.488, 5: 11.070, 6: 12.592, 7: 14.067, 8: 15.507, 9: 16.919, 10: 18.307
-  };
-  const critVal = critValues05[df] || (df + 2 * Math.sqrt(2 * df));
+  // Exact critical value (alpha = 0.05) and p-value from the chi-square distribution, for any number of categories
+  const critVal = chiSquareCritical(0.05, df);
+  const pValue = chiSquare !== null ? chiSquareP(chiSquare, df) : null;
   const isSignificant = chiSquare !== null && chiSquare > critVal;
 
   const addRow = () => {
@@ -146,17 +145,17 @@ export const ChiSquareCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Critical Value (α=.05)</span>
-              <p className="text-4xl font-extrabold text-indigo-300 mt-1">{critVal.toFixed(2)}</p>
+              <p className="text-4xl font-extrabold text-indigo-300 mt-1">{critVal.toFixed(3)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Threshold for reject</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Hypothesis Test</span>
               <p className={`text-sm font-bold mt-1 ${isSignificant ? "text-amber-300" : "text-emerald-300"}`}>
-                {chiSquare === null ? "—" : isSignificant ? "Reject H₀ (Significant)" : "Fail to Reject H₀"}
+                {chiSquare === null ? "—" : isSignificant ? "Reject H₀ (p < 0.05)" : "Fail to Reject H₀ (p ≥ 0.05)"}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">
-                {chiSquare === null ? "Fix expected values" : isSignificant ? "Observed ≠ Expected" : "Fits Expected Distribution"}
+                {chiSquare === null ? "Fix expected values" : `p = ${formatP(pValue as number)}`}
               </span>
             </div>
           </div>

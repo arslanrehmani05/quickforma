@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { normalTwoTailedP } from '../../utils/math/distributions';
 import { Sparkles, BarChart3 } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
@@ -18,12 +19,8 @@ export const HypothesisTestCalculator: React.FC = () => {
     const se = stdDev / Math.sqrt(sampleSize);
     const zStat = (sampleMean - hypothesizedMean) / se;
 
-    // Approximate p-value (two-tailed)
-    const absZ = Math.abs(zStat);
-    const t = 1 / (1 + 0.2316419 * absZ);
-    const d = 0.3989423 * Math.exp((-absZ * absZ) / 2);
-    let p1 = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
-    const pValue = 2 * p1;
+    // Exact two-tailed p-value from the standard normal distribution
+    const pValue = normalTwoTailedP(zStat);
 
     const conclusion = pValue < 0.05 ? 'Reject Null Hypothesis (H₀) at α = 0.05' : 'Fail to Reject Null Hypothesis (H₀)';
 

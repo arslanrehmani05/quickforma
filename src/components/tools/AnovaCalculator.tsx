@@ -3,6 +3,7 @@ import { BarChart2, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { fP, fCritical, formatP } from "../../utils/math/distributions";
 
 export const AnovaCalculator: React.FC = () => {
   const [group1Text, setGroup1Text] = useState<string>("82, 85, 90, 88, 84");
@@ -10,7 +11,7 @@ export const AnovaCalculator: React.FC = () => {
   const [group3Text, setGroup3Text] = useState<string>("91, 94, 89, 95, 92");
 
   const parseNumbers = (text: string) =>
-    text.split(/[,\s]+/).map(Number).filter((n) => !isNaN(n));
+    text.split(/[,\s]+/).filter((t) => t !== '').map(Number).filter((n) => Number.isFinite(n));
 
   const g1 = parseNumbers(group1Text);
   const g2 = parseNumbers(group2Text);
@@ -42,6 +43,9 @@ export const AnovaCalculator: React.FC = () => {
 
   // F-ratio
   const fRatio = msWithin > 0 ? msBetween / msWithin : 0;
+  // Exact p-value and 0.05 critical value from the F distribution for these degrees of freedom
+  const pValue = isDataValid && msWithin > 0 ? fP(fRatio, dfBetween, dfWithin) : null;
+  const fCrit = isDataValid ? fCritical(0.05, dfBetween, dfWithin) : null;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -135,8 +139,11 @@ export const AnovaCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Significance</span>
               <p className="text-sm font-bold text-white mt-1">
-                {!isDataValid ? "Awaiting Valid Samples" : fRatio > 3.88 ? "Statistically Significant Difference (p < 0.05)" : "No Significant Difference"}
+                {!isDataValid ? "Awaiting Valid Samples" : pValue === null ? "Within-group variation is zero; F is undefined" : pValue < 0.05 ? "Statistically Significant Difference (p < 0.05)" : "No Significant Difference (p ≥ 0.05)"}
               </p>
+              {pValue !== null && fCrit !== null && (
+                <span className="text-[11px] text-slate-300 mt-1 block">p = {formatP(pValue)} | critical F (α = .05) = {fCrit.toFixed(3)}</span>
+              )}
             </div>
           </div>
         </ResultCard>

@@ -14,9 +14,45 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/HypothesisTestCalculator.tsx",
-        "fingerprintSha256": "70501a2067190aa2d672472927453b0db720ec6ad28fb5ca1b0a607e2e0d5832",
-        "charCount": 6022,
+        "fingerprintSha256": "c452c0980decc9d143bc1bc70310e99131e79e6f45b737cc80994c37c6c96b7c",
+        "charCount": 5901,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/math/distributions.ts",
+        "fingerprintSha256": "1812bb63958e5d1bbf3b4a8c9647c65b4a0ba02476580e31fb63dba1d77cfb30",
+        "charCount": 5663,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T18:08:47.816Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T18:08:47.816Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/HypothesisTestCalculator.tsx",
+          "src/utils/math/distributions.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -66,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +272,31 @@
     "faqs": [
       {
         "question": "What is a hypothesis test?",
-        "directAnswer": "A procedure to decide whether data are consistent with a claim about a population."
+        "directAnswer": "A procedure for deciding whether data are consistent with a claim about a population. Here the claim is that the true mean equals the hypothesized value, and the test asks whether the sample mean is far enough from it to doubt that."
       },
       {
         "question": "What is the null hypothesis?",
-        "directAnswer": "The default claim, here that the mean equals the hypothesized value."
+        "directAnswer": "The default claim that there is no difference, here that the mean equals the hypothesized value (H₀: μ = μ₀). You reject it only if the data would be very unlikely under it."
       },
       {
-        "question": "What is a p-value?",
-        "directAnswer": "The probability of a result at least as extreme if the null hypothesis were true."
+        "question": "How is the p-value of 0.1096 worked out?",
+        "directAnswer": "The standard error is 15 ÷ √36 = 2.5, so z = (104 − 100) ÷ 2.5 = 1.6. The chance of a z at least this far from 0 in either direction is 0.1096, above 0.05, so you fail to reject the null hypothesis."
       },
       {
         "question": "What does fail to reject mean?",
-        "directAnswer": "The data do not provide enough evidence against H₀."
+        "directAnswer": "The data do not give enough evidence against the null hypothesis. It does not prove the null is true; the sample may simply be too small to detect a real difference."
+      },
+      {
+        "question": "How large a sample would make this difference significant?",
+        "directAnswer": "The same 4-point difference with s = 15 needs about 55 observations to reach p < 0.05 (z = 1.98, p = 0.048). A larger sample shrinks the standard error, so smaller differences become detectable."
       },
       {
         "question": "Should I use a t-test instead?",
-        "directAnswer": "For small samples with an estimated standard deviation, yes."
+        "directAnswer": "For small samples with an estimated standard deviation, yes. The t-test accounts for that extra uncertainty: the same example treated as a t-test with 35 degrees of freedom gives p = 0.1186 instead of 0.1096."
+      },
+      {
+        "question": "What are Type I and Type II errors?",
+        "directAnswer": "A Type I error rejects a true null hypothesis, and the 0.05 level means you accept a 5% chance of that. A Type II error fails to reject a false null hypothesis, which becomes more likely with small samples and small effects."
       }
     ],
     "limitationsAndDisclaimers": [

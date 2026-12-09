@@ -94,7 +94,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -257,24 +257,28 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate revenue per employee?",
-        "directAnswer": "Divide revenue by the number of employees or FTEs."
+        "question": "How do I calculate revenue per employee?",
+        "directAnswer": "Divide annual revenue by the number of employees. This calculator also adjusts for part-time staff: with 5,000,000 of revenue, 20 full-time employees and 5 part-timers at 20 hours a week, total FTEs are 22.5, so revenue per FTE is 222,222 and revenue per head is 200,000."
       },
       {
-        "question": "Why use FTEs?",
-        "directAnswer": "They adjust for part-time work."
+        "question": "Why use full-time equivalents instead of headcount?",
+        "directAnswer": "FTEs adjust for hours worked. Five people at 20 hours a week are 2.5 FTEs, not 5, so counting headcount would make a part-time-heavy business look less productive than it is."
       },
       {
         "question": "What is a good revenue per employee?",
-        "directAnswer": "It depends on the industry."
+        "directAnswer": "It depends heavily on the industry. Software, finance and other capital- or IP-heavy businesses often earn several hundred thousand per employee, while restaurants, retail and services earn much less. Compare with companies like yours and with your own past results."
+      },
+      {
+        "question": "How is part-time FTE worked out?",
+        "directAnswer": "Part-time workers × average weekly hours ÷ 40. Five part-timers at 20 hours is 5 × 20 ÷ 40 = 2.5 FTEs. If your standard week is 35 or 37.5 hours, adjust the average hours you enter to match."
       },
       {
         "question": "Does it include contractors?",
-        "directAnswer": "No, contractors are not counted in this calculator."
+        "directAnswer": "No. Only the employees you enter are counted. If contractors do much of the work, your revenue per employee will look better than it really is, so consider adding their hours as part-time FTE."
       },
       {
-        "question": "Should I use profit instead?",
-        "directAnswer": "Profit per employee is another useful measure."
+        "question": "Should I use profit per employee instead?",
+        "directAnswer": "Use both. Revenue per employee shows scale and productivity, while profit per employee shows whether that revenue is actually profitable. A business can have high revenue per employee and thin margins."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -258,24 +258,28 @@
     ],
     "faqs": [
       {
-        "question": "How is NPS calculated?",
-        "directAnswer": "Subtract the percentage of detractors from the percentage of promoters."
+        "question": "How is NPS calculated here?",
+        "directAnswer": "NPS = promoter % − detractor %. With 450 promoters, 300 passives and 100 detractors (850 responses), promoters are 52.9% and detractors 11.8%, so NPS is 41. Promoters score 9 or 10, passives 7 or 8, and detractors 0 to 6."
       },
       {
-        "question": "Who are promoters?",
-        "directAnswer": "Respondents who score 9 or 10."
+        "question": "How is revenue at risk calculated?",
+        "directAnswer": "At-risk customers = detractors × churn probability, and at-risk revenue = that number × average annual spend. 100 detractors at a 35% churn probability puts 35 customers at risk; at 1,200 a year that is 42,000 of revenue."
       },
       {
-        "question": "Who are detractors?",
-        "directAnswer": "Respondents who score 0 to 6."
+        "question": "What churn probability should I use?",
+        "directAnswer": "Use your own data: the share of past detractors who left within a year. If you do not have it, try a range. With the same 100 detractors at 1,200 a year, 20% churn puts 24,000 at risk, 35% puts 42,000 at risk and 50% puts 60,000 at risk."
       },
       {
-        "question": "What is a good NPS?",
-        "directAnswer": "Above 30 is usually strong."
+        "question": "Why are passives left out of revenue at risk?",
+        "directAnswer": "Passives are neutral rather than unhappy, so the calculator counts only detractors, whose risk of leaving is highest. If you think passives are also leaving, run the numbers separately with a lower churn probability."
       },
       {
-        "question": "Does NPS predict revenue?",
-        "directAnswer": "It is correlated with retention and growth."
+        "question": "Does a higher NPS mean more revenue?",
+        "directAnswer": "NPS correlates with retention and referrals, and promoters often spend and refer more, but it does not guarantee growth. Use it with actual retention, repeat purchase and referral data."
+      },
+      {
+        "question": "How can I reduce the revenue at risk?",
+        "directAnswer": "Contact detractors quickly, fix the most common complaint they name, and track whether their churn falls. Every detractor you recover or turn into a passive reduces the at-risk customers and the revenue number."
       }
     ],
     "limitationsAndDisclaimers": [

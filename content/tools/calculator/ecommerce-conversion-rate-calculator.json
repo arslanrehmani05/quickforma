@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -278,24 +278,28 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate conversion rate?",
-        "directAnswer": "Divide orders by visitors and multiply by 100."
+        "question": "How do I calculate ecommerce conversion rate?",
+        "directAnswer": "Divide orders by visitors and multiply by 100. 875 orders from 35,000 visitors is a 2.50% conversion rate. Use the same time period for both numbers."
       },
       {
-        "question": "What is revenue per visitor?",
-        "directAnswer": "Total revenue divided by visitors."
+        "question": "What is revenue per visitor and why does it matter?",
+        "directAnswer": "It is total revenue divided by visitors: 59,500 ÷ 35,000 is 1.70 per visitor. It captures both conversion rate and order value, so it is a better test of a change than conversion alone."
       },
       {
         "question": "What is a good ecommerce conversion rate?",
-        "directAnswer": "Often 1% to 4%, depending on the niche."
+        "directAnswer": "Roughly 1% to 4% is common, depending on the niche, price and traffic source. High-ticket items convert lower and repeat-customer or email traffic converts higher, so compare by channel rather than across the whole store."
       },
       {
-        "question": "How can I increase conversion?",
-        "directAnswer": "Reduce friction, improve product pages and speed, and build trust."
+        "question": "What is a 0.5-point lift worth?",
+        "directAnswer": "It shows the extra revenue if conversion rose from 2.50% to 3.00%: orders would grow from 875 to 1,050, and at a 68 average order value that adds 11,900 of revenue. Test improvements against that figure to decide what is worth building."
       },
       {
-        "question": "Should I use sessions or users?",
-        "directAnswer": "Pick one and use it consistently."
+        "question": "Can a higher conversion rate lower revenue?",
+        "directAnswer": "Yes, if it comes from heavy discounting. If a promotion lifts conversion to 3.00% but cuts average order value to 55, revenue is 1,050 × 55 = 57,750, down from 59,500. Watch revenue per visitor, not conversion rate alone."
+      },
+      {
+        "question": "Should I measure by sessions or by users?",
+        "directAnswer": "Either works if you stay consistent. Sessions count repeat visits, which usually lowers the rate, while unique visitors count each person once. Use the same one in your analytics and when comparing against benchmarks."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,27 @@
     "faqs": [
       {
         "question": "How do I calculate content marketing ROI?",
-        "directAnswer": "Compare attributed customer value with total content cost."
+        "directAnswer": "Add up creation and distribution costs, estimate the customers the content produced, multiply by customer value, and compare. 7,500 of content that brings 140 leads at an 8% close rate wins 11 customers; at 2,400 each that is 26,400 of revenue, 18,900 of profit and a 252% ROI."
       },
       {
-        "question": "Why round customers down?",
-        "directAnswer": "Customers are whole people, so fractional results are rounded down."
+        "question": "Why are customers rounded down?",
+        "directAnswer": "You cannot win a fraction of a customer, and rounding down keeps the estimate conservative. 140 leads at 8% is 11.2, so the calculator uses 11. Counting 11.2 would raise revenue to 26,880 and ROI to 258%."
       },
       {
-        "question": "Should I use revenue or margin?",
-        "directAnswer": "Margin gives a more conservative ROI."
+        "question": "Should I use revenue or profit margin for customer value?",
+        "directAnswer": "Margin gives the more honest ROI. If the 2,400 of value is revenue and your margin is 60%, the same campaign earns 15,840 of gross profit, so profit is 8,340 and ROI is 111%, less than half of the revenue-based 252%."
+      },
+      {
+        "question": "What is a good cost per customer?",
+        "directAnswer": "Compare it with customer value. Here 7,500 ÷ 11 customers is about 682 per customer against a 2,400 value, a 3.5-to-1 ratio. A common rule of thumb is to aim for at least 3-to-1, though payback time matters too."
       },
       {
         "question": "How long does content take to pay off?",
-        "directAnswer": "Often months, since SEO builds over time."
+        "directAnswer": "Usually months rather than weeks. Search-driven content builds traffic gradually, and older articles can keep producing leads for years, so a one-quarter view often understates ROI. Track the same content over 6 to 12 months before judging it."
       },
       {
-        "question": "How do I attribute leads?",
-        "directAnswer": "Use UTM tags and CRM source fields."
+        "question": "How do I attribute leads to content?",
+        "directAnswer": "Use UTM tags on links, a required “how did you hear about us” field, and your CRM’s lead source and first-touch fields. Leads that read several articles before signing up can be credited to the first touch, the last touch or split between them, so pick one rule and keep it consistent."
       }
     ],
     "limitationsAndDisclaimers": [

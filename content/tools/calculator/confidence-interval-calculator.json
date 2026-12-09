@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -242,23 +242,27 @@
     "faqs": [
       {
         "question": "What is a confidence interval?",
-        "directAnswer": "A range of plausible values for a population parameter."
+        "directAnswer": "A range of plausible values for a population parameter, calculated from a sample. A mean of 100 with s = 15 and n = 50 gives a 95% interval of 95.84 to 104.16."
       },
       {
         "question": "What does 95% confidence mean?",
-        "directAnswer": "If you repeated the sampling many times, about 95% of such intervals would contain the true mean."
+        "directAnswer": "If you repeated the sampling many times and built an interval each time, about 95% of those intervals would contain the true mean. It does not mean there is a 95% chance this particular interval does, because the true mean is fixed."
       },
       {
         "question": "How do I reduce the margin of error?",
-        "directAnswer": "Increase the sample size or lower the confidence level."
+        "directAnswer": "Increase the sample size or lower the confidence level. Because the margin shrinks with √n, quadrupling the sample from 50 to 200 halves it, from 4.158 to 2.079. Raising the level widens it: 3.489 at 90%, 4.158 at 95% and 5.464 at 99%."
       },
       {
         "question": "Should I use z or t?",
-        "directAnswer": "Use t for small samples with an estimated standard deviation."
+        "directAnswer": "This calculator uses z critical values, which suit large samples (roughly n ≥ 30) or a known population standard deviation. For small samples with an estimated standard deviation, a t critical value is more accurate. With n = 10, the margin of error is 9.30 using z but 10.73 using t."
       },
       {
         "question": "What is the margin of error?",
-        "directAnswer": "The amount added and subtracted from the mean."
+        "directAnswer": "The amount added to and subtracted from the sample mean: critical value × s ÷ √n. Here 1.96 × 15 ÷ √50 = 4.158."
+      },
+      {
+        "question": "What are the critical values for 90%, 95% and 99%?",
+        "directAnswer": "The calculator uses 1.645, 1.96 and 2.576, the points of the standard normal distribution that leave 5%, 2.5% and 0.5% in each tail."
       }
     ],
     "limitationsAndDisclaimers": [

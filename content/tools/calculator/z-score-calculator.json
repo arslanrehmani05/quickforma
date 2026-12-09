@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,31 @@
     "faqs": [
       {
         "question": "How do you calculate a z-score?",
-        "directAnswer": "Subtract the mean from the value and divide by the standard deviation."
+        "directAnswer": "z = (value − mean) ÷ standard deviation. A score of 85 with a mean of 75 and a standard deviation of 10 gives z = (85 − 75) ÷ 10 = 1.00, which is one standard deviation above the mean."
       },
       {
         "question": "What does a negative z-score mean?",
-        "directAnswer": "The value is below the mean."
+        "directAnswer": "The value is below the mean. A z of −1.5 means 1.5 standard deviations below it, which is about the 6.68th percentile."
       },
       {
-        "question": "What is a good z-score?",
-        "directAnswer": "It depends on the context: higher is better for test scores, but z near 0 is typical."
+        "question": "How do I convert a z-score to a percentile?",
+        "directAnswer": "Find the area under the standard normal curve to the left of z; the calculator does this for you. A z of 1.00 is the 84.13th percentile, 1.645 is the 95th, 2.00 is the 97.72nd and −1.00 is the 15.87th."
       },
       {
-        "question": "How do I convert z to a percentile?",
-        "directAnswer": "Find the area under the standard normal curve to the left of z; the calculator does this."
+        "question": "What are the 68-95-99.7 percentages?",
+        "directAnswer": "About 68.3% of values in a normal distribution lie within 1 standard deviation of the mean (z between −1 and 1), 95.4% within 2 and 99.7% within 3. Values beyond z = ±3 are rare, about 3 in 1,000."
       },
       {
-        "question": "Can I use it for non-normal data?",
-        "directAnswer": "The z-score is valid, but the percentile is only accurate for normal data."
+        "question": "How can z-scores compare different tests?",
+        "directAnswer": "They put scores on the same scale. A score of 85 on a test with mean 75 and SD 10 has z = 1.0, while a 640 on a test with mean 500 and SD 100 has z = 1.4, so the second is relatively stronger, at about the 91.9th percentile compared with the 84.1st."
+      },
+      {
+        "question": "How do I turn a z-score back into a raw score?",
+        "directAnswer": "x = mean + z × standard deviation. A z of 1.5 on a test with mean 75 and SD 10 corresponds to 75 + 1.5 × 10 = 90."
+      },
+      {
+        "question": "Can I use it for data that is not normal?",
+        "directAnswer": "The z-score is valid for any data, but the percentile assumes a normal distribution. For skewed data the percentile can be misleading, so use the actual rank in your data instead."
       }
     ],
     "limitationsAndDisclaimers": [

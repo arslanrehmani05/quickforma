@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { tCritical, tTwoTailedP, formatP } from "../../utils/math/distributions";
 
 export const TTestCalculator: React.FC = () => {
   const [sampleMean, setSampleMean] = useState<number>(104.2);
@@ -20,9 +21,12 @@ export const TTestCalculator: React.FC = () => {
   const standardError = s / Math.sqrt(n);
   const tStat = standardError > 0 ? (xBar - mu0) / standardError : 0;
 
-  // Approximate two-tailed critical t value at alpha = 0.05
-  const critT = df > 30 ? 1.96 : 2.0 + 4.0 / (df + 10);
-  const isSignificant = Math.abs(tStat) > critT;
+  // Exact two-tailed critical t at alpha = 0.05 and the exact p-value (Student's t distribution)
+  const critT = tCritical(0.05, df);
+  const pValue = tTwoTailedP(tStat, df);
+  const isSignificant = pValue < 0.05;
+  const ciLow = xBar - critT * standardError;
+  const ciHigh = xBar + critT * standardError;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -96,11 +100,21 @@ export const TTestCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Null Hypothesis</span>
               <p className={`text-sm font-bold mt-1 ${isSignificant ? "text-emerald-400" : "text-slate-300"}`}>
-                {isSignificant ? "Reject H₀ (p < 0.05)" : "Fail to Reject H₀"}
+                {isSignificant ? "Reject H₀ (p < 0.05)" : "Fail to Reject H₀ (p ≥ 0.05)"}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">
                 {isSignificant ? "Statistically significant difference" : "No significant difference"}
               </span>
+            </div>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center mt-4">
+            <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Two-tailed p-value</span>
+              <p className="text-2xl font-extrabold text-white mt-1">{formatP(pValue)}</p>
+            </div>
+            <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
+              <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">95% confidence interval for the mean</span>
+              <p className="text-2xl font-extrabold text-white mt-1">{ciLow.toFixed(2)} to {ciHigh.toFixed(2)}</p>
             </div>
           </div>
         </ResultCard>

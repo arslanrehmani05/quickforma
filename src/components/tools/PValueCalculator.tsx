@@ -4,6 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
+import { normalTwoTailedP, tTwoTailedP, formatP } from "../../utils/math/distributions";
 
 export const PValueCalculator: React.FC = () => {
   const [testType, setTestType] = useState<"z" | "t">("z");
@@ -13,23 +14,9 @@ export const PValueCalculator: React.FC = () => {
   const effectiveDf = Math.max(1, Number(df) || 1);
   const zScore = Number(score) || 0;
 
-  // Standard Normal CDF approximation via Abramowitz and Stegun (Formula 26.2.17)
-  const normalCdf = (z: number) => {
-    if (z < -8) return 0;
-    if (z > 8) return 1;
-    const t = 1.0 / (1.0 + 0.2316419 * Math.abs(z));
-    const d = 0.3989422804014327 * Math.exp((-z * z) / 2);
-    const p = d * t * (0.3193815 + t * (-0.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274))));
-    return z > 0 ? 1.0 - p : p;
-  };
-
-  // For Student's t approximation: Hill's Cornish-Fisher expansion / transformation
-  const effectiveZ = testType === "t"
-    ? zScore / Math.sqrt(1 + (zScore * zScore) / (2 * effectiveDf))
-    : zScore;
-
-  const oneTail = Math.max(0, Math.min(1, 1 - normalCdf(Math.abs(effectiveZ))));
-  const twoTail = Math.max(0, Math.min(1, 2 * oneTail));
+  // Exact p-values from the standard normal or Student's t distribution
+  const twoTail = Math.max(0, Math.min(1, testType === "t" ? tTwoTailedP(zScore, effectiveDf) : normalTwoTailedP(zScore)));
+  const oneTail = twoTail / 2;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -86,7 +73,7 @@ export const PValueCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Two-Tailed P-Value</span>
               <p className="text-4xl font-extrabold text-emerald-400 mt-1">
-                {twoTail < 0.0001 ? "< 0.0001" : twoTail.toFixed(4)}
+                {formatP(twoTail)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">P(|X| ≥ |{zScore}|)</span>
             </div>
@@ -94,9 +81,9 @@ export const PValueCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">One-Tailed P-Value</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">
-                {oneTail < 0.0001 ? "< 0.0001" : oneTail.toFixed(4)}
+                {formatP(oneTail)}
               </p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">Directional test</span>
+              <span className="text-[11px] text-indigo-200 mt-1 block">Directional test: the tail in the direction of the statistic</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

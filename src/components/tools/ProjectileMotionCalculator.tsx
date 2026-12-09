@@ -11,10 +11,12 @@ export const ProjectileMotionCalculator: React.FC = () => {
   const [initialHeight, setInitialHeight] = useState<number>(0); // meters
   const g = 9.80665; // m/s^2
 
-  const thetaRad = ((angleDeg || 0) * Math.PI) / 180;
-  const v0x = (velocity || 0) * Math.cos(thetaRad);
-  const v0y = (velocity || 0) * Math.sin(thetaRad);
-  const h0 = initialHeight || 0;
+  // Launch speed and height cannot be negative and the launch angle runs from 0° (flat) to 90° (straight up)
+  const speed = Math.max(0, velocity || 0);
+  const thetaRad = (Math.min(90, Math.max(0, angleDeg || 0)) * Math.PI) / 180;
+  const v0x = speed * Math.cos(thetaRad);
+  const v0y = speed * Math.sin(thetaRad);
+  const h0 = Math.max(0, initialHeight || 0);
 
   // Time of flight: v0y + sqrt(v0y^2 + 2*g*h0) / g
   const timeOfFlight = (v0y + Math.sqrt(Math.pow(v0y, 2) + 2 * g * h0)) / g;

@@ -50,12 +50,12 @@ export const DebtToIncomeCalculator: React.FC = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
           <div className="space-y-4">
-            <InputField label="Gross Pre-Tax Monthly Income ($)" type="number" prefix="$" value={grossMonthlyIncome} onChange={(e) => setGrossMonthlyIncome(Number(e.target.value))} />
-            <InputField label="Proposed Monthly Housing Cost (PITI) ($)" type="number" prefix="$" value={housingExpense} onChange={(e) => setHousingExpense(Number(e.target.value))} helpText="Mortgage principal, interest, taxes, and insurance." />
-            <InputField label="Monthly Auto / Car Loan Payments ($)" type="number" prefix="$" value={carPayments} onChange={(e) => setCarPayments(Number(e.target.value))} />
-            <InputField label="Monthly Student Loan Payments ($)" type="number" prefix="$" value={studentLoans} onChange={(e) => setStudentLoans(Number(e.target.value))} />
-            <InputField label="Credit Card Minimum Monthly Payments ($)" type="number" prefix="$" value={creditCardMin} onChange={(e) => setCreditCardMin(Number(e.target.value))} />
-            <InputField label="Other Fixed Recurring Monthly Debt ($)" type="number" prefix="$" value={otherDebt} onChange={(e) => setOtherDebt(Number(e.target.value))} />
+            <InputField label="Gross Pre-Tax Monthly Income ($)" type="number" prefix="$" value={grossMonthlyIncome} onChange={(e) => setGrossMonthlyIncome(Math.max(0, Number(e.target.value) || 0))} />
+            <InputField label="Proposed Monthly Housing Cost (PITI) ($)" type="number" prefix="$" value={housingExpense} onChange={(e) => setHousingExpense(Math.max(0, Number(e.target.value) || 0))} helpText="Mortgage principal, interest, taxes, and insurance." />
+            <InputField label="Monthly Auto / Car Loan Payments ($)" type="number" prefix="$" value={carPayments} onChange={(e) => setCarPayments(Math.max(0, Number(e.target.value) || 0))} />
+            <InputField label="Monthly Student Loan Payments ($)" type="number" prefix="$" value={studentLoans} onChange={(e) => setStudentLoans(Math.max(0, Number(e.target.value) || 0))} />
+            <InputField label="Credit Card Minimum Monthly Payments ($)" type="number" prefix="$" value={creditCardMin} onChange={(e) => setCreditCardMin(Math.max(0, Number(e.target.value) || 0))} />
+            <InputField label="Other Fixed Recurring Monthly Debt ($)" type="number" prefix="$" value={otherDebt} onChange={(e) => setOtherDebt(Math.max(0, Number(e.target.value) || 0))} />
           </div>
 
           <div className="space-y-4">

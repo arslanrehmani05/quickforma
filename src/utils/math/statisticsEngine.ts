@@ -1,3 +1,4 @@
+import { binomialPmf, binomialCdf } from './distributions';
 /**
  * Pure client-side Statistics & Probability Engine powering QuickForma academic tools
  */
@@ -163,15 +164,10 @@ export function calculateBinomialProbability(
   if (p < 0 || p > 1) throw new Error('Probability p must be between 0 and 1.');
   if (k > n || n < 0 || k < 0) throw new Error('Invalid k or n values.');
 
-  const nCr = calculateCombination(n, k);
-  const probExact = nCr * Math.pow(p, k) * Math.pow(1 - p, n - k);
-
-  let probAtMost = 0;
-  for (let i = 0; i <= k; i++) {
-    probAtMost += calculateCombination(n, i) * Math.pow(p, i) * Math.pow(1 - p, n - i);
-  }
-
-  const probAtLeast = 1 - (probAtMost - probExact);
+  // Computed in log space and with the incomplete beta function, so any number of trials works (no factorial overflow).
+  const probExact = binomialPmf(n, k, p);
+  const probAtMost = binomialCdf(n, k, p);
+  const probAtLeast = k === 0 ? 1 : 1 - binomialCdf(n, k - 1, p);
 
   return {
     probExact: Math.round(probExact * 100000) / 100000,

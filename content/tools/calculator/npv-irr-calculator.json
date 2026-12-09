@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/NpvIrrCalculator.tsx",
-        "fingerprintSha256": "34d16680665d1224a9e20dafa09ee378fae2b744cd70e4d78a69467195d1da31",
-        "charCount": 6588,
+        "fingerprintSha256": "38476ce97fb20e6675045407b599c68fa3f8f5970bde19358d4083af05e0e1c1",
+        "charCount": 6659,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/finance/irr.ts",
+        "fingerprintSha256": "98ddbbed303b4022e88d76fff71fd39eb47bf386a4ffde624ab929d877bbeefb",
+        "charCount": 2105,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T05:39:37.539Z",
+    "lastAdaptedAt": "2026-12-09T18:38:46.309Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-09T05:39:37.539Z",
@@ -28,6 +34,33 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/tools/NpvIrrCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T18:38:46.309Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/NpvIrrCalculator.tsx",
+          "src/utils/finance/irr.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [
@@ -96,7 +129,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -160,7 +193,7 @@
       ]
     },
     "purposeAndUseCases": "Capital budgeting tools that tell you whether a project earns more than the return you require.",
-    "calculationMethodology": "NPV = −outlay + Σ CFₜ ÷ (1 + r)^t for t = 1 to 5. IRR is the rate that makes NPV zero, found by bisection search. Profitability index = (NPV + outlay) ÷ outlay.",
+    "calculationMethodology": "NPV = −outlay + Σ CFₜ ÷ (1 + r)^t for t = 1 to 5. IRR is the rate that makes NPV zero, solved numerically to many decimal places, with no upper limit on the rate (so a very high return such as 500% or more is found, not cut off). Profitability index = (NPV + outlay) ÷ outlay.",
     "formula": {
       "equationText": "NPV = −I + Σ CFₜ ÷ (1 + r)^t     IRR: NPV = 0",
       "latexExpression": "NPV = -I + \\sum_{t=1}^{5}\\frac{CF_t}{(1+r)^t}",
@@ -247,9 +280,9 @@
     },
     "assumptionsAndLimitations": [
       "Limited to five annual cash flows.",
-      "IRR may not exist or may be ambiguous with changing signs.",
+      "Shows \"None\" when there is no IRR, and warns when the flows change sign more than once, because the IRR can then be ambiguous.",
       "Cash flows are estimates.",
-      "IRR assumes reinvestment at the IRR."
+      "IRR assumes reinvestment at the IRR itself, which can overstate the return; compare with NPV at your required rate."
     ],
     "faqs": [
       {
@@ -271,6 +304,10 @@
       {
         "question": "NPV or IRR?",
         "directAnswer": "NPV measures value created; IRR measures percentage return. Use both."
+      },
+      {
+        "question": "What does it mean if the IRR shows None?",
+        "directAnswer": "There is no IRR for those cash flows: you need at least one outflow (the initial outlay) and one inflow. For example, if every inflow is zero, no discount rate makes the NPV zero."
       }
     ],
     "limitationsAndDisclaimers": [

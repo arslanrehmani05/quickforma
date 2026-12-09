@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/PhPohCalculator.tsx",
-        "fingerprintSha256": "1c23583f76aeb930db3f16bfa41efef0505954bd8f658c237eca74eebc6d453b",
-        "charCount": 3814,
+        "fingerprintSha256": "a595e49d0d8186bfc517b853d24b65305d45f74971da4ecc47341fe40d4757ff",
+        "charCount": 3841,
         "role": "primary_component"
       },
       {
@@ -23,6 +23,36 @@
         "fingerprintSha256": "cb02b64ad4a9285f130dc318affbfa3679a5347c6afd67002d3d6bfef9d2f6c7",
         "charCount": 7025,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T18:38:46.307Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T18:38:46.307Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/PhPohCalculator.tsx",
+          "src/utils/science/chemistryEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

@@ -101,7 +101,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total Monthly Rent"
-          value={`$${totalMonthlyRent.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalMonthlyRent, 0)}`}
           subtitle="All-in check to landlord"
           variant="indigo"
         />
@@ -113,13 +113,13 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
         />
         <ResultCard
           title="Monthly Base Rent"
-          value={`$${(annualBaseRent / 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd((annualBaseRent / 12), 0)}`}
           subtitle={`${usd(baseRentPerSqFtAnnual)} base rate`}
           variant="light"
         />
         <ResultCard
           title="Monthly NNN Pass-Through"
-          value={leaseType === "nnn" ? `$${(annualPassThroughTotal / 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}` : "$0 (Gross Lease)"}
+          value={leaseType === "nnn" ? `${usd((annualPassThroughTotal / 12), 0)}` : "$0 (Gross Lease)"}
           subtitle={`+${usd(nnnPassThroughPerSqFt)}/sq ft pass-through`}
           variant="light"
         />
@@ -128,7 +128,7 @@ export const CommercialRealEstateLeaseCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Commercial Tenant Budgeting</h4>
         <p className="text-slate-600">
-          Under this {leaseType.toUpperCase()} lease structure, {rentableSqFt.toLocaleString()} sq ft requires <strong className="text-slate-800">${totalMonthlyRent.toLocaleString(undefined, { maximumFractionDigits: 0 })} monthly (${totalAnnualRent.toLocaleString()}/year)</strong>. In Triple Net leases, NNN pass-throughs add <strong className="text-slate-800">${(annualPassThroughTotal / 12).toLocaleString()} per month</strong> on top of base rent.
+          Under this {leaseType.toUpperCase()} lease structure, {rentableSqFt.toLocaleString()} sq ft requires <strong className="text-slate-800">{usd(totalMonthlyRent, 0)} monthly ({usd(totalAnnualRent, 2)}/year)</strong>. In Triple Net leases, NNN pass-throughs add <strong className="text-slate-800">{usd((annualPassThroughTotal / 12), 2)} per month</strong> on top of base rent.
         </p>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, Calculator, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -117,13 +118,13 @@ export const RealEstateIrrCalculator: React.FC = () => {
         />
         <ResultCard
           title="Net Cash Profit"
-          value={`+$${netTotalProfit.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(netTotalProfit, 0)}`}
           subtitle={`Over 5-year hold period`}
           variant="light"
         />
         <ResultCard
           title="Total Cash Inflows"
-          value={`$${totalCashReturned.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalCashReturned, 0)}`}
           subtitle={`Distributions + exit`}
           variant="light"
         />

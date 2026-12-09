@@ -86,19 +86,19 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total Turnover Loss"
-          value={`$${totalTurnoverFinancialLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalTurnoverFinancialLoss, 0)}`}
           subtitle={`${monthsOfRentLost.toFixed(1)} months of rent lost`}
           variant="indigo"
         />
         <ResultCard
           title="Uncollected Vacancy Rent"
-          value={`$${lostRentDuringVacancy.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(lostRentDuringVacancy, 0)}`}
           subtitle={`${vacancyDurationWeeks} empty weeks`}
           variant="light"
         />
         <ResultCard
           title="Unit Make-Ready Outlay"
-          value={`$${turnoverMakeReadyExpenses.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(turnoverMakeReadyExpenses, 0)}`}
           subtitle="Repairs + leasing commissions"
           variant="light"
         />
@@ -113,7 +113,7 @@ export const TenantTurnoverCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Tenant Retention ROI</h4>
         <p className="text-slate-600">
-          Losing a tenant burns <strong className="text-slate-800">${totalTurnoverFinancialLoss.toLocaleString()}</strong> in uncollected rent and turnover labor. Offering an existing tenant a $100/month rent concession costs $1,200 a year, which {totalTurnoverFinancialLoss > 1200 ? <>saves <strong className="text-slate-800">${(totalTurnoverFinancialLoss - 1200).toLocaleString()}</strong> compared with a turnover.</> : <>is more than this turnover costs, so a concession that size would not pay for itself.</>}
+          Losing a tenant burns <strong className="text-slate-800">{usd(totalTurnoverFinancialLoss, 2)}</strong> in uncollected rent and turnover labor. Offering an existing tenant a $100/month rent concession costs $1,200 a year, which {totalTurnoverFinancialLoss > 1200 ? <>saves <strong className="text-slate-800">{usd((totalTurnoverFinancialLoss - 1200), 2)}</strong> compared with a turnover.</> : <>is more than this turnover costs, so a concession that size would not pay for itself.</>}
         </p>
       </div>
     </div>

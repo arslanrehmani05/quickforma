@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MaintenanceLaborCostCalculator.tsx",
-        "fingerprintSha256": "319aae77895c1c19ed5782f846ba4eb596ad977e5746b433898bf7c49a5b72b2",
-        "charCount": 5059,
+        "fingerprintSha256": "c21972d5383590208c78cd06c3fe47377f92f7e535201301e2635873a86e82e8",
+        "charCount": 4950,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:40.482Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:40.482Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MaintenanceLaborCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

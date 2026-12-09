@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { FileSpreadsheet, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -82,19 +83,19 @@ export const InvoiceFactoringCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Immediate Cash Advance</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${Math.round(advanceAmount).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(Math.round(advanceAmount), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">{safeAdvanceRate}% funded within 24-48 hrs</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Factoring Fee</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${Math.round(factoringFeeDollars).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">{usd(Math.round(factoringFeeDollars), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">{daysToClientPayment} days financing cost</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Subsequent Rebate</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${Math.round(rebateReturned).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(rebateReturned), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Released upon client collection</span>
             </div>
 

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Coins, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -64,18 +65,18 @@ export const CashOnCashReturnCalculator: React.FC = () => {
                     {cashOnCashReturn.toFixed(2)}%
                   </div>
                   <p className="text-xs text-slate-400">
-                    Net Pre-Tax Cash Flow: <strong className="text-white">${annualPreTaxCashFlow.toLocaleString()}/yr</strong> (${Math.round(annualPreTaxCashFlow / 12).toLocaleString()}/mo).
+                    Net Pre-Tax Cash Flow: <strong className="text-white">{usd(annualPreTaxCashFlow, 2)}/yr</strong> ({usd(Math.round(annualPreTaxCashFlow / 12), 2)}/mo).
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Total Cash Invested</span>
-                    <span className="text-base font-bold text-white">${totalCashInvested.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(totalCashInvested, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Net Operating Income (NOI)</span>
-                    <span className="text-base font-bold text-white">${netOperatingIncome.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(netOperatingIncome, 2)}</span>
                   </div>
                 </div>
               </div>

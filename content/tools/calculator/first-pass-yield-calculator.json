@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/FirstPassYieldCalculator.tsx",
-        "fingerprintSha256": "d219096f78830cc4335dd36be06900306d540985d5d05f95537774a74c1fd1b4",
-        "charCount": 5105,
+        "fingerprintSha256": "246470d2120fab23ad962d597cf6f10a4a2fb86963535066c9615c40ae18a1b8",
+        "charCount": 5035,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:40.018Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:40.018Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/FirstPassYieldCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

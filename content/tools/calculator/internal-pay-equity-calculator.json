@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/InternalPayEquityCalculator.tsx",
-        "fingerprintSha256": "2190c007b9c30db462385e0aa9ca981c977d13ccf1deb46711d9fe22f7a39906",
-        "charCount": 3746,
+        "fingerprintSha256": "8972ac4fe86b40a443a3a4d5e7ddfb1b56479342817196120003111a3f5a5300",
+        "charCount": 3784,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:41.747Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:41.747Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/InternalPayEquityCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

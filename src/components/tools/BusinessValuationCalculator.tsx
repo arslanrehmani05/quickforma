@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building2, TrendingUp, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -103,7 +104,7 @@ export const BusinessValuationCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Blended Valuation</span>
               <p className="text-3xl font-extrabold text-emerald-400 mt-2">
-                ${Math.round(blendedValuation).toLocaleString()}
+                {usd(Math.round(blendedValuation), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Average of 3 methodologies</span>
             </div>
@@ -111,7 +112,7 @@ export const BusinessValuationCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">EBITDA Method ({ebitdaMultiple}×)</span>
               <p className="text-3xl font-extrabold text-white mt-2">
-                ${Math.round(ebitdaValuation).toLocaleString()}
+                {usd(Math.round(ebitdaValuation), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Institutional / Private Equity standard</span>
             </div>
@@ -119,7 +120,7 @@ export const BusinessValuationCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">SDE Method ({sdeMultiple}×)</span>
               <p className="text-3xl font-extrabold text-indigo-300 mt-2">
-                ${Math.round(sdeValuation).toLocaleString()}
+                {usd(Math.round(sdeValuation), 2)}
               </p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Main Street & Broker standard</span>
             </div>
@@ -127,7 +128,7 @@ export const BusinessValuationCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Revenue Method ({revenueMultiple}×)</span>
               <p className="text-2xl font-mono font-bold text-amber-300 mt-2">
-                ${Math.round(revenueValuation).toLocaleString()}
+                {usd(Math.round(revenueValuation), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Top-line benchmark</span>
             </div>

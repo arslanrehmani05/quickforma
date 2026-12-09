@@ -193,10 +193,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
-      "networkIsolation": "100% local in-browser calculation with zero network requests",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "Standard DOM sandbox"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "Backdrop filter performance depends on client hardware GPU rendering capabilities; multiple stacked blurred layers can cause frame drops on older smartphones.",

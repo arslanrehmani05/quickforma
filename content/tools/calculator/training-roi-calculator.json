@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/TrainingRoiCalculator.tsx",
-        "fingerprintSha256": "ec2ab42438dc8b4e6a82f9cbf2f73d09a72e25922e752fa98201c827384d094c",
-        "charCount": 4040,
+        "fingerprintSha256": "3e5618ba1c1d68829b635f63f047edb14840a0fa31cfc88367aeedded885bb3e",
+        "charCount": 4068,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:41.714Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:41.714Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/TrainingRoiCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

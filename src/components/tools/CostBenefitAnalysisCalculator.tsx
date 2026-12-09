@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Scale, DollarSign, TrendingUp, CheckCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -68,12 +69,12 @@ export const CostBenefitAnalysisCalculator: React.FC = () => {
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Net Present Value (NPV):</span>
                     <p className={`font-bold text-sm mt-0.5 ${npv >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                      ${npv.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                      {usd(npv, 0)}
                     </p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Present Value of Benefits:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${pvBenefits.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(pvBenefits, 0)}</p>
                   </div>
                 </div>
               </div>

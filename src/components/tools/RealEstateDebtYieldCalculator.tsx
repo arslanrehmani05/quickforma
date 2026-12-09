@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building, DollarSign, ShieldCheck, AlertCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -79,13 +80,13 @@ export const RealEstateDebtYieldCalculator: React.FC = () => {
         />
         <ResultCard
           title="Max Supported Loan"
-          value={`$${maxSupportableLoan.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(maxSupportableLoan, 0)}`}
           subtitle={`At ${lenderMinimumDebtYieldPercent}% debt yield`}
           variant="light"
         />
         <ResultCard
           title="Leverage Cushion"
-          value={`${loanDifference >= 0 ? "+" : ""}$${loanDifference.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${loanDifference >= 0 ? "+" : ""}${usd(loanDifference, 0)}`}
           subtitle={loanDifference >= 0 ? "Additional borrowing capacity" : "Required equity paydown"}
           variant="light"
         />
@@ -94,7 +95,7 @@ export const RealEstateDebtYieldCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Commercial Underwriting Rule</h4>
         <p className="text-slate-600">
-          Unlike DSCR which depends on loan interest rates and amortization, Debt Yield measures pure property cash flow against loan size independent of interest rates. At <strong className="text-slate-800">{debtYieldPercent.toFixed(2)}% Debt Yield</strong>, this property {isApproved ? `satisfies the lender's ${lenderMinimumDebtYieldPercent}% standard, supporting up to $${maxSupportableLoan.toLocaleString()} in commercial debt.` : `falls short of the lender's ${lenderMinimumDebtYieldPercent}% hurdle, requiring an equity paydown of $${Math.abs(loanDifference).toLocaleString()} to qualify.`}
+          Unlike DSCR which depends on loan interest rates and amortization, Debt Yield measures pure property cash flow against loan size independent of interest rates. At <strong className="text-slate-800">{debtYieldPercent.toFixed(2)}% Debt Yield</strong>, this property {isApproved ? `satisfies the lender's ${lenderMinimumDebtYieldPercent}% standard, supporting up to ${usd(maxSupportableLoan, 2)} in commercial debt.` : `falls short of the lender's ${lenderMinimumDebtYieldPercent}% hurdle, requiring an equity paydown of ${usd(Math.abs(loanDifference), 2)} to qualify.`}
         </p>
       </div>
     </div>

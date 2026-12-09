@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Wrench, DollarSign, Clock, TrendingDown } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -84,13 +85,13 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Financial Drag"
-          value={`$${totalChangeoverCostMonthly.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalChangeoverCostMonthly, 0)}`}
           subtitle="Labor + lost machine margin"
           variant="indigo"
         />
         <ResultCard
           title="Annualized Cost"
-          value={`$${annualizedLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usd(annualizedLoss, 0)}/yr`}
           subtitle="Full 12-month drain"
           variant="light"
         />
@@ -102,7 +103,7 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Direct Setup Labor Cost"
-          value={`$${idleLaborCostMonthly.toLocaleString(undefined, { maximumFractionDigits: 0 })}/mo`}
+          value={`${usd(idleLaborCostMonthly, 0)}/mo`}
           subtitle={`${crewSize} techs x $${crewWagePerHour}/hr`}
           variant="light"
         />
@@ -111,7 +112,7 @@ export const ChangeoverDowntimeCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">SMED Justification Insight</h4>
         <p className="text-slate-600">
-          Spending {totalDowntimeHoursMonthly.toFixed(0)} hours each month swapping dies and fixtures drains <strong className="text-slate-800">${totalChangeoverCostMonthly.toLocaleString()} in net profit</strong>. Cutting changeover duration by 50% through external pre-staging recovers <strong className="text-slate-800">${(annualizedLoss * 0.5).toLocaleString()}</strong> in bottom-line cash flow annually.
+          Spending {totalDowntimeHoursMonthly.toFixed(0)} hours each month swapping dies and fixtures drains <strong className="text-slate-800">{usd(totalChangeoverCostMonthly, 2)} in net profit</strong>. Cutting changeover duration by 50% through external pre-staging recovers <strong className="text-slate-800">{usd((annualizedLoss * 0.5), 2)}</strong> in bottom-line cash flow annually.
         </p>
       </div>
     </div>

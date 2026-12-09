@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { DollarSign, Award, Clock, GraduationCap } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -68,8 +69,8 @@ export const ClepCreditCalculator: React.FC = () => {
           <ResultCard
             variant="light"
             title="Net Tuition Saved"
-            value={`$${netSavings.toLocaleString()}`}
-            subtitle={`$${grossTuitionSaved.toLocaleString()} gross tuition avoided`}
+            value={`${usd(netSavings, 2)}`}
+            subtitle={`${usd(grossTuitionSaved, 2)} gross tuition avoided`}
           />
           <ResultCard
             variant="light"

@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/ContributionMarginCalculator.tsx",
-        "fingerprintSha256": "8814375536793e51467144dc2a06ea3cd59048db9e3a6cd1e86fe4bb2ffd54e3",
-        "charCount": 5681,
+        "fingerprintSha256": "33e76e0291608d9a32b2b272d369cbdc5dca60e16c7786173bdefa1b926f6775",
+        "charCount": 5534,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:53.883Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.603Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T05:27:07.397Z",
@@ -76,6 +76,32 @@
       },
       {
         "adaptedAt": "2026-12-03T04:32:53.883Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/ContributionMarginCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.603Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -194,7 +220,7 @@
       },
       {
         "title": "Complete Financial Secrecy",
-        "description": "Executes solely in local browser RAM; corporate fixed overhead and margin structures are never uploaded.",
+        "description": "Executes solely in your browser; corporate fixed overhead and margin structures are never uploaded.",
         "benefit": "Safely evaluate sensitive internal cost allocation models without data leakage."
       }
     ],
@@ -350,7 +376,7 @@
       },
       {
         "question": "Does this calculator transmit proprietary corporate cost structures?",
-        "directAnswer": "No. All calculations run strictly in client-side browser RAM with zero network logging."
+        "directAnswer": "No. All calculations run in your browser, and what you enter is not sent to a server."
       }
     ],
     "limitationsAndDisclaimers": [

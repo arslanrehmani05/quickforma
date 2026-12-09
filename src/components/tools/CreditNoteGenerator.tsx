@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { FileText, Printer, Plus, Trash2 } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -112,7 +113,7 @@ export const CreditNoteGenerator: React.FC = () => {
         <div className="p-4 bg-slate-900 text-white rounded-2xl flex items-center justify-between">
           <div>
             <span className="text-xs text-slate-400">Total Credit Issued:</span>
-            <p className="text-2xl font-extrabold text-emerald-400">${totalCredit.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</p>
+            <p className="text-2xl font-extrabold text-emerald-400">{usd(totalCredit, 2)}</p>
           </div>
           <Button variant="primary" onClick={() => window.print()} className="flex items-center gap-1.5">
             <Printer className="w-4 h-4" /> Print Credit Note

@@ -86,7 +86,7 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Total Investment"
-            value={`$${totalContentInvestment.toLocaleString()}`}
+            value={`${usd(totalContentInvestment, 2)}`}
             subtitle="Creation + Distribution"
             variant="light"
           />
@@ -98,8 +98,8 @@ export const ContentMarketingRoiCalculator: React.FC = () => {
           />
           <ResultCard
             title="Attributed Revenue"
-            value={`$${totalRevenueAttributed.toLocaleString()}`}
-            subtitle={`Net profit: $${netProfit.toLocaleString()}`}
+            value={`${usd(totalRevenueAttributed, 2)}`}
+            subtitle={`Net profit: ${usd(netProfit, 2)}`}
             variant="indigo"
           />
           <ResultCard

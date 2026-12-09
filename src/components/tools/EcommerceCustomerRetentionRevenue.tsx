@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const EcommerceCustomerRetentionRevenue: React.FC = () => {
   const [totalCustomers, setTotalCustomers] = useState<number>(10000);
@@ -90,7 +90,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Added Annual Revenue"
-          value={`+$${incrementalAnnualRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(incrementalAnnualRevenue, 0)}`}
           subtitle="From retention lift"
           variant="indigo"
         />
@@ -102,7 +102,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
         />
         <ResultCard
           title="Total Repeat Revenue"
-          value={`$${targetRepeatRevenue.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(targetRepeatRevenue, 0)}`}
           subtitle="Projected annual total"
           variant="light"
         />
@@ -117,7 +117,7 @@ export const EcommerceCustomerRetentionRevenue: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Retention Multiplier Insight</h4>
         <p className="text-slate-600">
-          Boosting repeat purchase rate by <strong className="text-slate-800">{(targetRepeatRate - currentRepeatRate).toFixed(0)} percentage points</strong> activates <strong className="text-slate-800">{Math.round(incrementalReturningCustomers).toLocaleString()}</strong> existing customers who spend an additional <strong className="text-slate-800">${incrementalAnnualRevenue.toLocaleString()}</strong> annually with zero customer acquisition ad spend (CAC).
+          {targetRepeatRate > currentRepeatRate ? <>Boosting repeat purchase rate by <strong className="text-slate-800">{(targetRepeatRate - currentRepeatRate).toFixed(0)} percentage points</strong> activates <strong className="text-slate-800">{Math.round(incrementalReturningCustomers).toLocaleString()}</strong> existing customers who spend an additional <strong className="text-slate-800">{usd(incrementalAnnualRevenue, 2)}</strong> annually with zero customer acquisition ad spend (CAC).</> : <>Set a target repeat purchase rate above your current {currentRepeatRate}% to see the extra customers and revenue.</>}
         </p>
       </div>
     </div>

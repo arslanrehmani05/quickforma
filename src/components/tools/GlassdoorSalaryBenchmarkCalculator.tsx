@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { BarChart, DollarSign, Target, Award } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
+import { usd } from "../../utils/formatNumber";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
 
@@ -20,6 +21,23 @@ export const GlassdoorSalaryBenchmarkCalculator: React.FC = () => {
 
   const compaRatio = marketP50MedianSalary > 0 ? (offeredSalary / marketP50MedianSalary) * 100 : 0;
   const differenceFromMedian = offeredSalary - marketP50MedianSalary;
+
+  // Approximate percentile by straight-line interpolation between the 25th, 50th and 75th percentile salaries.
+  const points: [number, number][] = [[25, marketP25Salary], [50, marketP50MedianSalary], [75, marketP75Salary]];
+  const ordered = marketP25Salary < marketP50MedianSalary && marketP50MedianSalary < marketP75Salary;
+  let percentile: string;
+  if (!ordered) percentile = 'Check the market figures: the 25th, 50th and 75th percentiles must increase';
+  else if (offeredSalary < marketP25Salary) percentile = 'Below the 25th percentile';
+  else if (offeredSalary > marketP75Salary) percentile = 'Above the 75th percentile';
+  else {
+    const i = offeredSalary <= marketP50MedianSalary ? 0 : 1;
+    const [p1, s1] = points[i], [p2, s2] = points[i + 1];
+    percentile = `About the ${Math.round(p1 + ((offeredSalary - s1) / (s2 - s1)) * (p2 - p1))}th percentile`;
+  }
+  const tier = offeredSalary >= marketP75Salary ? 'Top quartile (75th and above)'
+    : offeredSalary >= marketP50MedianSalary ? 'Second quartile (50th to 75th)'
+    : offeredSalary >= marketP25Salary ? 'Third quartile (25th to 50th)'
+    : 'Bottom quartile (below 25th)';
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -77,14 +95,14 @@ export const GlassdoorSalaryBenchmarkCalculator: React.FC = () => {
           />
           <ResultCard
             title="Variance vs Median"
-            value={`${differenceFromMedian >= 0 ? "+" : ""}$${differenceFromMedian.toLocaleString()}`}
+            value={`${differenceFromMedian > 0 ? "+" : ""}${usd(differenceFromMedian, 0)}`}
             subtitle="Dollar difference against 50th percentile"
             variant="light"
           />
           <ResultCard
             title="Market Competitive Tier"
-            value={offeredSalary >= marketP75Salary ? "Top Quartile (75th+)" : offeredSalary >= marketP50MedianSalary ? "Above Median (50th-75th)" : "Below Median (25th-50th)"}
-            subtitle="Positioning within industry survey"
+            value={tier}
+            subtitle={percentile}
             variant="light"
           />
         </div>

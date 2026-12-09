@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Store, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -108,20 +109,20 @@ export const FranchiseFeeRoiCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Owner Profit</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${Math.round(netFranchiseeProfit).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(Math.round(netFranchiseeProfit), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">{franchiseeNetMarginPct.toFixed(1)}% net margin</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Annual Franchisor Cut</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${Math.round(totalAnnualFranchisorFees).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">{usd(Math.round(totalAnnualFranchisorFees), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">{(ongoingRoyaltyPct + nationalAdFundPct).toFixed(1)}% top-line royalty</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Payback Period</span>
               <p className="text-3xl font-extrabold text-white mt-2">{paybackYears > 0 ? `${paybackYears.toFixed(1)} yrs` : "—"}</p>
-              <span className="text-[11px] text-indigo-200 mt-1 block">On ${totalInitialInvestment.toLocaleString()} capital</span>
+              <span className="text-[11px] text-indigo-200 mt-1 block">On {usd(totalInitialInvestment, 2)} capital</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">

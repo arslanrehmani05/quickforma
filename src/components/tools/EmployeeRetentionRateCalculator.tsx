@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Heart, Users, TrendingUp, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -74,7 +75,7 @@ export const EmployeeRetentionRateCalculator: React.FC = () => {
           />
           <ResultCard
             title="Turnover Replacement Cost"
-            value={`$${totalTurnoverFinancialLoss.toLocaleString()}`}
+            value={`${usd(totalTurnoverFinancialLoss, 2)}`}
             subtitle="Recruiting, onboarding & lost productivity"
             variant="light"
           />

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { FileText, Printer, Plus, Trash2 } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -127,9 +128,9 @@ export const PurchaseOrderGenerator: React.FC = () => {
         <div className="pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="text-xs text-slate-500">Payment Terms: <span className="font-semibold text-slate-700">{paymentTerms}</span></div>
           <div className="text-right space-y-1">
-            <div className="text-xs text-slate-500">Subtotal: <span className="font-bold text-slate-900">${subtotal.toLocaleString(undefined, { minimumFractionDigits: 2 })}</span></div>
-            <div className="text-xs text-slate-500">Estimated Tax (8.25%): <span className="font-bold text-slate-900">${taxAmount.toLocaleString(undefined, { minimumFractionDigits: 2 })}</span></div>
-            <div className="text-lg font-extrabold text-indigo-600">Total: ${totalAmount.toLocaleString(undefined, { minimumFractionDigits: 2 })}</div>
+            <div className="text-xs text-slate-500">Subtotal: <span className="font-bold text-slate-900">{usd(subtotal, 2)}</span></div>
+            <div className="text-xs text-slate-500">Estimated Tax (8.25%): <span className="font-bold text-slate-900">{usd(taxAmount, 2)}</span></div>
+            <div className="text-lg font-extrabold text-indigo-600">Total: {usd(totalAmount, 2)}</div>
           </div>
         </div>
 

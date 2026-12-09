@@ -14,15 +14,45 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MarksPercentageConverter.tsx",
-        "fingerprintSha256": "0d7e1e38949448d0873f8dd3fa7ad137ca85610bc5b926d97338ab8f823d252b",
+        "fingerprintSha256": "be5db4a0ab950465db94c0d22642362e12fa526950c8c538c3f92a95a59cc732",
         "charCount": 4766,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/math/gradeEngine.ts",
-        "fingerprintSha256": "58c0b602055472d2f5ce59f2ccb5935e394fc08f9ab6ad6073cef1532777751d",
-        "charCount": 8514,
+        "fingerprintSha256": "55ddc9445437c42044ffd78ed58451d4ba1fe85ec43a9afc21cc1c7a38abc9d0",
+        "charCount": 9688,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.481Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.481Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MarksPercentageConverter.tsx",
+          "src/utils/math/gradeEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

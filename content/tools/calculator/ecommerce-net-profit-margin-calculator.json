@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EcommerceNetProfitMarginCalculator.tsx",
-        "fingerprintSha256": "b8d2be3a5bfc76f206a1ec192b41267cae5286a960da7aae7ca32b68e3cf785e",
-        "charCount": 5114,
+        "fingerprintSha256": "f03f15f7eb8d5201bbe988be1fc6ebb46b65447cb8af6e539ddb2ca276f55e0a",
+        "charCount": 5039,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:53.662Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.567Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T06:03:46.960Z",
@@ -49,6 +49,32 @@
       },
       {
         "adaptedAt": "2026-12-03T04:32:53.662Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/EcommerceNetProfitMarginCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.567Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -167,7 +193,7 @@
       },
       {
         "title": "Complete Financial Secrecy",
-        "description": "Runs entirely in local browser RAM; store sales figures and proprietary ad spend numbers are never sent to external servers.",
+        "description": "Runs entirely in your browser; store sales figures and proprietary ad spend numbers are never sent to external servers.",
         "benefit": "Safely audit store P&L figures without risking disclosure of proprietary store metrics."
       }
     ],

@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SellerNetSheetCalculator.tsx",
-        "fingerprintSha256": "01b0bf2e477656d1ba9f08489276e8d9327bc65d32d65f22ecd34f43c8e44588",
-        "charCount": 5098,
+        "fingerprintSha256": "d17533b36c8cf1b1d6495f1332251a366ef6b35d694f384ca0605b5bc999c650",
+        "charCount": 5164,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:41.184Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:41.184Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/SellerNetSheetCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

@@ -91,7 +91,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Power Cost"
-          value={`$${monthlyElectricBill.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(monthlyElectricBill, 0)}`}
           subtitle="Electric utility charge"
           variant="indigo"
         />
@@ -109,7 +109,7 @@ export const EnergyConsumptionCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Annualized Energy Bill"
-          value={`$${annualEnergyCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usd(annualEnergyCost, 0)}/yr`}
           subtitle="Projected 12 months"
           variant="light"
         />

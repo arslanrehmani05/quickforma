@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -77,14 +78,14 @@ export const OperatingLeverageCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Operating Income (EBIT)</span>
               <p className={`text-3xl font-extrabold mt-2 ${operatingIncomeEbit >= 0 ? "text-white" : "text-rose-400"}`}>
-                ${Math.round(operatingIncomeEbit).toLocaleString()}
+                {usd(Math.round(operatingIncomeEbit), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">After all fixed overhead</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Break-Even Sales</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${Math.round(breakEvenRevenue).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(breakEvenRevenue), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Zero profit threshold</span>
             </div>
 

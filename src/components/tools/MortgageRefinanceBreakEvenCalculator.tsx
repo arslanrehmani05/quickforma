@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
   const [currentMonthlyPayment, setCurrentMonthlyPayment] = useState<number>(2450);
@@ -77,13 +77,13 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
         />
         <ResultCard
           title="5-Year Net Savings"
-          value={`+$${fiveYearNetSavings.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(fiveYearNetSavings, 0)}`}
           subtitle="After paying closing costs"
           variant="light"
         />
         <ResultCard
           title="Annual Cash Flow Lift"
-          value={`+$${(monthlySavings * 12).toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usdSigned((monthlySavings * 12), 0)}/yr`}
           subtitle="Yearly debt relief"
           variant="light"
         />
@@ -92,7 +92,7 @@ export const MortgageRefinanceBreakEvenCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Refinance Decision Rule</h4>
         <p className="text-slate-600">
-          Saving {usd(monthlySavings)} each month fully recoups the ${totalClosingCosts.toLocaleString()} closing fee in <strong className="text-slate-800">{Math.ceil(breakEvenMonths)} months ({breakEvenYears.toFixed(1)} years)</strong>. If you intend to hold the property longer than {Math.ceil(breakEvenMonths)} months, refinancing yields <strong className="text-slate-800">${fiveYearNetSavings.toLocaleString()} in clean cash gain</strong> over 5 years.
+          Saving {usd(monthlySavings)} each month fully recoups the {usd(totalClosingCosts, 2)} closing fee in <strong className="text-slate-800">{Math.ceil(breakEvenMonths)} months ({breakEvenYears.toFixed(1)} years)</strong>. If you intend to hold the property longer than {Math.ceil(breakEvenMonths)} months, refinancing yields <strong className="text-slate-800">{usd(fiveYearNetSavings, 2)} in clean cash gain</strong> over 5 years.
         </p>
       </div>
     </div>

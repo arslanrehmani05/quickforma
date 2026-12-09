@@ -74,24 +74,24 @@ export const BoilingPointElevationCalculator: React.FC = () => {
             variant="light"
             title="New Boiling Point"
             value={`${newBoilingPoint.toFixed(2)} °C`}
-            subtitle={`+${deltaTb.toFixed(2)} °C elevation`}
+            subtitle={`${deltaTb > 0.0005 ? "+" : ""}${deltaTb.toFixed(2)} °C elevation`}
           />
           <ResultCard
             variant="light"
             title="New Freezing Point"
             value={`${newFreezingPoint.toFixed(2)} °C`}
-            subtitle={`-${deltaTf.toFixed(2)} °C depression`}
+            subtitle={`${deltaTf > 0.0005 ? "-" : ""}${deltaTf.toFixed(2)} °C depression`}
           />
           <ResultCard
             variant="light"
             title="Boiling Shift (ΔTb)"
-            value={`+${deltaTb.toFixed(3)} °C`}
+            value={`${deltaTb > 0.0005 ? "+" : ""}${deltaTb.toFixed(3)} °C`}
             subtitle="ΔTb = i · Kb · m"
           />
           <ResultCard
             variant="light"
             title="Freezing Shift (ΔTf)"
-            value={`-${deltaTf.toFixed(3)} °C`}
+            value={`${deltaTf > 0.0005 ? "-" : ""}${deltaTf.toFixed(3)} °C`}
             subtitle="ΔTf = i · Kf · m"
           />
         </div>

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { ShieldCheck, DollarSign, Scale, AlertTriangle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -58,7 +59,7 @@ export const QuickRatioCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 text-xs">
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Quick Assets:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${quickAssets.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(quickAssets, 0)}</p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Current Ratio (w/ Inventory):</span>
@@ -67,7 +68,7 @@ export const QuickRatioCalculator: React.FC = () => {
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Quick Liquidity Cushion:</span>
                     <p className={`font-bold text-sm mt-0.5 ${liquiditySurplus >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                      ${liquiditySurplus.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                      {usd(liquiditySurplus, 0)}
                     </p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">

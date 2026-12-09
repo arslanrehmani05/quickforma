@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Truck, DollarSign, Home, Plane } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -83,19 +84,19 @@ export const RelocationCostCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Direct Relocation Outlay"
-            value={`$${directMovingExpenses.toLocaleString()}`}
+            value={`${usd(directMovingExpenses, 2)}`}
             subtitle="Direct employee reimbursements"
             variant="light"
           />
           <ResultCard
             title="Employer Tax Gross-Up"
-            value={`$${taxGrossUpAmount.toLocaleString()}`}
+            value={`${usd(taxGrossUpAmount, 2)}`}
             subtitle="Offset for IRS taxable fringe benefit"
             variant="light"
           />
           <ResultCard
             title="Total Relocation Budget"
-            value={`$${totalEmployerRelocationBudget.toLocaleString()}`}
+            value={`${usd(totalEmployerRelocationBudget, 2)}`}
             subtitle="Total company cost for relocation"
             variant="indigo"
           />

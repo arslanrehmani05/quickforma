@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { usd } from '../../utils/formatNumber';
 import { TrendingDown, Calendar, DollarSign, AlertCircle, CheckCircle } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { InputField } from '../ui/InputField';
@@ -113,15 +114,15 @@ export const CashFlowRunwayCalculator: React.FC = () => {
                   </div>
                   <p className="text-xs text-slate-400">
                     {isFinite(runwayMonths)
-                      ? `At $${netBurn.toLocaleString()}/mo net burn, cash depletes by ${zeroCashDate}.`
-                      : `Business generates $${netSurplus.toLocaleString()}/mo in surplus operating cash flow.`}
+                      ? `At ${usd(netBurn, 2)}/mo net burn, cash depletes by ${zeroCashDate}.`
+                      : `Business generates ${usd(netSurplus, 2)}/mo in surplus operating cash flow.`}
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Monthly Net Burn</span>
-                    <span className="text-lg font-bold text-white">${netBurn.toLocaleString()}</span>
+                    <span className="text-lg font-bold text-white">{usd(netBurn, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Zero-Cash Date</span>

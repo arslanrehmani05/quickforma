@@ -84,7 +84,7 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
         <ResultCard
           title="Policy Status"
           value={isCompliant ? "COMPLIANT" : "VIOLATION"}
-          subtitle={isCompliant ? "Meets brand policy" : `$${violationAmount.toFixed(2)} undercut`}
+          subtitle={isCompliant ? "Meets brand policy" : `${usd(violationAmount, 2)} undercut`}
           variant="light"
         />
         <ResultCard
@@ -105,8 +105,8 @@ export const MinimumAdvertisedPriceMapCalculator: React.FC = () => {
         <h4 className="font-semibold text-slate-800">Brand Governance Insight</h4>
         <p className="text-slate-600">
           {isCompliant
-            ? `The reseller's listing of $${currentListedPrice.toFixed(2)} respects your brand floor policy of $${minimumAdvertisedPrice.toFixed(2)} and protects wholesale distribution integrity.`
-            : `Warning: This listing undercuts your minimum floor by $${violationAmount.toFixed(2)} (${((violationAmount / minimumAdvertisedPrice) * 100).toFixed(1)}%). Issue a standard MAP enforcement notice or restrict buy-box inventory replenishment.`}
+            ? `The reseller's listing of ${usd(currentListedPrice, 2)} respects your brand floor policy of ${usd(minimumAdvertisedPrice, 2)} and protects wholesale distribution integrity.`
+            : `Warning: This listing undercuts your minimum floor by ${usd(violationAmount, 2)} (${((violationAmount / minimumAdvertisedPrice) * 100).toFixed(1)}%). Issue a standard MAP enforcement notice or restrict buy-box inventory replenishment.`}
         </p>
       </div>
     </div>

@@ -46,26 +46,26 @@ export const TrustBadges: React.FC<TrustBadgesProps> = ({
     {
       id: 'private',
       icon: <Shield className="w-3.5 h-3.5 text-emerald-600 shrink-0" />,
-      label: '100% Private Client-Side Engine',
-      title: 'What does "Client-Side" mean?',
+      label: 'Runs in Your Browser',
+      title: 'What does "runs in your browser" mean?',
       description:
-        'Everything runs directly on your computer or phone. Your numbers and calculations never leave your browser and are never saved, tracked, or seen by anyone—not even us.',
+        'Calculations happen on your own computer or phone. The numbers and text you enter are not sent to our servers or saved. Our analytics counts page visits, not what you type.',
     },
     {
       id: 'no-uploads',
       icon: <Lock className="w-3.5 h-3.5 text-indigo-600 shrink-0" />,
-      label: 'Zero File Server Uploads',
-      title: 'What does "Zero Uploads" mean?',
+      label: 'No File Uploads',
+      title: 'What does "no file uploads" mean?',
       description:
-        'When you create an invoice, convert a file, or enter data, your files are never sent to any cloud or web server. Everything stays safely inside your device memory.',
+        'Files you open in a tool, such as images or PDFs, are processed on your device and never uploaded to a server.',
     },
     {
       id: 'speed',
       icon: <Cpu className="w-3.5 h-3.5 text-amber-600 shrink-0" />,
-      label: `Sub-50ms ${executionLabel}`,
-      title: 'What does "Sub-50ms" mean?',
+      label: `Instant ${executionLabel}`,
+      title: 'Why are results instant?',
       description:
-        'Math and results appear in under 50 milliseconds (faster than the blink of an eye). Because your own device does the processing, there is zero internet waiting time.',
+        'Results update as you type. Your device does the work, so there is no waiting for a server to respond.',
     },
   ];
 

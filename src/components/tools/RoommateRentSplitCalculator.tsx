@@ -1,4 +1,5 @@
 import React, { useState, useMemo } from 'react';
+import { usd } from '../../utils/formatNumber';
 import { Sparkles, Home, Plus, Trash2 } from 'lucide-react';
 import { calculateRoommateRentSplit, Roommate } from '../../utils/finance/studentFinanceEngine';
 import { ToolHeader } from '../ui/ToolHeader';
@@ -132,7 +133,7 @@ export const RoommateRentSplitCalculator: React.FC = () => {
           {result.map((res) => (
             <div key={res.roommateId} className="bg-white/5 p-4 rounded-2xl border border-white/10 text-center">
               <div className="text-xs text-indigo-200 mb-1">{res.name}</div>
-              <div className="text-3xl font-extrabold text-white font-mono">${res.shareOfRent}</div>
+              <div className="text-3xl font-extrabold text-white font-mono">{usd(res.shareOfRent)}</div>
               <div className="text-xs text-emerald-400 mt-1">{res.pctOfTotal}% of total</div>
             </div>
           ))}

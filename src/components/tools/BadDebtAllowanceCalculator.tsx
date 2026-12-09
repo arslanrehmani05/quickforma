@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { AlertTriangle, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -97,19 +98,19 @@ export const BadDebtAllowanceCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Required Allowance</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${Math.round(allowanceDollars).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">{usd(Math.round(allowanceDollars), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Contra-asset reserve</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Realizable AR</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${Math.round(netCollectibleAr).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(Math.round(netCollectibleAr), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Expected cash recovery</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Gross AR</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${Math.round(totalAr).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(totalAr), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Uncollected invoices</span>
             </div>
 

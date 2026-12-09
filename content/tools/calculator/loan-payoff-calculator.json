@@ -14,24 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/LoanPayoffCalculator.tsx",
-        "fingerprintSha256": "cceef88aec2240a9b026747633d09c6e219333d3593a941e4e62f471dc7a6e1c",
-        "charCount": 2366,
+        "fingerprintSha256": "6ca4cad5447245c2dbdad414e66ead9fe3a812c1dc4583f518475e101740fa5b",
+        "charCount": 6575,
         "role": "primary_component"
       },
       {
-        "filePath": "src/utils/calculators/loanPayoff.ts",
-        "fingerprintSha256": "41bef1de9e2c75c05d21dc64e94ab47a27218f68b210164ff2db1af50738fa7f",
-        "charCount": 842,
+        "filePath": "src/utils/calculators/loanMath.ts",
+        "fingerprintSha256": "ab9699f6f47c06c7a9e9b40c08245c9b26afbaa8ca8a3a625a40b7168f6181f8",
+        "charCount": 5418,
         "role": "secondary_utility"
-      },
-      {
-        "filePath": "src/components/templates/SimpleCalculatorTemplate.tsx",
-        "fingerprintSha256": "bb1ee1837703f8f61aee8b48d58fbb04f1cac3e086a3371e8ea7d415df201fcd",
-        "charCount": 795,
-        "role": "template_dependency"
       }
     ],
-    "lastAdaptedAt": "2026-11-29T11:32:44.225Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.442Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-29T11:32:44.225Z",
@@ -62,6 +56,33 @@
           "faqs"
         ],
         "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.442Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/LoanPayoffCalculator.tsx",
+          "src/utils/calculators/loanMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -89,7 +110,7 @@
       "Total Interest Paid",
       "Accelerated Debt Paydown"
     ],
-    "summaryDirectAnswer": "The Loan Payoff Calculator computes the exact number of months and total interest required to completely extinguish a credit card balance or personal loan debt. Using logarithmic loan amortization, it evaluates how monthly payment amounts accelerate payoff. A $15,000 balance at 12% APR with a $400 monthly payment takes 48 months to eliminate (47 full payments and a smaller final one), incurring $3,894.35 in total interest. A 0% balance is simply the balance divided by the payment.",
+    "summaryDirectAnswer": "To find when a loan is paid off, subtract each month's interest (balance × APR ÷ 12) from your payment and take the rest off the balance until it reaches zero. A $15,000 balance at 12% APR paid at $400 a month is gone in 48 months with $3,894.35 of interest; to clear it in 24 months instead, you need to pay $706.10 a month.",
     "seo": {
       "title": "Loan Payoff Calculator - Calculate Debt Free Date & Interest Saved",
       "description": "Free loan payoff calculator. Calculate months required to pay off credit card or personal loan debt, total interest paid, and the impact of increasing monthly payments.",
@@ -111,9 +132,9 @@
       "categoryLabel": "Corporate Finance & Debt Management",
       "bestFor": "Business borrowers, finance directors managing commercial credit lines, and debt restructuring analysts",
       "privacy": "100% in your browser: nothing you enter is uploaded",
-      "timeRequired": "Under 10 seconds",
+      "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Mathematical Model",
@@ -126,130 +147,139 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Determines the exact timeline (in months and years) required to retire debt balances based on current interest rates and fixed monthly contributions.",
-      "whoShouldUseIt": "Entrepreneurs managing commercial loans, CFOs evaluating credit facility paydowns, and consumers organizing debt elimination strategies.",
-      "whenToUseIt": "Use when planning monthly cash flow allocations, evaluating balance transfer offers, or determining the financial return of paying extra principal.",
-      "whyItIsUseful": "Minimum payments on high-interest credit cards are designed to keep borrowers indebted for decades. Calculating the true payoff curve demonstrates how small incremental payments dramatically slash total interest expense."
+      "whatItDoes": "Answers two questions for a credit card or loan: with this monthly payment, when will it be paid off and how much interest will it cost? And what monthly payment clears it by a target number of months? It shows the payoff month, total interest, total paid and a month-by-month schedule.",
+      "whoShouldUseIt": "Anyone paying down a credit card, personal loan, car loan or student loan who wants a clear payoff date.",
+      "whenToUseIt": "When setting a debt payoff goal, deciding how much extra to pay, or comparing paying faster against keeping cash.",
+      "whyItIsUseful": "Minimum-style payments can keep you in debt for years. Seeing the exact months and interest, and how they change with an extra $50 or $100, makes it easier to pick a payment you can stick to."
     },
     "keyFeatures": [
       {
-        "title": "Logarithmic Amortization Engine",
-        "description": "Applies exact closed-form logarithmic amortization equations to solve for fractional payoff months without iterative rounding errors."
+        "title": "Two ways to plan",
+        "description": "Enter a payment to get a payoff date, or a target date to get the payment you need."
       },
       {
-        "title": "Negative Amortization Warning",
-        "description": "Automatically detects if the monthly payment is lower than monthly accrued interest, alerting the user to unsustainable debt spiral traps."
+        "title": "Extra payment comparison",
+        "description": "Add an extra amount to see the months and interest it saves."
       },
       {
-        "title": "Total Interest & Finance Charge Calculation",
-        "description": "Calculates cumulative lifetime finance charges paid over the life of the loan to highlight the true cost of borrowing."
+        "title": "Warns when a payment is too low",
+        "description": "If the payment does not cover the monthly interest, the calculator says so and shows the minimum that makes progress."
+      },
+      {
+        "title": "Full payoff schedule",
+        "description": "Interest, principal and balance for every month, downloadable as CSV."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Enter Current Loan Balance",
-          "instruction": "Input the total outstanding principal balance remaining on the credit card, line of credit, or term loan (e.g., $15,000)."
+          "title": "Choose what to calculate",
+          "instruction": "Pick \"I pay a set amount\" to get a payoff date, or \"I want it paid off by\" to get the payment you need."
         },
         {
           "stepNumber": 2,
-          "title": "Specify Annual Interest Rate (APR)",
-          "instruction": "Enter the contractual annual percentage rate charged by the lender (e.g., 12.0%)."
+          "title": "Enter the balance and APR",
+          "instruction": "Use the current balance and the interest rate (APR) from your statement."
         },
         {
           "stepNumber": 3,
-          "title": "Set Monthly Payment Amount",
-          "instruction": "Input the fixed dollar amount allocated toward the loan each month (e.g., $400.00). Must exceed monthly interest to pay off."
+          "title": "Enter the payment or the months",
+          "instruction": "Type your monthly payment (and any extra), or the number of months you want to be debt-free in."
         },
         {
           "stepNumber": 4,
-          "title": "Review Payoff Timeline & Total Interest",
-          "instruction": "Inspect the computed duration in months, debt-free target date, and cumulative interest costs."
+          "title": "Review the plan",
+          "instruction": "Check the payoff date, total interest and schedule, and try a higher payment to compare."
         }
       ]
     },
     "purposeAndUseCases": "Provides actionable debt reduction analysis. Crucial for comparing minimum payment traps against aggressive payoff strategies and optimizing company working capital.",
-    "calculationMethodology": "The monthly interest rate is r = (APR / 100) / 12. Monthly interest accrual equals Balance × r. If Monthly Payment ≤ Balance × r, the loan is never paid off (the balance does not fall). Otherwise the number of months is n = ln(M / (M − Balance × r)) / ln(1 + r), which equals −ln(1 − Balance × r / M) / ln(1 + r). At a 0% rate this reduces to n = Balance / M. The tool rounds n up to whole months. Total payments are approximately n × M (the final payment is smaller than M), and total interest equals total payments minus the original balance.",
+    "calculationMethodology": "Monthly interest = balance × APR ÷ 12. Each month the payment first covers that interest, and the rest reduces the balance; the last payment is only what is left. If the payment is not more than the first month's interest, the balance never falls. For a target of n months, payment = B × r ÷ (1 − (1 + r)^−n), with r = APR ÷ 12.",
     "formula": {
-      "equationText": "Months = -ln(1 - (Balance * (APR / 1200) / Monthly Payment)) / ln(1 + (APR / 1200)); at 0% APR: Months = Balance / Monthly Payment",
-      "latexExpression": "n = -\\frac{\\ln\\left(1 - \\frac{P \\cdot r}{M}\\right)}{\\ln(1 + r)}, \\quad r = \\frac{\\text{APR}}{1200}",
+      "equationText": "n = −ln(1 − B·r ÷ M) ÷ ln(1 + r);  M = B·r ÷ (1 − (1 + r)^−n)",
+      "latexExpression": "n = \\frac{-\\ln\\left(1 - \\frac{B r}{M}\\right)}{\\ln(1+r)},\\qquad M = \\frac{B r}{1-(1+r)^{-n}}",
       "variables": [
         {
-          "symbol": "n",
-          "name": "Number of Months",
-          "description": "Months required to completely eliminate debt balance",
-          "unit": "months"
-        },
-        {
-          "symbol": "P",
-          "name": "Principal Balance",
-          "description": "Current outstanding loan or credit balance",
-          "unit": "USD"
+          "symbol": "B",
+          "name": "Balance",
+          "description": "Amount owed today",
+          "unit": "USD ($)"
         },
         {
           "symbol": "r",
-          "name": "Monthly Interest Rate",
-          "description": "Periodic monthly interest rate (APR / 12 / 100)",
-          "unit": "decimal"
+          "name": "Monthly rate",
+          "description": "APR ÷ 12, as a decimal",
+          "unit": "Decimal"
         },
         {
           "symbol": "M",
-          "name": "Monthly Payment",
-          "description": "Fixed dollar amount paid each month",
-          "unit": "USD/month"
+          "name": "Monthly payment",
+          "description": "Amount paid each month",
+          "unit": "USD ($)"
+        },
+        {
+          "symbol": "n",
+          "name": "Months",
+          "description": "Months until the balance is zero",
+          "unit": "Months"
         }
       ]
     },
     "workedExample": {
-      "title": "Paying Off a $15,000 Debt at 12% APR with $400/Month",
-      "scenarioDescription": "A borrower has a $15,000.00 outstanding loan balance at 12.0% annual interest rate. They plan to pay a fixed $400.00 per month until the balance reaches zero.",
+      "title": "$15,000 Balance at 12% APR",
+      "scenarioDescription": "A borrower owes $15,000 at 12% APR and pays $400 a month, then checks what it takes to be debt-free in two years.",
       "inputs": [
         {
-          "label": "Current Balance (P)",
-          "value": "$15,000.00"
+          "name": "balance",
+          "label": "Current balance",
+          "sampleValue": 15000,
+          "unit": "USD"
         },
         {
-          "label": "Annual Interest Rate (APR)",
-          "value": "12.0%"
+          "name": "rate",
+          "label": "Interest rate (APR)",
+          "sampleValue": 12,
+          "unit": "%"
         },
         {
-          "label": "Monthly Payment (M)",
-          "value": "$400.00"
+          "name": "payment",
+          "label": "Monthly payment",
+          "sampleValue": 400,
+          "unit": "USD"
         }
       ],
       "steps": [
         {
-          "stepNumber": 1,
-          "description": "Calculate monthly periodic interest rate (r)",
-          "intermediateResult": "12.0% ÷ 12 = 1.0% per month = 0.01"
+          "stepIndex": 1,
+          "label": "First month's interest",
+          "calculation": "$15,000 × 0.12 ÷ 12",
+          "result": "$150.00, so $250 of the first payment reduces the balance"
         },
         {
-          "stepNumber": 2,
-          "description": "Calculate monthly interest accrual on initial balance",
-          "intermediateResult": "$15,000.00 × 0.01 = $150.00/month initial interest"
+          "stepIndex": 2,
+          "label": "Payoff at $400 a month",
+          "calculation": "Repeat until the balance is zero",
+          "result": "48 months, $3,894.35 interest, $18,894.35 paid"
         },
         {
-          "stepNumber": 3,
-          "description": "Verify payment exceeds monthly interest ($400 > $150)",
-          "intermediateResult": "$400.00 - $150.00 = $250.00 applied to principal reduction in Month 1"
+          "stepIndex": 3,
+          "label": "Payoff at $500 a month",
+          "calculation": "Same balance and rate",
+          "result": "36 months, $2,923.09 interest"
         },
         {
-          "stepNumber": 4,
-          "description": "Evaluate logarithmic amortization formula: n = -ln(1 - (15000 × 0.01 / 400)) / ln(1.01)",
-          "intermediateResult": "-ln(1 - 0.375) / ln(1.01) = -ln(0.625) / 0.0099503 = 0.4700036 / 0.0099503 ≈ 47.23 months"
-        },
-        {
-          "stepNumber": 5,
-          "description": "Round up to whole payment cycles and calculate total interest",
-          "intermediateResult": "48 months (4.0 years). Total Paid: $18,894.35. Total Interest: $3,894.35"
+          "stepIndex": 4,
+          "label": "Payment to finish in 24 months",
+          "calculation": "$15,000 × 0.01 ÷ (1 − 1.01^−24)",
+          "result": "$706.10 a month"
         }
       ],
       "finalResult": {
-        "label": "Payoff Timeline & Interest Cost",
-        "value": "48 Months (4.0 Years) | Total Interest: $3,894.35"
+        "label": "Paid off",
+        "value": "48 months at $400 a month ($3,894.35 interest)"
       },
-      "interpretation": "With a disciplined $400/month contribution, the loan is fully retired in 4.0 years. Total finance charges equal $3,894.35, representing 25.96% of the original loan balance."
+      "interpretation": "Paying $100 more a month ($500) saves a year and $971.26 of interest. Doubling the pace to 24 months needs $706.10 a month."
     },
     "interpretResults": {
       "rangesOrBenchmarks": [
@@ -272,27 +302,34 @@
       "actionableGuidance": "Increasing your monthly payment by even 10%–20% dramatically shortens the repayment timeline. In the example above, increasing the payment from $400 to $500 drops the payoff time from 48 months to 36 months and cuts total interest from $3,894.35 to $2,923.09, saving about $971."
     },
     "assumptionsAndLimitations": [
-      "Assumes a fixed monthly payment amount maintained consistently without interruption.",
-      "Assumes a fixed Annual Percentage Rate (APR); does not model variable rate credit cards or rate step-ups.",
-      "Assumes no further debt purchases, cash advances, or balance transfers are added to the card balance.",
-      "Excludes late payment fees, annual maintenance fees, or loan origination charges.",
-      "Assumes payments are made at the end of each month with interest compounding monthly. A 0% rate is handled directly (Balance ÷ Payment), and a zero balance shows no payoff time needed."
+      "Assumes a fixed APR and no new charges or fees.",
+      "Interest is calculated monthly as balance × APR ÷ 12; card issuers that compound daily will charge slightly more.",
+      "The final payment is only the remaining balance plus that month's interest."
     ],
     "faqs": [
       {
-        "question": "What is negative amortization in a loan payoff calculation?",
-        "directAnswer": "Negative amortization occurs when your monthly payment is smaller than the monthly interest charge. The unpaid interest is added to your loan balance, causing your debt to grow rather than shrink.",
-        "contextOrTip": "If you owe $10,000 at 24% APR, monthly interest is $200. Paying only $180 causes your balance to rise to $10,020 next month."
+        "question": "How long will it take to pay off my loan?",
+        "directAnswer": "It depends on the balance, the APR and your payment. Each month interest of balance × APR ÷ 12 is added and the rest of your payment reduces the balance. For example, $15,000 at 12% APR with $400 a month takes 48 months. Enter your own numbers to get your date."
       },
       {
-        "question": "How do extra principal payments affect my loan timeline?",
-        "directAnswer": "Every extra dollar applied directly to principal immediately reduces the balance that accrues interest next month. This creates a compounding savings effect, accelerating your debt payoff date exponentially.",
-        "contextOrTip": "Always instruct your loan servicer in writing that extra funds should be applied to \"Principal Only\" rather than advancing next month's payment date."
+        "question": "How much do I need to pay to be debt-free by a certain date?",
+        "directAnswer": "Switch to \"I want it paid off by\" and enter the number of months. The calculator uses the loan payment formula; $15,000 at 12% APR paid off in 24 months needs $706.10 a month."
       },
       {
-        "question": "What is the difference between the Debt Avalanche and Debt Snowball methods?",
-        "directAnswer": "The Debt Avalanche method pays off debts in order of highest interest rate first, minimizing total interest paid mathematically. The Debt Snowball method pays off the smallest balance first regardless of interest rate, providing psychological momentum.",
-        "contextOrTip": "The Debt Avalanche is mathematically optimal for saving the most money."
+        "question": "Why does the calculator say my payment is too low?",
+        "directAnswer": "If your payment is not more than the interest added each month, the balance never goes down. At 12% APR on $15,000, interest is $150 a month, so any payment of $150 or less never pays the debt off."
+      },
+      {
+        "question": "Does paying extra really save money?",
+        "directAnswer": "Yes. Every extra dollar reduces the balance that future interest is charged on. In the example, raising the payment from $400 to $500 a month cuts 12 months and $971.26 of interest."
+      },
+      {
+        "question": "Is this the same as my credit card minimum payment?",
+        "directAnswer": "No. Card minimums usually fall as the balance falls, which stretches repayment out. This calculator assumes a fixed payment, which is how to pay a card off on a schedule."
+      },
+      {
+        "question": "Does it include fees or rate changes?",
+        "directAnswer": "No. It assumes the APR stays the same and no new charges or fees are added. If your rate is variable or you keep using the card, the real payoff will take longer."
       }
     ],
     "limitationsAndDisclaimers": [

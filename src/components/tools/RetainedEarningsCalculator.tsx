@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { PiggyBank, DollarSign, Percent, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -47,7 +48,7 @@ export const RetainedEarningsCalculator: React.FC = () => {
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Ending Retained Earnings</div>
                   <div className="text-4xl font-extrabold text-white">
-                    ${endingRetainedEarnings.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                    {usd(endingRetainedEarnings, 0)}
                   </div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Internal Reinvestment Rate: <span className="font-bold text-white">{plowbackRatio.toFixed(1)}%</span>
@@ -58,7 +59,7 @@ export const RetainedEarningsCalculator: React.FC = () => {
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Net Addition to Equity:</span>
                     <p className="text-emerald-400 font-bold text-sm mt-0.5">
-                      +${(endingRetainedEarnings - begRetainedEarnings).toLocaleString(undefined, { maximumFractionDigits: 0 })}
+                      {usdSigned((endingRetainedEarnings - begRetainedEarnings), 0)}
                     </p>
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">

@@ -14,9 +14,45 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MatrixAlgebraCalculator.tsx",
-        "fingerprintSha256": "b022012d8800d4f360d0b9e8e5d2686ebff77730d52317412da7cefdbe84a1bd",
-        "charCount": 7250,
+        "fingerprintSha256": "ac75967db7249817d8c9c5b1f5854e5b287f7e4ad07bafba460fb8b796c1ca45",
+        "charCount": 7357,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/bigMath.ts",
+        "fingerprintSha256": "c5c08acba5ef3a9f3c1d31ee0e5776c146ef19450e485f8fe50808f62e781673",
+        "charCount": 2955,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:38.671Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:38.671Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MatrixAlgebraCalculator.tsx",
+          "src/utils/calculators/bigMath.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

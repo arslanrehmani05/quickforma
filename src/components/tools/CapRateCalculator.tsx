@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building2, TrendingUp, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -62,14 +63,14 @@ export const CapRateCalculator: React.FC = () => {
                     {capRate.toFixed(2)}%
                   </div>
                   <p className="text-xs text-slate-400">
-                    Net Operating Income (NOI): <strong className="text-white">${noi.toLocaleString()}/yr</strong>
+                    Net Operating Income (NOI): <strong className="text-white">{usd(noi, 2)}/yr</strong>
                   </p>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Monthly Net Operating Income</span>
-                    <span className="text-base font-bold text-white">${Math.round(noi / 12).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(noi / 12), 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Operating Expense Ratio</span>

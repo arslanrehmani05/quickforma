@@ -4,7 +4,7 @@ import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
 import { ResultCard } from "../ui/ResultCard";
 import { ResetButton } from "../common/ResetButton";
-import { fmt, usd } from '../../utils/formatNumber';
+import { fmt, usd, usdSigned } from '../../utils/formatNumber';
 
 export const RealEstateEquityMultipleCalculator: React.FC = () => {
   const [initialEquityInvested, setInitialEquityInvested] = useState<number>(100000);
@@ -82,7 +82,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Net Profit"
-          value={`+$${totalNetDollarProfit.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(totalNetDollarProfit, 0)}`}
           subtitle={`${totalReturnPercent.toFixed(0)}% total return`}
           variant="light"
         />
@@ -94,7 +94,7 @@ export const RealEstateEquityMultipleCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Cash Returned"
-          value={`$${totalCashReturned.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalCashReturned, 0)}`}
           subtitle="Distributions + liquidation"
           variant="light"
         />

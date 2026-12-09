@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, Target, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -97,7 +98,7 @@ export const RoasCalculator: React.FC = () => {
         />
         <ResultCard
           title="Net Profit Contribution"
-          value={`$${netContribution.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`}
+          value={`${usd(netContribution, 2)}`}
           subtitle={`POAS: ${poas.toFixed(2)}x gross profit`}
           variant={netContribution >= 0 ? "light" : "light"}
         />
@@ -107,10 +108,10 @@ export const RoasCalculator: React.FC = () => {
         <h4 className="font-semibold text-slate-800">Campaign Health Metrics</h4>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2 text-slate-600">
           <div>
-            <span className="font-medium text-slate-700">Gross Profit:</span> ${grossProfit.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+            <span className="font-medium text-slate-700">Gross Profit:</span> {usd(grossProfit, 0)}
           </div>
           <div>
-            <span className="font-medium text-slate-700">Total Marketing:</span> ${totalMarketingSpend.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+            <span className="font-medium text-slate-700">Total Marketing:</span> {usd(totalMarketingSpend, 0)}
           </div>
           <div>
             <span className="font-medium text-slate-700">Profit Margin After Ads:</span> {adRevenue > 0 ? ((netContribution / adRevenue) * 100).toFixed(1) : "0"}%

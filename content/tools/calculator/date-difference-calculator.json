@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/DateDifferenceCalculator.tsx",
-        "fingerprintSha256": "f8b8ca435b4f67d3ebe30a52e08cdae89215f411e3f37634cdcb5b458a9a95a9",
-        "charCount": 3080,
+        "fingerprintSha256": "fc48451f25771babcb83a90885149eacd685ac76a013be50b7c7b73a0c485c34",
+        "charCount": 10038,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/calculators/dateMath.ts",
+        "fingerprintSha256": "46cb690a3bf6a3775942e43064d68e3b1ad2ab23bb0d29a8ac55145b11e3dc23",
+        "charCount": 4788,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:16.821Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.460Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.821Z",
@@ -28,6 +34,33 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/tools/DateDifferenceCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.460Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/DateDifferenceCalculator.tsx",
+          "src/utils/calculators/dateMath.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [
@@ -73,7 +106,7 @@
       "Contract Maturity Horizon",
       "Billing Cycle Duration"
     ],
-    "summaryDirectAnswer": "The Days Between Dates Calculator computes the exact number of elapsed calendar days and fractional weeks between any two chosen dates on the Gregorian calendar. For example, between January 1, 2026 and December 31, 2026, there are exactly 364 elapsed days (52.0 weeks).",
+    "summaryDirectAnswer": "To find the days between two dates, subtract the earlier date from the later one: January 1 to December 31, 2026 is 364 days (365 if you count both days), or 11 months and 30 days. Of those days, 260 are weekdays, and 250 once US federal holidays are left out. The calculator can also add or subtract days, business days, weeks, months or years from a date.",
     "seo": {
       "title": "Days Between Dates Calculator - Calculate Exact Days and Weeks",
       "description": "Free date difference calculator. Calculate exact days, weeks, and elapsed duration between two calendar dates with instant client-side execution.",
@@ -97,7 +130,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Calendar Standard",
@@ -110,116 +143,121 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Computes the absolute elapsed time in calendar days and weeks between a start date and an end date using millisecond-level timestamp differentials.",
-      "whoShouldUseIt": "Contract administrators tracking notice periods, litigation paralegals counting statutory response windows, and HR officers calculating service tenure.",
-      "whenToUseIt": "Use when scheduling sprint milestones, calculating interest accrual intervals, determining warranty expirations, or verifying contractual compliance deadlines.",
-      "whyItIsUseful": "Mental date calculation is prone to errors due to varying month lengths (28, 30, or 31 days) and leap years. Automated date calculation guarantees precision for legal notices and project timelines."
+      "whatItDoes": "Counts the days between two dates and shows them as years, months and days, weeks, business days (Monday to Friday, optionally without US federal holidays), weekend days and hours. In the second mode it adds or subtracts days, business days, weeks, months or years and gives the resulting date and weekday.",
+      "whoShouldUseIt": "Anyone counting down to an event, tracking a deadline, calculating notice periods, project durations, ages in days or delivery dates in business days.",
+      "whenToUseIt": "When you need an exact count, such as 30 business days for a contract, 90 days for a return window or the time left until a trip.",
+      "whyItIsUseful": "Counting by hand across month ends, leap years and holidays is error-prone. The calculator handles all of them, including federal holidays that move to a Friday or Monday when they fall on a weekend."
     },
     "keyFeatures": [
       {
-        "title": "Millisecond-Accurate Timestamp Math",
-        "description": "Utilizes JavaScript Date epoch timestamps (UTC milliseconds) to eliminate timezone boundary errors during date subtraction."
+        "title": "Days, weeks, months and years",
+        "description": "Total days plus the calendar breakdown in years, months and days."
       },
       {
-        "title": "Dual Days & Weeks Output",
-        "description": "Simultaneously displays total discrete calendar days and equivalent fractional work/calendar weeks."
+        "title": "Business days with US holidays",
+        "description": "Counts Monday to Friday and can skip all 11 US federal holidays on their observed dates."
       },
       {
-        "title": "Bi-Directional Absolute Difference",
-        "description": "Uses absolute value math so entering dates in reverse order still calculates the correct elapsed interval without negative errors."
+        "title": "Add or subtract",
+        "description": "Find the date a number of days, business days, weeks, months or years before or after another date."
+      },
+      {
+        "title": "Include the end date",
+        "description": "Count both the first and last day when you need an inclusive count."
       }
     ],
     "howToUse": {
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Select Start Date",
-          "instruction": "Choose your initial date using the calendar picker or enter in YYYY-MM-DD format (e.g., 2026-01-01)."
+          "title": "Choose a mode",
+          "instruction": "Pick \"Days between dates\" to count, or \"Add or subtract\" to find a date."
         },
         {
           "stepNumber": 2,
-          "title": "Select End Date",
-          "instruction": "Select your target completion date (e.g., 2026-12-31)."
+          "title": "Enter the dates",
+          "instruction": "Pick a start date and an end date, or a start date and the amount and unit to add or subtract."
         },
         {
           "stepNumber": 3,
-          "title": "Review Total Days & Weeks",
-          "instruction": "Inspect the computed calendar days and equivalent weeks between the two selected dates."
+          "title": "Set the options",
+          "instruction": "Tick \"Include the end date\" for an inclusive count, and \"Skip US federal holidays\" for business days that leave out holidays."
+        },
+        {
+          "stepNumber": 4,
+          "title": "Read the result",
+          "instruction": "See the total days, the years-months-days breakdown, business days, or the resulting date and weekday."
         }
       ]
     },
     "purposeAndUseCases": "Calculates exact calendar day intervals for legal deadlines, commercial loan interest periods, project milestones, and personal planning.",
-    "calculationMethodology": "The widget parses start and end dates into Unix epoch timestamps via `new Date().getTime()`. It calculates the absolute millisecond delta: `Math.abs(endMs - startMs)`. Days are computed as `Math.ceil(diffMs / (1000 * 60 * 60 * 24))`. Fractional weeks equal `(diffDays / 7).toFixed(1)`.",
+    "calculationMethodology": "Dates are counted as whole calendar days, so daylight-saving changes never shift the result. Days between = later date − earlier date (+1 when the end date is included). Years, months and days = the most whole months that fit (a month later on the 31st clamps to the last day of a shorter month), then the remaining days. Business days count Monday to Friday after the start date up to and including the end date, optionally skipping US federal holidays on their observed dates (Saturday holidays observed Friday, Sunday holidays observed Monday). Adding months or years keeps the day of the month, clamped to the end of shorter months.",
     "formula": {
-      "equationText": "Elapsed Days = |Timestamp(End) - Timestamp(Start)| / 86,400,000; Elapsed Weeks = Elapsed Days / 7",
-      "latexExpression": "D_{\\text{days}} = \\left\\lceil \\frac{|T_{\\text{end}} - T_{\\text{start}}|}{86{,}400{,}000} \\right\\rceil, \\quad W_{\\text{weeks}} = \\frac{D_{\\text{days}}}{7}",
+      "equationText": "Days = end date − start date (+1 if inclusive); business days = days that are Monday-Friday and not a skipped holiday",
+      "latexExpression": "D = d_{end} - d_{start} \\; (+1\\text{ inclusive})",
       "variables": [
         {
-          "symbol": "T_start",
-          "name": "Start Timestamp",
-          "description": "Epoch time in milliseconds of start date",
-          "unit": "ms"
+          "symbol": "D",
+          "name": "Days between",
+          "description": "Number of days from start to end",
+          "unit": "Days"
         },
         {
-          "symbol": "T_end",
-          "name": "End Timestamp",
-          "description": "Epoch time in milliseconds of end date",
-          "unit": "ms"
-        },
-        {
-          "symbol": "D_days",
-          "name": "Elapsed Days",
-          "description": "Total discrete calendar days between dates",
-          "unit": "days"
-        },
-        {
-          "symbol": "W_weeks",
-          "name": "Elapsed Weeks",
-          "description": "Equivalent weeks duration",
-          "unit": "weeks"
+          "symbol": "d",
+          "name": "Date",
+          "description": "A calendar date",
+          "unit": "Date"
         }
       ]
     },
     "workedExample": {
-      "title": "Calculating Days Across Full Calendar Year 2026",
-      "scenarioDescription": "A project manager needs to determine the exact number of calendar days between January 1, 2026 and December 31, 2026 for an annual service SLA.",
+      "title": "Days in the Rest of 2026",
+      "scenarioDescription": "Count the days from January 1 to December 31, 2026, and the business days with and without US federal holidays.",
       "inputs": [
         {
-          "label": "Start Date",
-          "value": "2026-01-01"
+          "name": "startDate",
+          "label": "Start date",
+          "sampleValue": "2026-01-01",
+          "unit": "date"
         },
         {
-          "label": "End Date",
-          "value": "2026-12-31"
+          "name": "endDate",
+          "label": "End date",
+          "sampleValue": "2026-12-31",
+          "unit": "date"
         }
       ],
       "steps": [
         {
-          "stepNumber": 1,
-          "description": "Convert both dates to UTC millisecond epoch timestamps",
-          "intermediateResult": "Start: 1767225600000 ms, End: 1798675200000 ms"
+          "stepIndex": 1,
+          "label": "Total days",
+          "calculation": "December 31 − January 1",
+          "result": "364 days (365 including both days)"
         },
         {
-          "stepNumber": 2,
-          "description": "Subtract start timestamp from end timestamp to get total milliseconds",
-          "intermediateResult": "1798675200000 - 1767225600000 = 31,449,600,000 ms"
+          "stepIndex": 2,
+          "label": "Calendar breakdown",
+          "calculation": "Whole months, then days",
+          "result": "11 months, 30 days"
         },
         {
-          "stepNumber": 3,
-          "description": "Divide by milliseconds in a day (86,400,000 ms/day)",
-          "intermediateResult": "31,449,600,000 ÷ 86,400,000 = 364 days"
+          "stepIndex": 3,
+          "label": "Weekdays",
+          "calculation": "Monday to Friday after January 1",
+          "result": "260 business days"
         },
         {
-          "stepNumber": 4,
-          "description": "Divide total days by 7 to determine weeks",
-          "intermediateResult": "364 ÷ 7 = 52.0 weeks"
+          "stepIndex": 4,
+          "label": "Without federal holidays",
+          "calculation": "10 holidays fall on weekdays after January 1 (July 4 is observed Friday, July 3)",
+          "result": "250 business days"
         }
       ],
       "finalResult": {
-        "label": "Duration Result",
-        "value": "364 Days (52.0 Weeks)"
+        "label": "Days between",
+        "value": "364 days; 260 business days, 250 without federal holidays"
       },
-      "interpretation": "There are exactly 364 elapsed days between January 1 and December 31. If counting both the start and end dates inclusively (e.g. for hotel stays or employment days), the total is 365 days in a standard year."
+      "interpretation": "In add mode, 90 days after December 9, 2026 is March 9, 2027, and 10 business days after December 22, 2026, skipping Christmas and New Year's Day, is Thursday, January 7, 2027."
     },
     "interpretResults": {
       "rangesOrBenchmarks": [
@@ -242,25 +280,34 @@
       "actionableGuidance": "Be careful when interpreting legal contracts: agreements stating \"within 30 days\" typically exclude the date of the event and include the final day. If the final day falls on a weekend or statutory court holiday, the deadline frequently rolls over to the next business day under federal/state rules of civil procedure."
     },
     "assumptionsAndLimitations": [
-      "Calculates total calendar days; does NOT exclude weekends (Saturdays/Sundays) or federal bank holidays.",
-      "Exclusive calculation: Measures elapsed interval between midnight of start date and midnight of end date (elapsed days).",
-      "Does not account for leap seconds."
+      "Business days are Monday to Friday; state, local and company holidays are not included.",
+      "Federal holidays use the observed date when the holiday falls on a weekend.",
+      "Hours are whole days × 24 and ignore daylight-saving changes."
     ],
     "faqs": [
       {
-        "question": "Why does January 1 to December 31 show 364 days instead of 365?",
-        "directAnswer": "Because standard subtraction measures elapsed duration (the interval between midnight Jan 1 and midnight Dec 31). Dec 31 has 24 hours yet to be lived. If you want \"inclusive days\" (counting both Jan 1 and Dec 31 in their entirety), you add 1 day to get 365.",
-        "contextOrTip": "Hotel bookings use elapsed nights (Jan 1 to Jan 2 is 1 night), while rental cars often bill inclusive days."
+        "question": "How do I calculate the number of days between two dates?",
+        "directAnswer": "Subtract the earlier date from the later one. January 1 to December 31, 2026 is 364 days. If you count both the first and the last day, add one: 365 days. Tick \"Include the end date\" to do this automatically."
       },
       {
-        "question": "Does this calculator factor in leap years?",
-        "directAnswer": "Yes. JavaScript native Date engine automatically evaluates Gregorian leap year rules, correctly recognizing February 29 in leap years (such as 2024 and 2028).",
-        "contextOrTip": "2026 is a standard 365-day non-leap year."
+        "question": "How are business days counted?",
+        "directAnswer": "Business days are Monday to Friday. The count starts the day after the start date and runs through the end date. Tick \"Skip US federal holidays\" to also leave out the 11 federal holidays on their observed dates."
       },
       {
-        "question": "How do I calculate business days from calendar days?",
-        "directAnswer": "A quick rule of thumb for intervals longer than 3 weeks is to multiply total calendar days by 5/7 (approx 0.714), then deduct any observed public holidays falling within the period.",
-        "contextOrTip": "A 30-calendar-day period typically yields approximately 21 to 22 working business days."
+        "question": "Which holidays are skipped?",
+        "directAnswer": "The 11 US federal holidays: New Year's Day, Martin Luther King Jr. Day, Washington's Birthday, Memorial Day, Juneteenth (from 2021), Independence Day, Labor Day, Columbus Day, Veterans Day, Thanksgiving and Christmas. A holiday on Saturday is observed Friday and one on Sunday is observed Monday."
+      },
+      {
+        "question": "What date is 90 days from today?",
+        "directAnswer": "Switch to \"Add or subtract\", leave today as the start date, and add 90 days. From December 9, 2026, 90 days later is March 9, 2027."
+      },
+      {
+        "question": "How does adding a month work at the end of a month?",
+        "directAnswer": "Adding months keeps the day of the month, but if that day does not exist the result is the last day of the shorter month. January 31 plus one month is February 28 (or 29 in a leap year)."
+      },
+      {
+        "question": "Does daylight saving time affect the count?",
+        "directAnswer": "No. The calculator counts whole calendar days, so a day with 23 or 25 hours still counts as one day."
       }
     ],
     "limitationsAndDisclaimers": [

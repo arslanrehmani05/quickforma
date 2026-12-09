@@ -109,7 +109,7 @@ export const ReStockingFeeCalculator: React.FC = () => {
         />
         <ResultCard
           title="Net Merchant Recovery"
-          value={`${netMerchantRecovery >= 0 ? "+" : ""}$${netMerchantRecovery.toFixed(2)}`}
+          value={`${netMerchantRecovery >= 0 ? "+" : ""}${usd(netMerchantRecovery, 2)}`}
           subtitle={netMerchantRecovery >= 0 ? "Cost fully covered" : "Unrecovered processing loss"}
           variant="light"
         />

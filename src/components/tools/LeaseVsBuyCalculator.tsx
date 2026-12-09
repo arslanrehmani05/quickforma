@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Scale, Building, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -115,20 +116,20 @@ export const LeaseVsBuyCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Ownership Cost (NPV)</span>
-              <p className="text-3xl font-extrabold text-white mt-2">${Math.round(netBuyCostNpv).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-white mt-2">{usd(Math.round(netBuyCostNpv), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Includes equity appreciation</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Total Lease Cost (NPV)</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${Math.round(npvLease).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(npvLease), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Zero residual equity salvage</span>
             </div>
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Monthly Outflow Diff</span>
               <p className="text-2xl font-mono font-bold text-amber-300 mt-2">
-                ${Math.abs(Math.round(monthlyMortgage + annualPropertyTaxInsurance / 12 - monthlyLeaseRent)).toLocaleString()}
+                {usd(Math.abs(Math.round(monthlyMortgage + annualPropertyTaxInsurance / 12 - monthlyLeaseRent)), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">
                 {monthlyMortgage + annualPropertyTaxInsurance / 12 > monthlyLeaseRent ? "Buy requires higher monthly cash" : "Buy has lower monthly cash"}

@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/CommercialLeaseSummaryGenerator.tsx",
-        "fingerprintSha256": "9fa80faf48b1b192a2f71a53902ab2f2d0cb71edc8e6e5e08c741580d4d9b1b7",
-        "charCount": 5597,
+        "fingerprintSha256": "ec585b485f90e89d47489686e3cce03a5beb405b0dda3727d71ad8e6a8ea991e",
+        "charCount": 5611,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:54.693Z",
+    "lastAdaptedAt": "2026-12-09T05:39:39.357Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:18.586Z",
@@ -47,6 +47,30 @@
       },
       {
         "adaptedAt": "2026-12-03T04:32:54.693Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/CommercialLeaseSummaryGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:39.357Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

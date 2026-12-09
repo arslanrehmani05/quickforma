@@ -80,13 +80,13 @@ export const SubscriptionCostAnalyzer: React.FC = () => {
           />
           <ResultCard
             title="Annual Cost"
-            value={`$${totalAnnualSubscriptionCost.toLocaleString()}/yr`}
+            value={`${usd(totalAnnualSubscriptionCost, 2)}/yr`}
             subtitle="Annual automated subscription fees"
             variant="light"
           />
           <ResultCard
             title="10-Year Opportunity Cost"
-            value={`$${tenYearInvestedOpportunityCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(tenYearInvestedOpportunityCost, 0)}`}
             subtitle="If invested in S&P 500 at 7% return"
             variant="light"
           />

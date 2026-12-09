@@ -52,7 +52,7 @@
       "Cash Depletion Curve",
       "Venture Capital Capital Deployment"
     ],
-    "summaryDirectAnswer": "The Pre-Seed/Seed Round Funding Runway Planner models startup cash depletion under dynamic, compounding monthly expense growth (such as hiring engineering talent). For example, raising a $1,500,000 seed round with a starting net burn of $53,000/month growing at 4.0% monthly provides approximately 18.2 months of dynamic runway—giving founders an actionable calendar timeline to achieve Series A revenue milestones.",
+    "summaryDirectAnswer": "The Pre-Seed/Seed Round Funding Runway Planner models startup cash depletion under dynamic, compounding monthly expense growth (such as hiring engineering talent). For example, raising a $1,500,000 seed round with a starting net burn of $53,000/month growing at 4.0% monthly provides approximately 18.4 months of dynamic runway—giving founders an actionable calendar timeline to achieve Series A revenue milestones.",
     "seo": {
       "title": "Startup Runway Planner - Seed Funding & Burn Growth Tool",
       "description": "Plan startup seed funding runway with dynamic compounding burn growth. Calculate survival months and Series A milestones with 100% client-side privacy.",
@@ -109,11 +109,6 @@
         "title": "Milestone Timeline Alignment",
         "description": "Aligns projected runway months directly against typical 18-to-24 month Series A traction milestones.",
         "benefit": "Ensures the startup reaches proof-of-repeatable-growth metrics before cash expires."
-      },
-      {
-        "title": "Complete Financial Secrecy",
-        "description": "Executes solely in local browser memory; confidential seed round size and hiring trajectories are never uploaded.",
-        "benefit": "Safely model sensitive founder treasury scenarios in complete privacy."
       }
     ],
     "howToUse": {
@@ -215,21 +210,21 @@
         {
           "stepIndex": 2,
           "label": "Compounding Burn Iteration",
-          "calculation": "Iterate B_n = B_(n-1) - [65000*(1.04)^n - 12000] until B_n <= 0",
-          "result": "Zero balance reached at month 18.2"
+          "calculation": "Each month: cash − (65,000 × 1.04^(month − 1) − 12,000), until cash runs out",
+          "result": "Cash runs out 0.4 of the way through month 19"
         },
         {
           "stepIndex": 3,
           "label": "Flat Burn Comparison",
           "calculation": "$1,500,000 / $53,000",
-          "result": "28.3 Months (Overestimates by 10.1 months!)"
+          "result": "28.3 Months (Overestimates by 9.9 months)"
         }
       ],
       "finalResult": {
         "label": "Dynamic Runway with 4% Monthly Growth",
-        "value": "18.20 Months Dynamic Runway (vs 28.3 mo flat burn)"
+        "value": "18.4 Months Dynamic Runway (vs 28.3 mo flat burn)"
       },
-      "interpretation": "With 4% compounding monthly burn growth, the $1.5M seed round provides 18.2 months of real-world runway. Assuming a flat burn would have dangerously suggested 28.3 months of runway—a massive 10.1-month discrepancy that would have led to an unexpected cash crisis."
+      "interpretation": "With 4% compounding monthly burn growth, the $1.5M seed round provides 18.4 months of real-world runway. Assuming a flat burn would have dangerously suggested 28.3 months of runway—a 9.9-month discrepancy that would have led to an unexpected cash crisis."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Pre-seed rounds typically target 12–18 months of runway; Seed rounds target 18–24 months; Series A rounds target 24–30 months.",
@@ -256,7 +251,7 @@
       },
       {
         "question": "Does this tool transmit my fundraising numbers to any server?",
-        "directAnswer": "No. All modeling runs 100% locally in your browser memory with zero network transmission."
+        "directAnswer": "No. All modeling runs 100% locally in your browser, and what you enter is not sent to a server."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -44,7 +44,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "billable rate"
     ],
     "metaTitle": "Freelance Hourly Rate Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate the target hourly rate required to hit your income goals as a freelancer or consultant.",
+    "metaDescription": "Work out the hourly and daily rate you need to charge as a freelancer or consultant to reach your take-home income goal after expenses and taxes. Free.",
     "subcategory": "hr:wages-salary",
     "subcategoryLabel": "Wages & Salary Conversion"
   },
@@ -97,19 +97,22 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "verticals": [
       "business"
     ],
-    "name": "Loan & Mortgage Calculator",
+    "name": "Mortgage Calculator",
     "category": "real-estate",
     "categoryLabel": "Real Estate & Property Finance",
-    "description": "Calculate monthly payments, total interest, and principal payoff for mortgages and loans.",
+    "description": "Monthly mortgage payment with property tax, insurance, PMI and HOA, plus payoff date, extra payments and an amortization schedule.",
     "iconName": "Building",
     "keywords": [
       "mortgage calculator",
-      "loan payment calculator",
-      "interest payoff",
-      "home loan"
+      "mortgage payment calculator",
+      "mortgage calculator with taxes and insurance",
+      "mortgage calculator with pmi",
+      "amortization schedule",
+      "extra payment mortgage calculator",
+      "home loan calculator"
     ],
-    "metaTitle": "Mortgage & Loan Payment Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate monthly mortgage and loan payments with principal and interest breakdowns.",
+    "metaTitle": "Mortgage Calculator with Taxes, PMI & Amortization",
+    "metaDescription": "Free mortgage calculator: full monthly payment with property tax, insurance, PMI and HOA, payoff date, extra payments and a downloadable amortization schedule.",
     "subcategory": "real-estate:mortgage-financing",
     "subcategoryLabel": "Mortgages & Financing"
   },
@@ -129,8 +132,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "profit margin",
       "retail markup"
     ],
-    "metaTitle": "Profit Margin & Markup Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate profit margin, markup percentage, cost, and retail price instantly.",
+    "metaTitle": "Markup vs Margin Calculator \u2014 QuickForma",
+    "metaDescription": "Convert between markup and profit margin. Enter cost and selling price to get gross profit, margin % and markup %, or find the price for a target margin. Free.",
     "subcategory": "finance:profitability-margins",
     "subcategoryLabel": "Profitability & Margins"
   },
@@ -142,7 +145,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Salary to Hourly Converter",
     "category": "hr",
     "categoryLabel": "HR, Payroll & Compensation",
-    "description": "Convert an annual salary to an hourly rate, or an hourly rate to an annual salary, based on 2,080 hours a year.",
+    "description": "Convert pay between hourly, daily, weekly, biweekly, twice-monthly, monthly and yearly for your own hours and days off.",
     "iconName": "Scale",
     "keywords": [
       "salary to hourly",
@@ -150,8 +153,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "pay converter",
       "annual income rate"
     ],
-    "metaTitle": "Salary to Hourly Rate Converter \u2014 QuickForma",
-    "metaDescription": "Convert an annual salary to an hourly rate, or an hourly rate to an annual salary, based on 2,080 hours a year.",
+    "metaTitle": "Salary to Hourly Converter: Hourly, Weekly, Monthly Pay",
+    "metaDescription": "Convert a salary to an hourly wage or hourly pay to a yearly salary, plus daily, weekly, biweekly and monthly pay for your own hours. Before-tax, free.",
     "subcategory": "hr:wages-salary",
     "subcategoryLabel": "Wages & Salary Conversion"
   },
@@ -205,7 +208,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "name": "Compound Interest Calculator",
     "category": "finance",
     "categoryLabel": "Business Finance & Accounting",
-    "description": "Calculate future wealth growth from initial deposit, recurring contributions, and interest.",
+    "description": "Growth of a starting balance plus monthly or yearly contributions at any compounding frequency, with APY, inflation and a year-by-year table.",
     "iconName": "TrendingUp",
     "popular": true,
     "keywords": [
@@ -214,8 +217,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "investment growth",
       "interest compounding"
     ],
-    "metaTitle": "Compound Interest Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate compound interest growth and investment value over time.",
+    "metaTitle": "Compound Interest Calculator with Monthly Contributions",
+    "metaDescription": "Free compound interest calculator with monthly or yearly contributions, daily to yearly compounding, APY, inflation-adjusted results and a year-by-year chart.",
     "subcategory": "finance:loans-debt",
     "subcategoryLabel": "Loans, Debt & Payoff"
   },
@@ -224,10 +227,10 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "verticals": [
       "business"
     ],
-    "name": "Loan Payoff & Extra Payment Calculator",
+    "name": "Loan Payoff Calculator",
     "category": "finance",
     "categoryLabel": "Business Finance & Accounting",
-    "description": "Calculate how making extra monthly payments shortens your loan term and saves interest.",
+    "description": "When will your loan or credit card be paid off, how much interest will it cost, or what payment clears it by a target date.",
     "iconName": "Calculator",
     "keywords": [
       "loan payoff calculator",
@@ -235,8 +238,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "early payoff",
       "interest savings"
     ],
-    "metaTitle": "Loan Payoff & Extra Payment Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate how extra monthly payments reduce loan payoff time and save interest.",
+    "metaTitle": "Loan Payoff Calculator: Payoff Date & Payment Needed",
+    "metaDescription": "Find when a loan or credit card will be paid off and the total interest, or the monthly payment needed to be debt-free by a date. Free, with a payoff schedule.",
     "subcategory": "finance:loans-debt",
     "subcategoryLabel": "Loans, Debt & Payoff"
   },
@@ -302,8 +305,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "create invoice",
       "freelance invoice"
     ],
-    "metaTitle": "Free PDF Invoice Generator \u2014 QuickForma",
-    "metaDescription": "Generate clean PDF invoices with logo, tax, and discount support. 100% free and client-side.",
+    "metaTitle": "Free Invoice Generator: Create PDF Invoices \u2014 QuickForma",
+    "metaDescription": "Create a professional invoice in minutes: add your logo, line items, tax, discounts and payment terms, then download a PDF or print. Free, no sign-up.",
     "subcategory": "documents:invoices-billing",
     "subcategoryLabel": "Invoices, Receipts & POs"
   },
@@ -324,8 +327,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "payment receipt",
       "sales receipt pdf"
     ],
-    "metaTitle": "Free Sales Receipt Generator \u2014 QuickForma",
-    "metaDescription": "Create clean, downloadable payment receipts for business transactions.",
+    "metaTitle": "Free Receipt Maker: Create Payment Receipts \u2014 QuickForma",
+    "metaDescription": "Make a payment receipt with your business details, customer, items, payment method and total, ready to print or download. Free receipt maker, no sign-up.",
     "subcategory": "documents:invoices-billing",
     "subcategoryLabel": "Invoices, Receipts & POs"
   },
@@ -345,8 +348,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "non disclosure agreement",
       "legal template"
     ],
-    "metaTitle": "Free NDA Template Generator \u2014 QuickForma",
-    "metaDescription": "Generate mutual or one-way Non-Disclosure Agreements for instant download.",
+    "metaTitle": "Free NDA Template Generator (Mutual or One-Way) \u2014 QuickForma",
+    "metaDescription": "Generate a mutual or one-way non-disclosure agreement: enter the parties, purpose and term, then print the finished NDA. Free NDA template, no sign-up.",
     "subcategory": "documents:contracts-agreements",
     "subcategoryLabel": "Contracts & Legal Agreements"
   },
@@ -367,7 +370,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "sales agreement"
     ],
     "metaTitle": "Free Bill of Sale Generator \u2014 QuickForma",
-    "metaDescription": "Create printable Bill of Sale documents for vehicle and property sales.",
+    "metaDescription": "Create a printable bill of sale for a car, motorcycle, boat, equipment or other personal property, with buyer, seller, price and item details. Free.",
     "subcategory": "documents:contracts-agreements",
     "subcategoryLabel": "Contracts & Legal Agreements"
   },
@@ -505,10 +508,10 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "verticals": [
       "business"
     ],
-    "name": "Days Between Dates Calculator",
+    "name": "Date Calculator: Days Between Dates",
     "category": "converters",
     "categoryLabel": "Converters & Measurement",
-    "description": "Calculate total days, weeks, months, and working business days between two dates.",
+    "description": "Days between two dates, business days with US federal holidays, or a date plus or minus days, weeks, months or years.",
     "iconName": "Calendar",
     "keywords": [
       "days between dates",
@@ -516,8 +519,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "date difference",
       "working days calculator"
     ],
-    "metaTitle": "Days Between Dates Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate the exact number of days, weeks, and months between two dates.",
+    "metaTitle": "Days Between Dates Calculator & Business Days",
+    "metaDescription": "Count days, weeks and months between two dates, business days with or without US federal holidays, or add and subtract days from a date. Free date calculator.",
     "subcategory": "converters:date-time",
     "subcategoryLabel": "Dates & Time Zones"
   },
@@ -558,8 +561,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "pdf page number",
       "browser pdf reader"
     ],
-    "metaTitle": "Client-Side PDF Page Counter \u2014 QuickForma",
-    "metaDescription": "Count pages in PDF documents instantly inside your browser with 100% privacy.",
+    "metaTitle": "PDF Page Counter: Count Pages in a PDF \u2014 QuickForma",
+    "metaDescription": "Count the pages in a PDF file instantly. The file is read in your browser and never uploaded, so it is safe for private documents. Free PDF page counter.",
     "subcategory": "converters:media-digital",
     "subcategoryLabel": "Media, Color & File Formats"
   },
@@ -580,8 +583,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "image dimensions",
       "video resolution"
     ],
-    "metaTitle": "Aspect Ratio Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate image and video resolution dimensions for 16:9, 4:3, and custom ratios.",
+    "metaTitle": "Aspect Ratio Calculator (16:9, 4:3 & Custom) \u2014 QuickForma",
+    "metaDescription": "Find the missing width or height for any aspect ratio and resize images or video for 16:9, 4:3, 1:1 and custom ratios without distortion. Free calculator.",
     "subcategory": "converters:media-digital",
     "subcategoryLabel": "Media, Color & File Formats"
   },
@@ -602,8 +605,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hsl converter",
       "contrast checker"
     ],
-    "metaTitle": "Color Picker & HEX/RGB/HSL Converter \u2014 QuickForma",
-    "metaDescription": "Convert colors between HEX, RGB, and HSL values with visual color picker.",
+    "metaTitle": "Color Picker & HEX to RGB to HSL Converter \u2014 QuickForma",
+    "metaDescription": "Pick a color visually and convert it between HEX, RGB and HSL codes for CSS, web and graphic design. Free online color picker and converter.",
     "subcategory": "converters:media-digital",
     "subcategoryLabel": "Media, Color & File Formats"
   },
@@ -624,8 +627,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "jpg to png",
       "client side image converter"
     ],
-    "metaTitle": "Client-Side Image Resizer & Converter \u2014 QuickForma",
-    "metaDescription": "Resize images and convert formats (PNG, JPG, WebP) 100% locally in your browser.",
+    "metaTitle": "Image Resizer & Converter (JPG, PNG, WebP) \u2014 QuickForma",
+    "metaDescription": "Resize images to the pixel dimensions you need and convert between JPG, PNG and WebP. Images are processed in your browser and never uploaded. Free.",
     "subcategory": "converters:media-digital",
     "subcategoryLabel": "Media, Color & File Formats"
   },
@@ -647,7 +650,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "json tree view"
     ],
     "metaTitle": "JSON Formatter & Validator \u2014 QuickForma",
-    "metaDescription": "Format, beautify, and validate JSON code with interactive tree viewer.",
+    "metaDescription": "Format, beautify, minify and validate JSON. Paste your data to find syntax errors and get clean, indented output ready to copy. Free online JSON formatter.",
     "subcategory": "developer:data-formats",
     "subcategoryLabel": "Data Formats (JSON, XML, SQL)"
   },
@@ -688,8 +691,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "sha512",
       "md5 hash"
     ],
-    "metaTitle": "Cryptographic Hash Generator (SHA-256 / SHA-512) \u2014 QuickForma",
-    "metaDescription": "Generate SHA-256, SHA-512, and MD5 hashes using secure browser Web Crypto API.",
+    "metaTitle": "Hash Generator: SHA-256, SHA-512 & MD5 \u2014 QuickForma",
+    "metaDescription": "Generate SHA-256, SHA-512 and MD5 hashes of any text using your browser's Web Crypto API. Nothing you enter is uploaded or stored. Free online hash generator.",
     "subcategory": "developer:cryptography-security",
     "subcategoryLabel": "Cryptography & Hashing"
   },
@@ -751,8 +754,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "make barcode",
       "free barcode maker"
     ],
-    "metaTitle": "Free Barcode Generator \u2014 QuickForma",
-    "metaDescription": "Generate CODE128 barcodes from text or numbers with PNG image download.",
+    "metaTitle": "Free Barcode Generator (Code 128) \u2014 QuickForma",
+    "metaDescription": "Create a Code 128 barcode from any text or number and download it as a PNG image for labels, inventory and packaging. Free online barcode maker.",
     "subcategory": "developer:networking-devops",
     "subcategoryLabel": "Networking, CIDR & DevOps"
   },
@@ -775,7 +778,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "free qr code maker"
     ],
     "metaTitle": "Free QR Code Generator \u2014 QuickForma",
-    "metaDescription": "Create custom QR codes for websites, text, and Wi-Fi networks. Download high-res PNGs.",
+    "metaDescription": "Create a QR code for a website, text or Wi-Fi network and download it as a high-resolution PNG. No sign-up, no expiry, nothing tracked. Free.",
     "subcategory": "developer:networking-devops",
     "subcategoryLabel": "Networking, CIDR & DevOps"
   },
@@ -797,8 +800,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "strong password maker",
       "secure password"
     ],
-    "metaTitle": "Cryptographic Secure Password Generator \u2014 QuickForma",
-    "metaDescription": "Generate strong, random, cryptographically secure passwords instantly.",
+    "metaTitle": "Strong Password Generator \u2014 QuickForma",
+    "metaDescription": "Generate strong random passwords with your chosen length and character types, created with your browser's secure random generator. Nothing is stored. Free.",
     "subcategory": "developer:cryptography-security",
     "subcategoryLabel": "Cryptography & Hashing"
   },
@@ -821,8 +824,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "reading time",
       "text statistics"
     ],
-    "metaTitle": "Word Counter & Character Counter \u2014 QuickForma",
-    "metaDescription": "Real-time word count, character count, sentence count, and reading time estimator.",
+    "metaTitle": "Word Counter & Character Count Tool \u2014 QuickForma",
+    "metaDescription": "Count words, characters, sentences and paragraphs as you type, and see the estimated reading time. Text stays in your browser. Free online word counter.",
     "subcategory": "writing:text-analysis",
     "subcategoryLabel": "Readability & Text Analysis"
   },
@@ -843,8 +846,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "title case converter",
       "text format"
     ],
-    "metaTitle": "Text Case Converter \u2014 QuickForma",
-    "metaDescription": "Convert text between UPPERCASE, lowercase, Title Case, and Sentence case.",
+    "metaTitle": "Case Converter: Upper, Lower, Title & Sentence \u2014 QuickForma",
+    "metaDescription": "Convert text to UPPERCASE, lowercase, Title Case, Sentence case or camelCase in one click, then copy the result. Free online text case converter.",
     "subcategory": "writing:text-transformation",
     "subcategoryLabel": "Case & Text Cleaners"
   },
@@ -865,8 +868,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "text difference",
       "line diff tool"
     ],
-    "metaTitle": "Text Diff & Compare Tool \u2014 QuickForma",
-    "metaDescription": "Compare two text blocks line-by-line with color-coded diff highlighting.",
+    "metaTitle": "Text Compare & Diff Checker \u2014 QuickForma",
+    "metaDescription": "Compare two blocks of text line by line and see additions and deletions highlighted in color. Useful for documents, code and contracts. Free diff tool.",
     "subcategory": "writing:editorial-utilities",
     "subcategoryLabel": "Diffs & Editorial Tools"
   },
@@ -887,7 +890,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "lorem text maker"
     ],
     "metaTitle": "Lorem Ipsum Generator \u2014 QuickForma",
-    "metaDescription": "Generate customized paragraphs and sentences of Lorem Ipsum placeholder text.",
+    "metaDescription": "Generate lorem ipsum placeholder text by paragraphs or sentences for mockups, layouts and design drafts, then copy it in one click. Free generator.",
     "subcategory": "writing:editorial-utilities",
     "subcategoryLabel": "Diffs & Editorial Tools"
   },
@@ -909,7 +912,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "brand brainstorm"
     ],
     "metaTitle": "Business Name Generator \u2014 QuickForma",
-    "metaDescription": "Brainstorm business and brand name ideas with smart keyword combinations.",
+    "metaDescription": "Brainstorm business and brand name ideas from your keywords, with many combinations to shortlist for your company, product or online store. Free.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -975,8 +978,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "guid generator",
       "bulk uuid"
     ],
-    "metaTitle": "Free Bulk UUID v4 Generator \u2014 QuickForma",
-    "metaDescription": "Generate RFC 4122 compliant UUID v4 identifiers instantly. 100% free & client-side.",
+    "metaTitle": "UUID Generator (Version 4) \u2014 QuickForma",
+    "metaDescription": "Generate random RFC 4122 version 4 UUIDs, created with your browser's secure random generator and ready to copy into your code or database. Free.",
     "subcategory": "developer:cryptography-security",
     "subcategoryLabel": "Cryptography & Hashing"
   },
@@ -998,8 +1001,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "jwt parser",
       "json web token"
     ],
-    "metaTitle": "Client-Side JWT Decoder & Parser \u2014 QuickForma",
-    "metaDescription": "Decode JSON Web Tokens locally in your browser. Inspect header and payload claims privately.",
+    "metaTitle": "JWT Decoder: Decode JSON Web Tokens \u2014 QuickForma",
+    "metaDescription": "Decode a JSON Web Token to read its header and payload claims, including expiry and issue times, without sending the token anywhere. Free JWT decoder.",
     "subcategory": "developer:cryptography-security",
     "subcategoryLabel": "Cryptography & Hashing"
   },
@@ -1023,7 +1026,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "supply chain eoq"
     ],
     "metaTitle": "Economic Order Quantity (EOQ) Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate optimal inventory reorder batch size to minimize holding and ordering costs.",
+    "metaDescription": "Calculate the economic order quantity: the order size that minimizes your combined ordering and holding costs for the year. Free EOQ calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -1045,8 +1048,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "safety stock",
       "inventory lead time"
     ],
-    "metaTitle": "Reorder Point (ROP) Calculator \u2014 QuickForma",
-    "metaDescription": "Determine exact inventory reorder level to prevent stockouts during lead times.",
+    "metaTitle": "Reorder Point Calculator \u2014 QuickForma",
+    "metaDescription": "Find the inventory level at which to reorder, from daily usage, lead time and safety stock, so you avoid stockouts while waiting for delivery. Free.",
     "subcategory": "ecommerce:inventory-fulfillment",
     "subcategoryLabel": "Inventory & Fulfillment"
   },
@@ -1068,8 +1071,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "overall equipment effectiveness",
       "takt time"
     ],
-    "metaTitle": "OEE Manufacturing Efficiency Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate OEE manufacturing score based on Availability, Performance speed, and Quality.",
+    "metaTitle": "OEE Calculator (Availability \u00d7 Performance \u00d7 Quality) \u2014 QuickForma",
+    "metaDescription": "Calculate Overall Equipment Effectiveness from availability, performance and quality, and compare your score with the 85% world-class benchmark. Free.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -1090,8 +1093,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "paid time off balance",
       "hr pto"
     ],
-    "metaTitle": "PTO Accrual & Vacation Balance Calculator \u2014 QuickForma",
-    "metaDescription": "Project future Paid Time Off vacation balances based on pay period accrual rate.",
+    "metaTitle": "PTO Accrual Calculator \u2014 QuickForma",
+    "metaDescription": "Project your paid time off balance from your accrual rate per pay period and the hours you plan to use, so you know how much leave you will have. Free.",
     "subcategory": "hr:benefits-leave",
     "subcategoryLabel": "Benefits, Leave & Retirement"
   },
@@ -1113,8 +1116,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "google analytics utm",
       "utm generator"
     ],
-    "metaTitle": "Campaign UTM URL Builder \u2014 QuickForma",
-    "metaDescription": "Create Google Analytics campaign tracking URLs with custom UTM parameters.",
+    "metaTitle": "UTM Builder: Campaign URL Generator \u2014 QuickForma",
+    "metaDescription": "Build campaign tracking URLs with UTM source, medium, campaign, term and content parameters for Google Analytics. Copy the tagged link in one click. Free.",
     "subcategory": "developer:networking-devops",
     "subcategoryLabel": "Networking, CIDR & DevOps"
   },
@@ -1136,8 +1139,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "freight weight",
       "iata dim weight"
     ],
-    "metaTitle": "Volumetric Freight & Dimensional Weight Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate dimensional volumetric shipping weight and carrier billable freight weight.",
+    "metaTitle": "Dimensional Weight Calculator (DIM Weight) \u2014 QuickForma",
+    "metaDescription": "Calculate volumetric (dimensional) weight from package size and compare it with actual weight to find the billable weight for shipping. Free calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -1158,8 +1161,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "asset depreciation schedule",
       "tax write off"
     ],
-    "metaTitle": "Straight-Line Asset Depreciation Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate annual asset straight-line depreciation expense and generate depreciation schedules.",
+    "metaTitle": "Depreciation Calculator (Straight-Line Schedule) \u2014 QuickForma",
+    "metaDescription": "Calculate straight-line depreciation: yearly expense and a full depreciation schedule from the asset's cost, salvage value and useful life. Free calculator.",
     "subcategory": "finance:taxes-accounting",
     "subcategoryLabel": "Taxes & Accounting"
   },
@@ -1284,7 +1287,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "semester cumulative gpa"
     ],
     "metaTitle": "Cumulative GPA Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate your cumulative GPA by combining past course credits and new semester grades.",
+    "metaDescription": "Combine your current GPA and credits with this semester's grades to get your new cumulative GPA on the 4.0 scale. Free college GPA calculator.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -1306,7 +1309,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "weighted average"
     ],
     "metaTitle": "Weighted Grade Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate weighted course grades with custom category percentages and score inputs.",
+    "metaDescription": "Calculate your course grade from weighted categories such as homework, quizzes and exams, and see the score you need on what is left. Free calculator.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -1327,8 +1330,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "gpa needed to reach",
       "required gpa"
     ],
-    "metaTitle": "Target GPA & Course Planner \u2014 QuickForma",
-    "metaDescription": "Determine what average GPA you need in future credit hours to achieve your target GPA.",
+    "metaTitle": "Target GPA Calculator: GPA Needed to Reach Your Goal \u2014 QuickForma",
+    "metaDescription": "Find the average GPA you need in your remaining credits to reach a target cumulative GPA, and whether the goal is still possible. Free GPA planner.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -1350,8 +1353,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "allowed skips",
       "attendance percentage"
     ],
-    "metaTitle": "Attendance & Absence Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate class attendance percentage and find out how many classes you can skip or need to attend.",
+    "metaTitle": "Attendance Calculator: Classes You Can Skip \u2014 QuickForma",
+    "metaDescription": "Calculate your attendance percentage, how many classes you can miss and still meet the requirement, or how many you must attend to recover. Free.",
     "subcategory": "academic:study-research",
     "subcategoryLabel": "Study & Research Utilities"
   },
@@ -1373,8 +1376,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marks grade converter",
       "percentage calculator"
     ],
-    "metaTitle": "Marks & Percentage Converter \u2014 QuickForma",
-    "metaDescription": "Convert exam marks to percentage scores, letter grades, and 4.0 grade point equivalents.",
+    "metaTitle": "Marks to Percentage Calculator \u2014 QuickForma",
+    "metaDescription": "Convert exam marks to a percentage, letter grade and 4.0 GPA equivalent. Enter marks obtained and total marks for an instant result. Free converter.",
     "subcategory": "math-stats:basic-arithmetic",
     "subcategoryLabel": "Arithmetic & Percentages"
   },
@@ -1397,7 +1400,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "simplify ratio"
     ],
     "metaTitle": "Ratio & Proportion Calculator \u2014 QuickForma",
-    "metaDescription": "Solve proportion equations A:B = C:X and simplify integer ratios instantly.",
+    "metaDescription": "Solve proportions such as A:B = C:x and simplify ratios to their lowest terms. Useful for recipes, scale drawings and math homework. Free ratio calculator.",
     "subcategory": "math-stats:basic-arithmetic",
     "subcategoryLabel": "Arithmetic & Percentages"
   },
@@ -1442,8 +1445,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "engineering notation",
       "exponents"
     ],
-    "metaTitle": "Scientific Notation Calculator \u2014 QuickForma",
-    "metaDescription": "Convert numbers to scientific notation and engineering notation instantly.",
+    "metaTitle": "Scientific Notation Converter \u2014 QuickForma",
+    "metaDescription": "Convert any number to scientific notation and engineering notation, or back to standard form. Free online scientific notation calculator and converter.",
     "subcategory": "converters:measurement-units",
     "subcategoryLabel": "Unit & Metric Measurements"
   },
@@ -1465,8 +1468,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "exponent calculator",
       "base 10 log"
     ],
-    "metaTitle": "Exponent & Logarithm Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate logarithms (log, ln, log_b) and powers with mathematical precision.",
+    "metaTitle": "Exponent & Logarithm Calculator (log, ln) \u2014 QuickForma",
+    "metaDescription": "Calculate powers and logarithms: log base 10, natural log (ln) and log to any base. Free online exponent and logarithm calculator for math homework.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -1488,8 +1491,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "algebra solver",
       "linear equation"
     ],
-    "metaTitle": "Linear Equation Solver \u2014 QuickForma",
-    "metaDescription": "Solve linear equations ax + b = c for variable x with exact solutions.",
+    "metaTitle": "Linear Equation Solver (ax + b = c) \u2014 QuickForma",
+    "metaDescription": "Solve linear equations of the form ax + b = c for x, with the answer shown as a fraction or decimal. Free online linear equation solver for algebra homework.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -1512,7 +1515,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "parabola vertex"
     ],
     "metaTitle": "Quadratic Formula Calculator \u2014 QuickForma",
-    "metaDescription": "Find real and complex roots of quadratic equations with discriminant and vertex coordinates.",
+    "metaDescription": "Solve ax\u00b2 + bx + c = 0 with the quadratic formula: real or complex roots, the discriminant and the vertex of the parabola. Free quadratic calculator.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -1535,7 +1538,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "coordinate geometry"
     ],
     "metaTitle": "Distance & Midpoint Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate distance, midpoint, and slope between two coordinate points.",
+    "metaDescription": "Find the distance, midpoint and slope between two points on a coordinate plane from their x and y values. Free distance formula and midpoint calculator.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -1557,8 +1560,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "sum of series",
       "nth term"
     ],
-    "metaTitle": "Sequence & Series Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate nth terms and partial sums for arithmetic and geometric series.",
+    "metaTitle": "Arithmetic & Geometric Sequence Calculator \u2014 QuickForma",
+    "metaDescription": "Find the nth term and the sum of the first n terms of an arithmetic or geometric sequence from the first term and the common difference or ratio. Free.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -1649,8 +1652,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "3d geometry",
       "sphere volume"
     ],
-    "metaTitle": "2D & 3D Geometry Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate 3D volume and surface area for spheres, cylinders, cones, and cubes.",
+    "metaTitle": "Area & Volume Calculator (3D Shapes) \u2014 QuickForma",
+    "metaDescription": "Calculate the volume and surface area of spheres, cylinders, cones and cubes from their dimensions. Free online geometry calculator for homework and projects.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -1696,7 +1699,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "non right triangle"
     ],
     "metaTitle": "Law of Sines & Cosines Calculator \u2014 QuickForma",
-    "metaDescription": "Solve non-right oblique triangles using the Law of Sines and Law of Cosines.",
+    "metaDescription": "Solve triangles that are not right triangles with the law of sines and the law of cosines: find missing sides and angles. Free online triangle solver.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -1718,8 +1721,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "power rule",
       "tangent slope"
     ],
-    "metaTitle": "Derivative & Limit Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate polynomial derivatives and tangent line slopes with power rule precision.",
+    "metaTitle": "Derivative Calculator (Polynomials) \u2014 QuickForma",
+    "metaDescription": "Differentiate polynomials with the power rule and find the slope of the tangent line at any point. Free online derivative calculator for calculus homework.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -1743,7 +1746,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "iqr"
     ],
     "metaTitle": "Descriptive Statistics Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate mean, median, mode, standard deviation, variance, quartiles, and IQR.",
+    "metaDescription": "Paste a data set to get the mean, median, mode, standard deviation, variance, quartiles and interquartile range in one step. Free statistics calculator.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -1765,8 +1768,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "normal distribution percentile",
       "percentile rank"
     ],
-    "metaTitle": "Z-Score & Percentile Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate Z-scores and percentile ranks under the standard normal distribution.",
+    "metaTitle": "Z-Score Calculator & Percentile \u2014 QuickForma",
+    "metaDescription": "Calculate a z-score from a value, mean and standard deviation, and find its percentile under the standard normal curve. Free z-score calculator.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -1788,8 +1791,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "complement probability",
       "stats probability"
     ],
-    "metaTitle": "Probability Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate single event, union, intersection, and complement probabilities.",
+    "metaTitle": "Probability Calculator (And, Or, Not) \u2014 QuickForma",
+    "metaDescription": "Calculate the probability of a single event, both events (and), either event (or) and the complement (not) from the individual probabilities. Free.",
     "subcategory": "math-stats:probability-distributions",
     "subcategoryLabel": "Probability & Distributions"
   },
@@ -1880,8 +1883,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "p value calculator",
       "t test stats"
     ],
-    "metaTitle": "Hypothesis Test Calculator (Z-Test / p-value) \u2014 QuickForma",
-    "metaDescription": "Calculate Z-test statistics, two-tailed p-values, and hypothesis testing decisions.",
+    "metaTitle": "Hypothesis Test Calculator (Z-Test) \u2014 QuickForma",
+    "metaDescription": "Run a z-test: get the test statistic, the p-value and whether to reject the null hypothesis at your chosen significance level. Free statistics calculator.",
     "subcategory": "math-stats:inferential-statistics",
     "subcategoryLabel": "Inferential Statistics"
   },
@@ -1903,8 +1906,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "chemical formula parser",
       "mass percent composition"
     ],
-    "metaTitle": "Molar Mass & Chemical Formula Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate molar mass and element mass percentages from any chemical formula.",
+    "metaTitle": "Molar Mass Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the molar mass of any chemical formula and the mass percentage of each element in it. Free online molar mass and composition calculator.",
     "subcategory": "science:chemistry-solutions",
     "subcategoryLabel": "Chemistry & Solutions"
   },
@@ -1949,8 +1952,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "solution dilution",
       "chem concentration"
     ],
-    "metaTitle": "Solution Dilution Calculator (C1V1 = C2V2) \u2014 QuickForma",
-    "metaDescription": "Calculate solution dilution using C1V1 = C2V2 and required solvent volume.",
+    "metaTitle": "Dilution Calculator (C1V1 = C2V2) \u2014 QuickForma",
+    "metaDescription": "Solve dilution problems with C1V1 = C2V2: find the stock volume needed and how much solvent to add for a target concentration. Free calculator.",
     "subcategory": "science:chemistry-solutions",
     "subcategoryLabel": "Chemistry & Solutions"
   },
@@ -2087,8 +2090,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "momentum calculator",
       "physics force"
     ],
-    "metaTitle": "Force, Friction & Momentum Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate net force F = ma, momentum p = mv, and gravitational weight.",
+    "metaTitle": "Force, Momentum & Weight Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate net force (F = ma), momentum (p = mv) and weight from mass, acceleration and velocity. Free online physics calculator for students.",
     "subcategory": "science:classical-mechanics",
     "subcategoryLabel": "Classical Mechanics & Motion"
   },
@@ -2111,7 +2114,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "physics work energy"
     ],
     "metaTitle": "Work, Energy & Power Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate kinetic energy, potential energy, mechanical energy, and power.",
+    "metaDescription": "Calculate kinetic energy, potential energy, mechanical energy and power from mass, speed, height and time. Free online physics calculator for students.",
     "subcategory": "science:classical-mechanics",
     "subcategoryLabel": "Classical Mechanics & Motion"
   },
@@ -2178,8 +2181,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "speech duration",
       "words to minutes"
     ],
-    "metaTitle": "Reading & Presentation Time Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate reading time and presentation speech duration from word count.",
+    "metaTitle": "Reading Time & Speech Time Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate how long a text takes to read silently or to deliver as a speech or presentation, from its word count and speaking pace. Free calculator.",
     "subcategory": "writing:editorial-utilities",
     "subcategoryLabel": "Diffs & Editorial Tools"
   },
@@ -2200,8 +2203,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "words per page",
       "printed pages"
     ],
-    "metaTitle": "Essay Page Count Calculator \u2014 QuickForma",
-    "metaDescription": "Convert word counts to printed essay pages based on font size and line spacing.",
+    "metaTitle": "Words to Pages Calculator \u2014 QuickForma",
+    "metaDescription": "Convert a word count into pages for single or double spacing and common fonts and sizes, so you know how long an essay will be. Free calculator.",
     "subcategory": "writing:editorial-utilities",
     "subcategoryLabel": "Diffs & Editorial Tools"
   },
@@ -2244,8 +2247,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "mla citation",
       "chicago ieee bibliography"
     ],
-    "metaTitle": "Academic Citation Formatter (APA, MLA, IEEE) \u2014 QuickForma",
-    "metaDescription": "Format APA, MLA, Chicago, and IEEE citations for books, journals, and websites.",
+    "metaTitle": "Citation Generator: APA, MLA, Chicago & IEEE \u2014 QuickForma",
+    "metaDescription": "Format citations in APA 7, MLA 9, Chicago and IEEE for books, journal articles and websites, with in-text citations, ready to copy. Free tool.",
     "subcategory": "academic:study-research",
     "subcategoryLabel": "Study & Research Utilities"
   },
@@ -2288,8 +2291,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "days left until exam",
       "study pacing"
     ],
-    "metaTitle": "Exam & Assignment Countdown Calculator \u2014 QuickForma",
-    "metaDescription": "Track days remaining until exam dates and calculate required daily study pacing.",
+    "metaTitle": "Exam Countdown & Study Planner \u2014 QuickForma",
+    "metaDescription": "Count the days until an exam or assignment deadline and work out how many hours a day to study to be ready in time. Free countdown calculator.",
     "subcategory": "academic:exam-test-prep",
     "subcategoryLabel": "Exams & Standardized Tests"
   },
@@ -2333,7 +2336,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "college tuition per credit"
     ],
     "metaTitle": "Cost Per Credit Hour Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate tuition cost per credit hour and cost per individual class session.",
+    "metaDescription": "Calculate what college tuition costs per credit hour and per class session, so you can compare schools, courses and course loads. Free calculator.",
     "subcategory": "academic:planning-records",
     "subcategoryLabel": "Academic Planning & Credits"
   },
@@ -2356,7 +2359,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "student debt timeline"
     ],
     "metaTitle": "Student Loan Payoff Calculator \u2014 QuickForma",
-    "metaDescription": "Calculate student loan payoff schedules and interest savings from extra monthly payments.",
+    "metaDescription": "See when your student loans will be paid off, the total interest, and how much time and money extra monthly payments save. Free payoff calculator.",
     "subcategory": "academic:planning-records",
     "subcategoryLabel": "Academic Planning & Credits"
   },
@@ -2377,8 +2380,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "bedroom square feet rent",
       "split apartment rent"
     ],
-    "metaTitle": "Roommate Rent & Expense Splitter \u2014 QuickForma",
-    "metaDescription": "Split apartment rent fairly based on bedroom square footage and bathroom amenities.",
+    "metaTitle": "Rent Split Calculator for Roommates \u2014 QuickForma",
+    "metaDescription": "Split rent fairly between roommates by bedroom size and shared or private bathroom, so everyone pays for the space they use. Free rent calculator.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   },
@@ -2465,8 +2468,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance tool",
       "online calculator"
     ],
-    "metaTitle": "EBITDA & Operating Margin Calculator \u2014 QuickForma",
-    "metaDescription": "Free online EBITDA & Operating Margin Calculator. Calculates EBITDA, EBITDA margin %, and adjusted operating cash flow. Fast, private, client-side execution.",
+    "metaTitle": "EBITDA Calculator & EBITDA Margin \u2014 QuickForma",
+    "metaDescription": "Calculate EBITDA from net income, interest, taxes, depreciation and amortization, plus the EBITDA margin and operating margin. Free EBITDA calculator.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -3219,10 +3222,10 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "verticals": [
       "business"
     ],
-    "name": "Mortgage Payoff Acceleration & Interest Saved",
+    "name": "Amortization Schedule with Extra Payments",
     "category": "real-estate",
     "categoryLabel": "Real Estate & Property Finance",
-    "description": "Calculates loan payoff date acceleration and total interest saved by making extra monthly principal payments.",
+    "description": "Full loan amortization schedule by month or year, with extra monthly payments or a lump sum, payoff date and interest saved.",
     "iconName": "Calendar",
     "badge": "New",
     "keywords": [
@@ -3231,8 +3234,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance tool",
       "online calculator"
     ],
-    "metaTitle": "Mortgage Payoff Acceleration & Interest Saved \u2014 QuickForma",
-    "metaDescription": "Free online Mortgage Payoff Acceleration & Interest Saved. Calculates loan payoff date acceleration and total interest saved by making extra monthly principal payments. Fast, private, client-side execution.",
+    "metaTitle": "Amortization Schedule with Extra Payments Calculator",
+    "metaDescription": "Free amortization schedule calculator: see every payment's interest and principal, and how extra payments or a lump sum change your payoff date and interest. CSV download.",
     "subcategory": "real-estate:mortgage-financing",
     "subcategoryLabel": "Mortgages & Financing"
   },
@@ -3500,8 +3503,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Contribution Margin Ratio Calculator \u2014 QuickForma",
-    "metaDescription": "Free online Contribution Margin Ratio Calculator. Solves sales minus variable costs and contribution margin per unit. Fast, private, client-side execution.",
+    "metaTitle": "Contribution Margin Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate contribution margin per unit, total contribution margin and the contribution margin ratio from price and variable cost. Free calculator.",
     "subcategory": "finance:profitability-margins",
     "subcategoryLabel": "Profitability & Margins"
   },
@@ -4057,8 +4060,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Acid-Test / Quick Ratio Liquidity Solver \u2014 QuickForma",
-    "metaDescription": "Free online Acid-Test / Quick Ratio Liquidity Solver. Measures instant liquidity excluding inventory from current assets. Fast, private, client-side execution.",
+    "metaTitle": "Quick Ratio Calculator (Acid-Test Ratio) \u2014 QuickForma",
+    "metaDescription": "Calculate the quick ratio, the acid-test measure of liquidity that leaves out inventory: (cash + receivables + securities) \u00f7 current liabilities. Free.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   },
@@ -4593,8 +4596,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Visual GUI Markdown Table Builder \u2014 QuickForma",
-    "metaDescription": "Free online Visual GUI Markdown Table Builder. Interactive GUI table editor that exports clean Markdown table syntax. Fast, private, client-side execution.",
+    "metaTitle": "Markdown Table Generator \u2014 QuickForma",
+    "metaDescription": "Build a table in a visual editor and export clean Markdown table syntax for GitHub, README files and documentation. Free online Markdown table generator.",
     "subcategory": "writing:editorial-utilities",
     "subcategoryLabel": "Diffs & Editorial Tools"
   },
@@ -5352,8 +5355,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Gibbs Free Energy Δ G = Δ H - TΔ S \u2014 QuickForma",
-    "metaDescription": "Free online Gibbs Free Energy Δ G = Δ H - TΔ S. Solves enthalpy, entropy, temperature, and reaction spontaneity (Δ G < 0). Fast, private, client-side execution.",
+    "metaTitle": "Gibbs Free Energy Calculator (\u0394G = \u0394H \u2212 T\u0394S) \u2014 QuickForma",
+    "metaDescription": "Calculate Gibbs free energy from enthalpy, entropy and temperature, and see whether a reaction is spontaneous (\u0394G < 0). Free chemistry calculator.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -5963,8 +5966,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Allowance for Doubtful Accounts Estimator \u2014 QuickForma",
-    "metaDescription": "Free online Allowance for Doubtful Accounts Estimator. Estimates bad debt reserve using aging schedule percentages. Fast, private, client-side execution.",
+    "metaTitle": "Allowance for Doubtful Accounts Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate the allowance for doubtful accounts with the aging method: apply a loss percentage to each receivables age bucket for your bad debt reserve. Free.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -6079,7 +6082,7 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "online calculator"
     ],
     "metaTitle": "Dividend Yield & Payout Ratio Calculator \u2014 QuickForma",
-    "metaDescription": "Free online Dividend Yield & Payout Ratio Calculator. Solves annual dividend yield % and net income payout coverage. Fast, private, client-side execution.",
+    "metaDescription": "Calculate a stock's dividend yield from the annual dividend and share price, and the payout ratio from dividends and earnings. Free dividend calculator.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -6170,8 +6173,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "OCF Margin & Operating Cash Flow Ratio \u2014 QuickForma",
-    "metaDescription": "Free online OCF Margin & Operating Cash Flow Ratio. Measures cash flow coverage of sales revenue and current liabilities. Fast, private, client-side execution.",
+    "metaTitle": "Operating Cash Flow Margin Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the operating cash flow margin (OCF \u00f7 sales) and how well cash flow covers net income and current liabilities. Free cash flow ratio calculator.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   },
@@ -6216,8 +6219,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Operating Expense Ratio (OER) Solver \u2014 QuickForma",
-    "metaDescription": "Free online Operating Expense Ratio (OER) Solver. Measures operating expenses as a percentage of total net sales revenue. Fast, private, client-side execution.",
+    "metaTitle": "Operating Expense Ratio Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate operating expenses as a percentage of revenue to see how efficiently a business or property runs. Free operating expense ratio (OER) calculator.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -6239,8 +6242,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Return on Capital Employed (ROCE) Solver \u2014 QuickForma",
-    "metaDescription": "Free online Return on Capital Employed (ROCE) Solver. Measures company profitability and efficiency of capital allocation. Fast, private, client-side execution.",
+    "metaTitle": "Return on Capital Employed (ROCE) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate ROCE: operating profit (EBIT) divided by capital employed, a measure of how efficiently a company uses its capital. Free ROCE calculator.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -6469,8 +6472,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Workplace Incident & Safety Report PDF \u2014 QuickForma",
-    "metaDescription": "Free online Workplace Incident & Safety Report PDF. HR and OSHA workplace injury/incident documentation builder. Fast, private, client-side execution.",
+    "metaTitle": "Workplace Incident Report Generator \u2014 QuickForma",
+    "metaDescription": "Create a workplace incident or injury report with the date, location, people involved, description and corrective actions, ready to print. Free template.",
     "subcategory": "documents:corporate-policies",
     "subcategoryLabel": "Scopes, Policies & Minutes"
   },
@@ -6515,8 +6518,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "HTML Entity Encoder & Escaper \u2014 QuickForma",
-    "metaDescription": "Free online HTML Entity Encoder & Escaper. Encodes special HTML characters into entities and decodes escaped HTML strings. Fast, private, client-side execution.",
+    "metaTitle": "HTML Entity Encoder & Decoder \u2014 QuickForma",
+    "metaDescription": "Encode special characters such as <, > and & into HTML entities, or decode escaped HTML back to plain text. Free online HTML entity encoder and decoder.",
     "subcategory": "developer:encoders-decoders",
     "subcategoryLabel": "Encoders & Decoders"
   },
@@ -6561,8 +6564,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "CSS Minifier & Code Formatter \u2014 QuickForma",
-    "metaDescription": "Free online CSS Minifier & Code Formatter. Minifies CSS stylesheets and formats minified CSS into clean, readable code. Fast, private, client-side execution.",
+    "metaTitle": "CSS Minifier & Beautifier \u2014 QuickForma",
+    "metaDescription": "Minify CSS to shrink stylesheet size, or beautify minified CSS into clean, readable, indented code. Free online CSS minifier and formatter.",
     "subcategory": "developer:code-formatting",
     "subcategoryLabel": "CSS, Formatting & Minifiers"
   },
@@ -6817,8 +6820,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "URL Slug to Clean Headline Title Converter \u2014 QuickForma",
-    "metaDescription": "Free online URL Slug to Clean Headline Title Converter. Converts URL handles (e. Fast, private, client-side execution.",
+    "metaTitle": "URL Slug to Title Converter \u2014 QuickForma",
+    "metaDescription": "Turn URL slugs like my-blog-post into clean, readable title-case headlines for page titles and headings. Free online slug to title converter.",
     "subcategory": "writing:text-transformation",
     "subcategoryLabel": "Case & Text Cleaners"
   },
@@ -6841,8 +6844,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "N-Gram Word Pair & Triplet Frequency Analyzer \u2014 QuickForma",
-    "metaDescription": "Free online N-Gram Word Pair & Triplet Frequency Analyzer. Counts most frequent bi-grams and tri-grams in lengthy content. Fast, private, client-side execution.",
+    "metaTitle": "Word Frequency Counter (Bigrams & Trigrams) \u2014 QuickForma",
+    "metaDescription": "Find the most frequent words, two-word phrases and three-word phrases in your text, useful for SEO and editing. Free online word frequency counter.",
     "subcategory": "writing:text-analysis",
     "subcategoryLabel": "Readability & Text Analysis"
   },
@@ -6911,8 +6914,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "LSAC Law School Admission GPA Converter \u2014 QuickForma",
-    "metaDescription": "Free online LSAC Law School Admission GPA Converter. Online client-side LSAC Law School Admission GPA Converter tool. Fast, private, client-side execution.",
+    "metaTitle": "LSAC GPA Calculator for Law School \u2014 QuickForma",
+    "metaDescription": "Convert your grades to an LSAC-style cumulative GPA for law school applications, using the LSAC 4.33 scale with A+ grades. Free law school GPA calculator.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -7026,8 +7029,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Graduate Master's Program GPA Calculator \u2014 QuickForma",
-    "metaDescription": "Free online Graduate Master's Program GPA Calculator. Online client-side Graduate Master's Program GPA Calculator tool. Fast, private, client-side execution.",
+    "metaTitle": "Graduate School GPA Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate your graduate or master's program GPA from course grades and credits, and check it against the common 3.0 good-standing minimum. Free.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -7036,10 +7039,10 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "verticals": [
       "students"
     ],
-    "name": "Dean's List vs Academic Probation GPA Threshold",
+    "name": "Academic Standing & Dean's List Calculator",
     "category": "academic",
     "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side Dean's List vs Academic Probation GPA Threshold tool.",
+    "description": "Check Dean's List, good standing, academic warning or probation and your class year using your school's thresholds.",
     "iconName": "ShieldAlert",
     "badge": "New",
     "keywords": [
@@ -7049,8 +7052,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Dean's List vs Academic Probation GPA Threshold \u2014 QuickForma",
-    "metaDescription": "Free online Dean's List vs Academic Probation GPA Threshold. Online client-side Dean's List vs Academic Probation GPA Threshold tool. Fast, private, client-side execution.",
+    "metaTitle": "Academic Standing & Dean's List GPA Calculator",
+    "metaDescription": "Check whether your GPA puts you on the Dean's List, in good standing, on academic warning or on probation, using your school's own thresholds. Free.",
     "subcategory": "academic:planning-records",
     "subcategoryLabel": "Academic Planning & Credits"
   },
@@ -7105,10 +7108,10 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "verticals": [
       "students"
     ],
-    "name": "College Course Sequence & Prerequisite Planner",
+    "name": "Prerequisite Chain & Graduation Term Planner",
     "category": "academic",
     "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side College Course Sequence & Prerequisite Planner tool.",
+    "description": "Fewest terms to finish a prerequisite chain plus your other required courses, given how many courses you take per term.",
     "iconName": "GitBranch",
     "badge": "New",
     "keywords": [
@@ -7118,8 +7121,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "College Course Sequence & Prerequisite Planner \u2014 QuickForma",
-    "metaDescription": "Free online College Course Sequence & Prerequisite Planner. Online client-side College Course Sequence & Prerequisite Planner tool. Fast, private, client-side execution.",
+    "metaTitle": "Prerequisite Chain & Graduation Term Planner",
+    "metaDescription": "Work out how many terms it takes to finish a chain of prerequisite courses plus your other required classes, with or without summer terms. Free planner.",
     "subcategory": "academic:planning-records",
     "subcategoryLabel": "Academic Planning & Credits"
   },
@@ -7164,8 +7167,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "GRE Verbal & Quant Percentile Rank Solver \u2014 QuickForma",
-    "metaDescription": "Free online GRE Verbal & Quant Percentile Rank Solver. Online client-side GRE Verbal & Quant Percentile Rank Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "GRE Score Percentile Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate the percentile rank for your GRE Verbal and Quantitative scores, so you can see how your score compares with other test takers. Free.",
     "subcategory": "academic:exam-test-prep",
     "subcategoryLabel": "Exams & Standardized Tests"
   },
@@ -7210,8 +7213,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "TOEFL iBT to IELTS Band Score Converter \u2014 QuickForma",
-    "metaDescription": "Free online TOEFL iBT to IELTS Band Score Converter. Online client-side TOEFL iBT to IELTS Band Score Converter tool. Fast, private, client-side execution.",
+    "metaTitle": "TOEFL to IELTS Score Converter \u2014 QuickForma",
+    "metaDescription": "Convert a TOEFL iBT total score to its equivalent IELTS band score, and see common university admission minimums. Free TOEFL and IELTS converter.",
     "subcategory": "academic:exam-test-prep",
     "subcategoryLabel": "Exams & Standardized Tests"
   },
@@ -7325,8 +7328,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Nursing Prerequisite & Science GPA Solver \u2014 QuickForma",
-    "metaDescription": "Free online Nursing Prerequisite & Science GPA Solver. Online client-side Nursing Prerequisite & Science GPA Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Nursing School Prerequisite GPA Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate your nursing school prerequisite and science GPA from course grades and credits, the GPA most nursing programs look at first. Free.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -7373,8 +7376,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Factorial n! & Permutation Formula Solver \u2014 QuickForma",
-    "metaDescription": "Free online Factorial n! & Permutation Formula Solver. Online client-side Factorial n! & Permutation Formula Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Factorial Calculator (n!) \u2014 QuickForma",
+    "metaDescription": "Calculate the factorial n! of any whole number, plus permutations and combinations from the factorial formulas. Free online factorial calculator.",
     "subcategory": "math-stats:geometry-conics",
     "subcategoryLabel": "Geometry & Conics"
   },
@@ -7397,8 +7400,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Logarithm Base-b Conversion Solver \u2014 QuickForma",
-    "metaDescription": "Free online Logarithm Base-b Conversion Solver. Online client-side Logarithm Base-b Conversion Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Logarithm Change of Base Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate a logarithm in any base with the change of base formula, log_b(x) = ln(x) \u00f7 ln(b). Free online change of base calculator for math homework.",
     "subcategory": "math-stats:algebra-calculus",
     "subcategoryLabel": "Algebra & Calculus"
   },
@@ -7445,8 +7448,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Partial Fraction Decomposition Solver \u2014 QuickForma",
-    "metaDescription": "Free online Partial Fraction Decomposition Solver. Online client-side Partial Fraction Decomposition Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Partial Fraction Decomposition Calculator \u2014 QuickForma",
+    "metaDescription": "Decompose rational expressions into partial fractions, a key step for integration in calculus. Free online partial fraction decomposition calculator.",
     "subcategory": "math-stats:basic-arithmetic",
     "subcategoryLabel": "Arithmetic & Percentages"
   },
@@ -7469,8 +7472,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Poisson Event Probability & Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free online Poisson Event Probability & Rate Solver. Online client-side Poisson Event Probability & Rate Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Poisson Distribution Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the probability of exactly k events, or at most and at least k events, for a given average rate with the Poisson distribution. Free.",
     "subcategory": "math-stats:probability-distributions",
     "subcategoryLabel": "Probability & Distributions"
   },
@@ -7541,8 +7544,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Henderson-Hasselbalch Buffer pH Solver \u2014 QuickForma",
-    "metaDescription": "Free online Henderson-Hasselbalch Buffer pH Solver. Online client-side Henderson-Hasselbalch Buffer pH Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Buffer pH Calculator (Henderson-Hasselbalch) \u2014 QuickForma",
+    "metaDescription": "Calculate buffer pH with the Henderson-Hasselbalch equation from the pKa and the concentrations of acid and conjugate base. Free chemistry calculator.",
     "subcategory": "science:chemistry-solutions",
     "subcategoryLabel": "Chemistry & Solutions"
   },
@@ -7613,8 +7616,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Hydrocarbon Combustion Formula Solver \u2014 QuickForma",
-    "metaDescription": "Free online Hydrocarbon Combustion Formula Solver. Online client-side Hydrocarbon Combustion Formula Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Combustion Analysis Calculator \u2014 QuickForma",
+    "metaDescription": "Find the empirical formula of a hydrocarbon from the masses of CO\u2082 and H\u2082O produced when it burns. Free online combustion analysis calculator.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -7637,8 +7640,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Redox Reaction Oxidation State Solver \u2014 QuickForma",
-    "metaDescription": "Free online Redox Reaction Oxidation State Solver. Online client-side Redox Reaction Oxidation State Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Oxidation Number Calculator \u2014 QuickForma",
+    "metaDescription": "Find the oxidation state of an element in a compound or ion, useful for balancing redox reactions. Free online oxidation number calculator for chemistry.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -7661,8 +7664,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Chemical Equilibrium K_c and Kₚ Solver \u2014 QuickForma",
-    "metaDescription": "Free online Chemical Equilibrium K_c and Kₚ Solver. Online client-side Chemical Equilibrium K_c and Kₚ Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Equilibrium Constant Calculator (Kc & Kp) \u2014 QuickForma",
+    "metaDescription": "Calculate the equilibrium constant Kc from concentrations and convert between Kc and Kp for gas reactions. Free online chemical equilibrium calculator.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -7685,8 +7688,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Faraday's Law of Electrolysis Mass Solver \u2014 QuickForma",
-    "metaDescription": "Free online Faraday's Law of Electrolysis Mass Solver. Online client-side Faraday's Law of Electrolysis Mass Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Faraday's Law Electrolysis Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the mass of substance deposited in electrolysis from current, time, molar mass and electrons transferred, using Faraday's laws. Free.",
     "subcategory": "science:thermodynamics-equilibrium",
     "subcategoryLabel": "Thermodynamics & Reactions"
   },
@@ -7901,8 +7904,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Lorentz Factor & Time Dilation Solver \u2014 QuickForma",
-    "metaDescription": "Free online Lorentz Factor & Time Dilation Solver. Online client-side Lorentz Factor & Time Dilation Solver tool. Fast, private, client-side execution.",
+    "metaTitle": "Time Dilation Calculator (Lorentz Factor) \u2014 QuickForma",
+    "metaDescription": "Calculate the Lorentz factor and relativistic time dilation for an object moving at a fraction of the speed of light. Free special relativity calculator.",
     "subcategory": "science:physics-waves-fields",
     "subcategoryLabel": "Circuits, Waves & Fields"
   },
@@ -7947,8 +7950,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Academic Essay Thesis Statement Builder \u2014 QuickForma",
-    "metaDescription": "Free online Academic Essay Thesis Statement Builder. Online client-side Academic Essay Thesis Statement Builder tool. Fast, private, client-side execution.",
+    "metaTitle": "Thesis Statement Generator \u2014 QuickForma",
+    "metaDescription": "Build a clear thesis statement from your topic, main claim, a counterargument and three points of supporting evidence. Free thesis statement generator.",
     "subcategory": "academic:study-research",
     "subcategoryLabel": "Study & Research Utilities"
   },
@@ -8017,8 +8020,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "business tool",
       "online calculator"
     ],
-    "metaTitle": "Customer Return Rate & Restock Cost Loss \u2014 QuickForma",
-    "metaDescription": "Free online Customer Return Rate & Restock Cost Loss. Online client-side Customer Return Rate & Restock Cost Loss tool. Fast, private, client-side execution.",
+    "metaTitle": "Return Rate & Profit Impact Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate how customer returns and restocking costs reduce your profit, from return rate, order value and processing cost. Free ecommerce calculator.",
     "subcategory": "ecommerce:pricing-profitability",
     "subcategoryLabel": "Retail Pricing & Margins"
   },
@@ -8039,8 +8042,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "roas calculator"
     ],
-    "metaTitle": "ROAS & Blended Marketing Return Calculator \u2014 QuickForma",
-    "metaDescription": "Free client-side roas & blended marketing return calculator with zero cloud tracking and instant results.",
+    "metaTitle": "ROAS Calculator (Return on Ad Spend) \u2014 QuickForma",
+    "metaDescription": "Calculate return on ad spend (revenue \u00f7 ad spend) for a campaign or across channels, and see whether your advertising pays for itself. Free ROAS calculator.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -8081,8 +8084,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "break calculator"
     ],
-    "metaTitle": "Break-Even Sales Volume Revenue Dollar Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side break-even sales volume revenue dollar solver with zero cloud tracking and instant results.",
+    "metaTitle": "Break-Even Revenue Calculator \u2014 QuickForma",
+    "metaDescription": "Find the sales revenue you need to break even from fixed costs and contribution margin, plus the break-even unit volume. Free break-even revenue calculator.",
     "subcategory": "finance:profitability-margins",
     "subcategoryLabel": "Profitability & Margins"
   },
@@ -8102,8 +8105,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "students calculator",
       "middle calculator"
     ],
-    "metaTitle": "Letter Grade to Percentage Scale Converter \u2014 QuickForma",
-    "metaDescription": "Free client-side letter grade to percentage scale converter with zero cloud tracking and instant results.",
+    "metaTitle": "Letter Grade to Percentage Converter \u2014 QuickForma",
+    "metaDescription": "Convert letter grades to percentage ranges and percentages to letter grades on the common US grading scale. Free grade converter for students and parents.",
     "subcategory": "academic:gpa-grading",
     "subcategoryLabel": "GPA & Grade Calculators"
   },
@@ -8124,8 +8127,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "shipping calculator"
     ],
-    "metaTitle": "20ft/40ft Container CBM Freight Load Estimator \u2014 QuickForma",
-    "metaDescription": "Free client-side 20ft/40ft container cbm freight load estimator with zero cloud tracking and instant results.",
+    "metaTitle": "Shipping Container Load Calculator (20ft & 40ft) \u2014 QuickForma",
+    "metaDescription": "Estimate how many cartons fit in a 20ft or 40ft shipping container by volume (CBM) and weight. Free container loading calculator for importers.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8146,8 +8149,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "minimum calculator"
     ],
-    "metaTitle": "MAP Pricing & Authorized Reseller Margin \u2014 QuickForma",
-    "metaDescription": "Free client-side map pricing & authorized reseller margin with zero cloud tracking and instant results.",
+    "metaTitle": "MAP Pricing & Reseller Margin Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate reseller margins at the minimum advertised price (MAP) and see whether a wholesale price leaves dealers enough profit. Free MAP calculator.",
     "subcategory": "ecommerce:pricing-profitability",
     "subcategoryLabel": "Retail Pricing & Margins"
   },
@@ -8168,8 +8171,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "product calculator"
     ],
-    "metaTitle": "Box Size & DIM Freight Cost Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side box size & dim freight cost solver with zero cloud tracking and instant results.",
+    "metaTitle": "Box Size & Dimensional Weight Calculator \u2014 QuickForma",
+    "metaDescription": "Compare box sizes by dimensional weight and freight cost to pick packaging that keeps shipping charges down. Free packaging dimensional calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8190,8 +8193,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "inventory calculator"
     ],
-    "metaTitle": "Retail Inventory Theft & Spoilage Impact \u2014 QuickForma",
-    "metaDescription": "Free client-side retail inventory theft & spoilage impact with zero cloud tracking and instant results.",
+    "metaTitle": "Inventory Shrinkage Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate inventory shrinkage rate and the cost of theft, damage and spoilage from recorded and counted stock. Free retail shrinkage calculator.",
     "subcategory": "ecommerce:inventory-fulfillment",
     "subcategoryLabel": "Inventory & Fulfillment"
   },
@@ -8212,8 +8215,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "affiliate calculator"
     ],
-    "metaTitle": "Affiliate Marketing Program Margin Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side affiliate marketing program margin solver with zero cloud tracking and instant results.",
+    "metaTitle": "Affiliate Program Commission & Margin Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate affiliate commission payouts and the profit you keep per sale after commissions, so you can set a sustainable rate. Free calculator.",
     "subcategory": "marketing:funnel-conversion",
     "subcategoryLabel": "Funnel & Conversion Analytics"
   },
@@ -8234,8 +8237,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "retail calculator"
     ],
-    "metaTitle": "Clearance Discount & Liquidation Recovery \u2014 QuickForma",
-    "metaDescription": "Free client-side clearance discount & liquidation recovery with zero cloud tracking and instant results.",
+    "metaTitle": "Markdown & Clearance Price Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate clearance markdown prices and how much of your inventory cost you recover when you discount slow stock. Free retail markdown calculator.",
     "subcategory": "ecommerce:discounts-returns",
     "subcategoryLabel": "Discounts & Returns"
   },
@@ -8256,8 +8259,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "warehouse calculator"
     ],
-    "metaTitle": "Pallet Racking & Warehouse CBM Storage Cost \u2014 QuickForma",
-    "metaDescription": "Free client-side pallet racking & warehouse cbm storage cost with zero cloud tracking and instant results.",
+    "metaTitle": "Warehouse Storage Cost Calculator (CBM & Pallets) \u2014 QuickForma",
+    "metaDescription": "Calculate warehouse storage space in cubic meters and pallets and the monthly storage cost for your inventory. Free warehouse storage calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8277,8 +8280,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "supplier calculator"
     ],
-    "metaTitle": "MoQ Supplier Tiered Discount ROI Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side moq supplier tiered discount roi solver with zero cloud tracking and instant results.",
+    "metaTitle": "Volume Discount Break-Even Calculator \u2014 QuickForma",
+    "metaDescription": "Decide whether a supplier's bulk discount pays off after the extra storage, insurance and cash tied up in stock. Free volume discount calculator.",
     "subcategory": "finance:profitability-margins",
     "subcategoryLabel": "Profitability & Margins"
   },
@@ -8299,8 +8302,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "stocking calculator"
     ],
-    "metaTitle": "Customer Refund Restocking Fee & Net Loss \u2014 QuickForma",
-    "metaDescription": "Free client-side customer refund restocking fee & net loss with zero cloud tracking and instant results.",
+    "metaTitle": "Restocking Fee Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate a restocking fee on a returned item and your net loss after return shipping and handling costs. Free restocking fee calculator for sellers.",
     "subcategory": "ecommerce:discounts-returns",
     "subcategoryLabel": "Discounts & Returns"
   },
@@ -8321,8 +8324,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "ecommerce calculator"
     ],
-    "metaTitle": "Repeat Purchase Rate & LTV Boost Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side repeat purchase rate & ltv boost solver with zero cloud tracking and instant results.",
+    "metaTitle": "Repeat Customer Revenue Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the extra yearly revenue from raising your repeat purchase rate, using your customer count and order value. Free customer retention calculator.",
     "subcategory": "marketing:customer-retention",
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
@@ -8365,8 +8368,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "ecommerce calculator"
     ],
-    "metaTitle": "Return Logistics & Restocking Net Recovery \u2014 QuickForma",
-    "metaDescription": "Free client-side return logistics & restocking net recovery with zero cloud tracking and instant results.",
+    "metaTitle": "Return & Refund Loss Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate what product returns cost after refunds, return shipping and restocking, and how much you recover by reselling. Free ecommerce returns calculator.",
     "subcategory": "ecommerce:discounts-returns",
     "subcategoryLabel": "Discounts & Returns"
   },
@@ -8387,8 +8390,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "order calculator"
     ],
-    "metaTitle": "Order Defect Rate & Cancellation Risk Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side order defect rate & cancellation risk solver with zero cloud tracking and instant results.",
+    "metaTitle": "Order Cancellation Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate seller and total order cancellation rates, the revenue lost, and whether you are within your marketplace's cancellation limit. Free calculator.",
     "subcategory": "ecommerce:inventory-fulfillment",
     "subcategoryLabel": "Inventory & Fulfillment"
   },
@@ -8409,8 +8412,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "multi calculator"
     ],
-    "metaTitle": "Multi-Warehouse Reorder Allocation Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side multi-warehouse reorder allocation solver with zero cloud tracking and instant results.",
+    "metaTitle": "Multi-Channel Inventory Allocation Calculator \u2014 QuickForma",
+    "metaDescription": "Split your stock across sales channels by how fast each one sells, and check days of supply against your target. Free inventory allocation calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8431,8 +8434,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "first calculator"
     ],
-    "metaTitle": "First Pass Yield (FPY) & Scrap Loss Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side first pass yield (fpy) & scrap loss solver with zero cloud tracking and instant results.",
+    "metaTitle": "First Pass Yield (FPY) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate first pass yield, the share of units made right the first time, and the scrap and rework it implies. Free FPY calculator for manufacturing.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -8475,8 +8478,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "overall calculator"
     ],
-    "metaTitle": "Overall Labor Effectiveness (OLE) Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side overall labor effectiveness (ole) solver with zero cloud tracking and instant results.",
+    "metaTitle": "Overall Labor Effectiveness (OLE) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate OLE from labor availability, performance and quality to see how productive your workforce is. Free overall labor effectiveness calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -8497,8 +8500,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "kanban calculator"
     ],
-    "metaTitle": "Kanban Container & Safety Card Quantity Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side kanban container & safety card quantity solver with zero cloud tracking and instant results.",
+    "metaTitle": "Kanban Calculator: Number of Kanban Cards \u2014 QuickForma",
+    "metaDescription": "Calculate how many kanban cards or containers you need from demand, lead time, container size and safety factor. Free kanban quantity calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -8519,8 +8522,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "bill calculator"
     ],
-    "metaTitle": "BOM Component Cost & Raw Material Rollup \u2014 QuickForma",
-    "metaDescription": "Free client-side bom component cost & raw material rollup with zero cloud tracking and instant results.",
+    "metaTitle": "Bill of Materials (BOM) Cost Calculator \u2014 QuickForma",
+    "metaDescription": "Roll up the full cost per unit from raw materials, components, packaging, assembly labor and factory overhead. Free bill of materials cost calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -8541,8 +8544,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "mean calculator"
     ],
-    "metaTitle": "MTBF & MTTR Equipment Reliability Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side mtbf & mttr equipment reliability solver with zero cloud tracking and instant results.",
+    "metaTitle": "MTBF & MTTR Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate mean time between failures (MTBF), mean time to repair (MTTR) and equipment availability from uptime and failure data. Free reliability calculator.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -8563,8 +8566,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "changeover calculator"
     ],
-    "metaTitle": "SMED Tooling Changeover Setup Loss Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side smed tooling changeover setup loss solver with zero cloud tracking and instant results.",
+    "metaTitle": "Changeover Time & SMED Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate production time and cost lost to machine changeovers and the savings from cutting setup time with SMED. Free changeover calculator.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -8585,8 +8588,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "work calculator"
     ],
-    "metaTitle": "WIP Inventory Valuation & Production Flow \u2014 QuickForma",
-    "metaDescription": "Free client-side wip inventory valuation & production flow with zero cloud tracking and instant results.",
+    "metaTitle": "Work in Process (WIP) Inventory Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate ending work-in-process inventory from beginning WIP, manufacturing costs and cost of goods manufactured. Free WIP inventory calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -8607,8 +8610,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "scrap calculator"
     ],
-    "metaTitle": "Material Defect Scrap Rate & Cost Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side material defect scrap rate & cost solver with zero cloud tracking and instant results.",
+    "metaTitle": "Scrap Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the scrap rate in manufacturing and what scrapped material costs you, from total units produced and units scrapped. Free scrap rate calculator.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -8629,8 +8632,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "manufacturing calculator"
     ],
-    "metaTitle": "Direct Labor Hours vs Machine Hours Overhead \u2014 QuickForma",
-    "metaDescription": "Free client-side direct labor hours vs machine hours overhead with zero cloud tracking and instant results.",
+    "metaTitle": "Manufacturing Overhead Allocation Calculator \u2014 QuickForma",
+    "metaDescription": "Allocate manufacturing overhead with a predetermined rate based on direct labor hours or machine hours, and compare the two. Free calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -8651,8 +8654,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "standard calculator"
     ],
-    "metaTitle": "Direct Material & Labor Variance Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side direct material & labor variance solver with zero cloud tracking and instant results.",
+    "metaTitle": "Standard Cost Variance Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate direct material price and quantity variances and direct labor rate and efficiency variances from standard and actual costs. Free calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8673,8 +8676,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "tpm calculator"
     ],
-    "metaTitle": "Total Productive Maintenance Frequency \u2014 QuickForma",
-    "metaDescription": "Free client-side total productive maintenance frequency with zero cloud tracking and instant results.",
+    "metaTitle": "Planned Maintenance Scheduler (TPM) \u2014 QuickForma",
+    "metaDescription": "Plan preventive maintenance intervals from operating hours and machine usage, and see the weekly maintenance hours needed. Free TPM maintenance scheduler.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -8695,8 +8698,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "process calculator"
     ],
-    "metaTitle": "Six Sigma Cp & Cpk Process Capability \u2014 QuickForma",
-    "metaDescription": "Free client-side six sigma cp & cpk process capability with zero cloud tracking and instant results.",
+    "metaTitle": "Process Capability Calculator (Cp & Cpk) \u2014 QuickForma",
+    "metaDescription": "Calculate Cp and Cpk from your specification limits, process mean and standard deviation, and see whether the process is capable. Free Six Sigma calculator.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -8717,8 +8720,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "defect calculator"
     ],
-    "metaTitle": "Parts Per Million (PPM) Quality Defect Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side parts per million (ppm) quality defect solver with zero cloud tracking and instant results.",
+    "metaTitle": "Defects Per Million (PPM & DPMO) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate defective parts per million (PPM) and defects per million opportunities (DPMO), with the matching sigma level. Free quality calculator.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -8739,8 +8742,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "line calculator"
     ],
-    "metaTitle": "Assembly Line Balancing & Idle Time Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side assembly line balancing & idle time solver with zero cloud tracking and instant results.",
+    "metaTitle": "Line Balancing Efficiency Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate assembly line balance efficiency, balance delay and idle time from task times, cycle time and number of stations. Free calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -8761,8 +8764,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "batch calculator"
     ],
-    "metaTitle": "Economic Production Quantity (EPQ) Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side economic production quantity (epq) solver with zero cloud tracking and instant results.",
+    "metaTitle": "Economic Production Quantity (EPQ) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the economic production quantity: the batch size that minimizes setup and holding costs when you make stock in-house. Free EPQ calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -8783,8 +8786,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "warehouse calculator"
     ],
-    "metaTitle": "Cube Utilization & Bin Storage Efficiency \u2014 QuickForma",
-    "metaDescription": "Free client-side cube utilization & bin storage efficiency with zero cloud tracking and instant results.",
+    "metaTitle": "Warehouse Space Utilization Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate warehouse bin and cube utilization from used and available storage volume, to find wasted space. Free warehouse utilization calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -8805,8 +8808,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "order calculator"
     ],
-    "metaTitle": "Warehouse Order Picker Travel Time Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side warehouse order picker travel time solver with zero cloud tracking and instant results.",
+    "metaTitle": "Order Picking Time Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate warehouse order picking time from travel distance, walking speed, picks per order and time per pick, and orders picked per hour. Free.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8827,8 +8830,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "supplier calculator"
     ],
-    "metaTitle": "OTIF Supplier Delivery Performance Rating \u2014 QuickForma",
-    "metaDescription": "Free client-side otif supplier delivery performance rating with zero cloud tracking and instant results.",
+    "metaTitle": "OTIF Calculator (On Time In Full) \u2014 QuickForma",
+    "metaDescription": "Calculate a supplier's on time in full (OTIF) delivery rate from orders delivered on time and complete. Free OTIF supplier performance calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -8849,8 +8852,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "yield calculator"
     ],
-    "metaTitle": "Chemical / Food Production Yield Loss Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side chemical / food production yield loss solver with zero cloud tracking and instant results.",
+    "metaTitle": "Yield Loss Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate production yield and yield loss percentage from input and output quantities, for food, chemical and process manufacturing. Free yield calculator.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -8871,8 +8874,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "equipment calculator"
     ],
-    "metaTitle": "Asset Equipment Replacement Timing NPV \u2014 QuickForma",
-    "metaDescription": "Free client-side asset equipment replacement timing npv with zero cloud tracking and instant results.",
+    "metaTitle": "Equipment Replacement Calculator (Repair vs Replace) \u2014 QuickForma",
+    "metaDescription": "Compare keeping an old machine with buying a new one: operating costs, savings and payback, so you can time a capital expenditure. Free calculator.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -8893,8 +8896,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "labor calculator"
     ],
-    "metaTitle": "Standard vs Actual Labor Hours Variance \u2014 QuickForma",
-    "metaDescription": "Free client-side standard vs actual labor hours variance with zero cloud tracking and instant results.",
+    "metaTitle": "Labor Efficiency Variance Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the direct labor efficiency variance: (actual hours \u2212 standard hours) \u00d7 standard rate, and whether it is favorable. Free variance calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -8915,8 +8918,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "material calculator"
     ],
-    "metaTitle": "Net Material Requirements & Lead Time Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side net material requirements & lead time solver with zero cloud tracking and instant results.",
+    "metaTitle": "MRP Calculator: Net Material Requirements \u2014 QuickForma",
+    "metaDescription": "Calculate net material requirements from gross demand, stock on hand and scheduled receipts, with order release timing for lead time. Free MRP calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -8937,8 +8940,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "lean calculator"
     ],
-    "metaTitle": "Lean Workplace 5S Inspection Score Sheet \u2014 QuickForma",
-    "metaDescription": "Free client-side lean workplace 5s inspection score sheet with zero cloud tracking and instant results.",
+    "metaTitle": "5S Audit Score Calculator \u2014 QuickForma",
+    "metaDescription": "Score a lean 5S workplace audit (sort, set in order, shine, standardize, sustain) and see your overall percentage and maturity level. Free 5S calculator.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -8959,8 +8962,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "value calculator"
     ],
-    "metaTitle": "Process Value-Add Ratio vs Waste Lead Time \u2014 QuickForma",
-    "metaDescription": "Free client-side process value-add ratio vs waste lead time with zero cloud tracking and instant results.",
+    "metaTitle": "Value Stream Lead Time & Value-Added Ratio \u2014 QuickForma",
+    "metaDescription": "Calculate total lead time and the value-added ratio from process times and queue times in your value stream map. Free lean manufacturing calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -8981,8 +8984,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "production calculator"
     ],
-    "metaTitle": "Units Per Hour Throughput Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side units per hour throughput rate solver with zero cloud tracking and instant results.",
+    "metaTitle": "Throughput Rate Calculator (Units per Hour) \u2014 QuickForma",
+    "metaDescription": "Calculate production throughput in units per hour from output and run time, and compare it with your target rate. Free throughput calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -9003,8 +9006,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "maintenance calculator"
     ],
-    "metaTitle": "Preventive vs Corrective Maintenance Cost \u2014 QuickForma",
-    "metaDescription": "Free client-side preventive vs corrective maintenance cost with zero cloud tracking and instant results.",
+    "metaTitle": "Maintenance Cost Calculator (Preventive vs Corrective) \u2014 QuickForma",
+    "metaDescription": "Compare the yearly cost of preventive and corrective maintenance, including labor, parts and downtime, to see which saves more. Free calculator.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -9025,8 +9028,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "spare calculator"
     ],
-    "metaTitle": "Critical MRO Spare Parts Safety Stock Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side critical mro spare parts safety stock solver with zero cloud tracking and instant results.",
+    "metaTitle": "Spare Parts Safety Stock Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate safety stock and reorder points for critical MRO spare parts from usage, lead time and service level. Free spare parts inventory calculator.",
     "subcategory": "operations:inventory-supply-chain",
     "subcategoryLabel": "Supply Chain & Inventory"
   },
@@ -9047,8 +9050,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "warehouse calculator"
     ],
-    "metaTitle": "Warehouse Fleet Size & Operating Cost \u2014 QuickForma",
-    "metaDescription": "Free client-side warehouse fleet size & operating cost with zero cloud tracking and instant results.",
+    "metaTitle": "Forklift Fleet Size Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate how many forklifts your warehouse needs from pallet moves per shift and cycle time, and the fleet's yearly operating cost. Free calculator.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -9069,8 +9072,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "cross calculator"
     ],
-    "metaTitle": "Direct Transshipment vs Storage Cost \u2014 QuickForma",
-    "metaDescription": "Free client-side direct transshipment vs storage cost with zero cloud tracking and instant results.",
+    "metaTitle": "Cross-Docking Savings Calculator \u2014 QuickForma",
+    "metaDescription": "Compare cross-docking with storing goods in a warehouse and calculate the handling and storage costs you save per shipment. Free logistics calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -9091,8 +9094,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "packaging calculator"
     ],
-    "metaTitle": "Gross vs Net Freight Shipping Tare Weight \u2014 QuickForma",
-    "metaDescription": "Free client-side gross vs net freight shipping tare weight with zero cloud tracking and instant results.",
+    "metaTitle": "Tare Weight Calculator (Gross vs Net Weight) \u2014 QuickForma",
+    "metaDescription": "Calculate net weight from gross weight and the tare weight of packaging and pallets, for shipping documents and freight quotes. Free calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -9113,8 +9116,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "factory calculator"
     ],
-    "metaTitle": "Revenue & Output Per Square Foot Factory Floor \u2014 QuickForma",
-    "metaDescription": "Free client-side revenue & output per square foot factory floor with zero cloud tracking and instant results.",
+    "metaTitle": "Revenue & Output per Square Foot Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate revenue and units produced per square foot of factory floor to compare plants and plan layout changes. Free floor space productivity calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -9135,8 +9138,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "energy calculator"
     ],
-    "metaTitle": "Industrial Machine Kilowatt-Hour Cost \u2014 QuickForma",
-    "metaDescription": "Free client-side industrial machine kilowatt-hour cost with zero cloud tracking and instant results.",
+    "metaTitle": "Machine Energy Cost Calculator (kWh) \u2014 QuickForma",
+    "metaDescription": "Calculate the electricity cost of running machines from their power, hours of use and your price per kWh, by day, month and year. Free energy calculator.",
     "subcategory": "operations:maintenance-facilities",
     "subcategoryLabel": "Maintenance & Facilities"
   },
@@ -9157,8 +9160,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "manufacturing calculator"
     ],
-    "metaTitle": "Fringe Benefit & Overhead Labor Rate Burden \u2014 QuickForma",
-    "metaDescription": "Free client-side fringe benefit & overhead labor rate burden with zero cloud tracking and instant results.",
+    "metaTitle": "Labor Burden Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the fully burdened hourly labor cost by adding payroll taxes, benefits and overhead to the base wage. Free labor burden rate calculator.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -9179,8 +9182,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "manufacturing calculator"
     ],
-    "metaTitle": "Takt Time vs Cycle Time Line Efficiency Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side takt time vs cycle time line efficiency solver with zero cloud tracking and instant results.",
+    "metaTitle": "Takt Time vs Cycle Time Calculator \u2014 QuickForma",
+    "metaDescription": "Compare takt time (the pace customers need) with your cycle time to see whether a line can keep up and how much capacity is spare. Free calculator.",
     "subcategory": "operations:production-capacity",
     "subcategoryLabel": "Production & Capacity"
   },
@@ -9311,8 +9314,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "niosh calculator"
     ],
-    "metaTitle": "Factory Worker Ergonomic Lifting Limit Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side factory worker ergonomic lifting limit solver with zero cloud tracking and instant results.",
+    "metaTitle": "NIOSH Lifting Equation Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the recommended weight limit and lifting index with the revised NIOSH lifting equation, from distances, angles and lift frequency. Free.",
     "subcategory": "operations:logistics-freight",
     "subcategoryLabel": "Freight & Shipping Logistics"
   },
@@ -9355,8 +9358,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "scrap calculator"
     ],
-    "metaTitle": "Plant Floor Scrap Recovery & Recycling Value \u2014 QuickForma",
-    "metaDescription": "Free client-side plant floor scrap recovery & recycling value with zero cloud tracking and instant results.",
+    "metaTitle": "Scrap Value & Recycling Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate how much money you recover by selling or recycling factory scrap, from scrap weight, prices and handling costs. Free scrap value calculator.",
     "subcategory": "operations:quality-continuous-improvement",
     "subcategoryLabel": "Quality & Six Sigma"
   },
@@ -9397,8 +9400,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "debt calculator"
     ],
-    "metaTitle": "DSCR Commercial Mortgage Qualification \u2014 QuickForma",
-    "metaDescription": "Free client-side dscr commercial mortgage qualification with zero cloud tracking and instant results.",
+    "metaTitle": "DSCR Calculator for Real Estate Loans \u2014 QuickForma",
+    "metaDescription": "Calculate the debt service coverage ratio (net operating income \u00f7 annual debt payments) that lenders use to size commercial and rental property loans.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9418,8 +9421,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "real calculator"
     ],
-    "metaTitle": "Compound Property Value Growth & Equity \u2014 QuickForma",
-    "metaDescription": "Free client-side compound property value growth & equity with zero cloud tracking and instant results.",
+    "metaTitle": "Home Appreciation Calculator \u2014 QuickForma",
+    "metaDescription": "Project a home's future value from a yearly appreciation rate, plus the gain and the return on your down payment. Free home value appreciation calculator.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9439,8 +9442,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "mortgage calculator"
     ],
-    "metaTitle": "Refinance Closing Cost Break-Even Months \u2014 QuickForma",
-    "metaDescription": "Free client-side refinance closing cost break-even months with zero cloud tracking and instant results.",
+    "metaTitle": "Refinance Break-Even Calculator \u2014 QuickForma",
+    "metaDescription": "Find how many months it takes for a lower mortgage payment to repay the closing costs of a refinance. Free mortgage refinance break-even calculator.",
     "subcategory": "real-estate:mortgage-financing",
     "subcategoryLabel": "Mortgages & Financing"
   },
@@ -9460,8 +9463,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "house calculator"
     ],
-    "metaTitle": "70% Rule Flip Purchase & ARV Profit Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side 70% rule flip purchase & arv profit solver with zero cloud tracking and instant results.",
+    "metaTitle": "House Flipping Calculator (70% Rule) \u2014 QuickForma",
+    "metaDescription": "Calculate a flip's maximum offer with the 70% rule and the net profit and ROI after repairs, holding costs and agent commissions. Free flip calculator.",
     "subcategory": "real-estate:investment-returns",
     "subcategoryLabel": "Investment ROI & Cash Flow"
   },
@@ -9502,8 +9505,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "property calculator"
     ],
-    "metaTitle": "Monthly Property Manager Fee & Net Payout \u2014 QuickForma",
-    "metaDescription": "Free client-side monthly property manager fee & net payout with zero cloud tracking and instant results.",
+    "metaTitle": "Property Management Fee Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate a property manager's monthly fee, leasing and other charges, and the net rent you keep as the owner. Free property management fee calculator.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9523,8 +9526,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "tenant calculator"
     ],
-    "metaTitle": "Vacancy Loss, Cleaning & Lease Up Cost Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side vacancy loss, cleaning & lease up cost solver with zero cloud tracking and instant results.",
+    "metaTitle": "Tenant Turnover Cost Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the full cost of a tenant moving out: vacant days, cleaning, repairs, marketing and leasing fees. Free rental turnover cost calculator.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9544,8 +9547,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "commercial calculator"
     ],
-    "metaTitle": "Triple Net NNN vs Modified Gross Lease \u2014 QuickForma",
-    "metaDescription": "Free client-side triple net nnn vs modified gross lease with zero cloud tracking and instant results.",
+    "metaTitle": "Commercial Lease Calculator (NNN vs Gross) \u2014 QuickForma",
+    "metaDescription": "Compare a triple net (NNN) lease with a modified gross lease: base rent, taxes, insurance and maintenance, and the total cost per square foot. Free.",
     "subcategory": "real-estate:commercial-underwriting",
     "subcategoryLabel": "Commercial Underwriting"
   },
@@ -9565,8 +9568,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "home calculator"
     ],
-    "metaTitle": "HELOC Monthly Interest-Only & Repayment \u2014 QuickForma",
-    "metaDescription": "Free client-side heloc monthly interest-only & repayment with zero cloud tracking and instant results.",
+    "metaTitle": "HELOC Payment Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate HELOC payments during the interest-only draw period and the higher payment once repayment starts, plus your available credit. Free HELOC calculator.",
     "subcategory": "real-estate:mortgage-financing",
     "subcategoryLabel": "Mortgages & Financing"
   },
@@ -9586,8 +9589,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "price calculator"
     ],
-    "metaTitle": "Buy vs Rent Price-to-Rent Ratio Metric Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side buy vs rent price-to-rent ratio metric solver with zero cloud tracking and instant results.",
+    "metaTitle": "Price-to-Rent Ratio Calculator: Buy or Rent? \u2014 QuickForma",
+    "metaDescription": "Calculate the price-to-rent ratio (home price \u00f7 yearly rent) to see whether buying or renting looks better in a market. Free price-to-rent calculator.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9607,8 +9610,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "real calculator"
     ],
-    "metaTitle": "Agent vs Brokerage Commission Split Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side agent vs brokerage commission split solver with zero cloud tracking and instant results.",
+    "metaTitle": "Real Estate Commission Split Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate a real estate agent's take-home commission after the split between listing and buying sides, the brokerage split and fees. Free calculator.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9628,8 +9631,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "title calculator"
     ],
-    "metaTitle": "Buyer & Seller Closing Cost Breakdown \u2014 QuickForma",
-    "metaDescription": "Free client-side buyer & seller closing cost breakdown with zero cloud tracking and instant results.",
+    "metaTitle": "Title Insurance & Closing Cost Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate owner's and lender's title insurance, settlement fees and title search costs at closing, using your own title company rates. Free calculator.",
     "subcategory": "real-estate:mortgage-financing",
     "subcategoryLabel": "Mortgages & Financing"
   },
@@ -9649,8 +9652,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "vacancy calculator"
     ],
-    "metaTitle": "Annual Vacancy Allowance & Income Loss Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side annual vacancy allowance & income loss solver with zero cloud tracking and instant results.",
+    "metaTitle": "Vacancy Loss & Effective Gross Income Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate rental income lost to vacant days and unpaid rent, the economic vacancy rate and the effective gross income. Free vacancy rate calculator.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9670,8 +9673,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "seller calculator"
     ],
-    "metaTitle": "Real Estate Home Seller Net Proceeds Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side real estate home seller net proceeds solver with zero cloud tracking and instant results.",
+    "metaTitle": "Seller Net Sheet Calculator \u2014 QuickForma",
+    "metaDescription": "Estimate what you take home when you sell a house: sale price minus mortgage payoff, agent commissions and closing costs. Free home seller net sheet.",
     "subcategory": "real-estate:property-management",
     "subcategoryLabel": "Property Operations & ADR"
   },
@@ -9691,8 +9694,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "real calculator"
     ],
-    "metaTitle": "Total Equity Multiple & LP Return Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side total equity multiple & lp return solver with zero cloud tracking and instant results.",
+    "metaTitle": "Equity Multiple Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the equity multiple of a real estate investment: total cash returned \u00f7 total equity invested, with the total profit. Free equity multiple calculator.",
     "subcategory": "real-estate:investment-returns",
     "subcategoryLabel": "Investment ROI & Cash Flow"
   },
@@ -9754,8 +9757,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "real calculator"
     ],
-    "metaTitle": "Lender Commercial Debt Yield Ratio Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side lender commercial debt yield ratio solver with zero cloud tracking and instant results.",
+    "metaTitle": "Debt Yield Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate debt yield (net operating income \u00f7 loan amount), a ratio commercial lenders use to size loans, and the largest loan a target supports. Free.",
     "subcategory": "real-estate:commercial-underwriting",
     "subcategoryLabel": "Commercial Underwriting"
   },
@@ -9797,8 +9800,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "cost calculator"
     ],
-    "metaTitle": "Ad Budget & Clicks CPC Target Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side ad budget & clicks cpc target solver with zero cloud tracking and instant results.",
+    "metaTitle": "Cost Per Click (CPC) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate cost per click from ad spend and clicks, the clicks a budget buys, and the most you can pay per click to stay profitable. Free CPC calculator.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -9819,8 +9822,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "cost calculator"
     ],
-    "metaTitle": "Lead Generation Campaign Cost Per Lead Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side lead generation campaign cost per lead solver with zero cloud tracking and instant results.",
+    "metaTitle": "Cost Per Lead (CPL) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate cost per lead and cost per customer from ad spend, leads and close rate, and compare them with your deal size. Free CPL calculator.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -9841,8 +9844,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "email calculator"
     ],
-    "metaTitle": "Email Campaign Revenue & Subscriber LTV Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side email campaign revenue & subscriber ltv solver with zero cloud tracking and instant results.",
+    "metaTitle": "Email Marketing ROI Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate an email campaign's ROI, revenue per subscriber and click rate from sales, campaign cost, emails sent and clicks. Free email marketing ROI calculator.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -9885,8 +9888,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "conversion calculator"
     ],
-    "metaTitle": "CRO Revenue Impact & Lift Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side cro revenue impact & lift solver with zero cloud tracking and instant results.",
+    "metaTitle": "Conversion Rate Lift Calculator (CRO) \u2014 QuickForma",
+    "metaDescription": "See how much extra revenue a higher conversion rate brings from the same traffic, monthly and yearly. Free conversion rate optimization calculator.",
     "subcategory": "marketing:funnel-conversion",
     "subcategoryLabel": "Funnel & Conversion Analytics"
   },
@@ -9908,8 +9911,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "influencer calculator"
     ],
-    "metaTitle": "Sponsored Post Engagement Rate & ROI Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side sponsored post engagement rate & roi solver with zero cloud tracking and instant results.",
+    "metaTitle": "Influencer Marketing ROI Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the engagement rate and ROI of a sponsored post from its cost, reach, engagement and sales. Free influencer marketing ROI calculator.",
     "subcategory": "ecommerce:discounts-returns",
     "subcategoryLabel": "Discounts & Returns"
   },
@@ -9930,8 +9933,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "customer calculator"
     ],
-    "metaTitle": "Monthly & Annual Customer Churn Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side monthly & annual customer churn rate solver with zero cloud tracking and instant results.",
+    "metaTitle": "Customer Churn Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate monthly and annual customer churn rates and retention from customers at the start, new customers and customers lost. Free churn calculator.",
     "subcategory": "marketing:customer-retention",
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
@@ -9952,8 +9955,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "net calculator"
     ],
-    "metaTitle": "Promoters vs Detractors NPS Score Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side promoters vs detractors nps score solver with zero cloud tracking and instant results.",
+    "metaTitle": "Net Promoter Score (NPS) Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate your Net Promoter Score from the numbers of promoters, passives and detractors, with the percentage of each and a rating. Free NPS calculator.",
     "subcategory": "marketing:customer-retention",
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
@@ -9974,8 +9977,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "marketing calculator"
     ],
-    "metaTitle": "MQL to SQL to Customer Pipeline Rate \u2014 QuickForma",
-    "metaDescription": "Free client-side mql to sql to customer pipeline rate with zero cloud tracking and instant results.",
+    "metaTitle": "MQL to SQL Conversion Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate conversion rates from MQL to SQL to customer, and how many leads you need to hit a sales target. Free marketing funnel calculator.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -9996,8 +9999,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "content calculator"
     ],
-    "metaTitle": "Blog & SEO Content Creation ROI Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side blog & seo content creation roi solver with zero cloud tracking and instant results.",
+    "metaTitle": "Content Marketing ROI Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the return on blog and SEO content from writing and distribution costs, organic leads, close rate and customer value. Free content ROI calculator.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -10018,8 +10021,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "event calculator"
     ],
-    "metaTitle": "Trade Show & Conference Lead ROI Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side trade show & conference lead roi solver with zero cloud tracking and instant results.",
+    "metaTitle": "Event Sponsorship ROI Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the return on a trade show or conference sponsorship from total cost, leads, close rate and deal value. Free event ROI calculator.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -10040,8 +10043,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "social calculator"
     ],
-    "metaTitle": "Social Media Engagement Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side social media engagement rate solver with zero cloud tracking and instant results.",
+    "metaTitle": "Engagement Rate Calculator for Social Media \u2014 QuickForma",
+    "metaDescription": "Calculate average engagement rate per post from followers, likes, comments, shares and saves across your sampled posts. Free social engagement calculator.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -10062,8 +10065,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "pay calculator"
     ],
-    "metaTitle": "Target Clicks & Monthly PPC Budget Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side target clicks & monthly ppc budget solver with zero cloud tracking and instant results.",
+    "metaTitle": "PPC Budget Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the monthly pay-per-click budget you need from target conversions, conversion rate and cost per click. Free PPC budget calculator.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -10084,8 +10087,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "customer calculator"
     ],
-    "metaTitle": "Cohort Customer Retention Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side cohort customer retention rate solver with zero cloud tracking and instant results.",
+    "metaTitle": "Customer Retention Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the customer retention rate for a period: ((customers at end \u2212 new customers) \u00f7 customers at start) \u00d7 100. Free retention calculator.",
     "subcategory": "marketing:customer-retention",
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
@@ -10106,8 +10109,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "affiliate calculator"
     ],
-    "metaTitle": "Affiliate Partner Payout & Net Profit \u2014 QuickForma",
-    "metaDescription": "Free client-side affiliate partner payout & net profit with zero cloud tracking and instant results.",
+    "metaTitle": "Affiliate Commission Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate affiliate commission payouts per sale and in total, and the net profit you keep after paying partners. Free affiliate commission calculator.",
     "subcategory": "marketing:funnel-conversion",
     "subcategoryLabel": "Funnel & Conversion Analytics"
   },
@@ -10128,8 +10131,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "app calculator"
     ],
-    "metaTitle": "ASO App Store Impression to Install Rate \u2014 QuickForma",
-    "metaDescription": "Free client-side aso app store impression to install rate with zero cloud tracking and instant results.",
+    "metaTitle": "App Store Conversion Rate Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate your app store conversion rate from impressions and product page views to installs, to measure ASO changes. Free app conversion calculator.",
     "subcategory": "marketing:funnel-conversion",
     "subcategoryLabel": "Funnel & Conversion Analytics"
   },
@@ -10150,8 +10153,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "cost calculator"
     ],
-    "metaTitle": "Maximum Allowable CPA based on LTV \u2014 QuickForma",
-    "metaDescription": "Free client-side maximum allowable cpa based on ltv with zero cloud tracking and instant results.",
+    "metaTitle": "Target CPA Calculator (Max Cost per Acquisition) \u2014 QuickForma",
+    "metaDescription": "Calculate the most you can pay to acquire a customer from lifetime value and target margin, to set ad bids. Free target CPA calculator.",
     "subcategory": "marketing:seo-analytics",
     "subcategoryLabel": "SEO & Marketing Analytics"
   },
@@ -10172,8 +10175,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "podcast calculator"
     ],
-    "metaTitle": "Podcast Episode Downloads & Spot CPM Rate \u2014 QuickForma",
-    "metaDescription": "Free client-side podcast episode downloads & spot cpm rate with zero cloud tracking and instant results.",
+    "metaTitle": "Podcast Ad Rate Calculator (CPM) \u2014 QuickForma",
+    "metaDescription": "Calculate what a podcast ad spot costs or earns from downloads per episode and the CPM rate, for pre-roll, mid-roll and post-roll. Free calculator.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -10194,8 +10197,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "lead calculator"
     ],
-    "metaTitle": "Sales Readiness Behavioral Lead Score \u2014 QuickForma",
-    "metaDescription": "Free client-side sales readiness behavioral lead score with zero cloud tracking and instant results.",
+    "metaTitle": "Lead Scoring Calculator \u2014 QuickForma",
+    "metaDescription": "Score leads from behavior and fit points and set the threshold at which a lead is ready for sales. Free lead scoring calculator for marketing teams.",
     "subcategory": "marketing:advertising-media",
     "subcategoryLabel": "Paid Ads & Media Spend"
   },
@@ -10216,8 +10219,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "marketing calculator",
       "expansion calculator"
     ],
-    "metaTitle": "Customer Expansion MRR & Upsell Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side customer expansion mrr & upsell solver with zero cloud tracking and instant results.",
+    "metaTitle": "Expansion MRR Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate expansion MRR and the expansion rate from upgrades and upsells to existing customers, for SaaS revenue reporting. Free expansion MRR calculator.",
     "subcategory": "marketing:funnel-conversion",
     "subcategoryLabel": "Funnel & Conversion Analytics"
   },
@@ -10237,8 +10240,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "hourly calculator"
     ],
-    "metaTitle": "Hourly Wage to Equivalent Annual Salary Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side hourly wage to equivalent annual salary solver with zero cloud tracking and instant results.",
+    "metaTitle": "Hourly to Salary Calculator \u2014 QuickForma",
+    "metaDescription": "Convert an hourly wage to a yearly salary from hours per week and paid weeks per year, plus monthly and weekly pay. Free hourly to salary calculator.",
     "subcategory": "hr:wages-salary",
     "subcategoryLabel": "Wages & Salary Conversion"
   },
@@ -10300,8 +10303,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "commission calculator"
     ],
-    "metaTitle": "Sales Rep Commission Split & Bonus Tier Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side sales rep commission split & bonus tier solver with zero cloud tracking and instant results.",
+    "metaTitle": "Sales Commission Calculator with Tiers \u2014 QuickForma",
+    "metaDescription": "Calculate a sales rep's commission with tiered rates, quota accelerators and bonuses, from sales volume and plan rules. Free commission calculator.",
     "subcategory": "hr:compensation-retention",
     "subcategoryLabel": "Compensation & Retention"
   },
@@ -10321,8 +10324,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "full calculator"
     ],
-    "metaTitle": "Part-Time Hours to Full-Time Equivalent FTE \u2014 QuickForma",
-    "metaDescription": "Free client-side part-time hours to full-time equivalent fte with zero cloud tracking and instant results.",
+    "metaTitle": "FTE Calculator (Full-Time Equivalent) \u2014 QuickForma",
+    "metaDescription": "Convert part-time and full-time hours into full-time equivalents (FTEs) for headcount planning and budgeting. Free FTE calculator.",
     "subcategory": "hr:compensation-retention",
     "subcategoryLabel": "Compensation & Retention"
   },
@@ -10363,8 +10366,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "401k calculator"
     ],
-    "metaTitle": "Employer 401k Match Contribution & Max Limit \u2014 QuickForma",
-    "metaDescription": "Free client-side employer 401k match contribution & max limit with zero cloud tracking and instant results.",
+    "metaTitle": "401(k) Employer Match Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate your employer's 401(k) match from your salary, contribution rate and the match formula, and how much you need to save to get it all. Free.",
     "subcategory": "hr:benefits-leave",
     "subcategoryLabel": "Benefits, Leave & Retirement"
   },
@@ -10384,8 +10387,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "employee calculator"
     ],
-    "metaTitle": "Bradford Factor & Absenteeism Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side bradford factor & absenteeism rate solver with zero cloud tracking and instant results.",
+    "metaTitle": "Absenteeism Rate & Bradford Factor Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate an employee absence rate and the Bradford Factor score from the number of absence spells and total days absent. Free HR calculator.",
     "subcategory": "hr:compensation-retention",
     "subcategoryLabel": "Compensation & Retention"
   },
@@ -10405,8 +10408,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "shift calculator"
     ],
-    "metaTitle": "Night & Weekend Shift Premium Pay Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side night & weekend shift premium pay solver with zero cloud tracking and instant results.",
+    "metaTitle": "Shift Differential Pay Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate weekly pay with a night or weekend shift differential: base wage plus a dollar-per-hour premium on shift hours. Free shift pay calculator.",
     "subcategory": "hr:overtime-shifts",
     "subcategoryLabel": "Overtime, Shifts & Hours"
   },
@@ -10426,8 +10429,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "remote calculator"
     ],
-    "metaTitle": "Remote Work Home Office Expense Allowance \u2014 QuickForma",
-    "metaDescription": "Free client-side remote work home office expense allowance with zero cloud tracking and instant results.",
+    "metaTitle": "Remote Work Stipend Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate a fair monthly remote work or home office stipend from internet, phone, equipment and workspace costs. Free remote work stipend calculator.",
     "subcategory": "hr:benefits-leave",
     "subcategoryLabel": "Benefits, Leave & Retirement"
   },
@@ -10468,8 +10471,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "glassdoor calculator"
     ],
-    "metaTitle": "Industry Percentile Salary Benchmark Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side industry percentile salary benchmark solver with zero cloud tracking and instant results.",
+    "metaTitle": "Salary Benchmark & Compa-Ratio Calculator \u2014 QuickForma",
+    "metaDescription": "Compare a salary with market 25th, 50th and 75th percentile pay: compa-ratio, estimated percentile and pay quartile. Free salary benchmark calculator.",
     "subcategory": "hr:wages-salary",
     "subcategoryLabel": "Wages & Salary Conversion"
   },
@@ -10489,8 +10492,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "hr calculator",
       "internal calculator"
     ],
-    "metaTitle": "Internal Job Transfer Pay Equity Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side internal job transfer pay equity solver with zero cloud tracking and instant results.",
+    "metaTitle": "Internal Pay Equity Calculator \u2014 QuickForma",
+    "metaDescription": "Check pay equity for a transfer or new hire against the salaries of peers in the same role and level, and the adjustment needed. Free HR calculator.",
     "subcategory": "hr:compensation-retention",
     "subcategoryLabel": "Compensation & Retention"
   },
@@ -10531,8 +10534,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "simple calculator"
     ],
-    "metaTitle": "Target Savings Goal & Monthly Deposit Required \u2014 QuickForma",
-    "metaDescription": "Free client-side target savings goal & monthly deposit required with zero cloud tracking and instant results.",
+    "metaTitle": "Savings Goal Calculator \u2014 QuickForma",
+    "metaDescription": "Find how much to save each month to reach a savings goal by a target date, including interest earned along the way. Free savings goal calculator.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   },
@@ -10552,8 +10555,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "credit calculator"
     ],
-    "metaTitle": "Credit Card Payoff & Interest Cost Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side credit card payoff & interest cost solver with zero cloud tracking and instant results.",
+    "metaTitle": "Credit Card Payoff Calculator \u2014 QuickForma",
+    "metaDescription": "See how long it takes to pay off a credit card and the total interest, and how much faster a higher monthly payment clears it. Free credit card calculator.",
     "subcategory": "finance:loans-debt",
     "subcategoryLabel": "Loans, Debt & Payoff"
   },
@@ -10573,8 +10576,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "inflation calculator"
     ],
-    "metaTitle": "Inflation Purchasing Power Loss Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side inflation purchasing power loss solver with zero cloud tracking and instant results.",
+    "metaTitle": "Inflation Calculator: Purchasing Power \u2014 QuickForma",
+    "metaDescription": "Calculate how inflation reduces the purchasing power of money over time, and what amount you would need in the future to buy the same things. Free.",
     "subcategory": "finance:taxes-accounting",
     "subcategoryLabel": "Taxes & Accounting"
   },
@@ -10594,8 +10597,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "fire calculator"
     ],
-    "metaTitle": "FIRE Number & Safe Withdrawal Rate Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side fire number & safe withdrawal rate solver with zero cloud tracking and instant results.",
+    "metaTitle": "FIRE Calculator (Financial Independence) \u2014 QuickForma",
+    "metaDescription": "Calculate your FIRE number from yearly spending and a safe withdrawal rate, and how many years until you can retire early. Free FIRE calculator.",
     "subcategory": "finance:taxes-accounting",
     "subcategoryLabel": "Taxes & Accounting"
   },
@@ -10615,8 +10618,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "college calculator"
     ],
-    "metaTitle": "529 College Savings Plan Future Growth Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side 529 college savings plan future growth solver with zero cloud tracking and instant results.",
+    "metaTitle": "529 Plan College Savings Calculator \u2014 QuickForma",
+    "metaDescription": "Project how much a 529 college savings plan could grow by the time your child starts school, from monthly contributions and expected return. Free.",
     "subcategory": "academic:planning-records",
     "subcategoryLabel": "Academic Planning & Credits"
   },
@@ -10636,8 +10639,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "life calculator"
     ],
-    "metaTitle": "DIME Method Life Insurance Coverage Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side dime method life insurance coverage solver with zero cloud tracking and instant results.",
+    "metaTitle": "Life Insurance Calculator (DIME Method) \u2014 QuickForma",
+    "metaDescription": "Estimate how much life insurance you need with the DIME method: debt, income replacement, mortgage and education, minus your existing assets. Free.",
     "subcategory": "finance:taxes-accounting",
     "subcategoryLabel": "Taxes & Accounting"
   },
@@ -10678,8 +10681,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "saas calculator"
     ],
-    "metaTitle": "SaaS Quick Ratio Growth vs Churn Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side saas quick ratio growth vs churn solver with zero cloud tracking and instant results.",
+    "metaTitle": "SaaS Quick Ratio Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the SaaS quick ratio: (new MRR + expansion MRR) \u00f7 (churned MRR + contraction MRR), a measure of efficient growth. Free SaaS calculator.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   },
@@ -10721,8 +10724,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "ecommerce calculator",
       "gross calculator"
     ],
-    "metaTitle": "Retail Inventory GMROI Profitability Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side retail inventory gmroi profitability solver with zero cloud tracking and instant results.",
+    "metaTitle": "GMROI Calculator (Gross Margin Return on Inventory) \u2014 QuickForma",
+    "metaDescription": "Calculate GMROI: gross margin \u00f7 average inventory cost, showing how many dollars of gross profit each inventory dollar earns. Free retail calculator.",
     "subcategory": "ecommerce:pricing-profitability",
     "subcategoryLabel": "Retail Pricing & Margins"
   },
@@ -10742,8 +10745,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "accounts calculator"
     ],
-    "metaTitle": "Accounts Payable Turnover & DPO Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side accounts payable turnover & dpo solver with zero cloud tracking and instant results.",
+    "metaTitle": "Accounts Payable Turnover Calculator (DPO) \u2014 QuickForma",
+    "metaDescription": "Calculate accounts payable turnover and days payable outstanding (DPO) from purchases or COGS and average payables. Free AP turnover calculator.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -10763,8 +10766,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "accounts calculator"
     ],
-    "metaTitle": "Accounts Receivable Aging & Bad Debt Reserve \u2014 QuickForma",
-    "metaDescription": "Free client-side accounts receivable aging & bad debt reserve with zero cloud tracking and instant results.",
+    "metaTitle": "Accounts Receivable Aging Calculator \u2014 QuickForma",
+    "metaDescription": "Group receivables into aging buckets (current, 30, 60, 90+ days) and estimate the bad debt reserve for each. Free AR aging calculator.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -10785,8 +10788,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "customer calculator"
     ],
-    "metaTitle": "CAC Payback Period in Months Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side cac payback period in months solver with zero cloud tracking and instant results.",
+    "metaTitle": "CAC Payback Period Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate how many months it takes to earn back the cost of acquiring a customer from monthly revenue and gross margin. Free CAC payback calculator.",
     "subcategory": "marketing:customer-retention",
     "subcategoryLabel": "Customer Lifetime & Retention"
   },
@@ -10806,8 +10809,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "finance calculator",
       "compound calculator"
     ],
-    "metaTitle": "Compound Annual Growth Rate CAGR Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side compound annual growth rate cagr solver with zero cloud tracking and instant results.",
+    "metaTitle": "CAGR Calculator (Compound Annual Growth Rate) \u2014 QuickForma",
+    "metaDescription": "Calculate the compound annual growth rate between a starting and ending value over any number of years. Free CAGR calculator for investments and revenue.",
     "subcategory": "finance:financial-ratios",
     "subcategoryLabel": "Financial Ratios & Analysis"
   },
@@ -10827,8 +10830,8 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
       "operations calculator",
       "working calculator"
     ],
-    "metaTitle": "Operating Working Capital Cycle Days Solver \u2014 QuickForma",
-    "metaDescription": "Free client-side operating working capital cycle days solver with zero cloud tracking and instant results.",
+    "metaTitle": "Working Capital Cycle Calculator \u2014 QuickForma",
+    "metaDescription": "Calculate the working capital (cash conversion) cycle in days from inventory days, receivable days and payable days. Free working capital cycle calculator.",
     "subcategory": "finance:cash-flow-budgeting",
     "subcategoryLabel": "Cash Flow & Working Capital"
   }

@@ -62,7 +62,7 @@ export const EcommerceNetProfitMarginCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">All-In Net Operating Profit</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${netProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${netProfit.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}
+                    {usd(netProfit, 0)}
                   </div>
                   <p className="text-xs text-slate-400">
                     Net Profit Margin: <strong className="text-white">{netMargin.toFixed(1)}%</strong>

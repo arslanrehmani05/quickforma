@@ -236,7 +236,7 @@
       },
       {
         "question": "Can safety stock be calculated using normal distribution Z-scores?",
-        "directAnswer": "Yes. Advanced statistical models use standard deviation of lead time demand multiplied by a service-level Z-score (such as 1.65 for 95% service level). The Max-Average formula used here provides an intuitive, robust worst-case bound without requiring complex variance statistics."
+        "directAnswer": "Yes. Advanced statistical models use standard deviation of lead time demand multiplied by a service-level Z-score (such as 1.65 for 95% service level). The Max-Average formula used here gives a simple, conservative worst-case bound without requiring complex variance statistics."
       },
       {
         "question": "Does safety stock protect against forecast error?",

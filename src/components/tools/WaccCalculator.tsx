@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Percent, TrendingUp, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -71,7 +72,7 @@ export const WaccCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Capital Employed:</span>
-                    <p className="text-white font-bold text-sm mt-0.5">${totalCapital.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-sm mt-0.5">{usd(totalCapital, 0)}</p>
                   </div>
                 </div>
               </div>

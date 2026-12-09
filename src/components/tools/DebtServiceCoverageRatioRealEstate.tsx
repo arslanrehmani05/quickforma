@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building, DollarSign, ShieldCheck, AlertCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -76,13 +77,13 @@ export const DebtServiceCoverageRatioRealEstate: React.FC = () => {
         />
         <ResultCard
           title="Annual Cash Flow Buffer"
-          value={`$${annualCashFlowAfterDebt.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(annualCashFlowAfterDebt, 0)}`}
           subtitle="Net cash after mortgage"
           variant="light"
         />
         <ResultCard
           title="Max Supported Debt Service"
-          value={`$${maxAllowableDebtService.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usd(maxAllowableDebtService, 0)}/yr`}
           subtitle="At benchmark DSCR"
           variant="light"
         />
@@ -91,7 +92,7 @@ export const DebtServiceCoverageRatioRealEstate: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Commercial Mortgage Underwriting Verdict</h4>
         <p className="text-slate-600">
-          Generating ${netOperatingIncome.toLocaleString()} in NOI against ${annualDebtService.toLocaleString()} in annual loan payments yields a DSCR of <strong className="text-slate-800">{actualDscr.toFixed(2)}x</strong>. {isApproved ? `The property comfortably exceeds the lender's ${lenderMinimumDscr}x threshold with a $${annualCashFlowAfterDebt.toLocaleString()} safety cushion.` : `Warning: Debt service exceeds underwriting thresholds by $${(annualDebtService - maxAllowableDebtService).toLocaleString()}/yr. Lower loan leverage or increase NOI.`}
+          Generating ${netOperatingIncome.toLocaleString()} in NOI against ${annualDebtService.toLocaleString()} in annual loan payments yields a DSCR of <strong className="text-slate-800">{actualDscr.toFixed(2)}x</strong>. {isApproved ? `The property comfortably exceeds the lender's ${lenderMinimumDscr}x threshold with a ${usd(annualCashFlowAfterDebt, 2)} safety cushion.` : `Warning: Debt service exceeds underwriting thresholds by ${usd((annualDebtService - maxAllowableDebtService), 2)}/yr. Lower loan leverage or increase NOI.`}
         </p>
       </div>
     </div>

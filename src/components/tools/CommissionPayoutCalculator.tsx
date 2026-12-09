@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Award, DollarSign, Target, TrendingUp } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -69,19 +70,19 @@ export const CommissionPayoutCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Base Commission Payout"
-            value={`$${baseCommissionEarned.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(baseCommissionEarned, 0)}`}
             subtitle="Earnings up to 100% quota"
             variant="light"
           />
           <ResultCard
             title="Accelerator Bonus"
-            value={`$${acceleratedCommissionEarned.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(acceleratedCommissionEarned, 0)}`}
             subtitle={`${excessAttainment}% over performance bonus`}
             variant="indigo"
           />
           <ResultCard
             title="Total Commission Check"
-            value={`$${totalCommissionPayout.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(totalCommissionPayout, 0)}`}
             subtitle="Combined payout for performance period"
             variant="indigo"
           />

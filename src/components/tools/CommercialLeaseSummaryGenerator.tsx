@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Building2, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { ResetButton } from "../common/ResetButton";
@@ -26,10 +27,10 @@ TENANT: ${tenantName}
 KEY LEASE PROVISIONS:
 - Rentable Area: ${Number(rentableSqFt).toLocaleString()} RSF
 - Lease Structure: ${leaseType}
-- Base Rent Rate: $${Number(baseRentPerSqFt).toFixed(2)} / RSF / Year
-- Monthly Base Rent: $${Math.round(monthlyBaseRent).toLocaleString()} USD
-- Annual Base Rent: $${Math.round(annualBaseRent).toLocaleString()} USD
-- Security Deposit / Letter of Credit: $${Number(securityDeposit).toLocaleString()} USD
+- Base Rent Rate: ${usd(Number(baseRentPerSqFt), 2)} / RSF / Year
+- Monthly Base Rent: ${usd(Math.round(monthlyBaseRent), 2)} USD
+- Annual Base Rent: ${usd(Math.round(annualBaseRent), 2)} USD
+- Security Deposit / Letter of Credit: ${usd(Number(securityDeposit), 2)} USD
 
 EXPENSE RESPONSIBILITIES (${leaseType}):
 ${leaseType.includes("NNN") 

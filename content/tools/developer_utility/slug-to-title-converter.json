@@ -202,9 +202,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Does not automatically identify domain-specific acronyms (e.g. AWS, HIPAA, ROI) that require all-caps styling.",
@@ -222,7 +222,7 @@
       },
       {
         "question": "Does this tool save or log my unreleased article titles?",
-        "directAnswer": "No. All conversion logic executes 100% locally in your web browser memory with zero network calls."
+        "directAnswer": "No. All conversion logic executes in your browser, and what you enter is not sent to a server."
       },
       {
         "question": "Can I convert snake_case database column names into titles?",

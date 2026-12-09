@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { usd } from '../../utils/formatNumber';
 import { FileText, Printer } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { Button } from '../ui/Button';
@@ -53,7 +54,7 @@ export const FreelanceContractGenerator: React.FC = () => {
         </div>
         <p>This Services Agreement is entered into by <strong>{freelancerName}</strong> ("Contractor") and <strong>{clientName}</strong> ("Client").</p>
         <p><strong>1. Scope of Work:</strong> Contractor agrees to perform the following services: {scopeOfWork}.</p>
-        <p><strong>2. Compensation:</strong> Client agrees to pay Contractor a total fee of <strong>${(contractRate || 0).toLocaleString()} USD</strong> upon completion.</p>
+        <p><strong>2. Compensation:</strong> Client agrees to pay Contractor a total fee of <strong>{usd((contractRate || 0), 2)} USD</strong> upon completion.</p>
         <div className="pt-8 grid grid-cols-2 gap-8 text-xs font-sans">
           <div className="border-t border-slate-400 pt-2"><p className="font-bold">{freelancerName} (Contractor)</p></div>
           <div className="border-t border-slate-400 pt-2"><p className="font-bold">{clientName} (Client)</p></div>

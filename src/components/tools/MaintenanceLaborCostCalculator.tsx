@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Wrench, DollarSign, Clock, ShieldAlert } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -87,7 +88,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total Maintenance Payroll"
-          value={`$${totalMaintenanceLaborCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalMaintenanceLaborCost, 0)}`}
           subtitle="PM + CM labor total"
           variant="indigo"
         />
@@ -99,13 +100,13 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
         />
         <ResultCard
           title="Preventive Labor Spend"
-          value={`$${preventiveCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(preventiveCost, 0)}`}
           subtitle={`${preventiveHours} scheduled hours`}
           variant="light"
         />
         <ResultCard
           title="Corrective Emergency Spend"
-          value={`$${correctiveCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(correctiveCost, 0)}`}
           subtitle={`Includes overtime penalties`}
           variant="light"
         />
@@ -114,7 +115,7 @@ export const MaintenanceLaborCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Reliability Maintenance Balance</h4>
         <p className="text-slate-600">
-          Your preventive-to-corrective ratio is <strong className="text-slate-800">{pmRatioPercent.toFixed(1)}% PM</strong>. World-class manufacturing facilities target 80% proactive planned maintenance to prevent costly emergency overtime calls ($${correctiveCost.toLocaleString()}).
+          Your preventive-to-corrective ratio is <strong className="text-slate-800">{pmRatioPercent.toFixed(1)}% PM</strong>. World-class manufacturing facilities target 80% proactive planned maintenance to prevent costly emergency overtime calls (${usd(correctiveCost, 2)}).
         </p>
       </div>
     </div>

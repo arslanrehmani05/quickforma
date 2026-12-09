@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/EbitdaCalculator.tsx",
-        "fingerprintSha256": "893434d33b0568a789964bc5115d46e394cf4194f656f755be43fd183714073a",
-        "charCount": 6511,
+        "fingerprintSha256": "8f8c3905f4dbe89e8ed5cd0b54280e1e71957cc5ec94e41be48f6d7b2b583a4e",
+        "charCount": 6454,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.517Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.517Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/EbitdaCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -108,7 +137,7 @@
       {
         "title": "EBITDA Margin Percentage Tracking",
         "description": "Computes EBITDA as a percentage of revenue to provide an immediate operational profitability ratio.",
-        "benefit": "Compare corporate cash generation against industry peer benchmarks effortlessly."
+        "benefit": "Compare cash generation against industry peers."
       },
       {
         "title": "Complete Financial Secrecy",

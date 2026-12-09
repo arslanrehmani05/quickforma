@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Home, DollarSign, Calculator, Scale } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -68,13 +69,13 @@ export const PriceToRentRatioCalculator: React.FC = () => {
         />
         <ResultCard
           title="Annual Rent Outlay"
-          value={`$${annualRent.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
-          subtitle={`$${monthlyMarketRent.toLocaleString()}/month`}
+          value={`${usd(annualRent, 0)}/yr`}
+          subtitle={`${usd(monthlyMarketRent, 2)}/month`}
           variant="light"
         />
         <ResultCard
           title="Breakeven Rent Equivalent"
-          value={`$${Math.round(medianHomePrice / 15 / 12).toLocaleString()}/mo`}
+          value={`${usd(Math.round(medianHomePrice / 15 / 12), 2)}/mo`}
           subtitle="Rent to justify purchase"
           variant="light"
         />

@@ -97,7 +97,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Max Credit Line Limit"
-          value={`$${maxAvailableCreditLimit.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(maxAvailableCreditLimit, 0)}`}
           subtitle={`At ${maxCltvPercent}% CLTV limit`}
           variant="indigo"
         />
@@ -115,7 +115,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
         />
         <ResultCard
           title="Available Unused Equity"
-          value={`$${Math.max(0, maxAvailableCreditLimit - actualDraw).toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(Math.max(0, maxAvailableCreditLimit - actualDraw), 0)}`}
           subtitle="Remaining borrowing reserve"
           variant="light"
         />
@@ -124,7 +124,7 @@ export const HomeEquityLineOfCreditHeloc: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Payment Shock Warning</h4>
         <p className="text-slate-600">
-          Borrowing ${actualDraw.toLocaleString()} requires only <strong className="text-slate-800">{usd(monthlyInterestOnlyPayment)} monthly</strong> during the 10-year draw period. Once the draw period closes and repayment begins, monthly payments jump by <strong className="text-slate-800">{usd((monthlyPrincipalAndInterest - monthlyInterestOnlyPayment))}/mo</strong> to satisfy mandatory 20-year principal amortization.
+          Borrowing {usd(actualDraw, 2)} requires only <strong className="text-slate-800">{usd(monthlyInterestOnlyPayment)} monthly</strong> during the 10-year draw period. Once the draw period closes and repayment begins, monthly payments jump by <strong className="text-slate-800">{usd((monthlyPrincipalAndInterest - monthlyInterestOnlyPayment))}/mo</strong> to satisfy mandatory 20-year principal amortization.
         </p>
       </div>
     </div>

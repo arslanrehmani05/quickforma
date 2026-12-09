@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Users, DollarSign, Percent, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -89,26 +90,26 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Agent Net Take-Home Check"
-          value={`$${agentNetTakeHome.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(agentNetTakeHome, 0)}`}
           subtitle="Net commission paid to agent"
           variant="indigo"
         />
         <ResultCard
           title="Brokerage Retained Share"
-          value={`$${brokerRetainedCommission.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(brokerRetainedCommission, 0)}`}
           subtitle="Broker house split"
           variant="light"
         />
         <ResultCard
           title="Your Side Gross Commission"
-          value={`$${sideGrossCommission.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(sideGrossCommission, 0)}`}
           subtitle={`${sideSharePercent}% of total commission`}
           variant="light"
         />
         <ResultCard
           title="Total Deal Commission"
-          value={`$${totalGrossCommission.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-          subtitle={`${totalCommissionPercent}% on $${homeSalePrice.toLocaleString()}`}
+          value={`${usd(totalGrossCommission, 0)}`}
+          subtitle={`${totalCommissionPercent}% on ${usd(homeSalePrice, 2)}`}
           variant="light"
         />
       </div>
@@ -116,7 +117,7 @@ export const RealEstateCommissionSplitCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Split Breakdown</h4>
         <p className="text-slate-600">
-          On this ${homeSalePrice.toLocaleString()} closing, the gross {totalCommissionPercent}% commission pool is ${totalGrossCommission.toLocaleString()}. After splitting 50/50 with cooperating broker ($${sideGrossCommission.toLocaleString()}) and applying your {agentSplitPercent}/{100 - agentSplitPercent} desk split, your net commission check is <strong className="text-slate-800">${agentNetTakeHome.toLocaleString()}</strong>.
+          On this {usd(homeSalePrice, 2)} closing, the gross {totalCommissionPercent}% commission pool is {usd(totalGrossCommission, 2)}. After splitting 50/50 with cooperating broker (${usd(sideGrossCommission, 2)}) and applying your {agentSplitPercent}/{100 - agentSplitPercent} desk split, your net commission check is <strong className="text-slate-800">{usd(agentNetTakeHome, 2)}</strong>.
         </p>
       </div>
     </div>

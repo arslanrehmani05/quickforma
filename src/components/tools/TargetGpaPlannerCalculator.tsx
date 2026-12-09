@@ -98,7 +98,7 @@ export const TargetGpaPlannerCalculator: React.FC = () => {
             <Sparkles className="w-4 h-4 text-indigo-400" /> Target GPA Feasibility Result
           </span>
           <span className="text-xs px-2.5 py-1 rounded-full bg-indigo-500/20 text-indigo-300 font-mono">
-            Client-Side RAM Only
+            Runs in your browser
           </span>
         </div>
 

@@ -92,7 +92,7 @@ export const QRCodeGenerator: React.FC = () => {
           </div>
           <div>
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900">QR Code Generator</h2>
-            <p className="text-slate-600 text-sm">Generate high-resolution PNG QR codes instantly with zero server uploads.</p>
+            <p className="text-slate-600 text-sm">Make a high-resolution PNG QR code. It is created in your browser.</p>
           </div>
         </div>
 

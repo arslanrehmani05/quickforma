@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RevenuePerEmployeeCalculator.tsx",
-        "fingerprintSha256": "1b25cf27dd9bc4cf5c83f24172604078a3437af2ac0acb5cd77796806ae4226b",
-        "charCount": 5138,
+        "fingerprintSha256": "894d5c738ff48af2ac197d210efe0f35f29105256ce59a7cce91a8761da514cb",
+        "charCount": 5166,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:39.191Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:39.191Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RevenuePerEmployeeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

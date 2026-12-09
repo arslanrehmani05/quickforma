@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp, Percent, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -74,7 +75,7 @@ export const RoceCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Capital Employed</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${Math.round(capitalEmployed).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(capitalEmployed), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Assets minus short-term debts</span>
             </div>
 

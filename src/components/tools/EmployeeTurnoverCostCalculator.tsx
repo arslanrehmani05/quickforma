@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { UserMinus, DollarSign, AlertTriangle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -56,7 +57,7 @@ export const EmployeeTurnoverCostCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Total Replacement Burden</span>
                   <div className="text-3xl sm:text-4xl font-extrabold text-rose-400 font-mono">
-                    ${Math.round(totalTurnoverCost).toLocaleString()}
+                    {usd(Math.round(totalTurnoverCost), 2)}
                   </div>
                   <p className="text-xs text-slate-400">
                     Represents <strong className="text-white">{turnoverPercentOfSalary.toFixed(1)}%</strong> of employee annual base pay.
@@ -66,11 +67,11 @@ export const EmployeeTurnoverCostCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Ramp-Up Output Loss</span>
-                    <span className="text-base font-bold text-white">${Math.round(rampProductivityLoss).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(rampProductivityLoss), 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Internal Interview Cost</span>
-                    <span className="text-base font-bold text-white">${Math.round(interviewingTeamCost).toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(Math.round(interviewingTeamCost), 2)}</span>
                   </div>
                 </div>
               </div>

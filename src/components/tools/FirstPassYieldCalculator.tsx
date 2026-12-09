@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { CheckCircle, AlertTriangle, Cpu, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -94,7 +95,7 @@ export const FirstPassYieldCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Scrap & Rework Waste"
-          value={`$${totalQualityCostLoss.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalQualityCostLoss, 0)}`}
           subtitle="Cost of poor quality"
           variant="light"
         />
@@ -106,7 +107,7 @@ export const FirstPassYieldCalculator: React.FC = () => {
         />
         <ResultCard
           title="Direct Scrap Loss"
-          value={`$${scrapLossDollar.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(scrapLossDollar, 0)}`}
           subtitle={`${unitsScrapped} scrapped parts`}
           variant="light"
         />
@@ -115,7 +116,7 @@ export const FirstPassYieldCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Quality Management Insight</h4>
         <p className="text-slate-600">
-          While final yield appears high at <strong className="text-slate-800">{finalYieldPercent.toFixed(1)}%</strong>, true First Pass Yield is <strong className="text-slate-800">{fpyPercent.toFixed(1)}%</strong>. Masking quality defects through rework costs <strong className="text-slate-800">${reworkLossDollar.toLocaleString()}</strong> in unnecessary shop-floor labor on top of <strong className="text-slate-800">${scrapLossDollar.toLocaleString()}</strong> in discarded raw material.
+          While final yield appears high at <strong className="text-slate-800">{finalYieldPercent.toFixed(1)}%</strong>, true First Pass Yield is <strong className="text-slate-800">{fpyPercent.toFixed(1)}%</strong>. Masking quality defects through rework costs <strong className="text-slate-800">{usd(reworkLossDollar, 2)}</strong> in unnecessary shop-floor labor on top of <strong className="text-slate-800">{usd(scrapLossDollar, 2)}</strong> in discarded raw material.
         </p>
       </div>
     </div>

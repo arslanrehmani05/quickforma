@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Radio, DollarSign, Users, Award } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -62,13 +63,13 @@ export const PodcastAdCpmCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Spot Cost per Episode"
-            value={`$${costPerEpisode.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`}
+            value={`${usd(costPerEpisode, 2)}`}
             subtitle="Single podcast episode rate"
             variant="light"
           />
           <ResultCard
             title="Total Campaign Budget"
-            value={`$${totalCampaignCost.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`}
+            value={`${usd(totalCampaignCost, 2)}`}
             subtitle={`Across ${episodesPurchased} booked episodes`}
             variant="indigo"
           />

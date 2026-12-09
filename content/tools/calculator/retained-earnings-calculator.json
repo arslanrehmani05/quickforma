@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RetainedEarningsCalculator.tsx",
-        "fingerprintSha256": "c4935a1a8dfadaefbc01539dc61f41967d4f8fd91380792d9b8684ffe0ea7bd6",
-        "charCount": 4348,
+        "fingerprintSha256": "6313a27f28f2204035476e27fa93a4053ab78c3395a150003556379069457547",
+        "charCount": 4314,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:38.271Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:38.271Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RetainedEarningsCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

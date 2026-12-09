@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BillOfSaleGenerator.tsx",
-        "fingerprintSha256": "3d8087cc3c6d5c80acb037cb1218c7ff3221bb8f271272fdb7ad889858495f53",
-        "charCount": 4688,
+        "fingerprintSha256": "5931df03ff29da891788de1dfd4a2f7a484c9d9bca17ada7b862057611f5d8b5",
+        "charCount": 4726,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T06:00:18.908Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.453Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:16.561Z",
@@ -72,6 +72,30 @@
           "faqs"
         ],
         "sectionEvidences": []
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.453Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BillOfSaleGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "documentStructure",
+          "fieldDefinitions",
+          "bestPractices",
+          "legalDisclaimer",
+          "faqs"
+        ]
       }
     ]
   },

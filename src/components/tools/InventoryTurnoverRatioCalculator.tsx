@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { RefreshCw, DollarSign, Calendar, BarChart3, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -109,7 +110,7 @@ export const InventoryTurnoverRatioCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">GMROI Multiplier</span>
               <p className="text-4xl font-extrabold text-indigo-300 mt-1">
-                {isAvgInvValid ? `$${gmroi.toFixed(2)}` : "—"}
+                {isAvgInvValid ? `${usd(gmroi, 2)}` : "—"}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Gross profit / avg inventory</span>
             </div>

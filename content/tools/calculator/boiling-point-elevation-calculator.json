@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/BoilingPointElevationCalculator.tsx",
-        "fingerprintSha256": "e270dc84c59c5b60cfdcc44ef95112992af195e38b833717f18b713180c6c06b",
-        "charCount": 3902,
+        "fingerprintSha256": "d55ff18a3d571002695dedb3dcfcf238384d7fedc9e57af789b54a6acdb1321b",
+        "charCount": 4018,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:39.433Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:39.433Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/BoilingPointElevationCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

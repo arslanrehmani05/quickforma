@@ -104,7 +104,7 @@ export const WarehouseForkliftFleetCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Monthly Fleet Cost"
-          value={`$${totalMonthlyFleetCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalMonthlyFleetCost, 0)}`}
           subtitle="Lease + maintenance"
           variant="light"
         />

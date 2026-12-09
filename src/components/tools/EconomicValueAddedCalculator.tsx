@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Award, DollarSign, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -72,7 +73,7 @@ export const EconomicValueAddedCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Economic Value Added</span>
               <p className={`text-3xl font-extrabold mt-2 ${eva >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                ${Math.round(eva).toLocaleString()}
+                {usd(Math.round(eva), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Net economic surplus</span>
             </div>
@@ -85,7 +86,7 @@ export const EconomicValueAddedCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Capital Charge</span>
-              <p className="text-3xl font-extrabold text-amber-300 mt-2">${Math.round(capitalChargeDollars).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-amber-300 mt-2">{usd(Math.round(capitalChargeDollars), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Hurdle return required</span>
             </div>
 

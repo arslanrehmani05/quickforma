@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/InventoryHoldingCostCalculator.tsx",
-        "fingerprintSha256": "ee3c072f859610da165b9a7a344c43354b551944ef9db42c0c513ca4ea9e2548",
-        "charCount": 4711,
+        "fingerprintSha256": "ac6ab5c43a7d5ebbeb63cc1a564422ffdc932fd13fc2e92bc0937a9f2b9dc205",
+        "charCount": 4613,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T04:32:54.031Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.631Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T05:27:07.494Z",
@@ -76,6 +76,32 @@
       },
       {
         "adaptedAt": "2026-12-03T04:32:54.031Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/InventoryHoldingCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.631Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -329,7 +355,7 @@
         "label": "Annual Inventory Carrying Burden",
         "value": "$100,000 Annual Holding Cost ($8,333/mo, $273.97/day)"
       },
-      "interpretation": "Holding $500,000 of stock drains $273.97 every single day in silent overhead. Reducing average inventory by just 20% through leaner reorder cycles directly unlocks $20,000 in annual net pre-tax profit."
+      "interpretation": "Holding $500,000 of stock drains $273.97 every single day in silent overhead. Reducing average inventory by just 20% through leaner reorder cycles adds about $20,000 a year to pre-tax profit."
     },
     "interpretResults": {
       "typicalIndustryRanges": "Lean JIT manufacturers achieve 15% to 20% carrying rates; standard commercial wholesale ranges between 21% and 28%; high-risk apparel and perishables experience 30% to 45% annual holding drag.",

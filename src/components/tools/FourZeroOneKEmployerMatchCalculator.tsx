@@ -76,19 +76,19 @@ export const FourZeroOneKEmployerMatchCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Employee Contribution"
-            value={`$${employeeAnnualContribution.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}/yr`}
+            value={`${usd(employeeAnnualContribution, 0)}/yr`}
             subtitle={`${usd((employeeAnnualContribution / 12), 0)}/mo deduction`}
             variant="light"
           />
           <ResultCard
             title="Employer Free Match"
-            value={`$${employerAnnualMatch.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}/yr`}
+            value={`${usd(employerAnnualMatch, 0)}/yr`}
             subtitle={`${matchAsPercentageOfSalary.toFixed(1)}% effective employer boost`}
             variant="indigo"
           />
           <ResultCard
             title="Total Annual Saved"
-            value={`$${totalAnnualRetirementAdded.toLocaleString(undefined, { minimumFractionDigits: 0, maximumFractionDigits: 0 })}`}
+            value={`${usd(totalAnnualRetirementAdded, 0)}`}
             subtitle="Combined employee + employer savings"
             variant="indigo"
           />

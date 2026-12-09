@@ -76,7 +76,7 @@ export const PayPerClickPpcBudgetCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Required Monthly Ad Spend"
-            value={`$${totalMonthlyBudget.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(totalMonthlyBudget, 0)}`}
             subtitle={`Daily budget: ${usd(dailySpend, 0)}/day`}
             variant="light"
           />

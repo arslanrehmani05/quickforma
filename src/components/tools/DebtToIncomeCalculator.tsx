@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Scale, Home, CreditCard, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -74,7 +75,7 @@ export const DebtToIncomeCalculator: React.FC = () => {
                   </div>
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Total Monthly Debt:</span>
-                    <p className="text-white font-bold text-base mt-0.5">${totalDebt.toLocaleString(undefined, { maximumFractionDigits: 0 })}</p>
+                    <p className="text-white font-bold text-base mt-0.5">{usd(totalDebt, 0)}</p>
                     <span className="text-[10px] text-slate-400">Non-housing: ${totalNonHousingDebt}</span>
                   </div>
                 </div>

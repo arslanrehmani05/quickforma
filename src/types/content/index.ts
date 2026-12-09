@@ -207,7 +207,8 @@ export function toolToToolSeoData(content: ToolContent): ToolSeoData {
     seoData.howItWorks = {
       heading: 'Technical Specification & Algorithm',
       type: 'technical',
-      explanation: `${content.technicalPurpose}. ${content.securityAndPrivacy.networkIsolation}. Executed in ${content.securityAndPrivacy.executionEnvironment}.`,
+      // Plain statement of where the work happens. (The record's securityAndPrivacy fields are internal notes, not page copy.)
+      explanation: `${content.technicalPurpose.replace(/\.\s*$/, '')}. It runs in your browser, so what you paste or type is not sent to a server.`,
       formulaText: content.technicalStandard?.standardName,
       codeSnippet: content.codeExample.inputSnippet,
     };

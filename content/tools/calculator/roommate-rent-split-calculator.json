@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/RoommateRentSplitCalculator.tsx",
-        "fingerprintSha256": "21753f5d07aac2d83b9f82b2cb6668cbf3e4b3a36b8f2b8e0daf40547023fbea",
-        "charCount": 6587,
+        "fingerprintSha256": "1040131fe33410f126a3188ad5bf6e52635be5b272ad2c3f952f6d8db023d38d",
+        "charCount": 6639,
         "role": "primary_component"
       },
       {
@@ -23,6 +23,36 @@
         "fingerprintSha256": "e91a0dc8e7e258c5fb88146bfde0cf4a6f336c28b0b7e381c7259d73685740fa",
         "charCount": 5205,
         "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.503Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.503Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/RoommateRentSplitCalculator.tsx",
+          "src/utils/finance/studentFinanceEngine.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

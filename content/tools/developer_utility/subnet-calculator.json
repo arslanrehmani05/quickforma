@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported CIDR Range",
@@ -207,9 +207,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Restricted to IPv4 addresses; does not calculate 128-bit IPv6 address prefixes.",
@@ -232,6 +232,14 @@
       {
         "question": "Does this calculator transmit my internal network topology to any external server?",
         "directAnswer": "No. All calculations are performed strictly inside your browser memory using client-side JavaScript bitwise operators."
+      },
+      {
+        "question": "How many hosts are in a /24, /25 and /26?",
+        "directAnswer": "A /24 has 256 addresses and 254 usable hosts, a /25 has 128 and 126 usable, and a /26 has 64 and 62 usable. Each extra bit in the prefix halves the subnet. Two addresses are reserved for the network and broadcast."
+      },
+      {
+        "question": "What is the difference between a subnet mask and CIDR notation?",
+        "directAnswer": "They describe the same thing. CIDR writes the number of network bits after a slash (/24), and the subnet mask writes them as four octets (255.255.255.0)."
       }
     ],
     "limitationsAndDisclaimers": [

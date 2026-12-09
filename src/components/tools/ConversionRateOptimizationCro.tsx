@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, Users, Target } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -81,13 +82,13 @@ export const ConversionRateOptimizationCro: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Added Monthly Revenue"
-          value={`+$${incrementalRevenueMonthly.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usdSigned(incrementalRevenueMonthly, 0)}`}
           subtitle="Pure gross margin gain"
           variant="indigo"
         />
         <ResultCard
           title="Annualized Revenue Lift"
-          value={`+$${annualizedRevenueLift.toLocaleString(undefined, { maximumFractionDigits: 0 })}/yr`}
+          value={`${usdSigned(annualizedRevenueLift, 0)}/yr`}
           subtitle="Without spending more on ads"
           variant="light"
         />
@@ -106,9 +107,15 @@ export const ConversionRateOptimizationCro: React.FC = () => {
       </div>
 
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
-        <h4 className="font-semibold text-slate-800">CRO Revenue Power</h4>
+        <h4 className="font-semibold text-slate-800">What the change is worth</h4>
         <p className="text-slate-600">
-          Lifting conversion rate by just <strong className="text-slate-800">0.6 percentage points</strong> unlocks an extra <strong className="text-slate-800">${incrementalRevenueMonthly.toLocaleString()} each month (${annualizedRevenueLift.toLocaleString()}/yr)</strong> on identical traffic without paying Google or Meta for additional ad clicks.
+          {targetConversionRate > baselineConversionRate ? (
+            <>Raising the conversion rate from {baselineConversionRate}% to {targetConversionRate}% (<strong className="text-slate-800">{(targetConversionRate - baselineConversionRate).toFixed(2)} percentage points</strong>) adds about <strong className="text-slate-800">{Math.round(additionalOrdersMonthly).toLocaleString()} orders and {usd(incrementalRevenueMonthly, 0)} a month ({usd(annualizedRevenueLift, 0)} a year)</strong> from the same traffic, with no extra ad spend.</>
+          ) : targetConversionRate < baselineConversionRate ? (
+            <>A drop from {baselineConversionRate}% to {targetConversionRate}% would cost about <strong className="text-slate-800">{Math.round(Math.abs(additionalOrdersMonthly)).toLocaleString()} orders and {usd(Math.abs(incrementalRevenueMonthly), 0)} a month ({usd(Math.abs(annualizedRevenueLift), 0)} a year)</strong>.</>
+          ) : (
+            <>Set a target rate above your current {baselineConversionRate}% to see the extra orders and revenue.</>
+          )}
         </p>
       </div>
     </div>

@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/OperatingExpenseRatioCalculator.tsx",
-        "fingerprintSha256": "918849ce56e4cbf19b72cbbff66422d00f4e968173d3aac483d45cd79b9f1b76",
-        "charCount": 5965,
+        "fingerprintSha256": "15cb45cf6e56331059639967f3f70968904ef44fc6af7be991a0542f6d124856",
+        "charCount": 5993,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:39.283Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:39.283Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/OperatingExpenseRatioCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

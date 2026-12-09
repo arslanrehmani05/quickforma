@@ -656,7 +656,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Privacy</span>
-            <span className="text-xs font-bold text-emerald-600 mt-1 block">100% Client-Side</span>
+            <span className="text-xs font-bold text-emerald-600 mt-1 block">Runs in your browser</span>
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Cost</span>

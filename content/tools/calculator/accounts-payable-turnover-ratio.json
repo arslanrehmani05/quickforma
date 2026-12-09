@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/AccountsPayableTurnoverRatio.tsx",
-        "fingerprintSha256": "7182a31ce141e0704940f7747d963b255d1fc3972e047fcb705deadd2db4f464",
-        "charCount": 3063,
+        "fingerprintSha256": "27df139c5b5a13a48b47cc6e903f30468f86ae0b445e7bf8758d6880be278b1a",
+        "charCount": 3101,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:42.153Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:42.153Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/AccountsPayableTurnoverRatio.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

@@ -28,3 +28,9 @@ export function usd(value: number, decimals = 2): string {
   const isZero = digits === fmt(0, decimals);
   return (value < 0 && !isZero ? '-$' : '$') + digits;
 }
+
+/** A dollar amount with an explicit sign: "+$1,200.00", "-$1,200.00", and "$0.00" for zero. Display only. */
+export function usdSigned(value: number, decimals = 2): string {
+  const s = usd(value, decimals);
+  return value > 0 && s !== usd(0, decimals) ? '+' + s : s;
+}

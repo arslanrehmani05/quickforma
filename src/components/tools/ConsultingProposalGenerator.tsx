@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Briefcase, Printer, Copy } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -34,7 +35,7 @@ ${executiveSummary}
 - ${phase3}
 
 3. INVESTMENT & COMMERCIAL TERMS
-Total Project Fee: $${totalFee.toLocaleString()} USD
+Total Project Fee: ${usd(totalFee, 2)} USD
 Payment Schedule:
 - 40% initial deposit upon proposal execution
 - 30% milestone payment at completion of Phase 2

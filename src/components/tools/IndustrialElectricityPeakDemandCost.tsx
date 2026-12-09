@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Zap, DollarSign, TrendingDown, AlertTriangle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -76,25 +77,25 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Demand Penalty"
-          value={`$${totalDemandCharge.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalDemandCharge, 0)}`}
           subtitle={`${demandSharePercent.toFixed(1)}% of total bill`}
           variant="indigo"
         />
         <ResultCard
           title="Total Electric Bill"
-          value={`$${totalMonthlyElectricBill.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalMonthlyElectricBill, 0)}`}
           subtitle="Demand + consumption"
           variant="light"
         />
         <ResultCard
           title="Effective Rate Paid"
-          value={`$${effectiveCostPerKwh.toFixed(3)}/kWh`}
-          subtitle={`vs $${energyConsumptionRateKwh.toFixed(3)} base rate`}
+          value={`${usd(effectiveCostPerKwh, 3)}/kWh`}
+          subtitle={`vs ${usd(energyConsumptionRateKwh, 3)} base rate`}
           variant="light"
         />
         <ResultCard
           title="50 kW Peak Shaving Save"
-          value={`$${(50 * demandChargeRatePerKw * 12).toLocaleString()}/yr`}
+          value={`${usd((50 * demandChargeRatePerKw * 12), 2)}/yr`}
           subtitle="From staggered start-ups"
           variant="light"
         />
@@ -103,7 +104,7 @@ export const IndustrialElectricityPeakDemandCost: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Peak Shaving Opportunity</h4>
         <p className="text-slate-600">
-          A single 15-minute simultaneous start-up spike of {peakDemandKw} kW sets your demand ratchet for the entire month, adding <strong className="text-slate-800">${totalDemandCharge.toLocaleString()}</strong> in non-energy capacity fees. Staggering heavy motor starts by 10 minutes cuts peak kW and delivers immediate utility bill reductions.
+          A single 15-minute simultaneous start-up spike of {peakDemandKw} kW sets your demand ratchet for the entire month, adding <strong className="text-slate-800">{usd(totalDemandCharge, 2)}</strong> in non-energy capacity fees. Staggering heavy motor starts by 10 minutes cuts peak kW and delivers immediate utility bill reductions.
         </p>
       </div>
     </div>

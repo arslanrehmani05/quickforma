@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Users, TrendingUp, DollarSign } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -74,7 +75,7 @@ export const RevenuePerEmployeeCalculator: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-4 gap-4 text-center">
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Revenue / FTE</span>
-              <p className="text-3xl font-extrabold text-emerald-400 mt-2">${Math.round(revenuePerFte).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-emerald-400 mt-2">{usd(Math.round(revenuePerFte), 2)}</p>
               <span className="text-[11px] text-slate-300 mt-1 block">Per 40h equivalent worker</span>
             </div>
 
@@ -86,7 +87,7 @@ export const RevenuePerEmployeeCalculator: React.FC = () => {
 
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Raw Headcount Revenue</span>
-              <p className="text-3xl font-extrabold text-indigo-300 mt-2">${Math.round(revenuePerHeadcount).toLocaleString()}</p>
+              <p className="text-3xl font-extrabold text-indigo-300 mt-2">{usd(Math.round(revenuePerHeadcount), 2)}</p>
               <span className="text-[11px] text-indigo-200 mt-1 block">Unweighted bodies</span>
             </div>
 

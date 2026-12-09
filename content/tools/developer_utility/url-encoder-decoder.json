@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Standard Specification",
@@ -191,10 +191,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission or remote logging",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "W3C Secure Context Web Worker / Main Thread RAM isolation"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "Applies component-level encoding; encoding an entire full URL with protocol and domain will encode the colons and slashes (e.g. https%3A%2F%2F).",
@@ -215,6 +214,18 @@
         "question": "Why is URL encoding important for web security?",
         "directAnswer": "Improperly encoded query parameters can be exploited for Reflected Cross-Site Scripting (XSS) or Parameter Tampering. Encoding characters like `<`, `>`, `\"`, and `'` neutralizes malicious script injection in URL bars.",
         "contextOrTip": "Always sanitize and encode user-generated input before reflecting it in web URLs or DOM attributes."
+      },
+      {
+        "question": "Which characters need to be URL encoded?",
+        "directAnswer": "Anything outside letters, digits and - _ . ~ should be percent-encoded in a query value, including spaces, &, =, ?, #, / and non-English characters. Each byte becomes % followed by two hex digits, so a space is %20 and é is %C3%A9."
+      },
+      {
+        "question": "What does %20 mean in a URL?",
+        "directAnswer": "%20 is the encoded form of a space: % followed by the hex value 20, which is the space character in ASCII. In HTML form submissions a space may appear as + instead; both decode to a space in query strings."
+      },
+      {
+        "question": "Should I encode the whole URL or just the parameters?",
+        "directAnswer": "Usually just the parameter values. Encoding a whole URL would turn the :// and / separators into %3A%2F%2F and break the link. Encode each value you put after = in a query string."
       }
     ],
     "limitationsAndDisclaimers": [

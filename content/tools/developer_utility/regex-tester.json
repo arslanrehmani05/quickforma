@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms evaluation)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Evaluation Engine",
@@ -202,9 +202,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Executes within client JavaScript engine and does not support PCRE-specific features like recursive patterns (?R).",
@@ -227,6 +227,18 @@
       {
         "question": "Can I test multiline anchors (^ and $) with this tool?",
         "directAnswer": "Yes. When the \"m\" flag is enabled, the caret (^) matches the beginning of each line and dollar ($) matches the end of each line."
+      },
+      {
+        "question": "What do the g, i and m flags do?",
+        "directAnswer": "g (global) finds every match instead of stopping at the first, i makes matching case-insensitive, and m (multiline) makes ^ and $ match at the start and end of each line instead of the whole string. s lets the dot match line breaks."
+      },
+      {
+        "question": "How do I match a literal dot, plus sign or bracket?",
+        "directAnswer": "Put a backslash in front of it: \\. matches a period, \\+ a plus sign and \\[ an opening bracket. Inside a character class such as [.+], most of these lose their special meaning and do not need escaping."
+      },
+      {
+        "question": "What is the difference between greedy and lazy matching?",
+        "directAnswer": "Greedy quantifiers (*, +, {n,}) match as much text as possible; adding ? makes them lazy (*?, +?), matching as little as possible. For example, <.+> matches all of <a><b>, while <.+?> matches just <a>."
       }
     ],
     "limitationsAndDisclaimers": [

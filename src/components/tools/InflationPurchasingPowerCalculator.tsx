@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingDown, DollarSign, Calendar, Clock } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -67,20 +68,20 @@ export const InflationPurchasingPowerCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-4 gap-4">
           <ResultCard
             title="Real Future Purchasing Power"
-            value={`$${futurePurchasingPower.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+            value={`${usd(futurePurchasingPower, 0)}`}
             subtitle={`In today's equivalent goods`}
             variant="light"
           />
           <ResultCard
             title="Purchasing Power Eroded"
             value={`-${percentageValueLost.toFixed(1)}%`}
-            subtitle={`$${purchasingPowerLost.toLocaleString(undefined, { maximumFractionDigits: 0 })} in real value lost`}
+            subtitle={`${usd(purchasingPowerLost, 0)} in real value lost`}
             variant="light"
           />
           <ResultCard
             title="Equivalent Future Dollars"
-            value={`$${futureNominalEquivalent.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
-            subtitle={`Needed to buy what $${startingCashAmount.toLocaleString()} buys today`}
+            value={`${usd(futureNominalEquivalent, 0)}`}
+            subtitle={`Needed to buy what ${usd(startingCashAmount, 2)} buys today`}
             variant="light"
           />
           <ResultCard

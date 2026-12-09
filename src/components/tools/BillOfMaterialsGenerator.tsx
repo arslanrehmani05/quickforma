@@ -132,7 +132,7 @@ export const BillOfMaterialsGenerator: React.FC = () => {
             <span className="text-xs text-slate-400">Total Material Cost per Finished Unit:</span>
             <p className="text-2xl font-extrabold text-white">{usd(costPerAssembly)}/unit</p>
             <span className="text-xs text-emerald-400 font-semibold block">
-              Extended Batch Cost ({batchQuantity} units): ${totalBatchCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}
+              Extended Batch Cost ({batchQuantity} units): {usd(totalBatchCost, 0)}
             </span>
           </div>
           <Button variant="primary" onClick={() => window.print()} className="flex items-center gap-1.5">

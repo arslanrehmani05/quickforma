@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Target, DollarSign, TrendingUp, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -104,7 +105,7 @@ export const GoogleShoppingRoasCalculator: React.FC = () => {
             <div className="bg-white/10 p-4 rounded-2xl border border-white/10 flex flex-col justify-center">
               <span className="text-xs uppercase tracking-wider text-slate-300 font-semibold">Net Ad Profit</span>
               <p className={`text-2xl font-bold mt-1 ${netProfit >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                ${Math.round(netProfit).toLocaleString()}
+                {usd(Math.round(netProfit), 2)}
               </p>
               <span className="text-[11px] text-slate-300 mt-1 block">Gross profit minus ad cost</span>
             </div>

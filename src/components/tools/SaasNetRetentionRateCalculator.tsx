@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { Percent, TrendingUp, Users, ArrowUpRight } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -70,12 +71,12 @@ export const SaasNetRetentionRateCalculator: React.FC = () => {
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Cohort Net ARR Change</span>
                     <span className={`text-base font-bold ${netGrowthCohort >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                      {netGrowthCohort >= 0 ? "+" : ""}${netGrowthCohort.toLocaleString()}
+                      {netGrowthCohort >= 0 ? "+" : ""}{usd(netGrowthCohort, 2)}
                     </span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Ending Cohort ARR</span>
-                    <span className="text-base font-bold text-white">${endingArr.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(endingArr, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Expansion Ratio</span>

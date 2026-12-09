@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, ArrowUpRight, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -62,7 +63,7 @@ export const ExpansionMrrRateCalculator: React.FC = () => {
         <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
           <ResultCard
             title="Total Monthly Expansion MRR"
-            value={`$${totalExpansionMrr.toLocaleString()}`}
+            value={`${usd(totalExpansionMrr, 2)}`}
             subtitle="Net upsell added to run rate"
             variant="indigo"
           />
@@ -74,7 +75,7 @@ export const ExpansionMrrRateCalculator: React.FC = () => {
           />
           <ResultCard
             title="Annualized Expansion (ARR)"
-            value={`$${annualizedExpansionArr.toLocaleString()}`}
+            value={`${usd(annualizedExpansionArr, 2)}`}
             subtitle="Annualized incremental revenue"
             variant="light"
           />

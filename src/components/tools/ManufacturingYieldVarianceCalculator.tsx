@@ -75,7 +75,7 @@ export const ManufacturingYieldVarianceCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Material Yield Variance"
-          value={`${yieldVarianceDollars >= 0 ? "+" : ""}$${yieldVarianceDollars.toFixed(2)}`}
+          value={`${yieldVarianceDollars >= 0 ? "+" : ""}${usd(yieldVarianceDollars, 2)}`}
           subtitle={isFavorable ? "Favorable (Extra output)" : "Unfavorable (Output deficit)"}
           variant="indigo"
         />

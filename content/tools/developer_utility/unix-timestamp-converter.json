@@ -76,7 +76,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 1 ms calculation)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Epoch Baseline",
@@ -175,9 +175,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "100% Client-Side Web Browser JavaScript Engine (V8 / WebKit / SpiderMonkey)",
-      "dataPersistence": "Ephemeral memory only; zero localStorage, cookies, or remote database synchronization",
-      "networkIsolation": "Zero external network requests, analytics beacons, or server telemetry dispatched"
+      "executionEnvironment": "Runs in your web browser",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input",
+      "networkIsolation": "What you paste or type is not sent to a server"
     },
     "technicalLimitations": [
       "Bounded by JavaScript Date object range (+/- 100,000,000 days from epoch).",
@@ -200,6 +200,18 @@
       {
         "question": "Does this converter make any API calls to time servers?",
         "directAnswer": "No. The conversion executes entirely using the client browser’s internal JavaScript Date engine without network latency."
+      },
+      {
+        "question": "How do I get the current Unix timestamp?",
+        "directAnswer": "In JavaScript use Math.floor(Date.now() / 1000), in Python time.time(), and on Linux or macOS the command date +%s. All return the number of seconds since January 1, 1970 UTC."
+      },
+      {
+        "question": "Do Unix timestamps include time zones?",
+        "directAnswer": "No. A Unix timestamp is always counted in UTC, so it means the same moment everywhere. Time zones only matter when you convert it to a date and time for display."
+      },
+      {
+        "question": "Do Unix timestamps count leap seconds?",
+        "directAnswer": "No. Unix time treats every day as exactly 86,400 seconds and ignores leap seconds, which keeps date arithmetic simple."
       }
     ],
     "limitationsAndDisclaimers": [

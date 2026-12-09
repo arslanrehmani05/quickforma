@@ -75,7 +75,7 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Monthly Storage Rent"
-          value={`$${monthlyStorageFee.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(monthlyStorageFee, 0)}`}
           subtitle="Recurring warehousing"
           variant="indigo"
         />
@@ -93,7 +93,7 @@ export const WarehouseStorageCbmCalculator: React.FC = () => {
         />
         <ResultCard
           title="Total Month 1 Cost"
-          value={`$${totalFirstMonthCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalFirstMonthCost, 0)}`}
           subtitle="Includes handling charges"
           variant="light"
         />

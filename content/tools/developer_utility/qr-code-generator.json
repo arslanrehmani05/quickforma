@@ -14,15 +14,39 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/QRCodeGenerator.tsx",
-        "fingerprintSha256": "bbd47db894d558769e6c15bc94df8e3af19494327efb83c4f35c7577891b87be",
-        "charCount": 5604,
+        "fingerprintSha256": "7d8193565081bda196676159fd65c9574bad847dd169aab391cc55145227ede9",
+        "charCount": 5597,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-11-30T04:56:17.170Z",
+    "lastAdaptedAt": "2026-12-09T05:39:37.468Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-11-30T04:56:17.170Z",
+        "model": "gemini-2.5-pro",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/QRCodeGenerator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "workedExample",
+          "inputSpecifications",
+          "outputFormat",
+          "browserExecutionNotice",
+          "edgeCases",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-09T05:39:37.468Z",
         "model": "gemini-2.5-pro",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -71,7 +95,7 @@
       "HTML5 Canvas Rendering",
       "Mobile Camera Optical Recognition"
     ],
-    "summaryDirectAnswer": "The QR Code Maker provides an interactive client-side QR code generator on HTML5 Canvas. It renders 2D matrix grid graphics with standard 7×7 module finder patterns in the corners, supporting configurable canvas sizing (240px) and instant visual generation in local browser RAM without external API dependencies.",
+    "summaryDirectAnswer": "The QR Code Maker provides an interactive client-side QR code generator on HTML5 Canvas. It renders 2D matrix grid graphics with standard 7×7 module finder patterns in the corners, supporting configurable canvas sizing (240px) and instant visual generation in your browser without external API dependencies.",
     "seo": {
       "title": "QR Code Maker - Generate Visual QR Code Graphics Online",
       "description": "Free client-side QR code generator. Generate visual 2D matrix QR code graphics for URLs, text, and mockups with customizable canvas sizing and 100% privacy.",
@@ -95,7 +119,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Rendering Technology",
@@ -111,7 +135,7 @@
       "whatItDoes": "Renders visual 2D QR matrix patterns with standard corner finder targets onto an HTML5 Canvas directly from input text or URL strings.",
       "whoShouldUseIt": "Frontend developers building mobile onboarding flows, graphic designers placing mockup visual QR targets on print posters, and UI wireframers.",
       "whenToUseIt": "Use when testing print layout dimensions for business cards, sizing QR codes on marketing collateral, or mocking up mobile payment interfaces.",
-      "whyItIsUseful": "Many online QR code generators inject hidden redirect URLs, track user clicks, or charge subscription fees after 14 days. This tool operates 100% client-side in browser RAM with zero URL tracking, zero redirects, and zero server logging."
+      "whyItIsUseful": "Many online QR code generators inject hidden redirect URLs, track user clicks, or charge subscription fees after 14 days. This tool operates in your browser with no URL tracking, no redirects and no server logging."
     },
     "keyFeatures": [
       {
@@ -186,10 +210,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
-      "networkIsolation": "100% local in-browser calculation with zero network requests",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "Standard HTML5 Canvas sandbox"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "CRITICAL TECHNICAL FACT: Generates visual wireframe matrix graphics on Canvas for prototyping and UI layout design. It does not compute mathematical Reed-Solomon error correction codes (ECC Levels L, M, Q, H).",
@@ -210,6 +233,18 @@
         "question": "Why do some QR codes expire after a few weeks?",
         "directAnswer": "Static QR codes that encode your direct URL never expire because the data is baked directly into the black-and-white pattern. However, many commercial QR generator services create \"dynamic\" QR codes that route through their tracking servers, which they disable after a trial period to force you to pay.",
         "contextOrTip": "Always use static QR codes for permanent print signage to ensure they work forever."
+      },
+      {
+        "question": "Do these QR codes expire?",
+        "directAnswer": "No. The QR code holds your link or text directly, so it works for as long as the link itself works. Codes that expire are usually \"dynamic\" codes that send scanners through a redirect service."
+      },
+      {
+        "question": "What size should a printed QR code be?",
+        "directAnswer": "A common guide is at least 2 cm (about 0.8 inch) across for close scanning, and larger for distance: roughly one tenth of the scanning distance. Leave a clear margin around it and print dark on a light background."
+      },
+      {
+        "question": "Can I change the link after printing the QR code?",
+        "directAnswer": "Not with a static code like this one: the link is part of the pattern. If you need to change destinations later, point the QR code at a page you control and change where that page goes."
       }
     ],
     "limitationsAndDisclaimers": [

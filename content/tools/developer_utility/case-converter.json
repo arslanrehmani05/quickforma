@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Cases",
@@ -185,10 +185,9 @@
       }
     ],
     "securityAndPrivacy": {
-      "executionEnvironment": "Client-side V8 JavaScript engine in browser RAM",
-      "networkIsolation": "100% in-browser RAM execution, zero network transmission",
-      "zeroDataPersistence": true,
-      "browserSandboxLevel": "Standard DOM sandbox"
+      "executionEnvironment": "Runs in your web browser",
+      "networkIsolation": "What you paste or type is not sent to a server",
+      "dataPersistence": "Nothing is saved; closing or reloading the page clears your input"
     },
     "technicalLimitations": [
       "Operates on standard Unicode case mappings; language-specific casing rules (e.g., Turkish dotted/dotless I) follow standard browser locale defaults.",
@@ -209,6 +208,18 @@
         "question": "Is my text sent to any external server during case conversion?",
         "directAnswer": "No. All string processing executes 100% within your local browser memory using JavaScript native string replacement methods. Zero bytes are transmitted to any server.",
         "contextOrTip": "You can safely clean private databases, customer emails, and confidential documents."
+      },
+      {
+        "question": "What is title case?",
+        "directAnswer": "Title case capitalizes the main words of a title or heading. Style guides differ on small words: AP and Chicago, for example, keep short articles and prepositions such as a, of and in lowercase unless they come first."
+      },
+      {
+        "question": "What is snake_case and kebab-case?",
+        "directAnswer": "snake_case writes words in lowercase joined by underscores (user_name) and is common in Python and databases. kebab-case uses hyphens (user-name) and is common in URLs and CSS class names."
+      },
+      {
+        "question": "Will converting case change my numbers or symbols?",
+        "directAnswer": "No. Only letters change; numbers, punctuation and spacing stay as they are."
       }
     ],
     "limitationsAndDisclaimers": [

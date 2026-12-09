@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { BarChart3, TrendingUp, CheckCircle, XCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -92,7 +93,7 @@ export const NpvIrrCalculator: React.FC = () => {
                 <div className="p-4 rounded-2xl bg-white/5 border border-white/10 space-y-1">
                   <span className="text-xs font-semibold text-slate-300 uppercase tracking-wider">Net Present Value (NPV)</span>
                   <div className={`text-3xl sm:text-4xl font-extrabold ${npv >= 0 ? "text-emerald-400" : "text-rose-400"}`}>
-                    ${npv.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                    {usd(npv, 2)}
                   </div>
                   <p className="text-xs text-slate-400">
                     {npv >= 0
@@ -112,7 +113,7 @@ export const NpvIrrCalculator: React.FC = () => {
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Total Undiscounted Inflows</span>
-                    <span className="text-base font-bold text-white">${totalInflows.toLocaleString()}</span>
+                    <span className="text-base font-bold text-white">{usd(totalInflows, 2)}</span>
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Decision Recommendation</span>

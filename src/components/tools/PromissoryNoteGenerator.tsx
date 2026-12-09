@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { usd } from '../../utils/formatNumber';
 import { FileText, Printer } from 'lucide-react';
 import { ToolHeader } from '../ui/ToolHeader';
 import { Button } from '../ui/Button';
@@ -51,7 +52,7 @@ export const PromissoryNoteGenerator: React.FC = () => {
         <div className="text-center border-b border-slate-200 pb-4">
           <h1 className="text-2xl font-bold text-slate-900 uppercase tracking-tight">PROMISSORY NOTE</h1>
         </div>
-        <p>FOR VALUE RECEIVED, the undersigned Borrower (<strong>{borrowerName}</strong>) promises to pay to the order of Lender (<strong>{lenderName}</strong>) the principal sum of <strong>${(principalAmount || 0).toLocaleString()} USD</strong>, together with interest at <strong>{interestRate}%</strong> per annum.</p>
+        <p>FOR VALUE RECEIVED, the undersigned Borrower (<strong>{borrowerName}</strong>) promises to pay to the order of Lender (<strong>{lenderName}</strong>) the principal sum of <strong>{usd((principalAmount || 0), 2)} USD</strong>, together with interest at <strong>{interestRate}%</strong> per annum.</p>
         <div className="pt-8 grid grid-cols-2 gap-8 text-xs font-sans">
           <div className="border-t border-slate-400 pt-2"><p className="font-bold">{borrowerName} (Borrower)</p></div>
           <div className="border-t border-slate-400 pt-2"><p className="font-bold">{lenderName} (Lender)</p></div>

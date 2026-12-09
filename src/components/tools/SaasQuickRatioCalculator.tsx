@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usdSigned, usd } from '../../utils/formatNumber';
 import { Zap, TrendingUp, AlertTriangle, ShieldCheck } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -80,19 +81,19 @@ export const SaasQuickRatioCalculator: React.FC = () => {
           />
           <ResultCard
             title="Net MRR Growth"
-            value={`+$${netMrrGrowth.toLocaleString()}`}
+            value={`${usdSigned(netMrrGrowth, 2)}`}
             subtitle="Gained MRR minus lost MRR"
             variant="indigo"
           />
           <ResultCard
             title="Total Revenue Gained"
-            value={`$${totalMrrGained.toLocaleString()}`}
+            value={`${usd(totalMrrGained, 2)}`}
             subtitle="New + expansion monthly income"
             variant="light"
           />
           <ResultCard
             title="Total Revenue Lost"
-            value={`-$${totalMrrLost.toLocaleString()}`}
+            value={`-${usd(totalMrrLost, 2)}`}
             subtitle="Churn + contraction monthly drain"
             variant="light"
           />

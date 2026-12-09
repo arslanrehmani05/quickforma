@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/MachineDowntimeCostCalculator.tsx",
-        "fingerprintSha256": "db0f4dacd01634d8bef5a9b9f8ea742af29ec41784cd5321133ad0289921f048",
-        "charCount": 4690,
+        "fingerprintSha256": "be0b58fe4afe233abd9e6302a95ebd8e262dbad9e99a42df499749e3db376236",
+        "charCount": 4698,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T05:39:37.568Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T05:39:37.568Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/MachineDowntimeCostCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -125,7 +154,7 @@
         }
       ]
     },
-    "purposeAndUseCases": "Empowers plant leadership to quantify the true commercial impact of equipment downtime in concrete currency terms, bridging the gap between maintenance engineering and executive finance.",
+    "purposeAndUseCases": "Helps plant managers put a dollar figure on the true commercial impact of equipment downtime in concrete currency terms, bridging the gap between maintenance engineering and executive finance.",
     "calculationMethodology": "The calculator computes lost labor as hours * laborCostPerHour, lost production profit as hours * unitsLostPerHour * profitMarginPerUnit, total downtime loss as lostLabor + lostProfit + repairPartsCost, and cost per hour as totalLoss / hours.",
     "formula": {
       "equationText": "Lost Labor = Hours * Labor Cost/Hr; Lost Profit = Hours * Units/Hr * Margin/Unit; Total Loss = Lost Labor + Lost Profit + Parts Cost; Cost/Hr = Total Loss / Hours",

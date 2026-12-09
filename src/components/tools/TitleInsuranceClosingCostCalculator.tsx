@@ -24,7 +24,10 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
   };
 
   const ownersPolicyPremium = (purchasePrice / 1000) * ownersRatePerThousand;
-  const totalTitleAndEscrowCost = ownersPolicyPremium + lendersSimultaneousRate + settlementClosingFee + titleSearchAndExamFee;
+  // A lender's policy is only needed when there is a loan; a cash purchase has none.
+  const lendersPolicy = loanAmount > 0 ? lendersSimultaneousRate : 0;
+  const ltv = purchasePrice > 0 ? (loanAmount / purchasePrice) * 100 : 0;
+  const totalTitleAndEscrowCost = ownersPolicyPremium + lendersPolicy + settlementClosingFee + titleSearchAndExamFee;
   const closingCostRatioPercent = purchasePrice > 0 ? (totalTitleAndEscrowCost / purchasePrice) * 100 : 0;
 
   return (
@@ -95,7 +98,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Total Title & Escrow Costs"
-          value={`$${totalTitleAndEscrowCost.toLocaleString(undefined, { maximumFractionDigits: 0 })}`}
+          value={`${usd(totalTitleAndEscrowCost, 0)}`}
           subtitle={`${closingCostRatioPercent.toFixed(2)}% of purchase price`}
           variant="indigo"
         />
@@ -106,9 +109,9 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
           variant="light"
         />
         <ResultCard
-          title="Lender's Policy (Discounted)"
-          value={`${usd(lendersSimultaneousRate)}`}
-          subtitle="Simultaneous issue savings"
+          title="Lender's Policy"
+          value={usd(lendersPolicy)}
+          subtitle={loanAmount > 0 ? `Simultaneous issue with the owner's policy; loan is ${ltv.toFixed(1)}% of the price` : 'Cash purchase: no lender\'s policy needed'}
           variant="light"
         />
         <ResultCard
@@ -122,7 +125,7 @@ export const TitleInsuranceClosingCostCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Closing Settlement Overview</h4>
         <p className="text-slate-600">
-          Total title and settlement fees amount to <strong className="text-slate-800">${totalTitleAndEscrowCost.toLocaleString()}</strong>. Purchasing the Owner's Policy simultaneously with the Lender's Policy saves approximately $800 in standalone reissue premiums while shielding the property title against unrecorded liens and boundary disputes.
+          Total title and settlement fees amount to <strong className="text-slate-800">{usd(totalTitleAndEscrowCost, 2)}</strong>. Purchasing the Owner's Policy simultaneously with the Lender's Policy saves approximately $800 in standalone reissue premiums while shielding the property title against unrecorded liens and boundary disputes.
         </p>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, Calendar, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -72,7 +73,7 @@ export const CompoundAnnualGrowthRateCagr: React.FC = () => {
           <ResultCard
             title="Total Absolute Growth"
             value={`+${totalGrowthPercent.toFixed(1)}%`}
-            subtitle={`$${totalGainDollar.toLocaleString()} total expansion`}
+            subtitle={`${usd(totalGainDollar, 2)} total expansion`}
             variant="light"
           />
           <ResultCard

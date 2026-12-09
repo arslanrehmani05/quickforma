@@ -30,7 +30,9 @@ export const TimeCardHoursCalculator: React.FC = () => {
     if (!row.inTime || !row.outTime) return 0;
     const [inH, inM] = row.inTime.split(":").map(Number);
     const [outH, outM] = row.outTime.split(":").map(Number);
-    const totalMinutes = (outH * 60 + outM) - (inH * 60 + inM) - (row.lunchMinutes || 0);
+    let shiftMinutes = (outH * 60 + outM) - (inH * 60 + inM);
+    if (shiftMinutes < 0) shiftMinutes += 24 * 60; // overnight shift: clock out the next day
+    const totalMinutes = shiftMinutes - (row.lunchMinutes || 0);
     return Math.max(0, totalMinutes / 60);
   };
 
@@ -138,7 +140,7 @@ export const TimeCardHoursCalculator: React.FC = () => {
             </div>
             <div className="bg-white/10 p-3 rounded-xl border border-white/10">
               <span className="text-[11px] text-slate-400">Gross Payroll Pay</span>
-              <p className="text-xl font-extrabold text-emerald-400 mt-1">${totalGrossPay.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</p>
+              <p className="text-xl font-extrabold text-emerald-400 mt-1">{usd(totalGrossPay, 2)}</p>
             </div>
           </div>
         </ResultCard>

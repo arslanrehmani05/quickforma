@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { usd } from '../../utils/formatNumber';
 import { ArrowDownLeft, DollarSign, Calendar, Clock } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -65,7 +66,7 @@ export const AccountsPayableTurnoverRatio: React.FC = () => {
           />
           <ResultCard
             title="Working Capital Cash Preservation"
-            value={`$${(averageAccountsPayableBalance).toLocaleString()}`}
+            value={`${usd((averageAccountsPayableBalance), 2)}`}
             subtitle="Vendor-financed interest-free capital"
             variant="indigo"
           />

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,27 @@
     "faqs": [
       {
         "question": "What is DuPont analysis?",
-        "directAnswer": "A breakdown of ROE into margin, turnover and leverage."
+        "directAnswer": "A breakdown of return on equity into three parts: net profit margin × asset turnover × equity multiplier. With 350,000 of net income, 2,800,000 of sales, 2,000,000 of average assets and 1,100,000 of average equity: 12.5% × 1.40 × 1.818 = 31.82%."
       },
       {
         "question": "What is the equity multiplier?",
-        "directAnswer": "Average assets divided by average equity."
+        "directAnswer": "Average assets ÷ average equity: 2,000,000 ÷ 1,100,000 = 1.818. It measures leverage: the higher it is, the more of the assets are financed with debt rather than equity."
       },
       {
         "question": "Why decompose ROE?",
-        "directAnswer": "To see whether returns come from profitability, efficiency or debt."
+        "directAnswer": "Two companies can earn the same ROE in different ways. 5% margin × 2.0 turnover × 3.0 leverage is 30%, close to this example’s 31.82%, but it relies far more on debt. DuPont shows whether returns come from profitability, efficiency or borrowing."
       },
       {
-        "question": "Is high ROE always good?",
-        "directAnswer": "Not if it comes mainly from high leverage."
+        "question": "Is a high ROE always good?",
+        "directAnswer": "Not if it comes from leverage. Without the extra debt (a multiplier of 1.4 instead of 1.818), the same margin and turnover would give an ROE of 24.5%, so about 7 points of the 31.82% come from borrowing."
+      },
+      {
+        "question": "What is the return on assets in this example?",
+        "directAnswer": "Net margin × asset turnover = 12.5% × 1.40 = 17.5%, which is the same as 350,000 ÷ 2,000,000. ROE is higher than ROA because of the equity multiplier."
       },
       {
         "question": "Is there a five-step version?",
-        "directAnswer": "Yes, which splits margin further into tax and interest."
+        "directAnswer": "Yes. It splits the net margin further into tax burden, interest burden and operating margin, so you can see whether taxes or interest costs are holding returns down. This calculator uses the three-step version."
       }
     ],
     "limitationsAndDisclaimers": [

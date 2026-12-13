@@ -94,7 +94,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -273,6 +273,18 @@
       {
         "question": "Which AP turnover calculator should I use?",
         "directAnswer": "Use this one when you have beginning and ending accounts payable balances or a period shorter than a year. If you already know your average payables for a full year, the AP Turnover Ratio Calculator takes that single figure."
+      },
+      {
+        "question": "How do I calculate it for a quarter?",
+        "directAnswer": "Use the quarter’s purchases and the average of the quarter’s opening and closing payables, and set the period to 90 days. With 212,500 of purchases and average payables of 75,000, turnover is 2.83 for the quarter and DPO is 90 ÷ 2.83 = 31.8 days."
+      },
+      {
+        "question": "Why can COGS give a different answer from purchases?",
+        "directAnswer": "Purchases are what you actually bought on credit; COGS is what you sold. If inventory grew by 50,000 in the year, purchases were 50,000 higher than COGS, so using COGS would understate turnover and overstate how long you take to pay."
+      },
+      {
+        "question": "Is it worth taking early-payment discounts?",
+        "directAnswer": "Often yes. Terms of 2/10 net 30 mean paying 20 days early earns 2%, an annualized return of about 37%, usually well above the cost of borrowing."
       }
     ],
     "limitationsAndDisclaimers": [

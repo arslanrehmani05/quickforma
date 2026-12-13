@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -253,23 +253,27 @@
     "faqs": [
       {
         "question": "How do you calculate ROCE?",
-        "directAnswer": "Divide EBIT by total assets minus current liabilities."
+        "directAnswer": "EBIT ÷ capital employed, where capital employed = total assets − current liabilities. With total assets of 3,200,000 and current liabilities of 700,000, capital employed is 2,500,000, so ROCE is 450,000 ÷ 2,500,000 = 18.0%."
       },
       {
         "question": "What is a good ROCE?",
-        "directAnswer": "Typically above 15%, but compare with the cost of capital and peers."
+        "directAnswer": "This calculator labels 20% or more as superb, 12% to 20% as healthy and below 12% as sub-par. The real test is whether ROCE is above your cost of capital and in line with peers in your industry."
+      },
+      {
+        "question": "How do I compare ROCE with the cost of capital?",
+        "directAnswer": "If your capital costs 10%, the 18.0% ROCE earns 8 points more than it costs, which on 2,500,000 of capital is about 200,000 a year of value created (450,000 − 250,000)."
       },
       {
         "question": "How is ROCE different from ROE?",
-        "directAnswer": "ROCE uses all capital and EBIT; ROE uses equity and net income."
+        "directAnswer": "ROCE uses EBIT and all long-term capital (debt and equity), so it ignores how the business is financed. ROE uses net income and equity only, so debt can raise ROE without any improvement in the business."
       },
       {
-        "question": "What is capital employed?",
-        "directAnswer": "Total assets less current liabilities."
+        "question": "How can I improve ROCE?",
+        "directAnswer": "Raise EBIT or reduce the capital employed. Releasing 200,000 of capital, for example by collecting receivables or selling idle assets, would lift ROCE from 18.0% to 19.6% on the same EBIT."
       },
       {
-        "question": "Can ROCE be negative?",
-        "directAnswer": "Yes, if EBIT is negative."
+        "question": "Does it use average or year-end capital?",
+        "directAnswer": "It uses the figures you enter. For a fairer figure in a growing business, enter average total assets and current liabilities for the year, since EBIT was earned across the year, not at the end."
       }
     ],
     "limitationsAndDisclaimers": [

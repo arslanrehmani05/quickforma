@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "How do you calculate vacancy loss?",
-        "directAnswer": "Divide annual potential rent by 365 and multiply by the vacant days."
+        "directAnswer": "Gross potential rent ÷ 365 × the vacant days per unit. Here 16 units at 1,850 give 355,200 a year; 24 vacant days per unit costs 355,200 ÷ 365 × 24 = 23,356, and adding 2,400 of bad debt makes the total loss 25,756."
       },
       {
         "question": "What is economic vacancy?",
-        "directAnswer": "Total lost income, including bad debt, as a share of potential rent."
+        "directAnswer": "Total lost income, including unpaid rent, as a share of potential rent: 25,756 ÷ 355,200 = 7.25%. It is wider than physical vacancy, which counts only empty days."
       },
       {
         "question": "What is effective gross income?",
-        "directAnswer": "Potential rent minus vacancy and credit losses."
+        "directAnswer": "Gross potential rent minus vacancy and credit losses: 355,200 − 25,756 = 329,444. It is the starting point for net operating income."
+      },
+      {
+        "question": "What is one vacant day worth?",
+        "directAnswer": "Across all 16 units, each vacant day costs 355,200 ÷ 365 = 973 of rent. Cutting the average vacancy from 24 days to 10 days per unit would reduce the total loss to 12,132 and the economic vacancy to 3.4%."
       },
       {
         "question": "How much vacancy should I assume?",
-        "directAnswer": "Use local history, often 5% to 10%."
+        "directAnswer": "Use local history, often 5% to 10%. At 5%, the example’s allowance would be 17,760, so its actual loss of 25,756 is about 7,996 worse than a 5% assumption."
       },
       {
         "question": "How can I lower vacancy?",
-        "directAnswer": "Price correctly, turn units quickly and retain good tenants."
+        "directAnswer": "Price correctly for the market, turn units quickly with a ready-to-rent checklist, start marketing before the tenant moves out, and keep good tenants longer with prompt repairs and fair renewals."
       }
     ],
     "limitationsAndDisclaimers": [

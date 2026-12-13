@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -267,23 +267,27 @@
     "faqs": [
       {
         "question": "How does cap rate affect value?",
-        "directAnswer": "Value is NOI divided by the cap rate, so lower cap rates mean higher values."
+        "directAnswer": "Value = NOI ÷ cap rate, so a lower cap rate means a higher value. With 140,000 of NOI, 6% gives 2,333,333, 5% gives 2,800,000 and 7% gives 2,000,000."
+      },
+      {
+        "question": "How much does a small change in cap rate matter?",
+        "directAnswer": "A lot. A rise of half a point, from 6.0% to 6.5%, lowers the value by 179,487 (7.7%) to 2,153,846; a full point to 7% lowers it by 333,333 (14.3%)."
       },
       {
         "question": "What is cap rate compression?",
-        "directAnswer": "A fall in cap rates, raising property values."
+        "directAnswer": "A fall in cap rates across a market, which raises property values even if NOI does not change. A drop from 6% to 5% would add 466,667, a 20% increase in value on the same 140,000 of NOI."
       },
       {
         "question": "What is a basis point?",
-        "directAnswer": "One hundredth of a percentage point."
+        "directAnswer": "One hundredth of a percentage point. A move from 6.0% to 6.5% is 50 basis points, and the table shows the baseline and shifts of 50 and 100 basis points each way."
       },
       {
         "question": "What cap rate should I use?",
-        "directAnswer": "One from comparable recent sales."
+        "directAnswer": "One drawn from recent sales of comparable properties in the same area and type, calculated from their NOI and sale prices. Using a rate from a different market or property class can mislead."
       },
       {
-        "question": "Why stress-test?",
-        "directAnswer": "Rates can change before you sell."
+        "question": "Why stress-test the cap rate?",
+        "directAnswer": "Rates and market conditions can change before you sell. If a purchase only works at today’s cap rate, a 100 basis point rise at exit could cut the value by more than 14%."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,31 @@
     "faqs": [
       {
         "question": "How much can I borrow with a HELOC?",
-        "directAnswer": "Home value times the CLTV limit, minus your first mortgage."
+        "directAnswer": "Home value × the lender’s CLTV limit − your first mortgage. For a 550,000 home with an 80% limit and a 310,000 mortgage, the maximum total lending is 440,000, so the available credit is 130,000."
       },
       {
         "question": "What is CLTV?",
-        "directAnswer": "Combined loan-to-value: all liens divided by home value."
+        "directAnswer": "Combined loan-to-value: all loans secured by the home divided by its value. After drawing 65,000 the example’s CLTV is (310,000 + 65,000) ÷ 550,000 = 68.2%, below the 80% limit."
       },
       {
-        "question": "What is a draw period?",
-        "directAnswer": "The initial period, often 10 years, when you can borrow and pay interest only."
+        "question": "How much do the payments change with the rate?",
+        "directAnswer": "During the draw period you usually pay interest only: 65,000 at 8.5% is 460.42 a month. If the rate rose 2 points to 10.5%, that becomes 568.75, an increase of 108.33 a month."
+      },
+      {
+        "question": "What is the repayment-period payment?",
+        "directAnswer": "After the draw period, the balance is paid down with principal as well. Over 20 years the example’s 65,000 at 8.5% costs 564.09 a month, about 104 more than interest-only."
+      },
+      {
+        "question": "How does a higher CLTV limit change the credit?",
+        "directAnswer": "Lenders set the limit. At 85% instead of 80%, the same home supports 157,500 of credit instead of 130,000, but a higher CLTV also leaves less equity cushion if prices fall."
       },
       {
         "question": "Are HELOC rates fixed?",
-        "directAnswer": "Usually variable, tied to a benchmark rate."
+        "directAnswer": "Usually variable, tied to a benchmark rate, so the payment can rise. Some lenders let you convert part of the balance to a fixed rate."
       },
       {
         "question": "What are the risks?",
-        "directAnswer": "Your home secures the loan and payments can rise."
+        "directAnswer": "Your home secures the loan, so missed payments can lead to foreclosure. Variable rates can raise the payment, and falling home values can reduce or freeze the credit line."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -264,24 +264,28 @@
     ],
     "faqs": [
       {
-        "question": "How much time do pickers spend walking?",
-        "directAnswer": "Often about half of their time."
-      },
-      {
-        "question": "How do I reduce walking?",
-        "directAnswer": "Slotting by velocity, batching and zone picking."
-      },
-      {
-        "question": "What is a normal walking speed?",
-        "directAnswer": "About 2.8 mph in this model."
+        "question": "How much of a picker’s time is spent walking?",
+        "directAnswer": "Often about half. In the example, walking 65 feet at 2.8 mph takes 15.8 seconds out of 30.8 seconds per pick, which is 51%, so more than half of the paid time does not move a single item."
       },
       {
         "question": "How is cost per pick calculated?",
-        "directAnswer": "Labor cost divided by picks."
+        "directAnswer": "Labor cost divided by picks. 450 picks at 30.8 seconds each take 3.85 hours; at 22 an hour that is about 84.77 a day, or 0.19 per pick."
       },
       {
-        "question": "Do scanners help?",
-        "directAnswer": "They cut handling time but not walking."
+        "question": "What is the effect of shortening the walking distance?",
+        "directAnswer": "Slotting fast movers close to the dock can cut distance. At 45 feet per pick instead of 65, walking falls to 11.0 seconds, a pick takes 26.0 seconds, the shift takes 3.24 hours, and the saving is about 13 a day, or roughly 3,300 a year over 250 days."
+      },
+      {
+        "question": "How do I reduce walking?",
+        "directAnswer": "Slot high-velocity items near packing, batch several orders per trip, use zone picking so each picker covers a small area, and sequence pick paths so there is no backtracking."
+      },
+      {
+        "question": "What walking speed does it assume?",
+        "directAnswer": "The default is 2.8 mph, which is 4.11 feet per second (mph × 1.467). Change it to match your own measured pace, which depends on aisle width, congestion and whether a cart is pushed."
+      },
+      {
+        "question": "Do scanners and voice picking help?",
+        "directAnswer": "They cut the handling time per pick but not the walking. In the example the picker still walks 15.8 seconds of every 30.8, so to cut the cost per pick substantially, work on both the handling and the walking distance."
       }
     ],
     "limitationsAndDisclaimers": [

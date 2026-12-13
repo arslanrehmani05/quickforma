@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,27 @@
     "faqs": [
       {
         "question": "How much does a changeover cost?",
-        "directAnswer": "Crew labor plus margin lost while the machine is stopped."
+        "directAnswer": "Crew labor plus the margin lost while the machine is stopped. In the example, 35 changeovers of 1.5 hours is 52.5 hours a month; labor is 52.5 × 3 × 28 = 4,410 and lost margin is 52.5 × 180 = 9,450, so 13,860 a month, or 396 per changeover."
       },
       {
-        "question": "When does lost margin count?",
-        "directAnswer": "When the machine is a bottleneck and output cannot be recovered."
+        "question": "When should lost margin be counted?",
+        "directAnswer": "When the machine is a bottleneck and the lost output cannot be made up later. If you could recover the production by running overtime or when demand is slack, count only the labor: 4,410 a month, 52,920 a year in the example."
       },
       {
-        "question": "How can I reduce the cost?",
-        "directAnswer": "Shorten changeovers with SMED or run longer batches."
+        "question": "How can I reduce changeover cost?",
+        "directAnswer": "Apply SMED (single-minute exchange of die): do setup tasks while the machine is still running, standardize tooling, and use quick-release fixtures. Halving the changeover to 0.75 hours saves 83,160 a year in the example."
+      },
+      {
+        "question": "Are longer production runs an alternative?",
+        "directAnswer": "Yes. Halving the number of changeovers by running larger batches has the same effect on this cost, but it raises inventory and reduces flexibility, so compare it with the carrying cost of the extra stock."
       },
       {
         "question": "Do startup losses count?",
-        "directAnswer": "Not here, add them separately."
+        "directAnswer": "Not in this calculator. Scrap and slow running after a changeover are extra costs, so add them separately if they matter in your plant."
       },
       {
-        "question": "How is annual loss calculated?",
-        "directAnswer": "Monthly cost times twelve."
+        "question": "How is the annual cost calculated?",
+        "directAnswer": "Monthly cost × 12: 13,860 × 12 = 166,320. It assumes the same number of changeovers every month, so use a seasonal average if your schedule varies."
       }
     ],
     "limitationsAndDisclaimers": [

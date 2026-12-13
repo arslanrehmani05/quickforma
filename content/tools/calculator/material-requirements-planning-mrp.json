@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -242,23 +242,27 @@
     "faqs": [
       {
         "question": "What is MRP?",
-        "directAnswer": "Material requirements planning: calculating what to order and when."
+        "directAnswer": "Material requirements planning works out what to order and when, by netting demand against what you already have. For 2,500 gross requirement, 650 on hand, 400 already on order and 200 of safety stock, the net requirement is 2,500 − 650 − 400 + 200 = 1,650 units."
       },
       {
         "question": "What are net requirements?",
-        "directAnswer": "Demand not covered by existing stock and orders."
+        "directAnswer": "The demand that existing stock and open orders cannot cover. Here 1,050 units are already covered (650 + 400), and the 200 of safety stock has to be added on top, so 1,650 units must be ordered."
       },
       {
-        "question": "Why add safety stock?",
-        "directAnswer": "To protect against variability."
+        "question": "Why add safety stock to the requirement?",
+        "directAnswer": "It is a buffer for demand or supply variability. Without safety stock the net requirement would be 1,450, so the 200 units of safety stock increases the order, but keeps you from running out when demand spikes or a delivery is late."
       },
       {
-        "question": "What is a planned order release?",
-        "directAnswer": "The order quantity and the date it should be placed."
+        "question": "What is a planned order release and when is it placed?",
+        "directAnswer": "The order quantity and the date to place it. The order is released one lead time before the need date: with a 3-week lead time, units needed in week 10 are ordered in week 7."
       },
       {
-        "question": "Does it handle multiple levels?",
-        "directAnswer": "No, this is a single-item netting."
+        "question": "What about minimum order quantities or lot sizes?",
+        "directAnswer": "This calculator shows the exact net requirement, not a rounded lot. If your supplier sells in lots of 500, you would order 4 lots, 2,000 units, to cover 1,650. Round up to your lot size before placing the order."
+      },
+      {
+        "question": "Does it handle multi-level bills of materials?",
+        "directAnswer": "No. It nets one item at a time. For a component used 4 times in each finished product, first multiply the finished-goods demand (100 units needs 400 components), then enter that gross requirement here."
       }
     ],
     "limitationsAndDisclaimers": [

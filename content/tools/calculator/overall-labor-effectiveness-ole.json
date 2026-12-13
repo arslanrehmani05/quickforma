@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -270,24 +270,28 @@
     ],
     "faqs": [
       {
-        "question": "What is OLE?",
-        "directAnswer": "Overall labor effectiveness: availability × performance × quality of labor."
+        "question": "What is OLE and how is it calculated?",
+        "directAnswer": "Overall labor effectiveness is availability × performance × quality of your workforce. With 360 productive of 400 scheduled hours (90%), 335 standard hours earned in 360 hours worked (93.1%) and 4,200 good units of 4,400 (95.5%), OLE is 0.90 × 0.931 × 0.955 = 79.9%."
       },
       {
         "question": "How is OLE different from OEE?",
-        "directAnswer": "OEE measures equipment; OLE measures labor."
+        "directAnswer": "OEE measures how well equipment is used; OLE measures how well labor is used, with the same availability × performance × quality structure. A line can have a strong OEE while its crew waits idle, and OLE shows that gap."
       },
       {
         "question": "What is a good OLE?",
-        "directAnswer": "85% or more is world-class."
+        "directAnswer": "Around 85% or more is usually considered world-class. At 79.9%, the example is about 5 points short, which is roughly 20 of the 400 scheduled hours."
       },
       {
-        "question": "What is standard hours earned?",
-        "directAnswer": "Standard time credited for the work completed."
+        "question": "What are standard hours earned?",
+        "directAnswer": "The time the work should have taken according to your engineered labor standards, summed over all units completed. Dividing it by the hours actually worked gives performance: 335 ÷ 360 = 93.1%."
       },
       {
-        "question": "How do I improve OLE?",
-        "directAnswer": "Reduce idle time, improve methods and cut defects."
+        "question": "Which component should I improve first?",
+        "directAnswer": "Raise the weakest factor. In the example, lifting performance to 100% gives OLE of 85.9%, cutting defects to 1% (99% quality) gives 82.9%, and raising availability to 95% gives 84.4%, so performance has the biggest lever."
+      },
+      {
+        "question": "How much does the lost labor cost?",
+        "directAnswer": "Lost hours = scheduled hours × (1 − OLE): 400 × 20.1% ≈ 80 hours, which at 28.50 an hour is about 2,286 for the period. Getting to 85% OLE would cut the lost hours to 60, saving roughly 576."
       }
     ],
     "limitationsAndDisclaimers": [

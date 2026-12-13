@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,27 @@
     "faqs": [
       {
         "question": "What is rated capacity?",
-        "directAnswer": "Theoretical capacity adjusted for real-world efficiency."
+        "directAnswer": "Theoretical capacity adjusted for how efficiently the machines really run. 6 machines on two 8-hour shifts, 5 days a week give 480 theoretical hours; at 80% OEE the rated capacity is 384 hours a week."
       },
       {
         "question": "What is load factor?",
-        "directAnswer": "Scheduled workload as a share of rated capacity."
+        "directAnswer": "The scheduled workload as a share of rated capacity. A 340-hour workload against 384 rated hours is 88.5% loaded, leaving 44 hours of headroom."
       },
       {
-        "question": "What load is safe?",
-        "directAnswer": "Many planners aim below 90%."
+        "question": "What load factor is safe?",
+        "directAnswer": "Many planners aim to stay below about 90%, because at 100% any breakdown or rush order causes late work. At 88.5% the example is near the upper end of that range."
       },
       {
-        "question": "What if I am overloaded?",
-        "directAnswer": "Add shifts, outsource or move work."
+        "question": "What if the work center is overloaded?",
+        "directAnswer": "A 420-hour workload would be 109.4% loaded, 36 hours over rated capacity. Options are overtime, outsourcing, moving work to another center, or adding capacity, as in the next question."
       },
       {
-        "question": "Why use OEE?",
-        "directAnswer": "Machines never run the full theoretical time."
+        "question": "How much capacity does each option add?",
+        "directAnswer": "For the 420-hour load: a sixth working day lifts rated capacity to 460.8 hours (91.1% loaded), and raising OEE from 80% to 85% gives 408 hours on the original schedule. A seventh machine gives 448 hours."
+      },
+      {
+        "question": "Why use OEE rather than theoretical hours?",
+        "directAnswer": "Machines never run the full scheduled time because of changeovers, breakdowns, slow running and defects. Using theoretical hours overstates capacity by 20% in the example, which leads to promising dates you cannot meet."
       }
     ],
     "limitationsAndDisclaimers": [

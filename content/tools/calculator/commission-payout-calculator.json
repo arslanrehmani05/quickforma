@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -252,24 +252,28 @@
     ],
     "faqs": [
       {
-        "question": "What is a commission accelerator?",
-        "directAnswer": "A higher commission rate applied to sales above quota."
-      },
-      {
-        "question": "How is commission above quota calculated?",
-        "directAnswer": "Multiply the attainment above 100% by the target commission and the accelerator."
+        "question": "How is commission calculated with an accelerator?",
+        "directAnswer": "Up to quota you earn the target commission in proportion; above quota the extra attainment is multiplied by the accelerator. At 115% attainment, a 10,000 target and a 1.5× accelerator: 10,000 base + 15% × 10,000 × 1.5 = 2,250 = 12,250."
       },
       {
         "question": "What if I am below quota?",
-        "directAnswer": "You earn target commission in proportion to attainment."
+        "directAnswer": "You earn the target in proportion to attainment and there is no accelerator. At 80% attainment the payout is 8,000, 80% of the 10,000 target."
       },
       {
-        "question": "Is OTE the same as target commission?",
-        "directAnswer": "OTE includes base salary; target commission is the variable part."
+        "question": "How much does the accelerator matter?",
+        "directAnswer": "At 130% attainment with a 1.5× accelerator the payout is 14,500 (10,000 + 4,500). With a 2.0× accelerator at 115%, it would be 13,000 instead of 12,250, and with no accelerator (1.0×) it would be 11,500."
       },
       {
-        "question": "Are there payout caps?",
-        "directAnswer": "Some plans cap payouts; this tool does not."
+        "question": "What is an accelerator?",
+        "directAnswer": "A multiplier on commission earned above quota, designed to reward over-performance. Accelerators of 1.5× to 3× are common, and the rules (such as where they start and whether there are caps) come from your compensation plan."
+      },
+      {
+        "question": "Does this handle tiers or caps?",
+        "directAnswer": "No. It uses one accelerator above 100% attainment. If your plan has several tiers, caps or decelerators, calculate each tier separately and add them."
+      },
+      {
+        "question": "Is this before tax?",
+        "directAnswer": "Yes, it is gross commission. Commission is usually taxed as supplemental wages, so your take-home payment will be lower."
       }
     ],
     "limitationsAndDisclaimers": [

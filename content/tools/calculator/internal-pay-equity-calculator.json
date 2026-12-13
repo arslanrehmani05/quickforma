@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -252,24 +252,28 @@
     ],
     "faqs": [
       {
-        "question": "What is pay equity?",
-        "directAnswer": "Similar pay for similar work, regardless of unrelated personal characteristics."
+        "question": "How is the pay gap calculated?",
+        "directAnswer": "Salary minus the cohort average, as a percentage of the cohort average. An 88,000 salary against a 94,000 cohort average is 6,000 below, a variance of −6.4%."
       },
       {
-        "question": "Why is 5% used as the review threshold?",
-        "directAnswer": "It is a common screening threshold for review, not a legal standard."
+        "question": "Why does it recommend a review at 6.4%?",
+        "directAnswer": "The flag appears when the gap is more than 5% either way. At 6.4% the employee is outside that range, even though their tenure is 0.3 years longer than the cohort average, which would normally point to slightly higher pay."
       },
       {
-        "question": "Does a flag mean discrimination?",
-        "directAnswer": "No, it prompts a review of legitimate pay factors."
+        "question": "What salary would stay inside the threshold?",
+        "directAnswer": "Anything above 94,000 × 0.95 = 89,300 in this example. Closing the whole 6,000 gap would cost 6,000 a year plus payroll costs, and closing it to the threshold would take 1,300."
       },
       {
-        "question": "What is a cohort?",
-        "directAnswer": "A group of employees in comparable roles."
+        "question": "What should a cohort be?",
+        "directAnswer": "People doing comparable work: the same job family and level, location and similar experience. Mixing roles or locations makes the average, and any flag, unreliable."
       },
       {
-        "question": "Should tenure matter?",
-        "directAnswer": "It can be a legitimate factor alongside performance and scope."
+        "question": "Does this prove pay discrimination?",
+        "directAnswer": "No. It is a screening check. A gap can come from legitimate factors such as performance, skills, location or hiring-market conditions. Formal pay-equity analysis uses more variables and often a regression, and you should involve HR or legal advisers for it."
+      },
+      {
+        "question": "Should I use average or median?",
+        "directAnswer": "Median is less affected by a few very high or low salaries. This calculator uses the cohort average you enter, so enter the median instead if your cohort has outliers."
       }
     ],
     "limitationsAndDisclaimers": [

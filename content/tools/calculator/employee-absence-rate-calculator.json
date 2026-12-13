@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -217,24 +217,28 @@
     ],
     "faqs": [
       {
-        "question": "How is absenteeism rate calculated?",
-        "directAnswer": "Days lost divided by working days, times 100."
+        "question": "How is the absence rate calculated?",
+        "directAnswer": "Days lost ÷ working days × 100. 14 days lost out of 220 working days is 6.36%, with an average absence of 3.5 days per spell (14 days in 4 spells)."
       },
       {
         "question": "What is the Bradford Factor?",
-        "directAnswer": "A score that weights frequent absences: spells squared times total days."
+        "directAnswer": "A score that gives extra weight to frequent short absences: spells² × total days lost. 4 spells and 14 days gives 4² × 14 = 224."
+      },
+      {
+        "question": "Why does frequency matter so much?",
+        "directAnswer": "The same 14 days score very differently. One 14-day absence scores 1 × 14 = 14, two 7-day absences score 56, four spells score 224, and fourteen one-day absences score 14² × 14 = 2,744, because short, frequent absences are the most disruptive."
       },
       {
         "question": "What is a high Bradford score?",
-        "directAnswer": "Employers often set triggers around 50, 200 or 500."
+        "directAnswer": "Employers often set triggers around 50 for a conversation, 200 for a formal warning and 500 or more for a serious step, but the levels are a policy choice. A score is a prompt to talk, not a decision on its own."
       },
       {
-        "question": "Is it fair?",
-        "directAnswer": "It has been criticized for penalizing disability and illness; use with care."
+        "question": "Is the Bradford Factor fair?",
+        "directAnswer": "It has been criticized for penalizing people with illness or disability, because their absences may be unavoidable. Treat it with care, and consider legal obligations about medical conditions and reasonable adjustments."
       },
       {
         "question": "What counts as a spell?",
-        "directAnswer": "A continuous period of absence."
+        "directAnswer": "A continuous period of absence, even if it covers several days. Two separate days with a working day between them are two spells."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -18,8 +18,11 @@ export const FullTimeEquivalentFteCalculator: React.FC = () => {
 
   const partTimeFte = standardFullTimeHoursPerWeek > 0 ? totalPartTimeWeeklyHours / standardFullTimeHoursPerWeek : 0;
   const totalCompanyFte = fullTimeEmployees + partTimeFte;
-  // Affordable Care Act (ACA) employer mandate threshold is 50 FTEs
-  const isApplicableLargeEmployerAca = totalCompanyFte >= 50;
+  // ACA employer count: each month, every 120 hours of service by part-time staff counts as one FTE (so weekly hours × 52 ÷ 12 ÷ 120).
+  // This assumes no individual part-timer works more than 120 hours in a month (about 27 hours a week). 50 or more FTEs is a large employer.
+  const acaPartTimeFte = Math.max(0, totalPartTimeWeeklyHours) * (52 / 12) / 120;
+  const acaTotalFte = fullTimeEmployees + acaPartTimeFte;
+  const isApplicableLargeEmployerAca = acaTotalFte >= 50;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">
@@ -72,8 +75,8 @@ export const FullTimeEquivalentFteCalculator: React.FC = () => {
           />
           <ResultCard
             title="ACA Large Employer Status"
-            value={isApplicableLargeEmployerAca ? "Applicable Large Employer (ALE)" : "Small Employer (<50 FTE)"}
-            subtitle={isApplicableLargeEmployerAca ? "Subject to ACA employer mandate" : "Exempt from ACA shared responsibility"}
+            value={isApplicableLargeEmployerAca ? "Likely Applicable Large Employer" : "Likely under the 50-FTE threshold"}
+            subtitle={`ACA-style count: ${acaTotalFte.toFixed(1)} FTE (part-time hours ÷ 120 a month). Confirm with an adviser.`}
             variant="light"
           />
         </div>

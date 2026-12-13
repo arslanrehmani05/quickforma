@@ -94,7 +94,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -252,23 +252,27 @@
     "faqs": [
       {
         "question": "How do you calculate receivables turnover?",
-        "directAnswer": "Divide net credit sales by average accounts receivable."
+        "directAnswer": "Net credit sales ÷ average accounts receivable. With 1,200,000 of credit sales and receivables of 110,000 at the start and 130,000 at the end, average AR is 120,000, so turnover is 10.0."
       },
       {
-        "question": "What is DSO?",
-        "directAnswer": "Days sales outstanding: the average number of days to collect payment."
+        "question": "What is DSO and how is it related?",
+        "directAnswer": "Days sales outstanding is the average number of days it takes to collect payment: days in the period ÷ turnover = 365 ÷ 10 = 36.5 days. Compare it with your payment terms: on net-30 terms, 36.5 days means customers pay about 6.5 days late."
       },
       {
-        "question": "What is a good DSO?",
-        "directAnswer": "One close to your payment terms; lower is generally better."
+        "question": "How much cash is one day of DSO worth?",
+        "directAnswer": "Credit sales per day: 1,200,000 ÷ 365 = 3,288. Cutting DSO from 36.5 to 30 days would reduce average receivables to about 98,630, freeing roughly 21,370 of cash."
       },
       {
         "question": "Should I use total sales or credit sales?",
-        "directAnswer": "Credit sales, for accuracy."
+        "directAnswer": "Credit sales, because cash sales never create a receivable. Using total sales makes turnover look faster than it is, and DSO shorter."
       },
       {
         "question": "What does a falling turnover mean?",
-        "directAnswer": "Customers are paying more slowly."
+        "directAnswer": "Customers are paying more slowly, or credit is being extended to weaker customers. Check which accounts are overdue before the problem shows up as bad debt."
+      },
+      {
+        "question": "Can I measure it for a quarter or a month?",
+        "directAnswer": "Yes. Enter the credit sales and the average receivables for that period and set the period length (for example 90 days), so DSO is calculated over the right number of days."
       }
     ],
     "limitationsAndDisclaimers": [

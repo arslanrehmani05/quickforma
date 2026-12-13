@@ -120,7 +120,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -272,23 +272,27 @@
     "faqs": [
       {
         "question": "How do you calculate asset turnover?",
-        "directAnswer": "Divide net sales by average total assets."
+        "directAnswer": "Net sales ÷ average total assets, where average assets = (beginning + ending) ÷ 2. With 3,500,000 of sales and assets of 1,600,000 at the start and 1,900,000 at the end, average assets are 1,750,000, so turnover is 2.00."
+      },
+      {
+        "question": "Why use average assets and not the year-end figure?",
+        "directAnswer": "Assets change during the year, and sales were earned with the assets in use throughout it. Using only the ending 1,900,000 would give 1.84; the average of 1,750,000 gives the fairer 2.00."
       },
       {
         "question": "What is a good asset turnover ratio?",
-        "directAnswer": "It depends on the industry; higher is generally more efficient."
+        "directAnswer": "It depends heavily on the industry. This calculator labels 2.0 or more as high velocity, 1.0 to 2.0 as standard commercial and below 1.0 as capital-intensive. Retailers and distributors usually turn assets faster than utilities or real estate, so compare with your sector."
+      },
+      {
+        "question": "How does it connect to profitability?",
+        "directAnswer": "Return on assets = net profit margin × asset turnover. At a 6% margin, a turnover of 2.0 gives a 12% return on assets, while a business with the same margin and a turnover of 1.0 would earn only 6%."
       },
       {
         "question": "What is capital intensity?",
-        "directAnswer": "The inverse of asset turnover: assets needed per unit of sales."
+        "directAnswer": "The inverse of turnover: 1 ÷ 2.00 = 0.50 of assets for every 1 of sales. It shows how much investment the business needs to support each dollar of revenue."
       },
       {
-        "question": "Is a low ratio bad?",
-        "directAnswer": "Not necessarily; capital-heavy industries have low ratios."
-      },
-      {
-        "question": "Why use average assets?",
-        "directAnswer": "To smooth changes during the period."
+        "question": "How can I raise asset turnover?",
+        "directAnswer": "Sell more with the same assets, or hold fewer assets for the same sales: collect receivables faster, cut slow-moving inventory, sell idle equipment and lease instead of buying where it makes sense. If average assets in the example were 1,500,000, turnover would be 2.33."
       }
     ],
     "limitationsAndDisclaimers": [

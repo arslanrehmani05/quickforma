@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,31 @@
     "faqs": [
       {
         "question": "How do you calculate the quick ratio?",
-        "directAnswer": "Divide cash, securities and receivables by current liabilities."
+        "directAnswer": "(Cash + marketable securities + accounts receivable) ÷ current liabilities. With 120,000 + 45,000 + 185,000 = 350,000 of quick assets against 220,000 of current liabilities, the quick ratio is 1.59."
       },
       {
         "question": "What is a good quick ratio?",
-        "directAnswer": "At least 1.0 is a common guideline."
+        "directAnswer": "At least 1.0 is a common guideline, meaning you can pay current liabilities without selling inventory. Acceptable levels vary: businesses with fast, predictable collections can run lower than ones with slow receivables."
       },
       {
         "question": "Why exclude inventory?",
-        "directAnswer": "Inventory may take time to sell and may sell below book value."
+        "directAnswer": "Inventory may take time to sell and may sell below book value, so it is less certain than cash or receivables. Including it gives the current ratio, 2.32 in the example."
       },
       {
-        "question": "What is the difference from the current ratio?",
-        "directAnswer": "The current ratio includes inventory."
+        "question": "What if receivables are slow to collect?",
+        "directAnswer": "The quick ratio overstates liquidity if receivables are late. If only half of the 185,000 were collected in time, quick assets would be 257,500 and the ratio would fall to 1.17."
+      },
+      {
+        "question": "What is the difference from the cash ratio?",
+        "directAnswer": "The cash ratio counts only cash and securities: 165,000 ÷ 220,000 = 0.75. It is the strictest test, because it ignores receivables and inventory entirely."
       },
       {
         "question": "Can the ratio be too high?",
-        "directAnswer": "Yes, it can indicate idle cash that could be invested."
+        "directAnswer": "Yes. A very high ratio can mean idle cash that could be invested, used to pay down debt or returned to owners."
+      },
+      {
+        "question": "What happens if liabilities rise?",
+        "directAnswer": "The ratio drops quickly. If current liabilities grew by 100,000 to 320,000, the quick ratio would fall from 1.59 to 1.09, close to the 1.0 guideline."
       }
     ],
     "limitationsAndDisclaimers": [

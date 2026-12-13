@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "What is process cycle efficiency?",
-        "directAnswer": "The percentage of lead time spent adding value."
+        "directAnswer": "The share of total lead time spent on value-adding work: value-added time ÷ total lead time. With 45 minutes of work inside a 12-day lead time (11,565 minutes on a 16-hour day), it is 0.39%."
       },
       {
         "question": "Why is it so low?",
-        "directAnswer": "Products spend most time waiting in queues."
+        "directAnswer": "Products spend most of their time waiting in queues, not being worked on. In the example, 99.6% of the lead time is waiting, which is typical of batch processes with long queues between steps."
       },
       {
-        "question": "How do I raise it?",
-        "directAnswer": "Reduce queue time and WIP."
+        "question": "What is a good process cycle efficiency?",
+        "directAnswer": "Typical manufacturing and office processes are often in the low single digits, while well-run lean processes reach 25% or more. Compare with your own previous value stream map rather than with another industry."
       },
       {
-        "question": "What counts as value-added?",
-        "directAnswer": "Work the customer would pay for."
+        "question": "How much does cutting the queue help?",
+        "directAnswer": "Halving the queue from 12 to 6 days takes lead time from 12.0 to 6.0 days and doubles process cycle efficiency from 0.39% to 0.78%, without changing the 45 minutes of work at all."
       },
       {
-        "question": "What is lead time?",
-        "directAnswer": "Total elapsed time from start to finish."
+        "question": "What counts as value-added time?",
+        "directAnswer": "Only work that changes the product in a way the customer would pay for. Inspection, moving, waiting, rework and storage are not value-added, even if they are necessary today."
+      },
+      {
+        "question": "How do I find the queue time?",
+        "directAnswer": "Measure the time material or work waits between steps, for example by timing sample items from entry to exit, or use Little’s Law: lead time = work in process ÷ throughput rate."
       }
     ],
     "limitationsAndDisclaimers": [

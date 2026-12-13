@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,31 @@
     "faqs": [
       {
         "question": "What is throughput rate?",
-        "directAnswer": "Good units produced per unit of time."
+        "directAnswer": "Good units produced per hour. 3,600 good units in an 8-hour shift is 450 units an hour gross, or 496.6 units an hour net once the 0.75 hours of downtime are removed."
       },
       {
-        "question": "What is the difference between gross and net?",
-        "directAnswer": "Net excludes downtime hours."
+        "question": "What is the difference between gross and net throughput?",
+        "directAnswer": "Gross divides output by the whole shift; net divides it by the hours the line was actually running. Net (496.6) shows how fast the line runs, and gross (450) shows what the shift delivers, including stoppages."
       },
       {
-        "question": "How is 24-hour capacity calculated?",
-        "directAnswer": "The net rate times 24 hours."
+        "question": "How is the pace per unit worked out?",
+        "directAnswer": "It is 3,600 seconds ÷ the net rate: 3,600 ÷ 496.55 = 7.25 seconds per unit. This is the pace to compare with takt time or customer demand."
       },
       {
-        "question": "How can I raise throughput?",
-        "directAnswer": "Cut downtime and remove bottlenecks."
+        "question": "Can the line meet a higher demand?",
+        "directAnswer": "Compare the required rate with the net rate. If demand were 4,000 units in the same 8 hours, the line would need 4,000 ÷ 7.25 = 551.7 units an hour while running, which is 11% more than the 496.6 it delivers."
       },
       {
-        "question": "Should I count rejects?",
-        "directAnswer": "No, count only good units so the rate reflects sellable output."
+        "question": "What is the 24-hour capacity?",
+        "directAnswer": "The net rate × 24 hours: 496.55 × 24 = 11,917 units. It assumes the line runs without stopping all day, so treat it as an upper bound, not a plan."
+      },
+      {
+        "question": "How much would less downtime add?",
+        "directAnswer": "Cutting downtime from 0.75 to 0.25 hours gives 7.75 running hours; at 496.6 units an hour the shift would deliver about 3,848 units, roughly 248 more than the 3,600 now."
+      },
+      {
+        "question": "Should rejects be counted?",
+        "directAnswer": "No. Count only good units so the rate reflects sellable output. Counting rejects would overstate throughput and hide a quality problem."
       }
     ],
     "limitationsAndDisclaimers": [

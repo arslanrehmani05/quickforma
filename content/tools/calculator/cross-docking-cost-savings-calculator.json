@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -291,23 +291,27 @@
     "faqs": [
       {
         "question": "What is cross-docking?",
-        "directAnswer": "Moving goods directly from receiving to shipping without storing them."
+        "directAnswer": "Moving goods directly from receiving to shipping with little or no storage in between. It removes the putaway and storage steps, so each pallet costs only the cross-dock handling fee."
       },
       {
-        "question": "When does it work best?",
-        "directAnswer": "For predictable, high-volume flows."
+        "question": "How are the savings calculated?",
+        "directAnswer": "Traditional cost per pallet is putaway plus storage: 12.50 + 18.00 = 30.50. Over 14,000 pallets that is 427,000, against 98,000 at a 7.00 cross-dock fee, so the saving is 329,000 a year, 77%."
       },
       {
-        "question": "Does it save time?",
-        "directAnswer": "Yes, it skips storage and retrieval."
+        "question": "How sensitive is it to the cross-dock fee?",
+        "directAnswer": "Quite. At a 15.00 fee the cross-dock cost is 210,000, the saving falls to 217,000 and the percentage to 50.8%. The break-even fee is the traditional cost of 30.50 per pallet."
+      },
+      {
+        "question": "When does cross-docking work best?",
+        "directAnswer": "For predictable, high-volume flows where inbound and outbound shipments can be matched closely in time, such as retail replenishment or consolidating shipments for a few destinations."
       },
       {
         "question": "What are the risks?",
-        "directAnswer": "Tight timing and coordination are needed."
+        "directAnswer": "It needs tight timing and good information. Late trucks, mismatched quantities or damaged goods leave pallets with nowhere to go, forcing temporary storage, so build in a buffer for exceptions."
       },
       {
-        "question": "Is it cheaper than storage?",
-        "directAnswer": "Often, as in this example."
+        "question": "What does the calculator leave out?",
+        "directAnswer": "Transportation costs, any extra handling at the cross-dock, inventory carrying cost and service-level effects. The days saved are shown separately; value them using your own cost of carrying inventory."
       }
     ],
     "limitationsAndDisclaimers": [

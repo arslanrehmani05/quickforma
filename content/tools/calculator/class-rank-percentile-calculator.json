@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "How do I calculate class rank percentile?",
-        "directAnswer": "Use (1 − (rank − 0.5) ÷ class size) × 100."
+        "directAnswer": "Percentile = (1 − (rank − 0.5) ÷ class size) × 100. Rank 14 in a class of 380 gives (1 − 13.5 ÷ 380) × 100 = 96.4, so you are ahead of about 96% of the class."
       },
       {
-        "question": "What is top 10%?",
-        "directAnswer": "Rank at most one tenth of the class size."
+        "question": "What does top 3.7% mean?",
+        "directAnswer": "Your rank divided by the class size: 14 ÷ 380 = 3.7%. The percentile and the top percentage describe the same position, one from the bottom up and one from the top down."
+      },
+      {
+        "question": "What rank counts as top 10%, top 5% and top 1%?",
+        "directAnswer": "In a class of 380, the top 10% means rank 38 or better, the top 5% means rank 19 or better and the top 1% means rank 3 (3.8 rounds down). Rank 14 is in the top 5% tier."
       },
       {
         "question": "Is rank 1 the 100th percentile?",
-        "directAnswer": "It is just under 100 with this formula."
-      },
-      {
-        "question": "Do colleges care about rank?",
-        "directAnswer": "Many consider it, though fewer schools report it."
+        "directAnswer": "Not with this formula. Rank 1 of 380 gives (1 − 0.5 ÷ 380) × 100 = 99.87, because the formula counts half the person at your own rank as tied with you."
       },
       {
         "question": "What if there are ties?",
-        "directAnswer": "Schools handle ties differently."
+        "directAnswer": "Schools handle ties differently: some give tied students the same rank, others split them by a tie-breaker. Use the rank your school reports, and check whether it is based on a weighted or an unweighted GPA."
+      },
+      {
+        "question": "Do colleges care about class rank?",
+        "directAnswer": "Many consider it where it is reported, though fewer high schools report rank now. If yours does not, other measures such as GPA, course rigor and the school profile carry more weight."
       }
     ],
     "limitationsAndDisclaimers": [

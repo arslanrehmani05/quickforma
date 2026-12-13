@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,31 @@
     "faqs": [
       {
         "question": "What is conversion rate?",
-        "directAnswer": "The share of visitors who place an order."
+        "directAnswer": "The share of visitors who place an order: orders ÷ visitors. With 45,000 monthly visitors and a 2.2% rate, you get 990 orders; at 2.8% you get 1,260, which is 270 more."
       },
       {
         "question": "What is relative lift?",
-        "directAnswer": "The improvement as a percentage of the baseline rate."
+        "directAnswer": "The improvement as a percentage of the baseline rate. Going from 2.2% to 2.8% is 0.6 points, or a 27.3% relative lift (0.6 ÷ 2.2). A small absolute change can be a large relative one."
+      },
+      {
+        "question": "What is each tenth of a point worth?",
+        "directAnswer": "0.1 percentage points on 45,000 visitors is 45 more orders a month. At 85 each that is 3,825 a month, or 45,900 a year."
+      },
+      {
+        "question": "How many visitors do I need to test the change?",
+        "directAnswer": "To detect a lift from 2.2% to 2.8% with 95% confidence and 80% power, you need roughly 10,600 visitors per variant (about 21,000 in total). Smaller lifts need far more traffic, so test bigger changes if your traffic is low."
       },
       {
         "question": "Is this revenue or profit?",
-        "directAnswer": "Revenue; multiply by margin for profit."
+        "directAnswer": "Revenue. Multiply the added revenue by your margin for profit, and subtract any extra cost, such as a discount used to lift conversion."
       },
       {
         "question": "What is a good conversion rate?",
-        "directAnswer": "It varies; 2% to 3% is typical for ecommerce."
+        "directAnswer": "It varies by niche, price and traffic source; roughly 2% to 3% is typical for ecommerce. Compare against your own history and by channel, because email and returning visitors convert much better than cold traffic."
       },
       {
         "question": "How do I raise it?",
-        "directAnswer": "Improve speed, trust, product pages and checkout."
+        "directAnswer": "Improve page speed, product photos and descriptions, trust signals such as reviews and returns policies, and simplify checkout. Test one change at a time so you know what caused the lift."
       }
     ],
     "limitationsAndDisclaimers": [

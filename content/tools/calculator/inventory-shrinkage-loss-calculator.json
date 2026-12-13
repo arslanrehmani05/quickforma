@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -273,23 +273,31 @@
     "faqs": [
       {
         "question": "What is inventory shrinkage?",
-        "directAnswer": "Inventory lost to theft, error, damage or spoilage."
+        "directAnswer": "Inventory that is recorded in your books but missing when you count it, caused by theft, errors, damage, spoilage or vendor shortages. 285,000 on the books against 272,000 counted is 13,000 of shrinkage."
+      },
+      {
+        "question": "How is the shrink rate calculated?",
+        "directAnswer": "Shrinkage ÷ annual sales × 100: 13,000 ÷ 850,000 = 1.53%. As a share of book inventory it is 13,000 ÷ 285,000 = 4.56%, and averaged over the year it is about 35.62 a day."
       },
       {
         "question": "What is a normal shrink rate?",
-        "directAnswer": "About 1.4% of sales is a common retail average."
+        "directAnswer": "About 1.4% of sales is a commonly cited retail average. This calculator rates under 1.4% as normal, 1.4% to 2.0% as above average and over 2.0% as severe, so the example at 1.53% is slightly above average."
       },
       {
-        "question": "How is shrink calculated?",
-        "directAnswer": "Book inventory minus physical inventory."
+        "question": "How much would it save to reach the average?",
+        "directAnswer": "At 1.4% of 850,000 of sales, shrinkage would be 11,900, so reaching the average saves 1,100 a year. To replace the full 13,000 loss at a 30% margin, you would need about 43,333 of extra sales."
       },
       {
-        "question": "What causes shrink?",
-        "directAnswer": "Employee theft, shoplifting, admin errors, vendor fraud and spoilage."
+        "question": "What causes shrinkage?",
+        "directAnswer": "Employee theft, shoplifting, administrative and receiving errors, vendor fraud, damage and spoilage. Counting by cause (for example with cycle counts and receiving checks) shows which one to fix first."
       },
       {
-        "question": "How do I reduce it?",
-        "directAnswer": "Tighten receiving, improve counts and add loss-prevention controls."
+        "question": "What if the physical count is higher than the books?",
+        "directAnswer": "The calculator treats it as zero shrinkage, not a gain. An overage usually points to a receiving or recording error, so investigate it, since it means your books are wrong in the other direction."
+      },
+      {
+        "question": "How can I reduce shrinkage?",
+        "directAnswer": "Tighten receiving and put-away, count regularly (cycle counts catch errors sooner than one annual count), limit access to high-value stock, and add cameras or tagging where theft is the main cause."
       }
     ],
     "limitationsAndDisclaimers": [

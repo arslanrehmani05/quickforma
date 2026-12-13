@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -291,23 +291,31 @@
     "faqs": [
       {
         "question": "What is repeat purchase rate?",
-        "directAnswer": "The share of customers who buy again."
+        "directAnswer": "The share of customers who buy again. In the example, 22% of 10,000 customers (2,200) are repeat buyers, and the target of 30% would make it 3,000."
       },
       {
-        "question": "Why focus on retention?",
-        "directAnswer": "Repeat customers cost less to serve than new ones."
+        "question": "How is the added revenue worked out?",
+        "directAnswer": "Repeat buyers × repeat orders a year × average order value. Current repeat revenue is 2,200 × 2.4 × 85 = 448,800; at 30% it is 3,000 × 2.4 × 85 = 612,000, so the increase is 163,200 a year, or 16.32 per customer."
+      },
+      {
+        "question": "What is one point of repeat rate worth?",
+        "directAnswer": "Each point is 100 more repeat buyers, worth 100 × 2.4 × 85 = 20,400 a year here. That makes a 1-point improvement easy to compare with the cost of a loyalty or email program."
       },
       {
         "question": "Is this revenue or profit?",
-        "directAnswer": "Revenue; apply your margin to estimate profit."
+        "directAnswer": "Revenue. At a 40% margin, the 163,200 of added revenue is about 65,280 of gross profit. Apply your own margin, and subtract the cost of any discounts or rewards used to win the repeat orders."
       },
       {
         "question": "What is a realistic target?",
-        "directAnswer": "A few points of lift per year is common."
+        "directAnswer": "A few points of lift per year is common. Moving from 22% to 30% is ambitious, so test a smaller step first and judge it on your own data, such as repeat rate by cohort."
       },
       {
-        "question": "How do I raise repeat rate?",
-        "directAnswer": "Use lifecycle emails, loyalty and subscriptions."
+        "question": "How do I raise the repeat rate?",
+        "directAnswer": "Send lifecycle emails after the first purchase, offer a loyalty program or subscription for consumables, improve delivery and support, and recommend products that go with what the customer already bought."
+      },
+      {
+        "question": "What if customers order more often?",
+        "directAnswer": "Repeat orders per year matters as much as repeat rate. If the 800 extra repeat buyers placed 3.0 orders a year instead of 2.4, the added revenue would be 800 × 3 × 85 = 204,000 instead of 163,200."
       }
     ],
     "limitationsAndDisclaimers": [

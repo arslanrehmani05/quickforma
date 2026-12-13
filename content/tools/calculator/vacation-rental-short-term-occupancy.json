@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,31 @@
     "faqs": [
       {
         "question": "What is RevPAN?",
-        "directAnswer": "Revenue per available night: ADR times occupancy."
+        "directAnswer": "Revenue per available night: the nightly rate times occupancy. At a 245 rate and 68% occupancy, RevPAN is 166.60 for every night of the year, whether booked or not."
       },
       {
-        "question": "How are bookings calculated?",
-        "directAnswer": "Booked nights divided by average stay."
+        "question": "How are nights and bookings calculated?",
+        "directAnswer": "Booked nights = 365 × occupancy = 248. Bookings = booked nights ÷ average stay = 248 ÷ 3.5 ≈ 71. Each booking collects the cleaning fee, so cleaning income is about 71 × 140 = 9,920."
       },
       {
         "question": "What does the platform fee apply to?",
-        "directAnswer": "In this tool the commission applies to nightly revenue only, not to cleaning fees."
+        "directAnswer": "In this tool the commission applies to nightly revenue only, not to cleaning fees. At 3% of 60,760 it is 1,822.80, leaving a net nightly payout of 58,937.20."
+      },
+      {
+        "question": "How much does occupancy matter?",
+        "directAnswer": "A lot. At 75% occupancy instead of 68%, you would book 274 nights, earn 67,130 and net 65,116 after the 3% fee, about 6,179 more a year at the same rate."
+      },
+      {
+        "question": "How much does the nightly rate matter?",
+        "directAnswer": "A 10 increase, from 245 to 255, on the same 248 nights adds 2,480 of nightly revenue (about 2,406 net), if occupancy does not fall. Test price changes against the effect on bookings."
       },
       {
         "question": "Is the cleaning fee income?",
-        "directAnswer": "It usually covers cleaning costs."
+        "directAnswer": "It usually just covers the cost of cleaning, so do not count it as profit. The net payout here excludes both the cleaning income and the cleaning cost, along with utilities, supplies, taxes and platform fees on the fee."
       },
       {
         "question": "What is a good occupancy?",
-        "directAnswer": "It depends on the market and season."
+        "directAnswer": "It depends on the market and season. Compare against similar listings nearby and track occupancy by month, since a strong peak season can hide weak shoulder months."
       }
     ],
     "limitationsAndDisclaimers": [

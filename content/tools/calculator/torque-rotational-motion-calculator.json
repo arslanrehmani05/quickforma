@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,27 @@
     "faqs": [
       {
         "question": "What is the torque formula?",
-        "directAnswer": "Torque equals the lever arm times the force times the sine of the angle: τ = r × F × sin θ."
+        "directAnswer": "τ = r × F × sin θ, where r is the lever arm, F the force and θ the angle between them. A 120 N force applied perpendicular (90°) to a 0.45 m lever arm gives 0.45 × 120 × 1 = 54 N·m."
       },
       {
         "question": "Why does the angle matter?",
-        "directAnswer": "Only the component of force perpendicular to the lever arm turns the object."
+        "directAnswer": "Only the component of force perpendicular to the lever arm turns the object. At 30°, the same force and arm give 27 N·m, half the torque, since sin 30° = 0.5."
       },
       {
-        "question": "What is moment of inertia?",
-        "directAnswer": "A measure of how hard it is to change an object's rotation."
-      },
-      {
-        "question": "What units does torque use?",
-        "directAnswer": "Torque is measured in newton-meters (N·m)."
+        "question": "How does a longer lever help?",
+        "directAnswer": "Torque grows in proportion to the arm. A 0.9 m wrench instead of a 0.45 m one doubles the torque to 108 N·m for the same 120 N push, which is why long handles loosen stuck bolts."
       },
       {
         "question": "How do I get angular acceleration?",
-        "directAnswer": "Divide torque by the moment of inertia."
+        "directAnswer": "Divide the torque by the moment of inertia: α = τ ÷ I = 54 ÷ 0.80 = 67.5 rad/s². From rest, the object would be turning at 135 rad/s after 2 seconds."
+      },
+      {
+        "question": "What is moment of inertia?",
+        "directAnswer": "A measure of how hard it is to change an object’s rotation, depending on its mass and how far the mass is from the axis. The same torque spins a light, compact object much faster than a heavy, spread-out one."
+      },
+      {
+        "question": "What units does torque use?",
+        "directAnswer": "Newton-meters (N·m). To convert to foot-pounds multiply by 0.7376, so 54 N·m is about 39.8 ft·lb."
       }
     ],
     "limitationsAndDisclaimers": [

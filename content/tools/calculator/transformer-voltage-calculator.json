@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,28 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate secondary voltage?",
-        "directAnswer": "Multiply the primary voltage by the secondary-to-primary turns ratio."
+        "question": "How do you calculate the secondary voltage?",
+        "directAnswer": "Vs = Vp × Ns ÷ Np. A 120 V primary with 500 primary turns and 50 secondary turns gives 120 × 50 ÷ 500 = 12 V."
       },
       {
-        "question": "What is a step-down transformer?",
-        "directAnswer": "One with fewer secondary turns than primary, lowering the voltage."
+        "question": "Why does the current rise when the voltage falls?",
+        "directAnswer": "Power is conserved in an ideal transformer, so lower voltage means higher current. The 2 A primary becomes 2 × 500 ÷ 50 = 20 A, and the power is 240 W on both sides."
       },
       {
-        "question": "Why does current rise when voltage falls?",
-        "directAnswer": "Power is conserved, so lower voltage means higher current."
+        "question": "What is a step-up transformer?",
+        "directAnswer": "One with more secondary turns than primary, raising the voltage and lowering the current. With 2,000 secondary turns instead of 50 on a 500-turn primary at 120 V, the secondary gives 480 V at 0.5 A."
+      },
+      {
+        "question": "How do real transformers differ?",
+        "directAnswer": "They have copper and core losses, so power out is less than power in. At 95% efficiency the 240 W input would deliver 228 W, which at 12 V is 19 A, not 20."
       },
       {
         "question": "Do transformers work on DC?",
-        "directAnswer": "No, they need changing current."
+        "directAnswer": "No. They need a changing current to induce voltage in the secondary, so they work on AC (or pulsing DC), not steady DC."
       },
       {
-        "question": "Are real transformers ideal?",
-        "directAnswer": "No, they have copper and core losses."
+        "question": "What is the turns ratio?",
+        "directAnswer": "Secondary turns ÷ primary turns, here 50 ÷ 500 = 0.1. The voltage ratio equals the turns ratio, and the current ratio is its inverse."
       }
     ],
     "limitationsAndDisclaimers": [

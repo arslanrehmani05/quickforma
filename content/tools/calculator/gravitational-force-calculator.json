@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -223,24 +223,32 @@
     ],
     "faqs": [
       {
-        "question": "What is Newton's law of gravitation?",
-        "directAnswer": "Every mass attracts every other with a force proportional to the product of the masses and inversely proportional to the square of the distance."
+        "question": "What is Newton’s law of gravitation?",
+        "directAnswer": "Every mass attracts every other with a force proportional to the product of the masses and inversely proportional to the square of the distance: F = G m₁ m₂ ÷ r². For the Earth and Moon at 384,400 km it is about 1.98 × 10²⁰ N."
       },
       {
         "question": "What is G?",
-        "directAnswer": "The gravitational constant, about 6.6743×10⁻¹¹ N·m²/kg²."
+        "directAnswer": "The gravitational constant, 6.6743 × 10⁻¹¹ N·m²/kg². It is tiny, which is why gravity between everyday objects is almost impossible to notice."
       },
       {
         "question": "Is the force the same on both bodies?",
-        "directAnswer": "Yes, by Newton's third law."
+        "directAnswer": "Yes, by Newton’s third law. The Earth and Moon pull on each other with the same force, but the Moon’s acceleration is 0.0027 m/s² while the Earth’s is about 81 times smaller because its mass is 81 times larger."
       },
       {
-        "question": "Why is the Moon's acceleration small?",
-        "directAnswer": "Its mass is large, so the same force gives small acceleration."
+        "question": "What happens if the distance doubles?",
+        "directAnswer": "The force drops to a quarter. The Earth–Moon force at twice the distance would be about 4.96 × 10¹⁹ N, which shows the inverse-square law in action."
       },
       {
-        "question": "Does distance mean surface-to-surface?",
-        "directAnswer": "No, use center-to-center."
+        "question": "How does it relate to g at Earth’s surface?",
+        "directAnswer": "Use the Earth’s mass and radius (6,371 km, center to surface): G × 5.972 × 10²⁴ ÷ (6.371 × 10⁶)² ≈ 9.82 m/s², close to the familiar 9.8."
+      },
+      {
+        "question": "How strong is gravity between two people?",
+        "directAnswer": "Very weak. Two 70 kg people 1 m apart attract each other with only about 3.3 × 10⁻⁷ N, far too small to feel. Gravity only becomes obvious when at least one of the masses is as large as a planet."
+      },
+      {
+        "question": "Does distance mean surface to surface?",
+        "directAnswer": "No, use center to center. For planets and moons, add the radii to the surface gap, or enter the distance between their centers directly."
       }
     ],
     "limitationsAndDisclaimers": [

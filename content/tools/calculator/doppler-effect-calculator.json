@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "What is the Doppler effect?",
-        "directAnswer": "The change in observed frequency when a source and observer move relative to each other."
+        "directAnswer": "The change in observed frequency when a source and an observer move relative to each other. A 440 Hz source moving at 30 m/s toward you in air (343 m/s) is heard at 482.2 Hz, 9.6% higher; moving away it is heard at 404.6 Hz."
       },
       {
         "question": "Why does a siren sound lower when it passes?",
-        "directAnswer": "The source stops approaching and starts receding, lowering the observed frequency."
+        "directAnswer": "While the source approaches, wave crests are squeezed together and the pitch is higher. After it passes and recedes they are stretched, so the pitch drops. A 700 Hz ambulance siren at 25 m/s is heard at about 755 Hz approaching and 652 Hz receding."
       },
       {
-        "question": "What is the formula for an approaching source?",
-        "directAnswer": "The observed frequency is f′ = f × v ÷ (v − vₛ) for a source moving toward you."
+        "question": "What is the formula?",
+        "directAnswer": "For a source approaching a stationary observer, f′ = f × v ÷ (v − vₛ); receding, f′ = f × v ÷ (v + vₛ). In the example, 440 × 343 ÷ 313 = 482.2 Hz and 440 × 343 ÷ 373 = 404.6 Hz."
+      },
+      {
+        "question": "How does speed change the shift?",
+        "directAnswer": "Faster sources shift more: at 60 m/s the same 440 Hz source is heard at about 533 Hz approaching and 374 Hz receding. As the source speed approaches the wave speed, the approaching frequency grows without limit."
+      },
+      {
+        "question": "Does it apply to a moving observer?",
+        "directAnswer": "This calculator assumes a stationary observer and a moving source. A moving observer with a stationary source has a slightly different formula, f′ = f × (v ± v₀) ÷ v."
       },
       {
         "question": "Does it apply to light?",
-        "directAnswer": "Yes, but a relativistic formula is needed at high speeds."
-      },
-      {
-        "question": "What is Mach number?",
-        "directAnswer": "The source speed divided by the wave speed."
+        "directAnswer": "Yes, the effect also applies to light, but at high speeds you need the relativistic formula. It is the basis of radar speed guns and of the redshift astronomers measure in distant galaxies."
       }
     ],
     "limitationsAndDisclaimers": [

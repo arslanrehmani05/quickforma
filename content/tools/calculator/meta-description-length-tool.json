@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "How long should a meta description be?",
-        "directAnswer": "Around 150 to 160 characters, within about 960 pixels on desktop."
+        "directAnswer": "Around 150 to 160 characters, within about 960 pixels on desktop and about 680 pixels on mobile. Because the limit is in pixels, a description full of wide letters such as W and M is cut off sooner than one with narrow letters like i and l."
       },
       {
-        "question": "Why measure in pixels?",
-        "directAnswer": "Google truncates by pixel width."
+        "question": "Why measure in pixels and not characters?",
+        "directAnswer": "Google truncates snippets by their display width, not by their character count. The tool measures the real pixel width in your browser, using 20px Arial for titles and 14px Arial for descriptions, so the result is closer to what searchers see."
       },
       {
-        "question": "Does meta description affect rankings?",
-        "directAnswer": "Not directly, but it affects clicks."
+        "question": "What are the title and description limits?",
+        "directAnswer": "About 600 pixels for a title (roughly 55 to 60 characters) and about 960 pixels for a desktop description and 680 pixels for mobile. The sample title is 60 characters and the sample description is 127 characters."
+      },
+      {
+        "question": "Does the meta description affect rankings?",
+        "directAnswer": "Not directly, but it affects clicks. A clear description that matches the search and gives a reason to click can raise your click-through rate, which helps the page get more visits."
       },
       {
         "question": "Will Google use my description?",
-        "directAnswer": "Sometimes it writes its own snippet."
+        "directAnswer": "Sometimes. Google often writes its own snippet from the page when it thinks that matches the query better, so make sure the page itself answers the query clearly."
       },
       {
-        "question": "What about mobile?",
-        "directAnswer": "Mobile snippets cut off sooner, near 680 pixels."
+        "question": "What should a good description include?",
+        "directAnswer": "The main topic or keyword, a specific benefit or detail, and a reason to click, written for people. Give every page its own description rather than repeating one across the site."
       }
     ],
     "limitationsAndDisclaimers": [

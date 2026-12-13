@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { containsTerm } from '../../utils/textMatch';
 import { Sparkles, BarChart, CheckCircle2, AlertCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -17,8 +18,8 @@ export const HeadlineAnalyzer: React.FC = () => {
   const emotionalWords = ["build", "wealth", "smart", "critical", "danger", "thrive", "success", "mistakes", "free", "win"];
 
   const hasNumber = /\d+/.test(headline);
-  const hasPowerWord = powerWords.some((w) => headline.toLowerCase().includes(w));
-  const hasEmotionalWord = emotionalWords.some((w) => headline.toLowerCase().includes(w));
+  const hasPowerWord = powerWords.some((w) => containsTerm(headline, w));
+  const hasEmotionalWord = emotionalWords.some((w) => containsTerm(headline, w));
 
   // Score calculation
   let score = 50;

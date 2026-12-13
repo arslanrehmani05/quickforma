@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "What is the Flesch Reading Ease score?",
-        "directAnswer": "A formula that rates text from 0 to 100 using sentence length and syllables per word."
+        "directAnswer": "A 0 to 100 score from sentence length and syllables per word: 206.835 − 1.015 × (words ÷ sentences) − 84.6 × (syllables ÷ words). Higher is easier to read. The sample passage scores 2.1, which is very difficult."
       },
       {
         "question": "What is a good score?",
-        "directAnswer": "About 60 to 70 is plain English; higher is easier."
+        "directAnswer": "About 60 to 70 is plain English that most adults read easily. As a guide: 90 to 100 very easy, 80 to 90 easy, 70 to 80 fairly easy, 60 to 70 plain English, 50 to 60 fairly difficult, 30 to 50 difficult and below 30 very difficult."
+      },
+      {
+        "question": "How much does sentence length matter?",
+        "directAnswer": "A lot. At 1.5 syllables per word, 20-word sentences score 59.6 (fairly difficult, grade 9.9) while 12-word sentences score 67.8 (plain English, grade 6.8). Splitting long sentences is the quickest fix."
       },
       {
         "question": "What is the Flesch-Kincaid grade level?",
-        "directAnswer": "An estimate of the US school grade needed to understand the text."
+        "directAnswer": "An estimate of the US school grade needed to understand the text, from 0.39 × (words ÷ sentences) + 11.8 × (syllables ÷ words) − 15.59. The sample comes out at grade 15.0, college level."
       },
       {
-        "question": "Why does a long word lower the score?",
-        "directAnswer": "More syllables per word reduce the reading ease."
+        "question": "How is reading time calculated?",
+        "directAnswer": "Words ÷ 200 words per minute, shown in seconds for short texts. The 25-word sample takes about 8 seconds."
       },
       {
         "question": "Is the syllable count exact?",
-        "directAnswer": "No, it uses a heuristic and can be off for unusual words."
+        "directAnswer": "No. It uses a vowel-group heuristic with adjustments for silent e, so it can be off for unusual words, names and abbreviations. Treat the result as a guide, especially for short texts."
       }
     ],
     "limitationsAndDisclaimers": [

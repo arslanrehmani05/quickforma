@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { amortizeByPayment } from '../../utils/calculators/loanMath';
 import { CreditCard, AlertCircle, DollarSign, Clock } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -20,21 +21,10 @@ export const CreditCardMinimumPaymentCalculator: React.FC = () => {
   const monthlyRate = (aprPercent / 100) / 12;
   const firstMonthInterest = currentBalance * monthlyRate;
 
-  // Simulate payoff timeline with fixed monthly payment
-  let balance = currentBalance;
-  let months = 0;
-  let totalInterest = 0;
-  const maxMonths = 360;
-
-  if (fixedMonthlyPayment > firstMonthInterest) {
-    while (balance > 0 && months < maxMonths) {
-      months++;
-      const interest = balance * monthlyRate;
-      totalInterest += interest;
-      const principal = fixedMonthlyPayment - interest;
-      balance = Math.max(0, balance - principal);
-    }
-  }
+  // Payoff timeline from the tested loan engine (no 30-year cap; null when the payment does not cover the interest)
+  const schedule = amortizeByPayment(currentBalance, aprPercent, fixedMonthlyPayment);
+  const months = schedule ? schedule.months : 0;
+  const totalInterest = schedule ? schedule.totalInterest : 0;
 
   const isPaymentSufficient = fixedMonthlyPayment > firstMonthInterest;
 

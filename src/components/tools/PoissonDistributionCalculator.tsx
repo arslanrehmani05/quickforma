@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { poissonPmf, poissonCdf } from '../../utils/math/distributions';
 import { BarChart, Percent, Activity } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -12,21 +13,9 @@ export const PoissonDistributionCalculator: React.FC = () => {
   const lambda = Math.max(0.001, lambdaRate);
   const k = Math.max(0, Math.floor(kEvents));
 
-  // Factorial helper
-  const fact = (n: number): number => {
-    let r = 1;
-    for (let i = 2; i <= n; i++) r *= i;
-    return r;
-  };
-
-  // P(X = k) = (lambda^k * e^-lambda) / k!
-  const pExact = (Math.pow(lambda, k) * Math.exp(-lambda)) / fact(Math.min(20, k));
-
-  // Cumulative P(X <= k)
-  let pCumulative = 0;
-  for (let i = 0; i <= k; i++) {
-    pCumulative += (Math.pow(lambda, i) * Math.exp(-lambda)) / fact(i);
-  }
+  // Exact probabilities in log space, valid for any k and lambda
+  const pExact = poissonPmf(k, lambda);
+  const pCumulative = poissonCdf(k, lambda);
 
   const pGreater = Math.max(0, 1 - pCumulative);
 

@@ -21,10 +21,10 @@ export const RealEstateAppreciationCalculator: React.FC = () => {
 
   const initialEquity = purchasePrice * (downPaymentPercent / 100);
   // Future Value = P * (1 + r)^t
-  const futureValue = purchasePrice * Math.pow(1 + (annualAppreciationPercent / 100), holdingYears);
+  const futureValue = purchasePrice * Math.pow(1 + (Math.min(100, Math.max(-90, annualAppreciationPercent)) / 100), Math.min(100, Math.max(0, holdingYears)));
   const totalCapitalGain = futureValue - purchasePrice;
   const returnOnInitialEquity = initialEquity > 0 ? (totalCapitalGain / initialEquity) * 100 : 0;
-  const annualizedLeveragedRoe = holdingYears > 0 ? (Math.pow(1 + (totalCapitalGain / (initialEquity || 1)), 1 / holdingYears) - 1) * 100 : 0;
+  const annualizedLeveragedRoe = holdingYears > 0 ? (Math.pow(Math.max(0, 1 + (totalCapitalGain / (initialEquity || 1))), 1 / holdingYears) - 1) * 100 : 0;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

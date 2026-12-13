@@ -59,7 +59,7 @@ export const SpacedRepetitionScheduler: React.FC = () => {
             min={1}
             max={20}
             value={repetitionNumber}
-            onChange={(e) => setRepetitionNumber(Math.max(1, Number(e.target.value)))}
+            onChange={(e) => setRepetitionNumber(Math.min(60, Math.max(1, Math.floor(Number(e.target.value) || 1))))}
           />
           <InputField
             label="Current Easiness Factor (EF)"
@@ -68,7 +68,7 @@ export const SpacedRepetitionScheduler: React.FC = () => {
             max={3.5}
             step={0.1}
             value={easinessFactor}
-            onChange={(e) => setEasinessFactor(Math.max(1.3, Number(e.target.value)))}
+            onChange={(e) => setEasinessFactor(Math.min(5, Math.max(1.3, Number(e.target.value) || 1.3)))}
           />
           <div>
             <label htmlFor="spaced-repetition-scheduler-field-1" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">

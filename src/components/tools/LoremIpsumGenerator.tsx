@@ -17,7 +17,8 @@ export const LoremIpsumGenerator: React.FC = () => {
 
   const handleGenerate = () => {
     const result = [];
-    for (let i = 0; i < (paragraphs || 1); i++) {
+    const count = Math.min(100, Math.max(1, Math.floor(paragraphs || 1))); // 1 to 100 paragraphs
+    for (let i = 0; i < count; i++) {
       result.push(LOREM[i % LOREM.length]);
     }
     setOutput(result.join('\n\n'));

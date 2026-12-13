@@ -17,7 +17,7 @@ export const CostBenefitAnalysisCalculator: React.FC = () => {
   let pvCosts = initialCost || 0;
   let pvBenefits = 0;
 
-  for (let y = 1; y <= (horizonYears || 5); y++) {
+  for (let y = 1; y <= Math.min(100, Math.max(1, Math.floor(horizonYears || 5))); y++) { // at most 100 years
     pvCosts += (annualCost || 0) / Math.pow(1 + rate, y);
     pvBenefits += (annualBenefit || 0) / Math.pow(1 + rate, y);
   }

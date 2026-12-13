@@ -255,7 +255,7 @@ export const InvoiceGenerator: React.FC = () => {
                   min="0"
                   max="100"
                   value={data.discountPercent}
-                  onChange={(e) => setData({ ...data, discountPercent: Number(e.target.value) })}
+                  onChange={(e) => setData({ ...data, discountPercent: Math.min(100, Math.max(0, Number(e.target.value) || 0)) })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                 />
               </div>
@@ -266,7 +266,7 @@ export const InvoiceGenerator: React.FC = () => {
                   min="0"
                   max="100"
                   value={data.taxPercent}
-                  onChange={(e) => setData({ ...data, taxPercent: Number(e.target.value) })}
+                  onChange={(e) => setData({ ...data, taxPercent: Math.min(100, Math.max(0, Number(e.target.value) || 0)) })}
                   className="w-full bg-white border border-slate-300 rounded-xl px-3 py-1.5 text-xs text-slate-900 outline-none focus:border-indigo-600"
                 />
               </div>

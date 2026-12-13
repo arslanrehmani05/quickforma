@@ -39,7 +39,7 @@ export const ElectrolysisFaradayCalculator: React.FC = () => {
             type="number"
             step={0.1}
             value={currentAmps}
-            onChange={(e) => setCurrentAmps(Number(e.target.value))}
+            onChange={(e) => setCurrentAmps(Math.max(0, Number(e.target.value) || 0))}
             min={0}
           />
           <InputField
@@ -47,7 +47,7 @@ export const ElectrolysisFaradayCalculator: React.FC = () => {
             type="number"
             step={1}
             value={timeMinutes}
-            onChange={(e) => setTimeMinutes(Number(e.target.value))}
+            onChange={(e) => setTimeMinutes(Math.max(0, Number(e.target.value) || 0))}
             min={0}
           />
           <InputField
@@ -55,14 +55,14 @@ export const ElectrolysisFaradayCalculator: React.FC = () => {
             type="number"
             step={0.1}
             value={molarMass}
-            onChange={(e) => setMolarMass(Number(e.target.value))}
+            onChange={(e) => setMolarMass(Math.max(0, Number(e.target.value) || 0))}
             min={1}
           />
           <InputField
             label="Electrons Transferred (z)"
             type="number"
             value={valencyZ}
-            onChange={(e) => setValencyZ(Number(e.target.value))}
+            onChange={(e) => setValencyZ(Math.max(1, Math.round(Number(e.target.value) || 1)))}
             min={1}
             max={6}
           />

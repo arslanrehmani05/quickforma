@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { irr as solveIrr } from '../../utils/finance/irr';
 import { usdSigned, usd } from '../../utils/formatNumber';
 import { TrendingUp, DollarSign, Calculator, Percent } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
@@ -25,27 +26,9 @@ export const RealEstateIrrCalculator: React.FC = () => {
 
   const cashFlows = [-initialInvestment, year1CashFlow, year2CashFlow, year3CashFlow, year4CashFlow, year5CashFlowAndSale];
 
-  // Newton-Raphson approximation for Internal Rate of Return (IRR)
-  let irr = 0.15; // Initial guess 15%
-  for (let iter = 0; iter < 100; iter++) {
-    let npv = 0;
-    let dNpv = 0;
-    for (let t = 0; t < cashFlows.length; t++) {
-      const denom = Math.pow(1 + irr, t);
-      npv += cashFlows[t] / denom;
-      if (t > 0) {
-        dNpv -= (t * cashFlows[t]) / Math.pow(1 + irr, t + 1);
-      }
-    }
-    if (Math.abs(dNpv) < 1e-7) break;
-    const nextIrr = irr - npv / dNpv;
-    if (Math.abs(nextIrr - irr) < 1e-6) {
-      irr = nextIrr;
-      break;
-    }
-    irr = nextIrr;
-  }
-
+  // IRR: the rate where NPV = 0, solved exactly; unavailable if the cash flows have no sign change
+  const irrResult = solveIrr(cashFlows);
+  const irr = irrResult.status === 'none' ? NaN : irrResult.rate;
   const irrPercent = irr * 100;
   const totalCashReturned = year1CashFlow + year2CashFlow + year3CashFlow + year4CashFlow + year5CashFlowAndSale;
   const netTotalProfit = totalCashReturned - initialInvestment;
@@ -112,8 +95,8 @@ export const RealEstateIrrCalculator: React.FC = () => {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <ResultCard
           title="Internal Rate of Return (IRR)"
-          value={`${irrPercent.toFixed(1)}%`}
-          subtitle="Annualized compound return"
+          value={Number.isFinite(irrPercent) ? `${irrPercent.toFixed(1)}%` : "None"}
+          subtitle={Number.isFinite(irrPercent) ? "Annualized compound return" : "Needs at least one outflow and one inflow"}
           variant="indigo"
         />
         <ResultCard
@@ -139,7 +122,14 @@ export const RealEstateIrrCalculator: React.FC = () => {
       <div className="bg-slate-50 border border-slate-200 rounded-xl p-5 text-sm space-y-2">
         <h4 className="font-semibold text-slate-800">Investment Hurdle Comparison</h4>
         <p className="text-slate-600">
-          An annualized IRR of <strong className="text-slate-800">{irrPercent.toFixed(1)}%</strong> exceeds typical 8%–12% commercial real estate cost of capital hurdles, delivering an Equity Multiple of <strong className="text-slate-800">{(totalCashReturned / (initialInvestment || 1)).toFixed(2)}x</strong> over 5 years.
+          {Number.isFinite(irrPercent) ? (
+            <>
+              An annualized IRR of <strong className="text-slate-800">{irrPercent.toFixed(1)}%</strong>{" "}
+              {irrPercent >= 12 ? "is above" : irrPercent >= 8 ? "is within" : "is below"} the 8%–12% range often used as a commercial real estate cost of capital hurdle, with an Equity Multiple of <strong className="text-slate-800">{(totalCashReturned / (initialInvestment || 1)).toFixed(2)}x</strong> over 5 years.{irrResult.status === "multiple" ? " Because the cash flows change sign more than once, other rates may also set NPV to zero." : ""}
+            </>
+          ) : (
+            <>No IRR exists for these cash flows: it needs at least one outflow and at least one inflow. The Equity Multiple is <strong className="text-slate-800">{(totalCashReturned / (initialInvestment || 1)).toFixed(2)}x</strong>.</>
+          )}
         </p>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { irr as solveIrr } from '../../utils/finance/irr';
 import { usd } from '../../utils/formatNumber';
 import { BarChart3, TrendingUp, CheckCircle, XCircle } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
@@ -24,27 +25,9 @@ export const NpvIrrCalculator: React.FC = () => {
     npv += cf / Math.pow(1 + rate, idx + 1);
   });
 
-  // Calculate IRR via bisection search
-  const calculateIrr = (inv: number, cfs: number[]) => {
-    let low = -0.99;
-    let high = 5.0;
-    for (let i = 0; i < 100; i++) {
-      const mid = (low + high) / 2;
-      let val = -inv;
-      cfs.forEach((cf, idx) => {
-        val += cf / Math.pow(1 + mid, idx + 1);
-      });
-      if (Math.abs(val) < 0.001) return mid * 100;
-      if (val > 0) {
-        low = mid;
-      } else {
-        high = mid;
-      }
-    }
-    return ((low + high) / 2) * 100;
-  };
-
-  const irr = calculateIrr(initialInvestment || 0, cashFlows);
+  // IRR: the rate where NPV = 0, solved exactly (and reported as unavailable when none exists)
+  const irrResult = solveIrr([-(initialInvestment || 0), ...cashFlows]);
+  const irr = irrResult.status === 'none' ? NaN : irrResult.rate * 100;
   const totalInflows = cashFlows.reduce((a, b) => a + b, 0);
   const profitabilityIndex = (initialInvestment || 0) > 0 ? (npv + initialInvestment) / initialInvestment : 0;
 
@@ -105,7 +88,9 @@ export const NpvIrrCalculator: React.FC = () => {
                 <div className="grid grid-cols-2 gap-3 pt-2">
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Internal Rate of Return (IRR)</span>
-                    <span className="text-lg font-bold text-white">{isFinite(irr) ? `${irr.toFixed(2)}%` : "N/A"}</span>
+                    <span className="text-lg font-bold text-white">{isFinite(irr) ? `${irr.toFixed(2)}%` : "None"}</span>
+                    {irrResult.status === "multiple" && <span className="text-[11px] text-amber-300 block">Cash flows change sign more than once, so other IRRs may exist</span>}
+                    {irrResult.status === "none" && <span className="text-[11px] text-slate-400 block">No IRR: needs at least one outflow and one inflow</span>}
                   </div>
                   <div className="p-3 rounded-xl bg-white/5 border border-white/10">
                     <span className="text-[11px] text-slate-400 block">Profitability Index</span>

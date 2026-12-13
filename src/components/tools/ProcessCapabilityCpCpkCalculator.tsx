@@ -35,6 +35,7 @@ export const ProcessCapabilityCpCpkCalculator: React.FC = () => {
   if (cpk >= 2.0) capabilityTier = "Six Sigma World-Class (Cpk >= 2.0)";
   else if (cpk >= 1.67) capabilityTier = "Highly Capable (Cpk >= 1.67)";
   else if (cpk < 1.0) capabilityTier = "Incapable / Defect Producer (Cpk < 1.0)";
+  else if (cpk < 1.33) capabilityTier = "Marginal (1.00 ≤ Cpk < 1.33)";
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

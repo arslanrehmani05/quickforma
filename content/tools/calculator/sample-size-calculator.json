@@ -14,9 +14,38 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/SampleSizeCalculator.tsx",
-        "fingerprintSha256": "2fdb15c65a1242eeb242b1785ae1bcee71ab2c96e7a725807ef21388690ed3d7",
-        "charCount": 5252,
+        "fingerprintSha256": "08602c77979d4c2403ded4d0c87092fbbd44fe61ee2fd2a3076f19ffc043df4f",
+        "charCount": 5515,
         "role": "primary_component"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-09T19:01:14.685Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-09T19:01:14.685Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/SampleSizeCalculator.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },

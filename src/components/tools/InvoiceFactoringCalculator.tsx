@@ -21,7 +21,7 @@ export const InvoiceFactoringCalculator: React.FC = () => {
   const factoringFeeDollars = safeInvoice * (factoringFeePctPer30Days / 100) * (Math.max(1, daysToClientPayment) / 30);
   const rebateReturned = Math.max(0, reserveHeld - factoringFeeDollars);
   const totalCashReceived = advanceAmount + rebateReturned;
-  const effectiveApr = daysToClientPayment > 0 
+  const effectiveApr = daysToClientPayment > 0 && advanceAmount > 0
     ? ((factoringFeeDollars / advanceAmount) * (365 / daysToClientPayment)) * 100 
     : 0;
 

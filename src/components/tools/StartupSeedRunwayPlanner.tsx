@@ -15,15 +15,19 @@ export const StartupSeedRunwayPlanner: React.FC = () => {
   let cash = seedRoundRaised || 0;
   let currentBurn = startingMonthlyBurn || 0;
   let monthsDynamic = 0;
-  for (let m = 1; m <= 60; m++) {
+  let runsOut = false;
+  // Modeled for up to 100 years; if cash never runs out in that time (for example revenue covers the burn) the runway is unlimited
+  for (let m = 1; m <= 1200; m++) {
     const netBurn = Math.max(0, currentBurn - (monthlyRevenue || 0));
     if (cash < netBurn) {
       monthsDynamic = m - 1 + (cash / netBurn);
+      runsOut = true;
       break;
     }
     cash -= netBurn;
     currentBurn *= (1 + (monthlyBurnGrowthPercent || 0) / 100);
   }
+  if (!runsOut) monthsDynamic = Infinity;
 
   const staticRunwayMonths = (startingMonthlyBurn - monthlyRevenue) > 0
     ? (seedRoundRaised || 0) / (startingMonthlyBurn - monthlyRevenue)
@@ -59,7 +63,7 @@ export const StartupSeedRunwayPlanner: React.FC = () => {
               <div className="space-y-4">
                 <div className="bg-white/10 p-4 rounded-2xl border border-white/10 text-center">
                   <div className="text-xs uppercase tracking-wider text-slate-300 font-semibold mb-1">Dynamic Scaling Runway</div>
-                  <div className="text-4xl font-extrabold text-white">{monthsDynamic.toFixed(1)} Months</div>
+                  <div className="text-4xl font-extrabold text-white">{isFinite(monthsDynamic) ? `${monthsDynamic.toFixed(1)} Months` : "Cash lasts indefinitely"}</div>
                   <div className="text-xs text-indigo-200 mt-1">
                     Accounting for {monthlyBurnGrowthPercent}% monthly headcount & overhead expansion
                   </div>
@@ -73,7 +77,7 @@ export const StartupSeedRunwayPlanner: React.FC = () => {
                   <div className="bg-white/5 p-3 rounded-xl border border-white/10">
                     <span className="text-slate-400">Expansion Burn Drag:</span>
                     <p className="text-rose-300 font-bold text-sm mt-0.5">
-                      {isFinite(staticRunwayMonths) ? `-${(staticRunwayMonths - monthsDynamic).toFixed(1)} Mos Lost` : "N/A"}
+                      {isFinite(staticRunwayMonths) && isFinite(monthsDynamic) ? ((staticRunwayMonths - monthsDynamic) >= 0.05 ? `-${(staticRunwayMonths - monthsDynamic).toFixed(1)} Mos Lost` : "No drag") : "N/A"}
                     </p>
                   </div>
                 </div>

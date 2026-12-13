@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "What is ROAS?",
-        "directAnswer": "Revenue divided by ad spend."
+        "directAnswer": "Return on ad spend is revenue divided by ad spend. 10,000 of revenue from 2,500 of spend is a ROAS of 4.0x, or 400%. It measures revenue, not profit."
       },
       {
         "question": "What is POAS?",
-        "directAnswer": "Gross profit divided by ad spend; above 1 means ads pay for themselves."
+        "directAnswer": "Profit on ad spend is gross profit divided by ad spend: 4,500 ÷ 2,500 = 1.8. Above 1 the ads pay for themselves before overhead, and POAS is a more honest measure than ROAS when margins differ by product."
       },
       {
         "question": "How do I find break-even ROAS?",
-        "directAnswer": "Divide 1 by your gross margin as a decimal."
+        "directAnswer": "Divide 1 by your gross margin as a decimal, or 100 by the margin percent. At a 45% margin, break-even is 2.22x. Below that ROAS you lose money on every sale, before any other cost."
       },
       {
-        "question": "What is a good ROAS?",
-        "directAnswer": "It depends on margin; 4x is common but not universal."
+        "question": "What target ROAS should I set in Google Ads?",
+        "directAnswer": "Above break-even by enough to leave a profit. At a 45% margin, a 3.0x target leaves a profit of about 11.7% of revenue (45% − 33.3%), and a 4.0x target leaves 20%. Raising the target lowers volume, so test it in steps."
       },
       {
-        "question": "Why does margin matter?",
-        "directAnswer": "Low margins need a much higher ROAS to be profitable."
+        "question": "Why does margin matter so much?",
+        "directAnswer": "Low margins need much higher ROAS. A product with a 20% margin needs a 5.0x ROAS just to break even, so a 4.0x return that is very profitable at 45% would lose money on it."
+      },
+      {
+        "question": "What does the margin leave out?",
+        "directAnswer": "Use a gross margin after product cost, shipping and payment fees, or the ROAS will look better than it is. Returns are not counted either, so lower the margin if your return rate is high."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -96,7 +96,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -271,24 +271,28 @@
     ],
     "faqs": [
       {
-        "question": "What is included in fulfillment cost?",
-        "directAnswer": "Pick and pack, packaging, postage, storage and returns."
+        "question": "What is included in fulfillment cost per order?",
+        "directAnswer": "Pick and pack labor, packaging materials, postage, a storage allocation and an allowance for returns. In the example, 2.75 + 0.95 + 5.80 + 0.45 + 0.60 = 10.55 per order."
       },
       {
         "question": "What is a good fulfillment cost ratio?",
-        "directAnswer": "Often below 15% to 20% of order value."
+        "directAnswer": "Often below about 15% to 20% of the order value. At 10.55 on a 45.00 order, the example is 23.4%, which is high and leaves little room for product cost, marketing and profit."
       },
       {
-        "question": "How can I lower it?",
-        "directAnswer": "Reduce package size, renegotiate carrier rates and increase AOV."
-      },
-      {
-        "question": "Should I include returns?",
-        "directAnswer": "Yes, they are a real per-order cost."
+        "question": "How much does a larger order value help?",
+        "directAnswer": "Most fulfillment costs are per order, so a higher order value dilutes them. The same 10.55 is 23.4% of a 45.00 order but only 17.6% of a 60.00 order, which is why free-shipping thresholds and bundles lift margins."
       },
       {
         "question": "Is postage the biggest part?",
-        "directAnswer": "Usually yes, postage is typically the largest single component."
+        "directAnswer": "Usually yes. Here postage is 5.80 of 10.55, which is 55% of the cost. A 10% cut in postage, through carrier negotiation or smaller packaging, saves 0.58 per order and takes the ratio to 22.2%."
+      },
+      {
+        "question": "What is left after fulfillment?",
+        "directAnswer": "On a 45.00 order with a 35% gross margin, gross profit is 15.75; fulfillment of 10.55 leaves only 5.20 before advertising and overhead, which shows why fulfillment cost has to be judged against margin, not just order value."
+      },
+      {
+        "question": "Should returns be included?",
+        "directAnswer": "Yes. Returns cost postage, handling and sometimes the product, so spread the expected cost across all orders, as the 0.60 returns allowance does here."
       }
     ],
     "limitationsAndDisclaimers": [

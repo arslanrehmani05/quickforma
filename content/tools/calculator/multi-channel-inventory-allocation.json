@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "How should I split inventory across channels?",
-        "directAnswer": "Allocate in proportion to each channel's sales velocity."
+        "directAnswer": "In proportion to each channel’s sales velocity. With 45, 25 and 10 units a day (80 in total), 3,000 units split 1,688 to Amazon, 938 to Shopify and 374 to wholesale, so each channel has the same 37.5 days of supply."
       },
       {
         "question": "What is days of supply?",
-        "directAnswer": "Stock divided by average daily sales."
-      },
-      {
-        "question": "Should the best margin channel get more?",
-        "directAnswer": "You may weight it, but this tool uses pure velocity."
+        "directAnswer": "Stock divided by average daily sales: 3,000 ÷ 80 = 37.5 days. It tells you how long you can sell before running out if sales stay the same."
       },
       {
         "question": "What buffer should I target?",
-        "directAnswer": "Lead time plus safety stock, often 30 to 60 days."
+        "directAnswer": "The supplier lead time plus safety stock, often 30 to 60 days. With a 21-day lead time and 14 days of safety stock you would target 35 days, which is 80 × 35 = 2,800 units, so you would be 200 above it."
+      },
+      {
+        "question": "What happens if one channel takes off?",
+        "directAnswer": "Days of supply fall for the whole pool. If Amazon sales rose from 45 to 60 a day, total velocity would be 95 and the same 3,000 units would last only 31.6 days, so rebalance and reorder sooner."
+      },
+      {
+        "question": "Should the best-margin channel get more stock?",
+        "directAnswer": "You may want to. This tool allocates by pure sales velocity, so adjust the split by hand if one channel earns much higher margin, has penalties for stock-outs, or needs a bigger buffer."
       },
       {
         "question": "How often should I rebalance?",
-        "directAnswer": "Weekly or monthly, depending on volatility."
+        "directAnswer": "Weekly or monthly, depending on how volatile sales are. Rebalance sooner after promotions, new listings or seasonal peaks, when channel velocities change fastest."
       }
     ],
     "limitationsAndDisclaimers": [

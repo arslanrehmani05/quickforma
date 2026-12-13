@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "What is keyword density?",
-        "directAnswer": "The percentage of a text's words taken by a given keyword."
+        "directAnswer": "The percentage of a text’s words taken by a given term: count ÷ total words × 100. In the 39-word sample, \"business\" appears 3 times, a density of 7.69%. Short samples give high percentages, so judge density on a full page."
       },
       {
         "question": "What is the ideal keyword density?",
-        "directAnswer": "There is no fixed number; focus on natural writing."
+        "directAnswer": "There is no fixed number or ranking formula. Write naturally and make sure the main term appears where it fits, such as the title, headings and opening paragraph, and use related words and synonyms rather than repeating one term."
       },
       {
         "question": "What are stop words?",
-        "directAnswer": "Common words such as \"the\" and \"and\" that carry little meaning."
+        "directAnswer": "Very common words such as \"the\", \"and\" and \"of\" that carry little meaning. Turning on the filter removes them from the list so the real keywords show, while the percentages are still calculated on the total number of words."
       },
       {
         "question": "Does it count phrases?",
-        "directAnswer": "No, it counts single words only, not multi-word phrases."
+        "directAnswer": "No. It counts single words only, and words of one or two letters are skipped. For a phrase, check how often its main words appear together by searching the text."
       },
       {
-        "question": "Can density hurt rankings?",
-        "directAnswer": "Stuffing keywords can, but density alone is not a ranking formula."
+        "question": "Can keyword density hurt rankings?",
+        "directAnswer": "Stuffing a term unnaturally can, because it reads badly and search engines look for it. Density alone is not a ranking factor, so use this report to spot overuse, not to hit a target."
+      },
+      {
+        "question": "How should I use the results?",
+        "directAnswer": "Check that your main topic words are among the most frequent, that no single word dominates for unnatural reasons, and that related terms show up. Then edit for clarity rather than for numbers."
       }
     ],
     "limitationsAndDisclaimers": [

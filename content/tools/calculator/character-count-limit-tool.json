@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -205,24 +205,28 @@
     ],
     "faqs": [
       {
-        "question": "Do spaces count?",
-        "directAnswer": "Yes, spaces are included in the count."
+        "question": "Do spaces count as characters?",
+        "directAnswer": "Yes. The count is the full length of the text, including spaces and punctuation. A 167-character, 23-word post fits X (280), LinkedIn (3,000), an Instagram caption (2,200) and Pinterest (500)."
       },
       {
-        "question": "What is the X (Twitter) limit?",
-        "directAnswer": "280 characters for standard posts."
+        "question": "Which limits does the example exceed?",
+        "directAnswer": "The Instagram bio (150) by 17 characters, the Google title (60) by 107, the meta description (160) by 7 and a single SMS (160) by 7. Remaining characters turn negative when the text is over a limit."
+      },
+      {
+        "question": "What are the limits built into the tool?",
+        "directAnswer": "X post 280, LinkedIn post 3,000, Instagram caption 2,200, Instagram bio 150, Pinterest description 500, Google title 60, Google meta description 160 and SMS segment 160. Platforms can change these, so confirm with the platform before publishing."
+      },
+      {
+        "question": "Do emojis and links count differently?",
+        "directAnswer": "The tool counts the length of the text. Some platforms count emojis and links differently, and messages with emojis or other special characters may use shorter SMS segments, so leave a margin if your text includes them."
       },
       {
         "question": "How long should a meta description be?",
-        "directAnswer": "Around 150 to 160 characters."
+        "directAnswer": "Around 150 to 160 characters. Google cuts snippets by pixel width, not characters, so use the meta description length tool for an exact check."
       },
       {
-        "question": "Do emojis count as one character?",
-        "directAnswer": "This tool counts by text length; platforms may count emoji differently."
-      },
-      {
-        "question": "Are limits up to date?",
-        "directAnswer": "They are built into the tool; confirm with the platform."
+        "question": "What is the difference between characters and words?",
+        "directAnswer": "Characters count every letter, space and symbol, while words are groups separated by spaces. The example has 167 characters and 23 words; platforms with strict limits are mostly measured in characters."
       }
     ],
     "limitationsAndDisclaimers": [

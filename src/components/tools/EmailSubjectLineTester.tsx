@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { containsTerm } from '../../utils/textMatch';
 import { Mail, Smartphone, Monitor, AlertCircle, Info } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -15,7 +16,7 @@ export const EmailSubjectLineTester: React.FC = () => {
 
   // Published marketing heuristic lists for spam words
   const spamTriggers = ["free", "guaranteed", "urgent", "100%", "$$$", "winner", "risk-free", "cash", "act now", "apply now", "no cost", "order now", "congratulations"];
-  const detectedSpam = spamTriggers.filter((word) => subject.toLowerCase().includes(word));
+  const detectedSpam = spamTriggers.filter((word) => containsTerm(subject, word));
 
   const mobileCutoff = 41; // Typical iPhone / Android truncation point
   const desktopCutoff = 70; // Typical Gmail / Outlook desktop truncation point

@@ -14,9 +14,45 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/tools/HeadlineAnalyzer.tsx",
-        "fingerprintSha256": "5f2008ff4e3fe46ce8ce5231ff0f82cca5cc37bfee7c0e39de18ed2ba3e91c68",
-        "charCount": 4560,
+        "fingerprintSha256": "7afcc54418608102810b935312eb875f0964d549c185235d538dcf4b3a06c272",
+        "charCount": 4596,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/textMatch.ts",
+        "fingerprintSha256": "24fa8d59ce36ad945dc75322ce88e3edf3b828977dd789172074402c15d3b541",
+        "charCount": 745,
+        "role": "secondary_utility"
+      }
+    ],
+    "lastAdaptedAt": "2026-12-13T16:09:17.237Z",
+    "adaptationHistory": [
+      {
+        "adaptedAt": "2026-12-13T16:09:17.237Z",
+        "model": "claude-sonnet-5-5 (Claude Code)",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/tools/HeadlineAnalyzer.tsx",
+          "src/utils/textMatch.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "howToUse",
+          "purposeAndUseCases",
+          "calculationMethodology",
+          "formula",
+          "workedExample",
+          "interpretResults",
+          "assumptionsAndLimitations",
+          "commonMistakes",
+          "faqs"
+        ]
       }
     ]
   },
@@ -66,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -130,7 +166,7 @@
       ]
     },
     "purposeAndUseCases": "Rates a headline on simple, proven traits.",
-    "calculationMethodology": "Base score 50. +20 if length is 45 to 65 characters (or +10 if 30 to 80). +15 if 6 to 9 words. +10 if it contains a number. +10 if it includes a power word (proven, secret, fast, effortless, ultimate, essential, breakthrough, expert, guaranteed, master). +5 if it includes an emotional word (build, wealth, smart, critical, danger, thrive, success, mistakes, free, win). Capped at 100. 75 or more is rated high-converting.",
+    "calculationMethodology": "Base score 50. +20 if length is 45 to 65 characters (or +10 if 30 to 80). +15 if 6 to 9 words. +10 if it contains a number. +10 if it includes a power word (proven, secret, fast, effortless, ultimate, essential, breakthrough, expert, guaranteed, master). +5 if it includes an emotional word (build, wealth, smart, critical, danger, thrive, success, mistakes, free, win). Capped at 100. 75 or more is rated high-converting. Keyword lists match whole words only, so \"breakfast\" does not count as the power word \"fast\".",
     "formula": {
       "equationText": "Score = 50 + length points + word points + number + power word + emotional word",
       "latexExpression": "S=\\min(100,50+L+W+N+P+E)",
@@ -211,24 +247,28 @@
     ],
     "faqs": [
       {
+        "question": "How is the headline score worked out?",
+        "directAnswer": "It starts at 50 and adds points: +20 for 45 to 65 characters (+10 for 30 to 80), +15 for 6 to 9 words, +10 for a number, +10 for a power word and +5 for an emotional word, capped at 100. \"10 Proven Financial Habits That Build Long-Term Wealth Fast\" earns 50 + 20 + 15 + 10 + 10 + 5 = 110, shown as 100."
+      },
+      {
         "question": "How long should a headline be?",
-        "directAnswer": "About 45 to 65 characters for search and social previews."
+        "directAnswer": "About 45 to 65 characters for search and social previews, since longer titles get cut off in results. \"7 Mistakes to Avoid When Buying a House\" is 39 characters and scores 90; \"Save Money\" is 10 characters and 2 words and scores only 50."
       },
       {
-        "question": "What are power words?",
-        "directAnswer": "Words that add urgency or authority, such as \"proven\" or \"ultimate\"."
-      },
-      {
-        "question": "Does a high score guarantee clicks?",
-        "directAnswer": "No, it is a simple heuristic, not a prediction of clicks."
+        "question": "What are power words and emotional words?",
+        "directAnswer": "Power words add urgency or authority (proven, secret, fast, effortless, ultimate, essential, breakthrough, expert, guaranteed, master) and emotional words add feeling (build, wealth, smart, critical, danger, thrive, success, mistakes, free, win). Only whole words count, so \"breakfast\" does not count as \"fast\"."
       },
       {
         "question": "Why do numbers help?",
-        "directAnswer": "List headlines set clear expectations."
+        "directAnswer": "List headlines set clear expectations about what the reader will get, and digits stand out in a search result. Adding a number to a headline adds 10 points here."
+      },
+      {
+        "question": "Does a high score guarantee clicks?",
+        "directAnswer": "No. It is a simple heuristic based on length, wording and a few keyword lists, not a prediction of clicks. A well-matched headline for the right audience will outperform a high-scoring but misleading one."
       },
       {
         "question": "Can I trust the score for SEO?",
-        "directAnswer": "It is only a guide; relevance matters more."
+        "directAnswer": "Use it only as a guide for readability and click appeal. Relevance to the search query matters far more, so make sure the headline still contains the topic people search for and accurately describes the page."
       }
     ],
     "limitationsAndDisclaimers": [

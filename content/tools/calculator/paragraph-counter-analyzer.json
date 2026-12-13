@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,23 @@
     "faqs": [
       {
         "question": "How are paragraphs counted?",
-        "directAnswer": "Each non-empty line is a paragraph."
+        "directAnswer": "Each non-empty line is one paragraph, and blank lines are ignored. The three-paragraph sample has 104 words in all, an average of 34.7 words per paragraph."
       },
       {
         "question": "What is a good paragraph length?",
-        "directAnswer": "Often 40 to 75 words for web content."
+        "directAnswer": "Often 40 to 75 words for web content, with one idea per paragraph. At 34.7 words and 2.0 sentences, the sample is short and easy to scan, which suits mobile reading."
       },
       {
         "question": "How are sentences counted?",
-        "directAnswer": "By periods, exclamation marks and question marks."
+        "directAnswer": "By periods, exclamation marks and question marks followed by a space or the end of the text. Abbreviations such as \"Dr.\" or \"e.g.\" can be counted as sentence ends, so the sentence count can run a little high."
       },
       {
         "question": "How is reading time estimated?",
-        "directAnswer": "Words divided by 200 words per minute, at least one minute."
+        "directAnswer": "Words ÷ 200 words per minute, rounded up to at least one minute. The 104-word sample takes 1 minute, and a 1,000-word article takes 5 minutes."
       },
       {
-        "question": "Do blank lines count?",
-        "directAnswer": "No, blank lines are ignored when counting paragraphs."
+        "question": "Should I use shorter paragraphs online?",
+        "directAnswer": "Usually yes. Long blocks of text are harder to scan on a phone, so keep most paragraphs to two to four sentences and start each with its main point."
       }
     ],
     "limitationsAndDisclaimers": [

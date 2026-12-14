@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "What is a cap table?",
-        "directAnswer": "A table showing who owns how many shares of a company."
+        "directAnswer": "A table of who owns how many shares in a company. With 10,000,000 current shares and a 9,000,000 pre-money valuation, the price per share is 0.90, and a 1,000,000 investment buys 1,111,111 new shares."
       },
       {
         "question": "What is the difference between pre-money and post-money?",
-        "directAnswer": "Post-money equals pre-money plus the new investment."
-      },
-      {
-        "question": "How is price per share set?",
-        "directAnswer": "Pre-money valuation divided by existing fully diluted shares."
+        "directAnswer": "Pre-money is the value before the new money arrives; post-money is pre-money plus the investment: 9,000,000 + 1,000,000 = 10,000,000. The investor’s ownership is investment ÷ post-money = 10%."
       },
       {
         "question": "Who gets diluted?",
-        "directAnswer": "All existing shareholders are diluted in proportion."
+        "directAnswer": "Everyone who held shares before the round. A founder with 6,000,000 of the 10,000,000 shares owned 60% before and owns 6,000,000 ÷ 11,111,111 = 54% after the investment."
       },
       {
-        "question": "Do SAFEs and notes affect this?",
-        "directAnswer": "Yes; this calculator does not model them."
+        "question": "What happens in the next round?",
+        "directAnswer": "Dilution compounds. At a 20,000,000 pre-money valuation, a 4,000,000 round gives a new investor 16.67%, and the first investor falls from 10% to 8.33% (1,111,111 of 13,333,333 shares)."
+      },
+      {
+        "question": "How is the price per share set?",
+        "directAnswer": "Pre-money valuation ÷ current shares. A higher pre-money valuation means a higher price per share, fewer new shares and less dilution for existing holders."
+      },
+      {
+        "question": "Do SAFEs, notes and option pools matter?",
+        "directAnswer": "Yes. SAFEs and convertible notes convert into shares later, and an option pool created before the round reduces the founders’ share. This calculator shows a simple priced round without those, so add them for a fuller picture."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,27 @@
     "faqs": [
       {
         "question": "What is the Altman Z-score?",
-        "directAnswer": "A formula combining five financial ratios to estimate bankruptcy risk."
+        "directAnswer": "A formula that combines five financial ratios into one score that predicts the risk of bankruptcy: Z = 1.2X₁ + 1.4X₂ + 3.3X₃ + 0.6X₄ + 0.999X₅. The example company, with 5,000,000 of assets and 6,000,000 of sales, scores 3.03."
       },
       {
         "question": "What is a safe Z-score?",
-        "directAnswer": "Above 2.99 in the original model."
+        "directAnswer": "Above 2.99 is the safe zone, 1.81 to 2.99 is the gray zone and below 1.81 is the distress zone. At 3.03 the example is just inside the safe zone, so a small deterioration could move it."
       },
       {
-        "question": "What is the gray zone?",
-        "directAnswer": "Scores between 1.81 and 2.99 where risk is uncertain."
+        "question": "How can the zone change?",
+        "directAnswer": "If sales fell from 6,000,000 to 4,000,000 the score would drop to 2.63, in the gray zone. If EBIT dropped to zero it would fall to 2.60. Because sales and profit weigh heavily, the score reacts quickly to a bad year."
       },
       {
-        "question": "Does it work for private companies?",
-        "directAnswer": "A modified Z′-score is used for private firms."
+        "question": "What do the five ratios measure?",
+        "directAnswer": "Liquidity (working capital ÷ assets), accumulated profit (retained earnings ÷ assets), operating profitability (EBIT ÷ assets), leverage (equity value ÷ liabilities) and asset efficiency (sales ÷ assets)."
+      },
+      {
+        "question": "Does it work for private companies and services?",
+        "directAnswer": "This is the original model, built for public manufacturers. Altman published variants for private firms and non-manufacturers, with different weights and cut-offs, so the zones here are less reliable for a private company or a service business."
       },
       {
         "question": "Is it a guarantee?",
-        "directAnswer": "No, it is a statistical indicator."
+        "directAnswer": "No. It is a statistical warning, not a prediction for any one company. Use it alongside cash flow, debt maturities and the outlook for the business."
       }
     ],
     "limitationsAndDisclaimers": [

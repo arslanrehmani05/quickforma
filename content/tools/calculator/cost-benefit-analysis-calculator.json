@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "What is a benefit-cost ratio?",
-        "directAnswer": "Present value of benefits divided by present value of costs."
+        "directAnswer": "Present value of benefits ÷ present value of costs. For a 75,000 project with 12,000 a year of costs and 45,000 a year of benefits over 5 years at 7%, benefits are worth 184,509 today and costs 124,202, so the ratio is 1.49 and the NPV is 60,307."
       },
       {
         "question": "What is a good BCR?",
-        "directAnswer": "Above 1, and higher is better."
+        "directAnswer": "Above 1.0 means benefits exceed costs in today’s money, and many organizations look for 1.2 or more to leave a margin for risk. Compare projects by NPV as well, since a high ratio on a small project can add less value than a lower ratio on a large one."
       },
       {
-        "question": "Why discount?",
-        "directAnswer": "Money now is worth more than money later."
+        "question": "How does the discount rate change the answer?",
+        "directAnswer": "Higher rates shrink later benefits. At 10% the example’s BCR falls to 1.42 and the NPV to 50,096; at 15% it is 1.31 and 35,621. The project stays worthwhile, which makes it more robust."
       },
       {
-        "question": "What discount rate should I use?",
-        "directAnswer": "Your cost of capital or a required return."
+        "question": "What if the benefits are shorter-lived?",
+        "directAnswer": "Over only 3 years at 7%, the same project has a BCR of 1.11 and an NPV of 11,602, which is marginal. The horizon matters because the up-front cost is spread over fewer years of benefits."
+      },
+      {
+        "question": "What annual benefit does the project need to break even?",
+        "directAnswer": "About 30,292 a year (the present value of costs, 124,202, divided by the 4.10 annuity factor). Anything above that gives a positive NPV, so the 45,000 estimate has a comfortable cushion."
       },
       {
         "question": "How is it different from ROI?",
-        "directAnswer": "BCR discounts cash flows over time."
+        "directAnswer": "ROI usually ignores timing, while this method discounts costs and benefits to today’s money. That makes it better for projects whose costs and benefits arrive in different years."
       }
     ],
     "limitationsAndDisclaimers": [

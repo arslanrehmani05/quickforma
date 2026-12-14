@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "What is eccentricity?",
-        "directAnswer": "The ratio c ÷ a that measures how stretched a conic is."
+        "directAnswer": "How stretched a conic is: c ÷ a. For an ellipse with a = 5 and b = 3, c = 4 and e = 0.8; a circle has e = 0, and the closer e is to 1, the flatter the ellipse."
       },
       {
         "question": "How do I find the foci of an ellipse?",
-        "directAnswer": "Use c = √(a² − b²) along the major axis."
-      },
-      {
-        "question": "What are hyperbola asymptotes?",
-        "directAnswer": "Lines y = ±(b/a)x that the branches approach."
+        "directAnswer": "c = √(a² − b²) along the major axis. With a = 5 and b = 3, c = 4, so the foci are at (±4, 0) from the center."
       },
       {
         "question": "What is the area of an ellipse?",
-        "directAnswer": "The area is π times the semi-major axis times the semi-minor axis."
+        "directAnswer": "π × a × b = π × 5 × 3 = 47.124. The perimeter has no simple formula; Ramanujan’s approximation gives about 25.53 for this ellipse."
+      },
+      {
+        "question": "What are hyperbola asymptotes?",
+        "directAnswer": "The lines the branches approach: y = ±(b ÷ a)x. For a = 3 and b = 4, they are y = ±1.333x, with c = √(9 + 16) = 5 and e = 5 ÷ 3 = 1.667."
       },
       {
         "question": "Why are the c formulas different?",
-        "directAnswer": "The foci of a hyperbola lie farther from the center than its vertices."
+        "directAnswer": "For an ellipse c² = a² − b² (the foci sit inside), and for a hyperbola c² = a² + b² (they sit outside the vertices), so the eccentricity is below 1 for ellipses and above 1 for hyperbolas."
       }
     ],
     "limitationsAndDisclaimers": [

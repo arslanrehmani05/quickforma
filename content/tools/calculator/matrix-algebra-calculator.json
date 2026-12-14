@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -248,23 +248,27 @@
     "faqs": [
       {
         "question": "What is the determinant?",
-        "directAnswer": "ad − bc for a 2×2 matrix; it measures how the matrix scales area."
+        "directAnswer": "For a 2×2 matrix, ad − bc. For A = [[3, 1], [2, 4]] the determinant is 3 × 4 − 1 × 2 = 10. It tells you whether the matrix can be inverted and how it scales area."
       },
       {
         "question": "When does an inverse exist?",
-        "directAnswer": "Only when the determinant is not zero."
-      },
-      {
-        "question": "Is A × B equal to B × A?",
-        "directAnswer": "Not in general; matrix multiplication is not commutative."
+        "directAnswer": "When the determinant is not zero. A has an inverse (1 ÷ 10) × [[4, −1], [−2, 3]] = [[0.4, −0.1], [−0.2, 0.3]]."
       },
       {
         "question": "What is a singular matrix?",
-        "directAnswer": "One whose determinant is zero and which has no inverse."
+        "directAnswer": "One with a determinant of zero, so it has no inverse. [[2, 4], [1, 2]] is singular because 2 × 2 − 4 × 1 = 0: its second row is half of the first."
+      },
+      {
+        "question": "Is A × B equal to B × A?",
+        "directAnswer": "Usually not. With the example matrices, A × B = [[8, 2], [22, 8]] but B × A = [[3, 1], [19, 13]]. The order of multiplication matters."
+      },
+      {
+        "question": "How is the product calculated?",
+        "directAnswer": "Each entry is a row of the first matrix multiplied by a column of the second: the top-left entry is 3 × 1 + 1 × 5 = 8."
       },
       {
         "question": "Can I use larger matrices?",
-        "directAnswer": "Not with this tool; it handles 2×2 only."
+        "directAnswer": "This calculator handles 2×2 matrices. Larger ones need more steps, and the determinant and inverse formulas become more involved."
       }
     ],
     "limitationsAndDisclaimers": [

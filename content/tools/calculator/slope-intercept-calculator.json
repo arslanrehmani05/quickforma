@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,23 @@
     "faqs": [
       {
         "question": "How do you find the slope between two points?",
-        "directAnswer": "Divide the change in y by the change in x."
+        "directAnswer": "Rise over run: (y₂ − y₁) ÷ (x₂ − x₁). Between (1, 2) and (4, 8) it is 6 ÷ 3 = 2."
       },
       {
         "question": "What is slope-intercept form?",
-        "directAnswer": "y = mx + b, with slope m and y-intercept b."
-      },
-      {
-        "question": "How do you find the y-intercept?",
-        "directAnswer": "Compute b = y₁ − m × x₁ using either of the two points."
-      },
-      {
-        "question": "What if the line is vertical?",
-        "directAnswer": "The slope is undefined; the equation is x = constant."
+        "directAnswer": "y = mx + b, where m is the slope and b is where the line crosses the y-axis. Here m = 2 and b = 2 − 2 × 1 = 0, so the line is y = 2x."
       },
       {
         "question": "What does a negative slope mean?",
-        "directAnswer": "The line falls as x increases."
+        "directAnswer": "The line falls as x increases. Through (0, 5) and (5, 0) the slope is −1, the intercept is 5 and the line is y = −x + 5 at an angle of −45°."
+      },
+      {
+        "question": "What if the line is vertical?",
+        "directAnswer": "When x₁ = x₂ the run is zero, so the slope is undefined and there is no slope-intercept form. A vertical line is written x = 3, for example."
+      },
+      {
+        "question": "What else does the calculator show?",
+        "directAnswer": "The distance between the points (√45 = 6.708), the midpoint (2.5, 5) and the angle of the line (63.43° for slope 2)."
       }
     ],
     "limitationsAndDisclaimers": [

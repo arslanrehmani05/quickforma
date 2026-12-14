@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -211,24 +211,24 @@
     ],
     "faqs": [
       {
-        "question": "What is Cramer's rule?",
-        "directAnswer": "A method using determinants to solve linear systems: x = Dx ÷ D and y = Dy ÷ D."
+        "question": "What is Cramer’s rule?",
+        "directAnswer": "A way to solve a system with determinants: x = Dx ÷ D and y = Dy ÷ D. For 2x + 3y = 13 and 5x − y = 7, D = −17, Dx = −34 and Dy = −51, so x = 2 and y = 3."
       },
       {
         "question": "When is there no solution?",
-        "directAnswer": "When the determinant is zero but the lines are not identical, so they are parallel."
+        "directAnswer": "When D = 0 but the equations disagree, so the lines are parallel. x + y = 2 and 2x + 2y = 5 never meet, because the second says x + y = 2.5."
       },
       {
-        "question": "When are there infinitely many?",
-        "directAnswer": "When the two equations describe the same line."
+        "question": "When are there infinitely many solutions?",
+        "directAnswer": "When D = 0 and the equations are multiples of each other, so the lines coincide. x + y = 2 and 2x + 2y = 4 describe the same line."
       },
       {
         "question": "How do I check my answer?",
-        "directAnswer": "Substitute x and y into both original equations."
+        "directAnswer": "Substitute it into both equations: 2 × 2 + 3 × 3 = 13 and 5 × 2 − 3 = 7. If either is wrong, the solution is wrong."
       },
       {
         "question": "Can I solve three equations?",
-        "directAnswer": "Not with this tool, which handles two."
+        "directAnswer": "This calculator solves two equations in two unknowns. Three unknowns need three equations and a 3×3 determinant or elimination."
       }
     ],
     "limitationsAndDisclaimers": [

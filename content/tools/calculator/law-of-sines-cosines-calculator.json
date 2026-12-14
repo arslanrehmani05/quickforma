@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -260,23 +260,27 @@
     "faqs": [
       {
         "question": "What is the law of cosines?",
-        "directAnswer": "c² = a² + b² − 2ab cos C, relating the sides and an angle of any triangle."
+        "directAnswer": "c² = a² + b² − 2ab cos C. For sides 5 and 7 with a 60° angle between them, c² = 25 + 49 − 35 = 39, so c = 6.24."
       },
       {
         "question": "When do I use it?",
-        "directAnswer": "When you know two sides and the included angle, or all three sides."
+        "directAnswer": "When you know two sides and the angle between them (SAS) or all three sides (SSS) and need the rest of the triangle. For 3, 4 and 5 it gives angles of 36.87°, 53.13° and 90°."
+      },
+      {
+        "question": "What is the law of sines?",
+        "directAnswer": "a ÷ sin A = b ÷ sin B = c ÷ sin C. In the example, each ratio is 7.21: 5 ÷ sin 43.9° and 7 ÷ sin 76.1° and 6.24 ÷ sin 60° all match."
       },
       {
         "question": "How is it different from the Pythagorean theorem?",
-        "directAnswer": "It reduces to it when C = 90°."
+        "directAnswer": "Pythagoras works only for right triangles. The law of cosines reduces to it when the angle is 90°, because cos 90° = 0."
       },
       {
-        "question": "What is SAS?",
-        "directAnswer": "Side-angle-side: two sides and the angle between them."
+        "question": "How is the area found?",
+        "directAnswer": "½ ab sin C = ½ × 5 × 7 × sin 60° = 15.16. With three sides the calculator uses Heron’s formula."
       },
       {
         "question": "What about the ambiguous case?",
-        "directAnswer": "SSA can have two solutions and is not supported here."
+        "directAnswer": "Given two sides and a non-included angle (SSA), there may be two triangles, one or none. This calculator uses the SAS case, which has exactly one solution."
       }
     ],
     "limitationsAndDisclaimers": [

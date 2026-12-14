@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,23 @@
     "faqs": [
       {
         "question": "What is an arithmetic sequence?",
-        "directAnswer": "One where each term adds a constant difference."
-      },
-      {
-        "question": "What is a geometric sequence?",
-        "directAnswer": "One where each term multiplies by a constant ratio."
+        "directAnswer": "A sequence with a constant difference between terms. Starting at 2 with a difference of 3 gives 2, 5, 8, …, and the 10th term is 2 + 9 × 3 = 29."
       },
       {
         "question": "How do I sum an arithmetic sequence?",
-        "directAnswer": "Average the first and last terms and multiply by n."
+        "directAnswer": "n ÷ 2 × (first + last). For 10 terms from 2 to 29: 5 × 31 = 155. This is the idea behind Gauss’s trick for adding the numbers 1 to 100, which gives 5,050."
       },
       {
-        "question": "What if r = 1?",
-        "directAnswer": "Every term equals a₁ and the sum is a₁ × n."
+        "question": "What is a geometric sequence?",
+        "directAnswer": "A sequence where each term is the previous one times a fixed ratio. Starting at 2 with a ratio of 3 the 10th term is 2 × 3⁹ = 39,366 and the sum is 2 × (3¹⁰ − 1) ÷ 2 = 59,048."
+      },
+      {
+        "question": "What if the ratio is 1 or less than 1?",
+        "directAnswer": "With r = 1 every term is the same and the sum is a₁ × n (2 × 10 = 20). With r = 0.5, terms shrink: the 10th is 0.0039 and the sum is 3.996, approaching the limit of 4 as n grows."
       },
       {
         "question": "Can the difference be negative?",
-        "directAnswer": "Yes, the sequence then decreases."
+        "directAnswer": "Yes, it makes the sequence decrease. Starting at 20 with a difference of −3, the 10th term is −7 and the sum is 5 × (20 − 7) = 65."
       }
     ],
     "limitationsAndDisclaimers": [

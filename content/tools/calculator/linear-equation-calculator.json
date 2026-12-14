@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "How do you solve ax + b = c?",
-        "directAnswer": "Subtract b from both sides, then divide by a."
-      },
-      {
-        "question": "What if a is zero?",
-        "directAnswer": "The equation is no longer linear in x."
+        "directAnswer": "Subtract b from both sides, then divide by a: x = (c − b) ÷ a. For 3x + 6 = 18, x = (18 − 6) ÷ 3 = 4."
       },
       {
         "question": "How do I check my answer?",
-        "directAnswer": "Substitute x back into the original equation."
+        "directAnswer": "Put the answer back into the equation. For x = 4 in 3x + 6, 3 × 4 + 6 = 18, which matches c. If the two sides are not equal, recheck the signs."
       },
       {
         "question": "Can x be negative or a fraction?",
-        "directAnswer": "Yes, the solution can be any real number, including negatives and decimals."
+        "directAnswer": "Yes. 5x + 20 = 5 gives x = (5 − 20) ÷ 5 = −3, and 4x + 3 = 10 gives x = 7 ÷ 4 = 1.75. The answer does not have to be a whole number."
       },
       {
-        "question": "What about two variables?",
-        "directAnswer": "Use the system of equations solver."
+        "question": "What if a is zero?",
+        "directAnswer": "Then x disappears and the equation is not linear in x. 0x + 6 = 18 has no solution (6 never equals 18), while 0x + 6 = 6 is true for every x."
+      },
+      {
+        "question": "What about equations with two variables?",
+        "directAnswer": "One equation with two unknowns has many solutions. To find a single answer for x and y you need two equations, which the system of equations solver handles."
       }
     ],
     "limitationsAndDisclaimers": [

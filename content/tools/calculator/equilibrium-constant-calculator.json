@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "What is the difference between Kc and Kp?",
-        "directAnswer": "Kc uses molar concentrations; Kp uses partial pressures."
+        "directAnswer": "Kc uses concentrations (mol/L) and Kp uses partial pressures (atm). They are related by Kp = Kc × (RT)^Δn, with R = 0.08206 L·atm/(mol·K)."
+      },
+      {
+        "question": "How is Kp calculated here?",
+        "directAnswer": "With Kc = 0.042, T = 25 °C (298.15 K) and Δn = −1: RT = 24.47, so Kp = 0.042 ÷ 24.47 = 1.72 × 10⁻³."
       },
       {
         "question": "What is Δn?",
-        "directAnswer": "Moles of gaseous products minus moles of gaseous reactants."
+        "directAnswer": "Moles of gaseous products minus moles of gaseous reactants in the balanced equation. For N₂ + 3H₂ ⇌ 2NH₃, Δn = 2 − 4 = −2, so Kp would be Kc ÷ (RT)² (7.0 × 10⁻⁵ for this Kc)."
       },
       {
         "question": "When is Kp equal to Kc?",
-        "directAnswer": "They are equal when Δn is zero, because (RT) is raised to the power 0."
+        "directAnswer": "When Δn = 0, because (RT)⁰ = 1. If Δn = +1 instead, Kp = 0.042 × 24.47 = 1.03, much larger than Kc."
       },
       {
         "question": "Which R do I use?",
-        "directAnswer": "0.08206 L·atm/(mol·K) when pressures are in atm."
+        "directAnswer": "Use 0.08206 L·atm/(mol·K) when pressures are in atmospheres, as here. Using 8.314 J/(mol·K) would be wrong for this formula unless the pressure units change too."
       },
       {
-        "question": "Do solids count in Δn?",
-        "directAnswer": "No, only gaseous species count toward Δn."
+        "question": "Do solids and liquids count in Δn?",
+        "directAnswer": "No. Only gases count. Pure solids and liquids do not appear in the equilibrium expression, so leave them out when counting moles."
       }
     ],
     "limitationsAndDisclaimers": [

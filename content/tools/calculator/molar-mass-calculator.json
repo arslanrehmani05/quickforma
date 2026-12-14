@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "How do you calculate molar mass?",
-        "directAnswer": "Add the atomic masses of every atom in the formula."
+        "directAnswer": "Add the atomic masses of every atom in the formula. H₂SO₄ is 2 × 1.008 + 32.06 + 4 × 15.999 = 98.072 g/mol."
       },
       {
-        "question": "What is the molar mass of H2SO4?",
-        "directAnswer": "The molar mass of H2SO4 is about 98.07 grams per mole."
+        "question": "What are the molar masses of common compounds?",
+        "directAnswer": "Water (H₂O) 18.015, sodium chloride (NaCl) 58.44, glucose (C₆H₁₂O₆) 180.156 and calcium nitrate (Ca(NO₃)₂) 164.086 g/mol."
       },
       {
         "question": "How are parentheses handled?",
-        "directAnswer": "The group is multiplied by the number after the closing parenthesis."
-      },
-      {
-        "question": "Why does my textbook give a slightly different value?",
-        "directAnswer": "Different editions use slightly different atomic masses."
+        "directAnswer": "The multiplier outside applies to everything inside. In Ca(NO₃)₂ there is 1 Ca, 2 N and 6 O: 40.078 + 28.014 + 95.994 = 164.086 g/mol."
       },
       {
         "question": "What is mass percent?",
-        "directAnswer": "The share of the molar mass contributed by one element."
+        "directAnswer": "Each element’s share of the molar mass. In sulfuric acid, hydrogen is 2.016 ÷ 98.072 = 2.06%, sulfur 32.69% and oxygen 65.25%."
+      },
+      {
+        "question": "Why does my textbook give a slightly different value?",
+        "directAnswer": "Different editions use slightly different atomic weights or round them differently, for example 12.01 versus 12.011 for carbon. The difference is small, but use your course’s values for graded work."
+      },
+      {
+        "question": "How do I use molar mass?",
+        "directAnswer": "To convert grams to moles (divide by molar mass) and moles to grams (multiply). 98.072 g of sulfuric acid is exactly 1 mole."
       }
     ],
     "limitationsAndDisclaimers": [

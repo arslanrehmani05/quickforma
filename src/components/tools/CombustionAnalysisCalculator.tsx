@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { wholeNumberRatio } from '../../utils/science/formulaRatio';
 import { Flame, Atom, FlaskConical, Check } from "lucide-react";
 import { ToolHeader } from "../ui/ToolHeader";
 import { InputField } from "../ui/InputField";
@@ -28,9 +29,11 @@ export const CombustionAnalysisCalculator: React.FC = () => {
   const ratioH = (molesH / minMoles).toFixed(2);
   const ratioO = molesO > 0.001 ? (molesO / minMoles).toFixed(2) : "0.00";
 
+  // Smallest whole-number ratio: scale all ratios by the first multiplier that makes each one close to an integer
+  const whole = wholeNumberRatio(molesO > 0.001 ? [molesC / minMoles, molesH / minMoles, molesO / minMoles] : [molesC / minMoles, molesH / minMoles]);
   const formulaStr = molesO > 0.001
-    ? `C_${Math.round(parseFloat(ratioC))} H_${Math.round(parseFloat(ratioH))} O_${Math.round(parseFloat(ratioO))}`
-    : `C_${Math.round(parseFloat(ratioC))} H_${Math.round(parseFloat(ratioH))}`;
+    ? `C_${whole.values[0]} H_${whole.values[1]} O_${whole.values[2]}`
+    : `C_${whole.values[0]} H_${whole.values[1]}`;
 
   return (
     <div className="max-w-4xl mx-auto space-y-6">

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "What is centripetal force?",
-        "directAnswer": "The inward force that keeps an object moving in a circle."
-      },
-      {
-        "question": "What is the formula?",
-        "directAnswer": "Centripetal force is F = m × v² ÷ r, mass times speed squared over radius."
+        "directAnswer": "The inward force that keeps an object on a curved path. A 1,200 kg car at 20 m/s on a 50 m radius curve needs F = mv² ÷ r = 1,200 × 400 ÷ 50 = 9,600 N."
       },
       {
         "question": "Why does speed matter so much?",
-        "directAnswer": "The force grows with the square of speed."
+        "directAnswer": "Force grows with the square of speed. At 40 m/s on the same curve the inward force would be 38,400 N, four times as much, which is why fast cornering can exceed what the tires can supply."
+      },
+      {
+        "question": "How much grip does the curve need?",
+        "directAnswer": "The tires must supply 9,600 N, a lateral acceleration of 8 m/s², or 0.82 g. That needs a friction coefficient of at least 0.82, more than a wet road gives."
+      },
+      {
+        "question": "How does banking help?",
+        "directAnswer": "A banked curve lets part of the normal force point inward. The angle that needs no friction is tan θ = v² ÷ (rg) = 0.816, which is about 39°."
       },
       {
         "question": "Is centripetal force a new type of force?",
-        "directAnswer": "No, it is supplied by friction, tension, gravity or other forces."
+        "directAnswer": "No. It is the name for whatever force points toward the center: tension for a ball on a string, gravity for a planet, friction for a car."
       },
       {
         "question": "What is a g-force?",
-        "directAnswer": "The acceleration divided by 9.80665 m/s²."
+        "directAnswer": "Acceleration relative to gravity (9.80665 m/s²): 8 ÷ 9.80665 = 0.82 g here. Sustained lateral loads above about 1 g are uncomfortable in a car."
       }
     ],
     "limitationsAndDisclaimers": [

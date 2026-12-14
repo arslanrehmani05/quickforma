@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,23 @@
     "faqs": [
       {
         "question": "What is the dilution formula?",
-        "directAnswer": "The dilution formula is C₁V₁ = C₂V₂, so V₂ = C₁V₁ ÷ C₂."
+        "directAnswer": "C₁V₁ = C₂V₂. Diluting 50 mL of a 6 M stock to 1 M gives V₂ = 6 × 50 ÷ 1 = 300 mL, so you add 250 mL of solvent."
       },
       {
-        "question": "How much solvent do I add?",
-        "directAnswer": "Subtract the stock volume from the final volume."
-      },
-      {
-        "question": "Do concentration units matter?",
-        "directAnswer": "Use the same unit for C₁ and C₂."
+        "question": "How much stock do I need for a target?",
+        "directAnswer": "Rearrange: V₁ = C₂V₂ ÷ C₁. To make 100 mL of 0.1 M from a 1 M stock you need 0.1 × 100 ÷ 1 = 10 mL of stock, topped up to 100 mL."
       },
       {
         "question": "What is a dilution factor?",
-        "directAnswer": "The ratio C₁ ÷ C₂, here 6."
+        "directAnswer": "C₁ ÷ C₂, here 6. A 1-in-6 dilution has one part stock to five parts solvent. Two successive 1-in-10 dilutions give a 1-in-100 dilution."
       },
       {
-        "question": "Is volume exactly additive?",
-        "directAnswer": "Not always, so make up to the final volume mark."
+        "question": "Do concentration units matter?",
+        "directAnswer": "Only that they are the same on both sides: molarity, percent or mg/mL all work, since the formula uses a ratio. Volumes must also share a unit."
+      },
+      {
+        "question": "Is the volume exactly additive?",
+        "directAnswer": "Not always. For strong acids and some mixtures the final volume is slightly different from the sum, so for accuracy make up to the final volume mark in a volumetric flask instead of adding a measured volume."
       }
     ],
     "limitationsAndDisclaimers": [

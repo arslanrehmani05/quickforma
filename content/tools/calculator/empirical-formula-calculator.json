@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "What is an empirical formula?",
-        "directAnswer": "The simplest whole-number ratio of atoms in a compound."
+        "directAnswer": "The simplest whole-number ratio of atoms in a compound. Glucose is C₆H₁₂O₆, but its empirical formula is CH₂O."
       },
       {
         "question": "How do I find it?",
-        "directAnswer": "Convert mass percent to moles and divide by the smallest."
+        "directAnswer": "Convert each mass percentage to moles by dividing by the atomic mass, then divide all by the smallest. 40.00% C gives 3.330 mol, 6.67% H gives 6.617 mol and 53.33% O gives 3.333 mol, a ratio of 1 : 2 : 1, so CH₂O."
       },
       {
         "question": "How do I get the molecular formula?",
-        "directAnswer": "Multiply the empirical formula by molar mass divided by empirical mass."
+        "directAnswer": "Divide the molar mass by the empirical formula mass and multiply. CH₂O has a mass of 30.026 g/mol, and 180.16 ÷ 30.026 = 6, so the molecular formula is C₆H₁₂O₆."
       },
       {
-        "question": "What if ratios are fractions?",
-        "directAnswer": "Multiply all ratios by a small integer to make them whole."
+        "question": "What if the ratios are fractions?",
+        "directAnswer": "Multiply all of them by the smallest number that makes them whole: 1.5 needs ×2, 1.33 needs ×3, 1.25 needs ×4 and 1.2 needs ×5. A ratio of 1 : 1.5 : 1 becomes 2 : 3 : 2."
+      },
+      {
+        "question": "How accurate do the percentages need to be?",
+        "directAnswer": "Within about 0.1 of a whole number after scaling is usually fine. Rounding the percentages too early can push a ratio off, so keep at least three significant figures until the end."
       },
       {
         "question": "Does it work for other elements?",
-        "directAnswer": "Not here; only C, H and O."
+        "directAnswer": "This calculator uses carbon, hydrogen and oxygen. The method is the same for any elements: divide each percentage by its atomic mass and scale."
       }
     ],
     "limitationsAndDisclaimers": [

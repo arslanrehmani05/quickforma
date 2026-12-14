@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,23 @@
     "faqs": [
       {
         "question": "How do you calculate half-life decay?",
-        "directAnswer": "Raise one half to the power of elapsed time divided by half-life and multiply by the initial quantity."
+        "directAnswer": "Remaining = N₀ × 0.5^(time ÷ half-life). Cobalt-60’s half-life is 5.27 years, so after 15.81 years (3 half-lives) 100 units become 100 × 0.5³ = 12.5."
       },
       {
         "question": "What is the decay constant?",
-        "directAnswer": "The rate λ = ln 2 divided by the half-life."
+        "directAnswer": "λ = ln 2 ÷ half-life = 0.693 ÷ 5.27 = 0.1315 per year. It is the fraction that decays per unit of time in the continuous formula N = N₀ e^(−λt)."
       },
       {
         "question": "How many half-lives until 1% remains?",
-        "directAnswer": "It takes about 6.6 half-lives for 1% of the original amount to remain."
+        "directAnswer": "About 6.64 (log₂ 100), so cobalt-60 takes about 35 years to fall to 1%. To reach 10% takes 3.32 half-lives, about 17.5 years."
+      },
+      {
+        "question": "Can I use it for drugs?",
+        "directAnswer": "Yes, for drugs eliminated at a rate proportional to the amount in the body. With a 6-hour half-life, 6.25% remains after 24 hours (4 half-lives), and after about 5 half-lives almost 97% has been cleared."
       },
       {
         "question": "Does temperature affect half-life?",
-        "directAnswer": "For radioactive decay, essentially not."
-      },
-      {
-        "question": "Can I use it for drug half-life?",
-        "directAnswer": "Yes, biological half-life follows the same exponential formula."
+        "directAnswer": "Not for radioactive decay, which is set by the nucleus. For chemical reactions and drug breakdown the half-life can change with temperature and conditions."
       }
     ],
     "limitationsAndDisclaimers": [

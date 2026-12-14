@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -243,23 +243,27 @@
     "faqs": [
       {
         "question": "What is pH?",
-        "directAnswer": "The negative base-10 logarithm of the hydrogen ion concentration."
+        "directAnswer": "A measure of acidity: pH = −log₁₀[H⁺]. A pH of 3.5 means [H⁺] = 10⁻³·⁵ = 3.16 × 10⁻⁴ mol/L."
       },
       {
         "question": "How do I convert pH to pOH?",
-        "directAnswer": "Subtract the pH from 14 to get the pOH at 25 °C."
+        "directAnswer": "At 25 °C, pH + pOH = 14. For pH 3.5 the pOH is 10.5, and [OH⁻] = 10⁻¹⁰·⁵ = 3.16 × 10⁻¹¹ mol/L."
+      },
+      {
+        "question": "How much more acidic is one pH unit?",
+        "directAnswer": "Each unit is a factor of 10 in hydrogen ion concentration, so a pH 3 solution is 1,000 times more acidic than one at pH 6."
       },
       {
         "question": "What pH is neutral?",
-        "directAnswer": "A pH of 7 is neutral at 25 °C, where H⁺ equals OH⁻."
+        "directAnswer": "7 at 25 °C, where [H⁺] = [OH⁻] = 10⁻⁷ mol/L. At higher temperatures water ionizes more and neutral is slightly below 7 (about 6.1 at 100 °C)."
       },
       {
-        "question": "How do I get [H⁺] from pH?",
-        "directAnswer": "Calculate 10 to the power of negative pH."
+        "question": "What are typical pH values?",
+        "directAnswer": "Lemon juice is around 2, black coffee around 5, pure water 7, blood about 7.4 and household ammonia about 11 to 12."
       },
       {
         "question": "Is pH always between 0 and 14?",
-        "directAnswer": "Not strictly, but this scale covers most common solutions."
+        "directAnswer": "No. Concentrated strong acids can be below 0 and strong bases above 14, but this calculator covers the usual 0 to 14 range of dilute aqueous solutions."
       }
     ],
     "limitationsAndDisclaimers": [

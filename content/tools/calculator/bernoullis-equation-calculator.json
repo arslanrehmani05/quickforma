@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -241,24 +241,28 @@
     ],
     "faqs": [
       {
-        "question": "What is Bernoulli's principle?",
-        "directAnswer": "In steady flow, an increase in speed comes with a decrease in pressure."
+        "question": "What is Bernoulli’s principle?",
+        "directAnswer": "In a steady flow of an ideal fluid, faster flow goes with lower pressure: P + ½ρv² + ρgh stays constant. Water at 200 kPa and 2 m/s speeds up to 8 m/s in the narrow section and drops to 170 kPa."
       },
       {
         "question": "What is the continuity equation?",
-        "directAnswer": "A₁v₁ = A₂v₂ for an incompressible fluid."
+        "directAnswer": "A₁v₁ = A₂v₂: the flow rate stays the same, so halving the diameter (quartering the area) makes the velocity four times higher: 2 × (10 ÷ 5)² = 8 m/s. The flow rate here is about 15.7 L/s."
       },
       {
         "question": "What is a Venturi meter?",
-        "directAnswer": "A pipe constriction used to measure flow from pressure drop."
+        "directAnswer": "A pipe with a narrow throat used to measure flow. The pressure drop between the wide and narrow sections (30 kPa here) tells you the velocity and so the flow rate."
+      },
+      {
+        "question": "What happens with a narrower constriction?",
+        "directAnswer": "At a 3 cm throat the velocity would be 22.2 m/s and the formula gives a negative pressure of about −45 kPa, which is impossible: the liquid would cavitate (boil) instead, so the ideal equation no longer applies."
       },
       {
         "question": "Does it include height differences?",
-        "directAnswer": "No, the pipe is assumed horizontal."
+        "directAnswer": "No, it assumes the two points are at the same height. If they differ, add ρgΔh to the balance."
       },
       {
         "question": "Why does pressure fall at the constriction?",
-        "directAnswer": "Kinetic energy rises while the total stays constant."
+        "directAnswer": "The fluid gains kinetic energy as it speeds up, and with no energy added, that energy comes from pressure. Friction and turbulence, which the ideal equation ignores, lower the downstream pressure further in real pipes."
       }
     ],
     "limitationsAndDisclaimers": [

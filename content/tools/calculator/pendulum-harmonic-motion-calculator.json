@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,23 @@
     "faqs": [
       {
         "question": "What is the formula for a pendulum period?",
-        "directAnswer": "The period is T = 2π√(L ÷ g) for small swings."
+        "directAnswer": "T = 2π√(L ÷ g). A 1.2 m pendulum on Earth swings with a period of 2π × √(1.2 ÷ 9.80665) = 2.198 s, a frequency of 0.455 Hz."
       },
       {
         "question": "Does mass affect the period?",
-        "directAnswer": "No, the period of a simple pendulum does not depend on the mass of the bob."
+        "directAnswer": "No. The bob’s mass cancels out, so a heavy and a light bob on the same length swing at the same rate."
       },
       {
         "question": "Does amplitude matter?",
-        "directAnswer": "Only slightly for small angles."
+        "directAnswer": "Only slightly for small swings. The formula is accurate for angles under about 15° (an error of roughly 0.4%); at 30° the true period is about 1.7% longer."
       },
       {
         "question": "How long is a seconds pendulum?",
-        "directAnswer": "About 0.994 m, with a two-second full period."
+        "directAnswer": "One that takes 1 second each way (a 2-second period) has L = gT² ÷ 4π² = 0.994 m, close to a meter."
       },
       {
-        "question": "How does gravity change the period?",
-        "directAnswer": "Lower gravity lengthens the period."
+        "question": "How does gravity or length change the period?",
+        "directAnswer": "On the Moon (g = 1.62) the same 1.2 m pendulum has a period of 5.41 s. Doubling the length to 2.4 m increases the period by √2, to 3.11 s."
       }
     ],
     "limitationsAndDisclaimers": [

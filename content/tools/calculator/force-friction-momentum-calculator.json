@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,24 @@
     ],
     "faqs": [
       {
-        "question": "What is Newton's second law?",
-        "directAnswer": "Net force equals mass times acceleration."
+        "question": "What is Newton’s second law?",
+        "directAnswer": "F = m × a. A 10 kg object accelerating at 2.5 m/s² needs a net force of 25 N."
       },
       {
         "question": "What is momentum?",
-        "directAnswer": "Momentum is mass times velocity, measured in kg·m/s."
+        "directAnswer": "Mass times velocity: 10 × 15 = 150 kg·m/s. The change in momentum equals force times time, so 25 N applied for 6 s changes the momentum by 150 kg·m/s."
       },
       {
         "question": "What is the difference between mass and weight?",
-        "directAnswer": "Mass is the amount of matter; weight is the gravitational force on it."
-      },
-      {
-        "question": "What units are used?",
-        "directAnswer": "Kilograms, meters and seconds, giving newtons."
+        "directAnswer": "Mass (10 kg) is the amount of matter and does not change; weight is the force of gravity on it, m × g = 98.07 N on Earth. On the Moon (g = 1.62) the same mass weighs only 16.2 N."
       },
       {
         "question": "Does it include friction?",
-        "directAnswer": "No, it computes net force from the acceleration you enter."
+        "directAnswer": "No, the force shown is the net force. If friction acts, add it: with a coefficient of 0.3 on a flat surface, friction is 0.3 × 98.07 = 29.4 N, so you would need 25 + 29.4 = 54.4 N applied to get the same acceleration."
+      },
+      {
+        "question": "What units are used?",
+        "directAnswer": "Mass in kilograms, acceleration in m/s², velocity in m/s, force in newtons (kg·m/s²) and momentum in kg·m/s."
       }
     ],
     "limitationsAndDisclaimers": [

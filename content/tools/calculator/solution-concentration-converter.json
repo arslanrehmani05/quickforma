@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,23 @@
     "faqs": [
       {
         "question": "What is the difference between molarity and molality?",
-        "directAnswer": "Molarity is moles per liter of solution; molality is moles per kilogram of solvent."
+        "directAnswer": "Molarity is moles per liter of solution; molality is moles per kilogram of solvent. In the example, 58.44 g of NaCl in 1 L of solution is 1.000 M but 1.009 m, because the solvent weighs 991.56 g."
       },
       {
         "question": "Why is density needed?",
-        "directAnswer": "To convert between solution volume and mass."
+        "directAnswer": "To turn a volume of solution into a mass, so the solvent mass can be found: 1 L × 1.05 g/mL = 1,050 g of solution, minus 58.44 g of salt leaves 991.56 g of water."
       },
       {
         "question": "Does molality change with temperature?",
-        "directAnswer": "No, because it uses masses."
+        "directAnswer": "No. Mass does not change with temperature, while volume does, so molality is preferred for properties such as boiling point elevation and freezing point depression."
       },
       {
         "question": "What is ppm?",
-        "directAnswer": "Parts per million by mass: milligrams of solute per kilogram of solution."
+        "directAnswer": "Parts per million by mass: solute mass ÷ solution mass × 1,000,000. Here 58.44 ÷ 1,050 gives 55,657 ppm, the same as 5.566%, since 1% is 10,000 ppm."
       },
       {
-        "question": "Why a validity warning?",
-        "directAnswer": "The solute mass cannot exceed the solution mass."
+        "question": "When is molarity almost equal to molality?",
+        "directAnswer": "In dilute aqueous solutions, where the density is close to 1 g/mL. As the solution becomes more concentrated or denser, the two values drift apart."
       }
     ],
     "limitationsAndDisclaimers": [

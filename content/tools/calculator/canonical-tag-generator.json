@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "What is a canonical tag?",
-        "directAnswer": "A tag that names the preferred URL when similar pages exist."
+        "directAnswer": "A link element in the page head that tells search engines which URL is the preferred version when several URLs show the same or similar content, so ranking signals are consolidated onto one address."
       },
       {
-        "question": "Where do I place it?",
-        "directAnswer": "In the head of the page, or as an HTTP header."
+        "question": "What does the output look like?",
+        "directAnswer": "For https://quickforma.com and /tools/business-valuation-calculator it gives <link rel=\"canonical\" href=\"https://quickforma.com/tools/business-valuation-calculator\" /> and the matching HTTP header Link: <URL>; rel=\"canonical\"."
       },
       {
         "question": "Should I strip query parameters?",
-        "directAnswer": "Usually, if they do not change the content."
+        "directAnswer": "Strip tracking parameters such as ?utm_source=... or ?ref=... because they do not change the content. Keep parameters that do change it, such as a product ID or a page number in a paginated list."
       },
       {
         "question": "Do I need a trailing slash?",
-        "directAnswer": "Pick one style and stay consistent."
+        "directAnswer": "Pick one style and use it everywhere, including internal links, sitemaps and redirects. Mixed styles create duplicate URLs, which is what the canonical tag is meant to resolve."
+      },
+      {
+        "question": "What mistakes should I avoid?",
+        "directAnswer": "Use absolute URLs, point to a page that returns 200 (not a redirect, 404 or noindex page) and use only one canonical per page. A canonical is a hint, so search engines may ignore it if it conflicts with other signals."
       },
       {
         "question": "What is hreflang?",
-        "directAnswer": "Tags that point to alternate language versions of a page."
+        "directAnswer": "Tags that point to alternate language or region versions of a page. Each version should have a self-referencing canonical and list all the alternates, including itself."
       }
     ],
     "limitationsAndDisclaimers": [

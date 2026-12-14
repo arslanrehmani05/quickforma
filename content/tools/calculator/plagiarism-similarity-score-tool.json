@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -211,24 +211,28 @@
     ],
     "faqs": [
       {
-        "question": "What is Jaccard similarity?",
-        "directAnswer": "The share of distinct words that two texts have in common."
+        "question": "How are the two scores calculated?",
+        "directAnswer": "Jaccard similarity = distinct words in both texts ÷ distinct words in either text. The sample shares 14 of 22, which is 63.6%. The phrase match is the share of the original’s 3-word sequences that reappear: 9 of 15, which is 60.0%."
       },
       {
-        "question": "What is a 3-gram?",
-        "directAnswer": "A sequence of three consecutive words."
+        "question": "What do the extremes mean?",
+        "directAnswer": "Identical texts score 100% on both measures, and texts with no words in common score 0%. Most real writing shares many common words, so a moderate Jaccard score alone proves little."
+      },
+      {
+        "question": "Why is the phrase match more telling?",
+        "directAnswer": "Two authors can easily use the same words, but sharing whole 3-word runs in the same order is much less likely by chance. A high phrase match deserves a closer read."
       },
       {
         "question": "Is this a plagiarism checker?",
-        "directAnswer": "No, it only compares two texts you provide."
-      },
-      {
-        "question": "What score is concerning?",
-        "directAnswer": "There is no fixed number; high phrase matches deserve a closer read."
+        "directAnswer": "No. It compares only the two texts you paste. It does not search the web or a database of sources, so it cannot tell you whether a text was copied from elsewhere."
       },
       {
         "question": "Does it catch paraphrasing?",
-        "directAnswer": "Only partly, since it matches exact words."
+        "directAnswer": "Only partly. It matches exact words, so careful rewording lowers both scores even when the ideas are copied. Judge the sources, not just the number."
+      },
+      {
+        "question": "What score is a problem?",
+        "directAnswer": "There is no fixed threshold. Quotation marks and common phrases raise scores legitimately, so read the matching passages to see whether they are quoted or cited."
       }
     ],
     "limitationsAndDisclaimers": [

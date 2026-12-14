@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,27 @@
     "faqs": [
       {
         "question": "What is alt text?",
-        "directAnswer": "A text description of an image for screen readers and when images fail to load."
+        "directAnswer": "A short text description of an image, read aloud by screen readers and shown if the image fails to load. It makes images usable for people who cannot see them and gives search engines context."
+      },
+      {
+        "question": "How is the score worked out?",
+        "directAnswer": "It starts at 100. Subtract 25 for starting with \"image of\", \"picture of\", \"photo of\" or \"graphic of\", 35 for ending in a file extension such as .jpg, 30 for an informative image under 15 characters and 20 for more than 125 characters."
+      },
+      {
+        "question": "Can you show an example?",
+        "directAnswer": "\"Chart showing quarterly EBITDA profit margin growth comparing fiscal year 2025 against 2026\" is 91 characters and scores 100. \"Image of a dog.jpg\" loses 25 and 35 and scores 40, and \"Logo\" loses 30 and scores 70."
       },
       {
         "question": "How long should alt text be?",
-        "directAnswer": "Usually 30 to 125 characters."
-      },
-      {
-        "question": "Should I start with \"image of\"?",
-        "directAnswer": "No, screen readers already announce an image."
+        "directAnswer": "Aim for a clear phrase or sentence, usually between about 30 and 125 characters. Longer descriptions, such as for a complex chart, are better placed in the page text with the alt text pointing to it."
       },
       {
         "question": "What about decorative images?",
-        "directAnswer": "Use empty alt text so screen readers skip them."
+        "directAnswer": "Give purely decorative images an empty alt attribute (alt=\"\") so screen readers skip them. For functional images, such as a button icon, describe the action (\"Search\"), not the picture."
       },
       {
         "question": "Does alt text help SEO?",
-        "directAnswer": "It gives search engines context about the image."
+        "directAnswer": "It gives search engines context about the image and can help it appear in image search, but write for people first. Stuffing keywords makes it worse for screen reader users."
       }
     ],
     "limitationsAndDisclaimers": [

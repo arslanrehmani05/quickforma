@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -271,23 +271,27 @@
     "faqs": [
       {
         "question": "What is a bill of materials?",
-        "directAnswer": "A list of the materials and components needed to make a product."
+        "directAnswer": "The list of everything that goes into a product, with costs. Here raw materials 34.50 + hardware 6.20 + packaging 3.80 give 44.50 of direct materials."
       },
       {
         "question": "What is prime cost?",
-        "directAnswer": "Direct materials plus direct labor."
+        "directAnswer": "Direct materials plus direct labor: 44.50 + 19.50 (0.75 hours at 26.00) = 64.00. Adding 20% overhead (12.80) gives the unit cost of 76.80."
       },
       {
         "question": "How is the wholesale price set?",
-        "directAnswer": "Unit cost divided by one minus the target margin."
+        "directAnswer": "Unit cost ÷ (1 − target margin): 76.80 ÷ 0.55 = 139.64 for a 45% margin, a gross profit of 62.84 per unit. At a 50% margin the wholesale price would be 153.60."
       },
       {
         "question": "Why a 2x retail markup?",
-        "directAnswer": "Keystone pricing is a common retail convention."
+        "directAnswer": "Many retailers double the wholesale price (keystone pricing), so retail is 139.64 × 2 = 279.27. Your retailer’s markup may differ, so check it before planning."
+      },
+      {
+        "question": "How sensitive is it to overhead?",
+        "directAnswer": "At 30% overhead instead of 20%, the unit cost rises from 76.80 to 83.20, and the wholesale price at a 45% margin from 139.64 to 151.27."
       },
       {
         "question": "Should I include scrap?",
-        "directAnswer": "Yes, add it to materials; this tool does not."
+        "directAnswer": "Yes. Add a scrap allowance to material cost, for example 5% of 44.50 is 2.23 a unit, or the true cost will be higher than the calculator shows."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "How do you calculate MTBF?",
-        "directAnswer": "Divide operating time (uptime) by the number of failures."
+        "directAnswer": "Uptime ÷ number of failures. 2,400 operating hours less 28 hours of downtime is 2,372 hours of uptime; with 6 failures, MTBF is 395.3 hours."
       },
       {
         "question": "What is MTTR?",
-        "directAnswer": "The average time to repair a failure."
+        "directAnswer": "Mean time to repair: total downtime ÷ failures = 28 ÷ 6 = 4.67 hours. It measures how fast you restore service after a failure."
       },
       {
         "question": "How is availability calculated?",
-        "directAnswer": "MTBF divided by the sum of MTBF and MTTR."
+        "directAnswer": "MTBF ÷ (MTBF + MTTR) = 395.3 ÷ 400.0 = 98.83%. Halving the repair time to 2.33 hours or doubling MTBF to 790.7 hours both lift availability to about 99.41%."
       },
       {
         "question": "What is the failure rate?",
-        "directAnswer": "The reciprocal of MTBF, failures per unit time."
+        "directAnswer": "The inverse of MTBF: 1 ÷ 395.3 = 2.53 failures per 1,000 hours. Over a full year of 8,760 hours, you would expect about 22 failures."
       },
       {
         "question": "Does MTBF predict when a machine will fail?",
-        "directAnswer": "No, it is an average over many failures."
+        "directAnswer": "No. It is an average. With a constant failure rate, the chance a machine runs 100 hours without failing is about 78%, and about 8% for 1,000 hours. Individual failures still occur at random times."
+      },
+      {
+        "question": "How can I improve it?",
+        "directAnswer": "Raise MTBF with better preventive maintenance and root-cause fixes, and cut MTTR with spare parts on hand, clear repair procedures and trained technicians."
       }
     ],
     "limitationsAndDisclaimers": [

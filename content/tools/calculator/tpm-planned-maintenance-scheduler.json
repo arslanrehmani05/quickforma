@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "What is TPM?",
-        "directAnswer": "Total productive maintenance: a method that involves operators and technicians in keeping equipment reliable."
+        "directAnswer": "Total productive maintenance: a way of keeping equipment reliable by planning routine service and involving operators in care of the machine. This tool schedules the routine services from running hours."
       },
       {
         "question": "How are services scheduled?",
-        "directAnswer": "Annual hours divided by the interval."
+        "directAnswer": "Annual running hours ÷ the service interval. 80 hours a week for 50 weeks is 4,000 hours, so 200-hour lubrications fall due 20 times, 500-hour filter changes 8 times and a 4,000-hour overhaul once."
       },
       {
         "question": "Why convert hours to days?",
-        "directAnswer": "Crews and downtime are booked by calendar."
+        "directAnswer": "Planners work to the calendar, not the hour meter. At 80 running hours a week (11.4 a day), a 200-hour lubrication is due about every 17.5 days, a filter check every 43.75 days and the overhaul every 350 days."
       },
       {
-        "question": "Where do intervals come from?",
-        "directAnswer": "Equipment manuals and your experience."
+        "question": "How does heavier use change the schedule?",
+        "directAnswer": "Services come due sooner. At 120 running hours a week, the lubrication interval drops to about 11.7 days and a 50-week year needs 30 lubrications instead of 20."
+      },
+      {
+        "question": "Where do the intervals come from?",
+        "directAnswer": "The equipment maker’s manual, adjusted by your own history of failures and wear. Shorten intervals where you see early wear, and extend them only with evidence from inspections."
       },
       {
         "question": "Can intervals change?",
-        "directAnswer": "Yes, adjust them with condition monitoring."
+        "directAnswer": "Yes. Condition monitoring, oil analysis and failure data can justify moving from fixed intervals to condition-based service. Review them at least once a year."
       }
     ],
     "limitationsAndDisclaimers": [

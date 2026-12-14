@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,27 @@
     "faqs": [
       {
         "question": "How do you calculate first pass yield?",
-        "directAnswer": "Divide units that pass without rework or scrap by units started."
+        "directAnswer": "(Units entered − scrapped − reworked) ÷ units entered. 5,000 started, 125 scrapped and 275 reworked gives (5,000 − 125 − 275) ÷ 5,000 = 92.0%."
       },
       {
         "question": "What is the difference from final yield?",
-        "directAnswer": "Final yield includes units fixed by rework."
+        "directAnswer": "Final yield counts reworked units as good: (5,000 − 125) ÷ 5,000 = 97.5%. The 5.5-point gap between FPY and final yield is hidden work, which first pass yield exposes."
       },
       {
-        "question": "What is a good FPY?",
-        "directAnswer": "Over 95% is common for good processes; world-class is higher."
+        "question": "What does poor quality cost?",
+        "directAnswer": "Scrap 125 × 45.00 = 5,625 plus rework 275 × 14.50 = 3,987.50, a total of 9,612.50. Halving the rework alone would save about 1,994."
       },
       {
         "question": "What is rolled throughput yield?",
-        "directAnswer": "The product of FPY across all process steps."
+        "directAnswer": "The product of the first pass yields of every step. Three steps at 92% each give 0.92³ = 77.9%, so a process with many steps loses far more first-time-right output than any single step suggests."
+      },
+      {
+        "question": "What is a good FPY?",
+        "directAnswer": "It depends on the process, but higher is better and world-class lines run in the high 90s. Track the trend by step, and fix the lowest first."
       },
       {
         "question": "Why track rework?",
-        "directAnswer": "Rework adds hidden cost and capacity loss."
+        "directAnswer": "Rework uses labor, time and capacity that never show up as scrap, so a plant with a high final yield can still have a large hidden cost."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -273,23 +273,27 @@
     "faqs": [
       {
         "question": "What is yield loss?",
-        "directAnswer": "The share of input material that does not become usable output."
+        "directAnswer": "The share of starting material that does not become usable product. 1,200 kg in and 1,095 kg out is a loss of 105 kg, or 8.75%, with a yield efficiency of 91.25%."
       },
       {
-        "question": "How do I calculate yield?",
-        "directAnswer": "Finished mass divided by starting mass."
+        "question": "What does the loss cost?",
+        "directAnswer": "105 kg at 14.50 a kilogram is 1,522.50 per batch. Over 50 batches a year that is 76,125, which is why even small percentage improvements matter."
       },
       {
-        "question": "Why does yield loss raise unit cost?",
-        "directAnswer": "The same input cost is spread over less output."
+        "question": "Why does yield loss raise the unit cost?",
+        "directAnswer": "You pay for the starting material but sell only the finished part. Raw material of 14.50 a kilogram becomes 15.89 per finished kilogram, since 1,200 × 14.50 ÷ 1,095 = 15.89."
+      },
+      {
+        "question": "How much is an improvement worth?",
+        "directAnswer": "Cutting the loss to 5% (60 kg) gives 1,140 kg of finished product, 45 kg more than now, worth 652.50 per batch or 32,625 over 50 batches."
       },
       {
         "question": "What causes yield loss?",
-        "directAnswer": "Trim, spillage, rework, evaporation and rejects."
+        "directAnswer": "Trimming, cutting waste, evaporation, spillage, setup scrap, spoilage and defects. Measure each stage separately so you find where most of the loss happens."
       },
       {
-        "question": "Is scrap the same?",
-        "directAnswer": "Scrap is one cause of yield loss."
+        "question": "Is scrap the same as yield loss?",
+        "directAnswer": "Scrap is one cause of yield loss. Yield loss also includes material lost as dust, shrinkage and moisture, which is not always counted as scrap."
       }
     ],
     "limitationsAndDisclaimers": [

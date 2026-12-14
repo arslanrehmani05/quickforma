@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "What is a demand charge?",
-        "directAnswer": "A charge based on the highest power draw in a billing period."
+        "directAnswer": "A fee based on your highest power draw in the billing period, in kW, not on total energy. 380 kW at 18.50 is 7,030, which is 46.5% of the 15,105 monthly bill; the 85,000 kWh at 0.095 adds 8,075."
       },
       {
         "question": "Why does one spike matter?",
-        "directAnswer": "It sets the demand charge for the month."
+        "directAnswer": "The demand charge is set by the single highest interval of the month. A 15-minute spike from starting several machines at once can set the charge for the whole month, even if the rest of the month was much lower."
       },
       {
-        "question": "What is peak shaving?",
-        "directAnswer": "Reducing peak kW using load control or storage."
+        "question": "What is peak shaving worth?",
+        "directAnswer": "Reducing the peak by 50 kW saves 50 × 18.50 = 925 a month, or 11,100 a year. The bill would fall from 15,105 to 14,180."
       },
       {
-        "question": "How is the effective rate calculated?",
-        "directAnswer": "Total bill divided by kWh."
+        "question": "How do I reduce the peak?",
+        "directAnswer": "Stagger the start-up of large motors, shift heavy loads to off-peak times, add soft starters or variable drives, and use batteries or on-site generation to cover the top of the load."
+      },
+      {
+        "question": "What is load factor?",
+        "directAnswer": "Average demand relative to the peak. 85,000 kWh over about 730 hours is an average of 116 kW against a 380 kW peak, a load factor of 30.6%; the lower it is, the more you pay per kWh. Cutting the peak to 330 kW raises it to 35.3%."
       },
       {
         "question": "Do all tariffs work this way?",
-        "directAnswer": "No, tariffs vary; check your utility."
+        "directAnswer": "No. Tariffs differ by utility and customer class, and some use ratchets, time-of-use rates or minimum demand charges. Use the rates from your own bill."
       }
     ],
     "limitationsAndDisclaimers": [

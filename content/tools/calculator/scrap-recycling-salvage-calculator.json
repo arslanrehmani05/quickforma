@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "How is scrap value calculated?",
-        "directAnswer": "Weight times the recycler rate, minus fees."
+        "directAnswer": "Weight × the recycler’s rate, minus the hauling fee. 4,500 lb of aluminum at 0.85 a pound is 3,825; after the 250 hauling fee, net salvage is 3,575, or 0.79 a pound."
       },
       {
         "question": "Why compare with virgin cost?",
-        "directAnswer": "It shows how much of the original spend is recovered."
+        "directAnswer": "It shows how much of the material’s original value you recover. The same 4,500 lb cost 10,800 as new material (2.40 a pound), so salvage recovers only 33.1% of it."
+      },
+      {
+        "question": "Is it better to reduce scrap than to sell it?",
+        "directAnswer": "Usually yes. Each pound of scrap avoided saves the 2.40 it would cost to replace, but selling it returns only about 0.79. Cutting scrap by 450 lb saves 1,080 of material, against 382.50 from selling the same scrap."
+      },
+      {
+        "question": "How does the price per pound change the result?",
+        "directAnswer": "A great deal. At 1.00 a pound the same load nets 4,250 (39.4% recovered), against 3,575 at 0.85. Check prices regularly, since scrap markets move."
       },
       {
         "question": "How can I get a better price?",
-        "directAnswer": "Sort scrap and keep it clean."
-      },
-      {
-        "question": "Is reducing scrap better than selling it?",
-        "directAnswer": "Usually yes, because scrap sells for less than it cost."
+        "directAnswer": "Sort alloys and keep them clean, since mixed or contaminated scrap sells at a discount. Larger loads also dilute the fixed hauling fee, which is 6.5% of the gross value here."
       },
       {
         "question": "Does the price change?",
-        "directAnswer": "Yes, commodity prices fluctuate."
+        "directAnswer": "Yes, scrap prices follow commodity markets and vary by region and grade. Use the current quote from your recycler when you run the numbers."
       }
     ],
     "limitationsAndDisclaimers": [

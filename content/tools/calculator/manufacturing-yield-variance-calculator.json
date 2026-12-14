@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,27 @@
     "faqs": [
       {
         "question": "What is yield variance?",
-        "directAnswer": "The difference between actual and expected good output at standard yield."
+        "directAnswer": "The difference between the good units you got and the good units the standard yield says you should get. 5,000 units at a 92% standard should give 4,600 good units; 4,450 is 150 short, an unfavorable variance of 150 × 18.50 = 2,775."
       },
       {
-        "question": "When is it favorable?",
-        "directAnswer": "When actual good output exceeds expected output."
+        "question": "What is the actual yield?",
+        "directAnswer": "Good output ÷ input: 4,450 ÷ 5,000 = 89.0%, which is 3 points below the 92% standard."
       },
       {
-        "question": "How is it priced?",
-        "directAnswer": "Unit variance times standard cost per unit."
+        "question": "What is one point of yield worth?",
+        "directAnswer": "Each point of yield on 5,000 units is 50 good units, which at 18.50 is 925. Recovering the 3-point gap would be worth 2,775 per batch."
       },
       {
-        "question": "Is rework counted as good?",
-        "directAnswer": "Typically no; count only first-pass good units."
+        "question": "How much extra input does a low yield need?",
+        "directAnswer": "To get 4,600 good units at an 89% yield, you must start 5,169 units, about 169 more than the 5,000 planned, which is extra material, labor and machine time."
+      },
+      {
+        "question": "Is rework counted as good output?",
+        "directAnswer": "Only if it is finished as a good unit. Enter good units that pass final inspection and track the cost of rework separately, since a unit that needs rework costs more than the standard."
       },
       {
         "question": "How do I improve yield?",
-        "directAnswer": "Reduce scrap, setup loss and defects."
+        "directAnswer": "Find where units are lost with a Pareto of the defect and scrap causes, then fix the biggest one first: process settings, material quality, operator training or tooling wear."
       }
     ],
     "limitationsAndDisclaimers": [

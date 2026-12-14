@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -278,24 +278,24 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate scrap rate?",
-        "directAnswer": "Divide scrapped units by units started and multiply by 100."
-      },
-      {
-        "question": "What is a good scrap rate?",
-        "directAnswer": "Under 2% is good in many industries; under 0.5% is excellent."
+        "question": "How do I calculate the scrap rate?",
+        "directAnswer": "Scrapped units ÷ units started × 100. 240 of 8,000 is 3.0%, leaving 7,760 good units."
       },
       {
         "question": "What does scrap cost?",
-        "directAnswer": "Material, disposal and the labor and machine time already invested."
+        "directAnswer": "Material plus disposal: 240 × 38.00 = 9,120, and 240 × 1.25 = 300, so 9,420 in total, or 1.21 for every good unit shipped."
       },
       {
-        "question": "Is scrap the same as rework?",
-        "directAnswer": "No, scrap is discarded; rework is fixed."
+        "question": "What is the saving from a lower rate?",
+        "directAnswer": "At 2.0% (160 scrapped) the loss falls to 6,280, saving 3,140 on this run from one percentage point."
       },
       {
-        "question": "How can I reduce scrap?",
-        "directAnswer": "Control process variation and train operators."
+        "question": "Does scrap rate include rework?",
+        "directAnswer": "No. Rework is a separate cost and is not scrap. Track both, because a low scrap rate can hide a lot of reworked parts."
+      },
+      {
+        "question": "What counts as a good scrap rate?",
+        "directAnswer": "It depends on the process: machining, molding and assembly run very different rates. Compare it with your own history and similar processes, not a single industry number."
       }
     ],
     "limitationsAndDisclaimers": [

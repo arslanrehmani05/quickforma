@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,23 +259,27 @@
     "faqs": [
       {
         "question": "How is failure probability estimated?",
-        "directAnswer": "With a simple exponential curve based on the overdue ratio."
+        "directAnswer": "Overdue ratio = hours overdue ÷ interval, and probability = (1 − e^(−0.9 × ratio)) × 100, capped at 95%. At 120 hours on a 500-hour interval it is 19.4%."
       },
       {
-        "question": "What is the risk index?",
-        "directAnswer": "Overdue ratio times criticality, scaled to 100."
+        "question": "How does it grow with delay?",
+        "directAnswer": "Quickly. On a 500-hour interval it is 36.2% at 250 hours overdue, 59.3% at 500 and 83.5% at 1,000 hours."
       },
       {
         "question": "What is expected loss?",
-        "directAnswer": "Exposure cost multiplied by failure probability."
+        "directAnswer": "Probability × exposure, where exposure is the rebuild cost plus 2 days of downtime. For 35,000 + 36,000 = 71,000 at 19.4%, it is 13,793."
+      },
+      {
+        "question": "What is the risk index?",
+        "directAnswer": "min(100, ratio × criticality × 25). The example scores 24 (moderate); at 250 hours overdue it would be 50 (high) and at 500 hours, 100 (emergency)."
       },
       {
         "question": "Is this a prediction?",
-        "directAnswer": "No, it is a decision aid, not a measured forecast."
+        "directAnswer": "No. It is a simple model for ranking and prioritizing overdue work, not a reliability forecast. Use your own failure history for critical assets."
       },
       {
         "question": "Why a two-day outage?",
-        "directAnswer": "It is an assumption for exposure; adjust the daily cost to match your case."
+        "directAnswer": "It is an allowance for diagnosis, parts and repair after an unplanned failure. If your real recovery is longer, the true exposure is higher."
       }
     ],
     "limitationsAndDisclaimers": [

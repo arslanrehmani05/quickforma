@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,27 @@
     "faqs": [
       {
         "question": "What is SMED?",
-        "directAnswer": "Single-minute exchange of die: a method to cut changeovers to under ten minutes."
+        "directAnswer": "Single-Minute Exchange of Die, a method for cutting changeover time by turning internal setup (done with the machine stopped) into external setup (done while it runs). The aim is a changeover under 10 minutes."
       },
       {
-        "question": "How do I calculate changeover savings?",
-        "directAnswer": "Multiply the hours recovered by the machine hourly rate."
+        "question": "How do I calculate the savings?",
+        "directAnswer": "Annual hours = minutes ÷ 60 × changeovers a week × 52. Cutting 65 minutes to 9 across 8 changeovers a week takes 450.7 hours down to 62.4, recovering 388.3 hours a year, worth 54,357 at 140 an hour."
       },
       {
-        "question": "What is internal setup?",
-        "directAnswer": "Setup work that can only be done while the machine is stopped."
+        "question": "What if I only reach a 30-minute changeover?",
+        "directAnswer": "You still recover 242.7 hours a year, worth 33,973 at 140 an hour, so partial progress pays well and you can keep improving later."
       },
       {
-        "question": "Is SMED only for press shops?",
-        "directAnswer": "No, it applies to any changeover."
+        "question": "What is the value of one shorter changeover?",
+        "directAnswer": "Each changeover that is 56 minutes shorter frees 0.93 hours, about 130.67 of machine time at 140 an hour, before counting extra output."
       },
       {
-        "question": "What happens to the extra hours?",
-        "directAnswer": "They add capacity or reduce overtime."
+        "question": "Is the extra capacity real?",
+        "directAnswer": "Only if you can sell or use the output. The 33,003 extra units at 85 an hour are potential capacity; the savings figure assumes the hours are valued at the downtime rate."
+      },
+      {
+        "question": "Where should SMED start?",
+        "directAnswer": "On the machine with the longest and most frequent changeovers, since the savings multiply by frequency. Film a changeover and list each step as internal or external first."
       }
     ],
     "limitationsAndDisclaimers": [

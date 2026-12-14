@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,24 @@
     ],
     "faqs": [
       {
-        "question": "What is dimensional weight?",
-        "directAnswer": "A weight calculated from package size that carriers use when it exceeds actual weight."
+        "question": "What is DIM weight?",
+        "directAnswer": "Dimensional weight, a price based on the space a box takes up: (L × W × H) ÷ divisor. For 18 × 14 × 10 = 2,520 cubic inches at 139, it is 18.13 lb."
+      },
+      {
+        "question": "Which weight is billed?",
+        "directAnswer": "The greater of actual and DIM weight. A 6.5 lb box with an 18.13 lb DIM weight is billed at 18.13 lb, which is 11.63 lb more than it weighs."
       },
       {
         "question": "What divisor should I use?",
-        "directAnswer": "Commonly 139 for UPS and FedEx daily rates and 166 for retail rates."
+        "directAnswer": "Use the one in your carrier agreement. A smaller divisor makes DIM weight larger: the same box is 15.18 lb at a divisor of 166 and 18.13 lb at 139. Check your current rates."
       },
       {
-        "question": "How do I avoid DIM charges?",
-        "directAnswer": "Use smaller boxes that fit the product closely."
+        "question": "How can I avoid the penalty?",
+        "directAnswer": "Use a smaller box. Trimming the example to 14 × 12 × 8 inches brings the DIM weight to 9.67 lb, saving about 8.5 lb of billable weight per package."
       },
       {
-        "question": "Is billable weight rounded?",
-        "directAnswer": "Carriers usually round up; this tool does not."
-      },
-      {
-        "question": "Does DIM weight apply internationally?",
-        "directAnswer": "Often yes, with different divisors."
+        "question": "Do I need to measure in inches?",
+        "directAnswer": "Yes, with a divisor of 139 or 166 the dimensions are inches and the weight is in pounds. For centimeters and kilograms the carriers use a different divisor, for example 5,000."
       }
     ],
     "limitationsAndDisclaimers": [

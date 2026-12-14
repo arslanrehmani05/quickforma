@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,27 @@
     "faqs": [
       {
         "question": "What is the kanban formula?",
-        "directAnswer": "K = demand × lead time × (1 + safety factor) ÷ container capacity."
+        "directAnswer": "Cards = daily demand × lead time × (1 + safety %) ÷ container capacity, rounded up. With 180 a day, 3.5 days, 20% safety and 50-unit containers it is 756 ÷ 50 = 15.12, so 16 cards."
       },
       {
         "question": "Why round up?",
-        "directAnswer": "You cannot have a fraction of a card."
+        "directAnswer": "You cannot issue part of a card, and rounding down would leave less inventory than the demand during replenishment. Here 16 cards give a circuit capacity of 800 units against 756 needed."
       },
       {
-        "question": "How much safety stock?",
-        "directAnswer": "Start with 10% to 30% and reduce as the process stabilizes."
+        "question": "How much does safety stock add?",
+        "directAnswer": "Without it the same circuit needs 630 ÷ 50 = 12.6, or 13 cards. The 20% buffer (126 units) adds 3 cards."
       },
       {
-        "question": "What is a kanban card?",
-        "directAnswer": "A signal to replenish a container of parts."
+        "question": "How does lead time change the card count?",
+        "directAnswer": "Directly. At a 2-day lead time the circuit needs 9 cards instead of 16, which is why shortening replenishment is the best way to cut inventory."
       },
       {
-        "question": "How do I reduce cards?",
-        "directAnswer": "Shorten lead time and reduce variability."
+        "question": "How does container size matter?",
+        "directAnswer": "Smaller containers mean more cards but less stock per container and smoother flow. With 25-unit containers the same circuit needs 31 cards, with a tighter total."
+      },
+      {
+        "question": "Where does the kanban system fail?",
+        "directAnswer": "When demand swings widely or lead times are unstable. Review card counts regularly and do not add cards to cover a problem you could fix."
       }
     ],
     "limitationsAndDisclaimers": [

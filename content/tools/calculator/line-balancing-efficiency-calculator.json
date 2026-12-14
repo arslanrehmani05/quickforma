@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,28 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate line balancing efficiency?",
-        "directAnswer": "Divide total task time by stations times bottleneck cycle time."
+        "question": "How is line balancing efficiency calculated?",
+        "directAnswer": "Efficiency = total task time ÷ (stations × bottleneck cycle time). With 320 s of work, 5 stations and a 75 s bottleneck, 320 ÷ 375 = 85.3%."
       },
       {
         "question": "What is balance delay?",
-        "directAnswer": "The idle share of line capacity: 100% minus efficiency."
+        "directAnswer": "100% minus efficiency: 14.7% here. It is the share of capacity lost to idle time, 55 s per unit in this example."
       },
       {
         "question": "How many stations do I need?",
-        "directAnswer": "At least total task time divided by takt time, rounded up."
+        "directAnswer": "The total task time divided by takt time, rounded up: 320 ÷ 70 = 4.57, so 5 stations. Fewer stations cannot meet the takt time even with perfect balance."
       },
       {
-        "question": "Why does the bottleneck matter?",
-        "directAnswer": "It sets the pace for the whole line."
+        "question": "Why does the bottleneck set the efficiency?",
+        "directAnswer": "Every station waits for the slowest, so the line moves at 75 s per unit. If you cut the bottleneck to 70 s, efficiency rises to 91.4%."
       },
       {
-        "question": "How can I improve balance?",
-        "directAnswer": "Redistribute tasks so station times are close to equal."
+        "question": "What is the best possible result?",
+        "directAnswer": "100%, when each station’s work equals the cycle time. At 5 stations that needs a 64 s cycle time (320 ÷ 5), which is better than the 70 s takt time."
+      },
+      {
+        "question": "How can I improve the balance?",
+        "directAnswer": "Move small tasks from the bottleneck station to those with idle time, split large tasks and use the idle time per station to check where there is slack."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,24 @@
     ],
     "faqs": [
       {
-        "question": "What is an X-bar chart?",
-        "directAnswer": "A chart of subgroup means used to monitor the process average."
+        "question": "How are X-bar and R limits calculated?",
+        "directAnswer": "X-bar limits are X̄̄ ± A2 × R̄. With n = 5, A2 = 0.577 and R̄ = 2.40: 50.25 ± 1.385 = 48.87 to 51.63. The R chart upper limit is D4 × R̄ = 2.114 × 2.40 = 5.07."
       },
       {
-        "question": "What is an R chart?",
-        "directAnswer": "A chart of subgroup ranges used to monitor variation."
+        "question": "Is the process in control?",
+        "directAnswer": "If the latest subgroup mean is within the limits, yes. 51.40 is below 51.63, so it is in control; a mean of 51.70 would be flagged as out."
       },
       {
-        "question": "What are A2, D3 and D4?",
-        "directAnswer": "Tabulated factors that convert average range into control limits."
+        "question": "Why is the lower limit of the R chart 0?",
+        "directAnswer": "For subgroups smaller than 7, D3 is 0, because a range cannot be negative and the formula gives no meaningful lower limit."
       },
       {
-        "question": "What does in control mean?",
-        "directAnswer": "Only common-cause variation is present."
+        "question": "What subgroup sizes are supported?",
+        "directAnswer": "n = 3 to 6, using A2 = 1.023, 0.729, 0.577, 0.483 and D4 = 2.574, 2.282, 2.114, 2.004. Choose a size of 4 or 5 for most processes."
       },
       {
-        "question": "How many subgroups do I need?",
-        "directAnswer": "At least 20 to 25 for reliable limits."
+        "question": "Is in control the same as meeting the specification?",
+        "directAnswer": "No. Control limits show the process’s natural variation; specification limits come from the customer. Use the capability calculator to compare them."
       }
     ],
     "limitationsAndDisclaimers": [

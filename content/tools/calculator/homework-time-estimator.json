@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -223,24 +223,24 @@
     ],
     "faqs": [
       {
-        "question": "How is time estimated?",
-        "directAnswer": "Each quantity is multiplied by your pace and added up."
+        "question": "How is the time estimated?",
+        "directAnswer": "Pages × minutes per page + problems × minutes per problem + words ÷ words per minute. 40 pages at 3 minutes is 120, 27 problems at 6 minutes is 162 and 750 words at 12 a minute is 62.5, which adds up to 344.5 minutes."
       },
       {
         "question": "What is a Pomodoro?",
-        "directAnswer": "A 25-minute focused work block followed by a 5-minute break."
+        "directAnswer": "A 25-minute focused work block followed by a 5-minute break. 344.5 minutes needs 14 blocks and 13 breaks (65 minutes), so the whole session takes 409.5 minutes, about 6.8 hours."
       },
       {
-        "question": "How do I find my pace?",
-        "directAnswer": "Time yourself on a few pages and problems."
+        "question": "How do I find my own pace?",
+        "directAnswer": "Time yourself on a few real tasks and use your average. If you read at 2 minutes a page instead of 3, the example drops from 344.5 to 304.5 minutes."
+      },
+      {
+        "question": "Should I add a buffer?",
+        "directAnswer": "Yes, estimates are usually too low. Adding 20% to 344.5 minutes gives about 413 minutes, which is a more realistic block of time to set aside."
       },
       {
         "question": "Are breaks included?",
-        "directAnswer": "The total with breaks adds 5 minutes between blocks."
-      },
-      {
-        "question": "Can I add more tasks?",
-        "directAnswer": "Yes, add as many as you need."
+        "directAnswer": "The first figure is work time only; the total with breaks adds a 5-minute break after each Pomodoro, which is why it is longer."
       }
     ],
     "limitationsAndDisclaimers": [

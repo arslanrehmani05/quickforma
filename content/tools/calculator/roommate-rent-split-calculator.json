@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -248,23 +248,27 @@
     "faqs": [
       {
         "question": "How do you split rent by room size?",
-        "directAnswer": "Divide each room's square footage by the total and multiply by the rent."
+        "directAnswer": "In proportion to each room’s weight (square feet, with a 15% uplift for a private bathroom). With Alex’s 180 sq ft room with a bathroom (207), Jordan’s 140 and Taylor’s 120 (467 in total), the 2,400 rent splits 1,063.81, 719.49 and 616.70."
       },
       {
         "question": "Is an equal split fairer?",
-        "directAnswer": "Only when rooms are similar."
+        "directAnswer": "Not always. Equal is 800 each, which means Alex would pay 263.81 less and Taylor 183.30 more than their room-based shares. Equal splits suit similar rooms; this method suits unequal ones."
       },
       {
         "question": "How much more for a private bathroom?",
-        "directAnswer": "This tool adds 15% to the room weight."
+        "directAnswer": "The calculator adds 15% to the room’s weight, which here costs Alex about 139 more a month than the same room without the bathroom (27 weighted sq ft at 5.14 each). Change the room sizes to test other agreements."
+      },
+      {
+        "question": "What is the price per square foot?",
+        "directAnswer": "Rent ÷ total weight: 2,400 ÷ 467 = 5.14 per weighted square foot. Without the bathroom uplift, Alex’s share by size alone would be 981.82."
       },
       {
         "question": "Should I split utilities equally?",
-        "directAnswer": "Often yes, unless usage differs a lot."
+        "directAnswer": "Often yes, because usage does not depend on room size, though you might weight them if one person works from home or has a heater or air conditioner."
       },
       {
         "question": "Is the result binding?",
-        "directAnswer": "No, it is a suggestion for discussion."
+        "directAnswer": "No. It is a starting point for the conversation. Agree on the split in writing, and put it in the lease or a roommate agreement."
       }
     ],
     "limitationsAndDisclaimers": [

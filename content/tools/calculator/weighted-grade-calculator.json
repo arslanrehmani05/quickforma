@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -235,23 +235,23 @@
     "faqs": [
       {
         "question": "How do you calculate a weighted grade?",
-        "directAnswer": "Multiply each score by its weight, add the results and divide by the total weight."
+        "directAnswer": "Weight each score and add: homework 20% × 92 + quizzes and midterm 30% × 84 + project 20% × 88 + final 30% × 90 = 18.4 + 25.2 + 17.6 + 27.0 = 88.2%, a B+."
       },
       {
-        "question": "What if my weights do not add to 100?",
-        "directAnswer": "The calculator divides by the total weight you entered."
+        "question": "What if my weights do not add up to 100?",
+        "directAnswer": "The calculator divides by the total weight, so the result is still a percentage. Check your syllabus though, since weights that do not add to 100 usually mean a category is missing."
       },
       {
         "question": "How do I find the final exam score I need?",
-        "directAnswer": "Use the semester grade or final grade calculator, or test final scores here."
+        "directAnswer": "Work out what the other categories contribute and solve for the rest. Homework, quizzes and project give 61.2 points, so a 90% course grade needs (90 − 61.2) ÷ 0.30 = 96% on a 30% final."
       },
       {
         "question": "Does a zero hurt my grade?",
-        "directAnswer": "Yes, a zero is counted as a score. Enter an estimate for unfinished work."
+        "directAnswer": "A lot. A zero in the 20% homework category would remove 18.4 points, dropping the course grade from 88.2% to 69.8%."
       },
       {
         "question": "Are letter grades the same everywhere?",
-        "directAnswer": "No, schools set their own cut-offs."
+        "directAnswer": "No. This tool uses 93 for A, 90 for A-, 87 for B+ and so on, but your school or instructor may use a different scale, so check the syllabus."
       }
     ],
     "limitationsAndDisclaimers": [

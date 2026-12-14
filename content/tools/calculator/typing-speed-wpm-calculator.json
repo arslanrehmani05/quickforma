@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "How is WPM calculated?",
-        "directAnswer": "Characters typed divided by 5, divided by minutes."
+        "directAnswer": "One word is 5 characters. 126 characters is 25.2 words, typed in 30 seconds is 50.4 words per minute, shown as 50 gross WPM."
       },
       {
         "question": "What is net WPM?",
-        "directAnswer": "Gross WPM adjusted for accuracy."
+        "directAnswer": "Gross WPM adjusted for accuracy: 50 × 97.6% = 49. Accuracy is (characters − errors) ÷ characters, here (126 − 3) ÷ 126 = 97.6%."
       },
       {
         "question": "What is a good typing speed?",
-        "directAnswer": "About 40 WPM is average; 65 or more is high."
+        "directAnswer": "Many adults type around 40 WPM; 60 to 80 is fast, and 100 or more is very fast. For most jobs, accuracy matters as much as speed."
       },
       {
-        "question": "Why does one error hurt more?",
-        "directAnswer": "Errors are compared by position, so a skipped letter shifts the rest."
+        "question": "Why can one mistake cost so much?",
+        "directAnswer": "Errors are found by comparing each character with the prompt at the same position, so an extra or missing letter shifts everything after it and can count as many errors. Type steadily and fix mistakes as they happen."
       },
       {
         "question": "Is my typing recorded?",
-        "directAnswer": "No, it stays in your browser."
+        "directAnswer": "No. The test runs in your browser and compares what you type with the prompt there; nothing is sent to us."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,23 @@
     "faqs": [
       {
         "question": "How is a weighted grade calculated?",
-        "directAnswer": "Multiply each score by its weight, add them up and divide by the total weight."
+        "directAnswer": "Multiply each score by its weight, add them and divide by the total weight. Tests (40%, 88), quizzes (25%, 92), classwork and projects (20%, 95) and homework (15%, 90) give 35.2 + 23.0 + 19.0 + 13.5 = 90.7%."
       },
       {
         "question": "What grade is 90.7%?",
-        "directAnswer": "A score of 90.7% is an A- on this grading scale."
+        "directAnswer": "An A- worth 3.7 on this scale: 90 and above is an A-, and 93 and above is an A."
       },
       {
         "question": "Which category matters most?",
-        "directAnswer": "The one with the highest weight."
+        "directAnswer": "The one with the biggest weight. Raising the test score from 88 to 94 adds 2.4 points and lifts the grade to 93.1%, an A, while a zero in homework would cost 13.5 points and drop it to 77.2%, a C+."
       },
       {
         "question": "Can I add categories?",
-        "directAnswer": "Yes, add as many as your syllabus lists."
+        "directAnswer": "Yes. Enter each category with its weight and score; the calculator divides by the total of the weights, so they do not have to add up to 100."
       },
       {
         "question": "Is the scale the same at every school?",
-        "directAnswer": "No, grade thresholds vary between schools and districts."
+        "directAnswer": "No. Cutoffs for A, B and C differ, and some schools use plus and minus grades while others do not. Use your school’s scale for the official letter grade."
       }
     ],
     "limitationsAndDisclaimers": [

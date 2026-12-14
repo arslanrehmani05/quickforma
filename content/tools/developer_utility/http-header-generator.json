@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms state calculation)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Web Servers",
@@ -227,6 +227,14 @@
       {
         "question": "Does this generator communicate with my web server?",
         "directAnswer": "No. The tool generates configuration text locally in your browser. You must manually copy and paste the snippet into your server files."
+      },
+      {
+        "question": "What would a basic set of security headers look like?",
+        "directAnswer": "For example Strict-Transport-Security: max-age=31536000; includeSubDomains (one year), X-Content-Type-Options: nosniff, X-Frame-Options: DENY and a Referrer-Policy such as strict-origin-when-cross-origin."
+      },
+      {
+        "question": "How should I roll out a Content-Security-Policy?",
+        "directAnswer": "Start in report-only mode, review the violations and tighten the policy before enforcing it. A policy that is too strict can break scripts, styles and embeds, so test in staging first."
       }
     ],
     "limitationsAndDisclaimers": [

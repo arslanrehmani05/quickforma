@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 5 ms async cryptographic execution)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Cryptographic Engine",
@@ -227,6 +227,14 @@
       {
         "question": "What is the length of an HMAC-SHA256 signature in hexadecimal?",
         "directAnswer": "HMAC-SHA256 produces a 256-bit (32-byte) digest, which represents exactly 64 hexadecimal characters."
+      },
+      {
+        "question": "How do I verify a webhook signature?",
+        "directAnswer": "Compute the HMAC of the exact raw request body (plus any timestamp the provider specifies) with your secret and compare it to the header. Re-serialized JSON will not match, because one character of difference changes the signature."
+      },
+      {
+        "question": "Why does my signature not match?",
+        "directAnswer": "The usual causes are a different secret, an altered body, hex versus base64 encoding or extra whitespace. Also compare signatures with a constant-time function in production code."
       }
     ],
     "limitationsAndDisclaimers": [

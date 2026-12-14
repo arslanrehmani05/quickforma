@@ -227,6 +227,14 @@
       {
         "question": "Can I use this tool to inline critical CSS into my HTML?",
         "directAnswer": "Yes. Minifying your critical above-the-fold CSS before pasting it into <style> tags is an effective Core Web Vitals optimization."
+      },
+      {
+        "question": "What does minification do to a rule?",
+        "directAnswer": "It removes whitespace, comments and the last semicolon: \"a { color : red ; }\" becomes \"a{color:red}\". The browser reads the two as identical."
+      },
+      {
+        "question": "Should I minify and also compress?",
+        "directAnswer": "Yes. Minification removes characters and gzip or Brotli compression on the server shrinks the rest, and the two together give the smallest transfer. Keep your readable source in version control."
       }
     ],
     "limitationsAndDisclaimers": [

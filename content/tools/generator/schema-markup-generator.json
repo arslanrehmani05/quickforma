@@ -100,7 +100,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 1 minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Standard",
@@ -247,6 +247,14 @@
         "question": "Can I have multiple Schema.org types on the same webpage?",
         "directAnswer": "Yes, a single webpage can contain multiple JSON-LD scripts (for instance, an Organization script and an FAQPage script) or combine them into a single graph array.",
         "expandedAnswer": "Ensure that all represented data truthfully reflects content visible to human visitors."
+      },
+      {
+        "question": "How do I check my markup?",
+        "directAnswer": "Paste the page URL or code into Google’s Rich Results Test and the Schema Markup Validator. Fix errors and review warnings, then keep the markup in line with what is visible on the page."
+      },
+      {
+        "question": "Will FAQ schema show rich results?",
+        "directAnswer": "Not usually any more: Google now limits FAQ rich results to a small set of sites. Structured data still helps search engines understand the page, but do not count on a visual change."
       }
     ],
     "limitationsAndDisclaimers": [

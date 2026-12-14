@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 10 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Calculation Model",
@@ -241,6 +241,18 @@
       {
         "question": "Does safety stock protect against forecast error?",
         "directAnswer": "Yes. Safety stock specifically protects against forecast inaccuracies, unpredicted promotional spikes, supplier factory backlogs, and logistics port congestion."
+      },
+      {
+        "question": "Is this method conservative?",
+        "directAnswer": "Yes. It assumes the highest usage and the longest lead time happen together. In the example: 55 × 22 = 1,210, less the average of 30 × 14 = 420, is 790 units, which is more than a statistical z-score model would hold."
+      },
+      {
+        "question": "How can I reduce safety stock?",
+        "directAnswer": "By cutting variability. If the maximum lead time were 18 days rather than 22, safety stock would fall from 790 to 570 units (55 × 18 − 420), so working with the supplier on reliable delivery pays directly."
+      },
+      {
+        "question": "What does the buffer cost?",
+        "directAnswer": "Multiply the units by the unit cost and your holding rate. At 12 a unit, 790 units tie up 9,480 in inventory, and at a 20% holding cost, 1,896 a year."
       }
     ],
     "limitationsAndDisclaimers": [

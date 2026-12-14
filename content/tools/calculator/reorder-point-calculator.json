@@ -94,7 +94,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 10 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Core Formula",
@@ -241,6 +241,18 @@
       {
         "question": "How often should a business recalculate its Reorder Point?",
         "directAnswer": "A business should recalculate ROP whenever sales velocity shifts significantly (e.g., entering peak holiday seasons, running major marketing campaigns) or when supplier lead times change due to shipping supply chain constraints."
+      },
+      {
+        "question": "How does a longer lead time change the reorder point?",
+        "directAnswer": "It raises it in proportion. At 45 units a day, a 28-day lead time needs 1,260 for lead time demand plus 250 safety stock, a reorder point of 1,510 against 1,195 at 21 days."
+      },
+      {
+        "question": "What does the reorder point not tell me?",
+        "directAnswer": "How much to order. Combine it with an order quantity such as the economic order quantity (EOQ), and place the order when stock on hand and on order falls to the reorder point."
+      },
+      {
+        "question": "What if my daily usage is not steady?",
+        "directAnswer": "Use an average over a recent period and add more safety stock for variability. For seasonal items, recalculate for each season, not once a year."
       }
     ],
     "limitationsAndDisclaimers": [

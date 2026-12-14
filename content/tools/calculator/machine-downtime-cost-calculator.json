@@ -94,7 +94,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 10 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Loss Scope",
@@ -281,6 +281,18 @@
       {
         "question": "How do hidden downtime costs affect the total?",
         "directAnswer": "Beyond direct labor and parts, extended downtime causes hidden costs such as customer goodwill loss, carrier expedited freight premiums, expedited vendor parts delivery, and downstream assembly line starvation."
+      },
+      {
+        "question": "What is the cost split in the example?",
+        "directAnswer": "For 4.5 hours: labor 4.5 × 80 = 360, lost profit 4.5 × 120 × 4.50 = 2,430 and parts 1,250, which total 4,040, or 897.78 per hour."
+      },
+      {
+        "question": "What is the cost of repeated stoppages?",
+        "directAnswer": "Multiply by the frequency. Eight such stops a year cost about 32,320, which helps justify preventive maintenance spending."
+      },
+      {
+        "question": "Why is the per-hour figure not fixed?",
+        "directAnswer": "Parts are a one-off cost, so shorter stops cost more per hour. Without parts, the example is 620 per hour (80 labor + 540 lost profit) and you can use this to estimate any stop length."
       }
     ],
     "limitationsAndDisclaimers": [

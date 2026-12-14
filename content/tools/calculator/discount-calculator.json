@@ -155,7 +155,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 5 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Discount Model",
@@ -296,6 +296,18 @@
       {
         "question": "Can this tool calculate stacked or sequential discounts?",
         "directAnswer": "This calculator computes single-tier percentage discounts. If stacking discounts (e.g. 20% off plus an extra 10% coupon), apply the second percentage to the discounted intermediate price."
+      },
+      {
+        "question": "How do I find the original price from a sale price?",
+        "directAnswer": "Divide by 1 minus the discount: $80 after a 20% discount was 80 ÷ 0.80 = $100. Do not add 20% to the sale price, which would give $96."
+      },
+      {
+        "question": "What is 25% off $59.99?",
+        "directAnswer": "The saving is $14.9975, rounded to $15.00, so you pay $44.99. For a quick estimate, multiply by 0.75."
+      },
+      {
+        "question": "Is a 20% then 10% discount the same as 30%?",
+        "directAnswer": "No. Taking 20% then 10% off $100 gives $72.00, a 28% total saving, while a straight 30% gives $70.00. The second discount applies to a smaller price."
       }
     ],
     "limitationsAndDisclaimers": [

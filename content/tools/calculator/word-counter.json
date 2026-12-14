@@ -251,6 +251,18 @@
         "question": "Are my typed or pasted documents saved on any server?",
         "directAnswer": "No. Counting happens in your browser, so the text you type or paste is not sent to our servers or saved. Closing or refreshing the tab clears it.",
         "contextOrTip": "You can safely count words in confidential manuscripts, legal briefs, and proprietary business plans."
+      },
+      {
+        "question": "How many words is a page?",
+        "directAnswer": "A single-spaced page is about 500 words and a double-spaced one about 250 to 300. At 200 words a minute, 500 words takes 2.5 minutes, which this tool rounds up to 3."
+      },
+      {
+        "question": "How are words and sentences counted?",
+        "directAnswer": "Words are groups of characters separated by spaces, so \"well-known\" is one word. Sentences are counted by ending punctuation (. ! ?), so abbreviations such as \"e.g.\" or decimals like 3.5 can add extra sentences."
+      },
+      {
+        "question": "Does it count characters with spaces?",
+        "directAnswer": "Yes, the character count includes spaces and punctuation (the length of the text). If you need a count without spaces, subtract the number of spaces yourself."
       }
     ],
     "limitationsAndDisclaimers": [

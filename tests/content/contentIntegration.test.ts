@@ -115,7 +115,7 @@ describe('CIS Content Integration & UI Resolution', () => {
     it('returns generated data for generated tools and fallback for ungenerated tools', () => {
       // Generated tool: should have genuine generated content
       const generatedTool = getToolSeoDataWithFallback('freelance-hourly-rate-calculator');
-      expect(generatedTool.atAGlance.lastUpdated).toBe('November 2026');
+      expect(generatedTool.atAGlance.lastUpdated).toBe('December 2026');
 
       // Pending tool: should cleanly fall back without throwing
       const pendingTool = getToolSeoDataWithFallback('break-even-calculator');
@@ -127,7 +127,7 @@ describe('CIS Content Integration & UI Resolution', () => {
 
     it('TOOL_SEO_DATA_MAP proxy seamlessly routes generated records and fallbacks', () => {
       const generated = TOOL_SEO_DATA_MAP['freelance-hourly-rate-calculator'];
-      expect(generated.atAGlance.lastUpdated).toBe('November 2026');
+      expect(generated.atAGlance.lastUpdated).toBe('December 2026');
 
       const fallback = TOOL_SEO_DATA_MAP['unknown-tool-id-for-testing'];
       expect(fallback).toBeDefined();

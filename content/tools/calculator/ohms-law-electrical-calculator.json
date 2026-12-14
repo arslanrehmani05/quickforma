@@ -73,7 +73,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,6 +259,14 @@
       {
         "question": "Does Ohm's law work for LEDs?",
         "directAnswer": "Not directly. An LED is not a linear resistor, but you can use Ohm's law for the series resistor that limits its current."
+      },
+      {
+        "question": "How are the other power formulas related?",
+        "directAnswer": "P = V × I = I² × R = V² ÷ R. For 12 V across 6 Ω, I = 2 A and P = 24 W by any of the three: 12 × 2, 2² × 6 or 12² ÷ 6."
+      },
+      {
+        "question": "What is the wattage of a 230 V, 10 A device?",
+        "directAnswer": "P = 230 × 10 = 2,300 W, or 2.3 kW. Always use ratings for the actual supply voltage, and consult an electrician before working on mains wiring."
       }
     ],
     "limitationsAndDisclaimers": [

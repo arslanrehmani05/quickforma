@@ -102,7 +102,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -260,23 +260,23 @@
     "faqs": [
       {
         "question": "What is the power rule?",
-        "directAnswer": "The derivative of a·xⁿ is a·n·xⁿ⁻¹."
+        "directAnswer": "The derivative of a·xⁿ is a·n·xⁿ⁻¹. For 3x² it is 3 × 2 × x = 6x, and for 5x³ it is 15x²."
       },
       {
         "question": "What does the slope at a point mean?",
-        "directAnswer": "It is the instantaneous rate of change, or the slope of the tangent line."
+        "directAnswer": "The steepness of the curve at that x. For 3x² at x = 4 the slope is 6 × 4 = 24, and the tangent line there is y = 24x − 48, since f(4) = 48."
       },
       {
-        "question": "What is the derivative of a constant?",
-        "directAnswer": "Zero, which is the case n = 0."
+        "question": "What is the derivative of a constant or of x?",
+        "directAnswer": "A constant (n = 0) has derivative 0, since it does not change. The derivative of a·x (n = 1) is just a, a constant slope."
       },
       {
         "question": "Can I differentiate sums?",
-        "directAnswer": "Yes by hand, term by term, but this tool does one term at a time."
+        "directAnswer": "Yes. Differentiate each term separately and add the results. For 3x² + 5x³ the derivative is 6x + 15x². Use the calculator once per term."
       },
       {
         "question": "Does it compute limits?",
-        "directAnswer": "No, it only applies the power rule."
+        "directAnswer": "No. It applies the power rule to monomials and gives the slope at a point. For limits, evaluate the expression near the value or use algebra, such as cancelling common factors."
       }
     ],
     "limitationsAndDisclaimers": [

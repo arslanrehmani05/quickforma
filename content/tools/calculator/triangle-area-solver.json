@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,23 @@
     "faqs": [
       {
         "question": "What is the area formula for a triangle?",
-        "directAnswer": "Area equals one half times base times height."
+        "directAnswer": "½ × base × height. A base of 10 and a height of 6 gives 30 square units."
       },
       {
         "question": "Which side is the base?",
-        "directAnswer": "Any side can be, if the height is measured perpendicular to it."
+        "directAnswer": "Any side can be the base, as long as the height is measured at right angles to it, to the opposite corner. The height is not the length of a slanted side."
       },
       {
         "question": "What if I know three sides?",
-        "directAnswer": "Use Heron's formula or the law of sines and cosines page."
+        "directAnswer": "Use Heron’s formula: with s = half the perimeter, area = √(s(s − a)(s − b)(s − c)). Sides 3, 4 and 5 give s = 6 and area √(6 × 3 × 2 × 1) = 6, the same as ½ × 3 × 4."
       },
       {
         "question": "Does it work for right triangles?",
-        "directAnswer": "Yes; the two legs are the base and height."
+        "directAnswer": "Yes. The two legs are the base and the height, so a right triangle with legs 8 and 5 has an area of 20."
       },
       {
         "question": "What are the units?",
-        "directAnswer": "Square units of the length unit used."
+        "directAnswer": "Squared units: if base and height are in meters, the area is in square meters. An equilateral triangle with side 6 has height 5.196 and area 15.59."
       }
     ],
     "limitationsAndDisclaimers": [

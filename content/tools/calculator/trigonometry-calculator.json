@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,27 @@
     "faqs": [
       {
         "question": "What are sin, cos and tan?",
-        "directAnswer": "The ratios of sides in a right triangle: opposite ÷ hypotenuse, adjacent ÷ hypotenuse and opposite ÷ adjacent."
+        "directAnswer": "Ratios of a right triangle’s sides for an angle: sine = opposite ÷ hypotenuse, cosine = adjacent ÷ hypotenuse and tangent = opposite ÷ adjacent. At 45° sine and cosine are both 0.7071 and tangent is 1."
+      },
+      {
+        "question": "What are the values at 30° and 60°?",
+        "directAnswer": "sin 30° = 0.5, cos 30° = 0.8660, tan 30° = 0.5774; sin 60° = 0.8660, cos 60° = 0.5, tan 60° = 1.7321. The sine and cosine swap between 30° and 60°."
       },
       {
         "question": "How do I convert degrees to radians?",
-        "directAnswer": "Multiply the angle in degrees by π ÷ 180."
+        "directAnswer": "Multiply by π ÷ 180. 45° is 0.7854 radians, 180° is π (3.1416) and 1 radian is about 57.2958°."
       },
       {
         "question": "Why is tan 90° undefined?",
-        "directAnswer": "cos 90° is zero so the ratio divides by zero."
-      },
-      {
-        "question": "What is sin 30°?",
-        "directAnswer": "The sine of 30 degrees is exactly 0.5."
+        "directAnswer": "tan = sin ÷ cos, and cos 90° is 0, so you would divide by zero. The calculator shows tan as undefined when cosine is effectively zero."
       },
       {
         "question": "Should I use degrees or radians?",
-        "directAnswer": "Use the unit your problem states; calculus usually uses radians."
+        "directAnswer": "Use the unit your problem is in. Degrees are common in geometry and navigation; radians are standard in calculus and physics. A calculator set to the wrong unit is the commonest cause of wrong answers."
+      },
+      {
+        "question": "How can I check the result?",
+        "directAnswer": "sin² + cos² should equal 1 for any angle: 0.7071² + 0.7071² = 1."
       }
     ],
     "limitationsAndDisclaimers": [

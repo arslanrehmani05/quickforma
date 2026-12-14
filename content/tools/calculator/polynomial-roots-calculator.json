@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,27 @@
     "faqs": [
       {
         "question": "What are complex roots?",
-        "directAnswer": "Roots involving i, the square root of −1, which occur when the discriminant is negative."
+        "directAnswer": "When the discriminant b² − 4ac is negative, the roots are a pair of complex numbers. For x² + 2x + 5 the discriminant is −16, so the roots are −1 + 2i and −1 − 2i."
       },
       {
         "question": "How do I find the vertex?",
-        "directAnswer": "The x-coordinate is −b ÷ 2a and the y-coordinate is c − b² ÷ 4a."
+        "directAnswer": "The vertex is at x = −b ÷ 2a. For x² + 2x + 5 it is x = −1, and y = c − b² ÷ 4a = 5 − 1 = 4, giving (−1, 4). The parabola never reaches the x-axis, which is why the roots are complex."
       },
       {
         "question": "What is a repeated root?",
-        "directAnswer": "When the discriminant is zero both roots are equal and the parabola touches the x-axis."
+        "directAnswer": "When the discriminant is zero, the two roots coincide at x = −b ÷ 2a. x² + 4x + 4 has the single root −2 and the parabola just touches the x-axis there."
+      },
+      {
+        "question": "What do real roots look like?",
+        "directAnswer": "x² − 5x + 6 has a discriminant of 1, roots 3 and 2, and a vertex at (2.5, −0.25), where the parabola dips below the axis between the roots."
       },
       {
         "question": "What if a is zero?",
-        "directAnswer": "The equation is linear and has a single root, −c ÷ b."
+        "directAnswer": "Then it is a linear equation, not a quadratic. 0x² + 2x − 6 = 0 has the single solution x = 3."
       },
       {
-        "question": "Do complex roots mean no solution?",
-        "directAnswer": "There are no real solutions, but there are two complex ones."
+        "question": "Do complex roots mean there is no solution?",
+        "directAnswer": "No real solution, but there are two complex ones. They matter in engineering and physics, for example in oscillations and circuits."
       }
     ],
     "limitationsAndDisclaimers": [

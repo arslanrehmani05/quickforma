@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,23 @@
     "faqs": [
       {
         "question": "What is the dot product?",
-        "directAnswer": "The sum of the products of matching components; it equals |u||v| cos θ."
+        "directAnswer": "The sum of the products of matching components: u·v = u₁v₁ + u₂v₂ + u₃v₃. For u = (2, 3, 4) and v = (1, −2, 2) it is 2 − 6 + 8 = 4."
+      },
+      {
+        "question": "How do I find the angle between two vectors?",
+        "directAnswer": "Angle = arccos(u·v ÷ (|u||v|)). Here |u| = √29 = 5.385 and |v| = 3, so the angle is arccos(4 ÷ 16.16) = 75.7°."
       },
       {
         "question": "What is the cross product?",
-        "directAnswer": "A vector perpendicular to both inputs with a length equal to the parallelogram area."
-      },
-      {
-        "question": "How do I find the angle between vectors?",
-        "directAnswer": "Take the arccos of the dot product divided by the product of magnitudes."
+        "directAnswer": "A vector perpendicular to both inputs: u × v = (u₂v₃ − u₃v₂, u₃v₁ − u₁v₃, u₁v₂ − u₂v₁). For the example it is (14, 0, −7), and its length, 15.65, is the area of the parallelogram the two vectors span."
       },
       {
         "question": "When are vectors perpendicular?",
-        "directAnswer": "When their dot product is zero."
+        "directAnswer": "When their dot product is zero. (1, 2, 3) and (3, 0, −1) give 3 + 0 − 3 = 0, so they are at 90° to each other."
       },
       {
         "question": "Is the cross product commutative?",
-        "directAnswer": "No, the cross product is anti-commutative: u × v = −(v × u)."
+        "directAnswer": "No. u × v = −(v × u), so swapping the vectors reverses the direction of the result. The dot product, by contrast, is the same in either order."
       }
     ],
     "limitationsAndDisclaimers": [

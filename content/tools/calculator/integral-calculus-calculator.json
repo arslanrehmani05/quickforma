@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,23 @@
     "faqs": [
       {
         "question": "What is a definite integral?",
-        "directAnswer": "The net signed area under a curve between two limits."
+        "directAnswer": "The signed area under a curve between two limits. For f(x) = x³ − 2x + 4 from 0 to 3 the antiderivative is x⁴/4 − x² + 4x, and F(3) − F(0) = 20.25 − 9 + 12 = 23.25."
       },
       {
         "question": "How is it computed?",
-        "directAnswer": "Subtract the antiderivative at the lower limit from the upper limit."
+        "directAnswer": "Find the antiderivative term by term (a/4 for x⁴, b/3 for x³, c/2 for x² and d for x), then subtract its value at the lower limit from its value at the upper limit."
       },
       {
-        "question": "What is Simpson's rule?",
-        "directAnswer": "A numerical method that fits parabolas to approximate area."
+        "question": "What is Simpson’s rule?",
+        "directAnswer": "A numerical method that fits parabolas to the curve over 100 small intervals. It is a check on the exact answer and works for functions you cannot integrate by hand."
       },
       {
-        "question": "Why does Simpson match exactly?",
-        "directAnswer": "It is exact for cubic and lower-degree polynomials."
+        "question": "Why does Simpson match exactly here?",
+        "directAnswer": "Simpson’s rule is exact for polynomials up to degree 3, which is what this calculator handles, so both give 23.25. For other functions it would be an approximation."
       },
       {
         "question": "What if the result is negative?",
-        "directAnswer": "More of the area lies below the x-axis."
+        "directAnswer": "The curve is mostly below the x-axis. For x² − 4 from 0 to 2 the integral is 8 ÷ 3 − 8 = −5.333. Swapping the limits also flips the sign."
       }
     ],
     "limitationsAndDisclaimers": [

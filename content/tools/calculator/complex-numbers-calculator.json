@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "What is the magnitude of a complex number?",
-        "directAnswer": "The distance from the origin: √(a² + b²)."
+        "directAnswer": "|z| = √(a² + b²). For 3 + 4i it is √25 = 5, the distance from the origin on the complex plane."
       },
       {
         "question": "What is the polar form?",
-        "directAnswer": "The magnitude and angle written as r ∠ θ."
+        "directAnswer": "The magnitude and angle together: 3 + 4i = 5 ∠ 53.13° (0.9273 radians), where the angle is atan2(b, a)."
       },
       {
         "question": "What is a complex conjugate?",
-        "directAnswer": "The number with the sign of the imaginary part reversed."
+        "directAnswer": "The same number with the sign of the imaginary part flipped: 3 − 4i. Multiplying a number by its conjugate gives a real result, 25 here, equal to |z|²."
       },
       {
-        "question": "What is Euler's form?",
-        "directAnswer": "Euler form writes a complex number as z = r e^(iθ)."
+        "question": "What is the exponential form?",
+        "directAnswer": "Euler’s form |z| · e^(iθ), here 5 · e^(i 0.9273). It makes multiplying complex numbers easy: multiply the magnitudes and add the angles."
       },
       {
         "question": "What is a phasor?",
-        "directAnswer": "A complex number representing the magnitude and phase of a sinusoid."
+        "directAnswer": "A complex number used to represent an AC voltage or current by its magnitude and phase. A 120 V signal at 30° is 120 ∠ 30° = 103.92 + 60i."
       }
     ],
     "limitationsAndDisclaimers": [

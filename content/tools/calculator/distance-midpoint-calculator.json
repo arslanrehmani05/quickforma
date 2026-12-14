@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "What is the distance formula?",
-        "directAnswer": "d = √((x₂ − x₁)² + (y₂ − y₁)²)."
+        "directAnswer": "√((x₂ − x₁)² + (y₂ − y₁)²), the Pythagorean theorem applied to the points. For (1, 2) and (4, 6) it is √(9 + 16) = 5, a 3-4-5 right triangle."
       },
       {
         "question": "What is the midpoint formula?",
-        "directAnswer": "The average of the x-coordinates and of the y-coordinates."
+        "directAnswer": "The average of the coordinates: ((x₁ + x₂) ÷ 2, (y₁ + y₂) ÷ 2). The midpoint of (1, 2) and (4, 6) is (2.5, 4)."
       },
       {
-        "question": "What is the slope formula?",
-        "directAnswer": "Change in y divided by change in x."
+        "question": "What is the slope here?",
+        "directAnswer": "(6 − 2) ÷ (4 − 1) = 1.333. A line perpendicular to this one has slope −3 ÷ 4 = −0.75, the negative reciprocal."
       },
       {
-        "question": "Why is the slope undefined?",
-        "directAnswer": "A vertical line has zero change in x."
+        "question": "Why is the slope sometimes undefined?",
+        "directAnswer": "When both points have the same x, the line is vertical and the run is zero, so the slope cannot be calculated. The distance and midpoint still work."
       },
       {
-        "question": "Does order of points matter?",
-        "directAnswer": "Not for distance or midpoint; slope is the same either way."
+        "question": "Does the order of the points matter?",
+        "directAnswer": "Not for distance or midpoint. Swapping the points gives the same distance, midpoint and slope."
       }
     ],
     "limitationsAndDisclaimers": [

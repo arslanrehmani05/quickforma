@@ -97,7 +97,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Color Formats",
@@ -251,6 +251,18 @@
         "question": "How do I add transparency (opacity) to a hex color in modern CSS?",
         "directAnswer": "In modern CSS, you can append two extra hexadecimal digits to the end of a 6-digit hex code (#RRGGBBAA). For example, 50% opacity equals 128 in decimal, which is 80 in hex: `#4f46e580`.",
         "contextOrTip": "Alternatively, use CSS rgb with a slash: `rgb(79 70 229 / 50%)`."
+      },
+      {
+        "question": "What are the HSL values of #4f46e5?",
+        "directAnswer": "About hsl(243, 75%, 59%): a blue-violet hue at 243°, 75% saturation and 59% lightness. Changing only the lightness gives lighter and darker shades of the same color."
+      },
+      {
+        "question": "What is a short hex code?",
+        "directAnswer": "Three digits repeat to six: #f0c is #ff00cc. White is #fff (rgb 255, 255, 255) and black is #000 (rgb 0, 0, 0)."
+      },
+      {
+        "question": "How do I add transparency?",
+        "directAnswer": "Add two hex digits at the end: #4f46e580 is about 50% opacity (80 hex is 128 of 255). In CSS you can also write rgba(79, 70, 229, 0.5)."
       }
     ],
     "limitationsAndDisclaimers": [

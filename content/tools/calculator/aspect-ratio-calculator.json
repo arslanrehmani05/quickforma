@@ -97,7 +97,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Standard Ratios",
@@ -266,6 +266,18 @@
         "question": "Why should I avoid odd pixel dimensions (like 1280 × 721)?",
         "directAnswer": "Most modern video compression codecs (H.264, H.265/HEVC, AV1) compress video in blocks of 2×2, 8×8, or 16×16 pixels (macroblocks). Odd pixel dimensions cause encoding errors or green line artifacts along the video edge.",
         "contextOrTip": "Always round your dimensions to even numbers, preferably multiples of 8 or 16."
+      },
+      {
+        "question": "What happens when the height is not a whole number?",
+        "directAnswer": "It is rounded. Scaling 1920 × 1080 to 1000 wide gives 562.5, shown as 563 pixels. Choose a width that divides evenly, such as 1280 or 960, to keep the ratio exact."
+      },
+      {
+        "question": "How do I scale other ratios?",
+        "directAnswer": "The same way: a 4:3 image of 1600 × 1200 scaled to 800 wide is 600 tall. A square (1:1) keeps the same height as width, and a vertical 9:16 video is 1080 × 1920."
+      },
+      {
+        "question": "How do I find the ratio of my own size?",
+        "directAnswer": "Divide the width by the height: 1920 ÷ 1080 = 1.778, which is 16:9. For 2560 × 1080 it is 2.37, about 64:27 (often sold as \"21:9\")."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -96,7 +96,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 15 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Global Standard",
@@ -267,6 +267,18 @@
       {
         "question": "What are the \"Six Big Losses\" measured by OEE?",
         "directAnswer": "The Six Big Losses are: (1) Equipment Breakdowns and (2) Setup/Adjustments under Availability; (3) Minor Stops/Idling and (4) Reduced Speed under Performance; and (5) Startup Rejects and (6) Production Rejects under Quality."
+      },
+      {
+        "question": "How do I read the example result?",
+        "directAnswer": "The line was planned for 8 hours with 1.2 hours down, so availability is 6.8 ÷ 8 = 85.0%. It made 2,400 units at 8 seconds, 5.33 ideal hours in 6.8 run hours, a performance of 78.4%, and 96 were defective, so quality is 96.0%. OEE = 0.85 × 0.784 × 0.96 = 64.0%."
+      },
+      {
+        "question": "Which loss is worth fixing first?",
+        "directAnswer": "Check each factor. Removing all 96 defects lifts the example to 66.7%, but the performance gap (78.4%) is the largest: it means the line ran well below the ideal speed."
+      },
+      {
+        "question": "Why does moving downtime not change OEE?",
+        "directAnswer": "OEE here equals good units × ideal cycle time ÷ planned time (2,304 × 8 s ÷ 8 h = 64%). Cutting downtime only helps if the line then makes more good units."
       }
     ],
     "limitationsAndDisclaimers": [

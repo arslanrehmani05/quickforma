@@ -173,7 +173,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 15 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Recovery Model",
@@ -343,6 +343,18 @@
       {
         "question": "How does high customer churn impact the CAC payback calculation?",
         "directAnswer": "If the average customer churns before reaching the payback period (e.g. churns at month 6 when payback requires 9 months), the business loses money on every customer acquired, destroying enterprise value."
+      },
+      {
+        "question": "How do I read the example?",
+        "directAnswer": "Gross profit per month is 250 × 80% = 200, so a 1,800 CAC is recovered in 1,800 ÷ 200 = 9 months. Over a 24-month lifespan, LTV is 4,800 and LTV:CAC is 2.67x."
+      },
+      {
+        "question": "What if the gross margin is lower?",
+        "directAnswer": "Payback gets longer: at a 70% margin, gross profit is 175 and payback is 10.3 months instead of 9. Always use gross margin, not revenue."
+      },
+      {
+        "question": "How can I improve payback?",
+        "directAnswer": "Reduce CAC or raise monthly gross profit. At a CAC of 1,500, payback falls to 7.5 months and LTV:CAC rises to 3.2x, which clears the common 3x benchmark."
       }
     ],
     "limitationsAndDisclaimers": [

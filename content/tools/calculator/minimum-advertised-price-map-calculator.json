@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -279,23 +279,27 @@
     "faqs": [
       {
         "question": "What is MAP?",
-        "directAnswer": "The lowest price a reseller may advertise for a product."
+        "directAnswer": "Minimum advertised price: the lowest price a reseller may advertise, set by the manufacturer. With a 199.99 MSRP and a maximum 15% discount the MAP is 169.99."
       },
       {
-        "question": "Is MAP the same as resale price maintenance?",
-        "directAnswer": "No; MAP restricts advertising, not the actual selling price."
-      },
-      {
-        "question": "How is the MAP calculated?",
-        "directAnswer": "MSRP times one minus the allowed discount."
+        "question": "How is it calculated?",
+        "directAnswer": "MSRP × (1 − allowed discount). A reseller listing at 165.00 is 4.99 below the 169.99 floor, so the listing violates the policy."
       },
       {
         "question": "What margin does the reseller keep?",
-        "directAnswer": "The calculator shows it at the floor and at the current price."
+        "directAnswer": "At the MAP of 169.99 and a wholesale cost of 95.00, the margin is 44.1%. At the 165.00 listing it would be 42.4%, so the violation does not improve the margin much."
+      },
+      {
+        "question": "How much would a larger discount allow?",
+        "directAnswer": "At a 20% allowed discount the floor would be 159.99, which would make a 165.00 listing compliant. The size of the allowed discount is a policy choice."
+      },
+      {
+        "question": "Is MAP the same as resale price maintenance?",
+        "directAnswer": "No. MAP limits advertised prices, usually by a unilateral policy, while resale price maintenance fixes the actual selling price. The legal treatment of each differs."
       },
       {
         "question": "Is MAP legal?",
-        "directAnswer": "Rules vary; check local competition law."
+        "directAnswer": "MAP policies are common and generally allowed in the US when set unilaterally, but the rules vary by country and state, and agreements between sellers can be a problem. Ask a lawyer before setting or enforcing one."
       }
     ],
     "limitationsAndDisclaimers": [

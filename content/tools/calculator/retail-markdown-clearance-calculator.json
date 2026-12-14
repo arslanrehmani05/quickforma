@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -279,23 +279,27 @@
     "faqs": [
       {
         "question": "What is a markdown?",
-        "directAnswer": "A reduction from the regular selling price."
+        "directAnswer": "A price reduction from the original price. A 40% markdown on 89.00 gives a clearance price of 53.40, a profit of 21.40 a unit on a 32.00 cost."
       },
       {
         "question": "How do I find the breakeven markdown?",
-        "directAnswer": "One minus cost divided by original price."
+        "directAnswer": "(1 − cost ÷ original price) × 100 = (1 − 32 ÷ 89) × 100 = 64.0%. Beyond that discount you sell below cost."
       },
       {
         "question": "Should I mark down aggressively?",
-        "directAnswer": "Not beyond what you need; deeper cuts reduce profit."
+        "directAnswer": "Deeper markdowns clear stock faster but cut profit per unit. At 50% off, profit is 12.50 a unit (3,125 on 250 units) and at 60% off it is 3.60 (900), compared with 5,350 at 40%."
+      },
+      {
+        "question": "How many more units do I need to sell?",
+        "directAnswer": "To match the 5,350 profit from a 40% markdown, a 50% markdown must sell 428 units, 71% more than 250. Whether that is realistic depends on demand."
       },
       {
         "question": "Does this include holding costs?",
-        "directAnswer": "No, it covers only selling price and unit cost, not storage or handling."
+        "directAnswer": "No. Storage, capital tied up and the risk of unsold stock all add to the real cost of waiting, which is the reason to mark down early rather than late."
       },
       {
         "question": "How many units will sell?",
-        "directAnswer": "The calculator assumes all clearance units sell."
+        "directAnswer": "The calculator assumes you sell all the units you enter. Estimate how quickly a markdown moves stock from past sales, and use the tool to compare discount depths."
       }
     ],
     "limitationsAndDisclaimers": [

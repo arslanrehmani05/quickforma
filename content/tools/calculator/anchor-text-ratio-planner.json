@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,27 @@
     "faqs": [
       {
         "question": "What is anchor text?",
-        "directAnswer": "The clickable words of a link."
+        "directAnswer": "The clickable words of a link. The planner groups them into exact-match, partial-match, branded, naked URL and generic anchors; in the example 55 of 130 links are branded, 42.3%."
       },
       {
         "question": "What is exact-match anchor text?",
-        "directAnswer": "An anchor that equals your target keyword."
+        "directAnswer": "An anchor that is exactly the keyword you want to rank for. 8 of 130 links is 6.2%, below the 10% line the tool flags as risky."
       },
       {
         "question": "What is a safe exact-match percentage?",
-        "directAnswer": "Many SEOs keep it under about 10%."
+        "directAnswer": "The tool treats 10% or less as healthy. With 130 links, 13 exact-match anchors is exactly 10%, and 15 would be 11.5% and flagged as risky."
       },
       {
-        "question": "Why branded anchors?",
-        "directAnswer": "They are natural and signal brand authority."
+        "question": "Why do branded anchors matter?",
+        "directAnswer": "A natural profile is dominated by brand names and plain URLs, since that is how most people link. The tool looks for at least 35% branded, which is 46 of 130 links; the example has 55."
       },
       {
         "question": "Are these rules from Google?",
-        "directAnswer": "No, they are community heuristics."
+        "directAnswer": "No. They are rules of thumb from SEO practice, not published thresholds. Aim for a profile that looks natural, and focus on earning links from relevant, trusted sites."
+      },
+      {
+        "question": "What does a healthy mix look like?",
+        "directAnswer": "The example: 6.2% exact, 18.5% partial, 42.3% branded, 21.5% naked URL and 11.5% generic. The exact numbers matter less than the overall pattern."
       }
     ],
     "limitationsAndDisclaimers": [

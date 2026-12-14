@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -297,23 +297,23 @@
     "faqs": [
       {
         "question": "What is interchange-plus pricing?",
-        "directAnswer": "Processors pass through the card network cost and add a fixed markup."
+        "directAnswer": "You pay the card networks’ actual interchange fee plus a fixed markup. Here 1.65% interchange + 0.25% markup + 0.10 per transaction costs 1,545 a month on 75,000 of sales."
       },
       {
         "question": "What is flat-rate pricing?",
-        "directAnswer": "A single percentage plus a fixed fee per transaction."
+        "directAnswer": "One percentage and fee for every card, here 2.9% + 0.30. On the same volume it costs 2,175 + 360 = 2,535 a month."
       },
       {
         "question": "Which is cheaper?",
-        "directAnswer": "Interchange plus is often cheaper at higher volumes."
+        "directAnswer": "Interchange-plus is usually cheaper for larger volumes and higher tickets. Here it saves 990 a month (11,880 a year); the effective rate is 2.06% against 3.38% flat."
       },
       {
         "question": "Do I need a minimum volume?",
-        "directAnswer": "Not strictly, but savings rise with volume."
+        "directAnswer": "It depends on the provider. At lower volume the saving shrinks: on 20,000 of sales with 320 transactions, the saving would be 264 a month (676 versus 412), still worth checking."
       },
       {
         "question": "What other fees should I check?",
-        "directAnswer": "Monthly fees, PCI fees, chargeback fees and early termination."
+        "directAnswer": "Monthly or statement fees, PCI compliance fees, chargeback fees, terminal rental and early termination fees. They can erase the savings, so compare total cost, not only the rate."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,27 @@
     "faqs": [
       {
         "question": "How do you calculate recovered cart revenue?",
-        "directAnswer": "Multiply abandoned checkouts by the recovery rate and the average order value."
+        "directAnswer": "Checkouts × abandonment rate × recovery rate × average order value. 1,200 × 70% = 840 abandoned carts; an 8.5% recovery rate saves 71.4 orders worth 5,355 at 75 each, 5,205 after the 150 tool cost."
       },
       {
-        "question": "What is a good recovery rate?",
-        "directAnswer": "Recovery flows often win back about 5% to 10% of abandoned carts."
+        "question": "How much is one point of recovery worth?",
+        "directAnswer": "Each extra point of recovery is 8.4 more orders, about 630 a month here. At 5% recovery the flow brings 3,150 (21× the tool cost); at 12% it brings 7,560."
       },
       {
         "question": "What is a typical abandonment rate?",
-        "directAnswer": "Industry averages are around 70% of started checkouts."
+        "directAnswer": "Roughly 70% of started carts are abandoned in many studies, although it varies by device, price and industry. Use your own checkout analytics for the real figure."
+      },
+      {
+        "question": "What is a good recovery rate?",
+        "directAnswer": "Single-digit percentages of abandoned carts are common, so 8.5% is a sound result. A well-timed first email plus a reminder or two usually beats a single message."
       },
       {
         "question": "Do discounts help?",
-        "directAnswer": "They can, but reduce margin."
+        "directAnswer": "They can raise recovery but cut margin, and they teach customers to abandon on purpose. Test a reminder without a discount first, and use incentives only on the last message."
       },
       {
-        "question": "Is the revenue incremental?",
-        "directAnswer": "Not all of it; some shoppers would have returned."
+        "question": "Is all of the recovered revenue incremental?",
+        "directAnswer": "No. Some customers would have come back on their own, so treat the figure as an upper bound. A holdout group that gets no emails shows the true lift."
       }
     ],
     "limitationsAndDisclaimers": [

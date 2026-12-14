@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,27 @@
     "faqs": [
       {
         "question": "What is expansion MRR?",
-        "directAnswer": "New recurring revenue from existing customers."
+        "directAnswer": "Extra monthly recurring revenue from existing customers through upgrades and add-ons. 8,500 of upgrades plus 3,200 of add-ons is 11,700 of expansion MRR."
       },
       {
-        "question": "How is expansion rate calculated?",
-        "directAnswer": "Expansion MRR divided by beginning MRR."
-      },
-      {
-        "question": "What is a good rate?",
-        "directAnswer": "Healthy SaaS companies often see 1% to 3% of MRR from expansion each month."
+        "question": "How is the expansion rate calculated?",
+        "directAnswer": "Expansion MRR ÷ beginning MRR × 100 = 11,700 ÷ 100,000 = 11.7% for the month."
       },
       {
         "question": "Does it include churn?",
-        "directAnswer": "No, only expansion; subtract churn and contraction to get net MRR growth."
+        "directAnswer": "No, it shows only the increase. If 3,000 of MRR also churned, the net change from existing customers would be +8,700, a net monthly retention of 108.7%."
       },
       {
         "question": "Why annualize it?",
-        "directAnswer": "To express the monthly expansion as an annual recurring revenue figure."
+        "directAnswer": "Multiplying by 12 (140,400) turns the month into a yearly run rate. Treat it as a run rate, not a forecast: compounding an 11.7% monthly rate would multiply revenue 3.8 times in a year, which is rarely sustainable."
+      },
+      {
+        "question": "What is a good expansion rate?",
+        "directAnswer": "Even 1% to 2% a month is strong for most SaaS companies, so 11.7% in a single month is likely a one-off spike. Look at the average over several months."
+      },
+      {
+        "question": "How can I raise it?",
+        "directAnswer": "Offer usage-based tiers, seat-based pricing, add-ons that customers already ask for, and success programs that help accounts grow."
       }
     ],
     "limitationsAndDisclaimers": [

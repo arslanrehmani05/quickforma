@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -264,24 +264,28 @@
     ],
     "faqs": [
       {
-        "question": "How is Airbnb income calculated?",
-        "directAnswer": "Booked nights times the daily rate, plus cleaning fees, less platform fees and costs."
+        "question": "How is short-term rental income calculated?",
+        "directAnswer": "Booked nights × rate, plus cleaning, minus fees and costs. At 220 a night and 72% occupancy you book 22 nights (4,840) and 6 stays pay 750 of cleaning; after a 3% fee on the 5,590 total, 1,600 of fixed costs and passing the 750 to the cleaner, the net is 3,072.30 a month."
       },
       {
         "question": "What is ADR?",
-        "directAnswer": "Average daily rate: revenue per booked night."
+        "directAnswer": "Average daily rate: the average price you get per booked night. A 20 higher ADR (240) with the same occupancy would raise the net to about 3,499 a month."
       },
       {
-        "question": "What is a good occupancy rate?",
-        "directAnswer": "It depends on the market; 60% to 80% is common in good markets."
+        "question": "How much does occupancy matter?",
+        "directAnswer": "A lot. At 60% occupancy you book 18 nights and the net falls to about 2,219 a month, 854 less than at 72%."
+      },
+      {
+        "question": "How many nights do I need to cover costs?",
+        "directAnswer": "About 8 nights a month: 1,600 of fixed costs ÷ (220 × 97% after the host fee) = 7.5 nights. Everything after that is profit before mortgage and tax."
       },
       {
         "question": "Does the host fee vary?",
-        "directAnswer": "Fees depend on the platform and fee structure."
+        "directAnswer": "Yes, it depends on the platform and the fee structure you pick, so enter the percentage that applies to you."
       },
       {
-        "question": "Are mortgage costs included?",
-        "directAnswer": "No, add them to fixed expenses if you want them counted."
+        "question": "Are mortgage and taxes included?",
+        "directAnswer": "Only if you put them in the fixed expenses. Mortgage, income and occupancy taxes, furnishing and insurance can change the picture, and some cities limit or license short-term rentals."
       }
     ],
     "limitationsAndDisclaimers": [

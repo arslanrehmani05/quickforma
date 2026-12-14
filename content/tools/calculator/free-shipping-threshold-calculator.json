@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -253,23 +253,27 @@
     "faqs": [
       {
         "question": "How do you set a free shipping threshold?",
-        "directAnswer": "Start about 15% to 30% above your AOV and check the extra basket pays for shipping."
+        "directAnswer": "About 25% above your average order value, rounded up to the next 5. With a 45 AOV the target is 56.25, rounded up to 60, so shoppers must add 15 to qualify."
       },
       {
         "question": "Is free shipping profitable?",
-        "directAnswer": "It can be if the extra spend covers the postage."
+        "directAnswer": "Only if the added basket covers the postage. The extra 15 at a 50% margin gives 7.50 of gross profit against 6.50 of shipping, a net of 1.00 per order. At a 40% margin it would be a loss of 0.50."
       },
       {
-        "question": "Why round to the nearest 5?",
-        "directAnswer": "Round numbers are easier for customers to remember."
+        "question": "What is the break-even basket lift?",
+        "directAnswer": "Shipping cost ÷ margin: 6.50 ÷ 0.50 = 13. A threshold that makes customers add less than 13 on average loses money on each qualifying order."
       },
       {
-        "question": "What if the net is negative?",
-        "directAnswer": "Raise the threshold, cut shipping costs or add shipping to prices."
+        "question": "What if I set the threshold lower?",
+        "directAnswer": "A 55 threshold needs only a 10 lift, which gives 5.00 of gross profit against 6.50 of shipping, a loss of 1.50 per order. Lower thresholds are only worth it if they win many extra orders."
+      },
+      {
+        "question": "What if postage gets cheaper?",
+        "directAnswer": "It helps a lot. At 5.00 shipping the same 60 threshold nets 2.50 per order, so negotiating carrier rates directly improves the offer."
       },
       {
         "question": "Should I test several thresholds?",
-        "directAnswer": "Yes, results vary by store."
+        "directAnswer": "Yes. The tool gives a starting point; run A/B tests of two or three thresholds and measure profit per visitor, not just order value."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,23 @@
     "faqs": [
       {
         "question": "What is the K-factor?",
-        "directAnswer": "The average number of new users each existing user brings in."
+        "directAnswer": "The number of new users each existing user brings in: invites per user × acceptance rate. 4.2 invites at 18% gives K = 0.756, so 5,000 users bring in 3,780 new users in one cycle."
       },
       {
         "question": "What is a good K-factor?",
-        "directAnswer": "Above 1 is exponential; 0.3 to 0.7 is still valuable."
-      },
-      {
-        "question": "How do I calculate it?",
-        "directAnswer": "Multiply invites per user by the invite conversion rate."
+        "directAnswer": "Above 1 growth is self-sustaining, but that is rare. Most products sit well below 1, and a K of 0.2 to 0.5 still lowers your cost of acquiring users."
       },
       {
         "question": "What is the viral multiplier?",
-        "directAnswer": "1 ÷ (1 − K) for K below 1."
+        "directAnswer": "1 ÷ (1 − K) when K is below 1: 1 ÷ 0.244 = 4.10, meaning each original user eventually brings about 3.1 more, 4.1 users in total counting themselves."
+      },
+      {
+        "question": "How can I reach K = 1?",
+        "directAnswer": "Raise invites or acceptance. At 18% acceptance you would need 5.56 invites per user; at 4.2 invites you would need a 23.8% acceptance rate. At 25% acceptance, K is 1.05."
       },
       {
         "question": "Does cycle time matter?",
-        "directAnswer": "Yes, faster cycles speed up growth."
+        "directAnswer": "Yes. K only says how many users each user brings; how fast it happens depends on the time between a user joining and their friends joining. Shorter cycles make the same K grow much faster."
       }
     ],
     "limitationsAndDisclaimers": [

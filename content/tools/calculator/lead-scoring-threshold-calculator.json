@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,27 @@
     "faqs": [
       {
         "question": "What is lead scoring?",
-        "directAnswer": "Assigning points to leads based on fit and behavior."
+        "directAnswer": "A system that gives each lead points for fit and behavior so sales focuses on the most promising. Here fit (0 to 40) plus engagement (0 to 60) gives a score out of 100."
+      },
+      {
+        "question": "How are leads routed?",
+        "directAnswer": "A score of 85 or more is Tier 1 (hot), 70 to 84 is Tier 2 (sales qualified) and below 70 is Tier 3 (marketing qualified). The example, 35 + 45 = 80, is Tier 2 and above the 70 handoff."
       },
       {
         "question": "What should the threshold be?",
-        "directAnswer": "The score where leads convert at an acceptable rate."
+        "directAnswer": "Set it so sales accepts most of the leads you send. A threshold that is too low floods sales with unready leads; too high and good leads wait. Review it against actual conversion every quarter."
       },
       {
         "question": "What is firmographic fit?",
-        "directAnswer": "How well the company matches your ideal customer."
+        "directAnswer": "How well the company matches your ideal customer: size, industry, location and role. A high fit with low engagement (40 + 10) scores 50 and stays with marketing."
       },
       {
         "question": "What is engagement?",
-        "directAnswer": "Actions such as visits, downloads and demo requests."
+        "directAnswer": "The lead’s actions: visiting the pricing page, requesting a demo, opening emails. Weight high-intent actions more than low-intent ones."
       },
       {
         "question": "Should scores decay?",
-        "directAnswer": "Yes, stale activity should count less; this tool does not model it."
+        "directAnswer": "Yes. Engagement goes stale, so reduce points after a quiet period, for example 10 points for every 30 days without activity. Otherwise old leads look hotter than they are."
       }
     ],
     "limitationsAndDisclaimers": [

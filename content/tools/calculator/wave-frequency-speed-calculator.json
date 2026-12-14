@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,27 @@
     "faqs": [
       {
         "question": "What is the wave equation?",
-        "directAnswer": "Wave speed equals frequency times wavelength."
+        "directAnswer": "Wave speed = frequency × wavelength. A 500 Hz sound with a 0.686 m wavelength travels at 500 × 0.686 = 343 m/s, the speed of sound in air at about 20 °C."
       },
       {
         "question": "How do I find the period?",
-        "directAnswer": "Take 1 divided by the frequency."
+        "directAnswer": "The period is 1 ÷ the frequency. At 500 Hz it is 0.002 seconds, so each cycle takes two thousandths of a second."
+      },
+      {
+        "question": "How do I find the wavelength of a sound or radio wave?",
+        "directAnswer": "Wavelength = speed ÷ frequency. Middle C at 261.6 Hz has a wavelength of 343 ÷ 261.6 = 1.31 m in air, and a 100 MHz FM radio wave in vacuum or air has a wavelength of about 3.0 m."
       },
       {
         "question": "What is photon energy?",
-        "directAnswer": "The energy of one photon of light, E = h × f."
+        "directAnswer": "The energy of one photon of light, E = h × f, with h = 6.626 × 10⁻³⁴ J·s. Green light at 500 nm has a frequency of 6.0 × 10¹⁴ Hz and a photon energy of about 3.97 × 10⁻¹⁹ J, or 2.48 eV."
       },
       {
         "question": "Does the speed change with frequency?",
-        "directAnswer": "Not for sound in air or light in vacuum."
+        "directAnswer": "Not for sound in air or light in a vacuum. The speed depends on the medium: sound travels at about 343 m/s in air and roughly 1,480 m/s in water, and light at 299,792,458 m/s in a vacuum."
       },
       {
         "question": "What units should I use?",
-        "directAnswer": "Use hertz for frequency and meters for wavelength."
+        "directAnswer": "Hertz for frequency and meters for wavelength, so the speed comes out in meters per second. Convert kilohertz, megahertz and nanometers before entering them."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -223,24 +223,28 @@
     ],
     "faqs": [
       {
-        "question": "What is Archimedes' principle?",
-        "directAnswer": "The buoyant force equals the weight of the fluid displaced."
+        "question": "What is Archimedes’ principle?",
+        "directAnswer": "The buoyant force on an object equals the weight of the fluid it displaces. A 0.05 m³ wooden block of 750 kg/m³ weighs 0.05 × 750 × 9.80665 = 367.75 N and floats with 75% of its volume submerged, where the buoyant force is the same 367.75 N."
       },
       {
         "question": "Why does wood float?",
-        "directAnswer": "Its density is lower than water's."
+        "directAnswer": "Its density (750 kg/m³) is lower than the water’s (1,000 kg/m³), so it displaces its own weight of water before it is fully submerged."
       },
       {
         "question": "How much of a floating object is submerged?",
-        "directAnswer": "The ratio of its density to the fluid's density."
+        "directAnswer": "The ratio of its density to the fluid’s density. The wood is 750 ÷ 1,000 = 75% submerged in fresh water, and 750 ÷ 1,025 = 73% in sea water, which is a little higher up."
+      },
+      {
+        "question": "How much extra load can it carry?",
+        "directAnswer": "The unsubmerged 25% of the block is 0.0125 m³; fully submerging it would add 0.0125 × 1,000 × 9.80665 ≈ 122.6 N of buoyancy, so the block can carry about 12.5 kg before it sinks."
+      },
+      {
+        "question": "What happens to something denser than water?",
+        "directAnswer": "It sinks, because the most buoyancy it can get is the weight of its own volume of fluid. A 0.05 m³ block of iron (7,870 kg/m³) weighs about 3,859 N but gets at most 490 N of buoyancy, so the net force is about 3,369 N downward."
       },
       {
         "question": "Why do steel ships float?",
-        "directAnswer": "Their average density, including the hollow interior, is below water's."
-      },
-      {
-        "question": "Does salt water float objects better?",
-        "directAnswer": "Yes, because it is denser."
+        "directAnswer": "Their average density, counting the air-filled hull, is below the water’s. The hull displaces a huge volume of water, giving enough buoyant force to match the ship’s weight."
       }
     ],
     "limitationsAndDisclaimers": [

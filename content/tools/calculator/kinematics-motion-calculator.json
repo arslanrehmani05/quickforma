@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -242,23 +242,27 @@
     "faqs": [
       {
         "question": "What are the SUVAT equations?",
-        "directAnswer": "Equations for constant acceleration linking displacement, initial and final velocity, acceleration and time."
+        "directAnswer": "Equations linking displacement (s), initial velocity (u), final velocity (v), acceleration (a) and time (t) for constant acceleration. This calculator uses v = u + at and s = ut + ½at²."
       },
       {
-        "question": "What is a for free fall?",
-        "directAnswer": "Near Earth's surface it is about 9.8 m/s² directed downward."
+        "question": "How far does an object fall in 5 seconds?",
+        "directAnswer": "From rest with a = 9.8 m/s², v = 49 m/s and s = ½ × 9.8 × 25 = 122.5 m, ignoring air resistance. After 3 seconds it has fallen 44.1 m at 29.4 m/s."
       },
       {
         "question": "Can acceleration be negative?",
-        "directAnswer": "Yes, it means slowing down in the positive direction."
+        "directAnswer": "Yes. It means slowing down in the positive direction. A car at 25 m/s braking at −5 m/s² stops after 5 s, having travelled 25 × 5 − ½ × 5 × 25 = 62.5 m."
       },
       {
-        "question": "How far does an object fall in 5 s?",
-        "directAnswer": "About 122.5 m from rest, ignoring air resistance."
+        "question": "What happens if I enter a time longer than the stopping time?",
+        "directAnswer": "The equations assume the acceleration keeps acting, so they predict the object reverses. At 8 s the braking car above would show −15 m/s, which is not physical: a real car stops and stays stopped, so limit t to the stopping time."
+      },
+      {
+        "question": "What is the value of a for free fall?",
+        "directAnswer": "Near Earth’s surface it is about 9.8 m/s² directed downward. Use a positive value if you take downward as positive, or −9.8 if upward is positive, and keep the same convention for u."
       },
       {
         "question": "Do the equations work for varying acceleration?",
-        "directAnswer": "No, only for constant acceleration."
+        "directAnswer": "No, only for constant acceleration. For rockets, drag or anything where acceleration changes, you need calculus or step-by-step numerical methods."
       }
     ],
     "limitationsAndDisclaimers": [

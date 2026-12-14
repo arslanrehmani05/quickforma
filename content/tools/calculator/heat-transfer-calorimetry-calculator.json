@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -229,24 +229,32 @@
     ],
     "faqs": [
       {
+        "question": "How do you calculate heat transfer?",
+        "directAnswer": "Q = m × c × ΔT. Heating 500 g of water (c = 4.184 J/g·°C) from 20 °C to 85 °C is 500 × 4.184 × 65 = 135,980 J, or 135.98 kJ."
+      },
+      {
         "question": "What is specific heat?",
-        "directAnswer": "The energy needed to raise one gram of a substance by one degree Celsius."
+        "directAnswer": "The energy needed to raise one gram of a substance by one degree Celsius. Water is high at 4.184 J/(g·°C), aluminum is about 0.897 and copper about 0.385."
       },
       {
-        "question": "What does negative Q mean?",
-        "directAnswer": "The sample released heat as it cooled."
+        "question": "How does the material change the heat needed?",
+        "directAnswer": "The same 500 g heated by 65 °C needs 135,980 J as water, about 29,150 J as aluminum and about 12,510 J as copper, so metals heat up far faster than water for the same energy."
       },
       {
-        "question": "How many joules in a calorie?",
-        "directAnswer": "The thermochemical calorie is 4.184 joules."
+        "question": "How long would it take to heat the water?",
+        "directAnswer": "Divide the energy by the power. A 1,500 W kettle delivers 1,500 J a second, so 135,980 J takes about 91 seconds if all the energy goes into the water, and longer in practice because of losses."
+      },
+      {
+        "question": "What does a negative Q mean?",
+        "directAnswer": "The sample released heat as it cooled. Cooling the same 500 g of water from 85 °C to 20 °C gives Q = −135,980 J."
+      },
+      {
+        "question": "How many joules are in a calorie?",
+        "directAnswer": "The thermochemical calorie is 4.184 joules, so 135,980 J is 32,500 cal. A food Calorie is a kilocalorie, so the same energy is about 32.5 food Calories."
       },
       {
         "question": "Does it handle boiling or melting?",
-        "directAnswer": "No, phase changes need latent heat."
-      },
-      {
-        "question": "Why is water special?",
-        "directAnswer": "Its specific heat is unusually high at 4.184 J/(g·°C)."
+        "directAnswer": "No. Phase changes absorb or release latent heat without a temperature change, so add them separately. This calculator covers only heating or cooling within one phase."
       }
     ],
     "limitationsAndDisclaimers": [

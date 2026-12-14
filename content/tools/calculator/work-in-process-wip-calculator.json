@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -290,24 +290,24 @@
     ],
     "faqs": [
       {
-        "question": "How do you value work in process?",
-        "directAnswer": "Add material cost and the conversion cost incurred so far."
+        "question": "How is WIP valued?",
+        "directAnswer": "Material per unit + conversion cost × completion %. 45 + 35 × 50% = 62.50 per unit, so 350 units are worth 21,875."
       },
       {
-        "question": "What is stage of completion?",
-        "directAnswer": "The share of conversion work done on the units."
+        "question": "What does completion % mean?",
+        "directAnswer": "The share of labor and overhead already applied. Material is usually added in full at the start; at 100% completion the same units would be worth 28,000."
       },
       {
-        "question": "What is WIP carrying cost?",
-        "directAnswer": "Cost of capital, storage and risk on inventory in process."
+        "question": "What is the carrying cost?",
+        "directAnswer": "Value × annual holding cost: 21,875 × 20% = 4,375 a year, about 11.99 a day."
       },
       {
-        "question": "Why is WIP a problem?",
-        "directAnswer": "It ties up cash and lengthens lead times."
+        "question": "Why reduce WIP?",
+        "directAnswer": "Less WIP ties up less cash, shortens lead time and exposes problems sooner. Halving the units in the example saves about 2,188 a year in carrying cost."
       },
       {
-        "question": "How can I reduce WIP?",
-        "directAnswer": "Smaller batches, pull systems and balanced flow."
+        "question": "What is included in holding cost?",
+        "directAnswer": "Cost of capital, storage, handling, insurance and the risk of damage or obsolescence. 20% is a typical assumption, so use your own figure."
       }
     ],
     "limitationsAndDisclaimers": [

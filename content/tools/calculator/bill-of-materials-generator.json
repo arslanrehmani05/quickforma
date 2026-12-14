@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -272,24 +272,28 @@
     ],
     "faqs": [
       {
-        "question": "What is a BOM?",
-        "directAnswer": "A list of all parts and quantities needed to build a product."
+        "question": "What is a bill of materials?",
+        "directAnswer": "A list of every part, quantity and cost needed to build one assembly. Four parts totaling 113.40 per unit make a 500-unit run cost 56,700 in materials."
+      },
+      {
+        "question": "How is the batch cost calculated?",
+        "directAnswer": "Each line is quantity per unit × unit cost, the lines are added to give the cost per assembly, and that is multiplied by the batch size. Doubling the run to 1,000 units doubles the cost to 113,400."
       },
       {
         "question": "What does make or buy mean?",
-        "directAnswer": "Whether you manufacture the part or purchase it."
+        "directAnswer": "It flags whether you manufacture the part in-house or purchase it. The flag helps you see how much of the cost is exposed to supplier prices."
       },
       {
-        "question": "Does this include labor?",
-        "directAnswer": "No, it totals material cost only; add labor and overhead separately."
+        "question": "Does the total include labor and overhead?",
+        "directAnswer": "No, it is material cost only. Add labor and overhead separately, for example with the overhead rate calculator, to get the full product cost."
       },
       {
-        "question": "Can I print the BOM?",
-        "directAnswer": "Yes, there is a print button."
+        "question": "Why should every part have a part number?",
+        "directAnswer": "It prevents ordering the wrong part, lets purchasing and the shop floor use the same list, and makes it possible to find which assemblies use a part when its price changes."
       },
       {
-        "question": "Is my data saved?",
-        "directAnswer": "No, it stays in your browser session only."
+        "question": "Is my BOM saved?",
+        "directAnswer": "It runs in your browser, so what you enter is not sent to our servers. Print or export it before you close the page."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -96,7 +96,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -259,24 +259,28 @@
     ],
     "faqs": [
       {
-        "question": "What is Cpk?",
-        "directAnswer": "A capability index using the distance from the mean to the nearest specification limit."
+        "question": "What are Cp and Cpk?",
+        "directAnswer": "Cp compares the tolerance width to the process spread, (USL − LSL) ÷ 6σ = 1.0 ÷ 0.48 = 2.08. Cpk also accounts for centering and equals the lower of CPU (1.92) and CPL (2.25), so Cpk = 1.92."
       },
       {
-        "question": "What is the difference between Cp and Cpk?",
-        "directAnswer": "Cp ignores centering; Cpk includes it."
+        "question": "Why is Cpk lower than Cp?",
+        "directAnswer": "The mean (25.04) is off the target of 25.00, which uses up part of the margin on one side. A perfectly centered process would have Cpk = Cp = 2.08."
       },
       {
         "question": "What is a good Cpk?",
-        "directAnswer": "1.33 or higher is typically required."
+        "directAnswer": "At least 1.33 is the common minimum for a capable process, 1.67 is highly capable and 2.0 is world-class (Six Sigma). Below 1.0 the process cannot reliably meet the specification."
       },
       {
-        "question": "How many samples do I need?",
-        "directAnswer": "At least 30, preferably 100 or more."
+        "question": "How does variation affect it?",
+        "directAnswer": "Strongly. With the same mean, σ = 0.10 gives Cpk 1.53, σ = 0.15 gives 1.02 and σ = 0.20 gives 0.77, which is incapable."
       },
       {
-        "question": "Does Cpk need normal data?",
-        "directAnswer": "The standard formula assumes it."
+        "question": "What is the centering shift?",
+        "directAnswer": "How far the mean sits from the midpoint, as a percentage of half the tolerance: |25.00 − 25.04| ÷ 0.5 = 8%."
+      },
+      {
+        "question": "What data should I use?",
+        "directAnswer": "Use a stable, in-control process and a standard deviation from at least 25 to 30 recent measurements. If the process is unstable the indices can mislead."
       }
     ],
     "limitationsAndDisclaimers": [

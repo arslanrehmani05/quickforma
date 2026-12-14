@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -241,24 +241,24 @@
     ],
     "faqs": [
       {
-        "question": "What is cube utilization?",
-        "directAnswer": "The share of a storage space's volume occupied by goods."
+        "question": "How is cube utilization calculated?",
+        "directAnswer": "Occupied volume ÷ bin volume. A 24 × 18 × 12 in bin is 5,184 cubic inches, and 8 cartons of 8 × 6 × 5 (240 each) fill 1,920 of it, which is 37.0%."
+      },
+      {
+        "question": "What is wasted air?",
+        "directAnswer": "The empty share of the bin, 63.0% here. It is space you pay for in rent and racking without storing product."
+      },
+      {
+        "question": "How much space is that in total?",
+        "directAnswer": "1,200 bins × 5,184 ÷ 1,728 = 3,600 cubic feet in all, of which about 2,268 cubic feet is empty."
       },
       {
         "question": "What is a good utilization?",
-        "directAnswer": "Often 60% to 80%, which leaves room for access and replenishment."
+        "directAnswer": "Often 60% to 80%, since you need space to put away and pick and carton shapes leave gaps. Slow-moving products in oversized bins is the common problem."
       },
       {
-        "question": "How do I convert cubic inches to cubic feet?",
-        "directAnswer": "Divide cubic inches by 1,728, since a cubic foot is 12 × 12 × 12 inches."
-      },
-      {
-        "question": "Should I always maximize it?",
-        "directAnswer": "Not at the cost of slower picking."
-      },
-      {
-        "question": "Does it include aisles?",
-        "directAnswer": "No, it measures only the inside of the bins, not aisles or racking."
+        "question": "How do I improve it?",
+        "directAnswer": "Match bin size to the product: at around 21 or 22 cartons the same bin would be full, so a smaller bin or more cartons per bin raises the figure."
       }
     ],
     "limitationsAndDisclaimers": [

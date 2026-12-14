@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -264,24 +264,24 @@
     ],
     "faqs": [
       {
-        "question": "How do you calculate safety stock?",
-        "directAnswer": "Multiply the service level z-score by monthly usage and lead time variability."
+        "question": "How is safety stock calculated?",
+        "directAnswer": "z × monthly usage × lead time standard deviation, rounded up. 2.33 × 15 × 0.6 = 20.97, so 21 parts."
       },
       {
         "question": "What is the reorder point?",
-        "directAnswer": "Lead time demand plus safety stock."
+        "directAnswer": "Lead time demand plus safety stock: 15 × 2 = 30 + 21 = 51 parts. Reorder when stock falls to that level."
       },
       {
-        "question": "What z-score should I use?",
-        "directAnswer": "1.28 for 90%, 1.65 for 95% and 2.33 for 99% service."
+        "question": "What does the service level cost?",
+        "directAnswer": "Safety stock rises with the service level. At z = 1.28 (90%) it is 12 parts, at 1.65 (95%) 15 parts and at 2.33 (99%) 21 parts. At 280 each the 99% buffer ties up 5,880."
       },
       {
-        "question": "Should I stock every spare?",
-        "directAnswer": "Stock based on criticality, cost and lead time."
+        "question": "Should I stock every spare at 99%?",
+        "directAnswer": "No. Hold a high service level for critical or long-lead parts that stop production, and a lower one for cheap or easily sourced parts."
       },
       {
-        "question": "Why round up?",
-        "directAnswer": "You cannot hold a fraction of a part."
+        "question": "Why use lead time variability?",
+        "directAnswer": "Supplier delays are the main reason for stock-outs on spares with low usage. If lead time is fixed (0 variability) the model gives no safety stock, so use a realistic value."
       }
     ],
     "limitationsAndDisclaimers": [

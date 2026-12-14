@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -297,23 +297,23 @@
     "faqs": [
       {
         "question": "How many forklifts do I need?",
-        "directAnswer": "Divide daily move minutes by the practical minutes each truck can work."
-      },
-      {
-        "question": "What utilization should I target?",
-        "directAnswer": "Around 75% leaves room for charging and breaks."
+        "directAnswer": "Total move minutes ÷ available minutes per truck. 650 × 4.5 = 2,925 minutes, against 8 × 2 × 60 × 0.75 = 720, so 4.06, rounded up to 5 forklifts."
       },
       {
         "question": "Why round up?",
-        "directAnswer": "You cannot run a fraction of a truck."
+        "directAnswer": "You cannot lease 0.06 of a truck, and 4 trucks would run at 76.2% utilization (2,925 of 3,840 minutes), just above the 75% target, so the fifth truck is what keeps you within it."
       },
       {
-        "question": "Does the cost include drivers?",
-        "directAnswer": "No, operator wages are excluded; add them separately."
+        "question": "What does the fleet cost?",
+        "directAnswer": "5 × 1,450 = 7,250 a month, or 0.51 per move over 22 working days (650 × 22 = 14,300 moves)."
       },
       {
-        "question": "How do I lower the fleet size?",
-        "directAnswer": "Cut cycle times with better layout and slotting."
+        "question": "How does target utilization change it?",
+        "directAnswer": "A lower target needs more trucks: at 90% you need 3.39 (4 trucks), and at 85% it is 3.58 (4). At 75% the example needs 5."
+      },
+      {
+        "question": "Why not target 100%?",
+        "directAnswer": "Trucks wait for loads, charge and break down, and demand varies through the day. About 70% to 85% is a normal planning level."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -235,24 +235,24 @@
     ],
     "faqs": [
       {
-        "question": "What is CBM?",
-        "directAnswer": "Cubic meters: length times width times height in meters."
+        "question": "How do I work out how many cartons fit?",
+        "directAnswer": "Divide the container CBM by the carton CBM. A 50 × 40 × 30 cm carton is 0.06 CBM, so a 40ft high cube of 76.4 CBM holds at most 1,273, before allowing for gaps and stacking."
       },
       {
-        "question": "How many CBM is a 40ft container?",
-        "directAnswer": "About 67.7 CBM standard and 76.4 CBM for a high cube."
+        "question": "How is utilization calculated?",
+        "directAnswer": "Total CBM ÷ container CBM. 650 cartons × 0.06 = 39.0 CBM, or 51.1% of the volume, and 650 × 12 kg = 7,800 kg, or 29.4% of payload."
       },
       {
-        "question": "Why is payload shown?",
-        "directAnswer": "A dense cargo can reach the weight limit before filling the volume."
+        "question": "Which limit will I hit first?",
+        "directAnswer": "Whichever percentage is higher: light, bulky cargo fills the volume (cube-out) and dense cargo reaches the weight limit (weigh-out). Here the volume is the limiting factor."
       },
       {
-        "question": "Is the maximum cartons number realistic?",
-        "directAnswer": "It is theoretical; real loads lose space to packing gaps."
+        "question": "Is the maximum realistic?",
+        "directAnswer": "No, it is the theoretical limit. Pallets, dunnage, irregular stacking and door space reduce it, so plan for less than the maximum."
       },
       {
-        "question": "Should I use FCL or LCL?",
-        "directAnswer": "Roughly above 15 CBM, FCL is often cheaper."
+        "question": "Why is there a 20ft and 40ft?",
+        "directAnswer": "A 20ft container has 33.2 CBM and a 25,000 kg limit, a 40ft is about twice the volume. Use the smaller size when your cargo fills it, or compare the cost per CBM."
       }
     ],
     "limitationsAndDisclaimers": [

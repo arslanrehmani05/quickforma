@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,23 @@
     "faqs": [
       {
         "question": "What is OTIF?",
-        "directAnswer": "On time, in full: the share of order lines delivered on time and complete."
+        "directAnswer": "On-time in-full: the share of order lines delivered both on time and complete. 575 of 650 lines is 88.5%, while 610 on time is 93.8% and 595 in full is 91.5%."
       },
       {
-        "question": "How is OTIF calculated?",
-        "directAnswer": "Lines that met both conditions divided by total lines."
+        "question": "Why is OTIF lower than both?",
+        "directAnswer": "A line only counts when it is both on time and in full, so it can never be higher than either measure. The 75 failing lines make 11.5% of the total."
       },
       {
-        "question": "What is a good OTIF?",
-        "directAnswer": "Most retailers expect 95% to 98% or higher, with fines below that."
+        "question": "What is the chargeback exposure?",
+        "directAnswer": "Non-compliant value × the penalty rate. 11.5% of 450,000 is 51,923, and at a 3% penalty it is about 1,558."
       },
       {
-        "question": "How do chargebacks work?",
-        "directAnswer": "Retailers fine suppliers a percentage of non-compliant order value."
+        "question": "What is a typical OTIF target?",
+        "directAnswer": "Many retailers ask for 95% to 98%, and this tool rates 98% or more compliant. Check your contract, since the target and penalty differ by customer."
       },
       {
-        "question": "How can I improve OTIF?",
-        "directAnswer": "Improve forecasting, inventory and carrier performance."
+        "question": "How many lines can fail?",
+        "directAnswer": "To reach 98% of 650 lines you need 637 compliant lines, so at most 13 can miss."
       }
     ],
     "limitationsAndDisclaimers": [

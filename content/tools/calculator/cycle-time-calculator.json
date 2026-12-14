@@ -253,6 +253,10 @@
       {
         "question": "How can I reduce lead time?",
         "directAnswer": "Reduce work in process, shorten queues between steps, level the flow and cut batch sizes. Lead time often improves more from less waiting than from faster machines."
+      },
+      {
+        "question": "What does the gap mean?",
+        "directAnswer": "The 26,100 available seconds divided by demand of 600 gives a takt of 43.5 s, but the line makes a unit every 47.45 s, 550 units. To meet demand it must run at 43.5 s or less, or the shift must be extended. Little’s Law gives a lead time of 120 units × 47.45 s = 1.58 hours."
       }
     ],
     "limitationsAndDisclaimers": [

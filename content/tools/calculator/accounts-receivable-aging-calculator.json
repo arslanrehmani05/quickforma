@@ -270,6 +270,10 @@
       {
         "question": "Can I change the loss rates?",
         "directAnswer": "The calculator uses 1%, 5%, 20% and 50%, typical starting points. Use your own history of write-offs for each bucket if you have it, because the allowance depends heavily on the rates."
+      },
+      {
+        "question": "Where does the allowance come from?",
+        "directAnswer": "Each bucket times its loss rate: 180,000 × 1% = 1,800, 45,000 × 5% = 2,250, 22,000 × 20% = 4,400 and 14,000 × 50% = 7,000, a total of 15,450. The over-90 bucket is only 5.4% of receivables but 45% of the allowance."
       }
     ],
     "limitationsAndDisclaimers": [

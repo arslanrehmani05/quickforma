@@ -241,6 +241,10 @@
       {
         "question": "Why use microfarads?",
         "directAnswer": "A farad is a huge unit; practical capacitors are in microfarads (10⁻⁶ F), nanofarads or picofarads. Convert to farads, 100 µF = 0.0001 F, before using the formulas."
+      },
+      {
+        "question": "How fast does it charge?",
+        "directAnswer": "After one time constant (1 s) the capacitor reaches 63.2% of 12 V, 7.59 V; after 5τ (5 s) it reaches 99.3%, 11.92 V. The stored energy is ½CV² = 0.5 × 100 µF × 12² = 7.2 mJ."
       }
     ],
     "limitationsAndDisclaimers": [

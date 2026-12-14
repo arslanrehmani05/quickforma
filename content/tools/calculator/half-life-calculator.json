@@ -247,6 +247,10 @@
       {
         "question": "Does temperature affect half-life?",
         "directAnswer": "Not for radioactive decay, which is set by the nucleus. For chemical reactions and drug breakdown the half-life can change with temperature and conditions."
+      },
+      {
+        "question": "What if the time is not a whole number of half-lives?",
+        "directAnswer": "Use N = N₀ × 0.5^(t ÷ half-life). For cobalt-60 after 10 years, 100 × 0.5^(10 ÷ 5.27) = 26.84 units remain. The decay constant is ln 2 ÷ 5.27 = 0.1315 per year."
       }
     ],
     "limitationsAndDisclaimers": [

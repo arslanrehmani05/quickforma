@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,27 @@
     "faqs": [
       {
         "question": "What is the NIOSH lifting equation?",
-        "directAnswer": "A method for estimating the recommended weight limit for manual lifting."
+        "directAnswer": "A method from the US National Institute for Occupational Safety and Health that estimates the recommended weight limit (RWL) for a manual lift, from the position of the load and how the body moves. It starts from 51 lb for an ideal lift."
       },
       {
-        "question": "What is a lifting index?",
-        "directAnswer": "The load divided by the recommended weight limit."
+        "question": "How is the example calculated?",
+        "directAnswer": "With a 14 in reach, a 30 in starting height, 18 in of vertical travel and a 20° twist: HM = 0.714, VM = 1.0, DM = 0.92 and AM = 0.936, so RWL = 51 × 0.714 × 1.0 × 0.92 × 0.936 × 0.85 = 26.7 lb. The 38 lb load gives a lifting index of 1.43."
       },
       {
-        "question": "What index is safe?",
-        "directAnswer": "1.0 or less is generally considered acceptable."
+        "question": "What lifting index is safe?",
+        "directAnswer": "1.0 or less is generally considered acceptable for most workers. Between 1.0 and 2.0 there is an increased hazard, and above 2.0 the lift is critical and should be redesigned."
       },
       {
-        "question": "Why is the load constant 51 lb?",
-        "directAnswer": "It is the maximum recommended load under ideal conditions."
+        "question": "What helps most?",
+        "directAnswer": "Bringing the load closer. At an 8 in reach the same load has an RWL of 37.3 lb and an index of 1.02, while at 25 in the limit falls to 14.9 lb. Removing the 20° twist raises the limit to 28.5 lb."
       },
       {
         "question": "Are frequency and coupling included?",
-        "directAnswer": "They are fixed at standard values here."
+        "directAnswer": "No, they are fixed at standard values here (frequency and coupling factors combined as 0.85). Repetitive lifting and poor handles reduce the real limit, so use a full assessment for repeated tasks."
+      },
+      {
+        "question": "Is this a safety certification?",
+        "directAnswer": "No. It is an estimate for screening a single lift, not a substitute for a workplace ergonomic assessment or a professional’s judgment."
       }
     ],
     "limitationsAndDisclaimers": [

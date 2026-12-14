@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -230,23 +230,27 @@
     "faqs": [
       {
         "question": "What is activation energy?",
-        "directAnswer": "The minimum energy needed for a reaction to occur."
+        "directAnswer": "The minimum energy needed for a reaction to occur. A rate constant that rises from 0.024 at 25 °C to 0.096 at 45 °C gives Ea = 54.67 kJ/mol."
       },
       {
         "question": "What is the Arrhenius equation?",
-        "directAnswer": "It links the rate constant to temperature and activation energy."
+        "directAnswer": "k = A·e^(−Ea/RT), relating the rate constant to temperature. Taking the ratio at two temperatures gives ln(k₂/k₁) = −(Ea/R)(1/T₂ − 1/T₁), which the calculator solves for Ea."
       },
       {
-        "question": "Why use two temperatures?",
-        "directAnswer": "The ratio of rate constants lets you solve for Ea without the pre-exponential factor."
+        "question": "How much does a 10 °C rise speed up this reaction?",
+        "directAnswer": "With Ea = 54.67 kJ/mol, going from 25 °C to 35 °C multiplies the rate by about 2.05, which is why a 10 °C rise is often said to double reaction rates near room temperature."
+      },
+      {
+        "question": "What does a catalyst do?",
+        "directAnswer": "It lowers the activation energy. If a catalyst cut Ea from 54.67 to 40 kJ/mol, the rate at 25 °C would rise by about e^(14.67 ÷ 2.479) ≈ 370 times, with no change in temperature."
       },
       {
         "question": "Why convert to kelvin?",
-        "directAnswer": "The equation uses absolute temperature."
+        "directAnswer": "The equation uses absolute temperature. 25 °C is 298.15 K and 45 °C is 318.15 K, and using Celsius values would give wrong results."
       },
       {
         "question": "How accurate is a two-point estimate?",
-        "directAnswer": "It is rough; an Arrhenius plot with many points is better."
+        "directAnswer": "It is only as good as the two rate constants. Measure k at several temperatures and plot ln k against 1/T: the slope is −Ea/R, and the scatter shows how reliable the value is."
       }
     ],
     "limitationsAndDisclaimers": [

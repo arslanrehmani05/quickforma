@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,27 @@
     "faqs": [
       {
         "question": "What is the Lorentz factor?",
-        "directAnswer": "γ = 1 ÷ √(1 − v²/c²), the factor by which time dilates and length contracts."
+        "directAnswer": "γ = 1 ÷ √(1 − v²/c²), the factor by which time dilates and length contracts. At 0.8c, γ = 1.667, so 5 years on the spacecraft is 8.33 years on Earth."
       },
       {
-        "question": "What is proper time?",
-        "directAnswer": "Time measured by a clock moving with the observer."
+        "question": "How big is the effect at different speeds?",
+        "directAnswer": "Small below about 0.1c (γ = 1.005) and then rapid: at 0.99c, γ = 7.09, so 5 years on the spacecraft is about 35.4 years on Earth."
       },
       {
         "question": "Does time really slow down?",
-        "directAnswer": "Yes, this has been confirmed with atomic clocks and particle lifetimes."
+        "directAnswer": "Yes, it has been measured with atomic clocks on aircraft and with fast-moving particles. Muons made in the upper atmosphere survive long enough to reach the ground only because their clocks run slow in our frame."
+      },
+      {
+        "question": "What is proper time?",
+        "directAnswer": "The time measured by a clock moving with the observer. The 5 years on the spacecraft is the proper time; the observer on Earth measures the longer, dilated time."
       },
       {
         "question": "Can anything exceed the speed of light?",
-        "directAnswer": "Not for objects with mass, according to relativity."
+        "directAnswer": "Not objects with mass, according to relativity: the energy needed grows without limit as v approaches c. The calculator limits the speed to 0.99999c."
       },
       {
         "question": "What is length contraction?",
-        "directAnswer": "Objects appear shorter along the direction of motion to a stationary observer."
+        "directAnswer": "Objects look shorter along the direction of motion to a stationary observer, by a factor of 1 ÷ γ. At 0.8c lengths shrink by 40%."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "What is the RC time constant?",
-        "directAnswer": "The product R × C, the time to charge to about 63% of the final voltage."
+        "directAnswer": "τ = R × C, the time to charge to about 63% of the supply voltage. 10 kΩ with 100 µF gives τ = 10,000 × 0.0001 = 1 second."
       },
       {
-        "question": "How long to fully charge a capacitor?",
-        "directAnswer": "A capacitor is effectively fully charged after about 5 time constants."
+        "question": "How long does a capacitor take to fully charge?",
+        "directAnswer": "About 5τ, when it reaches 99.3%: 5 seconds here. At 1τ it is at 63.2% (7.6 V of 12 V) and it takes about 2.3τ to reach 90%."
       },
       {
         "question": "What is the cutoff frequency of an RC filter?",
-        "directAnswer": "The cutoff frequency of an RC filter is 1 ÷ (2πRC)."
+        "directAnswer": "fc = 1 ÷ (2πRC) = 0.159 Hz here. A 1 kΩ resistor with a 1 µF capacitor has τ = 1 ms and fc = 159 Hz, which suits audio-range filtering."
       },
       {
         "question": "How much energy does a capacitor store?",
-        "directAnswer": "A capacitor stores energy equal to ½ × C × V²."
+        "directAnswer": "E = ½CV² = ½ × 0.0001 × 144 = 7.2 mJ at 12 V. Doubling the voltage quadruples the stored energy."
       },
       {
         "question": "Why use microfarads?",
-        "directAnswer": "It is the common unit for practical capacitors."
+        "directAnswer": "A farad is a huge unit; practical capacitors are in microfarads (10⁻⁶ F), nanofarads or picofarads. Convert to farads, 100 µF = 0.0001 F, before using the formulas."
       }
     ],
     "limitationsAndDisclaimers": [

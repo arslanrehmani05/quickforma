@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "What is a buffer?",
-        "directAnswer": "A solution of a weak acid and its conjugate base that resists changes in pH."
+        "directAnswer": "A solution that resists changes in pH when a little acid or base is added, made from a weak acid and its conjugate base. An acetate buffer with 0.15 M acetate and 0.10 M acetic acid has a pH of 4.94."
       },
       {
         "question": "What is the Henderson-Hasselbalch equation?",
-        "directAnswer": "pH = pKa + log of the base to acid ratio."
+        "directAnswer": "pH = pKa + log₁₀([A⁻] ÷ [HA]). With pKa 4.76 and a ratio of 1.5, pH = 4.76 + 0.176 = 4.94, and the pOH is 14 − 4.94 = 9.06."
       },
       {
         "question": "When does pH equal pKa?",
-        "directAnswer": "When the base and acid concentrations are equal."
+        "directAnswer": "When the acid and base concentrations are equal, since log 1 = 0. A ratio of 10 raises pH by 1 (5.76) and a ratio of 0.1 lowers it by 1 (3.76), so the buffer works best within about one pH unit of the pKa."
+      },
+      {
+        "question": "How well does it resist added acid?",
+        "directAnswer": "Adding 0.01 mol/L of strong acid turns 0.01 M of acetate into acetic acid: 0.14 M and 0.11 M, giving pH 4.86, a drop of only 0.07. The same acid in pure water would take the pH from 7 to 2."
       },
       {
         "question": "How do I choose a buffer?",
-        "directAnswer": "Pick an acid whose pKa is within one unit of your target pH."
+        "directAnswer": "Pick a weak acid whose pKa is close to the pH you want, and use a total concentration high enough to handle the acid or base you expect. Acetate suits pH around 4.8, phosphate around 7.2 and ammonia around 9.2."
       },
       {
         "question": "Why is pOH 14 minus pH?",
-        "directAnswer": "At 25 °C, pH plus pOH always equals 14."
+        "directAnswer": "At 25 °C the product of [H⁺] and [OH⁻] is 10⁻¹⁴, so pH + pOH = 14. At other temperatures the constant changes slightly."
       }
     ],
     "limitationsAndDisclaimers": [

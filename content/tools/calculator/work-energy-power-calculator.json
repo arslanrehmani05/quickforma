@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -242,23 +242,27 @@
     "faqs": [
       {
         "question": "What is the kinetic energy formula?",
-        "directAnswer": "Kinetic energy is KE = ½ m v², half the mass times velocity squared."
+        "directAnswer": "KE = ½mv². A 50 kg object moving at 10 m/s has ½ × 50 × 100 = 2,500 J of kinetic energy."
       },
       {
         "question": "What is gravitational potential energy?",
-        "directAnswer": "PE = m g h, the energy due to height in a gravitational field."
+        "directAnswer": "PE = mgh = 50 × 9.80665 × 20 = 9,806.65 J. Total mechanical energy is 2,500 + 9,806.65 = 12,306.65 J."
       },
       {
         "question": "How is power calculated?",
-        "directAnswer": "Power is energy divided by time."
+        "directAnswer": "Energy ÷ time. Over 10 seconds, 12,306.65 J is 1,230.67 W, about 1.65 horsepower (1 hp = 745.7 W)."
+      },
+      {
+        "question": "How fast would it be moving after falling?",
+        "directAnswer": "If it fell from 20 m with no friction, all the potential energy would turn to kinetic: v = √(2gh) = 19.8 m/s at the bottom."
       },
       {
         "question": "What is a joule?",
-        "directAnswer": "The unit of energy: one newton-meter."
+        "directAnswer": "The energy of a 1 N force acting over 1 m. Energy bills use kilowatt-hours: 12,306.65 J is only 0.0034 kWh."
       },
       {
         "question": "What is a watt?",
-        "directAnswer": "A watt is one joule of energy per second."
+        "directAnswer": "One joule per second. A 1,230 W power level is similar to a typical hair dryer."
       }
     ],
     "limitationsAndDisclaimers": [

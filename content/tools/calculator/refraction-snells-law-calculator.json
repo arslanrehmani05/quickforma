@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -223,24 +223,28 @@
     ],
     "faqs": [
       {
-        "question": "What is Snell's law?",
-        "directAnswer": "n₁ sin θ₁ = n₂ sin θ₂, relating the angles of a ray in two media."
-      },
-      {
-        "question": "What is the critical angle?",
-        "directAnswer": "The incident angle beyond which total internal reflection occurs."
-      },
-      {
-        "question": "When does total internal reflection occur?",
-        "directAnswer": "When light moves into a medium with a lower index at an angle above the critical angle."
+        "question": "What is Snell’s law?",
+        "directAnswer": "n₁ sin θ₁ = n₂ sin θ₂. Light going from air (1.0003) into water (1.333) at 30° gives sin θ₂ = 1.0003 × 0.5 ÷ 1.333 = 0.375, so θ₂ = 22.04°."
       },
       {
         "question": "Does light bend toward or away from the normal?",
-        "directAnswer": "Toward it in a denser medium and away from it in a less dense one."
+        "directAnswer": "Toward it when entering a denser medium (higher index), as in the example, and away from it when entering a less dense one."
+      },
+      {
+        "question": "What is the critical angle?",
+        "directAnswer": "The incident angle beyond which light no longer exits a denser medium: θc = arcsin(n₂ ÷ n₁). For water to air it is 48.6°, for glass (n = 1.5) 41.8° and for diamond (2.42) only 24.4°."
+      },
+      {
+        "question": "When does total internal reflection occur?",
+        "directAnswer": "When light moves into a medium of lower index at an angle past the critical angle. From water to air at 60°, sin θ₂ would be 1.15, which is impossible, so all of the light reflects."
+      },
+      {
+        "question": "Where is total internal reflection used?",
+        "directAnswer": "Optical fibers keep light inside the glass by repeated total internal reflection, and prisms in binoculars use it instead of mirrors. Diamonds sparkle because of their small critical angle."
       },
       {
         "question": "What is the refractive index?",
-        "directAnswer": "The ratio of the speed of light in vacuum to its speed in the medium."
+        "directAnswer": "The ratio of the speed of light in a vacuum to its speed in the medium: n = c ÷ v. Air is about 1.0003, water 1.333 and glass about 1.5."
       }
     ],
     "limitationsAndDisclaimers": [

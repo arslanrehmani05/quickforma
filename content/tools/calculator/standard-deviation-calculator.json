@@ -68,7 +68,7 @@
       "privacy": "100% in your browser: the numbers you paste are never uploaded",
       "timeRequired": "Under 10 seconds",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,6 +236,10 @@
       {
         "question": "How many numbers do I need?",
         "directAnswer": "The sample standard deviation needs at least two values. With very few values the result is unreliable as an estimate of the group's spread, so interpret it cautiously."
+      },
+      {
+        "question": "What does the spread look like?",
+        "directAnswer": "For 12, 18, 25, 31, 38, 42, 55 and 60, the mean is 35.125 and s = 16.974, so most values fall between 18.15 and 52.10. Four of the eight readings are in that band; the others are further out."
       }
     ],
     "limitationsAndDisclaimers": [

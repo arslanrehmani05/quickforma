@@ -304,6 +304,14 @@
       {
         "question": "Is my confidential startup revenue or burn data sent to any server?",
         "directAnswer": "No. The calculation runs in your browser, so the figures you enter are not sent to our servers."
+      },
+      {
+        "question": "How do I interpret 1.25x?",
+        "directAnswer": "The company burns 1.25 for every 1.00 of net new ARR, so it needs 350,000 of cash to add 280,000 of ARR. A burn multiple of 1.0x would mean it added 350,000 of ARR for the same burn."
+      },
+      {
+        "question": "What if net new ARR is small or negative?",
+        "directAnswer": "The multiple becomes very high or meaningless. Burning 500,000 for 200,000 of net new ARR is 2.5x, and when churn exceeds new sales there is no positive multiple to show."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -200,7 +200,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 15 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Mathematical Model",
@@ -359,6 +359,18 @@
       {
         "question": "How do supplier quantity discounts affect EOQ?",
         "directAnswer": "Quantity discounts reduce the per-unit purchase price for larger orders. To evaluate a discount, calculate the total annual cost (Purchase Cost + Ordering Cost + Holding Cost) at the standard EOQ versus the discounted price tier order quantity. If the annual purchase savings outweigh the added holding cost, ordering above EOQ is justified."
+      },
+      {
+        "question": "How do I read the example?",
+        "directAnswer": "EOQ = √(2 × 12,000 × 50 ÷ 3) = 632.5 units, so about 19 orders a year. Ordering costs 948.68 and holding costs 948.68, which total 1,897.37: at the optimum the two are equal."
+      },
+      {
+        "question": "How sensitive is the total to the order size?",
+        "directAnswer": "Not very near the optimum. Ordering 800 units costs 1,950 a year (2.8% more) and 500 units also costs 1,950, but 1,000 units costs 2,100 (10.7% more), so round to a practical size without worry."
+      },
+      {
+        "question": "What changes the EOQ?",
+        "directAnswer": "It rises with the square root of demand and order cost and falls with holding cost. Doubling demand to 24,000 raises the EOQ to 894 (not 1,265) and a holding cost of 4 lowers it to 548."
       }
     ],
     "limitationsAndDisclaimers": [

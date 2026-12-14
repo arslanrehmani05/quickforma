@@ -97,7 +97,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Reference Baseline",
@@ -260,6 +260,18 @@
         "question": "Why does India have a half-hour offset (UTC+5:30)?",
         "directAnswer": "India encompasses an expansive geographic width. Rather than splitting the country into two separate time zones, the Indian government adopted a single compromise meridian located at 82.5° East longitude, which equates to exactly 5 hours and 30 minutes ahead of UTC.",
         "contextOrTip": "Other fractional zones include Iran (UTC+3.5), Afghanistan (UTC+4.5), and parts of Australia (UTC+9.5)."
+      },
+      {
+        "question": "Which offsets does the converter use?",
+        "directAnswer": "Fixed standard offsets from UTC: EST −5, PST −8, GMT 0, CET +1 and IST +5.5. It does not apply daylight saving time, so in summer, US Eastern time is UTC−4 and you should pick the zone offset that applies on the date."
+      },
+      {
+        "question": "How do I convert 14:00 UTC?",
+        "directAnswer": "Add the offset: 14:00 UTC is 09:00 EST (−5), 06:00 PST (−8), 15:00 CET (+1) and 19:30 IST (+5.5). If the result goes below 0 or above 24 hours, the date changes."
+      },
+      {
+        "question": "How do I schedule a meeting across zones?",
+        "directAnswer": "Convert the proposed time into everyone’s local time and check that none lands in the middle of the night. Send the time with its UTC offset or date so nobody has to guess."
       }
     ],
     "limitationsAndDisclaimers": [

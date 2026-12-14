@@ -76,7 +76,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Pace Output Units",
@@ -245,6 +245,14 @@
       {
         "question": "Why is Takt Time considered the foundation of the Toyota Production System?",
         "directAnswer": "Takt time establishes the rhythmic drumbeat for just-in-time manufacturing. It prevents overproduction—the worst form of waste in lean systems—ensuring products are made only when customers order them, minimizing inventory holding costs."
+      },
+      {
+        "question": "How is 58.57 seconds worked out?",
+        "directAnswer": "An 8-hour shift is 480 minutes, less 70 minutes of breaks, leaves 410 minutes, or 24,600 seconds. Dividing by 420 units a day gives 58.57 seconds per unit."
+      },
+      {
+        "question": "How does demand change takt time?",
+        "directAnswer": "Inversely: at 840 units a day takt time halves to 29.29 seconds. Compare takt time with your actual cycle time to see whether the line can meet demand."
       }
     ],
     "limitationsAndDisclaimers": [

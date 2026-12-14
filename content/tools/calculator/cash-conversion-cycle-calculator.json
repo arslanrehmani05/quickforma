@@ -76,7 +76,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Cycle Timeline Units",
@@ -263,6 +263,14 @@
       {
         "question": "Can expanding DPO damage supplier relationships?",
         "directAnswer": "Yes. Artificially inflating DPO by delaying supplier payments past agreed contractual terms can damage vendor credit ratings, forfeit early payment discounts (e.g., 2/10 Net 30), and lead to shipment holds during critical inventory shortages."
+      },
+      {
+        "question": "How is the 43.9 days made up?",
+        "directAnswer": "DIO 46.9 days (180,000 ÷ 1,400,000 × 365) plus DSO 33.5 days (220,000 ÷ 2,400,000 × 365) minus DPO 36.5 days (140,000 ÷ 1,400,000 × 365) gives 43.9 days."
+      },
+      {
+        "question": "How much do small changes matter?",
+        "directAnswer": "A lot. If customers pay 10 days slower, the cycle becomes 53.9 days, and paying suppliers 15 days later (within terms) shortens it to 28.9 days."
       }
     ],
     "limitationsAndDisclaimers": [

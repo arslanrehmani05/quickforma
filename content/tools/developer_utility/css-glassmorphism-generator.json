@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "CSS Standard",
@@ -216,6 +216,14 @@
         "question": "How do I ensure glassmorphic text remains accessible (WCAG)?",
         "directAnswer": "Ensure the contrast ratio between your text color and the translucent card background (plus the underlying page content) meets the WCAG AA minimum of 4.5:1. If the background behind the card is dark, use white text; if light, use dark slate text.",
         "contextOrTip": "Increasing the card background opacity to 70%–80% ensures text remains readable even when scrolling over busy background images."
+      },
+      {
+        "question": "What does the typical glass CSS look like?",
+        "directAnswer": "A semi-transparent background such as rgba(255, 255, 255, 0.15), backdrop-filter: blur(10px) and a 1px border of rgba(255, 255, 255, 0.2). The effect needs something colorful or detailed behind the element to be visible."
+      },
+      {
+        "question": "Does backdrop-filter affect performance?",
+        "directAnswer": "It can on large areas and low-power devices, because the browser must blur what is behind the element. Keep blurred areas small, avoid stacking them and provide a solid fallback with @supports."
       }
     ],
     "limitationsAndDisclaimers": [

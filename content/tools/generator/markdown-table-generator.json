@@ -100,7 +100,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 30 seconds",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Standard",
@@ -237,6 +237,14 @@
         "question": "Can I include hyperlinks and formatting inside Markdown table cells?",
         "directAnswer": "Yes, Markdown inline formatting including bold (**text**), italics (*text*), inline code (`code`), and hyperlinks ([text](url)) works inside table cells.",
         "expandedAnswer": "Avoid unescaped vertical pipes (|) inside cells; write \\| instead to prevent table layout corruption."
+      },
+      {
+        "question": "How do I write a pipe or line break in a cell?",
+        "directAnswer": "Escape the pipe as \\| and use <br> for a line break inside a cell, because a Markdown table row must stay on one line."
+      },
+      {
+        "question": "Why does my table not render?",
+        "directAnswer": "The most common reasons are a missing header separator row (| --- | --- |), unequal numbers of columns and a missing blank line before the table."
       }
     ],
     "limitationsAndDisclaimers": [

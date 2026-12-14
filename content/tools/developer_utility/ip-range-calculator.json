@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Calculation Engine",
@@ -227,6 +227,14 @@
       {
         "question": "Does this calculator transmit my internal server IPs to any external server?",
         "directAnswer": "No. All calculations are executed 100% client-side in your browser, and what you enter is not sent to a server."
+      },
+      {
+        "question": "How many hosts fit in each size?",
+        "directAnswer": "Usable hosts = 2^(32 − prefix) − 2: /24 has 254, /26 has 62, /27 has 30, /28 has 14, /29 has 6 and /30 has 2."
+      },
+      {
+        "question": "What does 192.168.1.0/24 give?",
+        "directAnswer": "Network address 192.168.1.0, broadcast 192.168.1.255, usable range 192.168.1.1 to 192.168.1.254 and subnet mask 255.255.255.0."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 5 ms per input change)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Query Tags",
@@ -232,6 +232,14 @@
       {
         "question": "Can I add UTM tags to internal website links?",
         "directAnswer": "No! Never use UTM tags for internal links between pages on your own website, as this will overwrite the original session referral source and inflate session counts."
+      },
+      {
+        "question": "What does a finished UTM link look like?",
+        "directAnswer": "https://mybakery.com/?utm_source=newsletter&utm_medium=email&utm_campaign=spring_sale. The source says where the visit came from, the medium the channel type and the campaign the promotion."
+      },
+      {
+        "question": "How do I keep UTM names consistent?",
+        "directAnswer": "Agree a naming list and use lowercase, with underscores instead of spaces. \"Email\", \"email\" and \"e-mail\" will be reported as three different mediums."
       }
     ],
     "limitationsAndDisclaimers": [

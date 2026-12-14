@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms state calculation)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Record Types",
@@ -227,6 +227,14 @@
       {
         "question": "Does this tool broadcast my new DNS configuration to the web?",
         "directAnswer": "No. All generation happens locally in your browser memory. You must copy the output into your DNS host to publish changes."
+      },
+      {
+        "question": "How long do DNS changes take?",
+        "directAnswer": "Up to the old record’s TTL: with a TTL of 3,600 seconds (1 hour) resolvers can keep the old answer for an hour. To switch quickly, lower the TTL to 300 (5 minutes) a day before the change."
+      },
+      {
+        "question": "What does an MX record need?",
+        "directAnswer": "A priority number and a mail server hostname, such as 10 mail.mybakery.com. The lowest number is tried first, so a backup server gets a higher number. An MX target must be a hostname, not an IP address."
       }
     ],
     "limitationsAndDisclaimers": [

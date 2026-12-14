@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms per conversion)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Casing Styles",
@@ -227,6 +227,14 @@
       {
         "question": "Can I convert snake_case database column names into titles?",
         "directAnswer": "Yes. The converter seamlessly splits underscores (e.g. \"annual_recurring_revenue\" -> \"Annual Recurring Revenue\")."
+      },
+      {
+        "question": "What does the conversion do?",
+        "directAnswer": "It turns hyphens and underscores into spaces and capitalizes the words, so a slug such as \"how-to-bake-bread\" becomes a readable headline. Check small words and acronyms afterward."
+      },
+      {
+        "question": "Can I use it to check my slugs?",
+        "directAnswer": "Yes. If the result reads badly as a title, the slug is probably too long or full of filler. Short, descriptive slugs of 3 to 5 words work well for both users and search."
       }
     ],
     "limitationsAndDisclaimers": [

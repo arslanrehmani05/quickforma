@@ -232,6 +232,14 @@
       {
         "question": "Can I clean thousands of words at once?",
         "directAnswer": "Yes. The regex engine processes entire books, blog posts, and legal contracts in just a few milliseconds."
+      },
+      {
+        "question": "Why does text pasted from Word or a website look odd?",
+        "directAnswer": "It often carries smart quotes, non-breaking spaces, hidden characters and HTML formatting. Cleaning replaces these with plain characters so the text behaves in code, forms and spreadsheets."
+      },
+      {
+        "question": "What is a non-breaking space?",
+        "directAnswer": "A space (U+00A0) that looks like a normal one but is a different character, so searches, trimming and comparisons can fail on it. Replace it with a standard space."
       }
     ],
     "limitationsAndDisclaimers": [

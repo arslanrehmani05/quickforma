@@ -127,7 +127,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Real-time (< 2 ms state updates)",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Schema Standard",
@@ -251,6 +251,14 @@
       {
         "question": "Does this builder store my private website URL paths?",
         "directAnswer": "No. All XML construction executes locally in your browser memory. Your URL architecture is never sent to any server."
+      },
+      {
+        "question": "What does a sitemap entry contain?",
+        "directAnswer": "A <loc> with the full URL, and optionally <lastmod> with the date the page last changed. Google ignores priority and changefreq, so an accurate lastmod is the most useful extra."
+      },
+      {
+        "question": "How do search engines find my sitemap?",
+        "directAnswer": "Submit it in Google Search Console and Bing Webmaster Tools, and add a \"Sitemap: https://mybakery.com/sitemap.xml\" line to robots.txt. List only canonical, indexable URLs."
       }
     ],
     "limitationsAndDisclaimers": [

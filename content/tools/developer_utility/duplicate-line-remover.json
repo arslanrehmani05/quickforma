@@ -232,6 +232,14 @@
       {
         "question": "What is the maximum number of lines I can deduplicate?",
         "directAnswer": "Modern web browsers easily handle 50,000 to 100,000 lines in memory within a few milliseconds."
+      },
+      {
+        "question": "What are the options?",
+        "directAnswer": "Trimming whitespace (on by default), case-sensitive comparison (off by default) and alphabetical sorting. With the defaults, \"Apple\", \"apple\" and \" apple \" count as the same line and the first one is kept."
+      },
+      {
+        "question": "When would I use case-sensitive mode?",
+        "directAnswer": "When capitalization is meaningful, such as in code identifiers, passwords or product codes. For email lists and keywords, the default case-insensitive match is usually what you want."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -227,6 +227,14 @@
       {
         "question": "Can I convert Docker Compose files with this tool?",
         "directAnswer": "Yes. Docker Compose YAML files can be pasted directly and converted into JSON for programmatic inspection."
+      },
+      {
+        "question": "What gets lost when converting YAML to JSON?",
+        "directAnswer": "Comments, because JSON has none, and anchors and aliases, which are expanded into repeated values. Key order is usually kept, but check it if it matters."
+      },
+      {
+        "question": "Why did \"no\" or \"on\" turn into true or false?",
+        "directAnswer": "In YAML 1.1, unquoted yes, no, on and off are treated as booleans. Put quotation marks around values such as country code \"NO\" if they must stay strings."
       }
     ],
     "limitationsAndDisclaimers": [

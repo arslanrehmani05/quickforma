@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Conventions",
@@ -227,6 +227,14 @@
       {
         "question": "Can I convert CSS class names into React component names?",
         "directAnswer": "Yes! Simply paste a CSS kebab-case class name (e.g., \"primary-nav-bar\") and copy the resulting PascalCase output (\"PrimaryNavBar\")."
+      },
+      {
+        "question": "What do the same words look like in each case?",
+        "directAnswer": "\"user account id\" becomes userAccountId (camelCase), UserAccountId (PascalCase), user_account_id (snake_case), user-account-id (kebab-case) and USER_ACCOUNT_ID (CONSTANT_CASE)."
+      },
+      {
+        "question": "Which convention should I use where?",
+        "directAnswer": "Follow the language or format: snake_case in Python and SQL, camelCase in JavaScript variables, PascalCase for classes and components, kebab-case for URLs and CSS classes, and CONSTANT_CASE for constants."
       }
     ],
     "limitationsAndDisclaimers": [

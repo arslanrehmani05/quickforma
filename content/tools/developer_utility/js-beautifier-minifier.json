@@ -227,6 +227,14 @@
       {
         "question": "Does this formatter validate JavaScript syntax for syntax errors?",
         "directAnswer": "The tool handles formatting and indentation. Use browser DevTools console or ESLint to perform deep syntax error checking."
+      },
+      {
+        "question": "What does minifying do?",
+        "directAnswer": "It removes whitespace and comments and may shorten names, which can shrink a script a lot. Serve the minified version and keep the readable source, with a source map for debugging."
+      },
+      {
+        "question": "Why must a return value stay on the same line?",
+        "directAnswer": "JavaScript’s automatic semicolon insertion treats a return followed by a line break as \"return;\", so the value is never returned. Keep the value on the same line as return, and check hand-edited code for this."
       }
     ],
     "limitationsAndDisclaimers": [

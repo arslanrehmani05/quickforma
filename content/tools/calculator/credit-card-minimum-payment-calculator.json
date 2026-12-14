@@ -152,7 +152,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -327,6 +327,14 @@
       {
         "question": "Is the minimum payment enough?",
         "directAnswer": "Minimum payments are designed to be small; they can take many years and cost far more in interest."
+      },
+      {
+        "question": "How much does paying more save?",
+        "directAnswer": "On 8,500 at 24.99%, 275 a month takes 51 months and costs 5,269 in interest; 400 a month finishes in 29 months and costs 2,841, saving about 2,428."
+      },
+      {
+        "question": "Why does the balance fall slowly at first?",
+        "directAnswer": "In month one, interest is 8,500 × 24.99% ÷ 12 = 177.01, so only 97.99 of the 275 reduces the balance. The principal share grows each month as the balance falls."
       }
     ],
     "limitationsAndDisclaimers": [

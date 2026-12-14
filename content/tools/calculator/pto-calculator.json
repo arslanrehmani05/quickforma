@@ -105,7 +105,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Payroll Cycles Supported",
@@ -287,6 +287,14 @@
       {
         "question": "What is the difference between unlimited PTO and traditional accrual?",
         "directAnswer": "Traditional accrual banks a specific number of earned hours per paycheck that carry a monetary balance sheet liability for employers. Unlimited PTO has no fixed hour allotment, meaning employees request time off as needed and companies carry no terminal payout liability."
+      },
+      {
+        "question": "How is the example balance reached?",
+        "directAnswer": "A 6-month horizon on a biweekly schedule is 13 pay periods (6 × 26 ÷ 12). 13 × 3.33 = 43.29 hours accrued, plus the 16-hour starting balance, less 8 hours used, gives 51.29 hours, or 6.41 eight-hour days."
+      },
+      {
+        "question": "How do I convert days a year to an accrual rate?",
+        "directAnswer": "Multiply days by 8 hours and divide by the pay periods: 15 days is 120 hours, which is 4.62 per biweekly period (26), 5.0 semimonthly (24) or 10.0 monthly (12)."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -124,7 +124,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 1 minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Document Type",
@@ -275,6 +275,18 @@
         "question": "Can I add multiple currencies to this price quote generator?",
         "directAnswer": "The generator accepts standard numeric values for rates and amounts, allowing you to quote in USD, EUR, GBP, or your local operational currency seamlessly.",
         "expandedAnswer": "Simply communicate the currency in your client communications or item descriptions for complete clarity."
+      },
+      {
+        "question": "How are the quote totals worked out?",
+        "directAnswer": "Each line is quantity × rate, the lines are added, and the discount percentage comes off the subtotal. A 5,000.00 subtotal with a 10% discount is a quote total of 4,500.00. Taxes are not added, so state whether they are extra."
+      },
+      {
+        "question": "How long should a quote be valid?",
+        "directAnswer": "Set an expiry date, commonly 14 to 30 days, because prices for materials and labor can change. An expiry date also encourages a decision."
+      },
+      {
+        "question": "What should I include to avoid disputes?",
+        "directAnswer": "A clear scope of work, what is excluded, payment terms, a start date or timeline and how changes are priced. Anything not written down is where most disagreements start."
       }
     ],
     "limitationsAndDisclaimers": [

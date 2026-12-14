@@ -100,7 +100,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 1 minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Document Type",
@@ -251,6 +251,18 @@
         "question": "How should backordered items be handled on a packing slip?",
         "directAnswer": "Display the full ordered quantity alongside the actual shipped quantity so the recipient immediately understands that remaining units will arrive in a subsequent split delivery.",
         "expandedAnswer": "This transparency dramatically reduces customer support ticket volume for warehouse operations."
+      },
+      {
+        "question": "What should a packing slip include?",
+        "directAnswer": "The order number, ship-to address, date, a list of items with SKU, quantity ordered and quantity shipped, the carton count and any backorder notes. The recipient uses it to check the delivery against the order."
+      },
+      {
+        "question": "Where does the packing slip go?",
+        "directAnswer": "Either inside the carton or in a pouch on the outside, so the receiving dock can verify the contents without opening every box. Put it in the box, in addition to emailing a copy, for multi-carton orders."
+      },
+      {
+        "question": "How is a packing slip different from an invoice?",
+        "directAnswer": "A packing slip lists what is in the shipment and normally omits prices; an invoice requests payment. Many businesses send both, sometimes combined for domestic orders."
       }
     ],
     "limitationsAndDisclaimers": [

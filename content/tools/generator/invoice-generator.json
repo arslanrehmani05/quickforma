@@ -337,6 +337,18 @@
       {
         "question": "What is the standard payment term for commercial business invoices?",
         "directAnswer": "Net 30 (payment due 30 calendar days from invoice date) is the most common B2B standard, though freelancers often use \"Due Upon Receipt\" or Net 14."
+      },
+      {
+        "question": "How does the invoice calculate the total?",
+        "directAnswer": "It adds the line items (quantity × rate) for a subtotal, takes the discount off, then applies tax to the discounted amount. For a 2,000.00 subtotal with a 5% discount (100.00) and 8.5% tax on 1,900.00 (161.50), the total due is 2,061.50."
+      },
+      {
+        "question": "What should an invoice include?",
+        "directAnswer": "Your business name and contact details, the client’s name, a unique invoice number, the issue date, a due date, itemized descriptions with quantities and rates, any tax and the total due with payment instructions. A unique number makes it easy to track and reconcile."
+      },
+      {
+        "question": "Can I invoice before the work is finished?",
+        "directAnswer": "Yes, if your agreement allows it: deposits, milestone invoices and monthly retainers are common. Say what the invoice covers, so it is clear later what has and has not been billed."
       }
     ],
     "limitationsAndDisclaimers": [

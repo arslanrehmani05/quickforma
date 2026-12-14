@@ -144,7 +144,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 1 minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Contract Type",
@@ -297,6 +297,18 @@
       {
         "question": "What does \"Net 30\" mean on a purchase order?",
         "directAnswer": "Net 30 indicates that the buyer must settle the full invoice amount within 30 calendar days following the invoice date or physical receipt of conforming goods."
+      },
+      {
+        "question": "How are the totals calculated?",
+        "directAnswer": "Each line is quantity × unit price, the lines are added to a subtotal and an estimated tax of 8.25% is added. A 4,000.00 subtotal gives 330.00 estimated tax and 4,330.00 in total. Treat the tax as an estimate and check the actual rate on the vendor’s invoice."
+      },
+      {
+        "question": "What should a purchase order include?",
+        "directAnswer": "A unique PO number, the buyer and vendor details, item descriptions with quantities and unit prices, delivery date and address, payment terms and the total. The vendor’s invoice should quote the PO number so it can be matched."
+      },
+      {
+        "question": "What is a three-way match?",
+        "directAnswer": "A check that the purchase order, the receiving record and the supplier’s invoice agree on items, quantities and price before payment is released. It prevents paying for goods that were not ordered or received."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "What is the cash conversion cycle?",
-        "directAnswer": "The days from paying for inventory to collecting cash from sales."
-      },
-      {
-        "question": "How do I calculate it?",
-        "directAnswer": "Add days inventory and days sales outstanding, then subtract days payable."
-      },
-      {
-        "question": "What is a good cycle?",
-        "directAnswer": "Shorter is better; negative is best."
-      },
-      {
-        "question": "How can I shorten it?",
-        "directAnswer": "Speed up collections, reduce inventory and stretch payables prudently."
+        "directAnswer": "The days between paying for inventory and collecting from customers: DIO + DSO − DPO. With 55 days of inventory, 42 of receivables and 38 of payables it is 59 days, the time your cash is tied up."
       },
       {
         "question": "What is the operating cycle?",
-        "directAnswer": "DIO plus DSO, before considering payables."
+        "directAnswer": "DIO + DSO, the days from buying inventory to collecting the sale: 55 + 42 = 97 days. The cash conversion cycle subtracts the days that suppliers finance you (38) to give 59."
+      },
+      {
+        "question": "How can I shorten it?",
+        "directAnswer": "Collect faster, hold less inventory or pay suppliers later. Cutting inventory by 10 days brings the cycle to 49 days; paying suppliers 5 days later brings it to 54."
+      },
+      {
+        "question": "What is it worth?",
+        "directAnswer": "Each day of the cycle ties up one day of cash. If daily sales are 10,000, cutting 10 days of receivables or inventory frees about 100,000 of cash, which is why working capital is an easy source of funding."
+      },
+      {
+        "question": "What is a good cash conversion cycle?",
+        "directAnswer": "Shorter is better, and it varies by industry: grocery and online retailers often have very short or even negative cycles, while manufacturers and distributors run longer ones. Compare with peers and your own trend."
       }
     ],
     "limitationsAndDisclaimers": [

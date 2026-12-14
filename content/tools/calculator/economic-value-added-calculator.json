@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -253,23 +253,27 @@
     "faqs": [
       {
         "question": "What is EVA?",
-        "directAnswer": "Economic value added: operating profit after tax minus a charge for the capital used."
-      },
-      {
-        "question": "What is NOPAT?",
-        "directAnswer": "Net operating profit after tax, excluding interest."
-      },
-      {
-        "question": "What is ROIC?",
-        "directAnswer": "NOPAT divided by invested capital."
+        "directAnswer": "Profit left after charging for all the capital used: NOPAT − invested capital × WACC. With NOPAT of 650,000, 4,500,000 of capital and a 9.5% WACC, the capital charge is 427,500, so EVA is 222,500."
       },
       {
         "question": "What does positive EVA mean?",
-        "directAnswer": "The business earns more than its cost of capital."
+        "directAnswer": "The business earns more than its capital costs, so it creates value. Here ROIC is 14.44% against a WACC of 9.5%, a spread of 4.94 points."
+      },
+      {
+        "question": "How does the cost of capital change it?",
+        "directAnswer": "At a 12% WACC the capital charge is 540,000 and EVA falls to 110,000. EVA breaks even when NOPAT equals the charge, 427,500 at a 9.5% WACC."
+      },
+      {
+        "question": "How can EVA be improved?",
+        "directAnswer": "Raise NOPAT, use less capital or lower the WACC. Releasing 500,000 of idle capital would cut the charge by 47,500 and lift EVA to 270,000 with no change in profit."
+      },
+      {
+        "question": "What is NOPAT?",
+        "directAnswer": "Net operating profit after tax: operating profit (EBIT) × (1 − tax rate). It shows the profit from operations before the cost of financing."
       },
       {
         "question": "How is EVA different from net income?",
-        "directAnswer": "EVA charges for equity capital as well as debt."
+        "directAnswer": "Net income deducts only the cost of debt (interest), while EVA also charges for the cost of equity. A company can have a positive net income and a negative EVA if it does not earn its full cost of capital."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -290,24 +290,28 @@
     ],
     "faqs": [
       {
-        "question": "When should I replace equipment?",
-        "directAnswer": "When savings and reliability gains pay back quickly relative to remaining life."
+        "question": "How is the payback calculated?",
+        "directAnswer": "Net capital cost ÷ annual savings. A 185,000 machine with a 25,000 trade-in costs 160,000; maintenance falls from 34,000 to 8,500 (25,500) and energy and labor save 28,000, so savings are 53,500 a year and payback is 160,000 ÷ 53,500 = 3.0 years."
       },
       {
-        "question": "What is simple payback?",
-        "directAnswer": "Net cost divided by annual savings."
+        "question": "What does the trade-in change?",
+        "directAnswer": "A lot. Without the 25,000 trade-in the net cost is 185,000 and payback becomes 3.5 years. Include the real value you can get for the old machine, after any cost of removing it."
       },
       {
-        "question": "Should I include trade-in value?",
-        "directAnswer": "Yes, it reduces net capex."
+        "question": "How reliable are the savings?",
+        "directAnswer": "Savings are estimates. If they come in 20% lower (42,800 a year), payback stretches to 3.7 years, so test the decision with a pessimistic case before committing."
+      },
+      {
+        "question": "What is the return on capital?",
+        "directAnswer": "Annual savings ÷ net capital cost: 53,500 ÷ 160,000 = 33.4% a year. Compare it with your cost of capital and with other uses of the same money."
       },
       {
         "question": "What other benefits count?",
-        "directAnswer": "Higher output, quality and safety."
+        "directAnswer": "Higher output, fewer defects, less downtime, safety and energy efficiency. Count them only if you can put a number on them. Installation, training and lost production during changeover are costs to add."
       },
       {
         "question": "How accurate is a five-year view?",
-        "directAnswer": "It depends on savings holding."
+        "directAnswer": "It is a simple view: savings of 53,500 a year give 267,500 over five years, a net benefit of 107,500. It ignores the time value of money and the machine’s life beyond five years, so use NPV for large decisions."
       }
     ],
     "limitationsAndDisclaimers": [

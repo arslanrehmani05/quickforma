@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -277,23 +277,27 @@
     "faqs": [
       {
         "question": "How do I decide whether to lease or buy?",
-        "directAnswer": "Compare the present cost of each over your planning horizon."
-      },
-      {
-        "question": "Why discount the cash flows?",
-        "directAnswer": "Future payments are worth less than payments today."
-      },
-      {
-        "question": "Why only half of the equity?",
-        "directAnswer": "It is a conservative allowance for selling costs and uncertainty."
-      },
-      {
-        "question": "Does it include tax benefits?",
-        "directAnswer": "No, depreciation and interest deductions are not modeled."
+        "directAnswer": "Compare the present cost of each over the same period. For an 850,000 property over 10 years at an 8% discount rate, buying costs 407,615 net of half the sale value, and leasing at 5,500 a month costs 442,865, so buying is cheaper by 35,250 on these assumptions."
       },
       {
         "question": "Which assumptions matter most?",
-        "directAnswer": "Discount rate, appreciation and the interest rate."
+        "directAnswer": "Appreciation and the interest rate. With no appreciation, buying costs 475,317 and leasing becomes cheaper by about 32,450; with 5% appreciation buying falls to 351,515. At a 7.5% mortgage rate buying is 440,478, almost level with leasing."
+      },
+      {
+        "question": "Why discount the cash flows?",
+        "directAnswer": "Money paid later costs less than money paid today. At a 6% discount rate leasing is worth 485,766 and buying 401,885, so a lower discount rate favors buying more, because the rent payments, spread over time, count for more."
+      },
+      {
+        "question": "Why count only half of the equity?",
+        "directAnswer": "The tool assumes the owner keeps about half of the future property value after selling costs, taxes and risk, to avoid overstating the benefit of buying. Change the appreciation rate to test other cases."
+      },
+      {
+        "question": "Does it include tax benefits?",
+        "directAnswer": "No. Mortgage interest, depreciation and property tax deductions can change the answer, and they depend on your situation, so ask a tax adviser before deciding."
+      },
+      {
+        "question": "What else should I consider?",
+        "directAnswer": "Flexibility, maintenance, the risk of prices falling and your need for the cash. Buying ties up a down payment (170,000 here) that could earn a return elsewhere or fund the business."
       }
     ],
     "limitationsAndDisclaimers": [

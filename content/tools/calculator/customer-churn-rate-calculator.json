@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -273,23 +273,23 @@
     "faqs": [
       {
         "question": "How do you calculate churn rate?",
-        "directAnswer": "Divide the customers lost in a period by the customers at the start and multiply by 100."
+        "directAnswer": "Customers lost ÷ customers at the start × 100: 42 ÷ 1,200 = 3.5% a month. At 95 of revenue per customer, that is 3,990 of lost monthly revenue, or 47,880 a year."
       },
       {
         "question": "How do I convert monthly churn to annual churn?",
-        "directAnswer": "Use 1 − (1 − monthly churn)^12."
+        "directAnswer": "Compound it: 1 − (1 − monthly)^12. A 3.5% monthly churn loses 34.8% a year, not 42%. 2% a month is 21.5% a year and 5% a month is 46%."
       },
       {
         "question": "What is customer lifetime?",
-        "directAnswer": "The reciprocal of monthly churn: at 3.5% churn it is about 28.6 months."
+        "directAnswer": "1 ÷ monthly churn: 28.6 months at 3.5%. At 2% churn it is 50 months, and at 5% it is 20 months, which shows how much a point of churn is worth."
       },
       {
         "question": "What is a good churn rate?",
-        "directAnswer": "It depends on the market; many B2B SaaS companies aim for 1% to 2% monthly."
+        "directAnswer": "It depends on the market: enterprise subscriptions often see 1% a month or less, small-business products 3% to 7%. Compare with similar products and your own trend."
       },
       {
-        "question": "Is revenue churn different?",
-        "directAnswer": "Yes, revenue churn weighs customers by what they pay."
+        "question": "Is revenue churn different from customer churn?",
+        "directAnswer": "Yes. Revenue churn weights each customer by what they pay, so losing a few large accounts can be worse than the customer count suggests. Track both."
       }
     ],
     "limitationsAndDisclaimers": [

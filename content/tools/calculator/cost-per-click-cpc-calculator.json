@@ -122,7 +122,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -280,23 +280,27 @@
     "faqs": [
       {
         "question": "How do you calculate CPC?",
-        "directAnswer": "Divide total ad spend by the number of clicks."
+        "directAnswer": "Ad spend ÷ clicks: 3,500 ÷ 2,800 = 1.25. At a 3.5% conversion rate those clicks give 98 customers, a CPA of 35.71, and at 120 per customer a ROAS of 3.36."
       },
       {
         "question": "What is break-even CPC?",
-        "directAnswer": "The highest cost per click at which the campaign earns zero profit: conversion rate times customer value."
+        "directAnswer": "The most you can pay per click without losing money: conversion rate × customer value = 0.035 × 120 = 4.20. You pay 1.25, so there is a wide margin."
       },
       {
-        "question": "What is a good CPC?",
-        "directAnswer": "One comfortably below your break-even CPC."
+        "question": "How sensitive is it to conversion rate?",
+        "directAnswer": "Very. At a 2% conversion rate, break-even CPC falls to 2.40, the same 2,800 clicks give 56 customers, CPA rises to 62.50 and ROAS drops to 1.92."
+      },
+      {
+        "question": "What if the CPC rises?",
+        "directAnswer": "At 2.50 a click the same 98 customers cost 7,000, a CPA of 71.43 and a ROAS of 1.68, well below the 3.36 you have now, so check whether the extra traffic still pays."
       },
       {
         "question": "How is CPC different from CPA?",
-        "directAnswer": "CPC is per click; CPA is per customer or conversion."
+        "directAnswer": "CPC is the price of a click; CPA is the price of a customer. A cheap click that never converts is worse than a dear one that does, so judge campaigns by CPA."
       },
       {
-        "question": "How can I lower CPC?",
-        "directAnswer": "Improve ad relevance and quality score, and refine targeting."
+        "question": "What is a good CPC?",
+        "directAnswer": "It depends on the market and the keyword, from cents to tens of dollars. A good CPC is one below your break-even CPC with room left for profit, which also depends on whether customer value is revenue or margin."
       }
     ],
     "limitationsAndDisclaimers": [

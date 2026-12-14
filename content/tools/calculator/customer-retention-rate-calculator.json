@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "How do you calculate customer retention rate?",
-        "directAnswer": "Subtract new customers from the ending count, divide by the starting count and multiply by 100."
+        "directAnswer": "(Customers at the end − new customers) ÷ customers at the start × 100. (1,380 − 350) ÷ 1,200 = 85.83%, so 1,030 of the original 1,200 stayed."
       },
       {
         "question": "How are retention and churn related?",
-        "directAnswer": "Retention and churn rates add up to 100% of the starting customers."
-      },
-      {
-        "question": "What is a good retention rate?",
-        "directAnswer": "It depends on the industry; 80% to 90% or more is common for subscriptions."
+        "directAnswer": "They add up to 100%: 85.83% retention means 14.17% churn, which is 170 customers lost."
       },
       {
         "question": "Why subtract new customers?",
-        "directAnswer": "Because only the customers you started with count as retained."
+        "directAnswer": "Because they were not there at the start. Counting them would make retention look better than it is: 1,380 ÷ 1,200 would suggest 115%."
+      },
+      {
+        "question": "How long does a customer stay?",
+        "directAnswer": "About 1 ÷ churn rate in periods: 1 ÷ 0.1417 = 7.1 periods. If the period is a year, a customer stays about 7 years on average."
+      },
+      {
+        "question": "What is a good retention rate?",
+        "directAnswer": "It varies by industry and period: subscription businesses often target 90% or higher a year, while others accept lower rates. Compare with your own history and peers."
       },
       {
         "question": "Can retention exceed 100%?",
-        "directAnswer": "Not by this customer-count formula."
+        "directAnswer": "Not on a customer count, since you cannot keep more customers than you started with. Revenue retention can exceed 100% when existing customers spend more."
       }
     ],
     "limitationsAndDisclaimers": [

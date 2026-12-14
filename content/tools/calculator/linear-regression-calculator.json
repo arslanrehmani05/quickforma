@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,27 @@
     "faqs": [
       {
         "question": "What is a line of best fit?",
-        "directAnswer": "The line that minimizes the sum of squared vertical distances from the points."
+        "directAnswer": "The straight line that minimizes the squared vertical distances to the points. For the five example points it is y = 1.45x + 0.95."
       },
       {
         "question": "What does R² mean?",
-        "directAnswer": "The share of variation in y explained by x."
-      },
-      {
-        "question": "How many points do I need?",
-        "directAnswer": "At least two, but more give a more reliable line."
-      },
-      {
-        "question": "Can I predict outside my data?",
-        "directAnswer": "You can, but extrapolation is less reliable."
+        "directAnswer": "The share of the variation in y that the line explains. R² = 0.9964 means 99.6% of the variation, a very close fit; the correlation r is 0.9982."
       },
       {
         "question": "What is the difference between r and R²?",
-        "directAnswer": "R² is r squared; r also gives direction."
+        "directAnswer": "r shows direction and strength (−1 to 1), while R² (r squared) shows the share explained (0 to 1). A negative slope gives a negative r but a positive R²."
+      },
+      {
+        "question": "Can I predict outside my data?",
+        "directAnswer": "Be careful. Predicting at x = 6, just beyond the data, gives 9.65, but at x = 20 the line says 29.95, far outside the range, where the real relationship may not stay linear."
+      },
+      {
+        "question": "How many points do I need?",
+        "directAnswer": "At least two to draw a line and more for a reliable one. With only a few points a single unusual one can change the slope a lot, so use as many as you can."
+      },
+      {
+        "question": "What do the slope and intercept mean?",
+        "directAnswer": "The slope (1.45) is the change in y for each 1 increase in x; the intercept (0.95) is the predicted y when x is 0, which may not be meaningful if x = 0 is outside your data."
       }
     ],
     "limitationsAndDisclaimers": [

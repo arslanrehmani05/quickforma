@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -247,23 +247,31 @@
     "faqs": [
       {
         "question": "What does the correlation coefficient tell me?",
-        "directAnswer": "The direction and strength of a linear relationship between two variables, from −1 to 1."
+        "directAnswer": "The strength and direction of a straight-line relationship between two variables, from −1 to +1. For the example data r = 0.9955, a very strong positive linear relationship."
       },
       {
         "question": "What is a good correlation?",
-        "directAnswer": "It depends on the field; above 0.8 is generally strong."
+        "directAnswer": "It depends on the field, but as a rough guide 0.7 or more in size is strong, 0.3 to 0.7 moderate and below 0.3 weak. A value near 0 means no linear relationship, not no relationship at all."
       },
       {
         "question": "What is R²?",
-        "directAnswer": "The proportion of variance in Y explained by the linear relationship with X."
+        "directAnswer": "The share of the variation in Y explained by X: 0.9955² = 0.9910, so 99.1% of the change in Y is accounted for by the line. It is the square of r."
+      },
+      {
+        "question": "Can a single point change r a lot?",
+        "directAnswer": "Yes. Adding one outlying pair (40, 15) to the example drops r from 0.9955 to 0.396, so always look at a scatter plot as well as the number."
+      },
+      {
+        "question": "What does a negative r look like?",
+        "directAnswer": "Y falls as X rises. X = 1 to 5 with Y = 10, 8, 7, 4, 2 gives r = −0.990, a very strong negative relationship."
       },
       {
         "question": "Does correlation mean causation?",
-        "directAnswer": "No. Other factors may drive both variables."
+        "directAnswer": "No. Two variables can move together because of a third factor or by coincidence, so use experiments or other evidence to argue for a cause."
       },
       {
-        "question": "Why is r undefined?",
-        "directAnswer": "If all X or all Y values are identical there is no variation to correlate."
+        "question": "Why is r sometimes undefined?",
+        "directAnswer": "If all the X values or all the Y values are the same, there is no variation and the formula divides by zero. You also need at least two pairs."
       }
     ],
     "limitationsAndDisclaimers": [

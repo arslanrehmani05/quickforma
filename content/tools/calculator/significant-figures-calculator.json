@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -200,23 +200,23 @@
     "faqs": [
       {
         "question": "What are significant figures?",
-        "directAnswer": "The digits in a number that carry meaning about its precision."
+        "directAnswer": "The digits that carry meaning about the precision of a measurement. 0.0045020 has 5 significant figures: 4, 5, 0, 2 and 0."
       },
       {
         "question": "Do leading zeros count?",
-        "directAnswer": "No, they only locate the decimal point."
+        "directAnswer": "No. They only show where the decimal point is. 0.0045020 and 4.5020 × 10⁻³ have the same 5 significant figures."
       },
       {
         "question": "Do trailing zeros count?",
-        "directAnswer": "Yes after a decimal point, for example 0.0045020 has five."
+        "directAnswer": "After a decimal point, yes: 0.00120 has 3 and 100.0 has 4. In a whole number without a decimal point they are ambiguous, so 1,200 has 2 significant figures unless written 1,200. (4) or 1.200 × 10³."
       },
       {
         "question": "How do I round to significant figures?",
-        "directAnswer": "Keep the required number of digits starting from the first non-zero digit."
+        "directAnswer": "Keep the first n digits from the first non-zero digit and round the last. 3.14159 to 3 figures is 3.14, and 0.0045020 to 2 figures is 0.0045."
       },
       {
         "question": "Why do sig figs matter?",
-        "directAnswer": "They show how precise a measurement and a calculated result are."
+        "directAnswer": "A result cannot be more precise than the measurements it came from. Multiplying 2.5 by 3.14 gives 7.85, which should be reported as 7.9 because 2.5 has only 2 significant figures."
       }
     ],
     "limitationsAndDisclaimers": [

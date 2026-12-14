@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -243,23 +243,27 @@
     "faqs": [
       {
         "question": "What are descriptive statistics?",
-        "directAnswer": "Numbers that summarize a data set, such as its center and spread."
+        "directAnswer": "Numbers that summarize a data set. For 12, 15, 18, 22, 25, 25, 30, 34 and 40: mean 24.56, median 25, mode 25, range 28, sample standard deviation 9.06, quartiles 18 and 30 and an interquartile range of 12."
       },
       {
         "question": "What is the difference between mean and median?",
-        "directAnswer": "The mean is the average; the median is the middle value and is less affected by outliers."
-      },
-      {
-        "question": "What is the mode?",
-        "directAnswer": "The value that appears most often."
+        "directAnswer": "The mean is the average and is pulled by extreme values; the median is the middle value. Adding a value of 200 moves the mean from 24.56 to 42.1 but leaves the median at 25."
       },
       {
         "question": "Which standard deviation should I use?",
-        "directAnswer": "Use the sample version for a subset of a larger group."
+        "directAnswer": "Use the sample standard deviation (9.06) when your numbers are a sample of a larger group, and the population one (8.54) only when you have every member. The sample version divides by n − 1."
+      },
+      {
+        "question": "What is the mode?",
+        "directAnswer": "The most frequent value (25 appears twice). A data set can have more than one mode, or none if no value repeats."
       },
       {
         "question": "What is the IQR?",
-        "directAnswer": "The spread of the middle half of the data: Q3 minus Q1."
+        "directAnswer": "Q3 − Q1 = 30 − 18 = 12, the spread of the middle half of the data. It is not affected by extreme values, which makes it useful with skewed data."
+      },
+      {
+        "question": "How are the quartiles calculated?",
+        "directAnswer": "By linear interpolation at position (n − 1) × p, so Q1 is the value at position 2 (18) and Q3 at position 6 (30) here. Other methods can give slightly different quartiles."
       }
     ],
     "limitationsAndDisclaimers": [

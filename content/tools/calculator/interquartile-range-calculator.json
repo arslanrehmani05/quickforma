@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,23 @@
     "faqs": [
       {
         "question": "How do you calculate the IQR?",
-        "directAnswer": "Subtract the first quartile from the third quartile."
+        "directAnswer": "Q3 − Q1. For 4, 8, 12, 15, 18, 21, 24, 28, 32, 55, Q1 = 12.75, Q3 = 27, so the IQR is 14.25."
       },
       {
         "question": "What is the 1.5 × IQR rule?",
-        "directAnswer": "Values more than 1.5 IQRs below Q1 or above Q3 are treated as outliers."
+        "directAnswer": "Values below Q1 − 1.5 × IQR or above Q3 + 1.5 × IQR are flagged as outliers. The fences here are −8.625 and 48.375, so 55 is an outlier."
       },
       {
         "question": "Why use the IQR instead of the range?",
-        "directAnswer": "The range depends on the two extreme values; the IQR ignores them."
+        "directAnswer": "The range (51 here) is set by the largest value, 55, which is far from the rest. The IQR (14.25) describes the middle half of the data and ignores that outlier."
       },
       {
         "question": "Why might my textbook answer differ?",
-        "directAnswer": "There are several quartile methods; this tool interpolates linearly."
+        "directAnswer": "Different quartile methods give different answers. This tool interpolates; splitting the data into halves (Tukey’s hinges) would give Q1 = 12 and Q3 = 28 and an IQR of 16."
       },
       {
         "question": "Is an outlier always an error?",
-        "directAnswer": "No. It may be a genuine rare value, so investigate it."
+        "directAnswer": "No. It can be a real extreme value, a data entry mistake or a different group. Check the source before you remove it."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,27 @@
     "faqs": [
       {
         "question": "How do I find the volume of a cylinder?",
-        "directAnswer": "Multiply π by the radius squared and the height."
+        "directAnswer": "V = πr²h. For r = 5 and h = 10, V = π × 25 × 10 = 785.398, and the total surface area is 2πrh + 2πr² = 471.239."
       },
       {
         "question": "What is the volume of a sphere?",
-        "directAnswer": "The volume of a sphere is 4/3 × π × r cubed."
+        "directAnswer": "(4/3)πr³. For r = 5, V = 523.599 and the surface area 4πr² = 314.159."
       },
       {
         "question": "What is the slant height of a cone?",
-        "directAnswer": "The square root of radius squared plus height squared."
+        "directAnswer": "l = √(r² + h²). For r = 5 and h = 10, l = 11.18, the volume is (1/3)π × 25 × 10 = 261.799 and the total surface area is πr(r + l) = 254.16."
       },
       {
-        "question": "What is the difference between volume and surface area?",
-        "directAnswer": "Volume is the space inside; surface area is the area of the outside."
+        "question": "What about a cube?",
+        "directAnswer": "V = s³ and A = 6s². A cube with side 5 has a volume of 125 and a surface area of 150."
+      },
+      {
+        "question": "How does doubling the size change them?",
+        "directAnswer": "Surface area grows with the square and volume with the cube. Doubling a sphere’s radius multiplies its area by 4 and its volume by 8."
       },
       {
         "question": "What units does volume use?",
-        "directAnswer": "Cubic units of the length unit."
+        "directAnswer": "Cubic units: if the lengths are in centimeters, volume is in cm³ and area is in cm². One cm³ equals 1 mL."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -248,23 +248,23 @@
     "faqs": [
       {
         "question": "What is the Poisson distribution?",
-        "directAnswer": "A probability model for the number of events in a fixed interval when events occur independently at a constant average rate."
+        "directAnswer": "A model for how many events happen in a fixed interval when they occur independently at a constant average rate. With λ = 4.5 calls a minute, P(exactly 3) = 16.87%, P(3 or fewer) = 34.23%."
       },
       {
         "question": "What does λ mean?",
-        "directAnswer": "The average number of events per interval."
+        "directAnswer": "The average number of events per interval. For a Poisson distribution the mean and the variance are both λ, so the standard deviation is √4.5 = 2.12."
       },
       {
         "question": "How do I find P(X ≥ k)?",
-        "directAnswer": "Subtract P(X ≤ k − 1) from 1."
+        "directAnswer": "1 − P(X ≤ k − 1). The chance of 3 or more calls is 1 − 0.1736 = 82.64%, since P(X ≤ 2) = 17.36%."
+      },
+      {
+        "question": "What is the chance of zero events?",
+        "directAnswer": "e^(−λ) = e^(−4.5) = 1.11%, so in an interval with 4.5 calls on average, a completely quiet one is rare."
       },
       {
         "question": "When is Poisson appropriate?",
-        "directAnswer": "For counts of rare, independent events."
-      },
-      {
-        "question": "What is the mean of a Poisson distribution?",
-        "directAnswer": "It equals λ, and so does the variance."
+        "directAnswer": "For counts of independent events at a steady rate: calls, arrivals, defects per unit, website hits. It is a poor fit when events cluster or the rate changes through the day."
       },
       {
         "question": "Does it work for large values?",

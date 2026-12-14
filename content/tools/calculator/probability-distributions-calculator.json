@@ -260,23 +260,23 @@
     "faqs": [
       {
         "question": "What is a binomial distribution?",
-        "directAnswer": "It models the number of successes in a fixed number of independent yes/no trials."
+        "directAnswer": "The number of successes in a fixed number of independent trials with the same chance of success. In 10 coin flips (p = 0.5) the chance of exactly 3 heads is 0.11719."
       },
       {
         "question": "What does at least k mean?",
-        "directAnswer": "k or more successes: P(X ≥ k)."
+        "directAnswer": "P(X ≥ k) = 1 − P(X ≤ k − 1). The chance of at least 3 heads in 10 flips is 0.94531, because only 0, 1 or 2 heads (0.05469) is below 3."
       },
       {
-        "question": "How is C(n,k) calculated?",
-        "directAnswer": "As n! divided by k! times (n − k)!."
+        "question": "What are the mean and spread?",
+        "directAnswer": "The mean is n × p = 5 successes, and the standard deviation is √(np(1 − p)) = 1.58, so most results fall between about 2 and 8."
+      },
+      {
+        "question": "Can you give a quality-control example?",
+        "directAnswer": "With 20 items and a 5% defect rate, the probability of no defects is 0.95²⁰ = 0.3585, so there is a 64.1% chance of at least one defective item in the sample."
       },
       {
         "question": "When is the binomial model valid?",
-        "directAnswer": "When trials are independent and p is constant."
-      },
-      {
-        "question": "What is the mean of a binomial distribution?",
-        "directAnswer": "The expected number of successes is n times p."
+        "directAnswer": "When there are a fixed number of trials, each is independent, each has only two outcomes and the probability stays the same. Drawing without replacement from a small group breaks this."
       },
       {
         "question": "Can I use a large number of trials?",

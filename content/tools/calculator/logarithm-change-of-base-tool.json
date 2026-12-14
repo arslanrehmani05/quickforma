@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,23 @@
     "faqs": [
       {
         "question": "What is the change of base formula?",
-        "directAnswer": "log_b(x) = ln(x) ÷ ln(b), valid for any positive base other than 1."
+        "directAnswer": "log_b(x) = ln(x) ÷ ln(b), so you can find a logarithm in any base using a calculator that has only ln or log₁₀. log₂(64) = 4.1589 ÷ 0.6931 = 6."
       },
       {
-        "question": "Why can't the base be 1?",
-        "directAnswer": "Every power of 1 is 1, so it cannot produce other numbers."
+        "question": "How do I find a log with an awkward base?",
+        "directAnswer": "Divide the logs: log₅(125) = ln 125 ÷ ln 5 = 3, and log₂(10) = ln 10 ÷ ln 2 = 3.3219, which means 2 raised to 3.3219 is 10."
+      },
+      {
+        "question": "Why can the base not be 1?",
+        "directAnswer": "Because 1 raised to any power is 1, so it cannot give other numbers, and ln 1 = 0 would mean dividing by zero. The base must also be above zero."
       },
       {
         "question": "How do I find log base 2?",
-        "directAnswer": "Divide ln(x) by ln(2), or use the log₂ result shown."
-      },
-      {
-        "question": "Does it work with any base?",
-        "directAnswer": "Yes, for bases above 0 except 1."
+        "directAnswer": "ln(x) ÷ ln 2, or log₁₀(x) ÷ log₁₀(2). It tells you how many times to double 1 to reach x, which is why 64 = 2⁶."
       },
       {
         "question": "What is log₂ used for?",
-        "directAnswer": "Counting bits, binary search depth and doubling times."
+        "directAnswer": "Computing: the number of bits needed to store a number, the depth of a binary tree, and the number of steps in a binary search all use base-2 logarithms."
       }
     ],
     "limitationsAndDisclaimers": [

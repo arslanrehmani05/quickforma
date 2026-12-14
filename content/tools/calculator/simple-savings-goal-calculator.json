@@ -119,7 +119,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -289,23 +289,27 @@
     "faqs": [
       {
         "question": "How do I calculate monthly savings for a goal?",
-        "directAnswer": "Subtract the growth of what you have saved from the goal, then spread the gap over the months using the future-value-of-annuity formula."
+        "directAnswer": "Work out what your current savings will grow to, then spread the gap over the months. For a 30,000 goal with 5,000 saved, 24 months and a 4.5% APY, you need 978.70 a month."
       },
       {
         "question": "Does the calculator include interest?",
-        "directAnswer": "Yes, at the APY you enter, compounded monthly."
+        "directAnswer": "Yes. At a 0% rate you would need 1,041.67 a month (25,000 ÷ 24), so the interest saves you about 63 a month."
+      },
+      {
+        "question": "How does the timeline change the deposit?",
+        "directAnswer": "More time means smaller deposits: 36 months needs 631.17 a month, while 12 months needs 2,021.96."
       },
       {
         "question": "What if my rate changes?",
-        "directAnswer": "Re-run the calculation with the new rate and the remaining months."
+        "directAnswer": "Re-run the calculator with the new rate and the balance you have then. Savings account rates vary, so use a cautious figure."
       },
       {
         "question": "Why does the deposit fall as the APY rises?",
-        "directAnswer": "More of the goal is covered by interest, so smaller deposits are needed."
+        "directAnswer": "Higher interest does more of the work, so you need to deposit less yourself. The effect is small over short periods but grows with time."
       },
       {
         "question": "What is a realistic goal timeline?",
-        "directAnswer": "Pick a deadline for which the monthly amount fits comfortably in your budget."
+        "directAnswer": "One where the monthly deposit fits comfortably in your budget. If 978.70 is too much, lengthen the timeline, lower the goal or look for a higher rate."
       }
     ],
     "limitationsAndDisclaimers": [

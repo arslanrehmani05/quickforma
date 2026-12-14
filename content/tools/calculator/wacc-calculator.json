@@ -94,7 +94,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -276,23 +276,27 @@
     "faqs": [
       {
         "question": "How do you calculate WACC?",
-        "directAnswer": "Weight the cost of equity and after-tax cost of debt by their shares of total capital."
+        "directAnswer": "Weight each source of capital by its share and cost. With 6,000,000 of equity (60%) at 10.5% and 4,000,000 of debt (40%) at 6% before tax: 0.6 × 10.5% + 0.4 × 6% × (1 − 21%) = 6.30% + 1.90% = 8.20%."
       },
       {
-        "question": "Why is debt cost reduced by tax?",
-        "directAnswer": "Interest is tax-deductible, creating a tax shield."
+        "question": "Why is the cost of debt reduced by tax?",
+        "directAnswer": "Interest is tax-deductible, so each dollar of interest costs only (1 − tax rate). At 21% tax, 6% debt costs 4.74%. With no tax the WACC would be 8.70%."
+      },
+      {
+        "question": "How does the debt share change WACC?",
+        "directAnswer": "More cheap debt lowers WACC: with 60% debt and 40% equity it would be 7.04%. In practice, more debt makes equity riskier, so the cost of equity rises and the benefit shrinks."
       },
       {
         "question": "How do I find the cost of equity?",
-        "directAnswer": "Commonly CAPM: risk-free rate plus beta times the equity risk premium."
+        "directAnswer": "A common method is CAPM: risk-free rate + beta × equity risk premium. With a 4% risk-free rate, a beta of 1.2 and a 5% premium, the cost of equity is 10.0%. These inputs are assumptions you should check."
       },
       {
         "question": "Should I use book or market values?",
-        "directAnswer": "Market values where available."
+        "directAnswer": "Market values, because they show what investors would require today. Book values can differ a lot from market values, especially for equity."
       },
       {
         "question": "What is WACC used for?",
-        "directAnswer": "As the discount rate in DCF valuation and as a hurdle rate."
+        "directAnswer": "As the discount rate for valuing projects and companies: a project should earn more than the WACC to create value."
       }
     ],
     "limitationsAndDisclaimers": [

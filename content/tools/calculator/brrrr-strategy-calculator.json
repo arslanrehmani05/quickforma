@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -297,23 +297,27 @@
     "faqs": [
       {
         "question": "What does BRRRR stand for?",
-        "directAnswer": "Buy, rehab, rent, refinance, repeat."
+        "directAnswer": "Buy, Rehab, Rent, Refinance, Repeat. You buy a distressed property, renovate it, rent it, refinance against the higher value and use the money to buy the next one."
+      },
+      {
+        "question": "How does the example work?",
+        "directAnswer": "A 140,000 purchase plus 45,000 of rehab costs 185,000; at a 260,000 ARV and 75% LTV the refinance loan is 195,000, which pays back all 185,000 and returns 10,000. Monthly cash flow is 2,200 − 1,350 − 450 = 400."
       },
       {
         "question": "What is the 70% rule for BRRRR?",
-        "directAnswer": "Many investors keep purchase plus rehab below 70% to 75% of ARV."
+        "directAnswer": "Pay no more than 70% of ARV minus rehab: 0.7 × 260,000 − 45,000 = 137,000. The example paid 140,000, which is 3,000 over."
       },
       {
         "question": "What if I leave cash in the deal?",
-        "directAnswer": "The calculator shows cash-on-cash on the remaining cash."
+        "directAnswer": "At a 70% LTV the loan is 182,000, leaving 3,000 in the deal, so the 4,800 of annual cash flow is a 160% cash-on-cash return. If no cash is left, the return is undefined or called infinite."
       },
       {
         "question": "Why can the return be infinite?",
-        "directAnswer": "If no cash remains invested, any cash flow is a return on zero cash."
+        "directAnswer": "When the refinance returns all your money, you have nothing invested, so cash-on-cash has a zero denominator. Judge the deal by cash flow and equity instead."
       },
       {
         "question": "Do I pay closing costs on the refinance?",
-        "directAnswer": "Yes; add them to your costs."
+        "directAnswer": "Yes, usually 2% to 3% of the loan, which would be about 3,900 on the 195,000 loan. The calculator does not include them, so subtract them from the cash you recover."
       }
     ],
     "limitationsAndDisclaimers": [

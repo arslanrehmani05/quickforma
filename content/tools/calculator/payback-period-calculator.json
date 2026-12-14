@@ -93,7 +93,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -251,27 +251,23 @@
     "faqs": [
       {
         "question": "How do you calculate payback period?",
-        "directAnswer": "Divide the initial investment by the annual cash inflow."
+        "directAnswer": "Investment ÷ annual cash inflow. 100,000 ÷ 32,000 = 3.12 years. If the inflow differs each year, add each year’s cash until the total reaches the investment."
       },
       {
         "question": "What is discounted payback?",
-        "directAnswer": "The time for the present value of inflows to equal the investment."
+        "directAnswer": "Payback using the present value of each year’s cash. At 8% the 100,000 takes 3.75 years, since the 4th year’s cash is worth only about 23,500 today, and at 12% it takes 4.15 years."
       },
       {
         "question": "Is a shorter payback always better?",
-        "directAnswer": "Not always; it ignores profits after payback."
+        "directAnswer": "No. It ignores the cash after the payback date, so a project that pays back in 2 years then stops can be worse than one that pays back in 4 years and keeps going."
       },
       {
         "question": "What discount rate should I use?",
-        "directAnswer": "Your cost of capital or a required return."
+        "directAnswer": "Your cost of capital or the return you could earn elsewhere with similar risk, often 8% to 12% for a business. A higher rate lengthens the discounted payback."
       },
       {
         "question": "Why is discounted payback longer?",
-        "directAnswer": "Future cash is discounted so it takes longer to recover the cost."
-      },
-      {
-        "question": "How is this different from the Capital Budgeting Payback Calculator?",
-        "directAnswer": "This calculator focuses on simple and discounted payback only. Use the Capital Budgeting Payback Calculator when you also want lifetime cash and ROI over the asset's useful life."
+        "directAnswer": "Because money received later is worth less than money received now, so you need more years of cash flow to recover the same amount in today’s terms."
       }
     ],
     "limitationsAndDisclaimers": [

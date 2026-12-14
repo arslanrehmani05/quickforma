@@ -96,7 +96,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -276,6 +276,10 @@
       {
         "question": "Does CAGR include deposits and withdrawals?",
         "directAnswer": "No. It only uses the two end values. If money was added or withdrawn during the period, use a money-weighted measure such as IRR instead."
+      },
+      {
+        "question": "What does 36.85% mean in practice?",
+        "directAnswer": "If the value grew by 36.85% every year, 250,000 would reach 1,200,000 in 5 years (1.3685⁵ = 4.8). At that pace it doubles roughly every 2.2 years. CAGR smooths the path, so it hides the ups and downs between the two dates."
       }
     ],
     "limitationsAndDisclaimers": [

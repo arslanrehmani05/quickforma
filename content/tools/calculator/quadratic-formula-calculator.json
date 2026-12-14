@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "A few seconds",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -282,6 +282,10 @@
       {
         "question": "Can I check my answer?",
         "directAnswer": "Yes. Substitute each root into ax² + bx + c; the result should be zero. For x = 3 in x² − 5x + 6: 9 − 15 + 6 = 0."
+      },
+      {
+        "question": "What do the three discriminant cases look like?",
+        "directAnswer": "b² − 4ac decides the roots: positive means two real roots (x² − 5x + 6 has 25 − 24 = 1), zero means one repeated root (x² − 4x + 4 gives 0) and negative means no real roots (x² + 2x + 5 gives −16, complex roots). The roots add to −b ÷ a = 5 and multiply to c ÷ a = 6."
       }
     ],
     "limitationsAndDisclaimers": [

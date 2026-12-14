@@ -105,7 +105,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Turnover Cost Range",
@@ -293,6 +293,14 @@
       {
         "question": "Does this calculator include severance pay given to departing employees?",
         "directAnswer": "No. This calculator models the cost of replacing an employee (recruiting, interviewing, training, and ramp). If the departure was an employer-initiated layoff involving severance, calculate severance separately and add it to the total."
+      },
+      {
+        "question": "How is the 28,038 made up?",
+        "directAnswer": "Recruiting 12,000, interviewing 40 hours × 75 = 3,000, training 6,500 and ramp loss of 8 weeks × 1,634.62 weekly pay × 50% = 6,538.46. The total is 28,038.46, or 33.0% of the 85,000 salary."
+      },
+      {
+        "question": "How does a longer ramp-up change it?",
+        "directAnswer": "At 12 weeks the ramp loss becomes 9,807.69 and the total 31,307.69, or 36.8% of salary. Faster onboarding therefore directly cuts the cost of turnover."
       }
     ],
     "limitationsAndDisclaimers": [

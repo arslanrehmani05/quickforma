@@ -105,7 +105,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Modeling Engine",
@@ -281,6 +281,14 @@
       {
         "question": "Does this tool transmit my fundraising numbers to any server?",
         "directAnswer": "No. All modeling runs 100% locally in your browser, and what you enter is not sent to a server."
+      },
+      {
+        "question": "How is the 18.4 months worked out?",
+        "directAnswer": "Each month starts with expenses of 65,000 less 12,000 revenue and the expense line grows 4% a month, so burn rises from 53,000. A flat burn would give 1,500,000 ÷ 53,000 = 28.3 months, so growth costs nearly 10 months."
+      },
+      {
+        "question": "What should I do with the result?",
+        "directAnswer": "Plan hiring to the runway, not the other way around. Aim for at least 18 months at the planned pace and start raising when 6 to 9 months remain."
       }
     ],
     "limitationsAndDisclaimers": [

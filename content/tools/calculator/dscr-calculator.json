@@ -93,7 +93,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -251,23 +251,27 @@
     "faqs": [
       {
         "question": "How do you calculate DSCR?",
-        "directAnswer": "Divide net operating income by annual debt service."
+        "directAnswer": "Net operating income ÷ annual debt service. With 350,000 of revenue and 140,000 of expenses, NOI is 210,000; against 120,000 of debt service the DSCR is 1.75."
       },
       {
         "question": "What is a good DSCR?",
-        "directAnswer": "Lenders usually look for a DSCR of 1.25 or higher, though requirements vary."
+        "directAnswer": "This calculator rates 1.35 and above as strong, 1.20 to 1.35 as acceptable, 1.00 to 1.20 as marginal and below 1.00 as insufficient. Lenders often set their own minimum, such as 1.25."
       },
       {
-        "question": "What is DSCR 1.0?",
-        "directAnswer": "Income exactly covers the debt payments with nothing left over."
+        "question": "What does a DSCR of 1.0 mean?",
+        "directAnswer": "Income exactly covers the debt payments with nothing left over. Below 1.0, you must use other funds to make the payments."
       },
       {
-        "question": "Does DSCR include taxes?",
-        "directAnswer": "Property taxes are an operating expense, but income tax is usually not."
+        "question": "How much more debt can I support?",
+        "directAnswer": "At a 1.25 minimum, 210,000 of NOI supports up to 168,000 of debt service, which is 48,000 a year more than you pay now."
       },
       {
-        "question": "Can I raise my DSCR?",
-        "directAnswer": "Increase NOI or lower the loan payment."
+        "question": "How sensitive is it?",
+        "directAnswer": "A 20% fall in NOI (to 168,000) takes the DSCR from 1.75 to 1.40; raising NOI by 10,000 through savings lifts it to 1.83."
+      },
+      {
+        "question": "Does it include income taxes?",
+        "directAnswer": "No. NOI is before income tax and before debt service. Property taxes and insurance are operating expenses, so include them in the expense figure."
       }
     ],
     "limitationsAndDisclaimers": [

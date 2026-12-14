@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -279,23 +279,27 @@
     "faqs": [
       {
         "question": "What is a factor rate?",
-        "directAnswer": "A multiplier applied to the advance to give the total repayment."
+        "directAnswer": "A multiplier that sets the repayment: 50,000 × 1.28 = 64,000. The 14,000 difference is the cost, and unlike an interest rate it does not fall as you repay."
       },
       {
         "question": "How do I convert a factor rate to APR?",
-        "directAnswer": "Divide the fee by the advance and annualize over the term."
+        "directAnswer": "Finance charge ÷ advance × 365 ÷ days. 14,000 ÷ 50,000 × 365 ÷ 182 = 56%. The same 1.28 factor repaid over 12 months is about 28%, because the cost is spread over more time."
       },
       {
         "question": "Is a 1.28 factor rate expensive?",
-        "directAnswer": "On a six-month term it equals roughly 56% APR."
+        "directAnswer": "Compared with most loans, yes. On 6 months it is about 56% a year. Because you repay daily, the amount you owe falls quickly, so the true annual cost is higher than the figure shown."
       },
       {
         "question": "Why does a shorter term raise the APR?",
-        "directAnswer": "The same fee is spread over fewer days."
+        "directAnswer": "The cost is the same 14,000 but you hold the money for less time. A 1.15 factor over 6 months is 30%, while 1.28 over 12 months is 28%."
+      },
+      {
+        "question": "What is the daily payment?",
+        "directAnswer": "Total repayment ÷ the number of weekday payments: 64,000 ÷ about 130 weekdays is roughly 491 a day."
       },
       {
         "question": "Are there cheaper alternatives?",
-        "directAnswer": "Often term loans, lines of credit or invoice factoring cost less."
+        "directAnswer": "A term loan, line of credit or equipment financing usually costs far less if you qualify. Compare the total repayment and the real APR before you accept."
       }
     ],
     "limitationsAndDisclaimers": [

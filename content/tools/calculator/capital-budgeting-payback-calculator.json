@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -258,28 +258,28 @@
     ],
     "faqs": [
       {
-        "question": "What is capital budgeting?",
-        "directAnswer": "Evaluating long-term investments in assets."
-      },
-      {
         "question": "What is discounted payback?",
-        "directAnswer": "Payback using the present value of each cash inflow."
+        "directAnswer": "The time to recover the investment counting the time value of money. At a 10% hurdle rate, the 250,000 asset returning 65,000 a year takes 5.10 years, against 3.85 years undiscounted."
       },
       {
         "question": "Why is it longer than simple payback?",
-        "directAnswer": "Future cash is worth less in today's terms."
+        "directAnswer": "Later cash flows are worth less today, so it takes more years to add up to the same amount. At a 15% hurdle rate the discounted payback stretches to 6.16 years, beyond the asset’s 6-year life."
       },
       {
         "question": "How do I judge the result?",
-        "directAnswer": "Compare payback with the asset's useful life."
+        "directAnswer": "Compare payback with a company limit, often 3 to 5 years, and with the asset’s life. Here the asset pays back in about 5.1 years of a 6-year life, leaving under a year of profit."
+      },
+      {
+        "question": "What is the NPV?",
+        "directAnswer": "At 10%, the 6 years of 65,000 are worth 283,092 today, so NPV is 33,092. It is positive, so the project clears the hurdle, but only by a little."
       },
       {
         "question": "Should I rely on payback alone?",
-        "directAnswer": "No, also check NPV or IRR."
+        "directAnswer": "No. Payback ignores everything after the payback date. Use it as a quick screen, together with NPV or IRR and the risk of the project."
       },
       {
-        "question": "How is this different from the Payback Period Calculator?",
-        "directAnswer": "This calculator adds the asset's useful life, so it also reports lifetime cash and the ROI of the capital expenditure. The Payback Period Calculator focuses only on how long it takes to recover the investment."
+        "question": "How does a shorter life change the ROI?",
+        "directAnswer": "With a 5-year life the lifetime cash is 325,000 and the ROI falls from 56% to 30%, so useful life estimates matter a lot."
       }
     ],
     "limitationsAndDisclaimers": [

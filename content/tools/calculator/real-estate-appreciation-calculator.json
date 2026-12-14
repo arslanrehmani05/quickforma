@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,27 @@
     "faqs": [
       {
         "question": "How do you calculate property appreciation?",
-        "directAnswer": "Multiply the price by (1 + rate) raised to the number of years."
+        "directAnswer": "Future value = price × (1 + rate)^years. 400,000 at 4.5% for 10 years is 621,188, a gain of 221,188."
       },
       {
         "question": "What is leverage?",
-        "directAnswer": "Using borrowed money to buy an asset, which magnifies gains and losses on your own cash."
+        "directAnswer": "Using a mortgage so the gain applies to a much larger asset than the cash you put in. On the 80,000 down payment, the 221,188 gain is a 276% return, or 14.2% a year."
       },
       {
-        "question": "Does the calculator include the mortgage?",
-        "directAnswer": "No, only the appreciation and the down payment."
+        "question": "What if appreciation is lower?",
+        "directAnswer": "At 3% a year the home is worth 537,567 and the gain 137,567 is 172% of the down payment; at 0% there is no gain."
+      },
+      {
+        "question": "What if prices fall?",
+        "directAnswer": "Leverage works both ways. A 10% fall (to 360,000) is a 40,000 loss, which is 50% of the 80,000 down payment."
+      },
+      {
+        "question": "Does the calculator include the mortgage and costs?",
+        "directAnswer": "No. It shows price growth only. Interest, taxes, insurance, maintenance and selling costs reduce the real return, and rent saved or earned adds to it."
       },
       {
         "question": "What appreciation rate should I use?",
-        "directAnswer": "A conservative local long-run figure."
-      },
-      {
-        "question": "Can home values fall?",
-        "directAnswer": "Yes, and leverage amplifies the loss."
+        "directAnswer": "Long-run averages are often around inflation plus a bit, but they vary widely by place and period. Use a conservative rate and test several."
       }
     ],
     "limitationsAndDisclaimers": [

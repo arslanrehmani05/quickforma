@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,27 @@
     "faqs": [
       {
         "question": "How does invoice factoring work?",
-        "directAnswer": "A factor advances most of an invoice's value and pays the rest, less fees, when the customer pays."
+        "directAnswer": "A factor advances part of an invoice now and pays the rest, less its fee, when the customer pays. On 50,000, an 85% advance gives 42,500 immediately; when the customer pays, the 7,500 reserve less the 1,875 fee (5,625) comes back, so you receive 48,125 in total."
       },
       {
-        "question": "What is an advance rate?",
-        "directAnswer": "The percentage of the invoice paid immediately."
-      },
-      {
-        "question": "What is the rebate?",
-        "directAnswer": "The reserve returned after the fee is deducted."
+        "question": "How is the effective APR calculated?",
+        "directAnswer": "Fee ÷ advance × 365 ÷ days: 1,875 ÷ 42,500 × 365 ÷ 45 = 35.8%. Because the fee grows with time, the APR is about 35.8% whether the customer pays in 30 days or 60."
       },
       {
         "question": "Is factoring expensive?",
-        "directAnswer": "It can be, particularly when customers pay slowly."
+        "directAnswer": "Compared with a bank line at 12%, yes: 42,500 borrowed for 45 days at 12% costs about 629, while the factoring fee is 1,875, nearly 3 times more. You pay for speed and for the factor taking collection work."
       },
       {
-        "question": "What are alternatives?",
-        "directAnswer": "Lines of credit or invoice discounting."
+        "question": "What is the rebate?",
+        "directAnswer": "The reserve held back (50,000 − 42,500 = 7,500) minus the factoring fee (1,875), paid to you when the customer pays: 5,625. Together with the 42,500 advance you receive 48,125, which is 1,875 less than the invoice."
+      },
+      {
+        "question": "What if the customer pays late?",
+        "directAnswer": "The fee keeps growing: at 60 days it would be 2,500 and your total cash 47,500. Late payment makes factoring more costly, so check the customer’s payment record first."
+      },
+      {
+        "question": "What are the alternatives?",
+        "directAnswer": "A business line of credit, invoice financing without selling the invoice, supplier terms or faster invoicing. Compare the total cost and any contract lock-in."
       }
     ],
     "limitationsAndDisclaimers": [

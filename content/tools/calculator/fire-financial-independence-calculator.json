@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,27 @@
     "faqs": [
       {
         "question": "How do you calculate your FIRE number?",
-        "directAnswer": "Divide annual expenses by your withdrawal rate; at 4% multiply by 25."
+        "directAnswer": "Annual expenses ÷ safe withdrawal rate. 65,000 ÷ 4% = 1,625,000, which is 25 times your expenses. From 320,000 you are 19.7% of the way there."
       },
       {
-        "question": "Is the 4% rule safe?",
-        "directAnswer": "It is a guideline that worked historically for 30-year retirements; longer retirements may need less."
+        "question": "How does the withdrawal rate change it?",
+        "directAnswer": "A lower rate needs a larger portfolio: 3.5% needs 1,857,143 and 3% needs 2,166,667. At 35,000 saved a year and 7% growth that is 16 and 18 years instead of 15."
       },
       {
         "question": "How can I reach FIRE faster?",
-        "directAnswer": "Increase savings, reduce expenses or raise returns."
+        "directAnswer": "Save more, cut expenses (which also lowers the target) or earn a higher return. Saving 45,000 a year instead of 35,000 shortens the example from 15 years to 13."
+      },
+      {
+        "question": "What if returns are lower?",
+        "directAnswer": "At 5% instead of 7%, the same plan takes 17 years. The result is sensitive to returns, so test a conservative case."
+      },
+      {
+        "question": "Is the 4% rule safe?",
+        "directAnswer": "It is a guideline from historical US data over 30 years, and a longer retirement or a poor early market can make it less safe. Many early retirees use 3.25% to 3.5%."
       },
       {
         "question": "Should I use real or nominal returns?",
-        "directAnswer": "Real (after inflation) keeps everything in today's money."
-      },
-      {
-        "question": "Does it include Social Security?",
-        "directAnswer": "No, Social Security and pensions are not included in the calculation."
+        "directAnswer": "Real (after-inflation) returns are safer, because your expenses will rise with inflation. If you use a nominal rate such as 7%, remember the target should also rise over time."
       }
     ],
     "limitationsAndDisclaimers": [

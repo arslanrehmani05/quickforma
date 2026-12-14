@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "What is word frequency?",
-        "directAnswer": "How many times each word appears in a text."
+        "directAnswer": "How often each word appears in a text. In the 35-word sample, \"keyword\" appears 4 times, and \"search\", \"optimization\" and \"frequency\" 2 times each."
       },
       {
         "question": "What are stop words?",
-        "directAnswer": "Very common words like \"the\" or \"and\" that are often ignored."
+        "directAnswer": "Very common words like \"the\", \"and\" and \"of\" that carry little meaning. With the filter on, 5 of the 35 words in the sample are removed, leaving 30."
       },
       {
         "question": "Does it merge word forms?",
-        "directAnswer": "No, \"keyword\" and \"keywords\" are counted separately."
-      },
-      {
-        "question": "Is my text uploaded?",
-        "directAnswer": "No, it is analyzed in your browser."
+        "directAnswer": "No. \"Run\", \"runs\" and \"running\" are counted separately, and capitalization is ignored, so \"Keyword\" and \"keyword\" are the same word."
       },
       {
         "question": "How many words are shown?",
-        "directAnswer": "The ranked list shows the top 15 words by frequency."
+        "directAnswer": "The 15 most frequent, each with its count and its share of the total words. One-letter words are ignored."
+      },
+      {
+        "question": "What is it good for?",
+        "directAnswer": "Checking an article for overused words, finding its main themes, and comparing drafts. For SEO, the keyword density analyzer shows each word’s share of the text."
+      },
+      {
+        "question": "Is my text uploaded?",
+        "directAnswer": "No. The text is counted in your browser and not sent to our servers."
       }
     ],
     "limitationsAndDisclaimers": [

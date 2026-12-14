@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "How are days counted?",
-        "directAnswer": "The time to the date is rounded up to whole days."
+        "directAnswer": "The time remaining is rounded up to whole days, so an exam tomorrow afternoon counts as 1 day left, and the daily target is your study hours ÷ days left."
+      },
+      {
+        "question": "How many hours a day do I need?",
+        "directAnswer": "Target hours ÷ days left. 30 hours in 12 days is 2.5 hours a day; with only 8 days left it is 3.8 hours a day, and 60 hours in 45 days is 1.3."
+      },
+      {
+        "question": "How many hours should I study in total?",
+        "directAnswer": "It depends on the course and what you already know. Many students plan 2 to 3 hours of study per credit hour each week, and add extra before an exam; set a target you can really keep."
       },
       {
         "question": "What if the date has passed?",
-        "directAnswer": "The tool shows \"Passed / Today\"."
-      },
-      {
-        "question": "How many hours should I study?",
-        "directAnswer": "It depends on the course; ask your instructor or use past exams as a guide."
+        "directAnswer": "The countdown shows \"Passed / Today\" and a minimal daily figure, since there are no days left to plan."
       },
       {
         "question": "Does it use my timezone?",
-        "directAnswer": "It uses your device date and time."
+        "directAnswer": "Yes, it uses your device’s date and time, so the day count changes at your local midnight."
       },
       {
         "question": "Is my date stored?",
-        "directAnswer": "No, it stays in your browser."
+        "directAnswer": "No. The calculation runs in your browser and nothing is saved, so reload the page and re-enter the date to see it again."
       }
     ],
     "limitationsAndDisclaimers": [

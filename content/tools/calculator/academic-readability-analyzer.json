@@ -72,7 +72,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -218,23 +218,27 @@
     "faqs": [
       {
         "question": "What is the Gunning Fog index?",
-        "directAnswer": "A readability index that rises with sentence length and the share of complex words."
+        "directAnswer": "An estimate of the years of schooling needed: 0.4 × (average sentence length + the percentage of words with three or more syllables). The 26-word sample sentence scores 19.6, which is postgraduate level."
       },
       {
         "question": "What is Coleman-Liau?",
-        "directAnswer": "An index based on letters per word and sentences per 100 words."
+        "directAnswer": "An index based on letters per word and sentence length instead of syllables, so it is easier to compute reliably. The sample scores 14.3 against a Flesch-Kincaid grade of 15.9, a difference that is normal for the same text."
       },
       {
         "question": "Which index should I use?",
-        "directAnswer": "Use whichever your reader or institution expects, or compare several."
+        "directAnswer": "Pick one and track it across drafts; the trend matters more than the exact value. Flesch-Kincaid is the most widely quoted in the US, and Fog and Coleman-Liau give a useful second opinion."
       },
       {
-        "question": "What counts as a complex word?",
-        "directAnswer": "A word with three or more syllables."
+        "question": "What reading level should academic writing have?",
+        "directAnswer": "Academic papers usually score around grade 12 to 16, but clearer is better. Journals accept difficult subjects written plainly, and long sentences are the main cause of high scores."
       },
       {
-        "question": "Why do scores differ?",
-        "directAnswer": "Each index uses a different formula and inputs."
+        "question": "How much do shorter sentences help?",
+        "directAnswer": "A lot. Cutting an average sentence from 26 words to 13 lowers the Flesch-Kincaid grade by about 5 (0.39 × 13), without changing any vocabulary."
+      },
+      {
+        "question": "Why do the scores differ?",
+        "directAnswer": "Each uses different measures (syllables, complex words or letters), and short texts give unstable results. Use at least a few hundred words for a reliable reading."
       }
     ],
     "limitationsAndDisclaimers": [

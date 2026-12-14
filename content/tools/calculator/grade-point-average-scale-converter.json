@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -205,24 +205,28 @@
     ],
     "faqs": [
       {
-        "question": "How do I convert a 10-point GPA to 4.0?",
-        "directAnswer": "Use a bracket formula; 8.4 on 10 gives about 3.5 here."
+        "question": "How do I convert a 10-point grade to a US 4.0 GPA?",
+        "directAnswer": "The estimate interpolates between bands: 9.0 and above is 3.8 + 0.2 × (g − 9), and 8.0 to 9.0 is 3.3 + 0.5 × (g − 8). So 8.4 is 3.50, 9.5 is 3.90 and 7.5 is 3.05."
       },
       {
-        "question": "Is the result official?",
-        "directAnswer": "No, universities may use their own methods."
+        "question": "How are percentages converted?",
+        "directAnswer": "Using the bands of the US collegiate scale, interpolated within each band. For example, 88% falls in the 87 to 90 band: 3.3 + 0.4 × (88 − 87) ÷ 3 = 3.43."
       },
       {
         "question": "How is a German grade converted?",
-        "directAnswer": "Lower German numbers are better; 1.0 maps to 4.0."
+        "directAnswer": "GPA = 4.0 − (grade − 1) ÷ 3 × 2 for grades 1.0 to 4.0, where 1 is the best. A 1.7 gives 3.53, 1.0 gives 4.0, 2.0 gives 3.33 and 3.0 gives 2.67."
+      },
+      {
+        "question": "Is the result official?",
+        "directAnswer": "No. It is an estimate. Universities and credential services such as WES and ECE use their own tables, which differ by country, school and sometimes by program."
       },
       {
         "question": "Why do estimates differ?",
-        "directAnswer": "Evaluators use different scales."
+        "directAnswer": "Because no single conversion is accepted everywhere. A 10-point scale in one country may be harder to score high on than in another, so a service that knows the system will convert differently."
       },
       {
-        "question": "Should I list the converted GPA?",
-        "directAnswer": "Follow each university's instructions."
+        "question": "Should I list the converted GPA on an application?",
+        "directAnswer": "Only if asked. Give your original grades and scale, and add an official evaluation if the school requires one. A self-converted number can conflict with the school’s own."
       }
     ],
     "limitationsAndDisclaimers": [

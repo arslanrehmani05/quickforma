@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,23 @@
     "faqs": [
       {
         "question": "What is scientific notation?",
-        "directAnswer": "A way of writing a number as a mantissa between 1 and 10 times a power of ten."
+        "directAnswer": "A way to write very large or small numbers as a × 10ⁿ with a between 1 and 10. The speed of light, 300,000,000 m/s, is 3 × 10⁸, and 0.00056 is 5.6 × 10⁻⁴."
       },
       {
         "question": "How is engineering notation different?",
-        "directAnswer": "Its exponent is always a multiple of three."
+        "directAnswer": "The exponent is a multiple of 3, to match units like kilo and milli: 45,000 is 4.5 × 10⁴ in scientific notation but 45 × 10³ in engineering notation."
       },
       {
         "question": "How do I convert a small number?",
-        "directAnswer": "Move the decimal point right until one non-zero digit is left of it; the exponent is negative."
+        "directAnswer": "Move the decimal point to just after the first non-zero digit and count the moves. For 0.00056 you move it 4 places right, so the exponent is −4."
       },
       {
         "question": "Why use scientific notation?",
-        "directAnswer": "It is compact and makes the order of magnitude obvious."
+        "directAnswer": "It makes very large and small numbers compact, shows the number of significant figures, and makes calculations simpler: (3 × 10⁸) × (2 × 10³) = 6 × 10¹¹."
       },
       {
         "question": "What does e+8 mean?",
-        "directAnswer": "It is the same as × 10^8."
+        "directAnswer": "Calculators and code write 3 × 10⁸ as 3e+8, where e stands for \"times ten to the power\". 6.022e23 is Avogadro’s number, 6.022 × 10²³."
       }
     ],
     "limitationsAndDisclaimers": [

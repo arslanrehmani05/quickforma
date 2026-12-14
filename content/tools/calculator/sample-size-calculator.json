@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,23 @@
     "faqs": [
       {
         "question": "How do I calculate sample size?",
-        "directAnswer": "Use n₀ = z² p (1 − p) ÷ e², then apply the finite population correction."
+        "directAnswer": "n₀ = z² × p × (1 − p) ÷ e², then a correction for the population. At 95% confidence, 50% proportion and a 5% margin, n₀ = 384.16, and for a population of 50,000 you need 382 respondents."
       },
       {
-        "question": "Why use 50% proportion?",
-        "directAnswer": "It maximizes p(1 − p) and gives the most conservative (largest) sample."
+        "question": "Why use 50% for the proportion?",
+        "directAnswer": "It gives the largest required sample, so it is the safe choice when you do not know the true proportion. A skewed proportion, such as 10% or 90%, needs fewer respondents."
       },
       {
         "question": "Does population size matter?",
-        "directAnswer": "Only for small populations; beyond tens of thousands the sample barely changes."
+        "directAnswer": "Only when the population is small. For 50,000 people you need 382, but for a population of 500 you need just 218, because the sample is a large share of the population."
       },
       {
-        "question": "What is the margin of error?",
-        "directAnswer": "The maximum expected difference between the sample result and the true value."
+        "question": "How do margin of error and confidence change it?",
+        "directAnswer": "Tightening the margin to 3% needs 1,045 respondents; raising confidence to 99% at a 5% margin needs 655. Smaller margins are expensive because the sample must grow with the inverse square."
       },
       {
         "question": "What if response rates are low?",
-        "directAnswer": "Invite more people so that enough respond."
+        "directAnswer": "Invite more people. At a 30% response rate, 382 completed responses need about 1,274 invitations. Also check whether those who answer are representative."
       }
     ],
     "limitationsAndDisclaimers": [

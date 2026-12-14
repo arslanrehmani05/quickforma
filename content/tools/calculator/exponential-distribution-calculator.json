@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -212,23 +212,27 @@
     "faqs": [
       {
         "question": "What is the exponential distribution?",
-        "directAnswer": "A model for the time between random events at a constant rate."
+        "directAnswer": "A model for the time until a random event such as a failure, when the failure rate is constant. With λ = 0.2 per hour, the chance of lasting 5 hours is e^(−1) = 36.79%."
       },
       {
         "question": "How is it related to MTBF?",
-        "directAnswer": "The mean of the distribution is 1 ÷ λ, the MTBF."
+        "directAnswer": "MTBF = 1 ÷ λ = 5 hours. Notice that only 36.8% of units last as long as the MTBF, because the distribution is skewed to the right."
       },
       {
         "question": "What is reliability?",
-        "directAnswer": "The probability of surviving beyond time t."
+        "directAnswer": "The probability of surviving to time t: R(t) = e^(−λt). At 1 hour it is 81.9%, at 5 hours 36.8% and at 10 hours 13.5%."
       },
       {
         "question": "Why is the median shorter than the mean?",
-        "directAnswer": "The distribution is skewed with a long tail."
+        "directAnswer": "A few long-lived units pull the mean up. The median life is ln 2 ÷ λ = 3.47 hours, so half the units fail before then, even though the average is 5."
       },
       {
         "question": "Is the memoryless property true?",
-        "directAnswer": "Yes, past survival does not change future failure chances."
+        "directAnswer": "It is true of the model: a unit that has survived 5 hours has the same 36.79% chance of surviving 5 more. It is realistic for random failures, but not for wear-out, where failure rates rise with age."
+      },
+      {
+        "question": "What does a long mission mean for reliability?",
+        "directAnswer": "Reliability falls quickly: at λ = 0.2 per hour, a 24-hour run has only a 0.8% chance of no failure, so long jobs need redundancy or repair."
       }
     ],
     "limitationsAndDisclaimers": [

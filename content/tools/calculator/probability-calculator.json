@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -206,23 +206,23 @@
     "faqs": [
       {
         "question": "What does independent mean?",
-        "directAnswer": "Knowing one event happened does not change the probability of the other."
+        "directAnswer": "One event does not affect the other. Two coin flips are independent; drawing two cards without putting the first back is not."
       },
       {
         "question": "How do I find P(A and B)?",
-        "directAnswer": "Multiply P(A) by P(B) for independent events."
+        "directAnswer": "For independent events, multiply: P(A) × P(B) = 0.5 × 0.4 = 0.2."
       },
       {
         "question": "How do I find P(A or B)?",
-        "directAnswer": "Add the two and subtract P(A and B)."
+        "directAnswer": "P(A) + P(B) − P(A and B) = 0.5 + 0.4 − 0.2 = 0.7. Subtracting the overlap avoids counting the outcomes where both happen twice."
       },
       {
         "question": "What is the complement?",
-        "directAnswer": "The probability the event does not happen: 1 minus P."
+        "directAnswer": "The probability that an event does not happen: P(not A) = 1 − 0.5 = 0.5. It is a shortcut for \"at least one\" questions: at least one of three 0.5 events is 1 − 0.5³ = 0.875."
       },
       {
         "question": "What if the events are not independent?",
-        "directAnswer": "Use conditional probability; see the Bayes theorem page."
+        "directAnswer": "Use the conditional probability. If P(B given A) is 0.6, then P(A and B) = 0.5 × 0.6 = 0.3, not 0.2. If A and B cannot both happen (mutually exclusive), P(A or B) is simply 0.5 + 0.4 = 0.9."
       }
     ],
     "limitationsAndDisclaimers": [

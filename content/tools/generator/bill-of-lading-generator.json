@@ -123,7 +123,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under 1 minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Document Format",
@@ -297,6 +297,18 @@
         "question": "Does this generator support hazardous material (Hazmat) shipments?",
         "directAnswer": "This generator provides general freight manifests only. Hazardous materials require specialized certification, UN identification numbers, emergency response 24/7 contacts, and formal DOT Hazmat declarations under 49 CFR Part 172.",
         "contextOrTip": "Do not use this basic commercial template for flammable, corrosive, or toxic regulated goods."
+      },
+      {
+        "question": "What should a bill of lading show?",
+        "directAnswer": "Shipper and consignee, carrier, a description of the goods with piece count and weight, freight class if applicable, special handling notes, pickup and delivery details and the signature of the driver on pickup."
+      },
+      {
+        "question": "Why does the description need to be accurate?",
+        "directAnswer": "Freight is priced by weight, class and quantity, and it is the basis for claims. Errors can cause reclassification charges, delays and a harder damage claim."
+      },
+      {
+        "question": "What do I check at delivery?",
+        "directAnswer": "Count the pieces and inspect for damage before signing. Note any shortage or damage on the BOL at once, because a clean signature makes a later claim much harder."
       }
     ],
     "limitationsAndDisclaimers": [

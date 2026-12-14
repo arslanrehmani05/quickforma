@@ -103,7 +103,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Supported Radices",
@@ -236,6 +236,10 @@
       {
         "question": "Can it convert numbers larger than 64 bits?",
         "directAnswer": "Yes. The tool uses JavaScript BigInt, which has no fixed width, so a 128-bit hash or any longer value converts exactly. It also tells you how many bits and bytes the value needs."
+      },
+      {
+        "question": "What are some quick conversions?",
+        "directAnswer": "Decimal 10 is 1010 in binary, 255 is FF in hexadecimal and 4,095 is FFF. In the other direction, hex 1A is 26 and binary 1010 is 10. Each hex digit equals four binary digits, which is why programmers use hex."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -224,23 +224,23 @@
     "faqs": [
       {
         "question": "How do you calculate takt time?",
-        "directAnswer": "Divide net available production time by customer demand."
+        "directAnswer": "Net available seconds ÷ demand. A 480-minute shift with 50 minutes of breaks has 25,800 seconds; for 520 units, takt is 25,800 ÷ 520 = 49.6 seconds."
       },
       {
         "question": "What is the difference between takt and cycle time?",
-        "directAnswer": "Takt is the required pace; cycle time is the actual pace."
+        "directAnswer": "Takt is the pace the customer requires; cycle time is how fast you actually make a unit. A 45-second cycle is faster than the 49.6-second takt, so the line can make 573 units against 520 needed, a surplus of 53."
       },
       {
         "question": "What if cycle time is longer than takt?",
-        "directAnswer": "The line cannot meet demand without extra time or capacity."
+        "directAnswer": "You fall short. At a 55-second cycle time the line could make only 469 units, 51 short of the 520 demanded, and you would need overtime, extra capacity or a shorter cycle."
+      },
+      {
+        "question": "Is being faster than takt good?",
+        "directAnswer": "Not necessarily. Producing faster than demand builds inventory, so slow to takt or use the spare time for improvement, changeovers and maintenance. The pacing ratio here is 90.7%."
       },
       {
         "question": "Should I count breaks?",
-        "directAnswer": "Subtract planned breaks from available time."
-      },
-      {
-        "question": "Is faster than takt good?",
-        "directAnswer": "Not necessarily; it may cause overproduction."
+        "directAnswer": "Subtract planned breaks, meetings and maintenance windows, as in the example. Unplanned stops are not subtracted; they are a reason the real cycle may not hold."
       }
     ],
     "limitationsAndDisclaimers": [

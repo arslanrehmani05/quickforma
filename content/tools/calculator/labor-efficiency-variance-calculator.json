@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -279,23 +279,23 @@
     "faqs": [
       {
         "question": "What is labor efficiency variance?",
-        "directAnswer": "The cost effect of using more or fewer labor hours than standard."
+        "directAnswer": "The cost of using more or fewer hours than the standard allows. 540 actual hours against 500 standard hours at a 24 rate is 40 × 24 = 960 unfavorable, and the efficiency is 500 ÷ 540 = 92.6%."
       },
       {
         "question": "How is it calculated?",
-        "directAnswer": "Actual hours minus standard hours, times the standard rate."
+        "directAnswer": "(Actual hours − standard hours allowed) × standard rate. A positive result is unfavorable because more hours were used than allowed; a negative one is favorable."
       },
       {
-        "question": "What does unfavorable mean?",
-        "directAnswer": "More hours were used than allowed."
+        "question": "What does each hour cost?",
+        "directAnswer": "In this example every hour over standard costs 24. Bringing the 540 hours down to 520 would cut the variance to 480."
       },
       {
-        "question": "What causes it?",
-        "directAnswer": "Downtime, rework, training or poor standards."
+        "question": "What causes an unfavorable variance?",
+        "directAnswer": "Poorly trained workers, equipment problems, material defects, poor scheduling or standards that are too tight. Look for the cause before blaming the crew."
       },
       {
-        "question": "How is it different from rate variance?",
-        "directAnswer": "Rate variance compares the wage paid with the standard wage."
+        "question": "How is it different from the labor rate variance?",
+        "directAnswer": "Efficiency variance is about hours at the standard rate; rate variance is about paying a different rate than the standard for the hours worked. Together they explain the total labor cost variance."
       }
     ],
     "limitationsAndDisclaimers": [

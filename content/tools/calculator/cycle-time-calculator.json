@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -236,23 +236,23 @@
     "faqs": [
       {
         "question": "What is cycle time?",
-        "directAnswer": "The average time to produce one unit."
+        "directAnswer": "The time to produce one unit. An 8-hour shift with 45 minutes of downtime has 26,100 net seconds, so 550 units is 26,100 ÷ 550 = 47.45 seconds per unit."
       },
       {
         "question": "What is takt time?",
-        "directAnswer": "The pace needed to meet customer demand: available time divided by demand."
-      },
-      {
-        "question": "What is Little's Law?",
-        "directAnswer": "Lead time equals work in process divided by throughput."
+        "directAnswer": "The pace the customer demands: net seconds ÷ demand = 26,100 ÷ 600 = 43.50 seconds per unit. Cycle time above takt means you cannot meet demand."
       },
       {
         "question": "What if cycle time is above takt?",
-        "directAnswer": "The line cannot meet demand at that pace."
+        "directAnswer": "The line is about 8.3% too slow (47.45 against 43.50). To close the gap, shorten the slowest step, add capacity at the bottleneck, remove downtime or add overtime."
+      },
+      {
+        "question": "What is Little’s Law?",
+        "directAnswer": "Lead time = work in process ÷ throughput. With 120 units of WIP and 75.9 units an hour, lead time is 1.58 hours. Halving WIP to 60 halves lead time to 0.79 hours without making anything faster."
       },
       {
         "question": "How can I reduce lead time?",
-        "directAnswer": "Reduce WIP or raise throughput."
+        "directAnswer": "Reduce work in process, shorten queues between steps, level the flow and cut batch sizes. Lead time often improves more from less waiting than from faster machines."
       }
     ],
     "limitationsAndDisclaimers": [

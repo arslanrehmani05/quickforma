@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -265,23 +265,27 @@
     "faqs": [
       {
         "question": "What is EPQ?",
-        "directAnswer": "The production batch size that minimizes total setup and holding cost."
+        "directAnswer": "The economic production quantity: the batch size that minimizes the total of setup and holding costs when production happens gradually. With 12,000 annual demand, 36,000 capacity, 450 per setup and 5.50 holding cost, the best batch is 1,716 units with 7 runs a year."
       },
       {
         "question": "How is EPQ different from EOQ?",
-        "directAnswer": "EPQ assumes gradual production; EOQ assumes instant delivery."
+        "directAnswer": "EOQ assumes an order arrives all at once, while EPQ allows for the item being produced while it is also being used. Here EOQ would be 1,401 units, but EPQ is higher at 1,716 because inventory builds more slowly."
       },
       {
-        "question": "Why does capacity matter?",
-        "directAnswer": "Inventory builds more slowly when production is slower."
+        "question": "What does the total cost look like?",
+        "directAnswer": "About 6,293 a year, split almost evenly: about 3,146 of setup cost (6.99 runs × 450) and about 3,146 of holding cost (average inventory of 572 × 5.50). At the optimum the two are equal."
       },
       {
         "question": "What if setup costs fall?",
-        "directAnswer": "The optimal batch size falls."
+        "directAnswer": "Smaller batches become best. Halving setup cost to 225 cuts the optimal batch to 1,214 units and the annual cost to about 4,450, which is why quick changeover pays."
       },
       {
         "question": "Can I round the batch size?",
-        "directAnswer": "Yes, cost is flat near the optimum."
+        "directAnswer": "Yes. The cost curve is flat near the optimum. A batch of 1,700 instead of 1,716 costs about 6,293, essentially the same, so round to a size that fits pallets or shifts."
+      },
+      {
+        "question": "Why does capacity matter?",
+        "directAnswer": "The closer demand is to capacity, the longer a batch takes to build and the higher the inventory peak. The maximum inventory here is 1,144 units, two thirds of the batch."
       }
     ],
     "limitationsAndDisclaimers": [

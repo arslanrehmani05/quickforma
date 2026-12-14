@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -285,23 +285,27 @@
     "faqs": [
       {
         "question": "What is a labor burden rate?",
-        "directAnswer": "The percentage added to wages for taxes, benefits and other employer costs."
+        "directAnswer": "The extra cost on top of wages for taxes, benefits and paid time off. Payroll taxes 8.5% + health and benefits 18% + paid time off 7.5% + workers’ compensation 4% = 38% in the example."
       },
       {
         "question": "What is a fully burdened rate?",
-        "directAnswer": "Wage plus burden: the true hourly cost."
+        "directAnswer": "The base wage times the burden multiplier: 22.00 × 1.38 = 30.36 an hour, which is the number to use when costing jobs, not the 22.00 on the pay stub."
+      },
+      {
+        "question": "What does it cost per year?",
+        "directAnswer": "At 2,080 hours, base pay is 45,760 and the burdened cost is 63,149, so the extras add about 17,389 per worker."
+      },
+      {
+        "question": "How sensitive is it to the burden percentage?",
+        "directAnswer": "Every 5 points of burden adds 1.10 an hour on a 22.00 wage. At a 45% burden the rate is 31.90 instead of 30.36."
       },
       {
         "question": "Why 2,080 hours?",
-        "directAnswer": "A full-time year of 40 hours times 52 weeks."
-      },
-      {
-        "question": "What counts as burden?",
-        "directAnswer": "Taxes, benefits, paid time off and insurance."
+        "directAnswer": "A full-time year is 40 hours × 52 weeks. Some of those hours are paid time off, so if the worker is actually on the job for 1,900 hours, the cost per productive hour is about 33.24."
       },
       {
         "question": "Is overhead included?",
-        "directAnswer": "No, only direct employer costs."
+        "directAnswer": "No. The burden covers employment costs only. Overhead such as rent, utilities and supervision is allocated separately, for example with the overhead allocation calculator."
       }
     ],
     "limitationsAndDisclaimers": [

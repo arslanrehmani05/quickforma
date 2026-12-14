@@ -121,7 +121,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -291,23 +291,23 @@
     "faqs": [
       {
         "question": "What is a predetermined overhead rate?",
-        "directAnswer": "Overhead pool divided by an estimated activity base, set in advance."
-      },
-      {
-        "question": "Which allocation base should I use?",
-        "directAnswer": "The one that best drives overhead: machine hours or labor hours."
-      },
-      {
-        "question": "What is under-applied overhead?",
-        "directAnswer": "Actual overhead exceeding the amount allocated to jobs."
+        "directAnswer": "The overhead pool divided by the estimated activity, set before the year starts. 360,000 of overhead over 12,000 machine hours is 30 an hour."
       },
       {
         "question": "How is job cost calculated?",
-        "directAnswer": "Direct material plus direct labor plus allocated overhead."
+        "directAnswer": "Direct material + direct labor + allocated overhead. A job using 2,400 of material, 1,800 of labor and 65 machine hours costs 2,400 + 1,800 + 65 × 30 = 6,150."
+      },
+      {
+        "question": "Which allocation base should I use?",
+        "directAnswer": "The one that best reflects what drives overhead: machine hours for automated plants, direct labor hours for labor-intensive work. A poor base spreads cost unfairly across jobs."
+      },
+      {
+        "question": "What is under-applied overhead?",
+        "directAnswer": "When actual overhead exceeds the amount allocated. If the year’s actual overhead turned out to be 372,000 while 360,000 was allocated, 12,000 is under-applied and is adjusted at year-end."
       },
       {
         "question": "Can I use more than one rate?",
-        "directAnswer": "Yes, activity-based costing uses several."
+        "directAnswer": "Yes. Separate pools and rates, such as one for machining and one for assembly, give more accurate job costs when departments use overhead very differently."
       }
     ],
     "limitationsAndDisclaimers": [

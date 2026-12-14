@@ -95,7 +95,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "Under a minute",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -258,24 +258,28 @@
     ],
     "faqs": [
       {
-        "question": "What is the PM ratio?",
-        "directAnswer": "Preventive hours as a share of total maintenance hours."
+        "question": "What is the preventive maintenance ratio?",
+        "directAnswer": "Preventive hours as a share of all maintenance hours. 120 preventive hours out of 175 in total is 68.6%, with the other 55 hours spent on corrective repairs."
       },
       {
         "question": "Why does emergency work cost more?",
-        "directAnswer": "It uses overtime and causes downtime."
+        "directAnswer": "It is often done on overtime at a premium. In the example, 20 emergency hours at 54 instead of 36 cost 360 more, and breakdowns also stop production, which the labor figure does not show."
+      },
+      {
+        "question": "How is the total built up?",
+        "directAnswer": "Preventive 120 × 36 = 4,320, regular corrective 35 × 36 = 1,260 and overtime corrective 20 × 54 = 1,080, for a total of 6,660."
       },
       {
         "question": "What is a good ratio?",
-        "directAnswer": "Best-practice sites often reach 70% or more planned work."
+        "directAnswer": "Many plants aim for around 80% planned work. Reaching 80% of the 175 hours would mean 140 preventive hours, 20 more than now, with correspondingly fewer breakdown hours."
       },
       {
         "question": "Does this include parts?",
-        "directAnswer": "No, it covers labor only; add parts and contractor costs separately."
+        "directAnswer": "No, only labor. Add the cost of parts, outside contractors and lost production to see the full cost of a breakdown."
       },
       {
         "question": "How can I reduce corrective work?",
-        "directAnswer": "Improve preventive and predictive maintenance."
+        "directAnswer": "Fix the repeat failures first, follow service schedules, use inspections and condition monitoring to catch wear early, and train operators to spot and report problems."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -290,6 +290,10 @@
       {
         "question": "Is revenue churn different from customer churn?",
         "directAnswer": "Yes. Revenue churn weights each customer by what they pay, so losing a few large accounts can be worse than the customer count suggests. Track both."
+      },
+      {
+        "question": "Why is annual churn not 12 times monthly?",
+        "directAnswer": "Customers are lost from a shrinking base. Losing 3.5% a month leaves 1,200 × 0.965¹² = 783 of the starting customers, so annual churn is 34.8% (not 42%)."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -241,6 +241,10 @@
       {
         "question": "Is my typing recorded?",
         "directAnswer": "No. The test runs in your browser and compares what you type with the prompt there; nothing is sent to us."
+      },
+      {
+        "question": "How does an error change the score?",
+        "directAnswer": "The 126-character prompt is 25.2 \"words\" of 5 characters, so 30 seconds is 50.4 gross WPM. With 3 errors in 126 characters, accuracy is 97.6%, and net WPM is about 49 (gross × accuracy). Accuracy matters because every wrong character lowers the usable result."
       }
     ],
     "limitationsAndDisclaimers": [

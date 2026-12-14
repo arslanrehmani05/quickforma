@@ -66,7 +66,7 @@
       "privacy": "100% in your browser: nothing you enter is uploaded",
       "timeRequired": "A few seconds",
       "cost": "Free",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Outputs",
@@ -233,6 +233,10 @@
       {
         "question": "What if the starting value is zero?",
         "directAnswer": "A percentage change from zero is undefined because you cannot divide by zero. The calculator flags this so you do not read a meaningless number."
+      },
+      {
+        "question": "Why is the decrease back not 50%?",
+        "directAnswer": "Going back from 180 to 120 is a 33.3% decrease, because the base is now larger: (120 − 180) ÷ 180 = −33.3%. That is why a 50% rise followed by a 50% fall leaves you below the start."
       }
     ],
     "limitationsAndDisclaimers": [

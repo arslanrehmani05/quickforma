@@ -229,6 +229,10 @@
       {
         "question": "What are the units?",
         "directAnswer": "Squared units: if base and height are in meters, the area is in square meters. An equilateral triangle with side 6 has height 5.196 and area 15.59."
+      },
+      {
+        "question": "What if I only know the three sides?",
+        "directAnswer": "Use Heron’s formula: with s = (a + b + c) ÷ 2, area = √(s(s − a)(s − b)(s − c)). A 3-4-5 triangle has s = 6 and area √(6 × 3 × 2 × 1) = 6, and a 7-8-9 triangle has an area of about 26.83."
       }
     ],
     "limitationsAndDisclaimers": [

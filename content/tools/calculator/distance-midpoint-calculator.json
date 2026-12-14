@@ -241,6 +241,10 @@
       {
         "question": "Does the order of the points matter?",
         "directAnswer": "Not for distance or midpoint. Swapping the points gives the same distance, midpoint and slope."
+      },
+      {
+        "question": "How does it extend to three dimensions?",
+        "directAnswer": "Add the z term: distance = √(Δx² + Δy² + Δz²), so (0, 0, 0) to (1, 2, 2) is √9 = 3. The midpoint averages each coordinate. The 2D example (1, 2) to (4, 6) uses the 3-4-5 triangle: √(9 + 16) = 5."
       }
     ],
     "limitationsAndDisclaimers": [

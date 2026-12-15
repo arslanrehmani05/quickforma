@@ -4,14 +4,14 @@ import { CANONICAL_CATEGORIES, CANONICAL_SUBCATEGORIES, getCategoriesForVertical
 import { FunctionalCategoryId, FunctionalSubcategoryId, VerticalId } from '../../src/types';
 
 describe('Taxonomy Architecture & Catalog Integrity', () => {
-  it('has exactly 478 active registered tools in the production catalog', () => {
-    expect(TOOLS_CATALOG.length).toBe(478);
+  it('has exactly 472 active registered tools in the production catalog', () => {
+    expect(TOOLS_CATALOG.length).toBe(472);
   });
 
   it('guarantees 100% unique tool IDs with zero duplicates', () => {
     const ids = TOOLS_CATALOG.map(t => t.id);
     const uniqueIds = new Set(ids);
-    expect(uniqueIds.size).toBe(478);
+    expect(uniqueIds.size).toBe(472);
     expect(ids.length).toBe(uniqueIds.size);
   });
 
@@ -153,7 +153,7 @@ describe('Dynamic Category and Subcategory Filtering within Hubs', () => {
     // 1 "all" item + 14 categories = 15 pills
     expect(categories.length).toBe(15);
     expect(categories[0].id).toBe('all');
-    expect(categories[0].count).toBe(478);
+    expect(categories[0].count).toBe(472);
 
     const categoryIds = categories.slice(1).map(c => c.id);
     expect(categoryIds).toEqual(CANONICAL_CATEGORIES.map(c => c.id));

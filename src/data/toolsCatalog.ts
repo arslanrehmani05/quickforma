@@ -4906,29 +4906,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "Academic Planning & Credits"
   },
   {
-    "id": "sat-act-concordance-calculator",
-    "verticals": [
-      "students"
-    ],
-    "name": "SAT to ACT Score Equivalence Converter",
-    "category": "academic",
-    "categoryLabel": "Education & Academic Tools",
-    "description": "Converts SAT total scores (400\u20131600) to ACT composite scores (1\u201336) using official concordance tables.",
-    "iconName": "ArrowRightLeft",
-    "badge": "New",
-    "keywords": [
-      "sat act concordance calculator",
-      "sat to act score equivalence converter",
-      "students & education",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "SAT to ACT Score Equivalence Converter \u2014 QuickForma",
-    "metaDescription": "Free online SAT to ACT Score Equivalence Converter. Converts SAT total scores (400\u20131600) to ACT composite scores (1\u201336) using official concordance tables. Fast, private, client-side execution.",
-    "subcategory": "academic:exam-test-prep",
-    "subcategoryLabel": "Exams & Standardized Tests"
-  },
-  {
     "id": "transfer-credit-gpa-calculator",
     "verticals": [
       "students"
@@ -6943,29 +6920,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "subcategoryLabel": "GPA & Grade Calculators"
   },
   {
-    "id": "ncaa-core-gpa-calculator",
-    "verticals": [
-      "students"
-    ],
-    "name": "NCAA Student-Athlete Core Course GPA Solver",
-    "category": "academic",
-    "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side NCAA Student-Athlete Core Course GPA Solver tool.",
-    "iconName": "Trophy",
-    "badge": "New",
-    "keywords": [
-      "ncaa core gpa calculator",
-      "ncaa student-athlete core course gpa solver",
-      "students & education",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "NCAA Student-Athlete Core Course GPA Solver \u2014 QuickForma",
-    "metaDescription": "Free online NCAA Student-Athlete Core Course GPA Solver. Online client-side NCAA Student-Athlete Core Course GPA Solver tool. Fast, private, client-side execution.",
-    "subcategory": "academic:gpa-grading",
-    "subcategoryLabel": "GPA & Grade Calculators"
-  },
-  {
     "id": "class-rank-percentile-calculator",
     "verticals": [
       "students"
@@ -7125,98 +7079,6 @@ export const TOOLS_CATALOG: ToolMetadata[] = [
     "metaDescription": "Work out how many terms it takes to finish a chain of prerequisite courses plus your other required classes, with or without summer terms. Free planner.",
     "subcategory": "academic:planning-records",
     "subcategoryLabel": "Academic Planning & Credits"
-  },
-  {
-    "id": "ged-score-calculator",
-    "verticals": [
-      "students"
-    ],
-    "name": "GED Subject Score Percentile & Passing Status Checker",
-    "category": "academic",
-    "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side GED Subject Score Percentile & Passing Status Checker tool.",
-    "iconName": "Award",
-    "badge": "New",
-    "keywords": [
-      "ged score calculator",
-      "ged subject score percentile & passing status checker",
-      "students & education",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "GED Subject Score Percentile & Passing Status Checker \u2014 QuickForma",
-    "metaDescription": "Free online GED Subject Score Percentile & Passing Status Checker. Online client-side GED Subject Score Percentile & Passing Status Checker tool. Fast, private, client-side execution.",
-    "subcategory": "academic:exam-test-prep",
-    "subcategoryLabel": "Exams & Standardized Tests"
-  },
-  {
-    "id": "gre-score-percentile-calculator",
-    "verticals": [
-      "students"
-    ],
-    "name": "GRE Verbal & Quant Percentile Rank Solver",
-    "category": "academic",
-    "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side GRE Verbal & Quant Percentile Rank Solver tool.",
-    "iconName": "Target",
-    "badge": "New",
-    "keywords": [
-      "gre score percentile calculator",
-      "gre verbal & quant percentile rank solver",
-      "students & education",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "GRE Score Percentile Calculator \u2014 QuickForma",
-    "metaDescription": "Estimate the percentile rank for your GRE Verbal and Quantitative scores, so you can see how your score compares with other test takers. Free.",
-    "subcategory": "academic:exam-test-prep",
-    "subcategoryLabel": "Exams & Standardized Tests"
-  },
-  {
-    "id": "gmat-score-calculator",
-    "verticals": [
-      "students"
-    ],
-    "name": "GMAT Focus Edition Section & Percentile Estimator",
-    "category": "academic",
-    "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side GMAT Focus Edition Section & Percentile Estimator tool.",
-    "iconName": "BarChart3",
-    "badge": "New",
-    "keywords": [
-      "gmat score calculator",
-      "gmat focus edition section & percentile estimator",
-      "students & education",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "GMAT Focus Edition Section & Percentile Estimator \u2014 QuickForma",
-    "metaDescription": "Free online GMAT Focus Edition Section & Percentile Estimator. Online client-side GMAT Focus Edition Section & Percentile Estimator tool. Fast, private, client-side execution.",
-    "subcategory": "academic:exam-test-prep",
-    "subcategoryLabel": "Exams & Standardized Tests"
-  },
-  {
-    "id": "toefl-ielts-score-converter",
-    "verticals": [
-      "students"
-    ],
-    "name": "TOEFL iBT to IELTS Band Score Converter",
-    "category": "academic",
-    "categoryLabel": "Education & Academic Tools",
-    "description": "Online client-side TOEFL iBT to IELTS Band Score Converter tool.",
-    "iconName": "Languages",
-    "badge": "New",
-    "keywords": [
-      "toefl ielts score converter",
-      "toefl ibt to ielts band score converter",
-      "students & education",
-      "business tool",
-      "online calculator"
-    ],
-    "metaTitle": "TOEFL to IELTS Score Converter \u2014 QuickForma",
-    "metaDescription": "Convert a TOEFL iBT total score to its equivalent IELTS band score, and see common university admission minimums. Free TOEFL and IELTS converter.",
-    "subcategory": "academic:exam-test-prep",
-    "subcategoryLabel": "Exams & Standardized Tests"
   },
   {
     "id": "clep-credit-calculator",

@@ -11,10 +11,10 @@ const matcher: string[] = config.matcher;
 const retired = matcher.filter((p) => p.startsWith('/tools/')).map((p) => p.slice('/tools/'.length));
 
 describe('retired tools', () => {
-  it('lists 33 retired tools, each with its /tools/ URL and its bare legacy slug', () => {
-    expect(retired).toHaveLength(33);
+  it('lists 39 retired tools, each with its /tools/ URL and its bare legacy slug', () => {
+    expect(retired).toHaveLength(39);
     for (const id of retired) expect(matcher).toContain('/' + id);
-    expect(matcher).toHaveLength(66);
+    expect(matcher).toHaveLength(78);
   });
 
   it('are gone from the catalog, the component map and the content records', () => {

@@ -2587,18 +2587,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "academic"
   },
   {
-    "id": "sat-act-concordance-calculator",
-    "name": "SAT to ACT Score Equivalence Converter",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_sat-act-concordance-calculator",
-    "recordKey": "content/tools/calculator/sat-act-concordance-calculator.json",
-    "category": "academic",
-    "subcategory": "academic:exam-test-prep",
-    "pillar": "academic"
-  },
-  {
     "id": "transfer-credit-gpa-calculator",
     "name": "Community College Transfer Credit GPA Solver",
     "entityKind": "tool",
@@ -3631,18 +3619,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "pillar": "academic"
   },
   {
-    "id": "ncaa-core-gpa-calculator",
-    "name": "NCAA Student-Athlete Core Course GPA Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_ncaa-core-gpa-calculator",
-    "recordKey": "content/tools/calculator/ncaa-core-gpa-calculator.json",
-    "category": "academic",
-    "subcategory": "academic:gpa-grading",
-    "pillar": "academic"
-  },
-  {
     "id": "class-rank-percentile-calculator",
     "name": "High School & Class Rank Percentile Solver",
     "entityKind": "tool",
@@ -3724,54 +3700,6 @@ export const ENTITY_REGISTRY_LIST: EntityRegistration[] = [
     "recordKey": "content/tools/calculator/prerequisite-course-planner.json",
     "category": "academic",
     "subcategory": "academic:planning-records",
-    "pillar": "academic"
-  },
-  {
-    "id": "ged-score-calculator",
-    "name": "GED Subject Score Percentile & Passing Status Checker",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_ged-score-calculator",
-    "recordKey": "content/tools/calculator/ged-score-calculator.json",
-    "category": "academic",
-    "subcategory": "academic:exam-test-prep",
-    "pillar": "academic"
-  },
-  {
-    "id": "gre-score-percentile-calculator",
-    "name": "GRE Verbal & Quant Percentile Rank Solver",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_gre-score-percentile-calculator",
-    "recordKey": "content/tools/calculator/gre-score-percentile-calculator.json",
-    "category": "academic",
-    "subcategory": "academic:exam-test-prep",
-    "pillar": "academic"
-  },
-  {
-    "id": "gmat-score-calculator",
-    "name": "GMAT Focus Edition Section & Percentile Estimator",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_gmat-score-calculator",
-    "recordKey": "content/tools/calculator/gmat-score-calculator.json",
-    "category": "academic",
-    "subcategory": "academic:exam-test-prep",
-    "pillar": "academic"
-  },
-  {
-    "id": "toefl-ielts-score-converter",
-    "name": "TOEFL iBT to IELTS Band Score Converter",
-    "entityKind": "tool",
-    "contentType": "calculator",
-    "schemaVersion": "1.0.0",
-    "generationId": "gen_tool_calculator_toefl-ielts-score-converter",
-    "recordKey": "content/tools/calculator/toefl-ielts-score-converter.json",
-    "category": "academic",
-    "subcategory": "academic:exam-test-prep",
     "pillar": "academic"
   },
   {

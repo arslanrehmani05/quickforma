@@ -149,7 +149,7 @@ describe('Phase 3 Controlled UI Integration Verification Suite', () => {
   // =========================================================================
   describe('Sanity Section 10 & App Template Compliance', () => {
     it('ensures toolsCatalog and mindGamesCatalog lengths remain strictly unchanged', () => {
-      expect(TOOLS_CATALOG.length).toBe(478);
+      expect(TOOLS_CATALOG.length).toBe(472);
       expect(MIND_GAMES_CATALOG.length).toBe(32);
     });
 

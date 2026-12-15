@@ -2,7 +2,8 @@
  * Vercel Routing Middleware: retired tools answer 410 Gone.
  *
  * On 2026-12-03 QuickForma removed the tools that depend on figures that change often or are hard to keep complete
- * (platform fee schedules, tax tables and IRS limits, exchange rates). Their URLs answer 410 so search engines drop
+ * (platform fee schedules, tax tables and IRS limits, exchange rates); on 2026-12-15 it also retired the six test-score tools
+ * (GRE, GMAT, SAT/ACT, TOEFL/IELTS, GED, NCAA core GPA), whose score tables change. Their URLs answer 410 so search engines drop
  * them quickly. vercel.json cannot set a 410 status, so this middleware runs only on the paths in config.matcher;
  * every other request is untouched. The list is also read by tests/astro/retiredTools.test.ts.
  */
@@ -74,6 +75,18 @@ export const config = {
     '/cross-border-currency-conversion-fee',
     '/tools/print-on-demand-pod-margin-calculator',
     '/print-on-demand-pod-margin-calculator',
+    '/tools/ncaa-core-gpa-calculator',
+    '/ncaa-core-gpa-calculator',
+    '/tools/gre-score-percentile-calculator',
+    '/gre-score-percentile-calculator',
+    '/tools/gmat-score-calculator',
+    '/gmat-score-calculator',
+    '/tools/ged-score-calculator',
+    '/ged-score-calculator',
+    '/tools/sat-act-concordance-calculator',
+    '/sat-act-concordance-calculator',
+    '/tools/toefl-ielts-score-converter',
+    '/toefl-ielts-score-converter'
   ],
 };
 

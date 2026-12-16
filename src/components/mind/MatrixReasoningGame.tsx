@@ -135,9 +135,9 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Matrix Reasoning Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on Raven&apos;s Progressive Matrices. Discover the relational logic across rows and columns
               (shape progression, element count, and shading) to identify the unique missing matrix tile.
@@ -146,11 +146,11 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Puzzles</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Puzzles</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TOTAL_ROUNDS} Progressive Matrices</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Cognitive Focus</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Cognitive Focus</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Fluid Intelligence &amp; Induction</p>
             </div>
           </div>
@@ -183,12 +183,12 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
             <div className="text-center h-6">
               {gameState === 'round-feedback' ? (
                 <span className={`text-xs font-extrabold uppercase tracking-widest ${
-                  lastCorrect ? 'text-emerald-600' : 'text-rose-600'
+                  lastCorrect ? 'text-emerald-700' : 'text-rose-700'
                 }`}>
                   {lastCorrect ? 'Correct Deductive Selection!' : 'Incorrect Matrix Tile'}
                 </span>
               ) : (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Analyze rows and columns to find &ldquo;?&rdquo;
                 </span>
               )}
@@ -229,7 +229,7 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
                       onClick={() => handleSelectOption(idx)}
                       className={`p-3 rounded-2xl border-2 bg-white flex flex-col items-center justify-center space-y-1 transition-all active:scale-95 disabled:cursor-default ${borderClass}`}
                     >
-                      <span className="text-[10px] font-bold text-slate-400">Option {idx + 1}</span>
+                      <span className="text-[10px] font-bold text-slate-600">Option {idx + 1}</span>
                       {renderCellSvg(option, 54)}
                     </button>
                   );
@@ -255,14 +255,14 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Matrices</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Matrices</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">
                 {correctCount} / {TOTAL_ROUNDS}
               </p>
               <span className="text-xs text-slate-500">{Math.round((correctCount / TOTAL_ROUNDS) * 100)}% accuracy</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Fluid Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Fluid Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points accumulated</span>
             </div>

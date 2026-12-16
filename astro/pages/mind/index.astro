@@ -29,6 +29,7 @@ const jsonLd = [
         <p class="text-slate-600 text-base sm:text-lg leading-relaxed">32 client-side cognitive challenges exercising calculation speed, working memory, inhibitory control, spatial transformation, deductive logic, and strategic planning.</p>
       </div>
     </div>
+    <p id="mind-saved-note" hidden class="text-xs text-slate-600 text-center">Your best scores show on the cards below. They are saved in this browser only, so they are not permanent: clearing browser data or switching browser or device removes them.</p>
     <nav aria-label="Jump to category" class="flex flex-wrap items-center gap-2">
       {groups.map((g) => <a href={`#mind-${g.id}`} class="px-4 py-2 rounded-2xl font-bold text-xs bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">{g.label} <span class="text-[10px] px-1.5 rounded-full bg-slate-100 text-slate-500">{g.games.length}</span></a>)}
     </nav>
@@ -41,6 +42,39 @@ const jsonLd = [
       </section>
     ))}
   </div>
+  <script is:inline>
+    // Personal bests: the Mind games save your best score and play count in this browser (localStorage key
+    // qf-mind-scores-v1; see src/utils/mind/personalBest.ts). This only reads them to label the cards. Nothing is sent anywhere.
+    (function () {
+      var UNITS = { 'tower-of-hanoi': ' moves', 'peg-solitaire': ' pegs left', 'dual-n-back': '%' };
+      var store;
+      try { store = JSON.parse(window.localStorage.getItem('qf-mind-scores-v1') || '{}'); } catch (e) { return; }
+      if (!store || typeof store !== 'object') return;
+      var any = false;
+      document.querySelectorAll('[data-game-card]').forEach(function (card) {
+        var id = card.getAttribute('data-game-card');
+        var variants = store[id];
+        if (!variants || typeof variants !== 'object') return;
+        var plays = 0, best = null, bestVariant = null, newest = '';
+        Object.keys(variants).forEach(function (v) {
+          var r = variants[v];
+          if (!r || typeof r.best !== 'number' || typeof r.plays !== 'number') return;
+          plays += r.plays;
+          var at = (r.recent && r.recent[0] && r.recent[0].at) || '';
+          if (at >= newest) { newest = at; best = r.best; bestVariant = v; }
+        });
+        if (best === null) return;
+        var el = card.querySelector('[data-best]');
+        if (!el) return;
+        var label = bestVariant && bestVariant !== 'default' ? ' (' + bestVariant + ')' : '';
+        var num = best.toLocaleString('en-US', { maximumFractionDigits: 1 });
+        el.textContent = 'Your best' + label + ': ' + num + (UNITS[id] || ' pts') + ' · played ' + plays + (plays === 1 ? ' time' : ' times');
+        el.hidden = false; any = true;
+      });
+      var note = document.getElementById('mind-saved-note');
+      if (note && any) note.hidden = false;
+    })();
+  </script>
   <script is:inline>
     // Legacy URL support: /mind?game=<id>  ->  /mind/<id>
     (function () {

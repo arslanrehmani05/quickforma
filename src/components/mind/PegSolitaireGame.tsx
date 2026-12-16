@@ -195,9 +195,9 @@ export const PegSolitaireGame: React.FC<PegSolitaireGameProps> = ({ onBack }) =>
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Peg Solitaire Strategy
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on the classic 33-hole English cross board. Jump a peg orthogonally over an adjacent peg into an empty hole
               to remove the jumped peg. Plan your moves ahead to eliminate as many pegs as possible!
@@ -206,15 +206,15 @@ export const PegSolitaireGame: React.FC<PegSolitaireGameProps> = ({ onBack }) =>
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Board Style</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Board Style</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">English Cross (33)</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Mastery Goal</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Mastery Goal</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">1 Peg in Center</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Jump Rules</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Jump Rules</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Orthogonal Distance 2</p>
             </div>
           </div>
@@ -264,11 +264,11 @@ export const PegSolitaireGame: React.FC<PegSolitaireGameProps> = ({ onBack }) =>
           <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
             <div className="text-center h-6">
               {selectedPeg ? (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600 animate-pulse">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600">
                   Peg selected! Tap an empty hole 2 steps away to jump.
                 </span>
               ) : (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Tap peg to select, then tap target hole
                 </span>
               )}
@@ -289,6 +289,7 @@ export const PegSolitaireGame: React.FC<PegSolitaireGameProps> = ({ onBack }) =>
                     <button
                       key={`${r}-${c}`}
                       disabled={gameState !== 'playing'}
+                      aria-label={`Row ${r + 1}, column ${c + 1}: ${isSelected ? 'selected peg' : hasPeg ? 'peg' : 'empty hole'}`}
                       onClick={() => handleCellClick(r, c)}
                       className={`w-full h-full rounded-full border-2 flex items-center justify-center transition-all ${
                         isSelected

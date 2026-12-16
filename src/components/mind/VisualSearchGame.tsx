@@ -155,9 +155,9 @@ export const VisualSearchGame: React.FC<VisualSearchGameProps> = ({ onBack }) =>
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Visual Search Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on feature integration theory (Treisman). Scan a dense visual field of distractors
               to find and click the unique target as rapidly as possible.
@@ -165,8 +165,8 @@ export const VisualSearchGame: React.FC<VisualSearchGameProps> = ({ onBack }) =>
           </div>
 
           <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 flex items-center justify-center gap-4">
-            <span className="text-xs font-extrabold uppercase text-slate-400">Target to Find:</span>
-            <div className="flex items-center gap-2 font-black text-2xl text-red-500 bg-white border border-slate-200 px-4 py-2 rounded-xl shadow-xs">
+            <span className="text-xs font-extrabold uppercase text-slate-500">Target to Find:</span>
+            <div className="flex items-center gap-2 font-black text-2xl text-red-700 bg-white border border-slate-200 px-4 py-2 rounded-xl shadow-xs">
               <span>T</span>
               <span className="text-xs font-bold text-slate-500">(Red T)</span>
             </div>
@@ -174,15 +174,15 @@ export const VisualSearchGame: React.FC<VisualSearchGameProps> = ({ onBack }) =>
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Distractors</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Distractors</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Red L &amp; Blue T</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Array Size</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Array Size</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">16 to 40 Items</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Rounds</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Rounds</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TOTAL_ROUNDS} Levels</p>
             </div>
           </div>
@@ -211,7 +211,7 @@ export const VisualSearchGame: React.FC<VisualSearchGameProps> = ({ onBack }) =>
               </span>
             </div>
             <div className="flex items-center gap-3">
-              <div className="flex items-center gap-1.5 px-3 py-1 bg-red-50 border border-red-200 rounded-full text-xs font-black text-red-600">
+              <div className="flex items-center gap-1.5 px-3 py-1 bg-red-50 border border-red-200 rounded-full text-xs font-black text-red-700">
                 <span>Target:</span>
                 <span>T</span>
               </div>
@@ -245,7 +245,7 @@ export const VisualSearchGame: React.FC<VisualSearchGameProps> = ({ onBack }) =>
 
               {gameState === 'round-feedback' && (
                 <div className="absolute inset-0 bg-emerald-500/10 flex items-center justify-center pointer-events-none">
-                  <span className="bg-emerald-600 text-white font-extrabold text-sm px-4 py-2 rounded-full shadow-lg flex items-center gap-1.5">
+                  <span className="bg-emerald-700 text-white font-extrabold text-sm px-4 py-2 rounded-full shadow-lg flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4" /> Target Located!
                   </span>
                 </div>
@@ -270,12 +270,12 @@ export const VisualSearchGame: React.FC<VisualSearchGameProps> = ({ onBack }) =>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Mean Target Acquisition</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Mean Target Acquisition</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{avgLatency}ms</p>
               <span className="text-xs text-slate-500">average response latency</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Total Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Total Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points</span>
             </div>

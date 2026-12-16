@@ -57,14 +57,14 @@ const groups = [
         <details open class="group border-b border-slate-200 md:border-0 py-1 md:py-0">
           <summary class="list-none [&::-webkit-details-marker]:hidden flex items-center justify-between min-h-12 md:min-h-0 md:mb-3 cursor-pointer md:cursor-default select-none">
             <h2 class="text-sm font-bold text-slate-900">{g.title}</h2>
-            <svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-400 md:hidden group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
+            <svg viewBox="0 0 24 24" class="w-4 h-4 text-slate-500 md:hidden group-open:rotate-180 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
           </summary>
           <ul class="pb-3 md:pb-0 space-y-0.5 md:space-y-1">
             {g.items.map((i: any) => (
               <li>
                 <a href={i.href} class="flex items-center justify-between gap-3 min-h-11 md:min-h-8 text-sm text-slate-600 hover:text-indigo-700 transition-colors">
                   <span class="truncate">{i.label}</span>
-                  {i.note && <span class="text-xs text-slate-400 shrink-0">{i.note}</span>}
+                  {i.note && <span class="text-xs text-slate-500 shrink-0">{i.note}</span>}
                 </a>
               </li>
             ))}

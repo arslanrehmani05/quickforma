@@ -182,9 +182,9 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Task Switching Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Test your cognitive flexibility and mental set-shifting. A top cue indicates which classification rule applies.
               Rapidly adapt as the rule switches between <strong>Even/Odd</strong> and <strong>High/Low</strong>.
@@ -223,7 +223,7 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
             </div>
             <div className="flex items-center gap-4">
               <span className="text-xs font-bold text-slate-600">Score: {score}</span>
-              <span className="text-xs font-bold text-emerald-600">✓ {correctCount}</span>
+              <span className="text-xs font-bold text-emerald-700">✓ {correctCount}</span>
             </div>
           </div>
 
@@ -233,7 +233,7 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
               ? 'bg-indigo-50 border-indigo-200 text-indigo-900'
               : 'bg-amber-50 border-amber-200 text-amber-900'
           }`}>
-            <span className="text-[10px] font-black uppercase tracking-widest opacity-70 block">
+            <span className="text-[10px] font-black uppercase tracking-widest block">
               Active Rule {currentTrial.isSwitch ? '• [RULE SWITCH!]' : '• [Repeat]'}
             </span>
             <span className="text-base font-black uppercase tracking-wide">
@@ -257,7 +257,7 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
                 onClick={() => handleAnswer('left')}
                 className="py-4 px-4 rounded-2xl border border-slate-200 hover:border-indigo-400 bg-slate-50 hover:bg-indigo-50/50 font-bold text-sm text-slate-800 transition-all active:scale-95 flex flex-col items-center justify-center gap-1"
               >
-                <span className="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">[Left / A]</span>
+                <span className="text-[10px] font-extrabold text-slate-600 uppercase tracking-wider">[Left / A]</span>
                 <span>{currentTrial.leftLabel}</span>
               </button>
 
@@ -265,7 +265,7 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
                 onClick={() => handleAnswer('right')}
                 className="py-4 px-4 rounded-2xl border border-slate-200 hover:border-indigo-400 bg-slate-50 hover:bg-indigo-50/50 font-bold text-sm text-slate-800 transition-all active:scale-95 flex flex-col items-center justify-center gap-1"
               >
-                <span className="text-[10px] font-extrabold text-slate-400 uppercase tracking-wider">[Right / D]</span>
+                <span className="text-[10px] font-extrabold text-slate-600 uppercase tracking-wider">[Right / D]</span>
                 <span>{currentTrial.rightLabel}</span>
               </button>
             </div>
@@ -288,12 +288,12 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-3 gap-3">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Score</span>
               <p className="text-2xl font-black text-slate-900 mt-1">{score}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Accuracy</span>
-              <p className="text-2xl font-black text-emerald-600 mt-1">
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Accuracy</span>
+              <p className="text-2xl font-black text-emerald-700 mt-1">
                 {correctCount + incorrectCount > 0
                   ? Math.round((correctCount / (correctCount + incorrectCount)) * 100)
                   : 0}
@@ -301,7 +301,7 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
               </p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Switch Cost</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Switch Cost</span>
               <p className="text-2xl font-black text-indigo-600 mt-1">+{switchCost}ms</p>
             </div>
           </div>
@@ -315,7 +315,7 @@ export const TaskSwitchGame: React.FC<TaskSwitchGameProps> = ({ onBack }) => {
               <span>Average Switch Trial Latency:</span>
               <strong className="text-slate-900">{avgSwitch} ms</strong>
             </div>
-            <p className="text-[11px] text-slate-400 pt-1">
+            <p className="text-[11px] text-slate-600 pt-1">
               * Switch cost reflects the millisecond tax required to disengage from the prior rule and activate the new task set.
             </p>
           </div>

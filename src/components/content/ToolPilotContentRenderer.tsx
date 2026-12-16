@@ -165,7 +165,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
 
             {/* Interpretation */}
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -286,7 +286,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
 
             {/* Interpretation */}
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -360,7 +360,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
             )}
 
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -420,7 +420,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
             </div>
 
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -491,7 +491,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
             </div>
 
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -539,7 +539,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
             </div>
 
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -625,7 +625,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
             )}
 
             <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs sm:text-sm flex items-start gap-2.5">
-              <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+              <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0 mt-0.5" />
               <p className="leading-relaxed">{example.interpretation}</p>
             </div>
           </div>
@@ -656,7 +656,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Privacy</span>
-            <span className="text-xs font-bold text-emerald-600 mt-1 block">Runs in your browser</span>
+            <span className="text-xs font-bold text-emerald-700 mt-1 block">Runs in your browser</span>
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-center">
             <span className="text-[11px] font-semibold text-slate-500 uppercase tracking-wider block">Cost</span>
@@ -776,7 +776,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
 
           {content.howItWorks.formulaDisplay && (
             <div className="p-4 rounded-2xl bg-slate-900 text-white space-y-3">
-              <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">
                 Mathematical Expression
               </span>
               <pre className="font-mono text-xs sm:text-sm text-emerald-400 overflow-x-auto whitespace-pre-wrap">
@@ -883,7 +883,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
                 <ul className="space-y-1 text-slate-600">
                   {content.howItWorks.limitations.map((l, idx) => (
                     <li key={idx} className="flex items-start gap-1.5">
-                      <span className="text-slate-400 font-bold">•</span>
+                      <span className="text-slate-500 font-bold">•</span>
                       <span>{l}</span>
                     </li>
                   ))}
@@ -916,7 +916,7 @@ export const ToolPilotContentRenderer: React.FC<ToolPilotContentRendererProps> =
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-indigo-600 shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-slate-500 shrink-0" />
                   )}
                 </button>
                 {isOpen && (

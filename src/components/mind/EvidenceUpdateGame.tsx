@@ -74,9 +74,9 @@ export const EvidenceUpdateGame: React.FC<EvidenceUpdateGameProps> = ({ onBack }
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Evidence Update &amp; Bayes Rule
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Master conditional probability and overcome the base rate fallacy. Evaluate diagnostic tests,
               false alarm rates, and prior probabilities to calculate the true posterior probability.
@@ -85,11 +85,11 @@ export const EvidenceUpdateGame: React.FC<EvidenceUpdateGameProps> = ({ onBack }
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Core Principle</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Core Principle</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Bayes&apos; Theorem</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Cognitive Trap</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Cognitive Trap</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Base Rate Neglect</p>
             </div>
           </div>
@@ -202,11 +202,11 @@ export const EvidenceUpdateGame: React.FC<EvidenceUpdateGameProps> = ({ onBack }
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Updates</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Updates</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{correctCount} / {BAYES_SCENARIOS.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Total Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Total Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

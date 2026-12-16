@@ -98,7 +98,7 @@ export const GamePilotContentRenderer: React.FC<GamePilotContentRendererProps> =
                 <div key={idx} className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 text-xs space-y-1">
                   <div className="font-bold text-slate-900">Condition: {rule.condition}</div>
                   <div className="text-slate-700"><strong>Action:</strong> {rule.requiredAction}</div>
-                  <div className="text-rose-600 text-[11px]"><strong>Error Penalty:</strong> {rule.penaltyIfWrong}</div>
+                  <div className="text-rose-700 text-[11px]"><strong>Error Penalty:</strong> {rule.penaltyIfWrong}</div>
                 </div>
               ))}
             </div>
@@ -161,7 +161,7 @@ export const GamePilotContentRenderer: React.FC<GamePilotContentRendererProps> =
           </div>
 
           <div className="p-4 rounded-2xl bg-slate-900 text-white space-y-2">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">
+            <span className="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">
               Scoring Mechanism & Formula
             </span>
             <p className="text-xs text-slate-300 leading-relaxed">
@@ -233,7 +233,7 @@ export const GamePilotContentRenderer: React.FC<GamePilotContentRendererProps> =
               <ul className="space-y-1.5 text-emerald-800">
                 {content.science.evidenceStatus.replicatedFindings.map((f, idx) => (
                   <li key={idx} className="flex items-start gap-1.5">
-                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600 shrink-0 mt-0.5" />
+                    <CheckCircle2 className="w-3.5 h-3.5 text-emerald-700 shrink-0 mt-0.5" />
                     <span>{f}</span>
                   </li>
                 ))}
@@ -261,7 +261,7 @@ export const GamePilotContentRenderer: React.FC<GamePilotContentRendererProps> =
               <ul className="space-y-1.5 text-rose-800">
                 {content.science.evidenceStatus.unsupportedExtrapolations.map((u, idx) => (
                   <li key={idx} className="flex items-start gap-1.5">
-                    <ShieldAlert className="w-3.5 h-3.5 text-rose-600 shrink-0 mt-0.5" />
+                    <ShieldAlert className="w-3.5 h-3.5 text-rose-700 shrink-0 mt-0.5" />
                     <span>{u}</span>
                   </li>
                 ))}
@@ -281,7 +281,7 @@ export const GamePilotContentRenderer: React.FC<GamePilotContentRendererProps> =
               <ul className="space-y-1 text-slate-500 pt-1">
                 {content.science.transferLimitations.unsupportedClaims.map((claim, idx) => (
                   <li key={idx} className="flex items-start gap-1">
-                    <span className="text-rose-500 font-bold">✗</span>
+                    <span className="text-rose-700 font-bold">✗</span>
                     <span>{claim}</span>
                   </li>
                 ))}
@@ -411,7 +411,7 @@ export const GamePilotContentRenderer: React.FC<GamePilotContentRendererProps> =
                   {isOpen ? (
                     <ChevronUp className="w-4 h-4 text-indigo-600 shrink-0" />
                   ) : (
-                    <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
+                    <ChevronDown className="w-4 h-4 text-slate-500 shrink-0" />
                   )}
                 </button>
                 {isOpen && (

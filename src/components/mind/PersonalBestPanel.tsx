@@ -77,7 +77,7 @@ export const PersonalBestPanel: React.FC<PersonalBestPanelProps> = ({ gameId, va
   return (
     <div className="text-left bg-amber-50/60 border border-amber-200 rounded-2xl p-4 space-y-2" data-personal-best>
       <p className="flex items-start gap-2 text-sm text-slate-800">
-        <Trophy className="w-4 h-4 mt-0.5 text-amber-600 shrink-0" aria-hidden="true" />
+        <Trophy className="w-4 h-4 mt-0.5 text-amber-700 shrink-0" aria-hidden="true" />
         {headline}
       </p>
       <p className="text-xs text-slate-600">

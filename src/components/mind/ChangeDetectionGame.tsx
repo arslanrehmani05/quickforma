@@ -154,9 +154,9 @@ export const ChangeDetectionGame: React.FC<ChangeDetectionGameProps> = ({ onBack
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Change Detection Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on visual flicker paradigms (Luck &amp; Vogel). Memorize an arrangement of colored shapes.
               After a brief mask, determine whether any shape changed in color or geometry.
@@ -165,15 +165,15 @@ export const ChangeDetectionGame: React.FC<ChangeDetectionGameProps> = ({ onBack
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Set Size</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Set Size</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">4 to 6 Objects</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Retention Time</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Retention Time</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">1.8s Display</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Session</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Session</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TOTAL_TRIALS} Trials</p>
             </div>
           </div>
@@ -205,12 +205,12 @@ export const ChangeDetectionGame: React.FC<ChangeDetectionGameProps> = ({ onBack
           <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs space-y-4">
             <div className="text-center h-6">
               {phase === 'study' && (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600 animate-pulse">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-indigo-600">
                   Memorize Locations & Colors...
                 </span>
               )}
               {phase === 'mask' && (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Retaining in Memory...
                 </span>
               )}
@@ -220,7 +220,7 @@ export const ChangeDetectionGame: React.FC<ChangeDetectionGameProps> = ({ onBack
                 </span>
               )}
               {phase === 'feedback' && (
-                <span className={`text-xs font-extrabold uppercase tracking-widest ${lastAnswerCorrect ? 'text-emerald-600' : 'text-rose-600'}`}>
+                <span className={`text-xs font-extrabold uppercase tracking-widest ${lastAnswerCorrect ? 'text-emerald-700' : 'text-rose-700'}`}>
                   {lastAnswerCorrect ? 'Correct Decision!' : hasChanged ? 'A change occurred!' : 'No change occurred!'}
                 </span>
               )}
@@ -293,14 +293,14 @@ export const ChangeDetectionGame: React.FC<ChangeDetectionGameProps> = ({ onBack
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Detection Accuracy</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Detection Accuracy</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">
                 {Math.round((correctCount / TOTAL_TRIALS) * 100)}%
               </p>
               <span className="text-xs text-slate-500">{correctCount} of {TOTAL_TRIALS} trials</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points accumulated</span>
             </div>

@@ -125,9 +125,9 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Mastermind Codebreaker
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Deduce a hidden 4-color combination within 8 attempts. Each submission reveals precise feedback:
               green pegs indicate exact position matches, and amber pegs indicate correct colors in the wrong position.
@@ -172,7 +172,7 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
           <div className="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xs space-y-6">
             {/* Secret Code (Revealed on Game Over) */}
             <div className="p-3 bg-slate-50 border border-slate-200 rounded-2xl flex items-center justify-between">
-              <span className="text-xs font-extrabold uppercase text-slate-400">Secret Code:</span>
+              <span className="text-xs font-extrabold uppercase text-slate-500">Secret Code:</span>
               <div className="flex gap-2">
                 {secretCode.map((hex, idx) => (
                   <div
@@ -193,7 +193,7 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
                   key={rIdx}
                   className="p-3 rounded-2xl border border-slate-200 bg-slate-50 flex items-center justify-between"
                 >
-                  <span className="text-xs font-bold text-slate-400 w-6">#{rIdx + 1}</span>
+                  <span className="text-xs font-bold text-slate-500 w-6">#{rIdx + 1}</span>
 
                   {/* Guess Pegs */}
                   <div className="flex gap-2">
@@ -208,10 +208,10 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
 
                   {/* Feedback Pegs */}
                   <div className="flex items-center gap-1.5 bg-white border border-slate-200 px-3 py-1.5 rounded-xl">
-                    <span className="text-xs font-extrabold text-emerald-600 flex items-center gap-0.5">
+                    <span className="text-xs font-extrabold text-emerald-700 flex items-center gap-0.5">
                       <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" /> {row.exactMatches}
                     </span>
-                    <span className="text-xs font-extrabold text-amber-500 flex items-center gap-0.5 ml-1">
+                    <span className="text-xs font-extrabold text-amber-700 flex items-center gap-0.5 ml-1">
                       <span className="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block" /> {row.colorMatches}
                     </span>
                   </div>
@@ -223,7 +223,7 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
             {gameState === 'playing' && (
               <div className="space-y-4 pt-2 border-t border-slate-100">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-extrabold text-slate-400 uppercase">Current Guess:</span>
+                  <span className="text-xs font-extrabold text-slate-500 uppercase">Current Guess:</span>
                   <div className="flex gap-2">
                     {Array.from({ length: CODE_LENGTH }).map((_, idx) => {
                       const hex = currentGuess[idx];

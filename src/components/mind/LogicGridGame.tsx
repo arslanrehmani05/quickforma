@@ -103,9 +103,9 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Deductive Logic Grid
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on constraint satisfaction and deductive cross-elimination. Read clues, toggle cells on the elimination
               matrix (tap to mark eliminated ✕ or confirmed ✓), and deduce the unique assignment.
@@ -114,11 +114,11 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Clue Deduction</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Clue Deduction</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Propositional Constraints</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Interactive Matrix</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Interactive Matrix</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">3×3 Cross-Elimination</p>
             </div>
           </div>
@@ -162,7 +162,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
 
             {/* Interactive Elimination Grid */}
             <div className="space-y-3">
-              <span className="text-xs font-extrabold text-slate-400 uppercase tracking-wider block text-center">
+              <span className="text-xs font-extrabold text-slate-500 uppercase tracking-wider block text-center">
                 Deduction Matrix (Tap cells to toggle ✕ / ✓):
               </span>
 
@@ -170,9 +170,9 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
                 <table className="w-full text-center border-collapse">
                   <thead>
                     <tr>
-                      <th className="p-2 border border-slate-200 bg-slate-50 text-xs font-bold text-slate-500"></th>
+                      <th scope="col" className="p-2 border border-slate-200 bg-slate-50 text-xs font-bold text-slate-500"><span className="sr-only">Row item</span></th>
                       {currentPuzzle.itemsB.map((itemB, c) => (
-                        <th key={c} className="p-2 border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
+                        <th scope="col" key={c} className="p-2 border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700">
                           {itemB}
                         </th>
                       ))}
@@ -181,20 +181,24 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
                   <tbody>
                     {currentPuzzle.itemsA.map((itemA, r) => (
                       <tr key={r}>
-                        <td className="p-2 border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700 text-left">
+                        <th scope="row" className="p-2 border border-slate-200 bg-slate-50 text-xs font-bold text-slate-700 text-left">
                           {itemA}
-                        </td>
+                        </th>
                         {currentPuzzle.itemsB.map((_, c) => {
                           const state = gridState[r][c];
                           return (
-                            <td
-                              key={c}
-                              onClick={() => toggleGridCell(r, c)}
-                              className="p-3 border border-slate-200 hover:bg-slate-50 cursor-pointer text-sm font-black transition-colors"
-                            >
-                              {state === 'x' && <span className="text-rose-500">✕</span>}
-                              {state === 'check' && <span className="text-emerald-600">✓</span>}
-                              {state === null && <span className="text-slate-200">·</span>}
+                            <td key={c} className="border border-slate-200 p-0 text-sm font-black">
+                              {/* a real button, so the grid can be used from the keyboard and read by a screen reader */}
+                              <button
+                                type="button"
+                                onClick={() => toggleGridCell(r, c)}
+                                aria-label={`${itemA} and ${currentPuzzle.itemsB[c]}: ${state === 'x' ? 'ruled out' : state === 'check' ? 'a match' : 'not marked'}. Activate to change.`}
+                                className="block w-full p-3 hover:bg-slate-50 cursor-pointer transition-colors"
+                              >
+                                {state === 'x' && <span className="text-rose-700" aria-hidden="true">✕</span>}
+                                {state === 'check' && <span className="text-emerald-700" aria-hidden="true">✓</span>}
+                                {state === null && <span className="text-slate-500" aria-hidden="true">·</span>}
+                              </button>
                             </td>
                           );
                         })}
@@ -216,6 +220,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
                   <div key={pIdx} className="p-3 bg-slate-50 border border-slate-200 rounded-xl space-y-1 text-center">
                     <span className="text-xs font-bold text-slate-600 block">{person}</span>
                     <select
+                      aria-label={`Match for ${person}`}
                       value={assignments[pIdx] ?? ''}
                       onChange={(e) => setPlayerAssignment(pIdx, e.target.value === '' ? null : Number(e.target.value))}
                       className="w-full text-xs font-bold py-1.5 px-2 rounded-lg border border-slate-200 bg-white text-slate-800"
@@ -232,7 +237,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
               </div>
 
               {errorMessage && (
-                <p className="text-xs font-bold text-rose-600 text-center">{errorMessage}</p>
+                <p className="text-xs font-bold text-rose-700 text-center">{errorMessage}</p>
               )}
             </div>
 
@@ -240,12 +245,12 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
             {gameState === 'puzzle-solved' ? (
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center space-y-3">
                 <span className="text-sm font-extrabold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700" />
                   Puzzle Deductions 100% Correct!
                 </span>
                 <button
                   onClick={handleNextPuzzle}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                  className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                 >
                   {puzzleIndex + 1 >= PUZZLES.length ? 'View Final Results' : 'Next Puzzle →'}
                 </button>
@@ -277,11 +282,11 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Puzzles Cleared</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Puzzles Cleared</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{PUZZLES.length} / {PUZZLES.length}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Logic Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Logic Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

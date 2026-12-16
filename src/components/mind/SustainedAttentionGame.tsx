@@ -154,9 +154,9 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Sustained Attention Task
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on the continuous performance test (AX-CPT). A rapid stream of letters will flash.
               Respond <strong>ONLY</strong> when an <strong>&ldquo;X&rdquo;</strong> appears immediately following an <strong>&ldquo;A&rdquo;</strong>!
@@ -170,15 +170,15 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Target Rule</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Target Rule</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">A followed by X</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Duration</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Duration</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">60 Seconds</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Controls</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Controls</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Tap / Spacebar</p>
             </div>
           </div>
@@ -204,8 +204,8 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
             </div>
             <div className="flex items-center gap-4">
               <span className="text-xs font-bold text-slate-600">Score: {score}</span>
-              <span className="text-xs font-bold text-emerald-600">Hits: {hits}</span>
-              <span className="text-xs font-bold text-rose-600">FA: {falseAlarms}</span>
+              <span className="text-xs font-bold text-emerald-700">Hits: {hits}</span>
+              <span className="text-xs font-bold text-rose-700">FA: {falseAlarms}</span>
             </div>
           </div>
 
@@ -225,12 +225,12 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
             <div className="h-6">
               {feedback ? (
                 <span className={`text-xs font-black uppercase tracking-widest ${
-                  feedback.includes('Hit') ? 'text-emerald-600' : 'text-rose-600'
+                  feedback.includes('Hit') ? 'text-emerald-700' : 'text-rose-700'
                 }`}>
                   {feedback}
                 </span>
               ) : (
-                <span className="text-xs font-extrabold text-slate-400 uppercase tracking-widest">
+                <span className="text-xs font-extrabold text-slate-500 uppercase tracking-widest">
                   Tap / Space ONLY if &ldquo;X&rdquo; follows &ldquo;A&rdquo;
                 </span>
               )}
@@ -254,16 +254,16 @@ export const SustainedAttentionGame: React.FC<SustainedAttentionGameProps> = ({ 
 
           <div className="grid grid-cols-3 gap-3">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Hits</span>
-              <p className="text-2xl font-black text-emerald-600 mt-1">{hits}</p>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Hits</span>
+              <p className="text-2xl font-black text-emerald-700 mt-1">{hits}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Missed AX</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Missed AX</span>
               <p className="text-2xl font-black text-slate-600 mt-1">{misses}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">False Alarms</span>
-              <p className="text-2xl font-black text-rose-600 mt-1">{falseAlarms}</p>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">False Alarms</span>
+              <p className="text-2xl font-black text-rose-700 mt-1">{falseAlarms}</p>
             </div>
           </div>
 

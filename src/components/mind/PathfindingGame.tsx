@@ -117,9 +117,9 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Pathfinding &amp; Route Optimization
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Navigate from Start (S) to Goal (G) through corridor mazes. Plan your trajectory carefully — scoring rewards
               finding the theoretical shortest route with minimal backtracking.
@@ -128,15 +128,15 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-3 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Controls</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Controls</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Arrow Keys / D-Pad</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Grid Dimension</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Grid Dimension</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">9×9 Maze</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Progression</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Progression</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TOTAL_LEVELS} Maze Courses</p>
             </div>
           </div>
@@ -190,7 +190,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
                   let bgClass = 'bg-slate-50 border-slate-200';
                   if (isWall) bgClass = 'bg-slate-800 border-slate-900 shadow-inner';
                   else if (isPlayer) bgClass = 'bg-indigo-600 border-indigo-700 text-white font-black shadow-md ring-2 ring-indigo-300';
-                  else if (isGoal) bgClass = 'bg-emerald-500 border-emerald-600 text-white font-black animate-pulse';
+                  else if (isGoal) bgClass = 'bg-emerald-700 border-emerald-800 text-white font-black animate-pulse';
                   else if (isStart) bgClass = 'bg-amber-100 border-amber-300 text-amber-900 font-bold';
                   else if (isVisited) bgClass = 'bg-indigo-50 border-indigo-100';
 
@@ -210,12 +210,12 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
             {gameState === 'level-cleared' ? (
               <div className="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-center w-full space-y-3">
                 <span className="text-sm font-extrabold text-emerald-800 flex items-center justify-center gap-1.5">
-                  <CheckCircle2 className="w-5 h-5 text-emerald-600" />
+                  <CheckCircle2 className="w-5 h-5 text-emerald-700" />
                   Maze Cleared in {moveCount} Moves!
                 </span>
                 <button
                   onClick={handleNextLevel}
-                  className="px-6 py-2.5 bg-emerald-600 hover:bg-emerald-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
+                  className="px-6 py-2.5 bg-emerald-700 hover:bg-emerald-800 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                 >
                   {levelIndex + 1 >= TOTAL_LEVELS ? 'View Final Results' : 'Next Maze →'}
                 </button>
@@ -225,6 +225,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
               <div className="flex flex-col items-center gap-1 pt-1">
                 <button
                   onClick={() => attemptMove(-1, 0)}
+                  aria-label="Move up"
                   className="w-12 h-12 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 flex items-center justify-center text-slate-700 active:scale-95"
                 >
                   <ArrowUp className="w-5 h-5" />
@@ -232,18 +233,21 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
                 <div className="flex gap-4">
                   <button
                     onClick={() => attemptMove(0, -1)}
+                  aria-label="Move left"
                     className="w-12 h-12 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 flex items-center justify-center text-slate-700 active:scale-95"
                   >
                     <LeftIcon className="w-5 h-5" />
                   </button>
                   <button
                     onClick={() => attemptMove(1, 0)}
+                  aria-label="Move down"
                     className="w-12 h-12 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 flex items-center justify-center text-slate-700 active:scale-95"
                   >
                     <ArrowDown className="w-5 h-5" />
                   </button>
                   <button
                     onClick={() => attemptMove(0, 1)}
+                  aria-label="Move right"
                     className="w-12 h-12 rounded-xl bg-slate-50 hover:bg-indigo-50 border border-slate-200 hover:border-indigo-300 flex items-center justify-center text-slate-700 active:scale-95"
                   >
                     <RightIcon className="w-5 h-5" />
@@ -270,11 +274,11 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Courses Completed</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Courses Completed</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">{TOTAL_LEVELS} / {TOTAL_LEVELS}</p>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Route Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Route Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
             </div>
           </div>

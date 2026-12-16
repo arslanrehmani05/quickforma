@@ -195,9 +195,9 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Dual N-Back Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Track a square flashing in a 3×3 grid while listening/reading a simultaneous letter stream.
               Respond when the current position or letter matches the one from exactly <strong>N steps ago</strong>.
@@ -262,7 +262,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
                 Trial {Math.min(TOTAL_TRIALS, currentTrialIndex + 1)} of {TOTAL_TRIALS}
               </span>
             </div>
-            <div className="text-xs text-slate-400 font-semibold">
+            <div className="text-xs text-slate-500 font-semibold">
               {currentTrialIndex < nLevel ? 'Priming Memory...' : 'Scored Phase'}
             </div>
           </div>
@@ -293,11 +293,11 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
 
             <div className="text-center h-8">
               {showStimulus && activeItem ? (
-                <div className="text-xs font-extrabold uppercase tracking-wider text-slate-400">
+                <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
                   Observe Position & Letter &ldquo;{activeItem.letter}&rdquo;
                 </div>
               ) : (
-                <div className="text-xs font-bold text-slate-400">Updating...</div>
+                <div className="text-xs font-bold text-slate-500">Updating...</div>
               )}
             </div>
           </div>
@@ -351,7 +351,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
               <div className="mt-2 space-y-1 text-xs">
                 <div className="flex justify-between font-bold text-slate-800">
                   <span>Hits:</span>
-                  <span className="text-emerald-600">{posHits} / {totalPosMatches}</span>
+                  <span className="text-emerald-700">{posHits} / {totalPosMatches}</span>
                 </div>
                 <div className="flex justify-between text-slate-600">
                   <span>Misses:</span>
@@ -359,7 +359,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
                 </div>
                 <div className="flex justify-between text-slate-600">
                   <span>False Alarms:</span>
-                  <span className="text-amber-600">{posFalseAlarms}</span>
+                  <span className="text-amber-700">{posFalseAlarms}</span>
                 </div>
               </div>
             </div>
@@ -369,7 +369,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
               <div className="mt-2 space-y-1 text-xs">
                 <div className="flex justify-between font-bold text-slate-800">
                   <span>Hits:</span>
-                  <span className="text-emerald-600">{letterHits} / {totalLetterMatches}</span>
+                  <span className="text-emerald-700">{letterHits} / {totalLetterMatches}</span>
                 </div>
                 <div className="flex justify-between text-slate-600">
                   <span>Misses:</span>
@@ -377,7 +377,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
                 </div>
                 <div className="flex justify-between text-slate-600">
                   <span>False Alarms:</span>
-                  <span className="text-amber-600">{letterFalseAlarms}</span>
+                  <span className="text-amber-700">{letterFalseAlarms}</span>
                 </div>
               </div>
             </div>

@@ -108,9 +108,9 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Paper Folding Visualization
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Visualize a square paper sheet folded along creases and hole-punched through all layers.
               Mentally unfold the paper and identify where all holes will appear.
@@ -119,11 +119,11 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
 
           <div className="grid grid-cols-2 gap-3 text-left">
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Cognitive Task</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Cognitive Task</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">Spatial Reflection &amp; Symmetry</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Puzzles</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Puzzles</span>
               <p className="font-bold text-slate-800 text-sm mt-0.5">{TOTAL_ROUNDS} Progressive Rounds</p>
             </div>
           </div>
@@ -156,12 +156,12 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
             <div className="text-center h-6">
               {gameState === 'round-feedback' ? (
                 <span className={`text-xs font-extrabold uppercase tracking-widest ${
-                  lastCorrect ? 'text-emerald-600' : 'text-rose-600'
+                  lastCorrect ? 'text-emerald-700' : 'text-rose-700'
                 }`}>
                   {lastCorrect ? 'Correct Spatial Prediction!' : 'Incorrect: Hole reflection misaligned'}
                 </span>
               ) : (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Observe the folds &amp; hole punch
                 </span>
               )}
@@ -169,7 +169,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center bg-slate-50 border border-slate-200 rounded-2xl p-6">
               <div className="space-y-2 text-xs">
-                <span className="font-extrabold text-slate-400 uppercase tracking-wider block">Fold Sequence:</span>
+                <span className="font-extrabold text-slate-500 uppercase tracking-wider block">Fold Sequence:</span>
                 <ul className="space-y-1 text-slate-700 font-medium">
                   {currentPuzzle.foldSteps.map((step, idx) => (
                     <li key={idx}>• {step}</li>
@@ -208,7 +208,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
                       onClick={() => handleSelectOption(idx)}
                       className={`p-3 rounded-2xl border-2 bg-white flex flex-col items-center justify-center space-y-2 transition-all active:scale-95 disabled:cursor-default ${borderClass}`}
                     >
-                      <span className="text-xs font-bold text-slate-400">Option {String.fromCharCode(65 + idx)}</span>
+                      <span className="text-xs font-bold text-slate-500">Option {String.fromCharCode(65 + idx)}</span>
                       {renderSheetGrid(option, 90)}
                     </button>
                   );
@@ -234,14 +234,14 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Correct Unfolds</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Correct Unfolds</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">
                 {correctCount} / {TOTAL_ROUNDS}
               </p>
               <span className="text-xs text-slate-500">{Math.round((correctCount / TOTAL_ROUNDS) * 100)}% accuracy</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points accumulated</span>
             </div>

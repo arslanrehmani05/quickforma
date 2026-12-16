@@ -137,9 +137,9 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
           </div>
 
           <div className="space-y-3 max-w-xl mx-auto">
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
               Number Sense Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               60 seconds. Rapidly evaluate fraction sizes, percentage estimates, structural relationships, and order of magnitude without multi-step paper calculations.
             </p>
@@ -147,7 +147,7 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
 
           {/* Difficulty Selector Framework */}
           <div className="space-y-3 max-w-lg mx-auto pt-2">
-            <div className="text-xs font-extrabold uppercase tracking-wider text-slate-400">
+            <div className="text-xs font-extrabold uppercase tracking-wider text-slate-500">
               Select Difficulty Level
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
@@ -165,7 +165,7 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
                     }`}
                   >
                     <span className="capitalize">{cfg.name}</span>
-                    <span className={`text-[10px] ${isSelected ? 'text-indigo-100' : 'text-slate-400'}`}>
+                    <span className={`text-[10px] ${isSelected ? 'text-indigo-100' : 'text-slate-600'}`}>
                       {cfg.multiplier}× pts
                     </span>
                   </button>
@@ -192,15 +192,15 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
         <div className="space-y-6">
           <div className="grid grid-cols-4 gap-3 text-center">
             <div className={`p-4 rounded-2xl border ${timeLeft <= 10 ? 'bg-amber-50 border-amber-200 text-amber-700 animate-pulse' : 'bg-white border-slate-200'}`}>
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Time Left</div>
-              <div className="text-2xl sm:text-3xl font-extrabold"><Clock className="w-5 h-5 text-amber-500 inline mr-1" />{timeLeft}s</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Time Left</div>
+              <div className="text-2xl sm:text-3xl font-extrabold"><Clock className="w-5 h-5 text-amber-700 inline mr-1" />{timeLeft}s</div>
             </div>
             <div className="p-4 rounded-2xl bg-white border border-slate-200">
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Score</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Score</div>
               <div className="text-2xl sm:text-3xl font-extrabold text-indigo-600">{score}</div>
             </div>
             <div className="p-4 rounded-2xl bg-white border border-slate-200">
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Difficulty</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Difficulty</div>
               <div className="text-sm sm:text-base font-extrabold text-slate-700 capitalize mt-1">
                 <span className="bg-indigo-50 text-indigo-700 px-2 py-0.5 rounded-full border border-indigo-100">
                   {MIND_DIFFICULTIES[difficulty].name} ({MIND_DIFFICULTIES[difficulty].multiplier}×)
@@ -208,15 +208,15 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
               </div>
             </div>
             <div className="p-4 rounded-2xl bg-white border border-slate-200">
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Streak</div>
-              <div className="text-2xl sm:text-3xl font-extrabold text-emerald-600"><Flame className="w-5 h-5 text-emerald-500 fill-emerald-500 inline mr-1" />{currentStreak}</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Streak</div>
+              <div className="text-2xl sm:text-3xl font-extrabold text-emerald-700"><Flame className="w-5 h-5 text-emerald-500 fill-emerald-500 inline mr-1" />{currentStreak}</div>
             </div>
           </div>
 
           <div className={`p-8 sm:p-12 rounded-3xl border text-center space-y-6 bg-white ${
             feedback === 'correct' ? 'border-emerald-300 ring-2 ring-emerald-200' : feedback === 'incorrect' ? 'border-rose-300 ring-2 ring-rose-200' : 'border-slate-200 shadow-xs'
           }`}>
-            <div className="text-xs font-bold text-slate-400 uppercase tracking-widest">Evaluate & Tap</div>
+            <div className="text-xs font-bold text-slate-500 uppercase tracking-widest">Evaluate & Tap</div>
             <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-relaxed max-w-xl mx-auto">{currentQuestion.prompt}</div>
 
             <div className={`grid gap-3 max-w-xl mx-auto ${currentQuestion.options.length === 2 ? 'grid-cols-2' : 'grid-cols-2'}`}>
@@ -227,7 +227,7 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
                   className={`py-4 px-6 rounded-2xl font-extrabold text-base sm:text-lg border transition-all ${
                     selectedOption === idx
                       ? idx === currentQuestion.correctIndex
-                        ? 'bg-emerald-600 text-white border-emerald-600'
+                        ? 'bg-emerald-700 text-white border-emerald-700'
                         : 'bg-rose-600 text-white border-rose-600'
                       : 'bg-slate-50 hover:bg-indigo-50 border-slate-200 text-slate-900 hover:border-indigo-200'
                   }`}
@@ -250,29 +250,29 @@ export const NumberSenseGame: React.FC<NumberSenseGameProps> = ({ onBack }) => {
             <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900">Number Sense Summary</h2>
           </div>
           <div className="p-6 rounded-2xl bg-slate-50 border border-slate-200 max-w-sm mx-auto space-y-1">
-            <div className="text-xs font-bold text-slate-400 uppercase">Final Score</div>
+            <div className="text-xs font-bold text-slate-500 uppercase">Final Score</div>
             <div className="text-5xl font-black text-indigo-600">{score}</div>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-2xl mx-auto">
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
               <CheckCircle2 className="w-5 h-5 text-emerald-500 mx-auto" />
               <div className="text-xl font-black text-slate-900">{correctCount}</div>
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Correct</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Correct</div>
             </div>
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
-              <XCircle className="w-5 h-5 text-rose-500 mx-auto" />
+              <XCircle className="w-5 h-5 text-rose-700 mx-auto" />
               <div className="text-xl font-black text-slate-900">{incorrectCount}</div>
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Incorrect</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Incorrect</div>
             </div>
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
               <Target className="w-5 h-5 text-indigo-500 mx-auto" />
               <div className="text-xl font-black text-slate-900">{accuracyPercentage}%</div>
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Accuracy</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Accuracy</div>
             </div>
             <div className="p-4 rounded-2xl bg-white border border-slate-200 text-center space-y-1">
               <Flame className="w-5 h-5 text-emerald-500 fill-emerald-500 mx-auto" />
               <div className="text-xl font-black text-slate-900">{bestStreak}</div>
-              <div className="text-[10px] font-bold text-slate-400 uppercase">Best Streak</div>
+              <div className="text-[10px] font-bold text-slate-600 uppercase">Best Streak</div>
             </div>
           </div>
           <PersonalBestPanel gameId="number-sense" variant={difficulty} mode="result" value={score} />

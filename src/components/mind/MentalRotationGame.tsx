@@ -141,9 +141,9 @@ export const MentalRotationGame: React.FC<MentalRotationGameProps> = ({ onBack }
           </div>
 
           <div className="space-y-3">
-            <h1 className="text-3xl font-black text-slate-900 tracking-tight">
+            <h2 className="text-3xl font-black text-slate-900 tracking-tight">
               Mental Rotation Challenge
-            </h1>
+            </h2>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
               Based on the Shepard &amp; Metzler visuospatial paradigm. Compare two geometric figures.
               Determine whether the right figure is an <strong>Identical Rotation</strong> or a <strong>Mirror Reflection</strong>.
@@ -194,12 +194,12 @@ export const MentalRotationGame: React.FC<MentalRotationGameProps> = ({ onBack }
             <div className="text-center h-6">
               {gameState === 'round-feedback' ? (
                 <span className={`text-xs font-extrabold uppercase tracking-widest ${
-                  lastAnswerCorrect ? 'text-emerald-600' : 'text-rose-600'
+                  lastAnswerCorrect ? 'text-emerald-700' : 'text-rose-700'
                 }`}>
                   {lastAnswerCorrect ? 'Correct Assessment!' : currentTrial.isMirrored ? 'Incorrect: Was Mirror Reflection' : 'Incorrect: Was Identical Rotation'}
                 </span>
               ) : (
-                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-400">
+                <span className="text-xs font-extrabold uppercase tracking-widest text-slate-500">
                   Can Shape B be rotated to match Shape A?
                 </span>
               )}
@@ -208,7 +208,7 @@ export const MentalRotationGame: React.FC<MentalRotationGameProps> = ({ onBack }
             <div className="grid grid-cols-2 gap-4">
               {/* Figure A: Base */}
               <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 flex flex-col items-center justify-center space-y-3 min-h-[220px]">
-                <span className="text-xs font-extrabold uppercase text-slate-400">Reference (0°)</span>
+                <span className="text-xs font-extrabold uppercase text-slate-500">Reference (0°)</span>
                 <div className="w-36 h-36 flex items-center justify-center">
                   {renderBlocksSvg(currentTrial.baseBlocks, 0, false)}
                 </div>
@@ -260,14 +260,14 @@ export const MentalRotationGame: React.FC<MentalRotationGameProps> = ({ onBack }
 
           <div className="grid grid-cols-2 gap-4">
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Accuracy</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Accuracy</span>
               <p className="text-3xl font-black text-indigo-600 mt-1">
                 {Math.round((correctCount / TOTAL_ROUNDS) * 100)}%
               </p>
               <span className="text-xs text-slate-500">{correctCount} of {TOTAL_ROUNDS} trials</span>
             </div>
             <div className="bg-slate-50 border border-slate-200 rounded-2xl p-4 text-center">
-              <span className="text-[10px] font-extrabold text-slate-400 uppercase">Score</span>
+              <span className="text-[10px] font-extrabold text-slate-600 uppercase">Score</span>
               <p className="text-3xl font-black text-slate-900 mt-1">{score}</p>
               <span className="text-xs text-slate-500">points with speed bonus</span>
             </div>

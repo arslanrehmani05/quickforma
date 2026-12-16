@@ -90,8 +90,8 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
     setCorrectRejections(0);
     setReactionTimes([]);
     setFeedback(null);
-
-    nextTrial();
+    // The first trial is started by the effect below once the state is 'playing'. Starting it here would schedule
+    // its timer before the effect's cleanup runs, and that cleanup clears it, leaving the first stimulus stuck.
   };
 
   // Response trigger (tap or space)
@@ -131,6 +131,7 @@ export const GoNoGoGame: React.FC<GoNoGoGameProps> = ({ onBack }) => {
   // Game timer
   useEffect(() => {
     if (gameState === 'playing') {
+      nextTrial();
       gameTimerRef.current = setInterval(() => {
         setTimeLeft((prev) => {
           if (prev <= 1) {

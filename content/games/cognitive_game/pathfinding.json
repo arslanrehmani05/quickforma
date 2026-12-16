@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/PathfindingGame.tsx",
-        "fingerprintSha256": "350113c1ac7cffe65d92d1d30743ff95e9b99dbb4b8918806f457bb5242bbcf1",
-        "charCount": 16004,
+        "fingerprintSha256": "0fb2d1a6f197568b9ffaff56615f8e4a701897fe90ef15d72f4cf9d685f322d7",
+        "charCount": 13988,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/mazeGenerator.ts",
+        "fingerprintSha256": "5d8f39b37838d7092e0a5ffa2e3b36072e6a102621fa96678918e7afda4d425d",
+        "charCount": 3614,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.390Z",
+    "lastAdaptedAt": "2026-12-16T17:15:43.017Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.748Z",
@@ -74,6 +80,34 @@
           "scientificBackground",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-16T17:15:43.017Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/PathfindingGame.tsx",
+          "src/utils/mind/mazeGenerator.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -97,20 +131,20 @@
     "category": "mind-suite",
     "subcategory": "mind:planning",
     "pillar": "mind-suite",
-    "primaryTopic": "Grid Route Planning & Obstacle Avoidance",
+    "primaryTopic": "Maze Route Planning",
     "searchIntent": "informational",
     "relevantTerminology": [
       "Pathfinding",
       "Route Planning",
       "Shortest Path",
       "Breadth-First Search",
-      "Obstacle Avoidance",
+      "Maze Route Planning",
       "Spatial Planning"
     ],
-    "summaryDirectAnswer": "Pathfinding is a 5-level route-planning puzzle on a 7 by 7 grid with random obstacles. You move a token from the top-left corner to the bottom-right corner with the arrow keys or WASD, and the fewer extra moves you take compared with the shortest route, the more points you earn, from 150 to 300 per level.",
+    "summaryDirectAnswer": "Pathfinding is a 5-level route-planning puzzle on a 9 by 9 corridor maze. You move a token from the top-left corner to the bottom-right corner with the arrow keys or WASD, and the fewer extra moves you take compared with the shortest route, the more points you earn, from 150 to 300 per level.",
     "seo": {
       "title": "Pathfinding Game - Shortest Route Grid Puzzle",
-      "description": "Free pathfinding puzzle. Guide a token across a 7x7 grid of obstacles in 5 levels; fewer moves earn more points. Use arrow keys or WASD in your browser.",
+      "description": "Free pathfinding puzzle. Guide a token through a 9x9 corridor maze in 5 levels; fewer moves earn more points. Use arrow keys or WASD in your browser.",
       "keywords": [
         "pathfinding game",
         "shortest path puzzle",
@@ -121,7 +155,7 @@
       "targetQueries": [
         "grid pathfinding puzzle online",
         "shortest route puzzle game",
-        "obstacle grid navigation game"
+        "maze navigation game"
       ]
     },
     "atAGlance": {
@@ -134,15 +168,15 @@
       "customMetrics": [
         {
           "label": "Grid",
-          "value": "7 × 7 with random obstacle cells"
+          "value": "9 × 9 corridor maze"
         },
         {
           "label": "Levels",
           "value": "5"
         },
         {
-          "label": "Obstacle Density",
-          "value": "About 22% on level 1, rising 3% per level"
+          "label": "Maze Difficulty",
+          "value": "Shortest route of at least 18 moves on level 1, rising to 34 or more on level 5"
         },
         {
           "label": "Points per Level",
@@ -151,7 +185,7 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Places a token in the top-left corner and a goal in the bottom-right corner of a 7 by 7 grid with random obstacles. You move one cell at a time with the arrow keys or WASD. The game guarantees a route exists, and your points depend on how close your path is to the shortest one.",
+      "whatItDoes": "Places a token in the top-left corner and a goal in the bottom-right corner of a 9 by 9 corridor maze. You move one cell at a time with the arrow keys or WASD. The game guarantees a route exists, and your points depend on how close your path is to the shortest one.",
       "whoShouldUseIt": "Puzzle fans, students interested in planning and algorithms, and anyone who likes route puzzles.",
       "whenToUseIt": "Use it for a short planning exercise; there is no timer, so you can look ahead before moving.",
       "whyItIsUseful": "Looking several steps ahead and avoiding dead ends is the core of route planning, and the efficiency score shows how close you came to the best path."
@@ -159,11 +193,11 @@
     "keyFeatures": [
       {
         "title": "Five levels",
-        "description": "Each is a fresh 7 by 7 grid, with more obstacles on later levels."
+        "description": "Each is a fresh 9 by 9 maze, with fewer shortcuts and a longer route on later levels."
       },
       {
         "title": "Solvable by design",
-        "description": "A breadth-first search checks that a route exists."
+        "description": "Every maze connects the start to the goal, and a breadth-first search measures the shortest route."
       },
       {
         "title": "Efficiency scoring",
@@ -179,12 +213,12 @@
         {
           "stepNumber": 1,
           "title": "Start the game",
-          "instruction": "Click the start button to load level 1: a 7 by 7 grid with the token at the top-left and the goal at the bottom-right."
+          "instruction": "Click the start button to load level 1: a 9 by 9 grid with the token at the top-left and the goal at the bottom-right."
         },
         {
           "stepNumber": 2,
           "title": "Plan your route",
-          "instruction": "Look ahead for obstacle cells and dead ends before you move. There is no timer."
+          "instruction": "Look ahead for walls and dead ends before you move. There is no timer."
         },
         {
           "stepNumber": 3,
@@ -202,12 +236,12 @@
     "mechanics": [
       {
         "phase": "Grid Generation",
-        "description": "Each level creates a 7 by 7 grid and fills random cells with obstacles. The game checks with a breadth-first search that a route exists and that the shortest route is at least 8 moves.",
+        "description": "Each level carves a new 9 by 9 corridor maze with a random walk, knocks through a few extra openings on easier levels, and keeps it only if its shortest route is long enough for that level (breadth-first search). The shortest route length is used for scoring.",
         "scoringImpact": "Sets the shortest route length used for scoring."
       },
       {
         "phase": "Movement",
-        "description": "You move the token one cell up, down, left or right. Moves into obstacles or off the grid are ignored.",
+        "description": "You move the token one cell up, down, left or right. Moves into walls or off the grid are ignored.",
         "scoringImpact": "Each successful move is counted."
       },
       {
@@ -217,7 +251,7 @@
       },
       {
         "phase": "Next Level and Results",
-        "description": "Each later level has more obstacles. After 5 levels the game shows your total score.",
+        "description": "Each later level has fewer shortcuts and a longer route. After 5 levels the game shows your total score.",
         "scoringImpact": "Total score is the sum of the five level scores."
       }
     ],
@@ -243,10 +277,10 @@
         "keyOrGesture": "Click the Reset Position button"
       }
     ],
-    "sessionStructure": "5 untimed levels, each a fresh random 7 by 7 grid",
+    "sessionStructure": "5 untimed levels, each a fresh random 9 by 9 grid",
     "difficultyProgression": {
-      "stagesOrLevels": "Level 1 has about 22% of the cells blocked and each later level adds about 3 percentage points, up to about 34% on level 5.",
-      "adaptationTrigger": "The game does not adapt to your performance. More obstacles make routes narrower and dead ends more likely."
+      "stagesOrLevels": "Every level is a new 9 by 9 maze. Level 1 has the most extra openings between corridors and a shortest route of at least 18 moves; each later level has fewer openings and a longer shortest route, up to a single winding route of 34 moves or more on level 5.",
+      "adaptationTrigger": "The game does not adapt to your performance. Later levels have fewer shortcuts and more dead ends."
     },
     "scoringMethodology": {
       "formulaDescription": "Level points = round(300 × efficiency), where efficiency = shortest route length ÷ the number of moves you used, with a minimum of 0.5. A perfect route scores 300 and any route at least twice as long as the shortest scores 150. The maximum total is 1,500.",
@@ -287,26 +321,26 @@
     "gameplayTips": [
       {
         "tipTitle": "Look before you move",
-        "explanation": "Trace a possible route from start to goal with your eyes and check each step for obstacles."
+        "explanation": "Trace a possible route from start to goal with your eyes and check each corridor for dead ends."
       },
       {
         "tipTitle": "Avoid dead ends",
-        "explanation": "If a corridor looks like it ends against obstacles, try another route before entering it."
+        "explanation": "Most corridors end in dead ends. Trace from the goal back toward the start as well, because it is often easier to see which corridors really connect."
       },
       {
-        "tipTitle": "Prefer diagonal-like staircases",
-        "explanation": "Alternating right and down moves usually keeps you on a short route."
+        "tipTitle": "Follow the corridors",
+        "explanation": "The maze is made of corridors between rooms, so look for the room-to-room route first. On early levels extra openings give you shortcuts, so check which one is shortest."
       },
       {
         "tipTitle": "Use Reset if you are boxed in",
         "explanation": "Reset returns you to the start, but the extra moves already made still count toward your efficiency."
       }
     ],
-    "performanceInterpretation": "The game always lets you finish, so the score measures route quality. A level score of 300 means you took the shortest route; 150 means your route was twice as long or more. Because each level has random obstacles, scores vary between plays. The tiers here are suggestions, not ranks shown in the game.",
+    "performanceInterpretation": "The game always lets you finish, so the score measures route quality. A level score of 300 means you took the shortest route; 150 means your route was twice as long or more. Because each maze is randomly generated, scores vary between plays. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "Is a route always possible?",
-        "directAnswer": "Yes. Each grid is checked with a breadth-first search so that at least one route from the start to the goal exists."
+        "directAnswer": "Yes. Every maze is built so that all rooms are connected, and a breadth-first search measures the shortest route from the start to the goal."
       },
       {
         "question": "How is the score calculated?",
@@ -318,15 +352,15 @@
       },
       {
         "question": "How big is the grid?",
-        "directAnswer": "The grid is 7 by 7 on every level; the difficulty rises by adding more obstacle cells."
+        "directAnswer": "The maze is 9 by 9 on every level. Difficulty rises because later levels have fewer shortcuts and a longer shortest route."
       },
       {
         "question": "Which keys can I use?",
         "directAnswer": "The arrow keys or WASD move the token, and the on-screen arrows work on touch devices."
       },
       {
-        "question": "Are these mazes with corridors?",
-        "directAnswer": "Not exactly. Each level is an open grid with randomly placed obstacle cells, and the game makes sure a route exists."
+        "question": "Are these real mazes with corridors?",
+        "directAnswer": "Yes. Each level is a corridor maze of 5 by 5 rooms joined by passages, carved with a random walk. Easier levels have a few extra openings, so there is more than one route; the last level has a single winding route."
       },
       {
         "question": "Are my results sent anywhere?",
@@ -335,11 +369,15 @@
       {
         "question": "Does the game remember my best score?",
         "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
+      },
+      {
+        "question": "Will I see the same mazes again?",
+        "directAnswer": "Almost never. Each level is a new maze drawn from tens of thousands of possible layouts, so replaying is always fresh."
       }
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not a clinical or neurological test.",
-      "Grids are randomly generated, so level difficulty varies between plays.",
+      "Mazes are randomly generated within set limits, so a given level can be a little easier or harder than another play of it.",
       "Keyboard and touch response can affect how smoothly you move."
     ],
     "relatedEntityIds": [

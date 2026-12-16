@@ -132,3 +132,15 @@ describe('focus challenge: the tempting wrong answer is always on offer', () => 
     } finally { spy.mockRestore(); }
   });
 });
+
+
+describe('arithmetic strategy sessions', () => {
+  it('never repeat the same sum within one session', async () => {
+    const { generateStrategyProblems: gen } = await import('../../src/utils/mind/puzzleGenerators');
+    const rng = seeded(404);
+    for (let i = 0; i < 3000; i++) {
+      const set = gen(6, rng);
+      expect(new Set(set.map((p: any) => p.problemText)).size).toBe(set.length);
+    }
+  });
+});

@@ -20,8 +20,8 @@
       },
       {
         "filePath": "src/utils/mind/puzzleGenerators.ts",
-        "fingerprintSha256": "828e981a3eba2128258467986c3f13ca606511de63c6528d188ea19df8dbc47c",
-        "charCount": 41720,
+        "fingerprintSha256": "3f900bc7cb6571be697cdc694db3dbbc69949afbcc35cb903991d2c19bb2a5a3",
+        "charCount": 42054,
         "role": "secondary_utility"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.407Z",
+    "lastAdaptedAt": "2026-12-16T17:27:59.428Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.765Z",
@@ -64,6 +64,35 @@
       },
       {
         "adaptedAt": "2026-12-16T07:31:25.407Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NonogramGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T17:27:59.428Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",

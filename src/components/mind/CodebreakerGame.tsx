@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { ArrowLeft, Play, RotateCcw, Key, CheckCircle2, XCircle, Award, Delete } from 'lucide-react';
+import { shuffle } from '../../utils/shuffle';
 
 interface CodebreakerGameProps {
   onBack: () => void;
@@ -40,7 +41,7 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
 
   // Generate 4 unique random colors
   const generateSecretCode = (): string[] => {
-    const shuffled = [...PEGS].sort(() => Math.random() - 0.5);
+    const shuffled = shuffle(PEGS);
     return shuffled.slice(0, CODE_LENGTH).map((p) => p.hex);
   };
 

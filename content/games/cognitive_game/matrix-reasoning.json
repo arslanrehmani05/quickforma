@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/MatrixReasoningGame.tsx",
-        "fingerprintSha256": "2d31715babd11df22c2dab1b85d3cbb43c3595076afe84388e3ad9b3fb987c2b",
-        "charCount": 14662,
+        "fingerprintSha256": "fc36ea4c390f825355d9c4ffbbe0aa1c8d84ffa223ea15b681cc6975b5494d35",
+        "charCount": 14672,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/shuffle.ts",
+        "fingerprintSha256": "9029523aa0f4e27b39b3d507afb6d0aeada56f3920551e70f5413cc22719e403",
+        "charCount": 628,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.751Z",
+    "lastAdaptedAt": "2026-12-16T03:50:14.051Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.751Z",
@@ -28,6 +34,34 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/mind/MatrixReasoningGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T03:50:14.051Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/MatrixReasoningGame.tsx",
+          "src/utils/shuffle.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [

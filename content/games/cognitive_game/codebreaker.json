@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/CodebreakerGame.tsx",
-        "fingerprintSha256": "08faa7618be73cd01ecb1dd12e5662c53d664a57ccb1294ae346b7a997c6d987",
-        "charCount": 12875,
+        "fingerprintSha256": "a6e97a7b08318c04f7dfdb43a4180181d56afe329b0f88cfd6931b48cb41a6e8",
+        "charCount": 12894,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/shuffle.ts",
+        "fingerprintSha256": "9029523aa0f4e27b39b3d507afb6d0aeada56f3920551e70f5413cc22719e403",
+        "charCount": 628,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.755Z",
+    "lastAdaptedAt": "2026-12-16T03:50:14.055Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.755Z",
@@ -28,6 +34,34 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/mind/CodebreakerGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T03:50:14.055Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/CodebreakerGame.tsx",
+          "src/utils/shuffle.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [

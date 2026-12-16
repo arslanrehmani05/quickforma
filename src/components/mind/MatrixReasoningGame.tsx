@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { ArrowLeft, Play, RotateCcw, LayoutGrid, CheckCircle2, Award, HelpCircle } from 'lucide-react';
+import { shuffle } from '../../utils/shuffle';
 
 interface MatrixReasoningGameProps {
   onBack: () => void;
@@ -86,9 +87,7 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
     };
 
     const rawOptions = [correctCell, distractor1, distractor2, distractor3];
-    const shuffled = rawOptions
-      .map((opt, i) => ({ opt, isCorrect: i === 0 }))
-      .sort(() => Math.random() - 0.5);
+    const shuffled = shuffle(rawOptions.map((opt, i) => ({ opt, isCorrect: i === 0 })));
 
     const correctIndex = shuffled.findIndex((s) => s.isCorrect);
 

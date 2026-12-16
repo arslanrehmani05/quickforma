@@ -3,6 +3,7 @@ import { GameTopBar } from './GameTopBar';
 import { generateOrdering, type OrderingPuzzle } from '../../utils/mind/puzzleGenerators';
 import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, ArrowDownUp, CheckCircle2, XCircle, Award, MoveUp, MoveDown } from 'lucide-react';
+import { shuffle } from '../../utils/shuffle';
 
 interface SequenceOrderingGameProps {
   onBack: () => void;
@@ -25,7 +26,7 @@ export const SequenceOrderingGame: React.FC<SequenceOrderingGameProps> = ({ onBa
   const startPuzzle = (index: number, set: OrderingPuzzle[] = ORDERING_PUZZLES) => {
     const puzzle = set[index];
     // Shuffle tasks
-    const shuffled = [...puzzle.tasks].sort(() => Math.random() - 0.5);
+    const shuffled = shuffle(puzzle.tasks);
     setCurrentOrder(shuffled);
     setErrorMessage(null);
     setGameState('playing');

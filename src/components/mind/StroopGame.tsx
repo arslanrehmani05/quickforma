@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { ArrowLeft, Play, RotateCcw, Palette, Clock, CheckCircle2, Award, Zap } from 'lucide-react';
+import { shuffle } from '../../utils/shuffle';
 
 interface StroopGameProps {
   onBack: () => void;
@@ -60,7 +61,7 @@ export const StroopGame: React.FC<StroopGameProps> = ({ onBack }) => {
     }
 
     // Shuffle options
-    const options = [...COLOR_PALETTE.map((c) => c.name)].sort(() => Math.random() - 0.5);
+    const options = shuffle(COLOR_PALETTE.map((c) => c.name));
 
     return {
       word: wordDef.name.toUpperCase(),

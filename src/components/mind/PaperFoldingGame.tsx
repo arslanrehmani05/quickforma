@@ -2,27 +2,13 @@ import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, FoldVertical, CheckCircle2, XCircle, Award } from 'lucide-react';
-import { shuffle } from '../../utils/shuffle';
+import { generateFoldingPuzzle, type FoldingPuzzle, type HoleCoord } from '../../utils/mind/foldingGenerator';
 
 interface PaperFoldingGameProps {
   onBack: () => void;
 }
 
 type GameState = 'idle' | 'playing' | 'round-feedback' | 'results';
-
-// Paper is a 4x4 coordinate system (0 to 3 for x and y)
-interface HoleCoord {
-  x: number; // 0, 1, 2, 3
-  y: number; // 0, 1, 2, 3
-}
-
-interface FoldingPuzzle {
-  foldSteps: string[];
-  finalPunch: HoleCoord[];
-  correctUnfolded: HoleCoord[];
-  options: HoleCoord[][];
-  correctIndex: number;
-}
 
 const TOTAL_ROUNDS = 8;
 
@@ -38,100 +24,8 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
 
   const timerRef = useRef<NodeJS.Timeout | null>(null);
 
-  // Generates 1-fold and 2-fold mathematical paper folding puzzles
-  const generatePuzzle = (round: number): FoldingPuzzle => {
-    const isTwoFolds = round >= 3;
-
-    if (!isTwoFolds) {
-      // 1 Fold: Left-to-Right (crease at x=1.5, sheet is on right x in [2,3])
-      const foldSteps = ['1. Fold left half over to the right.'];
-      // Punch a hole in quadrant x in [2,3], y in [0,3]
-      const px = 2 + Math.floor(Math.random() * 2);
-      const py = Math.floor(Math.random() * 4);
-      const punch: HoleCoord[] = [{ x: px, y: py }];
-
-      // Unfolded: original hole (px, py) + mirrored across x=1.5 -> mirroredX = 3 - px
-      const mirroredX = 3 - px;
-      const correctUnfolded: HoleCoord[] = [
-        { x: px, y: py },
-        { x: mirroredX, y: py },
-      ];
-
-      // Generate 3 plausible distractors
-      const opt0 = [...correctUnfolded];
-      const opt1 = [
-        { x: px, y: py },
-        { x: px, y: 3 - py }, // mirrored vertically by mistake
-      ];
-      const opt2 = [
-        { x: px, y: py },
-        { x: mirroredX, y: 3 - py }, // mirrored diagonally
-      ];
-      const opt3 = [
-        { x: px, y: py }, // forgot to mirror
-      ];
-
-      const rawOptions = [opt0, opt1, opt2, opt3];
-      const shuffled = shuffle(rawOptions.map((opt, i) => ({ opt, isCorrect: i === 0 })));
-
-      const correctIndex = shuffled.findIndex((s) => s.isCorrect);
-
-      return {
-        foldSteps,
-        finalPunch: punch,
-        correctUnfolded,
-        options: shuffled.map((s) => s.opt),
-        correctIndex,
-      };
-    } else {
-      // 2 Folds: Fold Left-to-Right (leaves x in [2,3]), then Fold Top-to-Bottom (leaves y in [2,3])
-      const foldSteps = [
-        '1. Fold left half over to the right.',
-        '2. Fold top half down to the bottom.',
-      ];
-      // Punch in bottom-right corner [2,3] x [2,3]
-      const px = 2 + Math.floor(Math.random() * 2);
-      const py = 2 + Math.floor(Math.random() * 2);
-      const punch: HoleCoord[] = [{ x: px, y: py }];
-
-      // 4 symmetric holes upon complete unfolding
-      const mx = 3 - px;
-      const my = 3 - py;
-      const correctUnfolded: HoleCoord[] = [
-        { x: px, y: py },
-        { x: mx, y: py },
-        { x: px, y: my },
-        { x: mx, y: my },
-      ];
-
-      // Distractors
-      const opt0 = [...correctUnfolded];
-      // Only 2 holes
-      const opt1 = [{ x: px, y: py }, { x: mx, y: py }];
-      // Off-axis holes
-      const opt2 = [
-        { x: px, y: py },
-        { x: mx, y: py },
-        { x: px, y: py > 2 ? py - 1 : py + 1 },
-        { x: mx, y: py > 2 ? py - 1 : py + 1 },
-      ];
-      // 3 holes
-      const opt3 = [{ x: px, y: py }, { x: mx, y: py }, { x: px, y: my }];
-
-      const rawOptions = [opt0, opt1, opt2, opt3];
-      const shuffled = shuffle(rawOptions.map((opt, i) => ({ opt, isCorrect: i === 0 })));
-
-      const correctIndex = shuffled.findIndex((s) => s.isCorrect);
-
-      return {
-        foldSteps,
-        finalPunch: punch,
-        correctUnfolded,
-        options: shuffled.map((s) => s.opt),
-        correctIndex,
-      };
-    }
-  };
+  // Puzzles come from a generator that folds the sheet (axis folds, diagonal folds, one or two punches) and checks the answer by folding forward (utils/mind/foldingGenerator.ts).
+  const generatePuzzle = (round: number): FoldingPuzzle => generateFoldingPuzzle(round);
 
   const handleStartGame = () => {
     setRoundIndex(0);
@@ -177,7 +71,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
     };
   }, []);
 
-  const renderSheetGrid = (holes: HoleCoord[], size = 120, isFoldedQuarter = false) => {
+  const renderSheetGrid = (holes: HoleCoord[], size = 120, foldedRegion?: HoleCoord[]) => {
     const cellSize = size / 4;
     return (
       <svg width={size} height={size} className="border border-slate-300 rounded-xl bg-white shadow-xs">
@@ -185,9 +79,9 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
         <line x1={size / 2} y1={0} x2={size / 2} y2={size} stroke="#e2e8f0" strokeDasharray="2,2" />
         <line x1={0} y1={size / 2} x2={size} y2={size / 2} stroke="#e2e8f0" strokeDasharray="2,2" />
 
-        {isFoldedQuarter && (
-          <rect x={size / 2} y={size / 2} width={size / 2} height={size / 2} fill="#e0e7ff" opacity={0.4} />
-        )}
+        {foldedRegion && foldedRegion.map((c) => (
+          <rect key={`r${c.x}-${c.y}`} x={c.x * cellSize} y={c.y * cellSize} width={cellSize} height={cellSize} fill="#e0e7ff" opacity={0.55} />
+        ))}
 
         {/* Holes */}
         {holes.map((h, i) => (
@@ -286,7 +180,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
 
               <div className="flex flex-col items-center justify-center space-y-2">
                 <span className="text-[10px] font-bold text-indigo-600 uppercase">Folded &amp; Punched Sheet:</span>
-                {renderSheetGrid(currentPuzzle.finalPunch, 130, true)}
+                {renderSheetGrid(currentPuzzle.finalPunch, 130, currentPuzzle.foldedRegion)}
               </div>
             </div>
 
@@ -315,7 +209,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
                       className={`p-3 rounded-2xl border-2 bg-white flex flex-col items-center justify-center space-y-2 transition-all active:scale-95 disabled:cursor-default ${borderClass}`}
                     >
                       <span className="text-xs font-bold text-slate-400">Option {String.fromCharCode(65 + idx)}</span>
-                      {renderSheetGrid(option, 90, false)}
+                      {renderSheetGrid(option, 90)}
                     </button>
                   );
                 })}

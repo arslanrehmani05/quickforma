@@ -14,12 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/MentalRotationGame.tsx",
-        "fingerprintSha256": "bb3847c12e9b19a408430388398404d9e17d63992d296d3aad47ab5d2b82e1db",
-        "charCount": 13109,
+        "fingerprintSha256": "3ab8e77d89b5e775f7cc02fa54e284589bbec54a85932cd7f65dc9539ad21633",
+        "charCount": 12762,
         "role": "primary_component"
+      },
+      {
+        "filePath": "src/utils/mind/rotationShapes.ts",
+        "fingerprintSha256": "1990f7f00906f65481603c77b516bd54d8007c683a165ff4dd57adac9d927eaa",
+        "charCount": 1849,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.386Z",
+    "lastAdaptedAt": "2026-12-16T16:51:18.321Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.745Z",
@@ -55,6 +61,34 @@
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
         "modifiedFiles": [
           "src/components/mind/MentalRotationGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T16:51:18.321Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/MentalRotationGame.tsx",
+          "src/utils/mind/rotationShapes.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [
@@ -138,7 +172,7 @@
         },
         {
           "label": "Shapes",
-          "value": "4 flat block shapes (F, L-hook, Z-stepped, T-cross)"
+          "value": "7 flat block shapes (the F, L, N, P, Y and Z pentominoes and an L-hook)"
         },
         {
           "label": "Rotation Angles",
@@ -158,8 +192,8 @@
     },
     "keyFeatures": [
       {
-        "title": "Four flat shapes",
-        "description": "F, L-hook, Z-stepped and T-cross block shapes."
+        "title": "Seven flat shapes",
+        "description": "Seven block shapes, each of which looks different from its own mirror image, so a flipped copy can never be mistaken for a turned one."
       },
       {
         "title": "Seven rotation angles",
@@ -202,7 +236,7 @@
     "mechanics": [
       {
         "phase": "Shape Presentation",
-        "description": "One of four flat block shapes (F, L-hook, Z-stepped or T-cross) is shown with a second copy, rotated by 45°, 90°, 135°, 180°, 225°, 270° or 315°.",
+        "description": "One of seven flat block shapes (the F, L, N, P, Y and Z pentominoes or an L-hook) is shown with a second copy, rotated by 45°, 90°, 135°, 180°, 225°, 270° or 315°.",
         "scoringImpact": "Starts the timer for the speed bonus."
       },
       {
@@ -241,7 +275,7 @@
     ],
     "sessionStructure": "10 rounds with no overall time limit; each round is answered at your own pace and a faster answer earns a larger bonus",
     "difficultyProgression": {
-      "stagesOrLevels": "Single difficulty. Each round picks one of four flat shapes, a random rotation angle from 45° to 315° and a 50% chance of a mirror reflection.",
+      "stagesOrLevels": "Single difficulty. Each round picks one of seven flat shapes, a random rotation angle from 45° to 315° and a 50% chance of a mirror reflection.",
       "adaptationTrigger": "The game does not adapt. Rounds are random, so difficulty varies with the angle and shape."
     },
     "scoringMethodology": {
@@ -335,7 +369,7 @@
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not a formal spatial aptitude test.",
-      "The game uses four flat shapes and 10 rounds, so results are only a rough indication.",
+      "The game uses seven flat shapes and 10 rounds, so results are only a rough indication.",
       "Screen size and viewing conditions can affect how easily shapes can be compared."
     ],
     "relatedEntityIds": [

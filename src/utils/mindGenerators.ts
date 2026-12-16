@@ -214,6 +214,19 @@ const COLOR_PALETTE = [
 
 const SHAPES: ('circle' | 'square' | 'triangle')[] = ['circle', 'square', 'triangle'];
 
+type PaletteColor = { name: string; hex: string };
+
+/**
+ * Four answer options: the correct color, the color that would be the tempting wrong answer (the one the instruction
+ * tells the player to ignore), and random others. Without this the tempting color was missing from about a quarter of
+ * the trials, so those trials had no Stroop interference at all.
+ */
+function colorOptions(target: PaletteColor, tempting: PaletteColor): { text: string; hex: string }[] {
+  const others = COLOR_PALETTE.filter((c) => c.name !== target.name && c.name !== tempting.name);
+  const filler = shuffle(others).slice(0, 2);
+  return shuffle([target, tempting, ...filler].map((c) => ({ text: c.name, hex: c.hex })));
+}
+
 /**
  * Procedural Question Generator for Focus Challenge
  * Attention control, reaction speed, Stroop interference, and dynamic 3-way rule switching.
@@ -290,11 +303,7 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
       const wordText = wordObj.name;
       const colorHex = inkObj.hex;
 
-      const otherColors = COLOR_PALETTE.filter((c) => c.name !== inkObj.name).slice(0, 3);
-      const options = shuffle([
-        { text: inkObj.name, hex: inkObj.hex },
-        ...otherColors.map((c) => ({ text: c.name, hex: c.hex })),
-      ]);
+      const options = colorOptions(inkObj, wordObj);
 
       const correctIndex = options.findIndex((o) => o.text === inkObj.name);
 
@@ -318,11 +327,7 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
       const instructionText = isInkRule ? 'TAP THE INK COLOR' : 'TAP THE WORD MEANING';
       const targetName = isInkRule ? inkObj.name : wordObj.name;
 
-      const otherColors = COLOR_PALETTE.filter((c) => c.name !== targetName).slice(0, 3);
-      const options = shuffle([
-        { text: targetName, hex: isInkRule ? inkObj.hex : wordObj.hex },
-        ...otherColors.map((c) => ({ text: c.name, hex: c.hex })),
-      ]);
+      const options = isInkRule ? colorOptions(inkObj, wordObj) : colorOptions(wordObj, inkObj);
 
       const correctIndex = options.findIndex((o) => o.text === targetName);
 
@@ -358,18 +363,19 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
         targetHex = '#6366F1';
       }
 
-      const candidateOptions = [
-        { text: targetText, hex: targetHex },
-        { text: 'CIRCLE', hex: '#3B82F6' },
-        { text: 'SQUARE', hex: '#10B981' },
-        { text: 'TRIANGLE', hex: '#EF4444' },
-      ].filter((v, idx, arr) => arr.findIndex((t) => t.text === v.text) === idx).slice(0, 4);
-
-      while (candidateOptions.length < 4) {
-        candidateOptions.push({ text: `COLOR-${candidateOptions.length}`, hex: '#64748B' });
-      }
-
-      const options = shuffle(candidateOptions);
+      // Colors as answers for the WORD and INK rules (the tempting wrong answer is always among them); for the SHAPE rule
+      // the three shapes plus the word's color as the tempting extra. (A literal 'COLOR-3' placeholder used to appear as
+      // an option whenever the target shape was one of the fixed three.)
+      const SHAPE_HEX: Record<string, string> = { CIRCLE: '#3B82F6', SQUARE: '#10B981', TRIANGLE: '#EF4444' };
+      const options =
+        ruleType === 'WORD'
+          ? colorOptions(wordObj, inkObj)
+          : ruleType === 'INK'
+          ? colorOptions(inkObj, wordObj)
+          : shuffle([
+              ...SHAPES.map((sh) => ({ text: sh.toUpperCase(), hex: SHAPE_HEX[sh.toUpperCase()] })),
+              { text: wordObj.name, hex: wordObj.hex },
+            ]);
       const correctIndex = options.findIndex((o) => o.text === targetText);
 
       return {

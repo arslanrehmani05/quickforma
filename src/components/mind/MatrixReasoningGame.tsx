@@ -2,27 +2,13 @@ import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, LayoutGrid, CheckCircle2, Award, HelpCircle } from 'lucide-react';
-import { shuffle } from '../../utils/shuffle';
+import { generateMatrixPuzzle, type MatrixCell, type MatrixPuzzle } from '../../utils/mind/matrixGenerator';
 
 interface MatrixReasoningGameProps {
   onBack: () => void;
 }
 
 type GameState = 'idle' | 'playing' | 'round-feedback' | 'results';
-
-interface MatrixCell {
-  shape: 'circle' | 'square' | 'triangle';
-  fill: 'empty' | 'solid';
-  count: number; // 1, 2, or 3
-}
-
-interface MatrixPuzzle {
-  ruleDescription: string;
-  grid: (MatrixCell | null)[][]; // 3x3
-  correctCell: MatrixCell;
-  options: MatrixCell[];
-  correctIndex: number;
-}
 
 const TOTAL_ROUNDS = 8;
 
@@ -38,68 +24,8 @@ export const MatrixReasoningGame: React.FC<MatrixReasoningGameProps> = ({ onBack
 
   const timerRef = useRef<NodeJS.Timeout | null>(null);
 
-  // Generates mathematically verified 3x3 Progressive Matrices
-  const generatePuzzle = (round: number): MatrixPuzzle => {
-    // 3 distinct shapes, fills, and counts
-    const shapes: ('circle' | 'square' | 'triangle')[] = ['circle', 'square', 'triangle'];
-    const fills: ('empty' | 'solid')[] = ['empty', 'solid'];
-
-    // Select row-column relationship type based on round
-    // Pattern: Latin square on shape and progressive count
-    const shapeOffset = round % 3;
-    const grid: (MatrixCell | null)[][] = [];
-
-    for (let r = 0; r < 3; r++) {
-      const row: (MatrixCell | null)[] = [];
-      for (let c = 0; c < 3; c++) {
-        if (r === 2 && c === 2) {
-          row.push(null); // Missing cell
-        } else {
-          const s = shapes[(r + c + shapeOffset) % 3];
-          const count = ((r + c) % 3) + 1; // 1, 2, or 3 dots
-          const fill = (r + c) % 2 === 0 ? 'solid' : 'empty';
-          row.push({ shape: s, count, fill });
-        }
-      }
-      grid.push(row);
-    }
-
-    // Answer for r=2, c=2:
-    const targetShape = shapes[(2 + 2 + shapeOffset) % 3];
-    const targetCount = ((2 + 2) % 3) + 1;
-    const targetFill = (2 + 2) % 2 === 0 ? 'solid' : 'empty';
-    const correctCell: MatrixCell = { shape: targetShape, count: targetCount, fill: targetFill };
-
-    // 3 Distractors
-    const distractor1: MatrixCell = {
-      shape: shapes[(2 + 2 + shapeOffset + 1) % 3], // wrong shape
-      count: targetCount,
-      fill: targetFill,
-    };
-    const distractor2: MatrixCell = {
-      shape: targetShape,
-      count: targetCount === 3 ? 1 : targetCount + 1, // wrong count
-      fill: targetFill,
-    };
-    const distractor3: MatrixCell = {
-      shape: targetShape,
-      count: targetCount,
-      fill: targetFill === 'solid' ? 'empty' : 'solid', // wrong fill
-    };
-
-    const rawOptions = [correctCell, distractor1, distractor2, distractor3];
-    const shuffled = shuffle(rawOptions.map((opt, i) => ({ opt, isCorrect: i === 0 })));
-
-    const correctIndex = shuffled.findIndex((s) => s.isCorrect);
-
-    return {
-      ruleDescription: `Shape cycles systematically across rows; element count increments sequentially from 1 to 3.`,
-      grid,
-      correctCell,
-      options: shuffled.map((s) => s.opt),
-      correctIndex,
-    };
-  };
+  // 3x3 matrices from a rule-based generator that checks every puzzle has exactly one answer (utils/mind/matrixGenerator.ts).
+  const generatePuzzle = (round: number): MatrixPuzzle => generateMatrixPuzzle(round);
 
   const handleStartGame = () => {
     setRoundIndex(0);

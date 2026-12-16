@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { CHIRAL_POLYOMINOES } from '../../utils/mind/rotationShapes';
 import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, RotateCw, CheckCircle2, XCircle, Award } from 'lucide-react';
 
@@ -9,37 +10,8 @@ interface MentalRotationGameProps {
 
 type GameState = 'idle' | 'playing' | 'round-feedback' | 'results';
 
-// Base polyomino shapes defined as 2D coordinate blocks
-const POLYOMINOS: { name: string; blocks: [number, number][] }[] = [
-  // F-shape
-  {
-    name: 'F',
-    blocks: [
-      [0, 0], [0, 1], [0, 2], [1, 0], [1, 1],
-    ],
-  },
-  // L-hook
-  {
-    name: 'L-hook',
-    blocks: [
-      [0, 0], [0, 1], [0, 2], [0, 3], [1, 3], [2, 3],
-    ],
-  },
-  // Z-stepped
-  {
-    name: 'Z-stepped',
-    blocks: [
-      [0, 0], [1, 0], [1, 1], [2, 1], [2, 2],
-    ],
-  },
-  // T-cross
-  {
-    name: 'T-cross',
-    blocks: [
-      [0, 0], [1, 0], [2, 0], [1, 1], [1, 2],
-    ],
-  },
-];
+// Base shapes: all chiral, so a mirrored trial is never secretly the same shape (see utils/mind/rotationShapes.ts).
+const POLYOMINOS = CHIRAL_POLYOMINOES;
 
 interface RotationTrial {
   baseBlocks: [number, number][];

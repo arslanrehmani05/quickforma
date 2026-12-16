@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { PersonalBestPanel } from './PersonalBestPanel';
+import { generateMaze, MAZE_SIZE, type MazeCoord, type MazeLevel } from '../../utils/mind/mazeGenerator';
 import { ArrowLeft, Play, RotateCcw, Compass, ArrowUp, ArrowDown, ArrowLeft as LeftIcon, ArrowRight as RightIcon, Award, CheckCircle2, RefreshCw } from 'lucide-react';
 
 interface PathfindingGameProps {
@@ -9,56 +10,10 @@ interface PathfindingGameProps {
 
 type GameState = 'idle' | 'playing' | 'level-cleared' | 'results';
 
-const GRID_SIZE = 7; // 7x7 grid
+const GRID_SIZE = MAZE_SIZE; // 9x9 grid
 const TOTAL_LEVELS = 5;
 
-interface Coord {
-  r: number;
-  c: number;
-}
-
-interface MazeLevel {
-  start: Coord;
-  goal: Coord;
-  walls: boolean[][];
-  shortestLength: number;
-}
-
-// Breadth-First Search to find shortest path length and guarantee solvability
-const solveBfs = (start: Coord, goal: Coord, walls: boolean[][]): number => {
-  const queue: { r: number; c: number; dist: number }[] = [{ ...start, dist: 0 }];
-  const visited = Array.from({ length: GRID_SIZE }, () => Array(GRID_SIZE).fill(false));
-  visited[start.r][start.c] = true;
-
-  const dr = [-1, 1, 0, 0];
-  const dc = [0, 0, -1, 1];
-
-  while (queue.length > 0) {
-    const cur = queue.shift()!;
-    if (cur.r === goal.r && cur.c === goal.c) {
-      return cur.dist;
-    }
-
-    for (let i = 0; i < 4; i++) {
-      const nr = cur.r + dr[i];
-      const nc = cur.c + dc[i];
-
-      if (
-        nr >= 0 &&
-        nr < GRID_SIZE &&
-        nc >= 0 &&
-        nc < GRID_SIZE &&
-        !walls[nr][nc] &&
-        !visited[nr][nc]
-      ) {
-        visited[nr][nc] = true;
-        queue.push({ r: nr, c: nc, dist: cur.dist + 1 });
-      }
-    }
-  }
-
-  return -1; // Unsolvable
-};
+type Coord = MazeCoord;
 
 export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
   const [gameState, setGameState] = useState<GameState>('idle');
@@ -70,39 +25,8 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
   const [moveCount, setMoveCount] = useState<number>(0);
   const [pathHistory, setPathHistory] = useState<Coord[]>([]);
 
-  const generateSolvableMaze = (level: number): MazeLevel => {
-    let attempts = 0;
-    const start: Coord = { r: 0, c: 0 };
-    const goal: Coord = { r: GRID_SIZE - 1, c: GRID_SIZE - 1 };
-
-    while (attempts < 100) {
-      const walls = Array.from({ length: GRID_SIZE }, () => Array(GRID_SIZE).fill(false));
-      const wallDensity = 0.22 + level * 0.03; // 22% to 34% walls
-
-      for (let r = 0; r < GRID_SIZE; r++) {
-        for (let c = 0; c < GRID_SIZE; c++) {
-          if ((r === start.r && c === start.c) || (r === goal.r && c === goal.c)) continue;
-          if (Math.random() < wallDensity) {
-            walls[r][c] = true;
-          }
-        }
-      }
-
-      const shortest = solveBfs(start, goal, walls);
-      // Valid maze must have a route of at least 8 steps
-      if (shortest >= 8) {
-        return { start, goal, walls, shortestLength: shortest };
-      }
-      attempts++;
-    }
-
-    // Fallback guaranteed maze if random generation fails
-    const fallbackWalls = Array.from({ length: GRID_SIZE }, () => Array(GRID_SIZE).fill(false));
-    fallbackWalls[1][1] = true;
-    fallbackWalls[1][2] = true;
-    fallbackWalls[3][3] = true;
-    return { start, goal, walls: fallbackWalls, shortestLength: 12 };
-  };
+  // Corridor mazes whose shortest route grows from level to level (utils/mind/mazeGenerator.ts).
+  const generateSolvableMaze = (level: number): MazeLevel => generateMaze(level);
 
   const handleStartGame = () => {
     setLevelIndex(0);
@@ -197,7 +121,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
               Pathfinding &amp; Route Optimization
             </h1>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-              Navigate from Start (S) to Goal (G) through obstacle courses. Plan your trajectory carefully — scoring rewards
+              Navigate from Start (S) to Goal (G) through corridor mazes. Plan your trajectory carefully — scoring rewards
               finding the theoretical shortest route with minimal backtracking.
             </p>
           </div>
@@ -209,7 +133,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
               <span className="text-[10px] font-extrabold text-slate-400 uppercase">Grid Dimension</span>
-              <p className="font-bold text-slate-800 text-sm mt-0.5">7×7 Maze</p>
+              <p className="font-bold text-slate-800 text-sm mt-0.5">9×9 Maze</p>
             </div>
             <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200">
               <span className="text-[10px] font-extrabold text-slate-400 uppercase">Progression</span>
@@ -254,7 +178,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
 
           {/* Maze Grid Display */}
           <div className="bg-white border border-slate-200 rounded-3xl p-6 shadow-xs flex flex-col items-center justify-center space-y-6">
-            <div className="grid grid-cols-7 gap-1.5 w-72 h-72 sm:w-80 sm:h-80 select-none">
+            <div className="grid grid-cols-9 gap-1 w-72 h-72 sm:w-80 sm:h-80 select-none">
               {Array.from({ length: GRID_SIZE }).map((_, r) =>
                 Array.from({ length: GRID_SIZE }).map((_, c) => {
                   const isWall = currentMaze.walls[r][c];
@@ -273,7 +197,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
                   return (
                     <div
                       key={`${r}-${c}`}
-                      className={`rounded-xl border flex items-center justify-center text-xs transition-all duration-100 ${bgClass}`}
+                      className={`rounded-xl border flex items-center justify-center text-[10px] sm:text-xs transition-all duration-100 ${bgClass}`}
                     >
                       {isPlayer ? '●' : isGoal ? 'G' : isStart ? 'S' : isVisited && !isWall ? '·' : ''}
                     </div>

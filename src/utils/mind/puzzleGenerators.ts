@@ -350,8 +350,12 @@ const STRATS: ((rng: Rng) => StrategyProblem)[] = [
     return { strategyName: 'Multiply by 99 (times 100, minus once)', problemText: `${a} × 99`, answer: a * 99, options: [a * 100, a * 99 - 100, a * 99 + a], stepsExplanation: [`${a} × 100 = ${a * 100}`, `Subtract one ${a}: ${a * 100} − ${a} = ${a * 99}`] }; },
 ];
 export function generateStrategyProblems(count: number, rng: Rng = Math.random): StrategyProblem[] {
+  const seenText = new Set<string>();
   return sample(rng, STRATS, count).map((f) => {
-    const p = f(rng);
+    // two different strategies can produce the same sum (for example 15 x 15 as 'times 15' and as 'square a number ending in 5'); draw again so one session never repeats a sum
+    let p = f(rng);
+    for (let tries = 0; tries < 10 && seenText.has(p.problemText); tries++) p = f(rng);
+    seenText.add(p.problemText);
     const wrong = [...new Set(p.options.filter((o) => o !== p.answer && Number.isInteger(o) && o > 0))];
     let k = 1; while (wrong.length < 3) { const c = p.answer + k * 10; if (!wrong.includes(c) && c !== p.answer) wrong.push(c); k = k > 0 ? -k : -k + 1; }
     return { ...p, problemText: `Calculate: ${p.problemText}`, options: shuffle(rng, [p.answer, ...wrong.slice(0, 3)]) };

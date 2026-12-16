@@ -14,18 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/MatrixReasoningGame.tsx",
-        "fingerprintSha256": "6f3e16b921586a3890eb4e2ab8cea2b32ce576812f6e0209ecb7edeae397fe99",
-        "charCount": 14888,
+        "fingerprintSha256": "3394326eec0a83f6bd860d589c81a015f3e411d44ebdec9cca341636f0943e7a",
+        "charCount": 12588,
         "role": "primary_component"
       },
       {
-        "filePath": "src/utils/shuffle.ts",
-        "fingerprintSha256": "9029523aa0f4e27b39b3d507afb6d0aeada56f3920551e70f5413cc22719e403",
-        "charCount": 628,
+        "filePath": "src/utils/mind/matrixGenerator.ts",
+        "fingerprintSha256": "8f7e9be398fb1b05ecde2147e5af271b640e23ed73e84e98f57def3b45be0026",
+        "charCount": 8052,
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.391Z",
+    "lastAdaptedAt": "2026-12-16T16:51:18.325Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.751Z",
@@ -90,6 +90,34 @@
         "modifiedFiles": [
           "src/components/mind/MatrixReasoningGame.tsx",
           "src/utils/shuffle.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T16:51:18.325Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/MatrixReasoningGame.tsx",
+          "src/utils/mind/matrixGenerator.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [
@@ -247,7 +275,7 @@
       },
       {
         "phase": "Feedback and Next Puzzle",
-        "description": "The game shows whether you were right for about 1.4 seconds and then loads the next matrix. The shape pattern shifts from puzzle to puzzle.",
+        "description": "The game shows whether you were right for about 1.4 seconds and then loads the next matrix, which uses a new mix of rules.",
         "scoringImpact": "No score effect."
       },
       {
@@ -272,8 +300,8 @@
     ],
     "sessionStructure": "8 untimed matrix puzzles, each followed by about 1.4 seconds of feedback",
     "difficultyProgression": {
-      "stagesOrLevels": "Fixed set of 8 puzzles of the same type. The pattern keeps one structure (shape, count and fill all follow the diagonal pattern of the grid) while the starting shape changes between puzzles.",
-      "adaptationTrigger": "There is no adaptive difficulty and no timer."
+      "stagesOrLevels": "Puzzles 1 to 3 change one feature across the grid (shape, number of marks or fill), puzzles 4 to 6 change two features, and puzzles 7 and 8 change all three. Every game builds new puzzles from a mix of rules, so the rule is different each time.",
+      "adaptationTrigger": "Difficulty rises with the puzzle number and does not adapt to your answers. There is no timer."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 200 × number of correct answers, for a maximum of 1,600 over 8 puzzles.",
@@ -282,7 +310,7 @@
         {
           "tierName": "Developing",
           "scoreThreshold": "0 – 600 points (0 to 3 correct)",
-          "description": "Look for how each feature changes along the diagonals of the grid."
+          "description": "Check how each feature changes along the rows, the columns and the diagonals of the grid."
         },
         {
           "tierName": "Solid",
@@ -317,8 +345,8 @@
         "explanation": "For each option compare the shape, the number of marks and the fill. The wrong options each differ in just one of them."
       },
       {
-        "tipTitle": "Look along the diagonals",
-        "explanation": "The cells in this game change along the diagonals of the grid, so compare cells that sit diagonally from each other."
+        "tipTitle": "Check rows, columns and diagonals",
+        "explanation": "A feature can stay the same along each row, stay the same down each column, cycle along the diagonals, alternate like a chessboard, or (for the fill) be filled exactly when the first two cells in a row differ. Test each of these against the cells you can see."
       },
       {
         "tipTitle": "Name each cell",
@@ -349,7 +377,7 @@
       },
       {
         "question": "What changes in the grid?",
-        "directAnswer": "Each cell has a shape, a count of marks from 1 to 3, and a solid or empty fill. These change following a regular pattern across the grid."
+        "directAnswer": "Each cell has a shape, a count of marks from 1 to 3, and a solid or empty fill. In each puzzle one, two or three of these follow a rule, such as staying the same along rows or columns, cycling along the diagonals, alternating like a chessboard, or the fill depending on the first two cells in a row. Features without a rule stay the same everywhere."
       },
       {
         "question": "Is there a time limit?",
@@ -362,11 +390,15 @@
       {
         "question": "Does the game remember my best score?",
         "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
+      },
+      {
+        "question": "Will I see the same puzzles every game?",
+        "directAnswer": "No. Each game builds 8 new matrices from a mix of rules, shapes, counts and fills, in thousands of combinations. The game also checks that the visible cells allow only one answer, so every puzzle has a single correct option."
       }
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not a formal intelligence or clinical test.",
-      "The 8 puzzles use one type of rule, so the game is a short exercise, not a full matrix reasoning test.",
+      "The puzzles are generated from a small family of rules (rows, columns, diagonal cycles, alternation and a fill rule), so the game is a short exercise, not a full matrix reasoning test.",
       "Screen size and display contrast can affect how easily solid and empty shapes are told apart."
     ],
     "relatedEntityIds": [

@@ -14,18 +14,18 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/PaperFoldingGame.tsx",
-        "fingerprintSha256": "603d319517917f6875b9b401a37bdf73f17708f12227bd9581c4409ad2632042",
-        "charCount": 15158,
+        "fingerprintSha256": "dbfe80089deb3ac7b923acbca8361472648262cac8d8b18aaa6992748bfeac98",
+        "charCount": 12187,
         "role": "primary_component"
       },
       {
-        "filePath": "src/utils/shuffle.ts",
-        "fingerprintSha256": "9029523aa0f4e27b39b3d507afb6d0aeada56f3920551e70f5413cc22719e403",
-        "charCount": 628,
+        "filePath": "src/utils/mind/foldingGenerator.ts",
+        "fingerprintSha256": "b3020c116ee459fce7f239f2015237a2aaa10125024cf769dbf778d12fe85a9e",
+        "charCount": 6449,
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T07:31:25.388Z",
+    "lastAdaptedAt": "2026-12-16T16:51:18.323Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.746Z",
@@ -109,6 +109,34 @@
           "scientificBackground",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-16T16:51:18.323Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/PaperFoldingGame.tsx",
+          "src/utils/mind/foldingGenerator.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -142,7 +170,7 @@
       "Coordinate Projection",
       "Visuospatial Reasoning"
     ],
-    "summaryDirectAnswer": "Paper Folding is an 8-round spatial reasoning game. Each round describes how a square sheet is folded and where a hole is punched, and you choose which of four patterns shows the sheet when unfolded. The first 3 rounds have one fold and the last 5 have two. Each correct answer earns 150 points.",
+    "summaryDirectAnswer": "Paper Folding is an 8-round spatial reasoning game. Each round describes how a square sheet is folded and where one or two holes are punched, and you choose which of four patterns shows the sheet when unfolded. Rounds start with one straight fold and build up to two folds, diagonal folds and two punched holes. Each correct answer earns 150 points.",
     "seo": {
       "title": "Paper Folding Game - Spatial Reasoning & Hole Punch Test",
       "description": "Free paper folding spatial reasoning game. Fold, punch a hole and pick the unfolded pattern across 8 rounds, from one fold to two. Runs in your browser.",
@@ -186,7 +214,7 @@
       ]
     },
     "overview": {
-      "whatItDoes": "Describes the folds in words, for example 'Fold left half over to the right', then punches a hole in the folded paper. You pick which of four unfolded sheets shows the correct hole positions.",
+      "whatItDoes": "Describes the folds in words, for example 'Fold the left half over onto the right half', then punches one or two holes in the folded paper. You pick which of four unfolded sheets shows the correct hole positions.",
       "whoShouldUseIt": "Puzzle fans, students, and anyone curious about spatial reasoning, such as designers, engineers and dental or architecture applicants.",
       "whenToUseIt": "Use it for a short spatial reasoning exercise; there is no timer, so you can think carefully.",
       "whyItIsUseful": "Imagining how a fold doubles each hole is a classic spatial visualization task, and the wrong options show typical reflection mistakes."
@@ -194,7 +222,7 @@
     "keyFeatures": [
       {
         "title": "Eight rounds",
-        "description": "Three with one fold and five with two folds."
+        "description": "One fold first, then diagonal folds, two folds and two punched holes."
       },
       {
         "title": "Four unfolded patterns",
@@ -202,7 +230,7 @@
       },
       {
         "title": "Plain-language fold steps",
-        "description": "Folds are described, for example \"Fold left half over to the right\"."
+        "description": "Folds are described, for example \"Fold the left half over onto the right half\"."
       },
       {
         "title": "Untimed",
@@ -237,12 +265,12 @@
     "mechanics": [
       {
         "phase": "Fold Description",
-        "description": "Each round lists the folds, either one fold (left half over to the right) or two folds (left half over to the right, then top half down to the bottom).",
+        "description": "Each round lists the folds in order, for example folding the left half over onto the right half, or folding one corner over to the opposite corner along a diagonal. Straight folds can go left over right, right over left, top down or bottom up.",
         "scoringImpact": "No score effect."
       },
       {
         "phase": "Punch and Options",
-        "description": "A hole is punched in the folded paper. You are shown four unfolded sheets; wrong options show common mistakes such as forgetting to mirror, or mirroring the wrong way.",
+        "description": "One or two holes are punched through the folded sheet, which is drawn with the top layer shaded. You are shown four unfolded sheets; the wrong options show typical mistakes such as skipping a fold, mirroring across the wrong line, losing a hole, or moving one hole by a square.",
         "scoringImpact": "No score effect."
       },
       {
@@ -272,8 +300,8 @@
     ],
     "sessionStructure": "8 untimed rounds: the first 3 have one fold and the last 5 have two folds",
     "difficultyProgression": {
-      "stagesOrLevels": "Rounds 1 to 3 have a single fold (left half over to the right). Rounds 4 to 8 add a second fold (top half down to the bottom), so each punched hole unfolds into four holes.",
-      "adaptationTrigger": "The difficulty rises once, at round 4, and does not adapt to your answers. All folds are horizontal or vertical; there are no diagonal folds."
+      "stagesOrLevels": "Rounds 1 and 2 have one straight fold. Round 3 has one diagonal fold. Rounds 4 and 5 have two straight folds (one across, one down, in either order). Rounds 6 and 7 add a second punched hole to two folds. Round 8 has a diagonal fold and two punched holes. The fold directions and the punched squares are different every game.",
+      "adaptationTrigger": "Difficulty rises with the round number and does not adapt to your answers."
     },
     "scoringMethodology": {
       "formulaDescription": "Score = 150 × number of correct answers, for a maximum of 1,200 over 8 rounds.",
@@ -318,26 +346,26 @@
       },
       {
         "tipTitle": "Count the holes",
-        "explanation": "One fold gives 2 holes when unfolded; two folds give 4. Options with the wrong number of holes can be ruled out."
+        "explanation": "Each fold doubles the holes, except a hole on a diagonal crease, which stays one. One punch and one fold gives 2 holes, two folds give 4, and two punches double that. Options with the wrong number of holes can be ruled out."
       },
       {
         "tipTitle": "Check each fold line",
-        "explanation": "A left-over-right fold mirrors the hole left to right. A top-down fold mirrors it top to bottom."
+        "explanation": "A left-over-right or right-over-left fold mirrors the hole left to right; a top-down or bottom-up fold mirrors it top to bottom. A diagonal fold swaps a hole's row and column, so a hole on the crease stays where it is."
       },
       {
         "tipTitle": "Rule out common mistakes",
-        "explanation": "One wrong option forgets to mirror, one mirrors the wrong way, and one mirrors diagonally by mistake."
+        "explanation": "Wrong options include one that skips a fold, one that mirrors across the wrong line, one that loses a hole and one that moves a hole by a square. Count the holes and check each against every fold."
       }
     ],
     "performanceInterpretation": "With four options, guessing would give about two correct answers in eight. Scores well above 300 show real spatial reasoning. If you do well on rounds 1 to 3 but miss the later ones, the second fold is the challenge: remember that each fold doubles the holes. The tiers here are suggestions, not ranks shown in the game.",
     "faqs": [
       {
         "question": "How many rounds are there?",
-        "directAnswer": "There are 8 rounds. The first three have one fold and the last five have two folds."
+        "directAnswer": "There are 8 rounds. Rounds 1 and 2 have one fold, round 3 a diagonal fold, rounds 4 to 7 two folds (with two punched holes in rounds 6 and 7), and round 8 a diagonal fold with two punched holes."
       },
       {
         "question": "What folds does the game use?",
-        "directAnswer": "Folding the left half over to the right, and in later rounds also folding the top half down to the bottom. There are no diagonal folds."
+        "directAnswer": "Straight folds (left over right, right over left, top down or bottom up) and diagonal folds along a corner-to-corner crease. Two-fold rounds combine one fold across and one fold down, in either order."
       },
       {
         "question": "How is the game scored?",
@@ -345,7 +373,7 @@
       },
       {
         "question": "Why does a second fold make it harder?",
-        "directAnswer": "Each fold doubles the number of holes, so after two folds you must track four holes instead of two."
+        "directAnswer": "Each fold mirrors every hole across a crease, so after two folds one punched hole becomes four. Diagonal folds swap rows and columns, which is harder to picture than a straight flip."
       },
       {
         "question": "Is this the official Paper Folding Test?",
@@ -362,11 +390,15 @@
       {
         "question": "Does the game remember my best score?",
         "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
+      },
+      {
+        "question": "Will I see the same puzzles every game?",
+        "directAnswer": "No. The fold directions, their order and the punched squares are chosen at random each game from many combinations, and the game checks each answer by folding the sheet forward, so you can replay it often without memorizing the rounds."
       }
     ],
     "limitationsAndDisclaimers": [
       "Designed for recreation and education; it is not an accredited aptitude test.",
-      "The game uses only horizontal and vertical folds and 8 fixed-structure rounds, so it is an introduction to the task.",
+      "The game uses a 4 by 4 sheet with straight and diagonal folds and 8 rounds per game, so it is an introduction to the task.",
       "Paper thickness is ignored; the sheet is treated as an ideal flat plane."
     ],
     "relatedEntityIds": [

@@ -105,3 +105,30 @@ describe('puzzle generators: every puzzle is solvable and checked', () => {
     }
   });
 });
+
+describe('focus challenge: the tempting wrong answer is always on offer', () => {
+  it('Stroop-style trials always include the color the instruction says to ignore, and options are clean', async () => {
+    const { generateFocusQuestion } = await import('../../src/utils/mindGenerators');
+    const { vi } = await import('vitest');
+    const rng = seeded(77);
+    const spy = vi.spyOn(Math, 'random').mockImplementation(() => rng());
+    try {
+      for (const d of ['easy', 'medium', 'hard', 'expert'] as const) {
+        for (let i = 0; i < 3000; i++) {
+          const q: any = generateFocusQuestion(d, i);
+          const texts = q.options.map((o: any) => o.text);
+          expect(new Set(texts).size, `${d}: ${texts}`).toBe(4);
+          expect(texts.some((t: string) => /COLOR-\d/.test(t)), `${d}: ${texts}`).toBe(false);
+          expect(q.options[q.correctIndex]).toBeTruthy();
+          const ink = /INK/.test(q.instructionText);
+          const word = /WORD/.test(q.instructionText);
+          if (d !== 'easy' && ink) expect(texts, `${d} ink rule ${q.wordText}`).toContain(String(q.wordText));
+          if (d !== 'easy' && word) {
+            const inkOption = q.options.find((o: any) => o.hex === q.colorHex);
+            expect(inkOption, `${d} word rule`).toBeTruthy();
+          }
+        }
+      }
+    } finally { spy.mockRestore(); }
+  });
+});

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, Brain, CheckCircle2, XCircle, AlertCircle, Info } from 'lucide-react';
 
 interface DualNBackGameProps {
@@ -238,6 +239,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
             </ul>
           </div>
 
+          <PersonalBestPanel gameId="dual-n-back" variant={String(nLevel)} mode="summary" unit="%" />
           <button
             onClick={handleStart}
             className="w-full sm:w-auto px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -389,6 +391,7 @@ export const DualNBackGame: React.FC<DualNBackGameProps> = ({ onBack }) => {
             <div className="text-2xl font-black text-indigo-700">{accuracyPct}%</div>
           </div>
 
+          <PersonalBestPanel gameId="dual-n-back" variant={String(nLevel)} mode="result" value={accuracyPct} unit="%" />
           <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
             <button
               onClick={handleStart}

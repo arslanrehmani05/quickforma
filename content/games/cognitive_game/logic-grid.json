@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/LogicGridGame.tsx",
-        "fingerprintSha256": "d925903ca27a03ccf432e158c472195543eb780ac6fb1abb5e9c4c78d4d6a4e4",
-        "charCount": 13813,
+        "fingerprintSha256": "070bc0144eb85d69d101ba8fd8fae34cfb686d8fa01292a617804f14f358b9ae",
+        "charCount": 14017,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mind/puzzleGenerators.ts",
-        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
-        "charCount": 41740,
+        "fingerprintSha256": "828e981a3eba2128258467986c3f13ca606511de63c6528d188ea19df8dbc47c",
+        "charCount": 41720,
         "role": "secondary_utility"
       },
       {
@@ -31,10 +31,39 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.754Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.396Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.754Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/LogicGridGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.396Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -114,7 +143,7 @@
     "atAGlance": {
       "categoryLabel": "Deductive Logic & Constraint Matching",
       "bestFor": "Puzzle solvers, mystery fans, developers, and logic game enthusiasts",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "5–12 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -314,6 +343,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { generateLogicGrid, type LogicGridPuzzle } from '../../utils/mind/puzzleGenerators';
 import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, Table, CheckCircle2, XCircle, Award, Check, X } from 'lucide-react';
@@ -122,6 +123,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
             </div>
           </div>
 
+          <PersonalBestPanel gameId="logic-grid" mode="summary" />
           <button
             onClick={handleStartGame}
             className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -284,6 +286,7 @@ export const LogicGridGame: React.FC<LogicGridGameProps> = ({ onBack }) => {
             </div>
           </div>
 
+          <PersonalBestPanel gameId="logic-grid" mode="result" value={score} />
           <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
             <button
               onClick={handleStartGame}

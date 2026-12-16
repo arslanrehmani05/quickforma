@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { PieChart, RotateCcw, ArrowLeft, Target, Clock, CheckCircle2, XCircle, Flame, Play } from 'lucide-react';
 import { MindDifficulty, MIND_DIFFICULTIES, ProbabilityQuestion, SprintHistoryItem } from '../../types/mind';
 import { generateProbabilityQuestion } from '../../utils/mindGenerators';
@@ -175,6 +176,7 @@ export const ProbabilityChallengeGame: React.FC<ProbabilityChallengeGameProps> =
             </p>
           </div>
 
+          <PersonalBestPanel gameId="probability-challenge" variant={difficulty} mode="summary" />
           <button
             onClick={handleStartGame}
             className="px-8 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-lg shadow-md hover:shadow-lg transition-all inline-flex items-center gap-3"
@@ -272,6 +274,7 @@ export const ProbabilityChallengeGame: React.FC<ProbabilityChallengeGameProps> =
               <div className="text-[10px] font-bold text-slate-400 uppercase">Best Streak</div>
             </div>
           </div>
+          <PersonalBestPanel gameId="probability-challenge" variant={difficulty} mode="result" value={score} />
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <button
               onClick={handleStartGame}

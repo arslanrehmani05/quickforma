@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { Zap, RotateCcw, ArrowLeft, Target, Clock, CheckCircle2, XCircle, Flame, Play, Sparkles } from 'lucide-react';
 import { MindDifficulty, MIND_DIFFICULTIES, MathSprintQuestion, SprintHistoryItem } from '../../types/mind';
 import { generateMathSprintQuestion } from '../../utils/mindGenerators';
@@ -197,6 +198,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
             {/* Start Button */}
             <div className="pt-4">
+              <PersonalBestPanel gameId="math-sprint" variant={difficulty} mode="summary" />
               <button
                 onClick={handleStartGame}
                 className="px-8 py-4 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-lg shadow-md hover:shadow-lg transition-all inline-flex items-center gap-3 transform hover:-translate-y-0.5 active:translate-y-0"
@@ -386,6 +388,7 @@ export const MentalMathSprint: React.FC<MentalMathSprintProps> = ({ onBack }) =>
 
             {/* Action CTAs */}
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+              <PersonalBestPanel gameId="math-sprint" variant={difficulty} mode="result" value={score} />
               <button
                 onClick={handleStartGame}
                 className="w-full sm:w-auto px-8 py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold text-base shadow-xs hover:shadow-md transition-all flex items-center justify-center gap-2"

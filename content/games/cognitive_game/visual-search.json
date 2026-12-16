@@ -14,15 +14,42 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/VisualSearchGame.tsx",
-        "fingerprintSha256": "9b9f255c0e14bd837b478431da6df8ee29c2f7993266e8dd19be0e48f1b9da8b",
-        "charCount": 12121,
+        "fingerprintSha256": "a19194ea2a469a003c178db28c89843fca3476c5d9d9245e7c7a3ac9ab3623a2",
+        "charCount": 12331,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.743Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.383Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.743Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/VisualSearchGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.383Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -92,10 +119,10 @@
     "atAGlance": {
       "categoryLabel": "Visual Perception & Selective Focus",
       "bestFor": "Inspectors, radiologists, quality assurance engineers, pilots, and researchers",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "2–3 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Rounds",
@@ -287,6 +314,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

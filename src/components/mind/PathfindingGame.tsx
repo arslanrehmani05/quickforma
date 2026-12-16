@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, Compass, ArrowUp, ArrowDown, ArrowLeft as LeftIcon, ArrowRight as RightIcon, Award, CheckCircle2, RefreshCw } from 'lucide-react';
 
 interface PathfindingGameProps {
@@ -216,6 +217,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
             </div>
           </div>
 
+          <PersonalBestPanel gameId="pathfinding" mode="summary" />
           <button
             onClick={handleStartGame}
             className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -353,6 +355,7 @@ export const PathfindingGame: React.FC<PathfindingGameProps> = ({ onBack }) => {
             </div>
           </div>
 
+          <PersonalBestPanel gameId="pathfinding" mode="result" value={score} />
           <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
             <button
               onClick={handleStartGame}

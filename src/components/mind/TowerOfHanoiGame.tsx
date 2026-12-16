@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, Sliders, CheckCircle2, Award, Undo2 } from 'lucide-react';
 
 interface TowerOfHanoiGameProps {
@@ -157,6 +158,7 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
             </div>
           </div>
 
+          <PersonalBestPanel gameId="tower-of-hanoi" variant={String(numDisks)} mode="summary" lowerIsBetter unit="moves" />
           <button
             onClick={handleStartGame}
             className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -275,6 +277,7 @@ export const TowerOfHanoiGame: React.FC<TowerOfHanoiGameProps> = ({ onBack }) =>
                   </p>
                 </div>
 
+                <PersonalBestPanel gameId="tower-of-hanoi" variant={String(numDisks)} mode="result" value={moveCount} lowerIsBetter unit="moves" />
                 <div className="flex justify-center gap-3">
                   <button
                     onClick={handleStartGame}

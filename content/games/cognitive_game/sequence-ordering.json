@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/SequenceOrderingGame.tsx",
-        "fingerprintSha256": "e1c30698a16d9add40331a12c8e3b2ae1c93147cfcbbe24d357eaefcb3f3067f",
-        "charCount": 11889,
+        "fingerprintSha256": "07ee1fa43bd64c67e0e60643bd236c35d104c0fd1e074d829dabd0ae56cf86eb",
+        "charCount": 12107,
         "role": "primary_component"
       },
       {
@@ -37,7 +37,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T03:50:14.057Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.401Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.756Z",
@@ -70,6 +70,36 @@
       },
       {
         "adaptedAt": "2026-12-16T03:50:14.057Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/SequenceOrderingGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts",
+          "src/utils/shuffle.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.401Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -150,7 +180,7 @@
     "atAGlance": {
       "categoryLabel": "Sequencing & Dependency Logic",
       "bestFor": "Puzzle fans, students of logic, and anyone who plans workflows",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "3–6 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -350,6 +380,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

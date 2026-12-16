@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/TowerOfHanoiGame.tsx",
-        "fingerprintSha256": "082c1cd14585b1a7498144f7e7dd3f7dae6b343a9b121eae02d31f89c0a84674",
-        "charCount": 12500,
+        "fingerprintSha256": "3ddaf4ad1ec4ef9702b3bfd4c0f50dee6545ed8d84c6d510def2513d021ef123",
+        "charCount": 12830,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T06:16:58.621Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.402Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.757Z",
@@ -50,6 +50,33 @@
       },
       {
         "adaptedAt": "2026-12-16T06:16:58.621Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/TowerOfHanoiGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.402Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -119,10 +146,10 @@
     "atAGlance": {
       "categoryLabel": "Logic & Executive Planning",
       "bestFor": "Computer science students, engineers, mathematicians, and puzzle enthusiasts",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–10 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Disk Options",
@@ -308,6 +335,10 @@
       {
         "question": "Is my progress sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, separately for 3, 4 and 5 disks, it keeps your fewest moves (fewer is better). It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

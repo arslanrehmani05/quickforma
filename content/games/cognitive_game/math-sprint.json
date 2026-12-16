@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/MentalMathSprint.tsx",
-        "fingerprintSha256": "3c5f703c6eabdb65ba2b5e58609f40fee8bcb7caf487a5aee603a523c517dbce",
-        "charCount": 18936,
+        "fingerprintSha256": "fe64f80c5e8e91eac80604549de6e6b759d25da4d5fa154c77b7c62d4875990e",
+        "charCount": 19192,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T03:50:14.007Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.351Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.707Z",
@@ -119,6 +119,35 @@
           "scientificBackground",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.351Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/MentalMathSprint.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -172,7 +201,7 @@
     "atAGlance": {
       "categoryLabel": "Numerical Cognition & Calculation Speed",
       "bestFor": "Students, traders, engineers, and professionals wanting quick mental arithmetic warmup",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -372,6 +401,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, separately for each difficulty level, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

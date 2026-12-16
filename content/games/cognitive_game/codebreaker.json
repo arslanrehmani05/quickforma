@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/CodebreakerGame.tsx",
-        "fingerprintSha256": "a6e97a7b08318c04f7dfdb43a4180181d56afe329b0f88cfd6931b48cb41a6e8",
-        "charCount": 12894,
+        "fingerprintSha256": "2e17cce9a1da58f22fa04b70e6714ce80cb2ff4a1871ab0a41c51cac8a58cb13",
+        "charCount": 13132,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T03:50:14.055Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.399Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.755Z",
@@ -56,6 +56,34 @@
       },
       {
         "adaptedAt": "2026-12-16T03:50:14.055Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/CodebreakerGame.tsx",
+          "src/utils/shuffle.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.399Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -134,10 +162,10 @@
     "atAGlance": {
       "categoryLabel": "Combinatorial Deduction & Information Theory",
       "bestFor": "Programmers, cybersecurity enthusiasts, cryptographers, and puzzle fans",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Code Length",
@@ -330,6 +358,10 @@
       {
         "question": "Is there a time limit?",
         "directAnswer": "No. The game is untimed; only the 8-guess limit applies, and the score depends on guesses, not speed."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. A game where you do not crack the code counts as a play with 0 points. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

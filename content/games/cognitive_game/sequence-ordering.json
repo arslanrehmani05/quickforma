@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/SequenceOrderingGame.tsx",
-        "fingerprintSha256": "1863d016b333e8f34b6e9f0bc76cee4ac4696b61e2b0950b70326722fc5b15b1",
-        "charCount": 11870,
+        "fingerprintSha256": "e1c30698a16d9add40331a12c8e3b2ae1c93147cfcbbe24d357eaefcb3f3067f",
+        "charCount": 11889,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mind/puzzleGenerators.ts",
-        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
-        "charCount": 41740,
+        "fingerprintSha256": "828e981a3eba2128258467986c3f13ca606511de63c6528d188ea19df8dbc47c",
+        "charCount": 41720,
         "role": "secondary_utility"
       },
       {
@@ -29,9 +29,15 @@
         "fingerprintSha256": "bbf2725107421347ed28c426cdd80bc6ef7ff4d9afec8afd43209f78908f16f0",
         "charCount": 1609,
         "role": "secondary_utility"
+      },
+      {
+        "filePath": "src/utils/shuffle.ts",
+        "fingerprintSha256": "9029523aa0f4e27b39b3d507afb6d0aeada56f3920551e70f5413cc22719e403",
+        "charCount": 628,
+        "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.756Z",
+    "lastAdaptedAt": "2026-12-16T03:50:14.057Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.756Z",
@@ -42,6 +48,36 @@
           "src/components/mind/SequenceOrderingGame.tsx",
           "src/utils/mind/puzzleGenerators.ts",
           "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T03:50:14.057Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/SequenceOrderingGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts",
+          "src/utils/shuffle.ts"
         ],
         "adaptedSections": [],
         "preservedSections": [

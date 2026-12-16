@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
 import { ArrowLeft, Play, RotateCcw, FoldVertical, CheckCircle2, XCircle, Award } from 'lucide-react';
+import { shuffle } from '../../utils/shuffle';
 
 interface PaperFoldingGameProps {
   onBack: () => void;
@@ -70,9 +71,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
       ];
 
       const rawOptions = [opt0, opt1, opt2, opt3];
-      const shuffled = rawOptions
-        .map((opt, i) => ({ opt, isCorrect: i === 0 }))
-        .sort(() => Math.random() - 0.5);
+      const shuffled = shuffle(rawOptions.map((opt, i) => ({ opt, isCorrect: i === 0 })));
 
       const correctIndex = shuffled.findIndex((s) => s.isCorrect);
 
@@ -119,9 +118,7 @@ export const PaperFoldingGame: React.FC<PaperFoldingGameProps> = ({ onBack }) =>
       const opt3 = [{ x: px, y: py }, { x: mx, y: py }, { x: px, y: my }];
 
       const rawOptions = [opt0, opt1, opt2, opt3];
-      const shuffled = rawOptions
-        .map((opt, i) => ({ opt, isCorrect: i === 0 }))
-        .sort(() => Math.random() - 0.5);
+      const shuffled = shuffle(rawOptions.map((opt, i) => ({ opt, isCorrect: i === 0 })));
 
       const correctIndex = shuffled.findIndex((s) => s.isCorrect);
 

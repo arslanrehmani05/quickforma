@@ -1,3 +1,4 @@
+import { shuffle } from './shuffle';
 import { MindDifficulty, MathSprintQuestion } from '../types/mind';
 import { generateLogic } from './mind/logicGenerator';
 import { generateProbability } from './mind/probabilityGenerator';
@@ -262,10 +263,10 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
       const colorHex = targetColor.hex;
 
       const otherColors = COLOR_PALETTE.filter((c) => c.name !== targetColor.name).slice(0, 3);
-      const options = [
+      const options = shuffle([
         { text: targetColor.name, hex: targetColor.hex },
         ...otherColors.map((c) => ({ text: c.name, hex: c.hex })),
-      ].sort(() => Math.random() - 0.5);
+      ]);
 
       const correctIndex = options.findIndex((o) => o.text === targetColor.name);
 
@@ -290,10 +291,10 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
       const colorHex = inkObj.hex;
 
       const otherColors = COLOR_PALETTE.filter((c) => c.name !== inkObj.name).slice(0, 3);
-      const options = [
+      const options = shuffle([
         { text: inkObj.name, hex: inkObj.hex },
         ...otherColors.map((c) => ({ text: c.name, hex: c.hex })),
-      ].sort(() => Math.random() - 0.5);
+      ]);
 
       const correctIndex = options.findIndex((o) => o.text === inkObj.name);
 
@@ -318,10 +319,10 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
       const targetName = isInkRule ? inkObj.name : wordObj.name;
 
       const otherColors = COLOR_PALETTE.filter((c) => c.name !== targetName).slice(0, 3);
-      const options = [
+      const options = shuffle([
         { text: targetName, hex: isInkRule ? inkObj.hex : wordObj.hex },
         ...otherColors.map((c) => ({ text: c.name, hex: c.hex })),
-      ].sort(() => Math.random() - 0.5);
+      ]);
 
       const correctIndex = options.findIndex((o) => o.text === targetName);
 
@@ -357,18 +358,18 @@ function createCandidateFocusQuestion(difficulty: MindDifficulty): FocusQuestion
         targetHex = '#6366F1';
       }
 
-      const options = [
+      const candidateOptions = [
         { text: targetText, hex: targetHex },
         { text: 'CIRCLE', hex: '#3B82F6' },
         { text: 'SQUARE', hex: '#10B981' },
         { text: 'TRIANGLE', hex: '#EF4444' },
       ].filter((v, idx, arr) => arr.findIndex((t) => t.text === v.text) === idx).slice(0, 4);
 
-      while (options.length < 4) {
-        options.push({ text: `COLOR-${options.length}`, hex: '#64748B' });
+      while (candidateOptions.length < 4) {
+        candidateOptions.push({ text: `COLOR-${candidateOptions.length}`, hex: '#64748B' });
       }
 
-      options.sort(() => Math.random() - 0.5);
+      const options = shuffle(candidateOptions);
       const correctIndex = options.findIndex((o) => o.text === targetText);
 
       return {

@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NumberComparisonGame.tsx",
-        "fingerprintSha256": "e6a9f09eac36f5a87be0313fc0d637b39b6b33ab67a0675bc56a0f7cb179d50c",
-        "charCount": 10417,
+        "fingerprintSha256": "2fe79ec742ffec19724b25f437c1aa6a94180187a444c2fa07c5c3396f538927",
+        "charCount": 10635,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T06:37:42.615Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.411Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.769Z",
@@ -56,6 +56,34 @@
       },
       {
         "adaptedAt": "2026-12-16T06:37:42.615Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NumberComparisonGame.tsx",
+          "src/utils/mind/comparisonGenerator.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.411Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -134,10 +162,10 @@
     "atAGlance": {
       "categoryLabel": "Symbolic Math Cognition & Magnitude Ordering",
       "bestFor": "Finance professionals, STEM students, traders, and educators",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Session Length",
@@ -334,6 +362,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

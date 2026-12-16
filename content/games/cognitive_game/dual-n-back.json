@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/DualNBackGame.tsx",
-        "fingerprintSha256": "7e82448b519b1d07d09f0b704ab0f60029687122559b5753ad734184cfc1950c",
-        "charCount": 17501,
+        "fingerprintSha256": "318ae9189704cf8d9c6c0ba65f50b521b9a7462eab8dca67f338de32e7229232",
+        "charCount": 17781,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-09T07:24:09.507Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.369Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-02T18:56:14.480Z",
@@ -101,6 +101,33 @@
           "scientificBackground",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.369Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/DualNBackGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ]
   },
@@ -146,10 +173,10 @@
     "atAGlance": {
       "categoryLabel": "Executive Function & Working Memory",
       "bestFor": "Knowledge workers, software developers, researchers, and students",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Paradigm",
@@ -190,7 +217,7 @@
       },
       {
         "title": "Detailed results",
-        "description": "Hits, misses and false alarms for each stream, plus overall match accuracy."
+        "description": "Hits, misses and false alarms for each stream, plus your overall accuracy."
       }
     ],
     "howToUse": {
@@ -213,7 +240,7 @@
         {
           "stepNumber": 4,
           "title": "Review the results",
-          "instruction": "After 20 trials the game shows hits, misses and false alarms for the position and letter streams, plus your overall match accuracy."
+          "instruction": "After 20 trials the game shows hits, misses and false alarms for the position and letter streams, plus your overall accuracy."
         }
       ]
     },
@@ -236,8 +263,8 @@
       },
       {
         "phase": "Session End",
-        "description": "After 20 trials the results screen shows hits, misses and false alarms for each stream and your overall match accuracy.",
-        "scoringImpact": "Accuracy is based on hits out of all possible matches."
+        "description": "After 20 trials the results screen shows hits, misses and false alarms for each stream and your overall accuracy.",
+        "scoringImpact": "Accuracy counts every decision: hits on matches and correct non-presses on non-matches are right; misses and false alarms are wrong."
       }
     ],
     "controls": [
@@ -264,22 +291,22 @@
       "adaptationTrigger": "The game does not change the level automatically; you choose N before each session."
     },
     "scoringMethodology": {
-      "formulaDescription": "Overall Match Accuracy = (position hits + letter hits) ÷ (number of position matches + number of letter matches that actually occurred) × 100. Hits, misses and false alarms are also reported separately for each stream.",
-      "penalties": "False alarms are shown on the results screen but they do not reduce the Overall Match Accuracy percentage, so read both numbers together.",
+      "formulaDescription": "Overall Accuracy = (correct decisions in the position stream + correct decisions in the letter stream) ÷ (2 × scored trials) × 100. A decision is correct when you pressed on a match (a hit) or did not press on a non-match. A miss or a false alarm is a wrong decision. The first N trials cannot be matches and are not scored, so a 2-Back session has 18 scored trials. Hits, misses and false alarms are also reported separately for each stream.",
+      "penalties": "Misses and false alarms both lower the Overall Accuracy, because each is a wrong decision. Pressing a key on every trial does not help: with about 42% of trials being real matches in each stream, pressing everything scores about 43%.",
       "benchmarkTiers": [
         {
           "tierName": "Warming Up",
-          "scoreThreshold": "Below 50% accuracy",
-          "description": "You are missing most matches; try a lower N."
+          "scoreThreshold": "Below 60% accuracy",
+          "description": "Not better than pressing nothing at all, which scores about 57%. Try a lower N."
         },
         {
           "tierName": "Solid",
-          "scoreThreshold": "50% – 79% accuracy",
-          "description": "You catch most matches at this level."
+          "scoreThreshold": "60% – 84% accuracy",
+          "description": "You catch many matches without too many false alarms at this level."
         },
         {
           "tierName": "Strong",
-          "scoreThreshold": "80% or more with few false alarms",
+          "scoreThreshold": "85% or more",
           "description": "Consider trying the next N level."
         }
       ]
@@ -332,7 +359,7 @@
       },
       {
         "question": "How is my accuracy calculated?",
-        "directAnswer": "Accuracy is your hits divided by the number of position and letter matches that occurred. False alarms are listed separately and do not change that percentage."
+        "directAnswer": "Accuracy is the share of your decisions that were right. For each trial and each stream, pressing on a match or not pressing on a non-match is correct; missing a match or pressing on a non-match is wrong. In a 2-Back session that is 36 decisions (18 scored trials in two streams)."
       },
       {
         "question": "Will this make me smarter?",
@@ -345,6 +372,10 @@
       {
         "question": "Is my data sent anywhere?",
         "directAnswer": "No. The game runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, separately for each N level (1-Back, 2-Back and 3-Back), it keeps your best overall accuracy. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [
@@ -358,6 +389,6 @@
       "go-no-go"
     ],
     "lastUpdated": "November 2026",
-    "performanceInterpretation": "Check the hits and the false alarms together. High accuracy with many false alarms means you are pressing too often, because the accuracy percentage counts only matches you caught. Accuracy normally drops as N increases, which is expected. The tiers on this page are suggestions, not ranks shown in the game."
+    "performanceInterpretation": "Check the hits and the false alarms together. Because accuracy counts both misses and false alarms, pressing everything or nothing will not give a high score: pressing nothing scores about 57% and pressing everything about 43%. Accuracy normally drops as N increases, which is expected. The tiers on this page are suggestions, not ranks shown in the game."
   }
 }

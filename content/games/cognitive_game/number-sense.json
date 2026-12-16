@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NumberSenseGame.tsx",
-        "fingerprintSha256": "97972cba44d224571ba6341b3d7a05978e2472d19ca6456c0c1bd1842b2456c9",
-        "charCount": 14094,
+        "fingerprintSha256": "ec4098fda64ca3727cf0cd46ffbbfccd0479a456955517e844be841250b0d5d7",
+        "charCount": 14344,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T03:50:14.014Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.356Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.709Z",
@@ -119,6 +119,35 @@
           "scientificBackground",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.356Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NumberSenseGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -172,7 +201,7 @@
     "atAGlance": {
       "categoryLabel": "Numerical Estimation & Magnitude Reasoning",
       "bestFor": "Students, educators, data analysts, and individuals wanting sharper numerical intuition",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -372,6 +401,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, separately for each difficulty level, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

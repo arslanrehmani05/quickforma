@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, CircleDot, Award, Undo2, CheckCircle2 } from 'lucide-react';
 
 interface PegSolitaireGameProps {
@@ -218,6 +219,7 @@ export const PegSolitaireGame: React.FC<PegSolitaireGameProps> = ({ onBack }) =>
             </div>
           </div>
 
+          <PersonalBestPanel gameId="peg-solitaire" mode="summary" lowerIsBetter unit="pegs left" />
           <button
             onClick={initializeBoard}
             className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -319,6 +321,7 @@ export const PegSolitaireGame: React.FC<PegSolitaireGameProps> = ({ onBack }) =>
                   </p>
                 </div>
 
+                <PersonalBestPanel gameId="peg-solitaire" mode="result" value={remainingPegs} lowerIsBetter unit="pegs left" />
                 <div className="flex justify-center gap-3">
                   <button
                     onClick={initializeBoard}

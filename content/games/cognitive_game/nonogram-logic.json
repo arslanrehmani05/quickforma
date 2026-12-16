@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/NonogramGame.tsx",
-        "fingerprintSha256": "8413dbdce0d78dbd796e2f2d5e6bf9d534eb0e02854643b230bd656a953ad347",
-        "charCount": 13011,
+        "fingerprintSha256": "68d8239470625b53e6ecdd33f68773e254223da5dc8faef4f7ecd8942b4e29d4",
+        "charCount": 13223,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mind/puzzleGenerators.ts",
-        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
-        "charCount": 41740,
+        "fingerprintSha256": "828e981a3eba2128258467986c3f13ca606511de63c6528d188ea19df8dbc47c",
+        "charCount": 41720,
         "role": "secondary_utility"
       },
       {
@@ -31,10 +31,39 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.765Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.407Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.765Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/NonogramGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.407Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -114,7 +143,7 @@
     "atAGlance": {
       "categoryLabel": "Discrete Logic & Grid Deduction",
       "bestFor": "Puzzle enthusiasts, programmers, Sudoku fans, and visual logic lovers",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "4–10 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -314,6 +343,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

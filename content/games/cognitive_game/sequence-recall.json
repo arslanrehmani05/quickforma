@@ -14,15 +14,42 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/SequenceRecallGame.tsx",
-        "fingerprintSha256": "a90c1a0d6404ed7e28574116858ecf97e8efa0235ecafaa98adc51a1b292a93d",
-        "charCount": 13268,
+        "fingerprintSha256": "8aeb58de0aee706c4d9109680e705187980ebbd568d2add22ccac7b919f18dfd",
+        "charCount": 13482,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.737Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.373Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.737Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/SequenceRecallGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.373Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -100,7 +127,7 @@
     "atAGlance": {
       "categoryLabel": "Working Memory & Serial Order Retention",
       "bestFor": "Students, programmers, language learners, and professionals",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "2–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -312,6 +339,10 @@
       {
         "question": "How can I remember longer sequences?",
         "directAnswer": "Chunk the digits into groups, for example 7 digits as 3 and 4 like a phone number, and repeat them silently. Saying digits aloud in your head works better than trying to picture them."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

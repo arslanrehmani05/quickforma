@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { ArrowLeft, Play, RotateCcw, Key, CheckCircle2, XCircle, Award, Delete } from 'lucide-react';
 import { shuffle } from '../../utils/shuffle';
 
@@ -144,6 +145,7 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
             </div>
           </div>
 
+          <PersonalBestPanel gameId="codebreaker" mode="summary" />
           <button
             onClick={handleStartGame}
             className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -288,6 +290,7 @@ export const CodebreakerGame: React.FC<CodebreakerGameProps> = ({ onBack }) => {
                   </p>
                 </div>
 
+                <PersonalBestPanel gameId="codebreaker" mode="result" value={gameState === 'won' ? score : 0} />
                 <div className="flex justify-center gap-3">
                   <button
                     onClick={handleStartGame}

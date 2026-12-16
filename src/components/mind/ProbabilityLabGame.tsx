@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { generateLabExperiments, type LabExperiment } from '../../utils/mind/puzzleGenerators';
 import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, PieChart, Sparkles, CheckCircle2, Award, RefreshCw } from 'lucide-react';
@@ -94,6 +95,8 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
             <p className="text-sm text-slate-600 leading-relaxed">{currentExp.description}</p>
           </div>
 
+          {phase === 'predict' && experimentIdx === 0 && <PersonalBestPanel gameId="probability-lab" mode="summary" />}
+
           {phase === 'predict' && (
             <div className="space-y-6 p-6 bg-slate-50 border border-slate-200 rounded-2xl">
               <div className="space-y-2">
@@ -167,17 +170,21 @@ export const ProbabilityLabGame: React.FC<ProbabilityLabGameProps> = ({ onBack }
                       Next Experiment →
                     </button>
                   ) : (
+                    <>
+                    <PersonalBestPanel gameId="probability-lab" mode="result" value={score} />
                     <button
                       onClick={() => {
                         setExperiments(makeExperiments());
                         setExperimentIdx(0);
                         setUserPrediction(20);
+                        setScore(0); // a new set of three starts a new total (it used to keep adding to the last set's score)
                         setPhase('predict');
                       }}
                       className="w-full py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-xl font-bold text-xs shadow-sm transition-all"
                     >
                       Run 3 new experiments
                     </button>
+                    </>
                   )}
                 </div>
               )}

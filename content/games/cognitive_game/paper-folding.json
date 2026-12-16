@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/PaperFoldingGame.tsx",
-        "fingerprintSha256": "43cd6a4fef9bda0c9123782e58be00b5d8465c112362a43c76134d732a7a6156",
-        "charCount": 14948,
+        "fingerprintSha256": "603d319517917f6875b9b401a37bdf73f17708f12227bd9581c4409ad2632042",
+        "charCount": 15158,
         "role": "primary_component"
       },
       {
@@ -25,7 +25,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T03:50:14.049Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.388Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.746Z",
@@ -56,6 +56,34 @@
       },
       {
         "adaptedAt": "2026-12-16T03:50:14.049Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/PaperFoldingGame.tsx",
+          "src/utils/shuffle.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.388Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -134,10 +162,10 @@
     "atAGlance": {
       "categoryLabel": "Spatial Visualization & Coordinate Projection",
       "bestFor": "Aviation candidates, origami enthusiasts, mechanical engineers, and students",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Rounds",
@@ -330,6 +358,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

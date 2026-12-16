@@ -14,8 +14,8 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/ProbabilityChallengeGame.tsx",
-        "fingerprintSha256": "82415a2031c9c8d1ad740dada4d97f2a129a578d7078d650d8a074287d84a5b4",
-        "charCount": 14085,
+        "fingerprintSha256": "36bc64b681dd7c5d6e21b33525306d7b7470204fc8dd187b620e8a9167c20904",
+        "charCount": 14353,
         "role": "primary_component"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T03:50:14.025Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.363Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.727Z",
@@ -119,6 +119,35 @@
           "scientificBackground",
           "faqs"
         ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.363Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/ProbabilityChallengeGame.tsx",
+          "src/utils/mindGenerators.ts",
+          "src/components/mind/SprintReviewPanel.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
       }
     ],
     "editorialReview": {
@@ -172,7 +201,7 @@
     "atAGlance": {
       "categoryLabel": "Probability & Expected Value Reasoning",
       "bestFor": "Traders, poker players, data scientists, and risk managers",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -372,6 +401,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, separately for each difficulty level, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

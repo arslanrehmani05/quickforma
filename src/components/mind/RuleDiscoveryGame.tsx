@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { GameTopBar } from './GameTopBar';
+import { PersonalBestPanel } from './PersonalBestPanel';
 import { generateRuleTrials, type RuleTrial } from '../../utils/mind/puzzleGenerators';
 import { seeded, type Rng } from '../../utils/mind/rng';
 import { ArrowLeft, Play, RotateCcw, HelpCircle, CheckCircle2, XCircle, Award, Lightbulb } from 'lucide-react';
@@ -103,6 +104,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
             </div>
           </div>
 
+          <PersonalBestPanel gameId="rule-discovery" mode="summary" />
           <button
             onClick={handleStartGame}
             className="px-8 py-3.5 bg-indigo-600 hover:bg-indigo-700 text-white rounded-2xl font-bold text-sm shadow-md transition-all flex items-center justify-center gap-2 mx-auto"
@@ -226,6 +228,7 @@ export const RuleDiscoveryGame: React.FC<RuleDiscoveryGameProps> = ({ onBack }) 
             </div>
           </div>
 
+          <PersonalBestPanel gameId="rule-discovery" mode="result" value={score} />
           <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
             <button
               onClick={handleStartGame}

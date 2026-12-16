@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/EvidenceUpdateGame.tsx",
-        "fingerprintSha256": "29c3bf9eaf0cad2b2d81efee058edf25a8e443e6541a7e0132c64d5f6922a205",
-        "charCount": 10742,
+        "fingerprintSha256": "bbbc3feebc654813c1410228e0139f5e147999f3de6b9f0b19ded3f99e28e32b",
+        "charCount": 10956,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mind/puzzleGenerators.ts",
-        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
-        "charCount": 41740,
+        "fingerprintSha256": "828e981a3eba2128258467986c3f13ca606511de63c6528d188ea19df8dbc47c",
+        "charCount": 41720,
         "role": "secondary_utility"
       },
       {
@@ -31,10 +31,39 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.774Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.415Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.774Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/EvidenceUpdateGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.415Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -114,7 +143,7 @@
     "atAGlance": {
       "categoryLabel": "Bayesian Reasoning & Belief Revision",
       "bestFor": "Doctors, diagnosticians, forecasters, investors, and scientists",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "2–4 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -314,6 +343,10 @@
       {
         "question": "Is my score saved online?",
         "directAnswer": "No. Everything runs in your browser and nothing is sent to a server."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

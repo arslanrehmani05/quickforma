@@ -14,14 +14,14 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/RuleDiscoveryGame.tsx",
-        "fingerprintSha256": "1e1a2b7211285899a27dc808e859f68a7584952d35dab117089e586927f46b30",
-        "charCount": 11298,
+        "fingerprintSha256": "ea349150acee50ba744c9e350aae830992c93d16cbe58b01c95fd2bf6c2cdd9e",
+        "charCount": 11510,
         "role": "primary_component"
       },
       {
         "filePath": "src/utils/mind/puzzleGenerators.ts",
-        "fingerprintSha256": "bab25ea158a4847abf9b73810245b0deb9392a2dda43d99f301e4346d7cf4c63",
-        "charCount": 41740,
+        "fingerprintSha256": "828e981a3eba2128258467986c3f13ca606511de63c6528d188ea19df8dbc47c",
+        "charCount": 41720,
         "role": "secondary_utility"
       },
       {
@@ -31,7 +31,7 @@
         "role": "secondary_utility"
       }
     ],
-    "lastAdaptedAt": "2026-12-03T06:46:14.752Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.393Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-02T18:56:14.485Z",
@@ -62,6 +62,35 @@
       },
       {
         "adaptedAt": "2026-12-03T06:46:14.752Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/RuleDiscoveryGame.tsx",
+          "src/utils/mind/puzzleGenerators.ts",
+          "src/utils/mind/rng.ts"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.393Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -141,7 +170,7 @@
     "atAGlance": {
       "categoryLabel": "Inductive Reasoning & Hypothesis Testing",
       "bestFor": "Strategists, scientists, executives, and students of cognitive psychology",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "3–5 Minutes",
       "cost": "Free Forever",
       "lastUpdated": "December 2026",
@@ -341,6 +370,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [

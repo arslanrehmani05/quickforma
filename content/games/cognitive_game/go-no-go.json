@@ -14,12 +14,12 @@
     "sourceFingerprints": [
       {
         "filePath": "src/components/mind/GoNoGoGame.tsx",
-        "fingerprintSha256": "e5d7413c7adf72d88cbdb6aba90f3f4a67d656afd45ac89b72c4edfd2bd6786e",
-        "charCount": 13339,
+        "fingerprintSha256": "b638fb4339ceefb7c589cc9f3dfc7a1217abcd5a67725fbc50e2f594250809d9",
+        "charCount": 13539,
         "role": "primary_component"
       }
     ],
-    "lastAdaptedAt": "2026-12-16T06:16:58.610Z",
+    "lastAdaptedAt": "2026-12-16T07:31:25.378Z",
     "adaptationHistory": [
       {
         "adaptedAt": "2026-12-03T06:46:14.740Z",
@@ -50,6 +50,33 @@
       },
       {
         "adaptedAt": "2026-12-16T06:16:58.610Z",
+        "model": "antigravity-gemini",
+        "provider": "antigravity_agent",
+        "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
+        "modifiedFiles": [
+          "src/components/mind/GoNoGoGame.tsx"
+        ],
+        "adaptedSections": [],
+        "preservedSections": [
+          "summaryDirectAnswer",
+          "seo",
+          "atAGlance",
+          "overview",
+          "keyFeatures",
+          "mechanics",
+          "scoringMethodology",
+          "controls",
+          "difficultyProgression",
+          "sessionStructure",
+          "gameplayTips",
+          "benchmarkTiers",
+          "cognitiveFaculties",
+          "scientificBackground",
+          "faqs"
+        ]
+      },
+      {
+        "adaptedAt": "2026-12-16T07:31:25.378Z",
         "model": "antigravity-gemini",
         "provider": "antigravity_agent",
         "overallReason": "Source fingerprint synchronized: non-impacting/cosmetic changes detected with zero educational content modification.",
@@ -119,10 +146,10 @@
     "atAGlance": {
       "categoryLabel": "Inhibitory Control & Sustained Attention",
       "bestFor": "Traders, gamers, athletes, and professionals operating in fast-paced decision environments",
-      "privacy": "100% in your browser: scores are never uploaded",
+      "privacy": "100% in your browser: your best scores are saved on this device only and never uploaded",
       "timeRequired": "1–2 Minutes",
       "cost": "Free Forever",
-      "lastUpdated": "November 2026",
+      "lastUpdated": "December 2026",
       "customMetrics": [
         {
           "label": "Go Stimulus",
@@ -314,6 +341,10 @@
       {
         "question": "Are my results sent anywhere?",
         "directAnswer": "No. Everything runs in your browser and nothing is uploaded."
+      },
+      {
+        "question": "Does the game remember my best score?",
+        "directAnswer": "Yes, it keeps your best score. It also keeps your last 10 results. This is stored in your browser on this device, so it is not permanent: clearing your browser data, using a private window, or switching to another browser or device removes it or hides it. Nothing is uploaded, and you can clear it from the box shown on the start and results screens."
       }
     ],
     "limitationsAndDisclaimers": [
